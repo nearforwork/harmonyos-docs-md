@@ -1,6 +1,6 @@
 # sceneMap（场景化控件）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 本模块提供地图场景化控件功能，包括地点详情展示控件、地点选取控件和区划选择控件。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { sceneMap } from '@kit.MapKit';
@@ -16,7 +16,7 @@ import { sceneMap } from '@kit.MapKit';
 
 ## queryLocation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 queryLocation(context: common.UIAbilityContext, options: LocationQueryOptions): Promise<void>
 
@@ -79,7 +79,7 @@ sceneMap.queryLocation(this.getUIContext().getHostContext() as common.UIAbilityC
 
 ## chooseLocation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 chooseLocation(context: common.UIAbilityContext, options: LocationChoosingOptions): Promise<LocationChoosingResult>
 
@@ -146,7 +146,7 @@ sceneMap.chooseLocation(this.getUIContext().getHostContext() as common.UIAbility
 
 ## selectDistrict
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 selectDistrict(context: common.Context, options: DistrictSelectOptions): Promise<DistrictSelectResult>
 
@@ -209,7 +209,7 @@ sceneMap.selectDistrict(this.getUIContext().getHostContext(), districtSelectOpti
 
 ## LocationQueryOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 查询地点详情的参数。
 
@@ -249,7 +249,7 @@ let queryLocationOptions: sceneMap.LocationQueryOptions = { siteId: "92220715406
 
 ## LocationChoosingOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 地点选取的参数。
 
@@ -283,7 +283,7 @@ let locationChoosingOptions: sceneMap.LocationChoosingOptions = {
 
 ## LocationChoosingResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 地点选取的返回结果。
 
@@ -307,7 +307,7 @@ let locationChoosingOptions: sceneMap.LocationChoosingOptions = {
 
 ## DistrictSelectOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 区划选择页面初始选项。
 
@@ -343,7 +343,7 @@ let districtSelectOptions: sceneMap.DistrictSelectOptions = {
 
 ## DistrictSelectResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 区划选择请求的结果。
 
@@ -364,7 +364,7 @@ let districtSelectOptions: sceneMap.DistrictSelectOptions = {
 
 ## District
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 行政区划信息。
 

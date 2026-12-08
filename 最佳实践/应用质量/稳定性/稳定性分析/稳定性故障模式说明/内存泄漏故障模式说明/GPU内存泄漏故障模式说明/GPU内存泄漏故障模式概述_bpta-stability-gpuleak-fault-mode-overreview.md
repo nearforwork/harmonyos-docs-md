@@ -193,7 +193,7 @@ GPU内存泄漏的运维态维测日志仅包含GPU内存基础维测日志，�
 * 基于前置分析的二级根因单击选择不同的泳道，如下图②处：应用发生的是Vulkan内存泄漏，因此选择Vulkan泳道。开发者也可以根据哪个泳道的GPU内存存在明显增长趋势，来确定当前的GPU内存泄漏问题属于哪个二级根因。
 * 单击③处Call Trees查看内存申请调用栈。
 * 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
-* 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/w65BNGcsQ9Kg_t7ULqaB7g/zh-cn_image_0000002710303851.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5753763438E3D7AC5E5C818467153D089F764B0A90527870825DAAB99461257)
+* 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/K65Z7_fITRenWTbxDs_PyQ/zh-cn_image_0000002829085195.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9698306E0336673B39F5BF97B78487CFFF964AD09D100AD07D5CA1BAC09078F)
 
 * 结合调用栈对代码进行分析，找到泄漏根因。
 
@@ -296,14 +296,14 @@ GPU内存泄漏的运维态维测日志仅包含GPU内存基础维测日志，�
 
 ### 故障分析方法
 
-* 开发者在调试过程中，如果遇到应用闪退或者冷起问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，如果原因为"GpuKiller"或者"ResourceLeak:Gpu Leak"如下图④所示，说明应用在调试过程中发生了GPU内存泄漏故障。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Qq3Yln4TTAG0GFhvXIQ2_Q/zh-cn_image_0000002680464202.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDABACD67258A07EE7B18A712A244D2B913EFA27979DA24F8D335BD88590F2B2 "点击放大")
+* 开发者在调试过程中，如果遇到应用闪退或者冷起问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，如果原因为"GpuKiller"或者"ResourceLeak:Gpu Leak"如下图④所示，说明应用在调试过程中发生了GPU内存泄漏故障。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/NPRPJDblSbiPS63ywTaj-A/zh-cn_image_0000002800685278.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=601F60478533E63CECCC0439092E66610AFAE6197682C7F8D708BF62B6089622 "单击放大")
 
 
 * 确认问题为GPU内存泄漏后，开发者可以使用DevEco Studio的Profiler工具中的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-allocations)。
 * 启动录制前可以先在Allocation的配置页中执行如下准备工作：
-  * 单击①处过滤泳道按钮，单击②处增加勾选Graphic Memory泳道。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/wpP3MIVdSay_f0CS_zHACQ/zh-cn_image_0000002710144015.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=537CF08B335F3E22DA243678B1398FEB63398BF64E0B31836A3C1CAB049744D1 "点击放大")
+  * 单击①处过滤泳道按钮，单击②处增加勾选Graphic Memory泳道。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/2JlLntu3TTitJ0NM3I22Mw/zh-cn_image_0000002829205137.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=F213D72D625FFA9F43E12C35FCA5106831DCEA2D48E7C6006E2777330BEEB0C9 "单击放大")
 
-  * 单击①处录制设置按钮，单击②处打开JS栈记录开关，单击③处打开异步回栈开关。由于NativeHeap的Malloc频率非常高，因此可以单击取消勾选④处Malloc复选框，不抓取应用Malloc内存分配栈，减少对GPU内存分析的影响。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/vsmBSOtMQ96VtOjgEB1YwA/zh-cn_image_0000002680624100.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=F715BE5B48E1A8FCFDE8457D7CC5D2C5F4EA007DAE4F5524042E5AA1C914DD16 "点击放大")
+  * 单击①处录制设置按钮，单击②处打开JS栈记录开关，单击③处打开异步回栈开关。由于NativeHeap的Malloc频率非常高，因此可以单击取消勾选④处Malloc复选框，不抓取应用Malloc内存分配栈，减少对GPU内存分析的影响。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/sylOsIBqQnyootBnKJLCqg/zh-cn_image_0000002800685280.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CA4ADD21B4603C1D3914204CA049B14340DA5A32D28707637295CE6547DF00C "单击放大")
 
 * 启动抓取后，可做正常的用户操作，遍历可疑的泄漏场景。
 * 抓取完成后，结合[内存栈日志分析方法](#section94641340515)定位内存泄漏点。

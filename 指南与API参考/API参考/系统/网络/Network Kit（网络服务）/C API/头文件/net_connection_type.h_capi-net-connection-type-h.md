@@ -1,10 +1,10 @@
 # net_connection_type.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为网络管理数据网络连接模块提供C接口。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------|:----------|
@@ -43,7 +43,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------|:--------------------|:------------|
@@ -54,7 +54,7 @@
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -69,7 +69,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------|:----------------------------------------------|
@@ -85,11 +85,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### NetConn_NetCap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum NetConn_NetCap
@@ -113,7 +113,7 @@ enum NetConn_NetCap
 
 ### NetConn_NetBearerType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum NetConn_NetBearerType
@@ -135,7 +135,7 @@ enum NetConn_NetBearerType
 
 ### NetConn_ErrorCode
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum NetConn_ErrorCode
@@ -157,7 +157,7 @@ enum NetConn_ErrorCode
 
 ### NetConn_PacketsType
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum NetConn_PacketsType
@@ -176,11 +176,11 @@ enum NetConn_PacketsType
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_NetConn_CustomDnsResolver()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef int (*OH_NetConn_CustomDnsResolver)(const char *host, const char *serv,const struct addrinfo *hint, struct addrinfo **res)
@@ -203,7 +203,7 @@ typedef int (*OH_NetConn_CustomDnsResolver)(const char *host, const char *serv,c
 
 ### OH_NetConn_AppHttpProxyChange()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_NetConn_AppHttpProxyChange)(NetConn_HttpProxy *proxy)
@@ -223,7 +223,7 @@ typedef void (*OH_NetConn_AppHttpProxyChange)(NetConn_HttpProxy *proxy)
 
 ### OH_NetConn_GlobalHttpProxyRefreshCallback()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef void (*OH_NetConn_GlobalHttpProxyRefreshCallback)(int32_t result, const NetConn_HttpProxy *proxy, void *userContext)
@@ -245,7 +245,7 @@ typedef void (*OH_NetConn_GlobalHttpProxyRefreshCallback)(int32_t result, const 
 
 ### OH_NetConn_NetworkAvailable()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_NetConn_NetworkAvailable)(NetConn_NetHandle *netHandle)
@@ -265,7 +265,7 @@ typedef void (*OH_NetConn_NetworkAvailable)(NetConn_NetHandle *netHandle)
 
 ### OH_NetConn_NetCapabilitiesChange()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_NetConn_NetCapabilitiesChange)(NetConn_NetHandle *netHandle,NetConn_NetCapabilities *netCapabilities)
@@ -286,7 +286,7 @@ typedef void (*OH_NetConn_NetCapabilitiesChange)(NetConn_NetHandle *netHandle,Ne
 
 ### OH_NetConn_NetConnectionPropertiesChange()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_NetConn_NetConnectionPropertiesChange)(NetConn_NetHandle *netHandle,NetConn_ConnectionProperties *connConnetionProperties)
@@ -307,7 +307,7 @@ typedef void (*OH_NetConn_NetConnectionPropertiesChange)(NetConn_NetHandle *netH
 
 ### OH_NetConn_NetLost()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_NetConn_NetLost)(NetConn_NetHandle *netHandle)
@@ -327,7 +327,7 @@ typedef void (*OH_NetConn_NetLost)(NetConn_NetHandle *netHandle)
 
 ### OH_NetConn_NetUnavailable()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_NetConn_NetUnavailable)(void)
@@ -341,7 +341,7 @@ typedef void (*OH_NetConn_NetUnavailable)(void)
 
 ### OH_NetConn_NetBlockStatusChange()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_NetConn_NetBlockStatusChange)(NetConn_NetHandle *netHandle, bool blocked)

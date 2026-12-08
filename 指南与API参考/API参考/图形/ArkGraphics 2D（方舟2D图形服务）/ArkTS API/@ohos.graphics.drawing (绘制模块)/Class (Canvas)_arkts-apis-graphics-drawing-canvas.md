@@ -1,6 +1,6 @@
 # Class (Canvas)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 承载绘制内容与绘制状态的载体。Canvas提供矩形、圆形、椭圆、弧线、路径、文字、图片等多种图形的绘制能力，支持通过画笔和画刷设置绘制样式，支持画布裁剪、矩阵变换、画布状态保存与恢复等功能。
 > 说明
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -25,7 +25,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(pixelmap: image.PixelMap)
 
@@ -71,7 +71,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ## drawRect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawRect(rect: common2D.Rect): void
 
@@ -114,7 +114,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawRect(left: number, top: number, right: number, bottom: number): void
 
@@ -161,7 +161,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawRoundRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawRoundRect(roundRect: RoundRect): void
 
@@ -201,7 +201,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawNestedRoundRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawNestedRoundRect(outer: RoundRect, inner: RoundRect): void
 
@@ -245,7 +245,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawBackground^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawBackground(brush: Brush): void
 
@@ -286,7 +286,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawShadow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawShadow(path: Path, planeParams: common2D.Point3d, devLightPos: common2D.Point3d, lightRadius: number, ambientColor: common2D.Color, spotColor: common2D.Color, flag: ShadowFlag) : void
 
@@ -349,7 +349,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawShadow^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawShadow(path: Path, planeParams: common2D.Point3d, devLightPos: common2D.Point3d, lightRadius: number, ambientColor: common2D.Color | number, spotColor: common2D.Color | number, flag: ShadowFlag) : void
 
@@ -398,7 +398,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getLocalClipBounds^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalClipBounds(): common2D.Rect
 
@@ -436,7 +436,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getTotalMatrix^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTotalMatrix(): Matrix
 
@@ -469,7 +469,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawCircle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawCircle(x: number, y: number, radius: number): void
 
@@ -514,7 +514,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawImage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawImage(pixelmap: image.PixelMap, left: number, top: number, samplingOptions?: SamplingOptions): void
 
@@ -579,7 +579,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawImageRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawImageRect(pixelmap: image.PixelMap, dstRect: common2D.Rect, samplingOptions?: SamplingOptions): void
 
@@ -644,7 +644,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawImageRectWithSrc^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawImageRectWithSrc(pixelmap: image.PixelMap, srcRect: common2D.Rect, dstRect: common2D.Rect, samplingOptions?: SamplingOptions, constraint?: SrcRectConstraint): void
 
@@ -712,7 +712,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawColor(color: common2D.Color, blendMode?: BlendMode): void
 
@@ -757,7 +757,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawColor(alpha: number, red: number, green: number, blue: number, blendMode?: BlendMode): void
 
@@ -799,7 +799,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawColor(color: number, blendMode?: BlendMode): void
 
@@ -838,7 +838,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawVertices^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 drawVertices(vertexMode: VertexMode, vertexCount: number, positions: Array<common2D.Point>, texs: Array<common2D.Point> | null, colors: Array<number> | null, indexCount: number, indices: Array<number> | null, mode: BlendMode): void
 
@@ -899,7 +899,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawPixelMapMesh^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawPixelMapMesh(pixelmap: image.PixelMap, meshWidth: number, meshHeight: number, vertices: Array<number>, vertOffset: number, colors: Array<number> | null, colorOffset: number): void
 
@@ -970,7 +970,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## clear^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(color: common2D.Color): void
 
@@ -1009,7 +1009,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## clear^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(color: common2D.Color | number): void
 
@@ -1040,7 +1040,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getWidth^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWidth(): number
 
@@ -1071,7 +1071,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getHeight^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHeight(): number
 
@@ -1102,7 +1102,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawOval^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawOval(oval: common2D.Rect): void
 
@@ -1147,7 +1147,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawArc^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawArc(arc: common2D.Rect, startAngle: number, sweepAngle: number): void
 
@@ -1194,7 +1194,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawPoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawPoint(x: number, y: number): void
 
@@ -1238,7 +1238,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawPoints^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawPoints(points: Array<common2D.Point>, mode?: PointMode): void
 
@@ -1283,7 +1283,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawPath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawPath(path: Path): void
 
@@ -1330,7 +1330,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawLine
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawLine(x0: number, y0: number, x1: number, y1: number): void
 
@@ -1376,7 +1376,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawTextBlob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawTextBlob(blob: TextBlob, x: number, y: number): void
 
@@ -1392,7 +1392,7 @@ drawTextBlob(blob: TextBlob, x: number, y: number): void
 |x|number|是|所绘制出的文字基线（下图蓝线）的左端点（下图红点）的横坐标，该参数为浮点数。单位为物理像素px。|
 |y|number|是|所绘制出的文字基线（下图蓝线）的左端点（下图红点）的纵坐标，该参数为浮点数。单位为物理像素px。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/FXYJrSRTREOJiM8FDNWgVg/zh-cn_image_0000002798154522.png?HW-CC-KV=V1&HW-CC-Date=20261130T072748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00C71A1023BC3FFAB86623D94651D881B24F7411E18818612FD020B2EB68BED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/D8bcl5QvTmegnVewiE8l1Q/zh-cn_image_0000002829710191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=055ECFD1FCC191E10C2FF6203F5651FEBC22576DBE77D2F8CDB9272DAE2B1349)
 
 **错误码：**
 
@@ -1425,7 +1425,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawGlyphs
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 drawGlyphs(glyphIds: Array<number>, glyphIdOffset: number, positions: Array<common2D.Point>, positionOffset: number, glyphCount: number, font: Font): void
 
@@ -1486,7 +1486,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawSingleCharacter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawSingleCharacter(text: string, font: Font, x: number, y: number): void
 
@@ -1503,7 +1503,7 @@ drawSingleCharacter(text: string, font: Font, x: number, y: number): void
 |x|number|是|所绘制出的字符基线（下图蓝线）的左端点（下图红点）的x轴坐标，该参数为浮点数。单位为物理像素px。|
 |y|number|是|所绘制出的字符基线（下图蓝线）的左端点（下图红点）的y轴坐标，该参数为浮点数。单位为物理像素px。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/I9K1xx3bSgGtVdPDtb7btA/zh-cn_image_0000002798154522.png?HW-CC-KV=V1&HW-CC-Date=20261130T072748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F72465E1E8675A44B6A519FCA32B31E655127395EC3903AC42D17986DA9B5B56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/ew2YVqftRFK3qdW9SXzKlA/zh-cn_image_0000002829710191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04EEA9A22802B00F2A21AFC01C19BDB6C25CE435EC91FCA394B6507775CE728)
 
 **错误码：**
 
@@ -1536,7 +1536,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawSingleCharacterWithFeatures^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 drawSingleCharacterWithFeatures(text: string, font: Font, x: number, y: number, features: Array<FontFeature>): void
 
@@ -1587,7 +1587,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawRegion^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawRegion(region: Region): void
 
@@ -1632,7 +1632,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## attachPen
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attachPen(pen: Pen): void
 
@@ -1678,7 +1678,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## attachBrush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attachBrush(brush: Brush): void
 
@@ -1723,7 +1723,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## detachPen
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 detachPen(): void
 
@@ -1752,7 +1752,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## detachBrush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 detachBrush(): void
 
@@ -1780,7 +1780,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## clipPath^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clipPath(path: Path, clipOp?: ClipOp, doAntiAlias?: boolean): void
 
@@ -1825,7 +1825,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## clipRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clipRect(rect: common2D.Rect, clipOp?: ClipOp, doAntiAlias?: boolean): void
 
@@ -1866,7 +1866,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## save^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 save(): number
 
@@ -1898,7 +1898,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## saveLayer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 saveLayer(rect?: common2D.Rect | null, brush?: Brush | null): number
 
@@ -1962,7 +1962,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## scale^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(sx: number, sy: number): void
 
@@ -2007,7 +2007,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## skew^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 skew(sx: number, sy: number) : void
 
@@ -2052,7 +2052,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## rotate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(degrees: number, sx: number, sy: number) : void
 
@@ -2098,7 +2098,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## translate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(dx: number, dy: number): void
 
@@ -2143,7 +2143,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getSaveCount^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSaveCount(): number
 
@@ -2181,7 +2181,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## restoreToCount^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restoreToCount(count: number): void
 
@@ -2231,7 +2231,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## restore^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restore(): void
 
@@ -2261,7 +2261,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## concatMatrix^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 concatMatrix(matrix: Matrix): void
 
@@ -2302,7 +2302,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setMatrix^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMatrix(matrix: Matrix): void
 
@@ -2343,7 +2343,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## isClipEmpty^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isClipEmpty(): boolean
 
@@ -2377,7 +2377,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## clipRegion^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clipRegion(region: Region, clipOp?: ClipOp): void
 
@@ -2420,7 +2420,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## clipRoundRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clipRoundRect(roundRect: RoundRect, clipOp?: ClipOp, doAntiAlias?: boolean): void
 
@@ -2464,7 +2464,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## resetClip
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 resetClip(): void
 
@@ -2494,7 +2494,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## resetMatrix^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resetMatrix(): void
 
@@ -2519,7 +2519,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## quickRejectPath^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 quickRejectPath(path: Path): boolean
 
@@ -2563,7 +2563,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## quickRejectRect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 quickRejectRect(rect: common2D.Rect): boolean
 
@@ -2604,7 +2604,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawArcWithCenter^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawArcWithCenter(arc: common2D.Rect, startAngle: number, sweepAngle: number, useCenter: boolean): void
 
@@ -2644,7 +2644,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawImageNine^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawImageNine(pixelmap: image.PixelMap, center: common2D.Rect, dstRect: common2D.Rect, filterMode: FilterMode): void
 
@@ -2729,7 +2729,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawImageLattice^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawImageLattice(pixelmap: image.PixelMap, lattice: Lattice, dstRect: common2D.Rect, filterMode: FilterMode): void
 
@@ -2816,7 +2816,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## isOpaque
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isOpaque(): boolean
 
@@ -2854,7 +2854,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## drawRecordCmd
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 drawRecordCmd(recordCmd: RecordCmd): void
 

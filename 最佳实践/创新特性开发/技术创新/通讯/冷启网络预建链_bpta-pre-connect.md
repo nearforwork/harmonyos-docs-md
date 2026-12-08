@@ -16,7 +16,7 @@
 
 使用预建链请求与未使用预建链请求时序对比图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/xr2v13DdRKWLRc-Mn4AmgQ/zh-cn_image_0000002594079346.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0172C7E15A0EB7466B95775710EAB6602E0D39024FE44342E302419C5C95463 "点击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-wbi9x_XSha-ip4PfCIO_A/zh-cn_image_0000002624518875.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE0A953910048CE5A0B58E4C520FE3C874F761F89E35B4EA911353AB9693BA8C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/bwaCdTO2T8mvL-Pg3auxvA/zh-cn_image_0000002829085703.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE696274A4B8D595FDD46EF6A0636BD1AF645B280947FDAFF97E09CA4777319 "单击放大") ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/cF21rJvnSte-ZbI2JGX4sw/zh-cn_image_0000002800685790.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0EA11111C925378BEB4860F091E36F3F80E4668FB804512BB757B5E9F7BABBA "单击放大")
 
 ## 冷启动网络预热
 
@@ -58,7 +58,7 @@ try {
 
 在应用启动时，使用预建链请求与非预建链正常请求对比：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/uRtzl_S3TwGQAR6azuZdxQ/zh-cn_image_0000002594239264.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=23ADA1E7016280DFD049420A11B48B85FD4613FECC3585AB2C52F75E47D92811)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/2Z3CpwseTAyrTvIqgIZGiQ/zh-cn_image_0000002829085705.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=85804F72CC351D1D641FE3369CDC6FE912D4A931FDF1A2D8F27080188BE9EBD8)
 
 2.连接复用获取数据：当实际数据请求发起时，直接复用预建链阶段已建立的连接，跳过连接建立过程，实现向目标服务器动态预取数据，以优化资源加载。
 
@@ -87,7 +87,7 @@ try {
 
 从应用启动到发起请求获取数据内容，使用预建链技术与正常请求对比：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Y8bvdAHWRzmmJ89YLCg4WQ/zh-cn_image_0000002624638731.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B781DE745BE7AE7D4CE0CD90A05CB74D1AB14FD4EA4D255B1BEDF837FC247C4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/IK0tznpCSYGVkFtpm_b0GA/zh-cn_image_0000002800525844.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2920399B39ADDC1737B27A2122CE6E0A05944B70F227574B8C40C79B18F53D5)
 
 ## 常见问题
 

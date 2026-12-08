@@ -1,10 +1,10 @@
 # ohusb_manager.h
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 声明用于USB设备管理的C API。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|typedef关键字|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -36,7 +36,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------|:-----------------------------|:------------|
@@ -45,7 +45,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -60,11 +60,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### OH_UsbManager_ErrorCode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 enum OH_UsbManager_ErrorCode
@@ -88,7 +88,7 @@ enum OH_UsbManager_ErrorCode
 
 ### OH_UsbManager_RequestDirection
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 enum OH_UsbManager_RequestDirection
@@ -107,11 +107,11 @@ enum OH_UsbManager_RequestDirection
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### OH_UsbManager_GetUsbDeviceList()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 OH_UsbManager_ErrorCode OH_UsbManager_GetUsbDeviceList(OH_UsbManager_UsbDevice **devices, uint32_t *deviceCount)
@@ -140,7 +140,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_GetUsbDeviceList(OH_UsbManager_UsbDevice *
 
 ### OH_UsbManager_FreeUsbDeviceList()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 void OH_UsbManager_FreeUsbDeviceList(OH_UsbManager_UsbDevice *devices, uint32_t deviceCount)
@@ -161,7 +161,7 @@ void OH_UsbManager_FreeUsbDeviceList(OH_UsbManager_UsbDevice *devices, uint32_t 
 
 ### OH_UsbManager_ConnectDevice()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice *device, OH_UsbManager_UsbPipe *pipe)
@@ -188,7 +188,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevic
 
 ### OH_UsbManager_HasPermission()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 OH_UsbManager_ErrorCode OH_UsbManager_HasPermission(const char *deviceName, bool *result)
@@ -215,7 +215,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_HasPermission(const char *deviceName, bool
 
 ### OH_UsbManager_PermissionCallback()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef void (*OH_UsbManager_PermissionCallback)(OH_UsbManager_ErrorCode errorCode, bool result, void *userContext)
@@ -237,7 +237,7 @@ typedef void (*OH_UsbManager_PermissionCallback)(OH_UsbManager_ErrorCode errorCo
 
 ### OH_UsbManager_RequestPermission()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char *deviceName, OH_UsbManager_PermissionCallback callback, void *userContext)
@@ -265,7 +265,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char *deviceName, 
 
 ### OH_UsbManager_GetFileDescriptor()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 OH_UsbManager_ErrorCode OH_UsbManager_GetFileDescriptor(const OH_UsbManager_UsbPipe *pipe, int32_t *fd)
@@ -292,7 +292,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_GetFileDescriptor(const OH_UsbManager_UsbP
 
 ### OH_UsbManager_ClosePipe()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 OH_UsbManager_ErrorCode OH_UsbManager_ClosePipe(const OH_UsbManager_UsbPipe *pipe)

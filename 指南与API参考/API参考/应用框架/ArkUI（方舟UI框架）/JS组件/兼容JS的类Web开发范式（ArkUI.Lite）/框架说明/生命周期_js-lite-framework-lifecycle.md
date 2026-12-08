@@ -1,12 +1,12 @@
 # 生命周期
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 生命周期用于描述应用和页面从创建、显示、隐藏到销毁的状态变化过程。开发者可以通过应用生命周期和页面生命周期函数，在对应阶段处理初始化、页面显示隐藏响应、销毁清理等逻辑，适用于管理应用启动退出、页面切换和前后台状态变化的场景，有助于按阶段组织业务逻辑和资源管理。
 
 ## 应用生命周期
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 在app.js中可以定义如下应用生命周期函数：
 
@@ -17,7 +17,7 @@
 
 ## 页面生命周期
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 在页面JS文件中可以定义如下页面生命周期函数：
 > 说明
@@ -41,5 +41,5 @@
 * 页面隐藏到后台运行：onHide()
 * 页面从后台运行恢复到前台：onShow()
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/9Owc3dJTTLWckcccwzQoMw/zh-cn_image_0000002797994328.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E231D9901D2D1AEE0749E2D5E1BE6DEC4D3910C68997DD5071FCE3F8973D7BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/fffsEgbFTYWXjHMi9bXASQ/zh-cn_image_0000002801149736.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B08AF649D5FE65A254CE9A7C6EC36C0937E622675EF09E2ADBC9F451A6E7F66)
 

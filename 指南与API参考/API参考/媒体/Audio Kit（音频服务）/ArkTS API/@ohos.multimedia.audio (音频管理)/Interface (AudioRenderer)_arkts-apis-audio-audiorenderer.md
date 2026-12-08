@@ -1,6 +1,6 @@
 # Interface (AudioRenderer)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供音频渲染的相关接口。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -20,7 +20,7 @@ import { audio } from '@kit.AudioKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Audio.Renderer
 
@@ -38,7 +38,7 @@ let state: audio.AudioState = audioRenderer.state;
 
 ## getRendererInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRendererInfo(callback: AsyncCallback<AudioRendererInfo>): void
 
@@ -68,7 +68,7 @@ audioRenderer.getRendererInfo((err: BusinessError, audioRendererInfo: audio.Audi
 
 ## getRendererInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRendererInfo(): Promise<AudioRendererInfo>
 
@@ -96,7 +96,7 @@ audioRenderer.getRendererInfo().then((audioRendererInfo: audio.AudioRendererInfo
 
 ## getRendererInfoSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRendererInfoSync(): AudioRendererInfo
 
@@ -126,7 +126,7 @@ try {
 
 ## getStreamInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStreamInfo(callback: AsyncCallback<AudioStreamInfo>): void
 
@@ -156,7 +156,7 @@ audioRenderer.getStreamInfo((err: BusinessError, streamInfo: audio.AudioStreamIn
 
 ## getStreamInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStreamInfo(): Promise<AudioStreamInfo>
 
@@ -188,7 +188,7 @@ audioRenderer.getStreamInfo().then((streamInfo: audio.AudioStreamInfo) => {
 
 ## getStreamInfoSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStreamInfoSync(): AudioStreamInfo
 
@@ -221,7 +221,7 @@ try {
 
 ## getAudioStreamId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioStreamId(callback: AsyncCallback<number>): void
 
@@ -247,7 +247,7 @@ audioRenderer.getAudioStreamId((err: BusinessError, streamId: number) => {
 
 ## getAudioStreamId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioStreamId(): Promise<number>
 
@@ -275,7 +275,7 @@ audioRenderer.getAudioStreamId().then((streamId: number) => {
 
 ## getAudioStreamIdSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioStreamIdSync(): number
 
@@ -305,7 +305,7 @@ try {
 
 ## setAudioEffectMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAudioEffectMode(mode: AudioEffectMode, callback: AsyncCallback<void>): void
 
@@ -345,7 +345,7 @@ audioRenderer.setAudioEffectMode(audio.AudioEffectMode.EFFECT_DEFAULT, (err: Bus
 
 ## setAudioEffectMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAudioEffectMode(mode: AudioEffectMode): Promise<void>
 
@@ -388,7 +388,7 @@ audioRenderer.setAudioEffectMode(audio.AudioEffectMode.EFFECT_DEFAULT).then(() =
 
 ## getAudioEffectMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioEffectMode(callback: AsyncCallback<AudioEffectMode>): void
 
@@ -418,7 +418,7 @@ audioRenderer.getAudioEffectMode((err: BusinessError, effectMode: audio.AudioEff
 
 ## getAudioEffectMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioEffectMode(): Promise<AudioEffectMode>
 
@@ -446,7 +446,7 @@ audioRenderer.getAudioEffectMode().then((effectMode: audio.AudioEffectMode) => {
 
 ## start^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(callback: AsyncCallback<void>): void
 
@@ -476,7 +476,7 @@ audioRenderer.start((err: BusinessError) => {
 
 ## start^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(): Promise<void>
 
@@ -504,7 +504,7 @@ audioRenderer.start().then(() => {
 
 ## pause^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(callback: AsyncCallback<void>): void
 
@@ -534,7 +534,7 @@ audioRenderer.pause((err: BusinessError) => {
 
 ## pause^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): Promise<void>
 
@@ -562,7 +562,7 @@ audioRenderer.pause().then(() => {
 
 ## drain^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drain(callback: AsyncCallback<void>): void
 
@@ -592,7 +592,7 @@ audioRenderer.drain((err: BusinessError) => {
 
 ## drain^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drain(): Promise<void>
 
@@ -620,7 +620,7 @@ audioRenderer.drain().then(() => {
 
 ## flush^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flush(): Promise<void>
 
@@ -656,7 +656,7 @@ audioRenderer.flush().then(() => {
 
 ## stop^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -686,7 +686,7 @@ audioRenderer.stop((err: BusinessError) => {
 
 ## stop^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): Promise<void>
 
@@ -714,7 +714,7 @@ audioRenderer.stop().then(() => {
 
 ## release^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -744,7 +744,7 @@ audioRenderer.release((err: BusinessError) => {
 
 ## release^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -772,7 +772,7 @@ audioRenderer.release().then(() => {
 
 ## getAudioTime^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioTime(callback: AsyncCallback<number>): void
 
@@ -798,7 +798,7 @@ audioRenderer.getAudioTime((err: BusinessError, timestamp: number) => {
 
 ## getAudioTime^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioTime(): Promise<number>
 
@@ -826,7 +826,7 @@ audioRenderer.getAudioTime().then((timestamp: number) => {
 
 ## getAudioTimeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioTimeSync(): number
 
@@ -856,7 +856,7 @@ try {
 
 ## getAudioTimestampInfo^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getAudioTimestampInfo(): Promise<AudioTimestampInfo>
 
@@ -906,7 +906,7 @@ audioRenderer.getAudioTimestampInfo().then((audioTimestampInfo: audio.AudioTimes
 
 ## getAudioTimestampInfoSync^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getAudioTimestampInfoSync(): AudioTimestampInfo
 
@@ -944,7 +944,7 @@ try {
 
 ## getLatency^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getLatency(type: AudioLatencyType): number
 
@@ -997,7 +997,7 @@ try {
 
 ## getBufferSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBufferSize(callback: AsyncCallback<number>): void
 
@@ -1030,7 +1030,7 @@ audioRenderer.getBufferSize((err: BusinessError, data: number) => {
 
 ## getBufferSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBufferSize(): Promise<number>
 
@@ -1061,7 +1061,7 @@ audioRenderer.getBufferSize().then((data: number) => {
 
 ## getBufferSizeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBufferSizeSync(): number
 
@@ -1093,7 +1093,7 @@ try {
 
 ## setSpeed^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSpeed(speed: number): void
 
@@ -1124,7 +1124,7 @@ audioRenderer.setSpeed(1.5);
 
 ## getSpeed^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSpeed(): number
 
@@ -1146,7 +1146,7 @@ let speed = audioRenderer.getSpeed();
 
 ## setInterruptMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setInterruptMode(mode: InterruptMode): Promise<void>
 
@@ -1182,7 +1182,7 @@ audioRenderer.setInterruptMode(mode).then(() => {
 
 ## setInterruptMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setInterruptMode(mode: InterruptMode, callback: AsyncCallback<void>): void
 
@@ -1214,7 +1214,7 @@ audioRenderer.setInterruptMode(mode, (err: BusinessError) => {
 
 ## setInterruptModeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setInterruptModeSync(mode: InterruptMode): void
 
@@ -1253,7 +1253,7 @@ try {
 
 ## setVolume^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolume(volume: number): Promise<void>
 
@@ -1287,7 +1287,7 @@ audioRenderer.setVolume(0.5).then(() => {
 
 ## setVolume^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolume(volume: number, callback: AsyncCallback<void>): void
 
@@ -1318,7 +1318,7 @@ audioRenderer.setVolume(0.5, (err: BusinessError) => {
 
 ## getVolume^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolume(): number
 
@@ -1348,7 +1348,7 @@ try {
 
 ## getMinStreamVolume^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinStreamVolume(callback: AsyncCallback<number>): void
 
@@ -1378,7 +1378,7 @@ audioRenderer.getMinStreamVolume((err: BusinessError, minVolume: number) => {
 
 ## getMinStreamVolume^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinStreamVolume(): Promise<number>
 
@@ -1406,7 +1406,7 @@ audioRenderer.getMinStreamVolume().then((value: number) => {
 
 ## getMinStreamVolumeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinStreamVolumeSync(): number
 
@@ -1436,7 +1436,7 @@ try {
 
 ## getMaxStreamVolume^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxStreamVolume(callback: AsyncCallback<number>): void
 
@@ -1466,7 +1466,7 @@ audioRenderer.getMaxStreamVolume((err: BusinessError, maxVolume: number) => {
 
 ## getMaxStreamVolume^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxStreamVolume(): Promise<number>
 
@@ -1494,7 +1494,7 @@ audioRenderer.getMaxStreamVolume().then((value: number) => {
 
 ## getMaxStreamVolumeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxStreamVolumeSync(): number
 
@@ -1524,7 +1524,7 @@ try {
 
 ## getUnderflowCount^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUnderflowCount(callback: AsyncCallback<number>): void
 
@@ -1554,7 +1554,7 @@ audioRenderer.getUnderflowCount((err: BusinessError, underflowCount: number) => 
 
 ## getUnderflowCount^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUnderflowCount(): Promise<number>
 
@@ -1582,7 +1582,7 @@ audioRenderer.getUnderflowCount().then((value: number) => {
 
 ## getUnderflowCountSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUnderflowCountSync(): number
 
@@ -1612,7 +1612,7 @@ try {
 
 ## getCurrentOutputDevices^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentOutputDevices(callback: AsyncCallback<AudioDeviceDescriptors>): void
 
@@ -1651,7 +1651,7 @@ audioRenderer.getCurrentOutputDevices((err: BusinessError, deviceInfo: audio.Aud
 
 ## getCurrentOutputDevices^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentOutputDevices(): Promise<AudioDeviceDescriptors>
 
@@ -1688,7 +1688,7 @@ audioRenderer.getCurrentOutputDevices().then((deviceInfo: audio.AudioDeviceDescr
 
 ## getCurrentOutputDevicesSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentOutputDevicesSync(): AudioDeviceDescriptors
 
@@ -1727,7 +1727,7 @@ try {
 
 ## setChannelBlendMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setChannelBlendMode(mode: ChannelBlendMode): void
 
@@ -1762,7 +1762,7 @@ console.info(`BlendMode: ${mode}`);
 
 ## setVolumeWithRamp^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolumeWithRamp(volume: number, duration: number): void
 
@@ -1798,7 +1798,7 @@ console.info(`setVolumeWithRamp: ${volume}`);
 
 ## setSilentModeAndMixWithOthers^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSilentModeAndMixWithOthers(on: boolean): void
 
@@ -1822,7 +1822,7 @@ audioRenderer.setSilentModeAndMixWithOthers(true);
 
 ## getSilentModeAndMixWithOthers^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSilentModeAndMixWithOthers(): boolean
 
@@ -1844,7 +1844,7 @@ let on = audioRenderer.getSilentModeAndMixWithOthers();
 
 ## setDefaultOutputDevice^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDefaultOutputDevice(deviceType: DeviceType): Promise<void>
 
@@ -1898,7 +1898,7 @@ audioRenderer.setDefaultOutputDevice(audio.DeviceType.SPEAKER).then(() => {
 
 ## on('audioInterrupt')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioInterrupt', callback: Callback<InterruptEvent>): void
 
@@ -1985,7 +1985,7 @@ audioRenderer.on('audioInterrupt', (interruptEvent: audio.InterruptEvent) => {
 
 ## off('audioInterrupt')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioInterrupt', callback?: Callback<InterruptEvent>): void
 
@@ -2073,7 +2073,7 @@ audioRenderer.off('audioInterrupt', audioInterruptCallback);
 
 ## on('markReach')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'markReach', frame: number, callback: Callback<number>): void
 
@@ -2103,7 +2103,7 @@ audioRenderer.on('markReach', 1000, (position: number) => {
 
 ## off('markReach')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'markReach', callback?: Callback<number>): void
 
@@ -2138,7 +2138,7 @@ audioRenderer.off('markReach', markReachCallback);
 
 ## on('periodReach')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'periodReach', frame: number, callback: Callback<number>): void
 
@@ -2168,7 +2168,7 @@ audioRenderer.on('periodReach', 1000, (position: number) => {
 
 ## off('periodReach')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'periodReach', callback?: Callback<number>): void
 
@@ -2203,7 +2203,7 @@ audioRenderer.off('periodReach', periodReachCallback);
 
 ## on('stateChange')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'stateChange', callback: Callback<AudioState>): void
 
@@ -2233,7 +2233,7 @@ audioRenderer.on('stateChange', (state: audio.AudioState) => {
 
 ## off('stateChange')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'stateChange', callback?: Callback<AudioState>): void
 
@@ -2279,7 +2279,7 @@ audioRenderer.off('stateChange', stateChangeCallback);
 
 ## on('outputDeviceChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'outputDeviceChange', callback: Callback<AudioDeviceDescriptors>): void
 
@@ -2315,7 +2315,7 @@ audioRenderer.on('outputDeviceChange', (deviceInfo: audio.AudioDeviceDescriptors
 
 ## off('outputDeviceChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'outputDeviceChange', callback?: Callback<AudioDeviceDescriptors>): void
 
@@ -2359,7 +2359,7 @@ audioRenderer.off('outputDeviceChange', outputDeviceChangeCallback);
 
 ## on('outputDeviceChangeWithInfo')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'outputDeviceChangeWithInfo', callback: Callback<AudioStreamDeviceChangeInfo>): void
 
@@ -2396,7 +2396,7 @@ audioRenderer.on('outputDeviceChangeWithInfo', (deviceChangeInfo: audio.AudioStr
 
 ## off('outputDeviceChangeWithInfo')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'outputDeviceChangeWithInfo', callback?: Callback<AudioStreamDeviceChangeInfo>): void
 
@@ -2441,7 +2441,7 @@ audioRenderer.off('outputDeviceChangeWithInfo', outputDeviceChangeWithInfoCallba
 
 ## on('writeData')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'writeData', callback: AudioRendererWriteDataCallback): void
 
@@ -2516,7 +2516,7 @@ audioRenderer.start().then(() => {
 
 ## off('writeData')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'writeData', callback?: AudioRendererWriteDataCallback): void
 
@@ -2558,7 +2558,7 @@ audioRenderer.off('writeData', writeDataCallback);
 
 ## write^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(buffer: ArrayBuffer, callback: AsyncCallback<number>): void
 
@@ -2625,7 +2625,7 @@ audioRenderer.getBufferSize().then((data: number)=> {
 
 ## write^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(buffer: ArrayBuffer): Promise<number>
 
@@ -2694,7 +2694,7 @@ audioRenderer.getBufferSize().then((data: number) => {
 
 ## setRenderRate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRenderRate(rate: AudioRendererRate, callback: AsyncCallback<void>): void
 
@@ -2728,7 +2728,7 @@ audioRenderer.setRenderRate(audio.AudioRendererRate.RENDER_RATE_NORMAL, (err: Bu
 
 ## setRenderRate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRenderRate(rate: AudioRendererRate): Promise<void>
 
@@ -2765,7 +2765,7 @@ audioRenderer.setRenderRate(audio.AudioRendererRate.RENDER_RATE_NORMAL).then(() 
 
 ## getRenderRate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRenderRate(callback: AsyncCallback<AudioRendererRate>): void
 
@@ -2794,7 +2794,7 @@ audioRenderer.getRenderRate((err: BusinessError, renderRate: audio.AudioRenderer
 
 ## getRenderRate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRenderRate(): Promise<AudioRendererRate>
 
@@ -2825,7 +2825,7 @@ audioRenderer.getRenderRate().then((renderRate: audio.AudioRendererRate) => {
 
 ## getRenderRateSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRenderRateSync(): AudioRendererRate
 
@@ -2858,7 +2858,7 @@ try {
 
 ## setLoudnessGain^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setLoudnessGain(loudnessGain: number): Promise<void>
 
@@ -2901,7 +2901,7 @@ audioRenderer.setLoudnessGain(1.0);
 
 ## getLoudnessGain^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getLoudnessGain(): number
 
@@ -2923,7 +2923,7 @@ let loudnessGain = audioRenderer.getLoudnessGain();
 
 ## setIndependentAudioSessionStrategy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setIndependentAudioSessionStrategy(strategy: AudioSessionStrategy, behavior: number): void
 

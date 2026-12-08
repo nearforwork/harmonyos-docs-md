@@ -6,7 +6,7 @@ ArkUI提供了系统组件[NodeContainer](https://developer.huawei.com/consumer/
 
 [NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)是用来占位的系统组件，主要用于自定义节点以及自定义节点树的显示，支持组件的通用属性，对通用属性的处理请参考默认左上角对齐的[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)组件。
 
-[NodeController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller)提供了一系列生命周期回调，通过[makeNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#makenode)回调返回一个[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)节点树的根节点。将[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)节点树挂载到对应的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)下。同时提供了[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#abouttoappear)、[aboutToDisappear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#abouttodisappear)、[aboutToResize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#abouttoresize)、[onTouchEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#ontouchevent)四个回调方法用于监听对应的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)的状态，以及[rebuild](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#rebuild)方法用于主动触发[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)重新回调[makeNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#makenode)以更新子节点。
+[NodeController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller)提供了一系列生命周期回调，通过[makeNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#makenode)回调返回一个[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)节点树的根节点。将[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)节点树挂载到对应的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)下。同时提供了[aboutToAppear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#abouttoappear)、[aboutToDisappear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#abouttodisappear)、[aboutToResize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#abouttoresize)、[onTouchEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#ontouchevent)四个回调方法用于监听对应的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)的状态，以及[rebuild](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#rebuild)方法用于主动触发[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)重新回调[makeNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#makenode)以更新子节点。
 
 每个生命周期的回调的具体含义参考[NodeController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller)的接口文档说明。
 > 说明
@@ -70,12 +70,11 @@ export function getOrCreateNode(uiContext: UIContext): BuilderNode<[Params]> | n
 ```
 
 ```TypeScript
-// Index.ets
 import { FrameNode, NodeController, Size, UIContext } from '@kit.ArkUI';
 import { getOrCreateNode } from './Common';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
-const DOMAIN = 0xF811
+const DOMAIN = 0xF811;
 const TAG = '[Sample_ArkTSUserPlaceHolder]';
 
 class MyNodeController extends NodeController {
@@ -161,10 +160,10 @@ struct Index {
 import { FrameNode, NodeContent, NodeController, typeNode, UIContext } from '@kit.ArkUI';
 
 class NodeContentCtrl {
-  public content: NodeContent
+  public content: NodeContent;
   public textNode: Array<typeNode.Text> = [];
-  public uiContext: UIContext
-  public width: number
+  public uiContext: UIContext;
+  public width: number;
 
   constructor(uiContext: UIContext) {
     this.content = new NodeContent();
@@ -274,5 +273,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/RJORvDQDTe6HH9OMt3pVCg/zh-cn_image_0000002826631475.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F7ED47D83D2F5F147E36430F73A8BEFB865A5000F6B420F3DCF633316067AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/Fba4BBc7RKS62LpQ7BIPxQ/zh-cn_image_0000002829706865.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8046E88D5A312AEA1F1597AD05595012EEEFB0EB874C4347E2B9D2CFE683513)
 

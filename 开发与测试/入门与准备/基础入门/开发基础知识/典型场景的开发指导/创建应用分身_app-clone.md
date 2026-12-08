@@ -12,7 +12,7 @@
 
 以下图片展示了应用分身的效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ktZtrxkzSTaIXmQCGta9Hw/zh-cn_image_0000002797990772.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A68977E5435F93FDBF7E78B93D2AD1A5543296F3C4037B2F385CD2E10226C95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/b6EpiU0YSbiXriIKVF9vJA/zh-cn_image_0000002829706035.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F48C83D957971C3AB2F5AFB463665451D0369855395EF63584C00CAF85978E8)
 
 ## 约束与限制
 
@@ -40,15 +40,15 @@
 
    * 首先将已配置好的工程编译打包安装到设备上。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vu0EznUAQ8ekFenyb8zeXA/zh-cn_image_0000002826630645.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=66651844D923F7A766FA57E792B24C2AA965E251EEF4D5A15275FE8571782A8D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/dpMblMJDSqSXMhZJMOP0CQ/zh-cn_image_0000002829745979.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D7FF4579DF1A19F9915D71576FF42C703BA130AE27819684DC3CA254892391)
    * 然后打开设置>系统>应用分身，点击"创建分身"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/FqWjmwPYSO-QKa7in4dsRg/zh-cn_image_0000002826510703.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE599B83959F14F77A2AAAF8015614978BF02882595CA2C83A57F42E786175A7)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/tEgOK__2TgOkSl0u5ZJ1hg/zh-cn_image_0000002801306124.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3A0CF97C7278B2B8CD2AE507D9AE897D773381F445DFC9E11338F55089531DE)
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/fiZ4Hw03Ra6NXuwwd6QBzg/zh-cn_image_0000002798150704.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7D4035A2A6E27AAB1B224A435D2766B8C77685D09E1908955150E19E48157B5)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/TgRcAUSmSdy8DOZf_PA_tQ/zh-cn_image_0000002801146178.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=734D2DB9F79167AD0861D34AB50077069426C2BBF9517B958AE0CAA052BEBEEF)
    * 返回桌面，检查创建是否成功。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ccljcOHbSEyfShpwZaNLyw/zh-cn_image_0000002797990772.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB78D1E4E4EB8B1CA28C76173A1001A9B6F733C65ADA2F29FFBC7E5821FC0EA3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/UcyuUUoET9SbLrEtzszujQ/zh-cn_image_0000002829706035.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BEFADDD11D7D0A90B64C50B66E489466E535FFC815DBDE5370CA3DFE9D189B7)
 
      图中的三个应用的进程、运行、数据、通知等，都是彼此独立的。
 

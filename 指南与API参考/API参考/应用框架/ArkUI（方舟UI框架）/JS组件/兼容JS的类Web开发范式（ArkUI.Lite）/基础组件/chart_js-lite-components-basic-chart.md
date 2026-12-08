@@ -1,6 +1,6 @@
 # chart
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 图表组件，用于呈现线形图、柱状图界面。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|必填|描述|
 |:-------|:------------------|:-|:---------------------------------------------------------------------|
@@ -91,7 +91,7 @@
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |方法|参数|描述|
 |:-----|:-------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------|
@@ -99,7 +99,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:--------|:---------------------------------------------------------------------------------------------------------------|:----------|
@@ -109,7 +109,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:------------------------------|:--------------------------|:----|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -128,7 +128,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 1. 线形图
 
@@ -212,7 +212,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/AVAcB7FvSCGchk_7JYPnbg/zh-cn_image_0000002826634275.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFAC677C4E54324FB21205202F4FF4155206279C3F08857B6BDC9DC76CB0840F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/SvVord4CRvyexiT331RdVA/zh-cn_image_0000002829709667.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9465F385FFFD05BEC03CCAE0F60C6E390694218B24424AB33C1B308E98004606)
 2. 柱状图
 
    ```html
@@ -273,5 +273,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/YLPgZF1XTJyZQUQAwn546w/zh-cn_image_0000002826514337.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=658AB1519DC64438B8928B1BBC459E7E74F139EB866E29A05C389D0CF5F62666)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/5ImOKa_6QEiamGA3Mup-Gw/zh-cn_image_0000002829749613.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC827E4B4BAC088292C7B72258CEC3AB7AA02D924CA88B6667ADAFC3273F5067)
 

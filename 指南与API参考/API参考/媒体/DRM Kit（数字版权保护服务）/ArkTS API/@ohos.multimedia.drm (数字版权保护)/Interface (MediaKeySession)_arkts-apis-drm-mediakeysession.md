@@ -1,6 +1,6 @@
 # Interface (MediaKeySession)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支持媒体密钥管理。在调用MediaKeySession方法之前，必须使用[createMediaKeySession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-drm-mediakeysystem#createmediakeysession)获取一个MediaKeySession实例。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drm } from '@kit.DrmKit';
@@ -17,7 +17,7 @@ import { drm } from '@kit.DrmKit';
 
 ## generateMediaKeyRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateMediaKeyRequest(mimeType: string, initData: Uint8Array, mediaKeyType: number, options?: OptionsData[]): Promise<MediaKeyRequest>
 
@@ -68,7 +68,7 @@ mediaKeySession.generateMediaKeyRequest('video/avc', uint8pssh, drm.MediaKeyType
 
 ## processMediaKeyResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 processMediaKeyResponse(response: Uint8Array): Promise<Uint8Array>
 
@@ -116,7 +116,7 @@ mediaKeySession.processMediaKeyResponse(mediaKeyResponse).then((mediaKeyId: Uint
 
 ## checkMediaKeyStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkMediaKeyStatus(): MediaKeyStatus[]
 
@@ -153,7 +153,7 @@ let keyStatus: drm.MediaKeyStatus[] =  mediaKeySession.checkMediaKeyStatus();
 
 ## clearMediaKeys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearMediaKeys(): void
 
@@ -189,7 +189,7 @@ mediaKeySession.clearMediaKeys();
 
 ## generateOfflineReleaseRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateOfflineReleaseRequest(mediaKeyId: Uint8Array): Promise<Uint8Array>
 
@@ -237,7 +237,7 @@ mediaKeySession.generateOfflineReleaseRequest(mediaKeyId).then((offlineReleaseRe
 
 ## processOfflineReleaseResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 processOfflineReleaseResponse(mediaKeyId: Uint8Array, response: Uint8Array): Promise<void>
 
@@ -293,7 +293,7 @@ mediaKeySession.processOfflineReleaseResponse(mediaKeyId, offlineReleaseResponse
 
 ## restoreOfflineMediaKeys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restoreOfflineMediaKeys(mediaKeyId: Uint8Array): Promise<void>
 
@@ -341,7 +341,7 @@ mediaKeySession.restoreOfflineMediaKeys(mediaKeyId).then(() => {
 
 ## getContentProtectionLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getContentProtectionLevel(): ContentProtectionLevel
 
@@ -379,7 +379,7 @@ console.info(`contentProtectionLevel: ${contentProtectionLevel}`);
 
 ## requireSecureDecoderModule
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requireSecureDecoderModule(mimeType: string): boolean
 
@@ -423,7 +423,7 @@ let status: boolean = mediaKeySession.requireSecureDecoderModule('video/avc');
 
 ## on('keyRequired')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'keyRequired', callback: (eventInfo: EventInfo) => void): void
 
@@ -463,7 +463,7 @@ mediaKeySession.on('keyRequired', (eventInfo: drm.EventInfo) => {
 
 ## off('keyRequired')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'keyRequired', callback?: (eventInfo: EventInfo) => void): void
 
@@ -503,7 +503,7 @@ mediaKeySession.off('keyRequired');
 
 ## on('keyExpired')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'keyExpired', callback: (eventInfo: EventInfo) => void): void
 
@@ -543,7 +543,7 @@ mediaKeySession.on('keyExpired', (eventInfo: drm.EventInfo) => {
 
 ## off('keyExpired')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'keyExpired', callback?: (eventInfo: EventInfo) => void): void
 
@@ -581,7 +581,7 @@ mediaKeySession.off('keyExpired');
 
 ## on('vendorDefined')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'vendorDefined', callback: (eventInfo: EventInfo) => void): void
 
@@ -621,7 +621,7 @@ mediaKeySession.on('vendorDefined', (eventInfo: drm.EventInfo) => {
 
 ## off('vendorDefined')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'vendorDefined', callback?: (eventInfo: EventInfo) => void): void
 
@@ -659,7 +659,7 @@ mediaKeySession.off('vendorDefined');
 
 ## on('expirationUpdate')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'expirationUpdate', callback: (eventInfo: EventInfo) => void): void
 
@@ -699,7 +699,7 @@ mediaKeySession.on('expirationUpdate', (eventInfo: drm.EventInfo) => {
 
 ## off('expirationUpdate')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'expirationUpdate', callback?: (eventInfo: EventInfo) => void): void
 
@@ -737,7 +737,7 @@ mediaKeySession.off('expirationUpdate');
 
 ## on('keysChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'keysChange', callback: (keyInfo: KeysInfo[], newKeyAvailable: boolean) => void): void
 
@@ -779,7 +779,7 @@ mediaKeySession.on('keysChange', (keyInfo: drm.KeysInfo[], newKeyAvailable: bool
 
 ## off('keysChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'keysChange', callback?: (keyInfo: KeysInfo[], newKeyAvailable: boolean) => void): void
 
@@ -817,7 +817,7 @@ mediaKeySession.off('keysChange');
 
 ## destroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(): void
 

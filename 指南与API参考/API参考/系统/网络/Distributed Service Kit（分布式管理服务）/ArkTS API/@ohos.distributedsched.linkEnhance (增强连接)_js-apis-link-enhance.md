@@ -1,6 +1,6 @@
 # @ohos.distributedsched.linkEnhance (增强连接)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 linkEnhance模块提供高效的蓝牙连接和数据传输功能，增强设备间连接的稳定性。使用多通道合并算法解决传统蓝牙连接不稳定、连接数量受限等问题，提升跨设备数据传输能力，改善用户使用体验。
 > 说明
@@ -11,7 +11,7 @@ linkEnhance模块提供高效的蓝牙连接和数据传输功能，增强设备
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { linkEnhance } from '@kit.DistributedServiceKit';
@@ -19,7 +19,7 @@ import { linkEnhance } from '@kit.DistributedServiceKit';
 
 ## linkEnhance.createServer
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createServer(name: string): Server
 
@@ -78,7 +78,7 @@ try {
 
 ## linkEnhance.createConnection
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createConnection(deviceId: string, name: string): Connection
 
@@ -138,7 +138,7 @@ try {
 
 ## Server
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 服务对象，提供启动服务、停止服务、关闭服务、注册/取消注册服务端回调等方法。
 
@@ -150,7 +150,7 @@ try {
 
 ### start()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 start(): void
 
@@ -196,7 +196,7 @@ try {
 
 ### stop()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 stop(): void
 
@@ -241,7 +241,7 @@ try {
 
 ### close()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 close(): void
 
@@ -286,7 +286,7 @@ try {
 
 ### on('connectionAccepted')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'connectionAccepted', callback: Callback<Connection>): void
 
@@ -345,7 +345,7 @@ try {
 
 ### off('connectionAccepted')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'connectionAccepted', callback?: Callback<Connection>): void
 
@@ -404,7 +404,7 @@ try {
 
 ### on('serverStopped')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'serverStopped', callback: Callback<number>): void
 
@@ -463,7 +463,7 @@ try {
 
 ### off('serverStopped')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'serverStopped', callback?: Callback<number>): void
 
@@ -522,7 +522,7 @@ try {
 
 ## ConnectResult
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 客户端调用connect()后，返回的连接结果。
 
@@ -540,7 +540,7 @@ try {
 
 ## Connection
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 连接对象，提供连接、断连、获取对端设备ID、发送数据、注册/取消注册回调等方法。
 
@@ -550,7 +550,7 @@ try {
 
 ### connect()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 connect(): void
 
@@ -603,7 +603,7 @@ try {
 
 ### disconnect()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 disconnect(): void
 
@@ -653,7 +653,7 @@ try {
 
 ### close()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 close(): void
 
@@ -703,7 +703,7 @@ try {
 
 ### getPeerDeviceId()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getPeerDeviceId(): string
 
@@ -753,7 +753,7 @@ try {
 
 ### sendData()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 sendData(data: ArrayBuffer): void
 
@@ -816,7 +816,7 @@ try {
 
 ### on('connectResult')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'connectResult', callback: Callback<ConnectResult>): void
 
@@ -874,7 +874,7 @@ try {
 
 ### off('connectResult')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'connectResult', callback?: Callback<ConnectResult>): void
 
@@ -932,7 +932,7 @@ try {
 
 ### on('disconnected')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'disconnected', callback: Callback<number>): void
 
@@ -987,7 +987,7 @@ try {
 
 ### off('disconnected')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'disconnected', callback?: Callback<number>): void
 
@@ -1045,7 +1045,7 @@ try {
 
 ### on('dataReceived')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'dataReceived', callback: Callback<ArrayBuffer>): void
 
@@ -1102,7 +1102,7 @@ try {
 
 ### off('dataReceived')
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'dataReceived', callback?: Callback<ArrayBuffer>): void
 

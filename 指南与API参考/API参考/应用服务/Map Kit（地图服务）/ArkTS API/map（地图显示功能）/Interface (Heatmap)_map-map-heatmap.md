@@ -1,10 +1,10 @@
 # Interface (Heatmap)
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## Heatmap
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 热力图管理对象。在调用map.[MapComponentController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller)类的[addHeatmap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addheatmap)方法时会返回该类型的实例。
 
@@ -53,7 +53,7 @@ let heatMap = await this.mapController.addHeatmap(heatMapOptions);
 
 ### setData
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setData(data: mapCommon.WeightedLatLng[]): void
 
@@ -90,7 +90,7 @@ heatMap.setData(data);
 
 ### getData
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 getData(): mapCommon.WeightedLatLng[]
 
@@ -118,7 +118,7 @@ let data: mapCommon.WeightedLatLng[] = heatMap.getData();
 
 ### setColor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setColor(color: Record<number, number>): void
 
@@ -156,7 +156,7 @@ heatMap.setColor(record);
 
 ### getColor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 getColor(): Record<number, number>
 
@@ -184,7 +184,7 @@ let record: Record<number, number> = heatMap.getColor();
 
 ### setIntensity
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setIntensity(intensity: number | Record<number, number>): void
 
@@ -217,7 +217,7 @@ heatMap.setIntensity(intensity);
 
 ### getIntensity
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 getIntensity(): number | Record<number, number>
 
@@ -245,7 +245,7 @@ let intensity: Record<number, number> | number = heatMap.getIntensity();
 
 ### setOpacity
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setOpacity(opacity: number | Record<number, number>): void
 
@@ -278,7 +278,7 @@ heatMap.setOpacity(opacity);
 
 ### getOpacity
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 getOpacity(): number | Record<number, number>
 
@@ -306,7 +306,7 @@ let opacity: Record<number, number> | number = heatMap.getOpacity();
 
 ### setRadius
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setRadius(radius: number | Record<number, number>): void
 
@@ -334,7 +334,7 @@ heatMap.setRadius(3000);
 
 ### getRadius
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 getRadius(): number | Record<number, number>
 
@@ -362,7 +362,7 @@ let radius: number | Record<number, number> = heatMap.getRadius();
 
 ### setRadiusUnit
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setRadiusUnit(radiusUnit: mapCommon.RadiusUnit): void
 
@@ -390,7 +390,7 @@ heatMap.setRadiusUnit(mapCommon.RadiusUnit.PIXEL_UNIT);
 
 ### getRadiusUnit
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 getRadiusUnit(): mapCommon.RadiusUnit
 
@@ -418,7 +418,7 @@ let radiusUnit: mapCommon.RadiusUnit = heatMap.getRadiusUnit();
 
 ### setVisible
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setVisible(visible: boolean): void
 
@@ -446,7 +446,7 @@ heatMap.setVisible(false);
 
 ### isVisible
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 isVisible(): boolean
 
@@ -474,7 +474,7 @@ let isVisible: boolean = heatMap.isVisible();
 
 ### remove
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 remove(): void
 

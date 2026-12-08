@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（EmbeddedComponent组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的EmbeddedComponent组件相关属性样式集合，支持配置启动EmbeddedAbility的want参数以及控制嵌入式Ability的UI显示行为等运行选项，适用于需要在Native侧对嵌入式组件进行属性设置的场景。EmbeddedComponent适用于需要在当前应用页面内嵌入其他Ability（如系统设置、地图等）提供的UI页面的场景。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_EMBEDDED_COMPONENT_WANT
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_EMBEDDED_COMPONENT_WANT = MAX_NODE_SCOPE_NUM * ARKUI_NODE_EMBEDDED_COMPONENT = 1016000
@@ -40,7 +40,7 @@ NODE_EMBEDDED_COMPONENT_WANT = MAX_NODE_SCOPE_NUM * ARKUI_NODE_EMBEDDED_COMPONEN
 
 ## NODE_EMBEDDED_COMPONENT_OPTION
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_EMBEDDED_COMPONENT_OPTION = 1016001

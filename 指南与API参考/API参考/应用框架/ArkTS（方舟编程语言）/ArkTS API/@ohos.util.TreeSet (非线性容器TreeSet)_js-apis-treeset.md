@@ -1,6 +1,6 @@
 # @ohos.util.TreeSet (非线性容器TreeSet)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TreeSet基于[TreeMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-treemap)实现，在TreeSet中，仅处理元素的值（value），不单独处理键（key）。TreeSet的每个元素在底层TreeMap中同时作为key和value存储，因此元素中value唯一且有序。关于TreeMap的详细实现机制，请参见[TreeMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-treemap)。
 
@@ -20,7 +20,7 @@ TreeSet和[HashSet](https://developer.huawei.com/consumer/cn/doc/harmonyos-refer
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { TreeSet } from '@kit.ArkTS';
@@ -28,11 +28,11 @@ import { TreeSet } from '@kit.ArkTS';
 
 ## TreeSet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -44,7 +44,7 @@ import { TreeSet } from '@kit.ArkTS';
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(comparator?: (firstValue: T, secondValue: T) => boolean)
 
@@ -119,7 +119,7 @@ console.info('treeSet: ', testEntrySet.length);
 
 ### isEmpty
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmpty(): boolean
 
@@ -154,7 +154,7 @@ console.info('result:', result);  // result: true
 
 ### has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(value: T): boolean
 
@@ -196,7 +196,7 @@ console.info('result:', result); // result: true
 
 ### getFirstValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFirstValue(): T
 
@@ -232,7 +232,7 @@ console.info('result:', result); // result: sparrow
 
 ### getLastValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastValue(): T
 
@@ -268,7 +268,7 @@ console.info('result:', result); // result: squirrel
 
 ### add
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 add(value: T): boolean
 
@@ -308,7 +308,7 @@ console.info('result:', result); // result: true
 
 ### remove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(value: T): boolean
 
@@ -350,7 +350,7 @@ console.info('result:', result); // result: true
 
 ### getLowerValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLowerValue(key: T): T
 
@@ -393,7 +393,7 @@ console.info('result:', result); // result: gander
 
 ### getHigherValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHigherValue(key: T): T
 
@@ -436,7 +436,7 @@ console.info('result:', result); // result: squirrel
 
 ### popFirst
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popFirst(): T
 
@@ -472,7 +472,7 @@ console.info('result:', result); // result: sparrow
 
 ### popLast
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popLast(): T
 
@@ -508,7 +508,7 @@ console.info('result:', result); // result: squirrel
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -539,7 +539,7 @@ console.info('result:', result); // result: true
 
 ### values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<T>
 
@@ -580,7 +580,7 @@ for (let value of values) {
 
 ### forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: (value?: T, key?: T, set?: TreeSet<T>) => void, thisArg?: Object): void
 
@@ -644,7 +644,7 @@ for (let i = 0; i < 10; i++) {
 
 ### entries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[T, T]>
 
@@ -699,7 +699,7 @@ for(let i = 0; i < 10; i++) {
 
 ### [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<T>
 

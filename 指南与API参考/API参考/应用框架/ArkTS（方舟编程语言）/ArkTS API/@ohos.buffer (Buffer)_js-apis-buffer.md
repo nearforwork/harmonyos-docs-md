@@ -1,6 +1,6 @@
 # @ohos.buffer (Buffer)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Buffer对象用于表示固定长度的字节序列，是专门存放二进制数据的缓冲区。
 
@@ -11,7 +11,7 @@ Buffer对象用于表示固定长度的字节序列，是专门存放二进制�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { buffer } from '@kit.ArkTS';
@@ -19,7 +19,7 @@ import { buffer } from '@kit.ArkTS';
 
 ## BufferEncoding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BufferEncoding = 'ascii' | 'utf8' | 'utf-8' | 'utf16le' | 'ucs2' | 'ucs-2' | 'base64' | 'base64url' | 'latin1' | 'binary' | 'hex'
 
@@ -45,7 +45,7 @@ type BufferEncoding = 'ascii' | 'utf8' | 'utf-8' | 'utf16le' | 'ucs2' | 'ucs-2' 
 
 ## buffer.alloc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alloc(size: number, fill?: string | Buffer | number, encoding?: BufferEncoding): Buffer
 
@@ -86,7 +86,7 @@ console.info(JSON.stringify(buf3)); // {"type":"Buffer","data":[104,101,108,108,
 
 ## buffer.allocUninitializedFromPool
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 allocUninitializedFromPool(size: number): Buffer
 
@@ -122,7 +122,7 @@ console.info(JSON.stringify(buf)); // {"type":"Buffer","data":[0,0,0,0,0,0,0,0,0
 
 ## buffer.allocUninitialized
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 allocUninitialized(size: number): Buffer
 
@@ -158,7 +158,7 @@ console.info(JSON.stringify(buf)); // {"type":"Buffer","data":[0,0,0,0,0,0,0,0,0
 
 ## buffer.byteLength
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 byteLength(string: string | Buffer | TypedArray | DataView | ArrayBuffer | SharedArrayBuffer, encoding?: BufferEncoding): number
 
@@ -193,7 +193,7 @@ console.info(`${str}: ${str.length} characters, ${buffer.byteLength(str, 'utf-8'
 
 ## buffer.compare
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compare(buf1: Buffer | Uint8Array, buf2: Buffer | Uint8Array): -1 | 0 | 1
 
@@ -231,7 +231,7 @@ console.info(Number(res).toString());
 
 ## buffer.concat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 concat(list: Buffer[] | Uint8Array[], totalLength?: number): Buffer
 
@@ -276,7 +276,7 @@ console.info(buf.toString('hex'));
 
 ## buffer.from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 from(array: number[]): Buffer
 
@@ -310,7 +310,7 @@ console.info(buf.toString('hex'));
 
 ## buffer.from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 from(arrayBuffer: ArrayBuffer | SharedArrayBuffer, byteOffset?: number, length?: number): Buffer
 
@@ -354,7 +354,7 @@ console.info(JSON.stringify(buf)); // {"type":"Buffer","data":[0,0]}
 
 ## buffer.from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 from(buffer: Buffer | Uint8Array): Buffer
 
@@ -397,7 +397,7 @@ console.info("uint8Array:", uint8Array);
 
 ## buffer.from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 from(object: Object, offsetOrEncoding: number | string, length: number): Buffer
 
@@ -432,7 +432,7 @@ console.info(JSON.stringify(buf)); // {"type":"Buffer","data":[116,104,105,115,3
 
 ## buffer.from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 from(string: String, encoding?: BufferEncoding): Buffer
 
@@ -471,7 +471,7 @@ console.info(buf2.toString());
 
 ## buffer.isBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBuffer(obj: Object): boolean
 
@@ -517,7 +517,7 @@ console.info("result4 = " + result4);
 
 ## buffer.isEncoding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEncoding(encoding: string): boolean
 
@@ -556,7 +556,7 @@ console.info(buffer.isEncoding('').toString());
 
 ## buffer.transcode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transcode(source: Buffer | Uint8Array, fromEnc: string, toEnc: string): Buffer
 
@@ -592,11 +592,11 @@ console.info("newBuf = " + newBuf.toString('ascii'));
 
 ## Buffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 11开始，该接口支持在元服务中使用。
 
@@ -636,7 +636,7 @@ console.info(JSON.stringify(buf1.byteOffset));
 
 ### compare
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compare(target: Buffer | Uint8Array, targetStart?: number, targetEnd?: number, sourceStart?: number, sourceEnd?: number): -1 | 0 | 1
 
@@ -688,7 +688,7 @@ console.info(buf1.compare(buf2, 5, 6, 5).toString());
 
 ### copy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copy(target: Buffer| Uint8Array, targetStart?: number, sourceStart?: number, sourceEnd?: number): number
 
@@ -740,7 +740,7 @@ console.info(buf2.toString('ascii', 0, 25));
 
 ### entries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[number, number]>
 
@@ -780,7 +780,7 @@ while (!next.done) {
 
 ### equals
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equals(otherBuffer: Uint8Array | Buffer): boolean
 
@@ -819,7 +819,7 @@ console.info(buf1.equals(buf3).toString());
 
 ### fill
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fill(value: string | Buffer | Uint8Array | number, offset?: number, end?: number, encoding?: BufferEncoding): Buffer
 
@@ -864,7 +864,7 @@ console.info(b.toString());
 
 ### includes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 includes(value: string | number | Buffer | Uint8Array, byteOffset?: number, encoding?: BufferEncoding): boolean
 
@@ -902,7 +902,7 @@ console.info(buf.includes('be').toString());
 
 ### indexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indexOf(value: string | number | Buffer | Uint8Array, byteOffset?: number, encoding?: BufferEncoding): number
 
@@ -940,7 +940,7 @@ console.info(buf.indexOf('is').toString());
 
 ### keys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<number>
 
@@ -978,7 +978,7 @@ for (const key of keys) {
 
 ### lastIndexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lastIndexOf(value: string | number | Buffer | Uint8Array, byteOffset?: number, encoding?: BufferEncoding): number
 
@@ -1016,7 +1016,7 @@ console.info(buf.lastIndexOf('buffer').toString());
 
 ### readBigInt64BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBigInt64BE(offset?: number): bigint
 
@@ -1064,7 +1064,7 @@ console.info("result = " + result);
 
 ### readBigInt64LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBigInt64LE(offset?: number): bigint
 
@@ -1115,7 +1115,7 @@ console.info(buf1.readBigInt64LE(0).toString());
 
 ### readBigUInt64BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBigUInt64BE(offset?: number): bigint
 
@@ -1162,7 +1162,7 @@ console.info("result = " + result);
 
 ### readBigUInt64LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBigUInt64LE(offset?: number): bigint
 
@@ -1213,7 +1213,7 @@ console.info(buf1.readBigUInt64LE(0).toString());
 
 ### readDoubleBE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDoubleBE(offset?: number): number
 
@@ -1259,7 +1259,7 @@ console.info("result = " + result);
 
 ### readDoubleLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDoubleLE(offset?: number): number
 
@@ -1305,7 +1305,7 @@ console.info("result = " + result);
 
 ### readFloatBE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFloatBE(offset?: number): number
 
@@ -1351,7 +1351,7 @@ console.info("result = " + result);
 
 ### readFloatLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFloatLE(offset?: number): number
 
@@ -1397,7 +1397,7 @@ console.info("result = " + result);
 
 ### readInt8
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readInt8(offset?: number): number
 
@@ -1445,7 +1445,7 @@ console.info("result = " + result);
 
 ### readInt16BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readInt16BE(offset?: number): number
 
@@ -1491,7 +1491,7 @@ console.info("result = " + result);
 
 ### readInt16LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readInt16LE(offset?: number): number
 
@@ -1537,7 +1537,7 @@ console.info("result = " + result);
 
 ### readInt32BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readInt32BE(offset?: number): number
 
@@ -1583,7 +1583,7 @@ console.info("result = " + result);
 
 ### readInt32LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readInt32LE(offset?: number): number
 
@@ -1629,7 +1629,7 @@ console.info("result = " + result);
 
 ### readIntBE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readIntBE(offset: number, byteLength: number): number
 
@@ -1677,7 +1677,7 @@ console.info("result = " + result);
 
 ### readIntLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readIntLE(offset: number, byteLength: number): number
 
@@ -1724,7 +1724,7 @@ console.info("result = " + result);
 
 ### readUInt8
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readUInt8(offset?: number): number
 
@@ -1772,7 +1772,7 @@ console.info("result = " + result);
 
 ### readUInt16BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readUInt16BE(offset?: number): number
 
@@ -1820,7 +1820,7 @@ console.info("result = " + result);
 
 ### readUInt16LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readUInt16LE(offset?: number): number
 
@@ -1868,7 +1868,7 @@ console.info("result = " + result);
 
 ### readUInt32BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readUInt32BE(offset?: number): number
 
@@ -1914,7 +1914,7 @@ console.info("result = " + result);
 
 ### readUInt32LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readUInt32LE(offset?: number): number
 
@@ -1960,7 +1960,7 @@ console.info("result = " + result);
 
 ### readUIntBE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readUIntBE(offset: number, byteLength: number): number
 
@@ -2007,7 +2007,7 @@ console.info("result = " + result);
 
 ### readUIntLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readUIntLE(offset: number, byteLength: number): number
 
@@ -2054,7 +2054,7 @@ console.info("result = " + result);
 
 ### subarray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subarray(start?: number, end?: number): Buffer
 
@@ -2094,7 +2094,7 @@ console.info(buf2.toString('ascii', 0, buf2.length));
 
 ### swap16
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 swap16(): Buffer
 
@@ -2133,7 +2133,7 @@ console.info(buf1.toString('hex'));
 
 ### swap32
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 swap32(): Buffer
 
@@ -2172,7 +2172,7 @@ console.info(buf1.toString('hex'));
 
 ### swap64
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 swap64(): Buffer
 
@@ -2211,7 +2211,7 @@ console.info(buf1.toString('hex'));
 
 ### toJSON
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toJSON(): Object
 
@@ -2240,7 +2240,7 @@ console.info(JSON.stringify(obj));
 
 ### toString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(encoding?: string, start?: number, end?: number): string
 
@@ -2279,7 +2279,7 @@ console.info(buf1.toString('utf-8'));
 
 ### values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<number>
 
@@ -2319,7 +2319,7 @@ while (!next.done) {
 
 ### write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(str: string, offset?: number, length?: number, encoding?: string): number
 
@@ -2370,7 +2370,7 @@ console.info("length = " + length);
 
 ### writeBigInt64BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBigInt64BE(value: bigint, offset?: number): number
 
@@ -2414,7 +2414,7 @@ console.info("result = " + result);
 
 ### writeBigInt64LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBigInt64LE(value: bigint, offset?: number): number
 
@@ -2458,7 +2458,7 @@ console.info("result = " + result);
 
 ### writeBigUInt64BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBigUInt64BE(value: bigint, offset?: number): number
 
@@ -2502,7 +2502,7 @@ console.info("result = " + result);
 
 ### writeBigUInt64LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBigUInt64LE(value: bigint, offset?: number): number
 
@@ -2546,7 +2546,7 @@ console.info("result = " + result);
 
 ### writeDoubleBE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeDoubleBE(value: number, offset?: number): number
 
@@ -2590,7 +2590,7 @@ console.info("result = " + result);
 
 ### writeDoubleLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeDoubleLE(value: number, offset?: number): number
 
@@ -2634,7 +2634,7 @@ console.info("result = " + result);
 
 ### writeFloatBE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeFloatBE(value: number, offset?: number): number
 
@@ -2678,7 +2678,7 @@ console.info("result = " + result);
 
 ### writeFloatLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeFloatLE(value: number, offset?: number): number
 
@@ -2722,7 +2722,7 @@ console.info("result = " + result);
 
 ### writeInt8
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeInt8(value: number, offset?: number): number
 
@@ -2769,7 +2769,7 @@ console.info("result1 = " + result1);
 
 ### writeInt16BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeInt16BE(value: number, offset?: number): number
 
@@ -2813,7 +2813,7 @@ console.info("result = " + result);
 
 ### writeInt16LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeInt16LE(value: number, offset?: number): number
 
@@ -2857,7 +2857,7 @@ console.info("result = " + result);
 
 ### writeInt32BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeInt32BE(value: number, offset?: number): number
 
@@ -2901,7 +2901,7 @@ console.info("result = " + result);
 
 ### writeInt32LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeInt32LE(value: number, offset?: number): number
 
@@ -2945,7 +2945,7 @@ console.info("result = " + result);
 
 ### writeIntBE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeIntBE(value: number, offset: number, byteLength: number): number
 
@@ -2990,7 +2990,7 @@ console.info("result = " + result);
 
 ### writeIntLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeIntLE(value: number, offset: number, byteLength: number): number
 
@@ -3035,7 +3035,7 @@ console.info("result = " + result);
 
 ### writeUInt8
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeUInt8(value: number, offset?: number): number
 
@@ -3088,7 +3088,7 @@ console.info("result3 = " + result3);
 
 ### writeUInt16BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeUInt16BE(value: number, offset?: number): number
 
@@ -3135,7 +3135,7 @@ console.info("result1 = " + result1);
 
 ### writeUInt16LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeUInt16LE(value: number, offset?: number): number
 
@@ -3182,7 +3182,7 @@ console.info("result1 = " + result1);
 
 ### writeUInt32BE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeUInt32BE(value: number, offset?: number): number
 
@@ -3226,7 +3226,7 @@ console.info("result = " + result);
 
 ### writeUInt32LE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeUInt32LE(value: number, offset?: number): number
 
@@ -3270,7 +3270,7 @@ console.info("result = " + result);
 
 ### writeUIntBE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeUIntBE(value: number, offset: number, byteLength: number): number
 
@@ -3315,7 +3315,7 @@ console.info("result = " + result);
 
 ### writeUIntLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeUIntLE(value: number, offset: number, byteLength: number): number
 
@@ -3360,13 +3360,13 @@ console.info("result = " + result);
 
 ## Blob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Blob（Binary Large Object，二进制大对象）用于表示不可变的原始数据类文件对象，适合处理大量二进制数据的封装与操作。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 11开始，该接口支持在元服务中使用。
 
@@ -3379,7 +3379,7 @@ Blob（Binary Large Object，二进制大对象）用于表示不可变的原始
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(sources: string[] | ArrayBuffer[] | TypedArray[] | DataView[] | Blob[] , options?: Object)
 
@@ -3413,7 +3413,7 @@ let blob1: buffer.Blob = new buffer.Blob(['a', 'b', 'c'], o1);
 
 ### arrayBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 arrayBuffer(): Promise<ArrayBuffer>
 
@@ -3445,7 +3445,7 @@ pro.then((val: ArrayBuffer) => {
 
 ### slice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 slice(start?: number, end?: number, type?: string): Blob
 
@@ -3482,7 +3482,7 @@ console.info("type:", blob3.type); // type: MIME
 
 ### text
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 text(): Promise<string>
 

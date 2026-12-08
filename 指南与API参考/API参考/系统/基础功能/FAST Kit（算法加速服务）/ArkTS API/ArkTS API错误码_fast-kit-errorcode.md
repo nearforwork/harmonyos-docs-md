@@ -1,6 +1,6 @@
 # ArkTS API错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1023100001 数组长度无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Array length invalid.
 
 ## 1027700001 系统高负载
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ High system load.
 
 ## 1027700002 省电模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ Power Saving Mode.
 
 ## 1027700003 低电量模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ Low Power Mode.
 
 ## 1027700004 非前台调用场景
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ Non-frontend calling scenarios.
 
 ## 1027700005 间隔不满足要求
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -128,7 +128,7 @@ The interval does not meet the requirement.
 
 ## 1027700006 执行系统性能优化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

@@ -1,6 +1,6 @@
 # 上传下载错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 13400001 文件操作异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Invalid file or file system error.
 
 ## 13400002 文件路径异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ File path not supported or invalid.
 
 ## 13400003 服务异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ Task service ability error.
 
 ## 13499999 其他错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ Other error.
 
 ## 21900004 应用任务队列已满
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -112,7 +112,7 @@ The application task queue is full.
 
 ## 21900005 任务模式错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -134,7 +134,7 @@ Operation with wrong task mode.
 
 ## 21900006 操作不存在的任务错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -158,7 +158,7 @@ Task removed or not found.
 
 ## 21900007 在不支持的状态上的操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Operation with wrong task state.
 
 ## 21900008 任务分组不存在或已移除
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

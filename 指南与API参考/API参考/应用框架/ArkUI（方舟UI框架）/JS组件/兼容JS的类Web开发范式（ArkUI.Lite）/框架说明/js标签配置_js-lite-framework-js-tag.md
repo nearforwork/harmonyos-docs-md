@@ -1,6 +1,6 @@
 # js标签配置
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 js标签中包含了实例名称、页面路由信息。
 
@@ -15,7 +15,7 @@ js标签中包含了实例名称、页面路由信息。
 
 ## pages
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 定义每个页面的路由信息，每个页面由页面路径和页面名组成，页面的文件名即为页面名，例如：
 
@@ -38,7 +38,7 @@ js标签中包含了实例名称、页面路由信息。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```json5
 {

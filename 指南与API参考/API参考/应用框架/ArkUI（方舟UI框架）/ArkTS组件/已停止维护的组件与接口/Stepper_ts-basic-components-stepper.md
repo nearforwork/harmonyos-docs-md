@@ -1,6 +1,6 @@
 # Stepper
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 步骤导航器组件，适用于引导用户按照步骤完成任务的导航场景。
 > 说明
@@ -11,13 +11,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 仅能包含子组件[StepperItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-stepperitem)。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Stepper(value?: { index?: number })
 
@@ -38,17 +38,17 @@ Stepper(value?: { index?: number })
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onFinish^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFinish(callback: () => void)
 
@@ -69,7 +69,7 @@ onFinish(callback: () => void)
 
 ### onSkip^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSkip(callback: () => void)
 
@@ -90,7 +90,7 @@ onSkip(callback: () => void)
 
 ### onChange^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: (prevIndex: number, index: number) => void)
 
@@ -112,7 +112,7 @@ onChange(callback: (prevIndex: number, index: number) => void)
 
 ### onNext^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onNext(callback: (index: number, pendingIndex: number) => void)
 
@@ -134,7 +134,7 @@ onNext(callback: (index: number, pendingIndex: number) => void)
 
 ### onPrevious^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPrevious(callback: (index: number, pendingIndex: number) => void)
 
@@ -156,11 +156,11 @@ onPrevious(callback: (index: number, pendingIndex: number) => void)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用Stepper）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示如何使用步骤导航器组件。
 
@@ -262,11 +262,11 @@ struct StepperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Cknf_XZTQX-beaYBnFjj4A/zh-cn_image_0000002826634029.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD825209033EDE8FB818C6B5D81081B86E15B1AF3A376FFCACE3FAC86BB910E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/bP8IS3JRQl2lTSAGyjq9fw/zh-cn_image_0000002829709429.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=04026AD1F90B297B24C5A49058FAD2A7DDA5C9B58F5187990B2A595AE25FBB34)
 
 ### 示例2（使用Swiper替代Stepper）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示如何使用[Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)组件实现Stepper组件的功能，示例效果图同示例1。
 

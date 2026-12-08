@@ -12,7 +12,7 @@
 
 **图1** 趣味交互类型互动卡片样例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/VhnZxU5bTm61_brDl6SA9A/zh-cn_image_0000002826511891.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=22C355DCF359C2A3307EE921AA2AB0454B21284A5145CB7E66A4CE2F290539A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/rW11RU3nSsSd-9UcQ3GsWQ/zh-cn_image_0000002829747157.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BCA11DDB3FE22E324B94CB0DA111EB6F52B994B930B93E1098E8D9D45BC44DE)
 
 ### 场景动效类型
 

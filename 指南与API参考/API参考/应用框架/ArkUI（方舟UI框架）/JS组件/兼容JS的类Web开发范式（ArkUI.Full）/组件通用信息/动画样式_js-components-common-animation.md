@@ -1,6 +1,6 @@
 # 动画样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|描述|
 |:------------------------|:------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -107,7 +107,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/EaQgAMyAQkyfUkJh2mDE1g/zh-cn_image_0000002826514095.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=332272081C0C96EFBD2DF6075683EEC85FC644DDA2B3644EF9A74672C6FF4D12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/UrHbPbq0S6aNTbpxRUJuEA/zh-cn_image_0000002829749375.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E53516621AA796E18D1587524A98610B5EC69F31B5E6CBC325DDD61CED2224)
 
 ```html
 <!-- xxx.hml -->
@@ -155,7 +155,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/8r0XN7hnQQK_Sdf78hJ4DQ/zh-cn_image_0000002798154096.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=22AAC28FA11A1C3D217CC83E37D819AD06CA59F4E109BF211703FBFC02A2D7A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/yxqbnQZ9S_So2XocratFfQ/zh-cn_image_0000002801309524.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD2F0D3B8978968A18F45B4A3938E7F7B6930D706463F51837003960D35E6E6A)
 
 ```html
 <!-- xxx.hml -->
@@ -213,12 +213,12 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/qcAyPcM1T_yGhy56017UeA/zh-cn_image_0000002797994164.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=3632289CDBCE355A052F32CD26B81F5148BE53F554FBFC8409B4AFFA4E96F7C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/_MvDLy7YSbmv2STtReHYPA/zh-cn_image_0000002801149578.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F7FE413BB89E3F770912869215E1E55C637BC19BFD53253A610CB248F95032)
 > 说明
 >
 > @keyframes的from/to不支持动态绑定。
 >
 > steps函数的end和start含义如下图所示。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/uIBK3O-uQ0yBke9TgPC_hA/zh-cn_image_0000002826634033.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=0659C21EA16519BEB174458D1C35E26443560B36EBBBC1B3C5C723891DBCD901)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/FTPLhJeKT_uYWP4nR_D0Vg/zh-cn_image_0000002829709433.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A007CC86D301CF4C372F4D0BEBDA0C593A867B2FA15390F0C7A680CEF3A808)
 

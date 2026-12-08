@@ -1,6 +1,6 @@
 # Class (Console)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本模块提供了一个简单的调试控制台，类似于浏览器提供的JavaScript控制台机制。
 > 说明
@@ -9,7 +9,7 @@
 
 ## console.debug
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static debug(message: string, ...arguments: any[]): void
 
@@ -42,7 +42,7 @@ console.debug('count:'); // 仅打印message
 
 ## console.log
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static log(message: string, ...arguments: any[]): void
 
@@ -75,7 +75,7 @@ console.log('count:'); // 仅打印message
 
 ## console.info
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static info(message: string, ...arguments: any[]): void
 
@@ -108,7 +108,7 @@ console.info('count:'); // 仅打印message
 
 ## console.warn
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static warn(message: string, ...arguments: any[]): void
 
@@ -141,7 +141,7 @@ console.warn('warn:'); // 仅打印message
 
 ## console.error
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static error(message: string, ...arguments: any[]): void
 
@@ -174,7 +174,7 @@ console.error('error:'); // 仅打印message
 
 ## console.assert^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static assert(value?: Object, ...arguments: Object[]): void
 
@@ -214,7 +214,7 @@ console.assert();
 
 ## console.count^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static count(label?: string): void
 
@@ -257,7 +257,7 @@ console.count()
 
 ## console.countReset^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static countReset(label?: string): void
 
@@ -293,7 +293,7 @@ console.count('abc');
 
 ## console.dir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static dir(dir?: Object): void
 
@@ -332,7 +332,7 @@ console.dir(); // 无打印
 
 ## console.dirxml^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static dirxml(...arguments: Object[]): void
 
@@ -362,7 +362,7 @@ console.dirxml('count:');
 
 ## console.group^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static group(...arguments: Object[]): void
 
@@ -398,7 +398,7 @@ console.info("level 2");
 
 ## console.groupCollapsed^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static groupCollapsed(...arguments: Object[]): void
 
@@ -432,7 +432,7 @@ console.info("level 2");
 
 ## console.groupEnd^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static groupEnd(): void
 
@@ -459,7 +459,7 @@ console.info("outer");
 
 ## console.table^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static table(tableData?: Object): void
 
@@ -500,7 +500,7 @@ console.table({ a: [1, 2, 3, 4, 5], b: 5, c: { e: 5 } });
 
 ## console.time^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static time(label?: string): void
 
@@ -532,7 +532,7 @@ console.time('abc');
 
 ## console.timeEnd^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static timeEnd(label?: string): void
 
@@ -566,7 +566,7 @@ console.timeEnd('abc');
 
 ## console.timeLog^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static timeLog(label?: string, ...arguments: Object[]): void
 
@@ -603,7 +603,7 @@ console.timeEnd('timer1');
 
 ## console.trace^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static trace(...arguments: Object[]): void
 
@@ -634,7 +634,7 @@ console.trace("Show the trace");
 
 ## console.traceHybridStack^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static traceHybridStack(): void
 

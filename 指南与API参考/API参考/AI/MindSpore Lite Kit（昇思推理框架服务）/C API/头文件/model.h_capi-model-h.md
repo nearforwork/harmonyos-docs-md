@@ -1,10 +1,10 @@
 # model.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供了模型相关接口，可以用于模型创建、模型推理等，该接口是非线程安全的。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------|:----------------------------------------------------------------------------------------------------------------------------------|:------------------------------|
@@ -36,7 +36,7 @@
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------|:-------------------|
@@ -44,7 +44,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -83,11 +83,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_AI_KernelCallBack()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef bool (*OH_AI_KernelCallBack)(const OH_AI_TensorHandleArray inputs, const OH_AI_TensorHandleArray outputs,const OH_AI_CallBackParam kernel_Info)
@@ -121,7 +121,7 @@ typedef bool (*OH_AI_KernelCallBack)(const OH_AI_TensorHandleArray inputs, const
 
 ### OH_AI_ModelCreate()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_ModelHandle OH_AI_ModelCreate(void)
@@ -141,7 +141,7 @@ OH_AI_API OH_AI_ModelHandle OH_AI_ModelCreate(void)
 
 ### OH_AI_ModelDestroy()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API void OH_AI_ModelDestroy(OH_AI_ModelHandle *model)
@@ -161,7 +161,7 @@ OH_AI_API void OH_AI_ModelDestroy(OH_AI_ModelHandle *model)
 
 ### OH_AI_ModelBuild()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelBuild(OH_AI_ModelHandle model, const void *model_data, size_t data_size,OH_AI_ModelType model_type, const OH_AI_ContextHandle model_context)
@@ -193,7 +193,7 @@ OH_AI_API OH_AI_Status OH_AI_ModelBuild(OH_AI_ModelHandle model, const void *mod
 
 ### OH_AI_ModelBuildFromFile()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelBuildFromFile(OH_AI_ModelHandle model, const char *model_path,OH_AI_ModelType model_type, const OH_AI_ContextHandle model_context)
@@ -224,7 +224,7 @@ OH_AI_API OH_AI_Status OH_AI_ModelBuildFromFile(OH_AI_ModelHandle model, const c
 
 ### OH_AI_ModelResize()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelResize(OH_AI_ModelHandle model, const OH_AI_TensorHandleArray inputs,OH_AI_ShapeInfo *shape_infos, size_t shape_info_num)
@@ -253,7 +253,7 @@ OH_AI_API OH_AI_Status OH_AI_ModelResize(OH_AI_ModelHandle model, const OH_AI_Te
 
 ### OH_AI_ModelPredict()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelPredict(OH_AI_ModelHandle model, const OH_AI_TensorHandleArray inputs,OH_AI_TensorHandleArray *outputs, const OH_AI_KernelCallBack before,const OH_AI_KernelCallBack after)
@@ -283,7 +283,7 @@ OH_AI_API OH_AI_Status OH_AI_ModelPredict(OH_AI_ModelHandle model, const OH_AI_T
 
 ### OH_AI_ModelGetInputs()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_TensorHandleArray OH_AI_ModelGetInputs(const OH_AI_ModelHandle model)
@@ -309,7 +309,7 @@ OH_AI_API OH_AI_TensorHandleArray OH_AI_ModelGetInputs(const OH_AI_ModelHandle m
 
 ### OH_AI_ModelGetOutputs()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_TensorHandleArray OH_AI_ModelGetOutputs(const OH_AI_ModelHandle model)
@@ -335,7 +335,7 @@ OH_AI_API OH_AI_TensorHandleArray OH_AI_ModelGetOutputs(const OH_AI_ModelHandle 
 
 ### OH_AI_ModelGetInputByTensorName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_TensorHandle OH_AI_ModelGetInputByTensorName(const OH_AI_ModelHandle model, const char *tensor_name)
@@ -362,7 +362,7 @@ OH_AI_API OH_AI_TensorHandle OH_AI_ModelGetInputByTensorName(const OH_AI_ModelHa
 
 ### OH_AI_ModelGetOutputByTensorName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_TensorHandle OH_AI_ModelGetOutputByTensorName(const OH_AI_ModelHandle model, const char *tensor_name)
@@ -389,7 +389,7 @@ OH_AI_API OH_AI_TensorHandle OH_AI_ModelGetOutputByTensorName(const OH_AI_ModelH
 
 ### OH_AI_TrainCfgCreate()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_TrainCfgHandle OH_AI_TrainCfgCreate()
@@ -409,7 +409,7 @@ OH_AI_API OH_AI_TrainCfgHandle OH_AI_TrainCfgCreate()
 
 ### OH_AI_TrainCfgDestroy()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API void OH_AI_TrainCfgDestroy(OH_AI_TrainCfgHandle *train_cfg)
@@ -429,7 +429,7 @@ OH_AI_API void OH_AI_TrainCfgDestroy(OH_AI_TrainCfgHandle *train_cfg)
 
 ### OH_AI_TrainCfgGetLossName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API char **OH_AI_TrainCfgGetLossName(OH_AI_TrainCfgHandle train_cfg, size_t *num)
@@ -456,7 +456,7 @@ OH_AI_API char **OH_AI_TrainCfgGetLossName(OH_AI_TrainCfgHandle train_cfg, size_
 
 ### OH_AI_TrainCfgSetLossName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API void OH_AI_TrainCfgSetLossName(OH_AI_TrainCfgHandle train_cfg, const char **loss_name, size_t num)
@@ -478,7 +478,7 @@ OH_AI_API void OH_AI_TrainCfgSetLossName(OH_AI_TrainCfgHandle train_cfg, const c
 
 ### OH_AI_TrainCfgGetOptimizationLevel()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_OptimizationLevel OH_AI_TrainCfgGetOptimizationLevel(OH_AI_TrainCfgHandle train_cfg)
@@ -504,7 +504,7 @@ OH_AI_API OH_AI_OptimizationLevel OH_AI_TrainCfgGetOptimizationLevel(OH_AI_Train
 
 ### OH_AI_TrainCfgSetOptimizationLevel()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API void OH_AI_TrainCfgSetOptimizationLevel(OH_AI_TrainCfgHandle train_cfg, OH_AI_OptimizationLevel level)
@@ -525,7 +525,7 @@ OH_AI_API void OH_AI_TrainCfgSetOptimizationLevel(OH_AI_TrainCfgHandle train_cfg
 
 ### OH_AI_TrainModelBuild()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_TrainModelBuild(OH_AI_ModelHandle model, const void *model_data, size_t data_size,OH_AI_ModelType model_type, const OH_AI_ContextHandle model_context,const OH_AI_TrainCfgHandle train_cfg)
@@ -556,7 +556,7 @@ OH_AI_API OH_AI_Status OH_AI_TrainModelBuild(OH_AI_ModelHandle model, const void
 
 ### OH_AI_TrainModelBuildFromFile()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_TrainModelBuildFromFile(OH_AI_ModelHandle model, const char *model_path,OH_AI_ModelType model_type,const OH_AI_ContextHandle model_context,const OH_AI_TrainCfgHandle train_cfg)
@@ -586,7 +586,7 @@ OH_AI_API OH_AI_Status OH_AI_TrainModelBuildFromFile(OH_AI_ModelHandle model, co
 
 ### OH_AI_RunStep()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_RunStep(OH_AI_ModelHandle model, const OH_AI_KernelCallBack before,const OH_AI_KernelCallBack after)
@@ -614,7 +614,7 @@ OH_AI_API OH_AI_Status OH_AI_RunStep(OH_AI_ModelHandle model, const OH_AI_Kernel
 
 ### OH_AI_ModelSetLearningRate()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelSetLearningRate(OH_AI_ModelHandle model, float learning_rate)
@@ -641,7 +641,7 @@ OH_AI_API OH_AI_Status OH_AI_ModelSetLearningRate(OH_AI_ModelHandle model, float
 
 ### OH_AI_ModelGetLearningRate()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API float OH_AI_ModelGetLearningRate(OH_AI_ModelHandle model)
@@ -667,7 +667,7 @@ OH_AI_API float OH_AI_ModelGetLearningRate(OH_AI_ModelHandle model)
 
 ### OH_AI_ModelGetWeights()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_TensorHandleArray OH_AI_ModelGetWeights(OH_AI_ModelHandle model)
@@ -693,7 +693,7 @@ OH_AI_API OH_AI_TensorHandleArray OH_AI_ModelGetWeights(OH_AI_ModelHandle model)
 
 ### OH_AI_ModelUpdateWeights()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelUpdateWeights(OH_AI_ModelHandle model, const OH_AI_TensorHandleArray new_weights)
@@ -720,7 +720,7 @@ OH_AI_API OH_AI_Status OH_AI_ModelUpdateWeights(OH_AI_ModelHandle model, const O
 
 ### OH_AI_ModelGetTrainMode()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API bool OH_AI_ModelGetTrainMode(OH_AI_ModelHandle model)
@@ -746,7 +746,7 @@ OH_AI_API bool OH_AI_ModelGetTrainMode(OH_AI_ModelHandle model)
 
 ### OH_AI_ModelSetTrainMode()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelSetTrainMode(OH_AI_ModelHandle model, bool train)
@@ -773,7 +773,7 @@ OH_AI_API OH_AI_Status OH_AI_ModelSetTrainMode(OH_AI_ModelHandle model, bool tra
 
 ### OH_AI_ModelSetupVirtualBatch()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelSetupVirtualBatch(OH_AI_ModelHandle model, int virtual_batch_multiplier, float lr,float momentum)
@@ -802,7 +802,7 @@ OH_AI_API OH_AI_Status OH_AI_ModelSetupVirtualBatch(OH_AI_ModelHandle model, int
 
 ### OH_AI_ExportModel()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ExportModel(OH_AI_ModelHandle model, OH_AI_ModelType model_type, const char *model_file,OH_AI_QuantizationType quantization_type, bool export_inference_only,char **output_tensor_name, size_t num)
@@ -834,7 +834,7 @@ OH_AI_API OH_AI_Status OH_AI_ExportModel(OH_AI_ModelHandle model, OH_AI_ModelTyp
 
 ### OH_AI_ExportModelBuffer()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ExportModelBuffer(OH_AI_ModelHandle model, OH_AI_ModelType model_type, void *model_data,size_t *data_size, OH_AI_QuantizationType quantization_type,bool export_inference_only, char **output_tensor_name, size_t num)
@@ -867,7 +867,7 @@ OH_AI_API OH_AI_Status OH_AI_ExportModelBuffer(OH_AI_ModelHandle model, OH_AI_Mo
 
 ### OH_AI_ExportWeightsCollaborateWithMicro()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ExportWeightsCollaborateWithMicro(OH_AI_ModelHandle model, OH_AI_ModelType model_type,const char *weight_file, bool is_inference,bool enable_fp16, char **changeable_weights_name,size_t num)
@@ -899,7 +899,7 @@ OH_AI_API OH_AI_Status OH_AI_ExportWeightsCollaborateWithMicro(OH_AI_ModelHandle
 
 ### OH_AI_ModelLoadConfig()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelLoadConfig(OH_AI_ModelHandle model, const char *config_path);
@@ -926,7 +926,7 @@ OH_AI_API OH_AI_Status OH_AI_ModelLoadConfig(OH_AI_ModelHandle model, const char
 
 ### OH_AI_ModelPredictWithConfig()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_AI_API OH_AI_Status OH_AI_ModelPredictWithConfig(OH_AI_ModelHandle model, const OH_AI_TensorHandleArray inputs, OH_AI_TensorHandleArray *outputs, const char *config, const OH_AI_KernelCallBack before, const OH_AI_KernelCallBack after)

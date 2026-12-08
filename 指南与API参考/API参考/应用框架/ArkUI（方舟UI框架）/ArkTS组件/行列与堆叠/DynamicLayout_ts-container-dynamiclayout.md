@@ -1,6 +1,6 @@
 # DynamicLayout
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 动态布局容器组件，支持在运行时动态切换不同的布局算法，不改变子组件的状态。使用DynamicLayout可以提升布局灵活性，简化界面适配和多视图切换的开发流程。适用于响应式布局（适配不同屏幕尺寸）、多视图模式切换（如列表/网格/瀑布流切换）、用户自定义布局等场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { DynamicLayout } from '@kit.ArkUI';
@@ -19,13 +19,13 @@ import { DynamicLayout } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
 ## 接口
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 DynamicLayout(algorithm: LayoutAlgorithm)
 
@@ -47,7 +47,7 @@ DynamicLayout(algorithm: LayoutAlgorithm)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 > 说明
@@ -62,17 +62,17 @@ DynamicLayout(algorithm: LayoutAlgorithm)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（自定义布局算法实现瀑布流布局）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示如何重写[onMeasure](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-layoutalgorithm#onmeasure)、[onLayout](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-layoutalgorithm#onlayout)函数，实现瀑布流布局展示商品列表的功能。瀑布流布局通过测量阶段计算子组件高度并记录每列累计高度，在布局阶段将子组件分配到当前高度最小的列，实现自动填充效果。
 
@@ -244,11 +244,11 @@ interface Product {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/HjnE5zovQ5q9IjDSLIujuQ/zh-cn_image_0000002826633403.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC44FBAF93A67D9088AE9592BE41CE88275B1D5DB95AAD68C440188986D31347)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/fdUmJ8V_SY-KeI1JiHYC2w/zh-cn_image_0000002829708803.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=90A4BEC69A0ADF4A707C6642170EA59E9E6103EC161112420D10F43268BBD774)
 
 ### 示例2（切换布局算法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过改变[@Local](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-local)装饰的[LayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-layoutalgorithm#layoutalgorithm-1)类型变量，实现动态切换DynamicLayout组件布局算法的功能。示例展示如何切换布局算法为[RowLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-layoutalgorithm#rowlayoutalgorithm)（水平线性布局）、[ColumnLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-layoutalgorithm#columnlayoutalgorithm)（垂直线性布局）、[StackLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-layoutalgorithm#stacklayoutalgorithm)（堆叠布局）和[GridLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-layoutalgorithm#gridlayoutalgorithm)（网格布局）。
 > 说明
@@ -366,11 +366,11 @@ struct LayoutSwitchExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Xm5JVWl2QWGqIWatkAJNgg/zh-cn_image_0000002826513463.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=86E7FB481348274298D0E5C888957C0FB2C70F30D9CBB0FBCC72C17A18464125)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/2ObRJ6ZZQkKCBw3UUbh7Fg/zh-cn_image_0000002829748749.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D065E505C163A4941E2A1BE5FE1929CF8AA03D0924455F92EA05D726C5E85F0)
 
 ### 示例3（修改布局算法属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过修改[RowLayoutAlgorithm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-layoutalgorithm#rowlayoutalgorithm)的space和justifyContent属性，实现DynamicLayout组件布局效果刷新的功能。
 
@@ -438,5 +438,5 @@ struct PropertyChangeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/zNwHj-NqT_uEhG10QRYgxg/zh-cn_image_0000002798153468.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=699F24CE8F832DFD114FF2D78F1513C10902648BE02510D7C18523676969D9EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/_0CPSG3OSoeyZU5AT3vxwA/zh-cn_image_0000002801308894.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB9CB37A1AB6985DF58D6FA49171CCD8F2083795E0DFA40A2E84A004DDFFFD94)
 

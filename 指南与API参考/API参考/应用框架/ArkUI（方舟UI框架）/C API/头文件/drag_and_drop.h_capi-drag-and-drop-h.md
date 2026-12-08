@@ -1,10 +1,10 @@
 # drag_and_drop.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 24+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 24+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供NativeDrag相关接口定义，支持获取拖拽事件、设置和获取拖拽数据、配置拖拽预览、发起拖拽操作及监听拖拽状态，适用于应用实现原生拖拽交互、数据拖入拖出和自定义拖拽效果等场景。
 
@@ -22,11 +22,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------|:----------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -37,7 +37,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------------|:-------------------------|:------------------------------------------------------|
@@ -49,7 +49,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -126,11 +126,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### ArkUI_DragResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 enum ArkUI_DragResult
@@ -150,7 +150,7 @@ enum ArkUI_DragResult
 
 ### ArkUI_DropOperation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 enum ArkUI_DropOperation
@@ -169,7 +169,7 @@ enum ArkUI_DropOperation
 
 ### ArkUI_PreDragStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 enum ArkUI_PreDragStatus
@@ -194,7 +194,7 @@ enum ArkUI_PreDragStatus
 
 ### ArkUI_DragPreviewScaleMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 enum ArkUI_DragPreviewScaleMode
@@ -213,7 +213,7 @@ enum ArkUI_DragPreviewScaleMode
 
 ### ArkUI_DragStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 enum ArkUI_DragStatus
@@ -233,11 +233,11 @@ enum ArkUI_DragStatus
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_ArkUI_NodeEvent_GetDragEvent()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 ArkUI_DragEvent* OH_ArkUI_NodeEvent_GetDragEvent(ArkUI_NodeEvent* nodeEvent)
@@ -263,7 +263,7 @@ ArkUI_DragEvent* OH_ArkUI_NodeEvent_GetDragEvent(ArkUI_NodeEvent* nodeEvent)
 
 ### OH_ArkUI_NodeEvent_GetPreDragStatus()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 ArkUI_PreDragStatus OH_ArkUI_NodeEvent_GetPreDragStatus(ArkUI_NodeEvent* nodeEvent)
@@ -289,7 +289,7 @@ ArkUI_PreDragStatus OH_ArkUI_NodeEvent_GetPreDragStatus(ArkUI_NodeEvent* nodeEve
 
 ### OH_ArkUI_DragEvent_DisableDefaultDropAnimation()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_DisableDefaultDropAnimation(ArkUI_DragEvent* event, bool disable)
@@ -316,7 +316,7 @@ int32_t OH_ArkUI_DragEvent_DisableDefaultDropAnimation(ArkUI_DragEvent* event, b
 
 ### OH_ArkUI_DragEvent_SetSuggestedDropOperation()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_SetSuggestedDropOperation(ArkUI_DragEvent* event, ArkUI_DropOperation dropOperation)
@@ -343,7 +343,7 @@ int32_t OH_ArkUI_DragEvent_SetSuggestedDropOperation(ArkUI_DragEvent* event, Ark
 
 ### OH_ArkUI_DragEvent_SetDragResult()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_SetDragResult(ArkUI_DragEvent* event, ArkUI_DragResult result)
@@ -370,7 +370,7 @@ int32_t OH_ArkUI_DragEvent_SetDragResult(ArkUI_DragEvent* event, ArkUI_DragResul
 
 ### OH_ArkUI_DragEvent_SetData()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_SetData(ArkUI_DragEvent* event, OH_UdmfData* data)
@@ -397,7 +397,7 @@ int32_t OH_ArkUI_DragEvent_SetData(ArkUI_DragEvent* event, OH_UdmfData* data)
 
 ### OH_ArkUI_DragEvent_SetDataLoadParams()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 ```c
 ArkUI_ErrorCode OH_ArkUI_DragEvent_SetDataLoadParams(ArkUI_DragEvent* event, OH_UdmfDataLoadParams* dataLoadParams)
@@ -424,7 +424,7 @@ ArkUI_ErrorCode OH_ArkUI_DragEvent_SetDataLoadParams(ArkUI_DragEvent* event, OH_
 
 ### OH_ArkUI_DragEvent_GetUdmfData()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_GetUdmfData(ArkUI_DragEvent* event, OH_UdmfData *data)
@@ -451,7 +451,7 @@ int32_t OH_ArkUI_DragEvent_GetUdmfData(ArkUI_DragEvent* event, OH_UdmfData *data
 
 ### OH_ArkUI_DragEvent_GetDataTypeCount()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_GetDataTypeCount(ArkUI_DragEvent* event, int32_t* count)
@@ -478,7 +478,7 @@ int32_t OH_ArkUI_DragEvent_GetDataTypeCount(ArkUI_DragEvent* event, int32_t* cou
 
 ### OH_ArkUI_DragEvent_GetDataTypes()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_GetDataTypes(ArkUI_DragEvent *event, char *eventTypeArray[], int32_t length, int32_t maxStrLen)
@@ -507,7 +507,7 @@ int32_t OH_ArkUI_DragEvent_GetDataTypes(ArkUI_DragEvent *event, char *eventTypeA
 
 ### OH_ArkUI_DragEvent_GetSummary()
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 int32_t OH_ArkUI_DragEvent_GetSummary(ArkUI_DragEvent *event, OH_UDMF_Summary *summary)
@@ -534,7 +534,7 @@ int32_t OH_ArkUI_DragEvent_GetSummary(ArkUI_DragEvent *event, OH_UDMF_Summary *s
 
 ### OH_ArkUI_DragEvent_GetDragResult()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_GetDragResult(ArkUI_DragEvent* event, ArkUI_DragResult* result)
@@ -561,7 +561,7 @@ int32_t OH_ArkUI_DragEvent_GetDragResult(ArkUI_DragEvent* event, ArkUI_DragResul
 
 ### OH_ArkUI_DragEvent_GetDropOperation()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_GetDropOperation(ArkUI_DragEvent* event, ArkUI_DropOperation* operation)
@@ -588,7 +588,7 @@ int32_t OH_ArkUI_DragEvent_GetDropOperation(ArkUI_DragEvent* event, ArkUI_DropOp
 
 ### OH_ArkUI_DragEvent_GetPreviewTouchPointX()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetPreviewTouchPointX(ArkUI_DragEvent* event)
@@ -614,7 +614,7 @@ float OH_ArkUI_DragEvent_GetPreviewTouchPointX(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetPreviewTouchPointY()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetPreviewTouchPointY(ArkUI_DragEvent* event)
@@ -640,7 +640,7 @@ float OH_ArkUI_DragEvent_GetPreviewTouchPointY(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetPreviewRectWidth()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetPreviewRectWidth(ArkUI_DragEvent* event)
@@ -666,7 +666,7 @@ float OH_ArkUI_DragEvent_GetPreviewRectWidth(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetPreviewRectHeight()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetPreviewRectHeight(ArkUI_DragEvent* event)
@@ -692,7 +692,7 @@ float OH_ArkUI_DragEvent_GetPreviewRectHeight(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetTouchPointXToWindow()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetTouchPointXToWindow(ArkUI_DragEvent* event)
@@ -718,7 +718,7 @@ float OH_ArkUI_DragEvent_GetTouchPointXToWindow(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetTouchPointYToWindow()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetTouchPointYToWindow(ArkUI_DragEvent* event)
@@ -744,7 +744,7 @@ float OH_ArkUI_DragEvent_GetTouchPointYToWindow(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetTouchPointXToDisplay()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetTouchPointXToDisplay(ArkUI_DragEvent* event)
@@ -770,7 +770,7 @@ float OH_ArkUI_DragEvent_GetTouchPointXToDisplay(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetTouchPointYToDisplay()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetTouchPointYToDisplay(ArkUI_DragEvent* event)
@@ -796,7 +796,7 @@ float OH_ArkUI_DragEvent_GetTouchPointYToDisplay(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetVelocityX()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetVelocityX(ArkUI_DragEvent* event)
@@ -822,7 +822,7 @@ float OH_ArkUI_DragEvent_GetVelocityX(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetVelocityY()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetVelocityY(ArkUI_DragEvent* event)
@@ -848,7 +848,7 @@ float OH_ArkUI_DragEvent_GetVelocityY(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetVelocity()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetVelocity(ArkUI_DragEvent* event)
@@ -874,7 +874,7 @@ float OH_ArkUI_DragEvent_GetVelocity(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetModifierKeyStates()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_GetModifierKeyStates(ArkUI_DragEvent* event, uint64_t* keys)
@@ -901,7 +901,7 @@ int32_t OH_ArkUI_DragEvent_GetModifierKeyStates(ArkUI_DragEvent* event, uint64_t
 
 ### OH_ArkUI_DragEvent_StartDataLoading()
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_StartDataLoading(ArkUI_DragEvent* event, OH_UdmfGetDataParams* options, char* key, unsigned int keyLen)
@@ -930,7 +930,7 @@ int32_t OH_ArkUI_DragEvent_StartDataLoading(ArkUI_DragEvent* event, OH_UdmfGetDa
 
 ### OH_ArkUI_CancelDataLoading()
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_CancelDataLoading(ArkUI_ContextHandle uiContext, const char* key)
@@ -957,7 +957,7 @@ int32_t OH_ArkUI_CancelDataLoading(ArkUI_ContextHandle uiContext, const char* ke
 
 ### OH_ArkUI_DisableDropDataPrefetchOnNode()
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DisableDropDataPrefetchOnNode(ArkUI_NodeHandle node, bool disabled)
@@ -984,7 +984,7 @@ int32_t OH_ArkUI_DisableDropDataPrefetchOnNode(ArkUI_NodeHandle node, bool disab
 
 ### OH_ArkUI_SetDragEventStrictReportWithNode()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_SetDragEventStrictReportWithNode(ArkUI_NodeHandle node, bool enabled)
@@ -1011,7 +1011,7 @@ int32_t OH_ArkUI_SetDragEventStrictReportWithNode(ArkUI_NodeHandle node, bool en
 
 ### OH_ArkUI_SetDragEventStrictReportWithContext()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_SetDragEventStrictReportWithContext(ArkUI_ContextHandle uiContext, bool enabled)
@@ -1038,7 +1038,7 @@ int32_t OH_ArkUI_SetDragEventStrictReportWithContext(ArkUI_ContextHandle uiConte
 
 ### OH_ArkUI_SetNodeAllowedDropDataTypes()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_SetNodeAllowedDropDataTypes(ArkUI_NodeHandle node, const char* typesArray[], int32_t count)
@@ -1066,7 +1066,7 @@ int32_t OH_ArkUI_SetNodeAllowedDropDataTypes(ArkUI_NodeHandle node, const char* 
 
 ### OH_ArkUI_DisallowNodeAnyDropDataTypes()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DisallowNodeAnyDropDataTypes(ArkUI_NodeHandle node)
@@ -1092,7 +1092,7 @@ int32_t OH_ArkUI_DisallowNodeAnyDropDataTypes(ArkUI_NodeHandle node)
 
 ### OH_ArkUI_AllowNodeAllDropDataTypes()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_AllowNodeAllDropDataTypes(ArkUI_NodeHandle node)
@@ -1118,7 +1118,7 @@ int32_t OH_ArkUI_AllowNodeAllDropDataTypes(ArkUI_NodeHandle node)
 
 ### OH_ArkUI_SetNodeDraggable()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_SetNodeDraggable(ArkUI_NodeHandle node, bool enabled)
@@ -1145,7 +1145,7 @@ int32_t OH_ArkUI_SetNodeDraggable(ArkUI_NodeHandle node, bool enabled)
 
 ### OH_ArkUI_SetNodeDragPreview()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_SetNodeDragPreview(ArkUI_NodeHandle node, OH_PixelmapNative* preview)
@@ -1172,7 +1172,7 @@ int32_t OH_ArkUI_SetNodeDragPreview(ArkUI_NodeHandle node, OH_PixelmapNative* pr
 
 ### OH_ArkUI_CreateDragPreviewOption()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 ArkUI_DragPreviewOption* OH_ArkUI_CreateDragPreviewOption(void)
@@ -1192,7 +1192,7 @@ ArkUI_DragPreviewOption* OH_ArkUI_CreateDragPreviewOption(void)
 
 ### OH_ArkUI_DragPreviewOption_Dispose()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 void OH_ArkUI_DragPreviewOption_Dispose(ArkUI_DragPreviewOption* option)
@@ -1212,7 +1212,7 @@ void OH_ArkUI_DragPreviewOption_Dispose(ArkUI_DragPreviewOption* option)
 
 ### OH_ArkUI_DragPreviewOption_SetScaleMode()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragPreviewOption_SetScaleMode(ArkUI_DragPreviewOption* option, ArkUI_DragPreviewScaleMode scaleMode)
@@ -1239,7 +1239,7 @@ int32_t OH_ArkUI_DragPreviewOption_SetScaleMode(ArkUI_DragPreviewOption* option,
 
 ### OH_ArkUI_DragPreviewOption_SetDefaultShadowEnabled()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragPreviewOption_SetDefaultShadowEnabled(ArkUI_DragPreviewOption* option, bool enabled)
@@ -1266,7 +1266,7 @@ int32_t OH_ArkUI_DragPreviewOption_SetDefaultShadowEnabled(ArkUI_DragPreviewOpti
 
 ### OH_ArkUI_DragPreviewOption_SetDefaultRadiusEnabled()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragPreviewOption_SetDefaultRadiusEnabled(ArkUI_DragPreviewOption* option, bool enabled)
@@ -1293,7 +1293,7 @@ int32_t OH_ArkUI_DragPreviewOption_SetDefaultRadiusEnabled(ArkUI_DragPreviewOpti
 
 ### OH_ArkUI_DragPreviewOption_SetNumberBadgeEnabled()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragPreviewOption_SetNumberBadgeEnabled(ArkUI_DragPreviewOption* option, bool enabled)
@@ -1320,7 +1320,7 @@ int32_t OH_ArkUI_DragPreviewOption_SetNumberBadgeEnabled(ArkUI_DragPreviewOption
 
 ### OH_ArkUI_DragPreviewOption_SetBadgeNumber()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragPreviewOption_SetBadgeNumber(ArkUI_DragPreviewOption* option, uint32_t forcedNumber)
@@ -1347,7 +1347,7 @@ int32_t OH_ArkUI_DragPreviewOption_SetBadgeNumber(ArkUI_DragPreviewOption* optio
 
 ### OH_ArkUI_DragPreviewOption_SetDefaultAnimationBeforeLiftingEnabled()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragPreviewOption_SetDefaultAnimationBeforeLiftingEnabled(ArkUI_DragPreviewOption* option, bool enabled)
@@ -1374,7 +1374,7 @@ int32_t OH_ArkUI_DragPreviewOption_SetDefaultAnimationBeforeLiftingEnabled(ArkUI
 
 ### OH_ArkUI_SetNodeDragPreviewOption()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_SetNodeDragPreviewOption(ArkUI_NodeHandle node, ArkUI_DragPreviewOption* option)
@@ -1401,7 +1401,7 @@ int32_t OH_ArkUI_SetNodeDragPreviewOption(ArkUI_NodeHandle node, ArkUI_DragPrevi
 
 ### OH_ArkUI_CreateDragActionWithNode()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 ArkUI_DragAction* OH_ArkUI_CreateDragActionWithNode(ArkUI_NodeHandle node)
@@ -1427,7 +1427,7 @@ ArkUI_DragAction* OH_ArkUI_CreateDragActionWithNode(ArkUI_NodeHandle node)
 
 ### OH_ArkUI_CreateDragActionWithContext()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 ArkUI_DragAction* OH_ArkUI_CreateDragActionWithContext(ArkUI_ContextHandle uiContext)
@@ -1453,7 +1453,7 @@ ArkUI_DragAction* OH_ArkUI_CreateDragActionWithContext(ArkUI_ContextHandle uiCon
 
 ### OH_ArkUI_DragAction_Dispose()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 void OH_ArkUI_DragAction_Dispose(ArkUI_DragAction* dragAction)
@@ -1473,7 +1473,7 @@ void OH_ArkUI_DragAction_Dispose(ArkUI_DragAction* dragAction)
 
 ### OH_ArkUI_DragAction_SetPointerId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragAction_SetPointerId(ArkUI_DragAction* dragAction, int32_t pointer)
@@ -1500,7 +1500,7 @@ int32_t OH_ArkUI_DragAction_SetPointerId(ArkUI_DragAction* dragAction, int32_t p
 
 ### OH_ArkUI_DragAction_SetPixelMaps()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragAction_SetPixelMaps(ArkUI_DragAction* dragAction, OH_PixelmapNative* pixelmapArray[], int32_t size)
@@ -1528,7 +1528,7 @@ int32_t OH_ArkUI_DragAction_SetPixelMaps(ArkUI_DragAction* dragAction, OH_Pixelm
 
 ### OH_ArkUI_DragAction_SetTouchPointX()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragAction_SetTouchPointX(ArkUI_DragAction* dragAction, float x)
@@ -1555,7 +1555,7 @@ int32_t OH_ArkUI_DragAction_SetTouchPointX(ArkUI_DragAction* dragAction, float x
 
 ### OH_ArkUI_DragAction_SetTouchPointY()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragAction_SetTouchPointY(ArkUI_DragAction* dragAction, float y)
@@ -1582,7 +1582,7 @@ int32_t OH_ArkUI_DragAction_SetTouchPointY(ArkUI_DragAction* dragAction, float y
 
 ### OH_ArkUI_DragAction_SetData()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragAction_SetData(ArkUI_DragAction* dragAction, OH_UdmfData* data)
@@ -1609,7 +1609,7 @@ int32_t OH_ArkUI_DragAction_SetData(ArkUI_DragAction* dragAction, OH_UdmfData* d
 
 ### OH_ArkUI_DragAction_SetDataLoadParams()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 ```c
 ArkUI_ErrorCode OH_ArkUI_DragAction_SetDataLoadParams(ArkUI_DragAction* dragAction, OH_UdmfDataLoadParams* dataLoadParams)
@@ -1636,7 +1636,7 @@ ArkUI_ErrorCode OH_ArkUI_DragAction_SetDataLoadParams(ArkUI_DragAction* dragActi
 
 ### OH_ArkUI_DragAction_SetDragPreviewOption()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragAction_SetDragPreviewOption(ArkUI_DragAction* dragAction, ArkUI_DragPreviewOption* option)
@@ -1663,7 +1663,7 @@ int32_t OH_ArkUI_DragAction_SetDragPreviewOption(ArkUI_DragAction* dragAction, A
 
 ### OH_ArkUI_DragAction_RegisterStatusListener()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragAction_RegisterStatusListener(ArkUI_DragAction* dragAction, void* userData, void(*listener)(ArkUI_DragAndDropInfo* dragAndDropInfo, void* userData))
@@ -1691,7 +1691,7 @@ int32_t OH_ArkUI_DragAction_RegisterStatusListener(ArkUI_DragAction* dragAction,
 
 ### OH_ArkUI_DragEvent_GetDisplayId()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 ```c
 ArkUI_ErrorCode OH_ArkUI_DragEvent_GetDisplayId(ArkUI_DragEvent* event, int32_t* displayId)
@@ -1718,7 +1718,7 @@ ArkUI_ErrorCode OH_ArkUI_DragEvent_GetDisplayId(ArkUI_DragEvent* event, int32_t*
 
 ### OH_ArkUI_DragAction_UnregisterStatusListener()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 void OH_ArkUI_DragAction_UnregisterStatusListener(ArkUI_DragAction* dragAction)
@@ -1738,7 +1738,7 @@ void OH_ArkUI_DragAction_UnregisterStatusListener(ArkUI_DragAction* dragAction)
 
 ### OH_ArkUI_DragAndDropInfo_GetDragStatus()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 ArkUI_DragStatus OH_ArkUI_DragAndDropInfo_GetDragStatus(ArkUI_DragAndDropInfo* dragAndDropInfo)
@@ -1764,7 +1764,7 @@ ArkUI_DragStatus OH_ArkUI_DragAndDropInfo_GetDragStatus(ArkUI_DragAndDropInfo* d
 
 ### OH_ArkUI_DragAndDropInfo_GetDragEvent()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 ArkUI_DragEvent* OH_ArkUI_DragAndDropInfo_GetDragEvent(ArkUI_DragAndDropInfo* dragAndDropInfo)
@@ -1790,7 +1790,7 @@ ArkUI_DragEvent* OH_ArkUI_DragAndDropInfo_GetDragEvent(ArkUI_DragAndDropInfo* dr
 
 ### OH_ArkUI_StartDrag()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_StartDrag(ArkUI_DragAction* dragAction)
@@ -1816,7 +1816,7 @@ int32_t OH_ArkUI_StartDrag(ArkUI_DragAction* dragAction)
 
 ### OH_ArkUI_DragEvent_RequestDragEndPending()
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_DragEvent_RequestDragEndPending(ArkUI_DragEvent* event, int32_t* requestIdentify)
@@ -1843,7 +1843,7 @@ int32_t OH_ArkUI_DragEvent_RequestDragEndPending(ArkUI_DragEvent* event, int32_t
 
 ### OH_ArkUI_NotifyDragResult()
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_NotifyDragResult(int32_t requestIdentify, ArkUI_DragResult result)
@@ -1870,7 +1870,7 @@ int32_t OH_ArkUI_NotifyDragResult(int32_t requestIdentify, ArkUI_DragResult resu
 
 ### OH_ArkUI_NotifySuggestedDropOperation()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 int32_t OH_ArkUI_NotifySuggestedDropOperation(int32_t requestIdentity, ArkUI_DropOperation operation)
@@ -1897,7 +1897,7 @@ int32_t OH_ArkUI_NotifySuggestedDropOperation(int32_t requestIdentity, ArkUI_Dro
 
 ### OH_ArkUI_NotifyDisableDefaultDropAnimation()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_NotifyDisableDefaultDropAnimation(int32_t requestIdentity, bool disable)
@@ -1924,7 +1924,7 @@ int32_t OH_ArkUI_NotifyDisableDefaultDropAnimation(int32_t requestIdentity, bool
 
 ### OH_ArkUI_NotifyDragEndPendingDone()
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+
 
 ```c
 int32_t OH_ArkUI_NotifyDragEndPendingDone(int32_t requestIdentify)
@@ -1950,7 +1950,7 @@ int32_t OH_ArkUI_NotifyDragEndPendingDone(int32_t requestIdentify)
 
 ### OH_ArkUI_EnableDropDisallowedBadge()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 ```c
 ArkUI_ErrorCode OH_ArkUI_EnableDropDisallowedBadge(ArkUI_ContextHandle uiContext, bool enabled)
@@ -1977,7 +1977,7 @@ ArkUI_ErrorCode OH_ArkUI_EnableDropDisallowedBadge(ArkUI_ContextHandle uiContext
 
 ### OH_ArkUI_DragEvent_GetTouchPointXToGlobalDisplay()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetTouchPointXToGlobalDisplay(ArkUI_DragEvent* event)
@@ -2003,7 +2003,7 @@ float OH_ArkUI_DragEvent_GetTouchPointXToGlobalDisplay(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetTouchPointYToGlobalDisplay()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 ```c
 float OH_ArkUI_DragEvent_GetTouchPointYToGlobalDisplay(ArkUI_DragEvent* event)
@@ -2029,7 +2029,7 @@ float OH_ArkUI_DragEvent_GetTouchPointYToGlobalDisplay(ArkUI_DragEvent* event)
 
 ### OH_ArkUI_DragEvent_GetDragSource()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 ```c
 ArkUI_ErrorCode OH_ArkUI_DragEvent_GetDragSource(ArkUI_DragEvent* event, char *bundleName, int32_t length)
@@ -2057,7 +2057,7 @@ ArkUI_ErrorCode OH_ArkUI_DragEvent_GetDragSource(ArkUI_DragEvent* event, char *b
 
 ### OH_ArkUI_DragEvent_IsRemote()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 ```c
 ArkUI_ErrorCode OH_ArkUI_DragEvent_IsRemote(ArkUI_DragEvent* event, bool* isRemote)

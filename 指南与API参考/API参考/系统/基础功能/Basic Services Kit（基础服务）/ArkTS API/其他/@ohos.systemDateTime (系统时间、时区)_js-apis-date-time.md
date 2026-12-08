@@ -1,6 +1,6 @@
 # @ohos.systemDateTime (系统时间、时区)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块主要由系统时间和系统时区功能组成。开发者可以获取系统时间（含Unix纪元时间和系统启动时间）、系统日期、系统时区及自动设置时间开关状态，支持同步和异步两种获取方式，适用于需要在应用中展示当前时间、进行时间计算或处理时区相关业务的场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { systemDateTime } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { systemDateTime } from '@kit.BasicServicesKit';
 
 ## TimeType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义获取时间的枚举类型。
 
@@ -30,7 +30,7 @@ import { systemDateTime } from '@kit.BasicServicesKit';
 
 ## systemDateTime.getCurrentTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentTime(isNano: boolean, callback: AsyncCallback<number>): void
 
@@ -77,7 +77,7 @@ try {
 
 ## systemDateTime.getCurrentTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentTime(callback: AsyncCallback<number>): void
 
@@ -123,7 +123,7 @@ try {
 
 ## systemDateTime.getCurrentTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentTime(isNano?: boolean): Promise<number>
 
@@ -173,7 +173,7 @@ try {
 
 ## systemDateTime.getRealActiveTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRealActiveTime(isNano: boolean, callback: AsyncCallback<number>): void
 
@@ -220,7 +220,7 @@ try {
 
 ## systemDateTime.getRealActiveTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRealActiveTime(callback: AsyncCallback<number>): void
 
@@ -266,7 +266,7 @@ try {
 
 ## systemDateTime.getRealActiveTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRealActiveTime(isNano?: boolean): Promise<number>
 
@@ -316,7 +316,7 @@ try {
 
 ## systemDateTime.getRealTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRealTime(isNano: boolean, callback: AsyncCallback<number>): void
 
@@ -363,7 +363,7 @@ try {
 
 ## systemDateTime.getRealTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRealTime(callback: AsyncCallback<number>): void
 
@@ -409,7 +409,7 @@ try {
 
 ## systemDateTime.getRealTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRealTime(isNano?: boolean): Promise<number>
 
@@ -459,7 +459,7 @@ try {
 
 ## systemDateTime.getTime^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTime(isNanoseconds?: boolean): number
 
@@ -494,7 +494,7 @@ try {
 
 ## systemDateTime.getUptime^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUptime(timeType: TimeType, isNanoseconds?: boolean): number
 
@@ -538,7 +538,7 @@ try {
 
 ## systemDateTime.getDate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDate(callback: AsyncCallback<Date>): void
 
@@ -584,7 +584,7 @@ try {
 
 ## systemDateTime.getDate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDate(): Promise<Date>
 
@@ -628,7 +628,7 @@ try {
 
 ## systemDateTime.getTimezone
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTimezone(callback: AsyncCallback<string>): void
 
@@ -663,7 +663,7 @@ try {
 
 ## systemDateTime.getTimezone
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTimezone(): Promise<string>
 
@@ -696,7 +696,7 @@ try {
 
 ## systemDateTime.getTimezoneSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTimezoneSync(): string
 
@@ -725,7 +725,7 @@ try {
 
 ## 支持的系统时区
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持的系统时区及各时区与0时区相比的标准时间偏移量（单位：h）可见下表。
 
@@ -765,7 +765,7 @@ try {
 
 ## systemDateTime.getAutoTimeStatus^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getAutoTimeStatus(): boolean
 

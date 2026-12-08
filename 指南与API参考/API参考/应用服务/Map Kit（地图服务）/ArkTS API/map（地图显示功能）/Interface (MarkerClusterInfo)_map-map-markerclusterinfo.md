@@ -1,10 +1,10 @@
 # Interface (MarkerClusterInfo)
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## MarkerClusterInfo
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 聚合图层的标记的信息。当进入室内图时，会通过[on](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-clusteroverlay#onclusterclick)方法触发回调，并返回[MarkerClusterInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-markerclusterinfo)类型的实例。
 

@@ -1,6 +1,6 @@
 # ListItemGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItemGroup用来展示列表项分组，支持自定义分组头部和尾部区域、卡片样式、分割线、懒加载与预加载等能力，适用于需要对列表项进行逻辑分组展示的场景。宽度默认充满[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件，必须配合List组件来使用。
 
@@ -31,13 +31,13 @@ ListItemGroup的预加载是指除了加载显示区域内的子组件外，还�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 包含[ListItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-listitem)子组件。支持通过渲染控制类型（[if/else](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-ifelse)、[ForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-foreach)、[LazyForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-lazyforeach)和[Repeat](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-rendering-control-repeat)）动态生成子组件，更推荐使用LazyForEach或Repeat以优化性能。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItemGroup(options?: ListItemGroupOptions)
 
@@ -55,7 +55,7 @@ ListItemGroup(options?: ListItemGroupOptions)
 
 ## ListItemGroupOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItemGroup组件参数。
 
@@ -75,11 +75,11 @@ ListItemGroup组件参数。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### divider
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 divider(value: [ListDividerOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#listdivideroptions18对象说明) | null)
 
@@ -101,7 +101,7 @@ ListItem设置[多态样式](https://developer.huawei.com/consumer/cn/doc/harmon
 
 ### childrenMainSize^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 childrenMainSize(value: ChildrenMainSize)
 
@@ -124,7 +124,7 @@ childrenMainSize(value: ChildrenMainSize)
 
 ## ListItemGroupStyle^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItemGroup组件卡片样式枚举。
 
@@ -141,7 +141,7 @@ ListItemGroup组件卡片样式枚举。
 
 ## ListItemGroupHeaderFooterStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ListItemGroup头部和尾部样式枚举。
 
@@ -160,11 +160,11 @@ ListItemGroup头部和尾部样式枚举。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置吸顶/吸底）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[sticky](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#sticky9)实现了Header吸顶和Footer吸底的效果。
 
@@ -318,11 +318,11 @@ struct ListItemGroupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/DtPNHU-aRdSLSarE3KGpPQ/zh-cn_image_0000002798153486.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF14EC86B1A3EB686C62E68F69FA5FCAF6A98C5469CBE69C0AC05108EC0CF51D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/E1dzuieKTLiQqyGBQW7oMQ/zh-cn_image_0000002801308912.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5F46E6C35492F00CE5F34AAACC51425C1B5945D3FD6AA006944D5DA9DA87D6A)
 
 ### 示例2（设置卡片样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了ListItemGroup的卡片样式效果。
 
@@ -382,11 +382,11 @@ interface ArrObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/SOHXg0fgT0qeFkGdk3cHfg/zh-cn_image_0000002797993552.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=8959E2A33EB83A99CFA15D0D2B32486EA8EC024690DCD81A86D0FA2B46839AFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/aL25KEEMTkq6BGSD_ECt9A/zh-cn_image_0000002801148968.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BE0AB0F239E4A2B4983C1244E66BF5F20A2D99D89AD00F7D817D8E19EA9E444)
 
 ### 示例3（设置Header/Footer）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[ComponentContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-componentcontent#componentcontent-1)设置Header/Footer。
 
@@ -522,11 +522,11 @@ struct ListItemGroupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/uxx-SWJwQ1Wu_2kkASS0pg/zh-cn_image_0000002826633423.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=03E13A1B710942A54F831B4E41FD34D718BE2EF655FCA29B4179E241D5BBD8C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ewplooGpQk6BaH8FslS40A/zh-cn_image_0000002829708823.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=367DBB4122790979AED388FE2A9A8110C08A6F4DCA75D7C9ACB265C5E5C79068)
 
 ### 示例4（设置多列布局）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了ListItemGroup在多列布局中的使用，通过设置List组件的[lanes](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#lanes9)属性实现多列布局。
 
@@ -688,11 +688,11 @@ struct ListItemGroupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/AdKpDcNwQjSgAqL1UwK6mg/zh-cn_image_0000002826513483.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FB01F781F290B93D3826E9A0D1AA4CED37073B1980E4831FDCFE8234AE458D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/li6teQTNSz6VCWn2uQBWMw/zh-cn_image_0000002829748769.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A37DEEB0FEF586DAC2C53E8072D6A4A85F15E0AF74344D91D367C9208EACCF)
 
 ### 示例5（设置悬浮态）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过将ListItemGroup的[headerStyle](#listitemgroupoptions对象说明)设置为[ListItemGroupHeaderFooterStyle.FLOATING](#listitemgroupheaderfooterstyle)，实现分组头部在滚动时悬浮显示的效果。
 
@@ -765,5 +765,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/3dbsY2XSRV-OFoLAOK9JwQ/zh-cn_image_0000002798153488.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=60D570F8F75D305C7E400F63A3C6D870F5D2456E3D189F159D42A57AC9A34ACD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/5goLNlbcSZCqKNtSf6-gFw/zh-cn_image_0000002801308914.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CC8EDEBFF729B6C23403767C88E091E537578CA7EBAD2B416B56020814172AF)
 

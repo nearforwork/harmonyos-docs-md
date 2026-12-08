@@ -1,6 +1,6 @@
 # devicePicker (设备选择控制器)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该模块提供设备选择控制器和设备选择面板的能力。设备选择面板没有对外提供直接显示的接口，需要结合[CollaborationDevicePicker (流转控件)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationdevicepicker)组件一起使用，点击[CollaborationDevicePicker (流转控件)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationdevicepicker)组件后该面板会自动显示。通过设备选择控制器可以和设备选择面板进行交互，设备选择面板中包括：应用的描述信息和发现的已组网设备列表（当前设备列表中只支持显示已组网的可信设备）。
 
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { devicePicker } from '@kit.ServiceCollaborationKit';
@@ -18,7 +18,7 @@ import { devicePicker } from '@kit.ServiceCollaborationKit';
 
 ## DeviceEvent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 type DeviceEvent = 'deviceSelected' | 'deviceUnselected' | 'selectedDeviceOffline'
 
@@ -38,7 +38,7 @@ type DeviceEvent = 'deviceSelected' | 'deviceUnselected' | 'selectedDeviceOfflin
 
 ## createDevicePickerController
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 createDevicePickerController(): DevicePickerController
 
@@ -84,7 +84,7 @@ struct Index {
 
 ## DevicePickerController
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 DevicePickerController类提供了与设备选择面板交互的接口。
 
@@ -96,7 +96,7 @@ DevicePickerController类提供了与设备选择面板交互的接口。
 
 ### on('deviceSelected' | 'deviceUnselected' | 'selectedDeviceOffline')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 on(event: DeviceEvent, callback: Callback<distributedDeviceManager.DeviceBasicInfo>): void
 
@@ -177,11 +177,11 @@ struct CustomControls {
 
 |**图1** 设备空闲状态效果图|**图2** 设备成功状态效果图|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|下图中my phone处于空闲状态，点击该设备后会触发deviceSelected事件![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/mDzA8D9cTQy_8wKG_JHyJQ/zh-cn_image_0000002797994542.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E3829EA94F18A857E40D2F43A2960028AAD095FA12547A07A2C0E6D6D536D5A)|下图中my phone处于成功状态，点击该设备后会触发deviceUnselected事件![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/VNn5FjpxTeSYLZ4-6K-blw/zh-cn_image_0000002826634413.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=E90AA6BCD58114A66646B181C51490FCADDA94ED536955D632A141E1ABFE07C8)|
+|下图中my phone处于空闲状态，点击该设备后会触发deviceSelected事件![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/HBGCZBJuQnGKd5E9P7vsPQ/zh-cn_image_0000002801149950.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D66954F5533A8E832693A2400D33FDB7DE751E98CC153BF339FF47ABB2A069B)|下图中my phone处于成功状态，点击该设备后会触发deviceUnselected事件![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6HsVZvu-SZ2e8YFy7IOEKA/zh-cn_image_0000002829709807.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=B77229015F85C3F739908F27F01A36C61BC601A1353774354082F9D298D6FF2B)|
 
 ### off('deviceSelected' | 'deviceUnselected' | 'selectedDeviceOffline')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 off(event: DeviceEvent, callback?: Callback<distributedDeviceManager.DeviceBasicInfo>): void
 
@@ -243,7 +243,7 @@ struct CustomControls {
 
 ### updateState
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 updateState(networkId: string, state: BusinessState, desc?: ResourceStr): void
 
@@ -324,12 +324,12 @@ struct CustomControls {
 ```
 
 |**图3** 设备流转过程效果图|**图4** 设备流转成功效果图|**图5** 设备流转失败效果图|**图6** 应用描述信息效果图|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|下图中my phone处于流转中，设备名称右侧会有流转过程动画![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/DNOODy2mQ0eFfQVOj3_-eQ/zh-cn_image_0000002826514475.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CD0BE3BEED7AC0A887F1F83E145C9C7A063BCB2358ECA47005265C5ECB420BF)|下图中my phone流转成功![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/7A2Xfzj0T9--40nXTMELnQ/zh-cn_image_0000002798154476.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD8FD62AE9940C873AAC2667607297D39F037DEAA22307E5274F76B381EA03FD)|下图中my phone流转失败，失败原因是对端设备忙![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/DjvESY7pQdmM5_0VNG8_mg/zh-cn_image_0000002797994546.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF6A074E631E8195F0FCDF0B325768A67990CDAB07B7D15636126CF7650AD6FF)|在设备选择面板的最上方显示应用的相关信息，包括应用图标、应用名称、应用描述信息![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/E_O-KDJBTx2CE1hM-0KKGw/zh-cn_image_0000002826634415.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAEFC37E187EC045AF7DEB166A61B3A6E8F20C891257E8ECE64AE74C9965A691)|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|下图中my phone处于流转中，设备名称右侧会有流转过程动画![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/BidsvMDRSxqLysDVJyMypg/zh-cn_image_0000002829749751.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=00303EC7DE95FBF802A74008ACA8E968A7A4D7FB23D2558FBF384211D20FE044)|下图中my phone流转成功![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/IcboO2iPTTyosYagGJ_0Sg/zh-cn_image_0000002801309898.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC983176986DF29D5FFD6F5CB3FD99B511DE6B6D44C1AB9C3B45B02D224ED6EE)|下图中my phone流转失败，失败原因是对端设备忙![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/uP-RfZWvSjO79UhZk9DZmw/zh-cn_image_0000002801149954.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=162A7193FCE13CFC3AA58F0553499F263FA857063EF86BF9135A3C1CC06D746D)|在设备选择面板的最上方显示应用的相关信息，包括应用图标、应用名称、应用描述信息![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/F-600zT1Th20uhugWUVqxg/zh-cn_image_0000002829709809.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFE1BC2708232E079DD8B708FCFE220BE7DA776F0DE816B10BC5F178FD95745B)|
 
 ### release
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 release(): void
 
@@ -368,7 +368,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DevicePickerAttribute
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 设备选择器属性类，在设备选择面板的应用描述部分会显示该属性配置的信息；如果未设置则使用调用者对应的ability配置文件中的标签信息。该属性与流转组件接口[CollaborationDevicePicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationdevicepicker)配合使用。
 
@@ -387,7 +387,7 @@ export default class EntryAbility extends UIAbility {
 
 ## BusinessState
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 业务状态枚举类。
 

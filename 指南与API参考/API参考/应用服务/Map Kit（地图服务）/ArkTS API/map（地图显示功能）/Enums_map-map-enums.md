@@ -1,10 +1,10 @@
 # Enums
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ## AnimationFillMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 动画执行完成后的状态。
 
@@ -23,7 +23,7 @@
 
 ## AnimationRepeatMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 重复执行的模式。
 

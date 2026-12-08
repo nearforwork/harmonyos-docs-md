@@ -1,6 +1,6 @@
 # 动态创建组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 提供在页面中动态添加组件，并为动态添加的组件设置属性与样式的能力。
 > 说明
@@ -9,7 +9,7 @@
 
 ## createElement
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 createElement(tag: string): Element
 
@@ -33,7 +33,7 @@ let newImage = dom.createElement('image')
 
 ## setAttribute
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 setAttribute(name: string, value: string): void
 
@@ -52,7 +52,7 @@ newImage.setAttribute('src', 'common/testImage.jpg')
 
 ## setStyle
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 setStyle(name: string, value: string): boolean
 
@@ -77,7 +77,7 @@ newImage.setStyle('width', '120px')
 
 ## addChild
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 addChild(child: Element): void
 
@@ -95,7 +95,7 @@ newDiv.addChild(newImage)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->

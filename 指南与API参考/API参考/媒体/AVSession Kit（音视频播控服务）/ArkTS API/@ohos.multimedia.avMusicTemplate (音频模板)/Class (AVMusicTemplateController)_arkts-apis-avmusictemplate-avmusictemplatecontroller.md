@@ -1,6 +1,6 @@
 # Class (AVMusicTemplateController)
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 音频模板控制器，可以获得音频模板控制器唯一的标识，用于与接入音频模板的媒体应用数据交互。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 ```ts
 import { avMusicTemplate } from '@kit.AVSessionKit';
@@ -18,7 +18,7 @@ import { avMusicTemplate } from '@kit.AVSessionKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -31,7 +31,7 @@ import { avMusicTemplate } from '@kit.AVSessionKit';
 
 ## queryMainTabs
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryMainTabs(): Promise<MediaTab[]>
 
@@ -90,7 +90,7 @@ export class ControllerManager {
 
 ## queryMediaTabContent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryMediaTabContent(tabId: string): Promise<MediaTabContent>
 
@@ -157,7 +157,7 @@ export class ControllerManager {
 
 ## queryMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryMediaEntity(params: QueryMediaEntityParam): Promise<PageMediaEntity>
 
@@ -231,7 +231,7 @@ export class ControllerManager {
 
 ## queryCompilation
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryCompilation(compilationId: string, pageIndex: number): Promise<PageMediaEntity>
 
@@ -302,7 +302,7 @@ export class ControllerManager {
 
 ## queryPlaylist
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryPlaylist(pageIndex: number, sort: Sort): Promise<PageMediaEntity>
 
@@ -373,7 +373,7 @@ export class ControllerManager {
 
 ## queryCurrentSingle
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryCurrentSingle(): Promise<Single>
 
@@ -434,7 +434,7 @@ export class ControllerManager {
 
 ## queryCompilationByKeyword
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryCompilationByKeyword(keyword: string): Promise<Compilation[]>
 
@@ -502,7 +502,7 @@ export class ControllerManager {
 
 ## queryMediaEntityByKeyword
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryMediaEntityByKeyword(keyword: string, searchType: EntityType, pageIndex: number): Promise<PageMediaEntity>
 
@@ -575,7 +575,7 @@ export class ControllerManager {
 
 ## queryRecommendMediaEntityList
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryRecommendMediaEntityList(): Promise<MediaEntity[]>
 
@@ -636,7 +636,7 @@ export class ControllerManager {
 
 ## queryHotWords
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryHotWords(): Promise<string[]>
 
@@ -697,7 +697,7 @@ export class ControllerManager {
 
 ## querySearchHistory
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 querySearchHistory(): Promise<string[]>
 
@@ -758,7 +758,7 @@ export class ControllerManager {
 
 ## clearSearchHistory
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 clearSearchHistory(): Promise<OperResult>
 
@@ -819,7 +819,7 @@ export class ControllerManager {
 
 ## updateSettings
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 updateSettings(settingItem: SettingItem): Promise<SettingItem>
 
@@ -894,7 +894,7 @@ export class ControllerManager {
 
 ## reportProblemAndAdvice
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 reportProblemAndAdvice(advice: string): Promise<OperResult>
 
@@ -962,7 +962,7 @@ export class ControllerManager {
 
 ## login
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 login(controlType: LoginType, id?: string): Promise<QrCodeInfo[]>
 
@@ -1033,7 +1033,7 @@ export class ControllerManager {
 
 ## requestDialogInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 requestDialogInfo(actionType: DialogActionType, actionInfo?: DialogActionInfo): Promise<DialogInfo>
 
@@ -1109,7 +1109,7 @@ export class ControllerManager {
 
 ## handleMemberPurchase
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 handleMemberPurchase(info: MemberPurchaseInfo): Promise<DialogInfo>
 
@@ -1183,7 +1183,7 @@ export class ControllerManager {
 
 ## queryMemberPurchase
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryMemberPurchase(memberPurchaseType: MemberPurchaseType): Promise<MemberPurchaseInfo[]>
 
@@ -1251,7 +1251,7 @@ export class ControllerManager {
 
 ## queryCustomContent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 queryCustomContent(queryType: CustomType[]): Promise<CustomElement>
 
@@ -1320,7 +1320,7 @@ export class ControllerManager {
 
 ## downloadMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 downloadMediaEntity(controlType: DownloadControlType, mediaEntity: MediaEntity): Promise<OperResult>
 
@@ -1399,7 +1399,7 @@ export class ControllerManager {
 
 ## playForSearch
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 playForSearch(command: SearchPlayInfoType, args: SearchPlayInfo): Promise<OperResult>
 
@@ -1481,7 +1481,7 @@ export class ControllerManager {
 
 ## sendCustomCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 sendCustomCommand(command: string, args: string): Promise<OperResult>
 
@@ -1553,7 +1553,7 @@ export class ControllerManager {
 
 ## executeAction
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 executeAction(actionType: string, params: string): Promise<string>
 
@@ -1623,7 +1623,7 @@ export class ControllerManager {
 
 ## playMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 playMediaEntity(mediaEntity: MediaEntity): Promise<void>
 
@@ -1684,7 +1684,7 @@ export class ControllerManager {
 
 ## favoriteMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 favoriteMediaEntity(actionType: MediaFavoriteType, mediaEntity: MediaEntity): Promise<OperResult>
 
@@ -1763,7 +1763,7 @@ export class ControllerManager {
 
 ## onUserInfoChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onUserInfoChange(callback: Callback<UserInfo>): void
 
@@ -1811,7 +1811,7 @@ export class ControllerManager {
 
 ## offUserInfoChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offUserInfoChange(callback?: Callback<UserInfo>): void
 
@@ -1857,7 +1857,7 @@ export class ControllerManager {
 
 ## onDialogCommandChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onDialogCommandChange(callback: ReportDialogCommandEvent): void
 
@@ -1906,7 +1906,7 @@ export class ControllerManager {
 
 ## offDialogCommandChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offDialogCommandChange(callback?: ReportDialogCommandEvent): void
 
@@ -1952,7 +1952,7 @@ export class ControllerManager {
 
 ## onCurrentSingleChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onCurrentSingleChange(callback: Callback<Single>): void
 
@@ -2000,7 +2000,7 @@ export class ControllerManager {
 
 ## offCurrentSingleChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offCurrentSingleChange(callback?: Callback<Single>): void
 
@@ -2046,7 +2046,7 @@ export class ControllerManager {
 
 ## onMediaEntitiesChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onMediaEntitiesChange(callback: Callback<MediaEntity[]>): void
 
@@ -2095,7 +2095,7 @@ export class ControllerManager {
 
 ## offMediaEntitiesChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offMediaEntitiesChange(callback?: Callback<MediaEntity[]>): void
 
@@ -2141,7 +2141,7 @@ export class ControllerManager {
 
 ## onTabContentChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onTabContentChange(callback: ReportTabContentEvent): void
 
@@ -2190,7 +2190,7 @@ export class ControllerManager {
 
 ## offTabContentChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offTabContentChange(callback?: ReportTabContentEvent): void
 
@@ -2236,7 +2236,7 @@ export class ControllerManager {
 
 ## onPlaylistChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onPlaylistChange(callback: Callback<PageMediaEntity>): void
 
@@ -2285,7 +2285,7 @@ export class ControllerManager {
 
 ## offPlaylistChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offPlaylistChange(callback?: Callback<PageMediaEntity>): void
 
@@ -2331,7 +2331,7 @@ export class ControllerManager {
 
 ## onDownloadMediaEntityStatusChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onDownloadMediaEntityStatusChange(callback: Callback<MediaEntity>): void
 
@@ -2380,7 +2380,7 @@ export class ControllerManager {
 
 ## offDownloadMediaEntityStatusChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offDownloadMediaEntityStatusChange(callback?: Callback<MediaEntity>): void
 
@@ -2426,7 +2426,7 @@ export class ControllerManager {
 
 ## onCustomElementsChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onCustomElementsChange(callback: ReportCustomElementsChangeEvent): void
 
@@ -2476,7 +2476,7 @@ export class ControllerManager {
 
 ## offCustomElementsChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offCustomElementsChange(callback?: ReportCustomElementsChangeEvent): void
 
@@ -2522,7 +2522,7 @@ export class ControllerManager {
 
 ## onSettingsChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onSettingsChange(callback: Callback<SettingItem[]>): void
 
@@ -2571,7 +2571,7 @@ export class ControllerManager {
 
 ## offSettingsChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offSettingsChange(callback?: Callback<SettingItem[]>): void
 
@@ -2617,7 +2617,7 @@ export class ControllerManager {
 
 ## onReportExecuteAction
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onReportExecuteAction(callback: ReportExecuteActionEvent): void
 
@@ -2666,7 +2666,7 @@ export class ControllerManager {
 
 ## offReportExecuteAction
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offReportExecuteAction(callback?: ReportExecuteActionEvent): void
 
@@ -2712,7 +2712,7 @@ export class ControllerManager {
 
 ## onExtensionAbilityChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onExtensionAbilityChange(callback: ReportExecuteAbilityEvent): void
 
@@ -2761,7 +2761,7 @@ export class ControllerManager {
 
 ## offExtensionAbilityChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offExtensionAbilityChange(callback?: ReportExecuteAbilityEvent): void
 
@@ -2807,7 +2807,7 @@ export class ControllerManager {
 
 ## destroy
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 destroy(): Promise<void>
 

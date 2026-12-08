@@ -1,6 +1,6 @@
 # Interface (Session)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 会话类，保存一次相机运行所需要的所有资源[CameraInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-camerainput)、[CameraOutput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-cameraoutput)，并向相机设备申请完成相机功能（录像，拍照）。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -18,7 +18,7 @@ import { camera } from '@kit.CameraKit';
 
 ## beginConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 beginConfig(): void
 
@@ -55,7 +55,7 @@ function beginConfig(session: camera.Session): void {
 
 ## commitConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 commitConfig(callback: AsyncCallback<void>): void
 
@@ -98,7 +98,7 @@ function commitConfig(session: camera.Session): void {
 
 ## commitConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 commitConfig(): Promise<void>
 
@@ -140,7 +140,7 @@ function commitConfig(session: camera.Session): void {
 
 ## canAddInput^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 canAddInput(cameraInput: CameraInput): boolean
 
@@ -173,7 +173,7 @@ function canAddInput(session: camera.Session, cameraInput: camera.CameraInput): 
 
 ## addInput^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 addInput(cameraInput: CameraInput): void
 
@@ -218,7 +218,7 @@ function addInput(session: camera.Session, cameraInput: camera.CameraInput): voi
 
 ## removeInput^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 removeInput(cameraInput: CameraInput): void
 
@@ -263,7 +263,7 @@ function removeInput(session: camera.Session, cameraInput: camera.CameraInput): 
 
 ## canAddOutput^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 canAddOutput(cameraOutput: CameraOutput): boolean
 
@@ -296,7 +296,7 @@ function canAddOutput(session: camera.Session, cameraOutput: camera.CameraOutput
 
 ## addOutput^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 addOutput(cameraOutput: CameraOutput): void
 
@@ -341,7 +341,7 @@ function addOutput(session: camera.Session, cameraOutput: camera.CameraOutput): 
 
 ## removeOutput^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 removeOutput(cameraOutput: CameraOutput): void
 
@@ -386,7 +386,7 @@ function removeOutput(session: camera.Session, previewOutput: camera.PreviewOutp
 
 ## start^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(callback: AsyncCallback<void>): void
 
@@ -430,7 +430,7 @@ function startCaptureSession(session: camera.Session): void {
 
 ## start^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(): Promise<void>
 
@@ -472,7 +472,7 @@ function startCaptureSession(session: camera.Session): void {
 
 ## stop^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -514,7 +514,7 @@ function stopCaptureSession(session: camera.Session): void {
 
 ## stop^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(): Promise<void>
 
@@ -554,7 +554,7 @@ function stopCaptureSession(session: camera.Session): void {
 
 ## release^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 release(callback: AsyncCallback<void>): void
 
@@ -596,7 +596,7 @@ function releaseCaptureSession(session: camera.Session): void {
 
 ## release^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 release(): Promise<void>
 

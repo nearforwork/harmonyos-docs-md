@@ -1,6 +1,6 @@
 # @ohos.measure (文本计算)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供文本宽度、高度等相关计算，支持多种文本属性配置（如字体大小、样式、粗细、行高等），适用于需要在组件构建前获知文本尺寸的场景，例如自适应布局、文本裁剪、动态调整UI尺寸等，帮助开发者实现更精准的布局计算和性能优化。
 > 说明
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { MeasureText } from '@kit.ArkUI';
@@ -25,7 +25,7 @@ import { MeasureText } from '@kit.ArkUI';
 
 ## MeasureText.measureText^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static measureText(options: MeasureOptions): number
 
@@ -86,7 +86,7 @@ struct Index {
 
 ## MeasureText.measureTextSize^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static measureTextSize(options: MeasureOptions): SizeOptions
 
@@ -148,7 +148,7 @@ struct Index {
 
 ## MeasureOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 被计算文本属性。
 

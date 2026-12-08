@@ -1,6 +1,6 @@
 # ColorSpacePrimaries
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct {...} ColorSpacePrimaries
@@ -8,7 +8,7 @@ typedef struct {...} ColorSpacePrimaries
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供色彩原色结构体声明，用于存储色彩空间的红绿蓝三原色和白点的坐标信息。
 
@@ -20,11 +20,11 @@ typedef struct {...} ColorSpacePrimaries
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------|:--------|

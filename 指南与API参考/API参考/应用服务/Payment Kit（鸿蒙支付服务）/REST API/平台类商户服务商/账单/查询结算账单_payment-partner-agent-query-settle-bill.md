@@ -1,17 +1,17 @@
 # 查询结算账单
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 开发者可以通过该接口完成结算账单离线表单文件的下载。
 > 说明
 >
 > 1. 获取结算账单API接口能力需要管理员先在"[华为支付商户平台](https://petalpay-merchant.cloud.huawei.com/)"的"功能设置"中开启"结算单接口获取开关"，开启后**次日开始生成**前一日的账单。
 >
->    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Q_UL-xX9QN-fzW5ilgclOw/zh-cn_image_0000002798154572.png?HW-CC-KV=V1&HW-CC-Date=20261130T072755Z&HW-CC-Expire=31536000000&HW-CC-Sign=45D1884E2CAEA4F6469FFC1D426D1B2E21A7E541DE9654573D703C323FDA391E)
+>    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/TkMEjRyVQfuyaoLT927pBA/zh-cn_image_0000002829710241.png?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=400DA86F799200FA664612BC3576AC50231212A14BE3C58F11B3EC9F2AFCE7E3)
 > 2. 无论是否产生交易，每日自动生成账单。如果查询日期超限或未生成，则不返回文件下载信息。其他情况会返回。
 >
 > 3. 账单下载后，建议遍历附件目录以获取csv后缀的文件进行解析。
@@ -20,13 +20,13 @@
 
 ## 使用场景
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 为方便开发者快速完成资金对账，可通过该接口获取华为支付商户结算账单离线文件下载链接。
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS GET
 
@@ -42,7 +42,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -60,7 +60,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 GET /api/v1/partner/bill/settle-bill/downloadInfo?billDate=20221010 HTTP/1.1
@@ -70,7 +70,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151518027020519","time":
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -91,7 +91,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151518027020519","time":
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK
@@ -119,7 +119,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请查看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)。
 
@@ -133,7 +133,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 下载文件示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```java
 RestTemplate restTemplate = new RestTemplate(new HttpComponentsClientHttpRequestFactory(HttpClients.createSystem()));
@@ -150,7 +150,7 @@ if (responseEntity.getStatusCode() == HttpStatus.OK) {
 
 ## 结算账单文件说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |字段名|是否必选|描述|示例值|
 |:-------|:---|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------|

@@ -1,6 +1,6 @@
 # input
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 交互式组件，提供单选框功能。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-service-widget-common-attributes)外，还支持如下属性：
 
@@ -22,13 +22,13 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持[通用样式](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-service-widget-common-styles)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----|:-----------------|:------------------------------------------|
@@ -37,7 +37,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -73,5 +73,5 @@
 
 **4*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/hnzCD8-7T82PUH8XjSnyMw/zh-cn_image_0000002826514361.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=18D0AB52A221B189B63BAB9CC018B29093A4893D298DFFF9B72F5FC337562F7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/3dz5RlqUQUmOjhySyEyJDg/zh-cn_image_0000002829749637.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE692467FAC388E5449F79FB287CBC2D0D29C8896FEC1E6F437A0EE9EBA10976)
 

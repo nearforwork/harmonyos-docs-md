@@ -270,7 +270,7 @@ struct ReusableV2Component {
 
 倘若该复用组件下有子组件时，会在回收和复用时递归调用子组件的aboutToRecycle和aboutToReuse（与子组件是否被标记复用无关），直到遍历完所有的孩子组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/we7SNk2bSMCvJu3unecgiQ/zh-cn_image_0000002826510827.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE3C9CEE582DDC1E28B57BA6A39DC6CCCE7B76BA58DE3227A84779595DA76CA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/WQxjWq0HRlmhcV1pjJ9MQg/zh-cn_image_0000002829746105.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=792B344323204376F8E9C5109731D7B4399939D505FFA3C38A57E49EC167ED69)
 
 ## 复用阶段的冻结
 
@@ -356,7 +356,7 @@ struct ReusableV2Component {
 3. 点击Change value按钮，UI无变化，@Monitor不触发且onRender方法不被回调。
 4. 点击Reuse/Recycle按钮，此时调用aboutToReuse回调并输出aboutToReuse的日志，@Monitor触发并输出日志info.age change且onRender方法回调输出info.age onRender，UI发生变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/JiCi8bH3S2-jvg9X_JT6iw/zh-cn_image_0000002798150830.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=943313D5A0DBB6AC6202BED2AF5DB7653F5359127E032ACF4057E3F45CFCAE85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/jBaN9MsDTQS1qnpJocEmXg/zh-cn_image_0000002801306250.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=02A07B8F3C63673DE3AA220A2CB3133F4E7AF43B1EA4A880DA1E4B8ED043C30B)
 
 如果去掉aboutToReuse方法中的自增操作，则上述第四步不会触发@Monitor回调。
 
@@ -543,7 +543,7 @@ struct ReusableV2Component {
 
 开发者可以尝试点击各个变量，并点击Recycle/Reuse按钮查看复用后的重置情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/IpGxOfRETR-oEveQ6X5QfQ/zh-cn_image_0000002797990898.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4E08904FC1329A2E192B4A7DCA85F36C1A6BB445EB1D4E59E3D68363D0E5ACC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/LIfjEJTDSdyMfy3_YkJ_bQ/zh-cn_image_0000002801146306.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=682628EFD02B339DB662765489BAF153918FD9CCE98032BE620E9302A71D4D20)
 
 需要注意的是，上面的例子中noDecoInfo未被重置，如果存在监听noDecoInfo.age的@Monitor，因为noDecoInfo本身未产生变化，所以该@Monitor也不会被重置，因此在后续第一次更改noDecoInfo.age时，IMonitorValue的before值将不会被重置，仍是复用前的值。
 
@@ -621,7 +621,7 @@ struct ReusableV2Component {
 2. 点击Recycle/Reuse两次，UI刷新为noDecoInfo.age: 35，@Monitor触发并输出日志age change from 31 to 35。
 3. 点击noDecoInfo.age: 35，UI刷新为noDecoInfo.age: 36，@Monitor触发并输出日志age change from 35 to 36。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/O5OgY9bdSt-pbT8WNYHb9w/zh-cn_image_0000002826630771.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=B91C045774A3D820BE530D71A34D06CF8B06A81BB33522B352F149DB6357DC16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/SUfpY5VTQTWVlQ3CWusCmg/zh-cn_image_0000002829706163.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B04515414E69872A5BF70F86622D81273EAC35AD87F993B5B2EF623206AC91A7)
 
 由于冻结机制的存在，在aboutToRecycle中赋值不会被@Monitor观察到。而在经历完变量重置后，变量又会被赋予新的值，因此对于组件内状态变量来说，在aboutToRecycle中赋值不会有明显的效果；而常量（例如上面的noDecoInfo）由于冻结机制的存在，在aboutToRecycle中更改age也不会被观察到，并且因为不会被重置，所以相关的@Monitor也不会被重置，即这里的age值本身未被重置，也就不会重置与之绑定的@Monitor。最终表现出来的现象即：第二步回调的@Monitor中，monitor.value()?.before得到的值为31，而非age的初始值30。
 
@@ -680,7 +680,7 @@ struct ReusableV2Component {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/9FnkKgMxQUuzPdi1M_Saew/zh-cn_image_0000002826510829.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8759F4FF82823838D02D45A2D82A0F1546BABD344F8772DF6202B5C8F34A8546)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/imtWFatCQSGdJoZGvM3j4Q/zh-cn_image_0000002829746107.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=933C00014E2E89723BE06DE5BAB29B418BDBBC2573E0427A1FDD24243363B975)
 
 ### 在Repeat组件中使用
 
@@ -762,7 +762,7 @@ struct ReusableV2Component {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/2JjQOe-0Q0akUnjUD-mX_g/zh-cn_image_0000002798150832.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AAE411AB063C8D4452EA304E33F88CC805A1849E9BDC68B52EFF850E0D0F6B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/KcJ6sqfwT7-n5TpOTCnGsQ/zh-cn_image_0000002801306252.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E28EF144A7D392007F8982B3CF9ADFAEC9E0333A9221DE2A8BA9C6898BD5D3)
 
 ### 在Repeat组件非懒加载场景的each属性中使用
 
@@ -846,7 +846,7 @@ struct ReusableV2Component {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/tiUFEQXRRquUFcTfm8UHFA/zh-cn_image_0000002797990900.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=56C8ACF09ED723283126D3291655FFB1ABF1E0893B2B7A5C1D8739C5AA12F527)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/4_VQEh8dQ36PZQj_jo7Dnw/zh-cn_image_0000002801146308.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=708C85BF0D25EBA1976C3454E5465F2354C1449F00A2EEF02B98907D5A5939D9)
 
 ### 在ForEach组件中使用
 
@@ -909,7 +909,7 @@ struct ReusableV2Component {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/-0HYE92mTx-GyU0SiNkVkg/zh-cn_image_0000002826630773.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1BE597122127042D737149693AA0B5BD9377BF6A499D901C975AF059E3C111A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/h4qBDgWSR8au-upq-sbokQ/zh-cn_image_0000002829706165.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F46B5EC551C0F922A8603B8E030CDB7D918775D5D32CCA8F305AEC128B2B84D)
 
 ### 在LazyForEach组件中使用
 
@@ -1077,5 +1077,5 @@ struct ChildComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/F1Vc2jn2SAK4H1j_AE0F0g/zh-cn_image_0000002826510831.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB904E7B36AD52349461FBCE1FD5F1EB2217A99AFA431D26E7DF9AB7ABA61917)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/O6kshzREQrmp0D2ymjyydg/zh-cn_image_0000002829746109.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=377B3322B9949F0A096970D415FC156ECD14C1E1DAD57BE1314C98868C0E64C4)
 

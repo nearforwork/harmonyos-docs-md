@@ -1,6 +1,6 @@
 # 全局基础输入事件监听
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 监听基础输入事件，在[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)进行事件分发前统一拦截和过滤输入事件，适用于全局快捷键处理、输入安全过滤、特定页面统一屏蔽鼠标、触摸或按键输入等需要在事件到达组件前进行统一管控的场景，使用示例请参考[addLocalInputEventMonitor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#addlocalinputeventmonitor)。
 
@@ -8,7 +8,7 @@
 
 ## InputEventMonitor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 输入事件监听器标识对象。
 
@@ -29,7 +29,7 @@
 
 ## InputEventListener
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type InputEventListener = (event: RawInputEventWrapper) => InputEventInterceptResult
 
@@ -64,7 +64,7 @@ type InputEventListener = (event: RawInputEventWrapper) => InputEventInterceptRe
 
 ## InputEventInterceptResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 输入事件拦截结果接口，用于监听器回调[InputEventListener](#inputeventlistener)返回是否阻止事件传递的决策。
 
@@ -82,7 +82,7 @@ type InputEventListener = (event: RawInputEventWrapper) => InputEventInterceptRe
 
 ## RawInputEventWrapper
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 原始输入事件包装器类。
 
@@ -123,7 +123,7 @@ const listener: InputEventListener = (wrapper: RawInputEventWrapper) => {
 
 ### isMouseEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isMouseEvent(): boolean
 
@@ -145,7 +145,7 @@ isMouseEvent(): boolean
 
 ### isTouchEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isTouchEvent(): boolean
 
@@ -167,7 +167,7 @@ isTouchEvent(): boolean
 
 ### isKeyEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isKeyEvent(): boolean
 
@@ -189,7 +189,7 @@ isKeyEvent(): boolean
 
 ### asMouseEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 asMouseEvent(): MouseEvent | null
 
@@ -211,7 +211,7 @@ asMouseEvent(): MouseEvent | null
 
 ### asTouchEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 asTouchEvent(): TouchEvent | null
 
@@ -233,7 +233,7 @@ asTouchEvent(): TouchEvent | null
 
 ### asKeyEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 asKeyEvent(): KeyEvent | null
 

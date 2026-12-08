@@ -22,7 +22,7 @@ FA模型不支持单元测试。
 
 **错误信息**
 
-The XXX plugin was not found when initializing the YYY module
+The XXX plugin was not found when initializing the YYY module.
 
 **错误描述**
 

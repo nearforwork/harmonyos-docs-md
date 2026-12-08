@@ -1,6 +1,6 @@
 # 手势处理器
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置组件绑定的手势。支持点击、长按、滑动、快滑、捏合、旋转及手势组等手势处理器，适用于需要为组件动态添加、删除或配置交互手势的场景，可帮助开发者统一管理组件手势交互。可以通过[UIGestureEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-uigestureevent#uigestureevent)对象调用其接口添加或删除手势。
 > 说明
@@ -11,13 +11,13 @@
 
 ## GestureHandler<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 手势处理器的基础类型，用于承载具体手势处理器的通用配置能力，例如设置手势标志和限定支持的事件输入源。
 
 ### tag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tag(tag: string): T
 
@@ -41,7 +41,7 @@ tag(tag: string): T
 
 ### allowedTypes^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 allowedTypes(types: Array<SourceTool>): T
 
@@ -65,7 +65,7 @@ allowedTypes(types: Array<SourceTool>): T
 
 ## BaseHandlerOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 基础手势处理器配置参数。
 
@@ -79,13 +79,13 @@ allowedTypes(types: Array<SourceTool>): T
 
 ## TapGestureHandler
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 点击手势处理器对象类型，用于识别组件上的点击交互，适用于单击、多击或多指点击等触控场景，并支持配置点击次数、触发手指数等识别条件。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: TapGestureHandlerOptions)
 
@@ -103,7 +103,7 @@ constructor(options?: TapGestureHandlerOptions)
 
 ### onAction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAction(event: Callback<GestureEvent>): TapGestureHandler
 
@@ -127,7 +127,7 @@ onAction(event: Callback<GestureEvent>): TapGestureHandler
 
 ## TapGestureHandlerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 点击手势处理器配置参数。继承自[BaseHandlerOptions](#basehandleroptions15)。
 
@@ -142,13 +142,13 @@ onAction(event: Callback<GestureEvent>): TapGestureHandler
 
 ## LongPressGestureHandler
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长按手势处理器对象类型，用于识别组件上的长按交互，适用于需要按住后触发操作的场景，并支持配置触发手指数、长按时长、是否连续触发及移动阈值等识别条件。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: LongPressGestureHandlerOptions)
 
@@ -166,7 +166,7 @@ constructor(options?: LongPressGestureHandlerOptions)
 
 ### onAction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAction(event: Callback<GestureEvent>): LongPressGestureHandler
 
@@ -190,7 +190,7 @@ onAction(event: Callback<GestureEvent>): LongPressGestureHandler
 
 ### onActionEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionEnd(event: Callback<GestureEvent>): LongPressGestureHandler
 
@@ -214,7 +214,7 @@ onActionEnd(event: Callback<GestureEvent>): LongPressGestureHandler
 
 ### onActionCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<void>): LongPressGestureHandler
 
@@ -238,7 +238,7 @@ onActionCancel(event: Callback<void>): LongPressGestureHandler
 
 ### onActionCancel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<GestureEvent>): LongPressGestureHandler
 
@@ -262,7 +262,7 @@ onActionCancel(event: Callback<GestureEvent>): LongPressGestureHandler
 
 ## LongPressGestureHandlerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长按手势处理器配置参数。继承自[BaseHandlerOptions](#basehandleroptions15)。
 
@@ -278,13 +278,13 @@ onActionCancel(event: Callback<GestureEvent>): LongPressGestureHandler
 
 ## PanGestureHandler
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动手势处理器对象类型，用于识别组件上的拖动或滑动交互，适用于需要跟随手指移动更新状态的场景，并支持配置触发手指数、滑动方向、最小拖动距离及不同输入源的触发距离。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: PanGestureHandlerOptions)
 
@@ -302,7 +302,7 @@ constructor(options?: PanGestureHandlerOptions)
 
 ### onActionStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionStart(event: Callback<GestureEvent>): PanGestureHandler
 
@@ -326,7 +326,7 @@ onActionStart(event: Callback<GestureEvent>): PanGestureHandler
 
 ### onActionUpdate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionUpdate(event: Callback<GestureEvent>): PanGestureHandler
 
@@ -350,7 +350,7 @@ onActionUpdate(event: Callback<GestureEvent>): PanGestureHandler
 
 ### onActionEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionEnd(event: Callback<GestureEvent>): PanGestureHandler
 
@@ -374,7 +374,7 @@ onActionEnd(event: Callback<GestureEvent>): PanGestureHandler
 
 ### onActionCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<void>): PanGestureHandler
 
@@ -398,7 +398,7 @@ onActionCancel(event: Callback<void>): PanGestureHandler
 
 ### onActionCancel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<GestureEvent>): PanGestureHandler
 
@@ -422,7 +422,7 @@ onActionCancel(event: Callback<GestureEvent>): PanGestureHandler
 
 ## PanGestureHandlerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动手势处理器配置参数。继承自[BaseHandlerOptions](#basehandleroptions15)。
 
@@ -437,13 +437,13 @@ onActionCancel(event: Callback<GestureEvent>): PanGestureHandler
 
 ## SwipeGestureHandler
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 快滑手势处理器对象类型，用于识别组件上的快速滑动交互，适用于需要根据滑动方向或速度触发操作的场景，并支持配置触发手指数、滑动方向和最小速度。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: SwipeGestureHandlerOptions)
 
@@ -461,7 +461,7 @@ constructor(options?: SwipeGestureHandlerOptions)
 
 ### onAction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAction(event: Callback<GestureEvent>): SwipeGestureHandler
 
@@ -485,7 +485,7 @@ onAction(event: Callback<GestureEvent>): SwipeGestureHandler
 
 ## SwipeGestureHandlerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 快滑手势处理器配置参数。继承自[BaseHandlerOptions](#basehandleroptions15)。
 
@@ -502,13 +502,13 @@ onAction(event: Callback<GestureEvent>): SwipeGestureHandler
 
 ## PinchGestureHandler
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 捏合手势处理器对象类型，用于识别组件上的多指捏合交互，适用于缩放类操作场景，并支持配置触发手指数、最小识别距离及手指数限制等识别条件。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: PinchGestureHandlerOptions)
 
@@ -526,7 +526,7 @@ constructor(options?: PinchGestureHandlerOptions)
 
 ### onActionStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionStart(event: Callback<GestureEvent>): PinchGestureHandler
 
@@ -550,7 +550,7 @@ onActionStart(event: Callback<GestureEvent>): PinchGestureHandler
 
 ### onActionUpdate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionUpdate(event: Callback<GestureEvent>): PinchGestureHandler
 
@@ -574,7 +574,7 @@ onActionUpdate(event: Callback<GestureEvent>): PinchGestureHandler
 
 ### onActionEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionEnd(event: Callback<GestureEvent>): PinchGestureHandler
 
@@ -598,7 +598,7 @@ onActionEnd(event: Callback<GestureEvent>): PinchGestureHandler
 
 ### onActionCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<void>): PinchGestureHandler
 
@@ -622,7 +622,7 @@ onActionCancel(event: Callback<void>): PinchGestureHandler
 
 ### onActionCancel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<GestureEvent>): PinchGestureHandler
 
@@ -646,7 +646,7 @@ onActionCancel(event: Callback<GestureEvent>): PinchGestureHandler
 
 ## PinchGestureHandlerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 捏合手势处理器配置参数。继承自[BaseHandlerOptions](#basehandleroptions15)。
 
@@ -662,13 +662,13 @@ onActionCancel(event: Callback<GestureEvent>): PinchGestureHandler
 
 ## RotationGestureHandler
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 旋转手势处理器对象类型，用于识别组件上的多指旋转交互，适用于需要旋转对象或调整角度的场景，并支持配置触发手指数、最小改变角度及手指数限制等识别条件。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: RotationGestureHandlerOptions)
 
@@ -686,7 +686,7 @@ constructor(options?: RotationGestureHandlerOptions)
 
 ### onActionStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionStart(event: Callback<GestureEvent>): RotationGestureHandler
 
@@ -710,7 +710,7 @@ onActionStart(event: Callback<GestureEvent>): RotationGestureHandler
 
 ### onActionUpdate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionUpdate(event: Callback<GestureEvent>): RotationGestureHandler
 
@@ -734,7 +734,7 @@ onActionUpdate(event: Callback<GestureEvent>): RotationGestureHandler
 
 ### onActionEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionEnd(event: Callback<GestureEvent>): RotationGestureHandler
 
@@ -758,7 +758,7 @@ onActionEnd(event: Callback<GestureEvent>): RotationGestureHandler
 
 ### onActionCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<void>): RotationGestureHandler
 
@@ -782,7 +782,7 @@ onActionCancel(event: Callback<void>): RotationGestureHandler
 
 ### onActionCancel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<GestureEvent>): RotationGestureHandler
 
@@ -806,7 +806,7 @@ onActionCancel(event: Callback<GestureEvent>): RotationGestureHandler
 
 ## RotationGestureHandlerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 旋转手势处理器配置参数。继承自[BaseHandlerOptions](#basehandleroptions15)。
 
@@ -822,13 +822,13 @@ onActionCancel(event: Callback<GestureEvent>): RotationGestureHandler
 
 ## GestureGroupHandler
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 手势组处理器对象类型，用于将多个手势组合后统一绑定到组件，适用于需要协调单击、双击、长按等多种手势识别顺序或并发关系的场景。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: GestureGroupGestureHandlerOptions)
 
@@ -846,7 +846,7 @@ constructor(options?: GestureGroupGestureHandlerOptions)
 
 ### onCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCancel(event: Callback<void>): GestureGroupHandler
 
@@ -870,7 +870,7 @@ onCancel(event: Callback<void>): GestureGroupHandler
 
 ## GestureGroupGestureHandlerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 手势组处理器配置参数。
 
@@ -885,7 +885,7 @@ onCancel(event: Callback<void>): GestureGroupHandler
 
 ## GesturePriority枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 绑定手势的优先级，适用于多个手势同时绑定时需要控制手势响应先后或处理手势冲突的场景。
 

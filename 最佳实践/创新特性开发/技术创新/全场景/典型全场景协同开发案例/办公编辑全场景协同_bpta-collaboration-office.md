@@ -10,8 +10,8 @@
 
 * [用户体验](#section11739191313401)：通过图文形式介绍应用按照本文建议接入后的具体体验提升，以及用户使用时的约束限制。
 * [插入其他设备的图文](#section94919784915)：在办公编辑时，若需要来源于其他设备的图文数据，本章介绍应用如何通过不同方式快速获取其他设备的数据。
-* [切换设备继续编辑](#section1099115610472)：随着使用场景的变化，例如上班路上通过手机编辑文档，到公司之后需要通过PC继续编辑时，适宜的办公设备亦会相应切换。本章介绍应用如何实现设备的快速切换编辑。
-* [分享协作](#section1739891118221) ：办公编辑业务往往涉及多人协同，本章介绍应用如何实现通过设备间的互动快速邀请其他用户编辑文档。
+* [切换设备继续编辑](#section1099115610472)：随着使用场景的变化，例如上班路上通过手机编辑文档，到公司之后需要通过电脑继续编辑时，适宜的办公设备亦会相应切换。本章介绍应用如何实现设备的快速切换编辑。
+* [分享协作](#section1739891118221)：办公编辑业务往往涉及多人协同，本章介绍应用如何实现通过设备间的互动快速邀请其他用户编辑文档。
 * [示例代码](#section149086232359)：开发者可以下载安装，配合本文一起使用，也可自行调试和参考开发。
 
 > 说明
@@ -25,7 +25,7 @@
 |  |特性|特性体验|体验视频|
 |:-------|:---------|:--------------------------------------------------------------------------------------------------------------------------------------------------|:---|
 |插入其他设备图文|跨设备互通插入图片|1、用户使用平板/电脑打开应用。 2、点击应用跨设备互通按钮。 3、弹窗选择设备拍照/图库。 4、用其他设备拍照/选择插入的图片。 5、插入图片到文档中。| |
-|插入其他设备图文|碰一碰文件/图片插入|1、用户在电脑上打开应用。 2、通过手机碰PC窗口触发，手机向电脑传输图片/文件。 3、文档接收文件，图片直接展示，文件形成链接。| |
+|插入其他设备图文|碰一碰文件/图片插入|1、用户在电脑上打开应用。 2、通过手机碰电脑窗口触发，手机向电脑传输图片/文件。 3、文档接收文件，图片直接展示，文件形成链接。| |
 |插入其他设备图文|跨设备剪贴板|1、用户使用两台/多台设备（至少包含一台电脑），均打开键鼠穿越，选择共享的设备。 2、复制图文。 3、粘贴选中图文到另一台设备的应用，图文正常落入。| |
 |插入其他设备图文|跨设备拖拽|1、用户使用两台/多台设备，均打开键鼠穿越，并链接鼠标。 2、拖拽图文到另一台设备的应用窗口。 3、图文正常落入。| |
 |切换设备继续编辑|应用接续|1、应用在源端设备打开，想切换到对端设备继续编辑。 2、点击对端设备docker栏应用图标。 3、对端设备正常打开文档。| |
@@ -35,14 +35,14 @@
 ### 使用限制
 
 |  |特性|设备版本|设备类型（垂域常见设备手机、平板、电脑）|双端登录同一华为账号|双端打开WLAN 和蓝牙开关|设置配置|其他限制|
-|:-------|:---------|:------------------------------------------------------------------------------------------------------------------------|:-------------------------------------|:---------|:----------------------------------|:-------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------|
-|插入其他设备图文|跨设备互通插入图片|HarmonyOS NEXT Developer Preview0以上|* 本端设备：平板或电脑设备。 * 远端设备：具有相机能力的手机或平板设备。|√|√（条件允许时，建议双端设备接入同一个局域网，可提升唤醒相机的速度。）|设置中开启"多设备协同 > **跨设备互通**"功能|电脑设备可以调用平板和手机，平板可以调用手机，同类型设备不可调用。|
-|插入其他设备图文|碰一碰文件/图片插入|手机和PC均6.0及以上，手机nova畅想系列不支持|* 发起端设备：手机或折叠手机直板态 * 接收端设备：电脑设备|√|×|双端在设置中开启"多设备协同 > 华为分享 > 更多华为分享设置 > **启用华为分享服务**"功能|* 需要电脑打开应用窗口 * 对碰一碰的角度、手机壳厚度限制见[使用约束](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones-overview#使用约束)。|
-|插入其他设备图文|跨设备剪贴板|HarmonyOS NEXT Developer Preview0及以上|手机、平板、电脑|√|√|双端在设置中开启"多设备协同 > **跨设备剪贴板**"功能|/|
-|插入其他设备图文|跨设备拖拽|HarmonyOS NEXT Developer Preview0|必须有电脑设备接入，或者部分支持PC模式的平板设备接入|√|√|双端在设置中开启"多设备协同 > **键鼠穿越**"功能|/|
+|:-------|:---------|:------------------------------------------------------------------------------------------------------------------------|:-------------------------------------|:---------|:----------------------------------|:-----------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------|
+|插入其他设备图文|跨设备互通插入图片|HarmonyOS NEXT Developer Preview0以上|* 本端设备：平板或电脑设备。 * 远端设备：具有相机能力的手机或平板设备。|√|√（条件允许时，建议双端设备接入同一个局域网，可提升唤醒相机的速度。）|设置中开启"多设备协同 >**跨设备互通**"功能|电脑设备可以调用平板和手机，平板可以调用手机，同类型设备不可调用。|
+|插入其他设备图文|碰一碰文件/图片插入|手机和电脑均6.0及以上，手机nova畅想系列不支持|* 发起端设备：手机或折叠手机直板态 * 接收端设备：电脑设备|√|×|双端在设置中开启"多设备协同 > 华为分享 >更多华为分享设置 >**启用华为分享服务**"功能|* 需要电脑打开应用窗口 * 对碰一碰的角度、手机壳厚度限制见[使用约束](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones-overview#使用约束)。|
+|插入其他设备图文|跨设备剪贴板|HarmonyOS NEXT Developer Preview0及以上|手机、平板、电脑|√|√|双端在设置中开启"多设备协同 >**跨设备剪贴板**"功能|/|
+|插入其他设备图文|跨设备拖拽|HarmonyOS NEXT Developer Preview0|必须有电脑设备接入，或者部分支持电脑模式的平板设备接入|√|√|双端在设置中开启"多设备协同 >**键鼠穿越**"功能|/|
 |切换设备继续编辑|应用接续|HarmonyOS NEXT Developer Preview0以上|手机、平板、电脑|√|√|双端在设置中开启"多设备协同 >**接续**"功能|/|
-|分享协作|碰一碰邀请协同|5.0及以上，nova畅想系列不支持|手机或折叠手机直板态|×|√|双端在设置中开启"多设备协同 > 华为分享 > 更多华为分享设置 > **启用华为分享服务**"功能|手机和电脑也可以进行链接分享，但双端需要登录同一个华为账号，且手机和电脑版本均需6.0及以上。|
-|分享协作|隔空传送邀请协同|[6.0.0(20) Beta1](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-600#section1836613212578)及以上版本|均支持|×|×|双端在设置中开启"多设备协同 > 华为分享 > 更多华为分享设置 > **启用华为分享服务**"功能|设备型号限制见[华为鸿蒙电脑隔空传送支持的机型和版本说明](https://consumer.huawei.com/cn/support/content/zh-cn16074833/?source=weknow)。|
+|分享协作|碰一碰邀请协同|5.0及以上，nova畅想系列不支持|手机或折叠手机直板态|×|√|双端在设置中开启"多设备协同 >华为分享 >更多华为分享设置 >**启用华为分享服务**"功能|手机和电脑也可以进行链接分享，但双端需要登录同一个华为账号，且手机和电脑版本均需6.0及以上。|
+|分享协作|隔空传送邀请协同|[6.0.0(20) Beta1](https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/overview-600#section1836613212578)及以上版本|均支持|×|×|双端在设置中开启"多设备协同 >华为分享 >更多华为分享设置 >**启用华为分享服务**"功能|设备型号限制见[哪些华为手机 / 平板支持和鸿蒙电脑隔空传送文件](https://consumer.huawei.com/cn/support/content/zh-cn16074833/?source=weknow)。|
 
 ## 插入其他设备的图文
 
@@ -56,7 +56,7 @@
 
 通过同层渲染在Web页面中嵌入按钮，点击后调用[createCollaborationServiceMenuItems()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationservice#createcollaborationservicemenuitems-1)创建设备选择菜单。使用对端设备执行操作（如拍照）后，通过[onState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationservice#onstate)回调返回数据（Buffer或URI）。应用根据数据类型上传到服务器，再通过[runJavaScript()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#runjavascript)将图片插入Web编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/L3o3P2p4RWCTNwMQBfl7vg/zh-cn_image_0000002556898911.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9C29C7466CA0B8981E4C86160628C94B89075A98D516DB5EBF3A1F0871BC095 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/bsiIT147SoKxvNL7rLuW1g/zh-cn_image_0000002829085103.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1DA94DB880885DBBF8E7949B4C0D28FBC7ACF69935D72F3DDC731A6EC4B76D1 "单击放大")
 
 **开发步骤**
 
@@ -120,7 +120,7 @@
 
    4. 创建节点控制器[NodeController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller)，用于实现自定义节点的创建、显示、更新等操作的管理，并负责将自定义节点挂载到[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)上。
       * 重写[makeNode()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller#makenode)方法，创建UI节点：检查销毁状态，已销毁则返回null；如果根节点已存在，直接返回对应的FrameNode，否则创建新的BuildFerNode并构建跨设备嵌入UI。
-      * 定义updateNode()，更新节点参数，调用根节点的update方法。
+      * 定义updateNode()，更新节点参数，调用根节点的update()方法。
       * 定义getEmbedId()，返回嵌入标识符。
       * 定义setDestroy()，设置销毁状态，销毁时会清空根节点。
       * 定义postEvent()，处理触摸事件，转发给根节点处理。
@@ -294,7 +294,7 @@
       }
       ```
 
-   2. 在页面中弹窗提示对端应用状态，并实现[onState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationservice#onstate)方法作为数据接收回调。该方法接收三个参数：stateCode表示操作完成状态，bufferType表示回传的数据类型，buffer为回传的数据内容。在回调中调用应用封装的webViewHelper.doInsertPicture() 方法，将数据传递至Web端。
+   2. 在页面中弹窗提示对端应用状态，并实现[onState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/servicecollaboration-collaborationservice#onstate)方法作为数据接收回调。该方法接收三个参数：stateCode表示操作完成状态，bufferType表示回传的数据类型，buffer为回传的数据内容。在回调中调用应用封装的webViewHelper.doInsertPicture()方法，将数据传递至Web端。
 
       ```screen
       // Cross-device communication state dialog component.
@@ -372,17 +372,17 @@
 
 拖拽落入：
 
-在WebView的 [onDrop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondrop) 事件中，首先通过 [getData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#getdata10)获取[UnifiedData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#unifieddata10) 对象。处理时遵循以下优先级：
+在WebView的[onDrop()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondrop)事件中，首先通过[getData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#getdata10)获取[UnifiedData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#unifieddata10)对象。处理时遵循以下优先级：
 
-1. 优先处理 HTML 类型数据：若存在，则解析 HTML，提取其中的图片，并按顺序插入文本和图片。
-2. 若无 HTML 数据，则根据数据类型分别处理：
+1. 优先处理HTML类型数据：若存在，则解析HTML，提取其中的图片，并按顺序插入文本和图片。
+2. 若无HTML数据，则根据数据类型分别处理：
    * -- 文本：直接插入；
    * -- 图片、文件、视频：先上传，再插入；
    * -- 超链接：直接插入
 
    拖拽落入时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/APD5cKWRTlSqWyXmMmRq9Q/zh-cn_image_0000002525619066.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=4124C2DF98F7991FB2B909BD7FADE4B253B8FDEF4E94A37B36B5F2BB6EE09087 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/17uWnbhsR0uCSVP19N22sg/zh-cn_image_0000002800525238.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3813E6E2DB22465906D26012AC88DAE59699CED48FA0FCDB762801CD7D8638 "单击放大")
 
 拖拽拖出：
 
@@ -553,7 +553,7 @@
 
 首先获取剪贴板权限，通过[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#oncontextmenushow9)显示上下文菜单，使用[hasDataSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pasteboard#hasdatasync11)检查剪贴板是否有数据。用户点击粘贴后调用[paste()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webcontextmenuresult#paste9)，系统自动将剪贴板内容插入WebView。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/1rBDnuPISwaY_Ai7FtAB9A/zh-cn_image_0000002556778943.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A65EA2D9522F94AB52AF168A69F4FBDC35DA5C4F90AFBF1B63831073CD38000E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pyfSkRTDS5-pZdIukp04TA/zh-cn_image_0000002800685178.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E51A7CB4A84E75D281C9038EC29685004707A3789F487A54757001EBF9A288B "单击放大")
 
 **开发步骤**
 
@@ -622,7 +622,7 @@
       }
       ```
 
-      Web组件绑定[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#oncontextmenushow9)回调，其中param为[WebContextMenuParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webcontextmenuparam)类型，包含点击位置对应HTML元素信息和位置信息，result为[WebContextMenuResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webcontextmenuresult)类型，提供常见的菜单能力。回调返回false表示触发的自定义菜单无效，以允许自定义显示上下文菜单，通过bindPopup()绑定展示。
+      Web组件绑定[onContextMenuShow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#oncontextmenushow9)回调，其中param为[Class (WebContextMenuParam)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webcontextmenuparam)类型，包含点击位置对应HTML元素信息和位置信息，result为[Class (WebContextMenuResult)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webcontextmenuresult)类型，提供常见的菜单能力。回调返回false表示触发的自定义菜单无效，以允许自定义显示上下文菜单，通过bindPopup()绑定展示。
 
       ```screen
       Web({
@@ -682,7 +682,7 @@
 
 编辑页加载时注册[on('dataReceive')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#ondatareceive)监听，支持指定MEDIA和FILE类型。电脑端通过碰一碰发送文件后触发回调，调用[receive()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#receive)接收数据。解析[getRecords()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-system-share#getrecords)获取文件URI，上传到服务器后通过[runJavaScript()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#runjavascript)插入编辑器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/gg3H4xOeTrOagXwukbEqEA/zh-cn_image_0000002525779028.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7194A8A2E13E872E789EC1B7C379DABAEA5DA5D58652AA3B2D8F71C16658DCB2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/kv67FLzDSxSvqKh8Jt9Pgw/zh-cn_image_0000002800685184.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=79847221839229FA0F142489B67D64789ABF6BC5A25D9E6619D46F00FDAC59B9 "单击放大")
 
 **开发步骤**
 
@@ -807,7 +807,7 @@
 
 源端在[onContinue()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncontinue)中获取当前WebView的URL并保存到wantParam.webUrl，系统传输到目标设备。目标设备在[onCreate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#oncreate)/[onNewWant()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#onnewwant)中检测launchReason.CONTINUATION，从want.parameters获取URL，设置给continuationUrl静态变量。页面加载时检查continuationUrl，若为编辑页则调用loadUrl加载接续URL。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/KnhIPraBQua9TVTVPOfb-A/zh-cn_image_0000002556898917.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=64505E66F2E2F7D37F8C3B8F78D600382490DC12C121E8503C2013EF257E1414 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/oXUlPyYVR-mBD25GZitmFg/zh-cn_image_0000002829205043.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=91AEC2F2F1C3DD2C52882D8DA3B3E5F1B5DE3C54E45FFCFB7FED8DE6C1F728B0 "单击放大")
 
 **开发步骤**
 
@@ -913,7 +913,7 @@
 
 初始化时注册[on('knockShare')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#onknockshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备碰一碰或执行手势后触发事件，优先使用预保存缩略图，创建SharedData对象（类型为HYPERLINK）并调用[share()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#share)分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/VV5XKZU4SgSxECwRhc4ZQw/zh-cn_image_0000002525619068.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2770DBB03EE82AB0669165243362F791D42937DC6AD377A4531ADAAD8AD7FA92 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/6jvbWaHHTZCTz-dIjcg2yg/zh-cn_image_0000002800525236.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A96F92D970930AAE1ADBC977D14F900F7FD1859B0777FA067FE2DE2C11F4379 "单击放大")
 
 **开发步骤**
 
@@ -1098,7 +1098,7 @@
 
 初始化时注册[on('gesturesShare')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-harmony-share#ongesturesshare-1)事件监听。用户触发分享时保存当前文档URL和docId。设备检测到隔空手势后触发事件，构建[SharedRecord](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/share-system-share#sharedrecord)对象，并调用SharableTarget.share()分享链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/QzvTL0AiSOms9LkbIsWiXQ/zh-cn_image_0000002556778947.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=04A6D6479140AC8357E29D1C5AA4E97716E73BC80722575DAE0E9E4230649F06 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/4J4hMAZ6Snq4O5Bh9_b9Xw/zh-cn_image_0000002800525240.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=C58E1B720A52275CBEE323A01CC0AF5A2616E40168E1AB0AC1E2E7630C0C0F42 "单击放大")
 
 **开发步骤**
 

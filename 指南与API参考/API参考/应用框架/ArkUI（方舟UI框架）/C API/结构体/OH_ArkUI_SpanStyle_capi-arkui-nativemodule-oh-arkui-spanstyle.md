@@ -1,6 +1,6 @@
 # OH_ArkUI_SpanStyle
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_SpanStyle OH_ArkUI_SpanStyle
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_SpanStyle OH_ArkUI_SpanStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义属性字符串样式对象，用于对属性字符串中指定范围的文本设置样式效果，支持多种样式类型的灵活组合与精确范围指定，适用于需要对同一属性字符串中不同片段分别应用不同样式以实现富文本效果的场景，例如聊天应用中不同消息片段使用不同颜色和字体大小、新闻阅读应用中对标题和正文分别设置不同样式、笔记应用中高亮标注关键内容等。
 

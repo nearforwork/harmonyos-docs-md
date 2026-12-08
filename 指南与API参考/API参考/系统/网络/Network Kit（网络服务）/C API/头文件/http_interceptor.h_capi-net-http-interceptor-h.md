@@ -1,10 +1,10 @@
 # http_interceptor.h
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义HTTP全局拦截器模块的接口，分为只读拦截器与可修改拦截器两类。通过全局只读拦截器，开发者可以监控应用内部通过所支持的系统网络组件发起的所有HTTP请求，实现日志记录功能，也可以在全局可修改拦截器中添加自定义逻辑，修改应用内部通过所支持的系统网络组件发起的HTTP请求的请求头、响应头、响应体。
 
@@ -33,11 +33,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------|:-----------------|
@@ -50,11 +50,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Http_AddReadOnlyInterceptor()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 int32_t OH_Http_AddReadOnlyInterceptor(struct OH_Http_Interceptor *interceptor)
@@ -88,7 +88,7 @@ int32_t OH_Http_AddReadOnlyInterceptor(struct OH_Http_Interceptor *interceptor)
 
 ### OH_Http_AddWritableInterceptor()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 int32_t OH_Http_AddWritableInterceptor(struct OH_Http_Interceptor *interceptor)
@@ -121,7 +121,7 @@ int32_t OH_Http_AddWritableInterceptor(struct OH_Http_Interceptor *interceptor)
 
 ### OH_Http_RemoveInterceptor()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 int32_t OH_Http_RemoveInterceptor(struct OH_Http_Interceptor *interceptor)
@@ -151,7 +151,7 @@ int32_t OH_Http_RemoveInterceptor(struct OH_Http_Interceptor *interceptor)
 
 ### OH_Http_RemoveAllInterceptors()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 int32_t OH_Http_RemoveAllInterceptors(int32_t groupId)
@@ -185,7 +185,7 @@ int32_t OH_Http_RemoveAllInterceptors(int32_t groupId)
 
 ### OH_Http_StartAllInterceptors()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 int32_t OH_Http_StartAllInterceptors(int32_t groupId)
@@ -217,7 +217,7 @@ int32_t OH_Http_StartAllInterceptors(int32_t groupId)
 
 ### OH_Http_StopAllInterceptors()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 int32_t OH_Http_StopAllInterceptors(int32_t groupId)

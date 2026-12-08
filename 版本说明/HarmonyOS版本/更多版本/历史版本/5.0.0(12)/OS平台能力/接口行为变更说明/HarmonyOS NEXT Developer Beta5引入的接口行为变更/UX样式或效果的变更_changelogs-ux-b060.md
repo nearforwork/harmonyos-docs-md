@@ -18,7 +18,7 @@
 
 |增加节点前|变更前：图7显示到原图8的位置|变更后：图8位置不变|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/145P98_1QHSiOJBLVQesrA/zh-cn_image_0000001990815790.png?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A0BB54B5451C808EED719F74D6F0184578C18C0BEF7CB49CCAB3363ADA5CE7F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/mh3oWgNpRNGSngXXY7AjgQ/zh-cn_image_0000002027415461.png?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EB7D53D6190859710A1F92202951B12EE4BA35A3862459E9584CFC5A43606BF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/FibM5atuQhOkNRaLfLaXrw/zh-cn_image_0000002027334985.png?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5F3EA1F3AD832BBB28F63326029F9342BF0DCF5FB8AA8762C6CCBC7DF9D4014)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/_XsQRSwdTcCWBP5ZG87zbw/zh-cn_image_0000001990815790.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA60FC26CF34898BABBE0E97BA8CD0EEA0EE14B682CAC4EDDC7C7808E9BFC49)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/1stcAluFSyOTnrQTKkfmKw/zh-cn_image_0000002027415461.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=270405A8467C61790D9E69BA6BBFAC8828AD5F5A02A0F5F547BC2DDEA52A71B5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/sA9pHOqyTKaBwr_OSKmb3w/zh-cn_image_0000002027334985.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9790CD4543E6880EE0BC04F01388070AA5E7D47E38C63F6287B5ED1F9A3286)|
 
 **起始API Level**
 
@@ -50,7 +50,7 @@ WaterFlow组件布局模式WaterFlowLayoutMode.SLIDING_WINDOW。
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XKMpoqtDSKOdn0SgVQNyUw/zh-cn_image_0000001990975554.gif?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=AADE6AA010F7A7431EA941FEDECCBD93219A3178EF319A49B72E5494F221B819)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/6Aa8WzAfT06WSURqN-w-vA/zh-cn_image_0000001990815794.gif?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D7B0468D6EDC632A8601B8F60302EF37F455A7074F6CE5D982FAD442754EAC3)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/RI-UHLDESbOH-YuvMJLQGQ/zh-cn_image_0000001990975554.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD44B371F81BE12A0F6B7F42906DD099A6A309CDF848E23801C4A082669CAEA7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/bY20MqD6SA-rgi0oDPSipg/zh-cn_image_0000001990815794.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C0A05EA3CE8AD5BD3352C65FFE8CBEB8C7179EB70F24962E28720C0838F3A6)|
 
 **起始API Level**
 
@@ -109,11 +109,11 @@ UX规格变更
 
 变更前：RichEditor非用户手动点击收起键盘按钮收起键盘时，触发组件失焦，关闭菜单，复位选中区。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/49HqYXltSGaeNAGbgV89Xw/zh-cn_image_0000002027415465.gif?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=D74D303A2179818FE06440657F3E355F7DE15F196DF8536E4E665C26F5642B84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/TJ7zFlbOT3ucFipVhol_KA/zh-cn_image_0000002027415465.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D90BD36878006803BAD8EBAEFB90B44801A2C62DE5630A4E4B602C89240190B)
 
 变更后：RichEditor非用户手动点击收起键盘按钮收起键盘时，仅小窗模式下触发组件失焦，其他场景不触发组件失焦，不关闭菜单，不复位选中区。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/EAMhAYzcScOKDfHrEtBkPw/zh-cn_image_0000002027334989.gif?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=9753D856AF58BEC417E2367B04A3E26A1ADE9B9692B102F24006427AAEE19884)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/8i-75Hw8Tb6XHK8XoIY52g/zh-cn_image_0000002027334989.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C38F00B1B47EB7DDF3113F3532E5B34C0F13054929011CF6EA8D04C79EEF685)
 
 **起始API Level**
 
@@ -164,7 +164,7 @@ UX规格变更
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/OxdJ-L1gTdGJmq2cIpc_8A/zh-cn_image_0000001990975558.png?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF884228D8BAE6ABF7F13F2FD179B9C10AA45CC820811FBFD548695111116234)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/MkH0x87PRRC8qxR6oinsbg/zh-cn_image_0000001990815798.png?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3862ECBA1B9BB48D689BF92D0B1BC07AADC73D2E6E8108E30EDA0A566A9674F)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/oevNsOBtTQSmbhf9ioRQHg/zh-cn_image_0000001990975558.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E428160668F402846F1CD099B803ECDE1B5EBC0079A141D8B8597D12E9D41141)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/XAwqQEIzQFOIxfwWrksA0A/zh-cn_image_0000001990815798.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9D9098AC10E2FCF76875E6FC87352D1D19BC291FA0CDFE81A5DF572CE4B339F)|
 
 **API Level**
 
@@ -196,7 +196,7 @@ UX默认行为变更，无需适配。可以通过[promptAction中ShowToastOptio
 
 在适老化场景，Menu集成保存控件"保存图片"，由于字体的尺寸增大，保存控件的实际布局宽度会大于所设定宽度，可能会出现截断情况。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7L7bgr2nT2-N4P5m3Vn22w/zh-cn_image_0000002027415469.png?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=04A430550247F692FA3F6CD54D4C6A42BA8B244C3E91FE54B0389D1112599E20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/SZbCIL1iQsuVDRqJw6cDeg/zh-cn_image_0000002027415469.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=51494C029C501AB3884BF585E1667637A1BDECA54E2875CD7A2D3271944195FC)
 
 变更后：
 
@@ -206,7 +206,7 @@ UX默认行为变更，无需适配。可以通过[promptAction中ShowToastOptio
 
 变更后，在相同的参数条件下，安全控件完整显示的最小宽度超过所设定的宽度，按钮文本信息会自动换行，控件高度会自适应增大，以保证安全控件显示的完整性。换行后，组件的高度增大，如果布局不满足实际要求，需要根据实际需要对安全控件的宽度和高度做调整。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/4XGkq3m2RVSjVES3XaWUJg/zh-cn_image_0000002027334993.png?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A5869A21D08F06FB058FCC75913E696EEA22CF6228962BA6679280B916D63F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Z92f7wRIQQibG1TGw7trsg/zh-cn_image_0000002027334993.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=261D3FD307B642AC7B3483AF8E523B10C015A8DDC0E873FAABE7F882D685FD2A)
 
 **起始API Level**
 

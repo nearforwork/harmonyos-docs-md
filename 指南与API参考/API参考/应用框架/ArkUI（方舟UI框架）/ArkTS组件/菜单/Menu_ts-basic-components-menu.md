@@ -1,6 +1,6 @@
 # Menu
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 以垂直列表形式显示的菜单。Menu组件支持配置菜单项、子菜单、图标、分隔线等内容，可用于展示操作选项、功能入口等场景。
 > 说明
@@ -11,13 +11,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 包含[MenuItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-menuitem)、[MenuItemGroup](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-menuitemgroup)子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Menu()
 
@@ -42,13 +42,13 @@ Menu()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### font^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 font(value: Font)
 
@@ -68,7 +68,7 @@ font(value: Font)
 
 ### fontColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: ResourceColor)
 
@@ -88,7 +88,7 @@ fontColor(value: ResourceColor)
 
 ### radius^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radius(value: Dimension | BorderRadiuses)
 
@@ -108,7 +108,7 @@ radius(value: Dimension | BorderRadiuses)
 
 ### menuItemDivider^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuItemDivider(options: DividerStyleOptions | undefined)
 
@@ -130,7 +130,7 @@ startMargin + endMargin超过组件宽度后startMargin和endMargin会被置0。
 
 ### menuItemGroupDivider^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuItemGroupDivider(options: DividerStyleOptions | undefined)
 
@@ -150,7 +150,7 @@ menuItemGroupDivider(options: DividerStyleOptions | undefined)
 
 ### subMenuExpandingMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subMenuExpandingMode(mode: SubMenuExpandingMode)
 
@@ -170,7 +170,7 @@ subMenuExpandingMode(mode: SubMenuExpandingMode)
 
 ### subMenuExpandSymbol^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 subMenuExpandSymbol(symbol: SymbolGlyphModifier)
 
@@ -190,7 +190,7 @@ subMenuExpandSymbol(symbol: SymbolGlyphModifier)
 
 ### fontSize^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontSize(value: Length)
 
@@ -209,7 +209,7 @@ fontSize(value: Length)
 
 ## SubMenuExpandingMode^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Menu子菜单展开样式枚举。
 
@@ -227,11 +227,11 @@ Menu子菜单展开样式枚举。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置多级菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置MenuItem中的builder参数实现多级菜单。
 
@@ -299,11 +299,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/quEE1g5yQUWZgLdRlTGAcg/zh-cn_image_0000002826633843.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B9BF20BAA299DA3E85B057959AB07276094247701B715CB8BCE70CBA7F8EED8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/P2LiZhQDTA6hExquSLiRkg/zh-cn_image_0000002829709243.png?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=D84D578BE91EE2E80AC4445684012ED51E60A6C2060FB05AAEECB31992C64016)
 
 ### 示例2（设置symbol类型图标）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置symbolStartIcon、symbolEndIcon实现symbol类型图标的菜单。
 
@@ -375,11 +375,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/VMakZFSFSFSAJSRbVtPZrQ/zh-cn_image_0000002826513907.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE82A0290EB818E88E003A22507313C2698694098E9398D2FC0CD3380EC029E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/sQkUv7SYSKaTSO8g-0SP8g/zh-cn_image_0000002829749189.png?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCB7369FCA3875D1777E21CD968CC0A095B3AE23A3D549C103C8798F892DFD20)
 
 ### 示例3（设置Menu子菜单展开符号）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置subMenuExpandSymbol实现对Menu子菜单展开符号配置颜色和大小。
 
@@ -443,11 +443,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ZXs7z6xoSSSaR8gAqDlRHA/zh-cn_image_0000002798153908.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=02A8560EE9DF908441BF2C350AECB8A021C80C927124F5A3F8B24AC2E7A85706)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ldcOHdF0SZqgQw39-BTr9A/zh-cn_image_0000002801309336.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=F339896AB40D601B146554AF5ACDF5E8CA81A53B0AD2BA3811A729C05EF1DDC3)
 
 ### 示例4（设置分割线样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置menuItemDivider和menuItemGroupDivider属性实现分割线样式。
 
@@ -495,11 +495,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/QEPf3VqjSw-bojnGdkVHyA/zh-cn_image_0000002797993974.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=062F2AA8926090F23AC6633438802B9B12428E83C0475CCB0AB7AB2EDB02C97F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/JTbCC9FPRQOiZ4RPY03OXQ/zh-cn_image_0000002801149392.png?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=A246AB0FF2236206848526BA08D4A6E9C478C8F85AEBD981C75274C0FF3D9BF9)
 
 ### 示例5（设置自定义菜单项的多级菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置subMenuBuilder属性为自定义菜单项添加多级菜单。
 
@@ -554,5 +554,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/HQ6fiaAgRsGCH61rx1tbnw/zh-cn_image_0000002826633845.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20778B140CDC18AB0D80A99A26F2945F76079DC0DA7A386C2E8034046DE2E92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/F744_CRySvKNIgyyCKxgwA/zh-cn_image_0000002829709245.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=01DDBB28DED981D852CA241B51C845DE3418231BD22DE80C026E4291CF53F126)
 

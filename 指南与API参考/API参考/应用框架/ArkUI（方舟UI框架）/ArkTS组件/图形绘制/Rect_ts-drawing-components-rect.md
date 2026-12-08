@@ -1,6 +1,6 @@
 # Rect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 矩形绘制组件，用于在界面中绘制矩形图形，支持设置填充颜色、边框样式、圆角等属性。
 > 说明
@@ -11,17 +11,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Rect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 new Rect(options?: RectOptions | RoundedRectOptions)
 
@@ -41,7 +41,7 @@ new Rect(options?: RectOptions | RoundedRectOptions)
 
 ### Rect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Rect(options?: RectOptions | RoundedRectOptions)
 
@@ -61,7 +61,7 @@ Rect(options?: RectOptions | RoundedRectOptions)
 
 ## RectOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述矩形绘制组件的绘制属性。
 > 说明
@@ -84,7 +84,7 @@ Rect(options?: RectOptions | RoundedRectOptions)
 
 ## RoundedRectOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述圆角矩形绘制组件的绘制属性。
 > 说明
@@ -108,13 +108,13 @@ Rect(options?: RectOptions | RoundedRectOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)以及[图形绘制通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common)外，还支持以下属性：
 
 ### radiusWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radiusWidth(value: Length)
 
@@ -134,7 +134,7 @@ radiusWidth(value: Length)
 
 ### radiusHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radiusHeight(value: Length)
 
@@ -154,7 +154,7 @@ radiusHeight(value: Length)
 
 ### radius
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radius(value: Length | Array<any>)
 
@@ -174,11 +174,11 @@ radius(value: Length | Array<any>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（组件属性绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用fill、fillOpacity、stroke、radius属性分别绘制矩形的填充颜色、透明度、边框颜色、圆角。
 
@@ -226,11 +226,11 @@ struct RectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/hNh8vFrQSn2WA81h3ETeSA/zh-cn_image_0000002797993922.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D6C717510C4066E8D57320717538AD7F51A56A5FEB60B6AD00A6CA290DE42C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/kHARPKmIRUmrcGsAS6qXvA/zh-cn_image_0000002801149340.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F09DF11C5B0E88990A6417DCB1B605C022A791B816A88C64CB86DEB265012886)
 
 ### 示例2（绘制渐变色矩形）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用通用属性[linearGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-gradient-color#lineargradient18)、[clipShape](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sharp-clipping#clipshape18)分别绘制渐变色矩形。
 
@@ -269,11 +269,11 @@ struct RectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/wDdExD6AQHGF00tctIwWJA/zh-cn_image_0000002826513875.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=048909F7574E4589A6FC52CED7BF98E72D1A6C57F2BEE5CB687277E584F1EA50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/mgijwJkhRrypVTOFNgYd8w/zh-cn_image_0000002829749159.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B54C2AACA721DB8828610E97523561C3D01D2CFCAF6FAB2F7644346E5981066)
 
 ### 示例3（使用不同参数类型绘制矩形）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 width、height、radius、radiusWidth、radiusHeight等属性分别使用不同的长度类型绘制图形。
 
@@ -306,11 +306,11 @@ struct RectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/m2bcyXdJSFuyaTkqNXD-iA/zh-cn_image_0000002826513901.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0DA725108DA946B3CC8DD74AB21C0B548DE0544C1ACE0BC4158994DC2287B8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/xF2LBrSHQGmAAtIm7wibsw/zh-cn_image_0000002829749183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B906232C415575F3B09BE025912FE7435EED8D8588F5A59226AFBF5D324DFA)
 
 ### 示例4（使用attributeModifier动态设置Rect组件的属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何使用attributeModifier动态设置Rect组件的fill、fillOpacity、stroke、strokeDashArray、strokeDashOffset、strokeLineCap、strokeLineJoin、strokeMiterLimit、strokeOpacity、strokeWidth和antiAlias属性。
 
@@ -350,5 +350,5 @@ struct RectModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/33-9yYBNQVGfPYeR1Jy2sg/zh-cn_image_0000002798153902.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=F315A298D0FEDC1AE4C1E2B606CFE5C99BBDF0024F9DC69706E944617807C150)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/SH_D9gvYQWSv6m9cmYZxLA/zh-cn_image_0000002801309330.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2CBBCF00D4A6EE4F11066E948EAF710E6776A77A652626314E614A595DE44D6)
 

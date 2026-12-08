@@ -1,6 +1,6 @@
 # HiAI_SingleOpExecutorFusedConvolutionActivationParam
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct HiAI_SingleOpExecutorFusedConvolutionActivationParam {...} HiAI_SingleOpExecutorFusedConvolutionActivationParam
@@ -8,7 +8,7 @@ typedef struct HiAI_SingleOpExecutorFusedConvolutionActivationParam {...} HiAI_S
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 [HMS_HiAISingleOpExecutor_CreateFusedConvolutionActivation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit#hms_hiaisingleopexecutor_createfusedconvolutionactivation)输入参数。
 
@@ -20,11 +20,11 @@ typedef struct HiAI_SingleOpExecutorFusedConvolutionActivationParam {...} HiAI_S
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -38,11 +38,11 @@ typedef struct HiAI_SingleOpExecutorFusedConvolutionActivationParam {...} HiAI_S
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### actOpDesc
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpDescriptor* HiAI_SingleOpExecutorFusedConvolutionActivationParam::actOpDesc
@@ -54,7 +54,7 @@ HiAI_SingleOpDescriptor* HiAI_SingleOpExecutorFusedConvolutionActivationParam::a
 
 ### bias
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpTensor* HiAI_SingleOpExecutorFusedConvolutionActivationParam::bias
@@ -66,7 +66,7 @@ HiAI_SingleOpTensor* HiAI_SingleOpExecutorFusedConvolutionActivationParam::bias
 
 ### convOpDesc
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpDescriptor* HiAI_SingleOpExecutorFusedConvolutionActivationParam::convOpDesc
@@ -78,7 +78,7 @@ HiAI_SingleOpDescriptor* HiAI_SingleOpExecutorFusedConvolutionActivationParam::c
 
 ### filter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpTensor* HiAI_SingleOpExecutorFusedConvolutionActivationParam::filter
@@ -90,7 +90,7 @@ HiAI_SingleOpTensor* HiAI_SingleOpExecutorFusedConvolutionActivationParam::filte
 
 ### input
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpTensorDesc* HiAI_SingleOpExecutorFusedConvolutionActivationParam::input
@@ -102,7 +102,7 @@ HiAI_SingleOpTensorDesc* HiAI_SingleOpExecutorFusedConvolutionActivationParam::i
 
 ### options
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpOptions* HiAI_SingleOpExecutorFusedConvolutionActivationParam::options
@@ -114,7 +114,7 @@ HiAI_SingleOpOptions* HiAI_SingleOpExecutorFusedConvolutionActivationParam::opti
 
 ### output
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpTensorDesc* HiAI_SingleOpExecutorFusedConvolutionActivationParam::output

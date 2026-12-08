@@ -1,6 +1,6 @@
 # @ohos.app.ability.hyperSnapManager (应用快启管理)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 应用启动过程中的初始化流程可以提前进行快启初始化，快启启动的应用不再重复执行初始化流程，从而起到加速启动的作用。hyperSnapManager模块提供应用快启管理的能力，包括启用或禁用应用的快启功能、请求重新初始化应用快启、查询快启错误信息等。
 > 说明
@@ -9,17 +9,17 @@
 
 ## 实现原理
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用快启只会初始化一次，快启启动可以省去应用初始化和AbilityStage创建所需的时间。
 
 **图1** 快启启动流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/herd9sZTRr6SXxh6c137PQ/zh-cn_image_0000002798153214.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C04D8BD2D1106FD707FFFC125B81B1A964B44CC4655D1EAEBAB33D4F3727F6BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QOBpFP39TIusYTxfqw__Sw/zh-cn_image_0000002801308644.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B6CF24AC3AE7849590BA7646812EC2DC344F19596063BE759CED0F96545ED20)
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { hyperSnapManager } from '@kit.AbilityKit';
@@ -27,7 +27,7 @@ import { hyperSnapManager } from '@kit.AbilityKit';
 
 ## HyperSnapErrorType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 表示快启发生错误的场景，用户可以传入不同的错误场景枚举值来获取快启不同场景发生的错误信息。
 
@@ -44,7 +44,7 @@ import { hyperSnapManager } from '@kit.AbilityKit';
 
 ## HyperSnapErrorCode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 表示快启发生错误的错误码。
 
@@ -67,7 +67,7 @@ import { hyperSnapManager } from '@kit.AbilityKit';
 
 ## HyperSnapErrorInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 描述快启的错误信息。
 
@@ -85,7 +85,7 @@ import { hyperSnapManager } from '@kit.AbilityKit';
 
 ## hyperSnapManager.setHyperSnapEnabled
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setHyperSnapEnabled(enableFlag: boolean): void
 
@@ -132,7 +132,7 @@ try {
 
 ## hyperSnapManager.requestRebuildHyperSnap
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 requestRebuildHyperSnap(): void
 
@@ -171,7 +171,7 @@ try {
 
 ## hyperSnapManager.getLastError
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getLastError(errType: HyperSnapErrorType): Promise<HyperSnapErrorInfo>
 

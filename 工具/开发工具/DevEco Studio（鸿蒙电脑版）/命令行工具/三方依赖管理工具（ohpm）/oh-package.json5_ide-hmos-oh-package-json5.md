@@ -325,7 +325,7 @@ ohpm 存在 dependencies，devDependencies和dynamicDependencies 三种依赖类
 
 ```json5
 {
-  "modelVersion": "26.0.0",
+  "modelVersion": "26.0.1",
   "description": "Please describe the basic information.",
   "exclusions": {
     "@ohos/lib1@1.0.0": ['@ohos/lib1_sub1'],  // 排除远程依赖@ohos/lib1的子依赖：@ohos/lib1_sub1
@@ -375,7 +375,7 @@ OHPM新增了参数化配置功能。开发者可在项目根目录配置一个�
 
 ```json5
 {
-  "modelVersion": "26.0.0",
+  "modelVersion": "26.0.1",
   "description": "Please describe the project information.",
   "parameterFile": './parameterFile/parameterFile.json5', // 开启参数化并指定参数化配置文件路径
   "overrides": {
@@ -582,7 +582,7 @@ AppTest
 
 通过在.ohpmrc文件中配置projectPackageJson，可同时实现对overrides、overrideDependencyMap字段配置的效果，替换项目级oh-package.json5文件中相应的配置，方便开发者在不同使用场景下快速切换使用。配置格式及使用约束如下所示：
 
-* 配置格式 projectPackageJson:<project_root>=<config_path>, 其中 projectPackageJson:<project_root> 部分视做key, config_path 部分视做value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
+* 配置格式 projectPackageJson:<project_root>=<config_path>, 其中 projectPackageJson:<project_root> 部分视作key, config_path 部分视作value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
 
 * 配置示例 projectPackageJson:/storage/Users/currentUser/path/to/Myproject=projectPackageJson.json5
 

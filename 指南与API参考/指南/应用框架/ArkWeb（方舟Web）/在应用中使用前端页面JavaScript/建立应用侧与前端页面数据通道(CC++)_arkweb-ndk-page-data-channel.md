@@ -6,13 +6,13 @@
 
 应用使用ArkTS、C++语言混合开发，或本身应用架构较贴近于小程序架构，自带C++侧环境，推荐使用ArkWeb在Native侧提供的[ArkWeb_ControllerAPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-arkweb-controllerapi)、[ArkWeb_WebMessageAPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-arkweb-webmessageapi)、[ArkWeb_WebMessagePortAPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-arkweb-webmessageportapi)实现PostWebMessage功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/xjhJouEMTOSj2hmthCQ0Zw/zh-cn_image_0000002826511769.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB162BC8BC24D03A63F0BE754BC5F2E52F82BA8FD556104E8B55CBA20DC0F7D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Zrqq1gy9QlKS4elhhtZG5g/zh-cn_image_0000002829747039.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=579B7D80395A472A727EFFDBB8565807EB67F6E9F10118F0B0D57A6235835D2D)
 
 上图展示了具有普遍适用性的小程序的通用架构。在这一架构中，逻辑层依赖于应用程序自带的JavaScript运行时，该运行时在一个已有的C++环境中运行。通过Native接口，逻辑层能够直接在C++环境中与视图层（其中ArkWeb充当渲染器）进行通信，无需回退至ArkTS环境使用ArkTS PostWebMessage接口。
 
 左图是使用ArkTS PostWebMessage接口构建小程序的方案，如红框所示，应用需要先调用到ArkTS环境，再调用到C++环境。右图是使用Native PostWebMessage接口构建小程序的方案，不需要ArkTS环境和C++环境的切换，执行效率更高。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/x_xZYsMzR-e9yPJZ76myuA/zh-cn_image_0000002797991842.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=7769219F6C0DE67913BACE19BD15B0B0479CD4381BE1D9211DA4186176DD161E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/7ZEo5HqPQX-EHCo9QpSK_g/zh-cn_image_0000002801147242.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCEBA35B66A43A7718AFB9F71E3760F42F614F413391E22218922E4E114320A1)
 
 ## 使用Native接口实现PostWebMessage通信
 

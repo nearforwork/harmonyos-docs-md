@@ -1,10 +1,10 @@
 # log.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 HiLog模块日志接口定义，通过这些接口实现日志打印相关功能。用户输出日志时，先定义日志所属业务领域、日志TAG，然后按照类型、级别选择对应API，指定参数隐私标识输出日志内容。
 
@@ -30,11 +30,11 @@ HiLog模块日志接口定义，通过这些接口实现日志打印相关功能
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------|:-------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -44,7 +44,7 @@ HiLog模块日志接口定义，通过这些接口实现日志打印相关功能
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------|
@@ -58,7 +58,7 @@ HiLog模块日志接口定义，通过这些接口实现日志打印相关功能
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------|:--------------------------------------------------------------------------------|
@@ -80,11 +80,11 @@ HiLog模块日志接口定义，通过这些接口实现日志打印相关功能
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### LogType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum LogType
@@ -102,7 +102,7 @@ enum LogType
 
 ### LogLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum LogLevel
@@ -134,7 +134,7 @@ FATAL：重大致命异常，表明程序或功能即将崩溃，故障无法恢
 
 ### PreferStrategy
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 enum PreferStrategy
@@ -154,13 +154,13 @@ enum PreferStrategy
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 各接口具体使用说明可查阅：[使用HiLog打印日志（C/C++）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hilog-guidelines-ndk)。
 
 ### OH_LOG_Print()
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 int OH_LOG_Print(LogType type, LogLevel level, unsigned int domain, const char *tag, const char *fmt, ...)
@@ -191,7 +191,7 @@ int OH_LOG_Print(LogType type, LogLevel level, unsigned int domain, const char *
 
 ### OH_LOG_PrintMsg()
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_LOG_PrintMsg(LogType type, LogLevel level, unsigned int domain, const char *tag, const char *message)
@@ -221,7 +221,7 @@ int OH_LOG_PrintMsg(LogType type, LogLevel level, unsigned int domain, const cha
 
 ### OH_LOG_PrintMsgByLen()
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_LOG_PrintMsgByLen(LogType type, LogLevel level, unsigned int domain, const char *tag, size_t tagLen, const char *message, size_t messageLen)
@@ -253,7 +253,7 @@ int OH_LOG_PrintMsgByLen(LogType type, LogLevel level, unsigned int domain, cons
 
 ### OH_LOG_VPrint()
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 int OH_LOG_VPrint(LogType type, LogLevel level, unsigned int domain, const char *tag, const char *fmt, va_list ap)
@@ -284,7 +284,7 @@ int OH_LOG_VPrint(LogType type, LogLevel level, unsigned int domain, const char 
 
 ### OH_LOG_IsLoggable()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 bool OH_LOG_IsLoggable(unsigned int domain, const char *tag, LogLevel level)
@@ -312,7 +312,7 @@ bool OH_LOG_IsLoggable(unsigned int domain, const char *tag, LogLevel level)
 
 ### OH_LOG_DEBUG()
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 OH_LOG_DEBUG(type, ...)((void)OH_LOG_Print((type), LOG_DEBUG, LOG_DOMAIN, LOG_TAG, __VA_ARGS__))
@@ -338,7 +338,7 @@ DEBUG级别写日志，宏封装接口。使用时需要先定义LOG_DOMAIN和LO
 
 ### OH_LOG_INFO()
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 OH_LOG_INFO(type, ...)((void)OH_LOG_Print((type), LOG_INFO, LOG_DOMAIN, LOG_TAG, __VA_ARGS__))
@@ -364,7 +364,7 @@ INFO级别写日志，宏封装接口。使用时需要先定义LOG_DOMAIN和LOG
 
 ### OH_LOG_WARN()
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 OH_LOG_WARN(type, ...)((void)OH_LOG_Print((type), LOG_WARN, LOG_DOMAIN, LOG_TAG, __VA_ARGS__))
@@ -390,7 +390,7 @@ WARN级别写日志，宏封装接口。使用时需要先定义LOG_DOMAIN和LOG
 
 ### OH_LOG_ERROR()
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 OH_LOG_ERROR(type, ...)((void)OH_LOG_Print((type), LOG_ERROR, LOG_DOMAIN, LOG_TAG, __VA_ARGS__))
@@ -416,7 +416,7 @@ ERROR级别写日志，宏封装接口。使用时需要先定义LOG_DOMAIN和LO
 
 ### OH_LOG_FATAL()
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 OH_LOG_FATAL(type, ...)((void)OH_LOG_Print((type), LOG_FATAL, LOG_DOMAIN, LOG_TAG, __VA_ARGS__))
@@ -442,7 +442,7 @@ FATAL级别写日志，宏封装接口。使用时需要先定义LOG_DOMAIN和LO
 
 ### LogCallback()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*LogCallback)(const LogType type, const LogLevel level, const unsigned int domain, const char *tag, const char *msg)
@@ -466,7 +466,7 @@ typedef void (*LogCallback)(const LogType type, const LogLevel level, const unsi
 
 ### OH_LOG_SetCallback()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_LOG_SetCallback(LogCallback callback)
@@ -488,7 +488,7 @@ void OH_LOG_SetCallback(LogCallback callback)
 
 ### OH_LOG_SetMinLogLevel()
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_LOG_SetMinLogLevel(LogLevel level)
@@ -514,7 +514,7 @@ void OH_LOG_SetMinLogLevel(LogLevel level)
 
 ### OH_LOG_SetLogLevel()
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 void OH_LOG_SetLogLevel(LogLevel level, PreferStrategy prefer)

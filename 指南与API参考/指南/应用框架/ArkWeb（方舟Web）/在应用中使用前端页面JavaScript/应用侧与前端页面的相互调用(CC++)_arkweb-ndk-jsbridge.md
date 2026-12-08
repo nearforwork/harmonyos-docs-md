@@ -8,13 +8,13 @@
 
 应用使用ArkTS、C++语言混合开发，或本身应用架构较贴近于小程序架构，自带C++侧环境，推荐使用ArkWeb在Native侧提供的[ArkWeb_ControllerAPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-arkweb-controllerapi)、[ArkWeb_ComponentAPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-web-arkweb-componentapi)实现JSBridge功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/AReF-0EpROmeZdTJ3rIMlA/zh-cn_image_0000002826511769.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A8A97F777F901D2E149D668D9193AB9011433AD3CC21F11671D0753DD7CD38C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/-jDJJH9uRWajbI-3DRA27g/zh-cn_image_0000002829747039.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA94974560E35DB2B719BD5A2F83F611F4279C1202D50C76331A2C9BB1A6A6DE)
 
 上图展示了具有普遍适用性的小程序的通用架构。在这一架构中，逻辑层依赖于应用程序自带的JavaScript运行时，该运行时在一个已有的C++环境中运行。通过Native接口，逻辑层能够直接在C++环境中与视图层（其中ArkWeb充当渲染器）进行通信，无需回退至ArkTS环境使用ArkTS JSBridge接口。
 
 左图是使用ArkTS JSBridge接口构建小程序的方案，如红框所示，应用需要先调用到ArkTS环境，再调用到C++环境。右图是使用Native JSBridge接口构建小程序的方案，不需要ArkTS环境和C++环境的切换，执行效率更高。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Ig6HkmSZQY2D9ntCFdgyPw/zh-cn_image_0000002798151772.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD385EC6A9E36F54EBB59864BD1A1BA4DAFA6173521535C3D360884CBB07B7D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/Xdm8N_LoSVOddBh_SY9H6w/zh-cn_image_0000002801307188.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=B46CDC0C5D877EAA2D8C42E3626AEA145F116A7F37BF71947EBD12D6B9073FD8)
 
 Native JSBridge方案解决了ArkTS环境的冗余切换，同时允许回调在非UI线程上运行，避免造成UI阻塞。
 

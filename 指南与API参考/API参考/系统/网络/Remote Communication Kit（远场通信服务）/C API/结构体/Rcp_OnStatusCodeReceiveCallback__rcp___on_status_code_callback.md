@@ -1,10 +1,10 @@
 # Rcp_OnStatusCodeReceiveCallback
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | wearable 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+ | wearable 6.0.1(21)+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 响应的状态码接收回调函数。可以通过[HMS_Rcp_SetRequestOnStatusCodeReceiveCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#hms_rcp_setrequestonstatuscodereceivecallback)为请求设置相应回调函数。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------|
@@ -29,11 +29,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### callback
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | wearable 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+ | wearable 6.0.1(21)+
 
 ```cpp
 Rcp_OnStatusCodeReceiveCallbackFunc Rcp_OnStatusCodeReceiveCallback::callback
@@ -45,7 +45,7 @@ Rcp_OnStatusCodeReceiveCallbackFunc Rcp_OnStatusCodeReceiveCallback::callback
 
 ### usrObject
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | wearable 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+ | wearable 6.0.1(21)+
 
 ```cpp
 void* Rcp_OnStatusCodeReceiveCallback::usrObject

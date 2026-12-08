@@ -1,6 +1,6 @@
 # IFAA
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 IFAA提供移动端免密认证能力，实现接入IIFAA（互联网可信认证联盟）的业务免密登录，免密支付等业务场景（注：IFAA在本文中指HarmonyOS系统免密认证模块，IIFAA在本文中指联盟及相关技术规范）。
 
@@ -8,7 +8,7 @@ IFAA提供移动端免密认证能力，实现接入IIFAA（互联网可信认�
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { ifaa } from '@kit.OnlineAuthenticationKit';
@@ -16,7 +16,7 @@ import { ifaa } from '@kit.OnlineAuthenticationKit';
 
 ## ifaa.getVersionSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getVersionSync(): number
 
@@ -54,7 +54,7 @@ console.info('Succeeded in doing getVersionSync. version:', res);
 
 ## ifaa.getAnonymousIdSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAnonymousIdSync(userToken: Uint8Array): Uint8Array
 
@@ -103,7 +103,7 @@ console.info('Succeeded in doing getAnonymousIdSync. anonymousId:', getAnonIdRes
 
 ## ifaa.getAnonymousId
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAnonymousId(userToken: Uint8Array): Promise<Uint8Array>
 
@@ -158,7 +158,7 @@ getAnonIdPromise.then(result => {
 
 ## ifaa.getAnonymousId
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAnonymousId(userToken: Uint8Array, callback: AsyncCallback<Uint8Array>): void
 
@@ -210,7 +210,7 @@ ifaa.getAnonymousId(arg,
 
 ## ifaa.queryStatusSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 queryStatusSync(userToken: Uint8Array): boolean
 
@@ -262,7 +262,7 @@ if (status) {
 
 ## ifaa.queryStatus
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 queryStatus(userToken: Uint8Array): Promise<boolean>
 
@@ -317,7 +317,7 @@ promise.then(queryStatusResult => {
 
 ## ifaa.queryStatus
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 queryStatus(userToken: Uint8Array, callback: AsyncCallback<boolean>): void
 
@@ -369,7 +369,7 @@ ifaa.queryStatus(arg,
 
 ## ifaa.register
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 register(registerData: Uint8Array): Promise<Uint8Array>
 
@@ -424,7 +424,7 @@ registerPromise.then(registerResult => {
 
 ## ifaa.register
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 register(registerData: Uint8Array, callback: AsyncCallback<Uint8Array>): void
 
@@ -475,7 +475,7 @@ ifaa.register(arg, (err: BusinessError, registerResult: Uint8Array) => {
 
 ## ifaa.preAuthSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 preAuthSync(): Uint8Array
 
@@ -515,7 +515,7 @@ console.info('Succeeded in doing preAuthSync. preAuthResult:', preAuthResult);
 
 ## ifaa.preAuth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 preAuth(): Promise<Uint8Array>
 
@@ -561,7 +561,7 @@ preAuthPromise.then(preAuthResult => {
 
 ## ifaa.preAuth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 preAuth(callback: AsyncCallback<Uint8Array>): void
 
@@ -610,7 +610,7 @@ ifaa.preAuth(
 
 ## ifaa.authSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 authSync(authToken: Uint8Array, authData: Uint8Array): Uint8Array
 
@@ -662,7 +662,7 @@ console.info('Succeeded in doing authSync. authResult:', authResult);
 
 ## ifaa.auth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 auth(authToken: Uint8Array, authData: Uint8Array): Promise<Uint8Array>
 
@@ -720,7 +720,7 @@ authPromise.then(authResult => {
 
 ## ifaa.auth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 auth(authToken: Uint8Array, authData: Uint8Array, callback: AsyncCallback<Uint8Array>): void
 
@@ -775,7 +775,7 @@ ifaa.auth(token, arg,
 
 ## ifaa.deregisterSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deregisterSync(deregisterData: Uint8Array): void
 
@@ -816,7 +816,7 @@ ifaa.deregisterSync(arg);
 
 ## ifaa.deregister
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deregister(deregisterData: Uint8Array): Promise<void>
 
@@ -870,7 +870,7 @@ promise.then(()=> {
 
 ## ifaa.deregister
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deregister(deregisterData: Uint8Array, callback: AsyncCallback<void>): void
 
@@ -921,7 +921,7 @@ ifaa.deregister(arg,
 
 ## ifaa.getProtocolVersionSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getProtocolVersionSync(): Uint8Array
 
@@ -959,7 +959,7 @@ let res: Uint8Array = ifaa.getProtocolVersionSync();
 
 ## ifaa.getProtocolVersion
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getProtocolVersion(): Promise<Uint8Array>
 
@@ -1005,7 +1005,7 @@ promise.then(result => {
 
 ## ifaa.getProtocolVersion
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getProtocolVersion(callback: AsyncCallback<Uint8Array>): void
 
@@ -1054,7 +1054,7 @@ ifaa.getProtocolVersion(
 
 ## ifaa.getSupportedCertTypesSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getSupportedCertTypesSync(): Uint8Array
 
@@ -1094,7 +1094,7 @@ console.info('Succeeded in doing getSupportedCertTypesSync. supportedCertTypes:'
 
 ## ifaa.getSupportedCertTypes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getSupportedCertTypes(): Promise<Uint8Array>
 
@@ -1140,7 +1140,7 @@ promise.then(result => {
 
 ## ifaa.getSupportedCertTypes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getSupportedCertTypes(callback: AsyncCallback<Uint8Array>): void
 

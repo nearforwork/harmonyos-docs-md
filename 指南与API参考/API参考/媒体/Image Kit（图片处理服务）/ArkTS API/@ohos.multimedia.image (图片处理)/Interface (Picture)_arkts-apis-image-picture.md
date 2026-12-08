@@ -1,6 +1,6 @@
 # Interface (Picture)
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Picture类，一些包含特殊信息的图片可以解码为Picture（也可以称为多图对象）。多图对象一般包含主图、辅助图和元数据。其中主图包含图像的大部分信息，主要用于显示图像内容；辅助图用于存储与主图相关但不同的数据，展示图像更丰富的信息；元数据一般用来存储关于图像文件的信息。多图对象类用于读取或写入多图对象。在调用Picture的方法前，需要先通过[image.createPicture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-f#imagecreatepicture13)创建一个Picture实例。
 
@@ -12,7 +12,7 @@ Picture类，一些包含特殊信息的图片可以解码为Picture（也可以
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -20,7 +20,7 @@ import { image } from '@kit.ImageKit';
 
 ## getMainPixelmap^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMainPixelmap(): PixelMap
 
@@ -60,7 +60,7 @@ async function GetMainPixelmap(pictureObj : image.Picture) {
 
 ## getHdrComposedPixelmap^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHdrComposedPixelmap(): Promise<PixelMap>
 
@@ -109,7 +109,7 @@ async function GetHdrComposedPixelmap(pictureObj : image.Picture) {
 
 ## getHdrComposedPixelmapWithOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getHdrComposedPixelmapWithOptions(options?: HdrComposeOptions): Promise<PixelMap | undefined>
 
@@ -175,7 +175,7 @@ async function GetHdrComposedPixelmapWithOptions(picture : image.Picture) {
 
 ## hdrComposeToMainPixelmap
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 hdrComposeToMainPixelmap(): Promise<void>
 
@@ -225,7 +225,7 @@ async function HdrComposeToMainPixelmap(picture : image.Picture) {
 
 ## getGainmapPixelmap^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGainmapPixelmap(): PixelMap | null
 
@@ -269,7 +269,7 @@ async function GetGainmapPixelmap(pictureObj : image.Picture) {
 
 ## setAuxiliaryPicture^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAuxiliaryPicture(type: AuxiliaryPictureType, auxiliaryPicture: AuxiliaryPicture): void
 
@@ -322,7 +322,7 @@ async function SetAuxiliaryPicture(context: Context) {
 
 ## getAuxiliaryPicture^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuxiliaryPicture(type: AuxiliaryPictureType): AuxiliaryPicture | null
 
@@ -363,7 +363,7 @@ async function GetAuxiliaryPicture(pictureObj : image.Picture) {
 
 ## setMetadata^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMetadata(metadataType: MetadataType, metadata: Metadata): Promise<void>
 
@@ -429,7 +429,7 @@ async function SetPictureObjMetadata(exifContext: Context) {
 
 ## getMetadata^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMetadata(metadataType: MetadataType): Promise<Metadata>
 
@@ -478,7 +478,7 @@ async function GetPictureObjMetadataProperties(pictureObj : image.Picture) {
 
 ## marshalling^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 marshalling(sequence: rpc.MessageSequence): void
 
@@ -550,7 +550,7 @@ async function Marshalling_UnMarshalling(pictureObj : image.Picture) {
 
 ## release^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): void
 

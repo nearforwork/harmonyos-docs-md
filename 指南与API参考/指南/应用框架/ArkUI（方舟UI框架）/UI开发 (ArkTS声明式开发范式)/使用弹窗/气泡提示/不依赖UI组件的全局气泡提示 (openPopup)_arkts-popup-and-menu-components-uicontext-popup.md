@@ -323,5 +323,5 @@ export struct OpenPopup {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/GTN9bSC8R0uzt9LGqyzOSw/zh-cn_image_0000002798151408.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC4D75EAB263CEE11CC63999B4F6EAFE1EA124BCA12B35702C75FE3E4E3146D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/m9PUZCqYTwSrjzuOX6Kkmg/zh-cn_image_0000002801306830.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=488D9BDBB37A1970DF159E6C460ACC5999D1427AFB97D680166EEAAB42A5BB08)
 

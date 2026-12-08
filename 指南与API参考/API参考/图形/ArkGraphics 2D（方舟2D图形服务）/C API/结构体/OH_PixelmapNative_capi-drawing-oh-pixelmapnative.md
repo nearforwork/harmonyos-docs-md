@@ -1,6 +1,6 @@
 # OH_PixelmapNative
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_PixelmapNative OH_PixelmapNative
@@ -8,7 +8,7 @@ typedef struct OH_PixelmapNative OH_PixelmapNative
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明由图像框架定义的像素图对象。
 

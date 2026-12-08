@@ -1,6 +1,6 @@
 # @system.network (网络状态)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```screen
 import network from '@system.network';
@@ -18,7 +18,7 @@ import network from '@system.network';
 
 ## 权限列表
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ohos.permission.GET_WIFI_INFO
 
@@ -26,7 +26,7 @@ ohos.permission.GET_NETWORK_INFO
 
 ## network.getType^3+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getType(options?: {
 
@@ -72,7 +72,7 @@ export default class Network {
 
 ## network.subscribe^3+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 subscribe(options?:{
 
@@ -116,7 +116,7 @@ export default class Network {
 
 ## network.unsubscribe^3+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unsubscribe(): void
 
@@ -134,7 +134,7 @@ network.unsubscribe();
 
 ## NetworkResponse^3+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.Communication.NetManager.Core
 

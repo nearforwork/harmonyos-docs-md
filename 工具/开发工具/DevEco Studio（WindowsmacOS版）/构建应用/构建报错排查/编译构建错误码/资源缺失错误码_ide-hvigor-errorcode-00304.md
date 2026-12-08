@@ -309,7 +309,7 @@ pkgName没有在项目中定义，或者定义的位置不正确。
 
 **处理步骤**
 
-确保module.json5文件中routerMap下的PageSourceFile字段以src/开头，并指向正确的相对路径。
+确保module.json5文件中routerMap下的pageSourceFile字段以src/开头，并指向正确的相对路径。
 
 ## 00304020 找不到源路径
 

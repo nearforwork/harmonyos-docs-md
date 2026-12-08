@@ -1,6 +1,6 @@
 # Class (VerifyPinHandler)
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 VerifyPinHandler是Web组件中处理PIN码验证请求的类，用于在Web页面中需要身份认证的场景（如安全支付、敏感操作确认等）增强应用安全性。当需要用户PIN码认证时，该处理器通过onVerifyPin事件回调提供给应用，允许应用响应PIN码验证结果，有效防止未授权访问并保护用户隐私。示例代码参考[onVerifyPin](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#onverifypin22)。
 > 说明
@@ -13,7 +13,7 @@ VerifyPinHandler是Web组件中处理PIN码验证请求的类，用于在Web页�
 
 ## constructor
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 constructor()
 
@@ -23,7 +23,7 @@ VerifyPinHandler的构造函数。
 
 ## confirm
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 confirm(result: PinVerifyResult): void
 

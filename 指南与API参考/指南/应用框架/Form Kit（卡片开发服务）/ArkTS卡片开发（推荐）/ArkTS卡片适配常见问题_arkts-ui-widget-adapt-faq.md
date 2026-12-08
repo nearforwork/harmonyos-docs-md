@@ -20,11 +20,11 @@ ArkTS卡片白屏问题定位请参考[服务卡片显示问题定位指导](htt
 
 导入particleAbility、audio、camera、media、backgroundTaskManager后应用崩溃，FaultLog指向相关调用行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/6QB03HNTSj-AlZc_Qa0Wrw/zh-cn_image_0000002826631867.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=831C4F665B9B3109CB926AD5747DBB9596CA82747C572AC84321242147338E08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/XcbSHbZwQ2SEodbu3bKhgA/zh-cn_image_0000002829707251.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E67B651FCFC0BC8D3BA3E2E9C6FC2F5F6C78E3B6431B37FBF8A03F9BCD1342E)
 
 报错对应的代码行如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/IPFzOeAXTb-O72NyVuEmdQ/zh-cn_image_0000002826511925.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF8A00C9A5563110C03D2A1C6A9DAE04999501D532E9803A607726BAE2BE9EA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/cb2Tewq8QVqdvOn_9nm59A/zh-cn_image_0000002829747191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD6C97D5BE5574BAE90D66CC2DFBEFA8CB402BC15575592B6A8773430D20A69B)
 
 ### 原因
 

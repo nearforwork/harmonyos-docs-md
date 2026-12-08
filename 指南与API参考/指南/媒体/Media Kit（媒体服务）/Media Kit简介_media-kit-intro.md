@@ -50,7 +50,7 @@ AVPlayer提供功能完善一体化播放能力，应用只需要提供流媒体
 
 当使用AVPlayer开发音乐应用播放音频时，AVPlayer与外部模块的交互关系如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/th1gly7nQxKKHgCUp2bnXA/zh-cn_image_0000002798152290.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=67871435A0CC7143974F084A91A579BBCB98C19816D91360F23A7DA59ED58528)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/AT5_EC13QZCAgCnbtqM3gw/zh-cn_image_0000002801307718.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D90C1A99C8D7F5FF1CA3307FD7447EB8B46ACA966E3E4AEDF7731CA41DED23)
 
 音乐类应用通过调用JS接口层提供的AVPlayer接口实现相应功能时，框架层会通过播放服务（Player Framework）将资源解析成音频数据流（PCM），音频数据流经过软件解码后输出至音频服务（Audio Framework），由音频服务输出至音频驱动渲染，实现音频播放功能。完整的音频播放需要应用、Player Framework、Audio Framework、音频HDI共同实现。
 
@@ -64,7 +64,7 @@ AVPlayer提供功能完善一体化播放能力，应用只需要提供流媒体
 
 当使用AVPlayer开发视频应用播放视频时，AVPlayer与外部模块的交互关系如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/l1Ox0NQuRduwN0GeAIK0WQ/zh-cn_image_0000002797992362.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=77D7A6DCF9094F2C342B8CB1FF5CED2F9701D6EA003B0DED14857BC06EFB1738)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/o8SGNZhrRRO78CcZD2mkaw/zh-cn_image_0000002801147772.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=65CB9C47F0EBBC18BD34242525DFB1DBA5AD22B62841CE6073F143A8DC7ADB39)
 
 应用通过调用JS接口层提供的AVPlayer接口实现相应功能时，框架层会通过播放服务（Player Framework）解析成单独的音频数据流和视频数据流，音频数据流经过软件解码后输出至音频服务（Audio Framework），再至硬件接口层的音频HDI，实现音频播放功能。视频数据流经过硬件（推荐）/软件解码后输出至图形渲染服务（Graphic Framework），再输出至硬件接口层的显示HDI，完成图形渲染。
 
@@ -135,7 +135,7 @@ SoundPool提供短音频的播放能力，应用只需要提供音频资源来�
 
 当使用SoundPool开发应用播放音频时，SoundPool与外部模块的交互关系如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/BQocLcLzTyuxXeoJynQO2g/zh-cn_image_0000002826632229.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=D403FFEB81BA6BCD947A1FFAEAAD7F9A241C7A7399BC9EB02FD66CC44B647054)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/k69QtB-KT4O4mcNvFw_kuA/zh-cn_image_0000002829707631.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D69548CDDD69ACC1E877B65105C99F88A4709EDD3CD7C4603428A6C105BC0F0)
 
 音乐类应用通过调用JS接口层提供的SoundPool接口实现相应功能时，框架层会通过播放服务（Player Framework）将资源解析成音频数据流（PCM），音频数据流经过软件解码后输出至音频服务（Audio Framework），由音频服务输出至音频驱动渲染，实现音频播放功能。完整的音频播放需要应用、Player Framework、Audio Framework、音频HDI共同实现。
 
@@ -171,7 +171,7 @@ AVRecorder主要工作是捕获音频信号，接收视频信号，完成音视�
 
 当使用AVRecorder开发应用录制视频时，AVRecorder与外部模块的交互关系如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/T3N-vb4ISJazRG1Pi4HG0g/zh-cn_image_0000002826512289.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBD8A8B697907856088F354ACF3379A70C8574B1EDF68834D0DB8DD38CD44C91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/fMNtWb8nRB6c8vHVdbe07Q/zh-cn_image_0000002829747571.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A9E7B7CD1FFAA741A804D3290199468C49B7BE0CE654B3B39C00A554C335A57)
 
 * 音频录制：应用通过调用JS接口层提供的AVRecorder接口实现音频录制时，框架层会通过录制服务（Player Framework），调用音频服务（Audio Framework）通过音频HDI捕获音频数据，通过软件编码封装后保存至文件中，实现音频录制功能。
 
@@ -234,7 +234,7 @@ AVScreenCapture主要工作是捕获音频信号、视频信号，并通过音�
 
 当使用AVScreenCapture开发应用录制屏幕时，AVScreenCapture与外部模块的交互关系如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/t0KAPKR1SRG4nSWvqaQ9KQ/zh-cn_image_0000002798152292.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DD196D8139FF30B9A65F02DF8648854E90EEC60DD477E2AB5EB04B6CB60D744)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/apHTahjRQT6K-nzncVXKqw/zh-cn_image_0000002801307720.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0BF92F05723D4ACAFD9E909CC028EE23D11AD7B6EBADFF353A2AC189DEAC8F0)
 
 * 音频录制：应用通过调用JS/Native接口层提供的AVScreenCapture接口实现音频录制时，框架层会通过录屏框架，调用音频服务（Audio Framework）通过音频捕获音频数据，通过软件编码封装后保存至文件中，实现音频录制功能。
 * 屏幕录制：应用通过调用JS/Native接口层提供的AVScreenCapture接口实现屏幕录制时，框架层会通过录屏框架，调用图形图像服务通过视频捕获屏幕数据，通过软件编码封装后保存至文件中，实现屏幕录制功能。

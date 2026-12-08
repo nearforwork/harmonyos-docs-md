@@ -1,6 +1,6 @@
 # Interface (AVImageGenerator)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频缩略图获取类，用于从视频资源中获取缩略图。在调用AVImageGenerator的方法前，需要先通过[createAVImageGenerator()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-f#mediacreateavimagegenerator12)构建一个AVImageGenerator实例。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -20,7 +20,7 @@ import { media } from '@kit.MediaKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Media.AVImageGenerator
 
@@ -30,7 +30,7 @@ import { media } from '@kit.MediaKit';
 
 ## fetchFrameByTime^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fetchFrameByTime(timeUs: number, options: AVImageQueryOptions, param: PixelMapParams, callback: AsyncCallback<image.PixelMap>): void
 
@@ -99,7 +99,7 @@ media.createAVImageGenerator(async (err: BusinessError, generator: media.AVImage
 
 ## fetchFrameByTime^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fetchFrameByTime(timeUs: number, options: AVImageQueryOptions, param: PixelMapParams): Promise<image.PixelMap>
 
@@ -171,7 +171,7 @@ media.createAVImageGenerator(async (err: BusinessError, generator: media.AVImage
 
 ## fetchScaledFrameByTime^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 fetchScaledFrameByTime(timeUs: number, queryMode: AVImageQueryOptions, outputSize?: OutputSize):Promise<image.PixelMap>
 
@@ -239,7 +239,7 @@ media.createAVImageGenerator(async (err: BusinessError, generator: media.AVImage
 
 ## release^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -289,7 +289,7 @@ media.createAVImageGenerator((err: BusinessError, generator: media.AVImageGenera
 
 ## release^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 

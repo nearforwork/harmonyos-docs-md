@@ -1,6 +1,6 @@
 # 设备状态感知错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 32500001 服务异常
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -29,7 +29,7 @@ Service exception.
 
 ## 32500002 订阅失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -50,7 +50,7 @@ Subscription failed.
 
 ## 32500003 取消订阅失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

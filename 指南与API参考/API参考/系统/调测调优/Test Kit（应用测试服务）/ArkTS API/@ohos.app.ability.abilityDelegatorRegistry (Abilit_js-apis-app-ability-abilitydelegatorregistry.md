@@ -1,6 +1,6 @@
 # @ohos.app.ability.abilityDelegatorRegistry (AbilityDelegatorRegistry)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AbilityDelegatorRegistry是自动化测试框架的注册模块，用于获取[AbilityDelegator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegator)和[AbilityDelegatorArgs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegatorargs)对象。通过该模块，开发者可以利用[AbilityDelegator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegator)对象添加[AbilityMonitor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitymonitor#abilitymonitor-1)对象，实现对指定Ability生命周期状态变化的监视；同时，借助[AbilityDelegatorArgs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegatorargs)对象便捷地读取当前运行的测试参数。
 > 说明
@@ -11,7 +11,7 @@ AbilityDelegatorRegistry是自动化测试框架的注册模块，用于获取[A
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { abilityDelegatorRegistry } from '@kit.TestKit';
@@ -19,7 +19,7 @@ import { abilityDelegatorRegistry } from '@kit.TestKit';
 
 ## AbilityLifecycleState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Ability生命周期状态，可配合[AbilityDelegator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegator)的[getAbilityState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegator#getabilitystate)方法返回对应Ability的生命周期状态。
 
@@ -37,7 +37,7 @@ Ability生命周期状态，可配合[AbilityDelegator](https://developer.huawei
 
 ## abilityDelegatorRegistry.getAbilityDelegator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAbilityDelegator(): AbilityDelegator
 
@@ -80,7 +80,7 @@ abilityDelegator.startAbility(want, (err: BusinessError) => {
 
 ## abilityDelegatorRegistry.getArguments
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getArguments(): AbilityDelegatorArgs
 
@@ -112,7 +112,7 @@ console.info(`getArguments testRunnerClassName: ${args.testRunnerClassName}`);
 
 ## AbilityDelegator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityDelegator = _AbilityDelegator
 
@@ -128,7 +128,7 @@ type AbilityDelegator = _AbilityDelegator
 
 ## AbilityDelegatorArgs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityDelegatorArgs = _AbilityDelegatorArgs
 
@@ -144,7 +144,7 @@ type AbilityDelegatorArgs = _AbilityDelegatorArgs
 
 ## AbilityMonitor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityMonitor = _AbilityMonitor
 
@@ -160,7 +160,7 @@ type AbilityMonitor = _AbilityMonitor
 
 ## ShellCmdResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ShellCmdResult = _ShellCmdResult
 
@@ -176,7 +176,7 @@ type ShellCmdResult = _ShellCmdResult
 
 ## AbilityStageMonitor^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityStageMonitor = _AbilityStageMonitor
 

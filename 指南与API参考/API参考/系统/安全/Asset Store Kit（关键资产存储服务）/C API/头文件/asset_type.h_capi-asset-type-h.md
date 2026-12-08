@@ -1,10 +1,10 @@
 # asset_type.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义关键资产存储服务中通用的枚举值、数据结构和错误码。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------------------------------------------------------------------------|:---------------|:--------------------------|
@@ -37,7 +37,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------|:-----------------------|:----------------------|
@@ -54,7 +54,7 @@
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------|:----------------------------|
@@ -62,11 +62,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Asset_TagType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_TagType
@@ -86,7 +86,7 @@ enum Asset_TagType
 
 ### Asset_Tag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_Tag
@@ -99,7 +99,7 @@ enum Asset_Tag
 **起始版本：** 11
 
 |枚举项|描述|
-|:------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |ASSET_TAG_SECRET = ASSET_TYPE_BYTES | 0x01|表示用户敏感数据，如口令、令牌等，其值为bytes类型。|
 |ASSET_TAG_ALIAS = ASSET_TYPE_BYTES | 0x02|表示一个关键资产的标识，其值为bytes类型。|
 |ASSET_TAG_ACCESSIBILITY = ASSET_TYPE_NUMBER | 0x03|表示关键资产何时可访问，其值为uint32_t类型。|
@@ -109,7 +109,7 @@ enum Asset_Tag
 |ASSET_TAG_AUTH_CHALLENGE = ASSET_TYPE_BYTES | 0x07|表示认证时防重放用的挑战值，其值为bytes类型。|
 |ASSET_TAG_AUTH_TOKEN = ASSET_TYPE_BYTES | 0x08|表示用户认证后获取到的认证令牌，其值为bytes类型。|
 |ASSET_TAG_SYNC_TYPE = ASSET_TYPE_NUMBER | 0x10|表示关键资产的同步类型，其值为uint32_t类型。|
-|ASSET_TAG_IS_PERSISTENT = ASSET_TYPE_BOOL | 0x11|表示关键资产是否需持久化存储，其值为bool类型。true表示应用卸载时保留关键资产，false表示不保留关键资产。在调用OH_Asset_Add函数时传入该属性需要校验权限ohos.permission.STORE_PERSISTENT_DATA，申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。|
+|ASSET_TAG_IS_PERSISTENT = ASSET_TYPE_BOOL | 0x11|表示关键资产是否需持久化存储，其值为bool类型。true表示应用卸载时保留关键资产，false表示不保留关键资产。在调用[OH_Asset_Add()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asset-api-h#oh_asset_add)函数时传入该属性需要校验权限ohos.permission.STORE_PERSISTENT_DATA，申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。|
 |ASSET_TAG_DATA_LABEL_CRITICAL_1 = ASSET_TYPE_BYTES | 0x20|表示一个用户可自定义传入的字段，该字段不可被更新，其值为bytes类型。|
 |ASSET_TAG_DATA_LABEL_CRITICAL_2 = ASSET_TYPE_BYTES | 0x21|表示一个用户可自定义传入的字段，该字段不可被更新，其值为bytes类型。|
 |ASSET_TAG_DATA_LABEL_CRITICAL_3 = ASSET_TYPE_BYTES | 0x22|表示一个用户可自定义传入的字段，该字段不可被更新，其值为bytes类型。|
@@ -135,7 +135,7 @@ enum Asset_Tag
 
 ### Asset_ResultCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_ResultCode
@@ -173,7 +173,7 @@ ASSET API使用的结果码。
 
 ### Asset_Accessibility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_Accessibility
@@ -193,7 +193,7 @@ enum Asset_Accessibility
 
 ### Asset_AuthType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_AuthType
@@ -212,7 +212,7 @@ enum Asset_AuthType
 
 ### Asset_SyncType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_SyncType
@@ -233,7 +233,7 @@ enum Asset_SyncType
 
 ### Asset_WrapType
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_WrapType
@@ -252,7 +252,7 @@ enum Asset_WrapType
 
 ### Asset_ConflictResolution
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_ConflictResolution
@@ -271,7 +271,7 @@ enum Asset_ConflictResolution
 
 ### Asset_ReturnType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_ReturnType
@@ -290,7 +290,7 @@ enum Asset_ReturnType
 
 ### Asset_OperationType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Asset_OperationType

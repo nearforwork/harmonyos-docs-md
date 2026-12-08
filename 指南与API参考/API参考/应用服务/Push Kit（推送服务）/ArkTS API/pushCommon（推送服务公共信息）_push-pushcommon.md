@@ -1,6 +1,6 @@
 # pushCommon（推送服务公共信息）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块定义推送服务相关公共接口与枚举，为账号绑定、消息接收、通知内容替换等核心能力提供支撑。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { pushCommon } from '@kit.PushKit';
@@ -20,7 +20,7 @@ import { pushCommon } from '@kit.PushKit';
 
 ## AppProfileType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 绑定账号类型，为枚举值。
 
@@ -37,7 +37,7 @@ import { pushCommon } from '@kit.PushKit';
 
 ## PushPayload
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 PushPayload是推送服务向应用传递数据的核心接口，开发者可以通过[receiveMessage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-pushservice#pushservicereceivemessage)()接收通知、语音播报等类型消息的数据。
 
@@ -54,7 +54,7 @@ PushPayload是推送服务向应用传递数据的核心接口，开发者可以
 
 ### data取值样例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * type为'IM'时，data取值样例（格式化后）：
 
@@ -132,7 +132,7 @@ PushPayload是推送服务向应用传递数据的核心接口，开发者可以
 
 ## RemoteNotificationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 应用进程不在前台时，开发者可以通过[onReceiveMessage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-remote-notification-extension-ability#onreceivemessage)()接收语音播报消息的数据，数据由该接口进行传递，继承自[PushPayload](#pushpayload)。
 
@@ -150,7 +150,7 @@ PushPayload是推送服务向应用传递数据的核心接口，开发者可以
 
 ## RemoteNotificationContent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 开发者接收并处理[RemoteNotificationInfo](#remotenotificationinfo)后，通过该接口返回替换后的通知标题、通知内容等属性。
 
@@ -171,7 +171,7 @@ PushPayload是推送服务向应用传递数据的核心接口，开发者可以
 
 ## RemoteWantAgent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 点击事件时可以替换的数据。返回[RemoteNotificationContent](#remotenotificationcontent)时，开发者可以通过该接口实现替换后的通知点击行为，例如启动 Ability。
 

@@ -1,22 +1,22 @@
 # 订阅状态查询
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 此接口用于查询自动续期订阅商品的最新状态。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 开发者服务器收到IAP服务端关键事件通知后，调用该接口获取订阅最新状态。
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -33,11 +33,11 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Request Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------------|:---|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------|
@@ -46,7 +46,7 @@
 
 ### Request Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------|:---|:-----|:----------------------------------|
@@ -55,7 +55,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 更多语言及详细的代码示例，请参考[IAP Kit-Sample-ServerDemo](https://gitcode.com/HarmonyOS_Samples/iapkit-sample-serverdemo)。
 
@@ -72,11 +72,11 @@ Accept: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Response Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:---------------------------------|
@@ -84,7 +84,7 @@ Accept: application/json
 
 ### Response Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----------------|:---|:-----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -94,7 +94,7 @@ Accept: application/json
 
 ### SubGroupStatusPayload
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|类型|说明|
 |:----------------------------|:---|:-----------|:------------------------------------------------------------------------------------------------------------------------|
@@ -107,7 +107,7 @@ Accept: application/json
 
 ### SubscriptionStatus
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|类型|说明|
 |:----------------------|:---|:-----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -122,7 +122,7 @@ Accept: application/json
 
 ### SubRenewalInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|类型|说明|
 |:-----------------------|:---|:------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -143,7 +143,7 @@ Accept: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 HTTP/1.2 200 OK

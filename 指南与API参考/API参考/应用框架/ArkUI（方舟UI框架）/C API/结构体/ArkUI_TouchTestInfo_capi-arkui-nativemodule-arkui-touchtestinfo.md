@@ -1,12 +1,12 @@
 # ArkUI_TouchTestInfo
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
     typedef struct ArkUI_TouchTestInfo ArkUI_TouchTestInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义触摸测试信息，用于在命中测试过程中获取触摸测试策略、参与命中测试的子组件ID及触摸测试信息项列表，适用于需要在子组件触摸事件中获取命中测试详细信息以自定义命中测试逻辑、优化触摸事件分发与响应的场景。
 

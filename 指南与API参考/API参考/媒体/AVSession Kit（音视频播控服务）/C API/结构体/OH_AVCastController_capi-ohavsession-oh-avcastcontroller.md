@@ -1,6 +1,6 @@
 # OH_AVCastController
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_AVCastController OH_AVCastController
@@ -8,7 +8,7 @@ typedef struct OH_AVCastController OH_AVCastController
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明投播控制器对象。该对象可以使用[OH_AVSession_CreateAVCastController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avsession-h#oh_avsession_createavcastcontroller)函数创建。
 

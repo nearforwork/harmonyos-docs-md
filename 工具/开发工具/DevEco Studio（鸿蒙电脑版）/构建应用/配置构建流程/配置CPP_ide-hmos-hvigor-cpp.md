@@ -23,15 +23,15 @@ externalNativeOptions是Native编译配置项。
 nativeLib是Native库（.so）相关配置。
 
 |字段名称|类型|可选/必选|含义|
-|:------------------------------------|:--------|:----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:------------------------------------|:--------|:----|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |[filter](#section17675528161517)|对象|可选|Native 库（.so）文件的筛选选项。配置后优先级高于[napiLibFilterOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile-app#section1488712919295)。|
 |[debugSymbol](#section2182144382320)|对象|可选|移除.so文件中的符号表、调试信息。|
 |headerPath|字符串/字符串数组|可选|指定要导出的头文件路径。 > 注意 > 请勿将源码等文件放置在该路径下，可能会被打包到产物中，请谨慎配置。|
-|collectAllLibs|布尔值|可选|对libs目录收集打包时，是否收集所有后缀的文件。 * true：不限制后缀，即收集所有文件（包括无后缀文件）。 * false（缺省默认值）：限制后缀为.so，即只收集后缀为.so的文件。|
-|excludeFromHar|布尔值|可选|构建HAR时，是否排除依赖HAR模块中的.so文件，排除时，依赖HAR模块的.so文件不会被打包到产物中。 * true（缺省默认值）：排除。 * false：不排除。 > 说明 > 仅针对HAR模块生效。|
-|excludeSoFromInterfaceHar|布尔值|可选|[编译HSP模块](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hsp#section74681342185216)时，打包的HAR产物是否排除.so文件，减少.tgz包体积大小。 * true：排除。HAR产物不包含.so文件，HSP产物包含.so文件。 * false（缺省默认值）：不排除。HAR产物和HSP产物都包含.so文件。 > 说明 > * 仅针对HSP模块生效。 > * 当HSP模块的工程级或模块级build-profile.json5文件中配置headerPath字段时，excludeSoFromInterfaceHar字段不生效。|
+|collectAllLibs|布尔值|可选|对libs目录收集打包时，是否收集所有后缀的文件。 * true：不限制后缀，即收集所有文件（包括无后缀文件）。 * false（默认值）：限制后缀为.so，即只收集后缀为.so的文件。|
+|excludeFromHar|布尔值|可选|构建HAR时，是否排除依赖HAR模块中的.so文件，排除时，依赖HAR模块的.so文件不会被打包到产物中。 * true（默认值）：排除。 * false：不排除。 > 说明 > 仅针对HAR模块生效。|
+|excludeSoFromInterfaceHar|布尔值|可选|[编译HSP模块](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hsp#section74681342185216)时，打包的HAR产物是否排除.so文件，减少.tgz包体积大小。 * true：排除。HAR产物不包含.so文件，HSP产物包含.so文件。 * false（默认值）：不排除。HAR产物和HSP产物都包含.so文件。 > 说明 > * 仅针对HSP模块生效。 > * 当HSP模块的工程级或模块级build-profile.json5文件中配置headerPath字段时，excludeSoFromInterfaceHar字段不生效。|
 |[librariesInfo](#section969845819510)|对象数组|可选|声明.so的透传依赖信息。仅模块级build-profile.json5文件支持配置。|
-|enableSoDirCollection|布尔值|可选|ets文件中是否能够加载libs/{ABI}/子目录下的.so文件，其中{ABI}是设备CPU架构类型（如arm64-v8a）。 * true：能够加载libs/{ABI}根目录及子目录下的.so文件。 * false（缺省默认值）：只能加载libs/{ABI}根目录下的.so文件。 > 说明 > * 仅HAP/HSP模块支持配置该字段。 > * 配置为true时，libs/{ABI}根目录及子目录下不能有重名的.so。|
+|enableSoDirCollection|布尔值|可选|ets文件中是否能够加载libs/{ABI}/子目录下的.so文件，其中{ABI}是设备CPU架构类型（如arm64-v8a）。 * true：能够加载libs/{ABI}根目录及子目录下的.so文件。 * false（默认值）：只能加载libs/{ABI}根目录下的.so文件。 > 说明 > * 仅HAP/HSP模块支持配置该字段。 > * 配置为true时，libs/{ABI}根目录及子目录下不能有重名的.so。|
 [**表2**nativeLib字段说明]
 
 ### filter
@@ -43,7 +43,7 @@ filter是Native 库（.so）文件的筛选选项。配置后优先级高于[nap
 |excludes|字符串数组|可选|根据正则表达式排除匹配到的.so文件，匹配到的.so文件将不会被打包。|
 |pickFirsts|字符串数组|可选|按照.so文件的[优先级顺序](#li143214241919)，打包最高优先级的.so文件。|
 |pickLasts|字符串数组|可选|按照.so文件的[优先级顺序](#li143214241919)，打包最低优先级的.so文件。|
-|enableOverride|布尔值|可选|是否允许当.so文件重名冲突时，使用高优先级的.so文件覆盖低优先级的.so文件： * true：允许。 * false（缺省默认值）：不允许。|
+|enableOverride|布尔值|可选|是否允许当.so文件重名冲突时，使用高优先级的.so文件覆盖低优先级的.so文件： * true：允许。 * false（默认值）：不允许。|
 |[select](#li1737916541996)|对象数组|可选|select提供Native产物的精准选择能力，根据包名、版本、产物名称等，选择打包或排除Native产物到HAP/HSP/HAR产物。 select的优先级高于excludes、pickFirsts等配置项。|
 [**表3**filter字段说明]
 
@@ -53,7 +53,7 @@ filter是Native 库（.so）文件的筛选选项。配置后优先级高于[nap
 
   这个优先级是由本模块的依赖模块或三方包的收集顺序决定的，本模块的依赖在oh-package.json5文件的dependencies配置中声明，优先级顺序如下。
   * 三方包（包括远程三方包及本地har包）的优先级高于本地依赖模块的优先级。
-  * 按照广度优先的遍历方式来收集依赖，如下图，优先级顺序为current > library0 > library1 > library5 > library2 > library3 > library4。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/CiGCT9BNSYC0vAp0d-o4sQ/zh-cn_image_0000002820721251.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8306E1980594BC288C7924795B78A87BBE9F21BD88D9467574D8CBC4FEBA785 "点击放大")
+  * 按照广度优先的遍历方式来收集依赖，如下图，优先级顺序为current > library0 > library1 > library5 > library2 > library3 > library4。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kXFaGQKPSyyQLOVyThpiEw/zh-cn_image_0000002798750992.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C432A220722B66D246FC2CC6D794D6FC2B4CB94B0A98874882883DD2175E830 "单击放大")
 
 * **select**
 
@@ -155,7 +155,7 @@ debugSymbol用于移除.so文件中的符号表、调试信息。
 
 |字段名称|类型|可选/必选|含义|
 |:------|:----|:----|:-----------------------------------------------------------------------------------------------|
-|strip|布尔值|可选|是否移除.so文件中的符号表、调试信息。 * true（缺省默认值）：移除。 * false：不移除。|
+|strip|布尔值|可选|是否移除.so文件中的符号表、调试信息。 * true（默认值）：移除。 * false：不移除。|
 |exclude|字符串数组|可选|需要排除的.so文件，支持正则表达式写法。 * 如果strip配置为true，匹配的.so文件将不会执行strip。 * 如果strip配置为false，只有匹配的.so文件会执行strip。|
 [**表5**debugSymbol字段说明]
 

@@ -6,7 +6,7 @@
 
 游戏场景感知提供API接口，帮助开发者快速实现游戏与系统的交互，开发者通过游戏场景感知，可以完成向系统发送游戏信息以及从系统获取设备状态信息两大动作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/v1v7gCJnR-u1CQ3NLv-e7g/zh-cn_image_0000002797992718.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4D523CB0EF0B78AC86ADFC51CD8B8C06FFE4EEBFA5367B2F9E65CEE91D72A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/6J0y2j8URxuzEF8L_oOfeA/zh-cn_image_0000002801148134.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=4770DE18E37FD840385DB257DEC6AE2688F52AA7C180AFF682626349F4B8C3C4)
 
 ## 场景介绍
 

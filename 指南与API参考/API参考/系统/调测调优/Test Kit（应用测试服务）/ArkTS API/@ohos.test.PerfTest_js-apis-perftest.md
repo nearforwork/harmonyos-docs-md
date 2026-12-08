@@ -1,6 +1,6 @@
 # @ohos.test.PerfTest
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 PerfTest提供白盒性能测试能力，供开发者在测试场景使用。支持对指定代码段或指定场景自动化执行测试，并采集耗时、CPU、内存、时延、帧率等性能数据。
 > 说明
@@ -12,7 +12,7 @@ PerfTest提供白盒性能测试能力，供开发者在测试场景使用。支
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { PerfMetric, PerfTest, PerfTestStrategy, PerfMeasureResult } from '@kit.TestKit';
@@ -20,7 +20,7 @@ import { PerfMetric, PerfTest, PerfTestStrategy, PerfMeasureResult } from '@kit.
 
 ## PerfMetric
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 框架支持采集的性能指标。
 
@@ -60,7 +60,7 @@ import { PerfMetric, PerfTest, PerfTestStrategy, PerfMeasureResult } from '@kit.
 
 ## PerfTestStrategy
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 性能测试执行策略。
 
@@ -85,7 +85,7 @@ import { PerfMetric, PerfTest, PerfTestStrategy, PerfMeasureResult } from '@kit.
 
 ## PerfMeasureResult
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 性能指标对应测量结果数据。
 
@@ -103,13 +103,13 @@ import { PerfMetric, PerfTest, PerfTestStrategy, PerfMeasureResult } from '@kit.
 
 ## PerfTest
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 PerfTest类为白盒性能测试框架的总入口，提供测试任务创建、测试代码段执行和数据采集、测量结果获取等能力。通过[PerfTest.create](#create)创建实例。
 
 ### create
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 static create(strategy: PerfTestStrategy): PerfTest
 
@@ -173,7 +173,7 @@ async function demo() {
 
 ### run
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 run(): Promise<void>
 
@@ -225,7 +225,7 @@ async function demo() {
 
 ### getMeasureResult
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 getMeasureResult(metric: PerfMetric): PerfMeasureResult
 
@@ -284,7 +284,7 @@ async function demo() {
 
 ### destroy
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 destroy(): void
 

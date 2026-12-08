@@ -1,10 +1,10 @@
 # crypto_common.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 定义加解密通用的数据结构和错误码。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------------------------------------------------------|:--------------|:--------|
@@ -32,7 +32,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------|:----------------|:-------|
@@ -41,7 +41,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------|:-----------|
@@ -49,11 +49,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Crypto_ErrCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Crypto_ErrCode
@@ -75,7 +75,7 @@ enum OH_Crypto_ErrCode
 
 ### Crypto_CipherMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Crypto_CipherMode
@@ -94,11 +94,11 @@ enum Crypto_CipherMode
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Crypto_FreeDataBlob()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_Crypto_FreeDataBlob(Crypto_DataBlob *dataBlob)

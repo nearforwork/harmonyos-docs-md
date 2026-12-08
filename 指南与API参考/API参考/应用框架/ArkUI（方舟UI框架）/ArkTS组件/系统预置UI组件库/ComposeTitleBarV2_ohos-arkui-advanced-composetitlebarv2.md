@@ -1,6 +1,6 @@
 # ComposeTitleBarV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ComposeTitleBarV2组件是一种标题栏，支持设置标题、头像（可选）和副标题（可选），可用于一级页面、二级及其以上界面配置返回键。
 
@@ -15,7 +15,7 @@ ComposeTitleBarV2组件是一种标题栏，支持设置标题、头像（可选
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ComposeTitleBarV2, ComposeTitleBarV2MenuItem } from '@kit.ArkUI';
@@ -23,13 +23,13 @@ import { ComposeTitleBarV2, ComposeTitleBarV2MenuItem } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ComposeTitleBarV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ComposeTitleBarV2({item?: ComposeTitleBarV2MenuItem, title: ResourceStr, subtitle?: ResourceStr, menuItems?: Array<ComposeTitleBarV2MenuItem>})
 
@@ -59,7 +59,7 @@ ComposeTitleBarV2组件是一种标题栏，支持设置标题、头像（可选
 
 ## ComposeTitleBarV2MenuItem
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 菜单项类，用于定义标题栏左侧头像或右侧菜单项。
 
@@ -67,7 +67,7 @@ ComposeTitleBarV2组件是一种标题栏，支持设置标题、头像（可选
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -92,7 +92,7 @@ ComposeTitleBarV2组件是一种标题栏，支持设置标题、头像（可选
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(params?: ComposeTitleBarV2MenuItemParams)
 
@@ -116,7 +116,7 @@ ComposeTitleBarV2MenuItem的构造函数。
 
 ## ComposeTitleBarV2MenuItemParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 菜单项参数接口，用于创建ComposeTitleBarV2MenuItem实例。
 
@@ -143,7 +143,7 @@ ComposeTitleBarV2MenuItem的构造函数。
 
 ## OnActionCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type OnActionCallback = () => void
 
@@ -161,17 +161,17 @@ type OnActionCallback = () => void
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（简单的标题栏）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，可以使用ComposeTitleBarV2接口实现简单的标题栏，该示例展示了ComposeTitleBarV2的基本用法。
 
@@ -254,11 +254,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/hb8YYnDETUSBq31IeQEXsw/zh-cn_image_0000002798154006.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D78B78503B936DFD23D0CAFC2D2E72EE201912E3650DA0C418EA093562C8F5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/s3d7ScArSEa9uQIF679BzQ/zh-cn_image_0000002801309434.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E732313742E77C8282A894627C6FF4075ED3B3CCC3131BDE82F2EC4CE019233C)
 
 ### 示例2（右侧自定义按钮播报）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，通过设置标题栏右侧自定义按钮的以下属性接口accessibilityText、accessibilityDescription、accessibilityLevel，实现自定义屏幕朗读播报文本。
 
@@ -357,11 +357,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/WB9MnvKtQ9Gb9buE76AzQA/zh-cn_image_0000002797994074.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=507A5CFB3606AEBB74BFA77B86788A2EEB025BCB07F797E8CC66C48A3E518934)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/BAV6gubKSDOjO9HuiIPEJw/zh-cn_image_0000002801149490.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=12056959C0256B760058D7E660E925331029CB0C83EA1645B61B1D08E1C4902C)
 
 ### 示例3（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，通过设置ComposeTitleBarV2MenuItem的属性接口symbolStyle，实现Symbol类型图标的配置。
 
@@ -447,5 +447,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/QAFU-ebkTD2LmeWm0DKD4w/zh-cn_image_0000002826633943.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5278957229BBA763D88768C3172EB9DC595ECD3C71BCEAA3BC0D99A1F43AF3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/WzTL1H72RrWSvzXA775DDQ/zh-cn_image_0000002829709343.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B745C64F71748A8389F473A650E633F556392FE921702A0643EED58838C8DF95)
 

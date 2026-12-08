@@ -39,13 +39,13 @@
 |struct [FIDO2_PublicKeyAttestationCredential](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_attestation_credential)|定义获取注册结果结构体。|
 |struct [FIDO2_AuthenticatorSelectionCriteria](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___authenticator_selection_criteria)|由WebAuthn依赖方（即接入协议的应用或网页）指定，与认证器有关。|
 |struct [FIDO2_PublicKeyCredentialDescriptor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_descriptor)|用于注册或认证凭据的参数。|
-|struct [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_parameters)|认证凭据的附加参数。|
+|struct [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_parameters)|PublicKey凭证参数。|
 |struct [FIDO2_PublicKeyCredentialUserEntity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_user_entity)|创建新凭据时用户的属性。|
 |struct [FIDO2_PublicKeyCredentialRpEntity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_rp_entity)|创建新凭据时依赖方的属性。|
 |struct [FIDO2_PublicKeyCredentialDescriptorArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_descriptor_array)|PublicKey凭证描述符数组。|
 |struct [FIDO2_PublicKeyCredentialHintArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_hint_array)|认证方式指示数组。|
 |struct [FIDO2_PublicKeyCredentialRequestOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_request_options)|定义通行密钥认证请求参数。|
-|struct [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___credential_creation_option_array)|认证凭据的附加参数数组。|
+|struct [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___credential_creation_option_array)|PublicKey凭证参数列表。|
 |struct [FIDO2_AttestationFormatsArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___attestation_formats_array)|依赖方的数组可以使用此成员指定一个关于认证方使用的证明语句格式的首选项。|
 |struct [FIDO2_PublicKeyCredentialCreationOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_creation_options)|创建新的认证凭据的选项。|
 |struct [FIDO2_CredentialCreationOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___credential_creation_options)|凭据请求的选项。|
@@ -83,13 +83,13 @@
 |typedef struct [FIDO2_PublicKeyAttestationCredential](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_attestation_credential) [FIDO2_PublicKeyAttestationCredential](#fido2_publickeyattestationcredential)|定义获取注册结果结构体。|
 |typedef struct [FIDO2_AuthenticatorSelectionCriteria](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___authenticator_selection_criteria) [FIDO2_AuthenticatorSelectionCriteria](#fido2_authenticatorselectioncriteria)|由WebAuthn依赖方指定，与认证器有关。|
 |typedef struct [FIDO2_PublicKeyCredentialDescriptor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_descriptor) [FIDO2_PublicKeyCredentialDescriptor](#fido2_publickeycredentialdescriptor)|用于注册或认证凭据的参数。|
-|typedef struct [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_parameters) [FIDO2_PublicKeyCredentialParameters](#fido2_publickeycredentialparameters)|认证凭据的附加参数。|
+|typedef struct [FIDO2_PublicKeyCredentialParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_parameters) [FIDO2_PublicKeyCredentialParameters](#fido2_publickeycredentialparameters)|PublicKey凭证参数。|
 |typedef struct [FIDO2_PublicKeyCredentialUserEntity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_user_entity) [FIDO2_PublicKeyCredentialUserEntity](#fido2_publickeycredentialuserentity)|创建新凭据时用户的属性。|
 |typedef struct [FIDO2_PublicKeyCredentialRpEntity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_rp_entity) [FIDO2_PublicKeyCredentialRpEntity](#fido2_publickeycredentialrpentity)|创建新凭据时依赖方的属性。|
 |typedef struct [FIDO2_PublicKeyCredentialDescriptorArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_descriptor_array) [FIDO2_PublicKeyCredentialDescriptorArray](#fido2_publickeycredentialdescriptorarray)|PublicKey凭证描述符数组。|
 |typedef struct [FIDO2_PublicKeyCredentialHintArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_hint_array) [FIDO2_PublicKeyCredentialHintArray](#fido2_publickeycredentialhintarray)|认证方式指示数组。|
 |typedef struct [FIDO2_PublicKeyCredentialRequestOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_request_options) [FIDO2_PublicKeyCredentialRequestOptions](#fido2_publickeycredentialrequestoptions)|定义通行密钥认证请求参数。|
-|typedef struct [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___credential_creation_option_array) [FIDO2_CredentialCreationOptionArray](#fido2_credentialcreationoptionarray)|认证凭据的附加参数数组。|
+|typedef struct [FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___credential_creation_option_array) [FIDO2_CredentialCreationOptionArray](#fido2_credentialcreationoptionarray)|PublicKey凭证参数列表。|
 |typedef struct [FIDO2_AttestationFormatsArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___attestation_formats_array) [FIDO2_AttestationFormatsArray](#fido2_attestationformatsarray)|依赖方的数组可以使用此成员指定一个关于认证方使用的证明语句格式的首选项。|
 |typedef struct [FIDO2_PublicKeyCredentialCreationOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_creation_options) [FIDO2_PublicKeyCredentialCreationOptions](#fido2_publickeycredentialcreationoptions)|创建新的认证凭据的选项。|
 |typedef struct [FIDO2_CredentialCreationOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___credential_creation_options) [FIDO2_CredentialCreationOptions](#fido2_credentialcreationoptions)|凭据请求的选项。|
@@ -361,7 +361,7 @@ typedef struct FIDO2_CredentialCreationOptionArray FIDO2_CredentialCreationOptio
 
 **描述**
 
-认证凭据的附加参数数组。
+PublicKey凭证参数列表。
 
 **起始版本：** 6.0.0(20)
 
@@ -529,7 +529,7 @@ typedef struct FIDO2_PublicKeyCredentialParameters FIDO2_PublicKeyCredentialPara
 
 **描述**
 
-认证凭据的附加参数。
+PublicKey凭证参数。
 
 **起始版本：** 6.0.0(20)
 
@@ -820,7 +820,7 @@ enum FIDO2_ErrorCode
 |:----------------------------------------|:------------------------------|
 |FIDO2_SUCCESS|成功。|
 |FIDO2_PERMISSION_DENIED|权限被拒绝。|
-|FIDO2_DEVICE_NOT_SUPPORT|设备类型错误。 **起始版本**：6.0.1(21)|
+|FIDO2_DEVICE_NOT_SUPPORT|设备不支持。 **起始版本**：6.0.1(21)|
 |FIDO2_NOT_SUPPORT|系统不支持。|
 |FIDO2_INVALID_STATE|无效的状态。|
 |FIDO2_INTEGRITY_CHECK_FAILED|系统完整性校验失败。|
@@ -992,7 +992,7 @@ void HMS_FIDO2_AuthenticatorMetadataArray_Destroy (FIDO2_AuthenticatorMetadataAr
 
 |名称|描述|
 |:-------------|:------------|
-|authenticators|要释放的鉴权字元数据数组。|
+|authenticators|待释放的认证器元数据数组。|
 
 ### HMS_FIDO2_CapabilityArray_Destroy()
 

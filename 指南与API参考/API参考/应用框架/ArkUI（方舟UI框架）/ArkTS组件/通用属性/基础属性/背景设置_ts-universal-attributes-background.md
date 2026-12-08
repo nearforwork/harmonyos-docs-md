@@ -1,6 +1,6 @@
 # 背景设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的背景样式。
 > 说明
@@ -9,7 +9,7 @@
 
 ## background^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 background(content: CustomBuilder | ResourceColor, options?: BackgroundOptions): T
 
@@ -51,7 +51,7 @@ background(content: CustomBuilder | ResourceColor, options?: BackgroundOptions):
 
 ## BackgroundOptions^20+^对象说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 background配置选项。
 
@@ -70,7 +70,7 @@ background配置选项。
 
 ## backgroundColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundColor(value: ResourceColor): T
 
@@ -99,7 +99,7 @@ backgroundColor(value: ResourceColor): T
 
 ## backgroundColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundColor(color: Optional<ResourceColor>): T
 
@@ -131,7 +131,7 @@ backgroundColor(color: Optional<ResourceColor>): T
 
 ## backgroundColor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 backgroundColor(color: Optional<ResourceColor | ColorMetrics>): T
 
@@ -162,7 +162,7 @@ backgroundColor(color: Optional<ResourceColor | ColorMetrics>): T
 
 ## backgroundImage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundImage(src: ResourceStr | PixelMap, repeat?: ImageRepeat): T
 
@@ -189,7 +189,7 @@ backgroundImage(src: ResourceStr | PixelMap, repeat?: ImageRepeat): T
 
 ## backgroundImage^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundImage(src: ResourceStr | PixelMap, options?: BackgroundImageOptions): T
 
@@ -221,7 +221,7 @@ backgroundImage(src: ResourceStr | PixelMap, options?: BackgroundImageOptions): 
 
 ## backgroundImageSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundImageSize(value: SizeOptions | ImageSize): T
 
@@ -247,7 +247,7 @@ backgroundImageSize(value: SizeOptions | ImageSize): T
 
 ## backgroundImagePosition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundImagePosition(value: Position | Alignment): T
 
@@ -273,7 +273,7 @@ backgroundImagePosition(value: Position | Alignment): T
 
 ## BlurStyle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 模糊样式类型。
 
@@ -297,7 +297,7 @@ backgroundImagePosition(value: Position | Alignment): T
 
 ## SystemAdaptiveOptions^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 系统自适应调节参数，系统会默认开启根据芯片算力进行自适应效果调节的能力。
 
@@ -315,7 +315,7 @@ backgroundImagePosition(value: Position | Alignment): T
 
 ## backgroundBlurStyle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundBlurStyle(value: BlurStyle, options?: BackgroundBlurStyleOptions): T
 
@@ -345,7 +345,7 @@ backgroundBlurStyle(value: BlurStyle, options?: BackgroundBlurStyleOptions): T
 
 ## backgroundBlurStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundBlurStyle(style: Optional<BlurStyle>, options?: BackgroundBlurStyleOptions): T
 
@@ -378,7 +378,7 @@ backgroundBlurStyle(style: Optional<BlurStyle>, options?: BackgroundBlurStyleOpt
 
 ## backgroundBlurStyle^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 backgroundBlurStyle(style: Optional<BlurStyle>, options?: BackgroundBlurStyleOptions, sysOptions?: SystemAdaptiveOptions): T
 
@@ -412,7 +412,7 @@ backgroundBlurStyle(style: Optional<BlurStyle>, options?: BackgroundBlurStyleOpt
 
 ## backdropBlur
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backdropBlur(value: number, options?: BlurOptions): T
 
@@ -439,7 +439,7 @@ backdropBlur(value: number, options?: BlurOptions): T
 
 ## backdropBlur^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backdropBlur(radius: Optional<number>, options?: BlurOptions): T
 
@@ -472,7 +472,7 @@ backdropBlur(radius: Optional<number>, options?: BlurOptions): T
 
 ## backdropBlur^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 backdropBlur(radius: Optional<number>, options?: BlurOptions, sysOptions?: SystemAdaptiveOptions): T
 
@@ -506,7 +506,7 @@ backdropBlur(radius: Optional<number>, options?: BlurOptions, sysOptions?: Syste
 
 ## backgroundEffect^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundEffect(options: BackgroundEffectOptions): T
 
@@ -535,7 +535,7 @@ backgroundEffect(options: BackgroundEffectOptions): T
 
 ## backgroundEffect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundEffect(options: Optional<BackgroundEffectOptions>): T
 
@@ -561,7 +561,7 @@ backgroundEffect(options: Optional<BackgroundEffectOptions>): T
 
 ## backgroundEffect^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 backgroundEffect(options: Optional<BackgroundEffectOptions>, sysOptions?: SystemAdaptiveOptions): T
 
@@ -591,7 +591,7 @@ backgroundEffect(options: Optional<BackgroundEffectOptions>, sysOptions?: System
 
 ## BackgroundEffectOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 背景效果参数。
 
@@ -612,7 +612,7 @@ backgroundEffect(options: Optional<BackgroundEffectOptions>, sysOptions?: System
 
 ## backgroundImageResizable^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundImageResizable(value: ResizableOptions): T
 
@@ -642,7 +642,7 @@ backgroundImageResizable(value: ResizableOptions): T
 
 ## BackgroundBlurStyleOptions^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[BlurStyleOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-foreground-blur-style#blurstyleoptions)。
 
@@ -659,7 +659,7 @@ backgroundImageResizable(value: ResizableOptions): T
 
 ## BlurStyleActivePolicy^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义背景模糊激活策略。
 
@@ -677,7 +677,7 @@ backgroundImageResizable(value: ResizableOptions): T
 
 ## backgroundBrightness^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundBrightness(params: BackgroundBrightnessOptions): T
 
@@ -703,7 +703,7 @@ backgroundBrightness(params: BackgroundBrightnessOptions): T
 
 ## backgroundBrightness^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundBrightness(options: Optional<BackgroundBrightnessOptions>): T
 
@@ -729,7 +729,7 @@ backgroundBrightness(options: Optional<BackgroundBrightnessOptions>): T
 
 ## BackgroundBrightnessOptions^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 背景亮度选项。
 
@@ -754,11 +754,11 @@ backgroundBrightness(options: Optional<BackgroundBrightnessOptions>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置背景基础样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置backgroundColor、backgroundImage、backgroundImageSize和backgroundImagePosition设置背景的基础样式。
 
@@ -834,11 +834,11 @@ struct BackgroundExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/P-L98MF7RsOWSp4NAnlLHg/zh-cn_image_0000002826513325.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AE5AD0F4B944F127E20E742BC805C4C5049465B028187D41DB2233D3B003200)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/vnzxSwMxQ06on2UsIsMzLA/zh-cn_image_0000002829748609.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7BE5C43E413E24C5FDD04985B2D6D00EC88AFF8DEF3D1823642379FF2135A5)
 
 ### 示例2（设置背景模糊样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过backgroundBlurStyle设置背景模糊样式。
 
@@ -867,11 +867,11 @@ struct BackgroundBlurStyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/vDyN7s1IQHStXKrvfpiuXg/zh-cn_image_0000002798153326.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EDAE7303F5807E77773B11EAA80BA8E6CC3FEE40A30B35B9C566A7893E991AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/gnKOxEhEQq-Uwtzf8-4ddQ/zh-cn_image_0000002801308754.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ECAC996B47AC85253BDB1C83DDE98E121D3531F501001B6D4C5B52A89D27B7A)
 
 ### 示例3（设置组件背景）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过background设置组件背景。
 
@@ -904,11 +904,11 @@ struct BackgroundExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/oIrKbbHgQceQeC4cECYSFA/zh-cn_image_0000002797993396.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0FE4A35F72E83604FE57501ED0FB1C0BBAE217D7E4453245148A22B287AEAA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/UGFxr1zLRSSEtGrSh5UIow/zh-cn_image_0000002801148812.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=68EA8919FEC0631AFFB5F31F51CC69279202978E673C61DFF570F38B79ACBCA2)
 
 ### 示例4（设置组件背景提亮效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过backgroundBrightness设置组件背景提亮效果。
 
@@ -941,19 +941,19 @@ struct BackgroundBrightnessDemo {
 
 rate和lightUpDegree参数值为0.5,0.5：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/6CvzD-Z-RoSKyeec4hvxlA/zh-cn_image_0000002826633267.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=02825077FC4D7EC85F3BE2AC3EEE2F3B4178D1FF75C600F0B5940580A4CFBD6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/UI3MHNg5Qna6BelvG5vrqA/zh-cn_image_0000002829708667.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=9087CEFC528FCF53546990547F356E2641B4E04EA9C51C8A69C21C1F565F5FB1)
 
 修改rate和lightUpDegree参数值为0.5,-0.1：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/WENLmIW1T4u51Koah1PPxA/zh-cn_image_0000002826513327.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=788A37633CA2D9667302558C982CA300339481122B7BFBA3A225FEA2D9914C0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/DtyJmnwjQ-qMMMV8PLKx9g/zh-cn_image_0000002829748611.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=00EA90685DC21DA68BE43336F1177F6653B46D4C4C81E0BF9E3816CFF866EF04)
 
 去掉backgroundBrightness的设置，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/LueM8S0vR9uos1LAFQGvIw/zh-cn_image_0000002798153328.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=24DC43A1A426368819A13A735ABB5F9B7D6C4D4C36E826F92F2DACED4DB037F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/jylOykLrToKu1ce9kb7iLg/zh-cn_image_0000002801308756.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC526F041443C4A556073B7780C93812C249EF068EE066E65590C932E598D8A)
 
 ### 示例5（设置模糊属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例提供了模糊属性的实现方法。通过blur设置内容模糊，通过backdropBlur设置背景模糊。
 
@@ -993,11 +993,11 @@ struct BlurEffectsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/eTumrrG5RWeBKCe1Af1YSA/zh-cn_image_0000002797993398.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=19C0C2ACA5423DB1307575D5BAF5902E2F60A640B4551502BB40DEE8016811F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/LSeczW7GTXGmzqLwTDlJIA/zh-cn_image_0000002801148814.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=06627C683F9E26786B3BB3BF6C917F04C35CC8E11DB092FA3CEDDCD15EB34C81)
 
 ### 示例6（设置文字异形模糊效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[blendMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#blendmode11)和backgroundEffect实现文字异形模糊效果。
 
@@ -1095,11 +1095,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/RsqfQoiuScWgb0bBzhVa3A/zh-cn_image_0000002826633269.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FA1E923AC57DC711ECDD3E5966C2B5D03182279EAAD82361CCE8EA8DED3233E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/aEq8CTdOSzGBJ690x_EM9Q/zh-cn_image_0000002829708669.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=40F59EFBB837E0B2F6D3511EB4CD82C1466D556560E7AF78CC8EFEDFFF82F34D)
 
 ### 示例7（模糊效果对比）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例对比了[backgroundEffect^11+^](#backgroundeffect11)、[backdropBlur](#backdropblur)和[backgroundBlurStyle^9+^](#backgroundblurstyle9)三种不同的模糊效果。
 
@@ -1154,11 +1154,11 @@ struct BackgroundBlur {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/8Ial4FJ-QPSQTDnAflIsBQ/zh-cn_image_0000002826513329.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=6194054B1E87D28D3C1C8F34EE803A0AE62D4BBE1D0E675B0DB7D437CCBCC216)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/RKwUW27vQGiDqFcnFE6O1g/zh-cn_image_0000002829748613.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=75ED78E8DBC4E33F516C59BB362061ACA206DCC3D511BEB18E5DDC3FAAFE0C30)
 
 ### 示例8（设置P3色域背景效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[backgroundColor](#backgroundcolor20)设置P3色域背景效果。
 
@@ -1183,11 +1183,11 @@ struct P3BackgroundDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/pnE7lROiT0S7EEzXOSCVUw/zh-cn_image_0000002798153330.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8DA95FBCFF65D298193186419963799B4E9795DFCCB363B841BE02C669DA6A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/cd1O51tiSGqXKiu0pLKuBw/zh-cn_image_0000002801308760.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=16A479E33D5AEC6DD0DB369AB588C5108567855DE3255F6510E041525E89E25E)
 
 ### 示例9（设置组件背景扩展）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[background](#background10)实现组件背景扩展到父组件的安全区。
 
@@ -1238,5 +1238,5 @@ struct BackgroundExtension {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/9wnXHRCdR4mZTBtN4i4RTw/zh-cn_image_0000002797993400.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=E87396A6C772A749B8C810A57D1B8666E03D151728A53B10E17C9AE73A1C7E4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/z3j-3gndQaihNDLVThWvYA/zh-cn_image_0000002801148816.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=19C4A0AB3C8365E6A4B33C098F66682FA69737DA0673F7D22BE617FAB9D69A7E)
 

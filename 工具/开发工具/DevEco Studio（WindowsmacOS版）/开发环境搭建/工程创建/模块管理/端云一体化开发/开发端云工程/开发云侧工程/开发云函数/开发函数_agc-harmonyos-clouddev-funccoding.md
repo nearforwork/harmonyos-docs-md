@@ -70,9 +70,9 @@
    >
    > 右击"package.json"文件，选择"Run 'npm install'"菜单，也可以实现依赖包安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/g0okAGu4RwCxL7Vz9EUtdQ/zh-cn_image_0000002425891501.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEADEE8E2A4D5A43DF6FCD130CB6C9C3600E0D5297C660EB25995C05F7EBF0B0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/duWopR7rRjGXNkBa3sEmwA/zh-cn_image_0000002425891501.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=4108616AB43A28D9447E2553931B2330C9E471D591F879A32F10441F6AEBA7B2)
 
    所有安装的依赖包都会存储在当前函数的"node_modules"目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/nFa-ox9bQAqTTGK6LEmV1Q/zh-cn_image_0000002392213118.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=247D633EC2C93E8D18DC453113DE5BD6559A83ED89E5405AADFAFAEF4713ED8B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/D3CyvopxRASkdmXHBYWMcg/zh-cn_image_0000002392213118.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF28FC98AC5213CA16699FDC03D6039E4206F30CCA1EB7F0C509B32C7423C7B6)
 

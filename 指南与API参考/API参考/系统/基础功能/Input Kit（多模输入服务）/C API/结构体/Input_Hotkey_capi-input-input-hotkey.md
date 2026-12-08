@@ -1,6 +1,6 @@
 # Input_Hotkey
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct Input_Hotkey Input_Hotkey
@@ -8,7 +8,7 @@ typedef struct Input_Hotkey Input_Hotkey
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义快捷键结构体，用于描述快捷键的按键组合、触发条件和回调处理等设计逻辑，支持应用注册和管理自定义快捷键。
 

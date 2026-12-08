@@ -33,7 +33,7 @@ ArkTS是HarmonyOS APP的开发语言，它在保持TypeScript（简称TS）基�
 
 并发能力框架如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/I5K7dQWYQ8C-qSfzXP0FJQ/zh-cn_image_0000002194011076.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=E683A657735A85A5C04B7AEA0186F667A20BDAC434F36045403ACC8A80CCB1E8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/NTK6x841TruRVG6cRemE3w/zh-cn_image_0000002800525994.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFBA47E0DA1D241B19350F384099F08C67338AFC0703A4BBC9E0A74B78890A76 "单击放大")
 
 * **主线程：**执行UI业务、不耗时操作、单次I/O任务，与其他ArkTS线程共享系统I/O线程池，不阻塞ArkTS线程。
 * **TaskPool** **高并发任务池：**执行耗时任务，封装任务入口，统计模块负载，开发者无需管理线程生命周期。
@@ -47,21 +47,21 @@ ArkTS是HarmonyOS APP的开发语言，它在保持TypeScript（简称TS）基�
 
 ### 共享内存并发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/UeR353u0QOO7tIGi73B7cw/zh-cn_image_0000002194011072.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=03BC9499417E5FB8DDEBFC525A1C839683ED50E132070062BB54132A77AA1C9F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/juEx90wmRxCXMAaEx_ilWA/zh-cn_image_0000002829085857.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D3B0E0FB995FB2D0A6C5CB2F877B7EA80B207C44459A3FAE82021804B27791 "单击放大")
 
 共享内存模型采用线程和锁的并发机制，不同线程共享内存并通过锁保护临界区。对于包含I/O操作或锁的业务，为防止阻塞，需开启多个线程执行不同业务。线程情况如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/W67cjsO6T_G5VUmUT8PH3A/zh-cn_image_0000002194011068.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=E83FCDCB1C196173E9C13DCD31D0C409F6392D4CC71EA36414ABACCFFBD03D08 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/nKeUux8oRw2r7i_r0jrktQ/zh-cn_image_0000002829205803.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D4746DC871E9C101423121ADD66F74A6FA913E47A7AB3A2619B6BEC2F55D1A2 "单击放大")
 
 因此，应用经常存在几百个线程，增加调度开销和内存占用。
 
 ### ArkTS并发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/eHdzNRFfSsKMBBaIia3cxQ/zh-cn_image_0000002194011084.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=8566095F1723281BC3505760719B098522CD5EB9C39F4A81E21103789B470D38 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/fv1-zg0LS1axDohfsPrXZw/zh-cn_image_0000002829205799.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=4654D5FE733908B5B667F874413A7E6C9B5FF6285AAB5484ED5415515744F1DD "单击放大")
 
 ArkTS采用内存隔离的线程模型，不同线程间通过消息通信，线程内无锁化运行。业务内部的I/O操作由系统分发到后台的I/O任务池，不阻塞ArkTS上层逻辑，线程情况如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/z1yEJaPmQsqag0ITG9s-Ig/zh-cn_image_0000002229336865.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=4459E095A203D920D4AB78D745517AE23CCD6595E662F023B656BC90BF19D864 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/YP__zInTTrC9oisd2uxGuQ/zh-cn_image_0000002800685940.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A0D8966D827A81BB9043214AC97DE4E3BB56330D0D4C5A591E5967023C67FEC "单击放大")
 
 异步I/O不阻塞ArkTS线程，TaskPool及I/O线程池由系统管理，提升能效。
 
@@ -849,7 +849,7 @@ ArkTS采用内存隔离的并发模型，不支持跨线程共享对象，必须
 
   步骤二：初始化完成后通知主线程，主线程导入并使用该单例对象。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/u4SkwXr4RNiAH9ZOgfPRAw/zh-cn_image_0000002194011080.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9AFCF4D53C2DC1535D0A577286AC5DC3758189E9186A2B7A31F5748A5E29B9 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/UFXLR_z2RJi6melriRQK9A/zh-cn_image_0000002800685938.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=021E05A8AD09601EBE6958321393A226488E19445201A0681D066DEDB956CD4A "单击放大")
 * **业务实现中的关键点**
   1. JS模块对象 模块定义的导出对象即为使用者导入时获得的对象。
 

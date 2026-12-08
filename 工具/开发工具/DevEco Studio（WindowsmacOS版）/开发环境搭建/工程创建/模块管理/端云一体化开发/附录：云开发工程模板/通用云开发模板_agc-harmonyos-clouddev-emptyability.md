@@ -13,9 +13,9 @@
 
 |功能模块|效果图|功能说明|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------|
-|云函数|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/J2oTo2YRSGS1kRP6WunPgw/zh-cn_image_0000002279416936.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F96D8CC8493C94C6BF2A3076E34E82D7EE393B993837DF15205EB33D25F8DE0 "点击放大")|点击"Generate Global Unique ID"时，调用云函数SDK执行部署在HarmonyOS 开发者中心的云对象"id-generator"，生成UUID。|
-|云数据库|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/AioYeh65QuiFrWbkr83-FA/zh-cn_image_0000002533828117.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EBCB57BCFCDB14F7CAC42786DF78670CBE6250434734AEC1A20F331C2883FE0 "点击放大")|点击"New"创建数据，可在HarmonyOS 开发者中心查看到创建的数据。|
-|云存储|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/pSEt5dsLS3y6nDkSTdqVGQ/zh-cn_image_0000002279426024.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=107A3C51563BEE1058F53CFC53EFAB726E7ABFB30E3C0EEF98993CCEEBBE3C40 "点击放大")|点击"Upload Image"上传本地图片，成功后可获取图片链接。|
+|云函数|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/r0F4BkE-Ry6OntzH42axzQ/zh-cn_image_0000002279416936.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A4CC3F2F428919201044D63CB79CEAD3DF2E93628A0816DA9205E3E5C9EC0E "单击放大")|点击"Generate Global Unique ID"时，调用云函数SDK执行部署在HarmonyOS 开发者中心的云对象"id-generator"，生成UUID。|
+|云数据库|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/t4LM0WpLTmegjr-XsVvKWQ/zh-cn_image_0000002533828117.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=86F7AE5DB646AAF8470C784402003F14E868DA437DD1B50BD1754BEBDD6AC7D9 "单击放大")|点击"New"创建数据，可在HarmonyOS 开发者中心查看到创建的数据。|
+|云存储|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/jX1icdCYQcylcOrSXALZBw/zh-cn_image_0000002279426024.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB18E981D9EA97261D59B1DF44C143BE9193BE06E7D452A1EB6C3272CE531B8 "单击放大")|点击"Upload Image"上传本地图片，成功后可获取图片链接。|
 
 ## 体验模板
 
@@ -28,7 +28,7 @@
    1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)，进入"应用管理"页面。
    2. 在左上角的应用列表中点击"切换至项目"，选择您的项目。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/2eUopCU9QO6nNwSMKhEMeg/zh-cn_image_0000002765419093.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DC40D8D2903F99D1CB05B7AD6B6E8285DAE4C226004180B09D1F7554B4BB902)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/g37mEttxTPOhXE3gFys37w/zh-cn_image_0000002765419093.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=863D0B154EB42EBE5EA33155012E529FA9A98738B068DD5FBA5034924D3957B4)
    3. 选择"开放能力配置 > 云存储"，进入云存储页面。
    4. 选择"安全"页签，在"配置策略"页面修改默认安全策略为始终可读写后，点击"发布"。
 
@@ -40,7 +40,7 @@
       ]
       ```
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qc4svAq1S36lEWf6ZFM5MA/zh-cn_image_0000002492564672.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=3820B6DCF5DCE07A71F787E4ED81808699C3B0C0C50B6777B717BEC1ABE1E7B9)
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/45Wk10LPQ4mCt8iFKtJPMA/zh-cn_image_0000002492564672.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D7CCE0A1528BFBAD8F92A4D31C24F1C58D3462D1ECA84843572D2EE54F1C16)
 
 4. 将模板工程推包到手机上，在手机上开通应用访问数据权限，即可开始体验模板。 注意
    >

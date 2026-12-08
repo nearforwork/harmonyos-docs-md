@@ -1,6 +1,6 @@
 # HiAISingleOpDescriptor_ConvolutionParam
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct HiAISingleOpDescriptor_ConvolutionParam {...} HiAISingleOpDescriptor_ConvolutionParam
@@ -8,7 +8,7 @@ typedef struct HiAISingleOpDescriptor_ConvolutionParam {...} HiAISingleOpDescrip
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 [HMS_HiAISingleOpDescriptor_CreateConvolution](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit#hms_hiaisingleopdescriptor_createconvolution)输入参数。
 
@@ -20,11 +20,11 @@ typedef struct HiAISingleOpDescriptor_ConvolutionParam {...} HiAISingleOpDescrip
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -37,11 +37,11 @@ typedef struct HiAISingleOpDescriptor_ConvolutionParam {...} HiAISingleOpDescrip
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### convMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpConvMode HiAISingleOpDescriptor_ConvolutionParam::convMode
@@ -53,7 +53,7 @@ HiAI_SingleOpConvMode HiAISingleOpDescriptor_ConvolutionParam::convMode
 
 ### dilations
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 int64_t HiAISingleOpDescriptor_ConvolutionParam::dilations[2]
@@ -65,7 +65,7 @@ int64_t HiAISingleOpDescriptor_ConvolutionParam::dilations[2]
 
 ### groups
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 int64_t HiAISingleOpDescriptor_ConvolutionParam::groups
@@ -77,7 +77,7 @@ int64_t HiAISingleOpDescriptor_ConvolutionParam::groups
 
 ### padMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpPadMode HiAISingleOpDescriptor_ConvolutionParam::padMode
@@ -89,7 +89,7 @@ HiAI_SingleOpPadMode HiAISingleOpDescriptor_ConvolutionParam::padMode
 
 ### pads
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 int64_t HiAISingleOpDescriptor_ConvolutionParam::pads[4]
@@ -101,7 +101,7 @@ int64_t HiAISingleOpDescriptor_ConvolutionParam::pads[4]
 
 ### strides
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 int64_t HiAISingleOpDescriptor_ConvolutionParam::strides[2]

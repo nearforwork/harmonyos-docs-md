@@ -1,6 +1,6 @@
 # @ohos.hilog (HiLog日志打印)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hilog模块是HarmonyOS提供的日志打印子系统，允许应用或服务按照指定的日志类型、日志级别和格式字符串输出日志。开发者可利用hilog在应用运行过程中记录关键流程信息，异常情况和错误事件，从而了解应用的运行状态并更好地调试程序。hilog适用于应用和服务在开发调试阶段记录运行日志的场景，也适用于正式发布版本中通过级别控制减少日志输出和保护隐私数据的场景。
 
@@ -19,7 +19,7 @@ hilog模块提供以下核心功能：
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -27,7 +27,7 @@ import { hilog } from '@kit.PerformanceAnalysisKit';
 
 ## hilog.isLoggable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLoggable(domain: number, tag: string, level: LogLevel) : boolean
 
@@ -59,7 +59,7 @@ hilog.isLoggable(0x0001, "testTag", hilog.LogLevel.INFO);
 
 ## LogLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 日志级别。
 
@@ -77,7 +77,7 @@ hilog.isLoggable(0x0001, "testTag", hilog.LogLevel.INFO);
 
 ## hilog.debug
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 debug(domain: number, tag: string, format: string, ...args: any[]) : void
 
@@ -114,7 +114,7 @@ hilog.debug(0x0001, "testTag", "%{public}s World %{private}d", "hello", 3);
 
 ## hilog.info
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 info(domain: number, tag: string, format: string, ...args: any[]) : void
 
@@ -149,7 +149,7 @@ hilog.info(0x0001, "testTag", "%{public}s World %{private}d", "hello", 3);
 
 ## hilog.warn
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 warn(domain: number, tag: string, format: string, ...args: any[]) : void
 
@@ -184,7 +184,7 @@ hilog.warn(0x0001, "testTag", "%{public}s World %{private}d", "hello", 3);
 
 ## hilog.error
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 error(domain: number, tag: string, format: string, ...args: any[]) : void
 
@@ -219,7 +219,7 @@ hilog.error(0x0001, "testTag", "%{public}s World %{private}d", "hello", 3);
 
 ## hilog.fatal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fatal(domain: number, tag: string, format: string, ...args: any[]) : void
 
@@ -254,7 +254,7 @@ hilog.fatal(0x0001, "testTag", "%{public}s World %{private}d", "hello", 3);
 
 ## hilog.setMinLogLevel^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMinLogLevel(level: LogLevel): void
 
@@ -305,7 +305,7 @@ hilog.info(0x0001, "testTag", 'this is an info level log, id: %{public}d', 5);
 
 ## hilog.setLogLevel^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 setLogLevel(level: LogLevel, prefer: PreferStrategy): void
 
@@ -329,7 +329,7 @@ setLogLevel(level: LogLevel, prefer: PreferStrategy): void
 
 ## PreferStrategy^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 偏好策略。
 
@@ -374,7 +374,7 @@ hilog.info(0x0001, "testTag", 'this is an info level log, id: %{public}d', 5);
 
 ## 参数格式符
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 上述接口中，日志打印的格式化参数需按照如下格式打印：
 
@@ -424,7 +424,7 @@ hilog.info(0x0001, "jsHilogTest", "print boolean: %{public}s", isBol);
 
 ## OutputType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 hilog输出类型的枚举值，DEFAULT和CONSOLE_ONLY适用于仅输出到控制台的场景，PRIVATE_SANDBOX_ONLY适用于隐私日志存储，SHARE_SANDBOX_ONLY适用于需要云端采集日志的场景，PRIVATE_SANDBOX_WITH_CONSOLE和SHARE_SANDBOX_WITH_CONSOLE适用于同时需要控制台输出和沙箱存储的场景。
 
@@ -445,7 +445,7 @@ hilog输出类型的枚举值，DEFAULT和CONSOLE_ONLY适用于仅输出到控�
 
 ## hilog.setOutputType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setOutputType(type: OutputType): OutputType
 
@@ -487,7 +487,7 @@ hilog.flush();
 
 ## hilog.setOutputTypeByDomainID
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setOutputTypeByDomainID(type: OutputType, domainIDs: Array<number>, isExclude: boolean): OutputType
 
@@ -536,7 +536,7 @@ hilog.flush();
 
 ## hilog.getOutputType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getOutputType(): OutputType
 
@@ -572,7 +572,7 @@ hilog.info(0x0001, "testTag", 'last output type:%{public}d', last);
 
 ## hilog.getOutputDir
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getOutputDir(): string
 
@@ -608,7 +608,7 @@ hilog.info(0x0001, "testTag", 'sandbox output dir:%{public}s', dir);
 
 ## hilog.clean
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 clean(): void
 
@@ -628,7 +628,7 @@ hilog.clean();
 
 ## hilog.flush
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 flush(): void
 
@@ -648,7 +648,7 @@ hilog.flush();
 
 ## hilog.getLogFile
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getLogFile(latestSeconds: number): Array<string>
 

@@ -1,6 +1,6 @@
 # Classes (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -21,7 +21,7 @@
 
 ## BaseSelectOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图库选择选项基类，用于配置图片选择器的各项参数，适用于社交分享、媒体管理、头像选择等需要选择图片或视频的场景。
 
@@ -53,7 +53,7 @@
 
 ## PhotoSelectOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图库选择选项子类，继承自[BaseSelectOptions](#baseselectoptions)。
 
@@ -76,7 +76,7 @@
 
 ## PhotoSelectResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 返回图库选择后的结果集。
 
@@ -91,7 +91,7 @@
 
 ## AutoPlayScene^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 动态照片在不同场景中的播放模式，用于配置动态照片的自动播放行为，适用于相册浏览、动态照片展示等场景。
 
@@ -108,7 +108,7 @@
 
 ## MimeTypeFilter^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 文件类型的过滤配置，用于限定用户可选择的媒体文件类型，适用于上传限制、类型筛选等场景。
 
@@ -122,7 +122,7 @@
 
 ## FileSizeFilter^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 可选择媒体文件大小的过滤配置，用于限定用户可选择的文件大小范围，适用于上传限制、存储限制等场景。
 
@@ -138,7 +138,7 @@
 
 ## VideoDurationFilter^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 可选择媒体文件视频时长的过滤配置，用于限定用户可选择的视频时长范围，适用于视频编辑、内容审核等场景。
 
@@ -154,7 +154,7 @@
 
 ## RecentPhotoOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 最近图片配置选项。
 
@@ -170,7 +170,7 @@
 
 ## RecentPhotoInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 最近图片相关信息。
 
@@ -185,7 +185,7 @@
 
 ## PhotoViewMimeTypeFileSizeFilter^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 指定媒体文件类型和文件大小进行过滤。适用于需要精确控制可选择媒体文件类型和大小范围的场景。与单独使用mimeTypeFilter或fileSizeFilter相比，该类支持对特定类型设置独立的大小限制。
 
@@ -200,7 +200,7 @@
 
 ## ContextRecoveryInfo^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 图片选择器退出界面的上下文信息，可以用于下次使用图片选择器时恢复上次退出时的现场。
 
@@ -220,7 +220,7 @@
 
 ## OperationItem^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 选择媒体文件的过滤配置。
 
@@ -240,7 +240,7 @@
 
 ## RequestReadPermissionResult^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 包含已授权的uri列表和无效的uri列表。
 

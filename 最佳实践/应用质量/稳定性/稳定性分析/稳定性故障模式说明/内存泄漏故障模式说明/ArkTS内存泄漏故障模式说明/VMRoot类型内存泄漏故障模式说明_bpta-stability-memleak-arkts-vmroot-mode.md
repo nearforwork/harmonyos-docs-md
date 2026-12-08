@@ -35,7 +35,7 @@
 
 SourceTextModule在内存快照中的属性如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/bFvCh6jjSKieEIOe_38orw/zh-cn_image_0000002699865074.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEDD2AEDB8B7E675FB4548A6718F4742D56A2A6718EEE585C472A9A0DCD71221)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/mDFasKNcSASD6nib-MQ7Tw/zh-cn_image_0000002829085319.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FA4D6B4E62AC29E2939A9631B2013229C4B973238054790211F1B9786C56972)
 
 export导致泄漏的常见场景如下：
 
@@ -75,7 +75,7 @@ GlobalEnv或GlobalObject导致泄漏的常见场景：
 
 代码中ModuleHoldMain()函数申请300MB对象存放进数组baseArray，其中baseArray为export对象。前端按钮在单击后调用问题ModuleHoldMain()函数申请内存，然后申请300MB超大内存确保触发OOM崩溃。代码如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/yaezAz4qR-SG5XWpzc0iUQ/zh-cn_image_0000002729584405.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB54D898C5BD0244824AED150E5C405F64D98F69DB549B09E7AAD2F8AD646523 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/JhQdlcMORUOB2bkpCUd6Iw/zh-cn_image_0000002800685400.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3198EEFE0D3A1A7EDF9771472C0E161B50B78ACEAEFA3761C3FD8B9839E7FF4 "单击放大")
 
 **问题分析思路**
 
@@ -83,7 +83,7 @@ GlobalEnv或GlobalObject导致泄漏的常见场景：
 
 2. 参考[运维态内存快照获取方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkts-memory-leaks-overview#section16548548153614)，获取OOM生成的rawheap快照文件，将快照导入到DevEco Studio查看。从快照文件发现NodeId为154217的JSArray对象存放在NodeId为49439的JSArray中，而该JSArray对象的根节点是SourceTextModule，SourceTextModule无法释放。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/xMwBR8_bRMe6rFQg-TVidw/zh-cn_image_0000002699705186.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E01446E0873E05B49629D0F156489E724ED6F57E89012FFDFECAFEBF06467CC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/NXS5iE1CTzWDdGRqSrgEGw/zh-cn_image_0000002800525446.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D158435E7A9913439674C0FF195C79BB5A8C68E9403D3DF18FCDCACF620C38C "单击放大")
 
 3. 分析引用链，发现模块级对象NodeId为49439的JSArray没有重复创建，但是JSArray中存放的其他JSArray对象在重复创建，需要主动断开两者间的引用关系。
 
@@ -113,7 +113,7 @@ SourceTextModule持有export的baseArray数组无法自动释放，而该数组�
 
 代码中GlobalHoldMain()函数申请300MB对象存放进数组globalArray，其中globalArray挂载在globalThis上。前端按钮在单击后调用问题GlobalHoldMain()函数申请内存，然后申请300MB超大内存确保触发OOM崩溃。代码如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/LiWv9zLeTluIJsSsxW0HUA/zh-cn_image_0000002729464447.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9BD6D4C5F9736A69D4DE88DEDBE51EF3430F06644AB46DC2BCD6966B5A0ECBA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WNogWFW7QomSm3QE01-UJw/zh-cn_image_0000002800685402.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4CA3A6FADAB6E691622C9C80C4D42D4FAF6E9A7ADFD8F5930AEDF72CC14E88 "单击放大")
 
 **问题分析思路**
 
@@ -121,7 +121,7 @@ SourceTextModule持有export的baseArray数组无法自动释放，而该数组�
 
 2. 参考[运维态内存快照获取方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkts-memory-leaks-overview#section16548548153614)，获取OOM生成的rawheap快照文件，将快照导入到DevEco Studio查看。在快照文件中发现有内存占用大的JSArray对象。该JSArray对象的根节点是GlobalObject，GlobalObject无法释放。从持有关系为globalArray可以看出该JSArray对象名称为globalArray。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/mFNXm3Y7S6G22yC3rwkbDw/zh-cn_image_0000002699865076.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3A1F241B126A76067D59F16DF9683DC4676A40F1326A79ACC8B3A5CA4B7F730)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/b64RwESWRtuvovKGo-PKxw/zh-cn_image_0000002829085317.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A3DE59E60300F158E90533786772B365A07799CDA7829FC534C0DFC3233685A)
 
 3. 查看引用链，发现全局对象NodeId为1969的JSArray没有重复创建，但是JSArray中存放的其他JSArray对象在重复创建，需要主动断开两者间的引用关系。
 

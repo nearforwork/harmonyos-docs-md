@@ -1,6 +1,6 @@
 # OH_Drawing_TextStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_TextStyle OH_Drawing_TextStyle
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_TextStyle OH_Drawing_TextStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用于管理字体颜色、装饰等。
 

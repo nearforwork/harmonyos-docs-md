@@ -1,6 +1,6 @@
 # ApplicationInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用程序信息，未做特殊说明的属性，均通过[bundle.getApplicationInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundle#bundlegetapplicationinfodeprecated)获取。
 > 说明
@@ -11,7 +11,7 @@
 
 ## ApplicationInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 7开始支持，从API version 9开始废弃，建议使用[bundleManager-ApplicationInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager-applicationinfo#applicationinfo-1)替代。

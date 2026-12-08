@@ -1,6 +1,6 @@
 # Interface (AuxiliaryPicture)
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AuxiliaryPicture类，用于读取或写入图像的辅助图数据以及获取图像的辅助图信息。目前支持的辅助图类型可参考[AuxiliaryPictureType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-e#auxiliarypicturetype13)。
 
@@ -14,7 +14,7 @@ AuxiliaryPicture类，用于读取或写入图像的辅助图数据以及获取�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -22,7 +22,7 @@ import { image } from '@kit.ImageKit';
 
 ## writePixelsFromBuffer^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writePixelsFromBuffer(data: ArrayBuffer): Promise<void>
 
@@ -75,7 +75,7 @@ async function WritePixelsFromBuffer(context: Context) {
 
 ## readPixelsToBuffer^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixelsToBuffer(): Promise<ArrayBuffer>
 
@@ -118,7 +118,7 @@ async function ReadPixelsToBuffer(context: Context) {
 
 ## getType^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getType(): AuxiliaryPictureType
 
@@ -147,7 +147,7 @@ async function GetAuxiliaryPictureType(auxPictureObj : image.AuxiliaryPicture) {
 
 ## setMetadata^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMetadata(metadataType: MetadataType, metadata: Metadata): Promise<void>
 
@@ -213,7 +213,7 @@ async function SetAuxPictureObjMetadata(exifContext: Context, auxPictureObj: ima
 
 ## getMetadata^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMetadata(metadataType: MetadataType): Promise<Metadata>
 
@@ -262,7 +262,7 @@ async function GetAuxPictureObjMetadata(auxPictureObj: image.AuxiliaryPicture) {
 
 ## getAuxiliaryPictureInfo^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuxiliaryPictureInfo(): AuxiliaryPictureInfo
 
@@ -294,7 +294,7 @@ async function GetAuxiliaryPictureInfo(auxPictureObj: image.AuxiliaryPicture) {
 
 ## setAuxiliaryPictureInfo^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAuxiliaryPictureInfo(info: AuxiliaryPictureInfo): void
 
@@ -338,7 +338,7 @@ async function SetAuxiliaryPictureInfo(auxPictureObj: image.AuxiliaryPicture) {
 
 ## acquirePixelmap
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 acquirePixelmap(): PixelMap | null
 
@@ -388,7 +388,7 @@ async function AcquirePixelmap(context: Context) {
 
 ## release^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release():void
 

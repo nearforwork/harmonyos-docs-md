@@ -1,6 +1,6 @@
 # 多态样式
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件在不同状态下的样式，适用于需要根据各种交互状态动态切换组件样式的场景，帮助开发者统一管理组件状态样式。
 > 说明
@@ -19,7 +19,7 @@
 
 ## stateStyles
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stateStyles(value: StateStyles): T
 
@@ -48,7 +48,7 @@ stateStyles(value: StateStyles): T
 
 ## StateStyles
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -84,11 +84,11 @@ stateStyles(value: StateStyles): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置Text多态样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了[stateStyles](#statestyles)设置状态为hovered、pressed和disabled时Text组件的样式变化。
 
@@ -223,11 +223,11 @@ struct StyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ZPXspey4QJGdabiORZ-h7g/zh-cn_image_0000002797993468.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=E71180CFE7312366E4A5036B560BB32506648B9236971C43F851EA45AB9E5631)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/U6wONVcNTiGFmGYEQaom2A/zh-cn_image_0000002801148884.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E1D14D04211390AEFC1F60C14FC01323E00B364A0CE5779374DC6F27021A9CD)
 
 ### 示例2（设置Radio多态样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了状态为selected时Radio组件的样式变化。
 
@@ -291,11 +291,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/7QaJ30m-Tla4ijldPX8Ftw/zh-cn_image_0000002826633339.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7947DEC5F2D05B1F9309B5AFD175420210ECD314A7A5AC3757394987BFF991B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/us4GxlyxSva6leN6AKk9dA/zh-cn_image_0000002829708739.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECF03F112DF5078B4FC3975B8C822BC9C1CCB475304F417CFA1C0C375C052B6F)
 
 ### 示例3（设置Builder多态样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了状态为pressed时@Builder中自定义组件的样式变化。
 
@@ -354,5 +354,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/6I1aLGqPQcS-YTQCX_mlyw/zh-cn_image_0000002826513399.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E7DED43F8FE8AE32932B24BBF03FC7B43E0247E710A2CC9E1A7361499CA2303)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/2QagdosWTJaxBRQ6PI0hrA/zh-cn_image_0000002829748685.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=98407AF9105CB87A120DF7729B5E38374B6A5C65439372A119570C48AA11D35F)
 

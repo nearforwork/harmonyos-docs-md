@@ -1,6 +1,6 @@
 # HiDebug_Backtrace_Object__*
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct HiDebug_Backtrace_Object__* HiDebug_Backtrace_Object
@@ -8,7 +8,7 @@ typedef struct HiDebug_Backtrace_Object__* HiDebug_Backtrace_Object
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用于栈回溯及栈解析的对象。该对象封装了栈回溯所需的上下文信息，包括调用栈地址、线程状态等数据，通过相关接口可获取详细的栈帧信息和符号解析结果。该对象通过HiDebug相关接口创建，使用后需要调用对应的销毁接口释放资源。
 

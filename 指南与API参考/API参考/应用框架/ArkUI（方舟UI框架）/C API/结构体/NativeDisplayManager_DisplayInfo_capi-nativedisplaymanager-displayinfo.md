@@ -1,6 +1,6 @@
 # NativeDisplayManager_DisplayInfo
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} NativeDisplayManager_DisplayInfo
@@ -8,7 +8,7 @@ typedef struct {...} NativeDisplayManager_DisplayInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 显示设备的对象属性。
 
@@ -20,11 +20,11 @@ typedef struct {...} NativeDisplayManager_DisplayInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

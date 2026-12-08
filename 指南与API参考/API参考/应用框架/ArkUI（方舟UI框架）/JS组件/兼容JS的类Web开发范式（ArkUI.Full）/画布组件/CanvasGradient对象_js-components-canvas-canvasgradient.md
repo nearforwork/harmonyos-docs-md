@@ -1,6 +1,6 @@
 # CanvasGradient对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## addColorStop
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 addColorStop(offset: number, color: string): void
 
@@ -48,5 +48,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/rQqmdy9zSfqsWHqzat_gYQ/zh-cn_image_0000002826514157.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA0C007A85375F9C37F964F64C722CA8A01836C20B12F36D2DFF17A940F74F19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/2czerhRNT3-uHhoxIUeRmA/zh-cn_image_0000002829749437.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA84D3FC99AFCBB30EBD68DA1FF7F584169642C7BFF2374267CEE9CD56E79146)
 

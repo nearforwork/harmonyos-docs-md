@@ -1,6 +1,6 @@
 # OH_TrafficFilter_FilterRule
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_FilterRule {...} OH_TrafficFilter_FilterRule
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_FilterRule {...} OH_TrafficFilter_FilterRule
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 报文过滤规则。单个OH_TrafficFilter_FilterRule结构内的条件为逻辑与关系，添加到同一OH_TrafficFilter_PacketController的多个规则为逻辑或关系。
 
@@ -26,11 +26,11 @@ typedef struct OH_TrafficFilter_FilterRule {...} OH_TrafficFilter_FilterRule
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------|

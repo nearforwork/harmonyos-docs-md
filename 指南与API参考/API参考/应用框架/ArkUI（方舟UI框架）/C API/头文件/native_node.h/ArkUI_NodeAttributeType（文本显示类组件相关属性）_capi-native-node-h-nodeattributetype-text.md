@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（文本显示类组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的文本显示类组件相关属性样式集合，包含Text、Span、ImageSpan组件属性设置。用于在Native开发场景中通过属性设置、属性获取接口配置文本组件的样式属性，如字体大小、颜色、行高、装饰线等，实现对文本显示效果的精细化控制和自定义。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_TEXT_CONTENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_CONTENT = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TEXT = 1000
@@ -46,7 +46,7 @@ Text组件设置文本内容属性，支持属性设置、属性重置和属性�
 
 ## NODE_FONT_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FONT_COLOR = 1001
@@ -72,7 +72,7 @@ NODE_FONT_COLOR = 1001
 
 ## NODE_FONT_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FONT_SIZE = 1002
@@ -98,7 +98,7 @@ NODE_FONT_SIZE = 1002
 
 ## NODE_FONT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FONT_STYLE = 1003
@@ -124,7 +124,7 @@ NODE_FONT_STYLE = 1003
 
 ## NODE_FONT_WEIGHT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FONT_WEIGHT = 1004
@@ -150,7 +150,7 @@ NODE_FONT_WEIGHT = 1004
 
 ## NODE_TEXT_LINE_HEIGHT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_LINE_HEIGHT = 1005
@@ -176,7 +176,7 @@ NODE_TEXT_LINE_HEIGHT = 1005
 
 ## NODE_TEXT_DECORATION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_DECORATION = 1006
@@ -208,7 +208,7 @@ NODE_TEXT_DECORATION = 1006
 
 ## NODE_TEXT_CASE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_CASE = 1007
@@ -234,7 +234,7 @@ NODE_TEXT_CASE = 1007
 
 ## NODE_TEXT_LETTER_SPACING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_LETTER_SPACING = 1008
@@ -260,7 +260,7 @@ NODE_TEXT_LETTER_SPACING = 1008
 
 ## NODE_TEXT_MAX_LINES
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_MAX_LINES = 1009
@@ -286,7 +286,7 @@ NODE_TEXT_MAX_LINES = 1009
 
 ## NODE_TEXT_ALIGN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_ALIGN = 1010
@@ -312,7 +312,7 @@ NODE_TEXT_ALIGN = 1010
 
 ## NODE_TEXT_OVERFLOW
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_OVERFLOW = 1011
@@ -338,7 +338,7 @@ NODE_TEXT_OVERFLOW = 1011
 
 ## NODE_FONT_FAMILY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FONT_FAMILY = 1012
@@ -363,7 +363,7 @@ Text字体列表属性，支持属性设置、属性重置和属性获取接口�
 
 ## NODE_TEXT_COPY_OPTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_COPY_OPTION = 1013
@@ -389,7 +389,7 @@ NODE_TEXT_COPY_OPTION = 1013
 
 ## NODE_TEXT_BASELINE_OFFSET
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_BASELINE_OFFSET = 1014
@@ -415,7 +415,7 @@ NODE_TEXT_BASELINE_OFFSET = 1014
 
 ## NODE_TEXT_TEXT_SHADOW
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_TEXT_SHADOW = 1015
@@ -449,7 +449,7 @@ NODE_TEXT_TEXT_SHADOW = 1015
 
 ## NODE_TEXT_MIN_FONT_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_MIN_FONT_SIZE = 1016
@@ -475,7 +475,7 @@ Text最小显示字号，支持属性设置、属性重置和属性获取。
 
 ## NODE_TEXT_MAX_FONT_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_MAX_FONT_SIZE = 1017
@@ -501,7 +501,7 @@ Text最大显示字号，支持属性设置、属性重置和属性获取。
 
 ## NODE_TEXT_FONT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_FONT = 1018
@@ -533,7 +533,7 @@ Text样式，支持属性设置、属性重置和属性获取。
 
 ## NODE_TEXT_HEIGHT_ADAPTIVE_POLICY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_HEIGHT_ADAPTIVE_POLICY = 1019
@@ -559,7 +559,7 @@ Text自适应高度的方式，支持属性设置、属性重置和属性获取�
 
 ## NODE_TEXT_INDENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INDENT = 1020
@@ -585,7 +585,7 @@ NODE_TEXT_INDENT = 1020
 
 ## NODE_TEXT_WORD_BREAK
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_WORD_BREAK = 1021
@@ -611,7 +611,7 @@ NODE_TEXT_WORD_BREAK = 1021
 
 ## NODE_TEXT_ELLIPSIS_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_ELLIPSIS_MODE = 1022
@@ -637,7 +637,7 @@ NODE_TEXT_ELLIPSIS_MODE = 1022
 
 ## NODE_TEXT_LINE_SPACING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_LINE_SPACING = 1023
@@ -665,7 +665,7 @@ NODE_TEXT_LINE_SPACING = 1023
 
 ## NODE_FONT_FEATURE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FONT_FEATURE = 1024
@@ -691,7 +691,7 @@ NODE_FONT_FEATURE = 1024
 
 ## NODE_TEXT_ENABLE_DATA_DETECTOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_ENABLE_DATA_DETECTOR = 1025
@@ -717,7 +717,7 @@ NODE_TEXT_ENABLE_DATA_DETECTOR = 1025
 
 ## NODE_TEXT_ENABLE_DATA_DETECTOR_CONFIG
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_ENABLE_DATA_DETECTOR_CONFIG = 1026
@@ -743,7 +743,7 @@ NODE_TEXT_ENABLE_DATA_DETECTOR_CONFIG = 1026
 
 ## NODE_TEXT_SELECTED_BACKGROUND_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_SELECTED_BACKGROUND_COLOR = 1027
@@ -769,7 +769,7 @@ NODE_TEXT_SELECTED_BACKGROUND_COLOR = 1027
 
 ## NODE_TEXT_CONTENT_WITH_STYLED_STRING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_CONTENT_WITH_STYLED_STRING = 1028
@@ -801,7 +801,7 @@ Text组件使用格式化字符串对象设置文本内容属性，支持属性�
 
 ## NODE_TEXT_HALF_LEADING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_HALF_LEADING = 1029
@@ -827,7 +827,7 @@ Text组件设置文本纵向居中显示。
 
 ## NODE_IMMUTABLE_FONT_WEIGHT
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMMUTABLE_FONT_WEIGHT = 1030
@@ -853,7 +853,7 @@ NODE_IMMUTABLE_FONT_WEIGHT = 1030
 
 ## NODE_TEXT_LINE_COUNT
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_LINE_COUNT = 1031
@@ -873,7 +873,7 @@ NODE_TEXT_LINE_COUNT = 1031
 
 ## NODE_TEXT_OPTIMIZE_TRAILING_SPACE
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_OPTIMIZE_TRAILING_SPACE = 1032
@@ -899,7 +899,7 @@ NODE_TEXT_OPTIMIZE_TRAILING_SPACE = 1032
 
 ## NODE_TEXT_LINEAR_GRADIENT
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_LINEAR_GRADIENT = 1033
@@ -937,7 +937,7 @@ NODE_TEXT_LINEAR_GRADIENT = 1033
 
 ## NODE_TEXT_RADIAL_GRADIENT
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_RADIAL_GRADIENT = 1034
@@ -977,7 +977,7 @@ NODE_TEXT_RADIAL_GRADIENT = 1034
 
 ## NODE_TEXT_VERTICAL_ALIGN
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_VERTICAL_ALIGN = 1035
@@ -1003,7 +1003,7 @@ NODE_TEXT_VERTICAL_ALIGN = 1035
 
 ## NODE_TEXT_CONTENT_ALIGN
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_TEXT_CONTENT_ALIGN = 1036
@@ -1029,7 +1029,7 @@ NODE_TEXT_CONTENT_ALIGN = 1036
 
 ## NODE_TEXT_MIN_LINES
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_MIN_LINES = 1037
@@ -1055,7 +1055,7 @@ NODE_TEXT_MIN_LINES = 1037
 
 ## NODE_TEXT_ENABLE_SELECTED_DATA_DETECTOR
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_ENABLE_SELECTED_DATA_DETECTOR = 1038
@@ -1081,7 +1081,7 @@ NODE_TEXT_ENABLE_SELECTED_DATA_DETECTOR = 1038
 
 ## NODE_TEXT_MIN_LINE_HEIGHT
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_MIN_LINE_HEIGHT = 1040
@@ -1107,7 +1107,7 @@ NODE_TEXT_MIN_LINE_HEIGHT = 1040
 
 ## NODE_TEXT_MAX_LINE_HEIGHT
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_MAX_LINE_HEIGHT = 1041
@@ -1133,7 +1133,7 @@ NODE_TEXT_MAX_LINE_HEIGHT = 1041
 
 ## NODE_TEXT_LINE_HEIGHT_MULTIPLE
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_LINE_HEIGHT_MULTIPLE = 1042
@@ -1159,7 +1159,7 @@ NODE_TEXT_LINE_HEIGHT_MULTIPLE = 1042
 
 ## NODE_TEXT_LAYOUT_MANAGER
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_LAYOUT_MANAGER = 1043
@@ -1179,7 +1179,7 @@ NODE_TEXT_LAYOUT_MANAGER = 1043
 
 ## NODE_TEXT_EDIT_MENU_OPTIONS
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_EDIT_MENU_OPTIONS = 1044
@@ -1199,7 +1199,7 @@ NODE_TEXT_EDIT_MENU_OPTIONS = 1044
 
 ## NODE_TEXT_BIND_SELECTION_MENU
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_BIND_SELECTION_MENU = 1045
@@ -1219,7 +1219,7 @@ NODE_TEXT_BIND_SELECTION_MENU = 1045
 
 ## NODE_TEXT_TEXT_SELECTION
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_TEXT_SELECTION = 1046
@@ -1249,7 +1249,7 @@ NODE_TEXT_TEXT_SELECTION = 1046
 
 ## NODE_TEXT_ORPHAN_CHAR_OPTIMIZATION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_ORPHAN_CHAR_OPTIMIZATION = 1047
@@ -1275,7 +1275,7 @@ NODE_TEXT_ORPHAN_CHAR_OPTIMIZATION = 1047
 
 ## NODE_TEXT_COMPRESS_LEADING_PUNCTUATION
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_COMPRESS_LEADING_PUNCTUATION = 1048
@@ -1301,7 +1301,7 @@ NODE_TEXT_COMPRESS_LEADING_PUNCTUATION = 1048
 
 ## NODE_TEXT_INCLUDE_FONT_PADDING
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_INCLUDE_FONT_PADDING = 1049
@@ -1327,7 +1327,7 @@ NODE_TEXT_INCLUDE_FONT_PADDING = 1049
 
 ## NODE_TEXT_FALLBACK_LINE_SPACING
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_FALLBACK_LINE_SPACING = 1050
@@ -1353,7 +1353,7 @@ NODE_TEXT_FALLBACK_LINE_SPACING = 1050
 
 ## NODE_TEXT_MARQUEE_OPTIONS
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_MARQUEE_OPTIONS = 1051
@@ -1379,7 +1379,7 @@ NODE_TEXT_MARQUEE_OPTIONS = 1051
 
 ## NODE_TEXT_DIRECTION
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_DIRECTION = 1052
@@ -1405,7 +1405,7 @@ NODE_TEXT_DIRECTION = 1052
 
 ## NODE_TEXT_SELECTED_DRAG_PREVIEW_STYLE
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_SELECTED_DRAG_PREVIEW_STYLE = 1053
@@ -1431,7 +1431,7 @@ NODE_TEXT_SELECTED_DRAG_PREVIEW_STYLE = 1053
 
 ## NODE_TEXT_CONTROLLER
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_CONTROLLER = 1054
@@ -1451,7 +1451,7 @@ NODE_TEXT_CONTROLLER = 1054
 
 ## NODE_TEXT_PUNCTUATION_OVERFLOW
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_PUNCTUATION_OVERFLOW = 1055
@@ -1477,7 +1477,7 @@ NODE_TEXT_PUNCTUATION_OVERFLOW = 1055
 
 ## NODE_TEXT_TAIL_INDENTS
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_TAIL_INDENTS = 1056
@@ -1505,7 +1505,7 @@ NODE_TEXT_TAIL_INDENTS = 1056
 
 ## NODE_SPAN_CONTENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SPAN_CONTENT = MAX_NODE_SCOPE_NUM * ARKUI_NODE_SPAN = 2000
@@ -1531,7 +1531,7 @@ NODE_SPAN_CONTENT = MAX_NODE_SCOPE_NUM * ARKUI_NODE_SPAN = 2000
 
 ## NODE_SPAN_TEXT_BACKGROUND_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SPAN_TEXT_BACKGROUND_STYLE = 2001
@@ -1564,7 +1564,7 @@ NODE_SPAN_TEXT_BACKGROUND_STYLE = 2001
 
 ## NODE_SPAN_BASELINE_OFFSET
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SPAN_BASELINE_OFFSET = 2002
@@ -1590,7 +1590,7 @@ NODE_SPAN_BASELINE_OFFSET = 2002
 
 ## NODE_SPAN_FONT
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_SPAN_FONT = 2003
@@ -1624,7 +1624,7 @@ NODE_SPAN_FONT = 2003
 
 ## NODE_SPAN_FONT_WEIGHT
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_SPAN_FONT_WEIGHT = 2004
@@ -1652,7 +1652,7 @@ NODE_SPAN_FONT_WEIGHT = 2004
 
 ## NODE_IMAGE_SPAN_SRC
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_SPAN_SRC = MAX_NODE_SCOPE_NUM * ARKUI_NODE_IMAGE_SPAN = 3000
@@ -1680,7 +1680,7 @@ imageSpan组件图片地址属性，支持属性设置、属性重置和属性�
 
 ## NODE_IMAGE_SPAN_VERTICAL_ALIGNMENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_SPAN_VERTICAL_ALIGNMENT = 3001
@@ -1706,7 +1706,7 @@ NODE_IMAGE_SPAN_VERTICAL_ALIGNMENT = 3001
 
 ## NODE_IMAGE_SPAN_ALT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_SPAN_ALT = 3002
@@ -1734,7 +1734,7 @@ imageSpan组件占位图地址属性，支持属性设置、属性重置和属�
 
 ## NODE_IMAGE_SPAN_BASELINE_OFFSET
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_SPAN_BASELINE_OFFSET = 3003
@@ -1760,7 +1760,7 @@ imageSpan组件的基线偏移量属性，支持属性设置、属性重置和�
 
 ## NODE_IMAGE_SPAN_COLOR_FILTER
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_IMAGE_SPAN_COLOR_FILTER = 3004
@@ -1790,7 +1790,7 @@ NODE_IMAGE_SPAN_COLOR_FILTER = 3004
 
 ## NODE_IMAGE_SPAN_SUPPORT_SVG2
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_IMAGE_SPAN_SUPPORT_SVG2 = 3005
@@ -1816,7 +1816,7 @@ NODE_IMAGE_SPAN_SUPPORT_SVG2 = 3005
 
 ## NODE_IMAGE_SPAN_RESIZABLE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 NODE_IMAGE_SPAN_RESIZABLE = 3006

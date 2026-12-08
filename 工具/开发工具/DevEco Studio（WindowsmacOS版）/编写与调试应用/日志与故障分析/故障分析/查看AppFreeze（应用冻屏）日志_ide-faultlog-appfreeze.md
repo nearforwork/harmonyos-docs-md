@@ -4,7 +4,7 @@
 
 1. 打开FaultLog窗口，双击appfreeze日志，**Fault Info** 右侧会出现**Fault Analysis** 页签。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4Gs656xrSUKFjOBmn_Eg1g/zh-cn_image_0000002821823903.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=390CC60C0C7C3735E9E3E8202D88CEC853F5627BC74C15147FA64BEF657CB1EE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/ZiHYhTZiQ_Kej-trUHGGIw/zh-cn_image_0000002821823903.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=478D49496204358B5D5DC0BA14ED66B4885E812BA8B17247CB11F50DC1E36896)
 2. 点击**Fault Analysis** 页签，会展示结构化的日志信息。
    * 页面上方的字段对应了FaultLog中的字段，具体对应关系请参考[字段说明](#section6678213185017)。
    * 页面下方包含Stacks、Logs、Binder Communication、System等页签，具体如下。
@@ -16,7 +16,7 @@
      * **3s/6s Compare** ：从DevEco Studio 6.0.2 Beta1版本开始，新增3s/6s Compare页签，用于对[THREAD_BLOCK_6S](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#thread_block_6s应用主线程卡死超时)类型的AppFreeze问题，展示3s和6s时间点的主线程堆栈日志，具体请参考[查看3s/6s堆栈日志](#section699194455215)。
      * **Main Thread Task Queue** ：从DevEco Studio 6.1.1 Beta1版本开始，新增Main Thread Task Queue页签，对应AppFreeze日志中的[EventHandler信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#日志主干通用信息)，用于展示主线程的任务队列，包括历史任务和待调度任务，具体请参考[查看主线程任务队列信息](#section3149310135314)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/g9rvXpOjSTuqT7-ymhRmXQ/zh-cn_image_0000002821743899.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=829EA7046935D779366C88B2BB177D39DD456CB8D355736864D10633ED536C91)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ajHlZqm6RwWY52aGFBAwCA/zh-cn_image_0000002821743899.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=240A5D2C09F9336AC31DBF2262EE0A1E9FB476DAA9D047F9813A769CD2E9359C)
 
 ## 字段说明
 
@@ -41,7 +41,7 @@
 
 Stacks页签用于查看AppFreeze中的堆栈信息，并以线程为单元进行折叠，点击展开按钮，可以展开对应线程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/S0jgJs_oSTOL7rE_Qw6dXw/zh-cn_image_0000002821743901.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CEA92D2DA9397BB980609D27204304F6E55B5DF28FA5A35E04E906364FBE0FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/pnJSKdv5QKmDTKixKE9pVg/zh-cn_image_0000002821743901.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E901F1188E362B7EF998228E73F1CB3976E00837A471BE3F827FB5DE4916D1B)
 
 图中标注1的勾选框是展开应用堆栈，标注2的勾选框是展开系统堆栈，两个勾选框一共组成了四种状态，具体如下表。
 
@@ -57,7 +57,7 @@ Stacks页签用于查看AppFreeze中的堆栈信息，并以线程为单元进�
 
 Logs页签用于查看AppFreeze中的HiLog日志，支持日志级别的过滤和搜索。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/zyEzeXNITVWqmoIPW1rvbg/zh-cn_image_0000002793023956.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=70A0334110E4DD95F846EB6DFC64D5C88B7D44F5110CF8120D8C480A3646930F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/e3mHYY-jRfO2FKcvQapu5g/zh-cn_image_0000002793023956.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=A61DC530B13C9DCD65577E5EBC2BDDE2F09BC13C32C342ACA27F7E43EF833D50)
 
 ## 查看Binder通信信息
 
@@ -69,7 +69,7 @@ Binder Communication页签包含以下内容：
 
 ② 查看各进程Binder资源信息，包括进程ID/名称、当前IPC请求数、已启动IPC线程数、最大IPC线程数等，当进程资源紧张时会高亮显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/RdG4f5tGT1aDP2ThvzIOiQ/zh-cn_image_0000002821743895.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F98BFD086F6222163F4D456BEB094B4B0387DCA9F926DC6D1F0A9EEF542B08B8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/KrRwRZmhQKu3Q0ZxGeclKQ/zh-cn_image_0000002821743895.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E84A409BD695707612773B3FD3D78884E4476385B3D2112401226CC2AC51A74 "单击放大")
 
 ## 查看高负载CPU/内存日志信息
 
@@ -83,7 +83,7 @@ Binder Communication页签包含以下内容：
 
 ③：选中柱状图后，显示相关的日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/9Wa7T1nQQSCwuQa6Xtpj8w/zh-cn_image_0000002793023958.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C8C83E225E5C465F8F188B5520CB404411337D5B38C06484EEF560732E89FA5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/wwDhAv-DRFqjxj4eBHC0RQ/zh-cn_image_0000002793023958.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4EB1BB6C46958977752EF1B30721101407B22FC6EDC74B0D9F6EF377E711822 "单击放大")
 
 如下是内存的相关日志。
 
@@ -93,7 +93,7 @@ Binder Communication页签包含以下内容：
 
 ③：选中柱状图后，显示相关的日志。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/8gb5KGCVQt-FXwV-Jy3JYw/zh-cn_image_0000002793023950.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE3735D39C0BE605EAEC4CE23662BB18D792A6F3AE45FDD377C100FE77B57B7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/Xl4XHk2tRPq9hESU5gb2nw/zh-cn_image_0000002793023950.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=74271801CFAC3B845B50838C819DA7AC26C02251B8404BCEA36E2A332CB14C47 "单击放大")
 
 ## 查看采样栈数据信息
 
@@ -112,17 +112,17 @@ Binder Communication页签包含以下内容：
 
 Sampling Stack页签默认展示堆栈水平条形图，按照堆栈的出现频率从高到低排序，条形图最后的数字是堆栈出现的次数，并通过不同颜色标识应用堆栈和系统堆栈，可通过左上角的勾选框选择查看对应的堆栈。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/66q0VtBnR2W7ha7lEINRbA/zh-cn_image_0000002792864000.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB0A325E0C33B6848DD9664EA6F8E9C6C7CA8EFA609E585D31BF3EEE4FAE128)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/IIJVN3qOSDu2hus3lVwMLg/zh-cn_image_0000002792864000.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A64B0FC885792F17488088C9546B58576C9E1A5835D80DDE53561615466FD14)
 
 点击切换图表类型按钮，可切换到堆栈火焰图，并通过不同颜色标识堆栈类型，其中红色代表异常堆栈。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/Enlb3UMYT1-lhT0vstxsfA/zh-cn_image_0000002792863992.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=B00F74EDEEFD00F9C8ED22F27EB2E4CCFAAD008B2B40AF11DB263A9C793F8E0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/z_-Aln_dR7uJ7CLt1kVJfw/zh-cn_image_0000002792863992.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E1335D89889F5514ECFAA808A26D01D498B0975BEB8B62E34338C6FC10064C5)
 
 ## 查看3s/6s堆栈日志
 
 从DevEco Studio 6.0.2 Beta1版本开始，新增3s/6s Compare页签，用于对[THREAD_BLOCK_6S](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/appfreeze-guidelines#thread_block_6s应用主线程卡死超时)类型的AppFreeze问题，展示3s和6s时间点的主线程堆栈日志，并标识栈帧中可能的故障处。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/hsgOo7tKRSiYX1kwmMI0xA/zh-cn_image_0000002792863994.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9C0A836A65BDDBDB11BF4B20D16482615C820E1A9F6DC2F8F19632A011AA951)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/jPQK6Wm5SnaF4jWQ0blRYg/zh-cn_image_0000002792863994.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB86E463FC2F4B0CD2C3D4B1E7178056DB349C266CC2D61A1EDD83671DADAA71)
 
 如果不是THREAD_BLOCK_6S类型的AppFreeze问题，不会展示3s/6s Compare页签。
 
@@ -138,5 +138,5 @@ Sampling Stack页签默认展示堆栈水平条形图，按照堆栈的出现频
 
 ④ 支持切换查看3s和6s时间点的任务信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/hKY5Qe5HTwqmQ6Fc6o995w/zh-cn_image_0000002821823897.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE5CB66583BE74F8B781B38006E151A1EEDD855847B7E5FD205C89F0C267633)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PeVHxul6R0yfZXbCwr54jw/zh-cn_image_0000002821823897.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BFDC68146DE6A3FD7891139F23C8C8272E07BF0BC635341A9610887B75789DD)
 

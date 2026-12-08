@@ -1,6 +1,6 @@
 # Navigator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 路由容器组件，提供路由跳转能力。
 > 说明
@@ -11,17 +11,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Navigator^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigator(value?: {target: string, type?: NavigationType})
 > 说明
@@ -41,7 +41,7 @@ Navigator(value?: {target: string, type?: NavigationType})
 
 ### Navigator^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigator()
 > 说明
@@ -54,7 +54,7 @@ Navigator()
 
 ## NavigationType^(deprecated)^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 路由的跳转方式。
 
@@ -70,11 +70,11 @@ Navigator()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### active^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 active(value: boolean)
 
@@ -95,7 +95,7 @@ active(value: boolean)
 
 ### params^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 params(value: object)
 
@@ -116,7 +116,7 @@ params(value: object)
 
 ### target^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 target(value: string)
 
@@ -137,7 +137,7 @@ target(value: string)
 
 ### type^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type(value: NavigationType)
 
@@ -158,7 +158,7 @@ type(value: NavigationType)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // code.ets
@@ -241,5 +241,5 @@ struct BackExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/MdmvbB8KT3S92NiDyeG1Zw/zh-cn_image_0000002798154090.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA485F746A0B766C1B11C09306729A94D853C772ACB392F479BF7877AAC3B9D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/FeAHQrV8R9K0Wes5sdQE6Q/zh-cn_image_0000002801309518.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1CEAE61347F05859C12C20656DC54EF33CB356849D4D315DB4D9FEF4B422D7C)
 

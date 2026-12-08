@@ -36,7 +36,7 @@ IAP Kit（应用内支付服务）为开发者提供便捷的应用内支付体�
 
 在TV设备拉起支付收银台页面为扫码支付页，参考示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/e8bruO1MToWU3ZCaAIynHg/zh-cn_image_0000002797992742.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E24F7C7891FAF2A3DFEDF10835B45BE0E27C662AFB61506E73A85A6B9381FA50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/HKUFMG-2Sk2iaMDvJplhsw/zh-cn_image_0000002801148158.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ED8D5947111891A2F475D9148742B97F18D8917BD1BD17366F51306A876B4D4)
 
 ### 支持的国家/地区
 

@@ -1,6 +1,6 @@
 # @ohos.security.cryptoFramework (加解密算法库框架)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 提供统一的密码算法库加解密接口，以屏蔽底层硬件和算法库。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```ts
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -17,7 +17,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## Result
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示执行结果的枚举。
 
@@ -35,7 +35,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DataBlob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 二进制数据的封装接口，核心字段data为Uint8Array类型。
 
@@ -58,7 +58,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ParamsSpec
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 加解密参数，在进行对称加解密时需要构造其子类对象，并将子类对象传入[init()](#init-1)方法。
 
@@ -84,7 +84,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## IvParamsSpec
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 加解密参数[ParamsSpec](#paramsspec)的子类，用于在对称加解密时作为[init()](#init-1)方法的参数。
 
@@ -107,7 +107,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## GcmParamsSpec
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 加解密参数[ParamsSpec](#paramsspec)的子类，封装使用GCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签。它是[ParamsSpec](#paramsspec)的子类，用于在对称加解密时作为[init()](#init-1)方法的参数。
 
@@ -133,7 +133,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## CcmParamsSpec
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 加解密参数[ParamsSpec](#paramsspec)的子类，封装使用CCM AEAD模式进行加密或解密的参数，需要IV、AAD和认证标签。它是[ParamsSpec](#paramsspec)的子类，用于在对称加解密时作为[init()](#init-1)方法的参数。
 
@@ -158,7 +158,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## Poly1305ParamsSpec^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 加解密参数[ParamsSpec](#paramsspec)的子类，封装使用ChaCha20-Poly1305 AEAD模式进行加密或解密的参数，需要nonce、AAD和认证标签。它是[ParamsSpec](#paramsspec)的子类，用于在对称加解密时作为[init()](#init-1)方法的参数。
 
@@ -182,7 +182,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## AeadParamsSpec
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 用于AEAD（带附加数据的认证加密）对称加解密的[init()](#init-1)方法参数，继承自[ParamsSpec](#paramsspec)。
 
@@ -192,7 +192,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 > 在使用AeadParamsSpec加密时：
 >
 > * 若加密时指定了tagLen，解密时必须传入相同长度。
-> * 当前使用AeadParamsSpec参数，CCM模式下[update](#update)与[doFinal](#dofinal)只能调用其中一个进行加密或者解密。且每个方法只能调用一次。
+> * 当前使用AeadParamsSpec参数，CCM模式下[update()](#update)与[doFinal()](#dofinal)只能调用其中一个进行加密或者解密。且每个方法只能调用一次。
 > * 对于AES算法的GCM模式与SM4算法的GCM模式，tagLen仅支持4、8、12、13、14、15、16，若不填则默认为16。
 > * 对于AES算法的CCM模式，tagLen仅支持4、6、8、10、12、14、16，若不填则默认为12。
 > * 对于ChaCha20算法的Poly1305模式，tagLen仅支持16。
@@ -213,7 +213,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## CryptoMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举加密和解密的密码操作模式。
 
@@ -231,7 +231,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## AsyKeySpecItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示密钥参数的枚举。
 
@@ -272,7 +272,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## AsyKeyDataItem
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示非对称密钥数据项类型的枚举。
 
@@ -300,7 +300,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## AsyKeySpecType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示密钥参数类型的枚举。
 
@@ -312,17 +312,17 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 * API版本10-11：SystemCapability.Security.CryptoFramework
 
 |名称|值|说明|
-|:-----------------|:-|:-----------------------------------------------------------------------|
-|COMMON_PARAMS_SPEC|0|表示公私钥中包含的公共参数。使用此类型的参数可以调用[generateKeyPair](#generatekeypair10)随机生成密钥对。|
-|PRIVATE_KEY_SPEC|1|表示私钥中包含的参数。使用此类型的参数可以调用[generatePriKey](#generateprikey10)生成指定的私钥。|
-|PUBLIC_KEY_SPEC|2|表示公钥中包含的参数。使用此类型的参数可以调用[generatePubKey](#generatepubkey10)生成指定的公钥。|
-|KEY_PAIR_SPEC|3|表示公私钥中包含的全量参数。使用此类型的参数可以调用[generateKeyPair](#generatekeypair10)生成指定的密钥对。|
+|:-----------------|:-|:-------------------------------------------------------------------------|
+|COMMON_PARAMS_SPEC|0|表示公私钥中包含的公共参数。使用此类型的参数可以调用[generateKeyPair()](#generatekeypair10)随机生成密钥对。|
+|PRIVATE_KEY_SPEC|1|表示私钥中包含的参数。使用此类型的参数可以调用[generatePriKey()](#generateprikey10)生成指定的私钥。|
+|PUBLIC_KEY_SPEC|2|表示公钥中包含的参数。使用此类型的参数可以调用[generatePubKey()](#generatepubkey10)生成指定的公钥。|
+|KEY_PAIR_SPEC|3|表示公私钥中包含的全量参数。使用此类型的参数可以调用[generateKeyPair()](#generatekeypair10)生成指定的密钥对。|
 
 ## CipherSpecItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-表示加解密参数的枚举。这些参数支持通过[setCipherSpec](#setcipherspec10)接口设置，通过[getCipherSpec](#getcipherspec10)接口获取。
+表示加解密参数的枚举。这些参数支持通过[setCipherSpec()](#setcipherspec10)接口设置，通过[getCipherSpec()](#getcipherspec10)接口获取。
 
 当前只支持RSA算法和SM2算法，详细规格请参考[加解密规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-encryption-decryption)。
 
@@ -338,9 +338,9 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## SignSpecItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-表示签名验签参数的枚举。这些参数支持通过[setSignSpec](#setsignspec10)、[setVerifySpec](#setverifyspec10)接口设置，通过[getSignSpec](#getsignspec10)、[getVerifySpec](#getverifyspec10)接口获取。
+表示签名验签参数的枚举。这些参数支持通过[setSignSpec()](#setsignspec10)、[setVerifySpec()](#setverifyspec10)接口设置，通过[getSignSpec()](#getsignspec10)、[getVerifySpec()](#getverifyspec10)接口获取。
 
 当前只支持RSA算法和SM2算法，从API版本26.0.0开始，支持ML-DSA算法。详细规格请参考[签名验签规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-sign-sig-verify-overview)。
 
@@ -358,7 +358,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## AsyKeySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定非对称密钥参数的基本接口，用于创建密钥生成器。在指定非对称密钥参数时需要构造其子类对象，并将子类对象传入[createAsyKeyGeneratorBySpec()](#cryptoframeworkcreateasykeygeneratorbyspec10)方法创建密钥生成器。构造子类对象时，除了RSA密钥采用小端写法外，其他bigint类型的密钥参数均采用大端写法，并使用正数。
 
@@ -376,7 +376,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DSACommonParamsSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定DSA算法中公私钥包含的公共参数，随机生成公/私钥。
 
@@ -397,7 +397,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DSAPubKeySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定DSA算法中公钥包含的参数。
 
@@ -417,7 +417,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DSAKeyPairSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定DSA算法中公私钥包含的全量参数。
 
@@ -438,7 +438,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ECField^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定椭圆曲线的域类型。当前只支持Fp域。
 
@@ -455,7 +455,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ECFieldFp^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定椭圆曲线的素数域。是[ECField](#ecfield10)的子类。
 
@@ -472,7 +472,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## Point^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定椭圆曲线上的一个点。
 
@@ -490,7 +490,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ECCCommonParamsSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定ECC算法中公私钥包含的公共参数，随机生成公/私钥。
 
@@ -514,7 +514,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ECCPriKeySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定ECC算法中私钥包含的参数。
 
@@ -534,7 +534,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ECCPubKeySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定ECC算法中公钥包含的参数。
 
@@ -554,7 +554,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ECCKeyPairSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定ECC算法中公私钥包含的全量参数。
 
@@ -575,7 +575,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## RSACommonParamsSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定RSA算法中公私钥包含的公共参数，随机生成公/私钥。
 
@@ -594,7 +594,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## RSAPubKeySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定RSA算法中公钥包含的参数。
 
@@ -614,7 +614,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## RSAKeyPairSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定RSA算法中公私钥包含的全量参数。
 
@@ -635,7 +635,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ED25519PriKeySpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定Ed25519算法中私钥包含的参数。
 
@@ -654,7 +654,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ED25519PubKeySpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定Ed25519算法中公钥包含的参数。
 
@@ -673,7 +673,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ED25519KeyPairSpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定Ed25519算法中公私钥包含的全量参数。
 
@@ -693,7 +693,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## X25519PriKeySpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定X25519算法中私钥包含的参数。
 
@@ -712,7 +712,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## X25519PubKeySpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定X25519算法中公钥包含的参数。
 
@@ -731,7 +731,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## X25519KeyPairSpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定X25519算法中公私钥包含的全量参数。
 
@@ -751,7 +751,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DHCommonParamsSpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定DH算法中公私钥包含的公共参数。
 
@@ -772,7 +772,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DHPriKeySpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定DH算法中私钥包含的参数。
 
@@ -792,7 +792,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DHPubKeySpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定DH算法中公钥包含的参数。
 
@@ -812,7 +812,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DHKeyPairSpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥参数[AsyKeySpec](#asykeyspec10)的子类，用于指定DH算法中公私钥包含的全量参数。
 
@@ -833,7 +833,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## KdfSpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥派生函数参数，使用密钥派生函数进行密钥派生时，需要构建其子类对象并作为输入。
 
@@ -850,7 +850,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## PBKDF2Spec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥派生函数参数[KdfSpec](#kdfspec11)的子类，作为PBKDF2密钥派生函数进行密钥派生时的输入。
 
@@ -874,7 +874,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## HKDFSpec^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥派生函数参数[KdfSpec](#kdfspec11)的子类，作为HKDF密钥派生函数进行密钥派生时的输入。
 
@@ -899,7 +899,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## ScryptSpec^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥派生函数参数[KdfSpec](#kdfspec11)的子类，作为SCRYPT密钥派生函数进行密钥派生时的输入。
 
@@ -923,7 +923,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## X963KdfSpec^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 密钥派生函数参数[KdfSpec](#kdfspec11)的子类，作为X963KDF密钥派生函数进行密钥派生时的输入。
 
@@ -943,7 +943,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## SM2CipherTextSpec^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SM2密文参数，使用SM2密文格式转换函数进行格式转换时，需要用到此对象。可以通过指定此参数，生成符合国密标准的ASN.1格式的SM2密文，反之，也可以从ASN.1格式的SM2密文中获取具体参数。
 
@@ -968,7 +968,7 @@ SM2密文参数，使用SM2密文格式转换函数进行格式转换时，需�
 
 ## KeyEncodingConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数，生成指定算法、密码的编码后的私钥字符串。
 
@@ -989,7 +989,7 @@ RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数�
 
 ## MacSpec^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 消息认证码参数，计算HMAC或CMAC时，需要构建子类对象并作为输入参数。
 
@@ -1007,7 +1007,7 @@ RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数�
 
 ## HmacSpec^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 消息认证码参数[MacSpec](#macspec18)的子类，作为HMAC计算的输入。
 
@@ -1025,7 +1025,7 @@ RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数�
 
 ## CmacSpec^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 消息认证码参数[MacSpec](#macspec18)的子类，作为CMAC计算的输入。
 
@@ -1043,7 +1043,7 @@ RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数�
 
 ## EccSignatureSpec^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 包含（r、s）的ECC/SM2签名数据的对象。
 > 说明
@@ -1061,7 +1061,7 @@ RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数�
 
 ## Key
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥（父类），在运行密码算法（如加解密）时需要提前生成其子类对象，并传入[Cipher](#cipher)实例的[init()](#init-1)方法。
 
@@ -1069,7 +1069,7 @@ RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数�
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -1085,7 +1085,7 @@ RSA私钥编码参数，使用获取私钥字符串时，可以添加此参数�
 
 ### getEncoded
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded(): DataBlob
 
@@ -1138,7 +1138,7 @@ async function testGenerateAesKey() {
 
 ### getKeySize
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getKeySize(): number
 
@@ -1189,7 +1189,7 @@ async function testGenerateAesKey() {
 
 ## SymKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 对称密钥，是[Key](#key)的子类，在对称加解密时需要将其对象传入[Cipher](#cipher)实例的[init()](#init-1)方法使用。
 
@@ -1197,7 +1197,7 @@ async function testGenerateAesKey() {
 
 ### clearMem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearMem(): void
 
@@ -1234,7 +1234,7 @@ async function testGenerateAesKeyFun() {
 
 ## PubKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 公钥，是[Key](#key)的子类，在非对称加密、验签、密钥协商时需要将其对象作为输入使用。
 
@@ -1242,7 +1242,7 @@ async function testGenerateAesKeyFun() {
 
 ### getAsyKeySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAsyKeySpec(itemType: AsyKeySpecItem): bigint | string | number
 
@@ -1325,7 +1325,7 @@ async function testGetAsyKeySpec() {
 
 ### getEncodedDer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncodedDer(format: string): DataBlob
 
@@ -1388,7 +1388,7 @@ async function testGetEncodedDer() {
 
 ### getEncodedPem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncodedPem(format: string): string
 
@@ -1450,7 +1450,7 @@ function testPubKeyPkcs1ToX509BySync1024() {
 
 ### getKeyData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getKeyData(itemType: AsyKeyDataItem): Promise<Uint8Array>
 
@@ -1508,7 +1508,7 @@ async function eccGetKeyDataTest() {
 
 ### getKeyDataSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getKeyDataSync(itemType: AsyKeyDataItem): Uint8Array
 
@@ -1566,7 +1566,7 @@ function eccGetKeyDataTest() {
 
 ## PriKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 私钥，是[Key](#key)的子类，在非对称解密、签名、密钥协商时需要将其作为输入使用。
 
@@ -1574,7 +1574,7 @@ function eccGetKeyDataTest() {
 
 ### clearMem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearMem(): void
 
@@ -1610,7 +1610,7 @@ async function testClearMem() {
 
 ### getAsyKeySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAsyKeySpec(itemType: AsyKeySpecItem): bigint | string | number
 
@@ -1692,7 +1692,7 @@ async function testGetAsyKeySpec() {
 
 ### getEncodedDer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncodedDer(format: string): DataBlob
 
@@ -1753,7 +1753,7 @@ async function testGetEncodedDer() {
 
 ### getEncodedPem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncodedPem(format: string): string
 
@@ -1825,7 +1825,7 @@ function testPriKeyPkcs1ToPkcs8BySync1024() {
 
 ### getEncodedPem^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncodedPem(format: string, config: KeyEncodingConfig): string
 
@@ -1902,7 +1902,7 @@ function testPriKeyPkcs1Encoded() {
 
 ### getPubKey^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getPubKey(): Promise<PubKey>
 
@@ -2002,7 +2002,7 @@ async function generateAsyKey() {
 
 ### getPubKeySync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getPubKeySync(): PubKey
 
@@ -2102,7 +2102,7 @@ function generateAsyKey() {
 
 ### getKeyData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getKeyData(itemType: AsyKeyDataItem): Promise<Uint8Array>
 
@@ -2160,7 +2160,7 @@ async function eccGetKeyDataTest() {
 
 ### getKeyDataSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getKeyDataSync(itemType: AsyKeyDataItem): Uint8Array
 
@@ -2218,7 +2218,7 @@ function eccGetKeyDataTest() {
 
 ## KeyPair
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 非对称密钥对包含公钥和私钥。
 
@@ -2231,7 +2231,7 @@ function eccGetKeyDataTest() {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -2247,7 +2247,7 @@ function eccGetKeyDataTest() {
 
 ## cryptoFramework.createSymKeyGenerator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSymKeyGenerator(algName: string): SymKeyGenerator
 
@@ -2299,13 +2299,13 @@ try {
 
 ## SymKeyGenerator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-对称密钥生成器接口，定义生成对称密钥的方法。调用前，需通过[createSymKeyGenerator](#cryptoframeworkcreatesymkeygenerator)方法创建一个SymKeyGenerator实例。
+对称密钥生成器接口，定义生成对称密钥的方法。调用前，需通过[createSymKeyGenerator()](#cryptoframeworkcreatesymkeygenerator)方法创建一个SymKeyGenerator实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -2320,7 +2320,7 @@ try {
 
 ### generateSymKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateSymKey(callback: AsyncCallback<SymKey>): void
 
@@ -2329,7 +2329,7 @@ generateSymKey(callback: AsyncCallback<SymKey>): void
 目前使用OpenSSL的RAND_priv_bytes()作为底层能力生成随机密钥。
 > 说明
 >
-> 对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如256位的密钥数据）。如果未指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKey](#convertkey)方式生成对称密钥数据。
+> 对于HMAC算法的对称密钥，如果在创建对称密钥生成器时指定了具体哈希算法（如"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如256位的密钥数据）。如果未指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKey()](#convertkey)方式生成对称密钥数据。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -2370,7 +2370,7 @@ let symKeyGenerator = cryptoFramework.createSymKeyGenerator('3DES192');
 
 ### generateSymKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateSymKey(): Promise<SymKey>
 
@@ -2417,7 +2417,7 @@ let symKeyGenerator = cryptoFramework.createSymKeyGenerator('AES128');
 
 ### generateSymKeySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateSymKeySync(): SymKey
 
@@ -2428,7 +2428,7 @@ generateSymKeySync(): SymKey
 >
 > 对于HMAC算法的对称密钥，如果已经在创建对称密钥生成器时指定了具体哈希算法（如指定"HMAC|SHA256"），则会随机生成与哈希长度一致的二进制密钥数据（如指定"HMAC|SHA256"会随机生成256位的密钥数据）。
 >
-> 如果在创建对称密钥生成器时没有指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKeySync](#convertkeysync12)方式生成对称密钥数据。
+> 如果在创建对称密钥生成器时没有指定具体哈希算法，如仅指定"HMAC"，则不支持随机生成对称密钥数据，可通过[convertKeySync()](#convertkeysync12)方式生成对称密钥数据。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -2472,7 +2472,7 @@ function testGenerateSymKeySync() {
 
 ### convertKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertKey(key: DataBlob, callback: AsyncCallback<SymKey>): void
 
@@ -2536,7 +2536,7 @@ function testConvertKey() {
 
 ### convertKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertKey(key: DataBlob): Promise<SymKey>
 
@@ -2600,7 +2600,7 @@ function testConvertKey() {
 
 ### convertKeySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertKeySync(key: DataBlob): SymKey
 
@@ -2662,7 +2662,7 @@ function testConvertKeySync() {
 
 ## cryptoFramework.createAsyKeyGenerator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAsyKeyGenerator(algName: string): AsyKeyGenerator
 
@@ -2715,13 +2715,13 @@ try {
 
 ## AsyKeyGenerator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-非对称密钥生成器接口，定义生成非对称密钥的方法。调用前，需通过[createAsyKeyGenerator](#cryptoframeworkcreateasykeygenerator)方法创建一个AsyKeyGenerator实例。
+非对称密钥生成器接口，定义生成非对称密钥的方法。调用前，需通过[createAsyKeyGenerator()](#cryptoframeworkcreateasykeygenerator)方法创建一个AsyKeyGenerator实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -2736,7 +2736,7 @@ try {
 
 ### generateKeyPair
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKeyPair(callback: AsyncCallback<KeyPair>): void
 
@@ -2782,7 +2782,7 @@ asyKeyGenerator.generateKeyPair((err, keyPair) => {
 
 ### generateKeyPair
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKeyPair(): Promise<KeyPair>
 
@@ -2828,7 +2828,7 @@ keyGenPromise.then(keyPair => {
 
 ### generateKeyPairSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKeyPairSync(): KeyPair
 
@@ -2876,7 +2876,7 @@ try {
 
 ### convertKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertKey(pubKey: DataBlob, priKey: DataBlob, callback: AsyncCallback<KeyPair>): void
 
@@ -2910,7 +2910,7 @@ convertKey(pubKey: DataBlob, priKey: DataBlob, callback: AsyncCallback<KeyPair>)
 
 ### convertKey^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertKey(pubKey: DataBlob | null, priKey: DataBlob | null, callback: AsyncCallback<KeyPair>): void
 
@@ -2969,7 +2969,7 @@ asyKeyGenerator.convertKey(pubKeyBlob, priKeyBlob, (err, keyPair) => {
 
 ### convertKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertKey(pubKey: DataBlob, priKey: DataBlob): Promise<KeyPair>
 
@@ -3008,7 +3008,7 @@ convertKey(pubKey: DataBlob, priKey: DataBlob): Promise<KeyPair>
 
 ### convertKey^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertKey(pubKey: DataBlob | null, priKey: DataBlob | null): Promise<KeyPair>
 
@@ -3072,7 +3072,7 @@ keyGenPromise.then(keyPair => {
 
 ### convertKeySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertKeySync(pubKey: DataBlob | null, priKey: DataBlob | null): KeyPair
 
@@ -3138,7 +3138,7 @@ try {
 
 ### convertPemKey^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertPemKey(pubKey: string | null, priKey: string | null): Promise<KeyPair>
 
@@ -3219,7 +3219,7 @@ async function testConvertPemKeyByPromise() {
 
 ### convertPemKey^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertPemKey(pubKey: string | null, priKey: string | null, password: string): Promise<KeyPair>
 
@@ -3297,14 +3297,14 @@ async function testConvertPemKeyByPromise() {
 
 ### convertPemKeySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertPemKeySync(pubKey: string | null, priKey: string | null): KeyPair
 
 同步获取指定数据，生成非对称密钥。
 > 说明
 >
-> convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey](#convertpemkey12)接口说明。
+> convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey()](#convertpemkey12)接口说明。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -3381,14 +3381,14 @@ function testConvertPemKeyBySync() {
 
 ### convertPemKeySync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertPemKeySync(pubKey: string | null, priKey: string | null, password: string): KeyPair
 
 解析密钥数据，生成非对称密钥对象。支持加密的私钥，同步传入私钥口令解密私钥。
 > 说明
 >
-> convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey](#convertpemkey18)接口说明。
+> convertPemKeySync接口与convertPemKey接口注意事项相同，见[convertPemKey()](#convertpemkey18)接口说明。
 
 **元服务API：** 从API版本18开始，该接口支持在元服务中使用。
 
@@ -3461,7 +3461,7 @@ function testConvertPemKeyBySync() {
 
 ## cryptoFramework.createAsyKeyGeneratorBySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAsyKeyGeneratorBySpec(asyKeySpec: AsyKeySpec): AsyKeyGeneratorBySpec
 
@@ -3538,13 +3538,13 @@ try {
 
 ## AsyKeyGeneratorBySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定密钥规格的非对称密钥生成器接口，定义根据指定密钥规格生成非对称密钥的方法。调用前，需通过[createAsyKeyGeneratorBySpec()](#cryptoframeworkcreateasykeygeneratorbyspec10)方法构建一个AsyKeyGeneratorBySpec实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -3559,7 +3559,7 @@ try {
 
 ### generateKeyPair^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKeyPair(callback: AsyncCallback<KeyPair>): void
 
@@ -3635,7 +3635,7 @@ function testGenerateKeyPair() {
 
 ### generateKeyPair^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKeyPair(): Promise<KeyPair>
 
@@ -3711,7 +3711,7 @@ function testGenerateKeyPair() {
 
 ### generateKeyPairSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKeyPairSync(): KeyPair
 
@@ -3789,7 +3789,7 @@ function testGenerateKeyPairSync() {
 
 ### generatePriKey^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generatePriKey(callback: AsyncCallback<PriKey>): void
 
@@ -3865,7 +3865,7 @@ function testGeneratePriKey() {
 
 ### generatePriKey^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generatePriKey(): Promise<PriKey>
 
@@ -3941,7 +3941,7 @@ function testGeneratePriKey() {
 
 ### generatePriKeySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generatePriKeySync(): PriKey
 
@@ -4019,7 +4019,7 @@ function testGeneratePriKeySync() {
 
 ### generatePubKey^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generatePubKey(callback: AsyncCallback<PubKey>): void
 
@@ -4095,7 +4095,7 @@ function testGeneratePubKey() {
 
 ### generatePubKey^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generatePubKey(): Promise<PubKey>
 
@@ -4171,7 +4171,7 @@ function testGeneratePubKey() {
 
 ### generatePubKeySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generatePubKeySync(): PubKey
 
@@ -4249,13 +4249,13 @@ function testGeneratePubKeySync() {
 
 ## ECCKeyUtil^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供ECC密钥参数生成和基于指定椭圆曲线的点转换工具。
 
 ### genECCCommonParamsSpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static genECCCommonParamsSpec(curveName: string): ECCCommonParamsSpec
 
@@ -4306,7 +4306,7 @@ try {
 
 ### convertPoint^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static convertPoint(curveName: string, encodedPoint: Uint8Array): Point
 
@@ -4367,7 +4367,7 @@ try {
 
 ### getEncodedPoint^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getEncodedPoint(curveName: string, point: Point, format: string): Uint8Array
 
@@ -4431,13 +4431,13 @@ async function doTest() {
 
 ## DHKeyUtil^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 根据素数P的长度和私钥长度（bit位数）生成DH公共密钥参数。
 
 ### genDHCommonParamsSpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static genDHCommonParamsSpec(pLen: number, skLen?: number): DHCommonParamsSpec
 
@@ -4490,13 +4490,13 @@ try {
 
 ## SM2CryptoUtil^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于SM2密码学运算的工具类。
 
 ### genCipherTextBySpec^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static genCipherTextBySpec(spec: SM2CipherTextSpec, mode?: string): DataBlob
 
@@ -4553,7 +4553,7 @@ try {
 
 ### getCipherTextSpec^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getCipherTextSpec(cipherText: DataBlob, mode?: string): SM2CipherTextSpec
 
@@ -4610,7 +4610,7 @@ try {
 
 ## cryptoFramework.createCipher
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createCipher(transformation: string): Cipher
 
@@ -4669,7 +4669,7 @@ try {
 
 ## Cipher
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 加解密接口，定义对称加解密和非对称加解密方法。调用前，需通过[createCipher(transformation: string): Cipher](#cryptoframeworkcreatecipher)方法创建一个Cipher实例。按序调用Cipher实例中的[init()](#init-1)、[update()](#update)、[doFinal()](#dofinal)方法，可以实现对称加密/对称解密/非对称加密/非对称解密。
 
@@ -4682,7 +4682,7 @@ try {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4697,13 +4697,13 @@ try {
 
 ### init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(opMode: CryptoMode, key: Key, params: ParamsSpec, callback: AsyncCallback<void>): void
 
 初始化加解密的[cipher](#cipher)对象。使用callback异步回调。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
 
-必须在使用[createCipher](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4735,13 +4735,13 @@ init(opMode: CryptoMode, key: Key, params: ParamsSpec, callback: AsyncCallback<v
 
 ### init^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(opMode: CryptoMode, key: Key, params: ParamsSpec | null, callback: AsyncCallback<void>): void
 
 初始化加解密的[cipher](#cipher)对象，使用callback异步回调获取结果。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
 
-必须在使用[createCipher](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4773,13 +4773,13 @@ init(opMode: CryptoMode, key: Key, params: ParamsSpec | null, callback: AsyncCal
 
 ### init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(opMode: CryptoMode, key: Key, params: ParamsSpec): Promise<void>
 
 初始化加解密的cipher对象。使用Promise异步回调。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
 
-必须在使用[createCipher](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4816,13 +4816,13 @@ init(opMode: CryptoMode, key: Key, params: ParamsSpec): Promise<void>
 
 ### init^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(opMode: CryptoMode, key: Key, params: ParamsSpec | null): Promise<void>
 
 初始化加解密的cipher对象。使用Promise异步回调。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
 
-必须在使用[createCipher](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4859,13 +4859,13 @@ init(opMode: CryptoMode, key: Key, params: ParamsSpec | null): Promise<void>
 
 ### initSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 initSync(opMode: CryptoMode, key: Key, params: ParamsSpec | null): void
 
 初始化加解密的[cipher](#cipher)对象，此API以同步方式返回结果。initSync、updateSync、doFinalSync为三段式接口，需要成组使用。其中initSync和doFinalSync必选，updateSync可选。
 
-必须在使用[createCipher](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
+必须在使用[createCipher()](#cryptoframeworkcreatecipher)创建[Cipher](#cipher)实例后，才能使用本函数。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -4893,7 +4893,7 @@ initSync(opMode: CryptoMode, key: Key, params: ParamsSpec | null): void
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 
@@ -4908,7 +4908,7 @@ update(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 >
 >    可以理解为update只要凑满一个新的分组就会有输出，如果没有凑满则此次update输出为null，将当前未被加解密的数据留着，等下一次update或doFinal传入数据时，拼接起来继续凑分组。
 >
->    最后doFinal时，会将剩下的未加解密的数据根据[createCipher](#cryptoframeworkcreatecipher)时设置的填充模式进行填充，补齐到分组的整数倍长度，再输出剩余的加解密结果。
+>    最后doFinal时，会将剩下的未加解密的数据根据[createCipher()](#cryptoframeworkcreatecipher)时设置的填充模式进行填充，补齐到分组的整数倍长度，再输出剩余的加解密结果。
 >
 >    对于可以将分组密码转化为流模式实现的模式，还可能出现密文长度与明文长度相同的情况。
 > 2. 根据数据量，可以不调用update（即init完成后直接调用doFinal）或多次调用update。
@@ -4948,7 +4948,7 @@ update(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(data: DataBlob): Promise<DataBlob>
 
@@ -4963,7 +4963,7 @@ update(data: DataBlob): Promise<DataBlob>
 >
 >    可以理解为，update只要凑满一个新的分组就会有输出，如果没有凑满则此次update输出为null，把当前还没被加/解密的数据留着，等下一次update/doFinal传入数据的时候，拼接起来继续凑分组。
 >
->    最后doFinal的时候，会把剩下的还没加/解密的数据，根据[createCipher](#cryptoframeworkcreatecipher)时设置的padding模式进行填充，补齐到分组的整数倍长度，再输出剩余加解密结果。
+>    最后doFinal的时候，会把剩下的还没加/解密的数据，根据[createCipher()](#cryptoframeworkcreatecipher)时设置的padding模式进行填充，补齐到分组的整数倍长度，再输出剩余加解密结果。
 >
 >    而对于可以将分组密码转化为流模式实现的模式，还可能出现密文长度和明文长度相同的情况等。）
 > 2. 根据数据量，可以不调用update（即init完成后直接调用doFinal）或多次调用update。
@@ -5007,7 +5007,7 @@ update(data: DataBlob): Promise<DataBlob>
 
 ### updateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSync(data: DataBlob): DataBlob
 
@@ -5047,7 +5047,7 @@ updateSync(data: DataBlob): DataBlob
 
 ### doFinal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinal(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 
@@ -5081,11 +5081,11 @@ doFinal(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 
 ### doFinal^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinal(data: DataBlob | null, callback: AsyncCallback<DataBlob>): void
 
-（1）在对称加解密中doFinal用于处理剩余数据和本次传入的数据，并最终结束加密或解密操作，使用callback异步回调函数获取加密或解密后的数据。如果数据量较小，可以在 doFinal 中一次性传入数据，而不使用update；如果在本次加解密流程中已经使用[update](#update)传入过数据，可以在doFinal的data参数处传入null。根据对称加解密的模式不同，doFinal的输出有以下区别：
+（1）在对称加解密中doFinal用于处理剩余数据和本次传入的数据，并最终结束加密或解密操作，使用callback异步回调函数获取加密或解密后的数据。如果数据量较小，可以在 doFinal 中一次性传入数据，而不使用update；如果在本次加解密流程中已经使用[update()](#update)传入过数据，可以在doFinal的data参数处传入null。根据对称加解密的模式不同，doFinal的输出有以下区别：
 
 * 在GCM和CCM模式的对称加密中，一次加密流程中，将每次update和doFinal的结果拼接起来，会得到"密文 + authTag"。GCM模式下，authTag为末尾的16字节；CCM模式下，authTag为末尾的12字节。其余部分均为密文。如果doFinal的data参数传入null，则doFinal的结果就是authTag。解密时，authTag需要填入[GcmParamsSpec](#gcmparamsspec)或[CcmParamsSpec](#ccmparamsspec)，密文作为解密时的data参数。
 * 对于其他模式的对称加解密及GCM和CCM模式的对称解密：每次加/解密流程中，update和doFinal的结果拼接起来，得到完整的明文或密文。
@@ -5207,7 +5207,7 @@ function cipherByCallback() {
 
 ### doFinal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinal(data: DataBlob): Promise<DataBlob>
 
@@ -5246,7 +5246,7 @@ doFinal(data: DataBlob): Promise<DataBlob>
 
 ### doFinal^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinal(data: DataBlob | null): Promise<DataBlob>
 
@@ -5368,13 +5368,13 @@ async function cipherByPromise() {
 
 ### doFinalSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinalSync(data: DataBlob | null): DataBlob
 
 （1）在对称加解密中，doFinalSync用于处理剩余数据和本次传入的数据，最后结束加密或者解密数据操作，使用同步方式获取加密或者解密数据。
 
-如果数据量较小，可以在doFinalSync中一次性传入数据，而不使用updateSync。如果在本次加解密流程中已经使用[updateSync](#updatesync12)传入过数据，可以在doFinalSync的data参数处传入null。
+如果数据量较小，可以在doFinalSync中一次性传入数据，而不使用updateSync。如果在本次加解密流程中已经使用[updateSync()](#updatesync12)传入过数据，可以在doFinalSync的data参数处传入null。
 
 根据对称加解密的模式不同，doFinalSync的输出有以下区别：
 
@@ -5476,11 +5476,11 @@ async function cipherBySync() {
 
 ### setCipherSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCipherSpec(itemType: CipherSpecItem, itemValue: Uint8Array): void
 
-设置加解密参数。常用的加解密参数直接通过[createCipher](#cryptoframeworkcreatecipher) 来指定，剩余参数通过本接口指定。当前只支持RSA算法。
+设置加解密参数。常用的加解密参数直接通过[createCipher()](#cryptoframeworkcreatecipher) 来指定，剩余参数通过本接口指定。当前只支持RSA算法。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -5528,7 +5528,7 @@ function testSetCipherSpec() {
 
 ### getCipherSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCipherSpec(itemType: CipherSpecItem): string | Uint8Array
 
@@ -5585,7 +5585,7 @@ function testGetCipherSpec() {
 
 ## cryptoFramework.createSign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSign(algName: string): Sign
 
@@ -5640,7 +5640,7 @@ try {
 
 ## Sign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 签名接口，定义基于私钥对数据进行签名的方法。调用前，需通过[createSign(algName: string): Sign](#cryptoframeworkcreatesign)方法构造此实例。按序调用本类中的init、update、sign方法完成签名操作。签名操作的示例代码详见[签名验签开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-sign-sig-verify)。
 
@@ -5658,7 +5658,7 @@ Sign实例不支持重复初始化，当业务方需要使用新密钥签名时�
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -5673,7 +5673,7 @@ Sign实例不支持重复初始化，当业务方需要使用新密钥签名时�
 
 ### init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(priKey: PriKey, callback: AsyncCallback<void>): void
 
@@ -5709,7 +5709,7 @@ Sign实例不支持重复初始化。
 
 ### init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(priKey: PriKey): Promise<void>
 
@@ -5750,7 +5750,7 @@ Sign实例不支持重复初始化。
 
 ### initSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 initSync(priKey: PriKey): void
 
@@ -5782,7 +5782,7 @@ Sign实例不支持重复调用initSync。
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(data: DataBlob, callback: AsyncCallback<void>): void
 
@@ -5791,7 +5791,7 @@ update(data: DataBlob, callback: AsyncCallback<void>): void
 必须在对[Sign](#sign)实例使用[init()](#init-2)初始化后，才能使用本函数。
 > 说明
 >
-> 根据数据量，可以不调用update（即[init](#init-2)完成后直接调用[sign](#sign-1)）或多次调用update。
+> 根据数据量，可以不调用update（即[init()](#init-2)完成后直接调用[sign()](#sign-1)）或多次调用update。
 >
 > 算法库目前没有对update（单次或累计）的数据量设置大小限制，建议对于大数据量的签名操作，采用多次update的方式传入数据，避免一次性申请过大内存。
 >
@@ -5829,7 +5829,7 @@ update(data: DataBlob, callback: AsyncCallback<void>): void
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(data: DataBlob): Promise<void>
 
@@ -5838,7 +5838,7 @@ update(data: DataBlob): Promise<void>
 在使用本函数前，必须先使用[init()](#init-3)方法对[Sign](#sign)实例进行初始化。
 > 说明
 >
-> 根据数据量，可以不调用update（即[init](#init-3)完成后直接调用[sign](#sign-2)）或多次调用update。
+> 根据数据量，可以不调用update（即[init()](#init-3)完成后直接调用[sign()](#sign-2)）或多次调用update。
 >
 > 算法库不对单次或累计的update数据量设置大小限制。建议在处理大数据量的签名操作时，采用多次update方式传入数据，以避免一次性申请过多内存。
 >
@@ -5881,7 +5881,7 @@ update(data: DataBlob): Promise<void>
 
 ### updateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSync(data: DataBlob): void
 
@@ -5890,7 +5890,7 @@ updateSync(data: DataBlob): void
 必须在对[Sign](#sign)实例使用[initSync()](#initsync12-1)初始化后，才能使用本函数。
 > 说明
 >
-> 根据数据量，可以不调用updateSync（即[initSync](#initsync12-1)完成后直接调用[signSync](#signsync12)）或多次调用updateSync。
+> 根据数据量，可以不调用updateSync（即[initSync()](#initsync12-1)完成后直接调用[signSync()](#signsync12)）或多次调用updateSync。
 >
 > 算法库目前没有对updateSync（单次或累计）的数据量设置大小限制，建议对于大数据量的签名操作，采用多次updateSync的方式传入数据，避免一次性申请过大内存。
 >
@@ -5924,7 +5924,7 @@ updateSync(data: DataBlob): void
 
 ### sign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sign(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 
@@ -5958,7 +5958,7 @@ sign(data: DataBlob, callback: AsyncCallback<DataBlob>): void
 
 ### sign^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sign(data: DataBlob | null, callback: AsyncCallback<DataBlob>): void
 
@@ -5992,7 +5992,7 @@ sign(data: DataBlob | null, callback: AsyncCallback<DataBlob>): void
 
 ### sign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sign(data: DataBlob): Promise<DataBlob>
 
@@ -6031,7 +6031,7 @@ sign(data: DataBlob): Promise<DataBlob>
 
 ### sign^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sign(data: DataBlob | null): Promise<DataBlob>
 
@@ -6070,7 +6070,7 @@ sign(data: DataBlob | null): Promise<DataBlob>
 
 ### signSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 signSync(data: DataBlob | null): DataBlob
 
@@ -6330,11 +6330,11 @@ function signBySync() {
 
 ### setSignSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSignSpec(itemType: SignSpecItem, itemValue: number): void
 
-设置签名参数。常用签名参数可通过 [createSign](#cryptoframeworkcreatesign) 指定，其他参数则通过本接口设置。
+设置签名参数。常用签名参数可通过 [createSign()](#cryptoframeworkcreatesign) 指定，其他参数则通过本接口设置。
 
 当前仅支持RSA算法、SM2算法，从API版本11开始，支持SM2算法设置签名参数。
 
@@ -6366,11 +6366,11 @@ setSignSpec(itemType: SignSpecItem, itemValue: number): void
 
 ### setSignSpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSignSpec(itemType: SignSpecItem, itemValue: number | Uint8Array): void
 
-设置签名参数。常用签名参数可通过 [createSign](#cryptoframeworkcreatesign) 指定，其他参数则通过本接口设置。
+设置签名参数。常用签名参数可通过 [createSign()](#cryptoframeworkcreatesign) 指定，其他参数则通过本接口设置。
 
 当前仅支持RSA算法、SM2算法，从API版本11开始，支持SM2算法设置签名参数。
 
@@ -6422,11 +6422,11 @@ function testSetSignSpec() {
 
 ### setSignSpec
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setSignSpec(itemType: SignSpecItem, itemValue: number | Uint8Array | boolean): void
 
-设置签名参数。签名算法字符串参数在[createSign](#cryptoframeworkcreatesign)时指定；ML-DSA特有的参数（如是否确定性签名、是否使用外部μ哈希模式和上下文字符串）通过本接口设置。
+设置签名参数。签名算法字符串参数在[createSign()](#cryptoframeworkcreatesign)时指定；ML-DSA特有的参数（如是否确定性签名、是否使用外部μ哈希模式和上下文字符串）通过本接口设置。
 
 **起始版本：** 26.0.0
 
@@ -6475,7 +6475,7 @@ function testSetSignSpec() {
 
 ### getSignSpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignSpec(itemType: SignSpecItem): string | number
 
@@ -6533,7 +6533,7 @@ function testGetSignSpec() {
 
 ## cryptoFramework.createVerify
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createVerify(algName: string): Verify
 
@@ -6586,7 +6586,7 @@ try {
 
 ## Verify
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 验签接口，定义基于公钥对签名数据进行验签的方法。调用前，需通过[createVerify(algName: string): Verify](#cryptoframeworkcreateverify)方法构造此实例。按序调用本类中的init、update、verify方法完成验签操作。验签操作的示例代码详见[签名验签开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-rsa-sign-sig-verify)。
 
@@ -6602,7 +6602,7 @@ Verify实例不支持重复初始化，当业务方需要使用新密钥验签�
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -6617,7 +6617,7 @@ Verify实例不支持重复初始化，当业务方需要使用新密钥验签�
 
 ### init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(pubKey: PubKey, callback: AsyncCallback<void>): void
 
@@ -6651,7 +6651,7 @@ init(pubKey: PubKey, callback: AsyncCallback<void>): void
 
 ### init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(pubKey: PubKey): Promise<void>
 
@@ -6690,7 +6690,7 @@ init(pubKey: PubKey): Promise<void>
 
 ### initSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 initSync(pubKey: PubKey): void
 
@@ -6720,16 +6720,16 @@ initSync(pubKey: PubKey): void
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(data: DataBlob, callback: AsyncCallback<void>): void
 
 追加待验签数据，使用callback异步回调完成更新。
 
-必须在对[Verify](#verify)实例使用[init](#init-4)初始化后，才能使用本函数。
+必须在对[Verify](#verify)实例使用[init()](#init-4)初始化后，才能使用本函数。
 > 说明
 >
-> 根据数据量，可以不调用update（即[init](#init-4)完成后直接调用[verify](#verify-1)）或多次调用update。
+> 根据数据量，可以不调用update（即[init()](#init-4)完成后直接调用[verify()](#verify-1)）或多次调用update。
 >
 > 算法库目前没有对update（单次或累计）的数据量设置大小限制，建议对于大数据量的验签操作，采用多次update的方式传入数据，避免一次性申请过大内存。
 >
@@ -6767,7 +6767,7 @@ update(data: DataBlob, callback: AsyncCallback<void>): void
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(data: DataBlob): Promise<void>
 
@@ -6776,7 +6776,7 @@ update(data: DataBlob): Promise<void>
 必须在对[Verify](#verify)实例使用[init()](#init-5)初始化后，才能使用本函数。
 > 说明
 >
-> 根据数据量，可以不调用update（即[init](#init-5)完成后直接调用[verify](#verify-2)）或多次调用update。
+> 根据数据量，可以不调用update（即[init()](#init-5)完成后直接调用[verify()](#verify-2)）或多次调用update。
 >
 > 算法库目前没有对update（单次或累计）的数据量设置大小限制，建议对于大数据量的验签操作，采用多次update的方式传入数据，避免一次性申请过大内存。
 >
@@ -6819,7 +6819,7 @@ update(data: DataBlob): Promise<void>
 
 ### updateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSync(data: DataBlob): void
 
@@ -6828,7 +6828,7 @@ updateSync(data: DataBlob): void
 必须在对[Verify](#verify)实例使用[initSync()](#initsync12-2)初始化后，才能使用本函数。
 > 说明
 >
-> 根据数据量，可以不调用updateSync（即[initSync](#initsync12-2)完成后直接调用[verifySync](#verifysync12)）或多次调用updateSync。
+> 根据数据量，可以不调用updateSync（即[initSync()](#initsync12-2)完成后直接调用[verifySync()](#verifysync12)）或多次调用updateSync。
 >
 > 算法库目前没有对updateSync（单次或累计）的数据量设置大小限制，建议对于大数据量的验签操作，采用多次updateSync的方式传入数据，避免一次性申请过大内存。
 >
@@ -6862,7 +6862,7 @@ updateSync(data: DataBlob): void
 
 ### verify
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(data: DataBlob, signatureData: DataBlob, callback: AsyncCallback<boolean>): void
 
@@ -6897,7 +6897,7 @@ verify(data: DataBlob, signatureData: DataBlob, callback: AsyncCallback<boolean>
 
 ### verify^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(data: DataBlob | null, signatureData: DataBlob, callback: AsyncCallback<boolean>): void
 
@@ -6932,7 +6932,7 @@ verify(data: DataBlob | null, signatureData: DataBlob, callback: AsyncCallback<b
 
 ### verify
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(data: DataBlob, signatureData: DataBlob): Promise<boolean>
 
@@ -6972,7 +6972,7 @@ verify(data: DataBlob, signatureData: DataBlob): Promise<boolean>
 
 ### verify^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(data: DataBlob | null, signatureData: DataBlob): Promise<boolean>
 
@@ -7012,7 +7012,7 @@ verify(data: DataBlob | null, signatureData: DataBlob): Promise<boolean>
 
 ### verifySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verifySync(data: DataBlob | null, signatureData: DataBlob): boolean
 
@@ -7303,7 +7303,7 @@ function verifyBySync() {
 
 ### recover^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 recover(signatureData: DataBlob): Promise<DataBlob | null>
 
@@ -7420,7 +7420,7 @@ async function recoverByPromise() {
 
 ### recoverSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 recoverSync(signatureData: DataBlob): DataBlob | null
 
@@ -7459,11 +7459,11 @@ recoverSync(signatureData: DataBlob): DataBlob | null
 
 ### setVerifySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVerifySpec(itemType: SignSpecItem, itemValue: number): void
 
-设置验签参数。常用的验签参数直接通过[createVerify](#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
+设置验签参数。常用的验签参数直接通过[createVerify()](#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
 
 支持RSA算法和SM2算法，从API版本11开始，支持SM2算法设置验签参数。
 
@@ -7497,11 +7497,11 @@ setVerifySpec(itemType: SignSpecItem, itemValue: number): void
 
 ### setVerifySpec^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVerifySpec(itemType: SignSpecItem, itemValue: number | Uint8Array): void
 
-设置验签参数。常用的验签参数直接通过[createVerify](#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
+设置验签参数。常用的验签参数直接通过[createVerify()](#cryptoframeworkcreateverify) 来指定，剩余参数通过本接口指定。
 
 支持RSA算法和SM2算法，从API版本11开始，支持SM2算法设置验签参数。
 
@@ -7555,11 +7555,11 @@ function testSetVerifySpec() {
 
 ### setVerifySpec
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setVerifySpec(itemType: SignSpecItem, itemValue: number | Uint8Array | boolean): void
 
-设置验签参数。验签算法字符串参数在[createVerify](#cryptoframeworkcreateverify)时指定；ML-DSA特有的参数（如是否使用外部μ哈希模式和上下文字符串）通过本接口设置。
+设置验签参数。验签算法字符串参数在[createVerify()](#cryptoframeworkcreateverify)时指定；ML-DSA特有的参数（如是否使用外部μ哈希模式和上下文字符串）通过本接口设置。
 
 验签的参数应当与签名的参数保持一致。
 
@@ -7610,7 +7610,7 @@ function testSetVerifySpec() {
 
 ### getVerifySpec^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVerifySpec(itemType: SignSpecItem): string | number
 
@@ -7668,7 +7668,7 @@ function testGetVerifySpec() {
 
 ## cryptoFramework.createKeyAgreement
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createKeyAgreement(algName: string): KeyAgreement
 
@@ -7719,13 +7719,13 @@ try {
 
 ## KeyAgreement
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 密钥协商接口，定义基于非对称密钥对生成共享密钥的方法。调用前，需通过[createKeyAgreement(algName: string): KeyAgreement](#cryptoframeworkcreatekeyagreement)方法构造此实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -7740,7 +7740,7 @@ try {
 
 ### generateSecret
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateSecret(priKey: PriKey, pubKey: PubKey, callback: AsyncCallback<DataBlob>): void
 
@@ -7774,7 +7774,7 @@ generateSecret(priKey: PriKey, pubKey: PubKey, callback: AsyncCallback<DataBlob>
 
 ### generateSecret
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateSecret(priKey: PriKey, pubKey: PubKey): Promise<DataBlob>
 
@@ -7813,7 +7813,7 @@ generateSecret(priKey: PriKey, pubKey: PubKey): Promise<DataBlob>
 
 ### generateSecretSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateSecretSync(priKey: PriKey, pubKey: PubKey): DataBlob
 
@@ -7918,7 +7918,7 @@ async function testGenerateSecretSync() {
 
 ## cryptoFramework.createMd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 createMd(algName: string): Md
 
@@ -7975,13 +7975,13 @@ try {
 
 ## Md
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
-消息摘要接口，定义计算消息摘要的方法。调用前，需通过[createMd](#cryptoframeworkcreatemd)方法创建一个Md实例。
+消息摘要接口，定义计算消息摘要的方法。调用前，需通过[createMd()](#cryptoframeworkcreatemd)方法创建一个Md实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -7998,7 +7998,7 @@ try {
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 18+
 
 update(input: DataBlob, callback: AsyncCallback<void>): void
 
@@ -8038,7 +8038,7 @@ update(input: DataBlob, callback: AsyncCallback<void>): void
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(input: DataBlob): Promise<void>
 
@@ -8082,7 +8082,7 @@ update(input: DataBlob): Promise<void>
 
 ### updateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 updateSync(input: DataBlob): void
 
@@ -8115,7 +8115,7 @@ updateSync(input: DataBlob): void
 
 ### digest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 digest(callback: AsyncCallback<DataBlob>): void
 
@@ -8175,7 +8175,7 @@ function mdByCallback() {
 
 ### digest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 digest(): Promise<DataBlob>
 
@@ -8316,7 +8316,7 @@ export default {
 
 ### digestSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 digestSync(): DataBlob
 
@@ -8445,7 +8445,7 @@ export default {
 
 ### getMdLength
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 getMdLength(): number
 
@@ -8496,7 +8496,7 @@ function getLength() {
 
 ## cryptoFramework.createMac
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createMac(algName: string): Mac
 
@@ -8549,7 +8549,7 @@ try {
 
 ## cryptoFramework.createMac^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createMac(macSpec: MacSpec): Mac
 
@@ -8605,13 +8605,13 @@ try {
 
 ## Mac
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-消息认证码接口，定义基于对称密钥计算消息认证码的方法。调用前，需通过[createMac](#cryptoframeworkcreatemac)方法创建一个Mac实例。
+消息认证码接口，定义基于对称密钥计算消息认证码的方法。调用前，需通过[createMac()](#cryptoframeworkcreatemac)方法创建一个Mac实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8626,16 +8626,16 @@ try {
 
 ### init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(key: SymKey, callback: AsyncCallback<void>): void
 
 使用对称密钥初始化Mac计算。使用callback异步回调。init、update、doFinal为三段式接口，需要成组使用。其中init和doFinal必选，update可选。
 > 说明
 >
-> 建议通过[HMAC密钥生成规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-generation-conversion#hmac)创建对称密钥生成器，调用[generateSymKey](#generatesymkey)随机生成对称密钥或调用[convertKey](#convertkey)传入与密钥规格长度一致的二进制密钥数据生成密钥。
+> 建议通过[HMAC密钥生成规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-generation-conversion#hmac)创建对称密钥生成器，调用[generateSymKey()](#generatesymkey)随机生成对称密钥或调用[convertKey()](#convertkey)传入与密钥规格长度一致的二进制密钥数据生成密钥。
 >
-> 当指定"HMAC"生成对称密钥生成器时，仅支持调用[convertKey](#convertkey)传入长度在[1,4096]范围内（单位为bytes）的任意二进制密钥数据生成密钥。
+> 当指定"HMAC"生成对称密钥生成器时，仅支持调用[convertKey()](#convertkey)传入长度在[1,4096]范围内（单位为bytes）的任意二进制密钥数据生成密钥。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8663,7 +8663,7 @@ init(key: SymKey, callback: AsyncCallback<void>): void
 
 ### init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(key: SymKey): Promise<void>
 
@@ -8700,7 +8700,7 @@ init(key: SymKey): Promise<void>
 
 ### initSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 initSync(key: SymKey): void
 
@@ -8728,7 +8728,7 @@ initSync(key: SymKey): void
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(input: DataBlob, callback: AsyncCallback<void>): void
 
@@ -8763,7 +8763,7 @@ update(input: DataBlob, callback: AsyncCallback<void>): void
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(input: DataBlob): Promise<void>
 
@@ -8803,7 +8803,7 @@ update(input: DataBlob): Promise<void>
 
 ### updateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSync(input: DataBlob): void
 
@@ -8834,7 +8834,7 @@ updateSync(input: DataBlob): void
 
 ### doFinal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinal(callback: AsyncCallback<DataBlob>): void
 
@@ -8905,7 +8905,7 @@ function hmacByCallback() {
 
 ### doFinal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinal(): Promise<DataBlob>
 
@@ -8962,7 +8962,7 @@ async function hmacByPromise() {
 
 ### doFinalSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinalSync(): DataBlob
 
@@ -9018,7 +9018,7 @@ function hmacBySync() {
 
 ### getMacLength
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMacLength(): number
 
@@ -9084,7 +9084,7 @@ function testGetMacLength() {
 
 ## cryptoFramework.createRandom
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 18+
 
 createRandom(): Random
 
@@ -9132,13 +9132,13 @@ try {
 
 ## Random
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
-随机数接口，定义随机数生成的方法。调用前，需通过[createRandom](#cryptoframeworkcreaterandom)创建一个Random实例。
+随机数接口，定义随机数生成的方法。调用前，需通过[createRandom()](#cryptoframeworkcreaterandom)创建一个Random实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本11开始，该接口支持在元服务中使用。
 
@@ -9155,7 +9155,7 @@ try {
 
 ### generateRandom
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 generateRandom(len: number, callback: AsyncCallback<DataBlob>): void
 
@@ -9207,7 +9207,7 @@ rand.generateRandom(12, (err, randData) => {
 
 ### generateRandom
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateRandom(len: number): Promise<DataBlob>
 
@@ -9331,7 +9331,7 @@ export default {
 
 ### generateRandomSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 generateRandomSync(len: number): DataBlob
 
@@ -9462,7 +9462,7 @@ export default {
 
 ### enableHardwareEntropy^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 enableHardwareEntropy(): void
 
@@ -9510,7 +9510,7 @@ rand.generateRandom(12, (err, randData) => {
 
 ### setSeed
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 setSeed(seed: DataBlob): void
 
@@ -9566,7 +9566,7 @@ rand.generateRandom(12, (err, randData) => {
 
 ## cryptoFramework.createKdf^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createKdf(algName: string): Kdf
 
@@ -9619,13 +9619,13 @@ try {
 
 ## Kdf^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-密钥派生函数（KDF）接口，定义基于密钥派生参数派生密钥的方法。调用前，需通过[createKdf](#cryptoframeworkcreatekdf11)方法构造此实例。
+密钥派生函数（KDF）接口，定义基于密钥派生参数派生密钥的方法。调用前，需通过[createKdf()](#cryptoframeworkcreatekdf11)方法构造此实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -9640,7 +9640,7 @@ try {
 
 ### generateSecret^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateSecret(params: KdfSpec, callback: AsyncCallback<DataBlob>): void
 
@@ -9719,7 +9719,7 @@ generateSecret(params: KdfSpec, callback: AsyncCallback<DataBlob>): void
 
 ### generateSecret^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateSecret(params: KdfSpec): Promise<DataBlob>
 
@@ -9803,7 +9803,7 @@ generateSecret(params: KdfSpec): Promise<DataBlob>
 
 ### generateSecretSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateSecretSync(params: KdfSpec): DataBlob
 
@@ -9875,13 +9875,13 @@ generateSecretSync(params: KdfSpec): DataBlob
 
 ## SignatureUtils^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于ECC/SM2签名数据转换的工具类。
 
 ### genEccSignatureSpec^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static genEccSignatureSpec(data: Uint8Array): EccSignatureSpec
 
@@ -9937,7 +9937,7 @@ function testGenEccSignatureSpec() {
 
 ### genEccSignature^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static genEccSignature(spec: EccSignatureSpec): Uint8Array
 
@@ -9995,7 +9995,7 @@ function testGenEccSignature() {
 
 ## KemAlgNameId
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示密钥封装（KEM）算法名称的枚举。
 
@@ -10015,7 +10015,7 @@ function testGenEccSignature() {
 
 ## KemEncapResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示密钥封装的结果。
 
@@ -10034,7 +10034,7 @@ function testGenEccSignature() {
 
 ## cryptoFramework.createKem
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createKem(algNameId: KemAlgNameId): Kem
 
@@ -10090,7 +10090,7 @@ function createKem() {
 
 ## Kem
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 密钥封装机制（KEM）接口，定义基于密钥封装机制进行密钥封装和解封装的方法。调用前，需通过[createKem(algNameId: KemAlgNameId): Kem](#cryptoframeworkcreatekem)方法创建一个Kem实例。
 
@@ -10102,7 +10102,7 @@ function createKem() {
 
 ### encapsulate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 encapsulate(pubKey: PubKey, ikme: Uint8Array | null): Promise<KemEncapResult>
 
@@ -10164,14 +10164,14 @@ async function kemEncapsulate() {
 
 ### encapsulateSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 encapsulateSync(pubKey: PubKey, ikme: Uint8Array | null): KemEncapResult
 
 以同步方式基于传入的公钥进行密钥封装。
 > 说明
 >
-> 建议优先使用异步接口[encapsulate](#encapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
+> 建议优先使用异步接口[encapsulate()](#encapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
 
 **起始版本：** 26.0.0
 
@@ -10229,7 +10229,7 @@ function kemEncapsulateSync() {
 
 ### decapsulate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 decapsulate(priKey: PriKey, wrappedKey: Uint8Array): Promise<Uint8Array>
 
@@ -10291,14 +10291,14 @@ async function kemDecapsulate() {
 
 ### decapsulateSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 decapsulateSync(priKey: PriKey, wrappedKey: Uint8Array): Uint8Array
 
 以同步方式基于传入的私钥和封装的密钥进行密钥解封装。
 > 说明
 >
-> 建议优先使用异步接口[decapsulate](#decapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
+> 建议优先使用异步接口[decapsulate()](#decapsulate)，同步接口可能因系统繁忙、负载高等原因耗时较长而阻塞主线程，建议在子线程中调用同步接口以避免阻塞主线程。
 
 **起始版本：** 26.0.0
 

@@ -1,6 +1,6 @@
 # slider
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -10,13 +10,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-attributes)外，还支持以下属性：
 
@@ -32,7 +32,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用样式](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-styles)外，还支持如下样式：
 
@@ -44,7 +44,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-events)外，还支持如下事件：
 
@@ -61,7 +61,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```html
 <!-- xxx.hml -->
@@ -84,5 +84,5 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/3qDth1yRRQWSu3YcUtjGww/zh-cn_image_0000002797994194.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CDEAE2B3394779937DD01B5B5164025613D8640AFFD07656F1BCEBEFE955FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/qLr3ugSURNSJ9BjXeWev3g/zh-cn_image_0000002801149606.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1F45BC8DA7860166858194AD4A4F74AFC7E2B25FE8764312EA0FCD0F7A76CC)
 

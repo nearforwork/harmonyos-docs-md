@@ -131,7 +131,7 @@ struct TransitionEffectDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gzTeYsfnQuqNoP_3n6ovCA/zh-cn_image_0000002826631427.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=726190AA7772D6FDBE84E32769E3D341D81A37ED6FE069626FC877A668AE4FF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/FVleKEOdSsStcJSSykfm-A/zh-cn_image_0000002829706819.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BE66EE12E285BB3C941FDC4071B43A18E588DAA29976C4D218FF39A0310EB33)
 
 对多个组件添加转场效果时，可以在[animation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-animatorproperty#animation)动画参数中配置不同的delay值，实现组件渐次出现消失的效果：
 
@@ -196,5 +196,5 @@ struct Index1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/7cYdZHtiToO6ffcStmbeFw/zh-cn_image_0000002826511485.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9587408B0236D2354C422C59282FDD72FF6A9A272BAFBD2283AE6FC9E9280C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/8_47JMd0S76MexXWUzqoKw/zh-cn_image_0000002829746763.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3B798DA6B72F5A772FF979644E58C153B68ADB08677503B7816BA17A22C08DD)
 

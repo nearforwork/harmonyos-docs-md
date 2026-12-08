@@ -12,7 +12,7 @@
 
 单版本是指数据在本地是以单个条目为单位的方式保存，当用户修改时，直接在这个条目上进行修改。在数据端端同步后多个设备全局只保留一份数据，多个设备的相同记录（主码相同）会按时间最新保留一条记录，数据不分设备，设备之间修改相同的key会覆盖。端端同步也以此为基础，按照它在本地被写入或更改的顺序将当前最新一次修改逐条同步至远端设备，常用于联系人、天气等应用存储场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/P7tUN8lrREG1kW-WIS_6JA/zh-cn_image_0000002826630713.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=E84B0F1B189710243D094A03E6CB06E31282B404E96223C5F9ADEAA4252F5CC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/rPhhGQ0qSHyiW-Y_HvZfGA/zh-cn_image_0000002829706107.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=756F5BBE13068C92A5D7DBC8C8E4C025ED0CEBED6C59BECB57254E77A4EA4153)
 
 ### 多设备协同数据库
 
@@ -20,7 +20,7 @@
 
 底层按照设备的维度管理这些数据，多设备协同数据库支持以设备的维度查询分布式数据，但是不支持修改远端设备同步过来的数据。需要分开查询各设备数据的可以使用设备协同版本数据库。常用于图库缩略图存储场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/kDN85uzQTTarEh33iMHHqQ/zh-cn_image_0000002826510773.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA850116DEF69C6E962C046291B9C3C7F08F30456F9B4624799559864C2180BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/IQS9xTLmQkSg6vbS_wc3gQ/zh-cn_image_0000002829746051.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=71642312A53982261714DE94BFEC2768C181F9C7C1ACAB1FAA76F566FFD429C4)
 
 ## 端端同步方式
 
@@ -40,7 +40,7 @@
 
 ### 数据跨设备端端同步机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/xf8eLJJiS22JQdZpadsNMQ/zh-cn_image_0000002798150774.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3C5A9D4A955A4297E8383FFC3750CF83F84435B2D8951A60F5EF4DADBB119C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/pbKnGqhnSDWNwxsXoCwprw/zh-cn_image_0000002801306196.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2ED28486493D4CDEA9381DB63515A0611116C89AC7D56FABD162F4D366BED36)
 
 如图所示，通过put、delete接口触发自动端端同步，将分布式数据通过通信适配层发送给对端设备，实现分布式数据的自动端端同步。
 
@@ -83,7 +83,7 @@
 
 此处以单版本键值型数据库跨设备数据端端同步的开发为例。以下是具体的开发流程和开发步骤。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/fv7WYWjhTLuK0GXAVwxEaA/zh-cn_image_0000002797990844.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E88A6B8D40916F0DE7DB4F7507718E9D5F5637A7F8C4B4B6C94A90445B26C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/_0nUqY97S0qNKR3es7wNjg/zh-cn_image_0000002801146252.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=54BF005967223F0756826C7A57FFE7A92F4501339AE01FF9B444EB557BB5019C)
 > 说明
 >
 > 数据只允许向数据安全标签不高于对端设备安全等级的设备同步数据，具体规则可见[跨设备同步访问控制机制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/access-control-by-device-and-data-level#跨设备同步访问控制机制)。

@@ -1,6 +1,6 @@
 # 源码混淆错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，提供源码混淆错误码。开发者在编译遇到此类错误时，可通过本文档查询错误码的含义、可能原因及建议的处理步骤。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 10804001 混淆规则配置文件缺失
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -29,7 +29,7 @@ Failed to open obfuscation config file from {path}.
 
 ## 10804002 nameCache.json文件内容格式错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -49,7 +49,7 @@ Failed to open namecache file from {nameCachePath}, Error message: SyntaxError: 
 
 ## 10804003 keptNames.json文件生成失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -69,7 +69,7 @@ Failed to open keptNames.json from {defaultUnobfuscationPath}.
 
 ## 10804004 nameCache.json文件不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -89,7 +89,7 @@ The applied namecache file {nameCachePath} configured by {configPath} does not e
 
 ## 10810001 混淆工具内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

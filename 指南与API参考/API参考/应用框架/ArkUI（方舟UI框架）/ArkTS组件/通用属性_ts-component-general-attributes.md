@@ -1,6 +1,6 @@
 # 通用属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 * **[基础属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/basic-property)**   
 * **[布局与边框](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/layout-property)**   

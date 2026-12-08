@@ -1,6 +1,6 @@
 # @ohos.ability.dataUriUtils (DataUriUtils模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DataUriUtils模块提供用于处理uri对象的能力，包括获取、绑定、删除和更新指定uri对象的路径末尾的ID。
 > 说明
@@ -9,7 +9,7 @@ DataUriUtils模块提供用于处理uri对象的能力，包括获取、绑定�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import dataUriUtils from '@ohos.ability.dataUriUtils';
@@ -17,7 +17,7 @@ import dataUriUtils from '@ohos.ability.dataUriUtils';
 
 ## dataUriUtils.getId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getId(uri: string): number
 
@@ -50,7 +50,7 @@ let id = dataUriUtils.getId('com.example.dataUriUtils/1221');
 
 ## dataUriUtils.attachId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attachId(uri: string, id: number): string
 
@@ -88,7 +88,7 @@ let uri = dataUriUtils.attachId(
 
 ## dataUriUtils.deleteId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteId(uri: string): string
 
@@ -121,7 +121,7 @@ let uri = dataUriUtils.deleteId('com.example.dataUriUtils/1221');
 
 ## dataUriUtils.updateId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateId(uri: string, id: number): string
 

@@ -39,19 +39,19 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 开发步骤
 
-1. 调用[OH_CryptoRand_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-rand-h#oh_cryptorand_create)，创建随机数生成器。
+1. 调用[OH_CryptoRand_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-rand-h#oh_cryptorand_create)，创建随机数生成器。
 
-2. （可选）调用[OH_CryptoRand_SetSeed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-rand-h#oh_cryptorand_setseed)，为随机数生成器设置种子。
+2. （可选）调用[OH_CryptoRand_SetSeed()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-rand-h#oh_cryptorand_setseed)，为随机数生成器设置种子。
 
-3. 调用[OH_CryptoRand_GenerateRandom](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-rand-h#oh_cryptorand_generaterandom)，生成指定长度的安全随机数。指定字节长度范围为1~INT_MAX。
+3. 调用[OH_CryptoRand_GenerateRandom()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-rand-h#oh_cryptorand_generaterandom)，生成指定长度的安全随机数。指定字节长度范围为1~INT_MAX。
 
-4. 调用[OH_CryptoRand_GetAlgoName](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-rand-h#oh_cryptorand_getalgoname)，获取随机数生成器使用的算法名称。
+4. 调用[OH_CryptoRand_GetAlgoName()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-rand-h#oh_cryptorand_getalgoname)，获取随机数生成器使用的算法名称。
 
     #include "CryptoArchitectureKit/crypto_architecture_kit.h"
     #include <cstdio>
     #include "file.h"
 
-    OH_Crypto_ErrCode doTestRandomNumber()
+    OH_Crypto_ErrCode DoTestRandomNumber()
     {
         // 创建随机数生成器。
         OH_CryptoRand *rand = nullptr;

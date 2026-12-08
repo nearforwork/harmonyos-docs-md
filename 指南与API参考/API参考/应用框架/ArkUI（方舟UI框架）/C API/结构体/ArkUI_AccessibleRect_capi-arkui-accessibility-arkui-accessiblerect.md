@@ -1,6 +1,6 @@
 # ArkUI_AccessibleRect
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} ArkUI_AccessibleRect
@@ -8,7 +8,7 @@ typedef struct {...} ArkUI_AccessibleRect
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 节点在屏幕中的矩形区域坐标位置。该结构体用于描述无障碍节点的边界矩形，通过左上角和右下角的坐标定义节点在屏幕上的可视区域，支持无障碍服务获取节点的位置和大小信息。
 
@@ -20,11 +20,11 @@ typedef struct {...} ArkUI_AccessibleRect
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------|:---------------|

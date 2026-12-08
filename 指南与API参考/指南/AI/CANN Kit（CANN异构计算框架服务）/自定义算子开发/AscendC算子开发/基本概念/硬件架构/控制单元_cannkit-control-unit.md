@@ -4,7 +4,7 @@
 
 **图1** 控制单元
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/IBQpG9mITwScW48tKk0omA/zh-cn_image_0000002826632971.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEB0939C62A0E140F37CF4001568773C5994E005434FAE2196B8089529964566)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/X0NA5Ly8QgOwYHgcj0jgpQ/zh-cn_image_0000002829708377.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=561EED71D7BEAAB21872D5835F66BFC1288A1C4F91A7FBA5D0A58B99B29AE8BC)
 
 **表1** 控制单元及相关的指令队列介绍
 

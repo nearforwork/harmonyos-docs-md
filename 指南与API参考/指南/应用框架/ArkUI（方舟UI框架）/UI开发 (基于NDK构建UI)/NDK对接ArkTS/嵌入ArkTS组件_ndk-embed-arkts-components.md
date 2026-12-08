@@ -15,7 +15,7 @@ ArkUI在Native侧提供的能力作为ArkTS的子集，部分能力不会在Nati
 
 **图1** Refresh组件挂载文本列表
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/GoqelZtNSeCu14LH20B7BQ/zh-cn_image_0000002826511601.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB095137BE596C787C9D4F15EC1F2108F0B7B9C2003E14BB6CC30D9CB05BD949)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/bx4mc9qVSYW7LKtTKWpv7Q/zh-cn_image_0000002829746873.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=81DE948F77931F285AE5A8A11BA69DB1FC63072AA5F4136A146255F90BCB4A5E)
 
 1. 注册ArkTS组件创建函数给Native侧，以便Native侧调用，创建函数使用ComponentContent能力进行封装。
 

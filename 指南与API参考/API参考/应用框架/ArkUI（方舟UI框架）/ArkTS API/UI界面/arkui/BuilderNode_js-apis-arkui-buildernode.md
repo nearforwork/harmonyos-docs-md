@@ -1,6 +1,6 @@
 # BuilderNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供能够挂载系统组件的自定义节点BuilderNode。BuilderNode仅可作为叶子节点使用，支持通过@Builder生成组件树、实现组件复用与回收、跨节点事件分发以及状态同步，适用于在应用内动态创建和管理自定义组件节点的场景。使用方式参考[BuilderNode开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-user-defined-arktsnode-buildernode)。最佳实践请参考组件动态创建-[组件动态添加、更新和删除](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-component-dynamic-creation#组件动态添加更新和删除)。
 
@@ -33,7 +33,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { BuilderNode, ReactiveBuilderNode, RenderOptions, NodeRenderType } from '@kit.ArkUI';
@@ -41,7 +41,7 @@ import { BuilderNode, ReactiveBuilderNode, RenderOptions, NodeRenderType } from 
 
 ## NodeRenderType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 节点渲染类型枚举。
 
@@ -66,7 +66,7 @@ import { BuilderNode, ReactiveBuilderNode, RenderOptions, NodeRenderType } from 
 
 ## RenderOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 创建BuilderNode时的可选参数。
 
@@ -82,7 +82,7 @@ import { BuilderNode, ReactiveBuilderNode, RenderOptions, NodeRenderType } from 
 
 ## BuildOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 build的可选参数。
 
@@ -96,7 +96,7 @@ build的可选参数。
 
 ## InputEventType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type InputEventType = TouchEvent | MouseEvent | AxisEvent
 
@@ -114,7 +114,7 @@ type InputEventType = TouchEvent | MouseEvent | AxisEvent
 
 ## BuilderNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 class BuilderNode<Args extends Object[]>
 
@@ -126,7 +126,7 @@ BuilderNode支持通过无状态的UI方法[@Builder](https://developer.huawei.c
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(uiContext: UIContext, options?: RenderOptions)
 
@@ -149,7 +149,7 @@ constructor(uiContext: UIContext, options?: RenderOptions)
 
 ### build
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 build(builder: WrappedBuilder<Args>, arg?: Object): void
 
@@ -181,7 +181,7 @@ build(builder: WrappedBuilder<Args>, arg?: Object): void
 
 ### build^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 build(builder: WrappedBuilder<Args>, arg: Object, options: BuildOptions): void
 
@@ -279,7 +279,7 @@ struct Index {
 
 ### getFrameNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFrameNode(): FrameNode | null
 
@@ -520,7 +520,7 @@ struct Index {
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(arg: Object): void
 
@@ -636,7 +636,7 @@ struct Index {
 
 ### postTouchEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postTouchEvent(event: TouchEvent): boolean
 
@@ -646,7 +646,7 @@ postTouchEvent是从组件树的中间节点往下分发，需要变换到父组
 
 offsetA为builderNode相对于父组件的偏移量，可以通过FrameNode中的[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparent12)获取。offsetB为触点相对于builderNode的偏移量，可以通过[TouchEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch#touchevent对象说明)获取。offsetC为offsetA与offsetB的和，是传给postTouchEvent的最终结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/Adg71cekQhyXPKZsXnpeIw/zh-cn_image_0000002826633213.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E0602F29611D8D2BEAD58C2196481BBBE019862FFE3F4BACD58B48ED944C10)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/2fpKWRk_Qom0riHCmQ4Xeg/zh-cn_image_0000002829708613.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5FC8CD5A979963288CD2E660FE2C0F6B94157592625EFA56A29AAC7F0D12C45)
 > 说明
 >
 > * 传入的坐标值需要转换为px，如果builderNode有仿射变换，则需要再叠加仿射变换。
@@ -766,7 +766,7 @@ struct MyComponent {
 
 ### dispose^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dispose(): void
 
@@ -865,7 +865,7 @@ struct Index {
 
 ### reuse^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reuse(param?: Object): void
 
@@ -885,7 +885,7 @@ BuilderNode通过reuse和[recycle](#recycle12)完成其内外自定义组件之�
 
 ### recycle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 recycle(): void
 
@@ -1267,7 +1267,7 @@ struct Index {
 
 ### updateConfiguration^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateConfiguration(): void
 
@@ -1437,7 +1437,7 @@ struct Index {
 
 ### isDisposed^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isDisposed(): boolean
 
@@ -1567,11 +1567,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/8u3s9IJuRTa-kdwm9pM_pg/zh-cn_image_0000002826513271.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C2830F06B202D46E7B44157BABDFCA9F0F9F84864CF59C4B8A3D7BD3F364632)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/j2B40PcxRcOij-arTAx4Jw/zh-cn_image_0000002829748557.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DC062F5D11064B31102AC4D687CD901317A4CCCABBDF0B8BFCBE3D9B233299E)
 
 ### postInputEvent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 postInputEvent(event: InputEventType): boolean
 
@@ -1579,7 +1579,7 @@ postInputEvent(event: InputEventType): boolean
 
 offsetA为builderNode相对于父组件的偏移，offsetB为命中位置相对于builderNode的偏移，offsetC为offsetA+offsetB，最终输入给postInputEvent中的window信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ZRKhvFz8SeG19iVi2lOe9g/zh-cn_image_0000002798153272.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=20CF8B9482AB5FECB7AED1ADC4B3D3C98BC35D29CA260F503F9D068F219F50A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/kvChWjSUReaik3lmIIdMwA/zh-cn_image_0000002801308702.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4D9DC6B089C6A870127FF572596BAB3E0129D6482DB018EB2499198960396C3)
 > 说明
 >
 > * 传入的坐标值需要转换为px，坐标转换示例可以参考下面示例代码。
@@ -1620,7 +1620,7 @@ offsetA为builderNode相对于父组件的偏移，offsetB为命中位置相对�
 
 ### postInputEventWithStrategy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 postInputEventWithStrategy(event: InputEventType, competitionStrategy?: CompetitionStrategy): boolean
 
@@ -1628,7 +1628,7 @@ postInputEventWithStrategy(event: InputEventType, competitionStrategy?: Competit
 
 接口调用前需要将event转化为对应的事件，并对event中的window参数的坐标进行转化：offsetA表示builderNode相对于父组件的偏移量，offsetB为命中位置相对于builderNode的偏移量，offsetC是offsetA与offsetB之和，最终作为event中的window参数，传递给postInputEventWithStrategy方法，具体请参考示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/sbRjRSSPRQCFZyBLP7fTZg/zh-cn_image_0000002798153272.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAFA392DBADC9F0A31E9A24A045801BCC4D75CF822F69B75AC4D32926FD3BD7C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/HSB8gUUlQqSPJ2vHrN4Eaw/zh-cn_image_0000002801308702.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C60816AAFE3A56A8F27F646B53EECDDD576F37C3372752C6F137A1AA3589120)
 > 说明
 >
 > * 传入的坐标值单位需要转换为px，坐标转换示例可以参考下面示例代码。
@@ -1672,7 +1672,7 @@ postInputEventWithStrategy(event: InputEventType, competitionStrategy?: Competit
 
 ### inheritFreezeOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 inheritFreezeOptions(enabled: boolean): void
 
@@ -1894,11 +1894,11 @@ struct TextBuilder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/1UlkfPDGRQm8tdfIRTBgng/zh-cn_image_0000002797993344.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFB4E1196D272E95AB7928D71AB5791A8880AAF27E4F21F05B49B62863EF3788)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/U7dsDyiURVucFh6gBXaReg/zh-cn_image_0000002801148760.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=B010F52DBE6BFA791D0920ED1EB73D065ED4F47C71B04F28A8D712638F1DA480)
 
 ## ReactiveBuilderNode^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ReactiveBuilderNode支持通过无状态的UI方法[@Builder](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-builder)生成组件树，并持有该组件树的根节点，不支持定义为状态变量。ReactiveBuilderNode中持有的[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)仅用于将此ReactiveBuilderNode作为子节点挂载到其他FrameNode上。对ReactiveBuilderNode持有的FrameNode进行属性设置与子节点操作可能会导致未定义行为，因此不建议通过ReactiveBuilderNode的[getFrameNode](#getframenode)方法和[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)节点的[getRenderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getrendernode)方法获取RenderNode，并通过[RenderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-rendernode)的接口对其进行属性设置与子节点操作。
 
@@ -1908,7 +1908,7 @@ ReactiveBuilderNode支持通过无状态的UI方法[@Builder](https://developer.
 
 ### constructor^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 constructor(uiContext: UIContext, options?: RenderOptions)
 
@@ -1927,7 +1927,7 @@ constructor(uiContext: UIContext, options?: RenderOptions)
 
 ### build^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 build(builder: WrappedBuilder<Args>, config: BuildOptions, ...args: Args): void
 
@@ -2015,11 +2015,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/ZGQsbu6zSb2XihsDsgaXxg/zh-cn_image_0000002826633215.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=29C9D148A0F02B663E704E33C6BF112DB2D6AA8A1ADAD9BB1B9CDDE18E244FD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/gxU7bzkHS1ysK8CcQfsonQ/zh-cn_image_0000002829708615.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=D87F678D584BAD5FF2DEF0E6AEE2A835321FE816D9E496448BE0159CDBBDFD05)
 
 ### getFrameNode^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getFrameNode(): FrameNode | null
 
@@ -2130,11 +2130,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/_1aG8lDYToeJUfEGoX_tvA/zh-cn_image_0000002826513273.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE853C92DCEBB1D2BEEF9ACD89322A9E9FAAB71236F40B095AF0EB2F6C277466)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/l_cXm-BNRSaurwvX3Xt_Lg/zh-cn_image_0000002829748559.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD35850CAEAF6B9175970954358C31F47516252F4ADD274A995584ED324B41C)
 
 ### postTouchEvent^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 postTouchEvent(event: TouchEvent): boolean
 
@@ -2144,7 +2144,7 @@ postTouchEvent是从组件树的中间节点往下分发，需要变换到父组
 
 offsetA为builderNode相对于父组件的偏移量，可以通过FrameNode中的[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparent12)获取。offsetB为触点相对于builderNode的偏移量，可以通过[TouchEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch#touchevent对象说明)获取。offsetC为offsetA与offsetB的和，是传给postTouchEvent的最终结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/EhKM4_9eTQinIWWX9lek8g/zh-cn_image_0000002826633213.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=F27443B5B9DC1F8D650B7DEE8ADF7B124A25972C20E83F50240242BF7DF9A43F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/6ylg4cx2T2-ALxinFHoZFA/zh-cn_image_0000002829708613.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF02FF4B5C0EFCF1B25CC63D488ADEC66E9DFE0D5699BF2A41CCA227E1DD0B74)
 > 说明
 >
 > 传入的坐标值需要转换为px，如果builderNode有仿射变换，则需要再叠加仿射变换。
@@ -2263,11 +2263,11 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/R6Qa1TnrRDevyKxGwT3oUw/zh-cn_image_0000002798153274.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9C3BD199B92D3DA0A47C5A5E29F41A7EB349B1FC818E9C25F6E718515DCEA28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/-4OB-BpPR8y5lkhpFqjkSA/zh-cn_image_0000002801308704.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DA8A93D630854EE49CA752DE3066F1052FE5BE36D494B8E36EA2C7F8EB4A6C4)
 
 ### dispose^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 dispose(): void
 
@@ -2377,11 +2377,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/yzYvsTCjRB-vv6evTMSmnQ/zh-cn_image_0000002797993346.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=00D0300E883BF310177C7FD29FA7DB75D0A6037AEF9C90665646B023AD0C400D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/UvKsrmNeTvG5cf1WwJH68w/zh-cn_image_0000002801148762.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27C7B49F167234DE9AC46AEA292A6BA6CCE1A9CFBF571472A82E33AA6B6C68A)
 
 ### reuse^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 reuse(param?: Object): void
 
@@ -2405,7 +2405,7 @@ ReactiveBuilderNode通过reuse和[recycle](#recycle22)完成其内外自定义�
 
 ### recycle^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 recycle(): void
 
@@ -2608,7 +2608,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/xjKD6vANQvCO5VMryVA99g/zh-cn_image_0000002826633217.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A71FED94235BD65AB124D7C3DF1210CF529AF09373C675CAF5884461D40148D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/7xBPtZDDT1SV1r9a8Nc1pA/zh-cn_image_0000002829708617.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C000D49EC0EC4C2809AD38FDD7F0C8950F72370EA36364D9CEA31A883F62221)
 
 从API版本26.0.0开始，ReactiveBuilderNode中的自定义组件支持V2组件复用。
 
@@ -2796,7 +2796,7 @@ struct Index {
 
 ### updateConfiguration^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 updateConfiguration(): void
 
@@ -2965,11 +2965,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/dTNDN2fwSlCs91cRnqtNyg/zh-cn_image_0000002826513275.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=193D934D65F3CF9F6BF2A3AAC065A539B80E79E605C323E0B3DBA0FEF1110565)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Sp4q1Aq6RHWMKneiMf-s8g/zh-cn_image_0000002829748561.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=00016A15C7DEC482180731EF362934E2F75608F81180B322FFF42630F3A7005D)
 
 ### flushState^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 flushState(): void
 
@@ -3077,11 +3077,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/veSzNqOjTsCwBn8BML2GXg/zh-cn_image_0000002798153276.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=C746D5C10457E912D655A6A7C0F4BFC4AAFE7D9C705CDD66F273B2771BE100AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/yZz-uJ0FTLW1URGE1UAFJg/zh-cn_image_0000002801308706.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A24187AC6C0F9E0FD061B55C553EB7FBF7D6E248495591C86D6E3321A3E7B234)
 
 ### postInputEvent^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 postInputEvent(event: InputEventType): boolean
 
@@ -3089,7 +3089,7 @@ postInputEvent(event: InputEventType): boolean
 
 offsetA为builderNode相对于父组件的偏移，offsetB为命中位置相对于builderNode的偏移，offsetC为offsetA+offsetB，最终输入给postInputEvent当中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ls6sWV3TS16-ETqCWadxDg/zh-cn_image_0000002798153272.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=D710051C7978C392EA596011F769EA74F77F19580B750D60C0CBB07E3A71AF16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/hHCN6kVYQ-2U_rlARF_sCA/zh-cn_image_0000002801308702.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B8FD54C6E9B3A20A804CA3632E50043876B1CA3BF6E3AD8CA92FF54D10F0B12)
 > 说明
 >
 > 传入的坐标值需要转换为px，坐标转换示例可以参考下面示例代码。
@@ -3130,7 +3130,7 @@ offsetA为builderNode相对于父组件的偏移，offsetB为命中位置相对�
 
 ### postInputEventWithStrategy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 postInputEventWithStrategy(event: InputEventType, competitionStrategy?: CompetitionStrategy): boolean
 
@@ -3138,7 +3138,7 @@ postInputEventWithStrategy(event: InputEventType, competitionStrategy?: Competit
 
 接口调用前需要将event转化为对应的事件，并对event中的window参数的坐标进行转化：offsetA表示ReactiveBuilderNode相对于父组件的偏移量，offsetB为命中位置相对于ReactiveBuilderNode的偏移量，offsetC是offsetA与offsetB之和，最终作为event中的window参数，传递给postInputEventWithStrategy方法，具体请参考示例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/6Gun8zMRQy-H7smDHsgAvA/zh-cn_image_0000002798153272.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=70291C9726452044D75603EBAD69A36305CCD8A28333D83B8B1823F053FBD950)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/2ceyM-3nSgi2bqm3jevHVA/zh-cn_image_0000002801308702.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=00F969CB5DD59AA7D62B12B8FD179EDA369F1C2F7F6EE97EAF72E141FFB76CB8)
 > 说明
 >
 > * 传入的坐标值单位需要转换为px，坐标转换示例可以参考下面示例代码。
@@ -3178,7 +3178,7 @@ postInputEventWithStrategy(event: InputEventType, competitionStrategy?: Competit
 
 ### inheritFreezeOptions^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 inheritFreezeOptions(enabled: boolean): void
 
@@ -3426,11 +3426,11 @@ struct TextBuilder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/ATeKuFnuQe-4QZcHO1stSw/zh-cn_image_0000002797993348.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=11A02919597480DFE030F367E798ACB55A9F779EC3751F84ABB6FFAF5DA183F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/4PtCnx3PTTCVYlCfZ2akSA/zh-cn_image_0000002801148764.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=C06F3CF583527C5A7DF10D762060EB4B9BC733045CE32609103353702814AAB4)
 
 ### isDisposed^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 isDisposed(): boolean
 
@@ -3565,15 +3565,15 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/deHGwchJRW-GyrT4brt2AQ/zh-cn_image_0000002826633219.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=80D6896B61EE7B4FC228D42368D3DB2C4395A194416EA26422335D25219D06F7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/sExeUS6MT4auVM0Zd4IY_g/zh-cn_image_0000002829708619.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D63178F2E542311CB2D94BB7842308056BD1DC3D53E47AF375A6E9F13C8EC81)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（BuilderNode中鼠标事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了在自定义组件中截获鼠标事件并进行坐标转换的完整流程。组件通过[onMouse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-mouse-key#onmouse)回调读取本地x/y，再结合FrameNode.[getPositionToParent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#getpositiontoparent12)()得到的偏移量，调用vp2px将相对坐标转换为像素坐标，更新[MouseEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-mouse-key#mouseevent对象说明)的windowX/windowY、displayX/displayY。最后通过rootNode.[postInputEvent](#postinputevent20)(event)将转换后的鼠标事件分发给子节点进行处理。
 
@@ -3713,11 +3713,11 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/fBj9qmw4SXO0gtGo6B4Kbg/zh-cn_image_0000002826513277.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=B409F9904E878FE1CBD19D22748C0B3AB0E4801AC0276EAF4CAEE1EE5792BB90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/UKUflgyAQt67KMiY-7vIxg/zh-cn_image_0000002829748563.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BBF7BC0CFBA5A53E6BDFB875BDED64E2A3B552ACC8824AFAE7A56BB87F5ED6D)
 
 ### 示例2（BuilderNode中触摸事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了在自定义组件中截获触摸事件并对触点坐标进行转换的完整流程。在[onTouch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch#ontouch)回调中，遍历[TouchEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch#touchevent对象说明)的changedTouches和touches数组，对每个触点的x/y加上组件偏移量并调用vp2px转换为像素，更新各自的windowX/windowY、displayX/displayY。最后同样通过rootNode.postInputEvent(event)将转换后的触摸事件分发给子节点处理。
 
@@ -3829,11 +3829,11 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mYdnGSHXRsCyRcAjQmg9Cg/zh-cn_image_0000002798153278.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=46A099A9E3D9C911013D3C52C3B7C83DDB26FF7BAFC676E032ED11BA67536882)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/pthfIYJBT0-Ecu-45eNV2Q/zh-cn_image_0000002801308708.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A02F85423051464EC9F323EA7EF1DF8F29B1A618A053A2502A46E3DEBF648B1)
 
 ### 示例3（BuilderNode中轴事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了在自定义组件中截获滚轮或触控板轴事件并进行坐标转换的完整流程。在[onAxisEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-axis#onaxisevent)回调中，先获取事件的相对x/y，再加上组件偏移量后调用vp2px转换为像素，更新AxisEvent的windowX/windowY、displayX/displayY，最后通过rootNode.postInputEvent(event)将转换后的轴事件分发给子节点进行处理。
 
@@ -3931,11 +3931,11 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/vaRCX_ViSgeyLKeER68S-Q/zh-cn_image_0000002797993350.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=E013EA4358110E73E312B91B193CC5529A9A25CCA23D9812581E27F6E04DC502)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/WEMI-gLjT8eb6PLOzdfOrA/zh-cn_image_0000002801148766.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B8E4529D9374D317CFFD1FBB917CE6410657D3DCBB924FF00DE7F9DD7C3474B)
 
 ### 示例4（BuilderNode共享localStorage）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了如何通过BuilderNode的build方法传入外部[localStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-management#localstorage9)，此时挂载在BuilderNode的所有自定义组件共享该localStorage。
 
@@ -4018,7 +4018,7 @@ struct CustomComp {
 
 ### 示例5（BuilderNode支持内部@Consume接收外部的@Provide数据）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置BuilderNode的[BuildOptions](#buildoptions12)中enableProvideConsumeCrossing为true，以实现BuilderNode内部自定义组件的@Consume与所在自定义组件的@Provide双向同步。
 
@@ -4098,11 +4098,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/vo2TE0cbSRS-Ft6NnDJfig/zh-cn_image_0000002826633221.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=7031BBEF7196339637F71231AC47899A6E2D0ED28F36B5469553C2BEDA5B0C8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/DTEG6CUZRCiwZfWKEMoC-A/zh-cn_image_0000002829708621.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5103D01E273D0577B4C836C78EDFC3F3D91AD6CA96C9D7E96F5E5786DB00479A)
 
 ### 示例6（BuilderNode支持内部@Consumer接收外部的@Provider数据）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
@@ -4190,11 +4190,11 @@ struct AddChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/6AAGtuv4TuCJWkfcrfWyeg/zh-cn_image_0000002826513279.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=06FFE438ED06727118517343AB9534B479380D7CB99B74B0EC2ED842EA38330E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/n9vJfdMMSJCvrM6rec1x4g/zh-cn_image_0000002829748565.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F50E31D8E2696100EBD75F21AD1C1125D6AE9CAF311BAF38D968DBD92BCC744)
 
 ### 示例7（BuilderNode上下树时的同步关系变化）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
@@ -4319,7 +4319,7 @@ struct TestRemove {
 
 ### 示例8（BuilderNode上树后再上另一棵树时的同步关系变化）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
@@ -4463,7 +4463,7 @@ struct ConsumerChild {
 
 ### 示例9（BuilderNode互相嵌套的场景下的同步关系变化）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
@@ -4594,7 +4594,7 @@ struct BuildNodeToBuildNodeChild {
 
 ### 示例10（BuilderNode下的@Consumer所在组件还有其他子组件时的同步关系）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
@@ -4744,7 +4744,7 @@ struct NestedComponentChildChild {
 
 ### 示例11（组件树为@Provider-@Consumer-BuilderNode-@Consumer时的同步关系）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
@@ -4906,7 +4906,7 @@ struct NestedComponentChild {
 
 ### 示例12（组件树为@Provider-BuilderNode-@Provider-@Consumer时的同步关系）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 从API version 23开始，支持跨BuilderNode配对@Provider和@Consumer。
@@ -5070,7 +5070,7 @@ struct DefaultConsumer {
 
 ### 示例13（ReactiveBuilderNode中鼠标事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22版本开始支持。
 
@@ -5214,11 +5214,11 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/A9k_YVS4TWOtPqlU3D7nHg/zh-cn_image_0000002798153280.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF6B3652CF81D757608123EDE44B4FB65A849BE373F50D90B34AD08C65221339)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/9vRpKhotRsSMW-rEu4Hnhg/zh-cn_image_0000002801308710.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6E4C29A50668267CC617BD9C1B71C1A4E33CC8ACFF94EF57C66EE079FA1899)
 
 ### 示例14（ReactiveBuilderNode中触摸事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22版本开始支持。
 
@@ -5330,11 +5330,11 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/o9znnGIsS9iKRyh5WbxxbQ/zh-cn_image_0000002797993352.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD77733CD13E4372ADE488B2C8A65529406675D3892924F601049A29ED5D55B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/iPPEaJGqTaCRTXjeo4d72w/zh-cn_image_0000002801148768.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD08BB62D0CF7217F3580905E55AD83C2C9C5711B52276AC10DE91CF2970B159)
 
 ### 示例15（ReactiveBuilderNode中轴事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22版本开始支持。
 
@@ -5433,11 +5433,11 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/qWEtRhRJRUWfqj6mRpHyXw/zh-cn_image_0000002826633223.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=551D42C05CECF4D0A9090E3296161765B88E4AFAB6733C628DAB7C437CFBBE2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/ok9N-SdiSuSqctjTv-SM2g/zh-cn_image_0000002829708623.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=437483AF32AE124D0ED5D55925362AE2A7F2AE2970DB253E1F793923D2A9F7B4)
 
 ### 示例16（BuilderNode中带竞争策略的鼠标事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 24开始，新增postInputEventWithStrategy接口。
 
@@ -5695,7 +5695,7 @@ struct MyComponent {
 
 ### 示例17（BuilderNode中带竞争策略的触摸事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 24开始，新增postInputEventWithStrategy接口。
 
@@ -5984,7 +5984,7 @@ struct MyComponent {
 
 ### 示例18（BuilderNode中带竞争策略的轴事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 24开始，新增postInputEventWithStrategy接口。
 

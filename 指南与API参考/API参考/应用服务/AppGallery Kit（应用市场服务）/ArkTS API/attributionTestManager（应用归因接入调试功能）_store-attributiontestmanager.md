@@ -1,6 +1,6 @@
 # attributionTestManager（应用归因接入调试功能）
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 提供验证归因来源、设置归因结果回传、触发归因结果回传调试功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { attributionTestManager } from '@kit.AppGalleryKit';
@@ -19,7 +19,7 @@ import { attributionTestManager } from '@kit.AppGalleryKit';
 
 ## attributionTestManager.validateSource
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 validateSource(adSourceInfo: AdSourceInfo, publicKey: string): Promise<void>
 
@@ -128,7 +128,7 @@ class  AttributionTest {
 
 ## attributionTestManager.setPostback
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 setPostback(postbackInfo: PostbackInfo): Promise<void>
 
@@ -241,7 +241,7 @@ struct Attribution {
 
 ## attributionTestManager.flushPostbacks
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 flushPostbacks(adTechId: string): Promise<void>
 
@@ -324,7 +324,7 @@ struct Attribution {
 
 ## AdSourceInfo
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 媒体app/分发平台登记的归因来源信息。
 
@@ -348,7 +348,7 @@ struct Attribution {
 
 ## PostbackInfo
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 待回传数据信息。
 
@@ -371,7 +371,7 @@ struct Attribution {
 
 ## SourceType
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 归因来源类型的枚举。
 

@@ -1,10 +1,10 @@
 # XEngine
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 提供XEngine图形相关能力接口。
 
@@ -14,11 +14,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 文件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -42,7 +42,7 @@
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------|
@@ -73,7 +73,7 @@
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -114,7 +114,7 @@
 
 ### 类型定义
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -188,7 +188,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------|
@@ -200,7 +200,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -246,11 +246,11 @@
 
 ## 宏定义说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### XEG_adaptive_vrs
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_adaptive_vrs   1
@@ -264,7 +264,7 @@ XEngine自适应VRS(Variable Rate Shading)扩展特性宏定义。
 
 ### XEG_ADAPTIVE_VRS_ERROR_SENSITIVITY
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_ADAPTIVE_VRS_ERROR_SENSITIVITY   0x4U
@@ -280,7 +280,7 @@ XEngine自适应VRS(Variable Rate Shading)扩展特性宏定义。
 
 ### XEG_ADAPTIVE_VRS_EXTENSION_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_ADAPTIVE_VRS_EXTENSION_NAME   "XEG_adaptive_vrs"
@@ -294,7 +294,7 @@ XEngine自适应VRS(Variable Rate Shading)扩展特性名称。
 
 ### XEG_ADAPTIVE_VRS_FLIP
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_ADAPTIVE_VRS_FLIP   0x5U
@@ -310,7 +310,7 @@ XEngine自适应VRS(Variable Rate Shading)扩展特性名称。
 
 ### XEG_ADAPTIVE_VRS_INPUT_REGION
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_ADAPTIVE_VRS_INPUT_REGION   0x2U
@@ -326,7 +326,7 @@ XEngine自适应VRS(Variable Rate Shading)扩展特性名称。
 
 ### XEG_ADAPTIVE_VRS_INPUT_SIZE
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_ADAPTIVE_VRS_INPUT_SIZE   0x1U
@@ -342,7 +342,7 @@ XEngine自适应VRS(Variable Rate Shading)扩展特性名称。
 
 ### XEG_ADAPTIVE_VRS_TEXEL_SIZE
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_ADAPTIVE_VRS_TEXEL_SIZE   0x3U
@@ -358,7 +358,7 @@ XEngine自适应VRS(Variable Rate Shading)扩展特性名称。
 
 ### XEG_ADAPTIVE_VRS_VERSION
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_ADAPTIVE_VRS_VERSION   1
@@ -372,7 +372,7 @@ XEngine自适应VRS扩展特性版本号。
 
 ### XEG_EXTENSIONS
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_EXTENSIONS   0x01U
@@ -386,7 +386,7 @@ XEngine自适应VRS扩展特性版本号。
 
 ### XEG_HPS_RADIX_SORT_EXTENSION_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_HPS_RADIX_SORT_EXTENSION_NAME   "XEG_hps_radix_sort"
@@ -400,7 +400,7 @@ XEngine 高性能基数排序扩展特性名称。
 
 ### XEG_MAX_EXTENSION_NAME_SIZE
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_MAX_EXTENSION_NAME_SIZE   256
@@ -414,7 +414,7 @@ XEngine扩展特性名称支持的最大长度。
 
 ### XEG_neural_upscale
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_neural_upscale   1
@@ -428,7 +428,7 @@ XEngine空域AI超分扩展特性宏定义。
 
 ### XEG_NEURAL_UPSCALE_EXTENSION_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_NEURAL_UPSCALE_EXTENSION_NAME   "XEG_neural_upscale"
@@ -442,7 +442,7 @@ XEngine空域AI超分扩展特性名称。
 
 ### XEG_NEURAL_UPSCALE2_EXTENSION_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_NEURAL_UPSCALE2_EXTENSION_NAME   "XEG_neural_upscale2"
@@ -456,7 +456,7 @@ XEngine空域AI超分（版本2）扩展特性名称。
 
 ### XEG_NEURAL_UPSCALE_SCISSOR
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_NEURAL_UPSCALE_SCISSOR   0x1U
@@ -474,7 +474,7 @@ XEngine空域AI超分（版本2）扩展特性名称。
 
 ### XEG_NEURAL_UPSCALE_SHARPNESS
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_NEURAL_UPSCALE_SHARPNESS   0x2U
@@ -492,7 +492,7 @@ XEngine空域AI超分（版本2）扩展特性名称。
 
 ### XEG_NEURAL_UPSCALE_INPUT_HANDLE
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_NEURAL_UPSCALE_INPUT_HANDLE   0x4U
@@ -512,7 +512,7 @@ XEngine空域AI超分（版本2）扩展特性名称。
 
 ### XEG_NEURAL_UPSCALE_VERSION
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_NEURAL_UPSCALE_VERSION   1
@@ -526,7 +526,7 @@ XEngine空域AI超分扩展特性版本号。
 
 ### XEG_RT_REFLECTION_EXTENSION_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_RT_REFLECTION_EXTENSION_NAME   "XEG_rt_reflection"
@@ -540,7 +540,7 @@ XEngine光线追踪反射扩展特性名称。
 
 ### XEG_RT_SHADOW_AO_EXTENSION_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_RT_SHADOW_AO_EXTENSION_NAME   "XEG_rt_shadow_ao"
@@ -554,7 +554,7 @@ XEngine光线追踪阴影和环境光遮蔽扩展特性名称。
 
 ### XEG_RTGI_EXTENSION_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_RTGI_EXTENSION_NAME   "XEG_rtgi"
@@ -568,7 +568,7 @@ XEngine光线追踪全局光照扩展特性名称。
 
 ### XEG_spatial_upscale
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_spatial_upscale   1
@@ -582,7 +582,7 @@ XEngine空域GPU超分扩展特性宏定义。
 
 ### XEG_SPATIAL_UPSCALE_EXTENSION_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_SPATIAL_UPSCALE_EXTENSION_NAME   "XEG_spatial_upscale"
@@ -596,7 +596,7 @@ XEngine空域GPU超分扩展特性名称。
 
 ### XEG_SPATIAL_UPSCALE_SCISSOR
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_SPATIAL_UPSCALE_SCISSOR   0x1U
@@ -612,7 +612,7 @@ XEngine空域GPU超分扩展特性名称。
 
 ### XEG_SPATIAL_UPSCALE_SHARPNESS
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_SPATIAL_UPSCALE_SHARPNESS   0x2U
@@ -628,7 +628,7 @@ XEngine空域GPU超分扩展特性名称。
 
 ### XEG_SPATIAL_UPSCALE_VERSION
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_SPATIAL_UPSCALE_VERSION   1
@@ -642,7 +642,7 @@ XEngine空域GPU超分扩展特性版本号。
 
 ### XEG_temporal_upscale
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_temporal_upscale   1
@@ -656,7 +656,7 @@ XEngine时域AI超分扩展特性宏定义。
 
 ### XEG_TEMPORAL_UPSCALE_DEPTH_REVERSED
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_TEMPORAL_UPSCALE_DEPTH_REVERSED   0x3U
@@ -672,7 +672,7 @@ XEngine时域AI超分扩展特性宏定义。
 
 ### XEG_TEMPORAL_UPSCALE_EXTENSION_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_TEMPORAL_UPSCALE_EXTENSION_NAME   "XEG_temporal_upscale"
@@ -686,7 +686,7 @@ XEngine时域AI超分扩展特性名称。
 
 ### XEG_TEMPORAL_UPSCALE_INPUT_SIZE
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_TEMPORAL_UPSCALE_INPUT_SIZE   0x1U
@@ -702,7 +702,7 @@ XEngine时域AI超分扩展特性名称。
 
 ### XEG_TEMPORAL_UPSCALE_JITTER_NUM
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_TEMPORAL_UPSCALE_JITTER_NUM   0x2U
@@ -718,7 +718,7 @@ XEngine时域AI超分扩展特性名称。
 
 ### XEG_TEMPORAL_UPSCALE_RESET_HISTORY
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_TEMPORAL_UPSCALE_RESET_HISTORY   0x4U
@@ -734,7 +734,7 @@ XEngine时域AI超分扩展特性名称。
 
 ### XEG_TEMPORAL_UPSCALE_STEADY_LEVEL
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_TEMPORAL_UPSCALE_STEADY_LEVEL   0x5U
@@ -750,7 +750,7 @@ XEngine时域AI超分扩展特性名称。
 
 ### XEG_TEMPORAL_UPSCALE_VERSION
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 #define XEG_TEMPORAL_UPSCALE_VERSION   1
@@ -764,11 +764,11 @@ XEngine时域AI超分扩展特性版本号。
 
 ## 类型定义说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### PFN_HMS_XEG_ADAPTIVEVRSPARAMETER
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(GL_APIENTRYP PFN_HMS_XEG_ADAPTIVEVRSPARAMETER) (GLenum pname, GLvoid *param)
@@ -789,7 +789,7 @@ typedef void(GL_APIENTRYP PFN_HMS_XEG_ADAPTIVEVRSPARAMETER) (GLenum pname, GLvoi
 
 ### PFN_HMS_XEG_APPLYADAPTIVEVRS
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(GL_APIENTRYP PFN_HMS_XEG_APPLYADAPTIVEVRS) (GLuint shadingRateImage)
@@ -809,7 +809,7 @@ typedef void(GL_APIENTRYP PFN_HMS_XEG_APPLYADAPTIVEVRS) (GLuint shadingRateImage
 
 ### PFN_HMS_XEG_CmdDispatchAdaptiveVRS
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_PTR *PFN_HMS_XEG_CmdDispatchAdaptiveVRS) (VkCommandBuffer commandBuffer, XEG_AdaptiveVRS xegAdaptiveVRS, XEG_AdaptiveVRSDescription *pXegAdaptiveVRSDescription)
@@ -831,7 +831,7 @@ typedef void(VKAPI_PTR *PFN_HMS_XEG_CmdDispatchAdaptiveVRS) (VkCommandBuffer com
 
 ### PFN_HMS_XEG_CmdRadixSortHPS
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CmdRadixSortHPS) (VkCommandBuffer commandBuffer, XEG_HPS hps, const XEG_HPSRadixSortDescription *pDescription)
@@ -857,7 +857,7 @@ typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CmdRadixSortHPS) (VkCommandBuffer comman
 
 ### PFN_HMS_XEG_CmdRenderRTGI
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CmdRenderRTGI) (VkCommandBuffer commandBuffer, XEG_RTGI rtGI, const void *pDescription)
@@ -883,7 +883,7 @@ typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CmdRenderRTGI) (VkCommandBuffer commandB
 
 ### PFN_HMS_XEG_CmdRenderRTReflection
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult (VKAPI_ATTR *PFN_HMS_XEG_CmdRenderRTReflection)(VkCommandBuffer commandBuffer, XEG_RTReflection rtReflection, const void *pDescription)
@@ -905,7 +905,7 @@ typedef VkResult (VKAPI_ATTR *PFN_HMS_XEG_CmdRenderRTReflection)(VkCommandBuffer
 
 ### PFN_HMS_XEG_CmdRenderRTVisibleMask
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CmdRenderRTVisibleMask) (VkCommandBuffer commandBuffer, XEG_RTVisibleMask rtVisibleMask, const void *pDescription)
@@ -931,7 +931,7 @@ VkResult类型的错误码，值为VK_SUCCESS时表示执行成功。
 
 ### PFN_HMS_XEG_CmdRenderSpatialUpscale
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_PTR *PFN_HMS_XEG_CmdRenderSpatialUpscale) (VkCommandBuffer commandBuffer, XEG_SpatialUpscale xegSpatialUpscale, XEG_SpatialUpscaleDescription *pXegSpatialUpscaleDescription)
@@ -953,7 +953,7 @@ typedef void(VKAPI_PTR *PFN_HMS_XEG_CmdRenderSpatialUpscale) (VkCommandBuffer co
 
 ### PFN_HMS_XEG_CmdRenderTemporalUpscale
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_ATTR *PFN_HMS_XEG_CmdRenderTemporalUpscale) (VkCommandBuffer commandBuffer, XEG_TemporalUpscale temporalUpscale, XEG_TemporalUpscaleDescription *pDescription)
@@ -975,7 +975,7 @@ typedef void(VKAPI_ATTR *PFN_HMS_XEG_CmdRenderTemporalUpscale) (VkCommandBuffer 
 
 ### PFN_HMS_XEG_CmdRenderNeuralUpscale
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 typedef VkResult (VKAPI_PTR *PFN_HMS_XEG_CmdRenderNeuralUpscale) (VkCommandBuffer commandBuffer, XEG_NeuralUpscale neuralUpscale, const XEG_NeuralUpscaleDescription *pDescription)
@@ -1001,7 +1001,7 @@ typedef VkResult (VKAPI_PTR *PFN_HMS_XEG_CmdRenderNeuralUpscale) (VkCommandBuffe
 
 ### PFN_HMS_XEG_CmdSetSynchronization
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CmdSetSynchronization) (VkCommandBuffer commandBuffer, const void *xegHandle)
@@ -1026,7 +1026,7 @@ typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CmdSetSynchronization) (VkCommandBuffer 
 
 ### PFN_HMS_XEG_CreateAdaptiveVRS
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateAdaptiveVRS) (VkDevice device, const XEG_AdaptiveVRSCreateInfo *pXegAdaptiveVRSCreateInfo, XEG_AdaptiveVRS *pXegAdaptiveVRS)
@@ -1052,7 +1052,7 @@ typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateAdaptiveVRS) (VkDevice device, con
 
 ### PFN_HMS_XEG_CreateHPS
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateHPS) (VkDevice device, const XEG_HPSCreateInfo *pCreateInfo, XEG_HPS *pHps)
@@ -1078,7 +1078,7 @@ typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateHPS) (VkDevice device, const XEG_H
 
 ### PFN_HMS_XEG_CreateRTGI
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateRTGI) (VkDevice device, const void *pCreateInfo, XEG_RTGI *pRtGI)
@@ -1104,7 +1104,7 @@ typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateRTGI) (VkDevice device, const void
 
 ### PFN_HMS_XEG_CreateRTReflection
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_ATTR *PFN_HMS_XEG_CreateRTReflection) (VkDevice device, const void *pCreateInfo, XEG_RTReflection *pRtReflection)
@@ -1130,7 +1130,7 @@ typedef VkResult(VKAPI_ATTR *PFN_HMS_XEG_CreateRTReflection) (VkDevice device, c
 
 ### PFN_HMS_XEG_CreateRTVisibleMask
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateRTVisibleMask) (VkDevice device, const void *pCreateInfo, XEG_RTVisibleMask *pRTVisibleMask)
@@ -1156,7 +1156,7 @@ VkResult类型的错误码，值为VK_SUCCESS时表示创建成功。
 
 ### PFN_HMS_XEG_CreateSpatialUpscale
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateSpatialUpscale) (VkDevice device, const XEG_SpatialUpscaleCreateInfo *pXegSpatialUpscaleCreateInfo, XEG_SpatialUpscale *pXegSpatialUpscale)
@@ -1182,7 +1182,7 @@ typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateSpatialUpscale) (VkDevice device, 
 
 ### PFN_HMS_XEG_CreateTemporalUpscale
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_ATTR *PFN_HMS_XEG_CreateTemporalUpscale) (VkDevice device, XEG_TemporalUpscaleCreateInfo *pTemporalUpscaleInfo, XEG_TemporalUpscale *pTemporalUpscale)
@@ -1208,7 +1208,7 @@ typedef VkResult(VKAPI_ATTR *PFN_HMS_XEG_CreateTemporalUpscale) (VkDevice device
 
 ### PFN_HMS_XEG_CreateNeuralUpscale
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateNeuralUpscale) (VkDevice device, const XEG_NeuralUpscaleCreateInfo *pCreateInfo, XEG_NeuralUpscale *pNeuralUpscale)
@@ -1234,7 +1234,7 @@ typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_CreateNeuralUpscale) (VkDevice device, c
 
 ### PFN_HMS_XEG_DestroyAdaptiveVRS
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyAdaptiveVRS) (XEG_AdaptiveVRS xegAdaptiveVRS)
@@ -1254,7 +1254,7 @@ typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyAdaptiveVRS) (XEG_AdaptiveVRS xegAdap
 
 ### PFN_HMS_XEG_DestroyHPS
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyHPS) (XEG_HPS hps)
@@ -1274,7 +1274,7 @@ typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyHPS) (XEG_HPS hps)
 
 ### PFN_HMS_XEG_DestroyRTGI
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyRTGI) (XEG_RTGI rtGI)
@@ -1294,7 +1294,7 @@ typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyRTGI) (XEG_RTGI rtGI)
 
 ### PFN_HMS_XEG_DestroyRTReflection
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_ATTR *PFN_HMS_XEG_DestroyRTReflection) (XEG_RTReflection rtReflection)
@@ -1314,7 +1314,7 @@ typedef void(VKAPI_ATTR *PFN_HMS_XEG_DestroyRTReflection) (XEG_RTReflection rtRe
 
 ### PFN_HMS_XEG_DestroyRTVisibleMask
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyRTVisibleMask) (XEG_RTVisibleMask rtVisibleMask)
@@ -1334,7 +1334,7 @@ typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyRTVisibleMask) (XEG_RTVisibleMask rtV
 
 ### PFN_HMS_XEG_DestroySpatialUpscale
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroySpatialUpscale) (XEG_SpatialUpscale xegSpatialUpscale)
@@ -1354,7 +1354,7 @@ typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroySpatialUpscale) (XEG_SpatialUpscale x
 
 ### PFN_HMS_XEG_DestroyTemporalUpscale
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_ATTR *PFN_HMS_XEG_DestroyTemporalUpscale) (XEG_TemporalUpscale temporalUpscale)
@@ -1374,7 +1374,7 @@ typedef void(VKAPI_ATTR *PFN_HMS_XEG_DestroyTemporalUpscale) (XEG_TemporalUpscal
 
 ### PFN_HMS_XEG_DestroyNeuralUpscale
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyNeuralUpscale)(XEG_NeuralUpscale neuralUpscale)
@@ -1394,7 +1394,7 @@ typedef void(VKAPI_PTR *PFN_HMS_XEG_DestroyNeuralUpscale)(XEG_NeuralUpscale neur
 
 ### PFN_HMS_XEG_DISPATCHADAPTIVEVRS
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(GL_APIENTRYP PFN_HMS_XEG_DISPATCHADAPTIVEVRS) (GLfloat *reprojectionMatrix, GLuint inputColorImage, GLuint inputDepthImage, GLuint shadingRateImage)
@@ -1421,7 +1421,7 @@ typedef void(GL_APIENTRYP PFN_HMS_XEG_DISPATCHADAPTIVEVRS) (GLfloat *reprojectio
 
 ### PFN_HMS_XEG_EnumerateDeviceExtensionProperties
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef VkResult(VKAPI_PTR *PFN_HMS_XEG_EnumerateDeviceExtensionProperties) (VkPhysicalDevice physicalDevice, uint32_t *pPropertyCount, XEG_ExtensionProperties *pProperties)
@@ -1447,7 +1447,7 @@ XEngine Vulkan扩展特性查询接口函数指针定义。
 
 ### PFN_HMS_XEG_GETSTRING
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef const GLubyte *(GL_APIENTRYP PFN_HMS_XEG_GETSTRING) (GLenum name)
@@ -1471,7 +1471,7 @@ XEngine OpenGL ES扩展特性查询接口函数指针定义。
 
 ### PFN_HMS_XEG_NEURALUPSCALEPARAMETER
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(GL_APIENTRYP PFN_HMS_XEG_NEURALUPSCALEPARAMETER) (GLenum pname, GLvoid *param)
@@ -1492,7 +1492,7 @@ typedef void(GL_APIENTRYP PFN_HMS_XEG_NEURALUPSCALEPARAMETER) (GLenum pname, GLv
 
 ### PFN_HMS_XEG_RENDERNEURALUPSCALE
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(GL_APIENTRYP PFN_HMS_XEG_RENDERNEURALUPSCALE) (GLuint inputTexture)
@@ -1512,7 +1512,7 @@ typedef void(GL_APIENTRYP PFN_HMS_XEG_RENDERNEURALUPSCALE) (GLuint inputTexture)
 
 ### PFN_HMS_XEG_RENDERSPATIALUPSCALE
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(GL_APIENTRYP PFN_HMS_XEG_RENDERSPATIALUPSCALE) (GLuint inputTexture)
@@ -1532,7 +1532,7 @@ typedef void(GL_APIENTRYP PFN_HMS_XEG_RENDERSPATIALUPSCALE) (GLuint inputTexture
 
 ### PFN_HMS_XEG_RenderTemporalUpscale
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef void(GL_APIENTRYP PFN_HMS_XEG_RenderTemporalUpscale) (GLuint inputTexture, GLuint depthTexture, GLuint motionVectorTexture, GLuint dynamicMaskTexture, GLfloat jitterX, GLfloat jitterY)
@@ -1557,7 +1557,7 @@ typedef void(GL_APIENTRYP PFN_HMS_XEG_RenderTemporalUpscale) (GLuint inputTextur
 
 ### PFN_HMS_XEG_SPATIALUPSCALEPARAMETER
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef void(GL_APIENTRYP PFN_HMS_XEG_SPATIALUPSCALEPARAMETER) (GLenum pname, GLvoid *param)
@@ -1578,7 +1578,7 @@ typedef void(GL_APIENTRYP PFN_HMS_XEG_SPATIALUPSCALEPARAMETER) (GLenum pname, GL
 
 ### PFN_HMS_XEG_TemporalUpscaleParameter
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef void(GL_APIENTRYP PFN_HMS_XEG_TemporalUpscaleParameter) (GLenum pname, GLvoid *param)
@@ -1689,7 +1689,7 @@ typedef bool(*PFN_HMS_XEG_SetControlDisplaySeparationActive) (bool flag);
 
 ### XEG_AdaptiveVRS
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 VK_DEFINE_HANDLE(XEG_AdaptiveVRS)
@@ -1703,7 +1703,7 @@ VK_DEFINE_HANDLE(XEG_AdaptiveVRS)
 
 ### XEG_AdaptiveVRSCreateInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_AdaptiveVRSCreateInfo XEG_AdaptiveVRSCreateInfo
@@ -1717,7 +1717,7 @@ typedef struct XEG_AdaptiveVRSCreateInfo XEG_AdaptiveVRSCreateInfo
 
 ### XEG_AdaptiveVRSDescription
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_AdaptiveVRSDescription XEG_AdaptiveVRSDescription
@@ -1731,7 +1731,7 @@ typedef struct XEG_AdaptiveVRSDescription XEG_AdaptiveVRSDescription
 
 ### XEG_DenoiseQualityMode
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef enum XEG_DenoiseQualityMode XEG_DenoiseQualityMode
@@ -1745,7 +1745,7 @@ typedef enum XEG_DenoiseQualityMode XEG_DenoiseQualityMode
 
 ### XEG_ExtensionProperties
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_ExtensionProperties XEG_ExtensionProperties
@@ -1759,7 +1759,7 @@ typedef struct XEG_ExtensionProperties XEG_ExtensionProperties
 
 ### XEG_HPS
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 VK_DEFINE_HANDLE(XEG_HPS)
@@ -1773,7 +1773,7 @@ VK_DEFINE_HANDLE(XEG_HPS)
 
 ### XEG_HPSCreateInfo
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_HPSCreateInfo XEG_HPSCreateInfo
@@ -1787,7 +1787,7 @@ typedef struct XEG_HPSCreateInfo XEG_HPSCreateInfo
 
 ### XEG_HPSRadixSort
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_HPSRadixSort XEG_HPSRadixSort
@@ -1801,7 +1801,7 @@ typedef struct XEG_HPSRadixSort XEG_HPSRadixSort
 
 ### XEG_HPSRadixSortDescription
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_HPSRadixSortDescription XEG_HPSRadixSortDescription
@@ -1815,7 +1815,7 @@ typedef struct XEG_HPSRadixSortDescription XEG_HPSRadixSortDescription
 
 ### XEG_RTGI
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 VK_DEFINE_HANDLE(XEG_RTGI)
@@ -1829,7 +1829,7 @@ VK_DEFINE_HANDLE(XEG_RTGI)
 
 ### XEG_RTGIQualityMode
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef enum XEG_RTGIQualityMode XEG_RTGIQualityMode
@@ -1843,7 +1843,7 @@ typedef enum XEG_RTGIQualityMode XEG_RTGIQualityMode
 
 ### XEG_RTReflection
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 VK_DEFINE_HANDLE(XEG_RTReflection)
@@ -1857,7 +1857,7 @@ VK_DEFINE_HANDLE(XEG_RTReflection)
 
 ### XEG_RTReflectionCreateInfo
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_RTReflectionCreateInfo XEG_RTReflectionCreateInfo
@@ -1871,7 +1871,7 @@ typedef struct XEG_RTReflectionCreateInfo XEG_RTReflectionCreateInfo
 
 ### XEG_RTReflectionDescription
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_RTReflectionDescription XEG_RTReflectionDescription
@@ -1885,7 +1885,7 @@ typedef struct XEG_RTReflectionDescription XEG_RTReflectionDescription
 
 ### XEG_RTVisibleMask
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 VK_DEFINE_HANDLE(XEG_RTVisibleMask)
@@ -1899,7 +1899,7 @@ VK_DEFINE_HANDLE(XEG_RTVisibleMask)
 
 ### XEG_SpatialUpscale
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 VK_DEFINE_HANDLE(XEG_SpatialUpscale)
@@ -1913,7 +1913,7 @@ VK_DEFINE_HANDLE(XEG_SpatialUpscale)
 
 ### XEG_SpatialUpscaleCreateInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_SpatialUpscaleCreateInfo XEG_SpatialUpscaleCreateInfo
@@ -1927,7 +1927,7 @@ typedef struct XEG_SpatialUpscaleCreateInfo XEG_SpatialUpscaleCreateInfo
 
 ### XEG_SpatialUpscaleDescription
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_SpatialUpscaleDescription XEG_SpatialUpscaleDescription
@@ -1941,7 +1941,7 @@ typedef struct XEG_SpatialUpscaleDescription XEG_SpatialUpscaleDescription
 
 ### XEG_StructureType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef enum XEG_StructureType XEG_StructureType
@@ -1955,7 +1955,7 @@ XEngine结构体类型的枚举。
 
 ### XEG_TemporalUpscale
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 VK_DEFINE_HANDLE(XEG_TemporalUpscale)
@@ -1969,7 +1969,7 @@ VK_DEFINE_HANDLE(XEG_TemporalUpscale)
 
 ### XEG_TemporalUpscaleCreateInfo
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_TemporalUpscaleCreateInfo XEG_TemporalUpscaleCreateInfo
@@ -1983,7 +1983,7 @@ typedef struct XEG_TemporalUpscaleCreateInfo XEG_TemporalUpscaleCreateInfo
 
 ### XEG_TemporalUpscaleDescription
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_TemporalUpscaleDescription XEG_TemporalUpscaleDescription
@@ -1997,7 +1997,7 @@ typedef struct XEG_TemporalUpscaleDescription XEG_TemporalUpscaleDescription
 
 ### XEG_TraversalMode
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 typedef enum XEG_TraversalMode XEG_TraversalMode
@@ -2011,7 +2011,7 @@ typedef enum XEG_TraversalMode XEG_TraversalMode
 
 ### XEG_NeuralUpscale
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```cpp
 VK_DEFINE_HANDLE(XEG_NeuralUpscale)
@@ -2025,7 +2025,7 @@ VK_DEFINE_HANDLE(XEG_NeuralUpscale)
 
 ### XEG_NeuralUpscaleCreateInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_NeuralUpscaleCreateInfo XEG_NeuralUpscaleCreateInfo
@@ -2039,7 +2039,7 @@ typedef struct XEG_NeuralUpscaleCreateInfo XEG_NeuralUpscaleCreateInfo
 
 ### XEG_NeuralUpscaleDescription
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 typedef struct XEG_NeuralUpscaleDescription XEG_NeuralUpscaleDescription
@@ -2069,11 +2069,11 @@ typedef enum XEG_ControlDisplaySeparationStatus XEG_ControlDisplaySeparationStat
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### XEG_DenoiseQualityMode
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 enum XEG_DenoiseQualityMode
@@ -2094,7 +2094,7 @@ enum XEG_DenoiseQualityMode
 
 ### XEG_RTGIQualityMode
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 enum XEG_RTGIQualityMode
@@ -2114,7 +2114,7 @@ enum XEG_RTGIQualityMode
 
 ### XEG_StructureType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 enum XEG_StructureType
@@ -2144,7 +2144,7 @@ XEngine结构体类型的枚举。
 
 ### XEG_TraversalMode
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 enum XEG_TraversalMode
@@ -2184,11 +2184,11 @@ enum XEG_ControlDisplaySeparationStatus
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### HMS_XEG_AdaptiveVRSParameter()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 GL_APICALL void GL_APIENTRY HMS_XEG_AdaptiveVRSParameter (GLenum pname, GLvoid * param)
@@ -2209,7 +2209,7 @@ GL_APICALL void GL_APIENTRY HMS_XEG_AdaptiveVRSParameter (GLenum pname, GLvoid *
 
 ### HMS_XEG_ApplyAdaptiveVRS()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 GL_APICALL void GL_APIENTRY HMS_XEG_ApplyAdaptiveVRS (GLuint shadingRateImage)
@@ -2229,7 +2229,7 @@ GL_APICALL void GL_APIENTRY HMS_XEG_ApplyAdaptiveVRS (GLuint shadingRateImage)
 
 ### HMS_XEG_CmdDispatchAdaptiveVRS()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_CmdDispatchAdaptiveVRS (VkCommandBuffer commandBuffer, XEG_AdaptiveVRS xegAdaptiveVRS, XEG_AdaptiveVRSDescription * pXegAdaptiveVRSDescription)
@@ -2251,7 +2251,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_CmdDispatchAdaptiveVRS (VkCommandBuffer comma
 
 ### HMS_XEG_CmdRadixSortHPS()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdRadixSortHPS (VkCommandBuffer commandBuffer, XEG_HPS hps, const XEG_HPSRadixSortDescription * pDescription)
@@ -2277,7 +2277,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdRadixSortHPS (VkCommandBuffer commandB
 
 ### HMS_XEG_CmdRenderRTGI()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdRenderRTGI (VkCommandBuffer commandBuffer, XEG_RTGI rtGI, const void * pDescription)
@@ -2303,7 +2303,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdRenderRTGI (VkCommandBuffer commandBuf
 
 ### HMS_XEG_CmdRenderRTReflection()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdRenderRTReflection (VkCommandBuffer commandBuffer, XEG_RTReflection rtReflection, const void * pDescription)
@@ -2325,7 +2325,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdRenderRTReflection (VkCommandBuffer co
 
 ### HMS_XEG_CmdRenderRTVisibleMask()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdRenderRTVisibleMask (VkCommandBuffer commandBuffer, XEG_RTVisibleMask rtVisibleMask, const void * pDescription)
@@ -2351,7 +2351,7 @@ VkResult类型的错误码，值为VK_SUCCESS时表示执行成功。
 
 ### HMS_XEG_CmdRenderSpatialUpscale()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_CmdRenderSpatialUpscale (VkCommandBuffer commandBuffer, XEG_SpatialUpscale xegSpatialUpscale, XEG_SpatialUpscaleDescription * pXegSpatialUpscaleDescription)
@@ -2373,7 +2373,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_CmdRenderSpatialUpscale (VkCommandBuffer comm
 
 ### HMS_XEG_CmdRenderTemporalUpscale()
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_CmdRenderTemporalUpscale (VkCommandBuffer commandBuffer, XEG_TemporalUpscale temporalUpscale, XEG_TemporalUpscaleDescription * pDescription)
@@ -2395,7 +2395,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_CmdRenderTemporalUpscale (VkCommandBuffer com
 
 ### HMS_XEG_CmdRenderNeuralUpscale()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdRenderNeuralUpscale (VkCommandBuffer commandBuffer, XEG_NeuralUpscale neuralUpscale, const XEG_NeuralUpscaleDescription *pDescription)
@@ -2421,7 +2421,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdRenderNeuralUpscale (VkCommandBuffer c
 
 ### HMS_XEG_CmdSetSynchronization()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdSetSynchronization (VkCommandBuffer commandBuffer, const void * xegHandle )
@@ -2446,7 +2446,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CmdSetSynchronization (VkCommandBuffer co
 
 ### HMS_XEG_CreateAdaptiveVRS()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateAdaptiveVRS (VkDevice device, XEG_AdaptiveVRSCreateInfo * pXegAdaptiveVRSCreateInfo, XEG_AdaptiveVRS * pXegAdaptiveVRS)
@@ -2472,7 +2472,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateAdaptiveVRS (VkDevice device, XEG_A
 
 ### HMS_XEG_CreateHPS()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateHPS (VkDevice device, const XEG_HPSCreateInfo * pCreateInfo, XEG_HPS * pHps )
@@ -2498,7 +2498,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateHPS (VkDevice device, const XEG_HPS
 
 ### HMS_XEG_CreateRTGI()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateRTGI (VkDevice device, const void * pCreateInfo, XEG_RTGI * pRtGI )
@@ -2524,7 +2524,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateRTGI (VkDevice device, const void *
 
 ### HMS_XEG_CreateRTReflection()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateRTReflection (VkDevice device, const void * pCreateInfo, XEG_RTReflection * pRtReflection )
@@ -2550,7 +2550,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateRTReflection (VkDevice device, cons
 
 ### HMS_XEG_CreateRTVisibleMask()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateRTVisibleMask (VkDevice device, const void * pCreateInfo, XEG_RTVisibleMask * pRTVisibleMask )
@@ -2576,7 +2576,7 @@ VkResult类型的错误码，值为VK_SUCCESS时表示创建成功。
 
 ### HMS_XEG_CreateSpatialUpscale()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateSpatialUpscale (VkDevice device, const XEG_SpatialUpscaleCreateInfo * pXegSpatialUpscaleCreateInfo, XEG_SpatialUpscale * pXegSpatialUpscale)
@@ -2602,7 +2602,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateSpatialUpscale (VkDevice device, co
 
 ### HMS_XEG_CreateTemporalUpscale()
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateTemporalUpscale (VkDevice device, XEG_TemporalUpscaleCreateInfo * pTemporalUpscaleInfo, XEG_TemporalUpscale * pTemporalUpscale)
@@ -2628,7 +2628,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateTemporalUpscale (VkDevice device, X
 
 ### HMS_XEG_CreateNeuralUpscale()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateNeuralUpscale (VkDevice device, const XEG_NeuralUpscaleCreateInfo * pCreateInfo, XEG_NeuralUpscale * pNeuralUpscale)
@@ -2654,7 +2654,7 @@ VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_CreateNeuralUpscale (VkDevice device, con
 
 ### HMS_XEG_DestroyAdaptiveVRS()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyAdaptiveVRS (XEG_AdaptiveVRS xegAdaptiveVRS)
@@ -2674,7 +2674,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyAdaptiveVRS (XEG_AdaptiveVRS xegAdapti
 
 ### HMS_XEG_DestroyHPS()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyHPS (XEG_HPS hps)
@@ -2694,7 +2694,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyHPS (XEG_HPS hps)
 
 ### HMS_XEG_DestroyRTGI()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyRTGI (XEG_RTGI rtGI)
@@ -2714,7 +2714,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyRTGI (XEG_RTGI rtGI)
 
 ### HMS_XEG_DestroyRTReflection()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyRTReflection (XEG_RTReflection rtReflection)
@@ -2734,7 +2734,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyRTReflection (XEG_RTReflection rtRefle
 
 ### HMS_XEG_DestroyRTVisibleMask()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyRTVisibleMask (XEG_RTVisibleMask rtVisibleMask)
@@ -2754,7 +2754,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyRTVisibleMask (XEG_RTVisibleMask rtVis
 
 ### HMS_XEG_DestroySpatialUpscale()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroySpatialUpscale (XEG_SpatialUpscale xegSpatialUpscale)
@@ -2774,7 +2774,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroySpatialUpscale (XEG_SpatialUpscale xeg
 
 ### HMS_XEG_DestroyTemporalUpscale()
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyTemporalUpscale (XEG_TemporalUpscale temporalUpscale)
@@ -2794,7 +2794,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyTemporalUpscale (XEG_TemporalUpscale t
 
 ### HMS_XEG_DestroyNeuralUpscale()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyNeuralUpscale (XEG_NeuralUpscale neuralUpscale)
@@ -2814,7 +2814,7 @@ VKAPI_ATTR void VKAPI_CALL HMS_XEG_DestroyNeuralUpscale (XEG_NeuralUpscale neura
 
 ### HMS_XEG_DispatchAdaptiveVRS()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 GL_APICALL void GL_APIENTRY HMS_XEG_DispatchAdaptiveVRS (GLfloat * reprojectionMatrix, GLuint inputColorImage, GLuint inputDepthImage, GLuint shadingRateImage)
@@ -2841,7 +2841,7 @@ GL_APICALL void GL_APIENTRY HMS_XEG_DispatchAdaptiveVRS (GLfloat * reprojectionM
 
 ### HMS_XEG_EnumerateDeviceExtensionProperties()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VKAPI_ATTR VkResult VKAPI_CALL HMS_XEG_EnumerateDeviceExtensionProperties (VkPhysicalDevice physicalDevice, uint32_t * pPropertyCount, XEG_ExtensionProperties * pProperties)
@@ -2867,7 +2867,7 @@ XEngine Vulkan扩展特性查询接口。
 
 ### HMS_XEG_GetString()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 const GLubyte* HMS_XEG_GetString (GLenum name)
@@ -2891,7 +2891,7 @@ XEngine OpenGL ES扩展特性查询接口。
 
 ### HMS_XEG_NeuralUpscaleParameter()
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 GL_APICALL void GL_APIENTRY HMS_XEG_NeuralUpscaleParameter (GLenum pname, GLvoid * param)
@@ -2912,7 +2912,7 @@ GL_APICALL void GL_APIENTRY HMS_XEG_NeuralUpscaleParameter (GLenum pname, GLvoid
 
 ### HMS_XEG_RenderNeuralUpscale()
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 GL_APICALL void GL_APIENTRY HMS_XEG_RenderNeuralUpscale (GLuint inputTexture)
@@ -2932,7 +2932,7 @@ GL_APICALL void GL_APIENTRY HMS_XEG_RenderNeuralUpscale (GLuint inputTexture)
 
 ### HMS_XEG_RenderSpatialUpscale()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 GL_APICALL void GL_APIENTRY HMS_XEG_RenderSpatialUpscale (GLuint inputTexture)
@@ -2952,7 +2952,7 @@ GL_APICALL void GL_APIENTRY HMS_XEG_RenderSpatialUpscale (GLuint inputTexture)
 
 ### HMS_XEG_RenderTemporalUpscale()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 GL_APICALL void GL_APIENTRY HMS_XEG_RenderTemporalUpscale (GLuint inputTexture, GLuint depthTexture, GLuint motionVectorTexture, GLuint dynamicMaskTexture, GLfloat jitterX, GLfloat jitterY )
@@ -2977,7 +2977,7 @@ GL_APICALL void GL_APIENTRY HMS_XEG_RenderTemporalUpscale (GLuint inputTexture, 
 
 ### HMS_XEG_SpatialUpscaleParameter()
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 GL_APICALL void GL_APIENTRY HMS_XEG_SpatialUpscaleParameter (GLenum pname, GLvoid * param)
@@ -2998,7 +2998,7 @@ GL_APICALL void GL_APIENTRY HMS_XEG_SpatialUpscaleParameter (GLenum pname, GLvoi
 
 ### HMS_XEG_TemporalUpscaleParameter()
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 GL_APICALL void GL_APIENTRY HMS_XEG_TemporalUpscaleParameter (GLenum pname, const GLvoid * param)

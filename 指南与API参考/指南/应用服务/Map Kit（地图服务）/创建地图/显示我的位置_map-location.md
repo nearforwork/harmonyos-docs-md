@@ -6,7 +6,7 @@
 
 本章节将向您介绍如何开启和展示"我的位置"功能，"我的位置"指的是进入地图后点击"我的位置"显示当前位置点的功能。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/RVjvrvzuQsO-SaQ1-5OcIw/zh-cn_image_0000002826632703.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BC501F9296D0E8A4E067811330976A4B9A8F6CA146B38D4D182C31358037485 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/SapnsUcuQ1KxH22LrWvSWQ/zh-cn_image_0000002829708109.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=9038EA3EA2CEF70F76240984826F91997F747EC5F2E4E105AA61B46FE912B361 "单击放大")
 
 ## 接口说明
 
@@ -175,9 +175,9 @@
 
 3. 检查"我的位置"功能是否成功启用。
 
-   "我的位置"按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Ld0Vjo_0S-CHcC9tu9y3Vg/zh-cn_image_0000002826512761.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=960A6324C20B9E86AB61D75F33B9A14AF4AAB1C00C4F8C925A178D4A43E18442)默认显示在地图的右下角。点击"我的位置"按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/sfGS5j7ESmaMKqZ8MiNGRQ/zh-cn_image_0000002798152766.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=618274AB265F1045EBB7FA45869FD28EC6683FA8C8EB494A2A43A2C6BEAF223B)，将会在屏幕中心显示当前定位，以蓝色圆点的形式呈现，效果如下图所示，效果根据获取到的用户位置会有变化。
+   "我的位置"按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/OGH8xTZATMeMUMgQK_QxwA/zh-cn_image_0000002829748051.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=894B4F3E21AADB939F8ED2990254F2E1194A3B4FC9F79309F55F623E239DB21B)默认显示在地图的右下角。点击"我的位置"按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/xWiJbK8rSx-XXTrDc14hKQ/zh-cn_image_0000002801308196.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=798EB0656B920BE45E19563DF2C850BB5F91658E167C704365C8A4CEECA5D2B8)，将会在屏幕中心显示当前定位，以蓝色圆点的形式呈现，效果如下图所示，效果根据获取到的用户位置会有变化。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/aqYr9r0LRPm7DJrGDU7sPw/zh-cn_image_0000002797992838.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=65F111BB225516452689576E608FCA955020B098016A333CD1FEC060D421982C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/uMQ9QRA6QDeYYeNWbec23w/zh-cn_image_0000002801148256.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C7F173806566A3B9BBE1FD1A3316C1A0A5DE171722E9741A63A0E6619667F20 "单击放大")
 4. 获取用户位置坐标并设置用户的位置。
 
    Map Kit默认使用系统的连续定位能力，如果您希望定制显示频率或者精准度，可以调用[geoLocationManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager)相关接口获取用户位置坐标（WGS84坐标系）。注意访问设备的位置信息必须申请权限，并且获得用户授权，详情见[geoLocationManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-geolocationmanager)。
@@ -231,7 +231,7 @@ let style: mapCommon.MyLocationStyle = {
 await this.mapController.setMyLocationStyle(style);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/pTn3MmU_Tse0JfxpHEmvYw/zh-cn_image_0000002826632705.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=9205345B71771D1716BC9A571415FB13104D7E62D2CAB9AFC58683D009E9FBA3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/A8uk_EHjTEe2BhiXf8jL7Q/zh-cn_image_0000002829708111.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=0391EB38928388B0E96EFD6ED9D6FE9159735438F5D01E5FCA9232758AC01FEF "单击放大")
 
 ### 更改我的位置图层相对于覆盖物的压盖顺序
 
@@ -242,5 +242,5 @@ await this.mapController.setMyLocationStyle(style);
 this.mapController?.changeMyLocationLayerOrder(true);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/qw4fIwLzSMOxCRG9w8FUAw/zh-cn_image_0000002826512763.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=59DBF2A10A4B1619021A25A163D5E1972085CAFE6B7B14DAFFA671D1893B07AE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/3jUO2kKuSxePC6wmAa_dvQ/zh-cn_image_0000002829748053.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=220637D20DEC9A493C09521944578A93196B336E3A9D06858EF68767016A939A "单击放大")
 

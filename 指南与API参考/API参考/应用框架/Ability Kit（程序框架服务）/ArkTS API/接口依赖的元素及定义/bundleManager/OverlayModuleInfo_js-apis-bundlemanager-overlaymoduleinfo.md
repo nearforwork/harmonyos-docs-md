@@ -1,6 +1,6 @@
 # OverlayModuleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 OverlayModuleInfo信息，可以通过[overlay.getOverlayModuleInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-overlay#overlaygetoverlaymoduleinfo)接口获取当前应用中具有overlay特征模块的OverlayModuleInfo信息。
 > 说明
@@ -9,7 +9,7 @@ OverlayModuleInfo信息，可以通过[overlay.getOverlayModuleInfo](https://dev
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { overlay } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { overlay } from '@kit.AbilityKit';
 
 ## OverlayModuleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.BundleManager.BundleFramework.Core
 

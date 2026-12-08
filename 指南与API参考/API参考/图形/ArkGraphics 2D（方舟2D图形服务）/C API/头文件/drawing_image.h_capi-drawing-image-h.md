@@ -1,10 +1,10 @@
 # drawing_image.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 文件中定义了与图片相关的功能函数。
 
@@ -22,11 +22,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -39,11 +39,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Drawing_ImageCreate()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 OH_Drawing_Image* OH_Drawing_ImageCreate(void)
@@ -65,7 +65,7 @@ OH_Drawing_Image* OH_Drawing_ImageCreate(void)
 
 ### OH_Drawing_ImageDestroy()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_Drawing_ImageDestroy(OH_Drawing_Image* image)
@@ -87,7 +87,7 @@ void OH_Drawing_ImageDestroy(OH_Drawing_Image* image)
 
 ### OH_Drawing_ImageBuildFromBitmap()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 bool OH_Drawing_ImageBuildFromBitmap(OH_Drawing_Image* image, OH_Drawing_Bitmap* bitmap)
@@ -120,7 +120,7 @@ image、bitmap任意一个为NULL时返回错误码OH_DRAWING_ERROR_INVALID_PARA
 
 ### OH_Drawing_ImageGetWidth()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int32_t OH_Drawing_ImageGetWidth(OH_Drawing_Image* image)
@@ -152,7 +152,7 @@ image为NULL时返回错误码OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 ### OH_Drawing_ImageGetHeight()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int32_t OH_Drawing_ImageGetHeight(OH_Drawing_Image* image)
@@ -184,7 +184,7 @@ image为NULL时返回错误码OH_DRAWING_ERROR_INVALID_PARAMETER。
 
 ### OH_Drawing_ImageGetImageInfo()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_Drawing_ImageGetImageInfo(OH_Drawing_Image* image, OH_Drawing_Image_Info* imageInfo)

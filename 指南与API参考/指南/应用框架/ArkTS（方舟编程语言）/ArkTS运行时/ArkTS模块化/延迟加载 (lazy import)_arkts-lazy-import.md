@@ -332,7 +332,7 @@ ReferenceError: module environment is undefined
 
 子线程文件名：data/app/el2/100/base/com.example.myapplication/files/com.example.myapplication_18089_redundant_file.txt
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/f6DDOWfWRey1twi5P_sK3g/zh-cn_image_0000002826510797.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=199C9E80B34D132FF640C29E37CA7E4D6FECB5F5A3D2BD281F59A4AA372F9216)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/26C365oyTKGpxRtdVnxOjA/zh-cn_image_0000002829746075.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=F978F286F0B6AF21BDC94CAC1EED205B4435D60195B62EA6A8F2AA9B5363D7FD)
 
 ### 检测原理
 
@@ -543,7 +543,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/4t2w987gQ1iqx3i7OJvflQ/zh-cn_image_0000002798150800.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=4412A8F481599A09AC45F5FD07CE1145786858A44F501E5BC89CC2D3148DEA91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ZHoCzdeQThenmmqsJxUV_Q/zh-cn_image_0000002801306220.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0346BFF6AF3ED5AD2913AD9D8A279BFB45547E7EC09B0DF1F4F8B72E5F93247B)
 
 通过抓取Trace图查看调用栈，可以发现应用在冷启动时加载了A文件。
 
@@ -565,7 +565,7 @@ struct Index {
 
 4. 对上述示例代码获取到的文件进行分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/dVU3cRoUROG3q-UFiJycGg/zh-cn_image_0000002797990868.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=E10050D75C37B9A2EBF6E34CA742061A5B4A30042A196988BA72B805C4665B43)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/n9JkakqHSUqm91MuW9yTeQ/zh-cn_image_0000002801146276.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=F644E4991B6630FB9D113BD92F0E810AE6E8868F0289166174EF22E9543C07C5)
 
 **修改方式**
 
@@ -596,7 +596,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/bQkF6rMnRLGTol-V3F4RDg/zh-cn_image_0000002826630741.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D31163FAFDB51D6447441E006F20523C86A00B868700E3FB4C8D4E7675D71328)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/MFqdiv5kRdeWNUvCIh5ZaA/zh-cn_image_0000002829706133.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB4E7CA89E95B444D05AA299D003739EF04C64787FDE5E46AD1531E7C5B3236)
 
 通过抓取Trace图查看调用栈可以发现，使用lazy-import标识后，应用在冷启动时不再加载A文件。
 

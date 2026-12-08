@@ -1,10 +1,10 @@
 # Multimedia_Drm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该功能使第三方应用程序可以自行实现媒体解封装和解复用功能，而不是使用系统提供的。
 
@@ -16,7 +16,7 @@
 
 ## 文件汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------|:---------------------|

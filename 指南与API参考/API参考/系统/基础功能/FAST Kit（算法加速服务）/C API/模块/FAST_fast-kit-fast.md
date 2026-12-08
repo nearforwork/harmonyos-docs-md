@@ -1,10 +1,10 @@
 # FAST
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供FAST算法加速能力相关接口，实现应用启动、加载、响应时延等指标的优化。
 
@@ -12,13 +12,13 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 概述FAST Kit中文件、结构体、宏定义、类型定义、枚举和函数等信息。
 
 ### 文件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------|
@@ -35,7 +35,7 @@
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|
@@ -53,7 +53,7 @@
 
 ### 类型定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------|
@@ -96,7 +96,7 @@
 
 ### 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------|:--------------------------------------|
@@ -104,7 +104,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------|
@@ -119,10 +119,10 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_SegmentMap_CreateConfig](#hms_fast_segmentmap_createconfig) ([FAST_SegmentMapConfig](#fast_segmentmapconfig) **config)|创建线段表不透明配置实例。|
 |FAST_EXPORT void [HMS_FAST_SegmentMap_DestroyConfig](#hms_fast_segmentmap_destroyconfig) ([FAST_SegmentMapConfig](#fast_segmentmapconfig) *config)|销毁线段表的不透明配置实例并释放内存。|
 |FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_SegmentMap_SetQueryType](#hms_fast_segmentmap_setquerytype) ([FAST_SegmentMapConfig](#fast_segmentmapconfig) *config, [FAST_SegmentMapQueryType](#fast_segmentmapquerytype-1) type)|设置线段表不透明配置中的查询类型。|
@@ -133,8 +133,8 @@
 |FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_SegmentMap_Query](#hms_fast_segmentmap_query) ([FAST_SegmentMapHandle](#fast_segmentmaphandle) handle, size_t left, size_t right, int32_t *result)|查询线段表的区间。|
 |FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_RectPartition_CreateConfig](#hms_fast_rectpartition_createconfig) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) **config)|创建矩形划分求解器的不透明配置。|
 |FAST_EXPORT void [HMS_FAST_RectPartition_DestroyConfig](#hms_fast_rectpartition_destroyconfig) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) *config)|销毁矩形划分求解器的不透明配置。|
-|FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_RectPartition_SetAlgo](#hms_fast_rectpartition_setalgo) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) *config, const char *name)|设置矩形划分求解器使用的算法。目前仅支持扫描线算法"SweepLineAlgo"，输出数量尽可能少（不保证最优性）的不相交矩形集合，复杂度为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/vQeWK5z4Rrix04GqpzrDCA/zh-cn_image_0000002826634417.png?HW-CC-KV=V1&HW-CC-Date=20261130T072829Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9DA30C48FE8C464E173432C5B4D6831D0BBD75C7B2A3F19BE909E965EEA363C)。|
-|FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_RectPartition_Solve](#hms_fast_rectpartition_solve) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) *config, size_t size, const [FAST_Rect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit--fast-rect) *origin, [FAST_Rect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit--fast-rect) *result, size_t *resultSize)|在指定不透明配置下解决矩形划分问题。函数接收若干个彼此不相交的矩形作为输入，计算出覆盖相同区域的矩形划分方案，并使输出的矩形数量尽可能少。 **说明**： 1. 输入须保证矩形两两不相交（即任意两个矩形满足：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/LUj9ifHoSRuQ3EkBLS38nw/zh-cn_image_0000002826514479.png?HW-CC-KV=V1&HW-CC-Date=20261130T072829Z&HW-CC-Expire=31536000000&HW-CC-Sign=094AC51BDA7FBB20F3E3AC89F4EAD772E9F714352D19A7BCE180AC0A7A6C91AD) 或 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/iLELE-OQRoKd1A2WIZwiBA/zh-cn_image_0000002798154480.png?HW-CC-KV=V1&HW-CC-Date=20261130T072829Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE3BC35A4DCADD08157BAD2AD9B31DB8CBD80D63A1D0E4F8BBF9ED0C22B23EC5)或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/cnfMjMffT2SzmX9z7bUdOg/zh-cn_image_0000002797994550.png?HW-CC-KV=V1&HW-CC-Date=20261130T072829Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E2084E3ED10803A6EAF66D5193C94DE64E5A39E1FC1A910C18CB62194831670)或 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/S35grENITz6JJMOSCxbpMg/zh-cn_image_0000002826634419.png?HW-CC-KV=V1&HW-CC-Date=20261130T072829Z&HW-CC-Expire=31536000000&HW-CC-Sign=92035EFB006A59B742B37BD27E41B54D8F20E7C2757C63B3F9AFA46EAD136483)），否则函数返回FAST_ERROR_CODE_ILLEGAL_INPUT。 2. 函数能保证输出矩形的数量小于等于输入矩形的数量。|
+|FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_RectPartition_SetAlgo](#hms_fast_rectpartition_setalgo) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) *config, const char *name)|设置矩形划分求解器使用的算法。目前仅支持扫描线算法"SweepLineAlgo"，输出数量尽可能少（不保证最优性）的不相交矩形集合，复杂度为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/saITEA8US7eIgN6sPegcRg/zh-cn_image_0000002829709811.png?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A9E4BAE4A13F6389711130D389C13013A0CAAF810CF2E5A443ABEEBFC4F509B)。|
+|FAST_EXPORT [FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_RectPartition_Solve](#hms_fast_rectpartition_solve) ([FAST_RectPartitionConfig](#fast_rectpartitionconfig) *config, size_t size, const [FAST_Rect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit--fast-rect) *origin, [FAST_Rect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit--fast-rect) *result, size_t *resultSize)|在指定不透明配置下解决矩形划分问题。函数接收若干个彼此不相交的矩形作为输入，计算出覆盖相同区域的矩形划分方案，并使输出的矩形数量尽可能少。 **说明**： 1. 输入须保证矩形两两不相交（即任意两个矩形满足：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/ZEETciqHRiWEDLixdVABsw/zh-cn_image_0000002829749757.png?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1298F61B3AEE8313A8645D88ED10744D302FDBA750241F722520C1C3B96AB4D) 或 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/H1N3DSQoTGWIJq_C20kikw/zh-cn_image_0000002801309904.png?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=82E5FE508B7C03F939593BA7C40B439EA94C3E799C374DF4411D973BEEF1F18F)或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/FPWpotf-S02N9hL_RXh6aA/zh-cn_image_0000002801149960.png?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=8545C4149D0E1122A28F24A060B531E88CBBEFCBAC719F40DC389BB1CD038987)或 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/dkScos9DTxui0RdkqmJHYA/zh-cn_image_0000002829709815.png?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC320BFF5A4E976B69F1FFDA853BA2774CA3B1839776F1D20AB9920E34AB6E47)），否则函数返回FAST_ERROR_CODE_ILLEGAL_INPUT。 2. 函数能保证输出矩形的数量小于等于输入矩形的数量。|
 |[FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_PolyRoot_ComputeRoots](#hms_fast_polyroot_computeroots) (const [FAST_Poly](#fast_poly) *poly, const size_t maxRootCount, double *root, size_t *rootCount)|计算多项式的给定数量的实数根。|
 |[FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_PolyRoot_ComputeSingle](#hms_fast_polyroot_computesingle) (const [FAST_Poly](#fast_poly) *poly, double *root)|计算多项式的绝对值最大的实根。|
 |[FAST_ErrorCode](#fast_errorcode-1) [HMS_FAST_PolyRoot_ComputeRootIntervals](#hms_fast_polyroot_computerootintervals) (const [FAST_Poly](#fast_poly) *poly, const size_t maxRootCount, double *leftBoundary, double *rightBoundary, size_t *rootCount)|计算多项式给定数量的实根的隔离区间，输出每个实根的左右边界。|
@@ -263,7 +263,7 @@
 
 ## 类型定义说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### FAST_ErrorCode
 
@@ -317,7 +317,7 @@ typedef struct FAST_Poly FAST_Poly
 
 **描述**
 
-定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/vWt-yPW6QWWUdZHCsap0Ww/zh-cn_image_0000002826514481.png?HW-CC-KV=V1&HW-CC-Date=20261130T072829Z&HW-CC-Expire=31536000000&HW-CC-Sign=69476C38B4FE2F18F833B1BDE83C134515869314242C9ED1F06B1A6BD3B86C9A)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
+定义稀疏格式多项式的数据结构。多项式![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/ZtueA1bXTeWyk-IZKNKemg/zh-cn_image_0000002829749759.png?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=00958588FF9316EAC817833BFF046B411F13F32A1D89241D734B1E0296740354)由系数数组coeff和指数数组pow共同描述，且需按指数升序排列。
 
 **起始版本：** 26.0.0
 
@@ -803,7 +803,7 @@ typedef enum HMS_FAST_HannWindowType HMS_FAST_HannWindowType
 
 ### HMS_FAST_PerfHintConfigBuilder
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct HMS_FAST_PerfHintConfigBuilder HMS_FAST_PerfHintConfigBuilder
@@ -817,7 +817,7 @@ typedef struct HMS_FAST_PerfHintConfigBuilder HMS_FAST_PerfHintConfigBuilder
 
 ### HMS_FAST_PerfHintConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct HMS_FAST_PerfHintConfig HMS_FAST_PerfHintConfig
@@ -843,13 +843,13 @@ const uint32_t FAST_MAX_FFT_LOG2N = 16;
 
 **描述**
 
-FFT支持的最大点数N对应的以2为底的对数值。即FAST_MAX_FFT_LOG2N=![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/BFquRYZHTy-iDZyuEtnLYg/zh-cn_image_0000002798154484.png?HW-CC-KV=V1&HW-CC-Date=20261130T072829Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC6CB18DAAB6B21749866528D8787D6C6210DD17AE48045385AE438BE6FE232)，其中N为FFT支持的最大点数，例如该值为16时，最大点数为65536。
+FFT支持的最大点数N对应的以2为底的对数值。即FAST_MAX_FFT_LOG2N=![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/nkStzTdtT5iyOnjovvSHDA/zh-cn_image_0000002801309908.png?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=B13A86E5D9C09EEE027E4AB8AB3BEB8DB05C7B2AC480438042D80801DBFB8703)，其中N为FFT支持的最大点数，例如该值为16时，最大点数为65536。
 
 **起始版本**：26.0.0
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### FAST_ErrorCode
 
@@ -942,7 +942,7 @@ enum HMS_FAST_HannWindowType
 
 ### HMS_FAST_SchedulingOptimization_SceneType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 enum HMS_FAST_SchedulingOptimization_SceneType
@@ -968,7 +968,7 @@ enum HMS_FAST_SchedulingOptimization_SceneType
 
 ### HMS_FAST_SchedulingOptimization_SceneState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 enum HMS_FAST_SchedulingOptimization_SceneState
@@ -987,7 +987,7 @@ enum HMS_FAST_SchedulingOptimization_SceneState
 
 ### HMS_FAST_SchedulingOptimization_DurationType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 enum HMS_FAST_SchedulingOptimization_DurationType
@@ -1007,7 +1007,7 @@ enum HMS_FAST_SchedulingOptimization_DurationType
 
 ### HMS_FAST_SchedulingOptimization_ErrorCode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 enum HMS_FAST_SchedulingOptimization_ErrorCode
@@ -1033,7 +1033,7 @@ enum HMS_FAST_SchedulingOptimization_ErrorCode
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### HMS_FAST_RectPartition_CreateConfig()
 
@@ -1102,7 +1102,7 @@ FAST_EXPORT FAST_ErrorCode HMS_FAST_RectPartition_SetAlgo (FAST_RectPartitionCon
 |名称|描述|
 |:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |config|待设置的矩形划分求解器的不透明配置[FAST_RectPartitionConfig](#fast_rectpartitionconfig)。|
-|name|矩形求解器使用的算法名称。目前仅支持扫描线算法"SweepLineAlgo"，输出数量尽可能少（不保证最优性）的不相交矩形集合，复杂度为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/oAkDddDhRcm-3qghKs-Tww/zh-cn_image_0000002826634417.png?HW-CC-KV=V1&HW-CC-Date=20261130T072829Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B74A014C1F95F54C524B6C592F1336025C1F05D9B43CA5FA178B4B0816D0D50)。|
+|name|矩形求解器使用的算法名称。目前仅支持扫描线算法"SweepLineAlgo"，输出数量尽可能少（不保证最优性）的不相交矩形集合，复杂度为![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Z3iBwtKaSTOVAD-NfAHEeA/zh-cn_image_0000002829709811.png?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=B48C4DD6241AED6E520D8243EDB1B34CC78AAEAA8EA7C23BE9A73524C87ADE65)。|
 
 **返回：**
 
@@ -4758,7 +4758,7 @@ FAST_ErrorCode HMS_FAST_Algo_NaturalPartialSortAt (HMS_FAST_SortData * data, siz
 
 ### HMS_FAST_PerfHintConfigBuilder_Create()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_Create (HMS_FAST_PerfHintConfigBuilder** builder)
@@ -4786,7 +4786,7 @@ HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_Create 
 
 ### HMS_FAST_PerfHintConfigBuilder_Destroy()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 void HMS_FAST_PerfHintConfigBuilder_Destroy (HMS_FAST_PerfHintConfigBuilder* builder)
@@ -4806,7 +4806,7 @@ void HMS_FAST_PerfHintConfigBuilder_Destroy (HMS_FAST_PerfHintConfigBuilder* bui
 
 ### HMS_FAST_PerfHintConfigBuilder_SetSceneType()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_SetSceneType (HMS_FAST_PerfHintConfigBuilder* builder, HMS_FAST_SchedulingOptimization_SceneType sceneType)
@@ -4833,7 +4833,7 @@ HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_SetScen
 
 ### HMS_FAST_PerfHintConfigBuilder_SetSceneState()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_SetSceneState (HMS_FAST_PerfHintConfigBuilder* builder, HMS_FAST_SchedulingOptimization_SceneState sceneState)
@@ -4860,7 +4860,7 @@ HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_SetScen
 
 ### HMS_FAST_PerfHintConfigBuilder_SetDurationType()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_SetDurationType (HMS_FAST_PerfHintConfigBuilder* builder, HMS_FAST_SchedulingOptimization_DurationType durationType)
@@ -4887,7 +4887,7 @@ HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_SetDura
 
 ### HMS_FAST_PerfHintConfigBuilder_SetTids()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_SetTids (HMS_FAST_PerfHintConfigBuilder* builder, int* tids, uint32_t tidsSize)
@@ -4915,7 +4915,7 @@ HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_SetTids
 
 ### HMS_FAST_PerfHintConfigBuilder_Build()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_Build (HMS_FAST_PerfHintConfigBuilder* builder, HMS_FAST_PerfHintConfig** config)
@@ -4944,7 +4944,7 @@ HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_PerfHintConfigBuilder_Build (
 
 ### HMS_FAST_PerfHintConfig_Destroy()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 void HMS_FAST_PerfHintConfig_Destroy (HMS_FAST_PerfHintConfig* config)
@@ -4964,7 +4964,7 @@ void HMS_FAST_PerfHintConfig_Destroy (HMS_FAST_PerfHintConfig* config)
 
 ### HMS_FAST_SchedulingOptimization_PerfHint()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 HMS_FAST_SchedulingOptimization_ErrorCode HMS_FAST_SchedulingOptimization_PerfHint (const HMS_FAST_PerfHintConfig* config)

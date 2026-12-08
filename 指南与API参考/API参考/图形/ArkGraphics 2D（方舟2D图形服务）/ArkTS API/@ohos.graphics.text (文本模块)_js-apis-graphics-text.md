@@ -1,6 +1,6 @@
 # @ohos.graphics.text (文本模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供一系列用于文本布局和字体管理的编程接口。文本布局相关的接口旨在提供高质量的排版，包括字符到字形的转换、字距调整、换行、对齐、文本测量等。字体管理接口提供字体注册、字体描述符、字体集管理等功能。
 
@@ -22,7 +22,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { text } from '@kit.ArkGraphics2D'
@@ -30,7 +30,7 @@ import { text } from '@kit.ArkGraphics2D'
 
 ## text.setTextHighContrast^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setTextHighContrast(action: TextHighContrast): void
 
@@ -60,7 +60,7 @@ text.setTextHighContrast(text.TextHighContrast.TEXT_APP_DISABLE_HIGH_CONTRAST)
 
 ## text.setTextUndefinedGlyphDisplay^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setTextUndefinedGlyphDisplay(noGlyphShow: TextUndefinedGlyphDisplay): void
 
@@ -91,7 +91,7 @@ text.setTextUndefinedGlyphDisplay(text.TextUndefinedGlyphDisplay.USE_TOFU)
 
 ## text.matchFontDescriptors^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 matchFontDescriptors(desc: FontDescriptor): Promise<Array<FontDescriptor>>
 
@@ -143,9 +143,11 @@ struct Index {
             let promise = text.matchFontDescriptors({
               weight: text.FontWeight.W400,
             })
-            promise.then((data) => {
+            promise.then((data: Array<text.FontDescriptor>) => {
               console.info(`Font descriptor array size: ${data.length}`);
-              console.info(`Font descriptor result: ${JSON.stringify(data)}`)
+              for (let i = 0; i < data.length; i++) {
+                console.info(`Font descriptor result: ${JSON.stringify(data[i])}`)
+              }
             }).catch((error: BusinessError) => {
               console.error(`Failed to match the font descriptor, error: ${JSON.stringify(error)}`);
             });
@@ -160,7 +162,7 @@ struct Index {
 
 ## text.getSystemFontFullNamesByType^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemFontFullNamesByType(fontType: SystemFontType): Promise<Array<string>>
 
@@ -229,7 +231,7 @@ struct Index {
 
 ## text.getFontDescriptorByFullName^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFontDescriptorByFullName(fullName: string, fontType: SystemFontType): Promise<FontDescriptor>
 
@@ -298,7 +300,7 @@ struct Index {
 
 ## text.getFontDescriptorsFromPath^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getFontDescriptorsFromPath(path: string | Resource): Promise<Array<FontDescriptor>>
 
@@ -362,7 +364,7 @@ struct GetFontDescriptorsFromPathTest {
 
 ## text.getFontUnicodeSet^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getFontUnicodeSet(path: string | Resource, index: number): Promise<Array<number>>
 
@@ -415,7 +417,7 @@ struct GetFontUnicodeSetTest {
 
 ## text.getFontCount^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getFontCount(path: string | Resource): number
 
@@ -465,7 +467,7 @@ struct GetFontCountTest {
 
 ## text.getFontPathsByType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getFontPathsByType(fontType: SystemFontType): Array<string>
 
@@ -514,7 +516,7 @@ struct GetFontPathsByTypeTest {
 
 ## text.isFontSupported^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isFontSupported(fontURL: string | Resource): boolean
 
@@ -561,7 +563,7 @@ struct isFontSupportedTest {
 
 ## TextHighContrast^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 文字渲染高对比度配置类型枚举。
 
@@ -577,7 +579,7 @@ struct isFontSupportedTest {
 
 ## TextUndefinedGlyphDisplay^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 文本未定义字形时的显示方式枚举。
 
@@ -592,7 +594,7 @@ struct isFontSupportedTest {
 
 ## TextProcessState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 文本处理状态的枚举。
 
@@ -616,7 +618,7 @@ struct isFontSupportedTest {
 
 ## TextDisplayState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 文本显示状态的枚举。表示文本排版后的原生结果，与外部画布裁切、溢出屏幕等外部显示因素无关。
 
@@ -637,7 +639,7 @@ struct isFontSupportedTest {
 
 ## TextAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本对齐方式枚举。
 
@@ -656,7 +658,7 @@ struct isFontSupportedTest {
 
 ## TextVerticalAlign^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 文本垂直对齐方式枚举。
 
@@ -673,7 +675,7 @@ struct isFontSupportedTest {
 
 ## TextDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本排版方向枚举。
 
@@ -688,7 +690,7 @@ struct isFontSupportedTest {
 
 ## BreakStrategy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 断行策略枚举。
 
@@ -704,7 +706,7 @@ struct isFontSupportedTest {
 
 ## WordBreak
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 断词策略枚举。
 
@@ -721,7 +723,7 @@ struct isFontSupportedTest {
 
 ## Decoration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本装饰线。
 
@@ -738,7 +740,7 @@ struct isFontSupportedTest {
 
 ## TextDecorationType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 装饰线类型枚举。
 
@@ -755,7 +757,7 @@ struct isFontSupportedTest {
 
 ## TextDecorationStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 装饰线样式枚举。
 
@@ -773,7 +775,7 @@ struct isFontSupportedTest {
 
 ## FontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字重枚举。
 
@@ -795,7 +797,7 @@ struct isFontSupportedTest {
 
 ## FontWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体宽度的枚举。
 
@@ -817,7 +819,7 @@ struct isFontSupportedTest {
 
 ## FontStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体样式枚举。
 
@@ -833,7 +835,7 @@ struct isFontSupportedTest {
 
 ## TextHeightBehavior
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本高度修饰符模式枚举。
 
@@ -850,7 +852,7 @@ struct isFontSupportedTest {
 
 ## TextBaseline
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本基线类型枚举。
 
@@ -865,7 +867,7 @@ struct isFontSupportedTest {
 
 ## EllipsisMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 省略号类型枚举。
 
@@ -883,7 +885,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## TextShadow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本阴影。
 
@@ -899,7 +901,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## RectStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 矩形框样式。
 
@@ -917,7 +919,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## FontFeature
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本字体特征。
 
@@ -932,7 +934,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## FontVariation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 可变字体属性。
 
@@ -948,7 +950,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## TextBadgeType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 文本上下标枚举。
 
@@ -964,7 +966,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## LineHeightStyle^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 行高缩放基数枚举。
 
@@ -979,7 +981,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## TextStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本样式，用于控制文本的视觉表现属性，包括字体、颜色、字号、间距、装饰线和阴影等。TextStyle通过[ParagraphBuilder](#paragraphbuilder)的[pushStyle](#pushstyle)方法应用到后续添加的文本内容，与[ParagraphStyle](#paragraphstyle)（控制段落级别属性）配合使用。同一段落中可通过多次pushStyle实现对不同文本片段应用不同样式。
 
@@ -1017,7 +1019,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## StrutStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支柱样式，用于控制绘制文本的行间距、基线对齐方式以及其他与行高相关的属性，默认不开启。
 
@@ -1041,7 +1043,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## FontDescriptor^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体描述符信息。
 
@@ -1076,7 +1078,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## FontVariationAxis^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 字体可变轴信息。
 
@@ -1096,7 +1098,7 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## FontVariationInstance^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 字体可变实例信息，存放预设的可变字体样式信息。
 
@@ -1112,13 +1114,13 @@ EllipsisMode.START和EllipsisMode.MIDDLE仅在单行超长文本生效。
 
 ## FontCollection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体集，用于管理文本排版所需的字体资源。FontCollection为[ParagraphBuilder](#paragraphbuilder)提供字体匹配和字形查找能力，是文本排版管线的基础组件。提供全局实例（[getGlobalInstance](#getglobalinstance)）和本地实例（[getLocalInstance](#getlocalinstance22)），全局实例加载的字体在应用内共享，适用于普通应用场景；本地实例各实例独立，加载的字体仅对当前实例生效、实例间互不影响，推荐卡片场景使用。支持通过[loadFontSync](#loadfontsync)或[loadFont](#loadfont18)加载自定义字体。
 
 ### getGlobalInstance
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getGlobalInstance(): FontCollection
 
@@ -1159,7 +1161,7 @@ struct Index {
 
 ### getLocalInstance^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static getLocalInstance(): FontCollection
 
@@ -1186,7 +1188,7 @@ let fontCollection = text.FontCollection.getLocalInstance();
 
 ### loadFontSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadFontSync(name: string, path: string | Resource): void
 
@@ -1243,7 +1245,7 @@ struct RenderTest {
 
 ### loadFont^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadFont(name: string, path: string | Resource): Promise<void>
 
@@ -1305,7 +1307,7 @@ struct RenderTest {
 
 ### loadFontSyncWithCheck^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 loadFontSyncWithCheck(name: string, path: string | Resource, index?: number): void
 
@@ -1381,7 +1383,7 @@ struct Index {
 
 ### loadFontWithCheck^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 loadFontWithCheck(name: string, path: string | Resource, index?: number): Promise<void>
 
@@ -1466,7 +1468,7 @@ struct Index {
 
 ### unloadFontSync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 unloadFontSync(name: string): void
 
@@ -1526,7 +1528,7 @@ struct UnloadFontSyncTest {
 
 ### unloadFont^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 unloadFont(name: string): Promise<void>
 
@@ -1592,7 +1594,7 @@ struct UnloadFontTest {
 
 ### clearCaches
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearCaches(): void
 
@@ -1624,7 +1626,7 @@ struct Index {
 
 ### setParagraphCachesEnabled
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setParagraphCachesEnabled(enable: boolean): void
 
@@ -1667,7 +1669,7 @@ struct Index {
 
 ## ParagraphStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 段落样式，用于控制段落的整体布局行为，包括对齐方式、断行策略和最大行数等属性。ParagraphStyle作为[ParagraphBuilder](#paragraphbuilder)构造函数的必要参数，与[TextStyle](#textstyle)（控制文本级别样式）分工协作，共同决定段落的最终排版效果。
 
@@ -1716,7 +1718,7 @@ struct Index {
 
 ## PlaceholderAlignment
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 占位符相对于周围文本的纵向对齐方式。
 
@@ -1734,16 +1736,16 @@ struct Index {
 |CENTER_OF_ROW_BOX|5|居中对齐。|
 |FOLLOW_PARAGRAPH^20+^|6|跟随文本排版对齐。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/9mCj5Vx8RQmd_kTyyzOyoA/zh-cn_image_0000002798154552.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E770F8177AC3E2343E09CFC94E4591C231F55EF8A7D0536A21D2A3BE64AC6DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/_hndomXjS06hg2dk3Li6Wg/zh-cn_image_0000002829710221.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=D14313F79EB6B4B098030034D160973E51A602C8B7752288346322BB69906F48)
 > 说明
 >
 > 示意图展示了后三种对齐方式，前三种对齐方式在文本基线对齐方式上类似，比较位置是文本基线，即绿色线条部分。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/0OXmgjwAT0W4jsJpyFr8mw/zh-cn_image_0000002797994620.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3266B8D9F1B6EB68F2C41F13BF685D59C540950D25E4A33C8192608603E62F5B)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/6gFvWGoxRb-KrKP13br9Bg/zh-cn_image_0000002829750161.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=232380B7FBF19255AC2D4A5229C65B25402D99627149A90F0B8540B82D46FB19)
 
 ## PlaceholderSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述占位符样式。
 
@@ -1761,7 +1763,7 @@ struct Index {
 
 ## Range
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述左闭右开区间。
 
@@ -1776,7 +1778,7 @@ struct Index {
 
 ## TextRectSize^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 文本矩形尺寸，用于描述文本的矩形宽高属性。值为浮点数，单位为物理像素px。
 
@@ -1793,7 +1795,7 @@ struct Index {
 
 ## TextLayoutResult^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 文本布局结果。
 
@@ -1810,7 +1812,7 @@ struct Index {
 
 ## Paragraph
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 保存文本内容及样式的载体，支持排版与绘制操作。
 
@@ -1818,7 +1820,7 @@ struct Index {
 
 ### layoutSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layoutSync(width: number): void
 
@@ -1842,7 +1844,7 @@ paragraph.layoutSync(100);
 
 ### layout^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layout(width: number): Promise<void>
 
@@ -1910,7 +1912,7 @@ struct Index {
   @State pixelmap?: PixelMap = undefined;
   fun: Function = textFunc;
 
-async prepareLayoutPromise() {
+  async prepareLayoutPromise() {
     try {
       await paragraph.layout(200);
       console.info('Succeeded in doing layout');
@@ -1932,7 +1934,8 @@ async prepareLayoutPromise() {
         .height(50)
         .onClick(() => {
           const color: ArrayBuffer = new ArrayBuffer(160000);
-          let opts: image.InitializationOptions = { editable: true, pixelFormat: 3, size: { height: 200, width: 200 } }
+          let opts: image.InitializationOptions =
+            { editable: true, pixelFormat: image.PixelMapFormat.RGBA_8888, size: { height: 200, width: 200 } }
           if (this.pixelmap == undefined) {
             // 构造图片对象
             this.pixelmap = image.createPixelMapSync(color, opts);
@@ -1949,11 +1952,11 @@ async prepareLayoutPromise() {
 >
 > 示意图展示了点击按钮后layout接口示例代码的运行结果。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/8v_JJB6qSKCKrVe_fDW0mw/zh-cn_image_0000002826634489.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6FB0F1C872F893085A02A12F9EF2BBF14641E30FBEE903A00DCBEE2C4D60D3B)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/VpwEYoz4SY2iIBHemvJJrA/zh-cn_image_0000002801310312.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D9691BD0D8F44B350745280CEB0D34BA4E02B3B556F5A72E9523CCAE5AD341F)
 
 ### layoutWithConstraints^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 layoutWithConstraints(size: TextRectSize): TextLayoutResult
 
@@ -1990,7 +1993,7 @@ result.fitStrRange.forEach((range) => {
 
 ### paint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 paint(canvas: drawing.Canvas, x: number, y: number): void
 
@@ -2012,7 +2015,7 @@ paint(canvas: drawing.Canvas, x: number, y: number): void
 
 ```ts
 const color: ArrayBuffer = new ArrayBuffer(160000);
-let opts: image.InitializationOptions = { editable: true, pixelFormat: 3, size: { height: 200, width: 200 } }
+let opts: image.InitializationOptions = { editable: true, pixelFormat: image.PixelMapFormat.RGBA_8888, size: { height: 200, width: 200 } }
 let pixelMap: image.PixelMap = image.createPixelMapSync(color, opts);
 let canvas = new drawing.Canvas(pixelMap);
 paragraph.paint(canvas, 0, 0);
@@ -2020,7 +2023,7 @@ paragraph.paint(canvas, 0, 0);
 
 ### paintOnPath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 paintOnPath(canvas: drawing.Canvas, path: drawing.Path, hOffset: number, vOffset: number): void
 
@@ -2043,7 +2046,7 @@ paintOnPath(canvas: drawing.Canvas, path: drawing.Path, hOffset: number, vOffset
 
 ```ts
 const color: ArrayBuffer = new ArrayBuffer(160000);
-let opts: image.InitializationOptions = { editable: true, pixelFormat: 3, size: { height: 200, width: 200 } }
+let opts: image.InitializationOptions = { editable: true, pixelFormat: image.PixelMapFormat.RGBA_8888, size: { height: 200, width: 200 } }
 let pixelMap: image.PixelMap = image.createPixelMapSync(color, opts);
 let canvas = new drawing.Canvas(pixelMap);
 let path = new drawing.Path();
@@ -2053,7 +2056,7 @@ paragraph.paintOnPath(canvas, path, 0, 0);
 
 ### getMaxWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxWidth(): number
 
@@ -2077,7 +2080,7 @@ let maxWidth = paragraph.getMaxWidth();
 
 ### getHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHeight(): number
 
@@ -2101,7 +2104,7 @@ let height = paragraph.getHeight();
 
 ### getLongestLine
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLongestLine(): number
 
@@ -2125,7 +2128,7 @@ let longestLine = paragraph.getLongestLine();
 
 ### getLongestLineWithIndent^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLongestLineWithIndent(): number
 
@@ -2149,7 +2152,7 @@ let longestLineWithIndent = paragraph.getLongestLineWithIndent();
 
 ### getMinIntrinsicWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinIntrinsicWidth(): number
 
@@ -2173,7 +2176,7 @@ let minIntrinsicWidth = paragraph.getMinIntrinsicWidth();
 
 ### getMaxIntrinsicWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxIntrinsicWidth(): number
 
@@ -2197,7 +2200,7 @@ let maxIntrinsicWidth = paragraph.getMaxIntrinsicWidth();
 
 ### getAlphabeticBaseline
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAlphabeticBaseline(): number
 
@@ -2221,7 +2224,7 @@ let alphabeticBaseline = paragraph.getAlphabeticBaseline();
 
 ### getIdeographicBaseline
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIdeographicBaseline(): number
 
@@ -2245,7 +2248,7 @@ let ideographicBaseline = paragraph.getIdeographicBaseline();
 
 ### getRectsForRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRectsForRange(range: Range, widthStyle: RectWidthStyle, heightStyle: RectHeightStyle): Array<TextBox>
 
@@ -2278,7 +2281,7 @@ let rects = paragraph.getRectsForRange(range, text.RectWidthStyle.TIGHT, text.Re
 
 ### getRectsForPlaceholders
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRectsForPlaceholders(): Array<TextBox>
 
@@ -2302,7 +2305,7 @@ let placeholderRects = paragraph.getRectsForPlaceholders();
 
 ### getGlyphPositionAtCoordinate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGlyphPositionAtCoordinate(x: number, y: number): PositionWithAffinity
 
@@ -2333,7 +2336,7 @@ let positionWithAffinity = paragraph.getGlyphPositionAtCoordinate(0, 0);
 
 ### getWordBoundary
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWordBoundary(offset: number): Range
 
@@ -2363,7 +2366,7 @@ let wordRange = paragraph.getWordBoundary(0);
 
 ### getLineCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineCount(): number
 
@@ -2387,7 +2390,7 @@ let lineCount = paragraph.getLineCount();
 
 ### getLineHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineHeight(line: number): number
 
@@ -2417,7 +2420,7 @@ let lineHeight = paragraph.getLineHeight(0);
 
 ### getLineWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineWidth(line: number): number
 
@@ -2447,7 +2450,7 @@ let lineWidth = paragraph.getLineWidth(0);
 
 ### didExceedMaxLines
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 didExceedMaxLines(): boolean
 
@@ -2471,7 +2474,7 @@ let didExceed = paragraph.didExceedMaxLines();
 
 ### getTextLines
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTextLines(): Array<TextLine>
 
@@ -2495,7 +2498,7 @@ let lines = paragraph.getTextLines();
 
 ### getActualTextRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getActualTextRange(lineNumber: number, includeSpaces: boolean): Range
 
@@ -2526,7 +2529,7 @@ let rang = paragraph.getActualTextRange(0, true);
 
 ### getLineMetrics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineMetrics(): Array<LineMetrics>
 
@@ -2550,7 +2553,7 @@ let arrLineMetric =  paragraph.getLineMetrics();
 
 ### getLineMetrics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineMetrics(lineNumber: number): LineMetrics | undefined
 
@@ -2580,7 +2583,7 @@ let lineMetrics =  paragraph.getLineMetrics(0);
 
 ### updateColor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 updateColor(color: common2D.Color): void
 
@@ -2604,7 +2607,7 @@ paragraph.updateColor({ alpha: 255, red: 255, green: 0, blue: 0 });
 
 ### updateDecoration^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 updateDecoration(decoration: Decoration): void
 
@@ -2633,7 +2636,7 @@ paragraph.updateDecoration({
 
 ### getVisibleTextRanges
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getVisibleTextRanges(): Array<Range>
 
@@ -2668,12 +2671,39 @@ getVisibleTextRanges(): Array<Range>
 **示例：**
 
 ```ts
-let visibleRanges = paragraph.getVisibleTextRanges();
+import { text } from '@kit.ArkGraphics2D'
+
+@Entry
+@Component
+struct Index {
+  build() {
+    Column() {
+      Button("Click")
+        .onClick(() => {
+          let textData = "Hello World Hello World Hello World Hello World";
+          let myTextStyle: text.TextStyle = {
+            color: { alpha: 255, red: 255, green: 0, blue: 0 },
+            fontSize: 33,
+          };
+          let myParagraphStyle: text.ParagraphStyle = {
+            textStyle: myTextStyle,
+            maxLines: 1,
+          };
+          let fontCollection = new text.FontCollection();
+          let paragraphBuilder = new text.ParagraphBuilder(myParagraphStyle, fontCollection);
+          paragraphBuilder.addText(textData);
+          let paragraph = paragraphBuilder.build();
+          paragraph.layoutSync(200);
+          let visibleRanges = paragraph.getVisibleTextRanges();
+        })
+    }
+  }
+}
 ```
 
 ### getCharacterRangeForGlyphRange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getCharacterRangeForGlyphRange(glyphRange: Range, encoding: drawing.TextEncoding): Array<Range>
 
@@ -2743,7 +2773,7 @@ struct Index {
 
 ### getGlyphRangeForCharacterRange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getGlyphRangeForCharacterRange(characterRange: Range, encoding: drawing.TextEncoding): Array<Range>
 
@@ -2813,7 +2843,7 @@ struct Index {
 
 ### getCharacterPositionAtCoordinate^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getCharacterPositionAtCoordinate(x: number, y: number, encoding: drawing.TextEncoding): PositionWithAffinity
 
@@ -2885,7 +2915,7 @@ struct Index {
 
 ### getProcessState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getProcessState(): TextProcessState
 
@@ -2942,7 +2972,7 @@ struct Index {
 
 ### getTextDisplayState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getTextDisplayState(): TextDisplayState
 
@@ -2999,7 +3029,7 @@ struct Index {
 
 ### getParagraphStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getParagraphStyle(): ParagraphStyle
 
@@ -3069,7 +3099,7 @@ function numberToRGBA(colorNum: number): common2D.Color {
 
 ### forceReuseRasterResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 forceReuseRasterResult(isForce: boolean): void
 
@@ -3140,7 +3170,7 @@ struct Index {
 
 ## LineTypeset^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 保存文本内容及样式的载体，可用于计算单行排版信息。
 
@@ -3148,7 +3178,7 @@ struct Index {
 
 ### getLineBreak^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineBreak(startIndex: number, width: number): number
 
@@ -3189,7 +3219,7 @@ let count = lineTypeset.getLineBreak(startIndex, width);
 
 ### createLine^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createLine(startIndex: number, count: number): TextLine
 
@@ -3231,7 +3261,7 @@ let line : text.TextLine = lineTypeset.createLine(startIndex, count);
 
 ## RunMetrics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述文本行中连续文本块的布局信息和度量数据。
 
@@ -3246,7 +3276,7 @@ let line : text.TextLine = lineTypeset.createLine(startIndex, count);
 
 ## LineMetrics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述文本布局中单行文字的度量信息。
 
@@ -3270,7 +3300,7 @@ let line : text.TextLine = lineTypeset.createLine(startIndex, count);
 
 ## TextBox
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本矩形区域，表示文本在布局时所占用的矩形空间。
 
@@ -3285,7 +3315,7 @@ let line : text.TextLine = lineTypeset.createLine(startIndex, count);
 
 ## PositionWithAffinity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置和亲和度。
 
@@ -3300,7 +3330,7 @@ let line : text.TextLine = lineTypeset.createLine(startIndex, count);
 
 ## RectWidthStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 矩形区域宽度规格枚举。
 
@@ -3315,7 +3345,7 @@ let line : text.TextLine = lineTypeset.createLine(startIndex, count);
 
 ## RectHeightStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 矩形区域高度规格枚举。
 
@@ -3334,7 +3364,7 @@ let line : text.TextLine = lineTypeset.createLine(startIndex, count);
 
 ## Affinity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置亲和度枚举。
 
@@ -3349,13 +3379,13 @@ let line : text.TextLine = lineTypeset.createLine(startIndex, count);
 
 ## ParagraphBuilder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 段落生成器，采用建造者模式构建段落对象。开发者通过构造函数传入[ParagraphStyle](#paragraphstyle)和[FontCollection](#fontcollection)初始化ParagraphBuilder，然后通过[pushStyle](#pushstyle)设置文本样式、[addText](#addtext)添加文本内容，最终调用[build()](#build)接口生成[Paragraph](#paragraph)对象进行排版和绘制。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(paragraphStyle: ParagraphStyle, fontCollection: FontCollection)
 
@@ -3406,7 +3436,7 @@ struct Index {
 
 ### pushStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushStyle(textStyle: TextStyle): void
 
@@ -3460,7 +3490,7 @@ struct Index {
 
 ### popStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popStyle(): void
 
@@ -3509,7 +3539,7 @@ struct Index {
 
 ### addText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addText(text: string): void
 
@@ -3560,7 +3590,7 @@ struct Index {
 
 ### addPlaceholder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addPlaceholder(placeholderSpan: PlaceholderSpan): void
 
@@ -3613,7 +3643,7 @@ struct Index {
 
 ### build
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 build(): Paragraph
 
@@ -3665,7 +3695,7 @@ struct Index {
 
 ### buildLineTypeset^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 buildLineTypeset(): LineTypeset
 
@@ -3712,7 +3742,7 @@ struct Index {
 
 ### addSymbol
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addSymbol(symbolId: number): void
 
@@ -3764,7 +3794,7 @@ struct Index {
 
 ## TypographicBounds^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本行的排版边界。文本行排版边界与排版字体、排版字号有关，与字符本身无关，例如字符串为" a b "，'a'字符前面有1个空格，'b'字符后面有1个空格，排版边界就包括行首和末尾空格的边界。例如字符串为"j"或"E"，排版边界相同，即与字符本身无关。
 
@@ -3783,19 +3813,19 @@ struct Index {
 >
 > 示意图展示文本行排版参数：width（包含左右空格的文本行宽度）、ascent（上升高度最高点）、descent（下降高度最低点）、leading（行间距）、top（当前行最高点）、baseline（字符基线）、bottom（当前行最低点）、next line top（下一行最高点）。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ZOZ9kwqyTp-on-fq4e2rtw/zh-cn_image_0000002826514551.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEFB612788B81DE24E91D60DB093826667F001DE1B0C39FC202973731CB066F3)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/xbwXtN0jStCbJm5NDs-AyQ/zh-cn_image_0000002801150366.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=97FE6CCBDD9CDA437FA2DD34970DE86C9F50EDF7E7A7CF4272463EB337C22669)
 >
 > 示意图展示了字符串为" a b "的排版边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ii0TvsJBRZe6mwXY4An7ug/zh-cn_image_0000002798154554.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA73E69FA2241E18AA0EDEADF9B7AA8753EEAE0122213BFE13CD5C52A5E8C02)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/LH_wR9eiS0eFcSvx4ambNQ/zh-cn_image_0000002829710223.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADC8DFC2839D6813493C9D2D0846BF3C232BEC45762B5995A3874EC8B67D0E8E)
 >
 > 示意图展示了字符串为"j"或"E"的排版边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/V17y8GsPSS2Tm39DANF1jw/zh-cn_image_0000002797994622.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AC0ACC3766E4F2DEE190B75328184EDAAC634F6CC07296DC69751F6B95C57B6)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/0cXDFyYIQMuIvJEJ6b_kDg/zh-cn_image_0000002829750163.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=6129ECE56922D91A2AD79525225E2C64924A19DD1F0B8C5CD793EF4BD0DA0C3F)
 
 ## CaretOffsetsCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CaretOffsetsCallback = (offset: number, index: number, leadingEdge: boolean) => boolean
 
@@ -3821,7 +3851,7 @@ type CaretOffsetsCallback = (offset: number, index: number, leadingEdge: boolean
 
 ## TextLine
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述段落基础文本行结构的载体。
 
@@ -3829,7 +3859,7 @@ type CaretOffsetsCallback = (offset: number, index: number, leadingEdge: boolean
 
 ### getGlyphCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGlyphCount(): number
 
@@ -3853,7 +3883,7 @@ let glyphCount = lines[0].getGlyphCount();
 
 ### getTextRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTextRange(): Range
 
@@ -3877,7 +3907,7 @@ let textRange = lines[0].getTextRange();
 
 ### getGlyphRuns
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGlyphRuns(): Array<Run>
 
@@ -3901,7 +3931,7 @@ let runs = lines[0].getGlyphRuns();
 
 ### paint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 paint(canvas: drawing.Canvas, x: number, y: number): void
 
@@ -3941,7 +3971,8 @@ struct Index {
       Button().onClick(() => {
         if (this.pixelmap == undefined) {
           const color: ArrayBuffer = new ArrayBuffer(160000);
-          let opts: image.InitializationOptions = { editable: true, pixelFormat: 3, size: { height: 200, width: 200 } }
+          let opts: image.InitializationOptions =
+            { editable: true, pixelFormat: image.PixelMapFormat.RGBA_8888, size: { height: 200, width: 200 } }
           this.pixelmap = image.createPixelMapSync(color, opts);
         }
         this.fun(this.pixelmap);
@@ -3953,7 +3984,7 @@ struct Index {
 
 ### createTruncatedLine^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createTruncatedLine(width: number, ellipsisMode: EllipsisMode, ellipsis: string): TextLine
 
@@ -4000,7 +4031,8 @@ struct Index {
       Button().onClick(() => {
         if (this.pixelmap == undefined) {
           const color: ArrayBuffer = new ArrayBuffer(160000);
-          let opts: image.InitializationOptions = { editable: true, pixelFormat: 3, size: { height: 200, width: 200 } }
+          let opts: image.InitializationOptions =
+            { editable: true, pixelFormat: image.PixelMapFormat.RGBA_8888, size: { height: 200, width: 200 } }
           this.pixelmap = image.createPixelMapSync(color, opts);
         }
         this.fun(this.pixelmap);
@@ -4012,7 +4044,7 @@ struct Index {
 
 ### getTypographicBounds^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTypographicBounds(): TypographicBounds
 
@@ -4021,11 +4053,11 @@ getTypographicBounds(): TypographicBounds
 >
 > 示意图展示了字符串为" a b "的排版边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/3sBcMqKBQ-WimBmecwr47Q/zh-cn_image_0000002798154554.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=893FFC1F7ACCE7111BBC70886F9645EBD358C7B2273AA634811CB76A154A366B)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/hb5M4GDAQKKgT6Bm5Fy0bw/zh-cn_image_0000002829710223.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=77328672EA3D1540B937BE2F193CBB3AFEECC66CAC8BC8C784EA2FF256B0245C)
 >
 > 示意图展示了字符串为"j"或"E"的排版边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/T4rwvRuWRti9AMR5Lm6ImA/zh-cn_image_0000002797994622.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=47F3A11D17814EB5D5700FE0F321D9E54D7DC6C0315B6D92245EE13E97C5E6F3)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/gNp7ut_QQqSt5OhrrLndBA/zh-cn_image_0000002829750163.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=7195F25117DED4465EAA28542AD1284EA5DFCB51D0E8084123DC5EB8CE32D4A2)
 
 **系统能力**：SystemCapability.Graphics.Drawing
 
@@ -4046,7 +4078,7 @@ console.info('textLine ascent:' + bounds.ascent + ', descent:' + bounds.descent 
 
 ### getImageBounds^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageBounds(): common2D.Rect
 
@@ -4055,11 +4087,11 @@ getImageBounds(): common2D.Rect
 >
 > 示意图展示了字符串为" a b "的图像边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/M8XYB6f1T3G_Iv8wXRRHIg/zh-cn_image_0000002826634491.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=353B85DFCB72A988625D57FDFD348CC5116C6CB444F5DE5A015F1FA96690E6BA)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Ga7UG7oGRlGSw1i7cJ5kiQ/zh-cn_image_0000002801310314.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6E73A50D70818815720B53FEB410323263DA9671A36F452501AC7752440C70)
 >
 > 示意图展示了字符串为"j"或"E"的图像边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/22Y5LZB4RgSsiSVu50qsvQ/zh-cn_image_0000002826514553.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7163120282AE099E68FDCC9A24638A3C029995FD5AB4D5501CD08E14AC80A1F)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/haeeZCKmT-KyBxAT93rtoQ/zh-cn_image_0000002801150368.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ED88F83AFB28931DEA7B75C2427A983DAD57A934DC215DBE3CE788EE19E871E)
 
 **系统能力**：SystemCapability.Graphics.Drawing
 
@@ -4079,7 +4111,7 @@ let imageBounds = lines[0].getImageBounds();
 
 ### getTrailingSpaceWidth^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTrailingSpaceWidth(): number
 
@@ -4103,7 +4135,7 @@ let trailingSpaceWidth = lines[0].getTrailingSpaceWidth();
 
 ### getStringIndexForPosition^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringIndexForPosition(point: common2D.Point): number
 
@@ -4135,7 +4167,7 @@ let index = lines[0].getStringIndexForPosition(point);
 
 ### getOffsetForStringIndex^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOffsetForStringIndex(index: number): number
 
@@ -4165,7 +4197,7 @@ let offset = lines[0].getOffsetForStringIndex(3);
 
 ### enumerateCaretOffsets^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enumerateCaretOffsets(callback: CaretOffsetsCallback): void
 
@@ -4192,7 +4224,7 @@ lines[0].enumerateCaretOffsets((offset: number, index: number, leadingEdge: bool
 
 ### getAlignmentOffset^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAlignmentOffset(alignmentFactor: number, alignmentWidth: number): number
 
@@ -4223,7 +4255,7 @@ let alignmentOffset = lines[0].getAlignmentOffset(0.5, 500);
 
 ## Run
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本排版单元，表示一段具有相同样式属性的连续文本片段。Run由[TextLine](#textline)类的[getGlyphRuns()](#getglyphruns)接口获取。
 
@@ -4231,7 +4263,7 @@ let alignmentOffset = lines[0].getAlignmentOffset(0.5, 500);
 
 ### getGlyphCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGlyphCount(): number
 
@@ -4255,7 +4287,7 @@ let glyphs = runs[0].getGlyphCount();
 
 ### getGlyphs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGlyphs(): Array<number>
 
@@ -4279,7 +4311,7 @@ let glyph = runs[0].getGlyphs();
 
 ### getGlyphs^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGlyphs(range: Range): Array<number>
 
@@ -4331,7 +4363,7 @@ struct Index {
 
 ### getPositions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPositions(): Array<common2D.Point>
 
@@ -4355,7 +4387,7 @@ let positions = runs[0].getPositions();
 
 ### getPositions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPositions(range: Range): Array<common2D.Point>
 
@@ -4407,7 +4439,7 @@ struct Index {
 
 ### getOffsets
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOffsets(): Array<common2D.Point>
 
@@ -4431,7 +4463,7 @@ let offsets = runs[0].getOffsets();
 
 ### getFont
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFont(): drawing.Font
 
@@ -4455,7 +4487,7 @@ let font = runs[0].getFont();
 
 ### paint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 paint(canvas: drawing.Canvas, x: number, y: number): void
 
@@ -4496,7 +4528,8 @@ struct Index {
       Button().onClick(() => {
         if (this.pixelmap == undefined) {
           const color: ArrayBuffer = new ArrayBuffer(160000);
-          let opts: image.InitializationOptions = { editable: true, pixelFormat: 3, size: { height: 200, width: 200 } }
+          let opts: image.InitializationOptions =
+            { editable: true, pixelFormat: image.PixelMapFormat.RGBA_8888, size: { height: 200, width: 200 } }
           this.pixelmap = image.createPixelMapSync(color, opts);
         }
         this.fun(this.pixelmap);
@@ -4508,7 +4541,7 @@ struct Index {
 
 ### getStringRange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringRange(): Range
 
@@ -4534,7 +4567,7 @@ let length = runStringRange.end;
 
 ### getStringIndices^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringIndices(range?: Range): Array<number>
 
@@ -4586,7 +4619,7 @@ struct Index {
 
 ### getImageBounds^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageBounds(): common2D.Rect
 
@@ -4595,11 +4628,11 @@ getImageBounds(): common2D.Rect
 >
 > 示意图展示了字符串为" a b "的图像边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/UDlWiyifSqGethIvQKQlGw/zh-cn_image_0000002826634491.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=75088FFCA3C2917D2A58FC8E67A2E576B40BAF90B0E6963D27E3CD5CE5BCE305)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/DWODJh61TB20U4uL_xLMhQ/zh-cn_image_0000002801310314.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=2655EAEF4B5C9849173EC3C8AC4BA6BC6D5005EC34561234541627EBA37D3DBA)
 >
 > 示意图展示了字符串为"j"或"E"的图像边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vfxIN4-bQqeOm3tSyZhkog/zh-cn_image_0000002826514553.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=E104D8FA3434977EB168DF0A811B55E98F2658005A06549BCF81986EF8D38109)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/OgsqiQLATDGg2cp_o7TqBA/zh-cn_image_0000002801150368.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=430340CE00ADEF3E9AC08891B8EE4337E21698C61E57DBA660B01B08431C9BF4)
 
 **系统能力**：SystemCapability.Graphics.Drawing
 
@@ -4619,7 +4652,7 @@ let bounds = runs[0].getImageBounds();
 
 ### getTypographicBounds^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTypographicBounds(): TypographicBounds
 
@@ -4628,11 +4661,11 @@ getTypographicBounds(): TypographicBounds
 >
 > 示意图展示了字符串为" a b "的排版边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/N-LxNbF5TH2-eO6pLyvZ4g/zh-cn_image_0000002798154554.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAADD7DB7E3A77818E0BFF957971971BD363598A18E7B0FA3D7B657992257D95)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/uuaj5PPXSz-QMr6OoIonLQ/zh-cn_image_0000002829710223.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=70787EB287A77EB5960D79DE125131E1C2BAC48CE056CD17F7F3EEDEEA633E3A)
 >
 > 示意图展示了字符串为"j"或"E"的排版边界。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/pEHuYuHFTQq6v3dsPBBknQ/zh-cn_image_0000002797994622.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=840CB4358D7A03C943F012AEF0A1BBA7F51C514D110CB8F94E66F7DE41DA6E09)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/tTLnj_lyTpqJ1g4_ZHTtmQ/zh-cn_image_0000002829750163.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=E34676BBEB0B760588133AC7D9C15D4F3D75FFABDA33855A41A391E51BFEA583)
 
 **系统能力**：SystemCapability.Graphics.Drawing
 
@@ -4652,7 +4685,7 @@ let typographicBounds = runs[0].getTypographicBounds();
 
 ### getTextDirection^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getTextDirection(): TextDirection
 
@@ -4676,7 +4709,7 @@ let textDirection = runs[0].getTextDirection();
 
 ### getAdvances^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAdvances(range: Range): Array<common2D.Point>
 
@@ -4709,7 +4742,7 @@ let advancesNull = runs[0].getAdvances(null); // null是非法参数，将返回
 
 ### getTextStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getTextStyle(): TextStyle
 
@@ -4788,7 +4821,7 @@ function numberToRGBA(colorNum: number): common2D.Color {
 
 ## TextTab^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 段落风格的文本制表符，储存了对齐方式和位置。
 
@@ -4805,19 +4838,19 @@ function numberToRGBA(colorNum: number): common2D.Color {
 
 alignment为CENTER，location为200，文本为"12/t345"：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/HeBtVUgXTci7UKh5gNVKNA/zh-cn_image_0000002798154556.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B160DF1F2E60B8B926779A9A60F96A630F201A3BFB1887385722A7CB3C98D76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/qRXRZrWCTSusoQf6sgwusA/zh-cn_image_0000002829710225.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C413B9C80B63839909350465042846235D4C1B3B8ABDCD55F65B0AFC5C5CF7)
 
 alignment为LEFT，location为100，文本为"abccccccccc/tdef"：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/2ahwhDNJQgKXPcR4EYdJfw/zh-cn_image_0000002797994624.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=287291C0D5FF80DBEC69FB580F4AD11AD6AC46B44CE19B3AC425397BFF3B4F08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/O72e8AMsQcC5uuoh-4EhTQ/zh-cn_image_0000002829750165.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6E0F7237C5514B79C2902062022F01469B15306921B3FE6B88FE9CAF0CEB9B)
 
 alignment为RIGHT，location为100，文本为"aabcdef/tg hi/tjkl/tmno/tp qr"：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/mSMl9jywRrCcDg5a5FTbRQ/zh-cn_image_0000002826634493.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DEC3FC759B69BAC8BA39ACE79276418E0581288E41E55F9ADDAEC6B45B22240)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/1z-37_LWQ3m9pQrBr0rs6g/zh-cn_image_0000002801310316.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E5BEDB775BCC8537105828390879FE0850C55C436060F1CB3867C941EA41D65)
 
 ## SystemFontType^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体类型枚举，通过位或运算可实现组合类型。
 

@@ -1,10 +1,10 @@
 # oh_fileio.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 fileio模块接口定义，提供获取文件存储位置的native接口。
 
@@ -20,11 +20,11 @@ fileio模块接口定义，提供获取文件存储位置的native接口。
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------|:------------------|:---------|
@@ -32,7 +32,7 @@ fileio模块接口定义，提供获取文件存储位置的native接口。
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------|:--------|
@@ -40,11 +40,11 @@ fileio模块接口定义，提供获取文件存储位置的native接口。
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### FileIO_FileLocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum FileIO_FileLocation
@@ -64,11 +64,11 @@ enum FileIO_FileLocation
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_FileIO_GetFileLocation()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 ```c
 FileManagement_ErrCode OH_FileIO_GetFileLocation(char *uri, int uriLength, FileIO_FileLocation *location)

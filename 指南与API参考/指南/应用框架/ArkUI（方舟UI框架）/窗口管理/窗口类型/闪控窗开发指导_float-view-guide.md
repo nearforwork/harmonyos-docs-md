@@ -91,6 +91,12 @@
 2. 导入模块、声明闪控窗控制器并声明页面视图组件。
 
    ```TypeScript
+   import { BusinessError } from '@kit.BasicServicesKit';
+   import { floatView, window } from '@kit.ArkUI';
+   import { abilityAccessCtrl, bundleManager, common, Permissions } from '@kit.AbilityKit';
+   ```
+
+   ```TypeScript
    // 声明闪控窗控制器
    private floatViewController: floatView.FloatViewController | undefined = undefined;
    @State result: string = '';
@@ -193,7 +199,7 @@
 闪控窗可与闪控球绑定使用，实现以下能力：
 
 * 绑定成功后，调用任一控制器的启动接口均会同时创建闪控窗窗口和闪控球窗口，同一时刻仅展示其中一个窗口。
-* 绑定成功后，闪控窗窗口与闪控球窗口支持用户点击触发的互相切换, 点击闪控球不会触发click回调。
+* 绑定成功后，闪控窗窗口与闪控球窗口支持用户点击触发的互相切换，点击闪控球不会触发click回调。
 * 绑定成功后，调用任一控制器的停止接口会同时销毁闪控窗窗口和闪控球窗口。
 
 绑定需要同时具有ohos.permission.USE_FLOAT_BALL和ohos.permission.FLOAT_VIEW权限。
@@ -235,6 +241,12 @@
    ```
 
 3. 导入模块并声明闪控窗控制器和闪控球控制器，声明页面视图组件。
+
+   ```TypeScript
+   import { BusinessError } from '@kit.BasicServicesKit';
+   import { floatingBall, window, floatView } from '@kit.ArkUI';
+   import { abilityAccessCtrl, bundleManager, common, Permissions } from '@kit.AbilityKit';
+   ```
 
    ```TypeScript
    // 声明闪控窗控制器
@@ -288,7 +300,7 @@
      this.registerLimitsChangeCallback();
      await this.bindControllersAndStart();
    }
-   // Bind状态创建复杂场景悬浮窗，否则创建plain悬浮窗
+   // Bind状态创建复杂场景闪控窗，否则创建plain闪控窗
    async bindFloatViewAndBall(): Promise<void> {
      this.bindState = BindState.BIND;
      this.statusText = '当前状态: 绑定';
@@ -428,7 +440,7 @@
        console.info(TAG + `getDlpHideInfo success. ${JSON.stringify(dlpAntiPeepStatus)}`);
        return dlpAntiPeepStatus;
      } catch (err) {
-       console.info(TAG + `getDlpHideInfo failed. ${JSON.stringify(err)}`);
+       console.error(TAG + `getDlpHideInfo failed. ${JSON.stringify(err)}`);
        return -1;
      }
    }

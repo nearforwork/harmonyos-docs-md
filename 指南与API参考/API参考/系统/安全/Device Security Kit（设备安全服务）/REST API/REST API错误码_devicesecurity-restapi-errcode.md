@@ -1,6 +1,6 @@
 # REST API错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## InvalidBundleName
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -36,7 +36,7 @@ bundleName缺失或不合法。
 
 ## InvalidDeviceToken
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -60,7 +60,7 @@ deviceToken缺失或不合法。
 
 ## DeviceTokenExpired
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -84,7 +84,7 @@ deviceToken有效期为1小时，重新生成token后尝试即可。
 
 ## InvalidTimeStamp
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ timeStamp缺失或不合法。
 
 ## NotFound
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -134,7 +134,7 @@ timeStamp缺失或不合法。
 
 ## InvalidMode
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -158,7 +158,7 @@ mode不合法。
 
 ## InvalidBits
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -182,7 +182,7 @@ bit值缺失或不合法。
 
 ## InternalServerError
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

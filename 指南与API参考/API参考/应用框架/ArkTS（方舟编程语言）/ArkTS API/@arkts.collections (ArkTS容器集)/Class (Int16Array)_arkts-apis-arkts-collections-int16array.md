@@ -1,6 +1,6 @@
 # Class (Int16Array)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 一种线性数据结构，底层基于[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-arkts-collections-arraybuffer)实现。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { collections } from '@kit.ArkTS';
@@ -21,7 +21,7 @@ import { collections } from '@kit.ArkTS';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -37,7 +37,7 @@ import { collections } from '@kit.ArkTS';
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -64,7 +64,7 @@ let int16Array: collections.Int16Array = new collections.Int16Array();
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(length: number)
 
@@ -97,7 +97,7 @@ let int16Array: collections.Int16Array = new collections.Int16Array(12);
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(elements: Iterable<number>)
 
@@ -132,7 +132,7 @@ let int16Array: collections.Int16Array = new collections.Int16Array(set);
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(array: ArrayLike<number> | ArrayBuffer)
 
@@ -181,7 +181,7 @@ let int16Array2: collections.Int16Array = new collections.Int16Array(int16Array1
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(buffer: ArrayBuffer, byteOffset?: number, length?: number)
 
@@ -219,7 +219,7 @@ console.info("[" + int16Array1 + "]"); // [2, 3, 4, 5, 6]
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from(arrayLike: ArrayLike<number>): Int16Array
 
@@ -250,7 +250,7 @@ let array: collections.Int16Array = collections.Int16Array.from(arrayLike); // a
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from<T>(arrayLike: ArrayLike<T>, mapFn: TypedArrayFromMapFn<T, number>): Int16Array
 
@@ -295,7 +295,7 @@ let array: collections.Int16Array = collections.Int16Array.from<string>(
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from(arrayLike: Iterable<number>, mapFn?: TypedArrayFromMapFn<number, number>): Int16Array
 
@@ -337,7 +337,7 @@ let array: collections.Int16Array = collections.Int16Array.from(
 
 ## of^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static of(...items: number[]): Int16Array
 
@@ -369,7 +369,7 @@ console.info(int16Array.toString()); // 预期输出：1,2,3,4
 
 ## toString^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -404,7 +404,7 @@ console.info(stringArray); // 预期输出：1,2,3,4,5
 
 ## toLocaleString^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toLocaleString(): string
 
@@ -440,7 +440,7 @@ console.info(stringArray); // 预期输出：1 000,2 000,3 000
 
 ## copyWithin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copyWithin(target: number, start: number, end?: number): Int16Array
 
@@ -483,7 +483,7 @@ let copied: collections.Int16Array = int16Array.copyWithin(3, 1, 3);
 
 ## some
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 some(predicate: TypedArrayPredicateFn<number, Int16Array>): boolean
 
@@ -525,7 +525,7 @@ int16Array.some((element: number) => element < 0); // true
 
 ## every
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 every(predicate: TypedArrayPredicateFn<number, Int16Array>): boolean
 
@@ -567,7 +567,7 @@ int16Array.every((element: number) => element > 0);  // false
 
 ## fill
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fill(value: number, start?: number, end?: number): Int16Array
 
@@ -614,7 +614,7 @@ new collections.Int16Array(arrayLike).fill(4, 1, 2); // Int16Array [1, 4, 3]
 
 ## filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 filter(predicate: TypedArrayPredicateFn<number, Int16Array>): Int16Array
 
@@ -655,7 +655,7 @@ let filtered: collections.Int16Array = array.filter((element: number) => element
 
 ## find
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 find(predicate: TypedArrayPredicateFn<number, Int16Array>): number | undefined
 
@@ -696,7 +696,7 @@ array.find((element: number) => element > 4); // undefined
 
 ## findIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findIndex(predicate: TypedArrayPredicateFn<number, Int16Array>): number
 
@@ -736,7 +736,7 @@ let foundIndex: number = int16Array.findIndex((element: number) => element % 2 =
 
 ## forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: TypedArrayForEachCallback<number, Int16Array>): void
 
@@ -773,7 +773,7 @@ int16Array.forEach((value: number, index: number, array: collections.Int16Array)
 
 ## indexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indexOf(searchElement: number, fromIndex?: number): number
 
@@ -817,7 +817,7 @@ array.indexOf(9, -2); // 2
 
 ## lastIndexOf^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lastIndexOf(searchElement: number, fromIndex?: number): number
 
@@ -861,7 +861,7 @@ console.info(array.lastIndexOf(9, -2) + ''); // 预期输出：-1
 
 ## join
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 join(separator?: string): string
 
@@ -901,7 +901,7 @@ let joined: string = array.join("-"); // "1-2-3-4-5"
 
 ## map
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 map(callbackFn: TypedArrayMapCallback<number, Int16Array>): Int16Array
 
@@ -941,7 +941,7 @@ const mapped: collections.Int16Array = array.map(Math.sqrt); // Int16Array [5, 6
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce(callbackFn: TypedArrayReduceCallback<number, number, Int16Array>): number
 
@@ -982,7 +982,7 @@ let reducedValue: number = array.reduce((accumulator: number, value: number) => 
 
 ## reduceRight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduceRight(callbackFn: TypedArrayReduceCallback<number, number, Int16Array>): number
 
@@ -1023,7 +1023,7 @@ console.info(reducedValue + ''); // 预期输出：15
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce(callbackFn: TypedArrayReduceCallback<number, number, Int16Array>, initialValue: number): number
 
@@ -1065,7 +1065,7 @@ let reducedValue: number = array.reduce((accumulator: number, value: number) => 
 
 ## reduceRight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduceRight<U = number>(callbackFn: TypedArrayReduceCallback<U, number, Int16Array>, initialValue: U): U
 
@@ -1107,7 +1107,7 @@ console.info(reducedValue + ''); // 预期输出：16
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce<U>(callbackFn: TypedArrayReduceCallback<U, number, Int16Array>, initialValue: U): U
 
@@ -1149,7 +1149,7 @@ let reducedValue: string = array.reduce<string>((accumulator: string, value: num
 
 ## reverse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reverse(): Int16Array
 
@@ -1183,7 +1183,7 @@ let reversed: collections.Int16Array = array.reverse(); // Int16Array [5, 4, 3, 
 
 ## set
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set(array: ArrayLike<number>, offset?: number): void
 
@@ -1219,7 +1219,7 @@ array.set([1, 2, 3], 3); // Int16Array [0, 0, 0, 1, 2, 3, 0, 0]
 
 ## slice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 slice(start?: number, end?: number): Int16Array
 
@@ -1262,7 +1262,7 @@ array.slice(-2); // Int16Array [4, 5]
 
 ## sort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sort(compareFn?: TypedArrayCompareFn<number>): Int16Array
 
@@ -1307,7 +1307,7 @@ array.sort((first: number, second: number) => second - first); // Int16Array [5,
 
 ## subarray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subarray(begin?: number, end?: number): Int16Array
 
@@ -1349,7 +1349,7 @@ subArray.set([10, 20, 30]); // Int16Array [10, 20, 30, 4, 5]
 
 ## at
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 at(index: number): number | undefined
 
@@ -1391,7 +1391,7 @@ console.info("element: " + array.at(6));  // element: undefined
 
 ## includes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 includes(searchElement: number, fromIndex?: number): boolean
 
@@ -1434,7 +1434,7 @@ console.info("includes: " + array.includes(3, 3)); // includes: false
 
 ## entries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[number, number]>
 
@@ -1471,7 +1471,7 @@ console.info("value: " + iterator.next().value); // value: 2,33
 
 ## keys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<number>
 
@@ -1508,7 +1508,7 @@ for (const key of iterator) {
 
 ## values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<number>
 
@@ -1545,7 +1545,7 @@ for (const value of iterator) {
 
 ## [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<number>
 
@@ -1584,7 +1584,7 @@ for (let item of int16Array) {
 
 ## [index: number]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [index: number]: number
 

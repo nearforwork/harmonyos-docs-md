@@ -19,11 +19,11 @@ Notification Kit支持的能力主要包括：
 * 查询应用自身通知开关状态。
 * 应用通知用户的能力默认关闭，开发者可拉起授权框，请求用户授权发布通知。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/2togbktlSUe585Pm8YmdCQ/zh-cn_image_0000002826512813.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=69D3C2ABC8712EC46696F2421B1CD8DCA24E9431C0869BFB5204D48BC8455936)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/h0K3GOGeQea7Ua-StaTwEA/zh-cn_image_0000002829748103.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=499BA23ABCF5DBBF721BEC579E8BD044CDA9AB60B11DA9C94A6FC5CA867A4504)
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/8qTvruCwRouGmeFTrzxcoA/zh-cn_image_0000002798152818.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A95CED74443C8EA278D05456B1207E9DABF8F4881643C356C17BE226830BE6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Sw9s10XlRyuUP1c5Az2S1Q/zh-cn_image_0000002801308248.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=417BEAE14EC47A9755347CC497AF41DFFA5F87C2D616E319EE55AB4DC9C46C75)
 
 使用Notification Kit的主要业务流程如下：
 
@@ -43,10 +43,10 @@ Notification Kit中常用的通知样式如下：
 
 |类型|通知样式|规格描述|
 |:---------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|
-|[文本](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/text-notification)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/GmSjnq-6Q_atbeCmgyrwwA/zh-cn_image_0000002797992890.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=0586490B730513F6F8E9B5DEC20FECE9240041EB998F3E6D848FA19E151D6448)|通知文本内容最多显示三行，超长后以"..."截断。|
-|[多行文本](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/text-notification)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/NlVSB6nrT0aZZlJk4iKqEw/zh-cn_image_0000002826632757.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDABEA0A288ABC6054B0BD5D700C3A815A51A27720657D01A414C1E40383550B)|最多可显示三行内容，每行内容超长后以"..."截断。|
-|[通知角标](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-badge)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/e0kdkxMxRYKsPAOlKaaIFA/zh-cn_image_0000002826512815.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=C90FA302F62C07C2C9CD54A216418F19E2ED7F3B9587079633C0AF9789DED6EB)|以数字的形式展示在右上角。|
-|[进度条](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/progress-bar-notification)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/MZnf_edNTBSlW8BoEj4kIg/zh-cn_image_0000002798152820.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=02A1C0F179BF691821F309C1A0E3BAD6C95467154E1DB4D67C5D2F834897597F)|进度类通知。|
+|[文本](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/text-notification)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/LqVV9BL0TrWmIJUwAiHGDw/zh-cn_image_0000002801148308.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=262F6EC2E4F778759ADC59ACDBD0DBB5F9C391AFF3D501BEDEDB1230A31BA6DA)|通知文本内容最多显示三行，超长后以"..."截断。|
+|[多行文本](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/text-notification)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/OfhkRe_mR3SKwn-kYXv7MA/zh-cn_image_0000002829708163.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C713A3E4997C1B6B553CC4C3C1CDF384E45068C494745226896F494F80202587)|最多可显示三行内容，每行内容超长后以"..."截断。|
+|[通知角标](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-badge)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/W56mAksEQ7KCtTCcPHrGBw/zh-cn_image_0000002829748105.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6A1F3DE7580A37B58816A0AC3735C99CFD4B76E04EC1DFB304415918EAA5C7B)|以数字的形式展示在右上角。|
+|[进度条](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/progress-bar-notification)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/tnyB0jHYSV-hakyUj866TA/zh-cn_image_0000002801308250.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8AC978D6133C218D3D8DDD55FF78178F812B47D624A8293C869ACAD83579DC7)|进度类通知。|
 
 ## 约束限制
 

@@ -1,6 +1,6 @@
 # Interface (PhotoAccessHelper)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PhotoAccessHelper提供图片和视频资源的访问管理能力，支持获取、创建、删除媒体资产，管理相册，监听资产变化等操作。
 > 说明
@@ -9,7 +9,7 @@ PhotoAccessHelper提供图片和视频资源的访问管理能力，支持获取
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
@@ -17,7 +17,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 
 ## getAssets
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAssets(options: FetchOptions, callback: AsyncCallback<FetchResult<PhotoAsset>>): void
 
@@ -85,7 +85,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## getAssets
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAssets(options: FetchOptions): Promise<FetchResult<PhotoAsset>>
 
@@ -155,7 +155,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## getBurstAssets^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBurstAssets(burstKey: string, options: FetchOptions): Promise<FetchResult<PhotoAsset>>
 
@@ -223,7 +223,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## createAsset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAsset(photoType: PhotoType, extension: string, options: CreateOptions, callback: AsyncCallback<string>): void
 
@@ -285,7 +285,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## createAsset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAsset(photoType: PhotoType, extension: string, callback: AsyncCallback<string>): void
 
@@ -343,7 +343,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## createAsset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAsset(photoType: PhotoType, extension: string, options?: CreateOptions): Promise<string>
 
@@ -409,7 +409,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## createPhotoAsset^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 createPhotoAsset(photoType: PhotoType, extension: string, title?: string): Promise<string>
 
@@ -471,7 +471,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## getAlbums
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAlbums(type: AlbumType, subtype: AlbumSubtype, options: FetchOptions, callback: AsyncCallback<FetchResult<Album>>): void
 
@@ -540,7 +540,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## getAlbums
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAlbums(type: AlbumType, subtype: AlbumSubtype, callback: AsyncCallback<FetchResult<Album>>): void
 
@@ -598,7 +598,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## getAlbums
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAlbums(type: AlbumType, subtype: AlbumSubtype, options?: FetchOptions): Promise<FetchResult<Album>>
 
@@ -671,7 +671,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## registerChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerChange(uri: string, forChildUris: boolean, callback: Callback<ChangeData>) : void
 
@@ -741,7 +741,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## unRegisterChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unRegisterChange(uri: string, callback?: Callback<ChangeData>): void
 
@@ -808,7 +808,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## applyChanges^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyChanges(mediaChangeRequest: MediaChangeRequest): Promise<void>
 
@@ -850,7 +850,7 @@ applyChanges(mediaChangeRequest: MediaChangeRequest): Promise<void>
 
 ## release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -895,7 +895,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -939,7 +939,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## showAssetsCreationDialog^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 showAssetsCreationDialog(srcFileUris: Array<string>, photoCreationConfigs: Array<PhotoCreationConfig>): Promise<Array<string>>
 
@@ -1009,7 +1009,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## showAssetsCreationDialogEx^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 showAssetsCreationDialogEx(srcFileUris: Array<string>, creationSettings: Array<CreationSetting>): Promise<Array<string>>
 
@@ -1078,7 +1078,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## showSingleAssetCreationDialogEx^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 showSingleAssetCreationDialogEx(srcFileUri: string, creationSetting: CreationSetting, isImageFullyDisplayed: boolean): Promise<string>
 
@@ -1145,7 +1145,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## createAssetWithShortTermPermission^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 createAssetWithShortTermPermission(photoCreationConfig: PhotoCreationConfig): Promise<string>
 
@@ -1226,7 +1226,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## createAssetWithShortTermPermissionEx^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 createAssetWithShortTermPermissionEx(creationSetting: CreationSetting): Promise<string>
 
@@ -1266,7 +1266,7 @@ createAssetWithShortTermPermissionEx(creationSetting: CreationSetting): Promise<
 
 ## requestPhotoUrisReadPermission^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 requestPhotoUrisReadPermission(srcFileUris: Array<string>): Promise<Array<string>>
 
@@ -1323,7 +1323,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## requestPhotoUrisReadPermissionEx^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 requestPhotoUrisReadPermissionEx(srcFileUris: Array<string>): Promise<RequestReadPermissionResult>
 
@@ -1382,7 +1382,7 @@ console.info('requestPhotoUrisReadPermissionExDemo.');
 
 ## getSupportedPhotoFormats^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSupportedPhotoFormats(photoType: PhotoType): Promise<Array<string>>
 
@@ -1444,7 +1444,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, phot
 
 ## on('photoChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'photoChange', callback: Callback<PhotoAssetChangeInfos>): void
 
@@ -1504,7 +1504,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## off('photoChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'photoChange', callback?: Callback<PhotoAssetChangeInfos>): void
 
@@ -1567,7 +1567,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## on('photoAlbumChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'photoAlbumChange', callback: Callback<AlbumChangeInfos>): void
 
@@ -1627,7 +1627,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## off('photoAlbumChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'photoAlbumChange', callback?: Callback<AlbumChangeInfos>): void
 
@@ -1690,7 +1690,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## getPhotoPickerComponentDefaultAlbumName^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 getPhotoPickerComponentDefaultAlbumName(): Promise<string>
 
@@ -1734,7 +1734,7 @@ async function example(context: Context) {
 
 ## createDeleteRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 createDeleteRequest(uriList: Array<string>, callback: AsyncCallback<void>): void
 
@@ -1807,7 +1807,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## createDeleteRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 createDeleteRequest(uriList: Array<string>): Promise<void>
 
@@ -1880,7 +1880,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## getRecentPhotoInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 getRecentPhotoInfo(options?: RecentPhotoOptions): Promise<RecentPhotoInfo>
 
@@ -1927,7 +1927,7 @@ async function example(context: Context) {
 
 ## getAlbumIdByLpath^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getAlbumIdByLpath(lpath: string): Promise<number>
 
@@ -1982,7 +1982,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## onSinglePhotoChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onSinglePhotoChange(asset: PhotoAsset, callback: Callback<PhotoAssetChangeInfos>): void
 
@@ -2055,7 +2055,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## offSinglePhotoChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offSinglePhotoChange(asset?: PhotoAsset, callback?: Callback<PhotoAssetChangeInfos>): void
 
@@ -2147,7 +2147,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## onSinglePhotoAlbumChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onSinglePhotoAlbumChange(album: Album, callback: Callback<AlbumChangeInfos>): void
 
@@ -2218,7 +2218,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## offSinglePhotoAlbumChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offSinglePhotoAlbumChange(album?: Album, callback?: Callback<AlbumChangeInfos>): void
 
@@ -2308,7 +2308,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper, cont
 
 ## setAssetCompatibleCapability^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setAssetCompatibleCapability(capability: AssetCompatibleCapability): Promise<void>
 
@@ -2358,7 +2358,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## checkPhotoUrisReadPermission
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 checkPhotoUrisReadPermission(uris: string[]): Promise<Map<string, MediaAssetPermissionState>>
 
@@ -2417,7 +2417,7 @@ async function example(phAccessHelper: photoAccessHelper.PhotoAccessHelper) {
 
 ## onMediaLibraryAvailability
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onMediaLibraryAvailability(callback: Callback<MediaLibraryAvailability>): void
 
@@ -2483,7 +2483,7 @@ class MediaLibraryExample {
 
 ## offMediaLibraryAvailability
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offMediaLibraryAvailability(callback?: Callback<MediaLibraryAvailability>): void
 

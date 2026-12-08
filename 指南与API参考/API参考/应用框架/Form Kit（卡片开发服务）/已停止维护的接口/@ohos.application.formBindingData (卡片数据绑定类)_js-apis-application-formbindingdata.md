@@ -1,6 +1,6 @@
 # @ohos.application.formBindingData (卡片数据绑定类)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片数据绑定模块提供卡片数据绑定的能力。包括FormBindingData对象的创建、相关信息的描述。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { formBindingData } from '@kit.FormKit';
@@ -19,7 +19,7 @@ import { formBindingData } from '@kit.FormKit';
 
 ## FormBindingData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FormBindingData提供卡片数据绑定的能力，用于存储卡片需要展示的数据。
 
@@ -31,7 +31,7 @@ FormBindingData提供卡片数据绑定的能力，用于存储卡片需要展�
 
 ## formBindingData.createFormBindingData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createFormBindingData(obj?: Object | string): FormBindingData
 

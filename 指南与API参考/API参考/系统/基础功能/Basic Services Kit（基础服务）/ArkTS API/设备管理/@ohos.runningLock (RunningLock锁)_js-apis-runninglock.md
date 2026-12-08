@@ -1,6 +1,6 @@
 # @ohos.runningLock (RunningLock锁)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 该模块为RunningLock锁相关操作的接口，提供使能接近光亮灭屏或者设备熄屏后阻止进入睡眠的能力，包括创建、查询、持锁、释放锁等操作，类型详情见[RunningLockType](#runninglocktype)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import {runningLock} from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import {runningLock} from '@kit.BasicServicesKit';
 
 ## runningLock.isSupported^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isSupported(type: RunningLockType): boolean
 
@@ -58,7 +58,7 @@ try {
 
 ## runningLock.create^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 create(name: string, type: RunningLockType, callback: AsyncCallback<RunningLock>): void
 
@@ -99,7 +99,7 @@ runningLock.create('running_lock_test', runningLock.RunningLockType.PROXIMITY_SC
 
 ## runningLock.create^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 create(name: string, type: RunningLockType): Promise<RunningLock>
 
@@ -145,7 +145,7 @@ runningLock.create('running_lock_test', runningLock.RunningLockType.PROXIMITY_SC
 
 ## runningLock.isRunningLockTypeSupported^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isRunningLockTypeSupported(type: RunningLockType, callback: AsyncCallback<boolean>): void
 
@@ -177,7 +177,7 @@ runningLock.isRunningLockTypeSupported(runningLock.RunningLockType.BACKGROUND, (
 
 ## runningLock.isRunningLockTypeSupported^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isRunningLockTypeSupported(type: RunningLockType): Promise<boolean>
 
@@ -214,7 +214,7 @@ runningLock.isRunningLockTypeSupported(runningLock.RunningLockType.BACKGROUND)
 
 ## runningLock.createRunningLock^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 createRunningLock(name: string, type: RunningLockType, callback: AsyncCallback<RunningLock>): void
 
@@ -249,7 +249,7 @@ runningLock.createRunningLock('running_lock_test', runningLock.RunningLockType.B
 
 ## runningLock.createRunningLock^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 createRunningLock(name: string, type: RunningLockType): Promise<RunningLock>
 
@@ -289,7 +289,7 @@ runningLock.createRunningLock('running_lock_test', runningLock.RunningLockType.B
 
 ## RunningLock
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 阻止系统睡眠或使能接近光控制亮灭屏的锁，不同的锁类型具有不同的功能，详见[RunningLockType](#runninglocktype)。
 
@@ -299,7 +299,7 @@ RunningLock 对象不可在多个 Worker/TaskPool 线程间共享。同一 Runni
 
 ### hold^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 hold(timeout: number): void
 
@@ -357,7 +357,7 @@ class RunningLockTest {
 
 ### unhold^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 unhold(): void
 
@@ -408,7 +408,7 @@ class RunningLockTest {
 
 ### isHolding^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isHolding(): boolean
 
@@ -451,7 +451,7 @@ class RunningLockTest {
 
 ### lock^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 lock(timeout: number): void
 
@@ -485,7 +485,7 @@ runningLock.createRunningLock('running_lock_test', runningLock.RunningLockType.B
 
 ### unlock^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 unlock(): void
 
@@ -513,7 +513,7 @@ runningLock.createRunningLock('running_lock_test', runningLock.RunningLockType.B
 
 ### isUsed^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isUsed(): boolean
 
@@ -545,7 +545,7 @@ runningLock.createRunningLock('running_lock_test', runningLock.RunningLockType.B
 
 ## RunningLockType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 RunningLock锁的类型。
 

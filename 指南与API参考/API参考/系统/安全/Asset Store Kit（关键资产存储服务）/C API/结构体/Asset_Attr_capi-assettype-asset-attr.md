@@ -1,6 +1,6 @@
 # Asset_Attr
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} Asset_Attr
@@ -8,7 +8,7 @@ typedef struct {...} Asset_Attr
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 关键资产属性，属性由标签和值组成，以键值对的形式存在。
 
@@ -20,11 +20,11 @@ typedef struct {...} Asset_Attr
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------|:------------|

@@ -4,7 +4,7 @@
 
 CANN Kit提供独立的算子创建和计算通路，三方框架可以在模型加载、推理过程中，将卷积、深度卷积等算子通过单算子对接的方式迁移至NPU，经过硬件平台的加速计算，与整网模式对比灵活度更高，相比于整网CPU计算性能更优。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KT-vipkTTriQwyfUecC7Gw/zh-cn_image_0000002797993100.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=43E3C995D7CCBD626DE96AD1351BB1B0C6B998448FC8891FAAEFFC09C507DEAC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/Gvw6W-wUTpydF4X5_KhSVA/zh-cn_image_0000002801148518.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=91DE82F748E5C1D49FE80BE61F652353FD76B938AD19EAB3F0BACE3E3B17F3A7)
 
 以下为单算子Tensor创建，单算子执行器创建、加载、执行接口，接口使用请参见[开发步骤](#开发步骤)。如要使用更丰富的设置和查询接口，请参见[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit)。
 

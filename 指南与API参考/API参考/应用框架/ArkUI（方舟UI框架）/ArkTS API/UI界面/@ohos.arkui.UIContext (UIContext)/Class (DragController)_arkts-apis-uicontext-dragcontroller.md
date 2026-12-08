@@ -1,6 +1,6 @@
 # Class (DragController)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供拖拽控制能力，支持在应用接收到触摸或长按等事件时主动发起拖拽并携带拖拽信息，也支持创建拖拽Action、获取拖拽背板、控制拖拽事件上报和拖拽启动请求、取消拖拽数据加载，以及设置不允许落入目标区域时的禁止角标显示。
 > 说明
@@ -15,7 +15,7 @@
 
 ## executeDrag^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: dragController.DragInfo, callback: AsyncCallback<dragController.DragEventParam>): void
 
@@ -102,11 +102,11 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/t-jiLSY1So6ywsAg_rV4GA/zh-cn_image_0000002826513229.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BEC46B1EF97FCA13498B537373C73935CFE3CF46FBB69389929BAC4A535139D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/GU6sYTojT-y6GE5esSSJpA/zh-cn_image_0000002829748515.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA4A0F70107F5933CAF5B4E6914944C6E6C4FFA670B2517F13786602EF1593E)
 
 ## executeDrag^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: dragController.DragInfo): Promise<dragController.DragEventParam>
 
@@ -225,11 +225,11 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/7BW1FOEwS1ylsE19qcOs7w/zh-cn_image_0000002798153230.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=C890AE08E800A763A4B5DA4AFB0EDE507B79D4B1A6B527850DF5BD0C6B896742)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ob5jASWbT9q5yU0sydQG3A/zh-cn_image_0000002801308660.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=6798D5164DC6C2C749E0BB889E038FAD5CE3D845A4EC0B9CD64B4C5322AAFE09)
 
 ## createDragAction^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 createDragAction(customArray: Array<CustomBuilder | DragItemInfo>, dragInfo: dragController.DragInfo): dragController.DragAction
 
@@ -410,11 +410,11 @@ createDragAction(customArray: Array<CustomBuilder | DragItemInfo>, dragInfo: dra
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/iaFi3cq0RnqEW3Ecn4jm-w/zh-cn_image_0000002797993302.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=8569093BCF2CC127CF4B324D9F103FE2374DBFB0BEF7066E91A8A20B52E669C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/aS8UxDfeTDW9XS87jHPe6w/zh-cn_image_0000002801148718.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=B39177D340AAB8C76A33DB89404104BD8FCA5963F4674EF5A55541E5A47E68D2)
 
 ## getDragPreview^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getDragPreview(): dragController.DragPreview
 
@@ -438,7 +438,7 @@ getDragPreview(): dragController.DragPreview
 
 ## setDragEventStrictReportingEnabled^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setDragEventStrictReportingEnabled(enable: boolean): void
 
@@ -481,7 +481,7 @@ import { window, UIContext } from '@kit.ArkUI';
 
 ## cancelDataLoading^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelDataLoading(key: string): void
 
@@ -508,7 +508,7 @@ cancelDataLoading(key: string): void
 
 ## notifyDragStartRequest^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notifyDragStartRequest(requestStatus: dragController.DragStartRequestStatus): void
 
@@ -600,11 +600,11 @@ struct NormalEts {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/SQPuusyfQF-36RUveEvXwQ/zh-cn_image_0000002826633173.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=2555BC35B95DDF49CD69EFB9EFF19617713B19C53EC52852FA359C349DADC52F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/MREpfCzBTEaHlYIkGE0d-Q/zh-cn_image_0000002829708573.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B04E6748AD5F8AAA0273655999D0951CDC26B1610B88CEE6F0EBD40B79F7B87)
 
 ## enableDropDisallowedBadge^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 enableDropDisallowedBadge(enabled: boolean): void
 
@@ -673,5 +673,5 @@ enableDropDisallowedBadge(enabled: boolean): void
    }
    ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/X6Fh8SJATYiT81ebeUk3OA/zh-cn_image_0000002826513231.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=64F77AC4B3A145242A7DB4DB074C669491B390A031CEE45ADDF46933F884F78D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/a2G_jBZpTBuwKR-fp-IWew/zh-cn_image_0000002829748517.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4A75BC753685D3C01A78ED2EAFC4BBC5608D9785E3654DFC132C0206A5867FC)
 

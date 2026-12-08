@@ -1,10 +1,10 @@
 # NetworkBoost_DataSpeedAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 发包速率建议。该结构体用于网络加速模块中，当系统需要为特定应用提供定制化的上下行带宽建议时使用。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------|
@@ -30,11 +30,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### dataSpeedSimpleAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 NetworkBoost_DataSpeedSimpleAction NetworkBoost_DataSpeedAction::dataSpeedSimpleAction
@@ -46,7 +46,7 @@ NetworkBoost_DataSpeedSimpleAction NetworkBoost_DataSpeedAction::dataSpeedSimple
 
 ### linkDownBandwidth
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint64_t NetworkBoost_DataSpeedAction::linkDownBandwidth
@@ -58,7 +58,7 @@ uint64_t NetworkBoost_DataSpeedAction::linkDownBandwidth
 
 ### linkUpBandwidth
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint64_t NetworkBoost_DataSpeedAction::linkUpBandwidth

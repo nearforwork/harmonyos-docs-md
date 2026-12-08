@@ -14,9 +14,9 @@
 
 ## 组件复用
 
-组件复用通过重用已有组件节点减少创建开销，显著提升UI线程响应速度。组件复用针对的是自定义组件，只要发生了相同自定义组件销毁和再创建的场景，都可以使用组件复用，例如[长列表加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list)、[瀑布流加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-waterflow-performance-optimization)、[Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper_high_performance_development_guide)等场景，会出现大量重复布局的创建，使用组件复用可以大幅降低因频繁创建与销毁组件带来的性能损耗。组件复用的基本原理请参阅[自定义组件复用开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component_reuse)。
+组件复用通过重用已有组件节点减少创建开销，显著提升UI线程响应速度。组件复用针对的是自定义组件，只要发生了相同自定义组件销毁和再创建的场景，都可以使用组件复用，例如[长列表加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-best-practices-long-list)、[瀑布流加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-waterflow-performance-optimization)、[Swiper组件加载丢帧优化](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-swiper_high_performance_development_guide)等场景，会出现大量重复布局的创建，使用组件复用可大幅降低频繁创建与销毁组件带来的性能损耗。组件复用的基本原理请参阅[自定义组件复用开发实践](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-component_reuse)。
 
 ## 分帧渲染
 
-在应用开发中，页面内列表结构复杂，每个列表项包含的组件较多，就会导致嵌套层级较深，从而引起组件负载加重，绘制耗时增长。在这种情况下，转场或者列表滑动的时候列表项就会一次性加载大量的数据，此时可以采用分帧渲染，将本来一帧内加载的数据分成多帧加载，但是分帧渲染需要开发者计算每帧中加载多少数据，操作复杂，因此在必要的情况下才推荐使用。具体的原理与优化案例请参阅[高负载场景下分帧渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-dispose-highly-loaded-component-render)。
+在应用开发中，页面内列表结构复杂，每个列表项包含的组件较多，就会导致嵌套层级较深，从而引起组件负载加重，绘制耗时增长。在这种情况下，转场或者列表滑动的时候列表项就会一次性加载大量的数据，此时可以采用分帧渲染，将本来一帧内加载的数据分成多帧加载，但是分帧渲染需要开发者计算每帧中加载多少数据，操作复杂，因此在必要的情况下才推荐使用。具体的原理与优化案例请参阅[高负载场景分帧渲染](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-dispose-highly-loaded-component-render)。
 

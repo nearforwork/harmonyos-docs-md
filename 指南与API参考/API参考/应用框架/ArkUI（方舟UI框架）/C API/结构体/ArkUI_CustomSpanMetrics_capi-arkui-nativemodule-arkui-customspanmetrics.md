@@ -1,6 +1,6 @@
 # ArkUI_CustomSpanMetrics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_CustomSpanMetrics ArkUI_CustomSpanMetrics
@@ -8,7 +8,7 @@ typedef struct ArkUI_CustomSpanMetrics ArkUI_CustomSpanMetrics
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 自定义绘制Span的度量指标，用于设置组件的宽高等布局信息。适用于富文本编辑器、聊天应用等场景的图文混排。
 

@@ -1,6 +1,6 @@
 # 附属节点错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 106206 节点已被接纳为附属节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The node has already been adopted.
 
 ## 106207 被接纳的附属节点已有父节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ This node already has a parent node.
 
 ## 106208 节点无法被接纳为附属节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -72,7 +72,7 @@ The node cannot be adopted.
 
 ## 106209 节点无法接纳其他节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -95,7 +95,7 @@ The node cannot adopt children.
 
 ## 106210 节点不是被目标节点接纳的附属节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

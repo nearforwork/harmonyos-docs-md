@@ -102,5 +102,5 @@ struct CurveDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/tR4n6GTxS2uqbM0eoQ--Gg/zh-cn_image_0000002826631445.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=9149A2A097B2B79E7AEE929334926B755D5B60A8AEC377D8AEC5921968B6A4AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Taaw3shORRO1J_XRJ-Xh7w/zh-cn_image_0000002829706837.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B7FD33D75132998138D419967018ED0D2E994A0F1286160B413649AFCD966A8)
 

@@ -46,11 +46,11 @@
   * 针对OpenHarmony工程，"compatibleSdkVersion"：N，"-DOHOS_COMPATIBLE_SDK_VERSION=N.0.0"。
   * 示例：工程级build-profile.json5文件中的compatibleSdkVersion配置的版本号为6.0.2(22)，
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wSdJbRhlQ36IcuBkghsfDA/zh-cn_image_0000002618778533.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B994ACEA8A50534D008216AB3DC9FD653767F2F064004B7D8BD0C10E1479A508)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/TKWbDe0BTFGvOw6pa5vUvA/zh-cn_image_0000002618778533.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8FAE7685D3A2340B689FD3B42ABA8BB4CB3DC14159BF3FE2261FE120E884A49)
 
 模块级build-profile.json5配置文件中增加编译参数 "arguments": "-DOHOS_COMPATIBLE_SDK_VERSION=22.0.0"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/PstxVBiHSqCPWW83n1Blig/zh-cn_image_0000002588498776.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=52D0FE63BFD4505465F6BD3B1958597B5CBA1FEE98F3961513BF20E5705E6A91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/vGmZkohURxKhG62lf_aW1A/zh-cn_image_0000002588498776.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=336702FA7F5D93167DB5F912CB3D35856F1BCF0552262B9C0AEA7C73CD024860)
 
 * **当DevEco Studio版本是 6.1.0.830(API 23 Release) 时，默认自动开启弱引用（必须按照步骤完成步骤1-步骤5，特别是增加使用的API的依赖库步骤，否则存在风险）：**
 
@@ -69,7 +69,7 @@
 
 在代码中使用了OH_PictureInPicture_SetPipInitialSurfaceRect()函数，需要把此函数依赖的库文件 libnative_window_manager.so 加到链接库中，需要在模块级CMakelists.txt配置文件中增加 **libnative_window_manager.so** 链接库依赖，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/W3NW5Yc0QHSjKEPxXyBklg/zh-cn_image_0000002618898433.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=31EDC456C64A83796849D43A18A8574CDF1CF4491720500A8E4C11697866D3B5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/dJJV6BGIQhyL2YGvdIp-dg/zh-cn_image_0000002618898433.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C479C007515F20489F73429A4815EA4F6AFAFA5EF50E97CEEF5978C18D4EA1 "点击放大")
 
 **步骤3** 配置弱库依赖库（**依赖库在低版本设备上不存在，且设备版本低于API 22不支持此功能**）
 > 注意
@@ -82,7 +82,7 @@
 
 在代码中使用了OH_i18n_GetFirstStartFromTimeArrayTimeZoneRule()函数，此函数是在全新新增的动态库 libohi18n.so 中，需要在模块级CMakelists.txt配置文件中增加链接选项 "-Wl,--ohos-weak-library=libohi18n.so", 同时在target_link_libraries中也需要增加libohi18n.so依赖，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/_Law1g-DRLeu2mmLPbILuQ/zh-cn_image_0000002588338896.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=202AFC1CA915F9649B48ABE7D5A7F37CA26696AC92F7F11C7837EAE099536111 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/B6F4TwzRRXm5-e-0hLHqdQ/zh-cn_image_0000002588338896.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C76FD59CE0FC9146BC4F93D31722F5D17A5ACB76BE82097C0694336336B13D0 "点击放大")
 
 **步骤4** 兼容性保护
 > 说明
@@ -173,7 +173,7 @@
 
   编译报错场景1：代码中使用了高版本API，没有使用 APIAVAILABLE进行保护，报错如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Br1xXSPuRtWqp9USXPl0sQ/zh-cn_image_0000002618778573.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=085A973B5100818CBA2EB3AA2A0C650254F83873F12EF43CC0B8A7188C3C9315 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/x4os0lZ3Qe21g2yPnizvHw/zh-cn_image_0000002618778573.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=4485835E33075176135D2130FDED7C4858AEB4796632D755C0C0DAA66D390BEF "点击放大")
 
   需要调整代码如下：
 
@@ -189,7 +189,7 @@
 
   编译报错场景2：代码中使用了高版本API，没有正确使用 APIAVAILABLE进行保护，报错如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/TgpAcKQ1Rumfmna0yOZiuA/zh-cn_image_0000002588498818.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE92A0C0F2DB87CC79359865E61546174BD5A6B4C78FF1E6E694402759ECE84A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zBpG0qH_TfyXGbdqoklsNw/zh-cn_image_0000002588498818.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=4918E6D0E7D5B4CD2BE57EA0796BC37EF892A4DC14E8C8EBBF38F07DBED3F759 "点击放大")
 
   需要调整代码如下（OH_PictureInPicture_SetPipInitialSurfaceRect 是 API 20新增的函数）：
 
@@ -232,7 +232,7 @@
 
 具体传递过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Wr_yDQ7WTiOl_5BL-mWHhA/zh-cn_image_0000002618898475.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7BE3D775FAD3931346DD370C4F24691D0CA5BCB1480A23D5580F2E358B2C4E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/B8h-5oy-RSCrmeSrSG82Mw/zh-cn_image_0000002618898475.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE07BED05FAE31A6A5E53E928236AFEDD13F0D844FFE65981DAC055B34195B6)
 
 **步骤2** 配置弱引用依赖库（依赖库在低版本设备上存在）
 > 注意

@@ -13,32 +13,32 @@ Attach Debugger和Debug的区别在于，Attach Debugger to Process可以先运�
 attach不支持的场景：
 
 * 本地无源码。
-* bundleName不匹配，将出现提示"The selected process does not match the bundlename of the current project!"，但不阻塞调试过程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/iJHuFJLlRn2d_IJOrUnsOw/zh-cn_image_0000002821823431.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=48E2D608B52B641583B73145DB8488437EEDCEFD79605C03E7849767587EB38E)
+* bundleName不匹配，将出现提示"The selected process does not match the bundlename of the current project!"，但不阻塞调试过程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/z53Sl-x_SA-HRQbwTL5AsA/zh-cn_image_0000002821823431.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B69D16EBB754BF588E7D22AF867115C2A60B187CABBC48249F3934B4B0AE03)
 
 ## 操作步骤
 
-1. 在工具栏中，选择调试的设备，并单击**Attach Debugger to Process** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/zHTghaUEQCyPIsKSAytrhg/zh-cn_image_0000002793023490.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AD8F6AB4C3484E975CCF86EFE7E7BB6FE6BEAC343CB96D707B24F9B368B1B01)启动调试。
+1. 在工具栏中，选择调试的设备，并单击**Attach Debugger to Process** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/VgvT6tJqQk6ulJC8E9nTbQ/zh-cn_image_0000002793023490.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=A612705F5D807476AEEC00B543C9D4C6E0C3C8264E08F3B5E1A58FF392E375B1)启动调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/MA_13LpGR8qDX1H8WfwI1A/zh-cn_image_0000002792863520.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=47B602B40B20D4E7F1539CFB57113314860C185B687BEA2EEDAF45F7F5E5E92F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/e6eiE9Z0TGO9nMWgymuONg/zh-cn_image_0000002792863520.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD917CC60D55E9E4D050C4C8293F090CE614131C0701F77416FE76D31519E65)
 
 2. 选择要调试的应用进程，若应用bundleName与当前工程不一致，则需勾选Show all processes。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/D0nbCXuzShiDo4K-iN8nKQ/zh-cn_image_0000002821823437.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=09BAD0F64E11801EE16841991343012285351F47F504BAD0CDFFDE925A927FED)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/gpog4a02TLOgZxxlpLP-xQ/zh-cn_image_0000002821823437.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=93726488F85952851B731DEF1256A3E35904FF5336AF52C9842FC3827179DBEB)
    > 说明
    >
    > 正常情况下，attach调试仅支持debug签名的应用，从DevEco Studio 6.0.2 Beta1版本开始，PC/2in1上的应用，如果使用了release签名并且配置了ohos.permission.kernel.ALLOW_DEBUG权限，也支持被attach调试。
 
 3. 选择需要使用的调试配置，或者使用默认配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/75-zPYhnQ5a-to8lRUwTBg/zh-cn_image_0000002821743419.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C46433BD0055E7651FE897312031E2C28C71A0724C1CC225A4C5D2FEB4F98A35)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/OtyIHTU0QoCh2hp9fO99dQ/zh-cn_image_0000002821743419.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=53AC00E8FC15D2936E119611DFEA65D88EE47B72BB585575817D2B9965A37CDB)
 
 4. 选择需要调试的Debug type，若选择已创建的Run/Debug configuration进行attach调试，此时Debug type不可改变，只可在Run/Debug configuration界面修改。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/8wZcBg6DTUCO_EzgMDH3xQ/zh-cn_image_0000002793023476.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=E16038912D09C1343EED2B8146CC6A33D3D1BB23FF29C98F4130867A58807A38)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/pvQKVhUQTrysMt_0IBssGA/zh-cn_image_0000002793023476.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7542BAE2FDBE5926434EE1F35DBF7C3EE631B1E0078EA494B4842901170332F)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Aw4pFx8iRrys7_5Q2zz99g/zh-cn_image_0000002821743421.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=07931C27BEBFEF016E52B27DF0B7D97486461B9DDEA9ABC8574E2F74FF735B1A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/JfFXnLGxQheUCVYZrC1NiQ/zh-cn_image_0000002821743421.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=2070778C4C2D88FF55FE522E884D0E56F2FABCA6CF79EE840348D64A2024AB6F)
 
 5. 点击**OK**开始attach调试。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IpZl-_NgQCy4UPrQ_10AmA/zh-cn_image_0000002821823429.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=114737D985D6F50061CB51C2573546A411E15EC88C9327D67FBCCB4A81FC97CF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/6OsTutX5TBGuDZF2uBAyng/zh-cn_image_0000002821823429.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=662E440ECAC7CEDC6192755FD9A6731CA30EC87F8EDC196352CAEBDDF79F7A95)
 

@@ -1,6 +1,6 @@
 # Interface (AudioSessionManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AudioSessionManager是音频系统中的会话管理模块。本模块提供音频会话管理能力，包括音频会话的激活和停用、音频焦点控制、音频设备选择和切换、音频场景设置等。当开发者需要协调多个应用的音频播放行为、解决音频焦点冲突问题时，使用本模块接口完成相关操作。适用于媒体播放、VoIP通话、游戏等需要精细化音频管理的场景。
 
@@ -12,7 +12,7 @@ AudioSessionManager是音频系统中的会话管理模块。本模块提供音�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -20,7 +20,7 @@ import { audio } from '@kit.AudioKit';
 
 ## activateAudioSession^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 activateAudioSession(strategy: AudioSessionStrategy): Promise<void>
 
@@ -71,7 +71,7 @@ audioSessionManager.activateAudioSession(strategy).then(() => {
 
 ## deactivateAudioSession^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deactivateAudioSession(): Promise<void>
 
@@ -109,7 +109,7 @@ audioSessionManager.deactivateAudioSession().then(() => {
 
 ## isAudioSessionActivated^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAudioSessionActivated(): boolean
 
@@ -133,7 +133,7 @@ let isActivated = audioSessionManager.isAudioSessionActivated();
 
 ## on('audioSessionDeactivated')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioSessionDeactivated', callback: Callback<AudioSessionDeactivatedEvent>): void
 
@@ -170,7 +170,7 @@ audioSessionManager.on('audioSessionDeactivated',
 
 ## off('audioSessionDeactivated')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioSessionDeactivated', callback?: Callback<AudioSessionDeactivatedEvent>): void
 
@@ -214,7 +214,7 @@ audioSessionManager.off('audioSessionDeactivated', audioSessionDeactivatedCallba
 
 ## setAudioSessionScene^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setAudioSessionScene(scene: AudioSessionScene): void
 
@@ -246,7 +246,7 @@ audioSessionManager.setAudioSessionScene(audio.AudioSessionScene.AUDIO_SESSION_S
 
 ## on('audioSessionStateChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'audioSessionStateChanged', callback: Callback<AudioSessionStateChangedEvent>): void
 
@@ -281,7 +281,7 @@ audioSessionManager.on('audioSessionStateChanged', (audioSessionStateChangedEven
 
 ## off('audioSessionStateChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'audioSessionStateChanged', callback?: Callback<AudioSessionStateChangedEvent>): void
 
@@ -323,7 +323,7 @@ audioSessionManager.off('audioSessionStateChanged', audioSessionStateChangedCall
 
 ## setDefaultOutputDevice^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setDefaultOutputDevice(deviceType: DeviceType): Promise<void>
 
@@ -374,7 +374,7 @@ audioSessionManager.setDefaultOutputDevice(audio.DeviceType.SPEAKER).then(() => 
 
 ## getDefaultOutputDevice^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDefaultOutputDevice(): DeviceType
 
@@ -405,7 +405,7 @@ let deviceType = audioSessionManager.getDefaultOutputDevice();
 
 ## setMediaOutputDevice
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setMediaOutputDevice(deviceType: DeviceType): Promise<void>
 
@@ -459,7 +459,7 @@ audioSessionManager.setMediaOutputDevice(audio.DeviceType.SPEAKER).then(() => {
 
 ## on('currentOutputDeviceChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'currentOutputDeviceChanged', callback: Callback<CurrentOutputDeviceChangedEvent>): void
 
@@ -496,7 +496,7 @@ audioSessionManager.on('currentOutputDeviceChanged', currentOutputDeviceChangedC
 
 ## off('currentOutputDeviceChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'currentOutputDeviceChanged', callback?: Callback<CurrentOutputDeviceChangedEvent>): void
 
@@ -538,7 +538,7 @@ audioSessionManager.off('currentOutputDeviceChanged', currentOutputDeviceChanged
 
 ## getAvailableDevices^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getAvailableDevices(deviceUsage: DeviceUsage): AudioDeviceDescriptors
 
@@ -583,7 +583,7 @@ try {
 
 ## on('availableDeviceChange')^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 on(type: 'availableDeviceChange', deviceUsage: DeviceUsage, callback: Callback<DeviceChangeAction>): void
 
@@ -618,7 +618,7 @@ audioSessionManager.on('availableDeviceChange', audio.DeviceUsage.MEDIA_INPUT_DE
 
 ## off('availableDeviceChange')^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 off(type: 'availableDeviceChange', callback?: Callback<DeviceChangeAction>): void
 
@@ -659,7 +659,7 @@ audioSessionManager.off('availableDeviceChange', availableDeviceChangeCallback);
 
 ## selectMediaInputDevice^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 selectMediaInputDevice(inputAudioDevice: AudioDeviceDescriptor): Promise<void>
 
@@ -720,7 +720,7 @@ try {
 
 ## getSelectedMediaInputDevice^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getSelectedMediaInputDevice(): AudioDeviceDescriptor
 
@@ -758,7 +758,7 @@ try {
 
 ## clearSelectedMediaInputDevice^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 clearSelectedMediaInputDevice(): Promise<void>
 
@@ -794,7 +794,7 @@ audioSessionManager.clearSelectedMediaInputDevice().then(() => {
 
 ## setBluetoothAndNearlinkPreferredRecordCategory^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 setBluetoothAndNearlinkPreferredRecordCategory(category: BluetoothAndNearlinkPreferredRecordCategory): Promise<void>
 
@@ -845,7 +845,7 @@ audioSessionManager.setBluetoothAndNearlinkPreferredRecordCategory(category).the
 
 ## getBluetoothAndNearlinkPreferredRecordCategory^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getBluetoothAndNearlinkPreferredRecordCategory(): BluetoothAndNearlinkPreferredRecordCategory
 
@@ -883,7 +883,7 @@ try {
 
 ## on('currentInputDeviceChanged')^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 on(type: 'currentInputDeviceChanged', callback: Callback<CurrentInputDeviceChangedEvent>): void
 
@@ -919,7 +919,7 @@ audioSessionManager.on('currentInputDeviceChanged', currentInputDeviceChangedCal
 
 ## off('currentInputDeviceChanged')^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 off(type: 'currentInputDeviceChanged', callback?: Callback<CurrentInputDeviceChangedEvent>): void
 
@@ -960,7 +960,7 @@ audioSessionManager.off('currentInputDeviceChanged', currentInputDeviceChangedCa
 
 ## enableMuteSuggestionWhenMixWithOthers^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 enableMuteSuggestionWhenMixWithOthers(enable: boolean): void
 
@@ -1001,7 +1001,7 @@ audioSessionManager.enableMuteSuggestionWhenMixWithOthers(true);
 
 ## setCapturerMuteHint^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setCapturerMuteHint(mute: boolean): Promise<void>
 
@@ -1050,7 +1050,7 @@ audioSessionManager.setCapturerMuteHint(true).then(() => {
 
 ## isOtherMediaPlaying^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isOtherMediaPlaying(): boolean
 
@@ -1074,7 +1074,7 @@ let isExistence = audioSessionManager.isOtherMediaPlaying();
 
 ## setAudioSessionBehavior^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setAudioSessionBehavior(behavior: number): void
 

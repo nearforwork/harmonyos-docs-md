@@ -26,9 +26,9 @@
 
 **密钥证明证书格式说明：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/YrauAG0TQ5SHaANlryjbdg/zh-cn_image_0000002826512045.png?HW-CC-KV=V1&HW-CC-Date=20261202T085835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E9A9F80365353BFD7B8A96E32F50CF038D0F05DB06B1FC2425596C89AC06F48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/2fZbWqBASfWpXNa3tSV7FQ/zh-cn_image_0000002829747309.png?HW-CC-KV=V1&HW-CC-Date=20261208T060807Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1D766CD0B21D8B549424E26C35952919189D1D1DC14E604823C8C46E74FC9DA)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/s9Kjxxw2Tjup_XLeXzHwdA/zh-cn_image_0000002798152046.png?HW-CC-KV=V1&HW-CC-Date=20261202T085835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F0D61E43E1E6A551EAF69A1892F1F3EE9806A34FCBFAE306F00B6694D90E9FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/gj-jwCs6Rh64esy6gr-ugQ/zh-cn_image_0000002801307460.png?HW-CC-KV=V1&HW-CC-Date=20261208T060807Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F2F672FB825B232C7F5B26B141CB39F7109673BFDC02774414289838C075668)
 
 密钥证明扩展域段为Asn.1 DER标准编码格式，数据结构定义如下：
 

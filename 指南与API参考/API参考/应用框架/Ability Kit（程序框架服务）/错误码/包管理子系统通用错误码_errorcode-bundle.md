@@ -1,6 +1,6 @@
 # 包管理子系统通用错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 17700001 指定的bundleName不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -35,7 +35,7 @@ The specified bundle name is not found.
 
 ## 17700002 指定的moduleName不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -62,7 +62,7 @@ The specified module name is not found.
 
 ## 17700003 指定的abilityName不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -91,7 +91,7 @@ The specified ability name is not found.
 
 ## 17700004 指定的用户不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -113,7 +113,7 @@ The specified user ID is not found.
 
 ## 17700010 文件解析失败导致应用安装失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -145,7 +145,7 @@ Failed to install the HAP because the HAP fails to be parsed.
 
 ## 17700011 签名校验失败导致应用安装失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -171,7 +171,7 @@ Failed to install the HAP because the HAP signature fails to be verified.
 
 ## 17700012 安装包路径无效或者文件过大导致应用安装失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -195,7 +195,7 @@ Failed to install the HAP because the HAP path is invalid or the HAP is too larg
 
 ## 17700015 多个HAP配置信息不同导致应用安装失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -215,7 +215,7 @@ Failed to install the HAPs because they have different configuration information
 
 ## 17700016 系统磁盘空间不足导致应用安装失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -235,7 +235,7 @@ Failed to install the HAP because of insufficient system disk space.
 
 ## 17700017 新安装的应用版本号低于已安装的版本号导致应用安装失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -262,11 +262,11 @@ Failed to install the HAP since the version of the HAP to install is too early.
 
 2. 新安装的应用查看版本，HAP或者HSP用DevEco Studio打开，查看里面module.json文件中的versionCode字段配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/J5dOxSIpTcmVRDMvhAKQhQ/zh-cn_image_0000002826513215.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=836563EF3FCD3535F059F635EAD84C8EDEFDB2694C386246B1F4F2AB4A42C815)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/Hz0oMMIyQim68GiUdr7GYw/zh-cn_image_0000002829748501.png?HW-CC-KV=V1&HW-CC-Date=20261208T060825Z&HW-CC-Expire=31536000000&HW-CC-Sign=0237745430E226CE64EF005299D5B2C93FCA85D7635F6DE8C028894A8B707F98)
 
 ## 17700021 指定的uid无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -291,7 +291,7 @@ hdc shell "bm dump -n com.xxx.demo |grep uid"
 
 ## 17700024 没有相应的配置文件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -313,7 +313,7 @@ Failed to get the profile because the specified profile is not found in the HAP.
 
 ## 17700026 指定应用被禁用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -333,7 +333,7 @@ The specified bundle is disabled.
 
 ## 17700029 指定的ability被禁用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -353,7 +353,7 @@ The specified ability is disabled.
 
 ## 17700032 指定的应用不包含overlay特征的module
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -373,7 +373,7 @@ The specified bundle does not contain any overlay module.
 
 ## 17700033 指定的module不是overlay特征的module
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -393,7 +393,7 @@ The specified module is not an overlay module.
 
 ## 17700034 指定的module是overlay特征的module
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -413,7 +413,7 @@ The specified module is an overlay module.
 
 ## 17700048 代码签名校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -437,7 +437,7 @@ Failed to install the HAP because the code signature verification failed.
 
 ## 17700052 非开发者模式下不允许安装调试自分发插件或调试应用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -457,7 +457,7 @@ Failed to install the HAP because a debug bundle can be installed only in develo
 
 ## 17700055 指定的link无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -477,7 +477,7 @@ The specified link is invalid.
 
 ## 17700056 指定link的scheme未在querySchemes字段下配置
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -497,7 +497,7 @@ The scheme of the specified link is not in the querySchemes.
 
 ## 17700061 指定的应用分身索引无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -519,7 +519,7 @@ The appIndex is invalid.
 
 ## 17700070 指定的快捷方式id不合法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -539,7 +539,7 @@ The specified shortcut id is illegal.
 
 ## 17700072 Launch Want不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -559,7 +559,7 @@ The launch want is not found.
 
 ## 17700073 由于设备上存在具有相同包名称但不同签名信息的应用程序，导致安装失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -581,7 +581,7 @@ Failed to install the HAP because an application with the same bundle name but d
 
 ## 17700087 当前设备不支持安装插件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -601,7 +601,7 @@ Failed to install the plugin because the current device does not support plugins
 
 ## 17700091 插件与主体同包名
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -621,7 +621,7 @@ Failed to install the plugin because the plugin name is the same as the host bun
 
 ## 17700092 插件包名不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -641,7 +641,7 @@ Failed to uninstall the plugin because the specified plugin is not found.
 
 ## 17700093 指定的skillName不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -663,7 +663,7 @@ The specified skillName is not found.
 
 ## 17700101 包管理服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -704,7 +704,7 @@ Bundle manager service exception.
 
 ## 17700308 备用图标名称没有在配置文件中配置
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -725,7 +725,7 @@ The alternateIconName must match the name field under alternateIcons in the app.
 
 ## 17700309 当前没有设置备用图标
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -745,7 +745,7 @@ No alternate icon is enabled.
 
 ## 17700310 设置备用图标失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -766,7 +766,7 @@ Failed to set the alternate icon.
 
 ## 17700311 查询备用图标失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

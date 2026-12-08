@@ -1,6 +1,6 @@
 # @StorageProp：AppStorage单向数据同步
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @StorageProp用于[状态管理V1](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-management-overview#状态管理v1)中，与[AppStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-management#appstorage)中对应的属性建立单向数据同步。AppStorage中对应属性的变化会同步到@StorageProp装饰的变量，但仅修改@StorageProp装饰的变量不会同步回AppStorage。适用于需要跨页面、跨[Ability](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-ability-ability)感知AppStorage全局状态变化且仅保持单向数据流的场景，可避免不必要的数据回写。
 
@@ -11,7 +11,7 @@
 
 ## @StorageProp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 const StorageProp: (value: string) => PropertyDecorator
 

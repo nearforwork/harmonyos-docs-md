@@ -1,6 +1,6 @@
 # 系统账号特权列表
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 下表内容为系统账号授权模块可授权的特权。
 > 说明

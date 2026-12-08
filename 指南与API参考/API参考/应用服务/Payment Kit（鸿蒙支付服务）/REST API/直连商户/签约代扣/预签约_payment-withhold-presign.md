@@ -1,22 +1,22 @@
 # 预签约
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 开发者可以调用此接口获取预签约号（preSignNo）。
 
 ## 场景描述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 接入Payment Kit的签约能力时，开发者需要先调用该接口获取到preSignNo，然后将preSignNo传递给客户端调用签约接口拉起华为支付签约收银台。
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS POST
 
@@ -33,7 +33,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -56,7 +56,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 POST /api/v2/contract/presign/app HTTP/1.1
@@ -74,7 +74,7 @@ Accept: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -95,7 +95,7 @@ Accept: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK
@@ -110,7 +110,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请查看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)。
 

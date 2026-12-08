@@ -6,7 +6,7 @@
 
 对于ArkTS代码，从DevEco Studio 4.0 Release版本开始，当compileSdkVersion≥10时，编辑器代码实时检查支持ArkTS性能语法规范检查。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/djJArPrbTnWzNpV8atA7rw/zh-cn_image_0000002792863074.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7E43A5F808E9B4F36725624B43B9DE59097AFC497A519A87627643500BF2C30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/3TyDvpSgS-WT9s2m9pVzPQ/zh-cn_image_0000002792863074.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=6928974CE2CAAAF206347D445A65551C52E99FDFB0C940EB785F72938452F531)
 > 说明
 >
 > 当前compileSdkVersion≥10且arkTSVersion≥1.1（默认）时，ArkTS严格类型检查支持实时检查。
@@ -21,7 +21,7 @@ DevEco Studio支持代码快速修复能力，辅助开发者快速修复ArkTS�
 
 **快速修复：** 将光标放在错误告警的位置，可在弹出的悬浮窗中查看问题描述和对应修复方式；单击**M** **ore actions**可查看更多修复方法。或是在页面出现灯泡图标时，可点击图标并根据相应建议，实现代码快速修复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/BcHZUG1rRA-5Ll2alMCF0w/zh-cn_image_0000002821742983.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5ABF2627D1563A27D841994DCB4C56E21F4AD6598B85F221A56B6E04B9E5A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/FQu-LS9BTROzrPP3r2d7NQ/zh-cn_image_0000002821742983.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF04B2EA3E07F3EE1DD589544607DC3C16D9FD27045823BD66E86D6EA02077A2)
 
 **C++快速修复使用演示**
 
@@ -29,8 +29,8 @@ DevEco Studio支持代码快速修复能力，辅助开发者快速修复ArkTS�
 
 * 光标悬浮在switch表达式的条件变量处，点击灯泡图标，在下拉菜单中选择**Create missing switch cases** ，完成缺失的case条件补充。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/DGrliY0-Sz61Rw5uwGg24g/zh-cn_image_0000002821822987.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=687D80CFCD96FA76B83BBF3D2FBBCF32EE8953FC8D429277A15FF86D201D5F30)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/GGeM0Jv2SjC9mT6U-Ugzww/zh-cn_image_0000002821822987.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=51CEA949B4B91C1D43F007EC47B37526523E5ACA3A3119806D85AFA31AEA789E)
 * 点击构造函数名称，左侧出现红色灯泡后，点击灯泡图标选择**Create new constructor 'xxx'** 生成构造函数。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/rrfXuPmwS5KEXU1KBXeYUg/zh-cn_image_0000002793023036.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B7332CFD67DB56DB35BB398045897D7F4333FB7D8C6ECD567FBC5DA80C1912B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/rEdYLfFqSHGzM8wZfqEm9A/zh-cn_image_0000002793023036.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=C954A9CE731410B384F2458173E007FE18D7DDDDA941A2E26B4288DD0244ED25)
 

@@ -1,6 +1,6 @@
 # spatialRender
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+
 
 spatialRender模块主要用于渲染3DGS数据，展示3DGS渲染场景。
 
@@ -8,7 +8,7 @@ spatialRender模块主要用于渲染3DGS数据，展示3DGS渲染场景。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { spatialRender } from '@kit.SpatialReconKit';
@@ -16,7 +16,7 @@ import { spatialRender } from '@kit.SpatialReconKit';
 
 ## GSNode
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+
 
 表示一个3DGS（3D Gaussian Splatting）渲染对象，帮助开发者操作3DGS模型。GSNode类继承自[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)，使用方法请参考Node。
 
@@ -57,13 +57,13 @@ if (renderContext != null) {
 
 ## TiledGSNode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 表示一个分块3DGS（Tiled 3D Gaussian Splatting）渲染对象，专门用于加载和渲染大规模的3DGS场景。TiledGSNode类继承自[Node](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#node)，使用方法请参考Node。
 
 ### setCamera
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 setCamera(camera: Camera): void
 
@@ -134,7 +134,7 @@ if (renderContext != null) {
 
 ### setTileRequestCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 setTileRequestCallback(callback: GSTileRequestCallback | null): void
 
@@ -212,7 +212,7 @@ if (renderContext != null) {
 
 ### notifyTileReady
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 notifyTileReady(tile: GSTile): void
 
@@ -295,7 +295,7 @@ if (renderContext != null) {
 
 ## GSPlugin
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+
 
 GSPlugin类封装了与3DGS相关的内容，包括3DGS插件ID和3DGS模型加载接口，帮助开发者实现对3DGS的自定义功能。
 
@@ -324,7 +324,7 @@ if (renderContext != null) {
 
 ### 常量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **模型约束：** 此模块的接口仅可在Stage模型下使用。
 
@@ -344,7 +344,7 @@ if (renderContext != null) {
 
 ### loadGSNode
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+
 
 static loadGSNode(scene: Scene, params: GSImportSettings, parent?: Node): Promise<GSNode>
 
@@ -396,7 +396,7 @@ if (renderContext != null) {
 
 ### loadTiledGSNode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 static loadTiledGSNode(scene: Scene, params: TiledGSImportSettings, parent?: Node): Promise<TiledGSNode>
 
@@ -446,7 +446,7 @@ if (renderContext != null) {
 
 ## GSImportSettings
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+
 
 GSImportSettings类封装了加载3DGS模型的设置，包括模型路径和数据在文件中的偏移量。
 
@@ -489,7 +489,7 @@ if (renderContext != null) {
 
 ## TiledGSImportSettings
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 TiledGSImportSettings类封装了加载分块3DGS模型的设置，包含清单文件路径和画质档位预设。
 
@@ -533,7 +533,7 @@ if (renderContext != null) {
 
 ## TiledGSRenderPreference
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 TiledGSRenderPreference封装了分块3DGS流式渲染的画质档位，该类型为字符串枚举，用于[TiledGSImportSettings](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/spatial-recon-spatialrender#tiledgsimportsettings)的renderPreference属性。档位控制视锥内高斯点（Gaussian Splat）数量预算。
 
@@ -578,7 +578,7 @@ if (renderContext != null) {
 
 ## RetroEffectParams
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 RetroEffect参数，该类型为字符串枚举，该枚举值可在[Effect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#effect21)的[getPropertyValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#getpropertyvalue23)和[setPropertyValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#setpropertyvalue23)方法中使用，用于声明属性的名称，以获取属性的当前值或更新属性的值。
 
@@ -628,7 +628,7 @@ if (renderContext != null) {
 
 ## RetroEffect
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+
 
 RetroEffect接口封装了复古风格的效果参数，可实现自定义的复古风格。该类继承自[Effect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#effect21)。
 
@@ -674,7 +674,7 @@ if (renderContext != null) {
 
 ## ComicEffectParams
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 ComicEffect参数，该类型为字符串枚举，该枚举值可在[Effect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#effect21)的[getPropertyValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#getpropertyvalue23)和[setPropertyValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#setpropertyvalue23)方法中使用，用于声明属性的名称，以获取属性的当前值或更新属性的值。
 
@@ -722,7 +722,7 @@ if (renderContext != null) {
 
 ## ComicEffect
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+
 
 ComicEffect接口封装了漫画风格的效果的参数，可实现自定义的漫画风格。该类继承自[Effect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#effect21)。
 
@@ -766,7 +766,7 @@ if (renderContext != null) {
 
 ## ObraDinnEffectParams
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 ObraDinnEffect参数，该类型为字符串枚举，该枚举值可在[Effect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#effect21)的[getPropertyValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#getpropertyvalue23)和[setPropertyValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#setpropertyvalue23)方法中使用，用于声明属性的名称，以获取属性的当前值或更新属性的值。
 
@@ -816,7 +816,7 @@ if (renderContext != null) {
 
 ## ObraDinnEffect
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+
 
 ObraDinnEffect接口封装了bit（黑白点阵）风格的效果参数，可实现自定义的bit风格。该类继承自[Effect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#effect21)。
 
@@ -862,7 +862,7 @@ if (renderContext != null) {
 
 ## ColorEditingEffectParams
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 ColorEditingEffect参数，该类型为字符串枚举，该枚举值可在[Effect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#effect21)的[getPropertyValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#getpropertyvalue23)和[setPropertyValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#setpropertyvalue23)方法中使用，用于声明属性的名称，以获取属性的当前值或更新属性的值。
 
@@ -914,7 +914,7 @@ if (renderContext != null) {
 
 ## ColorEditingEffect
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+
 
 ColorEditingEffect接口封装了颜色编辑风格的参数，可帮助开发者实现自定义的图像风格。该类继承自[Effect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#effect21)。
 
@@ -962,7 +962,7 @@ if (renderContext != null) {
 
 ## GSTile
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 3D高斯瓦片的描述符。一个GSTile对应清单文件中的一个.sog文件。
 
@@ -1029,7 +1029,7 @@ if (renderContext != null) {
 
 ## GSTileRequestCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type GSTileRequestCallback = (tiles: GSTile[]) => void
 
@@ -1100,7 +1100,7 @@ if (renderContext != null) {
 
 ## CameraCollisionStatus
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 CameraCollisionStatus枚举，表示相机碰撞检测的结果状态，用于[CameraCollisionResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/spatial-recon-spatialrender#cameracollisionresult)的status属性。
 
@@ -1145,7 +1145,7 @@ spatialRender.CameraCollisionDetector.load(uri).then((detector: spatialRender.Ca
 
 ## CameraCollisionRequest
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 CameraCollisionRequest类封装了碰撞检测请求的输入参数，描述了一次从起始位置到结束位置的移动。
 
@@ -1187,7 +1187,7 @@ spatialRender.CameraCollisionDetector.load(uri).then((detector: spatialRender.Ca
 
 ## CameraCollisionResult
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 CameraCollisionResult类封装了相机移动请求在碰撞空间中的碰撞检测结果。
 
@@ -1228,7 +1228,7 @@ spatialRender.CameraCollisionDetector.load(uri).then((detector: spatialRender.Ca
 
 ## CameraCollisionDetector
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 CameraCollisionDetector类封装了相机碰撞检测能力，基于碰撞资源检测相机移动路径上是否发生碰撞，帮助开发者在3DGS场景中实现相机避障。
 
@@ -1269,7 +1269,7 @@ spatialRender.CameraCollisionDetector.load(uri).then((detector: spatialRender.Ca
 
 ### load
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 static load(uri: string): Promise<CameraCollisionDetector | null>
 
@@ -1311,7 +1311,7 @@ spatialRender.CameraCollisionDetector.load(uri).then((detector: spatialRender.Ca
 
 ### detect
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 detect(request: CameraCollisionRequest): Promise<CameraCollisionResult>
 

@@ -1,6 +1,6 @@
 # namespace (locks)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为了解决多并发实例间的数据竞争问题，ArkTS语言基础库引入了异步锁能力。为了开发者的开发效率，AsyncLock对象支持跨并发实例引用传递。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ArkTSUtils } from '@kit.ArkTS';
@@ -23,7 +23,7 @@ import { ArkTSUtils } from '@kit.ArkTS';
 
 ## AsyncLockCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AsyncLockCallback<T> = () => T | Promise<T>
 
@@ -35,13 +35,13 @@ type AsyncLockCallback<T> = () => T | Promise<T>
 
 ## AsyncLock
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 实现异步锁功能的类，允许在锁下执行异步操作。该类使用[@Sendable装饰器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable)装饰。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 12 开始，该接口支持在元服务中使用。
 
@@ -97,7 +97,7 @@ async function foo(a: A) {
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -115,7 +115,7 @@ let lock = new ArkTSUtils.locks.AsyncLock();
 
 ### request
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static request(name: string): AsyncLock
 
@@ -146,7 +146,7 @@ let lock = ArkTSUtils.locks.AsyncLock.request(lockName);
 
 ### query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static query(name: string): AsyncLockState
 
@@ -199,7 +199,7 @@ try {
 
 ### queryAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static queryAll(): AsyncLockState[]
 
@@ -228,7 +228,7 @@ console.info("The states size is " + states.length);
 
 ### lockAsync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lockAsync<T>(callback: AsyncLockCallback<T>): Promise<T>
 
@@ -269,7 +269,7 @@ let p1 = lock.lockAsync<void>(() => {
 
 ### lockAsync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lockAsync<T>(callback: AsyncLockCallback<T>, mode: AsyncLockMode): Promise<T>
 
@@ -311,7 +311,7 @@ let p1 = lock.lockAsync<void>(() => {
 
 ### lockAsync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lockAsync<T, U>(callback: AsyncLockCallback<T>, mode: AsyncLockMode, options: AsyncLockOptions<U>): Promise<T | U>
 
@@ -361,7 +361,7 @@ let p: Promise<void> = lock.lockAsync<void, void>(
 
 ## AsyncLockMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 锁操作对应的模式枚举。
 
@@ -407,7 +407,7 @@ lock.lockAsync(async () => {
 
 ## AsyncLockOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 class AsyncLockOptions<T>
 
@@ -419,7 +419,7 @@ class AsyncLockOptions<T>
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -448,7 +448,7 @@ let p = lock.lockAsync<void, string>(
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:----------|:----------------------------------|:-|:-|:-----------------------------------------------------------------------------------------------------------|
@@ -458,7 +458,7 @@ let p = lock.lockAsync<void, string>(
 
 ## AsyncLockState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于存储异步锁实例上当前执行的所有锁操作的信息的类。
 
@@ -468,7 +468,7 @@ let p = lock.lockAsync<void, string>(
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------|:--------------------------------|:-|:-|:-------|
@@ -477,7 +477,7 @@ let p = lock.lockAsync<void, string>(
 
 ## AsyncLockInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 关于锁的信息。
 
@@ -487,7 +487,7 @@ let p = lock.lockAsync<void, string>(
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------|:------------------------------|:-|:-|:-----------------------------------|
@@ -497,7 +497,7 @@ let p = lock.lockAsync<void, string>(
 
 ## AbortSignal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于终止异步操作的对象。该类的实例必须在其创建的同一线程中访问。从其他线程访问此类的字段会导致未定义的行为。
 
@@ -507,7 +507,7 @@ let p = lock.lockAsync<void, string>(
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------|:------|:-|:-|:----------------------------------------------|
@@ -516,7 +516,7 @@ let p = lock.lockAsync<void, string>(
 
 ## ConditionVariable^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 实现异步等待功能的类，支持异步等待通知操作。该类使用[@Sendable装饰器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable)装饰。
 
@@ -526,7 +526,7 @@ let p = lock.lockAsync<void, string>(
 
 ### constructor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -544,7 +544,7 @@ let conditionVariable = new ArkTSUtils.locks.ConditionVariable();
 
 ### request^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static request(name: string): ConditionVariable
 
@@ -574,7 +574,7 @@ let conditionVariable = ArkTSUtils.locks.ConditionVariable.request("conditionNam
 
 ### wait^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 wait(): Promise<void>
 
@@ -601,7 +601,7 @@ conditionVariable.wait().then(() => {
 
 ### waitFor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 waitFor(timeout: number): Promise<void>
 
@@ -634,7 +634,7 @@ conditionVariable.waitFor(3000).then(() => {
 
 ### notifyAll^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notifyAll(): void
 
@@ -657,7 +657,7 @@ conditionVariable.notifyAll();
 
 ### notifyOne^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notifyOne(): void
 

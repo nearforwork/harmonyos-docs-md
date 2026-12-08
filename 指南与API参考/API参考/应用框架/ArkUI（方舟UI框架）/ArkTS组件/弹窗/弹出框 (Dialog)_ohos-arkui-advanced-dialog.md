@@ -1,6 +1,6 @@
 # 弹出框 (Dialog)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹出框是一种模态窗口，用于临时展示用户需关注的信息或待处理的操作，同时保持当前上下文环境。用户必须完成交互才能退出该模式。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { TipsDialog, SelectDialog, ConfirmDialog, AlertDialog, LoadingDialog, CustomContentDialog } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { TipsDialog, SelectDialog, ConfirmDialog, AlertDialog, LoadingDialog, Cu
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## TipsDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TipsDialog({controller: CustomDialogController, imageRes: ResourceStr | PixelMap, imageSize?: SizeOptions, title?: ResourceStr, content?: ResourceStr, checkTips?: ResourceStr, isChecked?: boolean, checkAction?: (isChecked: boolean) => void, onCheckedChange?: Callback<boolean>, primaryButton?: ButtonOptions, secondaryButton?: ButtonOptions, theme?: Theme | CustomTheme, themeColorMode?: ThemeColorMode})
 
@@ -55,7 +55,7 @@ TipsDialog({controller: CustomDialogController, imageRes: ResourceStr | PixelMap
 
 ## SelectDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SelectDialog({controller: CustomDialogController, title: ResourceStr, content?: ResourceStr, selectedIndex?: number, confirm?: ButtonOptions, radioContent: Array<SheetInfo>, theme?: Theme | CustomTheme, themeColorMode?: ThemeColorMode})
 
@@ -78,7 +78,7 @@ SelectDialog({controller: CustomDialogController, title: ResourceStr, content?: 
 
 ## ConfirmDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ConfirmDialog({controller: CustomDialogController, title: ResourceStr, content?: ResourceStr, checkTips?: ResourceStr, isChecked?: boolean, onCheckedChange?: Callback<boolean>, primaryButton?: ButtonOptions, secondaryButton?: ButtonOptions, theme?: Theme | CustomTheme, themeColorMode?: ThemeColorMode})
 
@@ -103,7 +103,7 @@ ConfirmDialog({controller: CustomDialogController, title: ResourceStr, content?:
 
 ## AlertDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AlertDialog({controller: CustomDialogController, primaryTitle?: ResourceStr, secondaryTitle?: ResourceStr, content: ResourceStr, primaryButton?: ButtonOptions, secondaryButton?: ButtonOptions, theme?: Theme | CustomTheme, themeColorMode?: ThemeColorMode})
 
@@ -126,7 +126,7 @@ AlertDialog({controller: CustomDialogController, primaryTitle?: ResourceStr, sec
 
 ## LoadingDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LoadingDialog({Controller: CustomDialogController, content?: ResourceStr, theme?: Theme | CustomTheme, themeColorMode?: ThemeColorMode})
 
@@ -145,7 +145,7 @@ LoadingDialog({Controller: CustomDialogController, content?: ResourceStr, theme?
 
 ## CustomContentDialog^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CustomContentDialog({controller: CustomDialogController, contentBuilder: () => void, primaryTitle?: ResourceStr, secondaryTitle?: ResourceStr, localizedContentAreaPadding?: LocalizedPadding, contentAreaPadding?: Padding, buttons?: ButtonOptions[], theme?: Theme | CustomTheme, themeColorMode?: ThemeColorMode})
 
@@ -177,7 +177,7 @@ CustomContentDialog({controller: CustomDialogController, contentBuilder: () => v
 
 ## PopoverDialog^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PopoverDialog({visible: boolean, popover: PopoverOptions, targetBuilder: Callback<void>})
 
@@ -197,7 +197,7 @@ PopoverDialog({visible: boolean, popover: PopoverOptions, targetBuilder: Callbac
 
 ## ButtonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -220,7 +220,7 @@ PopoverDialog({visible: boolean, popover: PopoverOptions, targetBuilder: Callbac
 
 ## PopoverOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 跟手弹出框参数，用于设置弹出框内容、位置属性等。
 
@@ -235,17 +235,17 @@ PopoverDialog({visible: boolean, popover: PopoverOptions, targetBuilder: Callbac
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（上图下文弹出框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 上图下文弹出框，包含imageRes、content等内容。
 
@@ -298,11 +298,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/qhKR-gDOTJeuntiA47aIzg/zh-cn_image_0000002826513961.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D83967A011AC33595333E898848862424F87B1E31DC58C967D95B1D5CABE9CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/q2hMp3T0Q4-t1RZW8fIJ6g/zh-cn_image_0000002829749243.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8A587772D760CE278E29CABFB4445C05F0AE41E66EFBF886B27347E83640A48)
 
 ### 示例2（纯列表弹出框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 纯列表弹出框，包含selectedIndex、radioContent等内容。
 
@@ -367,11 +367,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fEhTLwgCQUWMyOIs9eCTcA/zh-cn_image_0000002798153962.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F367D3EBE6B386AEB3E12ED544E3F43C3A143956F592AA8458A1F5F80480212)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/IvnBd0VgT-i4h4OuclsZiA/zh-cn_image_0000002801309390.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9066DFB111F0CAEC661B6B2CADDA2AE6D573F3CEFD00F2190AD6D6F7DA096D69)
 
 ### 示例3（文本与勾选弹出框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 文本与勾选弹出框，包含content、checkTips等内容。
 
@@ -432,11 +432,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/8H2ndn2rSW2r-R5VemvMCQ/zh-cn_image_0000002797994030.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE15F41E6372433F2781DA40A8B9B56FB4A93FBDC45487FED1C69457623746A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ZEuqqypuSrKFsUY5WbZvVw/zh-cn_image_0000002801149446.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=700DB9F8D0279AAC208A7B26A14E1E39C85D940EDA14A6799CFADD8EB80CB09A)
 
 ### 示例4（纯文本弹出框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 纯文本弹出框，包含primaryTitle、secondaryTitle、content等内容。
 
@@ -489,11 +489,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/bK6b6X1ORo6FmfLuRQP2BA/zh-cn_image_0000002826633899.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A550BCD5A06B90B709711FC76DD233E8749FAF5235D40BC7B0D5049C6A8F4E76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/1irVKuG7SaiupbWnnWSdrQ/zh-cn_image_0000002829709299.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD964AADCE8393CFEF368A926B8934C004D59F955EA00CFDB603446FFEF8026D)
 
 ### 示例5（进度加载类弹出框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 进度加载类弹出框，包含content等内容。
 
@@ -532,11 +532,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/FtQS0ofWSb6hs92l1U87Pw/zh-cn_image_0000002826513963.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=16D8976B4AC5C47A80294D7D1E50D941F2F5785B1BD1E7D629DDDDA5ADE82CEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/E39pZuVXQ8iiz3sPatAlOw/zh-cn_image_0000002829749245.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C97DE804B2E9D62475CB7B057F7271BF156BC14A1C932217BC058F7BF129DF2)
 
 ### 示例6（自定义主题风格弹出框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 自定义主题风格弹出框，包含content、theme等内容。
 
@@ -591,11 +591,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/E4nqpT3JRG6LcxFP2DtP3w/zh-cn_image_0000002798153964.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFCF7663CC38CDDD7E2339D8B1C50512A0061182BAE2086257D6266CFE2DA5A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4ArYsB3PSGK0MpSimyPrSw/zh-cn_image_0000002801309392.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=19D6319AECFD8E6862208F62F91BAE50221DB4878AC08DC48A0F38D16FDF0657)
 
 ### 示例7（自定义深浅色模式弹出框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 自定义深浅色模式弹出框，包含content、themeColorMode等内容。
 
@@ -635,11 +635,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/fP8mopIcRIu56WEGFkQ0Mg/zh-cn_image_0000002797994032.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F32D7D618FD8CC6FE6F19A57BBD6BC068079518D6AACBB1E6153B3BD533C790)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/YpbRuTT_QXC-8l8_47oZFQ/zh-cn_image_0000002801149448.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C7E28F4FE02E671F425816A008366DD267EFDAE9A9DF56412CCF33959FC79E)
 
 ### 示例8（自定义内容弹出框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持自定义内容弹出框，包含contentBuilder、buttons等内容。
 
@@ -696,11 +696,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/a0gYr_cSRAa-VBfoMzRsVw/zh-cn_image_0000002826633901.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB6F2EF9E5832700FF7A6F3FFD27C05C8A2DF69CB45A4EF0273C13D1FF4FB145)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/nB1HD8eCRBiRdmtLTDqYpw/zh-cn_image_0000002829709301.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D01C90824D0DB3E8723D8B734A3EA7FF7129C7792C3F39712082E21F9FF8B16)
 
 ### 示例9（跟手弹出框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 14开始，该示例展示了设置跟手弹出框（警告弹出框为例），包含visible、popover、targetBuilder等内容。
 
@@ -759,11 +759,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Upfc66ocReuFWUi6yAhqcg/zh-cn_image_0000002826513965.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCCE5CD5BAFA34E4F9CC8B970AC4A8177E15050458DE9EC9CD75DE52C82B9DBB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/BGgirJDDTkCIu4VSiOzPpA/zh-cn_image_0000002829749247.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF4AEAD324A676D8A3A0BD8773BFA94F998FE6F4E60EE58CF276A01EC15E07E7)
 
 ### 示例10（弹出框按钮设置默认获焦）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，该示例展示了设置默认获焦按钮弹出框（以AlertDialog为例），包含defaultFocus等内容。
 
@@ -813,5 +813,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/xsr_-r_XRnaSLqAUCVCkIQ/zh-cn_image_0000002798153966.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=869F709DBBE33048F929C935AA73097A25F7AF3D436AA89BA7015DB705A1723D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/o6q5eIDDTteEIhJq0LY_wg/zh-cn_image_0000002801309394.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9DFFCB3063AD24E1439CF1C7DA0425F7422858B8FF8B57E3BD676BF7F25E8DF)
 

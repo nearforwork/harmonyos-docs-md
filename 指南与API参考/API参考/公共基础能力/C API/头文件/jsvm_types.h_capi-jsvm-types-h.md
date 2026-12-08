@@ -1,10 +1,10 @@
 # jsvm_types.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 提供JSVM-API类型定义。通过API接口为开发者提供独立、标准、完整的JavaScript引擎能力，包括管理引擎生命周期、编译运行JS代码、实现JS/C++跨语言调用、拍摄快照等。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 宏定义
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:-------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -32,7 +32,7 @@
 
 ### 结构体
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -70,7 +70,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------|:------------------------|:------------------------|
@@ -100,7 +100,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|typedef关键字|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -115,7 +115,7 @@
 
 ### 变量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|typedef关键字|描述|
 |:-------|:---------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -123,11 +123,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### JSVM_PropertyAttributes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_PropertyAttributes
@@ -154,7 +154,7 @@ enum JSVM_PropertyAttributes
 
 ### JSVM_ValueType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_ValueType
@@ -181,7 +181,7 @@ enum JSVM_ValueType
 
 ### JSVM_TypedarrayType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_TypedarrayType
@@ -209,7 +209,7 @@ enum JSVM_TypedarrayType
 
 ### JSVM_Status
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_Status
@@ -252,7 +252,7 @@ enum JSVM_Status
 
 ### JSVM_KeyCollectionMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_KeyCollectionMode
@@ -271,7 +271,7 @@ enum JSVM_KeyCollectionMode
 
 ### JSVM_KeyFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_KeyFilter
@@ -294,7 +294,7 @@ enum JSVM_KeyFilter
 
 ### JSVM_KeyConversion
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_KeyConversion
@@ -313,7 +313,7 @@ enum JSVM_KeyConversion
 
 ### JSVM_MemoryPressureLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_MemoryPressureLevel
@@ -334,7 +334,7 @@ enum JSVM_MemoryPressureLevel
 
 ### JSVM_CompileMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_CompileMode
@@ -356,7 +356,7 @@ enum JSVM_CompileMode
 
 ### JSVM_CompileOptionId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_CompileOptionId
@@ -380,7 +380,7 @@ JSVM_CompileOptions 中的 id 对应类型，每个值有对应的 content 类�
 
 ### JSVM_RegExpFlags
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_RegExpFlags
@@ -407,7 +407,7 @@ enum JSVM_RegExpFlags
 
 ### JSVM_InitializedFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_InitializedFlag
@@ -426,7 +426,7 @@ enum JSVM_InitializedFlag
 
 ### JSVM_WasmOptLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_WasmOptLevel
@@ -445,7 +445,7 @@ WebAssembly 函数优化等级。
 
 ### JSVM_CacheType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_CacheType
@@ -464,7 +464,7 @@ enum JSVM_CacheType
 
 ### JSVM_MicrotaskPolicy
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_MicrotaskPolicy
@@ -483,7 +483,7 @@ JSVM 微任务执行策略。
 
 ### JSVM_TraceCategory
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_TraceCategory
@@ -507,7 +507,7 @@ JSVM 内部 Trace 事件的类别。
 
 ### JSVM_CBTriggerTimeForGC
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_CBTriggerTimeForGC
@@ -526,7 +526,7 @@ enum JSVM_CBTriggerTimeForGC
 
 ### JSVM_GCType
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_GCType
@@ -549,7 +549,7 @@ GC类型。
 
 ### JSVM_GCCallbackFlags
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_GCCallbackFlags
@@ -573,7 +573,7 @@ GC回调函数标记。
 
 ### JSVM_PromiseRejectEvent
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_PromiseRejectEvent
@@ -595,7 +595,7 @@ promise-reject事件。
 
 ### JSVM_MessageErrorLevel
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_MessageErrorLevel
@@ -618,7 +618,7 @@ message的报错级别。
 
 ### JSVM_DefineClassOptionsId
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum JSVM_DefineClassOptionsId
@@ -638,7 +638,7 @@ enum JSVM_DefineClassOptionsId
 
 ### JSVM_DebugOption
 
-> phone 20+ | 2in1 20+ | tablet 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum JSVM_DebugOption
@@ -656,11 +656,11 @@ enum JSVM_DebugOption
 
 ## 函数说明
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### JSVM_Finalize()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (JSVM_CDECL* JSVM_Finalize)(JSVM_Env env,void* finalizeData,void* finalizeHint)
@@ -674,7 +674,7 @@ typedef void (JSVM_CDECL* JSVM_Finalize)(JSVM_Env env,void* finalizeData,void* f
 
 ### JSVM_FinalizeArrayBuffer()
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```c
 #ifdef JSVM_EXPERIMENTAL
@@ -701,7 +701,7 @@ typedef void(JSVM_CDECL* JSVM_FinalizeArrayBuffer)(JSVM_Env env,void* finalizeDa
 
 ### JSVM_OutputStream()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef bool (JSVM_CDECL* JSVM_OutputStream)(const char* data,int size,void* streamData)
@@ -721,7 +721,7 @@ typedef bool (JSVM_CDECL* JSVM_OutputStream)(const char* data,int size,void* str
 
 ### JSVM_HandlerForGC()
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (JSVM_CDECL* JSVM_HandlerForGC)(JSVM_VM vm, JSVM_GCType gcType, JSVM_GCCallbackFlags flags, void* data)
@@ -744,7 +744,7 @@ GC回调的函数指针类型。
 
 ### JSVM_HandlerForHeapThreshold()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef void(JSVM_CDECL* JSVM_HandlerForHeapThreshold)(JSVM_VM vm, uint64_t threshold, void* data)
@@ -766,7 +766,7 @@ typedef void(JSVM_CDECL* JSVM_HandlerForHeapThreshold)(JSVM_VM vm, uint64_t thre
 
 ### JSVM_HandlerForOOMError()
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (JSVM_CDECL* JSVM_HandlerForOOMError)(const char* location,const char* detail,bool isHeapOOM)
@@ -788,7 +788,7 @@ OOM-Error回调的函数指针类型。
 
 ### JSVM_HandlerForFatalError()
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (JSVM_CDECL* JSVM_HandlerForFatalError)(const char* location,const char* message)
@@ -809,7 +809,7 @@ Fatal-Error回调的函数指针类型。
 
 ### JSVM_HandlerForPromiseReject()
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (JSVM_CDECL* JSVM_HandlerForPromiseReject)(JSVM_Env env, JSVM_PromiseRejectEvent rejectEvent, JSVM_Value rejectInfo)

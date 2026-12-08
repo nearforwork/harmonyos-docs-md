@@ -1,6 +1,6 @@
 # 逻辑组件错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 103801 ForEach 键值生成失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ use of default id generator function not possible on provided data structure.Nee
 
 ## 103802 渲染子节点异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ lacks mandatory '.each' attribute function, i.e. has no default item builder. Ap
 
 ## 103803 索引值异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ __RepeatVirtualScrollImpl (eg:1) onCreateNode: for index=(eg:7) with data array 
 
 ## 103804 Repeat 懒加载时非法操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ onLazyLoading function executed illegal operation.
 
 ## 103805 默认键值生成失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

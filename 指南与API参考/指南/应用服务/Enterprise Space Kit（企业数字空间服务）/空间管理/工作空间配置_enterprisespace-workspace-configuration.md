@@ -8,7 +8,7 @@
 
 ## 场景介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/eJRJwitAS0OBB18g9ZMAcg/zh-cn_image_0000002826632565.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=885939D2E46A39551BDE7ED880D4F246E0EF99A8CCD178728FC0014DB694694B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/XxpMrxvCSh2rc9B1CVngEw/zh-cn_image_0000002829707971.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=59ABF0E7AD7F7C248C522A8743B32317A9AEE4AF72AB2A42D39D239D87797225)
 
 Enterprise Space Kit为应用提供自定义工作空间显示属性的能力。企业可以设置工作空间的域信息、资料照片、本地名称和状态栏图标，以满足企业个性化定制需求。
 

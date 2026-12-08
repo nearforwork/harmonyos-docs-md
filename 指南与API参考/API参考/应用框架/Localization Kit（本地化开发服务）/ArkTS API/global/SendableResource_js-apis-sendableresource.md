@@ -1,6 +1,6 @@
 # SendableResource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供SendableResource资源相关信息，包括应用包名、应用模块名、资源类型等。SendableResource实现了[ISendable](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable#isendable)接口，支持跨线程传输，用于在多线程场景下访问应用资源。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { resourceManager } from '@kit.LocalizationKit';
@@ -17,7 +17,7 @@ import { resourceManager } from '@kit.LocalizationKit';
 
 ## SendableResource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 

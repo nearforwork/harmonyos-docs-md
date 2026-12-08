@@ -1,6 +1,6 @@
 # Interface (ManualFocusQuery)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 手动对焦查询对象。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -18,7 +18,7 @@ import { camera } from '@kit.CameraKit';
 
 ## isFocusDistanceSupported^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 isFocusDistanceSupported(): boolean
 

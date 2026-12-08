@@ -1,6 +1,6 @@
 # @ohos.nearlink.cdsm (星闪合作设备集合管理能力)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 本模块提供了星闪合作设备集合管理（Coordinated Devices Set Management，CDSM）的能力，包括查询和订阅星闪合作设备集合信息的功能。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { cdsm } from '@kit.ConnectivityKit';
@@ -16,7 +16,7 @@ import { cdsm } from '@kit.ConnectivityKit';
 
 ## cdsm.createCdsmClient
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createCdsmClient(address: string): CdsmClient
 
@@ -75,7 +75,7 @@ try {
 
 ## CdsmClient
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 CDSM客户端类，提供了获取远端设备的合作设备集合信息等操作方法。
 
@@ -93,7 +93,7 @@ CDSM客户端类，提供了获取远端设备的合作设备集合信息等操�
 
 ### getCdsmInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getCdsmInfo(): CdsmInfo
 
@@ -142,7 +142,7 @@ try {
 
 ### onCdsmInfoChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onCdsmInfoChange(callback: Callback<CdsmInfo>): void
 
@@ -184,7 +184,7 @@ try {
 
 ### offCdsmInfoChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offCdsmInfoChange(callback?: Callback<CdsmInfo>): void
 
@@ -225,7 +225,7 @@ try {
 
 ## CdsmInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示合作设备集合信息。
 
@@ -241,7 +241,7 @@ try {
 
 ## CdsmMemberInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示合作设备集合的成员信息。
 
@@ -258,7 +258,7 @@ try {
 
 ## CdsmConnectionState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示合作设备集合中成员设备的连接状态，为枚举值。
 

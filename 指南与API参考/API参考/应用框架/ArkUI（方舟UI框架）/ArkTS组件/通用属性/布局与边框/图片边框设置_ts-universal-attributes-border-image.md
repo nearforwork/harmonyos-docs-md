@@ -1,6 +1,6 @@
 # 图片边框设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的图片边框样式。
 > 说明
@@ -9,7 +9,7 @@
 
 ## borderImage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderImage(value: BorderImageOption): T
 
@@ -35,7 +35,7 @@ borderImage(value: BorderImageOption): T
 
 ## BorderImageOption对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -54,7 +54,7 @@ borderImage(value: BorderImageOption): T
 
 ## RepeatMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置被切割的图片在边框上的重复方式。
 
@@ -73,7 +73,7 @@ borderImage(value: BorderImageOption): T
 
 ## LinearGradient
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置边框的线性渐变效果。
 
@@ -90,11 +90,11 @@ borderImage(value: BorderImageOption): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置渐变色边框）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[borderImage](#borderimage)接口为组件设置渐变色边框。
 
@@ -126,11 +126,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/kVr3SkpmThSDWhqYHgQJvQ/zh-cn_image_0000002797993424.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF6FB277076665470843BD9D310B6250FB149700236FEB8AC00D0F8F940DF307)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/6eGPbHuaTqmQl9gozJ-OaA/zh-cn_image_0000002801148840.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=137A1C0A1BBA9DBE12A7EF524A0DAB2A735C330943DEE1B4D63A67D45CB5B00A)
 
 ### 示例2（动态调整属性值）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[slider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-basic-slider)接口动态调整[borderImage](#borderimage)接口中属性值。
 
@@ -228,11 +228,11 @@ struct BorderImage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/J5zUzHUhT86dFHAcRCuzPg/zh-cn_image_0000002826633295.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA57D64C633AD1F90C0F76B12EA2675CCCC56BEB7825C900AA3DACBF435588B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/sn3puq29QSyjfmISQl33Mg/zh-cn_image_0000002829708695.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=112952AFB0DE1605C6E755E9DB44F12E1839F85EB57DCBFA1DC83B64BEEDD82D)
 
 ### 示例3（使用LocalizedEdgeWidths类型值）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[borderImage](#borderimage)接口中的slice、width和outset属性值使用[LocalizedEdgeWidths](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#localizededgewidths12)类型。
 
@@ -390,5 +390,5 @@ struct BorderImage {
 
 显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/AiA6H8nsQryXcvWhwgaoZQ/zh-cn_image_0000002826513355.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=446E58135589A6C78EF4E69AE8629039C9E5CB9CEEBE0A749B91EE64DC4EA76A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/oICtag_3TOulTBLFX_ivpw/zh-cn_image_0000002829748639.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92B988921FCF5CE2977356D2CEF4FCFBA15F46621DD0B1FF0FFE8EFEB05B3F5)
 

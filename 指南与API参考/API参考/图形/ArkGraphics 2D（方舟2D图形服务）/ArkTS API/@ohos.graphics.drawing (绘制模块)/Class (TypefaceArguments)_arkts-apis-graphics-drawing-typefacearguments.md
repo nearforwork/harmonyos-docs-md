@@ -1,6 +1,6 @@
 # Class (TypefaceArguments)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 提供字体属性配置的类，用于配置可变字体的属性参数（如字重维度等轴标签及对应属性值）。
 > 说明
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -23,7 +23,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor()
 
@@ -42,7 +42,7 @@ let typefaceArgument = new drawing.TypefaceArguments();
 
 ## addVariation^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 addVariation(axis: string, value: number)
 

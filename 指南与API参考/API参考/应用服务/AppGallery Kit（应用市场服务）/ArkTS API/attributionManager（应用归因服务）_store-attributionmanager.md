@@ -1,6 +1,6 @@
 # attributionManager（应用归因服务）
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 为媒体/分发平台提供向应用归因服务（华为提供的不依赖用户标识符的端侧归因能力）登记归因来源、开发者/归因监测平台向应用归因服务登记转化事件功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { attributionManager } from '@kit.AppGalleryKit';
@@ -19,7 +19,7 @@ import { attributionManager } from '@kit.AppGalleryKit';
 
 ## AdSourceInfo
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 媒体/分发平台登记的归因来源信息。
 
@@ -43,7 +43,7 @@ import { attributionManager } from '@kit.AppGalleryKit';
 
 ## AdTriggerInfo
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 开发者登记的转化事件信息。
 
@@ -62,7 +62,7 @@ import { attributionManager } from '@kit.AppGalleryKit';
 
 ## SourceType
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 归因来源类型的枚举。
 
@@ -79,7 +79,7 @@ import { attributionManager } from '@kit.AppGalleryKit';
 
 ## attributionManager.registerSource
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 registerSource(adSourceInfo: AdSourceInfo): Promise<void>
 
@@ -180,7 +180,7 @@ class  Attribution {
 
 ## attributionManager.registerTrigger
 
-> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 6.1.0(23)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 registerTrigger(adTriggerInfo: AdTriggerInfo): Promise<void>
 

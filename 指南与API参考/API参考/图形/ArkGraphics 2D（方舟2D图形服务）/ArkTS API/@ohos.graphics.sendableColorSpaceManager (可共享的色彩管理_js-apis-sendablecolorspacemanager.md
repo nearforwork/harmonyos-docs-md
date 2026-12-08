@@ -1,6 +1,6 @@
 # @ohos.graphics.sendableColorSpaceManager (可共享的色彩管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 本模块提供管理抽象化色域对象的基础能力，包括可共享的色彩管理的创建与可共享的色域基础属性的获取等。适用于需要在多线程间传递色域信息的场景，能够解决跨线程色彩管理对象无法共享的问题，提高色彩处理的效率和一致性。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { sendableColorSpaceManager } from '@kit.ArkGraphics2D';
@@ -17,7 +17,7 @@ import { sendableColorSpaceManager } from '@kit.ArkGraphics2D';
 
 ## ISendable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 type ISendable = lang.ISendable
 
@@ -31,7 +31,7 @@ type ISendable = lang.ISendable
 
 ## sendableColorSpaceManager.create
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 create(colorSpaceName: colorSpaceManager.ColorSpace): ColorSpaceManager
 
@@ -71,7 +71,7 @@ colorSpace = sendableColorSpaceManager.create(colorSpaceManager.ColorSpace.SRGB)
 
 ## sendableColorSpaceManager.create
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 create(primaries: colorSpaceManager.ColorSpacePrimaries, gamma: number): ColorSpaceManager
 
@@ -125,7 +125,7 @@ colorSpace = sendableColorSpaceManager.create(primaries, gamma);
 
 ## ColorSpaceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 当前可共享的色彩管理实例。ColorSpaceManager是用于管理和操作色域对象的核心类，提供了获取色域类型、白点值、gamma值等功能，并支持在ArkTS并发实例间传递。
 
@@ -133,7 +133,7 @@ colorSpace = sendableColorSpaceManager.create(primaries, gamma);
 
 ### getColorSpaceName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getColorSpaceName(): colorSpaceManager.ColorSpace
 
@@ -164,7 +164,7 @@ let spaceName: colorSpaceManager.ColorSpace = colorSpace.getColorSpaceName();
 
 ### getWhitePoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getWhitePoint(): collections.Array<number>
 
@@ -196,7 +196,7 @@ let point: collections.Array<number> = colorSpace.getWhitePoint();
 
 ### getGamma
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getGamma(): number
 

@@ -1,6 +1,6 @@
 # 隐私遮罩
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于对组件内容进行隐私遮罩处理。
 > 说明
@@ -11,7 +11,7 @@
 
 ## obscured
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 obscured(reasons: Array<ObscuredReasons>): T
 
@@ -35,7 +35,7 @@ obscured(reasons: Array<ObscuredReasons>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过obscured对Text、Image组件实现了隐私遮罩效果。
 
@@ -79,5 +79,5 @@ struct ObscuredExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/31ZUth-vS9GdJ2A-169_CA/zh-cn_image_0000002826513335.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=4431AA91B6A80831C5B1979E9EB6DBD1522F95907B8760BA1C4C884539DDAE4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/VOpjeBvHR6ih-L21CdA6Ww/zh-cn_image_0000002829748619.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF6D0D65454E9D74D06C5555309533BED793042CF4560D52B775E0175F643F32)
 

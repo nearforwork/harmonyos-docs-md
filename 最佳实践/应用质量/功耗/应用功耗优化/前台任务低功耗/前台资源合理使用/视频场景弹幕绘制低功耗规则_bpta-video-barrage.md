@@ -10,7 +10,7 @@
 
 XComponent组件作为一种渲染组件，可用于EGL/OpenGLES和媒体数据写入，通过使用XComponent持有的NativeWindow来渲染画面，通常用于满足开发者较为复杂的自定义渲染需求，例如相机预览流的显示和游戏画面的渲染，具体可参阅[NativeWindow开发指导 (C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-window-guidelines)。其可通过指定type字段来实现不同的渲染方式，分别为[XComponentType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#xcomponenttype10).SURFACE和[XComponentType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#xcomponenttype10).TEXTURE。对于SURFACE类型，开发者将定制的绘制内容单独展示到屏幕上。对于TEXTURE类型，开发者将定制的绘制内容和XComponent组件的内容合成后展示到屏幕上。以下是EGL/OpenGLES的使用范例：
 
-```cpp
+```CPP
 void EGLCore::Draw() {
     // Determine the vertices of the quadrilateral to be drawn, expressed as a percentage of the drawing area
     const GLfloat shapeVertices[] = {centerX / width_, centerY / height_, leftX / width_,  leftY / height_,
@@ -53,7 +53,7 @@ void EGLCore::Draw() {
 
 抓取视频弹幕播放的systrace，三方应用调用RenderService进程进行弹幕绘制时，调用"H:RSDisplayRenderNodeDrawable Flush"函数，表示执行基于GPU硬件加速的渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/vAKSPrgWQ8Kn-U7Z9ktSfw/zh-cn_image_0000002194011168.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA35FC73E1ECC21AD54ADF45E7094F5C10CF9B4E48091A91FC906C4F8AFAD65F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/cKf0IeUhSv-FeCbwH9ymkg/zh-cn_image_0000002800782376.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A4E39DC8F1D1BACECE8BFD683161E34A57D5FA851F886D2C64904ECF45DBA3A)
 
 ## 示例代码
 

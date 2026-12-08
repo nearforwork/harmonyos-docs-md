@@ -1,6 +1,6 @@
 # Class (Set)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 一种存储唯一值的非线性数据结构，能够高效地进行元素存在性检测和去重操作。
 > 说明
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { collections } from '@kit.ArkTS';
@@ -25,7 +25,7 @@ import { collections } from '@kit.ArkTS';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -37,7 +37,7 @@ import { collections } from '@kit.ArkTS';
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(values?: readonly T[] | null)
 
@@ -92,7 +92,7 @@ const mySet2: collections.Set<number|SharedClass> = new collections.Set<number|O
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(iterable: Iterable<T>)
 
@@ -132,7 +132,7 @@ console.info(`has b: ${newSet.has("b")}`); // Expected output: has b: true
 
 ## entries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[T, T]>
 
@@ -172,7 +172,7 @@ console.info(`entry: ${iterator.next().value}`);
 
 ## keys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<T>
 
@@ -212,7 +212,7 @@ console.info(`key: ${iterator.next().value}`);
 
 ## values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<T>
 
@@ -270,7 +270,7 @@ console.info(`size: ${mySet.size}`);
 
 ## clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -304,7 +304,7 @@ console.info(`size: ${mySet.size}`);
 
 ## delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(value: T): boolean
 
@@ -353,7 +353,7 @@ console.info(`result: ${mySet.delete("hello")}`);
 
 ## forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: (value: T, value2: T, set: Set<T>) => void): void
 
@@ -406,7 +406,7 @@ new collections.Set<string>(["foo", "bar", "baz"]).forEach((value, value2, set) 
 
 ## has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(value: T): boolean
 
@@ -451,7 +451,7 @@ console.info(`result: ${mySet.has("world")}`);
 
 ## add
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 add(value: T): Set<T>
 
@@ -502,7 +502,7 @@ mySet.add(obj);
 
 ## [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<T>
 

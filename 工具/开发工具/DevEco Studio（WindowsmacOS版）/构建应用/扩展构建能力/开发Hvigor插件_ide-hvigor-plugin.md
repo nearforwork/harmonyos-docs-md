@@ -17,7 +17,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
 
 若开发者需要创建新的构建脚本，推荐将这些脚本统一放在工程或模块的scripts目录下，以便与应用代码进行隔离，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/NCujvnq8QXCJ9iYETbuUww/zh-cn_image_0000002821822881.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=74F12D635E64A9AED54F36D9DB7E84EA26219A8FE47C4F0E41268878776A7D4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/DzQOui_nQiyo2dFOlOBFwg/zh-cn_image_0000002821822881.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=047C9C5ED2FD9B785B70327976DEACB07C45FCC7A581FEE6004818D814E0E58A)
 
 以工程级hvigorfile.ts脚本为例，开发步骤如下。
 
@@ -60,7 +60,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
 
    执行Hvigor命令时，在Hvigor生命周期配置阶段执行插件中的apply方法。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/x8Bn6etAQVSvvgUTqZ1QBA/zh-cn_image_0000002821742873.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFCB538D82B6E892B5089094407F6096DA641A8A1BE458E991C417A441807608)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/cEj-zEkVQRis9MZOT1Lc-Q/zh-cn_image_0000002821742873.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC41424D75C4C287BBCB8CD355BFA70EDA7D6747496C7D1A5A18D93ED735F420)
 
 ## 基于typescript项目开发
 
@@ -97,7 +97,7 @@ Hvigor主要提供了两种方式来实现插件：基于hvigorfile脚本开发�
    tsc --init
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/BU-2nZ2tSyiDO0KgtZ2I7g/zh-cn_image_0000002792862968.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE503EF06D7B04C1C5A6613CA2AB912EDD32B04FF16126ACEF5B953DC19043D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/P3EUudN5RGCx2jZRuRrKYA/zh-cn_image_0000002792862968.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C193BFA3BDFAEBC523045CD01C5D252A564E953CDD97089FBD2ED6BD3C73D53)
 
 5. 删除verbatimModuleSyntax字段。
 
@@ -191,7 +191,7 @@ typescript项目本质上是一种npm项目，插件发布流程遵循npm发布�
 
    如果编译时报以下错误，请检查初始化项目时是否[删除了verbatimModuleSyntax](#li88369101451)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Rb2xwdDcSW-CMztvWqlgsQ/zh-cn_image_0000002821742869.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=34CE126A68AA6CE0D02B75AD488A58D465E849B34A7FC65E82A6BF55A34F2FAD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/3VqR1U46QTaTo4Lfyt7d8Q/zh-cn_image_0000002821742869.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=A58EF05F7679ED0E19CB8AFD279064DF17B0C7E28FDBB37E6ECF44F18563FD6D)
 
 4. 发布npm包。
 

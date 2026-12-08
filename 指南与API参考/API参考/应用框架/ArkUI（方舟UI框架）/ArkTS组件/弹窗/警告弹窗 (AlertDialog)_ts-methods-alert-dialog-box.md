@@ -1,6 +1,6 @@
 # 警告弹窗 (AlertDialog)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 显示警告弹窗组件，可设置文本内容与响应回调。
 > 说明
@@ -11,7 +11,7 @@
 
 ## AlertDialogParam对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 警告弹窗的样式。
 
@@ -58,7 +58,7 @@
 
 ## LevelOrder^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LevelOrder = import('../api/@ohos.promptAction').LevelOrder
 
@@ -76,7 +76,7 @@ type LevelOrder = import('../api/@ohos.promptAction').LevelOrder
 
 ## AlertDialogParamWithConfirm对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[AlertDialogParam](#alertdialogparam对象说明)。
 
@@ -108,7 +108,7 @@ confirm参数优先级：fontColor、backgroundColor > style > defaultFocus
 
 ## AlertDialogParamWithButtons对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[AlertDialogParam](#alertdialogparam对象说明)。
 
@@ -123,7 +123,7 @@ confirm参数优先级：fontColor、backgroundColor > style > defaultFocus
 
 ## AlertDialogParamWithOptions^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[AlertDialogParam](#alertdialogparam对象说明)。
 
@@ -140,7 +140,7 @@ confirm参数优先级：fontColor、backgroundColor > style > defaultFocus
 
 ## AlertDialogButtonOptions^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[AlertDialogButtonBaseOptions](#alertdialogbuttonbaseoptions18对象说明)。
 
@@ -154,7 +154,7 @@ confirm参数优先级：fontColor、backgroundColor > style > defaultFocus
 
 ## AlertDialogButtonBaseOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 警告弹窗中按钮的样式。
 > 说明
@@ -179,7 +179,7 @@ confirm参数优先级：fontColor、backgroundColor > style > defaultFocus
 
 ## DialogButtonDirection^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 警告弹窗中按钮的排布方向。
 
@@ -197,7 +197,7 @@ confirm参数优先级：fontColor、backgroundColor > style > defaultFocus
 
 ## DialogAlignment枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 警告弹窗的对齐方式。
 
@@ -220,7 +220,7 @@ confirm参数优先级：fontColor、backgroundColor > style > defaultFocus
 
 ## Rectangle^8+^类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Rectangle是各种Dialog中maskRect参数的类型。
 
@@ -247,7 +247,7 @@ Rectangle是各种Dialog中maskRect参数的类型。
 
 ## DismissDialogAction^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Dialog关闭的信息。
 
@@ -259,7 +259,7 @@ Dialog关闭的信息。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------|:-----------------------------------------------------------------------------------------------------------------------------------|:-|:-|:-----------------------------------------------------------------------------|
@@ -268,7 +268,7 @@ Dialog关闭的信息。
 
 ## TextStyle^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗中message的文本样式，包含文本截断方式等。
 
@@ -284,11 +284,11 @@ Dialog关闭的信息。
 
 ## AlertDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### show^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static show(value: AlertDialogParamWithConfirm | AlertDialogParamWithButtons | AlertDialogParamWithOptions)
 
@@ -311,14 +311,14 @@ static show(value: AlertDialogParamWithConfirm | AlertDialogParamWithButtons | A
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 直接使用AlertDialog可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)实例，并使用[showAlertDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#showalertdialog)调用绑定实例的AlertDialog.show()。
 
 ### 示例1（弹出多个按钮的弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[AlertDialogParamWithConfirm](#alertdialogparamwithconfirm对象说明)、[AlertDialogParamWithButtons](#alertdialogparamwithbuttons对象说明)和[AlertDialogParamWithOptions](#alertdialogparamwithoptions10对象说明)实现了分别弹出一、二、三个按钮的弹窗。
 
@@ -460,11 +460,11 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/KBdZriXITK6AW2PfAn2P0g/zh-cn_image_0000002797993990.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFCDA7BF2CA88FC1170BF413DE9CCB7DC00F7A1824C250B3CE48816A8D6A41C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/mkWZA4ZiRLyhObn49ez_bA/zh-cn_image_0000002801149406.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=554018550DAED34B151DA528696E9A02DC039D70FBDD0C321EC6DF0A5B7B998E)
 
 ### 示例2（可在主窗外弹出的弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在2in1设备上设置[AlertDialogParam](#alertdialogparam对象说明)中showInSubWindow属性的值为true时，可以弹出在主窗外显示的弹窗。
 
@@ -532,11 +532,11 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Wt2tk3lUQrOlg_Jc11LBYA/zh-cn_image_0000002826633859.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C69C7C101DB6E4375DA20FFDECD7724118B308C79730AF7ED3B14F6FE809CDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/CT6Fg5P9Q2qhPagGaevGGQ/zh-cn_image_0000002829709259.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D796160626825B6415E6651DA714470EBD0EF1C9BBF4A322B3B6FE53CF3855F)
 
 ### 示例3（设置弹窗的动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[AlertDialogParam](#alertdialogparam对象说明)中的transition属性来实现弹窗的显示和消失动画。
 
@@ -581,11 +581,11 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/AIThZPNMRKOvRZNzBc-lrg/zh-cn_image_0000002826513923.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AB86751C20934AA8ACBAD4CFFFE2DE38FB01ED5BE751D8FE2C2D400209D93C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ICdGiON5RKmXPxZ6eDIGEA/zh-cn_image_0000002829749205.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A4B2F3520C04D110C9B72DA81E9913EFDEECBBC934376EE959B25991A3D6D9D)
 
 ### 示例4（设置弹窗的样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了如何设置AlertDialog的样式，包括宽度、高度、背景色、阴影等。
 
@@ -648,11 +648,11 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/vt5K2lT2Sc287qvbxMkoCA/zh-cn_image_0000002798153924.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=77591AD46668CB21E1174C088A1BE46794626D88770667C5D539648C227C5C83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/E374o4BPSDOqtwaw3MUn9Q/zh-cn_image_0000002801309352.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5EE7BF6FE05079F3594EDF6F3AB8D3D68AED95A3E6FC2606D8AB564F041BA1B)
 
 ### 示例5（悬停态弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了在折叠屏悬停态下设置dialog布局区域的效果。
 
@@ -702,11 +702,11 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/jftwt825Tp26FffqHRJ4wQ/zh-cn_image_0000002797993992.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DD8B3A4734336D4E6EB5FCE9BF3964DD21AC7E28C6CF1B7C3EE46A99223BA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/rAHcpwH3RTyB6SsmQc7yOg/zh-cn_image_0000002801149408.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A2A9401B2F443BA5CD33F06810AF1133ECD3092D49AB67552EF2A011E012D0)
 
 ### 示例6（弹窗生命周期）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了弹窗生命周期的相关接口的使用方法。
 
@@ -760,11 +760,11 @@ struct AlertDialogLifecycleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/5LK2KKVdQZ6SgfoEVv5dAQ/zh-cn_image_0000002826633861.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=140C1F3138E9EAA8976FCED663CE3A0C3E81E01E4AB07C2FFBE4FE6628A79E52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/nXKdQ1DsQmiIRUKbTHxTLQ/zh-cn_image_0000002829709261.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE999DD7D82FE179678A144F29CA5869FC625D4671A07E150EFC68F28D5DD0EB)
 
 ### 示例7（自定义背景模糊效果参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[AlertDialogParam](#alertdialogparam对象说明)中的backgroundBlurStyleOptions属性，实现了自定义背景模糊效果。
 
@@ -813,11 +813,11 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/6f0l0SeyQJqRl1h4HUj6FQ/zh-cn_image_0000002826513925.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1972D91FFA60B541C59E57F6AD29CFBFB4AFFCD6001E737A238D5B934650274)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/rPS1S6ulS_2kGnk-A34yQg/zh-cn_image_0000002829749207.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32E134BED97A8F77D237DD86F136F20D7BB68D0155919B47E863F7B3A37030C)
 
 ### 示例8（自定义背景效果参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[AlertDialogParam](#alertdialogparam对象说明)中的backgroundEffect属性，实现自定义背景效果。
 
@@ -867,11 +867,11 @@ struct AlertDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/QNiOxCctTTGTzsyYMYKHcQ/zh-cn_image_0000002798153926.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB26CA1782AC8DC6B832F19472462182CC79F915D1E83236D3AB7D21FB2FA329)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/UNRIPujDSmmLbCloEjX6uA/zh-cn_image_0000002801309354.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDC0D90623684D0FDD4550937B1EEA566D370510A5C7210BA4C4799304A1683E)
 
 ### 示例9（设置弹窗的沉浸光感效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[AlertDialogParam](#alertdialogparam对象说明)中的systemMaterial属性设置组件的系统材质，实现沉浸光感效果。设置系统材质后，AlertDialog弹出过程中会有非线性形变和边缘流光。
 
@@ -922,9 +922,9 @@ struct AlertDialogExample {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/-GaoJYChTlaGjKGYLk5xQA/zh-cn_image_0000002797993994.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7A0D75354B27776C4E6AAC47B708A9E80517B685B8DC0B58C0805778AAE4E1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/JT58V0N1TvWatLAlWnJECw/zh-cn_image_0000002801149410.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=173AF037ABEB6FD774AB809ABFC618FE2FCA4711FB79D12EAC97CAF48E08CD7B)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/IiO4l1crRb6jpYsZTLucWg/zh-cn_image_0000002826633863.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BFF7B0C242F4CA5AB1F14DC0F4B39051744D9B9FE22EBDD8E4103A2A85542E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/DDiBqYURSDW6Mfx86-RmAQ/zh-cn_image_0000002829709263.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0260753BF7E0806620A4A1AD7E01D663FB604739ED0587CB06DA563EFC0C787C)
 

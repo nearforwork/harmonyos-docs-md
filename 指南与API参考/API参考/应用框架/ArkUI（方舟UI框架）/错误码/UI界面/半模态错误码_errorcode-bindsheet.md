@@ -1,6 +1,6 @@
 # 半模态错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 120001 内容节点对应半模态页面错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ bindSheetContent为空或类型不符合要求。
 
 ## 120002 内容节点对应半模态页面已存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -50,7 +50,7 @@ The bindSheetContent already exists.
 
 ## 120003 无法找到内容节点对应的半模态页面
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -70,7 +70,7 @@ The bindSheetContent cannot be found.
 
 ## 120004 指定的targetId不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -91,7 +91,7 @@ targetId是无效的（取值原则：必须为非负整数），或者其对应
 
 ## 120005 指定的targetId对应的节点未挂载在组件树上
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -111,7 +111,7 @@ The node of targetId is not in the component tree.
 
 ## 120006 指定的targetId对应的节点并不是page节点或NavDestination节点的子节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

@@ -1,6 +1,6 @@
 # 红外管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 3800001 多模输入服务内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

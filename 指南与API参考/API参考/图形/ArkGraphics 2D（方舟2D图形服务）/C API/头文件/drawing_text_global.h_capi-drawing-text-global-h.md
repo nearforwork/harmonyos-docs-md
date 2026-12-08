@@ -1,10 +1,10 @@
 # drawing_text_global.h
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供文本全局信息的相关接口，如设置文本渲染高对比度模式、未定义字形的呈现方式等。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------------|:-----------------------------------|:------------|
@@ -33,7 +33,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------|
@@ -42,11 +42,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Drawing_TextHighContrast
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum OH_Drawing_TextHighContrast
@@ -66,7 +66,7 @@ enum OH_Drawing_TextHighContrast
 
 ### OH_Drawing_TextUndefinedGlyphDisplay
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum OH_Drawing_TextUndefinedGlyphDisplay
@@ -87,11 +87,11 @@ enum OH_Drawing_TextUndefinedGlyphDisplay
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Drawing_SetTextHighContrast()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 void OH_Drawing_SetTextHighContrast(OH_Drawing_TextHighContrast action)
@@ -119,7 +119,7 @@ void OH_Drawing_SetTextHighContrast(OH_Drawing_TextHighContrast action)
 
 ### OH_Drawing_SetTextUndefinedGlyphDisplay()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 void OH_Drawing_SetTextUndefinedGlyphDisplay(OH_Drawing_TextUndefinedGlyphDisplay undefinedGlyphDisplay)

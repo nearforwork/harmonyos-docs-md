@@ -1,6 +1,6 @@
 # ImageData对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@ ImageData对象可以存储[canvas组件](https://developer.huawei.com/consumer/
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |属性|类型|描述|
 |:-----|:------------------|:---------------------------|
@@ -20,7 +20,7 @@ ImageData对象可以存储[canvas组件](https://developer.huawei.com/consumer/
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->

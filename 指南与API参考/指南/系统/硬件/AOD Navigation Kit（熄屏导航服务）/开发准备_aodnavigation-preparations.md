@@ -10,19 +10,19 @@
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站，选择"开发与服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/zbUfT-dBTkOENUpH32VgIQ/zh-cn_image_0000002826512145.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=59424D120012934843EB71CC983E9EC035ACE94D8E3653683738FAA6122C9265)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/rwMdEiQHRaC6ffIpKRaZVA/zh-cn_image_0000002829747423.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=B618F67A3B61B7A59AA99D15A6E01CF561ABDCBD57CF8EA8982886851D049DB0)
 2. 在项目列表中找到需要开通服务的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/zwlOwI3oSie5VDVgb_FNxw/zh-cn_image_0000002798152146.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=16F3CFC370210802DAF4D5AABCEB37F2DD7CEF10A164D89B0101307117BD0514)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/VQLDpYWbQzW0cbSffwytXw/zh-cn_image_0000002801307572.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD2A5F75CC8AF0A4B65EC06F7F5550DB47A9383CFB5235DCB2233B434FE097D)
 3. 进入"开放能力管理"页签，找到"熄屏导航服务"，点击"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7Kp1owYrQjevDwprn1erAA/zh-cn_image_0000002797992220.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F92DB05EB15D7CFD36190C51B23A7EB521C689B8399DBF0AFDEB2C27B3DF4D57)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cCFOGfKJTNiAL_a2G1pNLg/zh-cn_image_0000002801147624.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=45F19C5142418B0E464748940A5BBE8803F474354D59C955EF5FCBE559F0897A)
 4. 确认您已满足开通熄屏导航服务的所有条件后，点击"下一步"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/TR-MW62IQ5iZtpEd--h7qw/zh-cn_image_0000002826632087.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4427352791EC8E0E0A879353E0B74051FE2C482D9B8CC2893DEA92BBC36C8B0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ewyDtnQUS9a9f_qYKdyJ6A/zh-cn_image_0000002829707485.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=37F6E5A313BCE0E4D591F46E466CC81F6BE7C9B412170CECB8B3623CBDA33782)
 5. 填写熄屏导航服务申请相关参数。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/5qJSTpYESVG2XO3-t0T0GQ/zh-cn_image_0000002826512147.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C4B63799E2C32DDAD17458550ECC685AE51D6621A624979E9EC0073E69D7AF4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1kJ94DwPR3Gx0VDXR4Ps3A/zh-cn_image_0000002829747425.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=3159CA9764697498068D4BDD9CCBD66D89F5FA6C82512025339E44E5EAB21951)
    > 说明
    >
    > "申请原因"一栏填写要求如下：
@@ -33,5 +33,5 @@
 
 6. 系统将推送消息到互动中心，请等待审核。3个工作日内审核结果会通过站内消息的形式发送到[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)，审核通过后，熄屏导航服务默认勾选生效。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/XtAUTkcHTLajm-3baivGLg/zh-cn_image_0000002798152148.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=69F3A1F1372B97BE0EDBBD21BE05DEAE0DCD6BF14D01F9BF71676D8601A08A64)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/4NaEQX_7RXWIQHlejI-xvQ/zh-cn_image_0000002801307574.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=B324F3EF855731496A1FFFFC67982ED11DB47296195EA2195C8DCE67108A7CEB)
 

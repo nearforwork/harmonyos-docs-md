@@ -4,7 +4,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/zsc29FlbTTyFwf2gkN3Fyw/zh-cn_image_0000002797992724.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=18B4B2DB191DB9D437C6D4ADD37FC7194B8C5143C9ED85B8D0EC8742A4D1E4E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/vw1smp59S5q0CbosAXyvVA/zh-cn_image_0000002801148140.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=77F917B87E4FE0EE278C51005B6C4638B5B31E9891DEEBAE131B7671111C6910)
 
 1. 游戏启动后调用[HMS_GamePerformance_Init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 
@@ -73,44 +73,42 @@ HMS_GamePerformance_DestroyInitParameters(&initParameters);
 
 初始化成功后，可以通过调用[HMS_GamePerformance_UpdateSceneInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_updatesceneinfo)接口上报游戏场景信息。当游戏切换至后台时，游戏场景感知服务将根据上报的场景ID展示对应ID下配置的实况窗内容，实况窗配置内容请参考[实况窗配置模板](#实况窗配置模板)。
 
-```c
-// HMS_GamePerformance_SceneInfo_SetXXX接口的第二个参数均为示例，请替换成实际参数
-GamePerformance_SceneInfo *sceneInfo = NULL;
-HMS_GamePerformance_CreateSceneInfo(&sceneInfo);
+    // SetXXX接口的第二个参数均为示例，请替换成实际参数
+    GamePerformance_SceneInfo *sceneInfo = NULL;
+    HMS_GamePerformance_CreateSceneInfo(&sceneInfo);
 
-// 如需多次上报，若使用同一个实例上报，只需通过set方法更新参数即可（同一个实例将保留上一次设置的数据）
-// 设置必选字段
-HMS_GamePerformance_SceneInfo_SetSceneID(sceneInfo, 1);
-HMS_GamePerformance_SceneInfo_SetImportanceLevel(sceneInfo, GAME_PERFORMANCE_SIL_LEVEL1);
+    // 如需多次上报，若使用同一个实例上报，只需通过set方法更新参数即可（同一个实例将保留上一次设置的数据）
+    // 设置必选字段
+    HMS_GamePerformance_SceneInfo_SetSceneID(sceneInfo, 1);
+    HMS_GamePerformance_SceneInfo_SetImportanceLevel(sceneInfo, GAME_PERFORMANCE_SIL_LEVEL1);
 
-// 按需设置下列可选字段
-HMS_GamePerformance_SceneInfo_SetDescription(sceneInfo, "this is description of scene");
-HMS_GamePerformance_SceneInfo_SetSubSceneID(sceneInfo, "20101020304");
-HMS_GamePerformance_SceneInfo_SetSubDescription(sceneInfo, "this is description of subScene");
-HMS_GamePerformance_SceneInfo_SetSceneFrequency(sceneInfo, 2);
-HMS_GamePerformance_SceneInfo_SetSceneTime(sceneInfo, 15);
-HMS_GamePerformance_SceneInfo_SetRecommendedCpuLevel(sceneInfo, GAME_PERFORMANCE_CPU_LEVEL_HIGH);
-HMS_GamePerformance_SceneInfo_SetRecommendedGpuLevel(sceneInfo, GAME_PERFORMANCE_GPU_LEVEL_HIGH);
-HMS_GamePerformance_SceneInfo_SetRecommendedDdrLevel(sceneInfo, GAME_PERFORMANCE_DDR_LEVEL_HIGH);
-HMS_GamePerformance_SceneInfo_SetKeyThread(sceneInfo, "render");
-HMS_GamePerformance_SceneInfo_SetDrawCallCount(sceneInfo, 100);
-HMS_GamePerformance_SceneInfo_SetVertexCount(sceneInfo, 100);
-HMS_GamePerformance_SceneInfo_SetTriangleCount(sceneInfo, 100);
-HMS_GamePerformance_SceneInfo_SetShaderCount(sceneInfo, 100);
-HMS_GamePerformance_SceneInfo_SetTextureCount(sceneInfo, 100);
-HMS_GamePerformance_SceneInfo_SetMeshCount(sceneInfo, 100);
-HMS_GamePerformance_SceneInfo_SetChannelCount(sceneInfo, 100);
-HMS_GamePerformance_SceneInfo_SetParticipantCount(sceneInfo, 5);
+    // 按需设置下列可选字段
+    HMS_GamePerformance_SceneInfo_SetDescription(sceneInfo, "this is description of scene");
+    HMS_GamePerformance_SceneInfo_SetSubSceneID(sceneInfo, "20101020304");
+    HMS_GamePerformance_SceneInfo_SetSubDescription(sceneInfo, "this is description of subScene");
+    HMS_GamePerformance_SceneInfo_SetSceneFrequency(sceneInfo, 2);
+    HMS_GamePerformance_SceneInfo_SetSceneTime(sceneInfo, 15);
+    HMS_GamePerformance_SceneInfo_SetRecommendedCpuLevel(sceneInfo, GAME_PERFORMANCE_CPU_LEVEL_HIGH);
+    HMS_GamePerformance_SceneInfo_SetRecommendedGpuLevel(sceneInfo, GAME_PERFORMANCE_GPU_LEVEL_HIGH);
+    HMS_GamePerformance_SceneInfo_SetRecommendedDdrLevel(sceneInfo, GAME_PERFORMANCE_DDR_LEVEL_HIGH);
+    HMS_GamePerformance_SceneInfo_SetKeyThread(sceneInfo, "render");
+    HMS_GamePerformance_SceneInfo_SetDrawCallCount(sceneInfo, 100);
+    HMS_GamePerformance_SceneInfo_SetVertexCount(sceneInfo, 100);
+    HMS_GamePerformance_SceneInfo_SetTriangleCount(sceneInfo, 100);
+    HMS_GamePerformance_SceneInfo_SetShaderCount(sceneInfo, 100);
+    HMS_GamePerformance_SceneInfo_SetTextureCount(sceneInfo, 100);
+    HMS_GamePerformance_SceneInfo_SetMeshCount(sceneInfo, 100);
+    HMS_GamePerformance_SceneInfo_SetChannelCount(sceneInfo, 100);
+    HMS_GamePerformance_SceneInfo_SetParticipantCount(sceneInfo, 5);
 
-// 上报游戏场景信息
-GamePerformance_ErrorCode ret = HMS_GamePerformance_UpdateSceneInfo(sceneInfo);
-if (ret != GAME_PERFORMANCE_SUCCESS) {
-    // 异常处理
-}
+    // 上报游戏场景信息
+    GamePerformance_ErrorCode ret = HMS_GamePerformance_UpdateSceneInfo(sceneInfo);
+    if (ret != GAME_PERFORMANCE_SUCCESS) {
+        // 异常处理
+    }
 
-// 使用完释放内存
-HMS_GamePerformance_DestroySceneInfo(&sceneInfo);
-```
+    // 使用完释放内存
+    HMS_GamePerformance_DestroySceneInfo(&sceneInfo);
 
 ## 本地调试
 

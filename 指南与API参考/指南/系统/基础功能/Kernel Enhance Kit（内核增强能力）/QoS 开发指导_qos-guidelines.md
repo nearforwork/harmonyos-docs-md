@@ -66,7 +66,7 @@ QoS等级更高的任务相对等级更低的可能被分配更多的CPU时间�
 
 **优化前**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Fi_znq4cSY2CEoFF_rlN2Q/zh-cn_image_0000002826632059.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=633744E270C43067F4A8968F6D6F7EF755051D39ACBAAC535F2ABDA156A97050)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/tUBuNu1lTu-SynON9xOP_w/zh-cn_image_0000002829707445.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=650C0C15D2ABC59BF4F3FE371F90EAFD80108410C8F4FAFD75C5BBAE3694C420)
 
 线程1和线程2是某程序的两个关键线程，线程1在运行时会触发新任务线程2，等线程2执行完后会唤醒线程1继续执行。在未标记这两个线程的QoS等级之前，其优先执行顺序低于线程3和线程4；此时线程1和线程2的执行效果如上图所示：
 
@@ -78,7 +78,7 @@ QoS等级更高的任务相对等级更低的可能被分配更多的CPU时间�
 
 **优化后**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/k5yz9KyrSry9RORsKym3iA/zh-cn_image_0000002826512119.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=684F02095B2178A522B3A28E3900184903ADCBCCEFE39FCFA78D31F998F9588A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/j0uVLDcKRy6trPW0QYEbhA/zh-cn_image_0000002829747385.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=A04CE0DD9E07B73B4BBF62C25783A2AE8A2B6F6007DEB092A5AF46E0BF678E98)
 
 合理标记线程1和线程2的QoS等级后，两个线程的执行优化效果如上图所示：
 

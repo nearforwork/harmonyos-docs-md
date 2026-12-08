@@ -1,6 +1,6 @@
 # Class (WebCookieManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebCookieManager是Web组件的cookie管理器，提供对Web组件中cookie的全局管理能力。开发者通过该类可以实现cookie的获取、设置、保存、清除以及权限控制等操作。该类的所有方法均为静态方法，应用中的所有Web组件共享一个WebCookieManager实例。cookie的格式遵循[RFC6265](https://www.rfc-editor.org/info/rfc6265/)标准。
 
@@ -17,7 +17,7 @@ WebCookieManager是Web组件的cookie管理器，提供对Web组件中cookie的�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -25,7 +25,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## fetchCookieSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static fetchCookieSync(url: string, incognito?: boolean): string
 
@@ -93,7 +93,7 @@ struct WebComponent {
 
 ## fetchCookieSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static fetchCookieSync(url: string, incognito?: boolean, includePartitionedCookies?: boolean): string
 
@@ -165,7 +165,7 @@ struct WebComponent {
 
 ## fetchCookie^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static fetchCookie(url: string, callback: AsyncCallback<string>): void
 
@@ -227,7 +227,7 @@ struct WebComponent {
 
 ## fetchCookie^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static fetchCookie(url: string): Promise<string>
 
@@ -245,7 +245,7 @@ static fetchCookie(url: string): Promise<string>
 
 |类型|说明|
 |:--------------|:-----------------------------|
-|Promise<string>|Promise实例，用于获取指定URL对应的cookies。|
+|Promise<string>|Promise对象，用于获取指定URL对应的cookies。|
 
 **错误码：**
 
@@ -292,7 +292,7 @@ struct WebComponent {
 
 ## fetchCookie^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static fetchCookie(url: string, incognito: boolean): Promise<string>
 
@@ -311,7 +311,7 @@ static fetchCookie(url: string, incognito: boolean): Promise<string>
 
 |类型|说明|
 |:--------------|:-----------------------------|
-|Promise<string>|Promise实例，用于获取指定URL对应的cookies。|
+|Promise<string>|Promise对象，用于获取指定URL对应的cookies。|
 
 **错误码：**
 
@@ -358,7 +358,7 @@ struct WebComponent {
 
 ## fetchCookie
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static fetchCookie(url: string, incognito: boolean, includePartitionedCookies: boolean): Promise<string>
 
@@ -428,7 +428,7 @@ struct WebComponent {
 
 ## fetchAllCookies^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 static fetchAllCookies(incognito: boolean): Promise<Array<WebHttpCookie>>
 
@@ -491,7 +491,7 @@ struct WebComponent {
 
 ## configCookieSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static configCookieSync(url: string, value: string, incognito?: boolean): void
 
@@ -563,7 +563,7 @@ struct WebComponent {
 
 ## configCookieSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static configCookieSync(url: string, value: string, incognito: boolean, includeHttpOnly: boolean): void
 
@@ -634,7 +634,7 @@ struct WebComponent {
 
 ## configCookie^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static configCookie(url: string, value: string, callback: AsyncCallback<void>): void
 
@@ -709,7 +709,7 @@ struct WebComponent {
 
 ## configCookie^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static configCookie(url: string, value: string): Promise<void>
 
@@ -743,7 +743,7 @@ static configCookie(url: string, value: string): Promise<void>
 
 |类型|说明|
 |:------------|:----------------------------------|
-|Promise<void>|Promise实例，用于获取指定URL设置单个cookie值是否成功。|
+|Promise<void>|Promise对象，用于获取指定URL设置单个cookie值是否成功。|
 
 **错误码：**
 
@@ -791,7 +791,7 @@ struct WebComponent {
 
 ## configCookie^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static configCookie(url: string, value: string, incognito: boolean, includeHttpOnly: boolean): Promise<void>
 
@@ -825,7 +825,7 @@ static configCookie(url: string, value: string, incognito: boolean, includeHttpO
 
 |类型|说明|
 |:------------|:----------------------------------|
-|Promise<void>|Promise实例，用于获取指定URL设置单个cookie值是否成功。|
+|Promise<void>|Promise对象，用于获取指定URL设置单个cookie值是否成功。|
 
 **错误码：**
 
@@ -873,7 +873,7 @@ struct WebComponent {
 
 ## saveCookieSync^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static saveCookieSync(): void
 
@@ -916,7 +916,7 @@ struct WebComponent {
 
 ## saveCookieAsync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static saveCookieAsync(callback: AsyncCallback<void>): void
 
@@ -975,7 +975,7 @@ struct WebComponent {
 
 ## saveCookieAsync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static saveCookieAsync(): Promise<void>
 
@@ -990,7 +990,7 @@ static saveCookieAsync(): Promise<void>
 
 |类型|说明|
 |:------------|:---------------------------|
-|Promise<void>|Promise实例，用于获取cookies是否成功保存。|
+|Promise<void>|Promise对象，用于获取cookies是否成功保存。|
 
 **错误码：**
 
@@ -1036,7 +1036,7 @@ struct WebComponent {
 
 ## putAcceptCookieEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static putAcceptCookieEnabled(accept: boolean): void
 
@@ -1088,7 +1088,7 @@ struct WebComponent {
 
 ## isCookieAllowed
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isCookieAllowed(): boolean
 
@@ -1128,7 +1128,7 @@ struct WebComponent {
 
 ## putAcceptThirdPartyCookieEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static putAcceptThirdPartyCookieEnabled(accept: boolean): void
 
@@ -1180,7 +1180,7 @@ struct WebComponent {
 
 ## isThirdPartyCookieAllowed
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isThirdPartyCookieAllowed(): boolean
 
@@ -1220,7 +1220,7 @@ struct WebComponent {
 
 ## existCookie
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static existCookie(incognito?: boolean): boolean
 
@@ -1266,7 +1266,7 @@ struct WebComponent {
 
 ## clearAllCookiesSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearAllCookiesSync(incognito?: boolean): void
 
@@ -1305,7 +1305,7 @@ struct WebComponent {
 
 ## clearAllCookies^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearAllCookies(callback: AsyncCallback<void>): void
 
@@ -1361,7 +1361,7 @@ struct WebComponent {
 
 ## clearAllCookies^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearAllCookies(): Promise<void>
 
@@ -1373,7 +1373,7 @@ static clearAllCookies(): Promise<void>
 
 |类型|说明|
 |:------------|:-----------------------------|
-|Promise<void>|Promise实例，用于获取清除所有cookies是否成功。|
+|Promise<void>|Promise对象，用于获取清除所有cookies是否成功。|
 
 **错误码：**
 
@@ -1415,7 +1415,7 @@ struct WebComponent {
 
 ## clearSessionCookieSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearSessionCookieSync(): void
 
@@ -1448,7 +1448,7 @@ struct WebComponent {
 
 ## clearSessionCookie^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearSessionCookie(callback: AsyncCallback<void>): void
 
@@ -1504,7 +1504,7 @@ struct WebComponent {
 
 ## clearSessionCookie^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearSessionCookie(): Promise<void>
 
@@ -1516,7 +1516,7 @@ static clearSessionCookie(): Promise<void>
 
 |类型|说明|
 |:------------|:-------------------------------|
-|Promise<void>|Promise实例，用于获取清除所有会话cookies是否成功。|
+|Promise<void>|Promise对象，用于获取清除所有会话cookies是否成功。|
 
 **错误码：**
 
@@ -1562,7 +1562,7 @@ struct WebComponent {
 
 ## setLazyInitializeWebEngine^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static setLazyInitializeWebEngine(lazy: boolean): void
 
@@ -1611,7 +1611,7 @@ struct WebComponent {
 
 ## getCookie^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getCookie(url: string): string
 
@@ -1674,7 +1674,7 @@ struct WebComponent {
 
 ## setCookie^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setCookie(url: string, value: string): void
 
@@ -1732,7 +1732,7 @@ struct WebComponent {
 
 ## deleteEntireCookie^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static deleteEntireCookie(): void
 
@@ -1768,7 +1768,7 @@ struct WebComponent {
 
 ## deleteSessionCookie^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static deleteSessionCookie(): void
 

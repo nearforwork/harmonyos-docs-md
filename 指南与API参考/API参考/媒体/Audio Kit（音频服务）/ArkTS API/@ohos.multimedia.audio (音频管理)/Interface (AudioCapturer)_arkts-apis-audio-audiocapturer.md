@@ -1,6 +1,6 @@
 # Interface (AudioCapturer)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供音频采集的相关接口。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -20,7 +20,7 @@ import { audio } from '@kit.AudioKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Audio.Capturer
 
@@ -38,7 +38,7 @@ let state: audio.AudioState = audioCapturer.state;
 
 ## getCapturerInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapturerInfo(callback: AsyncCallback<AudioCapturerInfo>): void
 
@@ -70,7 +70,7 @@ audioCapturer.getCapturerInfo((err: BusinessError, capturerInfo: audio.AudioCapt
 
 ## getCapturerInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapturerInfo(): Promise<AudioCapturerInfo>
 
@@ -105,7 +105,7 @@ audioCapturer.getCapturerInfo().then((audioParamsGet: audio.AudioCapturerInfo) =
 
 ## getCapturerInfoSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapturerInfoSync(): AudioCapturerInfo
 
@@ -136,7 +136,7 @@ try {
 
 ## getStreamInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStreamInfo(callback: AsyncCallback<AudioStreamInfo>): void
 
@@ -170,7 +170,7 @@ audioCapturer.getStreamInfo((err: BusinessError, streamInfo: audio.AudioStreamIn
 
 ## getStreamInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStreamInfo(): Promise<AudioStreamInfo>
 
@@ -202,7 +202,7 @@ audioCapturer.getStreamInfo().then((audioParamsGet: audio.AudioStreamInfo) => {
 
 ## getStreamInfoSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStreamInfoSync(): AudioStreamInfo
 
@@ -235,7 +235,7 @@ try {
 
 ## getAudioStreamId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioStreamId(callback: AsyncCallback<number>): void
 
@@ -261,7 +261,7 @@ audioCapturer.getAudioStreamId((err: BusinessError, streamId: number) => {
 
 ## getAudioStreamId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioStreamId(): Promise<number>
 
@@ -289,7 +289,7 @@ audioCapturer.getAudioStreamId().then((streamId: number) => {
 
 ## getAudioStreamIdSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioStreamIdSync(): number
 
@@ -319,7 +319,7 @@ try {
 
 ## start^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(callback: AsyncCallback<void>): void
 
@@ -349,7 +349,7 @@ audioCapturer.start((err: BusinessError) => {
 
 ## start^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(): Promise<void>
 
@@ -380,7 +380,7 @@ audioCapturer.start().then(() => {
 
 ## requestPlaybackCaptureStart
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 requestPlaybackCaptureStart(callback: Callback<PlaybackCaptureStartState>): void
 
@@ -416,7 +416,7 @@ audioCapturer.requestPlaybackCaptureStart((state: audio.PlaybackCaptureStartStat
 
 ## stop^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -446,7 +446,7 @@ audioCapturer.stop((err: BusinessError) => {
 
 ## stop^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): Promise<void>
 
@@ -477,7 +477,7 @@ audioCapturer.stop().then(() => {
 
 ## release^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -507,7 +507,7 @@ audioCapturer.release((err: BusinessError) => {
 
 ## release^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -537,7 +537,7 @@ audioCapturer.release().then(() => {
 
 ## getAudioTime^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioTime(callback: AsyncCallback<number>): void
 
@@ -563,7 +563,7 @@ audioCapturer.getAudioTime((err: BusinessError, timestamp: number) => {
 
 ## getAudioTime^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioTime(): Promise<number>
 
@@ -591,7 +591,7 @@ audioCapturer.getAudioTime().then((timestamp: number) => {
 
 ## getAudioTimeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioTimeSync(): number
 
@@ -621,7 +621,7 @@ try {
 
 ## getAudioTimestampInfo^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getAudioTimestampInfo(): Promise<AudioTimestampInfo>
 
@@ -659,7 +659,7 @@ audioCapturer.getAudioTimestampInfo().then((audioTimestampInfo: audio.AudioTimes
 
 ## getAudioTimestampInfoSync^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getAudioTimestampInfoSync(): AudioTimestampInfo
 
@@ -697,7 +697,7 @@ try {
 
 ## getBufferSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBufferSize(callback: AsyncCallback<number>): void
 
@@ -727,7 +727,7 @@ audioCapturer.getBufferSize((err: BusinessError, bufferSize: number) => {
 
 ## getBufferSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBufferSize(): Promise<number>
 
@@ -755,7 +755,7 @@ audioCapturer.getBufferSize().then((bufferSize: number) => {
 
 ## getBufferSizeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBufferSizeSync(): number
 
@@ -785,7 +785,7 @@ try {
 
 ## getCurrentInputDevices^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentInputDevices(): AudioDeviceDescriptors
 
@@ -818,7 +818,7 @@ if (deviceDescriptors[0].encodingTypes) {
 
 ## getCurrentAudioCapturerChangeInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAudioCapturerChangeInfo(): AudioCapturerChangeInfo
 
@@ -854,7 +854,7 @@ if (info.deviceDescriptors[0].encodingTypes) {
 
 ## on('audioInterrupt')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioInterrupt', callback: Callback<InterruptEvent>): void
 
@@ -930,7 +930,7 @@ audioCapturer.on('audioInterrupt', (interruptEvent: audio.InterruptEvent) => {
 
 ## off('audioInterrupt')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioInterrupt'): void
 
@@ -961,7 +961,7 @@ audioCapturer.off('audioInterrupt');
 
 ## on('inputDeviceChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'inputDeviceChange', callback: Callback<AudioDeviceDescriptors>): void
 
@@ -997,7 +997,7 @@ audioCapturer.on('inputDeviceChange', (deviceChangeInfo: audio.AudioDeviceDescri
 
 ## off('inputDeviceChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'inputDeviceChange', callback?: Callback<AudioDeviceDescriptors>): void
 
@@ -1041,7 +1041,7 @@ audioCapturer.off('inputDeviceChange', inputDeviceChangeCallback);
 
 ## on('audioCapturerChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioCapturerChange', callback: Callback<AudioCapturerChangeInfo>): void
 
@@ -1075,7 +1075,7 @@ audioCapturer.on('audioCapturerChange', (capturerChangeInfo: audio.AudioCapturer
 
 ## off('audioCapturerChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioCapturerChange', callback?: Callback<AudioCapturerChangeInfo>): void
 
@@ -1117,7 +1117,7 @@ audioCapturer.off('audioCapturerChange', audioCapturerChangeCallback);
 
 ## on('markReach')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'markReach', frame: number, callback: Callback<number>): void
 
@@ -1147,7 +1147,7 @@ audioCapturer.on('markReach', 1000, (position: number) => {
 
 ## off('markReach')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'markReach', callback?: Callback<number>): void
 
@@ -1182,7 +1182,7 @@ audioCapturer.off('markReach', markReachCallback);
 
 ## on('periodReach')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'periodReach', frame: number, callback: Callback<number>): void
 
@@ -1212,7 +1212,7 @@ audioCapturer.on('periodReach', 1000, (position: number) => {
 
 ## off('periodReach')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'periodReach', callback?: Callback<number>): void
 
@@ -1247,7 +1247,7 @@ audioCapturer.off('periodReach', periodReachCallback);
 
 ## on('stateChange')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'stateChange', callback: Callback<AudioState>): void
 
@@ -1277,7 +1277,7 @@ audioCapturer.on('stateChange', (state: audio.AudioState) => {
 
 ## off('stateChange')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'stateChange', callback?: Callback<AudioState>): void
 
@@ -1323,7 +1323,7 @@ audioCapturer.off('stateChange', stateChangeCallback);
 
 ## on('readData')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'readData', callback: Callback<ArrayBuffer>): void
 
@@ -1391,7 +1391,7 @@ audioCapturer.start((err: BusinessError) => {
 
 ## off('readData')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'readData', callback?: Callback<ArrayBuffer>): void
 
@@ -1433,7 +1433,7 @@ audioCapturer.off('readData', readDataCallback);
 
 ## getOverflowCount^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOverflowCount(): Promise<number>
 
@@ -1461,7 +1461,7 @@ audioCapturer.getOverflowCount().then((value: number) => {
 
 ## getOverflowCountSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOverflowCountSync(): number
 
@@ -1491,7 +1491,7 @@ try {
 
 ## setWillMuteWhenInterrupted^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setWillMuteWhenInterrupted(muteWhenInterrupted: boolean): Promise<void>
 
@@ -1533,7 +1533,7 @@ audioCapturer.setWillMuteWhenInterrupted(true).then(() => {
 
 ## setMuteHint^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setMuteHint(mute: boolean): Promise<void>
 
@@ -1582,7 +1582,7 @@ audioCapturer.setMuteHint(true).then(() => {
 
 ## read^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 read(size: number, isBlockingRead: boolean, callback: AsyncCallback<ArrayBuffer>): void
 
@@ -1622,7 +1622,7 @@ audioCapturer.getBufferSize().then((bufferSize: number) => {
 
 ## read^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 read(size: number, isBlockingRead: boolean): Promise<ArrayBuffer>
 
@@ -1665,7 +1665,7 @@ audioCapturer.getBufferSize().then((bufferSize: number) => {
 
 ## setIndependentAudioSessionStrategy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setIndependentAudioSessionStrategy(strategy: AudioSessionStrategy, behavior: number): void
 
@@ -1706,7 +1706,7 @@ audioCapturer.setIndependentAudioSessionStrategy(strategy, behavior);
 
 ## setNoiseReductionMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setNoiseReductionMode(noiseReductionMode: NoiseReductionMode): void
 
@@ -1761,7 +1761,7 @@ try {
 
 ## getNoiseReductionMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getNoiseReductionMode(): NoiseReductionMode
 
@@ -1788,7 +1788,7 @@ console.info(`getNoiseReductionMode success: ${noiseReductionMode}`);
 
 ## getSupportedNoiseReductionModes
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getSupportedNoiseReductionModes(): Array<NoiseReductionMode>
 

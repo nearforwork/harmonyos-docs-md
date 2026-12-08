@@ -1,6 +1,6 @@
 # @ohos.data.rdb (关系型数据库)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 关系型数据库（Relational Database，RDB）是一种基于关系模型来管理数据的数据库。关系型数据库基于SQLite组件提供了一套完整的对本地数据库进行管理的机制，对外提供了一系列的增、删、改、查等接口，也可以直接运行用户输入的SQL语句来满足复杂的场景需要。不支持Worker线程。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import data_rdb from '@ohos.data.rdb';
@@ -25,7 +25,7 @@ import data_rdb from '@ohos.data.rdb';
 
 ## data_rdb.getRdbStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRdbStore(context: Context, config: StoreConfig, version: number, callback: AsyncCallback<RdbStore>): void
 
@@ -85,7 +85,7 @@ class EntryAbility extends UIAbility {
 
 ## data_rdb.getRdbStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRdbStore(context: Context, config: StoreConfig, version: number): Promise<RdbStore>
 
@@ -148,7 +148,7 @@ promise.then(async (rdbStore: data_rdb.RdbStore) => {
 
 ## data_rdb.deleteRdbStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteRdbStore(context: Context, name: string, callback: AsyncCallback<void>): void
 
@@ -204,7 +204,7 @@ data_rdb.deleteRdbStore(this.context, "RdbTest.db", (err) => {
 
 ## data_rdb.deleteRdbStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteRdbStore(context: Context, name: string): Promise<void>
 
@@ -264,7 +264,7 @@ promise.then(()=>{
 
 ## ValueType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValueType = number | string | boolean
 
@@ -280,7 +280,7 @@ type ValueType = number | string | boolean
 
 ## ValuesBucket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValuesBucket = { [key: string]: ValueType | Uint8Array | null }
 
@@ -294,7 +294,7 @@ type ValuesBucket = { [key: string]: ValueType | Uint8Array | null }
 
 ## SyncMode^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指数据库同步模式。
 
@@ -307,7 +307,7 @@ type ValuesBucket = { [key: string]: ValueType | Uint8Array | null }
 
 ## SubscribeType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述订阅类型。
 
@@ -321,7 +321,7 @@ type ValuesBucket = { [key: string]: ValueType | Uint8Array | null }
 
 ## StoreConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 管理关系数据库配置。
 
@@ -333,13 +333,13 @@ type ValuesBucket = { [key: string]: ValueType | Uint8Array | null }
 
 ## RdbPredicates
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示关系型数据库（RDB）的谓词。该类确定RDB中条件表达式的值是true还是false。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(name: string)
 
@@ -361,7 +361,7 @@ let predicates = new data_rdb.RdbPredicates("EMPLOYEE")
 
 ### inDevices^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inDevices(devices: Array<string>): RdbPredicates
 
@@ -411,7 +411,7 @@ predicates.inDevices(deviceIds);
 
 ### inAllDevices^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inAllDevices(): RdbPredicates
 
@@ -434,7 +434,7 @@ predicates.inAllDevices()
 
 ### equalTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equalTo(field: string, value: ValueType): RdbPredicates
 
@@ -464,7 +464,7 @@ predicates.equalTo("NAME", "lisi")
 
 ### notEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notEqualTo(field: string, value: ValueType): RdbPredicates
 
@@ -494,7 +494,7 @@ predicates.notEqualTo("NAME", "lisi")
 
 ### beginWrap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginWrap(): RdbPredicates
 
@@ -522,7 +522,7 @@ predicates.equalTo("NAME", "lisi")
 
 ### endWrap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endWrap(): RdbPredicates
 
@@ -550,7 +550,7 @@ predicates.equalTo("NAME", "lisi")
 
 ### or
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 or(): RdbPredicates
 
@@ -575,7 +575,7 @@ predicates.equalTo("NAME", "Lisa")
 
 ### and
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 and(): RdbPredicates
 
@@ -600,7 +600,7 @@ predicates.equalTo("NAME", "Lisa")
 
 ### contains
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(field: string, value: string): RdbPredicates
 
@@ -630,7 +630,7 @@ predicates.contains("NAME", "os")
 
 ### beginsWith
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginsWith(field: string, value: string): RdbPredicates
 
@@ -660,7 +660,7 @@ predicates.beginsWith("NAME", "os")
 
 ### endsWith
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endsWith(field: string, value: string): RdbPredicates
 
@@ -690,7 +690,7 @@ predicates.endsWith("NAME", "se")
 
 ### isNull
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNull(field: string): RdbPredicates
 
@@ -719,7 +719,7 @@ predicates.isNull("NAME")
 
 ### isNotNull
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNotNull(field: string): RdbPredicates
 
@@ -756,7 +756,7 @@ predicates.isNotNull("NAME")
 
 ### like
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 like(field: string, value: string): RdbPredicates
 
@@ -786,7 +786,7 @@ predicates.like("NAME", "%os%")
 
 ### glob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 glob(field: string, value: string): RdbPredicates
 
@@ -816,7 +816,7 @@ predicates.glob("NAME", "?h*g")
 
 ### between
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 between(field: string, low: ValueType, high: ValueType): RdbPredicates
 
@@ -847,7 +847,7 @@ predicates.between("AGE", 10, 50)
 
 ### notBetween
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notBetween(field: string, low: ValueType, high: ValueType): RdbPredicates
 
@@ -878,7 +878,7 @@ predicates.notBetween("AGE", 10, 50)
 
 ### greaterThan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThan(field: string, value: ValueType): RdbPredicates
 
@@ -908,7 +908,7 @@ predicates.greaterThan("AGE", 18)
 
 ### lessThan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThan(field: string, value: ValueType): RdbPredicates
 
@@ -938,7 +938,7 @@ predicates.lessThan("AGE", 20)
 
 ### greaterThanOrEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThanOrEqualTo(field: string, value: ValueType): RdbPredicates
 
@@ -968,7 +968,7 @@ predicates.greaterThanOrEqualTo("AGE", 18)
 
 ### lessThanOrEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThanOrEqualTo(field: string, value: ValueType): RdbPredicates
 
@@ -998,7 +998,7 @@ predicates.lessThanOrEqualTo("AGE", 20)
 
 ### orderByAsc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByAsc(field: string): RdbPredicates
 
@@ -1027,7 +1027,7 @@ predicates.orderByAsc("NAME")
 
 ### orderByDesc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByDesc(field: string): RdbPredicates
 
@@ -1056,7 +1056,7 @@ predicates.orderByDesc("AGE")
 
 ### distinct
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 distinct(): RdbPredicates
 
@@ -1079,7 +1079,7 @@ predicates.equalTo("NAME", "Rose").distinct()
 
 ### limitAs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 limitAs(value: number): RdbPredicates
 
@@ -1108,7 +1108,7 @@ predicates.equalTo("NAME", "Rose").limitAs(3)
 
 ### offsetAs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 offsetAs(rowOffset: number): RdbPredicates
 
@@ -1137,7 +1137,7 @@ predicates.equalTo("NAME", "Rose").limitAs(-1).offsetAs(3)
 
 ### groupBy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 groupBy(fields: Array<string>): RdbPredicates
 
@@ -1166,7 +1166,7 @@ predicates.groupBy(["AGE", "NAME"])
 
 ### indexedBy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indexedBy(field: string): RdbPredicates
 
@@ -1195,7 +1195,7 @@ predicates.indexedBy("SALARY_INDEX")
 
 ### in
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 in(field: string, value: Array<ValueType>): RdbPredicates
 
@@ -1225,7 +1225,7 @@ predicates.in("AGE", [18, 20])
 
 ### notIn
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notIn(field: string, value: Array<ValueType>): RdbPredicates
 
@@ -1255,7 +1255,7 @@ predicates.notIn("NAME", ["Lisa", "Rose"])
 
 ## RdbStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供管理关系数据库（RDB）方法的接口。
 
@@ -1263,7 +1263,7 @@ predicates.notIn("NAME", ["Lisa", "Rose"])
 
 ### insert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(table: string, values: ValuesBucket, callback: AsyncCallback<number>):void
 
@@ -1310,7 +1310,7 @@ rdbStore.insert("EMPLOYEE", valueBucket, (status: number, rowId: number) => {
 
 ### insert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(table: string, values: ValuesBucket):Promise<number>
 
@@ -1361,7 +1361,7 @@ promise.then((rowId: BusinessError) => {
 
 ### batchInsert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsert(table: string, values: Array<ValuesBucket>, callback: AsyncCallback<number>):void
 
@@ -1429,7 +1429,7 @@ rdbStore.batchInsert("EMPLOYEE", valueBuckets, (status: number, insertNum: numbe
 
 ### batchInsert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsert(table: string, values: Array<ValuesBucket>):Promise<number>
 
@@ -1501,7 +1501,7 @@ promise.then((insertNum: number) => {
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(values: ValuesBucket, predicates: RdbPredicates, callback: AsyncCallback<number>):void
 
@@ -1550,7 +1550,7 @@ rdbStore.update(valueBucket, predicates, (err: BusinessError, rows: number) => {
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(values: ValuesBucket, predicates: RdbPredicates):Promise<number>
 
@@ -1603,7 +1603,7 @@ promise.then(async (rows: number) => {
 
 ### delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(predicates: RdbPredicates, callback: AsyncCallback<number>):void
 
@@ -1634,7 +1634,7 @@ rdbStore.delete(predicates, (err: BusinessError, rows: number) => {
 
 ### delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(predicates: RdbPredicates):Promise<number>
 
@@ -1669,7 +1669,7 @@ promise.then((rows: number) => {
 
 ### query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(predicates: RdbPredicates, columns: Array<string>, callback: AsyncCallback<ResultSet>):void
 
@@ -1702,7 +1702,7 @@ rdbStore.query(predicates, ["ID", "NAME", "AGE", "SALARY", "CODES"], (err: Busin
 
 ### query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(predicates: RdbPredicates, columns?: Array<string>):Promise<ResultSet>
 
@@ -1739,7 +1739,7 @@ promise.then((resultSet: void) => {
 
 ### querySql^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySql(sql: string, bindArgs: Array<ValueType>, callback: AsyncCallback<ResultSet>):void
 
@@ -1770,7 +1770,7 @@ rdbStore.querySql("SELECT * FROM EMPLOYEE CROSS JOIN BOOK WHERE BOOK.NAME = ?", 
 
 ### querySql^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySql(sql: string, bindArgs?: Array<ValueType>):Promise<ResultSet>
 
@@ -1805,7 +1805,7 @@ promise.then((resultSet: void) => {
 
 ### executeSql^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeSql(sql: string, bindArgs: Array<ValueType>, callback: AsyncCallback<void>):void
 
@@ -1836,7 +1836,7 @@ rdbStore.executeSql(SQL_DELETE_TABLE, ['zhangsan'], (err: BusinessError) => {
 
 ### executeSql^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeSql(sql: string, bindArgs?: Array<ValueType>):Promise<void>
 
@@ -1871,7 +1871,7 @@ promise.then(() => {
 
 ### beginTransaction^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginTransaction():void
 
@@ -1910,7 +1910,7 @@ data_rdb.getRdbStore(this.context, "RdbTest.db", 1, async (err: BusinessError, r
 
 ### commit^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 commit():void
 
@@ -1949,7 +1949,7 @@ data_rdb.getRdbStore(this.context, "RdbTest.db", 1, async (err: BusinessError, r
 
 ### rollBack^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rollBack():void
 
@@ -1993,7 +1993,7 @@ data_rdb.getRdbStore(this,context, "RdbTest.db", 1, async (err: BusinessError, r
 
 ### setDistributedTables^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDistributedTables(tables: Array<string>, callback: AsyncCallback<void>): void
 
@@ -2024,7 +2024,7 @@ rdbStore.setDistributedTables(["EMPLOYEE"], (err: BusinessError) => {
 
 ### setDistributedTables^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDistributedTables(tables: Array<string>): Promise<void>
 
@@ -2059,7 +2059,7 @@ promise.then(() => {
 
 ### obtainDistributedTableName^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 obtainDistributedTableName(device: string, table: string, callback: AsyncCallback<string>): void
 
@@ -2108,7 +2108,7 @@ rdbStore.obtainDistributedTableName(deviceId, "EMPLOYEE", (err: BusinessError, t
 
 ### obtainDistributedTableName^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 obtainDistributedTableName(device: string, table: string): Promise<string>
 
@@ -2161,7 +2161,7 @@ promise.then((tableName: String) => {
 
 ### sync^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sync(mode: SyncMode, predicates: RdbPredicates, callback: AsyncCallback<Array<[string, number]>>): void
 
@@ -2214,7 +2214,7 @@ rdbStore.sync(data_rdb.SyncMode.SYNC_MODE_PUSH, predicates, (err: BusinessError,
 
 ### sync^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sync(mode: SyncMode, predicates: RdbPredicates): Promise<Array<[string, number]>>
 
@@ -2271,7 +2271,7 @@ promise.then((result: void) =>{
 
 ### on('dataChange')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'dataChange', type: SubscribeType, observer: Callback<Array<string>>): void
 
@@ -2305,7 +2305,7 @@ try {
 
 ### off('dataChange')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event:'dataChange', type: SubscribeType, observer: Callback<Array<string>>): void
 

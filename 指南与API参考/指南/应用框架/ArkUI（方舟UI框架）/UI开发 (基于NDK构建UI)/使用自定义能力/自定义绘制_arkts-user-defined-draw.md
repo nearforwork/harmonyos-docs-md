@@ -11,7 +11,7 @@
 
 自定义绘制提供了五个绘制层级，从低到高依次为：内容背景层（drawBehind）、内容层（drawContent）、内容前景层（drawFront）、前景层（drawForeground）和浮层（drawOverlay）。开发者可以根据需求选择合适的层级进行绘制。自定义绘制层级图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/U0BHIlyZQwaO9BGHCfa9vA/zh-cn_image_0000002826631501.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7C3A565414ED58A6A498C2FDFF139FB2FE04DD843C5A8D822F8742E98416C41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/A74kU0K2SMGKhhVu1Tucog/zh-cn_image_0000002829706891.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=136647F2C33C236D2F3037EF187166742E43F04A9AD72D1DCABD8DD1F0D9FBDA)
 
 开发者可以通过注册相应的事件类型来实现不同层级的自定义绘制，不同层级对应的枚举如下，NDK接口支持的事件类型范围请参考[ArkUI_NodeCustomEventType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-node-node-attributes-custom-attributes-h#arkui_nodecustomeventtype)枚举值。
 
@@ -29,7 +29,7 @@
 
 以下场景基于[接入ArkTS页面](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-access-the-arkts-page)章节，创建前置工程。内容绘制的完整示例请参考[NativeDrawPageSample](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/ArkUISample/NativeType/NativeDrawPageSample)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/RqtTLheTQpu_jAyXt4zh2w/zh-cn_image_0000002826631553.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B3D2A6989CDA1D9FF511A88D2EAC0A1397A0EFD6CD9EE68C8BFE302AB9BDD11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/rZTNi0DuQyiZpJkmtQdwWQ/zh-cn_image_0000002829706945.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD6094E3C5D9741B40C2F0AEB5D656837D70C2A69FEF721F2CD516B906973627)
 
 1. 通过[ArkUI_NativeNodeAPI_1](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1)的[createNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-nativenodeapi-1#createnode)接口，传入[ArkUI_NodeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-node-h#arkui_nodetype)中的ARKUI_NODE_CUSTOM枚举值创建自定义节点。
 
@@ -95,7 +95,7 @@
 
 以下示例创建了一个自定义绘制组件，实现自定义矩形绘制、自定义绘制内容前景层和内容背景层，并支持使用[自定义布局容器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-build-custom-components#自定义布局容器)进行布局排布。完整示例请参考[NativeNodeUtilsSample](https://gitcode.com/HarmonyOS_Samples/guide-snippets/tree/master/ArkUISample/NativeType/NativeNodeUtilsSample)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/jJoiMGOfRHSaflqi6JzLVQ/zh-cn_image_0000002826511615.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC5DE637B879E65805FE063134A74B6D0EBA6695EF56A468015CEDD1375BDF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/eKjn44XFS2q_YJn35eMCrw/zh-cn_image_0000002829746887.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3BBE0004F3A43C7E339C2D8B7D11ACD4F975C9A04AB743215E7FB9F5ABE814E)
 
 图中深蓝矩形为drawFront内容前景层，浅蓝色矩形为drawContent内容层，白色矩形为drawBehind内容背景层。三层的叠加关系用于验证多层级绘制顺序是否符合预期。
 
@@ -382,11 +382,11 @@
 
 未添加消息蒙层，没有前景层叠加星标装饰效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/_z2l_4X4Q_e-30wvmND0IA/zh-cn_image_0000002798151616.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF1A36B3432EA2A21F001B8D9614FC73F48F82362C49E7CB6F8D61B33101DF04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/iBJVwf7FThWW3Owi43xo0A/zh-cn_image_0000002801307036.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF91AB47F303564B6C8ED39CFFBBD269FC4E1AE14EF5AB38D42010EA457FB0D8)
 
 添加消息蒙层，添加后有前景层叠加星标装饰效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Pq-gMEkSRqijJMcGS3evFQ/zh-cn_image_0000002797991686.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F97E85495101B01B432FDDECECC3FA438B979F4BC25F7DBD31301882EAA1254)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/WkWS4fkQTKK4yrO6rN0SXw/zh-cn_image_0000002801147090.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D24F21368A05760F6E7543363375B535DA2E4ECC435B9BF9FE7D0FB4EFE7883)
 
 1. 按照[多层级绘制示例](#多层级绘制示例)章节准备前置工程。
 

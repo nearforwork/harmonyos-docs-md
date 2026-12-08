@@ -1,6 +1,6 @@
 # @ohos.file.securityLabel (数据标签)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 该模块提供文件数据安全等级的相关功能：向应用程序提供查询、设置文件数据安全等级的ArkTS接口。该功能可以帮助应用实现对不同安全等级文件的分级管理和访问控制，解决数据安全管控的需求，提升应用的数据安全合规性。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { securityLabel } from '@kit.CoreFileKit';
@@ -17,13 +17,13 @@ import { securityLabel } from '@kit.CoreFileKit';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用该功能模块对文件/目录进行操作前，需要先获取其应用沙箱路径pathDir，获取沙箱路径的方式及其接口用法可参考：[应用上下文Context-获取应用文件路径](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#获取应用文件路径)。
 
 ## DataLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 type DataLevel = 's0' | 's1' | 's2' | 's3' | 's4'
 
@@ -43,7 +43,7 @@ type DataLevel = 's0' | 's1' | 's2' | 's3' | 's4'
 
 ## securityLabel.setSecurityLabel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 setSecurityLabel(path:string, type:DataLevel):Promise<void>
 
@@ -93,7 +93,7 @@ securityLabel.setSecurityLabel(filePath, "s0").then(() => {
 
 ## securityLabel.setSecurityLabel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 setSecurityLabel(path:string, type:DataLevel, callback: AsyncCallback<void>):void
 
@@ -140,7 +140,7 @@ securityLabel.setSecurityLabel(filePath, "s0", (err: BusinessError) => {
 
 ## securityLabel.setSecurityLabelSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 setSecurityLabelSync(path:string, type:DataLevel):void
 
@@ -179,7 +179,7 @@ securityLabel.setSecurityLabelSync(filePath, "s0");
 
 ## securityLabel.getSecurityLabel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getSecurityLabel(path:string):Promise<string>
 
@@ -231,7 +231,7 @@ securityLabel.getSecurityLabel(filePath).then((type: string) => {
 
 ## securityLabel.getSecurityLabel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getSecurityLabel(path:string, callback:AsyncCallback<string>): void
 
@@ -280,7 +280,7 @@ securityLabel.getSecurityLabel(filePath, (err: BusinessError, type: string) => {
 
 ## securityLabel.getSecurityLabelSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getSecurityLabelSync(path:string):string
 

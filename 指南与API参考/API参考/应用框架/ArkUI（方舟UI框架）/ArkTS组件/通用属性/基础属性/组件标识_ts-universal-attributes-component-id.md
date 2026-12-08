@@ -1,6 +1,6 @@
 # 组件标识
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 id为组件的唯一标识，在整个应用内唯一。本模块提供组件标识相关接口，可以获取指定id组件的属性，也提供获取组件树及组件属性的功能，还提供向指定id组件发送事件的功能。以上拓展能力仅用于对应用的测试。
 > 说明
@@ -11,7 +11,7 @@ id为组件的唯一标识，在整个应用内唯一。本模块提供组件标
 
 ## id
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 id(value: string): T
 
@@ -37,7 +37,7 @@ id(value: string): T
 
 ## key^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 key(value: string): T
 
@@ -65,13 +65,13 @@ key(value: string): T
 
 ## 基于组件标识的拓展能力
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 组件标识的拓展能力仅用于对应用的测试，以下各个接口示例，需要在应用工程的ohosTest/ets/test目录中调试，具体可以参考[自动化测试框架使用指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkxtest-guidelines)。
 
 ### getInspectorByKey^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInspectorByKey(id: string): string
 
@@ -122,7 +122,7 @@ struct ComponentPage {
 
 ### getInspectorTree^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInspectorTree(): Object
 
@@ -167,7 +167,7 @@ struct ComponentPage {
 
 ### sendEventByKey^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendEventByKey(id: string, action: number, params: string): boolean
 
@@ -219,7 +219,7 @@ struct ComponentPage {
 
 ### sendTouchEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendTouchEvent(event: TouchObject): boolean
 
@@ -245,7 +245,7 @@ sendTouchEvent(event: TouchObject): boolean
 
 ### sendKeyEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendKeyEvent(event: KeyEvent): boolean
 
@@ -271,7 +271,7 @@ sendKeyEvent(event: KeyEvent): boolean
 
 ### sendMouseEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendMouseEvent(event: MouseEvent): boolean
 
@@ -297,7 +297,7 @@ sendMouseEvent(event: MouseEvent): boolean
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要展示如何通过组件标识接口，获取特定id组件的属性，以及如何向该id的组件触发事件。
 

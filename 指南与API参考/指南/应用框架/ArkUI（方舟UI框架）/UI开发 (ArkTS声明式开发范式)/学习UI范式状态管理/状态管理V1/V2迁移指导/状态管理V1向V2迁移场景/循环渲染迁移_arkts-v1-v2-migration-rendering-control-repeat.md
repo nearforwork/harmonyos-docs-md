@@ -334,7 +334,7 @@ export struct MyComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/nc4HU9S7SKWz1uzX_nz_MA/zh-cn_image_0000002826630961.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C52DEE8BC37D3C0CB4E77FC42FAC901E8F20BE6EA66F082803D83947A28F689A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/iM9UIf9pSPWT1PBb353IWA/zh-cn_image_0000002829706355.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7BC758F0CD6E1525157F06E3282D0ADD5B9F82D031F179956987AAC1C248FDF)
 
 ### 数据更新操作
 
@@ -548,7 +548,7 @@ export struct MyComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/FUwYyZrMS3W__BK59HObuA/zh-cn_image_0000002826511019.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=A96EFD1477477AEAA0F47E709CE4178FE631C29728BDE5C95B000CDF2BCA6DD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/s8oz3xAITLOx5HJj6WJVTQ/zh-cn_image_0000002829746299.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D3816289350106D1D305EDB5324160FBB2EB7AA00B2619DE58469ACBF9A66EF)
 
 ### 修改数据子属性
 
@@ -689,7 +689,7 @@ export struct MyComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ZQUqj_q_S5GUVsMegLUOwA/zh-cn_image_0000002798151022.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D2D444CD7038CD5266506908E7EF50F35CB18C28312E5151E7A44C5B0D60E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/jRCxpXm9SPCnkAlUQDo6nQ/zh-cn_image_0000002801306442.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B617FAC54B94ABC337D61B4B77BA53FA63CAD0B6482F670C9C0DA3CECEF8B7)
 
 ### 状态管理V2观测组件内部状态
 
@@ -844,7 +844,7 @@ export struct ChildComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/gT7kiRtWR7Gy9REqLy9wtw/zh-cn_image_0000002797991092.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA6EE8FFBD5AF986743DCB6022684E75AD731F88A9BD270ADADD5F5924ADBDA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/mANrKd0BTMe6Ok9hPTQmZg/zh-cn_image_0000002801146500.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=16FF9F4D933167CC7210E1500722B1446C77853CCF3ADF39E0AC8449D7244EDC)
 
 ### 状态管理V2观测组件外部输入
 
@@ -983,7 +983,7 @@ export struct ChildComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/WAM7uv15Th6FKzq28WznnQ/zh-cn_image_0000002826630963.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E324C15FE9211667B640E8A00AC30D4082BF182288D9C6CB77EE6CD1C52A5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ziETGBbpR2eA96RJHNvSXA/zh-cn_image_0000002829706357.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F12A7DD32939C3B3E09B1A523FC2250235AF37F50C1652B6CB3EAAE7028794F)
 
 ### 拖拽排序
 
@@ -1116,7 +1116,7 @@ export struct Parent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/e45koEKRRxGOr_eh5xs7pw/zh-cn_image_0000002826511021.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4B0906D7EFCE41101357C33CCE8EFD366F7DF2B9EEC7F8BA9EB50F900360AB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/rhqwhjE4Q1mcCMHFys1zvg/zh-cn_image_0000002829746301.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B141B2871F8515AEC05632A0B249E11F49A208AF91E8099E19120FFEB725E4F)
 
 ### 组件复用
 
@@ -1343,7 +1343,7 @@ export struct ChildComponent {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ycmtXJlqTe6H4bDFNIvhPg/zh-cn_image_0000002798151024.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A12B65C5F9D65C3A1994CF5F943CAFA4E18182F9FC251F4DED9605A94D135B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/wuPc03EPTIKteOxgtQs4gw/zh-cn_image_0000002801306444.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=18C6EF108F19B2F55AD0791AB19A2747C8D3C8801D101727DC1FB32856C36FAF)
 
 ### 模板渲染
 
@@ -1677,7 +1677,7 @@ export struct ChildComponentB {
 
 运行后界面如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/dt3vL-cLQW-zCUbH6Id6_Q/zh-cn_image_0000002797991094.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF79CC0C31C04CF9DC83E3BA9A0F360749FC9E982A236E232ADD7DE8140E1DFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/MNJCv25GSAeb5Nb7DRTL4g/zh-cn_image_0000002801146502.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=902466C1570765B2E9EAC6269E201518B751D840651DD9AA0A07742DA6AC36DA)
 
 ## BasicDataSource示例代码
 

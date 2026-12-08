@@ -1,6 +1,6 @@
 # picker
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,19 +10,19 @@
 
 ## 权限列表
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 无
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-attributes)外，还支持如下属性：
 
@@ -32,7 +32,7 @@
 
 ### 普通选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 滑动选择器类型设置为text时表示普通选择器。
 
@@ -44,7 +44,7 @@
 
 ### 日期选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 滑动选择器类型设置为date时表示日期选择器。
 
@@ -59,7 +59,7 @@
 
 ### 时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 滑动选择器类型设置为time时表示时间选择器。
 
@@ -72,7 +72,7 @@
 
 ### 日期时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 滑动选择器类型设置为datetime时表示日期时间选择器，日期的选择范围为本年的日月。
 
@@ -86,7 +86,7 @@
 
 ### 多列文本选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 滑动选择器类型设置为multi-text时表示多列文本选择器。
 
@@ -99,7 +99,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用样式](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-styles)外，还支持如下样式：
 
@@ -118,13 +118,13 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-events)外，还支持如下事件：
 
 ### 普通选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----|:-----------------------------------------------|:-----------------------------------------|
@@ -133,7 +133,7 @@
 
 ### 日期选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----|:-------------------------------------|:--------------------------------------------------------------------|
@@ -142,7 +142,7 @@
 
 ### 日期时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----|:----------------------------------------------------------------|:---------------------------|
@@ -151,7 +151,7 @@
 
 ### 时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----|:-----------------------------------------------|:----------------------------------------|
@@ -160,7 +160,7 @@
 
 ### 多列文本选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----------|:----------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------|
@@ -170,7 +170,7 @@
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用方法](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-methods)外，支持如下方法：
 
@@ -180,7 +180,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -337,5 +337,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/f5ALjPLeQUeRXLnHURQR_Q/zh-cn_image_0000002797994188.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ABBBA8BD162551B0279E1A223FE59C6EDC38C6E38554FF3B2F76BF308A39491)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/jShSzqIXQEKgh4X6j4WjOw/zh-cn_image_0000002801149600.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CD822A04C21D46485AB3375182ED0D106BB4ECBD57F5924D314CC293ED16B57)
 

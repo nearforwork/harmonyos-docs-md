@@ -1,10 +1,10 @@
 # Rcp_TransferConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 传输配置。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------|
@@ -31,11 +31,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### assumesHTTP3Capable
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 bool Rcp_TransferConfiguration::assumesHTTP3Capable
@@ -47,7 +47,7 @@ bool Rcp_TransferConfiguration::assumesHTTP3Capable
 
 ### autoRedirect
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 bool Rcp_TransferConfiguration::autoRedirect
@@ -59,7 +59,7 @@ bool Rcp_TransferConfiguration::autoRedirect
 
 ### pathPreference
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_PathPreference Rcp_TransferConfiguration::pathPreference
@@ -71,7 +71,7 @@ Rcp_PathPreference Rcp_TransferConfiguration::pathPreference
 
 ### timeout
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_Timeout Rcp_TransferConfiguration::timeout

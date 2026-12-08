@@ -1,6 +1,6 @@
 # marquee
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 跑马灯组件，用于展示一段单行滚动的文字。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|默认值|必填|描述|
 |:-----------|:-----|:--|:-|:-------------------------------------|
@@ -27,7 +27,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|参数|描述|
 |:--------|:----------------------------------------------------------------------------------------------------|:----------|
@@ -37,7 +37,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|默认值|必填|描述|
 |:------------------------------|:--------------------------|:----------------------|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -60,7 +60,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```html
 <!-- xxx.hml -->
@@ -122,5 +122,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/SoLIRSQvSgCIa9FIDF_S5w/zh-cn_image_0000002797994410.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A35D96E4FC956FF2A7EFEFE7D830BF7D494A2BD6B8639A3765D7133FF6534F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/K6I0mLbtQuieY9SPK3QG6Q/zh-cn_image_0000002801149816.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F89F37B6DBEC80D20A4D65B26014B3EEC537B8E1BFD22439618E641C46354B4)
 

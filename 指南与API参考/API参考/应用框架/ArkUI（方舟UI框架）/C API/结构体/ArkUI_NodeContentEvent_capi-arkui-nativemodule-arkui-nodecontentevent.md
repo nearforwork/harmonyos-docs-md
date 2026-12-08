@@ -1,6 +1,6 @@
 # ArkUI_NodeContentEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_NodeContentEvent ArkUI_NodeContentEvent
@@ -8,7 +8,7 @@ typedef struct ArkUI_NodeContentEvent ArkUI_NodeContentEvent
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义NodeContent事件的通用结构类型，作为NodeContent事件回调的事件参数，用于获取事件类型和触发事件的NodeContent对象。
 

@@ -1,6 +1,6 @@
 # @ohos.commonEvent (公共事件模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供了公共事件的能力，包括公共事件的权限列表，发布公共事件，订阅或取消订阅公共事件，获取或修改公共事件结果代码、结果数据等。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import commonEvent from '@ohos.commonEvent';
@@ -17,7 +17,7 @@ import commonEvent from '@ohos.commonEvent';
 
 ## Support
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [系统公共事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-glossary#system-common-event系统公共事件)是指由系统服务或系统应用发布的事件，订阅这些系统公共事件需要特定的权限。发布或订阅这些事件需要使用如下链接中的枚举定义。
 
@@ -25,7 +25,7 @@ import commonEvent from '@ohos.commonEvent';
 
 ## commonEvent.publish^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 publish(event: string, callback: AsyncCallback<void>): void
 
@@ -63,7 +63,7 @@ commonEvent.publish("event", publishCallBack);
 
 ## commonEvent.publish^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 publish(event: string, options: CommonEventPublishData, callback: AsyncCallback<void>): void
 
@@ -110,7 +110,7 @@ commonEvent.publish("event", options, publishCallBack);
 
 ## commonEvent.createSubscriber^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSubscriber(subscribeInfo: CommonEventSubscribeInfo, callback: AsyncCallback<CommonEventSubscriber>): void
 
@@ -157,7 +157,7 @@ commonEvent.createSubscriber(subscribeInfo, createCallBack);
 
 ## commonEvent.createSubscriber^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSubscriber(subscribeInfo: CommonEventSubscribeInfo): Promise<CommonEventSubscriber>
 
@@ -204,7 +204,7 @@ commonEvent.createSubscriber(subscribeInfo).then((commonEventSubscriber:CommonEv
 
 ## commonEvent.subscribe^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subscribe(subscriber: CommonEventSubscriber, callback: AsyncCallback<CommonEventData>): void
 
@@ -262,7 +262,7 @@ commonEvent.createSubscriber(subscribeInfo, createCallBack);
 
 ## commonEvent.unsubscribe^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unsubscribe(subscriber: CommonEventSubscriber, callback?: AsyncCallback<void>): void
 

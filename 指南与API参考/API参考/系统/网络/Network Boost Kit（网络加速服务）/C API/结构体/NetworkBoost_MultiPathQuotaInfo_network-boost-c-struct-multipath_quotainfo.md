@@ -1,10 +1,10 @@
 # NetworkBoost_MultiPathQuotaInfo
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 多网配额信息，包含配额次数信息和时长信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:-----------------------------|:-----------|
@@ -29,11 +29,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## count
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 uint16_t NetworkBoost_MultiPathQuotaInfo::count
@@ -45,7 +45,7 @@ uint16_t NetworkBoost_MultiPathQuotaInfo::count
 
 ## duration
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 uint16_t NetworkBoost_MultiPathQuotaInfo::duration

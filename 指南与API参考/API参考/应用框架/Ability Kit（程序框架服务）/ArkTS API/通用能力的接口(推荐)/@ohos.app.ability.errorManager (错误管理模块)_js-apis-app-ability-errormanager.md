@@ -1,6 +1,6 @@
 # @ohos.app.ability.errorManager (错误管理模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ErrorManager模块提供对应用运行时各类异常的全局观测能力，包括注册和注销错误观测器，主要用于监测应用崩溃（JS_CRASH）、应用冻屏（APP_FREEZE）、未捕获的Promise异常、资源超基线等错误场景。通过设置监听器，开发者可以实时捕获异常信息、追踪问题根源、记录关键指标，从而提高应用的稳定性监控能力，加快故障排查和定位效率，提升应用质量和用户体验。
 > 说明
@@ -9,7 +9,7 @@ ErrorManager模块提供对应用运行时各类异常的全局观测能力，�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { errorManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { errorManager } from '@kit.AbilityKit';
 
 ## errorManager.on('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', observer: ErrorObserver): number
 
@@ -85,7 +85,7 @@ try {
 
 ## errorManager.on('globalErrorOccurred')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'globalErrorOccurred', observer: GlobalObserver): void
 
@@ -141,7 +141,7 @@ try {
 
 ## errorManager.off('globalErrorOccurred')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'globalErrorOccurred', observer?: GlobalObserver): void
 
@@ -200,7 +200,7 @@ try {
 
 ## errorManager.off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', observerId: number, callback: AsyncCallback<void>): void
 
@@ -257,7 +257,7 @@ try {
 
 ## errorManager.off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', observerId: number): Promise<void>
 
@@ -319,7 +319,7 @@ try {
 
 ## errorManager.on('loopObserver')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'loopObserver', timeout: number, observer: LoopObserver): void
 
@@ -375,7 +375,7 @@ try {
 
 ## errorManager.on('globalUnhandledRejectionDetected')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'globalUnhandledRejectionDetected', observer: GlobalObserver): void
 
@@ -432,7 +432,7 @@ let promise1 = new Promise<void>(() => {}).then(() => {
 
 ## errorManager.on('unhandledRejection')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'unhandledRejection', observer: UnhandledRejectionObserver): void
 
@@ -488,7 +488,7 @@ let promise1 = new Promise<void>(() => {}).then(() => {
 
 ## errorManager.on('freeze')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'freeze', observer: FreezeObserver): void
 
@@ -543,7 +543,7 @@ try {
 
 ## errorManager.off('loopObserver')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'loopObserver', observer?: LoopObserver): void
 
@@ -590,7 +590,7 @@ try {
 
 ## errorManager.off('globalUnhandledRejectionDetected')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'globalUnhandledRejectionDetected', observer?: GlobalObserver): void
 
@@ -652,7 +652,7 @@ errorManager.off('globalUnhandledRejectionDetected', promiseFunc);
 
 ## errorManager.off('unhandledRejection')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'unhandledRejection', observer?: UnhandledRejectionObserver): void
 
@@ -737,7 +737,7 @@ errorManager.off('unhandledRejection', observer);
 
 ## errorManager.off('freeze')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'freeze', observer?: FreezeObserver): void
 
@@ -791,7 +791,7 @@ try {
 
 ## errorManager.setDefaultErrorHandler^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 setDefaultErrorHandler(defaultHandler?: ErrorHandler): ErrorHandler
 
@@ -851,7 +851,7 @@ oldHandler = errorManager.setDefaultErrorHandler(errorHandler);
 
 ## errorManager.setDefaultResourceUsageObserver^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setDefaultResourceUsageObserver(defaultObserver?: ResourceUsageObserver): ResourceUsageObserver
 
@@ -913,7 +913,7 @@ oldObserver = errorManager.setDefaultResourceUsageObserver(resourceUsageObserver
 
 ## errorManager.setDefaultFreezeObserver
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setDefaultFreezeObserver(defaultObserver?: FreezeObserver) : FreezeObserver
 
@@ -990,7 +990,7 @@ export function setFreezeHandler() {
 
 ## ErrorObserver
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ErrorObserver = _ErrorObserver.default
 
@@ -1006,7 +1006,7 @@ ErrorObserver模块。该模块定义了错误观测器的接口，包含onUnhan
 
 ## LoopObserver^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LoopObserver = _LoopObserver
 
@@ -1024,7 +1024,7 @@ LoopObserver模块。定义异常监听，可作为 errorManager.on 函数的参
 
 ## UnhandledRejectionObserver^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UnhandledRejectionObserver = (reason: Error | any, promise: Promise<any>) => void
 
@@ -1043,7 +1043,7 @@ type UnhandledRejectionObserver = (reason: Error | any, promise: Promise<any>) =
 
 ## FreezeObserver^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type FreezeObserver = () => void
 
@@ -1055,7 +1055,7 @@ type FreezeObserver = () => void
 
 ## GlobalObserver^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type GlobalObserver = (reason: GlobalError) => void
 
@@ -1073,7 +1073,7 @@ type GlobalObserver = (reason: GlobalError) => void
 
 ## GlobalError^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 有关异常事件名字、消息、错误堆栈信息、异常线程名称和类型的对象。继承自Error。
 
@@ -1088,7 +1088,7 @@ type GlobalObserver = (reason: GlobalError) => void
 
 ## InstanceType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 虚拟机的实例类型。
 
@@ -1105,7 +1105,7 @@ type GlobalObserver = (reason: GlobalError) => void
 
 ## ErrorHandler^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 type ErrorHandler = (errObject: Error) => void
 
@@ -1123,7 +1123,7 @@ type ErrorHandler = (errObject: Error) => void
 
 ## ResourceUsageObserver^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type ResourceUsageObserver = (resourceType: ResourceType, resourceSize: number, detailInfo?: Record<string, number>) => void
 
@@ -1145,7 +1145,7 @@ type ResourceUsageObserver = (resourceType: ResourceType, resourceSize: number, 
 
 ## ResourceType^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 应用资源超基线的类型。
 

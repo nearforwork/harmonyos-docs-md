@@ -1,6 +1,6 @@
 # GestureGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 手势识别组合，即两种及以上手势组合为复合手势，支持顺序识别、并发识别和互斥识别，适用于需要在同一组件上组合多个基础手势并控制其识别顺序、并行关系或互斥关系的场景，可帮助开发者实现更复杂的手势交互逻辑。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GestureGroup(mode: GestureMode, ...gesture: GestureType[])
 
@@ -26,7 +26,7 @@ GestureGroup(mode: GestureMode, ...gesture: GestureType[])
 
 ## GestureMode枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义手势组的识别模式。
 
@@ -42,11 +42,11 @@ GestureGroup(mode: GestureMode, ...gesture: GestureType[])
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCancel(event: () => void)
 
@@ -64,7 +64,7 @@ onCancel(event: () => void)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置GestureGroup，实现了长按和拖动的组合手势顺序识别功能。
 
@@ -132,9 +132,9 @@ struct GestureGroupExample {
 
 按顺序首先触发长按事件：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/8NzT428qS7yF5km4Xd6H7w/zh-cn_image_0000002798153450.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E5436602B634278DC35A9AF6FBB23A8980E31AC1A71976DECD82F5DDF850EC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/TP1CVfInRKyHthLWDWrnsA/zh-cn_image_0000002801308876.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=6062CC919DB9A2139620CCF441AD68E05550E9C4E01F32E150B6A59BFDEA1D09)
 
 按顺序首先触发长按事件，长按事件识别结束之后，触发拖动事件，向右下方拖动：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/l5sU448kSbq7fHHeHaIcMA/zh-cn_image_0000002797993516.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECCB802643F3E0F5C46CB7396299F37CE8159CD58B7424C90D5F1A626810CFFF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/VO_a9TTWTPy9VsQhad1qRg/zh-cn_image_0000002801148932.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B59ED16EAD41629BC08772A2A6C333219D44E1C0386145B564ACD4692781F86B)
 

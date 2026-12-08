@@ -36,7 +36,7 @@
 
 * 实线表示必选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/qXoP4nXaRymX9QR6tUU-Fg/zh-cn_image_0000002797992280.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E8440233AE14A6B3CEEE607FA4A59D7A4F6939EC617DC0A5F95C00A1461A3F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/w8yiJgoGQmKzdx6hoEbrhw/zh-cn_image_0000002801147686.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CC7797DE519DA6192250E317425D591E74025FC5368C8F6CC973B88DA84FEC7)
 
 ### 在 CMake 脚本中链接动态库
 
@@ -186,11 +186,11 @@ target_link_libraries(sample PUBLIC libnative_media_acodec.so)
 
    配置选项key值说明：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/EB4hDTuqTs6NEBhcQSkQ8w/zh-cn_image_0000002826632147.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C805453D82570808AA030834217AFFB65E89C73DD64FC080D56F6B6BB8FE90C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/cfbj5z77Tcynlb4LWYiF6Q/zh-cn_image_0000002829707547.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=9869B2A7F98574C4DC2CB7F78FE4FE5189D5B6E8CE753F5AB9E8151F570FD275)
 
    各音频编码类型参数范围说明：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/FjjpUYTTQxSiW9zTYgNpBw/zh-cn_image_0000002826512207.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=E45A793367AD0CC538004FA5393ABD8922F422372F4B0BB5B2099E242955D552)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/OK4rCNc2TFOKwP_VFr8q6Q/zh-cn_image_0000002829747487.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3ECA4FB331FB2C3403A62A610D6360C2490426F79BB10ACC06106F7A3A7A3C5)
 
    例如对一个44100Hz采样率、2声道立体声、SAMPLE_S16LE采样格式的PCM音频，以32000bps的码率进行AAC编码的调用流程如下：
 

@@ -10,7 +10,7 @@ Scalar负责各类型的标量数据运算和程序的流程控制。功能上�
 
 **图1** Scalar对指令和数据的访问
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/elgKREMnQYinuw76MsW_fw/zh-cn_image_0000002826513031.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=19A74E6F4F9A552F3884E0204A1A802C4B66347BD3F911C9FF96A7A7FAAF0BC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/xw866g8RSjKA38R1SPW63g/zh-cn_image_0000002829748319.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=75A89398458F046B97F2BB12E8B7094D09B44B7C2E55109E1C6DF3DF357D71BB)
 
 ALU需要的代码段和数据段（栈空间）都来自于GM。ICache用于缓存代码段，缓存大小与硬件规格相关，比如为16K或32K，以2K为单位加载；DCache用于缓存数据段，大小也与硬件规格相关，比如为16K，以cacheline(64Byte)为单位加载。
 
@@ -22,7 +22,7 @@ Vector负责执行向量运算。向量计算单元执行向量指令，类似�
 
 **图2** 向量运算
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/TeGNEXEzSEylqsqujvwlqA/zh-cn_image_0000002798153032.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C83E4AF7266D2FF365E61FE3730BD96C695FFD335958A53430FA210B9FE2B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/HsTRcqvwTFqJ2fv40VU-oQ/zh-cn_image_0000002801308462.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=298C1CE942DA1F7904D80AD72FCE0A5BE17F42B558523E0875ECF57F2D15206D)
 
 Vector所有计算的源数据以及目标数据都要求存储在Unified Buffer中，Vector指令的首地址和操作长度有对齐要求，通常要求32字节对齐，具体对齐要求参考[API的约束描述](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/SIMD-API/basic_api/memory_vector_compute/data_move/DataCopy_GMAndUB_continuous.md)。
 
@@ -32,5 +32,5 @@ Cube计算单元负责执行矩阵运算。Cube一次执行可以完成A矩阵(M
 
 **图3** 矩阵运算
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/ezDHZRLrS9y4l2lRLUqHWw/zh-cn_image_0000002797993104.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ACF40EA5667BAE8052A3DD9924CA4870E0D6A1585E57CEA70136E62B04506EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/KtukU6nmQC-gcTdyefn70w/zh-cn_image_0000002801148522.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF12B1B3ABFCC9968FF41402AC7702FE2A3179268C75421749EF1D2A3A8501E9)
 

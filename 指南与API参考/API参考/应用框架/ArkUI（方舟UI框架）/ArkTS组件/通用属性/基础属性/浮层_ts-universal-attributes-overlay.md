@@ -1,6 +1,6 @@
 # 浮层
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的浮层，可用于在当前组件上叠加遮罩文本、自定义组件或ComponentContent，并支持基于当前组件进行定位，适用于提示信息展示、水印等需要在组件上方叠加内容的场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## overlay
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 overlay(value: string | CustomBuilder | ComponentContent, options?: OverlayOptions): T
 
@@ -45,7 +45,7 @@ overlay(value: string | CustomBuilder | ComponentContent, options?: OverlayOptio
 
 ## OverlayOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 为规范匿名对象的定义，API version 12修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
@@ -69,7 +69,7 @@ overlay(value: string | CustomBuilder | ComponentContent, options?: OverlayOptio
 
 ## OverlayOffset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 为规范匿名对象的定义，API version 12修改了此处的元素定义。其中，保留了历史匿名对象的起始版本信息，会出现外层元素@since版本号高于内层元素版本号的情况，但这不影响接口的使用。
@@ -89,7 +89,7 @@ overlay(value: string | CustomBuilder | ComponentContent, options?: OverlayOptio
 
 ## ComponentContent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ComponentContent<T = Object> = import('../api/arkui/ComponentContent').ComponentContent<T>
 
@@ -107,11 +107,11 @@ type ComponentContent<T = Object> = import('../api/arkui/ComponentContent').Comp
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（通过string设置浮层）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过传入string设置浮层。
 
@@ -140,11 +140,11 @@ struct OverlayExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Q8vcerORRo-n3FLuiievvQ/zh-cn_image_0000002826633271.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE79CCE526C33B649ABD5B8F7F3EA66B85192E31BBC6BAF79BA34EC208329F48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/I9aahAsARtu2l8w5R4Mfdg/zh-cn_image_0000002829708671.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8931D39C92A2B81555C9FC5BA4AA8B36F143731170A64DC30C25CA98094125B)
 
 ### 示例2（通过builder设置浮层）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过传入builder设置浮层。
 
@@ -178,11 +178,11 @@ struct OverlayExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/x6EAvWWzQCeDSpL-yNMRkw/zh-cn_image_0000002826513331.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=B445FAA00AC0DB1F7973D0FB3BE51A1A479EB93D0EA96C6564D48BC30A6F207F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/eL95zD8VSQ2hLh2y2m34cQ/zh-cn_image_0000002829748615.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=B37FD3731ECC42FE75BAF910CFA397DAC0269FF489C5667589F3ACE39A9FECAC)
 
 ### 示例3（通过ComponentContent设置浮层）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过overlay传入ComponentContent，并通过update方法更新ComponentContent参数，使backgroundColor不断发生变化。
 
@@ -239,5 +239,5 @@ struct OverlayContentPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/DCAwQyCKQ06MeIeAgUAxTA/zh-cn_image_0000002798153332.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B55CD9F3EAA173564C63BA78016EFF114408D738C4C5F1AAFEAFA20181B0BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/kkIynBQWTzeJhQYeOol4qg/zh-cn_image_0000002801308762.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FB81A2C564BC83E9BAAFA752C5BC837FF7D1A8784B7552FCA94F5DD6DB4640A)
 

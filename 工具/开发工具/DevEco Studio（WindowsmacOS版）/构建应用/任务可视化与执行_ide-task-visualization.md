@@ -9,6 +9,6 @@
 
    其中工程级和模块级的任务，build和help目录下是Hvigor的默认任务，other目录下是开发者[自定义的任务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-task)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/nyhZ6KUWTdyj5gwT4AzjVw/zh-cn_image_0000002821743253.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1EFED170CC51585CD0D7622433633B0DDD4553AF407D56FD7130F7315560506)
-2. 可以通过鼠标双击、鼠标右键或Enter键快速执行一个选中的任务，也可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/UUT2s5AiRJKFUJ443wn9KQ/zh-cn_image_0000002793023310.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=903AECADEC6C16EADE135C365E096577E1C3353E20954942FCF42D5BF9EBD629)打开Run Anything窗口，搜索任务并双击执行。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QZyggGs1TCC2GMZ1yGVgdw/zh-cn_image_0000002821743253.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1AFCD3FBF8AE9D6073FBAA49A51BD66CFCF21BD84A4DB1197E2D6996D00C011)
+2. 可以通过鼠标双击、鼠标右键或Enter键快速执行一个选中的任务，也可以点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/SxF3GyQATvWsZC2NZpUJ-g/zh-cn_image_0000002793023310.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8FA351ADA0DC9F2220D96B6B7D4C0B464E851FAA11139698BE45816E90576E8)打开Run Anything窗口，搜索任务并双击执行。
 

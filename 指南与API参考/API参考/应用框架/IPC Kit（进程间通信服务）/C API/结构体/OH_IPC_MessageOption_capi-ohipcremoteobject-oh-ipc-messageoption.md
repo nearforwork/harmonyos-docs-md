@@ -1,6 +1,6 @@
 # OH_IPC_MessageOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 typedef struct {...} OH_IPC_MessageOption
@@ -8,7 +8,7 @@ typedef struct {...} OH_IPC_MessageOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 IPC消息选项定义，用于配置IPC通信过程中的请求参数。
 
@@ -22,11 +22,11 @@ IPC消息选项定义，用于配置IPC通信过程中的请求参数。
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

@@ -1,6 +1,6 @@
 # Interface (ManualExposure)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ManualExposure继承自[ManualExposureQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-manualexposurequery)。
 
@@ -12,7 +12,7 @@ ManualExposure继承自[ManualExposureQuery](https://developer.huawei.com/consum
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## getExposureDuration^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getExposureDuration(): number
 
@@ -65,7 +65,7 @@ function getExposureDuration(photoSession: camera.PhotoSession): number {
 
 ## setExposureDuration^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setExposureDuration(exposureDuration: number): void
 

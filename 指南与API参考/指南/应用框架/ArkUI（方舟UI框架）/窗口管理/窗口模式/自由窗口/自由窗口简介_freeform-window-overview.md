@@ -12,7 +12,7 @@
 
 自由窗口可以通过拖动窗口边缘调节窗口大小，可以通过拖动标题栏移动窗口位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/aOQXLOrTTSaaQlI0Kpvlmg/zh-cn_image_0000002826631687.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B15E42678B689412CC15109FCDECCDEB9B04B5FCC5DF1DDF1336C24EF738220)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/wEaIC25zSY2suS6I2vEhAw/zh-cn_image_0000002829707077.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=584DBF89EA43D4EC506C6E9C059387B5DC55E4ECC702BD37B764A098E03E2D4F)
 
 当前设备支持情况：
 
@@ -32,7 +32,7 @@
 
 部分Phone设备上，可通过下拉控制中心，点击"自由多窗"按钮开启自由多窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/tGbU4IqzTcGWHqG7AlUlIA/zh-cn_image_0000002826511747.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D0C2469CC64CC86BDB6A130D05D4886B20A1E06C78F88566916094DADFB70B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/5EMgGUS8RFayvLdJWSmK6g/zh-cn_image_0000002829747017.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=370F01D6AD334C055CDAAC6A55F83E067690AE953A16678BD49E418A459C6E94)
 
 ### 电脑模式
 

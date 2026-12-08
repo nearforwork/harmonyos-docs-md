@@ -1,6 +1,6 @@
 # 多语言支持
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 基于开发框架的应用会覆盖多个国家和地区，开发框架支持多语言能力后，可以让应用开发者无需开发多个不同语言的版本，就可以同时支持多种语言的切换，为项目维护带来便利。
 
@@ -8,7 +8,7 @@
 
 ## 定义资源文件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 资源文件用于存放应用在多种语言场景下的资源内容，开发框架使用JSON文件保存资源定义。
 
@@ -35,7 +35,7 @@ en-US.json
 
 ## 引用资源
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 * 在应用中使用$t方法引用资源，$t既可以在hml中使用，也可以在js中使用。系统将根据当前语言环境和指定的资源路径（通过$t的path参数设置），显示对应语言的资源文件中的内容。
 
@@ -90,7 +90,7 @@ en-US.json
 
 ## 获取语言
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 获取语言功能请参考[应用配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-system-configuration)。
 

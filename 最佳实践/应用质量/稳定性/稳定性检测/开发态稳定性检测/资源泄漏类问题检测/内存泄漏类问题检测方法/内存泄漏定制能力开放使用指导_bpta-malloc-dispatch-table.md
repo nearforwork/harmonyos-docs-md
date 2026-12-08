@@ -18,13 +18,13 @@
 
 MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/musl)中的malloc、calloc、realloc、free等内存操作系列函数的Hook能力。此能力可用于跟踪应用的内存分配/释放信息，辅助内存泄漏问题快速定界定位。
 
-注：内存基础知识参考文档：[基本概念](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-memory-basic-knowledge#section085818715389)。
+注：内存基础知识参考文档：[基本概念](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-memory-basic-knowledge#基本概念)。
 
 ### MallocDispatchTable的Hook流程
 
 如下图示例，开发者可使用自定义函数替换标准库函数，应用程序调用标准库函数时实际上执行的是自定义的函数。通过MallocDispatchTable里的函数指针，调用标准库函数时可以重定向到自定义的函数。MallocDispatchTable的主要功能在于将标准库函数的实现和自定义函数进行解耦。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/aMlVW6w8TzuzfygdDJmLuQ/zh-cn_image_0000002501437914.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=534050947CBBC23FAA22011CDA25BDD533C7AE519357B2C65CD88AA027B72434)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Q3D5hfFEQlmy4m4YYG-Vig/zh-cn_image_0000002800524954.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=0977B17A7EA50258BF3B0BA5AF5E26438535608FB306DFCB8FFBBC96FD4A78EE)
 
 开发人员可使用提供的[OH_HiDebug_SetMallocDispatchTable()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hidebug-h#oh_hidebug_setmallocdispatchtable)接口设置libc标准库中使用的MallocDispatchTable；使用[OH_HiDebug_GetDefaultMallocDispatchTable()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hidebug-h#oh_hidebug_getdefaultmallocdispatchtable)接口获取libc中默认的MallocDispatchTable。
 
@@ -119,7 +119,8 @@ MallocDispatchTable简称内存分配表，提供对HarmonyOS [libc标准库](ht
 7. **CMakeLists.txt文件中添加如下依赖项。**
 
    ```screen
-   add_library(entry SHARED napi_init.cpp test_backtrace.cpp test_malloc_dispatch.cpp)
+   # 新增动态库依赖libohhidebug.so和libhilog_ndk.z.so（日志输出）
+   add_library(entry SHARED napi_init.cpp test_backtrace.cpp test_malloc_dispatch.cpp test_async_context.cpp)
    target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libohhidebug.so)
    ```
 

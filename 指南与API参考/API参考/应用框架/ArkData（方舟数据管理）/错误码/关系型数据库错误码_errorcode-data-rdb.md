@@ -1,6 +1,6 @@
 # 关系型数据库错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -12,7 +12,7 @@
 
 ## 14800000 内部错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -62,7 +62,7 @@ Inner error.
 
 ## 14800001 无效的参数
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -82,7 +82,7 @@ Invalid arguments. Possible causes: 1. Parameter is out of valid range; 2. Missi
 
 ## 14800010 数据库路径不合法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -102,7 +102,7 @@ Failed to open or delete the database by an invalid database path.
 
 ## 14800011 数据库文件异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -144,7 +144,7 @@ The current operation failed because the database is corrupted.
 
 ## 14800012 结果集为空或指针索引越界
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -178,7 +178,7 @@ ResultSet is empty or pointer index is out of bounds.
 
 ## 14800013 列索引越界
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -204,7 +204,7 @@ Column index is out of bounds.
 
 ## 14800014 目标实例已关闭
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -224,7 +224,7 @@ The target instance is already closed.
 
 ## 14800015 数据库没有响应
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -245,7 +245,7 @@ The database does not respond.
 
 ## 14800016 数据库别名已被使用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -265,7 +265,7 @@ The database alias already exists.
 
 ## 14800017 关键配置已被更改
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -287,7 +287,7 @@ StoreConfig is changed.
 
 ## 14800018 查询结果没有数据符合条件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -307,7 +307,7 @@ No data meets the condition.
 
 ## 14800019 SQL必须是查询语句
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -327,7 +327,7 @@ SQL语句不符合规定导致执行失败时，编写满足规约的SQL语句�
 
 ## 14800020 密钥损坏或丢失
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -348,7 +348,7 @@ The secret key is corrupted or lost.
 
 ## 14800021 SQLite：通用错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -388,7 +388,7 @@ SQLite：通用错误。
 
 ## 14800022 SQLite：异步回调请求被中止
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -409,7 +409,7 @@ SQLite：异步回调请求被中止。
 
 ## 14800023 SQLite：访问权限被拒绝
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -434,7 +434,7 @@ SQLite访问权限被拒绝。
 
 ## 14800024 SQLite：数据库文件已锁定
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -456,7 +456,7 @@ SQLite数据库文件已锁定。
 
 ## 14800025 SQLite：数据库中的表被锁定
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -481,7 +481,7 @@ SQLite：数据库中的表被锁定。
 
 ## 14800026 SQLite：数据库内存不足
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -501,7 +501,7 @@ SQLite：数据库内存不足。
 
 ## 14800027 SQLite：尝试写入只读数据库
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -524,7 +524,7 @@ SQLite：尝试写入只读数据库。
 
 ## 14800028 SQLite：发生了某种磁盘I/O错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -553,7 +553,7 @@ SQLite发生了某种磁盘I/O错误。
 
 ## 14800029 SQLite：数据库已满
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -573,7 +573,7 @@ SQLite数据库已满。
 
 ## 14800030 SQLite：无法打开数据库文件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -598,7 +598,7 @@ SQLite：无法打开数据库文件。
 
 ## 14800031 SQLite：TEXT或BLOB超出大小限制
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -619,7 +619,7 @@ SQLite：TEXT或BLOB超出大小限制。
 
 ## 14800032 SQLite：由于违反约束而中止
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -660,7 +660,7 @@ SQLite：由于违反约束而中止。
 
 ## 14800033 SQLite：数据类型不匹配
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -681,7 +681,7 @@ SQLite：数据类型不匹配。
 
 ## 14800034 SQLite：库使用不正确
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -707,7 +707,7 @@ SQLite：库使用不正确。
 
 ## 14800041 类型转换失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -727,7 +727,7 @@ Type conversion failed.
 
 ## 14800047 WAL文件大小超过默认上限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -749,7 +749,7 @@ WAL文件大小超过默认上限（512MB）。
 
 ## 14800050 获取订阅服务失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -769,7 +769,7 @@ Failed to obtain the subscription service.
 
 ## 14801001 上下文环境非Stage模型
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -789,7 +789,7 @@ The operation is supported in the stage model only.
 
 ## 14801002 storeConfig中传入的dataGroupId参数非法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -809,7 +809,7 @@ Invalid data group ID.
 
 ## 14800051 分布式表类型不匹配
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

@@ -1,10 +1,10 @@
 # 公共说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## HTTPS安全要求
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * 所有的API请求必须使用HTTPS。
 
@@ -22,7 +22,7 @@
 
 ## HTTP方法说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 当前Payment Kit对外接口涉及GET及POST两种HTTP METHOD。
 
@@ -32,13 +32,13 @@
 
 ## 数据格式
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 请求和响应报文统一使用JSON格式。
 
 ## 字符编码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 Payment Kit所有请求默认支持UTF-8编码，如采用其他编码格式的报文可能导致验签失败、字段解析失败等问题。
 
@@ -46,7 +46,7 @@ HTTP METHOD方式为GET的接口请求，请求URL如涉及参数拼接，拼接
 
 ## 认证授权
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **认证(Authentication)** ：认证操作确认调用者身份，防抵赖和数据篡改。所有对商户开放接口均需要商户在请求头中传递[PayMercAuth](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-model#paymercauth)字段，在开放网关认证通过后方可进行后续流程。
 
@@ -54,7 +54,7 @@ HTTP METHOD方式为GET的接口请求，请求URL如涉及参数拼接，拼接
 
 ## 签名规则
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **签名场景：** 商户云侧请求的请求头中参数签名。
 
@@ -114,7 +114,7 @@ HTTP METHOD方式为GET的接口请求，请求URL如涉及参数拼接，拼接
 
 ### 常用语言SHA256WithRSA/PSS加签示例代码参考
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **go语言**
 
@@ -891,7 +891,7 @@ class SignProgram
 
 ## 验签规则
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **验签场景：** 商户需要对来自Payment Kit服务器的信息做验签，验证签名信息身份来自Payment Kit服务器。商户服务器对华为支付服务器返回的回调通知请求参数和退款通知请求参数验签。
 
@@ -911,7 +911,7 @@ class SignProgram
 
 ### 常用语言SM2验签示例代码参考
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **JavaScript语言**
 
@@ -1229,7 +1229,7 @@ namespace PaySignatureTest
 
 ## 通知回调接口说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * 对于回调通知，如果Payment Kit未收到application/json类型响应的数据，或收到应答数据不是{"resultCode":"000000","resultDesc":"Success."} ，Payment Kit会通过一定的周期定期重新发起通知，但不保证通知最终能成功。
 

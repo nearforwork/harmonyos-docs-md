@@ -1,6 +1,6 @@
 # ArkUI_ContentTransitionEffect
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 typedef struct ArkUI_ContentTransitionEffect ArkUI_ContentTransitionEffect
@@ -8,7 +8,7 @@ typedef struct ArkUI_ContentTransitionEffect ArkUI_ContentTransitionEffect
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 内容过渡效果。
 

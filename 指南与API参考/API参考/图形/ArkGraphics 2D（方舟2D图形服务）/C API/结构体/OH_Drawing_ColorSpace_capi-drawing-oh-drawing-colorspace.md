@@ -1,6 +1,6 @@
 # OH_Drawing_ColorSpace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_ColorSpace OH_Drawing_ColorSpace
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_ColorSpace OH_Drawing_ColorSpace
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义色彩空间，用于解释颜色信息。
 

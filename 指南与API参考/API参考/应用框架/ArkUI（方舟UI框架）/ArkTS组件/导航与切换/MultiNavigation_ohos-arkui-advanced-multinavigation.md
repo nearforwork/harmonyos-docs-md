@@ -1,6 +1,6 @@
 # MultiNavigation
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 MultiNavigation用于在大尺寸设备上分栏显示、进行路由跳转。
 > 说明
@@ -15,7 +15,7 @@ MultiNavigation用于在大尺寸设备上分栏显示、进行路由跳转。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { MultiNavigation, MultiNavPathStack, SplitPolicy } from '@kit.ArkUI';
@@ -23,13 +23,13 @@ import { MultiNavigation, MultiNavPathStack, SplitPolicy } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不可以包含子组件。
 
 ## MultiNavigation
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 MultiNavigation({navDestination: NavDestinationBuildFunction, multiStack: MultiNavPathStack, onNavigationModeChange?: OnNavigationModeChangeCallback, onHomeShowOnTop?: OnHomeShowOnTopCallback})
 
@@ -59,13 +59,13 @@ MultiNavigation组件遵循默认的左起右清栈规则：从主页触发详�
 
 ## MultiNavPathStack
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 MultiNavigation的路由栈仅支持由使用方自行创建，不支持通过回调方式获取。请勿使用[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)的[onReady](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#onready11)等类似事件或接口来获取NavPathStack并进行栈操作，因为这可能会导致不可预知的问题。
 
 ### constructor
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -77,7 +77,7 @@ constructor()
 
 ### pushPath
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPath(info: NavPathInfo, animated?: boolean, policy?: SplitPolicy): void
 
@@ -97,7 +97,7 @@ pushPath(info: NavPathInfo, animated?: boolean, policy?: SplitPolicy): void
 
 ### pushPath
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPath(info: NavPathInfo, options?: NavigationOptions, policy?: SplitPolicy): void
 
@@ -117,7 +117,7 @@ pushPath(info: NavPathInfo, options?: NavigationOptions, policy?: SplitPolicy): 
 
 ### pushPathByName
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPathByName(name: string, param: Object, animated?: boolean, policy?: SplitPolicy): void
 
@@ -138,7 +138,7 @@ pushPathByName(name: string, param: Object, animated?: boolean, policy?: SplitPo
 
 ### pushPathByName
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPathByName(name: string, param: Object, onPop?: base.Callback<PopInfo>, animated?: boolean, policy?: SplitPolicy): void
 
@@ -160,7 +160,7 @@ pushPathByName(name: string, param: Object, onPop?: base.Callback<PopInfo>, anim
 
 ### replacePath
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePath(info: NavPathInfo, animated?: boolean): void
 
@@ -179,7 +179,7 @@ replacePath(info: NavPathInfo, animated?: boolean): void
 
 ### replacePath
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePath(info: NavPathInfo, options?: NavigationOptions): void
 
@@ -198,7 +198,7 @@ replacePath(info: NavPathInfo, options?: NavigationOptions): void
 
 ### replacePathByName
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePathByName(name: string, param: Object, animated?: boolean): void
 
@@ -218,7 +218,7 @@ replacePathByName(name: string, param: Object, animated?: boolean): void
 
 ### removeByIndexes
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeByIndexes(indexes: Array<number>): number
 
@@ -242,7 +242,7 @@ removeByIndexes(indexes: Array<number>): number
 
 ### removeByName
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeByName(name: string): number
 
@@ -266,7 +266,7 @@ removeByName(name: string): number
 
 ### pop
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pop(animated?: boolean): NavPathInfo | undefined
 
@@ -293,7 +293,7 @@ pop(animated?: boolean): NavPathInfo | undefined
 
 ### pop
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pop(result?: Object, animated?: boolean): NavPathInfo | undefined
 
@@ -321,7 +321,7 @@ pop(result?: Object, animated?: boolean): NavPathInfo | undefined
 
 ### popToName
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popToName(name: string, animated?: boolean): number
 
@@ -346,7 +346,7 @@ popToName(name: string, animated?: boolean): number
 
 ### popToName
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popToName(name: string, result: Object, animated?: boolean): number
 
@@ -372,7 +372,7 @@ popToName(name: string, result: Object, animated?: boolean): number
 
 ### popToIndex
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popToIndex(index: number, animated?: boolean): void
 
@@ -391,7 +391,7 @@ popToIndex(index: number, animated?: boolean): void
 
 ### popToIndex
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popToIndex(index: number, result: Object, animated?: boolean): void
 
@@ -411,7 +411,7 @@ popToIndex(index: number, result: Object, animated?: boolean): void
 
 ### moveToTop
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveToTop(name: string, animated?: boolean): number
 
@@ -451,7 +451,7 @@ moveToTop(name: string, animated?: boolean): number
 
 ### moveIndexToTop
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveIndexToTop(index: number, animated?: boolean): void
 
@@ -483,7 +483,7 @@ moveIndexToTop(index: number, animated?: boolean): void
 
 ### clear
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(animated?: boolean): void
 
@@ -504,7 +504,7 @@ clear(animated?: boolean): void
 
 ### getAllPathName
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllPathName(): Array<string>
 
@@ -522,7 +522,7 @@ getAllPathName(): Array<string>
 
 ### getParamByIndex
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParamByIndex(index: number): Object | undefined
 
@@ -546,7 +546,7 @@ getParamByIndex(index: number): Object | undefined
 
 ### getParamByName
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParamByName(name: string): Array<Object>
 
@@ -570,7 +570,7 @@ getParamByName(name: string): Array<Object>
 
 ### getIndexByName
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndexByName(name: string): Array<number>
 
@@ -594,7 +594,7 @@ getIndexByName(name: string): Array<number>
 
 ### size
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 size(): number
 
@@ -612,7 +612,7 @@ size(): number
 
 ### disableAnimation
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableAnimation(disable: boolean): void
 
@@ -633,7 +633,7 @@ disableAnimation(disable: boolean): void
 
 ### switchFullScreenState
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 switchFullScreenState(isFullScreen?: boolean): boolean
 
@@ -657,7 +657,7 @@ switchFullScreenState(isFullScreen?: boolean): boolean
 
 ### setHomeWidthRange
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setHomeWidthRange(minPercent: number, maxPercent: number): void
 
@@ -676,7 +676,7 @@ setHomeWidthRange(minPercent: number, maxPercent: number): void
 
 ### keepBottomPage
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keepBottomPage(keepBottom: boolean): void
 
@@ -699,7 +699,7 @@ keepBottomPage(keepBottom: boolean): void
 
 ### setPlaceholderPage
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPlaceholderPage(info: NavPathInfo): void
 
@@ -724,7 +724,7 @@ setPlaceholderPage(info: NavPathInfo): void
 
 ## SplitPolicy
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示MultiNavigation中页面的类型。
 
@@ -740,7 +740,7 @@ setPlaceholderPage(info: NavPathInfo): void
 
 ## NavDestinationBuildFunction
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NavDestinationBuildFunction = (name: string, param?: object) => void
 
@@ -759,7 +759,7 @@ MultiNavigation用以加载NavDestination的方法。
 
 ## OnNavigationModeChangeCallback
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnNavigationModeChangeCallback = (mode: NavigationMode) => void
 
@@ -777,7 +777,7 @@ type OnNavigationModeChangeCallback = (mode: NavigationMode) => void
 
 ## OnHomeShowOnTopCallback
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnHomeShowOnTopCallback = (name: string) => void
 
@@ -795,19 +795,19 @@ type OnHomeShowOnTopCallback = (name: string) => void
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例演示MultiNavigation的基本功能。
 
@@ -1668,13 +1668,13 @@ export struct PagePlaceholder {
 
 分栏效果演示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/RW9q43FZSciIXpLia1VVew/zh-cn_image_0000002826513547.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EA34AC5A4EACBE008686E798F90C494DAF57207D41E6D3BC5C3A7AB7E3C68D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/VlPs1CdQSL6AhfGIuNrDHA/zh-cn_image_0000002829748833.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED9FED8E25472E4884027554DAD6C04E21E38A115EBB4E9EA49876D6AC1F632)
 
 主页跳转详情页效果演示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/shnvTUQnQ3CIrlToMz2TrA/zh-cn_image_0000002798153552.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EF57E3F758F36648B58E703530418C9D91EC3227DEDAA943D71B8272DDBDFA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/_NOXIC7QQB2AFM6n2V-VFg/zh-cn_image_0000002801308978.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CFAEFD78C9D999FEBDD29991C5F13AD4538946F08290572D924047FCF42971C)
 
 全屏类型页面效果演示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/HWYfOaZtQ1mgd_muqo9ATw/zh-cn_image_0000002797993618.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=422E2414AD1907116F8D11B2C6A766312C4A5715AED69E897B0AA7A1D327AAD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/8VbUo58tRtGUaxIkK3FCkQ/zh-cn_image_0000002801149034.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABDE9418EB326F1DA5F85ED82C1ED2B50791C51268F77B54E2868C2CD8880FFE)
 

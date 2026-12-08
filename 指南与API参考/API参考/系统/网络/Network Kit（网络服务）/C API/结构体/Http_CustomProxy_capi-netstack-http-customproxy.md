@@ -1,6 +1,6 @@
 # Http_CustomProxy
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct Http_CustomProxy {...} Http_CustomProxy
@@ -8,7 +8,7 @@ typedef struct Http_CustomProxy {...} Http_CustomProxy
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用户自定义代理配置。
 
@@ -20,11 +20,11 @@ typedef struct Http_CustomProxy {...} Http_CustomProxy
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------|:-------------------------------|

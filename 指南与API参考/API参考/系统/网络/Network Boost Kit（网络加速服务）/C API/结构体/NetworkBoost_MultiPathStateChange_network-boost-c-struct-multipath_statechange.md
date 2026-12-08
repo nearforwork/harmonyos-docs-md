@@ -1,10 +1,10 @@
 # NetworkBoost_MultiPathStateChange
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 多网状态信息，用于注册多网状态变化事件回调后，系统多网状态发生变化的事件通知。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------|
@@ -32,11 +32,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## multiPathState
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 NetworkBoost_MultiPathState NetworkBoost_MultiPathStateChange::multiPathState
@@ -48,7 +48,7 @@ NetworkBoost_MultiPathState NetworkBoost_MultiPathStateChange::multiPathState
 
 ## changeCause
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 NetworkBoost_MultiPathChangeCause NetworkBoost_MultiPathStateChange::changeCause
@@ -60,7 +60,7 @@ NetworkBoost_MultiPathChangeCause NetworkBoost_MultiPathStateChange::changeCause
 
 ## netHandle
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 NetworkBoost_NetHandle NetworkBoost_MultiPathStateChange::netHandle
@@ -72,7 +72,7 @@ NetworkBoost_NetHandle NetworkBoost_MultiPathStateChange::netHandle
 
 ## pathState
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 NetworkBoost_PathState NetworkBoost_MultiPathStateChange::pathState
@@ -84,7 +84,7 @@ NetworkBoost_PathState NetworkBoost_MultiPathStateChange::pathState
 
 ## pathType
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 NetworkBoost_PathType NetworkBoost_MultiPathStateChange::pathType

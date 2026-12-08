@@ -1,6 +1,6 @@
 # OH_Drawing_RectSize
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_Drawing_RectSize {...} OH_Drawing_RectSize
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_RectSize {...} OH_Drawing_RectSize
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义文本矩形结构体。
 
@@ -20,11 +20,11 @@ typedef struct OH_Drawing_RectSize {...} OH_Drawing_RectSize
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------|:----|

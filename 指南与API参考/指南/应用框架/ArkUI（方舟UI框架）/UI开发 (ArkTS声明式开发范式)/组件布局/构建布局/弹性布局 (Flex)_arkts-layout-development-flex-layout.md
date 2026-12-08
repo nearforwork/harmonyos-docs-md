@@ -8,7 +8,7 @@
 
 **图1** 主轴为水平方向的Flex容器示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/rObfZMrtTOqGo--6r-uAxQ/zh-cn_image_0000002798151124.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C93DE47BBBDDAB2D4DAFB0BA0DCD99D377E88BD8B408D3BA076218646032061)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/9qo5xB0bQGqjco7l0w0sug/zh-cn_image_0000002801306544.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CF83BC889CAC76AF387D3FAB1658829A6AA9139551DB447B0283EA5DF64BA1B)
 
 ## 基本概念
 
@@ -22,7 +22,7 @@
 
 **图2** 弹性布局方向图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/Zt27CU1hTRyrcjFX495SvQ/zh-cn_image_0000002797991194.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABB43534611A29760B18F8C79E3EAF13F53816E5D0BF2534E20ACB1708D0792A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/IwYt_fF4Q-GK30bZwOywvA/zh-cn_image_0000002801146602.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7D7B3FC996A9D928B6F83DD2DEA3266F55343C16B0F473CB13526114C62C99C)
 
 * FlexDirection.Row（默认值）：主轴为水平方向，子元素从起始端沿着水平方向开始排布。
 
@@ -38,7 +38,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/gIK6JvAmQ1OMXj72SyRDJQ/zh-cn_image_0000002826631065.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FADF0B40EE944B097465267567E9C9C385B9AFD17964C6F4A2922877E8D2871)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/0p3TM1HrTjOoM_UHxzVIKQ/zh-cn_image_0000002829706459.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC5FF73DCA12DFC3835BFFAFF1B2DA4F781090BDAD83A0E1A63A5C21115BF5AA)
 * FlexDirection.RowReverse：主轴为水平方向，子元素从终点端沿着FlexDirection.Row相反的方向开始排布。
 
   ```TypeScript
@@ -53,7 +53,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/1DxMaQ_8Quij48SGJDdd5A/zh-cn_image_0000002826511123.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=85B4FB21EC2E31A7BE73B582170CC2DBE54B5846CDE81AF2D7AD8E1B96540C61)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/CqS0oZPQTz6YX_beN4xaZQ/zh-cn_image_0000002829746403.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=993F2493851FBA0D8A242AC8DA0C9079D17ADB7C6853E3A09C973CB1A20D63AB)
 * FlexDirection.Column：主轴为垂直方向，子元素从起始端沿着垂直方向开始排布。
 
   ```TypeScript
@@ -68,7 +68,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/o-hGRcIbTZW5xx4LSSjJAg/zh-cn_image_0000002798151126.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E4AA115FABF6569A405FBCD5BC16C35E3C65513C84A821356D63DC597A2042)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/guFArWbRTi6QgXtDvcEiFA/zh-cn_image_0000002801306546.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E4C85BB0CAA7ED0DF034D3DDB29757E94BD40264B715EBB2D42375BD41380DF)
 * FlexDirection.ColumnReverse：主轴为垂直方向，子元素从终点端沿着FlexDirection.Column相反的方向开始排布。
 
   ```TypeScript
@@ -83,7 +83,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/0UAJc4xXSRSptPA9idfGBg/zh-cn_image_0000002797991196.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E930892ED79D381EC6F53194873A11641FB10D9E1C6C904B6B2C5C542F3FA26)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/HFJt8zpjQyWLiBgiK9WQZw/zh-cn_image_0000002801146604.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B617954060B005DD33FE05D8BB4DEC2B1749848F7117909EDD0133E0B66EF13C)
 
 ## 布局换行
 
@@ -102,7 +102,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/fM97VGSGSKiHTF5Zpkkd-Q/zh-cn_image_0000002826631067.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=014F4DAA3B846A07CB74048E3EC216B0A744D2E187C901F194B2AFFA7852127A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/e2MUvmlnT52snmGA15lg_Q/zh-cn_image_0000002829706461.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4390A32A1D62A84535769DEF3C00A1DF028EBE0B9DF9879409DD566386363EA4)
 * FlexWrap.Wrap：换行，每一行子元素按照主轴方向排列。
 
   ```TypeScript
@@ -116,7 +116,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/4r6fRdyZQDiiZc7Iq-D9BA/zh-cn_image_0000002826511125.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B165B9D18C70B06D44BD0450C754DD2CE2F60CCC9C9EE9ABD214EF7EDE81015)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/hrv9FYWqRnynZJkbstrdUQ/zh-cn_image_0000002829746405.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D04488C8AB2D3828FC3E7800ED9A71C0EBFA4E541D8DA9CF79536D95FD2861C)
 * FlexWrap.WrapReverse：换行，每一行子元素按照主轴反方向排列。
 
   ```TypeScript
@@ -130,13 +130,13 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/DDIudHCiRk-Idh5bIY9zzg/zh-cn_image_0000002798151128.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=7576AC2CFDA6EB67FE1579DF5D918B62C111AF70AE3F275D393FEF4567C1DDCA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/tXTAUmhqTca6ioiS5KlGVA/zh-cn_image_0000002801306548.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=88DACC720194A32A72C1E557EA2C24BC564947E60D6C72A92CFA5E6D169687BC)
 
 ## 主轴对齐方式
 
 通过[justifyContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flex#flexoptions对象说明)参数设置子元素在主轴方向的对齐方式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/zaaVENcNTWq7g9J0gzFErg/zh-cn_image_0000002797991200.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D53FA196CE7406E1FDA749D51841CE530DE8B657FA26C498AEF7D0182601A6A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/b1t_olLHSl2yYU3Bi3NOvQ/zh-cn_image_0000002801146606.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3D91BBA445F6FA41F9D3283EACDF305297E741E21388AF9B371DDA73BC2B098)
 
 * FlexAlign.Start（默认值）：子元素在主轴方向起始端对齐， 第一个子元素与父元素边沿对齐，其他元素与前一个元素对齐。
 
@@ -151,7 +151,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/inLzfj2pT5-qUDnqXsl0xg/zh-cn_image_0000002826631069.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCE164521EF7B27D1964086CAF74DD2D94BCDCA07E5A1172B7680D1B5DEB018A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/8LK6CQb3SumS4KtOa83DhQ/zh-cn_image_0000002829706463.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A58C04C5C557017AA7FB702F6F99F4A24C08C2F54B677573DCB46BCFF7C5FF88)
 * FlexAlign.Center：子元素在主轴方向居中对齐。
 
   ```TypeScript
@@ -165,7 +165,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/8a45q5tLQFSmsBOQRq4m-g/zh-cn_image_0000002826511127.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D150EF87678FD2E87A44DA6D73CE4F8B8EF2DAC86665D74A74C584D52784633)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ph3hVZXAT_GeKAGpmif76A/zh-cn_image_0000002829746407.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=963918DCF27460EAA126A7AD24D10F6F46AA5E0A66DB1A49CC793CAC79F795CB)
 * FlexAlign.End：子元素在主轴方向终点端对齐，最后一个子元素与父元素边沿对齐，其他元素与后一个元素对齐。
 
   ```TypeScript
@@ -179,7 +179,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Ug0h1T-rRyqg9Sga2IxmWA/zh-cn_image_0000002798151130.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=B03B39D68608D0BFE1C7AF525C1D625B545CA27B38CB24BD97FFE1FB060A0CFD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/rVX1IOTCQq2ERJMK7yDCtw/zh-cn_image_0000002801306550.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D4B8642D58AD6F8028703895776B7436EFA49E10D2388898871A9AC362FAE9E)
 * FlexAlign.SpaceBetween：Flex主轴方向均匀分配弹性元素，相邻子元素之间距离相同。第一个子元素和最后一个子元素与父元素边沿对齐。
 
   ```TypeScript
@@ -193,7 +193,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/EoE0sFupSn-3nOrNKJM5jA/zh-cn_image_0000002797991202.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=A28DF2909469539C45812C81A2EC7D8B7FB16242D9599DEA6E293A7BAAA443DD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/1PVPvK3FTiarO63-vyBePw/zh-cn_image_0000002801146608.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFBC7581FFEA586A0641D6015AB1D279DD2A4EC6C0BC331627005923584B92D9)
 * FlexAlign.SpaceAround：Flex主轴方向均匀分配弹性元素，相邻子元素之间距离相同。第一个子元素到主轴起始端的距离和最后一个子元素到主轴终点端的距离是相邻元素之间距离的一半。
 
   ```TypeScript
@@ -207,7 +207,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/rYL9XthkQCGnv7UDAbao1w/zh-cn_image_0000002826631071.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=A536F5C433C4E0F585DC76ECF959DA83FF99D1B3B1CDE778C853059ED792AFD8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/-W6nt78yQqOvXlCU6yHZIg/zh-cn_image_0000002829706465.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1DBC39F05F0A21745BC63B550AD01C3A7B07DBBC2FC62ED47F2F797C0BE0C79)
 * FlexAlign.SpaceEvenly：Flex主轴方向元素等间距布局，相邻子元素之间的间距、第一个子元素与主轴起始端的间距、最后一个子元素到主轴终点端的间距均相等。
 
   ```TypeScript
@@ -221,7 +221,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/jngjo55FSDerS6kb1XZykQ/zh-cn_image_0000002826511129.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B249188C0157E9053104AD40BC0EFCF7983F559378B524C67790EBE9317C6E6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/dBqNDETeTf-DoBQM8IsMLA/zh-cn_image_0000002829746409.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B62406840EE7CB6F6B4895B41D528EE4F2197682FCF8A0092AD3144525E8983)
 
 ## 交叉轴对齐方式
 
@@ -244,7 +244,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/OPV3wEyJRdSF24FtiuWwcQ/zh-cn_image_0000002798151132.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C7763E4466FE8C51A312E7C914C5DD40B6445AC92D5E5E7C8BC71A968698309)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/eyKWeb1ORMu4rqwlTsjtGQ/zh-cn_image_0000002801306552.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=F742DE9600D2EB505A112BE70D32EA961D2A99C49AEF114FE430D5B44EF5D590)
 * ItemAlign.Start：交叉轴方向首部对齐。
 
   ```TypeScript
@@ -258,7 +258,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/oF9oWbDzTU-i4vi2Cg8fdw/zh-cn_image_0000002797991204.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3AF3BF0004CCA54124E34CAA56550340CB902BB30F3E81005070C823893C5A2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/gwD10nonQLSEf-hlVxkAJw/zh-cn_image_0000002801146610.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=729EEB74AA2A487BB76BFCC4D6407B723EA26FA3929A6189C1F5E19D7FCFA725)
 * ItemAlign.Center：交叉轴方向居中对齐。
 
   ```TypeScript
@@ -272,7 +272,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/f42PXyKTQGG4E3LLtYkFYw/zh-cn_image_0000002826631073.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4C024B52F90210C2F905B16A340F77546DB256BD2247E7AB47C047BEE2139D6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/3R9QykZQRoWHpO9BiyJZSw/zh-cn_image_0000002829706467.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2603EAAA21FA5E62E0A93613D51E5126EA1A44CAE69E0AD04C265A6F1146972)
 * ItemAlign.End：交叉轴方向底部对齐。
 
   ```TypeScript
@@ -286,7 +286,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/6TiZUHwIRNmfVD86wiFxeA/zh-cn_image_0000002826511131.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4A048D22D597CFDBD21834BB80082A8F6BD7EB40F975AA097E991B8CC9F36B2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/5sBiyPv6Q1Ch_zVRFRaFwA/zh-cn_image_0000002829746411.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5495C0F20EBA18E8C2B46BBACCD82024C4A6282A21687FBB5416C1D9F28651D)
 * ItemAlign.Stretch：交叉轴方向拉伸填充，在未设置尺寸时，拉伸到容器尺寸。元素在Flex容器中，沿交叉轴方向拉伸填充。容器为Flex且设置[FlexWrap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#flexwrap)为FlexWrap.Wrap或FlexWrap.WrapReverse时，元素拉伸到与当前行或列交叉轴长度最长的元素尺寸。其余情况下，无论元素尺寸是否设置，均拉伸到容器尺寸。
 
   ```TypeScript
@@ -300,7 +300,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/15_2T5oTTW6ia5MrJemxWg/zh-cn_image_0000002798151134.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=6015DE70036D1F631DA92FF079B08A6284A57714474FDB1B36474B5D1BDB3D6E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/RE6o0PoUT2erX5r6c5AFig/zh-cn_image_0000002801306554.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=290810C975786809C766C61195E711AAF1713594E4A5F8276754F8818BCA1C89)
 * ItemAlign.Baseline：交叉轴方向文本基线对齐。
 
   ```TypeScript
@@ -314,7 +314,7 @@
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/1iiEKw4XRTGe6ZfjSN_PkA/zh-cn_image_0000002797991206.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F6572DCFFE27B7641ABFC828C6627A8125E69F3F8E98C730B194A13DA3A117)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Xw-G2R5GTGOvfXCquClDiA/zh-cn_image_0000002801146612.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8DB4498124F46DD364EEB393B381751F30AD5A25A794A2C8BD53C143A7D7CD1)
 
 ### 子元素设置交叉轴对齐
 
@@ -341,7 +341,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
 }.width('90%').height(220).backgroundColor('#AFEEEE')
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/v0WvGF9RRbiCFW6nFZDpxw/zh-cn_image_0000002826631075.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F0C3933DDD66802D41FD2705BFE8FC6244E5908FF841A0845A3D634062A215)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/RbzhFll2Qe-EdaYteX-fTA/zh-cn_image_0000002829706469.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=F90DE5A192D2A5E719E182CD1861EFA21FEF35E646A32952E92C12F7FE6E090A)
 
 上例中，Flex容器中alignItems设置交叉轴子元素的对齐方式为居中，子元素自身设置了alignSelf属性的情况，覆盖父组件的alignItems值，表现为alignSelf的定义。
 
@@ -364,7 +364,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/6mDNereDRTe2QA6KKVf-ow/zh-cn_image_0000002826511133.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5D81A64432A28C68295C20EF9C46231269CB30B74EB7D4EEFE1FCE787BF1D0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/bIICf-oiSIq2-B85amuFeg/zh-cn_image_0000002829746413.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=1610DF012B6D1E7B6EA668581FD9035A8334DFCDAD745499493F02F79B710C63)
 * FlexAlign.Center：子元素各行在交叉轴方向居中对齐。
 
   ```TypeScript
@@ -380,7 +380,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/LRHnyfWsTqOolMLO-CUeUA/zh-cn_image_0000002798151136.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2AEA72FD95E6D42EBAF8383D9A5DF2A64B41C2921EFB2448B8D0342BB2F9BC4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/e1rw5wnTQKSFoKvz3Qmv6g/zh-cn_image_0000002801306556.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED9E24AC9947E35F533AC38629D0EEFB6D2AD904F024A1E361D1EFE0EED8F533)
 * FlexAlign.End：子元素各行与交叉轴终点对齐。
 
   ```TypeScript
@@ -396,7 +396,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/qhZq4gERT1q6kjjr3FZBRQ/zh-cn_image_0000002797991208.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=66F70BDBC7175DB2580522C201B7F55FBB0DC1FC714A940617934718414E6C5D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ckQ_rLDoTuOxwFKpLJMloQ/zh-cn_image_0000002801146614.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B85AD7F7DFD85A941BE399D247108406CBB27A9B7934E197270EF3E1F9992A)
 * FlexAlign.SpaceBetween：子元素各行与交叉轴两端对齐，各行间垂直间距平均分布。
 
   ```TypeScript
@@ -412,7 +412,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/zvH1XhvZTSyilnbz6F91hg/zh-cn_image_0000002826631077.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=9485EB35463983257A0E24314BB6223C4C2DFE1C13B71E206AD5C9AD83E872CC)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/pKFFuRoLRUWMPNma5qcEbQ/zh-cn_image_0000002829706471.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=63FB6859BEFFA3D6239AD2AE2F634F93A419B584B7D11B1A6A6BA1E60B2E3008)
 * FlexAlign.SpaceAround：子元素各行间距相等，是元素首尾行与交叉轴两端距离的两倍。
 
   ```TypeScript
@@ -428,7 +428,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/49eAnizoTn2tp7E0TxLeAg/zh-cn_image_0000002826511135.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=91CF0726493FC84CF4B998AD1B0439F917260BD747EC49F0A3C8F331D507B11F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/_Odm9qfkSEeelvBvOZEyIg/zh-cn_image_0000002829746415.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6D8FF1510420E8C21D50AF7C60E639E425DBD1AC8AF324F70C881706201720A)
 * FlexAlign.SpaceEvenly：子元素各行间距，子元素首尾行与交叉轴两端距离都相等。
 
   ```TypeScript
@@ -444,7 +444,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
   .backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/3Q9wNA7gQdWSlnCT5pSSuQ/zh-cn_image_0000002798151138.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D9ECCCFABE4E95B9C4F40D67FC92BEC655D8DAAB89A83AAE7CA23ED225E210B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/RnEv_wINQ4-H2uXHfzIc4Q/zh-cn_image_0000002801306558.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A56DB059339736D33047A758EEB0ACC38D0A873CCDA0C28E9B76FC8948CE9359)
 
 ## 自适应拉伸
 
@@ -477,7 +477,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
   }.width('90%').height(120).padding(10).backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/qP5HVsk6TCmeQI_vP56Olw/zh-cn_image_0000002797991210.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB05E42E309E0EF18907B6BA4319326783C0A96C4AAF81D3399AD8F09C2D04A0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/WAddbcRoSbmG7wiWAVExhA/zh-cn_image_0000002801146616.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE500F8B029A8D2CF63789489FDBCD2EFC0BD96AE95EE5C7FE90456BB3C57CA1)
 * [flexGrow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-flex-layout#flexgrow)：设置父容器的剩余空间分配给此属性所在组件的比例，用于分配父组件的剩余空间。
 
   ```TypeScript
@@ -500,7 +500,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
   }.width(360).height(120).padding(10).backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/uX3cjo4VS-uuyDbHLrPaqw/zh-cn_image_0000002826631079.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=E89B7A0B10A9889938C4D7B5B7BB762B0DCFEA87D9CD6FCC7511EB4BB1B5616A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/zO9So2mjR7Ku5jpwS4OU6w/zh-cn_image_0000002829706473.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA33636A547FF5DCA97AE90A633071AAB806FFB9A85A47113D458963586938FD)
 
   父容器宽度360vp，三个子元素原始宽度均为100vp，左右padding为20vp，总和320vp，剩余空间40vp根据flexGrow值的占比分配给子元素，未设置flexGrow的子元素不参与分配。
 
@@ -529,7 +529,7 @@ Flex({ direction: FlexDirection.Row, alignItems: ItemAlign.Center }) { // 容器
   }.width(400).height(120).padding(10).backgroundColor('#AFEEEE')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/m-bNIUE4ThaAQW5NOnD3Fw/zh-cn_image_0000002826511137.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD9079544991961E9B0605E38227194E1139CC7BA443A2CFF3EF6E750E9032D6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/PGnFKtyXS3qR6ch_9GqcZA/zh-cn_image_0000002829746417.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=E57D55FFE02C98AE436EE826BE808084C0791B5075F1076D76DE4C021BEBBA6C)
 
   父容器宽度400vp，三个子元素原始宽度为200vp，左右padding为20vp，父容器给子元素的布局空间为380vp，超出父容器空间220vp。
 
@@ -565,5 +565,5 @@ struct FlexExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/AI__IuWDTZy9G_XYQSuPPg/zh-cn_image_0000002798151140.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E8A97FD4B50ACDA133D11F0AA3D20DD080F1AB4EF75FAED348BD3BB808F2A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/P8tqVOIRQHyNg1zCeAesJA/zh-cn_image_0000002801306560.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF458EFADA20661376EACD7E8E782B945113B9A8928E0087D40DE94D99671693)
 

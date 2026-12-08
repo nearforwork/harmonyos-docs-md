@@ -302,7 +302,7 @@ struct IndexFour {
 
 V2装饰器不能和@Observed一起使用，V1传递@Observed装饰的class类给V2自定义组件时，不直接用@Param接收数据，如下图所示先定义V1BridgeComponent组件作为桥接层。在桥接层监听V1组件的数据，同步到V2定义的单例数据。V1组件直接使用V1BridgeComponent，在V1BridgeComponent中引入V2自定义组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/3jXo15yAR-K4u-pZGZ9WXg/zh-cn_image_0000002798151026.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=F712B2834B1798F96135DA7C8B795A9BE58509D192464D3F4452B9CDC109BC6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/zxsb40INRgOblEUVRJPSvg/zh-cn_image_0000002801306446.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=97551C5DC7C335498B5D48EB215F0B8F94FDB2DC19DF972DFE9FFB1C67F163A6)
 
 具体实现可参考以下示例代码：
 

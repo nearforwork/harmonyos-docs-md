@@ -1,6 +1,6 @@
 # Class (WebResourceResponse)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebResourceResponse是Web组件中表示HTTP响应并允许自定义网页资源响应的类。它在onHttpErrorReceive等事件中向应用提供服务器返回响应的状态码、状态描述、响应头、响应数据、编码、MIME类型等信息；在资源请求拦截场景中允许应用自定义响应的状态码、状态描述、响应头、响应数据、编码、MIME类型及数据就绪状态，从而由应用接管特定资源的返回内容。示例代码参考[onHttpErrorReceive事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#onhttperrorreceive)。
 > 说明
@@ -13,7 +13,7 @@ WebResourceResponse是Web组件中表示HTTP响应并允许自定义网页资源
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -23,7 +23,7 @@ WebResourceResponse的构造函数。用于创建HTTP响应对象，常用于资
 
 ## getReasonMessage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getReasonMessage(): string
 
@@ -39,7 +39,7 @@ getReasonMessage(): string
 
 ## getResponseCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResponseCode(): number
 
@@ -55,7 +55,7 @@ getResponseCode(): number
 
 ## getResponseData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResponseData(): string
 
@@ -71,7 +71,7 @@ getResponseData(): string
 
 ## getResponseEncoding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResponseEncoding(): string
 
@@ -87,7 +87,7 @@ getResponseEncoding(): string
 
 ## getResponseHeader
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResponseHeader() : Array<Header>
 
@@ -103,7 +103,7 @@ getResponseHeader() : Array<Header>
 
 ## getResponseMimeType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResponseMimeType(): string
 
@@ -119,7 +119,7 @@ getResponseMimeType(): string
 
 ## getResponseDataEx^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResponseDataEx(): string | number | ArrayBuffer | Resource | undefined
 
@@ -135,7 +135,7 @@ getResponseDataEx(): string | number | ArrayBuffer | Resource | undefined
 
 ## getResponseIsReady^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResponseIsReady(): boolean
 
@@ -151,7 +151,7 @@ getResponseIsReady(): boolean
 
 ## setResponseData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setResponseData(data: string | number | Resource | ArrayBuffer): void
 
@@ -167,7 +167,7 @@ setResponseData(data: string | number | Resource | ArrayBuffer): void
 
 ## setResponseBody
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 setResponseBody(data: string | number | Resource | ArrayBuffer): void
 
@@ -217,7 +217,7 @@ struct Index {
 
 ## setResponseEncoding^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setResponseEncoding(encoding: string): void
 
@@ -233,7 +233,7 @@ setResponseEncoding(encoding: string): void
 
 ## setResponseMimeType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setResponseMimeType(mimeType: string): void
 
@@ -249,7 +249,7 @@ setResponseMimeType(mimeType: string): void
 
 ## setReasonMessage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setReasonMessage(reason: string): void
 
@@ -265,7 +265,7 @@ setReasonMessage(reason: string): void
 
 ## setResponseHeader^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setResponseHeader(header: Array<Header>): void
 
@@ -281,7 +281,7 @@ setResponseHeader(header: Array<Header>): void
 
 ## setResponseCode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setResponseCode(code: number): void
 
@@ -297,7 +297,7 @@ setResponseCode(code: number): void
 
 ## setResponseIsReady^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setResponseIsReady(IsReady: boolean): void
 

@@ -1,6 +1,6 @@
 # Class (UserAgentBrandVersion)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 UserAgentBrandVersion是ArkWeb框架中用于配置User-Agent客户端提示信息中品牌名称和版本号的数据类，配合[UserAgentMetadata](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-useragentmetadata)使用。在User-Agent Client Hints机制中，浏览器通过Sec-CH-UA-Full-Version-List等请求标头向服务器报告品牌和版本信息，UserAgentBrandVersion用于定义其中的单个品牌条目。
 
@@ -15,7 +15,7 @@ UserAgentBrandVersion提供品牌名称和版本号的设置与获取方法：se
 
 ## setBrand
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setBrand(brand: string): void
 
@@ -37,7 +37,7 @@ setBrand(brand: string): void
 
 ## getBrand
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getBrand(): string
 
@@ -59,7 +59,7 @@ getBrand(): string
 
 ## setMajorVersion
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setMajorVersion(majorVersion: string): void
 
@@ -81,7 +81,7 @@ setMajorVersion(majorVersion: string): void
 
 ## getMajorVersion
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getMajorVersion(): string
 
@@ -103,7 +103,7 @@ getMajorVersion(): string
 
 ## setFullVersion
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setFullVersion(fullVersion: string): void
 
@@ -125,7 +125,7 @@ setFullVersion(fullVersion: string): void
 
 ## getFullVersion
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getFullVersion(): string
 

@@ -1,10 +1,10 @@
 # generateBarcode (码图生成)
 
-> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 模块概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 generateBarcode模块支持通过文本或字节数组生成码图。目前已支持的码类型为EAN-8、EAN-13、UPC-A、UPC-E、Codabar、Code 39、Code 93、Code 128、ITF-14、QR Code、Data Matrix、PDF417、Aztec。暂不支持MULTIFUNCTIONAL CODE生成。
 
@@ -14,7 +14,7 @@ generateBarcode模块支持通过文本或字节数组生成码图。目前已�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { generateBarcode } from '@kit.ScanKit';
@@ -22,7 +22,7 @@ import { generateBarcode } from '@kit.ScanKit';
 
 ## ErrorCorrectionLevel
 
-> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 纠错率枚举。纠错率越高，码图在物理损伤（如损坏、污损、遮挡等场景）下的可识别性越强，但相应会导致图案复杂度提升和尺寸增大；反之，低纠错率则呈现更简洁的码图但抗损能力较弱。
 
@@ -43,7 +43,7 @@ import { generateBarcode } from '@kit.ScanKit';
 
 ## CreateOptions
 
-> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 生成码参数。
 
@@ -105,7 +105,7 @@ let options: generateBarcode.CreateOptions = {
 
 ## generateBarcode.createBarcode
 
-> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 createBarcode(content: string, options: CreateOptions): Promise<image.PixelMap>
 
@@ -187,7 +187,7 @@ generateBarcode.createBarcode(content, options).then((data: image.PixelMap) => {
 
 ## generateBarcode.createBarcode
 
-> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 createBarcode(content: string, options: CreateOptions, callback: AsyncCallback<image.PixelMap>): void
 
@@ -248,7 +248,7 @@ generateBarcode.createBarcode(content, options, (err: BusinessError, data: image
 
 ## generateBarcode.createBarcode
 
-> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 createBarcode(content: ArrayBuffer, options: CreateOptions): Promise<image.PixelMap>
 

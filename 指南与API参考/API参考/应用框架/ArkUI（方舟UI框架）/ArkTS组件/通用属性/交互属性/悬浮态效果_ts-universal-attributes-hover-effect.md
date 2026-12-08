@@ -1,6 +1,6 @@
 # 悬浮态效果
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的鼠标悬浮态显示效果，用于在鼠标指针悬停到组件上时呈现视觉反馈，帮助用户识别当前交互区域并提升界面交互体验。
 > 说明
@@ -9,7 +9,7 @@
 
 ## hoverEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hoverEffect(value: HoverEffect): T
 
@@ -33,7 +33,7 @@ hoverEffect(value: HoverEffect): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过hoverEffect设置组件的鼠标悬浮态显示效果。
 
@@ -84,5 +84,5 @@ struct HoverExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/2ojrfdu9TC6njywtr9-p2g/zh-cn_image_0000002826633335.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB68850AEDD1814338F9BA42BD70CCB99C6521620EC208CD2940A1DD55A7B644)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/W0fTQqIsRqSbfdnSZ78APg/zh-cn_image_0000002829708735.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF8376C9C47391E85DD3A4938C5B3F7344D28D3D6F39612E9105F23278A1F5A)
 

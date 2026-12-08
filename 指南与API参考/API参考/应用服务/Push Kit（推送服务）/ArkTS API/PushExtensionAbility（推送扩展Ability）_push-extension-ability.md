@@ -1,6 +1,6 @@
 # PushExtensionAbility（推送扩展Ability）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 > 说明
 >
@@ -26,13 +26,13 @@ PushExtensionAbility为推送扩展Ability，提供获取消息数据和生命�
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为保障系统安全性和稳定性，防止PushExtensionAbility滥用系统资源，系统对其能力进行管控， 不支持部分模块的引用，详情请参考[附录](#附录)。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { PushExtensionAbility } from '@kit.PushKit';
@@ -40,7 +40,7 @@ import { PushExtensionAbility } from '@kit.PushKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **模型约束：** 属性仅可在Stage模型下使用。
 
@@ -54,7 +54,7 @@ import { PushExtensionAbility } from '@kit.PushKit';
 
 ## onReceiveMessage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 onReceiveMessage(payload: pushCommon.PushPayload): void
 
@@ -108,7 +108,7 @@ export default class PushExtAbility extends PushExtensionAbility {
 
 ## onDestroy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 onDestroy(): void
 
@@ -155,7 +155,7 @@ export default class PushExtAbility extends PushExtensionAbility {
 
 ## 附录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 PushExtensionAbility不支持以下模块的引用。
 

@@ -1,6 +1,6 @@
 # staticMap（静态图）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块提供获取静态图功能。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { staticMap } from '@kit.MapKit';
@@ -16,7 +16,7 @@ import { staticMap } from '@kit.MapKit';
 
 ## getMapImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getMapImage(options: StaticMapOptions): Promise<image.PixelMap>
 
@@ -77,7 +77,7 @@ await staticMap.getMapImage(staticMapOptions);
 
 ## getMapImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getMapImage(context: common.Context, options: StaticMapOptions): Promise<image.PixelMap>
 
@@ -139,7 +139,7 @@ await staticMap.getMapImage(this.getUIContext().getHostContext(), staticMapOptio
 
 ## StaticMapOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 StaticMapOptions定义了静态图的参数。
 
@@ -177,7 +177,7 @@ let staticMapOptions: staticMap.StaticMapOptions = {
 
 ## StaticMapMarker
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 StaticMapMarker定义了标记点位置。
 
@@ -216,7 +216,7 @@ let staticMapMarker: staticMap.StaticMapMarker = {
 
 ## StaticMapPath
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 StaticMapPath定义了添加到地图图像上的路径信息。
 
@@ -254,7 +254,7 @@ let staticMapPath: staticMap.StaticMapPath = {
 
 ## IconSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 IconSize定义了静态地图标记的默认图标大小。
 

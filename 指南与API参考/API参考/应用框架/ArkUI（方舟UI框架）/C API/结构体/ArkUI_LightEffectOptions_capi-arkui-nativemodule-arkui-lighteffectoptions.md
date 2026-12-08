@@ -1,6 +1,6 @@
 # ArkUI_LightEffectOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct ArkUI_LightEffectOptions ArkUI_LightEffectOptions
@@ -8,7 +8,7 @@ typedef struct ArkUI_LightEffectOptions ArkUI_LightEffectOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义沉浸式材质的光感交互效果配置对象，用于配置沉浸式材质在用户交互时产生的光感响应效果。详细设计逻辑请参见[native_material.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-material-h)。沉浸式材质是一种具有深度感和层次感的视觉材质风格，光感交互效果指用户与组件交互时产生的光影视觉反馈。创建后需通过[OH_ArkUI_NativeModule_ImmersiveMaterial_SetLightEffect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-material-h#oh_arkui_nativemodule_immersivematerial_setlighteffect)将配置对象设置到沉浸式材质对象上才能生效。
 

@@ -12,7 +12,7 @@
 
 先看一下组件示例代码中瀑布流的基本用法：
 
-```screen
+```typescript
 build() {
   Column({ space: 2 }) {
     // eslint-disable-next-line @performance/waterflow-data-preload-check
@@ -71,17 +71,18 @@ build() {
 在对应场景下，需通过事件加载数据以实现无限滑动。例如：使用瀑布流触底方法onReachEnd()和瀑布流组件滑动索引变化方法onScrollIndex()。
 
 * 在onReachEnd()方法中加载数据时，应用会在数据源中的所有数据渲染完毕后加载新数据。这会导致明显的加载动画出现，用户需要等待新数据加载完成才能继续浏览瀑布流。
+
 * 在onScrollIndex()方法中加载数据时，当瀑布流组件滑动导致可视区索引变化时，需要限制加载数据的条件。例如，当目前可视区最后一个组件的索引加20等于数据源数量时，才加载数据。这样可以避免每次索引变化时都加载数据。建议在onScrollIndex()方法中进行操作，使瀑布流在未到达底部时就开始加载数据，从而提升用户体验，使用户感知不到数据加载过程。
 
 相关流程如下：
 
 **瀑布流组件加载流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/1fHz_21PRdm1iIPrLbjyHw/zh-cn_image_0000002194010900.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=45FF0B10B536316477FDABDAAFD8814E3F018653BFA4B18919FAC745FC63F4AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/m8lnrZZOSDaHdlXVrKPLJw/zh-cn_image_0000002829303377.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F67EA1ED516C2CCBE0C1EB370CB974FD35B53A5BFD36130227B6139E5D46778C)
 
 示例如下：
 
-```screen
+```typescript
 WaterFlow({ footer: this.footStyle, scroller: this.waterFlowScroller }) {
   LazyForEach(this.waterFlowListData.getData(), (item: WaterFlowData, index: number) => {
     FlowItem() {
@@ -125,9 +126,9 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
 
 详细内容请参考：[利用布局边界减少布局计算](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-optimization-guidance#利用布局边界减少布局计算)。
 
-**图1**瀑布流页面卡片宽高计算逻辑示意图
+**图1** 瀑布流页面卡片宽高计算逻辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/k8CrpgkcQKWux7gRNXw8tg/zh-cn_image_0000002194010908.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7617E7106012E72A6FB880E4161022CB05519D81764221747E9B4C3C02C18433 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/u37X-Nl5Sh6iEV9XcpeM_A/zh-cn_image_0000002800943496.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=12AF0FB4B73E847E30567B682CE08F1F58547153F6FDE1F198AA98AD382C5FE2)
 
 如上图所示，两列瀑布流卡片的宽度 = （屏幕宽度 - 2 * 组件外边距（margin） - 瀑布流组件内边距（gap））/ 2。
 
@@ -135,7 +136,7 @@ Image组件异步加载，提前设定FlowItem高度，避免图片加载后高�
 
 瀑布流卡片中描述性的高度titleHeight根据标题长度不同需设置不同的高度，其计算逻辑如下代码所示：
 
-```screen
+```typescript
 getTitleHeight(title: string): number {
   let textWidth: number = this.getUIContext().getMeasureUtils().measureText({
     textContent: title,
@@ -154,20 +155,23 @@ getTitleHeight(title: string): number {
 
 **整体效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/tK4ERJcOQsGO0am0lcoYsQ/zh-cn_image_0000002194010904.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AAA08871620E7838917FD393029780AC120B0DA44B8CCAD875D6A84D93FB282 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/U5XkadYtT9C0JhlKc2RWiQ/zh-cn_image_0000002800783568.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A75E1060D08B43A6668A9B11059B3D7DF131582C2EA51AD765CE154419BB96B)
 
 下表为通过网络请求500条数据加载渲染，测试获得的数据（数据测试方式采用技术从左向右累加测试的）：
 
-|**性能指标**|**ForEach**|**LazyForEach**|**缓存数据项**|**组件复用**|**固定宽高**|
-|:-------|:----------|:--------------|:--------|:-------|:-------|
+**表1** 500条数据加载性能优化对比
+
+|性能指标|ForEach|LazyForEach|缓存数据项|组件复用|固定宽高|
+|:-----|:------|:----------|:-----|:-----|:-----|
 |首次渲染时间|1346ms|756ms|752ms|760ms|761ms|
 |丢帧率|2.20%|1.00%|0.50%|0.2%|0.00%|
 |独占内存|485M|122M|136.6M|106.8M|103.3M|
-[**表1**500条数据加载性能优化对比]
 
 从测试结果可以看出，使用LazyForEach懒加载后，相关指标显著提升，尤其是在内存使用和首次渲染时间方面。其他优化方法可以进一步减少滑动过程中的丢帧率，从而优化交互体验。缓存数据项会影响首次渲染时间，因为缓存的数据未在首屏展示，但需要加载额外的数据，导致内存使用增加。由于UI组件的复用，内存使用显著减少。
 
 对于瀑布流性能优化方式，与长列表优化类似，都可以使用懒加载、缓存列表项、动态预加载、组件复用、布局优化等方式优化性能。固定宽高作为瀑布流特有的优化性能手段能够进一步提升瀑布流的性能，同时可以避免新加载元素瞬间刷新带来的"闪烁"问题。在滑动过程中加载数据，可以避免同一时间创建大量组件而导致丢帧的情况。相应技术总结见下表：
+
+**表2** 瀑布流性能优化方法总结
 
 |技术名称|适用场景|参考文章|
 |:----|:----------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -177,7 +181,6 @@ getTitleHeight(title: string): number {
 |固定宽高|适用于瀑布流页面组件高度不一的场景。|[利用布局边界减少布局计算](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-optimization-guidance#利用布局边界减少布局计算)|
 |布局优化|错误的布局方式可能会导致组件树和嵌套层数过多，在创建和布局绘制阶段产生较大的性能开销，所以可以通过布局优化提升性能。|[合理使用布局组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-optimization-guidance#合理使用布局组件)|
 |状态管理|在ArkUI的开发过程中，如果没有选择合适的装饰器或合理的控制状态更新范围，会导致非必要的UI视图刷新，造成性能浪费。|[学习UI范式状态管理](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-state-management)|
-[**表2**瀑布流性能优化方法总结]
 
 ## 示例代码
 

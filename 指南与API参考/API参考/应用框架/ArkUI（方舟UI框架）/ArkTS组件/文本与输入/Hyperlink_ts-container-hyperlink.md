@@ -1,6 +1,6 @@
 # Hyperlink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 超链接组件，支持文本和图片两种展示形式，在组件宽高范围内点击可实现跳转到指定网页。适用于应用内打开外部网页链接的场景，该组件仅支持与系统浏览器配合使用。
 > 说明
@@ -10,19 +10,19 @@
 
 ## 需要权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 跳转到目标网页需要使用网络时，需要申请权限ohos.permission.INTERNET。具体申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image)子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Hyperlink(address: string | Resource, content?: string | Resource)
 
@@ -39,13 +39,13 @@ Hyperlink(address: string | Resource, content?: string | Resource)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### color
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 color(value: Color | number | string | Resource)
 
@@ -63,7 +63,7 @@ color(value: Color | number | string | Resource)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了超链接图片和文本跳转的效果。
 
@@ -91,5 +91,5 @@ struct HyperlinkExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/tshnGo_IT9e6dpPBWIDQKQ/zh-cn_image_0000002798153722.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B1B600A82131EFA46C01D6728E1C71F43330AB02C0DB2BE04BD5406E023BDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/7LZ94uR0SqmRoEvLSA8VLQ/zh-cn_image_0000002801309148.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D89DD5076AE1848DE0B8663D4FDDD1AF15BD2A7ECDF95C7CCC58E7C21210EF9)
 

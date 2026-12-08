@@ -1,10 +1,10 @@
 # xeg_gles_spatial_upscale.h
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 XEngine空域GPU超分特性OpenGL ES接口。使用此头文件的接口前需要通过[HMS_XEG_GetString](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#hms_xeg_getstring)接口查询[XEG_SPATIAL_UPSCALE_EXTENSION_NAME](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_spatial_upscale_extension_name)扩展可用。
 
@@ -20,11 +20,11 @@ XEngine空域GPU超分特性OpenGL ES接口。使用此头文件的接口前需�
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -33,7 +33,7 @@ XEngine空域GPU超分特性OpenGL ES接口。使用此头文件的接口前需�
 
 ### 类型定义
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------|
@@ -42,7 +42,7 @@ XEngine空域GPU超分特性OpenGL ES接口。使用此头文件的接口前需�
 
 ### 函数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------|

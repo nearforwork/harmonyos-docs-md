@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ArkWeb Enums模块是ArkWeb（Web子系统）的枚举类型定义集合，为WebView组件及其关联的API类提供统一的类型约束和状态描述能力。本模块定义了覆盖Web 页面交互、安全状态、DNS配置、下载任务、媒体播控、内核版本、进程模式、内存管理、离线资源、无白屏加载、站点隔离、软键盘行为、Cookie策略、滚动控制、设备形态等多领域的枚举类型，是整个WebView API体系的基础类型支撑层。
 
@@ -11,7 +11,7 @@ ArkWeb Enums模块是ArkWeb（Web子系统）的枚举类型定义集合，为We
 
 ## WebHitTestType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指示光标命中的节点类型。
 
@@ -30,7 +30,7 @@ ArkWeb Enums模块是ArkWeb（Web子系统）的枚举类型定义集合，为We
 
 ## SecureDnsMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Web组件使用HTTPDNS的模式。
 
@@ -44,7 +44,7 @@ Web组件使用HTTPDNS的模式。
 
 ## SecurityLevel^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前网页的安全级别。
 
@@ -59,7 +59,7 @@ Web组件使用HTTPDNS的模式。
 
 ## MediaPlaybackState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前网页的播放控制状态。
 
@@ -74,7 +74,7 @@ Web组件使用HTTPDNS的模式。
 
 ## PressureLevel^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 内存压力等级。在应用主动清理Web组件占用的缓存时，Web内核会根据内存压力等级，进行缓存释放。
 
@@ -87,7 +87,7 @@ Web组件使用HTTPDNS的模式。
 
 ## WebMessageType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [WebMessagePort](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webmessageport)接口所支持的数据类型。
 
@@ -105,7 +105,7 @@ Web组件使用HTTPDNS的模式。
 
 ## JsMessageType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [runJavaScriptExt](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#runjavascriptext10)接口脚本执行后返回的结果的类型。
 
@@ -122,7 +122,7 @@ Web组件使用HTTPDNS的模式。
 
 ## RenderProcessMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ArkWeb渲染子进程模式类型，可根据应用对内存占用与渲染进程隔离的需求选择对应的模式。
 
@@ -135,7 +135,7 @@ ArkWeb渲染子进程模式类型，可根据应用对内存占用与渲染进�
 
 ## OfflineResourceType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [OfflineResourceMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-i#offlineresourcemap12)对象对应的本地离线资源的接口类型。
 
@@ -150,7 +150,7 @@ ArkWeb渲染子进程模式类型，可根据应用对内存占用与渲染进�
 
 ## ScrollType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setscrollable12)。
 
@@ -162,7 +162,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## WebDownloadState^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载任务的状态。
 
@@ -180,7 +180,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## WebDownloadErrorCode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载任务的错误码。
 
@@ -219,7 +219,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## WebResourceType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 资源请求的资源类型。
 
@@ -250,7 +250,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## PlaybackStatus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [handleStatusChanged](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-nativemediaplayerhandler#handlestatuschanged12) 接口参数， 用于表示播放器的播放状态。
 
@@ -263,7 +263,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## NetworkState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放器的网络状态。
 
@@ -278,7 +278,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## ReadyState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放器的缓存状态。
 
@@ -294,7 +294,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## MediaError^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放器的错误类型。
 
@@ -308,7 +308,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## SuspendType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示播放器的挂起类型。
 
@@ -322,7 +322,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## MediaType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示媒体类型。
 
@@ -335,7 +335,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## SourceType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示媒体源的类型。
 
@@ -348,7 +348,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## Preload^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放器预加载媒体数据。
 
@@ -362,7 +362,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## ProxySchemeFilter^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用代理的请求的scheme信息。
 
@@ -376,7 +376,7 @@ Scroll滚动类型，用于[setScrollable](https://developer.huawei.com/consumer
 
 ## WebDestroyMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 Web组件的销毁模式，当Web组件销毁时，销毁模式会影响Web内核的资源释放时机，例如JavaScript运行上下文、渲染上下文等等。
 
@@ -389,7 +389,7 @@ Web组件的销毁模式，当Web组件销毁时，销毁模式会影响Web内�
 
 ## ScrollbarMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 Web页面场景下，全局滚动条模式。
 
@@ -438,7 +438,7 @@ Web页面场景下，全局滚动条模式。
 
 ## ArkWebEngineVersion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ArkWeb内核版本，请参考[M114内核在HarmonyOS 6.0系统上的适配指导](https://gitcode.com/openharmony-tpc/chromium_src/blob/master/web/ReleaseNote/CompatibleWithLegacyWebEngine_6.0.md)，[M132内核在HarmonyOS 7.0系统上的适配指导](https://gitcode.com/openharmony-tpc/chromium_src/blob/master/web/ReleaseNote/CompatibleWithLegacyWebEngine_7.0.md)。
 
@@ -461,7 +461,7 @@ ArkWeb内核版本，请参考[M114内核在HarmonyOS 6.0系统上的适配指�
 
 ## SiteIsolationMode^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 站点隔离机制将不同源的网站隔离在不同的渲染子进程中，减少跨域攻击面。例如，PC上原有进程模型是每一个Tab对应一个渲染子进程，站点隔离打开后，让不同源的Iframe运行在独立的渲染子进程中。
 
@@ -474,7 +474,7 @@ ArkWeb内核版本，请参考[M114内核在HarmonyOS 6.0系统上的适配指�
 
 ## WebSoftKeyboardBehaviorMode^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 Web软键盘自动控制模式。
 
@@ -487,7 +487,7 @@ Web软键盘自动控制模式。
 
 ## WebHttpCookieSameSitePolicy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 控制cookie在跨站请求中的发送行为。
 
@@ -501,7 +501,7 @@ Web软键盘自动控制模式。
 
 ## UserAgentFormFactor^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 用户设备形态。
 
@@ -521,7 +521,7 @@ Web软键盘自动控制模式。
 
 ## ControllerAttachState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 WebviewController与Web组件的绑定状态。
 

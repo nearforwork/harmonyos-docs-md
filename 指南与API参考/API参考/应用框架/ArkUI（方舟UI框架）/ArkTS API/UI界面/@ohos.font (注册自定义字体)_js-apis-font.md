@@ -1,6 +1,6 @@
 # @ohos.font (注册自定义字体)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供注册自定义字体、获取系统字体列表、获取字体详细信息以及获取系统字体配置等能力，适用于应用需要使用自定义字体样式（如品牌字体、图标字体）或获取系统字体信息的场景。通过使用本模块，开发者可以实现品牌字体统一、提升用户界面美观度和一致性，满足多样化的设计需求。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { font } from '@kit.ArkUI';
@@ -21,7 +21,7 @@ import { font } from '@kit.ArkUI';
 
 ## font.registerFont^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerFont(options: FontOptions): void
 
@@ -46,7 +46,7 @@ registerFont(options: FontOptions): void
 
 ## FontOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 注册的自定义字体信息。
 
@@ -133,7 +133,7 @@ struct FontExample {
 
 ## font.getSystemFontList^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemFontList(): Array<string>
 
@@ -190,7 +190,7 @@ struct FontExample {
 
 ## font.getFontByName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFontByName(fontName: string): FontInfo
 
@@ -221,7 +221,7 @@ getFontByName(fontName: string): FontInfo
 
 ## FontInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体的详细信息。
 
@@ -280,7 +280,7 @@ struct FontExample {
 
 ## font.getUIFontConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUIFontConfig() : UIFontConfig
 
@@ -305,7 +305,7 @@ getUIFontConfig() : UIFontConfig
 
 ## UIFontConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 系统的UI字体配置信息。
 
@@ -323,7 +323,7 @@ getUIFontConfig() : UIFontConfig
 
 ## UIFontGenericInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 系统所支持的通用字体集列表。
 
@@ -341,7 +341,7 @@ getUIFontConfig() : UIFontConfig
 
 ## UIFontFallbackGroupInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 备用字体集。
 
@@ -358,7 +358,7 @@ getUIFontConfig() : UIFontConfig
 
 ## UIFontAliasInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 别名列表。
 
@@ -375,7 +375,7 @@ getUIFontConfig() : UIFontConfig
 
 ## UIFontAdjustInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体原本的weight值和显示实际值的映射列表。
 
@@ -392,7 +392,7 @@ getUIFontConfig() : UIFontConfig
 
 ## UIFontFallbackInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该字体集的备用字体。
 

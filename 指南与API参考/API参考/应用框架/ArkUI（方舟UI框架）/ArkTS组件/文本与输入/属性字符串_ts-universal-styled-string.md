@@ -1,6 +1,6 @@
 # 属性字符串
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 属性字符串是一种将文本样式与文本内容关联管理的对象，样式通过start和length指定文本区间，多种样式可叠加应用于同一区间。属性字符串是一种用于创建富文本的对象，支持设置字体样式、装饰线、阴影、行高、段落样式等多种样式类型，还支持插入图片和自定义绘制内容。可通过[TextController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#textcontroller11)中的[setStyledString](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#setstyledstring12)方法与Text组件绑定，也可通过[RichEditorStyledStringController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditorstyledstringcontroller12)中的[setStyledString](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#setstyledstring12)方法与[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)组件绑定。适用于富文本编辑、聊天消息显示、文档标注等需要灵活设置文本样式的场景，可动态修改样式内容，支持样式叠加和冲突处理。
 > 说明
@@ -17,7 +17,7 @@
 
 ## 规则说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 当组件样式和属性字符串中的样式冲突时，冲突部分以属性字符串设置的样式为准，未冲突部分则生效组件的样式。
 * 当属性字符串和[Text](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text)子组件冲突时，属性字符串优先级高，即当Text组件中绑定了属性字符串，忽略Text组件下包含[Span](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-span)等子组件的情况。
@@ -27,11 +27,11 @@
 
 ## StyledString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: string | ImageAttachment | CustomSpan, styles?: Array<StyleOptions>)
 
@@ -52,7 +52,7 @@ constructor(value: string | ImageAttachment | CustomSpan, styles?: Array<StyleOp
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -62,7 +62,7 @@ constructor(value: string | ImageAttachment | CustomSpan, styles?: Array<StyleOp
 
 ### getString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getString(): string
 
@@ -80,7 +80,7 @@ getString(): string
 
 ### equals
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equals(other: StyledString): boolean
 
@@ -104,7 +104,7 @@ equals(other: StyledString): boolean
 
 ### subStyledString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subStyledString(start: number, length?: number): StyledString
 
@@ -137,7 +137,7 @@ subStyledString(start: number, length?: number): StyledString
 
 ### getStyles
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStyles(start: number, length: number, styledKey?: StyledStringKey): Array<SpanStyle>
 
@@ -173,7 +173,7 @@ getStyles(start: number, length: number, styledKey?: StyledStringKey): Array<Spa
 
 ### fromHtml
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static fromHtml(html: string): Promise<StyledString>
 
@@ -237,7 +237,7 @@ static fromHtml(html: string): Promise<StyledString>
 
 ### toHtml^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static toHtml(styledString: StyledString): string
 
@@ -271,7 +271,7 @@ static toHtml(styledString: StyledString): string
 
 ## MutableStyledString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承于[StyledString](#styledstring)类。
 > 说明
@@ -282,7 +282,7 @@ static toHtml(styledString: StyledString): string
 
 ### replaceString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceString(start: number , length: number , other: string): void
 
@@ -310,7 +310,7 @@ replaceString(start: number , length: number , other: string): void
 
 ### insertString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertString(start: number , other: string): void
 
@@ -337,7 +337,7 @@ insertString(start: number , other: string): void
 
 ### removeString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeString(start: number , length: number): void
 
@@ -366,7 +366,7 @@ removeString(start: number , length: number): void
 
 ### replaceStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceStyle(spanStyle: SpanStyle): void
 
@@ -392,7 +392,7 @@ replaceStyle(spanStyle: SpanStyle): void
 
 ### setStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setStyle(spanStyle: SpanStyle): void
 
@@ -422,7 +422,7 @@ setStyle(spanStyle: SpanStyle): void
 
 ### removeStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeStyle(start: number , length: number , styledKey: StyledStringKey): void
 
@@ -454,7 +454,7 @@ removeStyle(start: number , length: number , styledKey: StyledStringKey): void
 
 ### removeStyles
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeStyles(start: number , length: number): void
 
@@ -485,7 +485,7 @@ removeStyles(start: number , length: number): void
 
 ### clearStyles
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearStyles(): void
 
@@ -499,7 +499,7 @@ clearStyles(): void
 
 ### replaceStyledString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceStyledString(start: number , length: number , other: StyledString): void
 
@@ -527,7 +527,7 @@ replaceStyledString(start: number , length: number , other: StyledString): void
 
 ### insertStyledString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertStyledString(start: number , other: StyledString): void
 
@@ -554,7 +554,7 @@ insertStyledString(start: number , other: StyledString): void
 
 ### appendStyledString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 appendStyledString(other: StyledString): void
 
@@ -572,7 +572,7 @@ appendStyledString(other: StyledString): void
 
 ## StyledStringValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type StyledStringValue = TextStyle | DecorationStyle | BaselineOffsetStyle | LetterSpacingStyle |
 
@@ -605,7 +605,7 @@ TextShadowStyle | GestureStyle | ImageAttachment | ParagraphStyle | LineHeightSt
 
 ## StyleOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -620,7 +620,7 @@ TextShadowStyle | GestureStyle | ImageAttachment | ParagraphStyle | LineHeightSt
 
 ## SpanStyle对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -635,7 +635,7 @@ TextShadowStyle | GestureStyle | ImageAttachment | ParagraphStyle | LineHeightSt
 
 ## TextStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本字体样式对象说明。
 
@@ -643,7 +643,7 @@ TextShadowStyle | GestureStyle | ImageAttachment | ParagraphStyle | LineHeightSt
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -683,7 +683,7 @@ fontWeight参数与返回值的关系如下：
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value?: TextStyleInterface)
 
@@ -701,7 +701,7 @@ constructor(value?: TextStyleInterface)
 
 ## TextStyleInterface对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -721,7 +721,7 @@ constructor(value?: TextStyleInterface)
 
 ## GestureStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事件手势对象说明。
 
@@ -729,7 +729,7 @@ constructor(value?: TextStyleInterface)
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value?: GestureStyleInterface)
 
@@ -747,7 +747,7 @@ constructor(value?: GestureStyleInterface)
 
 ## GestureStyleInterface对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -759,7 +759,7 @@ constructor(value?: GestureStyleInterface)
 
 ## DecorationOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 文本装饰线样式的额外配置选项对象说明。
 
@@ -773,7 +773,7 @@ constructor(value?: GestureStyleInterface)
 
 ## DecorationStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本装饰线样式对象说明。
 
@@ -781,7 +781,7 @@ constructor(value?: GestureStyleInterface)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -795,7 +795,7 @@ constructor(value?: GestureStyleInterface)
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: DecorationStyleInterface)
 
@@ -813,7 +813,7 @@ constructor(value: DecorationStyleInterface)
 
 ### constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(value: DecorationStyleInterface, options?: DecorationOptions)
 
@@ -832,7 +832,7 @@ constructor(value: DecorationStyleInterface, options?: DecorationOptions)
 
 ## DecorationStyleInterface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本装饰线样式接口对象说明。
 
@@ -853,7 +853,7 @@ constructor(value: DecorationStyleInterface, options?: DecorationOptions)
 
 ## BaselineOffsetStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本基线偏移量对象说明。适用于需要微调文本垂直位置的场景，例如化学公式、数学表达式中的上下标文本与正常文本的对齐调整。
 
@@ -861,7 +861,7 @@ constructor(value: DecorationStyleInterface, options?: DecorationOptions)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -873,7 +873,7 @@ constructor(value: DecorationStyleInterface, options?: DecorationOptions)
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: LengthMetrics)
 
@@ -891,7 +891,7 @@ constructor(value: LengthMetrics)
 
 ## LetterSpacingStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本字符间距对象说明。适用于需要调整字符间距的场景，例如标题文字加宽间距以增强视觉效果、密集文本缩小间距以节省空间等。
 
@@ -899,7 +899,7 @@ constructor(value: LengthMetrics)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -911,7 +911,7 @@ constructor(value: LengthMetrics)
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: LengthMetrics)
 
@@ -929,7 +929,7 @@ constructor(value: LengthMetrics)
 
 ## LineHeightStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本行高对象说明。
 
@@ -937,7 +937,7 @@ constructor(value: LengthMetrics)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -948,7 +948,7 @@ constructor(value: LengthMetrics)
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(lineHeight: LengthMetrics)
 
@@ -966,7 +966,7 @@ constructor(lineHeight: LengthMetrics)
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(lineHeight: LengthMetrics, lineHeightMultiple?: number)
 
@@ -996,13 +996,13 @@ constructor(lineHeight: LengthMetrics, lineHeightMultiple?: number)
 
 ## LineSpacingStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 文本行间距对象说明。适用于需要调整段落内各行间距的场景，例如提升文本阅读舒适度、调整文档排版密度等。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **起始版本：** 26.0.0
 
@@ -1019,7 +1019,7 @@ constructor(lineHeight: LengthMetrics, lineHeightMultiple?: number)
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(lineSpacing: LengthMetrics, options?: LineSpacingOptions)
 
@@ -1042,7 +1042,7 @@ constructor(lineSpacing: LengthMetrics, options?: LineSpacingOptions)
 
 ## TextShadowStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本阴影对象说明。
 
@@ -1050,7 +1050,7 @@ constructor(lineSpacing: LengthMetrics, options?: LineSpacingOptions)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -1062,7 +1062,7 @@ constructor(lineSpacing: LengthMetrics, options?: LineSpacingOptions)
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: ShadowOptions | Array<ShadowOptions>)
 
@@ -1082,7 +1082,7 @@ ShadowOptions对象中不支持fill字段。
 
 ## ImageAttachment
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片对象说明。
 
@@ -1090,7 +1090,7 @@ ShadowOptions对象中不支持fill字段。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -1108,7 +1108,7 @@ ShadowOptions对象中不支持fill字段。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: ImageAttachmentInterface)
 
@@ -1126,7 +1126,7 @@ constructor(value: ImageAttachmentInterface)
 
 ### constructor^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(attachment: Optional<AttachmentType>)
 
@@ -1144,7 +1144,7 @@ constructor(attachment: Optional<AttachmentType>)
 
 ## AttachmentType^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AttachmentType = ImageAttachmentInterface | ResourceImageAttachmentOptions
 
@@ -1161,7 +1161,7 @@ type AttachmentType = ImageAttachmentInterface | ResourceImageAttachmentOptions
 
 ## ColorFilterType^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ColorFilterType = ColorFilter | DrawingColorFilter
 
@@ -1178,7 +1178,7 @@ type ColorFilterType = ColorFilter | DrawingColorFilter
 
 ## ImageAttachmentInterface对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -1194,7 +1194,7 @@ type ColorFilterType = ColorFilter | DrawingColorFilter
 
 ## ImageAttachmentLayoutStyle对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -1208,7 +1208,7 @@ type ColorFilterType = ColorFilter | DrawingColorFilter
 
 ## ResourceImageAttachmentOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ResourceStr类型图片设置项。
 
@@ -1228,7 +1228,7 @@ ResourceStr类型图片设置项。
 
 ## CustomSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义绘制Span，仅提供基类，具体实现由开发者定义。适用于需要在文本流中嵌入自定义绘制内容的场景，例如在文本中绘制自定义图标、进度条、特殊装饰效果等。
 
@@ -1238,7 +1238,7 @@ ResourceStr类型图片设置项。
 
 ### onMeasure
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abstract onMeasure(measureInfo: CustomSpanMeasureInfo): CustomSpanMetrics
 
@@ -1262,7 +1262,7 @@ abstract onMeasure(measureInfo: CustomSpanMeasureInfo): CustomSpanMetrics
 
 ### onDraw
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abstract onDraw(context: DrawContext, drawInfo: CustomSpanDrawInfo): void
 
@@ -1281,7 +1281,7 @@ abstract onDraw(context: DrawContext, drawInfo: CustomSpanDrawInfo): void
 
 ### invalidate^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invalidate(): void
 
@@ -1293,7 +1293,7 @@ invalidate(): void
 
 ## CustomSpanMeasureInfo对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -1305,7 +1305,7 @@ invalidate(): void
 
 ## CustomSpanMetrics对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -1318,7 +1318,7 @@ invalidate(): void
 
 ## CustomSpanDrawInfo对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -1333,7 +1333,7 @@ invalidate(): void
 
 ## ParagraphStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本段落样式对象说明。
 
@@ -1347,7 +1347,7 @@ invalidate(): void
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -1376,7 +1376,7 @@ invalidate(): void
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value?: ParagraphStyleInterface)
 
@@ -1394,7 +1394,7 @@ constructor(value?: ParagraphStyleInterface)
 
 ## ParagraphStyleInterface对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -1415,7 +1415,7 @@ constructor(value?: ParagraphStyleInterface)
 
 ## UserDataSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支持存储自定义扩展信息，用于存储和获取用户数据，仅提供基类，具体实现由开发者定义。
 
@@ -1427,13 +1427,13 @@ constructor(value?: ParagraphStyleInterface)
 
 ## LeadingMarginSpan^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 文本段落的自定义缩进，仅提供基类，具体实现由开发者定义。适用于需要在段落首行或各行开头绘制自定义标记、图标等内容的场景，例如列表项前的自定义符号、段落首行装饰图案等。
 
 ### onDraw^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 abstract onDraw(context: DrawContext, drawInfo: LeadingMarginSpanDrawInfo): void
 
@@ -1452,7 +1452,7 @@ abstract onDraw(context: DrawContext, drawInfo: LeadingMarginSpanDrawInfo): void
 
 ### getLeadingMargin^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 abstract getLeadingMargin(): LengthMetrics
 
@@ -1470,7 +1470,7 @@ abstract getLeadingMargin(): LengthMetrics
 
 ## LeadingMarginSpanDrawInfo^22+^对象说明
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 自定义绘制信息。
 
@@ -1491,7 +1491,7 @@ abstract getLeadingMargin(): LengthMetrics
 
 ## StyledStringKey枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 范围属性字符串样式。
 
@@ -1516,7 +1516,7 @@ abstract getLeadingMargin(): LengthMetrics
 
 ## BackgroundColorStyle^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本背景颜色对象说明。
 
@@ -1524,7 +1524,7 @@ abstract getLeadingMargin(): LengthMetrics
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -1536,7 +1536,7 @@ abstract getLeadingMargin(): LengthMetrics
 
 ### constructor^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(textBackgroundStyle: TextBackgroundStyle)
 
@@ -1554,7 +1554,7 @@ constructor(textBackgroundStyle: TextBackgroundStyle)
 
 ## UrlStyle^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 超链接对象说明。
 
@@ -1564,7 +1564,7 @@ constructor(textBackgroundStyle: TextBackgroundStyle)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -1576,7 +1576,7 @@ constructor(textBackgroundStyle: TextBackgroundStyle)
 
 ### constructor^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(url: string)
 
@@ -1594,11 +1594,11 @@ constructor(url: string)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（属性字符串处理）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[insertString](#insertstring)、[removeStyles](#removestyles)、[replaceStyle](#replacestyle)、[getStyles](#getstyles)接口实现属性字符串的插入、删除、替换、查看。
 
@@ -1771,11 +1771,11 @@ struct StyledStringProcessDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/_b9Bk71LTjuRH5l5Ob1gTA/zh-cn_image_0000002826633659.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6401560A2C2C5B1997662D17A6F4BB99906871303A28C57705D29319B909CE57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/F3aMwBl_T0K1ux2zbWxkag/zh-cn_image_0000002829709059.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD32C530662ED21E52A8C7C2B4008B196FD220D3CB89A644143CEE4E50F9682C)
 
 ### 示例2（设置事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[StyleOptions](#styleoptions对象说明)中的styledKey、styledValue接口实现属性字符串绑定事件。
 
@@ -1863,11 +1863,11 @@ struct StyledStringBindEventsDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/JV7Tky57RgGCaPYC1iBHwA/zh-cn_image_0000002826513721.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=269FF919F41A2F39B8F73DB216DC4B661B71F851BB08B6CC2D4E3323A5BA6804)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/pt0ZanknRf6x3R-Y7pI64Q/zh-cn_image_0000002829749005.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA30023DD2B3DF898BD9260D306C3CAD7A2903EFF1A873D9CF5719AFD13A7420)
 
 ### 示例3（设置文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[getStyles](#getstyles)、[setStyle](#setstyle)接口实现属性字符串查询和设置样式。
 
@@ -2055,11 +2055,11 @@ struct StyledStringSetTextStyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/EKPDbBgqQHCBfZ2EhSW-ew/zh-cn_image_0000002798153724.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2736E7E2E236EE18500C22814D0EB9717E8DA6D5CAE93A63DCD2361B201789E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/179AbAHWQSC_ajLE5XMNyQ/zh-cn_image_0000002801309150.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C45A22690D0F233C63C0BE095C3BDE3C8476D468C9E506BEA6EE3C6C0768A6DE)
 
 ### 示例4（设置图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[ImageAttachment](#imageattachmentinterface对象说明)接口实现属性字符串设置图片。
 
@@ -2192,11 +2192,11 @@ struct StyledStringSetImageDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/WT4qnpRrTGew5duUdHHcxw/zh-cn_image_0000002797993790.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7F642CF0F0AC76BD210828484282F7EBE73FE7AEA03F6E9BC33630C0EEC6CBA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/NxXh9jyyRu-NH_fIKekCnQ/zh-cn_image_0000002801149206.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=85DD9A986CFF76A91F494F2CA743683B1E95519DE1F5EF1A59801201B2AF8084)
 
 ### 示例5（设置文本行高和段落样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[LineHeightStyle](#lineheightstyle)、[ParagraphStyle](#paragraphstyle)接口实现属性字符串设置文本行高和段落样式。
 
@@ -2354,11 +2354,11 @@ struct StyledStringSetLineheightParagraphstyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/ucZ2SguNTr2XK6hFhqcjJw/zh-cn_image_0000002826633661.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=F51E628AE7D8E160381CB9A1E76DDF3FAF3C455729462817394B6AEB18B4827D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/mkWa8QbkQR-ZOGjExmP3-w/zh-cn_image_0000002829709061.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB37DD217727AE89B4C88E6B6C6A0F895FDEC930D0261758A8EB9A3D5BB78139)
 
 ### 示例6（设置自定义绘制Span）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[CustomSpan](#customspan)接口和[measureTextSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-measureutils#measuretextsize12)实现属性字符串设置自定义绘制Span。
 
@@ -2518,11 +2518,11 @@ struct StyledStringSetCustomspanDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/k5rQR9qfQf6kmnZ2K8ea0w/zh-cn_image_0000002826513723.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=277C54D3665646A3251961E8A2E026A59FD0B24BE6E47F30412BB3A1AEB6DD8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/RDDJDzWJQmi9cnvRbyNYOQ/zh-cn_image_0000002829749007.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=22E4C1546DE5E14E7D6DE7C3D2E902F460F66D38B9F40E1DCE3117FC081A823C)
 
 ### 示例7（支持存储自定义扩展信息）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[UserDataSpan](#userdataspan)接口实现属性字符串支持存储自定义扩展信息的功能。
 
@@ -2571,11 +2571,11 @@ struct StyledStringSetUserdataspanDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/aWi6mrqhRhu8LFyYzjKSXA/zh-cn_image_0000002798153726.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B265A66DFFBBFB2A5AD6EF865F43979FB13E58AEC281CDB8DF8521D071AFA80A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/s2T7pEZPRfeEaBjdhKAg1A/zh-cn_image_0000002801309152.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A934CC44FFBD9E1B323D3C65CD105B06C755C696DDCD6DC1F450F2F5B586F45A)
 
 ### 示例8（设置超链接）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 14开始，该示例通过[UrlStyle](#urlstyle14)接口，实现了对属性字符串中超链接设置的支持。
 
@@ -2607,11 +2607,11 @@ struct StyledStringSetUrlstyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/tWJk0ciMTNq1_JzQafLotA/zh-cn_image_0000002797993792.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9664798014B13A3808948E64138A9A9E44EFD1AA6B8D4A6E827BFD2C04BF3562)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/BnbV2_M3Tdyd98NvYiuT9g/zh-cn_image_0000002801149208.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E2D5AEB31ABD4B012698D8421AD6D58DEB88A20767FE710F2A47B6A3D63C604)
 
 ### 示例9 （给图片设置colorFilter）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 15开始，该示例通过给[ImageAttachment](#imageattachmentinterface对象说明)设置colorFilter实现了给图像设置颜色滤镜效果。
 
@@ -2680,11 +2680,11 @@ struct StyledStringSetImageColorfilterDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/5foiOuj7RBu0CWI2npXz8w/zh-cn_image_0000002826633663.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3DA643695AF0D7512568810F232C51B0FA30311570DE99E58FC08E0EC92FA5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/u1Brw53kRgeWMjXu4c7c2g/zh-cn_image_0000002829709063.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0061322CE0126316D9355E63FBE7424DC4F921161C4A1CDE51A7DF42DEFFE958)
 
 ### 示例10（属性字符串的插入、删除、替换）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[subStyledString](#substyledstring)、[removeString](#removestring)、[removeStyle](#removestyle)、[clearStyles](#clearstyles)、[replaceStyledString](#replacestyledstring)、[insertStyledString](#insertstyledstring)接口实现属性字符串的插入、删除、替换。
 
@@ -2758,11 +2758,11 @@ struct StyledStringModifyDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/mUVJn0SxRiedxTB4q7QeMg/zh-cn_image_0000002826513725.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=440905F22130FE1AE6D3D4197B102E01130A88D70467264EE7ED4FDAB43AB8A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/lUPY_hv8TQ6v_Quwp9hHbA/zh-cn_image_0000002829749009.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=327BCA8B5A5B5D812D0257BB067675916C3C2E581F2B0C0EE7BFE8E12FCAC58E)
 
 ### 示例11（属性字符串的文本描边）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[TextStyle](#textstyle)设置strokeWidth和strokeColor接口实现属性字符串的文本描边。
 
@@ -2835,11 +2835,11 @@ struct StyledStringStrokewidthStrokecolorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/gdO6xLH9SzG7dJT9G5jpqA/zh-cn_image_0000002798153728.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4730CFA90FD5DD031883B8DBC100821DA9E6CDCDC1FFE03F26A6CC258F8D4E9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/3WAkcBu8RCSnyUSreO6zMQ/zh-cn_image_0000002801309154.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3285B036E479E31B13D89307E1B2763EF0BE475FEE5087F37B25EF564A220A)
 
 ### 示例12（fromHtml和toHtml互相转换）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[fromHtml](#fromhtml)（从API version 12开始）、[toHtml](#tohtml14)（从API version 14开始）接口，将HTML中strong、b^20+^、em^20+^、i^20+^、u^20+^、del^20+^、s^20+^、a^20+^、sub^20+^、sup^20+^标签及其style属性中的background-color转换为属性字符串并转回HTML。
 
@@ -2907,11 +2907,11 @@ struct StyledStringHtmlConvertDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/zxNotsHDR5KtZmcJMnf8Tg/zh-cn_image_0000002797993794.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=04BD1D97B71BCF7CE585600E89F2BF739BA4747515C2AF94969E6C50D4695897)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/j3VUPjvgQ_uVFrdzBYCLBQ/zh-cn_image_0000002801149210.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=000747095693871ABC88ED76BFCB34DC0B94BAE20738040C4279F2761013B1BD)
 
 ### 示例13（多装饰线与加粗装饰线）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[DecorationStyle](#decorationstyle)中设置enableMultiType、thicknessScale接口，实现多装饰线显示与加粗装饰线的效果。
 
@@ -2980,11 +2980,11 @@ struct StyledStringSetDecorationstyleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/iJgxHvKsRZibDMRloM7TrA/zh-cn_image_0000002826633665.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DBA68157F84BC2C2C3B8C1937F250836AC5E79B5C9CEE7A43B0C2F84F982B8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/GrVlvM5rQxiEEqY1QXQ3nw/zh-cn_image_0000002829709065.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=35B2C44DDDA8E7CF5C5D4923CD864E2865D0CAB0272E5D3A4998B2E422233F27)
 
 ### 示例14（获取以vp为单位的图片尺寸）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 21开始，该示例通过[ImageAttachmentInterface](#imageattachmentinterface对象说明)实现属性字符串设置图片，并且获取该图片以vp为单位的尺寸。
 
@@ -3081,11 +3081,11 @@ struct StyledStringImageAttachmentInterfaceDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/iHOglZU_SUajl4ghsw1eAg/zh-cn_image_0000002826513727.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3CDA4366441466AC9F9DA87EBAFB5DBB3F30D3F7DE1C4ABF722FDB3FB10733)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Gp_r_nqdTXOh75VhKzDwfg/zh-cn_image_0000002829749011.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=38B19C3B8418C099277A6612429511081782C171C6536B098A6B3BAA0C75371B)
 
 ### 示例15（设置段落自定义缩进）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例通过[LeadingMarginSpan](#leadingmarginspan22)设置段落缩进，并且自定义缩进图案。
 
@@ -3202,11 +3202,11 @@ struct leadingMarginSpanDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/xaYiviFxS7qlUge_ceccww/zh-cn_image_0000002798153730.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CAD78BEAE43CD6E660D0352CAEC922201FE6C1907495E3715F7D61F3CECE8D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/oVOfXLLbRvGoDYlN_QPeYQ/zh-cn_image_0000002801309156.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=68CC9563EBE78474A8F97A4E83A63EB7669BBC875E7C47D7762E96ADED2BCC8B)
 
 ### 示例16（使用supportSvg2属性时，SVG图片的显示效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例通过给[ResourceImageAttachmentOptions](#resourceimageattachmentoptions15)设置supportSvg2属性，使[SVG标签解析能力增强功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-image-svg2-capabilities)的[SVG易用性提升](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-image-svg2-capabilities#svg易用性提升)能力生效。
 
@@ -3274,11 +3274,11 @@ struct StyledStringProcessDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/VPT4AYGzTTy-bNyZEd-0kQ/zh-cn_image_0000002826513709.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFEC61E08FABB673B8E85860A4BBD3DCD41CAC85D99E57C817F52540BF0BC529)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/UIGMivInR0-fA_qavofxJA/zh-cn_image_0000002829748995.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7831C064E95413DA2B931968A6D52CB0F8DF509EC5B8FD5DB80AA6EDEED63138)
 
 ### 示例17（设置字体配置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[TextStyleInterface](#textstyleinterface对象说明)中的[fontConfigs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#fontconfigs24对象说明)实现属性字符串的字体配置。
 
@@ -3384,11 +3384,11 @@ struct StyledStringFontConfigsDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/nFQwUGgBR5mOBCCUzZEBwA/zh-cn_image_0000002797993796.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2B9E6710DB2C5B2D864AFBC51A379E9BB7497C25BBD71CE4AAAC2519DF32959)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/89LawGbLQRWQhv56a5AwfA/zh-cn_image_0000002801149212.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FA8460491AD965FBF81062BF7FC749C163C5961415A7B779E083E17724D9D97)
 
 ### 示例18（fromHtml转换）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[fromHtml](#fromhtml)接口，将HTML中<cite>、<dfn>、<small>、<h1>、<h2>、<h3>、<h4>、<h5>、<h6>、<ol>、<ul>、<li>标签转换为属性字符串。
 
@@ -3421,11 +3421,11 @@ struct html_convert_demo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/jsJGQwMUTGKc-kE7y655aQ/zh-cn_image_0000002826633667.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=50CED70A7852B1C94D67004112606A61586FF49B8B356D6BC04923F72BB82E8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Q_GF7Y0MRzOpb58-NDKs8A/zh-cn_image_0000002829709067.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F446623FA0E2924E8D0ACA5A23C4FA3E03113A1EAEB6462E30AC02756DEE2CFD)
 
 ### 示例19（设置可变字体的属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[TextStyle](#textstyle)的fontVariations属性设置可变字体的属性。
 
@@ -3474,11 +3474,11 @@ struct StyledStringExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/MfqdRBQ_Rr2fo4swGKYkWg/zh-cn_image_0000002826513629.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E3B5DA0EA1F30E1DBA2577225A1BDF06113D399DE3524A07A21EEB2DD44D8A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/OeQy3HggSSyxGXWDdlGHqw/zh-cn_image_0000002829748915.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA1C08DB2BD7E2C57240CDBCE4BDBCCBEA15AFB8594B3DB24037990F8822211)
 
 ### 示例20（设置文本着色器效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[ParagraphStyle](#paragraphstyle)中shaderStyle接口实现文本着色效果。
 
@@ -3606,11 +3606,11 @@ struct ShaderColorStyle {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/vSanNNhzQkqctXd8Pc2eOQ/zh-cn_image_0000002826513729.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=526F8C2D6E66DB04B40883BE0051695AF425C571B0531080A6444526EDA42BB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/3ZyAC_jxSS6AVRpuLlePrw/zh-cn_image_0000002829749013.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB8C7B09418BC621E860BEA3D6F30EF87F14095DE4AE0DC713AED117AC561E0D)
 
 ### 示例21（设置文本尾部缩进）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[ParagraphStyle](#paragraphstyle)中的tailIndents属性，为属性字符串设置文本尾部缩进。
 
@@ -3707,11 +3707,11 @@ struct TailIndentsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/rQutV9nBTIStLKHx1EiIdg/zh-cn_image_0000002798153732.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3304A2328F4E9E667A2AD34A55FFF3FEA9ED5928E08E65468DB2CBC28F064AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ADE6UphTQlqhxDWhIjE5pA/zh-cn_image_0000002801309158.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6277230AC898DDAA519AF9282064310E0F3CC908937D524E182BBA4CB2465FF6)
 
 ### 示例22（设置图片拉伸）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[ImageAttachment](#imageattachmentinterface对象说明)中的resizable属性，分别使用slice和lattice选项对图片进行拉伸。
 
@@ -3781,5 +3781,5 @@ struct StyledStringResizablePage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/YzvXVv5mQhqXZXF0hGdGDw/zh-cn_image_0000002797993798.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AAA03F437519BBA84FBB4F1FF6F6D8AE8322D8856593843213082B3E8E0933B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/XtpVTOWfRtOqG8bwtwxPSg/zh-cn_image_0000002801149214.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=89C2E5D694D764320CCFCFB51B47A59AD25ED657AF2295D53FC4CC3D642DDA92)
 

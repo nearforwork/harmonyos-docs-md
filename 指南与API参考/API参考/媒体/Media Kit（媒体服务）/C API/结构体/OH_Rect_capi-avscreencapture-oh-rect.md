@@ -1,6 +1,6 @@
 # OH_Rect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_Rect {...} OH_Rect
@@ -8,7 +8,7 @@ typedef struct OH_Rect {...} OH_Rect
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义录屏界面的位置和尺寸。包含位置坐标和尺寸信息。可用于精确控制录屏范围，支持自定义区域录制、局部录制等场景。
 
@@ -22,11 +22,11 @@ typedef struct OH_Rect {...} OH_Rect
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-------------|:-------------------------------------|

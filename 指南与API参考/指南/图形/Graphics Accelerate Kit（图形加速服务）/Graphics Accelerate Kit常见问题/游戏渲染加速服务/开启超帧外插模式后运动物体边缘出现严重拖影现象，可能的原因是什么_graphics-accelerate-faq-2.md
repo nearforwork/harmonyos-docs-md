@@ -6,19 +6,19 @@
 
 Demo中运动角色出现头身分离等严重拖影现象，角色头部向右偏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/zk_U0qp8RXet2jJxZXn35Q/zh-cn_image_0000002797992538.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DDF8A3AC12ECF12727B767A7DDBE99B4F4E3DD45B7165138D1677F01F752554)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/VZEwRvmRSFGZfn16-6lqow/zh-cn_image_0000002801147956.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=929B04C08C31F80A2B5F40404D1DAA8ADBCD69009A30DB3AA9B830609DA91454)
 
 **原因分析**
 
 通过抓帧查看模板缓冲中的模板值，发现头发区域模板值为0，身体区域模板值为0x80。由于角色头、身均属于运动目标区域，应该将所有运动物体区域的模板值第8位标记为1。错误的头部区域模板值导致超帧效果出现头身分离的严重拖影现象。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/In3sKgwgQ3avdEG2NfUEyA/zh-cn_image_0000002826632405.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=83EFFFED02030BE787CEA1EE5C263F8281FD45F4695C6D25741987185B341DEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/f6jQcb4yRBalGen_64xOsw/zh-cn_image_0000002829707811.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DD2730D5F9EDA1849903F8B9C77689CE44BCD8D4592AA73D5E5272A757D92D7)
 
 **处理步骤**
 
 基于分析结论，造成头身分离拖影现象的主要原因是运动区域模板值未统一标记为1xxx xxxx。因此将运动角色头发和面部区域的模板值统一改为0x80，保持和身体模板值一致，头身分离的拖影现象消失，效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/zggkCj7ATq-2FXiZflqwRg/zh-cn_image_0000002826512465.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=42698551D891EA620FFAEF0192B5EE0A849F0E8D2FABDB02CAE0F1017A30B4C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/WilJSf1SRTKuRdO_oEM7Ag/zh-cn_image_0000002829747753.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD833732C675CA0C65D26EBD5CC554D2A017CDBD54D548A878469E8069B76BE)
 
 **代码示例**
 

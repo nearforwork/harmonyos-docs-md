@@ -1,6 +1,6 @@
 # 鼠标光标控制
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 鼠标光标控制用于控制鼠标光标的显示样式，适用于需要根据组件状态或交互区域切换光标样式的场景，帮助提升用户的交互识别和操作反馈体验。
 > 说明
@@ -11,11 +11,11 @@
 
 ## cursorControl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### setCursor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCursor(value: PointerStyle): void
 
@@ -33,7 +33,7 @@ setCursor(value: PointerStyle): void
 
 ### restoreDefault
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restoreDefault(): void
 
@@ -45,7 +45,7 @@ restoreDefault(): void
 
 ## PointerStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type PointerStyle = import('../api/@ohos.multimodalInput.pointer').default.PointerStyle
 
@@ -65,7 +65,7 @@ type PointerStyle = import('../api/@ohos.multimodalInput.pointer').default.Point
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过setCursor实现了鼠标光标样式的更改。
 
@@ -115,9 +115,9 @@ struct CursorControlExample {
 
 当鼠标悬浮在蓝色区域时，显示：向西箭头光标样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/AXgsp_I7Rm2NUjgG5yg8ow/zh-cn_image_0000002826513397.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=F24F0254476145C408334D53ADAF4BF56E2CB994721A665D790AB7EB1E620774)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/57EqN2zGRhmFnvFBpoFcCw/zh-cn_image_0000002829748683.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0DBB483B64C79F484079F8B87AD1A013304C8AAB82BCB4582039F161C8CE294)
 
 当鼠标悬浮在绿色区域时，显示：向东箭头光标样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/g8motTEjSxekhsmRBAQs_Q/zh-cn_image_0000002798153400.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=2009BB977473F251EA3C5B3C16F621D4A6EEE495308163BAD8E79FE4358F5404)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/i3jVCqUaRVmEWxC7mc8ZjA/zh-cn_image_0000002801308828.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8EF7475E52DA9AF1AAC51E862390A9A8AAD56942D1627B5F9C2FA1FF66183AD)
 

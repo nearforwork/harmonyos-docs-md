@@ -1,6 +1,6 @@
 # @ohos.app.ability.OpenLinkOptions (openLink的可选参数)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 OpenLinkOptions可以作为[openLink()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#openlink12)的入参，用于标识是否仅打开AppLinking和传递键值对可选参数。
 > 说明
@@ -11,7 +11,7 @@ OpenLinkOptions可以作为[openLink()](https://developer.huawei.com/consumer/cn
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { OpenLinkOptions } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { OpenLinkOptions } from '@kit.AbilityKit';
 
 ## OpenLinkOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API**：从API version 12开始，该接口支持在元服务中使用。
 

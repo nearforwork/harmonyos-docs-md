@@ -1,6 +1,6 @@
 # @ohos.hiTraceChain (分布式跟踪)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供了端侧业务流程调用链跟踪的打点能力，包括业务流程跟踪的启动、结束、信息埋点等能力。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { hiTraceChain } from '@kit.PerformanceAnalysisKit';
@@ -25,7 +25,7 @@ import { hiTraceChain } from '@kit.PerformanceAnalysisKit';
 
 ## HiTraceFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 跟踪标志组合类型枚举。用于控制分布式跟踪的行为模式，例如在需要跟踪异步调用的业务流程中使用INCLUDE_ASYNC标志，在不需要详细分支信息的简单业务流程中使用DONOT_CREATE_SPAN标志，在需要调试埋点信息的场景中使用TP_INFO标志。
 
@@ -44,7 +44,7 @@ import { hiTraceChain } from '@kit.PerformanceAnalysisKit';
 
 ## HiTraceTracepointType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 跟踪埋点类型枚举。用于标识业务流程中的关键节点，例如CS和CR用于标记客户端请求的发送和接收，SS和SR用于标记服务端请求的接收和发送，GENERAL用于标记无法归入上述四种场景的其他关键节点。
 
@@ -60,7 +60,7 @@ import { hiTraceChain } from '@kit.PerformanceAnalysisKit';
 
 ## HiTraceCommunicationMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 跟踪通信类型枚举。用于标识通信发生的层级，例如THREAD用于标记同一应用内线程间通信，PROCESS用于标记同一设备内进程间通信，DEVICE用于标记跨设备的分布式通信。
 
@@ -75,7 +75,7 @@ import { hiTraceChain } from '@kit.PerformanceAnalysisKit';
 
 ## HiTraceId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 此接口为HiTraceId对象接口。用于标识分布式跟踪链中的唯一节点，在需要跨线程、跨进程、跨设备跟踪业务流程的场景中使用，例如电商下单流程、支付流程、分布式服务调用链等。
 
@@ -90,7 +90,7 @@ import { hiTraceChain } from '@kit.PerformanceAnalysisKit';
 
 ## hiTraceChain.begin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 begin(name: string, flags?: number): HiTraceId
 
@@ -127,7 +127,7 @@ hiTraceChain.end(traceId);
 
 ## hiTraceChain.end
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 end(id: HiTraceId): void
 
@@ -156,7 +156,7 @@ hiTraceChain.end(traceId);
 
 ## hiTraceChain.getId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getId(): HiTraceId
 
@@ -191,7 +191,7 @@ hiTraceChain.end(traceId);
 
 ## hiTraceChain.setId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setId(id: HiTraceId): void
 
@@ -219,7 +219,7 @@ hiTraceChain.setId(traceId);
 
 ## hiTraceChain.clearId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearId(): void
 
@@ -243,7 +243,7 @@ hiTraceChain.end(traceId);
 
 ## hiTraceChain.createSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSpan(): HiTraceId
 
@@ -278,7 +278,7 @@ hiTraceChain.end(traceId);
 
 ## hiTraceChain.tracepoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tracepoint(mode: HiTraceCommunicationMode, type: HiTraceTracepointType, id: HiTraceId, msg?: string): void
 
@@ -311,7 +311,7 @@ hiTraceChain.end(traceId);
 
 ## hiTraceChain.isValid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isValid(id: HiTraceId): boolean
 
@@ -347,7 +347,7 @@ hiTraceChain.end(traceId);
 
 ## hiTraceChain.isFlagEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFlagEnabled(id: HiTraceId, flag: HiTraceFlag): boolean
 
@@ -384,7 +384,7 @@ hiTraceChain.end(traceId);
 
 ## hiTraceChain.enableFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableFlag(id: HiTraceId, flag: HiTraceFlag): void
 

@@ -1,10 +1,10 @@
 # scanCore (扫码公共信息)
 
-> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 模块概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 scanCore模块是Scan Kit的公共数据类型模块，提供扫码场景中使用的码类型枚举、错误码、默认界面扫码结果来源等公共数据类型定义。该模块不直接提供扫码能力，而是作为scanBarcode（默认界面扫码）、customScan（自定义界面扫码）、detectBarcode（图像识码）、generateBarcode（码图生成）功能模块的基础数据类型支撑。从API版本26.0.0开始，该模块提供了isDefaultScanSupported()和isCustomScanSupported()两个能力查询接口，用于在调用扫码功能前检查当前设备是否支持相应能力。
 
@@ -12,7 +12,7 @@ scanCore模块是Scan Kit的公共数据类型模块，提供扫码场景中使�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { scanCore } from '@kit.ScanKit';
@@ -20,7 +20,7 @@ import { scanCore } from '@kit.ScanKit';
 
 ## ScanType
 
-> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 枚举，码类型。
 
@@ -55,7 +55,7 @@ import { scanCore } from '@kit.ScanKit';
 
 ## ScanErrorCode
 
-> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.1.1(19)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 枚举，扫码错误码类型。
 
@@ -72,7 +72,7 @@ import { scanCore } from '@kit.ScanKit';
 
 ## ScanSource
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 6.0.2(22)+ | wearable 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 6.0.2(22)+ | car 26.0.1+ | wearable 6.0.2(22)+
 
 枚举，扫码结果来源，表示默认界面扫码结果来源是相机预览流还是相册图片。
 
@@ -91,7 +91,7 @@ import { scanCore } from '@kit.ScanKit';
 
 ## scanCore.isDefaultScanSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isDefaultScanSupported(): boolean
 
@@ -130,7 +130,7 @@ if (isSupported) {
 
 ## scanCore.isCustomScanSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isCustomScanSupported(): boolean
 

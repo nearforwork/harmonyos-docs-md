@@ -1,6 +1,6 @@
 # @ohos.util.LightWeightMap (非线性容器LightWeightMap)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LightWeightMap可用于存储具有关联关系的key-value键值对，其中key值唯一，每个key对应一个value。
 
@@ -26,7 +26,7 @@ LightWeightMap和[HashMap](https://developer.huawei.com/consumer/cn/doc/harmonyo
 
 ## 规格限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 当LightWeightMap存入的key为number类型且值大于INT32_MAX（即2147483647）或小于INT32_MIN（即-2147483648）时，针对LightWeightMap的操作，其结果可能与预期不一致。
 
@@ -44,7 +44,7 @@ console.info('result:', lightWeightMap.hasKey(key));  // result: true
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { LightWeightMap } from '@kit.ArkTS';
@@ -52,11 +52,11 @@ import { LightWeightMap } from '@kit.ArkTS';
 
 ## LightWeightMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -68,7 +68,7 @@ import { LightWeightMap } from '@kit.ArkTS';
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -94,7 +94,7 @@ let lightWeightMap = new LightWeightMap<string, number>();
 
 ### isEmpty
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmpty(): boolean
 
@@ -128,7 +128,7 @@ console.info("result:", result);  // result: true
 
 ### hasAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasAll(map: LightWeightMap<K, V>): boolean
 
@@ -172,7 +172,7 @@ console.info("result = ", result); // result = true
 
 ### hasKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasKey(key: K): boolean
 
@@ -213,7 +213,7 @@ console.info("result:", result);  // result: true
 
 ### hasValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasValue(value: V): boolean
 
@@ -254,7 +254,7 @@ console.info("result:", result);  // result: true
 
 ### increaseCapacityTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 increaseCapacityTo(minimumCapacity: number): void
 
@@ -287,7 +287,7 @@ lightWeightMap.increaseCapacityTo(10);
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: K): V
 
@@ -329,7 +329,7 @@ console.info("result:", result);  // result: 356
 
 ### getIndexOfKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndexOfKey(key: K): number
 
@@ -371,7 +371,7 @@ console.info("result:", result);  // result: 0
 
 ### getIndexOfValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndexOfValue(value: V): number
 
@@ -413,7 +413,7 @@ console.info("result:", result);  // result: 1
 
 ### getKeyAt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyAt(index: number): K
 
@@ -456,7 +456,7 @@ console.info("result:", result);  // result: squirrel
 
 ### setAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAll(map: LightWeightMap<K, V>): void
 
@@ -494,7 +494,7 @@ console.info("result:", result);  // result: 356
 
 ### set
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set(key: K, value: V): Object
 
@@ -535,7 +535,7 @@ console.info("result:", result);  // result: squirrel:123
 
 ### remove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(key: K): V
 
@@ -576,7 +576,7 @@ console.info("result:", result);  // result: 356
 
 ### removeAt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAt(index: number): boolean
 
@@ -618,7 +618,7 @@ console.info("result:", result);  // result: true
 
 ### setValueAt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setValueAt(index: number, newValue: V): boolean
 
@@ -662,7 +662,7 @@ console.info("result:", lightWeightMap.get("squirrel"));  // result: 3546
 
 ### getValueAt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValueAt(index: number): V
 
@@ -705,7 +705,7 @@ console.info("result:", result);  // result: 123
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -736,7 +736,7 @@ console.info("result:", result);  // result: true
 
 ### keys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<K>
 
@@ -777,7 +777,7 @@ for (let key of keys) {
 
 ### values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<V>
 
@@ -818,7 +818,7 @@ for (let value of values) {
 
 ### forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: (value?: V, key?: K, map?: LightWeightMap<K, V>) => void, thisArg?: Object): void
 
@@ -877,7 +877,7 @@ for (let i = 0; i < 10; i++) {
 
 ### entries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[K, V]>
 
@@ -929,7 +929,7 @@ for(let i = 0; i < 10; i++) {
 
 ### toString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): String
 
@@ -965,7 +965,7 @@ console.info("result:", result);  // result: sparrow:356,squirrel:123
 
 ### [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<[K, V]>
 

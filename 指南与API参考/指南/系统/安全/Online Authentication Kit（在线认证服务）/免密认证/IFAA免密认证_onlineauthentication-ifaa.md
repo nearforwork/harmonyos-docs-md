@@ -36,7 +36,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/R36rSVmmSSaoWKLQj_u4Dw/zh-cn_image_0000002826512037.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4476F4DB3CA0427BDC623CAEE496A0CEA05247CC8972627D35467B9BF476B1C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/v1yfmVDkRT-MucuKvub22A/zh-cn_image_0000002829747301.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=13559100C10BCB08FA419EFF10B8828E0EEFD5D7B0BED4F6D71B1FBCA61FE74C)
 
 **注册流程说明：**
 
@@ -93,7 +93,7 @@
      console.error(`Failed to get anonymous id. Code is ${err.code}, message is ${err.message}`);
    }
    try {
-     // 开发者需使用getAnonymousIdSync从服务端获取签名后的开通数据
+     // 开发者需使用getAnonymousIdSync获取匿名化ID，并从服务端获取签名后的开通数据
      // 开发者将开通数据（IIFAA协议的TLV格式）转换为Uint8Array，得到tlvRegisterFp，再使用ifaa.register接口。
      let registerPromise: Promise<Uint8Array> = ifaa.register(tlvRegisterFp);
      registerPromise.then(registerResult => {
@@ -123,7 +123,7 @@
      console.error(`Failed to get anonymous id. Code is ${err.code}, message is ${err.message}`);
    }
 
-   // 开发者需使用getAnonymousIdSync从服务端获取签名后的认证数据
+   // 开发者需使用getAnonymousIdSync获取匿名化ID，并从服务端获取签名后的认证数据
    // 获取此次免密支付的challenge
    let ifaaChallenge: Uint8Array = new Uint8Array([0]);
    try {

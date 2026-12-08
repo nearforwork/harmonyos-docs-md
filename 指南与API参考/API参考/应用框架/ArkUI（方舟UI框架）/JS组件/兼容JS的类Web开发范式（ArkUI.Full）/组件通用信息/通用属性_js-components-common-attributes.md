@@ -1,6 +1,6 @@
 # 通用属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 常规属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 常规属性是指组件普遍支持的用来设置组件基本标识和外观显示特征的属性。
 
@@ -26,7 +26,7 @@
 
 ## 渲染属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 渲染属性是指组件普遍支持的用来设置组件是否渲染的属性。
 
@@ -42,11 +42,11 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 示例1
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -112,11 +112,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/5YQpagmsQpeRMZSY9D0byA/zh-cn_image_0000002826514093.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=31AB558DB4F343460EAA1366916142668FDAA9B4ABF6F3C284286C3284F28F3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/q6_wgsksSjGAr4SHZLzlqA/zh-cn_image_0000002829749373.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D57D7DA56235934AB847CCC811C744ADED92BAFED5A84684D3A4BA9266381A8)
 
 ### 示例2
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -152,5 +152,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/0R8y6edMTDSzRKsqko5Unw/zh-cn_image_0000002798154094.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9385EA8696434417577F08FA6CC76FD29F448680FE80C2C07559DDF4CF3739)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/yTR2gKIrShO4K2ky4REKHQ/zh-cn_image_0000002801309522.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F36699835161F8B8075AEB9C960C408CAC9E9F2F851CF55E18673EF60E13EEC)
 

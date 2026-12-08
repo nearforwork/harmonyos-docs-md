@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（布局属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的布局相关属性集合，包含尺寸、百分比尺寸、内外边距、边框、位置、对齐、方向、约束、Flex参数、布局规则及布局类组件相关属性设置。适用于需要在Native侧进行精细化的组件布局控制、响应式布局适配、复杂布局场景等。通过这些属性，开发者可以灵活控制组件的位置、尺寸、对齐方式等，解决组件布局定位、尺寸适配、对齐调整等布局问题，提升布局效率和灵活性。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_WIDTH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WIDTH = 0
@@ -46,7 +46,7 @@ NODE_WIDTH = 0
 
 ## NODE_HEIGHT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_HEIGHT = 1
@@ -72,7 +72,7 @@ NODE_HEIGHT = 1
 
 ## NODE_PADDING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_PADDING = 4
@@ -116,7 +116,7 @@ NODE_PADDING = 4
 
 ## NODE_MARGIN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_MARGIN = 7
@@ -160,7 +160,7 @@ NODE_MARGIN = 7
 
 ## NODE_ALIGNMENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ALIGNMENT = 15
@@ -186,7 +186,7 @@ NODE_ALIGNMENT = 15
 
 ## NODE_BORDER_WIDTH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BORDER_WIDTH = 17
@@ -230,7 +230,7 @@ NODE_BORDER_WIDTH = 17
 
 ## NODE_BORDER_RADIUS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BORDER_RADIUS = 18
@@ -274,7 +274,7 @@ NODE_BORDER_RADIUS = 18
 
 ## NODE_BORDER_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BORDER_COLOR = 19
@@ -318,7 +318,7 @@ NODE_BORDER_COLOR = 19
 
 ## NODE_BORDER_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BORDER_STYLE = 20
@@ -362,7 +362,7 @@ NODE_BORDER_STYLE = 20
 
 ## NODE_POSITION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_POSITION = 27
@@ -392,7 +392,7 @@ NODE_POSITION = 27
 
 ## NODE_DIRECTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DIRECTION = 47
@@ -418,7 +418,7 @@ NODE_DIRECTION = 47
 
 ## NODE_CONSTRAINT_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CONSTRAINT_SIZE = 48
@@ -452,7 +452,7 @@ NODE_CONSTRAINT_SIZE = 48
 
 ## NODE_OFFSET
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_OFFSET = 54
@@ -480,7 +480,7 @@ NODE_OFFSET = 54
 
 ## NODE_MARK_ANCHOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_MARK_ANCHOR = 55
@@ -508,7 +508,7 @@ NODE_MARK_ANCHOR = 55
 
 ## NODE_ALIGN_RULES
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ALIGN_RULES = 57
@@ -534,7 +534,7 @@ NODE_ALIGN_RULES = 57
 
 ## NODE_ALIGN_SELF
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ALIGN_SELF = 58
@@ -560,7 +560,7 @@ NODE_ALIGN_SELF = 58
 
 ## NODE_FLEX_GROW
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FLEX_GROW = 59
@@ -586,7 +586,7 @@ NODE_FLEX_GROW = 59
 
 ## NODE_FLEX_SHRINK
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FLEX_SHRINK = 60
@@ -612,7 +612,7 @@ NODE_FLEX_SHRINK = 60
 
 ## NODE_FLEX_BASIS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FLEX_BASIS = 61
@@ -638,7 +638,7 @@ NODE_FLEX_BASIS = 61
 
 ## NODE_ASPECT_RATIO
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ASPECT_RATIO = 67
@@ -664,7 +664,7 @@ NODE_ASPECT_RATIO = 67
 
 ## NODE_LAYOUT_WEIGHT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LAYOUT_WEIGHT = 68
@@ -690,7 +690,7 @@ Row/Column/Flex布局下的子组件布局权重参数，支持属性设置、�
 
 ## NODE_DISPLAY_PRIORITY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DISPLAY_PRIORITY = 69
@@ -718,7 +718,7 @@ Row/Column/Flex（单行）布局下的子组件在布局容器中显示的优�
 
 ## NODE_OUTLINE_WIDTH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_OUTLINE_WIDTH = 70
@@ -750,7 +750,7 @@ NODE_OUTLINE_WIDTH = 70
 
 ## NODE_WIDTH_PERCENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WIDTH_PERCENT = 71
@@ -776,7 +776,7 @@ NODE_WIDTH_PERCENT = 71
 
 ## NODE_HEIGHT_PERCENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_HEIGHT_PERCENT = 72
@@ -802,7 +802,7 @@ NODE_HEIGHT_PERCENT = 72
 
 ## NODE_PADDING_PERCENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_PADDING_PERCENT = 73
@@ -846,7 +846,7 @@ NODE_PADDING_PERCENT = 73
 
 ## NODE_MARGIN_PERCENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_MARGIN_PERCENT = 74
@@ -890,7 +890,7 @@ NODE_MARGIN_PERCENT = 74
 
 ## NODE_RELATIVE_LAYOUT_CHAIN_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RELATIVE_LAYOUT_CHAIN_MODE = 76
@@ -918,7 +918,7 @@ NODE_RELATIVE_LAYOUT_CHAIN_MODE = 76
 
 ## NODE_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SIZE = 79
@@ -948,7 +948,7 @@ NODE_SIZE = 79
 
 ## NODE_LAYOUT_RECT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LAYOUT_RECT = 83
@@ -980,7 +980,7 @@ NODE_LAYOUT_RECT = 83
 
 ## NODE_BORDER_WIDTH_PERCENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BORDER_WIDTH_PERCENT = 85
@@ -1024,7 +1024,7 @@ NODE_BORDER_WIDTH_PERCENT = 85
 
 ## NODE_BORDER_RADIUS_PERCENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BORDER_RADIUS_PERCENT = 86
@@ -1068,7 +1068,7 @@ NODE_BORDER_RADIUS_PERCENT = 86
 
 ## NODE_WIDTH_LAYOUTPOLICY
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_WIDTH_LAYOUTPOLICY = 105
@@ -1094,7 +1094,7 @@ NODE_WIDTH_LAYOUTPOLICY = 105
 
 ## NODE_HEIGHT_LAYOUTPOLICY
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_HEIGHT_LAYOUTPOLICY = 106
@@ -1120,7 +1120,7 @@ NODE_HEIGHT_LAYOUTPOLICY = 106
 
 ## NODE_POSITION_EDGES
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_POSITION_EDGES = 107
@@ -1146,7 +1146,7 @@ NODE_POSITION_EDGES = 107
 
 ## NODE_CHAIN_WEIGHT
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_CHAIN_WEIGHT = 118
@@ -1176,7 +1176,7 @@ NODE_CHAIN_WEIGHT = 118
 
 ## NODE_IGNORE_LAYOUT_SAFE_AREA
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_IGNORE_LAYOUT_SAFE_AREA = 119
@@ -1206,7 +1206,7 @@ NODE_IGNORE_LAYOUT_SAFE_AREA = 119
 
 ## NODE_DASH_WIDTH
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_DASH_WIDTH = 120
@@ -1240,7 +1240,7 @@ NODE_DASH_WIDTH = 120
 
 ## NODE_DASH_GAP
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_DASH_GAP = 121
@@ -1274,7 +1274,7 @@ NODE_DASH_GAP = 121
 
 ## NODE_LAYOUT_GRAVITY
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_LAYOUT_GRAVITY = 122
@@ -1300,7 +1300,7 @@ NODE_LAYOUT_GRAVITY = 122
 
 ## NODE_BORDER_RADIUS_TYPE
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_BORDER_RADIUS_TYPE = 123
@@ -1326,7 +1326,7 @@ NODE_BORDER_RADIUS_TYPE = 123
 
 ## NODE_ACCESSIBILITY_NEXT_FOCUS_ID
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ACCESSIBILITY_NEXT_FOCUS_ID = 124
@@ -1352,7 +1352,7 @@ NODE_ACCESSIBILITY_NEXT_FOCUS_ID = 124
 
 ## NODE_ACCESSIBILITY_DEFAULT_FOCUS
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ACCESSIBILITY_DEFAULT_FOCUS = 125

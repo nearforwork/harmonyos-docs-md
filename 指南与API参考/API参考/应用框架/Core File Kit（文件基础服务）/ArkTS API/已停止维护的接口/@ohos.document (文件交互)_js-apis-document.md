@@ -1,6 +1,6 @@
 # @ohos.document (文件交互)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 > 说明
 >
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import document from '@ohos.document';
@@ -17,7 +17,7 @@ import document from '@ohos.document';
 
 ## document.choose^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 choose(types?: string[]): Promise<string>
 
@@ -46,7 +46,7 @@ document.choose(types);
 
 ## document.choose^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 choose(callback:AsyncCallback<string>): void
 
@@ -71,7 +71,7 @@ document.choose((err: TypeError, uri: string) => {
 
 ## document.choose^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 choose(types:string[], callback:AsyncCallback<string>): void
 
@@ -98,7 +98,7 @@ document.choose(types, (err: TypeError, uri: string) => {
 
 ## document.show^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 show(uri:string, type:string):Promise<void>
 
@@ -129,7 +129,7 @@ document.show(uri, type);
 
 ## document.show^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 show(uri:string, type:string, callback:AsyncCallback<void>): void
 

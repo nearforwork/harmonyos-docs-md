@@ -1,6 +1,6 @@
 # stack
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 堆叠容器，子组件按照顺序依次入栈，后一个子组件覆盖前一个子组件。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|默认值|必填|描述|
 |:----|:-----|:--|:-|:-------------------------------------|
@@ -26,7 +26,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|参数|描述|
 |:--------|:---------------------------------------------------------------------------------------------------------------|:----------|
@@ -36,7 +36,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|默认值|必填|描述|
 |:------------------------------|:--------------------------|:----|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -60,7 +60,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```html
 <!-- xxx.hml -->
@@ -102,5 +102,5 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/P72XnBO8Txenk9j4Qs7y8w/zh-cn_image_0000002798154336.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3863A51CB0CC87B887ED3CCCCA90126A4C6D0F0964D35AB0EBF3883A0A8A4F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/U2yK0MWvSOeMbKoxvGZeVw/zh-cn_image_0000002801309758.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6CA4488232B5907F7C8BC6137B4CD140A322A405AAEE4843151CA1330989478)
 

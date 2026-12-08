@@ -6,7 +6,7 @@
 
 ## 框架原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/fwdTDnhsRxaCFjGT-kpzvw/zh-cn_image_0000002826511933.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=D56FBED4E4351CC0D1BA715E0EE1880726A8B36C9667C6B421310D4F89F069C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/oFDcjF66QWSeoPTZna0oZQ/zh-cn_image_0000002829747199.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=3217F5657A7E8626510FDA564066806B3D8986867FFA440778E797597F5EF682)
 
 * 前台应用根据应用场景，设置应用期望的沉浸模式。
 * 输入法框架在拉起输入法应用时会将前台应用期望的沉浸模式传递给输入法应用。

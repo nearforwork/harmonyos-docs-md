@@ -1,6 +1,6 @@
 # @ohos.router (页面路由)(不推荐)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 本模块提供页面路由能力，支持通过url或命名路由进行页面跳转与替换、返回上一页面或指定页面、管理页面栈、获取页面状态与跳转参数、设置页面返回询问对话框等，适用于需要在应用内进行页面导航和流转的场景。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```ts
 import { router } from '@kit.ArkUI';
@@ -25,7 +25,7 @@ import { router } from '@kit.ArkUI';
 
 ## router.pushUrl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushUrl(options: RouterOptions): Promise<void>
 
@@ -103,7 +103,7 @@ router.pushUrl({
 
 ## router.pushUrl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushUrl(options: RouterOptions, callback: AsyncCallback<void>): void
 
@@ -174,7 +174,7 @@ router.pushUrl({
 
 ## router.pushUrl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushUrl(options: RouterOptions, mode: RouterMode): Promise<void>
 
@@ -253,7 +253,7 @@ router.pushUrl({
 
 ## router.pushUrl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushUrl(options: RouterOptions, mode: RouterMode, callback: AsyncCallback<void>): void
 
@@ -325,7 +325,7 @@ router.pushUrl({
 
 ## router.replaceUrl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 replaceUrl(options: RouterOptions): Promise<void>
 
@@ -392,7 +392,7 @@ router.replaceUrl({
 
 ## router.replaceUrl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 replaceUrl(options: RouterOptions, callback: AsyncCallback<void>): void
 
@@ -452,7 +452,7 @@ router.replaceUrl({
 
 ## router.replaceUrl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 replaceUrl(options: RouterOptions, mode: RouterMode): Promise<void>
 
@@ -520,7 +520,7 @@ router.replaceUrl({
 
 ## router.replaceUrl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 replaceUrl(options: RouterOptions, mode: RouterMode, callback: AsyncCallback<void>): void
 
@@ -581,7 +581,7 @@ router.replaceUrl({
 
 ## router.pushNamedRoute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushNamedRoute(options: NamedRouterOptions): Promise<void>
 
@@ -663,7 +663,7 @@ router.pushNamedRoute({
 
 ## router.pushNamedRoute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushNamedRoute(options: NamedRouterOptions, callback: AsyncCallback<void>): void
 
@@ -736,7 +736,7 @@ router.pushNamedRoute({
 
 ## router.pushNamedRoute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushNamedRoute(options: NamedRouterOptions, mode: RouterMode): Promise<void>
 
@@ -817,7 +817,7 @@ router.pushNamedRoute({
 
 ## router.pushNamedRoute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushNamedRoute(options: NamedRouterOptions, mode: RouterMode, callback: AsyncCallback<void>): void
 
@@ -891,7 +891,7 @@ router.pushNamedRoute({
 
 ## router.replaceNamedRoute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceNamedRoute(options: NamedRouterOptions): Promise<void>
 
@@ -960,7 +960,7 @@ router.replaceNamedRoute({
 
 ## router.replaceNamedRoute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceNamedRoute(options: NamedRouterOptions, callback: AsyncCallback<void>): void
 
@@ -1022,7 +1022,7 @@ router.replaceNamedRoute({
 
 ## router.replaceNamedRoute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceNamedRoute(options: NamedRouterOptions, mode: RouterMode): Promise<void>
 
@@ -1092,7 +1092,7 @@ router.replaceNamedRoute({
 
 ## router.replaceNamedRoute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceNamedRoute(options: NamedRouterOptions, mode: RouterMode, callback: AsyncCallback<void>): void
 
@@ -1155,7 +1155,7 @@ router.replaceNamedRoute({
 
 ## router.back^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 back(options?: RouterOptions ): void
 
@@ -1184,7 +1184,7 @@ this.getUIContext().getRouter().back({ url: 'pages/detail' });
 
 ## router.back^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 back(index: number, params?: Object): void;
 
@@ -1220,7 +1220,7 @@ this.getUIContext().getRouter().back(1, { info: '来自Home页' }); // 携带参
 
 ## router.clear^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -1243,7 +1243,7 @@ this.getUIContext().getRouter().clear();
 
 ## router.getLength^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLength(): string
 
@@ -1273,7 +1273,7 @@ console.info('pages stack size = ' + size);
 
 ## router.getState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): RouterState
 
@@ -1305,7 +1305,7 @@ console.info('current path = ' + page.path);
 
 ## router.getStateByIndex^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStateByIndex(index: number): RouterState | undefined
 
@@ -1348,7 +1348,7 @@ if (options != undefined) {
 
 ## router.getStateByUrl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStateByUrl(url: string): Array<RouterState>
 
@@ -1391,7 +1391,7 @@ for (let i: number = 0; i < options.length; i++) {
 
 ## RouterState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面状态信息。
 
@@ -1406,7 +1406,7 @@ for (let i: number = 0; i < options.length; i++) {
 
 ## router.showAlertBeforeBackPage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showAlertBeforeBackPage(options: EnableAlertOptions): void
 
@@ -1452,7 +1452,7 @@ try {
 
 ## EnableAlertOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面返回询问对话框选项。
 
@@ -1466,7 +1466,7 @@ try {
 
 ## router.hideAlertBeforeBackPage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideAlertBeforeBackPage(): void
 
@@ -1489,7 +1489,7 @@ this.getUIContext().getRouter().hideAlertBeforeBackPage();
 
 ## router.getParams^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParams(): Object
 
@@ -1520,7 +1520,7 @@ this.getUIContext().getRouter().getParams();
 
 ## RouterOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 路由跳转选项。
 
@@ -1538,7 +1538,7 @@ this.getUIContext().getRouter().getParams();
 
 ## RouterMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 路由跳转模式。
 
@@ -1553,7 +1553,7 @@ this.getUIContext().getRouter().getParams();
 
 ## NamedRouterOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 命名路由跳转选项。
 
@@ -1565,11 +1565,11 @@ this.getUIContext().getRouter().getParams();
 
 ## 完整示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 基于JS扩展的类Web开发范式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 以下代码仅适用于javascript文件，不适用于ArkTS文件
 
@@ -1598,7 +1598,7 @@ export default {
 
 ### 基于TS扩展的声明式开发范式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 > 说明
 >
 > 直接使用router可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext获取[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)实例，并使用[getRouter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#getrouter)获取绑定实例的router。
@@ -1722,7 +1722,7 @@ struct Second {
 
 ## router.push^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 push(options: RouterOptions): void
 
@@ -1768,7 +1768,7 @@ router.push({
 
 ## router.replace^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 replace(options: RouterOptions): void
 
@@ -1804,7 +1804,7 @@ router.replace({
 
 ## router.enableAlertBeforeBackPage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAlertBeforeBackPage(options: EnableAlertOptions): void
 
@@ -1831,7 +1831,7 @@ router.enableAlertBeforeBackPage({
 
 ## router.disableAlertBeforeBackPage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableAlertBeforeBackPage(): void
 
@@ -1850,7 +1850,7 @@ router.disableAlertBeforeBackPage();
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 该示例展示了类Web范式下router.[replace](#routerreplacedeprecated)以及router.[replaceUrl](#routerreplaceurldeprecated)接口的跳转功能。
 
@@ -2062,5 +2062,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/q9KU7t22So6KMt45p4tVQA/zh-cn_image_0000002797993342.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A8BD80978C4F6984C982B06DDA8C750D43877D890CFBDC02B1128E45A36118F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/LZ71CEK9QtyWzOAdXe3uMg/zh-cn_image_0000002801148758.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0F8FC1766C1D97EC47D3D3C6E475D201C6CB5D731B471D7239E75E6E4AA70F7)
 

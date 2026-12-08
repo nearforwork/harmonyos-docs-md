@@ -1,6 +1,6 @@
 # PhotoEditorExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 PhotoEditorExtensionContext是PhotoEditorExtensionAbility的上下文，继承自ExtensionContext，提供PhotoEditorExtensionAbility的相关配置信息以及保存图片接口。
 > 说明
@@ -13,7 +13,7 @@ PhotoEditorExtensionContext是PhotoEditorExtensionAbility的上下文，继承�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -21,7 +21,7 @@ import { common } from '@kit.AbilityKit';
 
 ## PhotoEditorExtensionContext.saveEditedContentWithUri
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 saveEditedContentWithUri(uri: string): Promise<AbilityResult>
 
@@ -112,7 +112,7 @@ struct Index {
 
 ## PhotoEditorExtensionContext.saveEditedContentWithImage
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 saveEditedContentWithImage(pixelMap: image.PixelMap, option: image.PackingOption): Promise<AbilityResult>
 

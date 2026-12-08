@@ -1,6 +1,6 @@
 # serviceNotification（服务通知）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 为了向用户提供更好的服务和更优的体验，Push Kit为开发者提供了消息订阅能力，支持通过Push Token订阅和通过账号订阅两种类型。通过Push Token订阅可通过申请开通订阅通知消息自分类权益，发送对应的订阅消息。HarmonyOS元服务支持[通过账号订阅](https://developer.huawei.com/consumer/cn/doc/atomic-guides/push-as-subscription)。
 
@@ -18,7 +18,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { serviceNotification } from '@kit.PushKit';
@@ -26,7 +26,7 @@ import { serviceNotification } from '@kit.PushKit';
 
 ## serviceNotification.requestSubscribeNotification
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 requestSubscribeNotification(context: Context, entityIds: Array<string>, callback: AsyncCallback<RequestResult>): void
 
@@ -109,7 +109,7 @@ export default class EntryAbility extends UIAbility {
 
 ## serviceNotification.requestSubscribeNotification
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 requestSubscribeNotification(context: Context, entityIds: Array<string>, type?: SubscribeNotificationType): Promise<RequestResult>
 
@@ -206,7 +206,7 @@ export default class EntryAbility extends UIAbility {
 
 ## serviceNotification.querySubscribeNotificationSetting
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 querySubscribeNotificationSetting(): Promise<SubscribeNotificationSetting>
 
@@ -282,7 +282,7 @@ export default class EntryAbility extends UIAbility {
 
 ## RequestResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 表示单次订阅的授权结果。
 
@@ -300,7 +300,7 @@ export default class EntryAbility extends UIAbility {
 
 ## EntityResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 表示单次订阅中每一个消息模板订阅的授权结果。
 
@@ -319,7 +319,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ResultCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 表示授权订阅结果，为枚举值。
 
@@ -341,7 +341,7 @@ export default class EntryAbility extends UIAbility {
 
 ## SubscribeNotificationType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 表示订阅类型，为枚举值。
 
@@ -360,7 +360,7 @@ export default class EntryAbility extends UIAbility {
 
 ## SubscribeNotificationSetting
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示元服务服务通知配置信息。
 
@@ -380,7 +380,7 @@ export default class EntryAbility extends UIAbility {
 
 ## EntitySetting
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示服务通知模板信息。
 
@@ -401,7 +401,7 @@ export default class EntryAbility extends UIAbility {
 
 ## EntityType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示订阅消息模板类型，为枚举值。
 

@@ -20,7 +20,7 @@
 
 在函数的触发器页面点击"HTTP触发器"，查看"触发URL"的后缀，获取触发器的标识，格式为"函数名-版本号"。如下图所示，"myhandlerxxxx-$latest"即为HTTP触发器标识，其中"myhandlerxxxx"为函数名，"$latest"为版本号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/SPwFR9-MQUSaIaqra5Lbnw/zh-cn_image_0000002826512601.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBDA5799222FF32DEBD4092C3FC36B8200E2FBCE27BBE60297733E475E9FC6EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/vs8upYZ4TRCCR-6MZCJOww/zh-cn_image_0000002829747889.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=58A1627351B029F1D6E0EDA7E082962286EFB74E0467BDA518B75C83266B5452)
 
 ## 在应用中调用函数
 

@@ -1,6 +1,6 @@
 # 网络连接管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 2100001 非法参数值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Invalid parameter value.
 
 ## 2100002 连接服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Failed to connect to the service.
 
 ## 2100003 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -72,7 +72,7 @@ System internal error.
 
 ## 2101007 callback不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -92,7 +92,7 @@ The callback does not exist.
 
 ## 2101008 已存在相同的callback
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -114,7 +114,7 @@ The callback already exists.
 
 ## 2101022 请求数量超过最大值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -138,7 +138,7 @@ The number of requests exceeded the maximum allowed.
 
 ## 2100301 调用方身份验证不通过（非VPN应用）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -158,7 +158,7 @@ Incorrect usage in non-VPN application.
 
 ## 2100400 传入网卡名不正确（非以太网）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -178,7 +178,7 @@ The input network interface is incorrect.
 
 ## 2100401 未找到VLAN上配置的IP地址
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

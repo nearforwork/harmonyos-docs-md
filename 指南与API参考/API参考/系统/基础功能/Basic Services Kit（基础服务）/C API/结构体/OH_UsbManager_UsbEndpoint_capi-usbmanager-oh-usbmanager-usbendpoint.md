@@ -1,6 +1,6 @@
 # OH_UsbManager_UsbEndpoint
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef struct OH_UsbManager_UsbEndpoint {...} OH_UsbManager_UsbEndpoint
@@ -8,7 +8,7 @@ typedef struct OH_UsbManager_UsbEndpoint {...} OH_UsbManager_UsbEndpoint
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义用于发送或接收数据的USB端点。端点从[OH_UsbManager_UsbInterface](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-usbmanager-oh-usbmanager-usbinterface)获取。
 
@@ -20,11 +20,11 @@ typedef struct OH_UsbManager_UsbEndpoint {...} OH_UsbManager_UsbEndpoint
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------|

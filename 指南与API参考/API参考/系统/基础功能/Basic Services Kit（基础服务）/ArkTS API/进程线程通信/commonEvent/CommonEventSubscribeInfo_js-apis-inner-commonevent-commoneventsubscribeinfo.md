@@ -1,6 +1,6 @@
 # CommonEventSubscribeInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示公共事件订阅者的信息，支持配置订阅的公共事件类型、发布方权限、发布方设备ID、用户ID、订阅优先级等参数，适用于应用需要订阅[系统公共事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-glossary#system-common-event系统公共事件)或自定义公共事件并精细化控制事件来源的场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 

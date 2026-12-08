@@ -1,6 +1,6 @@
 # @ohos.InputMethodExtensionAbility (InputMethodExtensionAbility)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @ohos.InputMethodExtensionAbility模块提供输入法ExtensionAbility（扩展能力基类）的基础类定义，是开发输入法应用的入口和生命周期管理框架。
 
@@ -23,7 +23,7 @@
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为保障系统安全性和稳定性，防止InputMethodExtensionAbility滥用系统资源，系统对其能力进行管控，不支持部分模块的引用，详情请参考[附录](#附录)。
 
@@ -47,7 +47,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { InputMethodExtensionAbility } from '@kit.IMEKit';
@@ -55,7 +55,7 @@ import { InputMethodExtensionAbility } from '@kit.IMEKit';
 
 ## InputMethodExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法ExtensionAbility类，提供了输入法应用的核心能力，支持开发者创建输入法应用。
 
@@ -79,7 +79,7 @@ context参数使用建议：
 
 ### onCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCreate(want: Want): void
 
@@ -162,7 +162,7 @@ class InputMethodExt extends InputMethodExtensionAbility {
 
 ### onDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDestroy(): void
 
@@ -205,7 +205,7 @@ class InputMethodExt extends InputMethodExtensionAbility {
 
 ## 附录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 InputMethodExtensionAbility不支持以下模块的引用。
 

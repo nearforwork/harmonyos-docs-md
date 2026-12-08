@@ -1,6 +1,6 @@
 # ImagePacker_Native_
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ImagePacker_Native_ ImagePacker_Native
@@ -8,7 +8,7 @@ typedef struct ImagePacker_Native_ ImagePacker_Native
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为编码器方法定义native层编码器对象。
 

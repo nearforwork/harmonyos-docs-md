@@ -1,6 +1,6 @@
 # OffscreenCanvas
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 OffscreenCanvas组件用于绘制自定义图形。
 
@@ -13,13 +13,13 @@ OffscreenCanvas组件用于绘制自定义图形。
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(width: number, height: number)
 
@@ -40,7 +40,7 @@ constructor(width: number, height: number)
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(width: number, height: number, unit: LengthMetricsUnit)
 
@@ -64,7 +64,7 @@ constructor(width: number, height: number, unit: LengthMetricsUnit)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -81,7 +81,7 @@ OffscreenCanvas支持以下属性：
 
 ### width
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **示例：**
 
@@ -117,11 +117,11 @@ struct OffscreenCanvasPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/0lVaKSfFQJ25gL3J8N7niQ/zh-cn_image_0000002797993914.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2814AABEA6D08DADB428F5B9883CE12DDA812597E08FFF19214424ABA217C5C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/6FPRf6omSB6GgskLz1XoQg/zh-cn_image_0000002801149332.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3918F430438194EB3EA74E395B1D289CC7E0C576C85DB43A5360B49B2BD64FF)
 
 ### height
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **示例：**
 
@@ -157,15 +157,15 @@ struct OffscreenCanvasPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/WSbIv4ClS82y9B94DzyJzA/zh-cn_image_0000002826633785.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F5E0A844D0087FB6D786F8553FE64136A11DE63B26F2D8BEA2B0A4E80A787C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/6WynJOFTT96Nss_--yDSng/zh-cn_image_0000002829709185.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2535B1AADB1EB8430991B8A8DC46F964DCAC295A5A4D8543F0D72138CA364A9)
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### transferToImageBitmap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transferToImageBitmap(): ImageBitmap
 
@@ -222,11 +222,11 @@ struct OffscreenCanvasPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/MggWi6e6Saivr4Hd4B1WJA/zh-cn_image_0000002826513847.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D3364ED9ADAE140C11EB862CB7AC4A4A7F1261CAEE643FDBB46244F710D2B5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/G3iKUV91Rqyxhuv0o8g8NA/zh-cn_image_0000002829749131.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0054EFA2012BF4A65A1EF026CD4AD191AEC9BF816237E02C93A997D954797EE6)
 
 ### getContext^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getContext(contextType: "2d", options?: RenderingContextSettings): OffscreenCanvasRenderingContext2D
 
@@ -305,11 +305,11 @@ struct OffscreenCanvasExamplePage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/wiWmV8phTLuOKsbmKZmsnw/zh-cn_image_0000002798153850.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=40FBFE0E003DBC13634918DDFEBC876A4F6DE3850D3EEB79E1F43ECDF87488E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/2UVsh8-tSyiZVitb79vObQ/zh-cn_image_0000002801309278.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE3A05FB8FFF5C78284AA3FC722C5AC8AEE0E6A94C232A168A7E5F2040CCFB7)
 
 ## OffscreenCanvas支持并发线程绘制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 11开始，当应用创建[Worker线程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/worker-introduction)，支持使用postMessage将OffscreenCanvas实例传到Worker中进行绘制，并使用onmessage接收Worker线程发送的ImageBitmap对象进行显示。
 > 说明
@@ -419,5 +419,5 @@ workerPort.onmessage = (e: MessageEvents) => {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/NiFZaj1_TB-AITUC1bwnIw/zh-cn_image_0000002797993916.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=288D51091D05741A5DC8B5E1425177E8957C1118070BBE71BA1405C227CFA867)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/95cVdJ30T0yhfgV4iNj69A/zh-cn_image_0000002801149334.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6ECAFC49E3CF7BB34E8172C1ACCE325AE7476CECE634E2F755B2C6C6965BE4E)
 

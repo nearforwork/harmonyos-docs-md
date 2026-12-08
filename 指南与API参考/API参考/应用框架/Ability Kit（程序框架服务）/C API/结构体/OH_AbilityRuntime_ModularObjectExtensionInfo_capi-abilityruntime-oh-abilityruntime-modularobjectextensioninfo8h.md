@@ -1,6 +1,6 @@
 # OH_AbilityRuntime_ModularObjectExtensionInfo*
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct OH_AbilityRuntime_ModularObjectExtensionInfo* OH_AbilityRuntime_ModObjExtensionInfoHandle
@@ -8,7 +8,7 @@ typedef struct OH_AbilityRuntime_ModularObjectExtensionInfo* OH_AbilityRuntime_M
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示单个ModularObjectExtensionAbility的信息句柄。该句柄指向一个ModularObjectExtensionAbility的完整信息，包含启动模式、进程模式、线程模式、组件名称（[AbilityBase_Element](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-abilitybase-element)）以及禁用状态等属性。
 

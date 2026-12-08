@@ -1,6 +1,6 @@
 # OH_Drawing_Array
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_Array OH_Drawing_Array
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_Array OH_Drawing_Array
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义数组对象，用于存储多个同类型对象。
 

@@ -1,6 +1,6 @@
 # Camera错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 7400101 无效入参
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Parameter missing or parameter type incorrect.
 
 ## 7400102 非法操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Operation not allowed.
 
 ## 7400103 会话未配置
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ Session not config.
 
 ## 7400104 会话未运行
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ Session not running.
 
 ## 7400105 会话配置被锁定
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ Session config locked.
 
 ## 7400106 设备配置被锁定
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -128,7 +128,7 @@ Device setting locked.
 
 ## 7400107 相机冲突
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -148,7 +148,7 @@ Can not use camera cause of conflict.
 
 ## 7400108 安全策略无法使用相机
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -168,7 +168,7 @@ Camera disabled cause of security reason.
 
 ## 7400109 相机设备被抢占
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Can not use camera cause of preempted.
 
 ## 7400110 与当前配置存在冲突
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -208,7 +208,7 @@ Unresolved conflicts with current configurations.
 
 ## 7400113 不支持的多摄组合
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -228,7 +228,7 @@ Unsupported multiple camera combination.
 
 ## 7400115 参数超出范围
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -248,7 +248,7 @@ Parameter out of range.
 
 ## 7400201 相机服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

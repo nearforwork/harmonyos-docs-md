@@ -1,6 +1,6 @@
 # OH_Drawing_FontFeatures
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_Drawing_FontFeatures OH_Drawing_FontFeatures
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_FontFeatures OH_Drawing_FontFeatures
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用于描述字体特征容器。字体特征是字体内置的排版规则，控制字形显示。例如：连字、替代字形、上下标等。
 

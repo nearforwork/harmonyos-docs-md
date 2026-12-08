@@ -1,6 +1,6 @@
 # Swiper
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑块视图容器，提供子组件滑动轮播显示的能力。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 > 说明
@@ -30,7 +30,7 @@
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Swiper(controller?: SwiperController)
 
@@ -50,7 +50,7 @@ Swiper(controller?: SwiperController)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 > 说明
@@ -59,7 +59,7 @@ Swiper(controller?: SwiperController)
 
 ### index
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 index(value: number)
 
@@ -81,7 +81,7 @@ index(value: number)
 
 ### autoPlay
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 autoPlay(value: boolean)
 
@@ -103,7 +103,7 @@ autoPlay(value: boolean)
 
 ### autoPlay^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 autoPlay(autoPlay: boolean, options: AutoPlayOptions)
 
@@ -128,7 +128,7 @@ autoPlay(autoPlay: boolean, options: AutoPlayOptions)
 
 ### indicator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indicator(value: DotIndicator | DigitIndicator | boolean)
 
@@ -148,7 +148,7 @@ indicator(value: DotIndicator | DigitIndicator | boolean)
 
 ### indicator^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indicator(indicator: IndicatorComponentController | DotIndicator | DigitIndicator | boolean)
 
@@ -173,7 +173,7 @@ indicator(indicator: IndicatorComponentController | DotIndicator | DigitIndicato
 
 ### nestedScroll^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 nestedScroll(value: SwiperNestedScrollMode)
 
@@ -196,7 +196,7 @@ nestedScroll(value: SwiperNestedScrollMode)
 
 ### loop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loop(value: boolean)
 
@@ -219,7 +219,7 @@ loop(value: boolean)
 
 ### effectMode^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 effectMode(value: EdgeEffect)
 
@@ -239,7 +239,7 @@ effectMode(value: EdgeEffect)
 
 ### interval
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 interval(value: number)
 
@@ -259,7 +259,7 @@ interval(value: number)
 
 ### duration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 duration(value: number)
 
@@ -281,7 +281,7 @@ curve默认曲线为[interpolatingSpring](https://developer.huawei.com/consumer/
 
 ### curve^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 curve(value: Curve | string | ICurve)
 
@@ -301,7 +301,7 @@ curve(value: Curve | string | ICurve)
 
 ### vertical
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 vertical(value: boolean)
 
@@ -321,7 +321,7 @@ vertical(value: boolean)
 
 ### itemSpace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 itemSpace(value: number | string)
 
@@ -343,7 +343,7 @@ itemSpace(value: number | string)
 
 ### cachedCount^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cachedCount(value: number)
 
@@ -368,7 +368,7 @@ cachedCount(value: number)
 
 ### cachedCount^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cachedCount(count: number, isShown: boolean)
 
@@ -394,7 +394,7 @@ cachedCount(count: number, isShown: boolean)
 
 ### cachedCount^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 cachedCount(count: number, options: CachedCountOptions)
 
@@ -422,7 +422,7 @@ cachedCount(count: number, options: CachedCountOptions)
 
 ### disableSwipe^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableSwipe(value: boolean)
 
@@ -442,7 +442,7 @@ disableSwipe(value: boolean)
 
 ### displayCount^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 displayCount(value: number | string | SwiperAutoFill, swipeByGroup?: boolean)
 
@@ -491,7 +491,7 @@ displayCount(value: number | string | SwiperAutoFill, swipeByGroup?: boolean)
 
 ### displayCount^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 displayCount(value: number | string | SwiperAutoFill | ItemFillPolicy, swipeByGroup?: boolean)
 
@@ -532,7 +532,7 @@ displayCount(value: number | string | SwiperAutoFill | ItemFillPolicy, swipeByGr
 
 ### displayArrow^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 displayArrow(value: ArrowStyle | boolean, isHoverShow?: boolean)
 
@@ -556,7 +556,7 @@ displayArrow(value: ArrowStyle | boolean, isHoverShow?: boolean)
 
 ### displayMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 displayMode(value: SwiperDisplayMode)
 
@@ -576,7 +576,7 @@ displayMode(value: SwiperDisplayMode)
 
 ### nextMargin^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 nextMargin(value: Length, ignoreBlank?:boolean)
 
@@ -606,7 +606,7 @@ nextMargin(value: Length, ignoreBlank?:boolean)
 
 ### prevMargin^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prevMargin(value: Length, ignoreBlank?:boolean)
 
@@ -636,7 +636,7 @@ prevMargin(value: Length, ignoreBlank?:boolean)
 
 ### indicatorInteractive^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indicatorInteractive(value: boolean)
 
@@ -656,7 +656,7 @@ indicatorInteractive(value: boolean)
 
 ### pageFlipMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pageFlipMode(mode: Optional<PageFlipMode>)
 
@@ -678,7 +678,7 @@ pageFlipMode(mode: Optional<PageFlipMode>)
 
 ### maintainVisibleContentPosition^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 maintainVisibleContentPosition(enabled: boolean)
 
@@ -702,7 +702,7 @@ maintainVisibleContentPosition(enabled: boolean)
 
 ### indicatorStyle^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indicatorStyle(value?: IndicatorStyle)
 
@@ -721,7 +721,7 @@ indicatorStyle(value?: IndicatorStyle)
 
 ## SwiperDisplayMode枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Swiper在主轴上的尺寸大小模式枚举。
 
@@ -736,7 +736,7 @@ Swiper在主轴上的尺寸大小模式枚举。
 
 ## SwiperNestedScrollMode^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Swiper组件和父组件的嵌套滚动模式枚举。
 
@@ -753,7 +753,7 @@ Swiper组件和父组件的嵌套滚动模式枚举。
 
 ## SwiperController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Swiper容器组件的控制器，可以将此对象绑定至Swiper组件，实现控制Swiper翻页等功能。
 
@@ -765,7 +765,7 @@ Swiper容器组件的控制器，可以将此对象绑定至Swiper组件，实�
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -779,7 +779,7 @@ SwiperController的构造函数。
 
 ### showNext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showNext()
 
@@ -793,7 +793,7 @@ showNext()
 
 ### showPrevious
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showPrevious()
 
@@ -807,7 +807,7 @@ showPrevious()
 
 ### changeIndex^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 changeIndex(index: number, useAnimation?: boolean)
 
@@ -830,7 +830,7 @@ changeIndex(index: number, useAnimation?: boolean)
 
 ### changeIndex^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 changeIndex(index: number, animationMode?: SwiperAnimationMode | boolean)
 
@@ -856,7 +856,7 @@ changeIndex(index: number, animationMode?: SwiperAnimationMode | boolean)
 
 ### finishAnimation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishAnimation(callback?: VoidCallback)
 
@@ -876,7 +876,7 @@ finishAnimation(callback?: VoidCallback)
 
 ### preloadItems^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 preloadItems(indices: Optional<Array<number>>): Promise<void>
 
@@ -920,7 +920,7 @@ preloadItems(indices: Optional<Array<number>>): Promise<void>
 
 ### startFakeDrag^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 startFakeDrag(): boolean
 
@@ -947,7 +947,7 @@ startFakeDrag(): boolean
 
 ### fakeDragBy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 fakeDragBy(offset: number): boolean
 
@@ -982,7 +982,7 @@ fakeDragBy(offset: number): boolean
 
 ### stopFakeDrag^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 stopFakeDrag(): boolean
 
@@ -1007,7 +1007,7 @@ stopFakeDrag(): boolean
 
 ### isFakeDragging^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isFakeDragging(): boolean
 
@@ -1029,7 +1029,7 @@ isFakeDragging(): boolean
 
 ## SwiperAnimationMode^15+^枚举说明
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Swiper组件翻页至指定页面的动效模式。
 
@@ -1049,7 +1049,7 @@ Swiper组件翻页至指定页面的动效模式。
 
 ## Indicator^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置导航点距离Swiper组件距离。由于导航点有默认交互区域，交互区域高度为32vp，所以无法让显示部分完全贴底。若想实现完全贴底，可以使用[IndicatorComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-swiper-components-indicator#indicatorcomponent)组件，更灵活地调整位置。
 
@@ -1063,7 +1063,7 @@ Swiper组件翻页至指定页面的动效模式。
 
 ### left
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 left(value: Length): T
 
@@ -1091,7 +1091,7 @@ left(value: Length): T
 
 ### top
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 top(value: Length): T
 
@@ -1119,7 +1119,7 @@ top(value: Length): T
 
 ### right
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 right(value: Length): T
 
@@ -1147,7 +1147,7 @@ right(value: Length): T
 
 ### bottom
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bottom(value: Length): T
 
@@ -1175,7 +1175,7 @@ bottom(value: Length): T
 
 ### bottom^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 bottom(bottom: LengthMetrics | Length, ignoreSize: boolean): T
 
@@ -1204,7 +1204,7 @@ bottom(bottom: LengthMetrics | Length, ignoreSize: boolean): T
 
 ### start^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(value: LengthMetrics): T
 
@@ -1232,7 +1232,7 @@ start(value: LengthMetrics): T
 
 ### end^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 end(value: LengthMetrics): T
 
@@ -1260,7 +1260,7 @@ end(value: LengthMetrics): T
 
 ### dot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static dot(): DotIndicator
 
@@ -1282,7 +1282,7 @@ static dot(): DotIndicator
 
 ### digit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static digit(): DigitIndicator
 
@@ -1304,7 +1304,7 @@ static digit(): DigitIndicator
 
 ## DotIndicator^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 构造圆点指示器的样式，继承自[Indicator](#indicator10)。
 
@@ -1318,7 +1318,7 @@ static digit(): DigitIndicator
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1339,7 +1339,7 @@ DotIndicator的构造函数。
 
 ### itemWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 itemWidth(value: Length): DotIndicator
 
@@ -1367,7 +1367,7 @@ Swiper组件圆点导航指示器的宽。
 
 ### itemHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 itemHeight(value: Length): DotIndicator
 
@@ -1395,7 +1395,7 @@ Swiper组件圆点导航指示器的高。
 
 ### selectedItemWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedItemWidth(value: Length): DotIndicator
 
@@ -1423,7 +1423,7 @@ selectedItemWidth(value: Length): DotIndicator
 
 ### selectedItemHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedItemHeight(value: Length): DotIndicator
 
@@ -1451,7 +1451,7 @@ selectedItemHeight(value: Length): DotIndicator
 
 ### mask
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mask(value: boolean): DotIndicator
 
@@ -1479,7 +1479,7 @@ mask(value: boolean): DotIndicator
 
 ### color
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 color(value: ResourceColor): DotIndicator
 
@@ -1507,7 +1507,7 @@ Swiper组件圆点导航指示器的颜色。
 
 ### selectedColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedColor(value: ResourceColor): DotIndicator
 
@@ -1535,7 +1535,7 @@ selectedColor(value: ResourceColor): DotIndicator
 
 ### maxDisplayCount^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxDisplayCount(maxDisplayCount: number): DotIndicator
 
@@ -1561,7 +1561,7 @@ maxDisplayCount(maxDisplayCount: number): DotIndicator
 
 ### space^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 space(space: LengthMetrics): DotIndicator
 
@@ -1589,7 +1589,7 @@ space(space: LengthMetrics): DotIndicator
 
 ### indicatorIcon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 indicatorIcon(iconList: Array<IndicatorIconInfo>): DotIndicator
 
@@ -1619,7 +1619,7 @@ indicatorIcon(iconList: Array<IndicatorIconInfo>): DotIndicator
 
 ## DigitIndicator^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 构造数字指示器的样式，继承自[Indicator](#indicator10)。
 
@@ -1640,7 +1640,7 @@ indicatorIcon(iconList: Array<IndicatorIconInfo>): DotIndicator
 
 ### fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: ResourceColor): DigitIndicator
 
@@ -1668,7 +1668,7 @@ Swiper组件数字导航点的字体颜色。
 
 ### selectedFontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedFontColor(value: ResourceColor): DigitIndicator
 
@@ -1696,7 +1696,7 @@ selectedFontColor(value: ResourceColor): DigitIndicator
 
 ### digitFont
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 digitFont(value: Font): DigitIndicator
 
@@ -1724,7 +1724,7 @@ Swiper组件数字导航点的字体样式。
 
 ### selectedDigitFont
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedDigitFont(value: Font): DigitIndicator
 
@@ -1756,7 +1756,7 @@ selectedDigitFont(value: Font): DigitIndicator
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1772,7 +1772,7 @@ DigitIndicator的构造函数。
 
 ## ArrowStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 左右箭头属性。
 
@@ -1793,7 +1793,7 @@ DigitIndicator的构造函数。
 
 ## SwiperAutoFill^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自适应属性。
 
@@ -1811,7 +1811,7 @@ DigitIndicator的构造函数。
 
 ## AutoPlayOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自动播放属性。
 
@@ -1829,7 +1829,7 @@ DigitIndicator的构造函数。
 
 ## CachedCountOptions^24+^对象说明
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 预加载子组件的配置选项。
 
@@ -1848,7 +1848,7 @@ DigitIndicator的构造函数。
 
 ## IndicatorIconInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 圆点导航点图标配置。
 > 说明
@@ -1872,13 +1872,13 @@ DigitIndicator的构造函数。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(event: Callback<number>)
 
@@ -1903,7 +1903,7 @@ Swiper组件结合LazyForEach使用时，不能在onChange事件里触发子页�
 
 ### onAnimationStart^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAnimationStart(event: OnSwiperAnimationStartCallback)
 
@@ -1928,7 +1928,7 @@ onAnimationStart(event: OnSwiperAnimationStartCallback)
 
 ### onAnimationEnd^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAnimationEnd(event: OnSwiperAnimationEndCallback)
 
@@ -1954,7 +1954,7 @@ onAnimationEnd(event: OnSwiperAnimationEndCallback)
 
 ### onGestureSwipe^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onGestureSwipe(event: OnSwiperGestureSwipeCallback)
 
@@ -1974,7 +1974,7 @@ onGestureSwipe(event: OnSwiperGestureSwipeCallback)
 
 ### customContentTransition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 customContentTransition(transition: SwiperContentAnimatedTransition)
 
@@ -2006,7 +2006,7 @@ customContentTransition(transition: SwiperContentAnimatedTransition)
 
 ### onContentDidScroll^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onContentDidScroll(handler: ContentDidScrollCallback)
 
@@ -2034,7 +2034,7 @@ onContentDidScroll(handler: ContentDidScrollCallback)
 
 ### onSelected^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelected(event: Callback<number>)
 
@@ -2060,7 +2060,7 @@ onSelected(event: Callback<number>)
 
 ### onUnselected^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onUnselected(event: Callback<number>)
 
@@ -2086,7 +2086,7 @@ onUnselected(event: Callback<number>)
 
 ### onContentWillScroll^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onContentWillScroll(handler: ContentWillScrollCallback)
 
@@ -2114,7 +2114,7 @@ Swiper滑动行为拦截事件，在滑动前触发。Swiper会依据该事件�
 
 ### onScrollStateChanged^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onScrollStateChanged(event: Callback<ScrollState>)
 
@@ -2136,7 +2136,7 @@ Swiper滑动状态变化事件回调，在跟手滑动、离手动画、停止�
 
 ## OnSwiperAnimationStartCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnSwiperAnimationStartCallback = (index: number, targetIndex: number, extraInfo: SwiperAnimationEvent) => void
 
@@ -2160,7 +2160,7 @@ type OnSwiperAnimationStartCallback = (index: number, targetIndex: number, extra
 
 ## OnSwiperAnimationEndCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnSwiperAnimationEndCallback = (index: number, extraInfo: SwiperAnimationEvent) => void
 
@@ -2183,7 +2183,7 @@ type OnSwiperAnimationEndCallback = (index: number, extraInfo: SwiperAnimationEv
 
 ## OnSwiperGestureSwipeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnSwiperGestureSwipeCallback = (index: number, extraInfo: SwiperAnimationEvent) => void
 
@@ -2204,7 +2204,7 @@ type OnSwiperGestureSwipeCallback = (index: number, extraInfo: SwiperAnimationEv
 
 ## ContentDidScrollCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ContentDidScrollCallback = (selectedIndex: number, index: number, position: number, mainAxisLength: number) => void
 
@@ -2227,7 +2227,7 @@ Swiper滑动时触发的回调，参数可参考[SwiperContentTransitionProxy](#
 
 ## ContentWillScrollCallback^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ContentWillScrollCallback = (result: SwiperContentWillScrollResult) => boolean
 
@@ -2255,7 +2255,7 @@ Swiper即将滑动前触发的回调，返回值表示是否允许此次滑动�
 
 ## SwiperContentWillScrollResult^15+^对象说明
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动的相关信息，主要包括：当前页面对应的index、滑动方向上即将显示的页面index和此次滑动的位移。
 
@@ -2275,7 +2275,7 @@ Swiper即将滑动前触发的回调，返回值表示是否允许此次滑动�
 
 ## SwiperAnimationEvent^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Swiper组件动画相关信息集合。
 
@@ -2293,7 +2293,7 @@ Swiper组件动画相关信息集合。
 
 ## SwiperContentAnimatedTransition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Swiper自定义切换动画相关信息。
 
@@ -2312,7 +2312,7 @@ Swiper自定义切换动画相关信息。
 
 ## SwiperContentTransitionProxy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Swiper自定义切换动画执行过程中，返回给开发者的proxy对象。开发者可通过该对象获取自定义动画视窗内的页面信息，同时，也可以通过调用该对象的finishTransition接口通知Swiper组件页面自定义动画已结束。
 
@@ -2326,7 +2326,7 @@ Swiper自定义切换动画执行过程中，返回给开发者的proxy对象。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **卡片能力：** 从API版本26.0.0开始，该接口支持在ArkTS卡片中使用。
 
@@ -2351,7 +2351,7 @@ Swiper自定义切换动画执行过程中，返回给开发者的proxy对象。
 
 ### finishTransition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishTransition(): void
 
@@ -2367,7 +2367,7 @@ finishTransition(): void
 
 ## IndicatorStyle^(deprecated)^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 导航点样式。
 > 说明
@@ -2389,11 +2389,11 @@ finishTransition(): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置导航点交互及翻页动效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[changeIndex](#changeindex15)接口设置[SwiperAnimationMode](#swiperanimationmode15枚举说明)动效以跳转指定页面，并使用[onScrollStateChanged](#onscrollstatechanged20)回调监听滑动状态的变化。
 
@@ -2531,11 +2531,11 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/HyA4ekfsRGWGDZ8SlIpetQ/zh-cn_image_0000002798153510.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=54BFA9359794DFEA4FE1EA467E2D51CE59A8E46F4F106825FB559B605D6D588A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/_6kMdIy2Q0idyBeB6wgeJA/zh-cn_image_0000002801308936.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=130AFF7A856528ABE650C30A060D7906EF83113AE80DC960498A9296F8B81C30)
 
 ### 示例2（设置数字指示器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[DigitIndicator](#digitindicator10)接口，实现了数字指示器的效果和功能。
 
@@ -2620,11 +2620,11 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/ZV3Rj4ExTqO7H7yQ95Nj-Q/zh-cn_image_0000002797993576.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BA3A28039A258721AD3FD056648735D3447E7D0398C060B510964EBCAA36F12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/7Dd0ldo2QgWZRKaDIXLNiQ/zh-cn_image_0000002801148992.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7417789D0EBFCDC4A429DAB58FB65E0DBB4E0BD794C6C31F2193791879313620)
 
 ### 示例3（设置按组翻页）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[displayCount](#displaycount8)属性实现了按组翻页效果。
 
@@ -2712,11 +2712,11 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/KVhaDgYbTvSEyjeJZEXsKg/zh-cn_image_0000002826633447.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E83C4BE2B83B634676132535645C8C882136F40671CCA3C4B1CEC0666771DB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/g9DTbo2FS-OzB2YAA3UJbQ/zh-cn_image_0000002829708847.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3925F617EFDDED89CF3491761F3FAB67D0910AD7CFD5C32D7042901D7ECDA5D3)
 
 ### 示例4（设置自定义页面切换动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[customContentTransition](#customcontenttransition12)接口，实现了自定义Swiper页面按组翻页动画效果。
 
@@ -2850,11 +2850,11 @@ struct SwiperCustomAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/JNXThy-HQzq-nTlePmrhtA/zh-cn_image_0000002826513507.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FC9DC55DAE2F74983F582D6DBED437B45F3732C0F5BE221D7660A008BFCF98E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/J02UMQd-QjiicA__bMWlkQ/zh-cn_image_0000002829748793.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=90E75BCF736A96D81A092732C5E91ECDA5ECB5CEFD9E29F4518535D1EE2EF30F)
 
 ### 示例5（设置圆点导航点超长显示）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过DotIndicator接口的[maxDisplayCount](#maxdisplaycount12)属性，实现了圆点导航点超长显示动画效果。
 
@@ -2948,11 +2948,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/UxFpPuhdQu25e_fcScxrnA/zh-cn_image_0000002798153512.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=156006735EC2E4BAF41A30F6DCBA4526FF87189C6DCC5C73C82EBC4A56AB7587)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/yKdu4hMVTp2f1Jm_B2MdwQ/zh-cn_image_0000002801308938.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC90F892992BB9F46B60738512125B59D2B1CF65560126D6564552EEEE758509)
 
 ### 示例6（预加载子节点）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[preloadItems](#preloaditems18)接口实现了预加载指定子节点。
 
@@ -3026,7 +3026,7 @@ struct MyComponent {
 
 ### 示例7（实现Tabs与Swiper联动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[onSelected](#onselected18)接口，实现了[Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)与Swiper联动切换。
 
@@ -3133,11 +3133,11 @@ struct TabsSwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Xp2f6e_IR_WwMptt7KtS0Q/zh-cn_image_0000002797993578.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD59DEC5D98E5D8D73BFC1D73F025A060AADD835C123D3412E06392CD08F0DD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/h9ukBj_8S9ORYZHp-cMN7A/zh-cn_image_0000002801148994.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D29B2FDA539A19554D6AE53E627E12FFB3F2D696D015D54004B0FB391DF8720)
 
 ### 示例8（滑动行为拦截事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[onContentWillScroll](#oncontentwillscroll15)事件实现了单方向的滑动翻页，即只能滑动向前翻页，滑动向后翻页的行为会被拦截。
 
@@ -3224,11 +3224,11 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/OnB7ege8SMKhNAclYB_2Lg/zh-cn_image_0000002826633449.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=19EF2DC05580E16B708282A3D41B4861AFF14FCAF402B1213080ACCA4093A588)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/HWQ-WCdiRkiuBf6zYQu6-g/zh-cn_image_0000002829708849.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F924227A24A42D5B1277FEA97DDDFAB45F7771F5E1B792F1BA65ABF195F749EC)
 
 ### 示例9（演示导航点space与bottom）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[bottom](#bottom19)和[space](#space19)接口，实现了圆点导航点与底部间距为0的间距控制以及导航点之间的间距控制。
 
@@ -3330,11 +3330,11 @@ struct SwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/kZ4vZdmoTZS5_PzzSoS_3w/zh-cn_image_0000002826513509.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=73EC5EDFD81C01E5008078C6118C50CA81EB7BF21410556D6E9C23DD5EE85E7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/sXAqbnEqTe24QQK_wfuzjA/zh-cn_image_0000002829748795.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=510D07889957F018E1DB9CFDB666DDDBB035F46FE1FB0287D0A80A5625ECC95F)
 
 ### 示例10（Swiper组件基于断点配置显示个数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了Swiper组件基于断点配置显示个数的效果。
 
@@ -3396,15 +3396,15 @@ struct SwiperExample {
 
 Swiper宽度属于[sm](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-grid-layout#栅格容器断点)及更小的断点区间时显示1列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/qZC0tqLRRwuhePsE7a_Xbg/zh-cn_image_0000002798153514.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=38C5A619187B9447870CDF65651ADF47D9D3CCECB97AD59CACF6D1E21CE29CDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/XtTaIn6dTZOG5YUMCj-Tdw/zh-cn_image_0000002801308940.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E705A5BD280CF47877288918AD310E7F8B232AE5E704F6D2C97277BCE55BCCB)
 
 Swiper宽度属于[md](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-grid-layout#栅格容器断点)断点区间时显示2列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/_IoTlH-1TNSR0dpMU4Uigg/zh-cn_image_0000002797993580.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C69830FB9A47F95253F3B68773403FA004EE5F062ABCA5B2DB0C90D9A397AC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ar-UbOvJQimbxX1YE2uV4g/zh-cn_image_0000002801148996.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3749D55E5459C03CDBBA091F91A89EE9C914D0D4C385021E4D9FD19C64CAC48)
 
 ### 示例11（Swiper组件模拟拖拽）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了Swiper组件如何实现模拟拖拽。在自身不响应拖拽事件的情况下，子组件Column通过触摸事件的信息调用Swiper接口，实现类似跟手拖拽的效果。
 
@@ -3466,11 +3466,11 @@ struct SwiperFakeDragExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ITJsrqiLTsy_bXcPQWi-aQ/zh-cn_image_0000002826633451.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=332531823799601A614B8416030DCB4FD9263363DFE5FB68C8BB382AEDBC4BC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/h9lMmb8ZQQGzLKWlSJsifg/zh-cn_image_0000002829708851.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=06A10D3B32BFC2046258AC5A7EB47236D089C1E842770F4B37110E2FC3AC1BEE)
 
 ### 示例12（配置Swiper组件导航点图标）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置indicatorIcon接口，展示了Swiper组件如何配置导航点图标。
 
@@ -3515,5 +3515,5 @@ struct SwiperIndicatorIconExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/WhZVAhAYQ_y-O7UkrcACWg/zh-cn_image_0000002826513511.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D328C32A1FE8C0C19E4DC9D9AEBF901D374AFE1B8EDD404B863EB237E783631)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/SqUpTBqzSS-wUHAsktWU6w/zh-cn_image_0000002829748797.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB7906132262790E6EBA5EF6F418914A8C9184EFA82C66273FDC80F4DC587E8E)
 

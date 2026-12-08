@@ -1,6 +1,6 @@
 # CanvasRenderingContext2D对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 使用CanvasRenderingContext2D在canvas画布组件上进行绘制，绘制对象可以是矩形、文本。
 > 说明
@@ -32,11 +32,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/-SUc7ZNkRDmawiPmKUi2sQ/zh-cn_image_0000002798154344.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=0385D8A4DC03B764D297229D80D09E60BCD96A806ABD77290189FF929B321837)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/D_pvB_uzS9mgal_QL3mUOg/zh-cn_image_0000002801309766.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=732C8CCB6C9A3063FE9BF9504F87F1085023B5D3E00D68F16E5B0997270E9D68)
 
 ## fillRect()
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 填充一个矩形。
 
@@ -51,7 +51,7 @@ export default {
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/RZpfJ9-0RWq1sJIeHL7dVQ/zh-cn_image_0000002797994414.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=3234E5C85F4398CEA7CB593ABDEE2907FB5D5C38636CF9B1E73C2ECA763136E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/tsQumxdcTnGUO913ZPJt0A/zh-cn_image_0000002801149820.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F67610E9F6D8642776D9C6F9F4C1BA259C486710A6601D6D0314946688BB3CE)
 
 ```javascript
 ctx.fillRect(20, 20, 200, 150);
@@ -59,7 +59,7 @@ ctx.fillRect(20, 20, 200, 150);
 
 ## fillStyle
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 指定绘制的填充色。
 
@@ -71,7 +71,7 @@ ctx.fillRect(20, 20, 200, 150);
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/45nhu56BRt6CxFGHG0etLA/zh-cn_image_0000002826634285.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA349EB5148EE0F25F8F39D3DCAED07AD450D53A55B5B2DCB590A44790FB9871)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/DLJk7uM0RC2kHMYUV54p2g/zh-cn_image_0000002829709675.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C3E20A243FA64E3D782C97DBBD814F5A4EB4169918C98BE448A556583EF2AD4)
 
 ```javascript
 ctx.fillStyle = '#0000ff';
@@ -80,7 +80,7 @@ ctx.fillRect(20, 20, 150, 100);
 
 ## strokeRect()
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 绘制具有边框的矩形，矩形内部不填充。
 
@@ -95,7 +95,7 @@ ctx.fillRect(20, 20, 150, 100);
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/4cf9X_i9TiCh14xo5Kf-wQ/zh-cn_image_0000002826514345.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC672FBDDAFAB6F27016CA5DAC7B3939A79E3E836772488B24DEEA32D5F9D5D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/KuCK-G1sR--iEKTp0e9gbw/zh-cn_image_0000002829749621.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE907DAEC1A03A1C1E2B91F71897B221ECD43FFB62AAADB06111731D15A6CA7F)
 
 ```javascript
 ctx.strokeRect(30, 30, 200, 150);
@@ -103,7 +103,7 @@ ctx.strokeRect(30, 30, 200, 150);
 
 ## fillText()
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 绘制填充类文本。
 
@@ -117,7 +117,7 @@ ctx.strokeRect(30, 30, 200, 150);
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Fgpo1qLQQ1e6x9QiO-1KgA/zh-cn_image_0000002798154346.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA9DEE8A69C0151E9136FF906802F42986081B2D57601B798DADD2788B2689E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/oKdqhW5VTVaXrVWIRnYDzQ/zh-cn_image_0000002801309768.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B7C553EF4E04D1A31F3C3D82780032C8D9C7CDDFC5ED565B65AD16B4D030A2)
 
 ```javascript
 ctx.font = '35px sans-serif';
@@ -126,7 +126,7 @@ ctx.fillText("Hello World!", 20, 60);
 
 ## lineWidth
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 指定绘制线条的宽度值。
 
@@ -138,7 +138,7 @@ ctx.fillText("Hello World!", 20, 60);
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/AHQL6V11R0m_HxkbE3JZHQ/zh-cn_image_0000002797994416.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=90311C64A9A76FBF046EC95B32749C75F33F8717221128F998204A180508ED7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/Yt2Jfjf0SFCBavIeTI-3RA/zh-cn_image_0000002801149822.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=720AE9A42FCE76F75D7B7FC459156E4EC00E5D3EFA71A8DC3A417C53DC3A40EB)
 
 ```javascript
 ctx.lineWidth = 5;
@@ -147,7 +147,7 @@ ctx.strokeRect(25, 25, 85, 105);
 
 ## strokeStyle
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 设置描边的颜色。
 
@@ -159,7 +159,7 @@ ctx.strokeRect(25, 25, 85, 105);
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/EkOOQsisSDm194TRO78jng/zh-cn_image_0000002826634287.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C78B76851D9ED9DA8C2E1A944E656F7E113F6A971BD996723DCB5639B7AC08B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/nBZ7uB8SSw6Mw4BiSplKdg/zh-cn_image_0000002829709677.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=55ED09F05A3D302604369AA299F2D8A1587431C6595B27B554A93D3CB9E73045)
 
 ```javascript
 ctx.lineWidth = 10;
@@ -169,13 +169,13 @@ ctx.strokeRect(25, 25, 155, 105);
 
 ### stroke()^5+^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 进行边框绘制操作。
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/RPaRC7HRTiWhbtopf4OT8Q/zh-cn_image_0000002826514347.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=20263BEA971A987A0B63E75835AC1489CD189AAFBE92F9E5D313C591FADAFCEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/s1WU4GzCRoG3C9dpO-s3oQ/zh-cn_image_0000002829749623.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C824D423E39FD48DBB61CD4B37673C33993A8F188139C0739EFC971E5524A35)
 
 ```javascript
 ctx.moveTo(25, 25);
@@ -186,13 +186,13 @@ ctx.stroke();
 
 ### beginPath()^5+^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 创建一个新的绘制路径。
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/_QfwCVGwToOrA4_4tFRMug/zh-cn_image_0000002798154348.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CA819E4FF2E19E71E99C16393F87F45734C1B9E3D2CEBA2579BA3BC792C9826)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ywiNI8VlSUaTupIUGjmmow/zh-cn_image_0000002801309770.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5DFDFDEC52300AB4CFC072431D974FF5AAA40B54965B3428CEC367422960FDA)
 
 ```javascript
 ctx.beginPath();
@@ -205,7 +205,7 @@ ctx.stroke();
 
 ### moveTo()^5+^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 路径从当前点移动到指定点。
 
@@ -218,7 +218,7 @@ ctx.stroke();
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Ok4A4sLyTPiyrDfpnNp7zQ/zh-cn_image_0000002797994418.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=F34F9B75D571C30856DF038B11469D9E2C89410AADBFD9BA717EBC90FC81843B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TO7FBcypTKecw7DECl46WA/zh-cn_image_0000002801149824.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=07CCE7B82F47F279E08C0C60D73271FAB591F8082DE71B8D114C253155C69E19)
 
 ```javascript
 ctx.beginPath();
@@ -229,7 +229,7 @@ ctx.stroke();
 
 ### lineTo()^5+^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 从当前点到指定点进行路径连接。
 
@@ -242,7 +242,7 @@ ctx.stroke();
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/8NBCmrRQSuyaOQ3QT9WELQ/zh-cn_image_0000002826634289.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=7026AD1F5151F1C775B1E5E9AC65448AE8470BA8B767E3BB30809714745DED4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/aw9o5dmPRWmsnmbn6iqAyQ/zh-cn_image_0000002829709679.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=431A68B5B707192A3267743718A9782FBF1A3DDE02910B709664CF81D7FF170D)
 
 ```javascript
 ctx.beginPath();
@@ -253,13 +253,13 @@ ctx.stroke();
 
 ### closePath()^5+^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 结束当前路径形成一个封闭路径。
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/80ESElfBTcqArShB5ubQDA/zh-cn_image_0000002826514349.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=D81896784EFAAE9E3A5FD152CA1B9B034FAC85F6F91EE9B867740F36D88FDD43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/GVVIhDlUTDSEqWV3Lb6YIw/zh-cn_image_0000002829749625.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ED4896A76C54CF78CA461F5A2591814F35BAD1408A23D4B4C437F9BF0E48161)
 
 ```javascript
 ctx.beginPath();
@@ -272,7 +272,7 @@ ctx.stroke();
 
 ## font
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 设置文本绘制中的字体样式。
 
@@ -284,7 +284,7 @@ ctx.stroke();
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/slmkdN_6Tqa7-ghGvI2hNQ/zh-cn_image_0000002798154350.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=26DC4EE674217238AD3B9AA3D66C285393228630D503DE96D9444E3715FD80CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/OH10oJEkSEGMrJzhASfQhw/zh-cn_image_0000002801309772.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=22B7C6B1E59592FCEEF21D1D9887820F613FC1A3842205F7E1E4FDDB45423213)
 
 ```javascript
 ctx.font = '30px sans-serif';
@@ -293,7 +293,7 @@ ctx.fillText("Hello World", 20, 60);
 
 ## textAlign
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 设置文本绘制中的文本对齐方式。
 
@@ -305,7 +305,7 @@ ctx.fillText("Hello World", 20, 60);
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/1eGbgyCdRkaVp0O3zeoBIQ/zh-cn_image_0000002797994420.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B933DFF56E94F2B9A16450E649109B2951CEC35D11C385076AF163747E8BE94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/22yzsC7jTiu_1s_R_wM9uw/zh-cn_image_0000002801149826.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=750DDBE0E77F5CD31B50753592281B3BDDB559DB47F995326029E8A3FC5772A6)
 
 ```javascript
 ctx.strokeStyle = '#0000ff';
@@ -326,7 +326,7 @@ ctx.fillText('textAlign=right',140, 140);
 
 ## arc()^5+^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 绘制弧线路径。
 
@@ -343,7 +343,7 @@ ctx.fillText('textAlign=right',140, 140);
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/WhMH2FmYRim6tpMA7qU8UA/zh-cn_image_0000002826634291.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=D01C30B891D82273D0FB0B002AF7B2440EC95A177734CA237EEFEDBDC1DC45CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/i3WjT2czQI6VLxFR4U6wcg/zh-cn_image_0000002829709681.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F9D1D27E26E0CDFC69B4389CDD334B743D01614B632E279FBA36D76A61C361F)
 
 ```javascript
 ctx.beginPath();
@@ -353,7 +353,7 @@ ctx.stroke();
 
 ### rect()^5+^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 创建矩形路径。
 
@@ -368,7 +368,7 @@ ctx.stroke();
 
 **示例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/hKzDIN0WSgOthVIYnizmHw/zh-cn_image_0000002826514351.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3A8A2C64C49D5C453FEABFDBE1A8CB2B7A28819894368F0CC2E83B1AC952671)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ytrAlUAcQLClIkwJmWglrA/zh-cn_image_0000002829749627.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A33B5D0B1A02AF40DA53C7AD9CD3F034DC02F2ED1B9A16FBE911EE7072E195)
 
 ```javascript
 ctx.rect(20, 20, 100, 100); // Create a 100*100 rectangle at (20, 20)

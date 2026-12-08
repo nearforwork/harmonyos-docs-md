@@ -1,6 +1,6 @@
 # HdsSideBar (侧边栏)
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 本模块支持显示和隐藏的侧边栏容器，并且可以自定义侧边栏和内容区。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { HdsSideBar } from '@kit.UIDesignKit';
@@ -16,7 +16,7 @@ import { HdsSideBar } from '@kit.UIDesignKit';
 
 ## HdsSideBar
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsSideBar({contentAreaMask?: boolean, isShowSideBar?: boolean, $isShowSideBar?: Callback<boolean>, minSideBarWidth?: Length, maxSideBarWidth?: Length, minContentWidth?: Length, sideBarColor?: ResourceColor, contentColor?: ResourceColor, sideBarWidth?: Length, autoHide?: boolean, isSideBarBlur?: boolean, sideBarPosition?: SideBarPosition, onChange?: Callback<boolean>, sideBarPanelBuilder: CustomBuilder, contentPanelBuilder: CustomBuilder, sideBarContainerType?: SideBarContainerType, scaleContentEnabled?: boolean, swipeEnabled?: boolean})
 
@@ -53,7 +53,7 @@ HdsSideBar({contentAreaMask?: boolean, isShowSideBar?: boolean, $isShowSideBar?:
 
 ### build
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 build(): void
 
@@ -67,7 +67,7 @@ struct的默认构造函数，无法直接调用此方法。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 HdsSideBar提供侧边栏可以显示和隐藏的侧边栏容器，可以自定义侧边栏区和内容区。
 
@@ -139,5 +139,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/YJ-bdjRIQ3CdEJdaQfDH9A/zh-cn_image_0000002797994528.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E8C8E8B380FF9EDA62735C3A83377519F2CCC5BCBD47A0CCA8F09C55E171FE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/-VRe6oFVR2WN055DsRwlHQ/zh-cn_image_0000002801149934.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060825Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB288C743C21775D0B866F32962BBF6CDCD74D6E8F7A338A3A3B0EEB1D3EDF5)
 

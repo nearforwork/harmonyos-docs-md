@@ -1,10 +1,10 @@
 # Interface (MapSignalLine)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## MapSignalLine
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 信号路线管理对象，继承[BaseOverlay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-baseoverlay)。在调用map.[MapComponentController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller)类的[addSignalLine](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addsignalline)方法时会返回该类型的实例。
 
@@ -43,7 +43,7 @@ let mapSignalLine1 = await mapController.addSignalLine(mapSignalParams);
 
 ### setColors
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setColors(colors: number[]): void
 
@@ -72,7 +72,7 @@ signalLine.setColors([0xFF000000, 0xFFFFDF42, 0xFF42B0FF]);
 
 ### getColors
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getColors(): number[]
 
@@ -101,7 +101,7 @@ let colors: number[] = signalLine.getColors()
 
 ### setWidth
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setWidth(width: number): void
 
@@ -130,7 +130,7 @@ signalLine.setWidth(20);
 
 ### getWidth
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getWidth(): number
 

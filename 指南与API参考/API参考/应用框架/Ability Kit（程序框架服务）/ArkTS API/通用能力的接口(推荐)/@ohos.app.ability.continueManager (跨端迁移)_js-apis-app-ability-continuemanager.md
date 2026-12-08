@@ -1,6 +1,6 @@
 # @ohos.app.ability.continueManager (跨端迁移)
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 continueManager（跨端迁移）提供了应用跨端迁移的管理能力，例如获取应用跨端迁移过程中快速拉起目标应用的结果。跨端迁移是指当用户在一个设备上操作某个应用时，可以在另一个设备的同一个应用中快速切换，无缝衔接上一个设备的应用体验。具体是指在用户使用过程中，当使用情景发生变化：之前使用的设备不再适合继续当前任务，或者周围有更合适的设备时，用户可以选择使用新的设备来继续当前的任务。跨端迁移完成后，之前设备的应用可退出或保留，用户可以将注意力集中在被启动的设备上，继续执行任务。
 > 说明
@@ -11,7 +11,7 @@ continueManager（跨端迁移）提供了应用跨端迁移的管理能力，�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { continueManager } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { continueManager } from '@kit.AbilityKit';
 
 ## continueManager.on
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'prepareContinue', context: Context, callback: AsyncCallback<ContinueResultInfo>): void
 
@@ -90,7 +90,7 @@ export default class MigrationAbility extends UIAbility {
 
 ## continueManager.off
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'prepareContinue', context: Context, callback?: AsyncCallback<ContinueResultInfo>): void
 
@@ -161,7 +161,7 @@ export default class MigrationAbility extends UIAbility {
 
 ## ContinueResultInfo
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 注册或注销回调函数返回的快速拉起结果，包含操作状态码和结果说明信息，用于应用获取跨端迁移快速拉起的执行结果。
 
@@ -178,7 +178,7 @@ export default class MigrationAbility extends UIAbility {
 
 ## ContinueStateCode
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 快速拉起的结果状态码的枚举值。
 

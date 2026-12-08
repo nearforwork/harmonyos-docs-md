@@ -6,7 +6,7 @@
 
 基于AVScreenCapture录制音频实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/YeQVLrcDT-2uxd3EIyqLCw/zh-cn_image_0000002524061076.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=32EB6B70AEA78D8B4E01EE4405C53108F2BDE1F0EA133F0E04BA13A4D1EBCD93 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/KkV4cLa4QHO_2HRYuISOjA/zh-cn_image_0000002800685390.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=549FA64FBF22879428E40C40EC4399547C4627CCEA94CEBAF1EF418AE5333FB1 "单击放大")
 
 本文的主要内容如下：
 

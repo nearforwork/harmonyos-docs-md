@@ -1,6 +1,6 @@
 # 列表选择弹窗 (ActionSheet)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于显示列表选择项的弹窗组件。
 > 说明
@@ -11,7 +11,7 @@
 
 ## ActionSheetOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 列表选择弹窗的样式。
 
@@ -58,7 +58,7 @@
 
 ## SheetInfo对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗中的选项内容，每一项支持设置文本、图标以及选中的回调。
 
@@ -74,7 +74,7 @@
 
 ## LevelMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LevelMode = import('../api/@ohos.promptAction').LevelMode
 
@@ -92,7 +92,7 @@ type LevelMode = import('../api/@ohos.promptAction').LevelMode
 
 ## ImmersiveMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ImmersiveMode = import('../api/@ohos.promptAction').ImmersiveMode
 
@@ -110,7 +110,7 @@ type ImmersiveMode = import('../api/@ohos.promptAction').ImmersiveMode
 
 ## DismissDialogAction^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗关闭的信息。
 
@@ -122,7 +122,7 @@ type ImmersiveMode = import('../api/@ohos.promptAction').ImmersiveMode
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------|:-----------------------------------------------------------------------------------------------------------------------------------|:-|:-|:---------------------------------------------------|
@@ -131,7 +131,7 @@ type ImmersiveMode = import('../api/@ohos.promptAction').ImmersiveMode
 
 ## ActionSheetButtonOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗中按钮的样式。
 > 说明
@@ -154,7 +154,7 @@ type ImmersiveMode = import('../api/@ohos.promptAction').ImmersiveMode
 
 ## ActionSheetOffset^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗相对alignment所在位置的偏移量。
 
@@ -171,11 +171,11 @@ type ImmersiveMode = import('../api/@ohos.promptAction').ImmersiveMode
 
 ## ActionSheet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### show^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static show(value: ActionSheetOptions)
 
@@ -198,14 +198,14 @@ static show(value: ActionSheetOptions)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 直接使用ActionSheet可能导致实例不明确的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)实例，并使用[showActionSheet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#showactionsheet)调用绑定实例的ActionSheet.show()。
 
 ### 示例1（弹出列表选择弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过点击按钮弹出列表选择弹窗。
 
@@ -273,11 +273,11 @@ struct ActionSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/fyjg2p1rQ16rpA7xDxkCuA/zh-cn_image_0000002826513927.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=371176F5E6554C73DFFD1F02CB2658168589B8E60F180492D880026C227AAA03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/0jjPdbdZRjurMXyXu_T2dw/zh-cn_image_0000002829749209.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D30B43315573B8D0A3E8DC46540D80C57BB7EA2566C0B961AF8CD4DE181AA03)
 
 ### 示例2（可在主窗外弹出的弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在2in1设备上设置[showInSubWindow](#actionsheetoptions对象说明)为true时，可以弹出在主窗外显示的弹窗。
 
@@ -347,11 +347,11 @@ struct ActionSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/eOkUqUvXQRycRX6ZPgbAsA/zh-cn_image_0000002798153928.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=877149549EB9F99F32FF013838BF7C5F29DD7A02BAE65A84BAC076A7BB39E8F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/ZWT9V40FQHSNUXW0nAd-qw/zh-cn_image_0000002801309356.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1EC3C974478A569FABE76D53844A81C69FCC029825698E52D24190FE5D3EA2)
 
 ### 示例3（设置弹窗的动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[transition](#actionsheetoptions对象说明)实现弹窗的显示和消失动画。
 
@@ -411,11 +411,11 @@ struct ActionSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/0TPzgwHCQhCrUbU08BtfMQ/zh-cn_image_0000002797993996.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=E88EA860569C138384C6F66B6B30CB77DBFFFAA0D9AD4A1001826290422E16EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ZHcsRdvMTPa50FepYEpSww/zh-cn_image_0000002801149412.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5D6558DD74531DD33EBC3808236002C54103707695BEEC7127CC902E87A296C)
 
 ### 示例4（设置弹窗的样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例定义了ActionSheet的样式，如宽度、高度、背景色、阴影等。
 
@@ -495,11 +495,11 @@ struct ActionSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/9wOcoHrJT-OijWVr3APaHw/zh-cn_image_0000002826633865.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0A43FECA7214ECFA4A0F9BBE881502CB941F81526AC4F582960FCABBAD6E372)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/RN7jCNi7TBWVn0RMle948w/zh-cn_image_0000002829709265.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF707A470CE0AF3A82D4C49AC41165EA23F8495B2B7B59D6DEDB6E8496A3D30E)
 
 ### 示例5（悬停态弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了在折叠屏悬停态下设置dialog布局区域的效果。
 
@@ -569,11 +569,11 @@ struct ActionSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/rkFHxMWjRMu11ia2rOf1Sg/zh-cn_image_0000002826513929.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=1573BF4B18D1FF7FCBEB925994286DE2F5E44FEBAD22A7349034D3BEBD760355)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/li-B8ECPR6alWqp4SXGEbQ/zh-cn_image_0000002829749211.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=116FEB749D6F8A94DAA6919E22674153246BD4A71F6A0656EA85FFA8239881A3)
 
 ### 示例6（弹窗生命周期）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为弹窗配置生命周期回调。
 
@@ -649,11 +649,11 @@ struct Example1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/tAY-QQs7SUq_Qnl3ZaJ7GA/zh-cn_image_0000002798153930.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=04DD3D400BDAFE7723AEF81B9D3E0C58E0BD1DD8431D00F13D6A5DA0042559E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/OnNECor5RsicrZtb3uecjA/zh-cn_image_0000002801309358.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CBFC6B91D7DA3B2647CFC35C50AC89D8E605424FF3BB67DC6A77C52AD735C3E)
 
 ### 示例7（自定义背景模糊效果参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[backgroundBlurStyleOptions](#actionsheetoptions对象说明)，实现自定义背景模糊效果。
 
@@ -711,11 +711,11 @@ struct ActionSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/66Rs1jZRQxyXU9x9lvjfMw/zh-cn_image_0000002797993998.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A9D685DF3C4EAED9BD0880FC459FB3C0BA1A37B7D8253989B757F82B8FC063)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/TxmDu0WZTBiLj2yVquRDHg/zh-cn_image_0000002801149414.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=84102F5AA061D4E0E0DC7A1F1A71D8E8F1E2B4735DF0F302C2A958DDA2B2342E)
 
 ### 示例8（自定义背景效果参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[backgroundEffect](#actionsheetoptions对象说明)，实现自定义背景效果。
 
@@ -774,11 +774,11 @@ struct ActionSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/vS9p-_zXRCmTWC4VRcri3w/zh-cn_image_0000002826633867.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=802DEBC35C347C0AD650CAB99AFBB33F71355E6F4C045633AF562FE1E0B507C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/o_SMUO3KR1abSqkvJX3N8w/zh-cn_image_0000002829709267.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE35F413751DF04BFD608B32E805DABE45FCFFE268D9FEBD2217C0552CFD7AEB)
 
 ### 示例9（设置弹窗的沉浸光感效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[ActionSheetOptions](#actionsheetoptions对象说明)中的systemMaterial属性设置组件的系统材质，实现沉浸光感效果。设置系统材质后，ActionSheet弹出过程中会有非线性形变和边缘流光。
 
@@ -839,9 +839,9 @@ struct ActionSheetExample {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/48hJ3-0_S06UHXKAZQN7_A/zh-cn_image_0000002826513931.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9CD4DC75D2F3958AC63479E90385EC5302F6DCB9F36A26F8572A2E4F065DE38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/N6zcqJZqSh-fO-BAsdxN-w/zh-cn_image_0000002829749213.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=F123E46AA03D607B13FE5B578E80A1DD42F8E154F76D5EFE6AA6104C8EE6AAC3)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kypLIEiqThKknawJiI8gDQ/zh-cn_image_0000002798153932.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF17E2AA99AE20D7C8F6E2DEB2CD3DB550B829D23AC1A87E1DED94B338E3C83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/YgpCxSqITCuYX877nm9jCg/zh-cn_image_0000002801309360.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4EDC6A80F182D373B5B17A0C793FA9687C02CAB3DD57A4DE42C6ED672C6CE78)
 

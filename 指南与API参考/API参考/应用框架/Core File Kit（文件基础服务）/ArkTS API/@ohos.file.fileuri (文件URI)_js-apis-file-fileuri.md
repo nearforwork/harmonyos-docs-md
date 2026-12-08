@@ -1,6 +1,6 @@
 # @ohos.file.fileuri (文件URI)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fileuri继承自[uri](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uri)。
 
@@ -11,7 +11,7 @@ fileuri继承自[uri](https://developer.huawei.com/consumer/cn/doc/harmonyos-ref
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { fileUri } from '@kit.CoreFileKit';
@@ -33,11 +33,11 @@ export default class EntryAbility extends UIAbility {
 
 ## FileUri^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.FileManagement.AppFileService
 
@@ -48,7 +48,7 @@ export default class EntryAbility extends UIAbility {
 
 ### constructor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(uriOrPath: string)
 
@@ -87,7 +87,7 @@ console.info(`The name of FileUri is ${fileUriObject.name}`);
 
 ### getFullDirectoryUri^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFullDirectoryUri(): string
 
@@ -134,7 +134,7 @@ try {
 
 ### isRemoteUri^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRemoteUri(): boolean
 
@@ -173,7 +173,7 @@ function isRemoteUriExample() {
 
 ## fileUri.getUriFromPath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUriFromPath(path: string): string
 

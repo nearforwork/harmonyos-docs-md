@@ -27,5 +27,5 @@ ohpm-repo remove_instance
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/1qVyI0hCRUCQ_ZLYkeHTAA/zh-cn_image_0000002793023542.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF4BEFB8E25011AD72685C85E192F7F1A9118FFC1DA2EF3BD1440038CC387E0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/PR2cxaJ2T7KFt8ZXRgy0jQ/zh-cn_image_0000002793023542.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE50F9CC7B90452A988748F191705D5A5923D8D42401E04DD83ADF6F1F1C9478 "单击放大")
 

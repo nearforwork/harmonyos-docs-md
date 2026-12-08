@@ -1,6 +1,6 @@
 # OH_TrafficFilter_ConntrackMatch
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_ConntrackMatch {...} OH_TrafficFilter_ConntrackMatch
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_ConntrackMatch {...} OH_TrafficFilter_ConntrackM
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 连接跟踪（Connection Tracking）匹配条件。
 
@@ -20,11 +20,11 @@ typedef struct OH_TrafficFilter_ConntrackMatch {...} OH_TrafficFilter_ConntrackM
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------|:------------------------------------------|

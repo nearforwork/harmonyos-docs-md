@@ -1,6 +1,6 @@
 # functionalButtonComponentManager(场景化融合Button组件管理)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 本模块提供Button组件的逻辑管理，辅助HarmonyOS应用和元服务通过Button组件完成相应功能。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
@@ -16,7 +16,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## OpenType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该枚举定义了FunctionalButton组件的功能类型，通过设置该参数来指定FunctionalButton的功能。
 
@@ -47,7 +47,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## SizeType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该枚举定义了FunctionalButton的尺寸类型。
 
@@ -66,7 +66,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## HoverClassType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该枚举定义了FunctionalButton点击态的类型。
 
@@ -85,7 +85,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## ColorType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该枚举定义了FunctionalButton的颜色类型。
 
@@ -150,7 +150,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## StyleOption
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该接口定义了FunctionalButton组件的样式信息。
 
@@ -176,7 +176,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## FunctionalButtonParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该接口定义了FunctionalButton组件的参数，定义Button功能以及样式等。
 
@@ -203,7 +203,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## GetPhoneNumberResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该接口定义了使用快速验证功能成功验证的响应。
 
@@ -223,7 +223,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## GetRealtimePhoneNumberResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该接口定义了使用实时验证功能成功验证的响应。
 
@@ -243,7 +243,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## OpenSettingResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该接口定义了使用打开授权设置页功能，成功跳转授权设置页后返回应用或结束设置应用，应用权限设置情况的响应。
 
@@ -283,7 +283,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## AppParam
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该接口定义了FunctionalButton为打开APP功能时，通过该参数指定打开的应用对应的包名和Ability名称。
 
@@ -483,7 +483,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## PermissionSettingResult
 
-> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该接口定义了FunctionalButton组件为权限设置功能时，通过该参数指定权限设置的返回体，用于[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)/[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)二次拉起权限设置弹框。
 
@@ -556,7 +556,7 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## GetPhoneNumberAndRiskLevelResult
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 该接口定义获取手机号和风险等级的返回体。
 
@@ -576,13 +576,13 @@ import { functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持通用事件，仅支持以下事件：
 
 ## FunctionalButtonController
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 FunctionalButton组件控制器，用来回调组件内部的点击事件。
 
@@ -596,7 +596,7 @@ FunctionalButton组件控制器，用来回调组件内部的点击事件。
 
 ### onGetPhoneNumber
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onGetPhoneNumber(callback: AsyncCallback<GetPhoneNumberResult>): FunctionalButtonController
 
@@ -672,7 +672,7 @@ struct Index {
 
 ### onGetRealtimePhoneNumber
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onGetRealtimePhoneNumber(callback: AsyncCallback<GetRealtimePhoneNumberResult>): FunctionalButtonController
 
@@ -750,7 +750,7 @@ struct Index {
 
 ### onLaunchApp
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onLaunchApp(callback: AsyncCallback<void>): FunctionalButtonController
 
@@ -832,7 +832,7 @@ struct Index {
 
 ### onOpenSetting
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onOpenSetting(callback: AsyncCallback<OpenSettingResult>): FunctionalButtonController
 
@@ -1794,7 +1794,7 @@ struct Index {
 
 ### onPermissionSetting
 
-> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onPermissionSetting(callback: AsyncCallback<PermissionSettingResult>): FunctionalButtonController
 
@@ -2162,7 +2162,7 @@ struct Index {
 
 ### onGetPhoneNumberAndRiskLevel
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 onGetPhoneNumberAndRiskLevel(callback: Callback<GetPhoneNumberAndRiskLevelResult>): FunctionalButtonController
 
@@ -2236,7 +2236,7 @@ struct Index {
 
 ## ButtonConfig
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该类提供了实现FunctionalButton自定义属性的方法。
 
@@ -2250,7 +2250,7 @@ struct Index {
 
 ### type
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 type(value: ButtonType): ButtonConfig
 
@@ -2278,7 +2278,7 @@ type(value: ButtonType): ButtonConfig
 
 ### stateEffect
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 stateEffect(value: boolean): ButtonConfig
 
@@ -2306,7 +2306,7 @@ stateEffect(value: boolean): ButtonConfig
 
 ### fontColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fontColor(value: ResourceColor): ButtonConfig
 
@@ -2334,7 +2334,7 @@ fontColor(value: ResourceColor): ButtonConfig
 
 ### fontSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fontSize(value: Length): ButtonConfig
 
@@ -2362,7 +2362,7 @@ fontSize(value: Length): ButtonConfig
 
 ### fontWeight
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fontWeight(value: string | number | FontWeight): ButtonConfig
 
@@ -2390,7 +2390,7 @@ fontWeight(value: string | number | FontWeight): ButtonConfig
 
 ### fontStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fontStyle(value: FontStyle): ButtonConfig
 
@@ -2418,7 +2418,7 @@ fontStyle(value: FontStyle): ButtonConfig
 
 ### fontFamily
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fontFamily(value: string | Resource): ButtonConfig
 
@@ -2446,7 +2446,7 @@ fontFamily(value: string | Resource): ButtonConfig
 
 ### width
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 width(value: Length): ButtonConfig
 
@@ -2474,7 +2474,7 @@ width(value: Length): ButtonConfig
 
 ### height
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 height(value: Length): ButtonConfig
 
@@ -2502,7 +2502,7 @@ height(value: Length): ButtonConfig
 
 ### size
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 size(value: SizeOptions): ButtonConfig
 
@@ -2530,7 +2530,7 @@ size(value: SizeOptions): ButtonConfig
 
 ### constraintSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 constraintSize(value: ConstraintSizeOptions): ButtonConfig
 
@@ -2558,7 +2558,7 @@ constraintSize(value: ConstraintSizeOptions): ButtonConfig
 
 ### padding
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 padding(value: Length | Padding): ButtonConfig
 
@@ -2586,7 +2586,7 @@ padding(value: Length | Padding): ButtonConfig
 
 ### margin
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 margin(value: Length | Padding): ButtonConfig
 
@@ -2614,7 +2614,7 @@ margin(value: Length | Padding): ButtonConfig
 
 ### backgroundColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 backgroundColor(value: ResourceColor): ButtonConfig
 
@@ -2642,7 +2642,7 @@ backgroundColor(value: ResourceColor): ButtonConfig
 
 ### backgroundImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 backgroundImage(src: ResourceStr, repeat?: ImageRepeat): ButtonConfig
 
@@ -2671,7 +2671,7 @@ backgroundImage(src: ResourceStr, repeat?: ImageRepeat): ButtonConfig
 
 ### backgroundImageSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 backgroundImageSize(value: SizeOptions | ImageSize): ButtonConfig
 
@@ -2699,7 +2699,7 @@ backgroundImageSize(value: SizeOptions | ImageSize): ButtonConfig
 
 ### backgroundImagePosition
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 backgroundImagePosition(value: Position | Alignment): ButtonConfig
 
@@ -2727,7 +2727,7 @@ backgroundImagePosition(value: Position | Alignment): ButtonConfig
 
 ### opacity
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 opacity(value: number | Resource): ButtonConfig
 
@@ -2755,7 +2755,7 @@ opacity(value: number | Resource): ButtonConfig
 
 ### border
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 border(value: BorderOptions): ButtonConfig
 
@@ -2783,7 +2783,7 @@ border(value: BorderOptions): ButtonConfig
 
 ### borderStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 borderStyle(value: BorderStyle | EdgeStyles): ButtonConfig
 
@@ -2811,7 +2811,7 @@ borderStyle(value: BorderStyle | EdgeStyles): ButtonConfig
 
 ### borderWidth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 borderWidth(value: Length | EdgeWidths): ButtonConfig
 
@@ -2839,7 +2839,7 @@ borderWidth(value: Length | EdgeWidths): ButtonConfig
 
 ### borderColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 borderColor(value: ResourceColor | EdgeColors): ButtonConfig
 
@@ -2867,7 +2867,7 @@ borderColor(value: ResourceColor | EdgeColors): ButtonConfig
 
 ### borderRadius
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 borderRadius(value: Length | BorderRadiuses): ButtonConfig
 
@@ -2895,7 +2895,7 @@ borderRadius(value: Length | BorderRadiuses): ButtonConfig
 
 ### borderImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 borderImage(value: BorderImageOption): ButtonConfig
 
@@ -2923,7 +2923,7 @@ borderImage(value: BorderImageOption): ButtonConfig
 
 ### scale
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 scale(value: ScaleOptions): ButtonConfig
 
@@ -2951,7 +2951,7 @@ scale(value: ScaleOptions): ButtonConfig
 
 ### align
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 align(value: Alignment): ButtonConfig
 
@@ -2979,7 +2979,7 @@ align(value: Alignment): ButtonConfig
 
 ### markAnchor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 markAnchor(value: Position): ButtonConfig
 
@@ -3007,7 +3007,7 @@ markAnchor(value: Position): ButtonConfig
 
 ### offset
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 offset(value: Position): ButtonConfig
 
@@ -3035,7 +3035,7 @@ offset(value: Position): ButtonConfig
 
 ### enabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 enabled(value: boolean): ButtonConfig
 
@@ -3063,7 +3063,7 @@ enabled(value: boolean): ButtonConfig
 
 ### loadingColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 loadingColor(value: ResourceColor): ButtonConfig
 
@@ -3091,7 +3091,7 @@ loadingColor(value: ResourceColor): ButtonConfig
 
 ### loadingWidth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 loadingWidth(value: Length): ButtonConfig
 
@@ -3119,7 +3119,7 @@ loadingWidth(value: Length): ButtonConfig
 
 ### loadingHeight
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 loadingHeight(value: Length): ButtonConfig
 
@@ -3147,7 +3147,7 @@ loadingHeight(value: Length): ButtonConfig
 
 ### loadingPadding
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 loadingPadding(value: Length | Padding): ButtonConfig
 
@@ -3175,7 +3175,7 @@ loadingPadding(value: Length | Padding): ButtonConfig
 
 ### loadingMargin
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 loadingMargin(value: Length | Padding): ButtonConfig
 
@@ -3203,11 +3203,11 @@ loadingMargin(value: Length | Padding): ButtonConfig
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例一（场景化Button使用自定义Modifier设置按钮样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { FunctionalButton, functionalButtonComponentManager } from '@kit.ScenarioFusionKit';
@@ -3256,5 +3256,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/IvycBk3RTfqsvdEkiYm8LQ/zh-cn_image_0000002798154584.png?HW-CC-KV=V1&HW-CC-Date=20261130T072757Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C2E0E9E524B81DF2B53139397528ED48765D3A65CF796CC6247C3D2442E82A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/k3ZjjO6kRDOd5oaImjoB-Q/zh-cn_image_0000002829710253.png?HW-CC-KV=V1&HW-CC-Date=20261208T060820Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1DC9B7EBB6F3E7DC689815B4B626AF1762C197EE8D1E80B739DD5C501453B15)
 

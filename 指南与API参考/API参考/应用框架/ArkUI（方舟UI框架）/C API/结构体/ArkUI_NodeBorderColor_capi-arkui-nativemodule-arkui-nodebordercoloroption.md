@@ -1,6 +1,6 @@
 # ArkUI_NodeBorderColor
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_NodeBorderColor ArkUI_NodeBorderColorOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_NodeBorderColor ArkUI_NodeBorderColorOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义节点边框颜色配置项，用于按边方向设置渲染节点的边框颜色。
 

@@ -1,6 +1,6 @@
 # reminderAgentManager错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1700001 通知使能未开启
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Notification is not enabled.
 
 ## 1700002 提醒数量超出限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -55,7 +55,7 @@ The number of reminders exceeds the limit.
 
 ## 1700003 提醒不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -77,7 +77,7 @@ The reminder does not exist.
 
 ## 1700004 包名不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -98,7 +98,7 @@ The bundle name does not exist.
 
 ## 1700007 参数错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

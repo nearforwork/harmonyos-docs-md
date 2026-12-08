@@ -216,11 +216,11 @@ struct MediaQueryExample {
 
 **图1** 竖屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/8I_aOQBdQg2chdyoLkFQ_g/zh-cn_image_0000002826631535.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=804A6306BC4DA525EF8DD0C735C299EA90B76CBF2F15DCBE6D25610265106E30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/uOHMtylXRU-5GroPbk6KPQ/zh-cn_image_0000002829706927.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C88AE3594CA965980A0E57F282CDB9203BA2349192F793A346CE94F031B94359)
 
 **图2** 横屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/XhkceOCNTQq2fYMu4PND0A/zh-cn_image_0000002826511597.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FFEDEABF7373A25F7D5844CE944E80FB44BEFA9A6AE760EDD91D21064594E02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/U0eYRc4DS02AlSO2Mz7Jtw/zh-cn_image_0000002829746869.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=81D0A01BF4F01215CBA9C2FDFF83C2DACA4A8CE31112F9F423D26F6D5F39E2B3)
 
 示例二使用媒体查询实现屏幕横竖屏切换时Flex组件的不同布局，竖屏时Flex采用垂直方向布局，横屏时采用水平方向布局。
 
@@ -323,9 +323,9 @@ struct ObtainMediaQueryFlex {
 
 **图3** 竖屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/OusxZVEATY2vzCdpQcyxWQ/zh-cn_image_0000002798151596.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EA0E9651CFB423D1559CF6162663C812EF97212097320C5DE63F9F0465A5871)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/eqMJ8EjJQgGXR9_FGA0SCw/zh-cn_image_0000002801307016.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5A85AB6F9807F7EFA444B3E0690387F0888ABD93011BD6911C2C590D48FB3C7)
 
 **图4** 横屏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/sR7n2V0bT4eOmYeGljKNOg/zh-cn_image_0000002797991668.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=8761757AE1C355FC49EFCCB7EA6CD1543FB1697A505BAB21BB5A79FC98C5FB0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/_53rLucwS7CHVTbH1CVAMw/zh-cn_image_0000002801147072.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3BEF832A927491E227C6670018082ACAA2F6C52DED89C169977817C4DD6BB2B)
 

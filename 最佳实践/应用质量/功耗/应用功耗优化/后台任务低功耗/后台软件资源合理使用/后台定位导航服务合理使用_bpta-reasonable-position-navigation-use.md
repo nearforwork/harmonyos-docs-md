@@ -12,7 +12,7 @@
 
 方式1：
 
-```typescript
+```TypeScript
 import { geoLocationManager } from '@kit.LocationKit';
 
 let requestInfo: geoLocationManager.LocationRequest = {
@@ -25,7 +25,7 @@ let requestInfo: geoLocationManager.LocationRequest = {
 
 方式2：
 
-```typescript
+```TypeScript
 import { geoLocationManager } from '@kit.LocationKit';
 
 let requestInfo: geoLocationManager.LocationRequest = {

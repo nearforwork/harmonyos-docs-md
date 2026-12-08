@@ -1,6 +1,6 @@
 # XComponentNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供XComponent节点XComponentNode，表示组件树中的[XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent)组件，用于[EGL](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/egl)/[OpenGL ES](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/opengles)渲染和媒体数据写入，并支持动态修改节点渲染类型，适用于需要在ArkUI组件树中嵌入Native自渲染内容的场景。
 > 说明
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { XComponentNode } from '@kit.ArkUI';
@@ -23,11 +23,11 @@ import { XComponentNode } from '@kit.ArkUI';
 
 ## XComponentNode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(uiContext: UIContext, options: RenderOptions, id: string, type: XComponentType, libraryName?: string)
 
@@ -54,7 +54,7 @@ XComponentNode的构造函数。
 
 ### onCreate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCreate(event?: Object): void
 
@@ -73,7 +73,7 @@ XComponentNode加载完成时触发该回调。
 
 ### onDestroy^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDestroy(): void
 
@@ -86,7 +86,7 @@ XComponentNode销毁时触发该回调。
 
 ### changeRenderType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 changeRenderType(type: NodeRenderType): boolean
 
@@ -111,7 +111,7 @@ changeRenderType(type: NodeRenderType): boolean
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NodeController, FrameNode, XComponentNode, NodeRenderType, XComponentType, UIContext } from '@kit.ArkUI';
@@ -164,5 +164,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/ih1mlVtfTD-j9DI0KSdAPg/zh-cn_image_0000002798153306.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=A78478D34AC5E5D207FD66E87BFB8A0B50ADFAB980C2AF8419B8BD92EB1C8352)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/hioOwpgqRjqk7TmXShBoaw/zh-cn_image_0000002801308736.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A641073FF46AE42FF8F21B9D054B10FA0F46CE7FC13C9EA142CD4CEB0E92589)
 

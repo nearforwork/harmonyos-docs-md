@@ -1,6 +1,6 @@
 # @ohos.account.appAccount (应用账号管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供应用账号信息的添加、删除、修改和查询基础能力。应用账号管理采用应用级账号隔离机制，每个应用的账号信息独立管理。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { appAccount } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { appAccount } from '@kit.BasicServicesKit';
 
 ## appAccount.createAppAccountManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAppAccountManager(): AppAccountManager
 
@@ -39,13 +39,13 @@ let appAccountManager: appAccount.AppAccountManager = appAccount.createAppAccoun
 
 ## AppAccountManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用账号管理器，可用于管理应用自身的账号信息。
 
 ### createAccount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAccount(name: string, callback: AsyncCallback<void>): void
 
@@ -93,7 +93,7 @@ try {
 
 ### createAccount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAccount(name: string, options: CreateAccountOptions, callback: AsyncCallback<void>): void
 
@@ -147,7 +147,7 @@ try {
 
 ### createAccount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAccount(name: string, options?: CreateAccountOptions): Promise<void>
 
@@ -204,7 +204,7 @@ try {
 
 ### createAccountImplicitly^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAccountImplicitly(owner: string, callback: AuthCallback): void
 
@@ -280,7 +280,7 @@ struct Index {
 
 ### createAccountImplicitly^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAccountImplicitly(owner: string, options: CreateAccountImplicitlyOptions, callback: AuthCallback): void
 
@@ -361,7 +361,7 @@ struct Index {
 
 ### removeAccount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAccount(name: string, callback: AsyncCallback<void>): void
 
@@ -408,7 +408,7 @@ try {
 
 ### removeAccount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAccount(name: string): Promise<void>
 
@@ -458,7 +458,7 @@ try {
 
 ### setAppAccess^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAppAccess(name: string, bundleName: string, isAccessible: boolean, callback: AsyncCallback<void>): void
 
@@ -508,7 +508,7 @@ try {
 
 ### setAppAccess^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAppAccess(name: string, bundleName: string, isAccessible: boolean): Promise<void>
 
@@ -561,7 +561,7 @@ try {
 
 ### checkAppAccess^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAppAccess(name: string, bundleName: string, callback: AsyncCallback<boolean>): void
 
@@ -610,7 +610,7 @@ try {
 
 ### checkAppAccess^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAppAccess(name: string, bundleName: string): Promise<boolean>
 
@@ -661,7 +661,7 @@ try {
 
 ### setDataSyncEnabled^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDataSyncEnabled(name: string, isEnabled: boolean, callback: AsyncCallback<void>): void
 
@@ -708,7 +708,7 @@ try {
 
 ### setDataSyncEnabled^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDataSyncEnabled(name: string, isEnabled: boolean): Promise<void>
 
@@ -762,7 +762,7 @@ try {
 
 ### checkDataSyncEnabled^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkDataSyncEnabled(name: string, callback: AsyncCallback<boolean>): void
 
@@ -812,7 +812,7 @@ try {
 
 ### checkDataSyncEnabled^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkDataSyncEnabled(name: string): Promise<boolean>
 
@@ -865,7 +865,7 @@ try {
 
 ### setCredential^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCredential(name: string, credentialType: string, credential: string,callback: AsyncCallback<void>): void
 
@@ -914,7 +914,7 @@ try {
 
 ### setCredential^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCredential(name: string, credentialType: string, credential: string): Promise<void>
 
@@ -966,7 +966,7 @@ try {
 
 ### getCredential^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCredential(name: string, credentialType: string, callback: AsyncCallback<string>): void
 
@@ -1015,7 +1015,7 @@ try {
 
 ### getCredential^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCredential(name: string, credentialType: string): Promise<string>
 
@@ -1067,7 +1067,7 @@ try {
 
 ### setCustomData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCustomData(name: string, key: string, value: string, callback: AsyncCallback<void>): void
 
@@ -1117,7 +1117,7 @@ try {
 
 ### setCustomData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCustomData(name: string, key: string, value: string): Promise<void>
 
@@ -1170,7 +1170,7 @@ try {
 
 ### getCustomData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCustomData(name: string, key: string, callback: AsyncCallback<string>): void
 
@@ -1219,7 +1219,7 @@ try {
 
 ### getCustomData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCustomData(name: string, key: string): Promise<string>
 
@@ -1271,7 +1271,7 @@ try {
 
 ### getCustomDataSync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCustomDataSync(name: string, key: string): string
 
@@ -1320,7 +1320,7 @@ try {
 
 ### getAllAccounts^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllAccounts(callback: AsyncCallback<Array<AppAccountInfo>>): void
 
@@ -1364,7 +1364,7 @@ try {
 
 ### getAllAccounts^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllAccounts(): Promise<Array<AppAccountInfo>>
 
@@ -1405,7 +1405,7 @@ try {
 
 ### getAccountsByOwner^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAccountsByOwner(owner: string, callback: AsyncCallback<Array<AppAccountInfo>>): void
 
@@ -1452,7 +1452,7 @@ try {
 
 ### getAccountsByOwner^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAccountsByOwner(owner: string): Promise<Array<AppAccountInfo>>
 
@@ -1502,7 +1502,7 @@ try {
 
 ### on('accountChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'accountChange', owners: Array<string>, callback: Callback<Array<AppAccountInfo>>): void
 
@@ -1547,7 +1547,7 @@ try {
 
 ### off('accountChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'accountChange', callback?: Callback<Array<AppAccountInfo>>): void
 
@@ -1597,7 +1597,7 @@ try {
 
 ### auth^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 auth(name: string, owner: string, authType: string, callback: AuthCallback): void
 
@@ -1676,7 +1676,7 @@ struct Index {
 
 ### auth^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 auth(name: string, owner: string, authType: string, options: Record<string, Object>, callback: AuthCallback): void
 
@@ -1759,7 +1759,7 @@ struct Index {
 
 ### getAuthToken^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthToken(name: string, owner: string, authType: string, callback: AsyncCallback<string>): void
 
@@ -1810,7 +1810,7 @@ try {
 
 ### getAuthToken^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthToken(name: string, owner: string, authType: string): Promise<string>
 
@@ -1863,7 +1863,7 @@ try {
 
 ### setAuthToken^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAuthToken(name: string, authType: string, token: string, callback: AsyncCallback<void>): void
 
@@ -1913,7 +1913,7 @@ try {
 
 ### setAuthToken^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAuthToken(name: string, authType: string, token: string): Promise<void>
 
@@ -1966,7 +1966,7 @@ try {
 
 ### deleteAuthToken^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteAuthToken(name: string, owner: string, authType: string, token: string, callback: AsyncCallback<void>): void
 
@@ -2018,7 +2018,7 @@ try {
 
 ### deleteAuthToken^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteAuthToken(name: string, owner: string, authType: string, token: string): Promise<void>
 
@@ -2072,7 +2072,7 @@ try {
 
 ### setAuthTokenVisibility^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAuthTokenVisibility(name: string, authType: string, bundleName: string, isVisible: boolean, callback: AsyncCallback<void>): void
 
@@ -2125,7 +2125,7 @@ try {
 
 ### setAuthTokenVisibility^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAuthTokenVisibility(name: string, authType: string, bundleName: string, isVisible: boolean): Promise<void>
 
@@ -2180,7 +2180,7 @@ try {
 
 ### checkAuthTokenVisibility^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAuthTokenVisibility(name: string, authType: string, bundleName: string, callback: AsyncCallback<boolean>): void
 
@@ -2231,7 +2231,7 @@ try {
 
 ### checkAuthTokenVisibility^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAuthTokenVisibility(name: string, authType: string, bundleName: string): Promise<boolean>
 
@@ -2285,7 +2285,7 @@ try {
 
 ### getAllAuthTokens^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllAuthTokens(name: string, owner: string, callback: AsyncCallback<Array<AuthTokenInfo>>): void
 
@@ -2334,7 +2334,7 @@ try {
 
 ### getAllAuthTokens^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllAuthTokens(name: string, owner: string): Promise<Array<AuthTokenInfo>>
 
@@ -2386,7 +2386,7 @@ try {
 
 ### getAuthList^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthList(name: string, authType: string, callback: AsyncCallback<Array<string>>): void
 
@@ -2435,7 +2435,7 @@ try {
 
 ### getAuthList^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthList(name: string, authType: string): Promise<Array<string>>
 
@@ -2487,7 +2487,7 @@ try {
 
 ### getAuthCallback^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthCallback(sessionId: string, callback: AsyncCallback<AuthCallback>): void
 
@@ -2550,7 +2550,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getAuthCallback^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthCallback(sessionId: string): Promise<AuthCallback>
 
@@ -2616,7 +2616,7 @@ export default class EntryAbility extends UIAbility {
 
 ### queryAuthenticatorInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryAuthenticatorInfo(owner: string, callback: AsyncCallback<AuthenticatorInfo>): void
 
@@ -2664,7 +2664,7 @@ try {
 
 ### queryAuthenticatorInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryAuthenticatorInfo(owner: string): Promise<AuthenticatorInfo>
 
@@ -2715,7 +2715,7 @@ try {
 
 ### checkAccountLabels^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAccountLabels(name: string, owner: string, labels: Array<string>, callback: AsyncCallback<boolean>): void
 
@@ -2769,7 +2769,7 @@ try {
 
 ### checkAccountLabels^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAccountLabels(name: string, owner: string, labels: Array<string>): Promise<boolean>
 
@@ -2826,7 +2826,7 @@ try {
 
 ### deleteCredential^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteCredential(name: string, credentialType: string, callback: AsyncCallback<void>): void
 
@@ -2875,7 +2875,7 @@ try {
 
 ### deleteCredential^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteCredential(name: string, credentialType: string): Promise<void>
 
@@ -2927,7 +2927,7 @@ try {
 
 ### selectAccountsByOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectAccountsByOptions(options: SelectAccountsOptions, callback: AsyncCallback<Array<AppAccountInfo>>): void
 
@@ -2980,7 +2980,7 @@ try {
 
 ### selectAccountsByOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectAccountsByOptions(options: SelectAccountsOptions): Promise<Array<AppAccountInfo>>
 
@@ -3034,7 +3034,7 @@ try {
 
 ### verifyCredential^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verifyCredential(name: string, owner: string, callback: AuthCallback): void
 
@@ -3088,7 +3088,7 @@ try {
 
 ### verifyCredential^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verifyCredential(name: string, owner: string, options: VerifyCredentialOptions, callback: AuthCallback): void
 
@@ -3147,7 +3147,7 @@ try {
 
 ### setAuthenticatorProperties^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAuthenticatorProperties(owner: string, callback: AuthCallback): void
 
@@ -3199,7 +3199,7 @@ try {
 
 ### setAuthenticatorProperties^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAuthenticatorProperties(owner: string, options: SetPropertiesOptions, callback: AuthCallback): void
 
@@ -3255,7 +3255,7 @@ try {
 
 ### addAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addAccount(name: string, callback: AsyncCallback<void>): void
 
@@ -3285,7 +3285,7 @@ appAccountManager.addAccount('WangWu', (err: BusinessError) => {
 
 ### addAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addAccount(name: string, extraInfo: string, callback: AsyncCallback<void>): void
 
@@ -3316,7 +3316,7 @@ appAccountManager.addAccount('LiSi', 'token101', (err: BusinessError) => {
 
 ### addAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addAccount(name: string, extraInfo?: string): Promise<void>
 
@@ -3354,7 +3354,7 @@ appAccountManager.addAccount('LiSi', 'token101').then(()=> {
 
 ### addAccountImplicitly^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addAccountImplicitly(owner: string, authType: string, options: { [key: string]: any }, callback: AuthenticatorCallback): void
 
@@ -3417,7 +3417,7 @@ struct Index {
 
 ### deleteAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteAccount(name: string, callback: AsyncCallback<void>): void
 
@@ -3447,7 +3447,7 @@ appAccountManager.deleteAccount('ZhaoLiu', (err: BusinessError) => {
 
 ### deleteAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteAccount(name: string): Promise<void>
 
@@ -3484,7 +3484,7 @@ appAccountManager.deleteAccount('ZhaoLiu').then(() => {
 
 ### disableAppAccess^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableAppAccess(name: string, bundleName: string, callback: AsyncCallback<void>): void
 
@@ -3515,7 +3515,7 @@ appAccountManager.disableAppAccess('ZhangSan', 'com.example.accountjsdemo', (err
 
 ### disableAppAccess^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableAppAccess(name: string, bundleName: string): Promise<void>
 
@@ -3553,7 +3553,7 @@ appAccountManager.disableAppAccess('ZhangSan', 'com.example.accountjsdemo').then
 
 ### enableAppAccess^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAppAccess(name: string, bundleName: string, callback: AsyncCallback<void>): void
 
@@ -3588,7 +3588,7 @@ appAccountManager.enableAppAccess('ZhangSan', 'com.example.accountjsdemo', (err:
 
 ### enableAppAccess^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAppAccess(name: string, bundleName: string): Promise<void>
 
@@ -3626,7 +3626,7 @@ appAccountManager.enableAppAccess('ZhangSan', 'com.example.accountjsdemo').then(
 
 ### checkAppAccountSyncEnable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAppAccountSyncEnable(name: string, callback: AsyncCallback<boolean>): void
 
@@ -3662,7 +3662,7 @@ appAccountManager.checkAppAccountSyncEnable('ZhangSan', (err: BusinessError, res
 
 ### checkAppAccountSyncEnable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAppAccountSyncEnable(name: string): Promise<boolean>
 
@@ -3701,7 +3701,7 @@ appAccountManager.checkAppAccountSyncEnable('ZhangSan').then((data: boolean) => 
 
 ### setAccountCredential^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAccountCredential(name: string, credentialType: string, credential: string,callback: AsyncCallback<void>): void
 
@@ -3737,7 +3737,7 @@ appAccountManager.setAccountCredential('ZhangSan', 'credentialType001', 'credent
 
 ### setAccountCredential^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAccountCredential(name: string, credentialType: string, credential: string): Promise<void>
 
@@ -3776,7 +3776,7 @@ appAccountManager.setAccountCredential('ZhangSan', 'credentialType001', 'credent
 
 ### setAccountExtraInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAccountExtraInfo(name: string, extraInfo: string, callback: AsyncCallback<void>): void
 
@@ -3811,7 +3811,7 @@ appAccountManager.setAccountExtraInfo('ZhangSan', 'Tk002', (err: BusinessError) 
 
 ### setAccountExtraInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAccountExtraInfo(name: string, extraInfo: string): Promise<void>
 
@@ -3849,7 +3849,7 @@ appAccountManager.setAccountExtraInfo('ZhangSan', 'Tk002').then(() => {
 
 ### setAppAccountSyncEnable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAppAccountSyncEnable(name: string, isEnable: boolean, callback: AsyncCallback<void>): void
 
@@ -3886,7 +3886,7 @@ appAccountManager.setAppAccountSyncEnable('ZhangSan', true, (err: BusinessError)
 
 ### setAppAccountSyncEnable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAppAccountSyncEnable(name: string, isEnable: boolean): Promise<void>
 
@@ -3926,7 +3926,7 @@ appAccountManager.setAppAccountSyncEnable('ZhangSan', true).then(() => {
 
 ### setAssociatedData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAssociatedData(name: string, key: string, value: string, callback: AsyncCallback<void>): void
 
@@ -3962,7 +3962,7 @@ appAccountManager.setAssociatedData('ZhangSan', 'k001', 'v001', (err: BusinessEr
 
 ### setAssociatedData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAssociatedData(name: string, key: string, value: string): Promise<void>
 
@@ -4001,7 +4001,7 @@ appAccountManager.setAssociatedData('ZhangSan', 'k001', 'v001').then(() => {
 
 ### getAllAccessibleAccounts^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllAccessibleAccounts(callback: AsyncCallback<Array<AppAccountInfo>>): void
 
@@ -4036,7 +4036,7 @@ appAccountManager.getAllAccessibleAccounts((err: BusinessError, data: appAccount
 
 ### getAllAccessibleAccounts^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllAccessibleAccounts(): Promise<Array<AppAccountInfo>>
 
@@ -4069,7 +4069,7 @@ appAccountManager.getAllAccessibleAccounts().then((data: appAccount.AppAccountIn
 
 ### getAllAccounts^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllAccounts(owner: string, callback: AsyncCallback<Array<AppAccountInfo>>): void
 
@@ -4106,7 +4106,7 @@ appAccountManager.getAllAccounts(selfBundle, (err: BusinessError, data: appAccou
 
 ### getAllAccounts^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllAccounts(owner: string): Promise<Array<AppAccountInfo>>
 
@@ -4146,7 +4146,7 @@ appAccountManager.getAllAccounts(selfBundle).then((data: appAccount.AppAccountIn
 
 ### getAccountCredential^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAccountCredential(name: string, credentialType: string, callback: AsyncCallback<string>): void
 
@@ -4181,7 +4181,7 @@ appAccountManager.getAccountCredential('ZhangSan', 'credentialType001', (err: Bu
 
 ### getAccountCredential^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAccountCredential(name: string, credentialType: string): Promise<string>
 
@@ -4219,7 +4219,7 @@ appAccountManager.getAccountCredential('ZhangSan', 'credentialType001').then((da
 
 ### getAccountExtraInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAccountExtraInfo(name: string, callback: AsyncCallback<string>): void
 
@@ -4253,7 +4253,7 @@ appAccountManager.getAccountExtraInfo('ZhangSan', (err: BusinessError, result: s
 
 ### getAccountExtraInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAccountExtraInfo(name: string): Promise<string>
 
@@ -4290,7 +4290,7 @@ appAccountManager.getAccountExtraInfo('ZhangSan').then((data: string) => {
 
 ### getAssociatedData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAssociatedData(name: string, key: string, callback: AsyncCallback<string>): void
 
@@ -4325,7 +4325,7 @@ appAccountManager.getAssociatedData('ZhangSan', 'k001', (err: BusinessError, res
 
 ### getAssociatedData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAssociatedData(name: string, key: string): Promise<string>
 
@@ -4363,7 +4363,7 @@ appAccountManager.getAssociatedData('ZhangSan', 'k001').then((data: string) => {
 
 ### on('change')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'change', owners: Array<string>, callback: Callback<Array<AppAccountInfo>>): void
 
@@ -4401,7 +4401,7 @@ try {
 
 ### off('change')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'change', callback?: Callback<Array<AppAccountInfo>>): void
 
@@ -4441,7 +4441,7 @@ try {
 
 ### authenticate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 authenticate(name: string, owner: string, authType: string, options: { [key: string]: any }, callback: AuthenticatorCallback): void
 
@@ -4505,7 +4505,7 @@ struct Index {
 
 ### getOAuthToken^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOAuthToken(name: string, owner: string, authType: string, callback: AsyncCallback<string>): void
 
@@ -4542,7 +4542,7 @@ appAccountManager.getOAuthToken('LiSi', 'com.example.accountjsdemo', 'getSocialD
 
 ### getOAuthToken^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOAuthToken(name: string, owner: string, authType: string): Promise<string>
 
@@ -4581,7 +4581,7 @@ appAccountManager.getOAuthToken('LiSi', 'com.example.accountjsdemo', 'getSocialD
 
 ### setOAuthToken^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOAuthToken(name: string, authType: string, token: string, callback: AsyncCallback<void>): void
 
@@ -4617,7 +4617,7 @@ appAccountManager.setOAuthToken('LiSi', 'getSocialData', 'xxxx', (err: BusinessE
 
 ### setOAuthToken^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOAuthToken(name: string, authType: string, token: string): Promise<void>
 
@@ -4656,7 +4656,7 @@ appAccountManager.setOAuthToken('LiSi', 'getSocialData', 'xxxx').then(() => {
 
 ### deleteOAuthToken^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteOAuthToken(name: string, owner: string, authType: string, token: string, callback: AsyncCallback<void>): void
 
@@ -4694,7 +4694,7 @@ appAccountManager.deleteOAuthToken('LiSi', 'com.example.accountjsdemo', 'getSoci
 
 ### deleteOAuthToken^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteOAuthToken(name: string, owner: string, authType: string, token: string): Promise<void>
 
@@ -4734,7 +4734,7 @@ appAccountManager.deleteOAuthToken('LiSi', 'com.example.accountjsdemo', 'getSoci
 
 ### setOAuthTokenVisibility^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOAuthTokenVisibility(name: string, authType: string, bundleName: string, isVisible: boolean, callback: AsyncCallback<void>): void
 
@@ -4772,7 +4772,7 @@ appAccountManager.setOAuthTokenVisibility('LiSi', 'getSocialData', 'com.example.
 
 ### setOAuthTokenVisibility^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOAuthTokenVisibility(name: string, authType: string, bundleName: string, isVisible: boolean): Promise<void>
 
@@ -4812,7 +4812,7 @@ appAccountManager.setOAuthTokenVisibility('LiSi', 'getSocialData', 'com.example.
 
 ### checkOAuthTokenVisibility^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOAuthTokenVisibility(name: string, authType: string, bundleName: string, callback: AsyncCallback<boolean>): void
 
@@ -4849,7 +4849,7 @@ appAccountManager.checkOAuthTokenVisibility('LiSi', 'getSocialData', 'com.exampl
 
 ### checkOAuthTokenVisibility^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOAuthTokenVisibility(name: string, authType: string, bundleName: string): Promise<boolean>
 
@@ -4889,7 +4889,7 @@ appAccountManager.checkOAuthTokenVisibility('LiSi', 'getSocialData', 'com.exampl
 
 ### getAllOAuthTokens^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllOAuthTokens(name: string, owner: string, callback: AsyncCallback<Array<OAuthTokenInfo>>): void
 
@@ -4925,7 +4925,7 @@ appAccountManager.getAllOAuthTokens('LiSi', 'com.example.accountjsdemo',
 
 ### getAllOAuthTokens^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllOAuthTokens(name: string, owner: string): Promise<Array<OAuthTokenInfo>>
 
@@ -4964,7 +4964,7 @@ appAccountManager.getAllOAuthTokens('LiSi', 'com.example.accountjsdemo').then((
 
 ### getOAuthList^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOAuthList(name: string, authType: string, callback: AsyncCallback<Array<string>>): void
 
@@ -4999,7 +4999,7 @@ appAccountManager.getOAuthList('LiSi', 'getSocialData', (err: BusinessError, dat
 
 ### getOAuthList^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOAuthList(name: string, authType: string): Promise<Array<string>>
 
@@ -5037,7 +5037,7 @@ appAccountManager.getOAuthList('LiSi', 'getSocialData').then((data: string[]) =>
 
 ### getAuthenticatorCallback^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthenticatorCallback(sessionId: string, callback: AsyncCallback<AuthenticatorCallback>): void
 
@@ -5083,7 +5083,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getAuthenticatorCallback^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthenticatorCallback(sessionId: string): Promise<AuthenticatorCallback>
 
@@ -5132,7 +5132,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getAuthenticatorInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthenticatorInfo(owner: string, callback: AsyncCallback<AuthenticatorInfo>): void
 
@@ -5167,7 +5167,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo',
 
 ### getAuthenticatorInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAuthenticatorInfo(owner: string): Promise<AuthenticatorInfo>
 
@@ -5205,7 +5205,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## AppAccountInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示应用账号信息。
 
@@ -5218,7 +5218,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## AuthTokenInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Auth令牌信息。
 
@@ -5232,7 +5232,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## OAuthTokenInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示OAuth令牌信息。
 > 说明
@@ -5248,7 +5248,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## AuthenticatorInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示OAuth认证器信息。
 
@@ -5262,7 +5262,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## AuthResult^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示认证结果信息。
 
@@ -5275,7 +5275,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## CreateAccountOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示创建账号的选项。
 
@@ -5287,7 +5287,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## CreateAccountImplicitlyOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示隐式创建账号的选项。
 
@@ -5301,7 +5301,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## SelectAccountsOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用于选择账号的选项。
 
@@ -5315,7 +5315,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## VerifyCredentialOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用于验证凭据的选项。
 
@@ -5329,7 +5329,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## SetPropertiesOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用于设置属性的选项。
 
@@ -5342,7 +5342,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## Constants^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示常量的枚举。
 
@@ -5370,7 +5370,7 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## ResultCode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示返回码的枚举。
 > 说明
@@ -5403,13 +5403,13 @@ appAccountManager.getAuthenticatorInfo('com.example.accountjsdemo').then((
 
 ## AuthCallback^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 认证器回调类。
 
 ### onResult^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onResult: (code: number, result?: AuthResult) => void
 
@@ -5450,7 +5450,7 @@ appAccountManager.getAuthCallback(sessionId).then((callback: appAccount.AuthCall
 
 ### onRequestRedirected^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRequestRedirected: (request: Want) => void
 
@@ -5498,7 +5498,7 @@ class MyAuthenticator extends appAccount.Authenticator {
 
 ### onRequestContinued^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRequestContinued?: () => void
 
@@ -5524,7 +5524,7 @@ appAccountManager.getAuthCallback(sessionId).then((callback: appAccount.AuthCall
 
 ## AuthenticatorCallback^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 OAuth认证器回调接口。
 > 说明
@@ -5533,7 +5533,7 @@ OAuth认证器回调接口。
 
 ### onResult^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onResult: (code: number, result: { [key: string]: any }) => void
 
@@ -5572,7 +5572,7 @@ appAccountManager.getAuthenticatorCallback(sessionId).then((callback: appAccount
 
 ### onRequestRedirected^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRequestRedirected: (request: Want) => void
 
@@ -5617,13 +5617,13 @@ class MyAuthenticator extends appAccount.Authenticator {
 
 ## Authenticator^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 认证器基类。
 
 ### createAccountImplicitly^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAccountImplicitly(options: CreateAccountImplicitlyOptions, callback: AuthCallback): void
 
@@ -5640,7 +5640,7 @@ createAccountImplicitly(options: CreateAccountImplicitlyOptions, callback: AuthC
 
 ### addAccountImplicitly^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addAccountImplicitly(authType: string, callerBundleName: string, options: { [key: string]: any }, callback: AuthenticatorCallback): void
 
@@ -5662,7 +5662,7 @@ addAccountImplicitly(authType: string, callerBundleName: string, options: { [key
 
 ### auth^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 auth(name: string, authType: string, options: Record<string, Object>, callback: AuthCallback): void
 
@@ -5681,7 +5681,7 @@ auth(name: string, authType: string, options: Record<string, Object>, callback: 
 
 ### authenticate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 authenticate(name: string, authType: string, callerBundleName: string, options: { [key: string]: any }, callback: AuthenticatorCallback): void
 
@@ -5704,7 +5704,7 @@ authenticate(name: string, authType: string, callerBundleName: string, options: 
 
 ### verifyCredential^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verifyCredential(name: string, options: VerifyCredentialOptions, callback: AuthCallback): void
 
@@ -5726,7 +5726,7 @@ verifyCredential(name: string, options: VerifyCredentialOptions, callback: AuthC
 
 ### setProperties^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setProperties(options: SetPropertiesOptions, callback: AuthCallback): void
 
@@ -5747,7 +5747,7 @@ setProperties(options: SetPropertiesOptions, callback: AuthCallback): void
 
 ### checkAccountLabels^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAccountLabels(name: string, labels: Array<string>, callback: AuthCallback): void
 
@@ -5769,7 +5769,7 @@ checkAccountLabels(name: string, labels: Array<string>, callback: AuthCallback):
 
 ### checkAccountRemovable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkAccountRemovable(name: string, callback: AuthCallback): void
 
@@ -5790,7 +5790,7 @@ checkAccountRemovable(name: string, callback: AuthCallback): void
 
 ### getRemoteObject^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteObject(): rpc.RemoteObject
 

@@ -6,7 +6,7 @@
 
 DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/GnKtG7sTRVe1AnCMVC6uPA/zh-cn_image_0000002821822649.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4F73EB4707CC8A7CE108FAC8FD960A40300405F2668DE93EDB4B79265DD344D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/_RLdt89bThOngfINdutPDA/zh-cn_image_0000002821822649.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA0478472AB55E4A4CAF912C18C6034BC7AD9E867AB9C3D02CB8BA09A77F17CB "单击放大")
 
 **可能原因**
 
@@ -22,7 +22,7 @@ DevEco CLI命令执行错误，提示"Signal 5（core dumped）"。
 
 执行安装命令或检验环境搭建等命令时，提示没有node权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/ByrlZJwiT36lDlabSql7rg/zh-cn_image_0000002793022708.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ECB14F865512C7CE2F62E02933C2FFDA5246CFFC67254592BF1673A83158ACD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/k_M-F56fQBmxTBXz-A7gbA/zh-cn_image_0000002793022708.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DF1DC45F37DD1455E1DD5EBD242DAE42BCFDEB78464C86276C9D55284C91085)
 
 **可能原因**
 
@@ -42,7 +42,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 在鸿蒙电脑上执行npm install -g @deveco/deveco-cli@stable命令安装DevEco CLI时，有报错提示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/GpO0Fb-XSUqWyKB5YlnoDQ/zh-cn_image_0000002793022710.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=393962EDB40A30EF4D9733D3F207EDCDBCC73C20D7593B4C0443C2305D4A02E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/kaYW6sjvSxm9jDERc3u7Uw/zh-cn_image_0000002793022710.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F2F51C7F1EE7C23B843B61A81E0D3E3DAA781A36071AB0AC46E732853941373)
 
 **可能原因**
 

@@ -37,8 +37,8 @@ hmos-design-to-arkts内置完整工作流与精简工作流两种模式：完整
 
 2. 选择Agent模式，建议使用Goal或Build模式。选择Goal默认执行完整工作流，Build默认执行精简工作流；同时，开发者也可以在输入框中指定完整工作流或精简工作流。
 
-3. 在对话框中输入Pixso设计稿链接和生成代码需求描述后，按**Enter键** 或者点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/X5GuKpr4Q--v4-7KaDU3Dg/zh-cn_image_0000002793022654.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C5534C6745142FF0E1680479AAF9228DBD1052CBF6B0F2FDF9FD0FDCA3E921A)发送。例如：
+3. 在对话框中输入Pixso设计稿链接和生成代码需求描述后，按**Enter键** 或者点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/0yHf6urbSrmUCiFhoxXDcw/zh-cn_image_0000002793022654.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D395B63F5A64CF9F64DDD846F929510A94F2FCA3C4BE38B7056996AE40FEDF)发送。例如：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/r9_r8_kzRm6Gh-TMv0_9Rg/zh-cn_image_0000002821742597.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB8EF2C153948FC3A3521C51A3FAA905D9013B61BD8A70897AB1CB6F435414AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/6bXp0POVQd-9bPIeI-k34A/zh-cn_image_0000002821742597.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=93B4B3D696FA6241C4CD4AE32C7EE07FA6F44783809421C8ED70B78EFCE0BB92)
 4. 等待Agent自动完成设计稿解析、工程理解、方案设计、页面实现等流程。
 

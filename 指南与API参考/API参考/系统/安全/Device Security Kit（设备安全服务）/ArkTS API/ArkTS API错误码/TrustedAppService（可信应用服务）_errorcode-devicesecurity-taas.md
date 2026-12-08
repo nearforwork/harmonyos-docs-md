@@ -1,6 +1,6 @@
 # TrustedAppService（可信应用服务）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1011500001 无效的算法参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ algorithm param is invalid.
 
 ## 1011500002 参数传入不足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ algorithm param is missing.
 
 ## 1011500003 密钥生成失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ create attestation key failed.
 
 ## 1011500004 证书创建失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ create anonymous certificate failed.
 
 ## 1011500005 文件操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ operate file failed.
 
 ## 1011500006 IPC通信失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -128,7 +128,7 @@ IPC通信失败。
 
 ## 1011500007 密钥不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -148,7 +148,7 @@ item not found.
 
 ## 1011500008 证书校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -168,7 +168,7 @@ verify anonymous certificate failed.
 
 ## 1011500009 证书已过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -188,7 +188,7 @@ anonymous certificate has expired.
 
 ## 1011500010 密钥不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -208,7 +208,7 @@ get attestation key failed.
 
 ## 1011500011 安全相机初始化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -228,7 +228,7 @@ initialize secure camera failed.
 
 ## 1011500012 证明会话上下文异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -248,7 +248,7 @@ attestation context not initialized.
 
 ## 1011500013 密钥已过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -268,7 +268,7 @@ attestation key has expired.
 
 ## 1011500014 位置服务不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -288,7 +288,7 @@ location service is unavailable.
 
 ## 1011500015 位置信息开关关闭
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -308,7 +308,7 @@ location switch is off.
 
 ## 1011500016 位置信息获取失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -330,7 +330,7 @@ get secure location failed.
 
 ## 1011500017 签名验签失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -350,7 +350,7 @@ signature verification failed.
 
 ## 1011500018 安全图像处理失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -370,7 +370,7 @@ secure image process failed.
 
 ## 1027200001 证真图片类型错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -390,7 +390,7 @@ Incorrect image format.
 
 ## 1027200002 证真处理存储不足失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -410,7 +410,7 @@ Insufficient storage space for the service.
 
 ## 1027200003 签名证书错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -430,7 +430,7 @@ Invalid signature certificate parameters.
 
 ## 1027200004 证真完整性检测失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -450,7 +450,7 @@ Image data hash check failed.
 
 ## 1027200005 证真签名失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -470,7 +470,7 @@ Image signature calculation failed.
 
 ## 1027200006 证真签名验证失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -490,7 +490,7 @@ Signature verification failed.
 
 ## 1027200007 证真签名确认信息错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -510,7 +510,7 @@ No signature assertion found in the image signature.
 
 ## 1027200008 证真签名名单信息错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -530,7 +530,7 @@ No signature manifest found in the image signature.
 
 ## 1027200009 证真签名证书链信息错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -550,7 +550,7 @@ Certificate chain verification failed or the root certificate is invalid in the 
 
 ## 1027200010 平台不支持失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -570,7 +570,7 @@ APIs not supported on the platform.
 
 ## 1027200011 证真元数据信息错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -590,7 +590,7 @@ Incorrect signature metadata.
 
 ## 1027200012 证真签名声明信息错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -610,7 +610,7 @@ Invalid claim information during signature verification.
 
 ## 1027200013 证真文件操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -630,7 +630,7 @@ File operation failed.
 
 ## 1027200014 证真函数参数错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

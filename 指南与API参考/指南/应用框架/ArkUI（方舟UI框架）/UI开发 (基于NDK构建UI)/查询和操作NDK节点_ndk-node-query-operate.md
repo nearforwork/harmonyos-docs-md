@@ -478,7 +478,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，Stack节点会移动到目标位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/U0EhU1YKSoaoJoH8qORhcg/zh-cn_image_0000002826631555.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6599368DE3FB677FD86454F196580A2F2623F8C30626ABA93242BD86BEAE4D9B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/Ze2OEM4gRGOTIc_pS9jImg/zh-cn_image_0000002829706947.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4165B6CE193AFC7BD79E5C3A36A2671E5B7FAE6A53F91D1B35709F5C5188A154)
 
 ## 在当前即时帧触发节点属性更新
 
@@ -673,7 +673,7 @@ const unsigned int VALUE_3 = 50;
 
 4. 运行程序，点击按钮，切换图片正常展示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/0BhnGk4gRg2EIvZ7giByeQ/zh-cn_image_0000002826511617.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A86500E61465F5EC1EEC068D0433160A6F7BBBCD79C86C1C9F4DB262B12182FC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Cyu0ZFCRTtGMYItZpoI37Q/zh-cn_image_0000002829746889.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D7DBA9E750A0C7AD49BFC26ED1CE9A6278800507F1E519B14B02964ED42A26)
 
 ## 用不同的展开模式获取对应下标的子节点
 
@@ -1143,5 +1143,5 @@ NDK支持通过不同的展开方式获取目标节点下的有效节点信息�
 
 4. 运行程序，点击change text visibility后打印text是否在渲染树上。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/gqM9jMpQSYykr-ysJ_aRJg/zh-cn_image_0000002798151618.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3384EF7CEB76AE33AB8A77C3A02F7EAE62515C7ACEF33F6B0C1A51F1D51BEA6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Q66UNXEFSXWyDA4Q5u-Hiw/zh-cn_image_0000002801307038.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=F537F22DC27FF6C36FC6897B7280CF7FE86A2A81998ED22CF88505D04A15501A)
 

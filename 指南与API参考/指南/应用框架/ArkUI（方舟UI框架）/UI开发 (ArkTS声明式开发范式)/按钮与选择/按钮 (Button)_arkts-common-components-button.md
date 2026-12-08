@@ -22,7 +22,7 @@ Button通过调用接口来创建，接口调用有以下两种形式：
     .height(40)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/EhcPlK5VSACpzxF6WBGQXA/zh-cn_image_0000002797991430.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA200CCCA2981E2B88553ED9915CB0DD4B18F6DF68FE507F3F1C8E54801865FD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Dmot6P-ZSQWBAJCEDGmEHg/zh-cn_image_0000002801146838.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A80DB864AA3015A822E6AE392AA61AB4D8277891DE7E537F3992468B5E6FF6)
 * 通过[ButtonOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button#buttonoptions对象说明)创建包含子组件的按钮。以ButtonOptions中的type和stateEffect为例。
 
   ```ts
@@ -41,7 +41,7 @@ Button通过调用接口来创建，接口调用有以下两种形式：
   }.borderRadius(8).backgroundColor(0x317aff).width(90).height(40)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/iLPQntGtRhy0LUYX4kyOpw/zh-cn_image_0000002826631301.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=701BE4A5522BB8842E86C8444C16789BECBF93BC6EC42C12CCE6D509068700C5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/fd35h6EDQ4-r1_fTsu3PyA/zh-cn_image_0000002829706693.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8487C88005A9EBA1D814D48251625581264BACE76B2992E80063D2E5F232A817)
 
 ## 设置按钮类型
 
@@ -58,7 +58,7 @@ Button有四种可选类型，分别为胶囊类型（Capsule）、圆形按钮�
     .height(40)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/rlAH3KE1QzSD_EkxrnGZGg/zh-cn_image_0000002826511357.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FC2CA183006D2CBA5D3B06C32F407586F8C3DB9B5630A70BD412BF8E0284512)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/dKqmCDgbSyazGnjy5YeSqw/zh-cn_image_0000002829746637.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E419E33E13F4BBAD73E77B89DA8C4C67F5D63504ABDD030727FF0C5E13DCAFD)
 * 圆形按钮。
 
   此类型按钮为圆形，不支持通过borderRadius属性重新设置圆角。
@@ -70,7 +70,7 @@ Button有四种可选类型，分别为胶囊类型（Capsule）、圆形按钮�
     .height(90)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/EdXUj_NmSdKYR4riPTo7Uw/zh-cn_image_0000002798151362.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A4AF4B7B13794D6FC722230EC16A25EDBEA0405866F316FFF29297950BF19E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/jnRI4B8BSB2JAojv-kQYfw/zh-cn_image_0000002801306784.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BABF03C5284502534BF9692FAE0E1B71B2D66AFFD92351583028C82EFABD331)
 * 普通按钮。
 
   此类型的按钮默认圆角为0，支持通过borderRadius属性重新设置圆角。
@@ -83,7 +83,7 @@ Button有四种可选类型，分别为胶囊类型（Capsule）、圆形按钮�
     .height(40)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Gf3E3R3HTWqyNOgvQFDkcw/zh-cn_image_0000002797991432.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E2D2A8D709E09109CC6811B5EC206B4EE036634AE08C07E133299B5FAF40211)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/9ql7_ShvSQObf-jkv9l_2w/zh-cn_image_0000002801146840.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1031E151FABF41BDF634920335237EEE6868EF84AF332A04341C7BB0B19A24E9)
 * 圆角矩形按钮。
 
   当[controlSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button#controlsize11)为NORMAL时，默认圆角大小为20vp，[controlSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-button#controlsize11)为SMALL时，圆角大小为14vp，支持通过borderRadius属性重新设置圆角。
@@ -95,7 +95,7 @@ Button有四种可选类型，分别为胶囊类型（Capsule）、圆形按钮�
     .height(40)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/DCFh5VWARVSRrDs4qLbHnA/zh-cn_image_0000002826511357.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3EF8AA74A546A4BB42AF24C3F305EFFC53F91C946F007807EC23683642B8FB8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/5PwHANTRSXeU6pnpecUNSQ/zh-cn_image_0000002829746637.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CA8A6FD256B66909733B26AF3FE6F115D7ECBDD2CF4267223C4CFB2D14E68B1)
 
 ## 自定义样式
 
@@ -109,7 +109,7 @@ Button有四种可选类型，分别为胶囊类型（Capsule）、圆形按钮�
     .height(40)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/6sBHxO8IS--syVpTcSBt7A/zh-cn_image_0000002826631303.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF393ED71BF89799857C42DE61B9F272500C26FB2A6E127964AE59B03B7DBE3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/HczLybFNRoyo9jzhumrJaQ/zh-cn_image_0000002829706695.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F7FFF348A771122BD2B0C858B3A9382ED42457EBAAC6EEF88EB05BC6334757A)
 * 设置文本样式。
 
   通过添加文本样式设置按钮文本的展示样式。
@@ -121,7 +121,7 @@ Button有四种可选类型，分别为胶囊类型（Capsule）、圆形按钮�
     .fontWeight(800)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/6_HZcVYXRzKZHIjMwFdQjw/zh-cn_image_0000002826511359.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7FF1DD31546DC9C5C458DE57AEE8FA4E0BA3A3C2BA3C9A0C568D20C411F7048)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/i_NC8ZNkR1uevbyP-xjRdQ/zh-cn_image_0000002829746639.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4EEAEF1DF8BB9E116919B75482FE356BC67F9BA8C9690656F51B1A71BFC1DA6)
 * 设置背景颜色。
 
   添加backgroundColor属性设置按钮的背景颜色。
@@ -130,7 +130,7 @@ Button有四种可选类型，分别为胶囊类型（Capsule）、圆形按钮�
   Button('background color').backgroundColor(0xF55A42)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/T_ANKdGxTqOUGVQi39RANQ/zh-cn_image_0000002798151364.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BB866CB7FF6CD34D9D52E0D7DA8E065F04D1F654C5F16E2EBBBD780B1CF653)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/UQOLhe1bQSOC9Iyjp3foMQ/zh-cn_image_0000002801306786.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F5F018AE8623477409FCFA6B6108EAD55886AE730C62A77EBE1822E220F6F2F)
 * 创建功能型按钮。
 
   创建删除操作的按钮。
@@ -142,7 +142,7 @@ Button有四种可选类型，分别为胶囊类型（Capsule）、圆形按钮�
   }.width(55).height(55).margin({ 'left': 20 }).backgroundColor(0xF55A42)
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/fDxP7hCIQnCcqsAlC3IT1g/zh-cn_image_0000002797991434.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=C22EC08CF2570DEC218FE6CCBBCA917AACFBCA181F09619D34423C4869BB39DE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-HbcDRU0QOacesYm9Kc3Yw/zh-cn_image_0000002801146842.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3EC66C91255624D4D668E38353100C51ED897EB55D99C254FB20F5D6407A2CC)
 
 ## 添加事件
 
@@ -286,7 +286,7 @@ Button('Ok', { type: ButtonType.Normal, stateEffect: true })
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/_08t6315RFygfZjwr_yEmA/zh-cn_image_0000002826631305.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=A471F26902645EA26B05F919714F9D25CE61BE57DE64290C5FC5FE0AA5F66BED)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/SMwEJ1rqTdOFGW-OxAhyfg/zh-cn_image_0000002829706697.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F8BC5BACBA09E7197B0008A5444F9C8504CE68C0D8A0B795B776DE140A50856)
 * 用于提交表单。
 
   在用户登录/注册页面，使用按钮进行登录或注册操作。
@@ -313,7 +313,7 @@ Button('Ok', { type: ButtonType.Normal, stateEffect: true })
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/hhm80cVGSLa7jJg8s8QpYw/zh-cn_image_0000002826511361.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=7810F9578AB40D65FD62089D27935C0B556B34E84D676F3CE980DBBA8BC42D65)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/cu_H1rBtQn2dqELuC9KFzg/zh-cn_image_0000002829746641.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=00BD14EA3C075619539894903E1FD3F2D965DE7E5E7247A37B86C6A490BA5F08)
 * 悬浮按钮。
 
   在可以滑动的界面，滑动时按钮始终保持悬浮状态。
@@ -364,5 +364,5 @@ Button('Ok', { type: ButtonType.Normal, stateEffect: true })
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/T0lRiTjWTBiFFm4wXqtYTg/zh-cn_image_0000002798151366.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=23427E24F227AF2136A142404BA058F41D97F5C77F024968FE3601CBDD41FA8B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/lOW1kAg2SQu_vshzrAdWJQ/zh-cn_image_0000002801306788.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1F25EE7DC65EF01A49907374451EEE367B86D05E4F4262DC80FDC687BE1E10D)
 

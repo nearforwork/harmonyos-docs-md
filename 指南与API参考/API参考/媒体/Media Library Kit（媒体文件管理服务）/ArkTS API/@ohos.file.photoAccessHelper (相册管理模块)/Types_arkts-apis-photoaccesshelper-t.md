@@ -1,6 +1,6 @@
 # Types
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## MemberType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type MemberType = number | string | boolean
 
@@ -26,7 +26,7 @@ type MemberType = number | string | boolean
 
 ## PhotoAssetParams^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 type PhotoAssetParams = Record<string, MemberType>[]
 
@@ -40,7 +40,7 @@ type PhotoAssetParams = Record<string, MemberType>[]
 
 ## OperationValueType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type OperationValueType = number | string | boolean
 

@@ -1,6 +1,6 @@
 # Class (Router)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供通过不同的url访问不同的页面，包括跳转到应用内的指定页面、同应用内的某个页面替换当前页面、返回上一页面或指定的页面等。Router还支持命名路由跳转、页面栈管理、参数传递、返回确认对话框等能力，适用于需要统一管理页面导航流程、处理页面间数据传递的场景，与UIContext集成使用可实现灵活的路由控制。
 
@@ -25,7 +25,7 @@ Router基于页面栈机制管理页面导航，页面栈支持的最大容量�
 
 ## pushUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushUrl(options: router.RouterOptions): Promise<void>
 
@@ -173,7 +173,7 @@ struct Second {
 
 ## pushUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushUrl(options: router.RouterOptions, callback: AsyncCallback<void>): void
 
@@ -251,7 +251,7 @@ struct Index {
 
 ## pushUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushUrl(options: router.RouterOptions, mode: router.RouterMode): Promise<void>
 
@@ -340,7 +340,7 @@ struct Index {
 
 ## pushUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushUrl(options: router.RouterOptions, mode: router.RouterMode, callback: AsyncCallback<void>): void
 
@@ -425,7 +425,7 @@ struct Index {
 
 ## replaceUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceUrl(options: router.RouterOptions): Promise<void>
 
@@ -505,7 +505,7 @@ struct Index {
 
 ## replaceUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceUrl(options: router.RouterOptions, callback: AsyncCallback<void>): void
 
@@ -578,7 +578,7 @@ struct Index {
 
 ## replaceUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceUrl(options: router.RouterOptions, mode: router.RouterMode): Promise<void>
 
@@ -662,7 +662,7 @@ struct Index {
 
 ## replaceUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceUrl(options: router.RouterOptions, mode: router.RouterMode, callback: AsyncCallback<void>): void
 
@@ -743,7 +743,7 @@ struct Index {
 
 ## pushNamedRoute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushNamedRoute(options: router.NamedRouterOptions): Promise<void>
 
@@ -824,7 +824,7 @@ struct Index {
 
 ## pushNamedRoute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushNamedRoute(options: router.NamedRouterOptions, callback: AsyncCallback<void>): void
 
@@ -901,7 +901,7 @@ struct Index {
 
 ## pushNamedRoute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushNamedRoute(options: router.NamedRouterOptions, mode: router.RouterMode): Promise<void>
 
@@ -988,7 +988,7 @@ struct Index {
 
 ## pushNamedRoute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushNamedRoute(options: router.NamedRouterOptions, mode: router.RouterMode, callback: AsyncCallback<void>): void
 
@@ -1073,7 +1073,7 @@ struct Index {
 
 ## replaceNamedRoute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceNamedRoute(options: router.NamedRouterOptions): Promise<void>
 
@@ -1150,7 +1150,7 @@ struct Index {
 
 ## replaceNamedRoute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceNamedRoute(options: router.NamedRouterOptions, callback: AsyncCallback<void>): void
 
@@ -1223,7 +1223,7 @@ struct Index {
 
 ## replaceNamedRoute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceNamedRoute(options: router.NamedRouterOptions, mode: router.RouterMode): Promise<void>
 
@@ -1307,7 +1307,7 @@ struct Index {
 
 ## replaceNamedRoute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceNamedRoute(options: router.NamedRouterOptions, mode: router.RouterMode, callback: AsyncCallback<void>): void
 
@@ -1388,7 +1388,7 @@ struct Index {
 
 ## back
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 back(options?: router.RouterOptions ): void
 
@@ -1420,7 +1420,7 @@ router.back({url:'pages/detail'});
 
 ## back^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 back(index: number, params?: Object): void
 
@@ -1460,7 +1460,7 @@ router.back(1, {info:'来自Home页'}); // 携带参数返回
 
 ## clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -1487,7 +1487,7 @@ router.clear();
 
 ## getLength^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLength(): string
 
@@ -1521,7 +1521,7 @@ console.info('pages stack size = ' + size);
 
 ## getStackSize^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getStackSize(): number
 
@@ -1565,7 +1565,7 @@ struct Index {
 
 ## getState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): router.RouterState
 
@@ -1600,7 +1600,7 @@ if (page != undefined) {
 
 ## getStateByIndex^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStateByIndex(index: number): router.RouterState | undefined
 
@@ -1642,7 +1642,7 @@ if (options != undefined) {
 
 ## getStateByUrl^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStateByUrl(url: string): Array<router.RouterState>
 
@@ -1683,7 +1683,7 @@ for (let i: number = 0; i < options.length; i++) {
 
 ## showAlertBeforeBackPage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showAlertBeforeBackPage(options: router.EnableAlertOptions): void
 
@@ -1731,7 +1731,7 @@ try {
 
 ## hideAlertBeforeBackPage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideAlertBeforeBackPage(): void
 
@@ -1755,7 +1755,7 @@ router.hideAlertBeforeBackPage();
 
 ## getParams
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParams(): Object
 

@@ -1,6 +1,6 @@
 # OH_UsbManager_UsbInterface
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef struct OH_UsbManager_UsbInterface {...} OH_UsbManager_UsbInterface
@@ -8,7 +8,7 @@ typedef struct OH_UsbManager_UsbInterface {...} OH_UsbManager_UsbInterface
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义USB接口。一个[OH_UsbManager_UsbConfig](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-usbmanager-oh-usbmanager-usbconfig)可以包含多个OH_UsbManager_UsbInterface实例，每个实例提供特定功能。
 
@@ -20,11 +20,11 @@ typedef struct OH_UsbManager_UsbInterface {...} OH_UsbManager_UsbInterface
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------|

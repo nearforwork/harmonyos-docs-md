@@ -1,6 +1,6 @@
 # OH_CryptoMac
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_CryptoMac OH_CryptoMac
@@ -8,7 +8,7 @@ typedef struct OH_CryptoMac OH_CryptoMac
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 MAC结构体，表示MAC上下文。
 

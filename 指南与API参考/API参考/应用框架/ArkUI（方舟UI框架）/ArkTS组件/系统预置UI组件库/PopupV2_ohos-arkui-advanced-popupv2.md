@@ -1,6 +1,6 @@
 # PopupV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 PopupV2用于显示特定样式的气泡，适用于提示信息、操作确认或信息通知等需要用户关注或响应的场景。
 
@@ -10,7 +10,7 @@ PopupV2用于显示特定样式的气泡，适用于提示信息、操作确认�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { PopupV2, PopupV2Button, PopupV2InitInfo } from '@kit.ArkUI';
@@ -18,13 +18,13 @@ import { PopupV2, PopupV2Button, PopupV2InitInfo } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## PopupV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 PopupV2(options: PopupV2InitInfo): void
 
@@ -44,7 +44,7 @@ PopupV2(options: PopupV2InitInfo): void
 
 ## PopupV2InitInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义PopupV2的具体样式参数。
 
@@ -70,7 +70,7 @@ PopupV2(options: PopupV2InitInfo): void
 
 ## PopupV2Button
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 PopupV2Button定义按钮的相关属性和事件。
 
@@ -88,11 +88,11 @@ PopupV2Button定义按钮的相关属性和事件。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置气泡样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[titleModifier](#popupv2initinfo)、[messageModifier](#popupv2initinfo)、[PopupV2Button](#popupv2button)实现气泡样式。
 
@@ -145,11 +145,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/X1RaX4eLQxCSz4X5nfcFfA/zh-cn_image_0000002826633969.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1FB5C96E70B1E95E178C7EECCE8ED537DAF476DDE3B4BE9D410D421F4533118)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/zJgfqWjETJeRr5YWezVB0g/zh-cn_image_0000002829709369.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0794085D657152E4105DC8AE388F0BC25BB7F00956C483B7ADFEA9241A74FCC3)
 
 ### 示例2（设置布局方向）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[direction](#popupv2initinfo)实现镜像布局效果，适用于国际化场景下的RTL（从右到左）布局需求。
 
@@ -202,11 +202,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/4Z9cfY8USYu2j0EMoqxItg/zh-cn_image_0000002826514031.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=53ED3C7AA26A47ED5119D32C497EEB58496B1054C74FC26AC0A2EB9ECAE6A093)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/GkFGYIjjTt-jkxGliwddRw/zh-cn_image_0000002829749313.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E723EF20E4ABA86943869D44A06117ACAF7ACB2CEDDC4E6B3C35C8359DB81D)
 
 ### 示例3（设置自定义宽度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[maxWidth](#popupv2initinfo)实现自定义宽度效果，适用于内容较长的消息通知等需要调整显示宽度的场景。
 
@@ -260,5 +260,5 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/saGQbS9MQOqQ-Pjrrt9xjQ/zh-cn_image_0000002798154032.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=715CF754D4F205D5D2D5E470C60460576707B5BDEE17B54E308F63F7C7BDD85E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/lWu5U57pRseMkZgIPunWlA/zh-cn_image_0000002801309460.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=C83B715AEE9DE4D89D651BC4126E823496726B7159CD923EE88F059A2F1C3C5A)
 

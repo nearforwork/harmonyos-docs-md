@@ -21,7 +21,7 @@
 
 这些内存都是由图片编解码框架提供的编解码工具申请的，申请代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/S7Nur9AeSJaO78-tqqM06Q/zh-cn_image_0000002404045337.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B875FA9E4C0E5EE3E82BDDDCAC9522CE4A7B8785A6E7B28B1696BF78625E2EA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/udqwKb5eRfy0Td4ryqrmKg/zh-cn_image_0000002829086085.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F8A44426FA3CA7F497EADD7C4CDB9DB9C0DADE9E6AD45128C2D7FCE6E235021 "单击放大")
 
 解码框架本身没有问题，一旦完成解码，ashmem的所有权会转移给C++的PixelMap对象，如果是ashmem泄漏，基本上可以断定是C++层的PixelMap泄漏。
 
@@ -37,7 +37,7 @@
 
 ### **DMA(ION)泄漏**
 
-1. 对于DMA(ION)泄漏，开发者可在DMA(ION)泄漏维测日志[memleak-kernel-[module]-0-[timestamp].txt]中搜索"Total dmaheap size of"查看自身应用进程的DMA(ION)内存占用量。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/-8EUGif6RSi2_4AutoDZiw/zh-cn_image_0000002370565512.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C4C0BF7968308F5FF5679EC9C5BE733F87A33866EFBC43D083F7A39DCB1718)
+1. 对于DMA(ION)泄漏，开发者可在DMA(ION)泄漏维测日志[memleak-kernel-[module]-0-[timestamp].txt]中搜索"Total dmaheap size of"查看自身应用进程的DMA(ION)内存占用量。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/5vaXWfDBTba4_qTrx3YLyA/zh-cn_image_0000002800686168.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=04332CD6C3A0D2549B7F71A5D733DC0A77853210A2946305FB9DCF585B8FE190)
 
 2. 搜索magic这一列，magic相同表示属于用一块buffer，正常如下，应该是存在buffer流转，buffer被多个进程共享。
 
@@ -61,7 +61,7 @@
 
    **step2：**如果应用根本就没有使用Node-API实现C++代码，那么排查是否使用JS层的PixelMap，可能存在JS对象泄漏或者缓存太多导致PixelMap大量占用，可使用IDE抓两次snapshot看一下对象的增量分析，操作方法见下图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/HDPPToU7RUaAkDEJTjuDIA/zh-cn_image_0000002404125177.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=740622C13AEC2E836AA1151A6E6280A4016F93A5AC71AF5D246A39935A78B728)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/w0SQlvLnSeCitmh3Zh4bwA/zh-cn_image_0000002800526220.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C96FC719450354DF48F51246BC93AF6B4AFB4F6EC61D1D825D8757CCC5BB405)
 
    **step3:** **【推荐】**pixmap使用的DMA(ION)内存，应用自定义绑定pixmap名字，当出现DMA(ION)泄漏，快速根据DMA(ION)的buffer名锁定哪张图片存在问题，反推至对应的问题组件。
 
@@ -172,17 +172,17 @@
    以vulkan image为例，vulkan主要用于纹理渲染等用途，从日志可见：2^23~2^24大小的图片，申请了23次，总占用293847040字节。开发者可以根据场景以及纹理申请大小排查泄漏点。
 4. 分析profiler日志 开发者可以将获取到的profiler文件（[内存栈](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-leak-guidelines#内存栈-1)）导入DevEco Studio Profiler插件中进行分析，导入后会在界面展示进程的内存分配情况及其调用栈。按照如下步骤将解析结果展开，按照前置分析框选怀疑泄漏的泳道，选择Created & Existing，按照内存申请大小来排查可疑的泄漏点，并通过调用栈进一步确认泄漏位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/wJeqbCSKTg6WxIcv7Col8A/zh-cn_image_0000002504303346.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=8298DB03E1C1B95F436BD73FBE55364FB9D7F79FD8CC7D03CA37C43292A46AD2)可本地搭建[Smartperf-Host](https://gitcode.com/openharmony-sig/smartperf)环境，并导入profiler日志进行解析，按照前置分析框选怀疑泄漏的泳道，选择Created & Existing，通过步骤二分析出异常size范围进行匹配，来排查可疑的泄漏点，并通过调用栈进一步确认泄漏位置。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/mZ7g0PFWS8uq8MGtYnAS1w/zh-cn_image_0000002829206029.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEE989E0DFD0E55CC1CEC7B7ECAC7BAC0E06EE4B31F8AB90F7D82AABD1048DE7)可本地搭建[Smartperf-Host](https://gitcode.com/openharmony-sig/smartperf)环境，并导入profiler日志进行解析，按照前置分析框选怀疑泄漏的泳道，选择Created & Existing，通过步骤二分析出异常size范围进行匹配，来排查可疑的泄漏点，并通过调用栈进一步确认泄漏位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/n28pSLHVS5yV0BMXSeyhdA/zh-cn_image_0000002504143532.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A687570B97C7F08F5A088941DE7AB277507B2BF053FF3C385622EA85222A966)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Ls9EeloTQTa78QZCeKPQfw/zh-cn_image_0000002829206025.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7197160A318BD7B3DE4B6E7E1B0623C15E13E7C27398A8337F7E795F728C461)
 
 ### gpu_rs泄漏
 
-1. 对于gpu_rs泄漏，开发者可以在维测日志[memleak-kernel-[module]-0-[timestamp].txt]中搜索"used summary:"字段，来查看renderservice的内存使用情况； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/a1DPETMIQ0aGgM6Z6E6NSQ/zh-cn_image_0000002370405636.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2848EC2136994D380D38486968CD6460DD5BE7EF5F9A9DDC56E70AF9EBE8C1C)
+1. 对于gpu_rs泄漏，开发者可以在维测日志[memleak-kernel-[module]-0-[timestamp].txt]中搜索"used summary:"字段，来查看renderservice的内存使用情况； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/rdnigTQlReObxQ59pABdfA/zh-cn_image_0000002800686170.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1A25FE9DD97C3C5F29279AB5D040B34CE9760EBFBCC37A16380FB6228C35154)
 
-2. 找到render_service对应的GPU内存信息打印，gpu_rs上报的进程泄漏是通过render_service进行统一渲染的，因此需要分析render_service的GPU内存信息占用来排查问题； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/7rGhmm7UT8CXxHkbaSt7ZA/zh-cn_image_0000002404045341.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AE22D242417A52248E98D4A183007EF2CF2522A70E9EB33251D805D8F8F7230)
+2. 找到render_service对应的GPU内存信息打印，gpu_rs上报的进程泄漏是通过render_service进行统一渲染的，因此需要分析render_service的GPU内存信息占用来排查问题； ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/qAA-EMHZRsCTr050P37CKA/zh-cn_image_0000002800526218.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35B17317E4F5A7648FDA83A4394E33442E87E379D846E20C9E33083BFE4F8C3)
 
-3. 进一步查看rs gpu的内存占用发现vulkan image和vulkan buffer占用比较高，重点排查一下框选的两处维测信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/YmNBUezBS3uKkn3pc805bQ/zh-cn_image_0000002370565516.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B243FCD9A5C8C8C1EC696B42757FC2D72CA9850D046269FD202E2FE59B52FDE)
+3. 进一步查看rs gpu的内存占用发现vulkan image和vulkan buffer占用比较高，重点排查一下框选的两处维测信息。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/vARKgKJiSFevRPXdQvORCg/zh-cn_image_0000002800526216.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=38CEF593C303D0E3159D513C710AF7A62C2EE2B8E5F7DEC9CE63DAF180279C9E)
 
 ## 句柄泄漏分析方法
 

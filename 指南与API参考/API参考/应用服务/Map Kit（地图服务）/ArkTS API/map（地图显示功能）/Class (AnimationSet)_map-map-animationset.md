@@ -1,10 +1,10 @@
 # Class (AnimationSet)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map } from '@kit.MapKit';
 
 ## AnimationSet
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 动画类的集合，继承[Animation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-animation)。
 
@@ -26,7 +26,7 @@ import { map } from '@kit.MapKit';
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 constructor(shareInterpolator: boolean)
 
@@ -72,7 +72,7 @@ animation.clearAnimation();
 
 ### addAnimation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addAnimation(animation: Animation): void
 
@@ -113,7 +113,7 @@ animation.addAnimation(animation3);
 
 ### clearAnimation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 clearAnimation(): void
 

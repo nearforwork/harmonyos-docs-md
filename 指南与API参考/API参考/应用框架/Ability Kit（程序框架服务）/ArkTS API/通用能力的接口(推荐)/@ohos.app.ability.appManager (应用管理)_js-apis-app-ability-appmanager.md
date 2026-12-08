@@ -1,6 +1,6 @@
 # @ohos.app.ability.appManager (应用管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 appManager模块提供应用管理的能力，包括查询当前系统是否处于稳定性测试场景、查询当前设备是否为RAM（Random Access Memory，随机存取存储器）受限设备、获取当前应用程序可以使用的最大内存值、获取有关运行进程的信息等。
 > 说明
@@ -9,7 +9,7 @@ appManager模块提供应用管理的能力，包括查询当前系统是否处�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { appManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { appManager } from '@kit.AbilityKit';
 
 ## ProcessState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示进程状态的枚举。
 
@@ -35,7 +35,7 @@ import { appManager } from '@kit.AbilityKit';
 
 ## appManager.isRunningInStabilityTest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRunningInStabilityTest(callback: AsyncCallback<boolean>): void
 
@@ -79,7 +79,7 @@ appManager.isRunningInStabilityTest((err, flag) => {
 
 ## appManager.isRunningInStabilityTest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRunningInStabilityTest(): Promise<boolean>
 
@@ -121,7 +121,7 @@ appManager.isRunningInStabilityTest().then((flag) => {
 
 ## appManager.isRamConstrainedDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRamConstrainedDevice(): Promise<boolean>
 
@@ -160,7 +160,7 @@ appManager.isRamConstrainedDevice().then((data) => {
 
 ## appManager.isRamConstrainedDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRamConstrainedDevice(callback: AsyncCallback<boolean>): void
 
@@ -201,7 +201,7 @@ appManager.isRamConstrainedDevice((err, data) => {
 
 ## appManager.getAppMemorySize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppMemorySize(): Promise<number>
 
@@ -240,7 +240,7 @@ appManager.getAppMemorySize().then((data) => {
 
 ## appManager.getAppMemorySize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppMemorySize(callback: AsyncCallback<number>): void
 
@@ -281,7 +281,7 @@ appManager.getAppMemorySize((err, data) => {
 
 ## appManager.getRunningProcessInformation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRunningProcessInformation(): Promise<Array<ProcessInformation>>
 
@@ -331,7 +331,7 @@ appManager.getRunningProcessInformation().then((data) => {
 
 ## appManager.getRunningProcessInformation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRunningProcessInformation(callback: AsyncCallback<Array<ProcessInformation>>): void
 
@@ -383,7 +383,7 @@ appManager.getRunningProcessInformation((err, data) => {
 
 ## appManager.on('applicationState')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'applicationState', observer: ApplicationStateObserver): number
 
@@ -458,7 +458,7 @@ try {
 
 ## appManager.on('applicationState')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'applicationState', observer: ApplicationStateObserver, bundleNameList: Array<string>): number
 
@@ -536,7 +536,7 @@ try {
 
 ## appManager.off('applicationState')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'applicationState', observerId: number): Promise<void>
 
@@ -627,7 +627,7 @@ try {
 
 ## appManager.off('applicationState')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'applicationState', observerId: number, callback: AsyncCallback<void>): void
 
@@ -717,7 +717,7 @@ try {
 
 ## appManager.killProcessesByBundleName^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 killProcessesByBundleName(bundleName: string, clearPageStack: boolean, appIndex?: number): Promise<void>
 
@@ -776,7 +776,7 @@ try {
 
 ## appManager.isAppRunning^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAppRunning(bundleName: string, appCloneIndex?: number): Promise<boolean>
 
@@ -833,7 +833,7 @@ try {
 
 ## AbilityStateData^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityStateData = _AbilityStateData.default
 
@@ -847,7 +847,7 @@ Ability状态信息。
 
 ## AppStateData^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AppStateData = _AppStateData.default
 
@@ -861,7 +861,7 @@ type AppStateData = _AppStateData.default
 
 ## ApplicationStateObserver^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ApplicationStateObserver = _ApplicationStateObserver.default
 
@@ -875,7 +875,7 @@ type ApplicationStateObserver = _ApplicationStateObserver.default
 
 ## ProcessInformation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProcessInformation = _ProcessInformation
 
@@ -891,7 +891,7 @@ type ProcessInformation = _ProcessInformation
 
 ## ProcessData^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProcessData = _ProcessData.default
 

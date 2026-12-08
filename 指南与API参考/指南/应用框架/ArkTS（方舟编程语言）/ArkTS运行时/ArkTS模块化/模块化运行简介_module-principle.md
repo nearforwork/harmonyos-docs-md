@@ -12,7 +12,7 @@ ArkTS模块化运行根据ECMAScript模块规范实现，以后序遍历的方�
 
 以下图为例，每个父节点加载对应子节点，并按import顺序执行同级。模块图文件执行顺序为：D->F->G->E->B->I->H->C->A。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/h7V6XyvySDunfFNZRMiC7Q/zh-cn_image_0000002798150798.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=0379DF5254DD55429154FC5758B6C361DC505D4680974C64F36E89C236CE760E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/lyQZzxt8QT6ArUCJZ46ntg/zh-cn_image_0000002801306218.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=C747A15493A504C0460452458ADA6167048DE69E6D21F933B901EF34B06DF3A9)
 
 A文件称为入口文件，即执行起点。一些内置的加载接口，如[windowStage.loadContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#loadcontent9)和[路由跳转](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-navigation-architecture)等页面拉起接口（即不是通过import写法拉起的文件），入参文件都会作为入口文件执行。
 

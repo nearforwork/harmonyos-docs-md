@@ -1,10 +1,10 @@
 # RemoteCommunication
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供远程通信能力相关接口。
 
@@ -18,11 +18,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 文件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------|:----------------------------------|
@@ -31,7 +31,7 @@
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -97,7 +97,7 @@
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------|:----------------|
@@ -119,7 +119,7 @@
 
 ### 类型定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -238,7 +238,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -268,7 +268,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -333,11 +333,11 @@
 
 ## 宏定义说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### RCP_HOST_MAX_LEN
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_HOST_MAX_LEN   256
@@ -351,7 +351,7 @@
 
 ### RCP_IP_MAX_LEN
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_IP_MAX_LEN   40
@@ -365,7 +365,7 @@ IP地址的最大长度。
 
 ### RCP_MAX_CONTENT_TYPE_LEN
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_MAX_CONTENT_TYPE_LEN   64
@@ -379,7 +379,7 @@ IP地址的最大长度。
 
 ### RCP_MAX_FILENAME_LEN
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_MAX_FILENAME_LEN   128
@@ -393,7 +393,7 @@ IP地址的最大长度。
 
 ### RCP_MAX_PATH_LEN
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_MAX_PATH_LEN   128
@@ -407,7 +407,7 @@ IP地址的最大长度。
 
 ### RCP_MAX_REQUEST_ID_LEN
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_MAX_REQUEST_ID_LEN   32
@@ -421,7 +421,7 @@ IP地址的最大长度。
 
 ### RCP_METHOD_DELETE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_METHOD_DELETE   "DELETE"
@@ -435,7 +435,7 @@ HTTP delete方法。
 
 ### RCP_METHOD_GET
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_METHOD_GET   "GET"
@@ -449,7 +449,7 @@ HTTP get方法。
 
 ### RCP_METHOD_HEAD
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_METHOD_HEAD   "HEAD"
@@ -463,7 +463,7 @@ HTTP head方法。
 
 ### RCP_METHOD_OPTIONS
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_METHOD_OPTIONS   "OPTIONS"
@@ -477,7 +477,7 @@ HTTP options方法。
 
 ### RCP_METHOD_PATCH
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_METHOD_PATCH   "PATCH"
@@ -491,7 +491,7 @@ HTTP patch方法。
 
 ### RCP_METHOD_POST
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_METHOD_POST   "POST"
@@ -505,7 +505,7 @@ HTTP post方法。
 
 ### RCP_METHOD_PUT
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_METHOD_PUT   "PUT"
@@ -519,7 +519,7 @@ HTTP put方法。
 
 ### RCP_METHOD_TRACE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_METHOD_TRACE   "TRACE"
@@ -533,7 +533,7 @@ HTTP trace方法。
 
 ### RCP_QUIC_IP_MAX_LEN
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```cpp
 #define RCP_QUIC_IP_MAX_LEN   40
@@ -547,11 +547,11 @@ quic连接的IP地址的最大长度。
 
 ## 类型定义说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Rcp_AuthenticationType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_AuthenticationType Rcp_AuthenticationType
@@ -565,7 +565,7 @@ typedef enum Rcp_AuthenticationType Rcp_AuthenticationType
 
 ### Rcp_Buffer
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Buffer Rcp_Buffer
@@ -579,7 +579,7 @@ typedef struct Rcp_Buffer Rcp_Buffer
 
 ### Rcp_CertificateAuthority
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_CertificateAuthority Rcp_CertificateAuthority
@@ -593,7 +593,7 @@ typedef struct Rcp_CertificateAuthority Rcp_CertificateAuthority
 
 ### Rcp_CertType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_CertType Rcp_CertType
@@ -607,7 +607,7 @@ typedef enum Rcp_CertType Rcp_CertType
 
 ### Rcp_ClientCertificate
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_ClientCertificate Rcp_ClientCertificate
@@ -621,7 +621,7 @@ typedef struct Rcp_ClientCertificate Rcp_ClientCertificate
 
 ### Rcp_Configuration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Configuration Rcp_Configuration
@@ -635,7 +635,7 @@ typedef struct Rcp_Configuration Rcp_Configuration
 
 ### Rcp_ConnectionConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_ConnectionConfiguration Rcp_ConnectionConfiguration
@@ -649,7 +649,7 @@ typedef struct Rcp_ConnectionConfiguration Rcp_ConnectionConfiguration
 
 ### Rcp_ContentOrPathOrCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_ContentOrPathOrCallback Rcp_ContentOrPathOrCallback
@@ -663,7 +663,7 @@ typedef struct Rcp_ContentOrPathOrCallback Rcp_ContentOrPathOrCallback
 
 ### Rcp_ContentOrPathOrCallbackType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_ContentOrPathOrCallbackType Rcp_ContentOrPathOrCallbackType
@@ -677,7 +677,7 @@ typedef enum Rcp_ContentOrPathOrCallbackType Rcp_ContentOrPathOrCallbackType
 
 ### Rcp_ContentType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_ContentType Rcp_ContentType
@@ -691,7 +691,7 @@ typedef enum Rcp_ContentType Rcp_ContentType
 
 ### Rcp_CookieAttributeEntry
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_CookieAttributeEntry Rcp_CookieAttributeEntry
@@ -705,7 +705,7 @@ typedef struct Rcp_CookieAttributeEntry Rcp_CookieAttributeEntry
 
 ### Rcp_CookieAttributes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_CookieAttributes Rcp_CookieAttributes
@@ -719,7 +719,7 @@ typedef struct Rcp_CookieAttributes Rcp_CookieAttributes
 
 ### Rcp_Credential
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Credential Rcp_Credential
@@ -733,7 +733,7 @@ typedef struct Rcp_Credential Rcp_Credential
 
 ### Rcp_DebugEvent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_DebugEvent Rcp_DebugEvent
@@ -747,7 +747,7 @@ typedef enum Rcp_DebugEvent Rcp_DebugEvent
 
 ### Rcp_DebugInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_DebugInfo Rcp_DebugInfo
@@ -761,7 +761,7 @@ typedef struct Rcp_DebugInfo Rcp_DebugInfo
 
 ### Rcp_DnsConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_DnsConfiguration Rcp_DnsConfiguration
@@ -775,7 +775,7 @@ DNS解析配置。
 
 ### Rcp_DnsOverHttps
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_DnsOverHttps Rcp_DnsOverHttps
@@ -789,7 +789,7 @@ typedef struct Rcp_DnsOverHttps Rcp_DnsOverHttps
 
 ### Rcp_DnsRule
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_DnsRule Rcp_DnsRule
@@ -803,7 +803,7 @@ DNS规则配置。
 
 ### Rcp_DnsRuleType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_DnsRuleType Rcp_DnsRuleType
@@ -817,7 +817,7 @@ DNS规则类型。用于区分[Rcp_DnsRule](https://developer.huawei.com/consume
 
 ### Rcp_DnsServers
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_DnsServers Rcp_DnsServers
@@ -831,7 +831,7 @@ DNS服务器。[Rcp_DnsConfiguration.dnsRules](https://developer.huawei.com/cons
 
 ### Rcp_DynamicDnsRuleFunction
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef Rcp_IpAddress*(* Rcp_DynamicDnsRuleFunction) (const char *host, uint16_t port)
@@ -856,7 +856,7 @@ Rcp_IpAddress* 指向[Rcp_IpAddress](https://developer.huawei.com/consumer/cn/do
 
 ### Rcp_EventsHandler
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_EventsHandler Rcp_EventsHandler
@@ -870,7 +870,7 @@ typedef struct Rcp_EventsHandler Rcp_EventsHandler
 
 ### Rcp_ExclusionFunction
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef bool(* Rcp_ExclusionFunction) (const char *url)
@@ -894,7 +894,7 @@ bool 返回是否使用代理。true代表使用，false代表不使用。
 
 ### Rcp_Exclusions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Exclusions Rcp_Exclusions
@@ -910,7 +910,7 @@ typedef struct Rcp_Exclusions Rcp_Exclusions
 
 ### Rcp_ExclusionsValueType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_ExclusionsValueType Rcp_ExclusionsValueType
@@ -924,7 +924,7 @@ typedef enum Rcp_ExclusionsValueType Rcp_ExclusionsValueType
 
 ### Rcp_Form
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Form Rcp_Form
@@ -938,7 +938,7 @@ typedef struct Rcp_Form Rcp_Form
 
 ### Rcp_FormFieldFileValue
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_FormFieldFileValue Rcp_FormFieldFileValue
@@ -952,7 +952,7 @@ typedef struct Rcp_FormFieldFileValue Rcp_FormFieldFileValue
 
 ### Rcp_FormFieldValue
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_FormFieldValue Rcp_FormFieldValue
@@ -966,7 +966,7 @@ typedef struct Rcp_FormFieldValue Rcp_FormFieldValue
 
 ### Rcp_FormValueType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_FormValueType Rcp_FormValueType
@@ -980,7 +980,7 @@ typedef enum Rcp_FormValueType Rcp_FormValueType
 
 ### Rcp_GetDataCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef int(* Rcp_GetDataCallback) (char *out, uint32_t size)
@@ -1007,7 +1007,7 @@ int 返回值为-1表示错误，返回值0表示停止传输。
 
 ### Rcp_HeaderEntry
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_HeaderEntry Rcp_HeaderEntry
@@ -1021,7 +1021,7 @@ typedef struct Rcp_HeaderEntry Rcp_HeaderEntry
 
 ### Rcp_Headers
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Headers Rcp_Headers
@@ -1035,7 +1035,7 @@ typedef struct Rcp_Headers Rcp_Headers
 
 ### Rcp_HeaderValue
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_HeaderValue Rcp_HeaderValue
@@ -1049,7 +1049,7 @@ typedef struct Rcp_HeaderValue Rcp_HeaderValue
 
 ### Rcp_InfoToCollect
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_InfoToCollect Rcp_InfoToCollect
@@ -1063,7 +1063,7 @@ typedef struct Rcp_InfoToCollect Rcp_InfoToCollect
 
 ### Rcp_Interceptor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Interceptor Rcp_Interceptor
@@ -1077,7 +1077,7 @@ typedef struct Rcp_Interceptor Rcp_Interceptor
 
 ### Rcp_InterceptorArray
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_InterceptorArray Rcp_InterceptorArray
@@ -1091,7 +1091,7 @@ typedef struct Rcp_InterceptorArray Rcp_InterceptorArray
 
 ### Rcp_IpAddress
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_IpAddress Rcp_IpAddress
@@ -1105,7 +1105,7 @@ typedef struct Rcp_IpAddress Rcp_IpAddress
 
 ### Rcp_IpAndPort
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_IpAndPort Rcp_IpAndPort
@@ -1119,7 +1119,7 @@ typedef struct Rcp_IpAndPort Rcp_IpAndPort
 
 ### Rcp_MultipartForm
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_MultipartForm Rcp_MultipartForm
@@ -1133,7 +1133,7 @@ typedef struct Rcp_MultipartForm Rcp_MultipartForm
 
 ### Rcp_MultipartFormFieldValue
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_MultipartFormFieldValue Rcp_MultipartFormFieldValue
@@ -1147,7 +1147,7 @@ typedef struct Rcp_MultipartFormFieldValue Rcp_MultipartFormFieldValue
 
 ### Rcp_MultipartValueType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_MultipartValueType Rcp_MultipartValueType
@@ -1161,7 +1161,7 @@ typedef enum Rcp_MultipartValueType Rcp_MultipartValueType
 
 ### Rcp_OnDataReceiveCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_OnDataReceiveCallback Rcp_OnDataReceiveCallback
@@ -1175,7 +1175,7 @@ typedef struct Rcp_OnDataReceiveCallback Rcp_OnDataReceiveCallback
 
 ### Rcp_OnDataReceiveCallbackFunc
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef size_t(* Rcp_OnDataReceiveCallbackFunc) (void *usrObject, const char *data)
@@ -1200,7 +1200,7 @@ size_t 响应体的长度。
 
 ### Rcp_OnBinaryReceiveCallback
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_OnBinaryReceiveCallback Rcp_OnBinaryReceiveCallback
@@ -1214,7 +1214,7 @@ typedef struct Rcp_OnBinaryReceiveCallback Rcp_OnBinaryReceiveCallback
 
 ### Rcp_OnBinaryReceiveCallbackFunc
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef size_t(* Rcp_OnBinaryReceiveCallbackFunc) (void *usrObject, Rcp_Buffer *buffer)
@@ -1239,7 +1239,7 @@ size_t 响应体二进制数据的长度。
 
 ### Rcp_OnStatusCodeReceiveCallback
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | wearable 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+ | wearable 6.0.1(21)+
 
 ```cpp
 typedef struct Rcp_OnStatusCodeReceiveCallback Rcp_OnStatusCodeReceiveCallback
@@ -1253,7 +1253,7 @@ typedef struct Rcp_OnStatusCodeReceiveCallback Rcp_OnStatusCodeReceiveCallback
 
 ### Rcp_OnStatusCodeReceiveCallbackFunc
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | wearable 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+ | wearable 6.0.1(21)+
 
 ```cpp
 typedef void (*Rcp_OnStatusCodeReceiveCallbackFunc) (void *usrObject, uint32_t statusCode)
@@ -1274,7 +1274,7 @@ typedef void (*Rcp_OnStatusCodeReceiveCallbackFunc) (void *usrObject, uint32_t s
 
 ### Rcp_OnHeaderReceiveCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_OnHeaderReceiveCallback Rcp_OnHeaderReceiveCallback
@@ -1288,7 +1288,7 @@ typedef struct Rcp_OnHeaderReceiveCallback Rcp_OnHeaderReceiveCallback
 
 ### Rcp_OnHeaderReceiveCallbackFunc
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef void(* Rcp_OnHeaderReceiveCallbackFunc) (void *usrObject, Rcp_Headers *headers)
@@ -1309,7 +1309,7 @@ typedef void(* Rcp_OnHeaderReceiveCallbackFunc) (void *usrObject, Rcp_Headers *h
 
 ### Rcp_OnProgressCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_OnProgressCallback Rcp_OnProgressCallback
@@ -1323,7 +1323,7 @@ typedef struct Rcp_OnProgressCallback Rcp_OnProgressCallback
 
 ### Rcp_OnProgressCallbackFunc
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef void(* Rcp_OnProgressCallbackFunc) (void *usrObject, uint64_t totalSize, uint64_t transferredSize)
@@ -1345,7 +1345,7 @@ typedef void(* Rcp_OnProgressCallbackFunc) (void *usrObject, uint64_t totalSize,
 
 ### Rcp_OnVoidCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_OnVoidCallback Rcp_OnVoidCallback
@@ -1359,7 +1359,7 @@ typedef struct Rcp_OnVoidCallback Rcp_OnVoidCallback
 
 ### Rcp_OnVoidCallbackFunc
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef void(* Rcp_OnVoidCallbackFunc) (void *usrObject)
@@ -1379,7 +1379,7 @@ typedef void(* Rcp_OnVoidCallbackFunc) (void *usrObject)
 
 ### Rcp_PathPreference
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_PathPreference Rcp_PathPreference
@@ -1395,7 +1395,7 @@ typedef enum Rcp_PathPreference Rcp_PathPreference
 
 ### Rcp_ProxyConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_ProxyConfiguration Rcp_ProxyConfiguration
@@ -1409,7 +1409,7 @@ typedef struct Rcp_ProxyConfiguration Rcp_ProxyConfiguration
 
 ### Rcp_ProxyTunnelMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_ProxyTunnelMode Rcp_ProxyTunnelMode
@@ -1423,7 +1423,7 @@ typedef enum Rcp_ProxyTunnelMode Rcp_ProxyTunnelMode
 
 ### Rcp_ProxyType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_ProxyType Rcp_ProxyType
@@ -1437,7 +1437,7 @@ typedef enum Rcp_ProxyType Rcp_ProxyType
 
 ### Rcp_RemoteValidationType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_RemoteValidationType Rcp_RemoteValidationType
@@ -1453,7 +1453,7 @@ typedef enum Rcp_RemoteValidationType Rcp_RemoteValidationType
 
 ### Rcp_Request
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Request Rcp_Request
@@ -1467,7 +1467,7 @@ typedef struct Rcp_Request Rcp_Request
 
 ### Rcp_FormOrder
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef struct Rcp_FormOrder Rcp_FormOrder
@@ -1481,7 +1481,7 @@ typedef struct Rcp_FormOrder Rcp_FormOrder
 
 ### Rcp_RequestContent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_RequestContent Rcp_RequestContent
@@ -1495,7 +1495,7 @@ typedef struct Rcp_RequestContent Rcp_RequestContent
 
 ### Rcp_RequestCookieEntry
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_RequestCookieEntry Rcp_RequestCookieEntry
@@ -1509,7 +1509,7 @@ typedef struct Rcp_RequestCookieEntry Rcp_RequestCookieEntry
 
 ### Rcp_RequestCookies
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_RequestCookies Rcp_RequestCookies
@@ -1525,7 +1525,7 @@ typedef struct Rcp_RequestCookies Rcp_RequestCookies
 
 ### Rcp_RequestHandler
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_RequestHandler Rcp_RequestHandler
@@ -1539,7 +1539,7 @@ typedef struct Rcp_RequestHandler Rcp_RequestHandler
 
 ### Rcp_Response
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Response Rcp_Response
@@ -1553,7 +1553,7 @@ typedef struct Rcp_Response Rcp_Response
 
 ### Rcp_ResponseCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef void(* Rcp_ResponseCallback) (void *usrCtx, Rcp_Response *response, uint32_t errCode)
@@ -1575,7 +1575,7 @@ typedef void(* Rcp_ResponseCallback) (void *usrCtx, Rcp_Response *response, uint
 
 ### Rcp_ResponseCallbackObject
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_ResponseCallbackObject Rcp_ResponseCallbackObject
@@ -1589,7 +1589,7 @@ typedef struct Rcp_ResponseCallbackObject Rcp_ResponseCallbackObject
 
 ### Rcp_ResponseCookies
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_ResponseCookies Rcp_ResponseCookies
@@ -1603,7 +1603,7 @@ typedef struct Rcp_ResponseCookies Rcp_ResponseCookies
 
 ### Rcp_SecurityConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_SecurityConfiguration Rcp_SecurityConfiguration
@@ -1617,7 +1617,7 @@ typedef struct Rcp_SecurityConfiguration Rcp_SecurityConfiguration
 
 ### Rcp_ServerAuthentication
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_ServerAuthentication Rcp_ServerAuthentication
@@ -1631,7 +1631,7 @@ typedef struct Rcp_ServerAuthentication Rcp_ServerAuthentication
 
 ### Rcp_Session
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Session Rcp_Session
@@ -1645,7 +1645,7 @@ typedef struct Rcp_Session Rcp_Session
 
 ### Rcp_SessionConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_SessionConfiguration Rcp_SessionConfiguration
@@ -1659,7 +1659,7 @@ typedef struct Rcp_SessionConfiguration Rcp_SessionConfiguration
 
 ### Rcp_SessionListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_SessionListener Rcp_SessionListener
@@ -1673,7 +1673,7 @@ typedef struct Rcp_SessionListener Rcp_SessionListener
 
 ### Rcp_SessionType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_SessionType Rcp_SessionType
@@ -1687,7 +1687,7 @@ typedef enum Rcp_SessionType Rcp_SessionType
 
 ### Rcp_StaticDnsRule
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_StaticDnsRule Rcp_StaticDnsRule
@@ -1701,7 +1701,7 @@ typedef struct Rcp_StaticDnsRule Rcp_StaticDnsRule
 
 ### Rcp_StaticDnsRuleItem
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_StaticDnsRuleItem Rcp_StaticDnsRuleItem
@@ -1715,7 +1715,7 @@ typedef struct Rcp_StaticDnsRuleItem Rcp_StaticDnsRuleItem
 
 ### Rcp_StatusCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef enum Rcp_StatusCode Rcp_StatusCode
@@ -1729,7 +1729,7 @@ typedef enum Rcp_StatusCode Rcp_StatusCode
 
 ### Rcp_SyncInterceptor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_SyncInterceptor Rcp_SyncInterceptor
@@ -1743,7 +1743,7 @@ typedef struct Rcp_SyncInterceptor Rcp_SyncInterceptor
 
 ### Rcp_SyncInterceptorArray
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_SyncInterceptorArray Rcp_SyncInterceptorArray
@@ -1757,7 +1757,7 @@ typedef struct Rcp_SyncInterceptorArray Rcp_SyncInterceptorArray
 
 ### Rcp_SyncRequestHandler
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_SyncRequestHandler Rcp_SyncRequestHandler
@@ -1771,7 +1771,7 @@ typedef struct Rcp_SyncRequestHandler Rcp_SyncRequestHandler
 
 ### Rcp_TimeInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_TimeInfo Rcp_TimeInfo
@@ -1787,7 +1787,7 @@ typedef struct Rcp_TimeInfo Rcp_TimeInfo
 
 ### Rcp_Timeout
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Timeout Rcp_Timeout
@@ -1801,7 +1801,7 @@ typedef struct Rcp_Timeout Rcp_Timeout
 
 ### Rcp_TracingConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_TracingConfiguration Rcp_TracingConfiguration
@@ -1815,7 +1815,7 @@ typedef struct Rcp_TracingConfiguration Rcp_TracingConfiguration
 
 ### Rcp_TransferConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_TransferConfiguration Rcp_TransferConfiguration
@@ -1829,7 +1829,7 @@ typedef struct Rcp_TransferConfiguration Rcp_TransferConfiguration
 
 ### Rcp_TransferRange
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_TransferRange Rcp_TransferRange
@@ -1843,7 +1843,7 @@ HTTP传输范围。该设置将转换为HTTP Range标头。具有范围标头的
 
 ### Rcp_Urls
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_Urls Rcp_Urls
@@ -1857,7 +1857,7 @@ URLs，用于确定主机是否正在使用代理。
 
 ### Rcp_WebProxy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 typedef struct Rcp_WebProxy Rcp_WebProxy
@@ -1871,7 +1871,7 @@ typedef struct Rcp_WebProxy Rcp_WebProxy
 
 ### Rcp_OnGetDataCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef struct Rcp_OnGetDataCallback  Rcp_OnGetDataCallback
@@ -1885,7 +1885,7 @@ typedef struct Rcp_OnGetDataCallback  Rcp_OnGetDataCallback
 
 ### Rcp_GetDataCallbackFunc
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef size_t(* Rcp_GetDataCallbackFunc) (void *userObject, uint8_t *outData, size_t size)
@@ -1911,7 +1911,7 @@ size_t 发送的数据长度。
 
 ### Rcp_QuicConn
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef void Rcp_QuicConn
@@ -1925,7 +1925,7 @@ quic连接实例的类型。
 
 ### Rcp_QuicSession
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef void Rcp_QuicSession
@@ -1939,7 +1939,7 @@ quic会话的类型，可以管理多个连接实例。
 
 ### Rcp_QuicSlist
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef struct Rcp_QuicSlist Rcp_QuicSlist
@@ -1953,7 +1953,7 @@ typedef struct Rcp_QuicSlist Rcp_QuicSlist
 
 ### Rcp_QuicIpAddress
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef struct Rcp_QuicIpAddress Rcp_QuicIpAddress
@@ -1967,7 +1967,7 @@ typedef struct Rcp_QuicIpAddress Rcp_QuicIpAddress
 
 ### Rcp_QuicDynamicDnsRuleFunction
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef Rcp_QuicIpAddress (*Rcp_QuicDynamicDnsRuleFunction)(Rcp_QuicConn *conn, void *userObject, const char *host, uint16_t port)
@@ -1994,7 +1994,7 @@ typedef Rcp_QuicIpAddress (*Rcp_QuicDynamicDnsRuleFunction)(Rcp_QuicConn *conn, 
 
 ### Rcp_QuicIoVec
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef struct Rcp_QuicIoVec Rcp_QuicIoVec
@@ -2008,7 +2008,7 @@ typedef struct Rcp_QuicIoVec Rcp_QuicIoVec
 
 ### Rcp_QuicStreamData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef struct Rcp_QuicStreamData Rcp_QuicStreamData
@@ -2022,7 +2022,7 @@ quic连接中用于接收流式数据的存储结构。
 
 ### Rcp_QuicConnectionOnCertAuthority
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef Rcp_QuicErrorCode (*Rcp_QuicConnectionOnCertAuthority)(Rcp_QuicConn *conn, void *userObject, const unsigned char *const *certs, const size_t *certLens, size_t certsCount)
@@ -2050,7 +2050,7 @@ typedef Rcp_QuicErrorCode (*Rcp_QuicConnectionOnCertAuthority)(Rcp_QuicConn *con
 
 ### Rcp_QuicConnectionOnSessionTicketUpdate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef void (*Rcp_QuicConnectionOnSessionTicketUpdate)(Rcp_QuicConn *conn, void *userObject, const char *sessionTicket, size_t length)
@@ -2073,7 +2073,7 @@ quic会话票据更新回调函数。在quic会话中票据更新时触发，返
 
 ### Rcp_QuicConnectionOnConnected
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef void (*Rcp_QuicConnectionOnConnected)(Rcp_QuicConn *conn, void *userObject)
@@ -2094,7 +2094,7 @@ quic连接成功回调函数。quic连接成功建立时触发该函数。
 
 ### Rcp_QuicConnectionOnError
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef void (*Rcp_QuicConnectionOnError)(Rcp_QuicConn *conn, void *userObject, Rcp_QuicErrorCode errCode, const char *errDetail)
@@ -2117,7 +2117,7 @@ quic连接失败回调函数。quic连接建立失败时触发该函数，返回
 
 ### Rcp_QuicConnectionOnClosed
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef void (*Rcp_QuicConnectionOnClosed)(Rcp_QuicConn *conn, void *userObject)
@@ -2138,7 +2138,7 @@ quic连接关闭回调函数。quic连接关闭时触发，通知连接已关闭
 
 ### Rcp_QuicConnectionOnStreamInbound
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef void (*Rcp_QuicConnectionOnStreamInbound)(Rcp_QuicConn *conn, void *userObject, uint64_t streamId)
@@ -2160,7 +2160,7 @@ quic连接中入站流回调函数。当quic连接中对端创建流时触发，
 
 ### Rcp_QuicStreamOnEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef void (*Rcp_QuicStreamOnEvent)(Rcp_QuicConn *conn, void *userObject, uint64_t streamId, Rcp_QuicErrorCode errCode, const char *errDetail)
@@ -2184,7 +2184,7 @@ quic连接中流事件回调函数。当quic连接中的流发生事件时触发
 
 ### Rcp_QuicStreamOnReceiveData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 typedef uint64_t (*Rcp_QuicStreamOnReceiveData)(Rcp_QuicConn *conn, void *userObject, uint64_t streamId, const Rcp_QuicStreamData *streamData)
@@ -2211,11 +2211,11 @@ uint64_t ：quic流接收数据的字节数。
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Rcp_AuthenticationType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_AuthenticationType
@@ -2236,7 +2236,7 @@ enum Rcp_AuthenticationType
 
 ### Rcp_CertType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_CertType
@@ -2256,7 +2256,7 @@ enum Rcp_CertType
 
 ### Rcp_ContentOrPathOrCallbackType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_ContentOrPathOrCallbackType
@@ -2276,7 +2276,7 @@ enum Rcp_ContentOrPathOrCallbackType
 
 ### Rcp_ContentType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_ContentType
@@ -2297,7 +2297,7 @@ enum Rcp_ContentType
 
 ### Rcp_DebugEvent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_DebugEvent
@@ -2321,7 +2321,7 @@ enum Rcp_DebugEvent
 
 ### Rcp_DnsRuleType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_DnsRuleType
@@ -2341,7 +2341,7 @@ DNS规则类型。用于区分[Rcp_DnsRule](https://developer.huawei.com/consume
 
 ### Rcp_ExclusionsValueType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_ExclusionsValueType
@@ -2360,7 +2360,7 @@ enum Rcp_ExclusionsValueType
 
 ### Rcp_FormValueType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_FormValueType
@@ -2382,7 +2382,7 @@ enum Rcp_FormValueType
 
 ### Rcp_MultipartValueType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_MultipartValueType
@@ -2401,7 +2401,7 @@ enum Rcp_MultipartValueType
 
 ### Rcp_PathPreference
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_PathPreference
@@ -2423,7 +2423,7 @@ enum Rcp_PathPreference
 
 ### Rcp_ProxyTunnelMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_ProxyTunnelMode
@@ -2442,7 +2442,7 @@ enum Rcp_ProxyTunnelMode
 
 ### Rcp_ProxyType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_ProxyType
@@ -2462,7 +2462,7 @@ enum Rcp_ProxyType
 
 ### Rcp_RemoteValidationType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_RemoteValidationType
@@ -2484,7 +2484,7 @@ enum Rcp_RemoteValidationType
 
 ### Rcp_SessionType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_SessionType
@@ -2503,7 +2503,7 @@ enum Rcp_SessionType
 
 ### Rcp_StatusCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 enum Rcp_StatusCode
@@ -2556,7 +2556,7 @@ enum Rcp_StatusCode
 
 ### RCP_QuicIpResolve
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 enum RCP_QuicIpResolve
@@ -2576,7 +2576,7 @@ enum RCP_QuicIpResolve
 
 ### Rcp_QuicConnOpt
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 enum Rcp_QuicConnOpt
@@ -2612,7 +2612,7 @@ quic连接选项类型，用于配置连接的各种参数和回调函数。
 
 ### Rcp_QuicStreamOpt
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 enum Rcp_QuicStreamOpt
@@ -2633,7 +2633,7 @@ quic流选项类型，用于配置流的各种参数和回调函数。
 
 ### Rcp_QuicConnInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 enum Rcp_QuicConnInfo
@@ -2656,7 +2656,7 @@ quic连接信息类型。用于查询连接的各种信息。
 
 ### Rcp_QuicStreamInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 enum Rcp_QuicStreamInfo
@@ -2674,7 +2674,7 @@ quic流信息类型。用于查询流的各种信息。
 
 ### Rcp_QuicErrorCode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 enum Rcp_QuicErrorCode
@@ -2710,7 +2710,7 @@ quic请求中可能出现的错误码。
 
 ### Rcp_QuicStreamDirection
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 enum Rcp_QuicStreamDirection
@@ -2729,7 +2729,7 @@ quic流的方向类型。
 
 ### Rcp_QuicStreamShutdown
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 enum Rcp_QuicStreamShutdown
@@ -2748,11 +2748,11 @@ quic流的关闭操作的类型。用于指定关闭流的读或写方向。
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### HMS_Rcp_CallNextRequestHandler()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_CallNextRequestHandler (Rcp_Request * request, const Rcp_RequestHandler * next, const Rcp_ResponseCallbackObject * responseCallback )
@@ -2778,7 +2778,7 @@ uint32_t。[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-referenc
 
 ### HMS_Rcp_CallNextSyncRequestHandler()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_Response* HMS_Rcp_CallNextSyncRequestHandler (Rcp_Request * request, const Rcp_SyncRequestHandler * next, uint32_t * errCode )
@@ -2804,7 +2804,7 @@ Rcp_Response* 返回响应。
 
 ### HMS_Rcp_CancelRequest()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_CancelRequest (Rcp_Session * session, const Rcp_Request * request )
@@ -2831,7 +2831,7 @@ uint32_t HMS_Rcp_CancelRequest (Rcp_Session * session, const Rcp_Request * reque
 
 ### HMS_Rcp_CancelSession()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_CancelSession (Rcp_Session * session)
@@ -2857,7 +2857,7 @@ uint32_t HMS_Rcp_CancelSession (Rcp_Session * session)
 
 ### HMS_Rcp_CloseSession()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_CloseSession (Rcp_Session ** session)
@@ -2883,7 +2883,7 @@ uint32_t HMS_Rcp_CloseSession (Rcp_Session ** session)
 
 ### HMS_Rcp_CreateForm()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_Form* HMS_Rcp_CreateForm (void)
@@ -2901,7 +2901,7 @@ Rcp_Form* 指向[Rcp_Form](#rcp_form)的指针。
 
 ### HMS_Rcp_CreateHeaders()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_Headers* HMS_Rcp_CreateHeaders (void)
@@ -2919,7 +2919,7 @@ Rcp_Headers* 创建的标头。指向[Rcp_Headers](#rcp_headers)的指针。
 
 ### HMS_Rcp_CreateMultipartForm()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_MultipartForm* HMS_Rcp_CreateMultipartForm (void)
@@ -2937,7 +2937,7 @@ Rcp_MultipartForm* 返回创建的多部分表单，指向[Rcp_MultipartForm](#r
 
 ### HMS_Rcp_CreateRequest()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_Request* HMS_Rcp_CreateRequest (const char * url)
@@ -2961,7 +2961,7 @@ Rcp_Request* 返回创建的请求。指向[Rcp_Request](https://developer.huawe
 
 ### HMS_Rcp_CreateRequestCookies()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_RequestCookies* HMS_Rcp_CreateRequestCookies (void)
@@ -2979,7 +2979,7 @@ Rcp_RequestCookies* 返回指向已创建的[Rcp_RequestCookies](#rcp_requestcoo
 
 ### HMS_Rcp_CreateSession()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_Session* HMS_Rcp_CreateSession (const Rcp_SessionConfiguration * configuration, uint32_t * errCode )
@@ -3006,7 +3006,7 @@ Rcp_Session* 返回创建的会话。指向[Rcp_Session](#rcp_session)的指针�
 
 ### HMS_Rcp_GetDefaultSession()
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 ```cpp
 uint32_t HMS_Rcp_GetDefaultSession (Rcp_Session ** session)
@@ -3034,7 +3034,7 @@ uint32_t HMS_Rcp_GetDefaultSession (Rcp_Session ** session)
 
 ### HMS_Rcp_DestroyForm()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 void HMS_Rcp_DestroyForm (Rcp_Form * form)
@@ -3054,7 +3054,7 @@ void HMS_Rcp_DestroyForm (Rcp_Form * form)
 
 ### HMS_Rcp_DestroyHeaderEntries()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 void HMS_Rcp_DestroyHeaderEntries (Rcp_HeaderEntry * headerEntry)
@@ -3074,7 +3074,7 @@ void HMS_Rcp_DestroyHeaderEntries (Rcp_HeaderEntry * headerEntry)
 
 ### HMS_Rcp_DestroyHeaders()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 void HMS_Rcp_DestroyHeaders (Rcp_Headers * headers)
@@ -3094,7 +3094,7 @@ void HMS_Rcp_DestroyHeaders (Rcp_Headers * headers)
 
 ### HMS_Rcp_DestroyMultipartForm()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 void HMS_Rcp_DestroyMultipartForm (Rcp_MultipartForm * multipartForm)
@@ -3114,7 +3114,7 @@ void HMS_Rcp_DestroyMultipartForm (Rcp_MultipartForm * multipartForm)
 
 ### HMS_Rcp_DestroyRequest()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 void HMS_Rcp_DestroyRequest (Rcp_Request * request)
@@ -3134,7 +3134,7 @@ void HMS_Rcp_DestroyRequest (Rcp_Request * request)
 
 ### HMS_Rcp_DestroyRequestCookieEntries()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 void HMS_Rcp_DestroyRequestCookieEntries (Rcp_RequestCookieEntry * cookieEntry)
@@ -3154,7 +3154,7 @@ void HMS_Rcp_DestroyRequestCookieEntries (Rcp_RequestCookieEntry * cookieEntry)
 
 ### HMS_Rcp_DestroyRequestCookies()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 void HMS_Rcp_DestroyRequestCookies (Rcp_RequestCookies * cookies)
@@ -3174,7 +3174,7 @@ void HMS_Rcp_DestroyRequestCookies (Rcp_RequestCookies * cookies)
 
 ### HMS_Rcp_DestroyResponseCookieAttrEntries()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 void HMS_Rcp_DestroyResponseCookieAttrEntries (Rcp_CookieAttributeEntry * entries)
@@ -3194,7 +3194,7 @@ void HMS_Rcp_DestroyResponseCookieAttrEntries (Rcp_CookieAttributeEntry * entrie
 
 ### HMS_Rcp_Fetch()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_Fetch (Rcp_Session * session, Rcp_Request * request, const Rcp_ResponseCallbackObject * responseCallback )
@@ -3226,7 +3226,7 @@ ohos.permission.INTERNET（如需使用[PathPreference](#rcp_pathpreference-1)�
 
 ### HMS_Rcp_FetchSync()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_Response* HMS_Rcp_FetchSync (Rcp_Session * session, Rcp_Request * request, uint32_t * errCode )
@@ -3258,7 +3258,7 @@ ohos.permission.INTERNET（如需使用[PathPreference](#rcp_pathpreference-1)�
 
 ### HMS_Rcp_GetFormValue()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_FormFieldValue* HMS_Rcp_GetFormValue (Rcp_Form * form, const char * key )
@@ -3283,7 +3283,7 @@ Rcp_FormFieldValue* 值。指向{@Rcp_FormFieldValue}的指针。
 
 ### HMS_Rcp_GetHeaderEntries()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_HeaderEntry* HMS_Rcp_GetHeaderEntries (Rcp_Headers * headers)
@@ -3307,7 +3307,7 @@ Rcp_HeaderEntry* 指向所有获取到的键值对[Rcp_HeaderEntry](https://deve
 
 ### HMS_Rcp_GetHeaderValue()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_HeaderValue* HMS_Rcp_GetHeaderValue (Rcp_Headers * headers, const char * name)
@@ -3332,7 +3332,7 @@ Rcp_HeaderValue* 指向获得的[Rcp_HeaderValue](https://developer.huawei.com/c
 
 ### HMS_Rcp_GetMultipartFormValue()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_MultipartFormFieldValue* HMS_Rcp_GetMultipartFormValue (Rcp_MultipartForm * multipartForm, const char * key)
@@ -3357,7 +3357,7 @@ Rcp_MultipartFormFieldValue* 多部分表单的值。指向[Rcp_MultipartFormFie
 
 ### HMS_Rcp_SetFormOrder()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 uint32_t HMS_Rcp_SetFormOrder (Rcp_Form * form, Rcp_FormOrder order)
@@ -3382,7 +3382,7 @@ uint32_t HMS_Rcp_SetFormOrder (Rcp_Form * form, Rcp_FormOrder order)
 
 ### HMS_Rcp_SetMultipartFormOrder()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 uint32_t HMS_Rcp_SetMultipartFormOrder (Rcp_MultipartForm * multipartForm, Rcp_FormOrder order)
@@ -3407,7 +3407,7 @@ uint32_t HMS_Rcp_SetMultipartFormOrder (Rcp_MultipartForm * multipartForm, Rcp_F
 
 ### HMS_Rcp_GetRequestCookieEntries()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_RequestCookieEntry* HMS_Rcp_GetRequestCookieEntries (Rcp_RequestCookies * cookies)
@@ -3431,7 +3431,7 @@ Rcp_RequestCookieEntry* 返回请求Cookie中的所有键值对。指向[Rcp_Req
 
 ### HMS_Rcp_GetRequestCookieValue()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 char* HMS_Rcp_GetRequestCookieValue (Rcp_RequestCookies * cookies, const char * name)
@@ -3456,7 +3456,7 @@ char* 返回请求Cookie的值。
 
 ### HMS_Rcp_GetResponseCookieAttrEntries()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 Rcp_CookieAttributeEntry* HMS_Rcp_GetResponseCookieAttrEntries (Rcp_CookieAttributes * cookieAttributes)
@@ -3480,7 +3480,7 @@ Rcp_CookieAttributeEntry* HMS_Rcp_GetResponseCookieAttrEntries (Rcp_CookieAttrib
 
 ### HMS_Rcp_GetResponseCookieAttrValue()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 const char* HMS_Rcp_GetResponseCookieAttrValue (Rcp_CookieAttributes * cookieAttributes, const char * name)
@@ -3505,7 +3505,7 @@ char* Cookie属性中的值。
 
 ### HMS_Rcp_GetSessionConfiguration()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 const Rcp_SessionConfiguration* HMS_Rcp_GetSessionConfiguration (Rcp_Session * session)
@@ -3531,7 +3531,7 @@ Rcp_SessionConfiguration* 返回的会话配置。指向[Rcp_SessionConfiguratio
 
 ### HMS_Rcp_GetSessionId()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 const char* HMS_Rcp_GetSessionId (Rcp_Session * session)
@@ -3557,7 +3557,7 @@ char* 返回的会话ID。
 
 ### HMS_Rcp_SetFormValue()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_SetFormValue (Rcp_Form * form, const char * key, const Rcp_FormFieldValue * value)
@@ -3583,7 +3583,7 @@ uint32_t HMS_Rcp_SetFormValue (Rcp_Form * form, const char * key, const Rcp_Form
 
 ### HMS_Rcp_SetHeaderValue()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_SetHeaderValue (Rcp_Headers * headers, const char * name, const char * value)
@@ -3609,7 +3609,7 @@ uint32_t HMS_Rcp_SetHeaderValue (Rcp_Headers * headers, const char * name, const
 
 ### HMS_Rcp_SetMultipartFormValue()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_SetMultipartFormValue (Rcp_MultipartForm * multipartForm, const char * key, const Rcp_MultipartFormFieldValue * value)
@@ -3635,7 +3635,7 @@ uint32_t HMS_Rcp_SetMultipartFormValue (Rcp_MultipartForm * multipartForm, const
 
 ### HMS_Rcp_SetRequestCookieValue()
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_SetRequestCookieValue (Rcp_RequestCookies * cookies, const char * name, const char * value)
@@ -3661,7 +3661,7 @@ uint32_t HMS_Rcp_SetRequestCookieValue (Rcp_RequestCookies * cookies, const char
 
 ### HMS_Rcp_SetRequestOnBinaryDataRecvCallback()
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ```cpp
 uint32_t HMS_Rcp_SetRequestOnBinaryDataRecvCallback (Rcp_Request * request, Rcp_OnBinaryReceiveCallback onBinaryReceiveCallback)
@@ -3686,7 +3686,7 @@ uint32_t HMS_Rcp_SetRequestOnBinaryDataRecvCallback (Rcp_Request * request, Rcp_
 
 ### HMS_Rcp_SetRequestConnectOnly()
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 ```cpp
 uint32_t HMS_Rcp_SetRequestConnectOnly (Rcp_Request * request, bool connectOnly)
@@ -3711,7 +3711,7 @@ uint32_t HMS_Rcp_SetRequestConnectOnly (Rcp_Request * request, bool connectOnly)
 
 ### HMS_Rcp_SetRequestOnStatusCodeReceiveCallback()
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | wearable 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | tv 6.0.1(21)+ | car 26.0.1+ | wearable 6.0.1(21)+
 
 ```cpp
 uint32_t HMS_Rcp_SetRequestOnStatusCodeReceiveCallback (Rcp_Request * request, Rcp_OnStatusCodeReceiveCallback onStatusCodeReceiveCallback)
@@ -3736,7 +3736,7 @@ uint32_t HMS_Rcp_SetRequestOnStatusCodeReceiveCallback (Rcp_Request * request, R
 
 ### HMS_Rcp_SetRequestGetDataCallback()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 uint32_t HMS_Rcp_SetRequestGetDataCallback (Rcp_Request * request, Rcp_OnGetDataCallback  getDataCallback)
@@ -3761,7 +3761,7 @@ uint32_t HMS_Rcp_SetRequestGetDataCallback (Rcp_Request * request, Rcp_OnGetData
 
 ### HMS_Rcp_QuicConnSetOpt()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicConnSetOpt (Rcp_QuicConn *conn, Rcp_QuicConnOpt opt, const void *optVal, uint32_t optLen)
@@ -3788,7 +3788,7 @@ Rcp_QuicErrorCode HMS_Rcp_QuicConnSetOpt (Rcp_QuicConn *conn, Rcp_QuicConnOpt op
 
 ### HMS_Rcp_QuicConnGetInfo()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicConnGetInfo (Rcp_QuicConn *conn, Rcp_QuicConnInfo info, void *infoVal, uint32_t *infoLen)
@@ -3815,7 +3815,7 @@ Rcp_QuicErrorCode HMS_Rcp_QuicConnGetInfo (Rcp_QuicConn *conn, Rcp_QuicConnInfo 
 
 ### HMS_Rcp_QuicStreamSetOpt()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicStreamSetOpt (Rcp_QuicConn *conn, uint64_t streamId, Rcp_QuicStreamOpt opt, const void *optVal, uint32_t optLen)
@@ -3843,7 +3843,7 @@ Rcp_QuicErrorCode HMS_Rcp_QuicStreamSetOpt (Rcp_QuicConn *conn, uint64_t streamI
 
 ### HMS_Rcp_QuicStreamGetInfo()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicStreamGetInfo (Rcp_QuicConn *conn, uint64_t streamId, Rcp_QuicStreamInfo info, void *infoVal, uint32_t *infoLen)
@@ -3871,7 +3871,7 @@ Rcp_QuicErrorCode HMS_Rcp_QuicStreamGetInfo (Rcp_QuicConn *conn, uint64_t stream
 
 ### HMS_Rcp_QuicCreateSession()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicSession *HMS_Rcp_QuicCreateSession ()
@@ -3889,7 +3889,7 @@ Rcp_QuicSession *HMS_Rcp_QuicCreateSession ()
 
 ### HMS_Rcp_QuicDestroySession()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 void HMS_Rcp_QuicDestroySession (Rcp_QuicSession *session)
@@ -3909,7 +3909,7 @@ void HMS_Rcp_QuicDestroySession (Rcp_QuicSession *session)
 
 ### HMS_Rcp_QuicConnCreate()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicConn *HMS_Rcp_QuicConnCreate (char *alpn, void *userObject)
@@ -3934,7 +3934,7 @@ Rcp_QuicConn *HMS_Rcp_QuicConnCreate (char *alpn, void *userObject)
 
 ### HMS_Rcp_QuicConnConnect()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicConnConnect (Rcp_QuicSession *session, Rcp_QuicConn *conn, const char *serverName, uint16_t port)
@@ -3965,7 +3965,7 @@ ohos.permission.INTERNET
 
 ### HMS_Rcp_QuicConnDestroy()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicConnDestroy (Rcp_QuicConn *conn)
@@ -3989,7 +3989,7 @@ Rcp_QuicErrorCode HMS_Rcp_QuicConnDestroy (Rcp_QuicConn *conn)
 
 ### HMS_Rcp_QuicConnStreamOpen()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicConnStreamOpen (Rcp_QuicConn *conn, Rcp_QuicStreamDirection direction, uint64_t *streamId, void *userObject)
@@ -4020,7 +4020,7 @@ ohos.permission.INTERNET
 
 ### HMS_Rcp_QuicConnStreamSend()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicConnStreamSend (Rcp_QuicConn *conn, uint64_t streamId, const Rcp_QuicIoVec *ioVec, uint32_t ioVecCount, bool fin)
@@ -4052,7 +4052,7 @@ ohos.permission.INTERNET
 
 ### HMS_Rcp_QuicConnStreamWantRead()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicConnStreamWantRead (Rcp_QuicConn *conn, uint64_t streamId)
@@ -4077,7 +4077,7 @@ Rcp_QuicErrorCode HMS_Rcp_QuicConnStreamWantRead (Rcp_QuicConn *conn, uint64_t s
 
 ### HMS_Rcp_QuicConnStreamReset()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicConnStreamReset (Rcp_QuicConn *conn, uint64_t streamId, uint64_t appErr)
@@ -4107,7 +4107,7 @@ ohos.permission.INTERNET
 
 ### HMS_Rcp_QuicConnStreamShutdown()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicErrorCode HMS_Rcp_QuicConnStreamShutdown (Rcp_QuicConn *conn, uint64_t streamId, Rcp_QuicStreamShutdown flag, uint64_t appErr)
@@ -4138,7 +4138,7 @@ ohos.permission.INTERNET
 
 ### HMS_Rcp_QuicStreamGetDirection()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 Rcp_QuicStreamDirection HMS_Rcp_QuicStreamGetDirection (uint64_t streamId)
@@ -4162,7 +4162,7 @@ Rcp_QuicStreamDirection HMS_Rcp_QuicStreamGetDirection (uint64_t streamId)
 
 ### HMS_Rcp_QuicFreeSlist()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```cpp
 void HMS_Rcp_QuicFreeSlist (Rcp_QuicSlist *list)

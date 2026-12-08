@@ -1,6 +1,6 @@
 # 全局快捷键管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 4200002 快捷键被系统注册
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The hotkey has been used by the system.
 
 ## 4200003 快捷键已经被其他应用注册
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ The hotkey has been subscribed to by another.
 
 ## 3800001 多模输入服务内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

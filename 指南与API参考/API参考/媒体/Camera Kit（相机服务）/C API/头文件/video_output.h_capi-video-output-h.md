@@ -1,10 +1,10 @@
 # video_output.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明录像输出概念。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------------------------------------------------------------|:--------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -33,7 +33,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -58,11 +58,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_VideoOutput_OnFrameStart()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef void (*OH_VideoOutput_OnFrameStart)(Camera_VideoOutput* videoOutput)
@@ -82,7 +82,7 @@ typedef void (*OH_VideoOutput_OnFrameStart)(Camera_VideoOutput* videoOutput)
 
 ### OH_VideoOutput_OnFrameEnd()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef void (*OH_VideoOutput_OnFrameEnd)(Camera_VideoOutput* videoOutput, int32_t frameCount)
@@ -103,7 +103,7 @@ typedef void (*OH_VideoOutput_OnFrameEnd)(Camera_VideoOutput* videoOutput, int32
 
 ### OH_VideoOutput_OnError()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef void (*OH_VideoOutput_OnError)(Camera_VideoOutput* videoOutput, Camera_ErrorCode errorCode)
@@ -128,7 +128,7 @@ typedef void (*OH_VideoOutput_OnError)(Camera_VideoOutput* videoOutput, Camera_E
 
 ### OH_VideoOutput_RegisterCallback()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_RegisterCallback(Camera_VideoOutput* videoOutput, VideoOutput_Callbacks* callback)
@@ -155,7 +155,7 @@ Camera_ErrorCode OH_VideoOutput_RegisterCallback(Camera_VideoOutput* videoOutput
 
 ### OH_VideoOutput_UnregisterCallback()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_UnregisterCallback(Camera_VideoOutput* videoOutput, VideoOutput_Callbacks* callback)
@@ -182,7 +182,7 @@ Camera_ErrorCode OH_VideoOutput_UnregisterCallback(Camera_VideoOutput* videoOutp
 
 ### OH_VideoOutput_Start()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_Start(Camera_VideoOutput* videoOutput)
@@ -208,7 +208,7 @@ Camera_ErrorCode OH_VideoOutput_Start(Camera_VideoOutput* videoOutput)
 
 ### OH_VideoOutput_Stop()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_Stop(Camera_VideoOutput* videoOutput)
@@ -234,7 +234,7 @@ Camera_ErrorCode OH_VideoOutput_Stop(Camera_VideoOutput* videoOutput)
 
 ### OH_VideoOutput_Release()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_Release(Camera_VideoOutput* videoOutput)
@@ -260,7 +260,7 @@ Camera_ErrorCode OH_VideoOutput_Release(Camera_VideoOutput* videoOutput)
 
 ### OH_VideoOutput_GetActiveProfile()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_GetActiveProfile(Camera_VideoOutput* videoOutput, Camera_VideoProfile** profile)
@@ -287,7 +287,7 @@ Camera_ErrorCode OH_VideoOutput_GetActiveProfile(Camera_VideoOutput* videoOutput
 
 ### OH_VideoOutput_DeleteProfile()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_DeleteProfile(Camera_VideoProfile* profile)
@@ -313,7 +313,7 @@ Camera_ErrorCode OH_VideoOutput_DeleteProfile(Camera_VideoProfile* profile)
 
 ### OH_VideoOutput_IsMirrorSupported()
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 23+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
  Camera_ErrorCode OH_VideoOutput_IsMirrorSupported(Camera_VideoOutput* videoOutput, bool* isSupported)
@@ -340,7 +340,7 @@ Camera_ErrorCode OH_VideoOutput_DeleteProfile(Camera_VideoProfile* profile)
 
 ### OH_VideoOutput_EnableMirror()
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 23+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
  Camera_ErrorCode OH_VideoOutput_EnableMirror(Camera_VideoOutput* videoOutput, bool mirrorMode)
@@ -367,7 +367,7 @@ Camera_ErrorCode OH_VideoOutput_DeleteProfile(Camera_VideoProfile* profile)
 
 ### OH_VideoOutput_GetVideoRotation()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
  Camera_ErrorCode OH_VideoOutput_GetVideoRotation(Camera_VideoOutput* videoOutput, int deviceDegree, Camera_ImageRotation* imageRotation)
@@ -395,7 +395,7 @@ Camera_ErrorCode OH_VideoOutput_DeleteProfile(Camera_VideoProfile* profile)
 
 ### OH_VideoOutput_GetVideoRotationWithoutDeviceDegree()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_GetVideoRotationWithoutDeviceDegree(Camera_VideoOutput* videoOutput, Camera_ImageRotation* imageRotation)
@@ -422,7 +422,7 @@ Camera_ErrorCode OH_VideoOutput_GetVideoRotationWithoutDeviceDegree(Camera_Video
 
 ### OH_VideoOutput_GetSupportedFrameRates()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_GetSupportedFrameRates(Camera_VideoOutput* videoOutput, Camera_FrameRateRange** frameRateRange, uint32_t* size)
@@ -450,7 +450,7 @@ Camera_ErrorCode OH_VideoOutput_GetSupportedFrameRates(Camera_VideoOutput* video
 
 ### OH_VideoOutput_DeleteFrameRates()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_DeleteFrameRates(Camera_VideoOutput* videoOutput, Camera_FrameRateRange* frameRateRange)
@@ -477,7 +477,7 @@ Camera_ErrorCode OH_VideoOutput_DeleteFrameRates(Camera_VideoOutput* videoOutput
 
 ### OH_VideoOutput_SetFrameRate()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_SetFrameRate(Camera_VideoOutput* videoOutput, int32_t minFps, int32_t maxFps)
@@ -505,7 +505,7 @@ Camera_ErrorCode OH_VideoOutput_SetFrameRate(Camera_VideoOutput* videoOutput, in
 
 ### OH_VideoOutput_GetActiveFrameRate()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_VideoOutput_GetActiveFrameRate(Camera_VideoOutput* videoOutput, Camera_FrameRateRange* frameRateRange)

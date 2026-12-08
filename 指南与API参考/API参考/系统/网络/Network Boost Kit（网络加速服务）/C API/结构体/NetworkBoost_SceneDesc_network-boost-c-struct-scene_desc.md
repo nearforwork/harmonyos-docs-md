@@ -1,10 +1,10 @@
 # NetworkBoost_SceneDesc
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 业务场景描述信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -31,11 +31,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## scene
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 NetworkBoost_ServiceType NetworkBoost_SceneDesc::scene
@@ -47,7 +47,7 @@ NetworkBoost_ServiceType NetworkBoost_SceneDesc::scene
 
 ## sceneEvent
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 NetworkBoost_SceneEvent NetworkBoost_SceneDesc::sceneEvent
@@ -59,7 +59,7 @@ NetworkBoost_SceneEvent NetworkBoost_SceneDesc::sceneEvent
 
 ## startTime
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 uint32_t NetworkBoost_SceneDesc::startTime
@@ -71,7 +71,7 @@ uint32_t NetworkBoost_SceneDesc::startTime
 
 ## duration
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 uint32_t NetworkBoost_SceneDesc::duration

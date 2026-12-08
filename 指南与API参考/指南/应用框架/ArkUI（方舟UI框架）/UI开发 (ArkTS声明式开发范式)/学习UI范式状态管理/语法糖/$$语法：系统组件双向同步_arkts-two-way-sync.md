@@ -68,5 +68,5 @@ struct TextInputExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/i9qdG13pSAK6pXsG0rK6nA/zh-cn_image_0000002797991076.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AED5C9499495C639C6867792FC20AEB9D55479B10788B1699A88D51EA8E7B04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/I3kxuLDBR7Gp0L3K5mEjuA/zh-cn_image_0000002801146484.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=6567A60CE2FAD28E3B8E2FE0BDFA69E3A00D396EB5021D47A0A107EB94132546)
 

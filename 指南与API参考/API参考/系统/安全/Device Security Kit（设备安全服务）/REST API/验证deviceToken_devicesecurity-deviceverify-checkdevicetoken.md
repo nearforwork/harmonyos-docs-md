@@ -1,16 +1,16 @@
 # 验证deviceToken
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 开发者应用的服务端可调用本接口验证deviceToken合法性，确认设备为真实的华为设备。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 开发者获取到device token后可调用本接口验证deviceToken合法性，确认设备为真实的华为设备。
 
@@ -25,13 +25,13 @@
 
 ## 使用约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议** HTTPS POST
 * **接口方向** 开发者服务器->Device Security服务器
@@ -42,7 +42,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Request Header**
 
@@ -70,7 +70,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```text
 post /api/rms/v1/deviceVerify/checkDeviceToken HTTP/1.1
@@ -84,7 +84,7 @@ Content-Type: application/json;charset=utf-8
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Response Body**
 
@@ -95,7 +95,7 @@ Content-Type: application/json;charset=utf-8
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```text
 HTTP/1.1 200 OK
@@ -106,7 +106,7 @@ Content-Type: application/json;charset=utf-8
 
 ## 错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下错误码的详细介绍请参见[REST API错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/devicesecurity-restapi-errcode)。
 

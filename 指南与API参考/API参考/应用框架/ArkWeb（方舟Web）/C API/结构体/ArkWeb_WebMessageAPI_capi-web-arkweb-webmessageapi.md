@@ -1,6 +1,6 @@
 # ArkWeb_WebMessageAPI
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} ArkWeb_WebMessageAPI
@@ -8,7 +8,7 @@ typedef struct {...} ArkWeb_WebMessageAPI
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ArkWeb_WebMessageAPI是Web消息相关Native API结构体。该结构体提供了创建和销毁消息、设置和获取消息类型、管理消息数据缓冲区等函数。此API是postMessage桥接的一部分，支持Native代码与HTML页面之间的双向通信。
 
@@ -22,11 +22,11 @@ Web消息相关接口需在UI线程中调用OH_ArkWeb_GetNativeAPI方法获取�
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------|:------|
@@ -34,7 +34,7 @@ Web消息相关接口需在UI线程中调用OH_ArkWeb_GetNativeAPI方法获取�
 
 ### 成员函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------|:------|
@@ -47,11 +47,11 @@ Web消息相关接口需在UI线程中调用OH_ArkWeb_GetNativeAPI方法获取�
 
 ## 成员函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### createWebMessage()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 ArkWeb_WebMessagePtr (*createWebMessage)()
@@ -69,7 +69,7 @@ ArkWeb_WebMessagePtr (*createWebMessage)()
 
 ### destroyWebMessage()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void (*destroyWebMessage)(ArkWeb_WebMessagePtr* webMessage)
@@ -87,7 +87,7 @@ void (*destroyWebMessage)(ArkWeb_WebMessagePtr* webMessage)
 
 ### setType()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void (*setType)(ArkWeb_WebMessagePtr webMessage, ArkWeb_WebMessageType type)
@@ -106,7 +106,7 @@ void (*setType)(ArkWeb_WebMessagePtr webMessage, ArkWeb_WebMessageType type)
 
 ### getType()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 ArkWeb_WebMessageType (*getType)(ArkWeb_WebMessagePtr webMessage)
@@ -130,7 +130,7 @@ ArkWeb_WebMessageType (*getType)(ArkWeb_WebMessagePtr webMessage)
 
 ### setData()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void (*setData)(ArkWeb_WebMessagePtr webMessage, void* data, size_t dataLength)
@@ -150,7 +150,7 @@ void (*setData)(ArkWeb_WebMessagePtr webMessage, void* data, size_t dataLength)
 
 ### getData()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void* (*getData)(ArkWeb_WebMessagePtr webMessage, size_t* dataLength)

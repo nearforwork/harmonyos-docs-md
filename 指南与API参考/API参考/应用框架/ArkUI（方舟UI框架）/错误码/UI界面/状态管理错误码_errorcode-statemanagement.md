@@ -1,6 +1,6 @@
 # 状态管理错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 130000 addMonitor/clearMonitor非法目标对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -31,7 +31,7 @@ The target is not a custom component instance or V2 class instance.
 
 ## 130001 addMonitor/clearMonitor非法路径
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -51,7 +51,7 @@ addMonitor/clearMonitor的路径参数不合法。
 
 ## 130002 addMonitor/clearMonitor非法回调方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -71,7 +71,7 @@ addMonitor/clearMonitor的回调方法参数不合法。
 
 ## 140001 applySync/flushUpdates/flushUIUpdates非法调用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -91,7 +91,7 @@ applySync/flushUpdates/flushUIUpdates接口在@Computed装饰的getter方法内�
 
 ## 140002 flushUpdates/flushUIUpdates非法调用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -111,7 +111,7 @@ flushUpdates/flushUIUpdates接口在@Monitor回调方法内被调用。@Monitor�
 
 ## 140103 AppStorageV2和PersistenceV2使用不支持的数据类型
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -131,7 +131,7 @@ Not supported type! The type should have function constructor signature.
 
 ## 140104 AppStorageV2和PersistenceV2使用非法的默认值创建函数
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -151,7 +151,7 @@ defaultCreator不是StorageDefaultCreator<T>类型。
 
 ## 140105 PersistenceV2混用connect和globalConnect并使用相同的key
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -171,7 +171,7 @@ connect和globalConnect使用了相同的key。
 
 ## 140106 使用PersistenceV2存储数据到不支持的加密级别
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -191,7 +191,7 @@ AreaMode Value Error! value range can only in EL1-EL5
 
 ## 140107 AppStorageV2和PersistenceV2数据类型不匹配
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -213,7 +213,7 @@ The type of target mismatches the type of source.
 
 ## 140108 PersistenceV2缺少@Type装饰器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -233,7 +233,7 @@ Miss @Type.
 
 ## 140109 @Builder非法触发参数属性赋值
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -253,7 +253,7 @@ Miss @Type.
 
 ## 140110 在UI中使用非@Track装饰的属性发生运行时报错
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -273,7 +273,7 @@ Illegal usage of not @Track'ed property on UI!
 
 ## 140112 @Consume缺失对应的@Provide
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -297,7 +297,7 @@ Illegal usage of not @Track'ed property on UI!
 
 ## 140113 复用@ComponentV2自定义组件但工具链版本过低
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -317,7 +317,7 @@ Old toolchain detected. Please upgrade to the latest.
 
 ## 140114 声明重复key的@Provide
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -337,7 +337,7 @@ duplicate @Provide property. Property with this name is provided by one of the a
 
 ## 140115 状态管理V1状态变量使用了非法的类型
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -357,7 +357,7 @@ Illegal variable value error with decorated variable
 
 ## 140116 AppStorageV2或PersistenceV2使用非法的key
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

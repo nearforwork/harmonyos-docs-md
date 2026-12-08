@@ -1,6 +1,6 @@
 # Functions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ArkWeb Functions模块是ArkWeb（Web子系统）的函数能力集合，提供Web组件运行过程中所需的独立函数，例如订阅Web引擎初始化完成事件。开发者在使用Web组件时，可通过本模块中的函数监听Web引擎关键生命周期事件或执行全局性Web操作。
 > 说明
@@ -11,7 +11,7 @@ ArkWeb Functions模块是ArkWeb（Web子系统）的函数能力集合，提供W
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -19,7 +19,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## webview.once
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 once(type: string, callback: Callback<void>): void
 

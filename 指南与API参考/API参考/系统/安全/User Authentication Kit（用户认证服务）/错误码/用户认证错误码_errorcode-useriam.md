@@ -1,6 +1,6 @@
 # 用户认证错误码
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 本文档介绍用户认证服务特有的错误码。帮助开发者定位和处理认证相关的异常情况。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 12500001 认证不通过
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -34,7 +34,7 @@ Authentication failed.
 
 ## 12500002 身份认证系统通用错误码
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -60,7 +60,7 @@ General operation error.
 
 ## 12500003 认证被取消
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -84,7 +84,7 @@ Authentication canceled.
 
 ## 12500004 认证操作超时
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -107,7 +107,7 @@ Authentication timeout.
 
 ## 12500005 认证类型不支持
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -129,7 +129,7 @@ The authentication type is not supported.
 
 ## 12500006 认证信任等级不支持
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -155,7 +155,7 @@ The authentication trust level is not supported.
 
 ## 12500007 认证服务繁忙
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -178,7 +178,7 @@ Authentication service is busy.
 
 ## 12500008 参数校验失败
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -206,7 +206,7 @@ The parameter is out of range.
 
 ## 12500009 认证被锁定
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -230,7 +230,7 @@ Authentication is locked out.
 
 ## 12500010 该类型的凭据没有录入
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -257,7 +257,7 @@ The type of credential has not been enrolled.
 
 ## 12500011 提示/通知切换自定义认证
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -277,7 +277,7 @@ Switched to the custom authentication process.
 
 ## 12500013 密码过期
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 

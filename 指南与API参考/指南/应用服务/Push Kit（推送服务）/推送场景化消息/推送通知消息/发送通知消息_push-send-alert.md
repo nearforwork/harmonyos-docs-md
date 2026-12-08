@@ -425,7 +425,7 @@ Push Kit提供了多种通知消息样式，您可以自定义其中内容来吸
 
 您在发送通知消息时[notification](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-param#notification)参数中必须携带**title** 与**body**字段，来设置应用收到通知消息后展示在通知中心的标题与内容。文本内容最多显示3行，超出3行以"..."截断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/jHChSPwURHmOYgUNGYImuw/zh-cn_image_0000002826512881.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=71EC7EEE08FD43E0AC42649090E71A3680ED2AF099B3BB8025213F66EF223D0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/t7_M_yJBReaUXfXrp4ZXxQ/zh-cn_image_0000002829748171.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2D7872A76626076BD61640EC61FBDB666DFEEF69E98B18CCF4FEC6C4CDCC483)
 
 消息体示例：
 
@@ -458,7 +458,7 @@ Push Kit提供了多种通知消息样式，您可以自定义其中内容来吸
 
 您可以发送通知消息时携带[badge](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-param#badge)字段来设置应用收到通知消息后以数字的形式展示角标，提醒用户查看消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/z67aI36NTS6J0RR8SkTv8g/zh-cn_image_0000002798152886.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=8904330C81E993FD400CDB292FD9F115305FFA9AD3E44EC3BC85304EF3669370)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/CWgn3JqDTbuRdYKCRrnp-g/zh-cn_image_0000002801308316.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D2876C88BC7303CF15F85CC3485B8719D500C9329BCEF1CC4B765F93AA9575)
 
 消息体示例：
 
@@ -507,7 +507,7 @@ Push Kit提供了多种通知消息样式，您可以自定义其中内容来吸
 
 您可以发送通知消息时携带[image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-param#notification)字段设置消息大图标内容，提醒用户查看消息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/n3it-d4PTrG2tRiPbv7OkQ/zh-cn_image_0000002797992958.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7514DE121FC7C3359F39180B3E0E2162FAAFFA7DC9BC6A908A01D8A43053D19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/SfpsBE99SBGOMXjraShJZQ/zh-cn_image_0000002801148376.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D56075FDFC16B405829F69EE06AEF34F14484A224A1AB0129B18132FD9A68E)
 
 消息体示例：
 
@@ -541,7 +541,7 @@ Push Kit提供了多种通知消息样式，您可以自定义其中内容来吸
 
 您可以发送通知消息时在[notification](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-param#notification)中携带**inboxContent** 和**style**字段设置通知消息为多行文本样式。最多可展示3行内容，每行内容无法完全展示时以"..."截断。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Ot9YmHFAS5uW5zT5xKNb6Q/zh-cn_image_0000002826632825.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD0806A7A8A6B1D5CCC89078B5DB7FB07D69887066B638142122253DC9736FAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ASHpnpFxSbCUVrXjoqVMkw/zh-cn_image_0000002829708231.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=587828FE16A415E0393B8328A7D83BABE7FF2EEB085373D59E2743E502B9D6CA)
 
 消息体示例：
 

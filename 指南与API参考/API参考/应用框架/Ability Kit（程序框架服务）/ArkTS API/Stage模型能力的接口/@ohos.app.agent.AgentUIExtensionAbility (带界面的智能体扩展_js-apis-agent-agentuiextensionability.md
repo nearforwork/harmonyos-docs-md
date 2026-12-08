@@ -1,6 +1,6 @@
 # @ohos.app.agent.AgentUIExtensionAbility (带界面的智能体扩展组件)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 AgentUIExtensionAbility继承自[ohos.app.ability.UIExtensionAbility (带界面的ExtensionAbility组件)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)，为开发者提供接入端侧Agent UI界面显示能力。
 
@@ -17,14 +17,14 @@ AgentUIExtensionAbility继承自[ohos.app.ability.UIExtensionAbility (带界面�
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 同一个拉起方在同一时间内最多只能拉起来自同一个提供方的5个AgentUIExtensionAbility实例。
 * AgentUIExtensionAbility内的窗口和ArkUI组件均不允许创建子窗口，也不支持在子窗口中显示。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AgentUIExtensionAbility } from '@kit.AbilityKit';
@@ -32,7 +32,7 @@ import { AgentUIExtensionAbility } from '@kit.AbilityKit';
 
 ## AgentUIExtensionAbility
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 AgentUIExtensionAbility继承自[ohos.app.ability.UIExtensionAbility (带界面的ExtensionAbility组件)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)，为开发者提供接入端侧Agent UI界面显示能力。例如，当Agent开发者希望在其他应用中显示Agent返回的结果时，可以通过接入AgentUIExtensionAbility提供展示嵌入式弹窗的能力。
 

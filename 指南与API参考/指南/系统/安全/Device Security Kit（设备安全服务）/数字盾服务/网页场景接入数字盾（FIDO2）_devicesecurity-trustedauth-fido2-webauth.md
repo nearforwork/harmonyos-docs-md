@@ -14,7 +14,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/PS-zxIByTVWX1CrsisdZ5A/zh-cn_image_0000002797992096.jpg?HW-CC-KV=V1&HW-CC-Date=20261202T085834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA161EF2A1C1A7B2126E97740090A5A5C4FA7575B38E3440D6CBBCA055C3AC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/FmL1oBelR02u8ULr1YPP5w/zh-cn_image_0000002801147490.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A0C2CC935B11098B7A388860E502D878AC494E3CBB6CD10602547A414C8086F)
 
 网页通过FIDO2实现数字盾认证时，需由调用方网页、浏览器、Online Authentication Kit（FIDO2）、配套的认证应用以及Device Security Kit共同协作完成。流程如下：
 

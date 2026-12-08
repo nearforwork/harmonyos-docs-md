@@ -735,7 +735,7 @@ removePermissions字段示例：
 "buildOption": {
   "removePermissions": [
     {
-      "name": "ohos.permission.ABILITY_BACKGROUND_COMMUNICATION"
+      "name": "ohos.permission.USE_BLUETOOTH"
     },
     {
       "name": "ohos.permission.ACCELEROMETER"

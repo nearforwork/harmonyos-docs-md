@@ -1,6 +1,6 @@
 # DlpAntiPeep（防窥保护）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 201 权限校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Permission denied.
 
 ## 801 设备不支持该能力
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Capability not supported.
 
 ## 1020600001 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -70,7 +70,7 @@ Internal error.
 
 ## 1020600002 防窥能力未开启
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -94,7 +94,7 @@ The antipeep function is not enabled.
 
 ## 1020600003 应用不在前台
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -114,7 +114,7 @@ The protected application is not displayed on the screen.
 
 ## 1020600004 未设置人脸识别
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -134,7 +134,7 @@ Facial recognition is not set.
 
 ## 1020600005 提示信息已发布
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -154,7 +154,7 @@ The anti-peep information has been published.
 
 ## 1020600006 未检测到窥视风险
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

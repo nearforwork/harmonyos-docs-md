@@ -1,6 +1,6 @@
 # AttributeUpdater
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 将属性直接设置给组件，无需标记为状态变量即可直接触发UI更新。适用于需要在不定义状态变量的情况下动态更新组件属性的场景，如动态修改组件构造参数、避免为一次性属性更新定义状态变量等。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AttributeUpdater } from '@kit.ArkUI';
@@ -39,7 +39,7 @@ import { AttributeUpdater } from '@kit.ArkUI';
 
 ## Initializer<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Initializer<T> = () => T
 
@@ -57,7 +57,7 @@ type Initializer<T> = () => T
 
 ## AttributeUpdater<T, C = Initializer<T>>
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为[AttributeModifier](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-attribute-modifier#attributemodifiert)的实现类，开发者需要自定义class继承AttributeUpdater。
 
@@ -69,7 +69,7 @@ type Initializer<T> = () => T
 
 ### applyNormalAttribute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyNormalAttribute?(instance: T): void
 
@@ -87,7 +87,7 @@ applyNormalAttribute?(instance: T): void
 
 ### initializeModifier
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 initializeModifier(instance: T): void
 
@@ -156,11 +156,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/sYCkSoITTl2l4K3-UEGrxQ/zh-cn_image_0000002826513301.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=823947CBA2C05D18253252076A632AEF6688294D0475E4923E19020B9806724F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/3mZL_CL4ToGoO--fHZOh2Q/zh-cn_image_0000002829748587.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A59132DF719834EB2DE31CB603FB97C7E66515C2B2579D08B7C02851D8707B4E)
 
 ### attribute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get attribute(): T | undefined
 
@@ -213,11 +213,11 @@ struct UpdaterDemo2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/JgjBWbJpSfC_aoVRZlrYUw/zh-cn_image_0000002798153302.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4D97C69334547FAF529333EA9A4EDAFAAFE54CD7A0FCBA2A3064CA7B50EDAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/WU_4NpOWTOeHHjA1Z-J6HA/zh-cn_image_0000002801308732.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F2FDEE983AE917E96C2EFA48E166DAACA5B8E30CA224391AD8391F78D8AEDCE)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -264,11 +264,11 @@ struct AttributeDemo3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/eAXhhfvpT-CfuVj0abgb1A/zh-cn_image_0000002797993374.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=88640E9B13C534EA4471F2968C2D436BF3FC4165966659CE2B9393D36ED026AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/uzAj_plWTz-C4u5uRQGmAQ/zh-cn_image_0000002801148790.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CCA9FDE25F78F37D3018E6E54FE05D3B46FC896922F8966BFA1FBFE6776D199)
 
 ### onComponentChanged
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onComponentChanged(component: T): void
 
@@ -333,5 +333,5 @@ struct UpdaterDemo4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/A-_GBoq6Sqi5JO-52xkAnQ/zh-cn_image_0000002826633245.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=3647DF274CA110312D5F9159879C0B5359CBD7E34C234AE5026FD12032771D14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/U9F3t9xgT1-S0h_qRo76Ew/zh-cn_image_0000002829708645.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=25CC2DD80DAEA44F6DD187EA958E6189868F02F6AB63E96CC8F3C5E04ABE498D)
 

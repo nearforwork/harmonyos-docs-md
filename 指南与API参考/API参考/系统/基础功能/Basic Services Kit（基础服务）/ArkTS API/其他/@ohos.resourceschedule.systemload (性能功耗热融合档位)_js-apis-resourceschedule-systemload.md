@@ -1,6 +1,6 @@
 # @ohos.resourceschedule.systemload (性能功耗热融合档位)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 系统根据当前温度、负载以及是否处于高负载场景等信息决策出系统负载融合档位，并在档位变化时通知已注册的应用。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { systemLoad } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { systemLoad } from '@kit.BasicServicesKit';
 
 ## systemLoad.on('systemLoadChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'systemLoadChange', callback: Callback<SystemLoadLevel>): void
 
@@ -59,7 +59,7 @@ try {
 
 ## systemLoad.off('systemLoadChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'systemLoadChange', callback?: Callback<SystemLoadLevel>): void
 
@@ -101,7 +101,7 @@ try {
 
 ## systemLoad.getLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLevel(): Promise<SystemLoadLevel>
 
@@ -130,7 +130,7 @@ systemLoad.getLevel().then((res: systemLoad.SystemLoadLevel) => {
 
 ## SystemLoadLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 系统负载融合档位。
 

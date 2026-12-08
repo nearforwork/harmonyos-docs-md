@@ -1,6 +1,6 @@
 # Sideloading（侧载安全管控）
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 本模块提供侧载场景的安全控制能力，应用可以判断外部二进制文件是否允许加载，以支撑侧载安全管控业务。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { sideloading } from '@kit.DeviceSecurityKit';
@@ -16,7 +16,7 @@ import { sideloading } from '@kit.DeviceSecurityKit';
 
 ## sideloading.isExternalBinaryLoadingEnabled
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 isExternalBinaryLoadingEnabled(): Promise<boolean>
 
@@ -68,7 +68,7 @@ try {
 
 ## sideloading.enableExternalBinaryLoadingOnSetting
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 enableExternalBinaryLoadingOnSetting(context: common.Context): Promise<ExternalBinaryLoadingStatus>
 
@@ -128,7 +128,7 @@ try {
 
 ## ExternalBinaryLoadingStatus
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 外部二进制文件加载状态枚举。
 

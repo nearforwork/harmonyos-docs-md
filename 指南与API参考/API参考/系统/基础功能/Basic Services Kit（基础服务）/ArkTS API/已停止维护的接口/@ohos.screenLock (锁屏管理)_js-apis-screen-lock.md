@@ -1,6 +1,6 @@
 # @ohos.screenLock (锁屏管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 锁屏管理服务是HarmonyOS中的系统服务，为锁屏应用提供注册亮屏、灭屏、开启屏幕、结束休眠、退出动画、请求解锁结果监听，并提供回调结果给锁屏应用。锁屏管理服务向三方应用提供请求解锁、查询锁屏状态、查询是否设置锁屏密码的能力。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ArkTS示例：
 
@@ -26,7 +26,7 @@ import screenLock from '@ohos.screenLock';
 
 ## screenLock.isScreenLocked^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isScreenLocked(callback: AsyncCallback<boolean>): void
 
@@ -119,7 +119,7 @@ export default {
 
 ## screenLock.isScreenLocked^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isScreenLocked(): Promise<boolean>
 
@@ -156,7 +156,7 @@ screenLock.isScreenLocked().then((data: Boolean) => {
 
 ## screenLock.isSecureMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isSecureMode(callback: AsyncCallback<boolean>): void
 
@@ -249,7 +249,7 @@ export default {
 
 ## screenLock.isSecureMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isSecureMode(): Promise<boolean>
 
@@ -286,7 +286,7 @@ screenLock.isSecureMode().then((data: Boolean) => {
 
 ## screenLock.unlockScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 unlockScreen(callback: AsyncCallback<void>): void
 
@@ -379,7 +379,7 @@ export default {
 
 ## screenLock.unlockScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 unlockScreen(): Promise<void>
 

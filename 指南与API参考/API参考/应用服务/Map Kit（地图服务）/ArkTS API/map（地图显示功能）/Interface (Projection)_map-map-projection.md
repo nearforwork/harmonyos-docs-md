@@ -1,10 +1,10 @@
 # Interface (Projection)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## Projection
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 用于在屏幕坐标和经纬度之间进行转换，在调用map.[MapComponentController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller)类的[getProjection](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#getprojection)方法时会返回该类型的实例。
 
@@ -32,7 +32,7 @@ let projection: map.Projection = this.mapController?.getProjection();
 
 ### fromScreenLocation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 fromScreenLocation(point: mapCommon.MapPoint): mapCommon.LatLng
 
@@ -70,7 +70,7 @@ let latLng: mapCommon.LatLng = projection.fromScreenLocation(point);
 
 ### fromScreenLocation
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fromScreenLocation(point: mapCommon.MapPoint, altitude: number): mapCommon.LatLng
 
@@ -109,7 +109,7 @@ let latLng: mapCommon.LatLng = projection.fromScreenLocation(point, 100);
 
 ### toScreenLocation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 toScreenLocation(position: mapCommon.LatLng): mapCommon.MapPoint
 
@@ -147,7 +147,7 @@ let mapPoint: mapCommon.MapPoint = projection.toScreenLocation(position)
 
 ### toScreenLocation
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 toScreenLocation(position: mapCommon.LatLng, altitude: number): mapCommon.MapPoint
 
@@ -186,7 +186,7 @@ let mapPoint: mapCommon.MapPoint = projection.toScreenLocation(position, 100)
 
 ### getVisibleRegion
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getVisibleRegion(): mapCommon.VisibleRegion
 
@@ -214,7 +214,7 @@ let visibleRegion: mapCommon.VisibleRegion = projection.getVisibleRegion();
 
 ### getMapBounds
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getMapBounds(center: mapCommon.LatLng, zoom: number): mapCommon.LatLngBounds
 

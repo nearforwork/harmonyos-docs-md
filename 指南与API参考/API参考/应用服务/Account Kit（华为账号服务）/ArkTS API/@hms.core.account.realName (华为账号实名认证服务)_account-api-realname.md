@@ -1,10 +1,10 @@
 # @hms.core.account.realName (华为账号实名认证服务)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 ## 模块概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 @hms.core.account.realName模块提供华为账号实名认证能力。该模块包含人脸核身能力，可通过人脸识别方式，验证华为账号用户身份。当开发者需要依据当前华为账号进行高风险操作时，可通过该能力拉起人脸核身页面，华为账号服务会比对当前设备使用人的人脸信息与华为账号用户人脸信息，用于验证当前使用人的身份。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { realName } from '@kit.AccountKit';
@@ -73,7 +73,7 @@ const request: realName.FacialRecognitionVerificationRequest = {
 
 ## RealNameErrorCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 华为账号实名认证服务接口错误码枚举。
 

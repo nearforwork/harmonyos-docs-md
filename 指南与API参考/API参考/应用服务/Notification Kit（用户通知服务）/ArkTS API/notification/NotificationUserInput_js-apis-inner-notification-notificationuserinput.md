@@ -1,6 +1,6 @@
 # NotificationUserInput
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 保存用户输入的通知消息。
 > 说明
@@ -9,7 +9,7 @@
 
 ## NotificationUserInput
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Notification.Notification
 

@@ -12,7 +12,7 @@
 
 [PointAnnotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-pointannotation)有默认风格，同时也支持自定义。由于内容丰富，以下只展示一些基础功能的使用，详细内容可参见[接口文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-pointannotation)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/2SY-OuRoQPqxCuX6heqRBQ/zh-cn_image_0000002797992868.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=599C58A49AF53E325AD0A63BE1E8E06FBB8610E5336F4A4554602CB6EB98FFE4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/-5SW_HYZQQiEtN5VAA3mLQ/zh-cn_image_0000002801148286.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ADB899AF8B8AC50113A58859475D1CCF3ED470857EA7F109322FBCD49A7AC5C "单击放大")
 
 ## 接口说明
 
@@ -130,7 +130,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/13z65_x9Qq22LjKGHk54oQ/zh-cn_image_0000002826632735.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=6042DC95D9EF7C9EC3F5011B4DABDB2EC8F0097996F024269154CB66F774DEB7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/ZFCW9-YMR-iChCJ4GG_w2A/zh-cn_image_0000002829708141.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CD891CFF9090E48E252E0F2731DE5E21170C02F8A73565D6D4EC2DBC7FCBC26 "单击放大")
 3. 在添加点注释之后，修改已经设置的点注释属性。
 
    ```typescript
@@ -181,7 +181,7 @@ this.pointAnnotation.setAnimation(animation);
 this.pointAnnotation.startAnimation();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/Nx1qlRkKTXivnFxJg1lV-A/zh-cn_image_0000002826512793.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3B4629EED03ED75D89C3250CD6F4D1A8894F734592342523A6CBE1097DED63E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/GgWvJ1VdTgOp3LGowiyOTA/zh-cn_image_0000002829748083.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7D6F8A201D4D0717AB93C964AE4FA12CF0876B80319B2E5DEE2A6D3BB28DF6 "单击放大")
 
 ### 点注释标题动画
 
@@ -215,5 +215,5 @@ this.pointAnnotation.setTitleAnimation(animation);
 this.pointAnnotation.startTitleAnimation();
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/YNzX7j_ITXKfGR0K4LVZyQ/zh-cn_image_0000002798152798.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=403D11FE57660A0923478AD7C281FF5AEC7867CA20E9D5DDE3222728FC42BB8D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/d4zIR_WgR5KaCJI6EclVxg/zh-cn_image_0000002801308228.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=82FF065C678E27D5F24F6A0BDE1F7A93BD5E419BADF5A1A298CEAB3A9879ECA2 "单击放大")
 

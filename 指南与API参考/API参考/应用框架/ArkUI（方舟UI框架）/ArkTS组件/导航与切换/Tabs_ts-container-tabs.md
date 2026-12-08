@@ -1,6 +1,6 @@
 # Tabs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通过页签进行内容视图切换的容器组件，每个页签对应一个内容视图。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 仅支持子组件[TabContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabcontent)，以及渲染控制类型[if/else](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-ifelse)和[ForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-foreach)，不建议自定义组件作为子组件。并且if/else和ForEach下也仅支持TabContent作为子组件，不建议自定义组件作为子组件。
 > 说明
@@ -24,7 +24,7 @@
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Tabs(options?: TabsOptions)
 
@@ -42,7 +42,7 @@ Tabs(options?: TabsOptions)
 
 ## TabsOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Tabs组件参数，设置Tabs的页签位置，当前显示页签的索引，Tabs控制器和TabBar的[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
@@ -59,7 +59,7 @@ Tabs组件参数，设置Tabs的页签位置，当前显示页签的索引，Tab
 
 ## BarPosition枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Tabs页签位置枚举。
 
@@ -74,7 +74,7 @@ Tabs页签位置枚举。
 
 ## TabBarStyle
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 TabBar显示样式枚举。
 
@@ -94,13 +94,13 @@ TabBar显示样式枚举。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### vertical
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 vertical(value: boolean)
 
@@ -118,7 +118,7 @@ vertical(value: boolean)
 
 ### scrollable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollable(value: boolean)
 
@@ -136,7 +136,7 @@ scrollable(value: boolean)
 
 ### barMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barMode(value: BarMode, options?: ScrollableBarModeOptions)
 
@@ -155,7 +155,7 @@ barMode(value: BarMode, options?: ScrollableBarModeOptions)
 
 ### barMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barMode(value: BarMode.Fixed)
 
@@ -175,7 +175,7 @@ barMode(value: BarMode.Fixed)
 
 ### barMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barMode(value: BarMode.Scrollable, options: ScrollableBarModeOptions)
 
@@ -196,7 +196,7 @@ barMode(value: BarMode.Scrollable, options: ScrollableBarModeOptions)
 
 ### barWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barWidth(value: Length)
 
@@ -214,7 +214,7 @@ barWidth(value: Length)
 
 ### barHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barHeight(value: Length)
 
@@ -234,7 +234,7 @@ API version 14之前的版本，若设置barHeight为固定值后，TabBar无法
 
 ### barHeight^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 barHeight(height: Length, noMinHeightLimit: boolean)
 
@@ -255,7 +255,7 @@ barHeight(height: Length, noMinHeightLimit: boolean)
 
 ### animationCurve^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 animationCurve(curve: Curve | ICurve)
 
@@ -275,7 +275,7 @@ animationCurve(curve: Curve | ICurve)
 
 ### animationDuration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 animationDuration(value: number)
 
@@ -297,7 +297,7 @@ animationCurve不设置时，由于滑动TabContent翻页动画曲线interpolati
 
 ### animationMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 animationMode(mode: Optional<AnimationMode>)
 
@@ -320,7 +320,7 @@ animationMode(mode: Optional<AnimationMode>)
 
 ### barPosition^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barPosition(value: BarPosition)
 
@@ -338,7 +338,7 @@ barPosition(value: BarPosition)
 
 ### divider^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 divider(value: DividerStyle | null)
 
@@ -358,7 +358,7 @@ divider(value: DividerStyle | null)
 
 ### fadingEdge^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fadingEdge(value: boolean)
 
@@ -378,7 +378,7 @@ fadingEdge(value: boolean)
 
 ### barOverlap^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barOverlap(value: boolean)
 
@@ -398,7 +398,7 @@ barOverlap(value: boolean)
 
 ### barBackgroundColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barBackgroundColor(value: ResourceColor)
 
@@ -418,7 +418,7 @@ barBackgroundColor(value: ResourceColor)
 
 ### barBackgroundBlurStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barBackgroundBlurStyle(value: BlurStyle)
 
@@ -441,7 +441,7 @@ barBackgroundBlurStyle(value: BlurStyle)
 
 ### barBackgroundBlurStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barBackgroundBlurStyle(style: BlurStyle, options: BackgroundBlurStyleOptions)
 
@@ -462,7 +462,7 @@ barBackgroundBlurStyle(style: BlurStyle, options: BackgroundBlurStyleOptions)
 
 ### barGridAlign^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barGridAlign(value: BarGridColumnOptions)
 
@@ -482,7 +482,7 @@ barGridAlign(value: BarGridColumnOptions)
 
 ### edgeEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 edgeEffect(edgeEffect: Optional<EdgeEffect>)
 
@@ -505,7 +505,7 @@ edgeEffect(edgeEffect: Optional<EdgeEffect>)
 
 ### barBackgroundEffect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barBackgroundEffect(options: BackgroundEffectOptions)
 
@@ -525,7 +525,7 @@ barBackgroundEffect(options: BackgroundEffectOptions)
 
 ### pageFlipMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pageFlipMode(mode: Optional<PageFlipMode>)
 
@@ -545,7 +545,7 @@ pageFlipMode(mode: Optional<PageFlipMode>)
 
 ### cachedMaxCount^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 cachedMaxCount(count: number, mode: TabsCacheMode)
 
@@ -566,7 +566,7 @@ cachedMaxCount(count: number, mode: TabsCacheMode)
 
 ### nestedScroll^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 nestedScroll(value: TabsNestedScrollMode | undefined)
 
@@ -586,7 +586,7 @@ nestedScroll(value: TabsNestedScrollMode | undefined)
 
 ### barFloatingStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 barFloatingStyle(style: Optional<FloatingTabBarStyle>)
 
@@ -611,7 +611,7 @@ barFloatingStyle(style: Optional<FloatingTabBarStyle>)
 
 ### barStyle
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 barStyle(style: Optional<TabBarStyle>)
 
@@ -633,7 +633,7 @@ barStyle(style: Optional<TabBarStyle>)
 
 ### sidebarPosition
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarPosition(position: Optional<BarPosition>)
 
@@ -658,7 +658,7 @@ sidebarPosition(position: Optional<BarPosition>)
 
 ### sidebarHeader
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarHeader(header: Optional<ComponentContent>)
 
@@ -680,7 +680,7 @@ sidebarHeader(header: Optional<ComponentContent>)
 
 ### sidebarSearchable
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarSearchable(searchOptions?: TabsSidebarSearchableOptions)
 
@@ -702,7 +702,7 @@ sidebarSearchable(searchOptions?: TabsSidebarSearchableOptions)
 
 ### barDisplayModeBreakpoint
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 barDisplayModeBreakpoint(style: Optional<TabsBreakpointType<TabBarDisplayMode>>)
 
@@ -724,7 +724,7 @@ barDisplayModeBreakpoint(style: Optional<TabsBreakpointType<TabBarDisplayMode>>)
 
 ### sidebarSelectedIconColor
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarSelectedIconColor(value: Optional<ResourceColor>)
 
@@ -749,7 +749,7 @@ sidebarSelectedIconColor(value: Optional<ResourceColor>)
 
 ### sidebarSelectedTextColor
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarSelectedTextColor(value: Optional<ResourceColor>)
 
@@ -774,7 +774,7 @@ sidebarSelectedTextColor(value: Optional<ResourceColor>)
 
 ### sidebarUnselectedIconColor
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarUnselectedIconColor(value: Optional<ResourceColor>)
 
@@ -799,7 +799,7 @@ sidebarUnselectedIconColor(value: Optional<ResourceColor>)
 
 ### sidebarUnselectedTextColor
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarUnselectedTextColor(value: Optional<ResourceColor>)
 
@@ -824,7 +824,7 @@ sidebarUnselectedTextColor(value: Optional<ResourceColor>)
 
 ### sidebarSelectedBoardColor
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarSelectedBoardColor(value: Optional<ResourceColor>)
 
@@ -846,7 +846,7 @@ sidebarSelectedBoardColor(value: Optional<ResourceColor>)
 
 ### sidebarWidth
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarWidth(value: Optional<Length>)
 
@@ -872,7 +872,7 @@ sidebarWidth(value: Optional<Length>)
 
 ### minSidebarWidth
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 minSidebarWidth(value: Optional<Length>)
 
@@ -894,7 +894,7 @@ minSidebarWidth(value: Optional<Length>)
 
 ### maxSidebarWidth
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 maxSidebarWidth(value: Optional<Length>)
 
@@ -916,7 +916,7 @@ maxSidebarWidth(value: Optional<Length>)
 
 ### minContentWidth
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 minContentWidth(value: Optional<Length>)
 
@@ -938,7 +938,7 @@ minContentWidth(value: Optional<Length>)
 
 ### sidebarBackgroundColor
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarBackgroundColor(value: Optional<ResourceColor>)
 
@@ -964,7 +964,7 @@ sidebarBackgroundColor(value: Optional<ResourceColor>)
 
 ### sidebarBackgroundBlurStyle
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarBackgroundBlurStyle(value: Optional<BlurStyle>)
 
@@ -990,7 +990,7 @@ sidebarBackgroundBlurStyle(value: Optional<BlurStyle>)
 
 ### sidebarDivider
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarDivider(value: Optional<DividerStyle>)
 
@@ -1033,7 +1033,7 @@ sidebarDivider(value: Optional<DividerStyle>)
 
 ### sidebarDisplayStyle
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sidebarDisplayStyle(style: Optional<TabsSidebarDisplayStyle>)
 
@@ -1055,7 +1055,7 @@ sidebarDisplayStyle(style: Optional<TabsSidebarDisplayStyle>)
 
 ## DividerStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 分割线样式对象。
 
@@ -1074,7 +1074,7 @@ sidebarDisplayStyle(style: Optional<TabsSidebarDisplayStyle>)
 
 ## BarGridColumnOptions^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TabBar栅格化方式设置的对象，包括栅格模式下的column边距和间隔，以及小、中、大屏下，页签占用的columns数量。
 
@@ -1094,7 +1094,7 @@ TabBar栅格化方式设置的对象，包括栅格模式下的column边距和�
 
 ## ScrollableBarModeOptions^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Scrollable模式下的TabBar的布局样式对象。
 
@@ -1111,7 +1111,7 @@ Scrollable模式下的TabBar的布局样式对象。
 
 ## FloatingTabBarWidth
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 不同Tabs宽度下TabBar的宽度。
 > 说明
@@ -1146,7 +1146,7 @@ Scrollable模式下的TabBar的布局样式对象。
 
 ## UIMaterial
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type UIMaterial = import('../api/@ohos.arkui.uiMaterial').uiMaterial
 
@@ -1166,7 +1166,7 @@ type UIMaterial = import('../api/@ohos.arkui.uiMaterial').uiMaterial
 
 ## FloatingTabBarStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 TabBar悬浮样式。
 
@@ -1190,7 +1190,7 @@ TabBar悬浮样式。
 
 ## TabsSidebarSearchFilterCallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 type TabsSidebarSearchFilterCallback = (tabIndex: number, text: string) => boolean
 
@@ -1219,7 +1219,7 @@ Tabs侧边页签栏搜索框的搜索过滤函数。
 
 ## TabsSidebarSearchableOptions
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 Tabs侧边页签栏的搜索选项。
 > 说明
@@ -1243,7 +1243,7 @@ Tabs侧边页签栏的搜索选项。
 
 ## TabsBreakpointType<T>
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 不同Tabs容器断点下的值。
 
@@ -1263,7 +1263,7 @@ Tabs侧边页签栏的搜索选项。
 
 ## BarMode枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TabBar布局模式枚举。
 
@@ -1278,7 +1278,7 @@ TabBar布局模式枚举。
 
 ## AnimationMode^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 点击[TabBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabcontent#tabbar)页签时切换TabContent的动画形式枚举。
 
@@ -1296,7 +1296,7 @@ TabBar布局模式枚举。
 
 ## LayoutStyle^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Scrollable](#barmode枚举说明)模式下不滚动时的页签排布方式枚举。
 
@@ -1314,7 +1314,7 @@ TabBar布局模式枚举。
 
 ## CommonModifier^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CommonModifier = import('../api/arkui/CommonModifier').CommonModifier
 
@@ -1332,7 +1332,7 @@ type CommonModifier = import('../api/arkui/CommonModifier').CommonModifier
 
 ## TabsCacheMode^19+^枚举说明
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 子组件的缓存模式。
 
@@ -1349,7 +1349,7 @@ type CommonModifier = import('../api/arkui/CommonModifier').CommonModifier
 
 ## TabsNestedScrollMode^24+^枚举说明
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 Tabs组件和父组件的嵌套滚动模式枚举。
 
@@ -1366,7 +1366,7 @@ Tabs组件和父组件的嵌套滚动模式枚举。
 
 ## TabBarDisplayMode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 不同Tabs容器断点下页签栏的实际显示模式枚举。该枚举用于[barDisplayModeBreakpoint](#bardisplaymodebreakpoint)接口指定不同断点下的显示模式。
 
@@ -1385,7 +1385,7 @@ Tabs组件和父组件的嵌套滚动模式枚举。
 
 ## TabsSidebarDisplayStyle
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 侧边栏展示模式枚举。
 
@@ -1404,13 +1404,13 @@ Tabs组件和父组件的嵌套滚动模式枚举。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(event: Callback<number>)
 
@@ -1442,7 +1442,7 @@ Tab页签切换后触发的事件。
 
 ### onTabBarClick^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onTabBarClick(event: Callback<number>)
 
@@ -1462,7 +1462,7 @@ Tab页签点击后触发的事件。
 
 ### onAnimationStart^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAnimationStart(handler: OnTabsAnimationStartCallback)
 
@@ -1482,7 +1482,7 @@ onAnimationStart(handler: OnTabsAnimationStartCallback)
 
 ### onAnimationEnd^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAnimationEnd(handler: OnTabsAnimationEndCallback)
 
@@ -1502,7 +1502,7 @@ onAnimationEnd(handler: OnTabsAnimationEndCallback)
 
 ### onGestureSwipe^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onGestureSwipe(handler: OnTabsGestureSwipeCallback)
 
@@ -1522,7 +1522,7 @@ onGestureSwipe(handler: OnTabsGestureSwipeCallback)
 
 ### customContentTransition^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 customContentTransition(delegate: TabsCustomContentTransitionCallback)
 
@@ -1557,7 +1557,7 @@ customContentTransition(delegate: TabsCustomContentTransitionCallback)
 
 ### onContentWillChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onContentWillChange(handler: OnTabsContentWillChangeCallback)
 
@@ -1593,7 +1593,7 @@ onContentWillChange(handler: OnTabsContentWillChangeCallback)
 
 ### onSelected^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelected(event: Callback<number>)
 
@@ -1627,7 +1627,7 @@ onSelected(event: Callback<number>)
 
 ### onUnselected^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onUnselected(event: Callback<number>)
 
@@ -1661,7 +1661,7 @@ onUnselected(event: Callback<number>)
 
 ### onContentDidScroll^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onContentDidScroll(handler: OnTabsContentDidScrollCallback | undefined)
 
@@ -1683,7 +1683,7 @@ onContentDidScroll(handler: OnTabsContentDidScrollCallback | undefined)
 
 ### onBarDisplayModeChange
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 onBarDisplayModeChange(callback: Optional<Callback<TabBarDisplayMode>>)
 
@@ -1705,7 +1705,7 @@ onBarDisplayModeChange(callback: Optional<Callback<TabBarDisplayMode>>)
 
 ## OnTabsAnimationStartCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnTabsAnimationStartCallback = (index: number, targetIndex: number, extraInfo: TabsAnimationEvent) => void
 
@@ -1727,7 +1727,7 @@ type OnTabsAnimationStartCallback = (index: number, targetIndex: number, extraIn
 
 ## OnTabsAnimationEndCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnTabsAnimationEndCallback = (index: number, extraInfo: TabsAnimationEvent) => void
 
@@ -1748,7 +1748,7 @@ type OnTabsAnimationEndCallback = (index: number, extraInfo: TabsAnimationEvent)
 
 ## OnTabsGestureSwipeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnTabsGestureSwipeCallback = (index: number, extraInfo: TabsAnimationEvent) => void
 
@@ -1769,7 +1769,7 @@ type OnTabsGestureSwipeCallback = (index: number, extraInfo: TabsAnimationEvent)
 
 ## TabsCustomContentTransitionCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TabsCustomContentTransitionCallback = (from: number, to: number) => TabContentAnimatedTransition | undefined
 
@@ -1796,7 +1796,7 @@ type TabsCustomContentTransitionCallback = (from: number, to: number) => TabCont
 
 ## OnTabsContentWillChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnTabsContentWillChangeCallback = (currentIndex: number, comingIndex: number) => boolean
 
@@ -1823,7 +1823,7 @@ type OnTabsContentWillChangeCallback = (currentIndex: number, comingIndex: numbe
 
 ## TabsAnimationEvent^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Tabs组件动画相关信息集合。
 
@@ -1841,7 +1841,7 @@ Tabs组件动画相关信息集合。
 
 ## TabContentAnimatedTransition^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Tabs自定义切换动画相关信息。
 
@@ -1860,7 +1860,7 @@ Tabs自定义切换动画相关信息。
 
 ## TabContentTransitionProxy^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Tabs自定义切换动画执行过程中，返回给开发者的proxy对象。开发者可通过该对象获取自定义动画的起始和目标页面信息，同时，也可以通过调用该对象的finishTransition接口通知Tabs组件自定义动画已结束。
 
@@ -1874,7 +1874,7 @@ Tabs自定义切换动画执行过程中，返回给开发者的proxy对象。�
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:---|:-----|:-|:-|:-------------------------|
@@ -1883,7 +1883,7 @@ Tabs自定义切换动画执行过程中，返回给开发者的proxy对象。�
 
 ### finishTransition^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishTransition(): void
 
@@ -1899,7 +1899,7 @@ finishTransition(): void
 
 ## OnTabsContentDidScrollCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type OnTabsContentDidScrollCallback = (selectedIndex: number, index: number, position: number, mainAxisLength: number) => void
 
@@ -1927,7 +1927,7 @@ Tabs滑动时触发的回调。
 
 ## TabsController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Tabs组件的控制器，用于控制Tabs组件进行页签切换。不支持一个TabsController控制多个Tabs组件。
 
@@ -1937,7 +1937,7 @@ Tabs组件的控制器，用于控制Tabs组件进行页签切换。不支持一
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1949,7 +1949,7 @@ TabsController的构造函数。
 
 ### changeIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 changeIndex(value: number): void
 
@@ -1967,7 +1967,7 @@ changeIndex(value: number): void
 
 ### preloadItems^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 preloadItems(indices: Optional<Array<number>>): Promise<void>
 
@@ -2008,7 +2008,7 @@ preloadItems(indices: Optional<Array<number>>): Promise<void>
 
 ### setTabBarTranslate^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTabBarTranslate(translate: TranslateOptions): void
 
@@ -2031,7 +2031,7 @@ setTabBarTranslate(translate: TranslateOptions): void
 
 ### setTabBarOpacity^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTabBarOpacity(opacity: number): void
 
@@ -2054,7 +2054,7 @@ setTabBarOpacity(opacity: number): void
 
 ### getBarDisplayMode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getBarDisplayMode(): TabBarDisplayMode
 
@@ -2076,11 +2076,11 @@ getBarDisplayMode(): TabBarDisplayMode
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置TabBar的布局模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[barMode](#barmode)分别实现了页签均分布局和以实际长度布局，且展示了当页签布局长度之和超过了TabBar总长度后可滑动的效果。
 
@@ -2154,11 +2154,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/eYofau6iQVuX7tFzVDIkEg/zh-cn_image_0000002826633489.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=527E2193D046608639B5330BF290A7D108B4391D505F3BC9C6510AEB0FBBFE2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/A2pSzG3LRnGcm2n-940fYQ/zh-cn_image_0000002829708889.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7FF5EC80DCCFDEE8BA8A6C02E19E7BAFCE27A322AD5FFC39DB249CAAA86018D)
 
 ### 示例2（设置Scrollable模式下的TabBar的布局样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例实现了[barMode](#barmode10-1)的ScrollableBarModeOptions参数，该参数仅在Scrollable模式下有效。
 
@@ -2274,11 +2274,11 @@ struct TabsExample6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/HiJMnRKISuevy--4x-Krgw/zh-cn_image_0000002826513549.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F019BD2D10BF3E531E73655FCA803E84261FF1226FCE68592C64AE12B8DC61B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/RVfhvzIpT7OKpm96c0jwAw/zh-cn_image_0000002829748835.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E7E3DB64D541B1FF9E5A46F7C43F135A3AE9EE680A4495B4C6D5FB7EAD15D2)
 
 ### 示例3（自定义页签切换联动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[onAnimationStart](#onanimationstart11)、[onChange](#onchange)实现切换时自定义tabBar和TabContent的联动。
 
@@ -2353,11 +2353,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/aQKQa4QjRbi9rixiYNGFmg/zh-cn_image_0000002798153554.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=651A91D430735AE474C8DDF37B6997402F767EF6EFC434A81C02BD32A508B8F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/8l0qMw1XQFubi_gQFMJdTA/zh-cn_image_0000002801308980.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E83E8D00B60B731535946F5A0F5A812504FC20030B6EA7F8CE7BF863BF64C6B)
 
 ### 示例4（分割线基本属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[divider](#divider10)实现了分割线各种属性的展示。
 
@@ -2465,11 +2465,11 @@ struct TabsDivider1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/lcfVyhN6ThqDrASEWUQjGQ/zh-cn_image_0000002797993620.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6C69ACD05643441314698955A23ECE00EFDB45F364F34DA8D5EBEE694573116)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/uAudnKG0SF6WK8b4Rsqapg/zh-cn_image_0000002801149036.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=15BAEC4B16426EB0175DE100A8A7BE3AE22BFF2FF1EA75B130FDD9301C41D910)
 
 ### 示例5（设置TabBar渐隐）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[fadingEdge](#fadingedge10)实现了切换子页签渐隐和不渐隐。
 
@@ -2580,11 +2580,11 @@ struct TabsOpaque {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/nbyPcHntTxukQGlsuB0lXw/zh-cn_image_0000002826633491.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC6B48FF1128D2E236C78797565ACDD458F750E1232657DE9E25F26CB4983A19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/hvOjmRIaQ2GmmFIOs5XGOg/zh-cn_image_0000002829708891.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=097EB2906DF5E7485CD6A0FAC0A084930E02B5BAD63A2A9E10777CDF4C9C720D)
 
 ### 示例6（设置TabBar叠加在TabContent内容上）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[barOverlap](#baroverlap10)实现了TabBar是否背后变模糊并叠加在TabContent之上。
 
@@ -2634,11 +2634,11 @@ struct barHeightTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/P80PxvRKTM2eQ1nowjbRaw/zh-cn_image_0000002826513551.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=474F2123D303F719607C904E6BF2830822B205E866C83842DD2C451CBD87F8B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/bSYyaycDQVy9yTVJ9sdNEg/zh-cn_image_0000002829748837.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBB0F12E6F37AF94F73BC2952C0F888956E6C661B007E02294D1CDE594E459DA)
 
 ### 示例7（设置TabBar栅格化可见区域）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[barGridAlign](#bargridalign10)实现了以栅格化方式设置TabBar的可见区域。
 
@@ -2741,11 +2741,11 @@ struct TabsExample5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ue0YsQwOTpmKNVbAP3hQBA/zh-cn_image_0000002798153556.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=4959FFE5430C2A96E0FD587868A1E1D214E1DEB7A384C8B8665EF5A72E119E51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/5EATn12QRgKDnZSy73iCxQ/zh-cn_image_0000002801308982.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=97AF1F581C9F16D56DB4EDE890D4CD514882B2457156CA9823A756C725AB997D)
 
 ### 示例8（自定义Tabs页面切换动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[customContentTransition](#customcontenttransition11)实现了自定义Tabs页面的切换动画。
 
@@ -2833,11 +2833,11 @@ struct TabsCustomAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/NPnf-MqKS9Wl3hsxXKeBrg/zh-cn_image_0000002797993622.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D0B9C7250798AEE3D691A99C71D523C8D6B1E889F1ED68BBAD089DD0261F765)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/gMUUNLsOS-mJ7TGis6P85w/zh-cn_image_0000002801149038.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D6AAFECC5DA9CE9168D21C9A643E5FC67EAAE8F4C92D6BE445214A12B0414A)
 
 ### 示例9（页面切换拦截）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[onContentWillChange](#oncontentwillchange12)实现了自定义页面手势滑动切换拦截。
 
@@ -2927,11 +2927,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/TJJ--iYNScuQ243_mFbhJA/zh-cn_image_0000002826633493.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B506339CF3484422C64CCF3B0CF1FFC0915F02A33B76E7362B1CDD7102CFBFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/w7h-Fyy8QtG_C6DrbR8mog/zh-cn_image_0000002829708893.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D22DFBBF260DB33272F92B0A182F271E3BE003ED70CE24E844CBF0447DF67FBB)
 
 ### 示例10（自定义TabBar切换动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[onChange](#onchange)、[onAnimationStart](#onanimationstart11)、[onAnimationEnd](#onanimationend11)、[onGestureSwipe](#ongestureswipe11)等接口实现了自定义TabBar的切换动画。
 
@@ -3100,11 +3100,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/6SPmeFMYSxG9FfHRwK4TfA/zh-cn_image_0000002826513553.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F079307DE1C588C4DFA961BAB7CDD97852240F3D28BD55DF069DC03557B495F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/UgksT0j5Q2is6ZRr23KXkA/zh-cn_image_0000002829748839.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=49FEAC75E0993FF53D006600BDB99EF507AC1B6100A51EE3FF62A72F631851B2)
 
 ### 示例11（预加载子节点）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[preloadItems](#preloaditems12)接口实现了预加载指定子节点。
 
@@ -3183,7 +3183,7 @@ struct MyComponent {
 
 ### 示例12（设置TabBar平移距离和不透明度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[setTabBarTranslate](#settabbartranslate13)、[setTabBarOpacity](#settabbaropacity13)等接口设置了TabBar的平移距离和不透明度。
 
@@ -3233,11 +3233,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/aeYHpYUTS6a6vyrzHLcFBg/zh-cn_image_0000002798153558.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=26AB116535677C61598ECFF197BD3E6BE07F015862D66C343EDF1085299B0F60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/K7AnYNFKT3yyGAXrRF1LhQ/zh-cn_image_0000002801308984.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=03ABAD493E8F465C4D799FC9805C5202E3A10860B2B6E00662091FF1077FA082)
 
 ### 示例13（页面懒加载和释放）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过使用自定义[TabBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabcontent#tabbar)与[Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)配合[LazyForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-rendering-control-lazyforeach)实现页面懒加载和释放。
 
@@ -3343,11 +3343,11 @@ struct TabsSwiperExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/fyvL6rAwTduhrVhr0KmTrQ/zh-cn_image_0000002797993624.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=C25977007A9837A4F2FC4805C940C13FAF2DA3E22BDD2AB1196A179ECF26A9A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/2HfFpd0eS7W4DA_t5FFnvA/zh-cn_image_0000002801149040.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC27C66687FD3AF873D0F63642B59E41DAE0EB29EAF2E9ABCA0338D9D6CF9A33)
 
 ### 示例14（设置翻页动效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过设置[animationMode](#animationmode12)属性，实现了翻页的动效。
 
@@ -3419,11 +3419,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/PfvbRrMBQQmys0B9TGe4JQ/zh-cn_image_0000002826633495.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=631D092300C58F881670FC1C3E8B851562E6D2A649E140C5234B0D550D10E91A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/5v-KThISSxiZV7un1BJeZA/zh-cn_image_0000002829708895.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=487C69FD3802D22E18EC9ADC982525B401F7757259BB0FE30E5748D09FC70FD1)
 
 ### 示例15（页签超出TabBar区域显示）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过使用[TabsOptions](#tabsoptions15)中的barModifier设置tabBar的clip属性实现页签超出tabBar区域显示效果。
 
@@ -3513,11 +3513,11 @@ struct TabsBarModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/_GFC7pZ1QMq3xN4r7oMEgQ/zh-cn_image_0000002826513555.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA593C2576BD952D9EA93225E9FE96A072A3A515AA686CC747EA7928DB6F8306)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/BPRgac_8TLqRWKhOTSJe1Q/zh-cn_image_0000002829748841.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=826D8057917E1F90AF9E2CD1AE642821C42828DD3D30236F23618DDB12DE7CBA)
 
 ### 示例16（页签对齐布局）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过使用[TabsOptions](#tabsoptions15)中的barModifier设置tabBar的align属性实现页签对齐布局效果。
 
@@ -3620,11 +3620,11 @@ struct TabsBarModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/potHCFoeS5-re062tCDkyQ/zh-cn_image_0000002798153560.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9C7175702F00BDBE7284C1FCBD83586D8889C82DB1FFDECF9E0A9D660D6E18C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/QqZtMtPcQ8aduBo6d7wLkg/zh-cn_image_0000002801308986.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1E28233E8573177902C69A763D6442767F8C096404D91DF912BF4A2EA5600ED)
 
 ### 示例17（Tabs与TabBar同步切换）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[onSelected](#onselected18)接口，实现了Tabs与TabBar的同步切换。
 
@@ -3700,11 +3700,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/JNedmV-9TRuuVwwlkx4QMw/zh-cn_image_0000002797993626.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=9994DF7E2BE6123D781E11B0CCDF664F80E1F4A151C37351502E2F91131F97C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/4CrJQmKmQ_Gfc0k1KD71tw/zh-cn_image_0000002801149042.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5B9D9D005ABED7A90F80907BD1A0A53A5725B01377E77027550CBF88C43A59)
 
 ### 示例18（释放Tabs子组件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[cachedMaxCount](#cachedmaxcount19)属性，实现了Tabs子组件的释放。
 
@@ -3762,7 +3762,7 @@ struct MyComponent {
 
 ### 示例19（设置TabBar背景模糊效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例分别通过[barBackgroundBlurStyle](#barbackgroundblurstyle18)和[barBackgroundEffect](#barbackgroundeffect18)设置TabBar页签栏的背景模糊样式和效果。
 
@@ -3832,11 +3832,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Fr60vnJxSBqaM63uT1GHVQ/zh-cn_image_0000002826633497.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=3988A9B3B964E7DCBFDB551D607350EFD6D1137FA67C530312C0411C66DAD8D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/G-nJk--jSdGLSDx7KJ5Aww/zh-cn_image_0000002829708897.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBA8B504C1436D77D07ED5DBFCB61ECDD18E212F7DF59D4322F49790315A2810)
 
 ### 示例20（设置边缘滑动效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[edgeEffect](#edgeeffect12)实现了不同的边缘回弹效果。
 
@@ -3891,11 +3891,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/sR_v8X13STiZxaRI2uxFXg/zh-cn_image_0000002826513557.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=71CB37045F4B3C77163AA0F077FB292A373CBCE466CBDA772CC1AD2083BC557B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/knmXwwJ_RJmmS8i4tRwnyA/zh-cn_image_0000002829748843.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6CEADA8C1158D9A40793D432DECF570F3CEDEAA20B84BF38ABF1D00C74C64C8)
 
 ### 示例21（Tabs设置翻页动画曲线）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了如何通过[animationCurve](#animationcurve20)接口设置Tabs翻页动画曲线，并结合animationDuration设置翻页动画的时长。
 
@@ -3985,11 +3985,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/FwhPC3RmTLOIWGHWAKUNSA/zh-cn_image_0000002798153562.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC09F6CCDBB3F53EFB7D7036562FBCBB295A73ED7D803629EBAF669FE60F5FC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/kQvXkwdZRH-GioXuBfZS1g/zh-cn_image_0000002801308988.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC43B0B9683AF5758C128563E7BA7563EF6CD03E489DBE9F4FFF9B7AC370212)
 
 ### 示例22（监听Tabs页面滑动事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了如何通过[onContentDidScroll](#oncontentdidscroll23)接口设置Tabs滑动时的回调。
 
@@ -4088,11 +4088,11 @@ struct TabsDidScrollExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/ANcUJYroSgOeLMlolO4Pkg/zh-cn_image_0000002797993628.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B580DAA50B00734771D912DE4F4462115E747F56A2E2102B76CACDB18D75093F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/xwzYiyiHQ-2cyrSlli9P1g/zh-cn_image_0000002801149044.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=27436026FEDCCA199B9D9568322BCD8E15CD39689990A15B8082BB0A93F94666)
 
 ### 示例23（Tabs嵌套滚动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了如何通过[nestedScroll](#nestedscroll24)接口设置Tabs嵌套滚动效果。
 
@@ -4158,11 +4158,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/K906VdNfSdGMNtH75Fguuw/zh-cn_image_0000002826633499.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B16E557DAF2AA05A0927A49617A38E5B7ED257A124D5A2FE8A9FF7A7C6846941)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/q996fVdeQ6eyGwQux60iVw/zh-cn_image_0000002829708899.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C7470971C280AFC95DA09DA798D9681BC3CDF58AE5F1EFA19B24C386129E842)
 
 ### 示例24（TabBar悬浮样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了如何通过[barFloatingStyle](#barfloatingstyle)接口设置TabBar的悬浮样式和背板沉浸式材质。
 
@@ -4216,11 +4216,11 @@ struct TabsFloatingStyleExample {
 
 该示例配图为高算力设备强档效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/C4S7tgz0RVOwv-od2VYjRg/zh-cn_image_0000002826513559.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB92D2C48117E61DF52858936F0794BF091AAE4951584564FFF6D55A5F13E4F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/IHj7f-N5T0O83QWcqWqDJw/zh-cn_image_0000002829748845.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA877CB917B3209AEE306BD7100FF7F25048D4C91D7F168D164BC60E770286DC)
 
 ### 示例25（设置侧边页签栏样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了通过[barStyle](#barstyle)接口设置页签栏的显示样式，包括固定底部页签栏样式、固定侧边页签栏样式、自适应侧边页签栏样式；通过[sidebarPosition](#sidebarposition)接口设置侧边页签的显示位置；通过[sidebarHeader](#sidebarheader)接口在侧边页签栏头部设置自定义内容；通过[sidebarSearchable](#sidebarsearchable)接口开启侧边页签栏的搜索功能；通过[onBarDisplayModeChange]#onbardisplaymodechange)接口注册显示模式切换的监听函数。
 
@@ -4332,11 +4332,11 @@ struct TabsSidebarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/WNOsHGLhQ0W9G3EJKgYAcw/zh-cn_image_0000002798153564.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=55B8E71992BC95DB86A30BA10A165DA987814A97DC1CA033C262ACA62B5C8C9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/81YVP2ynRi6aF9MYlVRH3g/zh-cn_image_0000002801308990.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DCFB7951DAE59AD73F1248C019C5CA4E6E81EBAF09E923E6F4BF15A1C5926FC)
 
 ### 示例26（设置侧边栏展示模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了如何通过[sidebarDisplayStyle](#sidebardisplaystyle)接口设置Tabs的侧边栏展示模式，切换嵌入模式（EMBED）和推挤模式（DISPLACE）。
 
@@ -4402,11 +4402,11 @@ struct TabsSideBarDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/6nda7L-lQImIHMDnBsKS9A/zh-cn_image_0000002797993630.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EE398158E305660802D073C4605826CE7D9FD9F97B1123A15FCCBEAD64D786F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/4VV7FiR5QsKoQekGweuT2w/zh-cn_image_0000002801149046.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A9765007B14636A3F98289AD88012D3FA6C48281C65BF95E989CBD6BFD613CD)
 
 ### 示例27（设置侧边页签栏内容的显示效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了通过以下接口控制侧边页签栏内容的显示效果。
 
@@ -4473,11 +4473,11 @@ struct TabsSidebarContentStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/8NbwjTkbQzSxuOPxJKoWNg/zh-cn_image_0000002826633501.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=C29A526A80B879C8470E6ED6017301A4B72EEA3AD49B14542468A636013283D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/m1SRfshfQIKgZ6ZflXbJ_A/zh-cn_image_0000002829708901.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=535D2902553EB94668296D9E50824F57895B819AD8528F6FD9A9E4CD7673C104)
 
 ### 示例28（设置侧边页签栏模式下分割线支持拖拽效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了通过以下接口实现侧边页签栏模式下分割线支持拖拽并指定拖拽范围的效果。
 
@@ -4537,11 +4537,11 @@ struct TabsSidebarDraggableExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/42z8HzHCTU-6_IHW790RWw/zh-cn_image_0000002826513561.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=54C1FF8C915E38FE2C9F443855A0F033ED97325F1AEEEDCEC4D62FC2CFDC69F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/YGMhPq75Q5uG_0nw6XWwPg/zh-cn_image_0000002829748847.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8305F6914399A50EF4315EC8117C4896EFE27E046CA30D39C9BB441228F1CF8)
 
 ### 示例29（自定义显示模式断点）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了通过[barDisplayModeBreakpoint](#bardisplaymodebreakpoint)接口实现自定义显示模式断点的功能。
 
@@ -4614,5 +4614,5 @@ struct TabsSidebarBreakpointExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/bhmOIaMfTuuGqz1ECKAzEw/zh-cn_image_0000002798153566.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=0968E882DCA61EA6113427F6E1859027DF00F3A29D5862B48CF57D025C8E9BC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/-4WWbOQ9QyC8JGAax4DVGw/zh-cn_image_0000002801308992.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F36F6A602D2B0C4DD11AC3A8F1174F634DF9A0011746F783A8039A520274889D)
 

@@ -1,6 +1,6 @@
 # ArkUI_Matrix4ScaleOptions
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct ArkUI_Matrix4ScaleOptions ArkUI_Matrix4ScaleOptions
@@ -8,7 +8,7 @@ typedef struct ArkUI_Matrix4ScaleOptions ArkUI_Matrix4ScaleOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义4×4矩阵缩放变换的参数配置对象，各参数及其取值原则详见成员变量说明。
 

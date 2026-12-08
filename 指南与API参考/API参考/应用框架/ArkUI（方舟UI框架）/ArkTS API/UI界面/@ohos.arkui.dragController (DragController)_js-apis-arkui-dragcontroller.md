@@ -1,6 +1,6 @@
 # @ohos.arkui.dragController (DragController)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 本模块提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽动作，并在拖拽过程中携带拖拽信息，适用于应用需要自主控制拖拽发起时机、拖拽预览效果和拖拽数据传递的场景，帮助应用实现更灵活的自定义拖拽交互。
 > 说明
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { dragController } from '@kit.ArkUI';
@@ -23,7 +23,7 @@ import { dragController } from '@kit.ArkUI';
 
 ## dragController.executeDrag^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: DragInfo, callback: AsyncCallback<DragEventParam>): void
 
@@ -137,11 +137,11 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/S7YiNvF6TbuCw3jHX3prXw/zh-cn_image_0000002797993292.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AE8883F15B0366A140BE33A0C895342818DEE30C081F61DD475E64119C7A36C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/vXtlPRPiS6ipnSjTM-WHaA/zh-cn_image_0000002801148708.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=44871DC8E83A0408EEC144598DFD72896BC14410C1ABCF03FA3CA69115C6AA2B)
 
 ## dragController.executeDrag^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: DragInfo): Promise<DragEventParam>
 
@@ -290,11 +290,11 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/43KKbX5tSV2jjtxsvvh7Qg/zh-cn_image_0000002826633163.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C7B7EF1277B5FE75036CD3405541853FFE1B462265A417986A8FE266D474098)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/WXi36UYwTciLtVhrFMC9sw/zh-cn_image_0000002829708563.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F3C2F7A2129234C6B5BABD82C25C993B410FB589AAA0657B1079DCD2D83A36D)
 
 ## DragInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 发起拖拽所需要的属性和拖拽时携带的信息。
 
@@ -441,7 +441,7 @@ struct DragInfoAutoHideSample {
 
 ## dragController.createDragAction^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 createDragAction(customArray: Array<CustomBuilder | DragItemInfo>, dragInfo: DragInfo): DragAction
 
@@ -589,11 +589,11 @@ struct DragControllerPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/Lu6Ws5_IShSsjsol3PEGUw/zh-cn_image_0000002826513221.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC3552F78905EEF22D38B06D93F6383CA2029BCEC58BC28A4418B158083152D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/M5FLySnfT5aeZxKk4Diwyg/zh-cn_image_0000002829748507.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9EBE196B37F153380796CA43C7CB9110E8F2A046C780180867210D2C59FA091)
 
 ## DragAction^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 监听状态改变，启动拖拽服务的对象。
 
@@ -603,7 +603,7 @@ struct DragControllerPage {
 
 ### startDrag^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 startDrag(): Promise<void>
 
@@ -868,11 +868,11 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/G3Ukto2oQA6_hD-TDK2FFw/zh-cn_image_0000002798153222.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=106DDF5C55E51CE11EBD8C8F3BDC4B45F011744CAB1C5ABE2757D2007C4C2735)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/SsACpAzpSTq8d2tU4hZL7Q/zh-cn_image_0000002801308652.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCE3D515AB715C78A21E5BEE162E35BACA90AE827A18BECD0BEA9EFA407017F3)
 
 ### on('statusChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'statusChange', callback: Callback<[DragAndDropInfo](#draganddropinfo11)>): void
 
@@ -964,7 +964,7 @@ struct DragControllerPage {
 
 ### off('statusChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'statusChange', callback?: Callback<[DragAndDropInfo](#draganddropinfo11)>): void
 
@@ -1053,7 +1053,7 @@ struct DragControllerPage {
 
 ## DragAndDropInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 拖拽过程中监听到status改变时上报的数据。
 
@@ -1069,7 +1069,7 @@ struct DragControllerPage {
 
 ## DragStatus^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 拖拽开始和结束状态。
 
@@ -1084,7 +1084,7 @@ struct DragControllerPage {
 
 ## AnimationOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 拖拽相关的动效参数。
 
@@ -1099,7 +1099,7 @@ struct DragControllerPage {
 
 ## DragEventParam^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 拖拽结束返回结果的回调。
 
@@ -1114,7 +1114,7 @@ struct DragControllerPage {
 
 ## dragController.getDragPreview^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getDragPreview(): DragPreview
 
@@ -1141,7 +1141,7 @@ getDragPreview(): DragPreview
 
 ## DragPreview^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 拖拽背板的对象，在onDrop和onDragEnd回调中使用不生效。
 
@@ -1151,7 +1151,7 @@ getDragPreview(): DragPreview
 
 ### setForegroundColor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setForegroundColor(color: ResourceColor): void
 
@@ -1173,7 +1173,7 @@ setForegroundColor(color: ResourceColor): void
 
 ### animate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 animate(options: AnimationOptions, handler: () => void): void
 
@@ -1330,11 +1330,11 @@ animate(options: AnimationOptions, handler: () => void): void
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/HHHawAotTgukucNVhuzJFQ/zh-cn_image_0000002797993294.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=48EB8DEE7B1122AC0768CA92AFA8B81B85E1D9086C59260AFDD6A07F22E67C87)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/PpvhyYHGTA6X1YdgfEaJvA/zh-cn_image_0000002801148710.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=8486245B613C797A8511EAC5FF25D889575523BB59886CBCD51C8D8CE7DF6A15)
 
 ## DragStartRequestStatus^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 定义应用是否可以发起拖拽的枚举类型。仅在[onDragStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragstart)调用时有效。
 
@@ -1349,7 +1349,7 @@ animate(options: AnimationOptions, handler: () => void): void
 
 ## DragSpringLoadingState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 定义拖拽的悬停检测状态的枚举类型。
 
@@ -1366,7 +1366,7 @@ animate(options: AnimationOptions, handler: () => void): void
 
 ## DragSpringLoadingConfiguration^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 定义拖拽的悬停检测配置参数的接口。默认的配置参数通常已能满足需求。可以在绑定[onDragSpringLoading](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragspringloading20)时指定配置，或者在BEGIN状态期间使用[updateConfiguration](#updateconfiguration20)方法动态修改该配置参数。
 
@@ -1383,7 +1383,7 @@ animate(options: AnimationOptions, handler: () => void): void
 
 ## SpringLoadingDragInfos^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 定义触发悬停检测时拖拽事件信息的接口。该接口提供了拖拽数据摘要和拖拽事件额外信息，应用可以据此决定是否响应悬停检测回调。
 
@@ -1398,13 +1398,13 @@ animate(options: AnimationOptions, handler: () => void): void
 
 ## SpringLoadingContext^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 定义回调上下文信息的类，用于在悬停检测回调中传递给应用，使其能访问拖拽状态、动态刷新UI效果以及访问拖拽数据以确定是否处理拖拽操作。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -1419,7 +1419,7 @@ animate(options: AnimationOptions, handler: () => void): void
 
 ### abort^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 abort(): void
 
@@ -1431,7 +1431,7 @@ abort(): void
 
 ### updateConfiguration^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 updateConfiguration(config: DragSpringLoadingConfiguration): void
 

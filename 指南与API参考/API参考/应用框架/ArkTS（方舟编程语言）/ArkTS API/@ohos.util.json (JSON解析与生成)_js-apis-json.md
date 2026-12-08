@@ -1,6 +1,6 @@
 # @ohos.util.json (JSON解析与生成)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供了将JSON文本转换为JSON对象或值，以及将对象转换为JSON文本等功能。模块基于标准JSON规范实现解析与序列化，通过Transformer机制支持自定义转换，通过BigIntMode策略解决BigInt兼容问题，并提供has/remove操作便于对解析结果进行属性查询与删除；还提供parseSendable接口将JSON文本解析为可跨线程共享的Sendable对象。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { JSON } from '@kit.ArkTS';
@@ -17,7 +17,7 @@ import { JSON } from '@kit.ArkTS';
 
 ## Transformer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Transformer = (this: Object, key: string, value: Object) => Object | undefined | null
 
@@ -47,7 +47,7 @@ type Transformer = (this: Object, key: string, value: Object) => Object | undefi
 
 ## BigIntMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义处理BigInt的模式。由于JSON规范不支持BigInt类型，且Number精度范围为-(2^53-1)到(2^53-1)，本模块提供三种模式以适配不同场景的整数精度需求。
 
@@ -63,7 +63,7 @@ type Transformer = (this: Object, key: string, value: Object) => Object | undefi
 
 ## ParseOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 解析的选项，可定义处理BigInt的模式与解析返回结果的类型。
 
@@ -78,7 +78,7 @@ type Transformer = (this: Object, key: string, value: Object) => Object | undefi
 
 ## JSON.parse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 parse(text: string, reviver?: Transformer, options?: ParseOptions): Object | null
 
@@ -141,7 +141,7 @@ console.info((numberObj as object)?.["largeNumber"]);
 
 ## JSON.stringify
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stringify(value: Object, replacer?: (number | string)[] | null, space?: string | number): string
 
@@ -209,7 +209,7 @@ console.info(JSON.stringify(bigIntObj));
 
 ## JSON.stringify
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stringify(value: Object, replacer?: Transformer, space?: string | number): string
 
@@ -268,7 +268,7 @@ console.info(JSON.stringify(inputObj, replacer, '  '));
 
 ## JSON.has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(obj: object, property: string): boolean
 
@@ -305,7 +305,7 @@ console.info("hasNameResult = " + hasNameResult);
 
 ## JSON.remove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(obj: object, property: string): void
 
@@ -337,7 +337,7 @@ console.info("result = " + result);
 
 ## JSON.parseSendable
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 parseSendable(text: string, reviver?: SendableTransformer, options?: ParseOptions): ISendable | null
 
@@ -431,7 +431,7 @@ try {
 
 ## ParseReturnType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义Sendable解析结果的类型。仅对[JSON.parseSendable](#jsonparsesendable)生效；[JSON.parse](#jsonparse)会忽略该字段。
 
@@ -450,7 +450,7 @@ try {
 
 ## ISendable
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 type ISendable = lang.ISendable
 
@@ -470,7 +470,7 @@ ISendable是所有Sendable类型（除null和undefined）的父类型，自身�
 
 ## SendableTransformer
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 type SendableTransformer = (this: ISendable, key: string, value: ISendable | undefined | null) => ISendable | undefined | null
 

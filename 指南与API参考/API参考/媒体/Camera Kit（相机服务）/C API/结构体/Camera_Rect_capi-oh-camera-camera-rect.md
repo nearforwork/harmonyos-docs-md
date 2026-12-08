@@ -1,6 +1,6 @@
 # Camera_Rect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct Camera_Rect {...} Camera_Rect
@@ -8,7 +8,7 @@ typedef struct Camera_Rect {...} Camera_Rect
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 相机矩形。用于各类检测对象的矩形框绘制。
 
@@ -26,11 +26,11 @@ typedef struct Camera_Rect {...} Camera_Rect
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------|:------------------------------------------------------------|

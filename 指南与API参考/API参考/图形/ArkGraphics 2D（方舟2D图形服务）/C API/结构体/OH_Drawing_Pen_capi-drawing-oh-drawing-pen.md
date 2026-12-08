@@ -1,6 +1,6 @@
 # OH_Drawing_Pen
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_Pen OH_Drawing_Pen
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_Pen OH_Drawing_Pen
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义为画笔，画笔用于描述绘制图形轮廓的样式和颜色。
 

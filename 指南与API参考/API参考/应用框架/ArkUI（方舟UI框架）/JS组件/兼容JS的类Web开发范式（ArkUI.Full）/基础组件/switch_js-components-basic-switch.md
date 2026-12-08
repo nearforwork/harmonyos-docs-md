@@ -1,6 +1,6 @@
 # switch
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,19 +10,19 @@
 
 ## 权限列表
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 无
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-attributes)外，还支持如下属性：
 
@@ -35,7 +35,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用样式](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-styles)外，还支持如下样式：
 
@@ -52,7 +52,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-events)外，还支持如下事件：
 
@@ -62,13 +62,13 @@
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持[通用方法](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-methods)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -132,5 +132,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/hWnkDrT_Tvi4WkuklAgDIA/zh-cn_image_0000002826514125.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=710A4BE1CC645296C5BA46C1029E4D84906ECA537B8B8C703FE116F4685037DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/_Tv_ku56THWFGU-y70K78A/zh-cn_image_0000002829749407.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE761C7994D1604E55F12023EBBB177ECED3C39229EBDA66B0EDD359FDCE27B2)
 

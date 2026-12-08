@@ -1,6 +1,6 @@
 # @ohos.data.dataShare (数据共享)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 **DataShare**用于应用管理其自身数据，同时支持同一个设备上不同应用间的数据共享。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { dataShare } from '@kit.ArkData';
@@ -19,7 +19,7 @@ import { dataShare } from '@kit.ArkData';
 
 ## dataShare.createDataProxyHandle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createDataProxyHandle(): Promise<DataProxyHandle>
 
@@ -60,7 +60,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ChangeType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 数据变更类型枚举。
 
@@ -74,7 +74,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ProxyData^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 共享配置的数据结构。
 
@@ -91,7 +91,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DataProxyChangeInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 通知订阅者共享配置变更的数据结构。包括数据变更类型、变化的URI、变更的数据内容。
 
@@ -106,7 +106,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DataProxyErrorCode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 配置共享批量操作返回值的状态码枚举。
 
@@ -121,7 +121,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DataProxyResult^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 配置共享批量操作结果的数据结构。
 
@@ -134,7 +134,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DataProxyGetResult^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 配置共享批量获取操作结果的数据结构。
 
@@ -149,7 +149,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DataProxyType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 数据代理类型的枚举。
 
@@ -161,7 +161,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DataProxyConfig^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 数据代理操作配置的数据结构。
 
@@ -174,7 +174,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DataProxyMaxValueLength
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 [共享配置](#proxydata20)的值允许的最大长度的枚举值。
 
@@ -189,7 +189,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DataProxyHandle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 数据代理操作句柄的实例，可使用此实例访问或管理共享配置信息。在调用DataProxyHandle提供的方法前，需要先通过[createDataProxyHandle](#datasharecreatedataproxyhandle20)构建一个实例。
 
@@ -197,7 +197,7 @@ export default class EntryAbility extends UIAbility {
 
 ### on('dataChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(event: 'dataChange', uris: string[], config: DataProxyConfig, callback: AsyncCallback<DataProxyChangeInfo[]>): DataProxyResult[]
 
@@ -260,7 +260,7 @@ results.forEach((result) => {
 
 ### off('dataChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(event: 'dataChange', uris: string[], config: DataProxyConfig, callback?: AsyncCallback<DataProxyChangeInfo[]>): DataProxyResult[]
 
@@ -323,7 +323,7 @@ results.forEach((result) => {
 
 ### publish^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 publish(data: ProxyData[], config: DataProxyConfig): Promise<DataProxyResult[]>
 
@@ -389,7 +389,7 @@ dataProxyHandle.publish(newConfigData, config).then((results: dataShare.DataProx
 
 ### delete^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 delete(uris: string[], config: DataProxyConfig): Promise<DataProxyResult[]>
 
@@ -438,7 +438,7 @@ dataProxyHandle.delete(urisToDelete, config).then((results: dataShare.DataProxyR
 
 ### deleteMyPublishedData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 deleteMyPublishedData(config: DataProxyConfig): Promise<DataProxyResult[]>
 
@@ -486,7 +486,7 @@ dataProxyHandle.deleteMyPublishedData(config).then((results: dataShare.DataProxy
 
 ### get^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 get(uris: string[], config: DataProxyConfig): Promise<DataProxyGetResult[]>
 
@@ -535,7 +535,7 @@ dataProxyHandle.get(urisToGet, config).then((results: dataShare.DataProxyGetResu
 
 ### putValue
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 putValue(uri: string, key: number, value: ValueType, config: DataProxyConfig): Promise<void>
 
@@ -610,7 +610,7 @@ try {
 
 ### removeValue
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 removeValue(uri: string, key: number, config: DataProxyConfig): Promise<void>
 
@@ -680,7 +680,7 @@ try {
 
 ### getValues
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getValues(uri: string, config: DataProxyConfig): Promise<ValueType[]>
 

@@ -1,6 +1,6 @@
 # 资源管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 9001001 无效的资源ID
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Invalid resource ID.
 
 ## 9001002 根据当前资源ID未找到匹配的资源
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -54,7 +54,7 @@ No matching resource is found based on the resource ID.
 
 ## 9001003 无效的资源名称
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -74,7 +74,7 @@ Invalid resource name.
 
 ## 9001004 根据当前资源名称未找到匹配的资源
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -98,7 +98,7 @@ No matching resource is found based on the resource name.
 
 ## 9001005 无效的相对路径
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -118,7 +118,7 @@ Invalid relative path.
 
 ## 9001006 资源存在循环引用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -138,7 +138,7 @@ The resource is referenced cyclically.
 
 ## 9001007 根据当前ID获取的资源格式化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -162,7 +162,7 @@ Failed to format the resource obtained based on the resource ID.
 
 ## 9001008 根据当前名称获取的资源格式化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -186,7 +186,7 @@ Failed to format the resource obtained based on the resource name.
 
 ## 9001009 获取系统资源管理对象失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -206,7 +206,7 @@ Failed to access the system resource.
 
 ## 9001010 无效的overlay路径
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

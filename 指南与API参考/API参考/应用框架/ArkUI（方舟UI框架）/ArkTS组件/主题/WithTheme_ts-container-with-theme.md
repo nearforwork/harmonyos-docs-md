@@ -1,6 +1,6 @@
 # WithTheme
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WithTheme组件用于设置应用局部页面自定义主题风格，可设置子组件深浅色模式和自定义配色。
 > 说明
@@ -17,13 +17,13 @@ WithTheme组件用于设置应用局部页面自定义主题风格，可设置�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持单个子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WithTheme(options: WithThemeOptions)
 
@@ -41,19 +41,19 @@ WithTheme(options: WithThemeOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## WithThemeOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置WithTheme作用域内组件缺省样式及深浅色模式。
 
@@ -68,7 +68,7 @@ WithTheme(options: WithThemeOptions)
 
 ## CustomTheme
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CustomTheme = import('../api/@ohos.arkui.theme').CustomTheme
 
@@ -84,11 +84,11 @@ type CustomTheme = import('../api/@ohos.arkui.theme').CustomTheme
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置局部深浅色时，需要添加dark.json资源文件，深浅色模式才会生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/l8jmOOZjRwa5Flv6mmOUQw/zh-cn_image_0000002826633907.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8EC37213FE95002A91E7CE9B0C9C587182D1BD5B3707F2C033030432EA2C123)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/leHeiXpnRuyMNz8l064XbA/zh-cn_image_0000002829709307.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6903B6A5E0883C7C69C5648DE88F575D8EE2381BB96A41054CBAC7C9C0E3904)
 
 dark.json数据示例：
 
@@ -105,7 +105,7 @@ dark.json数据示例：
 
 ### 示例1（指定局部深浅色模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // 指定局部深浅色模式
@@ -161,11 +161,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/4aVklqbxQ7ev79yGUng9Hg/zh-cn_image_0000002826513971.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=20BAD1797F853B21402164590A3149F530A7256565F77328CFFF5AB14613454F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/KKRqHKkUSFW6eMOjBEQ_tQ/zh-cn_image_0000002829749253.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=48E18993FBCF18F5E6FDEC831B9CDA5B1726D7BE627571C0A83FD29A25FE522A)
 
 ### 示例2（自定义WithTheme作用域内组件缺省配色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // 自定义WithTheme作用域内组件缺省配色
@@ -249,5 +249,5 @@ struct IndexPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/18ej9VV4QJ2KHX71Y6_K7Q/zh-cn_image_0000002798153972.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC61449474E76A61C75F13BC0A71C47F8482AD8009225924435E71E954B40FFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/BzaOn5b6S5G6gK1CvYOitw/zh-cn_image_0000002801309400.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=65AA2E8E0114815841ECE6FF92111DD99D009700B36480533FC9ECE184E02BD5)
 

@@ -1,10 +1,10 @@
 # native_color_space_manager.h
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义创建和使用色彩空间的相关函数。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|:-----------------------------------|
@@ -34,7 +34,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------|:-------------|:------|
@@ -42,7 +42,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------|
@@ -55,11 +55,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### ColorSpaceName
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum ColorSpaceName
@@ -109,11 +109,11 @@ enum ColorSpaceName
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_NativeColorSpaceManager_CreateFromName()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_NativeColorSpaceManager* OH_NativeColorSpaceManager_CreateFromName(ColorSpaceName colorSpaceName)
@@ -143,7 +143,7 @@ OH_NativeColorSpaceManager* OH_NativeColorSpaceManager_CreateFromName(ColorSpace
 
 ### OH_NativeColorSpaceManager_CreateFromPrimariesAndGamma()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_NativeColorSpaceManager* OH_NativeColorSpaceManager_CreateFromPrimariesAndGamma(ColorSpacePrimaries primaries, float gamma)
@@ -174,7 +174,7 @@ OH_NativeColorSpaceManager* OH_NativeColorSpaceManager_CreateFromPrimariesAndGam
 
 ### OH_NativeColorSpaceManager_Destroy()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 void OH_NativeColorSpaceManager_Destroy(OH_NativeColorSpaceManager* nativeColorSpaceManager)
@@ -196,7 +196,7 @@ void OH_NativeColorSpaceManager_Destroy(OH_NativeColorSpaceManager* nativeColorS
 
 ### OH_NativeColorSpaceManager_GetColorSpaceName()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_NativeColorSpaceManager_GetColorSpaceName(OH_NativeColorSpaceManager* nativeColorSpaceManager)
@@ -224,7 +224,7 @@ int OH_NativeColorSpaceManager_GetColorSpaceName(OH_NativeColorSpaceManager* nat
 
 ### OH_NativeColorSpaceManager_GetWhitePoint()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 WhitePointArray OH_NativeColorSpaceManager_GetWhitePoint(OH_NativeColorSpaceManager* nativeColorSpaceManager)
@@ -252,7 +252,7 @@ WhitePointArray OH_NativeColorSpaceManager_GetWhitePoint(OH_NativeColorSpaceMana
 
 ### OH_NativeColorSpaceManager_GetGamma()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 float OH_NativeColorSpaceManager_GetGamma(OH_NativeColorSpaceManager* nativeColorSpaceManager)

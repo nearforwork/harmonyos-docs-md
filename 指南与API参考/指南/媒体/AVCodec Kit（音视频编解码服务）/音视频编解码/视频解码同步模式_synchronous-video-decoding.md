@@ -18,7 +18,7 @@
 
 详细的API说明请参考[VideoDecoder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-avcodec-videodecoder-h)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/cRghayEyRaGNwRKlBMKazg/zh-cn_image_0000002797992292.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AABE3206A0EBA60741819510303ED96A8BAE95258523B20E10F687A9B7CEE88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/2nnpmCzzTIecl5YmZqQ3tw/zh-cn_image_0000002801147698.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F85852ED7B3190BB4FABD9E74095BBBE3425072D29795223F488349942B1B96)
 
 ### 在CMake脚本中链接动态库
 

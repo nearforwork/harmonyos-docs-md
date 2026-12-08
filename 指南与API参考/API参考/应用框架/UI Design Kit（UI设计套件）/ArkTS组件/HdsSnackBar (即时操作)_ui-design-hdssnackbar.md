@@ -1,6 +1,6 @@
 # HdsSnackBar (即时操作)
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 提供简短通知的非模态弹窗，其内部默认包含了图标区、内容区和操作区。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { HdsSnackBar, SnackBarIconOptions, SnackBarMessageOptions, SnackBarOperationOptions, SnackBarStyleOptions, SnackBarOperationType } from '@kit.UIDesignKit';
@@ -16,7 +16,7 @@ import { HdsSnackBar, SnackBarIconOptions, SnackBarMessageOptions, SnackBarOpera
 
 ## HdsSnackBar
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义HdsSnackBar类。
 
@@ -28,7 +28,7 @@ import { HdsSnackBar, SnackBarIconOptions, SnackBarMessageOptions, SnackBarOpera
 
 ### constructor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 constructor(uiContext: UIContext)
 
@@ -46,7 +46,7 @@ constructor(uiContext: UIContext)
 
 ### show
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 show(icon: SnackBarIconOptions, message: SnackBarMessageOptions, operation: SnackBarOperationOptions, style?: SnackBarStyleOptions): void
 
@@ -67,7 +67,7 @@ show(icon: SnackBarIconOptions, message: SnackBarMessageOptions, operation: Snac
 
 ### dismiss
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 dismiss(): void
 
@@ -81,7 +81,7 @@ dismiss(): void
 
 ## SnackBarIconOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义HdsSnackBar的左侧图标。
 
@@ -102,7 +102,7 @@ dismiss(): void
 
 ## SnackBarMessageOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义HdsSnackBar的中间文本。
 
@@ -123,7 +123,7 @@ dismiss(): void
 
 ## SnackBarOperationOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义HdsSnackBar的右侧操作区。
 
@@ -159,7 +159,7 @@ dismiss(): void
 
 ## SnackBarStyleOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义HdsSnackBar的样式。
 
@@ -186,7 +186,7 @@ dismiss(): void
 
 ## SnackBarOperationType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义SnackBarOperationType枚举。
 
@@ -206,7 +206,7 @@ dismiss(): void
 
 ## SnackBarIconType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义SnackBarIconType枚举。
 
@@ -223,7 +223,7 @@ dismiss(): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 HdsSnackBar提供带按钮操作的通知弹窗。
 
@@ -284,5 +284,5 @@ struct TestSnackBar {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/L7dLlKPhSkitCgxbDCWT-g/zh-cn_image_0000002826634399.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=B990AF61F66EA06CC94B7D8DB14C71EB64B5B72324C05E806684A18AB3D304C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/Qytq3ERySH2D2tcNnnAkpQ/zh-cn_image_0000002829709789.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060825Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCAFAF8F9F18BBFE05F7D038D567605C95BA08514A6AEAA4B9B5E899CA4969D4)
 

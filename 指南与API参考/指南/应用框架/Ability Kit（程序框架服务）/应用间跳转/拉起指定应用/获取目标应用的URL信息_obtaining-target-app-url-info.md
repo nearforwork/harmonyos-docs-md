@@ -185,5 +185,5 @@
 
    **图1** 拉起目标应用演示
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/v0Gyd6g0SseExQWvNcnjDg/zh-cn_image_0000002826630683.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=171B3455863BF0E38007E0D4B55BF892579AA995B6A37EFC69C9724C33BBCF73)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Iy8uHKdASHeVqnLIKJKISw/zh-cn_image_0000002829706077.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=E92AAEF85667221E89E81892266DBC7790751EC27305F6FEBAF9CD5B4F92447C)
 

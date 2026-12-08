@@ -1,6 +1,6 @@
 # OH_PackingOptionsForSequence
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_PackingOptionsForSequence OH_PackingOptionsForSequence
@@ -8,7 +8,7 @@ typedef struct OH_PackingOptionsForSequence OH_PackingOptionsForSequence
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 OH_PackingOptionsForSequence是native层封装的GIF序列编码选项结构体，不可直接操作，而是采用函数调用方式创建、释放结构体以及操作具体字段。
 

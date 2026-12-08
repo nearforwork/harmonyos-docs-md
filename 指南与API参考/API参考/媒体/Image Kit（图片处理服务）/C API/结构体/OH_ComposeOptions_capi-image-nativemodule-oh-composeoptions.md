@@ -1,6 +1,6 @@
 # OH_ComposeOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_ComposeOptions OH_ComposeOptions
@@ -8,7 +8,7 @@ typedef struct OH_ComposeOptions OH_ComposeOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 OH_ComposeOptions是native层封装的合成HDR选项参数结构体，用于设置合成选项参数。用于指定合成HDR所用的参数，例如目标像素格式。
 

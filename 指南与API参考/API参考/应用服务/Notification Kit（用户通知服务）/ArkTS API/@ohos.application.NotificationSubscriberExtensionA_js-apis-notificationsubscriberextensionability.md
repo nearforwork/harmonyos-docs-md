@@ -1,6 +1,6 @@
 # @ohos.application.NotificationSubscriberExtensionAbility (通知订阅扩展能力)
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 NotificationSubscriberExtensionAbility是[通知订阅](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-subscription通知订阅)者扩展能力的基类，提供通知订阅的相关功能。三方穿戴类应用（如手表配套应用）通过继承此类实现回调逻辑，在本机发布通知时接收通知信息并通过蓝牙转发给穿戴设备，在本机通知被取消时接收取消通知的回调并转发给穿戴设备删除对应通知。
 
@@ -13,7 +13,7 @@ NotificationSubscriberExtensionAbility是[通知订阅](https://developer.huawei
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { notificationExtensionSubscription, NotificationSubscriberExtensionAbility } from '@kit.NotificationKit';
@@ -21,13 +21,13 @@ import { notificationExtensionSubscription, NotificationSubscriberExtensionAbili
 
 ## NotificationSubscriberExtensionAbility
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 **系统能力**：SystemCapability.Notification.Notification
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.Notification.Notification
 
@@ -37,7 +37,7 @@ import { notificationExtensionSubscription, NotificationSubscriberExtensionAbili
 
 ### onDestroy
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onDestroy(): void
 
@@ -59,7 +59,7 @@ export default class NotificationSubscriberExtAbility extends NotificationSubscr
 
 ### onReceiveMessage
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onReceiveMessage(notificationInfo: NotificationInfo): void
 
@@ -87,7 +87,7 @@ export default class NotificationSubscriberExtAbility extends NotificationSubscr
 
 ### onCancelMessages
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onCancelMessages(hashCodes: Array<string>): void
 

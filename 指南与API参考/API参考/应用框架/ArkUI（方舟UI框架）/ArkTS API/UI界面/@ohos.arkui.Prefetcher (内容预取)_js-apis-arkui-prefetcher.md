@@ -1,6 +1,6 @@
 # @ohos.arkui.Prefetcher (内容预取)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 配合LazyForEach，为List、Grid、WaterFlow和Swiper等容器组件滑动浏览时提供内容预取能力，提升用户浏览体验。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { BasicPrefetcher, IDataSourcePrefetching, IPrefetcher } from '@kit.ArkUI';
@@ -21,7 +21,7 @@ import { BasicPrefetcher, IDataSourcePrefetching, IPrefetcher } from '@kit.ArkUI
 
 ## IPrefetcher
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 实现此接口以提供预取能力，配合LazyForEach在List、Grid等容器组件滑动浏览时预取数据项，提升用户浏览体验。
 
@@ -31,7 +31,7 @@ import { BasicPrefetcher, IDataSourcePrefetching, IPrefetcher } from '@kit.ArkUI
 
 ### setDataSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDataSource(dataSource: IDataSourcePrefetching): void;
 
@@ -63,7 +63,7 @@ class MyPrefetcher implements IPrefetcher {
 
 ### visibleAreaChanged
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 visibleAreaChanged(minVisible: number, maxVisible: number): void;
 
@@ -96,7 +96,7 @@ class MyPrefetcher implements IPrefetcher {
 
 ## BasicPrefetcher
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 BasicPrefetcher是IPrefetcher的基础实现。它提供了一种智能数据预取算法，以根据屏幕上可见区域的实时变化和预取持续时间的变化来决定应预取哪些数据项。它还可以根据用户的滚动操作来确定哪些预取请求应该被取消。
 
@@ -108,7 +108,7 @@ BasicPrefetcher对象不支持使用JSON序列化。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(dataSource?: IDataSourcePrefetching);
 
@@ -126,7 +126,7 @@ constructor(dataSource?: IDataSourcePrefetching);
 
 ### setDataSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDataSource(dataSource: IDataSourcePrefetching): void;
 
@@ -144,7 +144,7 @@ setDataSource(dataSource: IDataSourcePrefetching): void;
 
 ### visibleAreaChanged
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 visibleAreaChanged(minVisible: number, maxVisible: number): void;
 
@@ -163,7 +163,7 @@ visibleAreaChanged(minVisible: number, maxVisible: number): void;
 
 ## IDataSourcePrefetching
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[IDataSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-rendering-control-lazyforeach#idatasource)。实现该接口，提供具备预取能力的数据源。
 
@@ -173,7 +173,7 @@ visibleAreaChanged(minVisible: number, maxVisible: number): void;
 
 ### prefetch
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prefetch(index: number): Promise<void> | void;
 
@@ -197,7 +197,7 @@ prefetch(index: number): Promise<void> | void;
 
 ### cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel?(index: number): Promise<void> | void;
 
@@ -223,7 +223,7 @@ cancel?(index: number): Promise<void> | void;
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 下面示例展示了Prefetcher的预取能力。该示例采用分页的方式，配合LazyForEach实现懒加载效果，并添加延时模拟加载过程。
 
@@ -443,11 +443,11 @@ function create10x10Bitmap(color: number): ArrayBuffer {
 
 演示效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/jtr5e-JdSMG67ootG7XhaQ/zh-cn_image_0000002826633165.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=38DF095F21899ABB654027A77A83C8F97AC690F431FA6A92D5CAE24618B507D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/s4rlftEqTnuMZaWXLWSO7Q/zh-cn_image_0000002829708565.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D5E3ACDD1AFC6BFC7A1DB82BF3D327C95C62DAC03127907377DFD7192C5D7F7)
 
 ## 补充说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 开发者也可使用HarmonyOS三方库[@netteam/prefetcher](https://ohpm.openharmony.cn/#/cn/detail/@netteam%2Fprefetcher)开发预取功能。该三方库提供了更多的接口，可以更加便捷有效地实现数据预取。
 

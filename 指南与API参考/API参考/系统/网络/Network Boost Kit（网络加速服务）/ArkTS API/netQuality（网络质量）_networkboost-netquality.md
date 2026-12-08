@@ -1,6 +1,6 @@
 # netQuality（网络质量）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 本模块提供网络质量实时评估、网络场景识别以及弱信号预测等能力，以便应用针对弱网等环境下实现网络自适应，包括缓存、码率、帧率、分辨率等策略的调整。应用也可以通过网络质量中的应用传输体验反馈接口，触发系统进行网络加速。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { netQuality } from '@kit.NetworkBoostKit';
@@ -16,7 +16,7 @@ import { netQuality } from '@kit.NetworkBoostKit';
 
 ## netQuality.on('netQosChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 on(type: 'netQosChange', callback: Callback<Array<NetworkQos>>): void
 
@@ -70,7 +70,7 @@ try {
 
 ## netQuality.off('netQosChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 off(type: 'netQosChange', callback?: Callback<Array<NetworkQos>>): void
 
@@ -117,7 +117,7 @@ try {
 
 ## netQuality.on('netSceneChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 on(type: 'netSceneChange', callback: Callback<Array<NetworkScene>>): void
 
@@ -174,7 +174,7 @@ try {
 
 ## netQuality.off('netSceneChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 off(type: 'netSceneChange', callback?: Callback<Array<NetworkScene>>): void
 
@@ -221,7 +221,7 @@ try {
 
 ## netQuality.reportQoe
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 reportQoe(appQoe: AppQoe): void
 
@@ -273,7 +273,7 @@ try {
 
 ## AppQoe
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 应用传输体验信息。
 
@@ -292,7 +292,7 @@ try {
 
 ## NetworkQos
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 网络质量回调信息。
 
@@ -317,7 +317,7 @@ try {
 
 ## PathType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 数据路径类型，枚举值。
 
@@ -338,7 +338,7 @@ try {
 
 ## RateBps
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 type RateBps = number
 
@@ -358,7 +358,7 @@ type RateBps = number
 
 ## ServiceType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 type ServiceType = 'default' | 'background' | 'realtimeVoice' | 'realtimeVideo' | 'callSignaling' | 'realtimeGame' | 'normalGame' | 'shortVideo' | 'longVideo' | 'livestreamingAnchor' | 'livestreamingWatcher' | 'download' | 'upload' | 'browser' | 'transaction' | 'shopping' | 'detection' | 'cloudService' | 'voiceConference' | 'videoConference' | 'audio' | 'navigation' | 'seckillService' | 'login'
 
@@ -401,7 +401,7 @@ type ServiceType = 'default' | 'background' | 'realtimeVoice' | 'realtimeVideo' 
 
 ## QoeType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 type QoeType = 'good' | BadQoeCause
 
@@ -422,7 +422,7 @@ type QoeType = 'good' | BadQoeCause
 
 ## BadQoeCause
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 type BadQoeCause = 'unknown' | 'serverErr' | 'noData' | 'packetLost' | 'packetOutOfOrder' | 'highJitter' | 'highLatency'
 
@@ -448,7 +448,7 @@ type BadQoeCause = 'unknown' | 'serverErr' | 'noData' | 'packetLost' | 'packetOu
 
 ## 速率带宽级别
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 定义了多个速率或带宽的常量值。
 
@@ -470,7 +470,7 @@ type BadQoeCause = 'unknown' | 'serverErr' | 'noData' | 'packetLost' | 'packetOu
 
 ## NetworkScene
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 网络场景状态变更回调信息。
 
@@ -491,7 +491,7 @@ type BadQoeCause = 'unknown' | 'serverErr' | 'noData' | 'packetLost' | 'packetOu
 
 ## WeakSignalPrediction
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 弱信号预测相关信息。
 
@@ -511,7 +511,7 @@ type BadQoeCause = 'unknown' | 'serverErr' | 'noData' | 'packetLost' | 'packetOu
 
 ## Scene
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 type Scene = 'normal' | 'congestion' | 'frequentHandover' | 'weakSignal'
 
@@ -534,7 +534,7 @@ type Scene = 'normal' | 'congestion' | 'frequentHandover' | 'weakSignal'
 
 ## DataSpeedSimpleAction
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 type DataSpeedSimpleAction = 'suspendData' | 'decreaseData' | 'increaseData' | 'keepData'
 
@@ -557,7 +557,7 @@ type DataSpeedSimpleAction = 'suspendData' | 'decreaseData' | 'increaseData' | '
 
 ## RecommendedAction
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 type RecommendedAction = 'doCaching' | DataSpeedSimpleAction
 

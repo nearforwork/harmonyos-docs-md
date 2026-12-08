@@ -1,6 +1,6 @@
 # TabContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TabContent组件用于在[Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)中定义每个页签的内容视图，支持单个子组件渲染、内容裁切控制、页签样式自定义等特性。适用于需要多页签切换的应用场景，如分类导航、功能模块切换等，帮助开发者快速实现内容分页展示和交互。
 > 说明
@@ -11,7 +11,7 @@ TabContent组件用于在[Tabs](https://developer.huawei.com/consumer/cn/doc/har
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持单个子组件。
 > 说明
@@ -20,7 +20,7 @@ TabContent组件用于在[Tabs](https://developer.huawei.com/consumer/cn/doc/har
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TabContent()
 
@@ -35,13 +35,13 @@ TabContent()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### tabBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tabBar(options: string | Resource | CustomBuilder | TabBarOptions)
 
@@ -61,7 +61,7 @@ tabBar(options: string | Resource | CustomBuilder | TabBarOptions)
 
 ### tabBar^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tabBar(value: SubTabBarStyle | BottomTabBarStyle)
 
@@ -88,7 +88,7 @@ tabBar(value: SubTabBarStyle | BottomTabBarStyle)
 
 ### tabBar^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tabBar(content: ComponentContent | SubTabBarStyle | BottomTabBarStyle | string | Resource | CustomBuilder | TabBarOptions)
 
@@ -122,7 +122,7 @@ tabBar(content: ComponentContent | SubTabBarStyle | BottomTabBarStyle | string |
 
 ### tabBarVisibility
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 tabBarVisibility(visibility: TabVisibility, displayMode?: TabBarDisplayMode)
 
@@ -151,7 +151,7 @@ tabBarVisibility(visibility: TabVisibility, displayMode?: TabBarDisplayMode)
 
 ## TabBarOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置页签内的图片和文字内容。
 > 说明
@@ -171,13 +171,13 @@ tabBarVisibility(visibility: TabVisibility, displayMode?: TabBarDisplayMode)
 
 ## SubTabBarStyle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子页签样式。打开后在切换页签时会播放跳转动画。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(content: ResourceStr)
 
@@ -195,7 +195,7 @@ SubTabBarStyle的构造函数。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(content: ResourceStr | ComponentContent)
 
@@ -215,7 +215,7 @@ SubTabBarStyle的构造函数。支持ComponentContent设置自定义内容。
 
 ### of^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static of(content: ResourceStr): SubTabBarStyle
 
@@ -241,7 +241,7 @@ SubTabBarStyle的静态构造函数。
 
 ### of^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static of(content: ResourceStr | ComponentContent): SubTabBarStyle
 
@@ -267,7 +267,7 @@ SubTabBarStyle的静态构造函数。支持ComponentContent设置自定义内�
 
 ### indicator^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indicator(value: IndicatorStyle): SubTabBarStyle
 
@@ -293,7 +293,7 @@ indicator(value: IndicatorStyle): SubTabBarStyle
 
 ### indicator^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 indicator(value: IndicatorStyle | DrawableTabBarIndicator): SubTabBarStyle
 
@@ -324,7 +324,7 @@ indicator(value: IndicatorStyle | DrawableTabBarIndicator): SubTabBarStyle
 
 ### selectedMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedMode(value: SelectedMode): SubTabBarStyle
 
@@ -350,7 +350,7 @@ selectedMode(value: SelectedMode): SubTabBarStyle
 
 ### board^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 board(value: BoardStyle): SubTabBarStyle
 
@@ -376,7 +376,7 @@ board(value: BoardStyle): SubTabBarStyle
 
 ### labelStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 labelStyle(value: LabelStyle): SubTabBarStyle
 
@@ -402,7 +402,7 @@ labelStyle(value: LabelStyle): SubTabBarStyle
 
 ### padding^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 padding(value: Padding | Dimension): SubTabBarStyle
 
@@ -428,7 +428,7 @@ padding(value: Padding | Dimension): SubTabBarStyle
 
 ### padding^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 padding(padding: LocalizedPadding): SubTabBarStyle
 
@@ -454,7 +454,7 @@ padding(padding: LocalizedPadding): SubTabBarStyle
 
 ### id^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 id(value: string): SubTabBarStyle
 
@@ -480,7 +480,7 @@ id(value: string): SubTabBarStyle
 
 ## IndicatorStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下划线风格对象。
 
@@ -500,7 +500,7 @@ id(value: string): SubTabBarStyle
 
 ## DrawableTabBarIndicator^22+^对象说明
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 使用图片资源作为下划线的对象。
 
@@ -520,7 +520,7 @@ id(value: string): SubTabBarStyle
 
 ## DrawableDescriptor^22+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type DrawableDescriptor = DrawableDescriptor
 
@@ -538,7 +538,7 @@ type DrawableDescriptor = DrawableDescriptor
 
 ## SelectedMode^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 选中子页签的显示模式枚举。
 
@@ -555,7 +555,7 @@ type DrawableDescriptor = DrawableDescriptor
 
 ## BoardStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 背板风格对象。
 
@@ -571,7 +571,7 @@ type DrawableDescriptor = DrawableDescriptor
 
 ## LabelStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 label文本和字体的样式对象。
 
@@ -592,13 +592,13 @@ label文本和字体的样式对象。
 
 ## BottomTabBarStyle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 底部页签和侧边页签样式。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(icon: ResourceStr | TabBarSymbol, text: ResourceStr)
 
@@ -617,7 +617,7 @@ BottomTabBarStyle的构造函数。
 
 ### of^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static of(icon: ResourceStr | TabBarSymbol, text: ResourceStr): BottomTabBarStyle
 
@@ -644,7 +644,7 @@ BottomTabBarStyle的静态构造函数。
 
 ### padding^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 padding(value: Padding | Dimension | LocalizedPadding): BottomTabBarStyle
 
@@ -670,7 +670,7 @@ padding(value: Padding | Dimension | LocalizedPadding): BottomTabBarStyle
 
 ### verticalAlign^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verticalAlign(value: VerticalAlign): BottomTabBarStyle
 
@@ -696,7 +696,7 @@ verticalAlign(value: VerticalAlign): BottomTabBarStyle
 
 ### layoutMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layoutMode(value: LayoutMode): BottomTabBarStyle
 
@@ -722,7 +722,7 @@ layoutMode(value: LayoutMode): BottomTabBarStyle
 
 ### symmetricExtensible^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 symmetricExtensible(value: boolean): BottomTabBarStyle
 
@@ -748,7 +748,7 @@ symmetricExtensible(value: boolean): BottomTabBarStyle
 
 ### labelStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 labelStyle(value: LabelStyle): BottomTabBarStyle
 
@@ -774,7 +774,7 @@ labelStyle(value: LabelStyle): BottomTabBarStyle
 
 ### id^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 id(value: string): BottomTabBarStyle
 
@@ -800,7 +800,7 @@ id(value: string): BottomTabBarStyle
 
 ### iconStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 iconStyle(style: TabBarIconStyle): BottomTabBarStyle
 
@@ -826,7 +826,7 @@ iconStyle(style: TabBarIconStyle): BottomTabBarStyle
 
 ## TabBarSymbol^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页签内symbol图标样式对象。
 
@@ -843,7 +843,7 @@ iconStyle(style: TabBarIconStyle): BottomTabBarStyle
 
 ## LayoutMode^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页签内容排布方式枚举。
 
@@ -861,7 +861,7 @@ iconStyle(style: TabBarIconStyle): BottomTabBarStyle
 
 ## TabBarIconStyle^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页签图标样式对象。
 
@@ -878,7 +878,7 @@ iconStyle(style: TabBarIconStyle): BottomTabBarStyle
 
 ## TabVisibility
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 Tab页签可见性枚举。
 
@@ -897,13 +897,13 @@ Tab页签可见性枚举。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onWillShow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillShow(event: VoidCallback)
 
@@ -926,7 +926,7 @@ onWillShow(event: VoidCallback)
 
 ### onWillHide^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillHide(event: VoidCallback)
 
@@ -949,11 +949,11 @@ onWillHide(event: VoidCallback)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（自定义页签切换联动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[onAnimationStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#onanimationstart11)、[onChange](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#onchange)实现切换时自定义tabBar和TabContent的联动。
 > 说明
@@ -1077,11 +1077,11 @@ struct TabContentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/fHQhJxXcRlCYUWiFCQtp5A/zh-cn_image_0000002797993632.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE766AFDC897297B5815D1BF2EB8A064624FA68BF1619BD7CF964C6BDF953A90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/aMPE_6A0QQ6_josqBTdM-w/zh-cn_image_0000002801149048.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F61DF401725E8EDE21263D8FCCB032BD8655744C90EF22E8A3BE8B37EAB679F1)
 
 ### 示例2（自定义侧边页签）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[vertical](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#vertical)、[barPosition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#barposition9)实现侧边页签。
 > 说明
@@ -1153,11 +1153,11 @@ struct TabContentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Vh6QFvmeTneFHTDZUMRkDg/zh-cn_image_0000002826633503.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=92595014AF36B03098C63DCD97C04BE9C837BB5D4D84480B5E9317AE6EFD7631)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/_hcRLnAySheZLlmdSs2JfA/zh-cn_image_0000002829708903.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=40A75A266370A927433565FB82E4011ECEFF548AFE15ACBEA7EFBA4216424788)
 
 ### 示例3（子页签/底部页签/侧边页签样式对比）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例使用了[SubTabBarStyle](#subtabbarstyle9)、[BottomTabBarStyle](#bottomtabbarstyle9)实现了子页签、底部页签和侧边页签。
 
@@ -1332,11 +1332,11 @@ struct TabBarStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/Ih6eYq38R4mxWB3s3qeKXQ/zh-cn_image_0000002826513563.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DAA5A6E4AA8D6F2DF9616031845658C38813BD2DAA85354CBBCE66762CFB913)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/CvvrYjoATg-bYobIP2P3iA/zh-cn_image_0000002829748849.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C556A727D75CDEDBD6727BC1CD2246494507DAF0165F4A1C4EF5C465F7550943)
 
 ### 示例4（设置子页签下划线基本属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过SubTabBarStyle中的[indicator](#indicator10)属性，实现了子页签下划线基本属性的展示。
 
@@ -1572,11 +1572,11 @@ struct TabsAttr {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/g-DyMgRQQcyDbRYJmMAw-A/zh-cn_image_0000002798153568.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B98F60976A5978B91C181517D54E0254EE82EEAE80E0F2BAB0D6B57C233F781)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/r9qwzoZDTP-EIlNewGe2XA/zh-cn_image_0000002801308994.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=884B445588F8DE07E6540EDB9CC3BFAF9307D9E52F778D9FB895F42FE67C137F)
 
 ### 示例5（设置子页签文本自适应高度属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[heightAdaptivePolicy](#labelstyle10对象说明)实现了子页签文本高度自适应。
 
@@ -1662,11 +1662,11 @@ struct TabsTextOverflow {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/2PMw4bHZRj6Wpl76wcJYGw/zh-cn_image_0000002797993634.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E50CF22165421243F7C4B823EBD1C688F223B130DD445BEA3542C7296B46115)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/5sMs16GmSRKde4Bku_8v-Q/zh-cn_image_0000002801149050.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C005484B1686AEC5D8B5B75DC755708E52C162D291AAEA42A9C9569CBBA6263C)
 
 ### 示例6（设置底部页签基本属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[padding](#padding10)、[verticalAlign](#verticalalign10)、[layoutMode](#layoutmode10)、[symmetricExtensible](#symmetricextensible10)实现了底部页签基本属性的展示。
 
@@ -1816,11 +1816,11 @@ struct TabContentExample6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Y0oUz5eKTEyrjstI1TUt6A/zh-cn_image_0000002826633505.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=30C35B2226191D41E557240C3A22A780135397047E5F3CD2DC44FBED4AE792CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/RekZQgSKRXiH-7KsZorH0w/zh-cn_image_0000002829708905.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAD03497F68A3D026BC4DB5A13A656E2685F7ED2879EE7769DB90789CAB52826)
 
 ### 示例7（设置子页签/底部页签文本颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[LabelStyle](#labelstyle10对象说明)中的unselectedColor和selectedColor改变底部页签以及子页签的文本颜色。
 
@@ -1917,11 +1917,11 @@ struct TabBarStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/rpmM3IQgRDmcqAN1mbv7Sw/zh-cn_image_0000002826513565.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=E49658900EDFD5A49DC519E6818EA2ED9D6AB2C03F2F352E0CF54DE901690415)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/TbWyjxsvRDiU4BKmegKolA/zh-cn_image_0000002829748851.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=5711331DDFF580886C7CE5451ED7F633DF9F451D70DCD73DD0930DA5A0209791)
 
 ### 示例8（设置底部页签使用symbol图标）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了[BottomTabBarStyle](#bottomtabbarstyle9)图片传入Symbol。
 
@@ -2003,11 +2003,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/wJZCvxZhQqCWvpDVxxX0Xw/zh-cn_image_0000002798153570.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=92537AA8786BC508186772FFBE91E451C318064F8E028604E07FD8EBFBA64251)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/U66GMLf2ShKjLOdeC3BgOA/zh-cn_image_0000002801308996.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=95E4131DF44587DCCD1CC0FBC63F4D192C88E52212B56A6FC911752023CED4E8)
 
 ### 示例9（通过ComponentContent设置TabBar）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了通过[ComponentContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-componentcontent#componentcontent-1)封装组件内容，设置[TabBar](#tabbar18)。通过ComponentContent的[update](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-componentcontent#update)函数更新TabBar。
 
@@ -2111,11 +2111,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/xOBpNnrqSpCJWaz00pDmng/zh-cn_image_0000002797993636.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=354D9F8D352C61BD83A5E7110D1878DE75B2DFF9AE290BE9536A810BF002B5D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/VyfX4btyQEeZvMFYHiDM_Q/zh-cn_image_0000002801149052.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42BACA20A3C01E74C0DCEDC9DBD1314126A7B424C21FA0EE6C63658EE9A4458)
 
 ### 示例10（通过ComponentContent预加载子节点）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了通过ComponentContent设置TabBar，使用TabsController的[preloadItems](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#preloaditems12)预加载子节点。
 
@@ -2289,11 +2289,11 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/1SsX2UxrTv26xKAyxjF75Q/zh-cn_image_0000002826633507.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A776662547E580307BDB95CA0DB5FB37EE279E8916F805DCF76B79EA7C8CF5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/TLJuoGe9RSSNHYaISBa1Mw/zh-cn_image_0000002829708907.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=76A7AC11FBA4A19A45828FD7DB02DDABE312B3BD3B29EDDC446E9C51EEDA2EED)
 
 ### 示例11（设置子页签indicator为图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过SubTabBarStyle中的[indicator](#indicator22)属性，实现了图片格式的子页签下划线风格。
 
@@ -2357,11 +2357,11 @@ struct TabsIndicatorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/lIXgb8eMTX668nx5d3MKBg/zh-cn_image_0000002826513567.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=1786217E9D3A68CA16BA75B41D679FD1351F9A4E5D949579A26B505EF9C99C0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/3gJWtp9zQoqKwPN2aM9l9Q/zh-cn_image_0000002829748853.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0D7C3728F1524E2E6B6E66990CEA5FA84C073B7E5C572AB28EE36783C4A9165)
 
 ### 示例12（设置页签在不同页签栏中的可见性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[tabBarVisibility](#tabbarvisibility)属性，设置页签在不同样式的页签栏中的可见性。
 
@@ -2479,5 +2479,5 @@ struct TabBarVisibilityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/Se2ODgaHS2iN9w82qbWblA/zh-cn_image_0000002798153572.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE0859C5EA15260EB7806FBC143F6A83209B8BEBC66E285C8589F7A6DAC7161D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/EoR-pAGDQSmm7W1UP2LxRA/zh-cn_image_0000002801308998.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=0836CE0EA01EBEB1F74E6CCE04DB9A2BEF064B669AC94F0EF24F393C0F8D5829)
 

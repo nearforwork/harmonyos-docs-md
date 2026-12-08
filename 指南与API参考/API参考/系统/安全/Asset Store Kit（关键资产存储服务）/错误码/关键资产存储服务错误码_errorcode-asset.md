@@ -1,6 +1,6 @@
 # 关键资产存储服务错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 24000001 关键资产服务不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The ASSET service is unavailable.
 
 ## 24000002 未找到关键资产
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -50,7 +50,7 @@ The asset is not found.
 
 ## 24000003 关键资产已存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -68,12 +68,12 @@ The asset already exists.
 
 请先确认写入同别名的关键资产是否符合预期，如果不符合需排查别名是否错误，如果符合则可通过以下任意一种方式处理：
 
-1. 先调用[asset.remove](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetremove)删除同别名的关键资产，再调用[asset.add](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetadd)重新写入。
-2. 调用[asset.add](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetadd)时，指定参数asset.Tag.CONFLICT_RESOLUTION的值为asset.ConflictResolution.OVERWRITE。
+1. 先调用[asset.remove()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetremove)删除同别名的关键资产，再调用[asset.add()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetadd)重新写入。
+2. 调用[asset.add()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetadd)时，指定参数asset.Tag.CONFLICT_RESOLUTION的值为asset.ConflictResolution.OVERWRITE。
 
 ## 24000004 访问被拒绝
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -97,7 +97,7 @@ Access denied.
 
 ## 24000005 锁屏状态不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -119,7 +119,7 @@ The screen lock status does not match.
 
 ## 24000006 系统内存不足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -139,7 +139,7 @@ Insufficient memory.
 
 ## 24000007 关键资产损坏
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -159,7 +159,7 @@ The asset is corrupted.
 
 ## 24000008 数据库操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -171,17 +171,17 @@ The database operation failed.
 
 **可能原因**
 
-1. 用户尚未调用过add接口，进行asset数据库的创建，此时数据库还没创建出来，直接查询，会有该报错。
+1. 用户尚未调用过add()接口，进行asset数据库的创建，此时数据库还没创建出来，直接查询，会有该报错。
 2. 数据库访问异常。
 
 **处理步骤**
 
-1. 用户先调用add接口，将asset数据库创建出来之后再进行查询。
+1. 用户先调用add()接口，将asset数据库创建出来之后再进行查询。
 2. 查看错误信息，排查数据库异常原因。
 
 ## 24000009 算法库操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -201,7 +201,7 @@ The cryptography operation failed.
 
 ## 24000010 进程通信错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -221,7 +221,7 @@ IPC通信失败。
 
 ## 24000011 包管理服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -241,7 +241,7 @@ Calling the Bundle Manager service failed.
 
 ## 24000012 账号系统服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -261,7 +261,7 @@ Calling the OS Account service failed.
 
 ## 24000013 访问控制服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -281,7 +281,7 @@ Calling the Access Token service failed.
 
 ## 24000014 文件操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -302,7 +302,7 @@ The file operation failed.
 
 ## 24000015 获取系统时间失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -322,7 +322,7 @@ Getting the system time failed.
 
 ## 24000016 缓存数量超限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -334,15 +334,15 @@ The cache exceeds the limit.
 
 **可能原因**
 
-业务调用[asset.preQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetprequery)预查询后，没有通过[asset.postQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetpostquery)释放资源。
+业务调用[asset.preQuery()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetprequery)预查询后，没有通过[asset.postQuery()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetpostquery)释放资源。
 
 **处理步骤**
 
-业务调用[asset.preQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetprequery)预查询后，通过[asset.postQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetpostquery)释放资源。
+业务调用[asset.preQuery()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetprequery)预查询后，通过[asset.postQuery()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetpostquery)释放资源。
 
 ## 24000017 该子功能不支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -362,7 +362,7 @@ The capability is not supported.
 
 ## 24000018 参数校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -382,7 +382,7 @@ Parameter verify failed.
 
 ## 24000019 属性值不一致
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

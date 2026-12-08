@@ -1,6 +1,6 @@
 # Popup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Popup是用于显示特定样式气泡的组件，支持图标、文本和按钮的灵活组合，适用于通知提示、信息确认、警告提示等场景。通过可定制的样式选项，能够快速实现一致的气泡交互体验。
 > 说明
@@ -13,7 +13,7 @@ Popup是用于显示特定样式气泡的组件，支持图标、文本和按钮
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { Popup, PopupOptions, PopupTextOptions, PopupButtonOptions, PopupIconOptions } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { Popup, PopupOptions, PopupTextOptions, PopupButtonOptions, PopupIconOpt
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## Popup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Popup(options: PopupOptions): void
 
@@ -45,7 +45,7 @@ Popup(options: PopupOptions): void
 
 ## PopupOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PopupOptions定义Popup的具体样式参数。
 
@@ -64,7 +64,7 @@ PopupOptions定义Popup的具体样式参数。
 
 ## PopupTextOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置文本样式。
 
@@ -81,7 +81,7 @@ PopupOptions定义Popup的具体样式参数。
 
 ## PopupButtonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PopupButtonOptions定义按钮的相关属性和事件。
 
@@ -98,7 +98,7 @@ PopupButtonOptions定义按钮的相关属性和事件。
 
 ## PopupIconOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PopupIconOptions定义图标的属性。
 
@@ -116,11 +116,11 @@ PopupIconOptions定义图标的属性。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置气泡样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置PopupIconOptions、PopupTextOptions、PopupButtonOptions实现气泡的样式。
 
@@ -188,11 +188,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ds76bIBqQpyP3rG3sEB8WA/zh-cn_image_0000002826514029.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A3C332C1296EBBC1F85DD07444CADF01FA2C0C903F731E5E7216F6480D60B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/s2wVHDUCRj29yb4TXJb9ug/zh-cn_image_0000002829749311.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=41DBE65012BD82DA3160C14CC51501B0C550175CB250C450B82A2F1BD7EAE5C9)
 
 ### 示例2（设置镜像效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置direction参数实现Popup的镜像布局效果。
 
@@ -265,11 +265,11 @@ struct PopupPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/3LMlO0fMQxyysJ-iqm489A/zh-cn_image_0000002798154030.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACD54EC15D98A28224FF9BB27E922DDB8BDE198BE5DA0E17DBF84D2BB9F64BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/X017gmQRRBG4giIo7FUV_w/zh-cn_image_0000002801309458.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=586EB3F5E608CBCCC03FDEFE547AA50A25DFE09B9AC5D0623A23D9BE0F11C4EA)
 
 ### 示例3（设置自定义宽度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置maxWidth实现Popup的自定义宽度效果。
 
@@ -333,5 +333,5 @@ struct PopupPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/wgBrRLZhQnCvNKy1W6ODLQ/zh-cn_image_0000002797994100.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA75687577DA7C2752DE12B131E69FFFE4E41887CF85786C51577084749668DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/_eDlN8rNT3mXM0NA4i7L-g/zh-cn_image_0000002801149514.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9C90E3D941242BF97E6605E7745BAE94F08FCBDE5DB7D0FE06787FCE198A30)
 

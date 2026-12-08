@@ -8,7 +8,7 @@
 
 1. 构造[SM2CipherTextSpec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#sm2ciphertextspec12)对象，用于指定SM2密文参数。如果开发者使用的不是国密标准的ASN.1格式密文，需自行提取所需要的参数。
 
-2. 调用[genCipherTextBySpec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#genciphertextbyspec12)，将SM2CipherTextSpec对象传入，生成符合国密标准的ASN.1格式的SM2密文。
+2. 调用[genCipherTextBySpec()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#genciphertextbyspec12)，将SM2CipherTextSpec对象传入，生成符合国密标准的ASN.1格式的SM2密文。
 
 3. 生成的密文可直接使用cryptoFramework进行SM2解密。
 
@@ -40,7 +40,7 @@ function testGenCipherTextBySpec() {
 
 1. 准备符合国密标准的ASN.1格式的SM2密文。
 
-2. 调用[getCipherTextSpec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#getciphertextspec12)，从标准密文中，获取具体的SM2密文参数。
+2. 调用[getCipherTextSpec()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#getciphertextspec12)，从标准密文中，获取具体的SM2密文参数。
 
 3. 根据业务需要，自行拼接SM2密文参数，形成其他格式的SM2密文。
 

@@ -1,6 +1,6 @@
 # Interface (AutoDeviceSwitchQuery)
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 自动切换镜头查询类，用于查询设备是否支持自动切换镜头。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## isAutoDeviceSwitchSupported^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isAutoDeviceSwitchSupported(): boolean
 

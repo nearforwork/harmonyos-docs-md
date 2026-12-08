@@ -49,5 +49,5 @@
 
 * 其中**client_id** 的value值为应用的OAuth 2.0客户端ID（在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)平台"开发者管理"，选择"ID、证书和Profile > APP ID"，在APP ID列表页面点击应用名称，进入应用详情页面，获取"OAuth 2.0客户端ID（凭据）：Client ID"的值），详见下图的**标号2**处。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/WpM16rmdTg25FhviUW3xgw/zh-cn_image_0000002798152846.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=850572FF86689ADEC1F5F92A14668D7358214E394E80CC79EDADC6D0B3B349CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/RF0YPNWuRGK8OFNu6BnfZQ/zh-cn_image_0000002801308276.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA450B7085BA0BA23BBCB10B5982EB809F1ADBE7D35D8651B92C2668D17D066E)
 

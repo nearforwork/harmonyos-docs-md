@@ -1,6 +1,6 @@
 # 自定义组件的生命周期
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义组件的生命周期回调函数用于通知用户该自定义组件的生命周期，这些回调函数是私有的，在运行时由开发框架在特定的时间进行调用，不能从应用中主动调用。通过这些回调，开发者可以在组件创建时初始化数据和状态变量，在组件销毁时释放资源，在页面显示和隐藏时更新页面状态、刷新数据或暂停恢复任务，在组件复用时传递参数与更新状态等，从而实现组件的精细化管理。不要在多个窗口复用同一个自定义组件节点，其生命周期可能会紊乱。
 > 说明
@@ -10,7 +10,7 @@
 
 ## build
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 build(): void
 
@@ -24,7 +24,7 @@ build()函数用于定义自定义组件的声明式UI描述，自定义组件�
 
 ## aboutToAppear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToAppear?(): void
 
@@ -42,7 +42,7 @@ aboutToAppear函数在创建自定义组件的新实例后，在其build()函数
 
 ## onDidBuild^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDidBuild?(): void
 
@@ -56,7 +56,7 @@ onDidBuild函数在自定义组件的build()函数执行后调用，开发者可
 
 ## aboutToDisappear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToDisappear?(): void
 
@@ -73,7 +73,7 @@ aboutToDisappear函数在自定义组件析构销毁时执行。不允许在abou
 
 ## onPageShow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPageShow?(): void
 
@@ -85,7 +85,7 @@ router路由页面（即[@Entry](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## onPageHide
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPageHide?(): void
 
@@ -100,7 +100,7 @@ router路由页面（即[@Entry](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## onBackPress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBackPress?(): void | boolean
 
@@ -152,11 +152,11 @@ struct IndexComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/zi1CNc8jTVms5-mLLvYAWg/zh-cn_image_0000002826513983.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=19DD047C3A2565E4555DE18132B15E15E30EE637918CFE94FF622397D5C2640D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/Cg8UQGzVTKOEdZJnB9b0Qw/zh-cn_image_0000002829749265.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=942CDD90BECB607555AD1D992DA318E66D54D2AD4908FCA78DBA46A8EE363899)
 
 ## onNewParam^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 onNewParam?(param: ESObject): void
 
@@ -267,7 +267,7 @@ struct PageOne {
 
 ## aboutToReuse^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToReuse?(params: Record<string, Object | undefined | null>): void
 
@@ -345,7 +345,7 @@ struct Child {
 
 ## aboutToReuse^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToReuse?(): void
 
@@ -390,7 +390,7 @@ struct ReusableV2Component {
 
 ## aboutToRecycle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToRecycle?(): void
 
@@ -462,7 +462,7 @@ struct Child {
 
 ## onWillApplyTheme^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillApplyTheme?(theme: Theme): void
 
@@ -485,7 +485,7 @@ onWillApplyTheme函数用于获取当前组件上下文的Theme对象，在创�
 
 ## Theme^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Theme = import('../api/@ohos.arkui.theme').Theme
 
@@ -572,7 +572,7 @@ struct IndexComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/SP3Hanx4RY2yI1ZehbYD9g/zh-cn_image_0000002798153984.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F764A66045D52F88079E5E6C38297F015FEA50677FE12FE19181B68C18AF061)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/YbnXmFakSWys20Kp_fUjjg/zh-cn_image_0000002801309412.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=095969381C5FC91A30715787E6BE5891A64220649173F47F9E5A4E6B87BC7FDA)
 
 V2：
 
@@ -645,11 +645,11 @@ struct IndexComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/9H7JRBb-SnWv3JLyMIbewA/zh-cn_image_0000002797994052.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=50DF9BA7DB818F724E699E29AA8522C67E66B6BA399E1AC3A3CC259877F32AEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/cXroG6SrSpic-WUvyEU3oQ/zh-cn_image_0000002801149468.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C259AEBE08797452C9460CFECB737AC045ABEACD299B7FDBA95C30803ED7961)
 
 ## pageTransition^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pageTransition?(): void
 
@@ -661,7 +661,7 @@ pageTransition函数用于定义页面入场和页面退场的转场动效。
 
 ## onFormRecycle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFormRecycle?(): string
 
@@ -732,7 +732,7 @@ struct WidgetCard {
 
 ## onFormRecover^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFormRecover?(statusData: string): void
 

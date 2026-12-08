@@ -1,6 +1,6 @@
 # 半模态转场
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通过bindSheet属性为组件绑定半模态页面，支持底部、居中、跟手、侧边、全屏等多种弹窗样式，在组件插入时可通过设置自定义或默认的内置高度确定半模态大小（侧边弹窗和全屏弹窗不支持自定义高度）。
 > 说明
@@ -13,7 +13,7 @@
 
 ## bindSheet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
@@ -55,7 +55,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## SheetOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[BindOptions](#bindoptions)。
 
@@ -107,7 +107,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## SheetSize枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定半模态的高度。
 
@@ -121,7 +121,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## HoverModeAreaType^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 悬停态显示区域类型。
 
@@ -136,7 +136,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## BindOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 半模态、全模态的公共配置接口。
 
@@ -152,7 +152,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## ModalTransition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 全屏模态转场方式枚举类型，用于设置全屏模态转场类型。
 
@@ -168,7 +168,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## SheetType^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 半模态弹窗的样式。
 
@@ -273,7 +273,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## SheetDismiss^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 控制半模态的关闭。
 
@@ -287,7 +287,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## SheetTitleOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 半模态面板的标题。
 
@@ -302,7 +302,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## SheetMode^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 半模态的显示层级模式。
 
@@ -317,7 +317,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## ScrollSizeMode^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 半模态面板上下滑动时的内容更新方式。
 
@@ -332,7 +332,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## DismissSheetAction^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 半模态关闭前的回调。
 
@@ -347,7 +347,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## SpringBackAction^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 控制半模态关闭前的回弹。
 
@@ -361,7 +361,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## SheetKeyboardAvoidMode^13+^枚举说明
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 半模态激活输入法时对软键盘的避让方式。
 
@@ -381,7 +381,7 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## SheetTitleBarHoverMode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 标题栏悬浮模式枚举。
 
@@ -400,11 +400,11 @@ bindSheet(isShow: boolean, builder: CustomBuilder, options?: SheetOptions): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（不同高度的半模态弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过height设置不同高度的半模态弹窗。
 
@@ -476,11 +476,11 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Xl4Qb8GGSXermoVsoR5ZXA/zh-cn_image_0000002797993494.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=A976A13DD5830C8B94B2FD1E0FEDD885DE9A37106D1476CA6B560A0A8E04A5B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/2pLg5rw3SyO6h1CpCnJXZQ/zh-cn_image_0000002801148910.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEEDC109ED2802BA0A03CA3830796FF29E4348A204A2889C8FF99B4916135F90)
 
 ### 示例2（设置三个不同高度的挡位）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用bindSheet的detents属性设置三个不同高度的挡位。
 
@@ -531,11 +531,11 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Bli7rlRNTSemRQyO16sqhA/zh-cn_image_0000002826633365.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BECC022643C1355CA7A54AFAE428CD427F65CAC84D824C7B7C5983CEFA677E62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/d0BDv5G6SyG0XS1oudQIXQ/zh-cn_image_0000002829708765.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27AC6DBC04926F876EBBE85B62EE768C3C7F5C5BC41177E508550350669824A)
 
 ### 示例3（使用边框宽度和颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 bindSheet属性的borderWidth、borderColor属性值使用LocalizedEdgeWidths类型和LocalizedEdgeColors类型。
 
@@ -589,15 +589,15 @@ struct SheetTransitionExample {
 
 从左至右显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qZ-UpboaRxay2lKrKTCkWg/zh-cn_image_0000002826513425.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=23683004C6186BEED964F64FCB08E6F83E6688CBB678D71AC12391B4AE7A2297)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/68nlN1I1Sy2JziErrYF4Kg/zh-cn_image_0000002829748711.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5787DF9E6C0281E9B7C3774E79AFFA0505759AFEF194C196AB54A14FEE8D14F9)
 
 从右至左显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/u0En9PU3Tgy_rvGozLooBA/zh-cn_image_0000002798153430.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FD4FBFBE2052C63EF78CE1E8DEDDDA0BE7D8C9D004192B80176C5BADCC86439)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/gmivuvc9STOziNB7pY7oTg/zh-cn_image_0000002801308856.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8BC512E8F86D4FE6A7DA7AEADBC86BA0AA3E869920E5EB7E502B881ABFF0FA9)
 
 ### 示例4（使用关闭回调函数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 bindSheet注册onWillDismiss与onWillSpringBackWhenDismiss。
 
@@ -649,11 +649,11 @@ struct BindSheetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/BoIFJOMHQ9qOp5z06IfutA/zh-cn_image_0000002797993496.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A059636FE553F309ABB0F0C30C091A0E90078038E1D7D2375B9FFC6B64DD577)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/T8d1TJE6SaONbCCg-lsxJg/zh-cn_image_0000002801148912.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF86F9811967CDB73BCC22EA33979A5891769A79BB2DD98F501B17D0FC47B63)
 
 ### 示例5（设置内容区刷新时机）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ScrollSizeMode.CONTINUOUS持续更新内容适合detents多挡位切换场景。
 
@@ -704,15 +704,15 @@ struct Index {
 
 跟手触发挡位切换时，松手才触发面板内容高度刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/Wl6yg6n_R7aK9UuKg24P_g/zh-cn_image_0000002826633367.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=09C437F27629805AE7D8679C05742E6FD189C72BC55E563F3115CFFE4868A102)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/zVFJs7rmToqB3HwGbpoiDA/zh-cn_image_0000002829708767.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2796FA9B098247503929F886562EE6373D7C6E9E7249111426037A202D0C7163)
 
 跟手触发挡位切换时，跟手时期就会触发面板内容高度刷新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/T0_PxKYSQA6-UU06zp84Ow/zh-cn_image_0000002826513427.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=73741BF287F4B6598E83BDB9E9972956574A2B2B8F7281A80D500C5178A8C87A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/P5CFlOahQB6VISXNAaVfvg/zh-cn_image_0000002829748713.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=01263363CC376CA01112BAB1D472FE9AF706C2799130480AEF30403D1FFEF160)
 
 ### 示例6（设置压缩模态内容）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过设置SheetKeyboardAvoidMode为RESIZE_ONLY，当键盘高度变化时，根据高度变化实现滚动组件的滚动。
 
@@ -826,11 +826,11 @@ struct ListenKeyboardHeightChange {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/rjsFkukyTGOB0e8lMzAVEw/zh-cn_image_0000002798153432.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=99B991399F7123C07D28BE331E5C24258096CE591A350BF7AF39E11C2FFF639F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/qv_TdiKCQRWSTwxnWcjYrA/zh-cn_image_0000002801308858.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC692B68BADD0155C2FF00B101E9492F079B4FCBC828F50D6900C75E4CB32867)
 
 ### 示例7（镜像场景下如何设置圆角属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 此示例为说明镜像场景而设置了不同的圆角半径，通常不建议开发者设置不同的值，会造成视觉体验不佳。
 
@@ -881,15 +881,15 @@ struct SheetTransitionExample {
 
 从左至右显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/rkXgNeg8R4SlOyXwqTF72Q/zh-cn_image_0000002797993498.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=5647E873D2699564B3592AF5953D559DECE7BF837E29F6330D885B51B6D7E933)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/6GN0VrpZRiCej4t3CJ4ZXg/zh-cn_image_0000002801148914.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=472ECDE017532CE9FC6292F92B1DB5A3DFBABD9071AF4CFAEADF5B783AB49839)
 
 从右至左显示语言模式示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/MogsckU1QDuC0Kv3LR0Pqg/zh-cn_image_0000002826633369.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=080E789D19021A4808AC278CA35C8988AFF869B6022B7D56AD386D6DB192B935)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/4G2NRY3GR2O-JvIil8JGWQ/zh-cn_image_0000002829708769.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E7AAD70E88C4AC0BDB971990399BA67A3CFD853B01C92154649D4FFCCC7A2DA)
 
 ### 示例8（半模态Side侧边样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，此示例实现半模态侧边样式。
 
@@ -990,11 +990,11 @@ struct SheetSideExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/7dLFst6PRReEtrfksS9oSA/zh-cn_image_0000002826513429.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD803BEEF78CF2A8112D391B88AF5C89B2267AEF34842E6CE3F93F7F4BFC6C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/XpHTfJEQScWtam7CT-t52Q/zh-cn_image_0000002829748715.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=812069BFECCDD8DB33D55931AFFB1A99B820DFEAF385056FBDCCA922D40244DA)
 
 ### 示例9（半模态ContentCover全屏样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，此示例实现半模态的全屏显示效果。
 
@@ -1054,11 +1054,11 @@ struct ContentCoverExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/1yipygnjRHigA2qVTLA7kg/zh-cn_image_0000002798153434.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=05764B6FBC24A141B0A10F40B466F6ED2EA4612B6C8D19410255F2D1193295A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/wiIRxQlSRsClMtQklUKgrw/zh-cn_image_0000002801308860.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=92CE955BC239F5A9EE708F19CE7A7DD1DAFDC14B1CB47789B476B4E717802EBA)
 
 ### 示例10（半模态设置系统材质）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过半模态systemMaterial属性设置系统材质。
 
@@ -1119,11 +1119,11 @@ struct SheetMaterialExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/QSYCuJdXRKujEJl0eraaAA/zh-cn_image_0000002797993500.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8C80B73A8FA896523CAC16C37ED1404487A8512B47003AFAB2CE8C6688138AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/WYWOO7x_RQqveJ2wAh4UQA/zh-cn_image_0000002801148916.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9E5907435A806D78E44ED0AA9148F148DB60C606EDE917B41A013C2A686164)
 
 ### 示例11（半模态设置标题栏悬浮模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过titleBarHoverMode属性设置半模态标题栏为STACK堆叠模式，标题栏悬浮在内容区上方。
 
@@ -1190,11 +1190,11 @@ struct SheetMaterialExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/VAn3xe-yQHa8f2CC_KtYaw/zh-cn_image_0000002826633371.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=00CF5D27E840E248149746992C45528A330C16EBA3E1825461423FEBF937AF9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/hS_QKGOcTJaetrJfuQ3f5g/zh-cn_image_0000002829708771.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=77E512BCCB07F4279C6C9437237B04E4A583A1EA737A9121EAAAFB204A755C02)
 
 ### 示例12（半模态自定义滚动条状态）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过scrollBarState属性设置半模态内容区滚动条的显示状态，点击按钮在[BarState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#barstate)的Off、On、Auto和未设置之间切换。
 
@@ -1278,5 +1278,5 @@ struct SheetMaterialExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-x0TxZ4IRvSmn81K4Drrzw/zh-cn_image_0000002826513431.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E005DE969803D77646479C3611B74B17EA819CA9D6F8B7D0C362F869E1700D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/VWT4cFhBREypzqZdbQclWw/zh-cn_image_0000002829748717.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=40A315F35E9A022BA42B17424D3B2185B20AC486FBAEFCA43FCEF7C0F2FFB0D6)
 

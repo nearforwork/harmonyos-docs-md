@@ -1,6 +1,6 @@
 # @ohos.continuation.continuationManager (流转/协同管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 continuationManager模块提供了流转/协同入口管理服务能力，包括连接/取消流转管理服务，注册/解注册设备连接变化监听，拉起设备选择模块，更新连接状态。
 > 说明
@@ -11,7 +11,7 @@ continuationManager模块提供了流转/协同入口管理服务能力，包括
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { continuationManager } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { continuationManager } from '@kit.AbilityKit';
 
 ## continuationManager.register^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 register(callback: AsyncCallback<number>): void
 
@@ -56,7 +56,7 @@ continuationManager.register((err, data) => {
 
 ## continuationManager.register^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 register(options: ContinuationExtraParams, callback: AsyncCallback<number>): void
 
@@ -98,7 +98,7 @@ continuationManager.register(
 
 ## continuationManager.register^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 register(options?: ContinuationExtraParams): Promise<number>
 
@@ -141,7 +141,7 @@ continuationManager.register(
 
 ## continuationManager.registerContinuation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 registerContinuation(callback: AsyncCallback<number>): void
 
@@ -197,7 +197,7 @@ try {
 
 ## continuationManager.registerContinuation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 registerContinuation(options: ContinuationExtraParams, callback: AsyncCallback<number>): void
 
@@ -258,7 +258,7 @@ try {
 
 ## continuationManager.registerContinuation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 registerContinuation(options?: ContinuationExtraParams): Promise<number>
 
@@ -322,7 +322,7 @@ try {
 
 ## continuationManager.on('deviceConnect')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'deviceConnect', callback: Callback<ContinuationResult>): void
 
@@ -356,7 +356,7 @@ continuationManager.on("deviceConnect", (data) => {
 
 ## continuationManager.on('deviceDisconnect')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'deviceDisconnect', callback: Callback<string>): void
 
@@ -388,7 +388,7 @@ continuationManager.on("deviceDisconnect", (data) => {
 
 ## continuationManager.off('deviceConnect')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'deviceConnect', callback?: Callback<ContinuationResult>): void
 
@@ -422,7 +422,7 @@ continuationManager.off("deviceConnect", (data) => {
 
 ## continuationManager.off('deviceDisconnect')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'deviceDisconnect', callback?: Callback<string>): void
 
@@ -454,7 +454,7 @@ continuationManager.off("deviceDisconnect", (data) => {
 
 ## continuationManager.on('deviceSelected')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'deviceSelected', token: number, callback: Callback<Array<ContinuationResult>>): void
 
@@ -513,7 +513,7 @@ try {
 
 ## continuationManager.on('deviceUnselected')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'deviceUnselected', token: number, callback: Callback<Array<ContinuationResult>>): void
 
@@ -573,7 +573,7 @@ try {
 
 ## continuationManager.off('deviceSelected')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'deviceSelected', token: number): void
 
@@ -624,7 +624,7 @@ try {
 
 ## continuationManager.off('deviceUnselected')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'deviceUnselected', token: number): void
 
@@ -675,7 +675,7 @@ try {
 
 ## continuationManager.startDeviceManager^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 startDeviceManager(token: number, callback: AsyncCallback<void>): void
 
@@ -712,7 +712,7 @@ continuationManager.startDeviceManager(token, (err) => {
 
 ## continuationManager.startDeviceManager^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 startDeviceManager(token: number, options: ContinuationExtraParams, callback: AsyncCallback<void>): void
 
@@ -755,7 +755,7 @@ continuationManager.startDeviceManager(
 
 ## continuationManager.startDeviceManager^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 startDeviceManager(token: number, options?: ContinuationExtraParams): Promise<void>
 
@@ -801,7 +801,7 @@ continuationManager.startDeviceManager(
 
 ## continuationManager.startContinuationDeviceManager^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 startContinuationDeviceManager(token: number, callback: AsyncCallback<void>): void
 
@@ -857,7 +857,7 @@ try {
 
 ## continuationManager.startContinuationDeviceManager^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 startContinuationDeviceManager(token: number, options: ContinuationExtraParams, callback: AsyncCallback<void>): void
 
@@ -919,7 +919,7 @@ try {
 
 ## continuationManager.startContinuationDeviceManager^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 startContinuationDeviceManager(token: number, options?: ContinuationExtraParams): Promise<void>
 
@@ -984,7 +984,7 @@ try {
 
 ## continuationManager.updateConnectStatus^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState, callback: AsyncCallback<void>): void
 
@@ -1024,7 +1024,7 @@ continuationManager.updateConnectStatus(token, deviceId, continuationManager.Dev
 
 ## continuationManager.updateConnectStatus^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 updateConnectStatus(token: number, deviceId: string, status: DeviceConnectState): Promise<void>
 
@@ -1070,7 +1070,7 @@ continuationManager.updateConnectStatus(token, deviceId, continuationManager.Dev
 
 ## continuationManager.updateContinuationState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 updateContinuationState(token: number, deviceId: string, status: DeviceConnectState, callback: AsyncCallback<void>): void
 
@@ -1129,7 +1129,7 @@ try {
 
 ## continuationManager.updateContinuationState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 updateContinuationState(token: number, deviceId: string, status: DeviceConnectState): Promise<void>
 
@@ -1194,7 +1194,7 @@ try {
 
 ## continuationManager.unregister^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 unregister(token: number, callback: AsyncCallback<void>): void
 
@@ -1231,7 +1231,7 @@ continuationManager.unregister(token, (err) => {
 
 ## continuationManager.unregister^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 unregister(token: number): Promise<void>
 
@@ -1273,7 +1273,7 @@ continuationManager.unregister(token)
 
 ## continuationManager.unregisterContinuation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 unregisterContinuation(token: number, callback: AsyncCallback<void>): void
 
@@ -1329,7 +1329,7 @@ try {
 
 ## continuationManager.unregisterContinuation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 unregisterContinuation(token: number): Promise<void>
 
@@ -1389,7 +1389,7 @@ try {
 
 ## DeviceConnectState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 设备连接状态。
 > 说明
@@ -1411,7 +1411,7 @@ try {
 
 ## ContinuationMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 设备选择模块连接模式。
 > 说明
@@ -1431,7 +1431,7 @@ try {
 
 ## ContinuationResult^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type ContinuationResult = _ContinuationResult
 
@@ -1452,7 +1452,7 @@ type ContinuationResult = _ContinuationResult
 
 ## ContinuationExtraParams^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type ContinuationExtraParams = _ContinuationExtraParams
 

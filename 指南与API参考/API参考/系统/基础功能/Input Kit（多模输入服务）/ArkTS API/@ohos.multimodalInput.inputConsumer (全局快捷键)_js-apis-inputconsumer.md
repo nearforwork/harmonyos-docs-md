@@ -1,6 +1,6 @@
 # @ohos.multimodalInput.inputConsumer (全局快捷键)
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 全局快捷键订阅模块，用于处理组合按键的订阅，本模块也支持音量键拦截监听能力。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { inputConsumer, KeyEvent } from '@kit.InputKit';
@@ -19,7 +19,7 @@ import { inputConsumer, KeyEvent } from '@kit.InputKit';
 
 ## HotkeyOptions
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 快捷键选项。
 
@@ -33,7 +33,7 @@ import { inputConsumer, KeyEvent } from '@kit.InputKit';
 
 ## KeyPressedConfig^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+
 
 按键事件消费设置。
 
@@ -49,7 +49,7 @@ import { inputConsumer, KeyEvent } from '@kit.InputKit';
 
 ## inputConsumer.getAllSystemHotkeys
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 getAllSystemHotkeys(): Promise<Array<HotkeyOptions>>
 
@@ -100,7 +100,7 @@ struct Index {
 
 ## inputConsumer.on('hotkeyChange')
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 on(type: 'hotkeyChange', hotkeyOptions: HotkeyOptions, callback: Callback<HotkeyOptions>): void
 
@@ -166,7 +166,7 @@ struct Index {
 
 ## inputConsumer.off('hotkeyChange')
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'hotkeyChange', hotkeyOptions: HotkeyOptions, callback?: Callback<HotkeyOptions>): void
 
@@ -261,7 +261,7 @@ struct Index {
 
 ## inputConsumer.on('keyPressed')^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+
 
 on(type: 'keyPressed', options: KeyPressedConfig, callback: Callback<KeyEvent>): void
 
@@ -324,7 +324,7 @@ struct Index {
 
 ## inputConsumer.off('keyPressed')^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+
 
 off(type: 'keyPressed', callback?: Callback<KeyEvent>): void
 

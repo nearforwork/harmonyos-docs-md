@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## AVFileDescriptor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音视频文件资源描述，一种特殊资源的播放方式，使用场景：应用中的音频资源被连续存储在同一个文件中，需要根据偏移量和长度进行播放。
 
@@ -24,7 +24,7 @@
 
 ## AVDataSrcDescriptor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音视频文件资源描述，用于DataSource播放方式，使用场景：应用在未获取完整音视频资源时，允许用户创建播放实例并开始播放，达到提前播放的目的。
 
@@ -39,7 +39,7 @@
 
 ## SubtitleInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 外挂字幕信息，使用场景：订阅外挂字幕事件，回调返回外挂字幕详细信息。
 
@@ -55,7 +55,7 @@
 
 ## SeiMessage^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SEI信息内容，描述SEI信息的负载类型和数据。
 
@@ -70,7 +70,7 @@ SEI信息内容，描述SEI信息的负载类型和数据。
 
 ## MediaDescription^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通过key-value方式获取媒体信息。
 
@@ -116,7 +116,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ## PlaybackInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通过key-value方式获取播放信息。
 
@@ -128,7 +128,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ## WatermarkConfiguration
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 添加水印的配置参数。水印位置以视频左上角为原点计算。
 
@@ -147,7 +147,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ## AVRecorderConfig^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音视频录制的参数设置。
 
@@ -160,7 +160,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 |audioSourceType|[AudioSourceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#audiosourcetype9)|否|是|选择录制的音频源类型。选择音频录制时必填。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |videoSourceType|[VideoSourceType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#videosourcetype9)|否|是|选择录制的视频源类型。选择视频录制时必填。|
 |profile|[AVRecorderProfile](#avrecorderprofile9)|否|否|录制的profile，必要参数。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
-|url|string|否|否|录制输出URL：fd://xx (fd number) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/eh7NNUyyS7SpxQqeNjPNMQ/zh-cn_image_0000002798154514.png?HW-CC-KV=V1&HW-CC-Date=20261130T072751Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D18EA8694FA066ACA1500C158BB153F56B502E0FAD4AD8F12C40E155F902DA5)，必要参数。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
+|url|string|否|否|录制输出URL：fd://xx (fd number) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/zVuTaZXsSX6DsKL4MA9n-g/zh-cn_image_0000002829710183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060817Z&HW-CC-Expire=31536000000&HW-CC-Sign=769733EC9ABE06ADCAC509709DAE33D54B1A8F417B6A986603BD0739FF136709)，必要参数。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |fileGenerationMode^12+^|[FileGenerationMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#filegenerationmode12)|否|是|创建媒体文件的模式，配合[on('photoAssetAvailable')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder#onphotoassetavailable12)监听使用。|
 |rotation^(deprecated)^|number|否|是|录制的视频旋转角度，单位为度（°）。mp4格式支持0°、90°、180°和270°，默认值为0°。 从API version 6开始支持，从API version 12开始废弃。建议使用[AVMetadata](#avmetadata11).videoOrientation替代。 如果同时设置两个值，将会采用[AVMetadata](#avmetadata11).videoOrientation。|
 |location^(deprecated)^|[Location](#location)|否|是|录制的地理位置，默认不记录地理位置信息。 从API version 6开始支持，从API version 12开始废弃。建议使用 [AVMetadata](#avmetadata11).location。 如果同时设置两个值，将会采用[AVMetadata](#avmetadata11).location。|
@@ -169,7 +169,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ## AVRecorderProfile^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音视频录制配置参数。
 
@@ -196,7 +196,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ### 音频参数配置对照表
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 此处提供音频参数配置的对照表，每项的具体释义，可查看下述字段解释。
 
@@ -210,7 +210,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ## Location
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频录制的地理位置。
 
@@ -223,7 +223,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ## EncoderInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 编码器和规格参数。
 
@@ -242,7 +242,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ## Range^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示一个类型的范围。
 
@@ -255,7 +255,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ## AVTranscoderConfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 表示视频转码的参数设置。
 
@@ -275,7 +275,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ## AVMetadata^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音视频元数据，包含各个元数据字段。
 
@@ -310,7 +310,7 @@ media.createAVPlayer((err: BusinessError, player: media.AVPlayer) => {
 
 ### AVMetadata.tracks支持的MediaDescriptionKey^8+^说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AVMetadata.tracks支持的[MediaDescriptionKey](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#mediadescriptionkey8)的范围如下：
 
@@ -332,7 +332,7 @@ AVMetadata.tracks支持的[MediaDescriptionKey](https://developer.huawei.com/con
 
 ## PixelMapParams^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 获取视频缩略图时，输出缩略图的格式参数。
 
@@ -345,7 +345,7 @@ AVMetadata.tracks支持的[MediaDescriptionKey](https://developer.huawei.com/con
 
 ## OutputSize^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于获取视频缩略图时，来定义输出图像大小。
 
@@ -358,7 +358,7 @@ AVMetadata.tracks支持的[MediaDescriptionKey](https://developer.huawei.com/con
 
 ## FrameInfo^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 批量获取视频缩略图操作的返回值，包含请求抽帧的时间点、实际抽帧的时间点、从视频中输出缩略图的格式参数和获取单张缩略图操作的结果。
 
@@ -375,7 +375,7 @@ AVMetadata.tracks支持的[MediaDescriptionKey](https://developer.huawei.com/con
 
 ## MediaStream^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 媒体流数据信息。
 
@@ -392,7 +392,7 @@ AVMetadata.tracks支持的[MediaDescriptionKey](https://developer.huawei.com/con
 
 ## MediaSourceLoader^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于定义媒体数据加载器，需要应用程序对其进行实现。
 
@@ -448,7 +448,7 @@ async function setupPlayer() {
 
 ## PlaybackStrategy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放策略。
 
@@ -471,7 +471,7 @@ async function setupPlayer() {
 
 ## AVScreenCaptureStrategy^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 录屏策略。
 
@@ -486,7 +486,7 @@ async function setupPlayer() {
 
 ## AVScreenCaptureRecordConfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 表示录屏参数配置。
 
@@ -508,7 +508,7 @@ async function setupPlayer() {
 
 ## AVMetricsEvent^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 描述指标事件的信息。
 
@@ -523,7 +523,7 @@ async function setupPlayer() {
 
 ## VideoSize
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述视频尺寸。
 
@@ -540,7 +540,7 @@ async function setupPlayer() {
 
 ## TrackSelectionFilter
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述轨道选择的过滤条件。
 
@@ -568,7 +568,7 @@ async function setupPlayer() {
 
 ## AudioRecorderConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 6开始支持，从API version 9开始废弃，建议使用[AVRecorderConfig](#avrecorderconfig9)替代。
@@ -585,13 +585,13 @@ async function setupPlayer() {
 |numberOfChannels|number|否|是|音频采集声道数，默认值为2。 **说明：** 从API version 6开始支持，从API version 9开始废弃，建议使用[AVRecorderProfile](#avrecorderprofile9)中的audioChannels替代。|
 |format|[AudioOutputFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#audiooutputformatdeprecated)|否|是|音频输出封装格式，默认设置为MPEG_4。 **说明：** 从API version 6开始支持，从API version 8开始废弃，建议使用fileFormat替代。|
 |location|[Location](#location)|否|是|音频采集的地理位置。 **说明：** 从API version 6开始支持，从API version 9开始废弃，建议使用[AVMetadata](#avmetadata11)中的location替代。|
-|uri|string|否|否|音频输出URI：fd://xx (fd number) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/hQ5KzWaYTW23U4D5tmmp-g/zh-cn_image_0000002798154514.png?HW-CC-KV=V1&HW-CC-Date=20261130T072751Z&HW-CC-Expire=31536000000&HW-CC-Sign=35F2D9B327F2DCAAF3323717A9951EB1A398E354ADFFB4CB73A6D19F847DFF80) 文件需要由调用者创建，并赋予适当的权限。 **说明：** 从API version 6开始支持，从API version 9开始废弃，建议使用[AVRecorderConfig](#avrecorderconfig9)中的url替代。|
+|uri|string|否|否|音频输出URI：fd://xx (fd number) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/CGIIVKx3QemQCmblqXzCtw/zh-cn_image_0000002829710183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060817Z&HW-CC-Expire=31536000000&HW-CC-Sign=896C9C9E9B5CB7DE79FF44A443517EBC789861B1EAFDEB0395C029B01290EF6E) 文件需要由调用者创建，并赋予适当的权限。 **说明：** 从API version 6开始支持，从API version 9开始废弃，建议使用[AVRecorderConfig](#avrecorderconfig9)中的url替代。|
 |audioEncoderMime^8+^|[CodecMimeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#codecmimetype8)|否|是|音频编码格式。 **说明：** 从API version 8开始支持，从API version 9开始废弃，建议使用[AVRecorderProfile](#avrecorderprofile9)中的audioCodec替代。|
 |fileFormat^8+^|[ContainerFormatType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#containerformattype8)|否|是|文件容器格式。 **说明：** 从API version 8开始支持，从API version 9开始废弃，建议使用[AVRecorderProfile](#avrecorderprofile9)中的fileFormat替代。|
 
 ## AVTimedMetaData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述基于时间的元数据的信息。
 

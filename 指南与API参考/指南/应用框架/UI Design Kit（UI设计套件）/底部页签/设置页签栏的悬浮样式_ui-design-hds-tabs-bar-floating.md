@@ -8,7 +8,7 @@
 
 页签栏悬浮样式如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/kBRvrDlnSb21h3g7foqDEA/zh-cn_image_0000002826631903.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=791CB9BE34CC910D35439E019D5B2FC7EAA6CEF506E14186E0A08B4001930C7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/vVmzj-t_RHOLHaZ5lOTWhw/zh-cn_image_0000002829707287.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=30506B3EB327A38ED98993E9E83DB10F2224CD09EC63DF777B1A6540DCFAD2DE)
 
 ## 迷你栏
 
@@ -16,11 +16,11 @@
 
 迷你栏的折叠样式如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/R74FCIdOSIGEqXsg0mDMSQ/zh-cn_image_0000002826511963.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ECD73CCD042D78A6B1010246E5FF64F31087B0C4B794B010ECD3C60CC5CA497)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/LRIeBibETD2MYyibiBuvmg/zh-cn_image_0000002829747227.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1B6DC98D649E043047F4B343B6B488BB73CAB121323314FD8BC6ECFBE5B5A86)
 
 迷你栏的展开样式如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zxKMKODOQ6yU6XWB9d-RtQ/zh-cn_image_0000002798151964.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE7629661996B4BA66C92F56DB9BB1A81C080947A17709594379BE193FB047FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/UpDRTS7xSi6qtSjkg42RFg/zh-cn_image_0000002801307378.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=61F5F4AC8AA7DA33F1FC74251998F67151BBD3D3AD0B6939288BAD13D1AA18AF)
 
 ## 约束条件
 

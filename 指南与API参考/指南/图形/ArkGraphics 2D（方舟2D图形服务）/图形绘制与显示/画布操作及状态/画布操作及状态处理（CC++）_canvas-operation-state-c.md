@@ -71,8 +71,8 @@
     OH_Drawing_RectDestroy(rect);
 
 |原始图|裁剪后的图|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/gA_Tkp3lS7Kk7vUUpLoTsQ/zh-cn_image_0000002826632287.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=332F55B7BFF82A0148F653DD81FCC6A00829A8C01FFCA304C28A6B0838FCCB5C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/x_w6JE9WQzOidanVn3TYrA/zh-cn_image_0000002826512347.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=B78A9D57CEA0348FD2978C349554486A8BFC5003751691B517DC34E6CBD9A2B4)|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/_JkkeY0XS7Stn4_N3ziQLg/zh-cn_image_0000002829707689.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=08B7A4349BE4A7CC78DD41CB2236A8182A5E45DD115A2E59DC108B0E1F1E111B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/k6Xf9AakR-2eBhKxyRhIvg/zh-cn_image_0000002829747631.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=15C2AB58C446047C1050BCC065E641E03CC9DBB2787155D21E0A2183FA0F2A1A)|
 
 ## 矩阵变换操作
 
@@ -124,7 +124,7 @@
 
 |原始图|平移后的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/OsSiBVvAQFCMhgd1e8TtPQ/zh-cn_image_0000002797992424.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F399431F05B92F474599A55F9D84A780CFFDC05EBB8DA08047A4580A0129632)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/dpH68SJxSr-PUa3Rg0JgwQ/zh-cn_image_0000002826632291.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=058C1F639937C5715CE41767D757BE60FA31E4EA0F0420838AC3B39BA544BAA6)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/KpCujxr5T-aShygSB9154w/zh-cn_image_0000002801147836.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1459A80E298CD89A7987B3F92F62D330B1B334924153BE74BFA356CCE41C7B1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/rO6jqekDTX-nCNMRMCdH2g/zh-cn_image_0000002829707693.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=C329CE224CFDD5F04B855EC759E74A0DA74C24A0152AEC3E6A4B09C3CA442933)|
 
 ### 旋转
 
@@ -153,7 +153,7 @@
 
 |原始图|旋转后的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/t2LTHVGITqa4WQjOQxQ4kA/zh-cn_image_0000002826512351.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC43A607593866DFDF31786F11A7956C4C7B97B26A36DAD629B2C200752BEE41)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/M6H76nU9RjCLfRs7ZARQaw/zh-cn_image_0000002798152354.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFC88AEAAD5FCDD6378494EB960CD330BB07CBF5479220EAD943A844B8225290)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/9sCZOYvgTcGtLjUNkUWyuQ/zh-cn_image_0000002829747635.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=62956A704FD520EB08D44E2114CB76A28392427609BAF236B4BBE223B1DABAC7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/1JNXNr9SRmiy0Xp12yxmCg/zh-cn_image_0000002801307784.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=180FE955E24FF7D68F6892078ACC311F12A3C531441CE33C0BF902EBBC8A8865)|
 
 ### 缩放
 
@@ -182,7 +182,7 @@
 
 |原始图|放大后的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/dne-wSUnTQKDIKMb0bcB9Q/zh-cn_image_0000002797992426.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD32C11B51D933A5C5A98543E638C3185F2D6FCE9B554309BF9A66B59004F2C6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/SdltGW1-R4O0IaLuewfGlA/zh-cn_image_0000002826632293.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=3852E56FC47B77F6CE089676F8A6781DE3D7A3F6067F77582491704F75E01C7A)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/3ssQwNW9Tpm0E86HWGia0g/zh-cn_image_0000002801147838.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=862829038EF314433A888B024F6C9C0ECB534A9F722ECE725CC224C450BC3E64)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/f7IqNxslSl-MMaz2Vk6gRA/zh-cn_image_0000002829707697.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E78389A83823BCAF64B902B6EEB5FC520B0F79E8DB9924D6A14367FFF11B8F6C)|
 
 ## 画布状态保存与恢复
 
@@ -227,7 +227,7 @@
     OH_Drawing_PointDestroy(point);
     OH_Drawing_MatrixDestroy(matrix);
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/UqWeVqkmTWCII2GU4Dd1tg/zh-cn_image_0000002826512353.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=9857D166A4A0A703E1821D30DC332DD655C4EFE5F4C4AA2659049AA52E334A3D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/fE7c5FkXRSyTkw8Ujwd9fw/zh-cn_image_0000002829747637.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B60505A12B3C13CDD3E75F3E4ABD0795FE89A7BA07CDDBC4A4876B93BFAA53B)
 
 ## 示例代码
 

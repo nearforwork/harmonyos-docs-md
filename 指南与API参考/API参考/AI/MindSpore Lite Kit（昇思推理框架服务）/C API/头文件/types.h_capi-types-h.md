@@ -1,10 +1,10 @@
 # types.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供了MindSpore Lite支持的模型文件类型和设备类型。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------------------------------------------------|:-------------|:-------------------------|
@@ -32,7 +32,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------|:----------------------|:-------------------|
@@ -46,11 +46,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_AI_ModelType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AI_ModelType
@@ -69,7 +69,7 @@ enum OH_AI_ModelType
 
 ### OH_AI_DeviceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AI_DeviceType
@@ -91,7 +91,7 @@ enum OH_AI_DeviceType
 
 ### OH_AI_NNRTDeviceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AI_NNRTDeviceType
@@ -112,7 +112,7 @@ NNRt管理的硬件设备类型。
 
 ### OH_AI_PerformanceMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AI_PerformanceMode
@@ -134,7 +134,7 @@ NNRt硬件的工作性能模式。
 
 ### OH_AI_Priority
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AI_Priority
@@ -155,7 +155,7 @@ NNRt推理任务优先级。
 
 ### OH_AI_OptimizationLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AI_OptimizationLevel
@@ -177,7 +177,7 @@ enum OH_AI_OptimizationLevel
 
 ### OH_AI_QuantizationType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AI_QuantizationType

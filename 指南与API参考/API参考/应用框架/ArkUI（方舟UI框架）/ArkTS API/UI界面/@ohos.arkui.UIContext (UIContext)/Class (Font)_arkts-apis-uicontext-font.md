@@ -1,6 +1,6 @@
 # Class (Font)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Font用于管理自定义字体和系统字体信息，支持注册自定义字体、获取系统字体列表、查询字体详细信息等功能，适用于需要在应用中使用自定义字体或查询系统字体资源的场景。
 > 说明
@@ -15,7 +15,7 @@ Font用于管理自定义字体和系统字体信息，支持注册自定义字�
 
 ## registerFont
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerFont(options: font.FontOptions): void
 
@@ -70,7 +70,7 @@ struct Index {
 
 ## getSystemFontList
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemFontList(): Array<string>
 
@@ -121,7 +121,7 @@ struct Index {
 
 ## getFontByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFontByName(fontName: string): font.FontInfo
 

@@ -9,13 +9,13 @@
 
 您可以查看推送消息的详情，场景化消息的统计图和对应表格，同时可以按照通道维度进行查看，有"通过AGC控制台"、"通过API方式"和"全部通道"；也可以按照消息类型维度进行查看。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/2aB7RZfcQ_SatmR-aYQp7A/zh-cn_image_0000002797992974.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9032F698257473ADD7363DB4AF8CD171DE766175F0513D723B1E438135E50AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/BqGrzyaZQ32DoHLRsvyfYg/zh-cn_image_0000002801148392.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D7749102B4060D243549822EE0C3D9A6AC9782DFBFA4DF0E1A3A8E8F46CA104)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/R7sawH9lQ5mg6viP2LiDlQ/zh-cn_image_0000002826632841.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D460CCDABD91D8840E677AD91FA17A686CBB31D0810A818716EFA3142E0C952)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Gm63NvOUTFiSLhUsdAZi1A/zh-cn_image_0000002829708247.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7100D1B43BC2856650319214916C55A2DD49FA57719B751401E3887AAD9E03)
 
-点击自定义后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/tiAbIFQ9SMiCZqLJJ9BAHQ/zh-cn_image_0000002826512899.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=896B8BE7F59B39D2E332163A903CD86346FB24BA49A1DD92EA942244FBA002B5)，可自定义推送消息报表展示的表格列，默认展示的表格列有：日期、消息类型、请求量、发送量、到达量、显示量、点击量、到达率（%）、点击率（%）、沉默设备丢弃、应用被卸载、无效TOKEN、通知关闭。全选可展示全部表格列，重置则恢复默认表格列。
+点击自定义后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/qlI62d-kSNS3OHypwL5LHg/zh-cn_image_0000002829748189.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBD2C492744B365A235EDD19FE9353DF96B29642BA67B070AA128E823BB73D9C)，可自定义推送消息报表展示的表格列，默认展示的表格列有：日期、消息类型、请求量、发送量、到达量、显示量、点击量、到达率（%）、点击率（%）、沉默设备丢弃、应用被卸载、无效TOKEN、通知关闭。全选可展示全部表格列，重置则恢复默认表格列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/7PjE04g0Tjyzc3pXX95euQ/zh-cn_image_0000002798152904.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0713E1F728BCC22C90A27698C44C2CB662DF2865991A85451B79F2D590B6800)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/IJ7gYDAzTe2rFV73ongjvA/zh-cn_image_0000002801308334.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D264603075E1F001CA18E7F0B6D41421E4B8AE7FEC54BD41BD1B98940D7A060)
 
 报表数据条目说明：
 
@@ -61,7 +61,7 @@
 
 您可以查看推送用户的详情，根据时间维度查看活跃用户、新增用户和总用户的统计数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/fuXrVmOsTICcn-oJlhywoQ/zh-cn_image_0000002797992976.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=A39FB13BB1E3DBED5FC8973A0C218AD65F8152459DA194C6C7CFE27686DE8A99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/sHUWEsdeSm-A3AiEScCZtg/zh-cn_image_0000002801148394.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E563CF043E6EFA1EC8812ACDC7A284584E01B2D1BF641DEE297BCA984ED9871)
 
 报表数据条目说明：
 

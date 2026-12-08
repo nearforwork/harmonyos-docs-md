@@ -14,13 +14,13 @@ List组件可以通过模拟用户滚动行为，然后使用getComponentSnapsho
 
 **图 1** 长截图拼接原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/bRPjr0vnSRm2iJTWijpcXg/zh-cn_image_0000002826631533.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA83BB83691394DF30D99B1B8316E4B129F6F56BD18A5EFAECBDB819DEC1D776)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/25dkKmziSZCJxTL2ZNTubw/zh-cn_image_0000002829706925.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=62326B20B4F2BA21DA495F0FBAFFED82DF93A8F0D81D34AA722353C22DA41269)
 
 长截图主要流程如下：
 
 **图 2** 滚动长截图流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/9cUBY9qQTwqsI1-_nUEQcw/zh-cn_image_0000002826511595.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF3F81BEA48C54B33CA51ABD516B9CC5984A27EE9A77010B0F1DA6C76A02048A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/LRgvfPSQTIa4k_GNFJSBuQ/zh-cn_image_0000002829746867.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=77C244EF1E74AE72DD414D43364F18C1F5AE5CF7ED1E4BD93ECFE34C815AFC01)
 > 说明
 >
 > 在长截图的拼接过程中，所有截图会被暂时缓存到内存中。对于无限滚动或数据量较大的场景，应当限制单张截图的高度，以防止过高的内存占用影响应用性能。
@@ -39,7 +39,7 @@ List、Scroll、Grid、WaterFlow等滚动组件均是通过Scroller来控制组�
 
 点击"一键截图"，会生成整个列表的长截图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/GrIDRiTdS4S6LvpXgsT9CA/zh-cn_image_0000002798151594.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F709B7C9D0E7CF904B6C4892DE5EAF8491E2B5F4215E941DAFC8FAEAFEA01B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/aYUWLjCzSqq0-vtmn_n38w/zh-cn_image_0000002801307014.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D7B5DC9941C4F0E90DF207BC8589D8147CC0D6C29DB1E9FAF41BD7243BAF47E)
 
 **开发流程**
 
@@ -517,7 +517,7 @@ List、Scroll、Grid、WaterFlow等滚动组件均是通过Scroller来控制组�
 
 点击"滚动截图"按钮后，列表将自动滚动。点击列表中的任意条目时，滚动会立即停止，并开始截取从滚动开始到停止这段时间内的数据截图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/WW3E-iiNSiCSGGm7xq_TKA/zh-cn_image_0000002797991666.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A9C9EFD49B9E21DE30976FE1DF521612155FBB907673726504F74F7B6E3E5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/YtZ6PGEoT7CIVXfSBhAjkw/zh-cn_image_0000002801147070.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE3783AC25BAF84B332DC8897E9D400CF3000EB6D58F9774544854BD3B9C3291)
 
 **功能实现**
 

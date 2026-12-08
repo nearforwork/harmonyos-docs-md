@@ -12,7 +12,7 @@
 
      应用运行的HarmonyOS系统版本为HarmonyOS 6.0.0(20)及以上时，所有接口均支持使用自动签名方式进行配置。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Y2_t2mcfQAm0YPWEnVnIFA/zh-cn_image_0000002798152484.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF17C9335386885EC7C2428DB6A33E0292A0160658CE7B407E570A9902E2C43B)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/nA6jsObaQ9OGMnZzgr7NCw/zh-cn_image_0000002801307914.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=63FF2F389C595EEBD22E96A450964ADF2114DEE02D73521EEB49D33B787E7C87)
    * [手动签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-manual)：
 
      所有接口均支持使用手动签名方式配置签名。
@@ -23,19 +23,19 @@
    > **发布阶段** ，请参考[发布应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-publish-app)，重新配置用于应用发布的签名信息、添加公钥指纹（必选）。
    * 检查是否需要配置公钥指纹：应用仅接入未成年人模式或compatibleSdkVersion>=20不需要配置公钥指纹，其他场景均需配置。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/IsNWTvePSauPEH-3yOCWlg/zh-cn_image_0000002797992554.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61A0F53769C74B9B4C33871C8E7BF80F1B1DE29A616142F151371FAB37DBB3F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/ImHP7_CeQSym0AdL04d7hA/zh-cn_image_0000002801147972.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=B811FCFB1326A371D4BAD84BCF890BA2E82DD6D2BA84E4A94A73DB744252A34D)
    * 检查公钥指纹是否配置成功：请在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，检查是否已成功配置该应用的公钥指纹。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/KQg9h2H7RpiccPCir-_PPw/zh-cn_image_0000002826632421.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7824A216F5EC9DA921ED76EEFAFBACD86F53145437CE9B0D4D49EB80449CA1F5)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/_Ch3T1tsQcyVs2wMuZeb-w/zh-cn_image_0000002829707827.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EA99CC9395AFA9F141F757F7205A34039E8DE2596FDA315D3B12BD8130F14A4)
    * 公钥指纹最迟会在25小时后生效。
 
      **（可选）** 配置公钥指纹10分钟后，您可通过修改应用工程中app.json5配置文件的versionCode触发公钥指纹生效。
 
      **图1** 修改前
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Uc1KzwPlTjSAGbOnfzAPpg/zh-cn_image_0000002797992552.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=486B5B4EAF39BBF3B5B99FE18E3E47CCABFD101C5E9D86B1B006C75CD84B10BA)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/C0_1LaoJTUyUau4ynFfJUA/zh-cn_image_0000002801147970.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=E092C26623B98D255FD4293AD26783D0EDBF7E8A47CE3CA647D17F3533247DEF)
 
      **图2** 修改后
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/1ESZwQhTTfGiqno-MYZjRQ/zh-cn_image_0000002826632419.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=A053A6887D9ACE5DF4BBAB0435C7C8356FE3596E16CD87A3E31FE16104BF4C76)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/_tLWca_TSl672LPCfxUEaA/zh-cn_image_0000002829707825.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9022011BFD4CD49A5CA702C7389B764A0BC890412669C97B8181017CD1F26CC)
 

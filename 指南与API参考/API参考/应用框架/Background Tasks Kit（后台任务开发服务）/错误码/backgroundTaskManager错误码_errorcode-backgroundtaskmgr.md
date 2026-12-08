@@ -1,6 +1,6 @@
 # backgroundTaskManager错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 9800001 内存操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Memory operation failed.
 
 ## 9800002 Parcel读写操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -54,7 +54,7 @@ Failed to write data into parcel. Possible reasons: 1. Invalid parameters; 2. Fa
 
 ## 9800003 IPC通信失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -74,7 +74,7 @@ IPC通信失败。
 
 ## 9800004 系统服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -95,7 +95,7 @@ System service operation failed.
 
 ## 9800005 长时任务校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -145,7 +145,7 @@ Continuous task verification failed.
 
 ## 9800006 长时任务通知信息校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -173,7 +173,7 @@ Notification verification failed for a continuous task.
 
 ## 9800007 长时任务信息存储失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -196,7 +196,7 @@ Continuous task storage failed.
 
 ## 9800008 请求的长时任务不支持此设备类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -216,7 +216,7 @@ The requested continuous task is not supported on this device type.
 
 ## 9900001 短时任务调用方信息校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -240,7 +240,7 @@ Caller information verification failed for a transient task.
 
 ## 9900002 短时任务校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -265,7 +265,7 @@ Transient task verification failed.
 
 ## 9900003 Parcel读写操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -289,7 +289,7 @@ Failed to write data into parcel. Possible reasons: 1. Invalid parameters; 2. Fa
 
 ## 9900004 系统服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

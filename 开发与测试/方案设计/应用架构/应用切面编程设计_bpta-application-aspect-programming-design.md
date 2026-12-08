@@ -24,24 +24,24 @@ HarmonyOS主要通过插桩机制来实现切面编程，并提供了[Aspect](ht
 addBefore()、addAfter()、replace()接口的原理基于class的ECMAScript语义，即类的静态方法是类的属性，类的实例方法是类的原型对象(prototype)的属性。
 
 **图1**class的ECMAScript语义示意   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/wV32OidpSayl0RIa1C9ixg/zh-cn_image_0000002380185801.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA35A55E174652231B084F0B716E593FB1B9EAB6277ED7E954DF22C0CC8DCA1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/KKo8JdarRjiqkwFsmrw_MQ/zh-cn_image_0000002829205347.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=91710961151747E6D03D2C0E960406375B607E5BCE69D548139C73A85065893E "单击放大")
 
 ### 原理解析
 
 类的实例有一个属性__proto__（称为原型），它是指向类的prototype的引用，如图2所示。实例调用方法时，会通过__proto__找到类的prototype，再在prototype中找到方法并执行。类的原型对象prototype被所有实例共享，因此修改原型对象中的方法会影响所有实例。
 
 **图2**类的实例化示意   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/OFxaWY0dQPCwQZQ91TKWRw/zh-cn_image_0000002346386188.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A4C9A1171F7981B9421588CE0783BC96B2786E70B945693379E2B298CFD0C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/cQHXjXcDRWOFHJyQYv2Mug/zh-cn_image_0000002829085399.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4E02D9CF0EFF4D228950CB5EB68AF291DB7EDF4AF87B7336FEC59EF9AD8B56C "单击放大")
 
 原型对象也有原型_proto_。类的继承通过原型实现。实例方法调用时，会在原型链上查找方法，找到后执行调用。具体如图3所示。
 
 **图3**类的原型与继承   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/RfNdR9YSRAq6qRoU4A46hw/zh-cn_image_0000002346386564.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=61D0BC199A9B9A77782030D0A9B0EF9A61B74AD8805F9C6B8A4944C3603930C6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/pEsVjG-GQwSeuy5tJAmZfA/zh-cn_image_0000002800525530.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE3E9320AA355EA5C2808B7ACC0E3C5B105B826DB6C2DC7DDDB3A882AF4861E4 "单击放大")
 
 插桩和替换的操作是将回调参数与原方法组合成新函数，再用新函数替换原方法。具体如图4所示。
 
 **图4**插桩和替换原理示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/vemhB303RUy21NeCilgTCA/zh-cn_image_0000002346546400.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=9670BBE6EE5CA03A2A77F6F27EE90C3114AE916BAAD8A46AEE29C847D772CC72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/G8w1IkJySrei6fpKQglOGw/zh-cn_image_0000002800685486.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E72FB1D08729955E047B6724AF4BC5375BCDA73C342BB1C0A1EB1009F8E68622 "单击放大")
 
 ### 接口原理的伪代码示例
 

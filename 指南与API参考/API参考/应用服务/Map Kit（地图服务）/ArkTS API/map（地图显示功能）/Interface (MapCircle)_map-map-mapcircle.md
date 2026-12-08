@@ -1,10 +1,10 @@
 # Interface (MapCircle)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## MapCircle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 更新和查询圆的接口，继承[BaseOverlay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-baseoverlay)。在调用map.[MapComponentController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller)类的[addCircle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addcircle)方法时会返回该类型的实例。
 
@@ -43,7 +43,7 @@ let mapCircle = await this.mapController.addCircle(mapCircleOptions);
 
 ### getCenter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getCenter(): mapCommon.LatLng
 
@@ -71,7 +71,7 @@ let center: mapCommon.LatLng = mapCircle.getCenter();
 
 ### getFillColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getFillColor(): number
 
@@ -99,7 +99,7 @@ let fillColor: number = mapCircle.getFillColor();
 
 ### getRadius
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getRadius(): number
 
@@ -127,7 +127,7 @@ let radius: number = mapCircle.getRadius();
 
 ### getStrokeColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getStrokeColor(): number
 
@@ -155,7 +155,7 @@ let strokeColor: number = mapCircle.getStrokeColor();
 
 ### getPatterns
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getPatterns(): Array<mapCommon.PatternItem>
 
@@ -183,7 +183,7 @@ let patterns: Array<mapCommon.PatternItem> = mapCircle.getPatterns();
 
 ### getStrokeWidth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getStrokeWidth(): number
 
@@ -211,7 +211,7 @@ let strokeWidth: number = mapCircle.getStrokeWidth();
 
 ### isClickable
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isClickable(): boolean
 
@@ -239,7 +239,7 @@ let clickable: boolean = mapCircle.isClickable();
 
 ### setCenter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setCenter(center: mapCommon.LatLng): void
 
@@ -268,7 +268,7 @@ mapCircle.setCenter(center);
 
 ### setClickable
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setClickable(clickable: boolean): void
 
@@ -297,7 +297,7 @@ mapCircle.setClickable(clickable);
 
 ### setFillColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setFillColor(color: number): void
 
@@ -326,7 +326,7 @@ mapCircle.setFillColor(fillColor);
 
 ### setRadius
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setRadius(radius: number): void
 
@@ -355,7 +355,7 @@ mapCircle.setRadius(radius);
 
 ### setStrokeColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setStrokeColor(color: number): void
 
@@ -384,7 +384,7 @@ mapCircle.setStrokeColor(strokeColor);
 
 ### setPatterns
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setPatterns(patterns: Array<mapCommon.PatternItem>): void
 
@@ -416,7 +416,7 @@ mapCircle.setPatterns(patterns);
 
 ### setStrokeWidth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setStrokeWidth(width: number): void
 

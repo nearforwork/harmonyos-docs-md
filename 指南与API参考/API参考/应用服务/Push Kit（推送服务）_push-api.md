@@ -1,6 +1,6 @@
 # Push Kit（推送服务）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 * **[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-arkts)**   
 * **[REST API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-rest-api)**   

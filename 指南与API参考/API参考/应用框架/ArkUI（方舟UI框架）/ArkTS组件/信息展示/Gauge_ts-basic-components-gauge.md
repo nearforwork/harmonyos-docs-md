@@ -1,6 +1,6 @@
 # Gauge
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据量规图表组件，用于将数据展示为环形图表。适用于展示任务完成进度、性能指标、数据占比等场景，支持自定义颜色、起止角度、指针样式、阴影效果等多种视觉配置，能够直观地呈现数据状态，提升用户对数据的理解和交互体验。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含单个子组件。
 > 说明
@@ -26,7 +26,7 @@
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Gauge(options: GaugeOptions)
 
@@ -46,7 +46,7 @@ Gauge(options: GaugeOptions)
 
 ## GaugeOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据量规图表选项。
 
@@ -66,13 +66,13 @@ Gauge(options: GaugeOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### value
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 value(value: number)
 
@@ -92,7 +92,7 @@ value(value: number)
 
 ### startAngle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAngle(angle: number)
 
@@ -112,7 +112,7 @@ startAngle(angle: number)
 
 ### endAngle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endAngle(angle: number)
 
@@ -132,7 +132,7 @@ endAngle(angle: number)
 
 ### colors
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 colors(colors: ResourceColor | LinearGradient | Array<[ResourceColor | LinearGradient, number]>)
 
@@ -162,7 +162,7 @@ colors(colors: ResourceColor | LinearGradient | Array<[ResourceColor | LinearGra
 
 ### strokeWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 strokeWidth(length: Length)
 
@@ -182,7 +182,7 @@ strokeWidth(length: Length)
 
 ### description^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 description(value: CustomBuilder)
 
@@ -204,7 +204,7 @@ description(value: CustomBuilder)
 
 ### trackShadow^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trackShadow(value: GaugeShadowOptions)
 
@@ -226,7 +226,7 @@ trackShadow(value: GaugeShadowOptions)
 
 ### indicator^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indicator(value: GaugeIndicatorOptions)
 
@@ -248,7 +248,7 @@ indicator(value: GaugeIndicatorOptions)
 
 ### privacySensitive^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
@@ -273,7 +273,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: ContentModifier<GaugeConfiguration>)
 
@@ -293,7 +293,7 @@ contentModifier(modifier: ContentModifier<GaugeConfiguration>)
 
 ## GaugeShadowOptions^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GaugeShadowOptions继承自[MultiShadowOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-information-display-common#multishadowoptions)，具有MultiShadowOptions的全部属性。
 
@@ -307,7 +307,7 @@ GaugeShadowOptions继承自[MultiShadowOptions](https://developer.huawei.com/con
 
 ## GaugeIndicatorOptions^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据量规图表指针选项。
 
@@ -326,7 +326,7 @@ GaugeShadowOptions继承自[MultiShadowOptions](https://developer.huawei.com/con
 
 ## GaugeConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。继承自[CommonConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-content-modifier#commonconfigurationt)。
 
@@ -344,11 +344,11 @@ GaugeShadowOptions继承自[MultiShadowOptions](https://developer.huawei.com/con
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置多色量规图）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[colors](#colors)接口，实现了多色量规图效果。
 
@@ -415,11 +415,11 @@ struct Gauge1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/1R8RkmIGRzSgJz_ccee0YQ/zh-cn_image_0000002797993878.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=0526D9177A29A3DEB609FD7BB0826A59A9EEA53EC52BF3FC8A732B0F4B251168)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/T2TSHZMER_qvFyo8hLSywg/zh-cn_image_0000002801149296.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F29798CA0972EFF7C9850D17519FA49815A7E30C3FF69E7A6FA12C0E575DC7F2)
 
 ### 示例2（设置单色量规图）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[colors](#colors)接口，实现了单色量规图效果。
 
@@ -461,11 +461,11 @@ struct Gauge2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/fyOqQUbaQN-JWBQ30fswvw/zh-cn_image_0000002826633749.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FF4935FE9263FFBAFF639336B33D5F7FAB86C6B511108249CF96259D3579AB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/l1g4qWbmReKaHkulWHqkEg/zh-cn_image_0000002829709149.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B7F9D36727195C49E6D87723B29FF27E976057D8D06770EC46BA03CA4D34B46)
 
 ### 示例3（设置定制说明区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[description](#description11)接口，实现了说明区的设置功能。
 
@@ -525,11 +525,11 @@ struct Gauge2 {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/_HL88gh8QXewLTDBdACCHg/zh-cn_image_0000002826513811.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9078021EB77C1AFD13974B3A86FA62C23D0F96BEE726DEFFE54B47AA80EA363)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/1JWLXDKESx-1Qa-rOc--qg/zh-cn_image_0000002829749095.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA856B3AD1D59A6EAD5CBDA9F435D4A392F190D5B8C928784C7183CD840F8492)
 
 ### 示例4（设置辅助区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置子组件，实现了辅助区的设置功能。
 
@@ -582,11 +582,11 @@ struct Gauge4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/ToBybSs2Q7mnKTu_aMaTOQ/zh-cn_image_0000002798153814.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=8ACBF78E198F6361D48A2718FAF5D1A5A996FA6EC3C50AACB19659A9C8D216BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/504wrvphTnmyrzOztf4E1A/zh-cn_image_0000002801309242.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2412C58FBD029806CE4FDEFC41A0C2CDF1999F11D70547BC1FC888FDB6FB6AFE)
 
 ### 示例5（设置最大最小值）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[GaugeOptions](#gaugeoptions18对象说明)的min、max属性，实现了量规图的最大最小值设置的功能。
 
@@ -626,11 +626,11 @@ struct Gauge5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/TQUpHFU5S6aeykp9w9LlYA/zh-cn_image_0000002797993880.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CBE6EB5407279AFAF76B5C18917C00ED87C31DC099FF22A8B816050D52CFA86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/QQCU9jkPQ2CvokFMLqVZ1Q/zh-cn_image_0000002801149298.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=B819BCAF258050E848920DCA5D4FF6DBA06ADCCF95EADD83F9D198502A7ECCAB)
 
 ### 示例6（设置指针）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[indicator](#indicator11)接口，实现了设置量规图的指针的功能。
 
@@ -676,11 +676,11 @@ struct Gauge6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/zCF_wheUSGmZj0AoYvDzDQ/zh-cn_image_0000002826633751.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E2839963CD9EC6A01043135F7E3CBC95688F00D1EF3F7CF22D73ECFFAA3BD69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/tcsaXs2URNK2m76ABg18jg/zh-cn_image_0000002829709151.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A84D8809B63AAAA714379C6B65A909F200AFDF0096BCA9ED67DFFA59B7A45C18)
 
 ### 示例7（设置起止角度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[startAngle](#startangle)和[endAngle](#endangle)接口，实现了量规图起止角度设置的功能。
 
@@ -718,11 +718,11 @@ struct Gauge7 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/fSAF6E5QTpaFhbZzSP11AA/zh-cn_image_0000002826513813.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD8AD1578756CDBF7E3FE0BFC37DD481DFF7817A22F3F3526050F1A5089330E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/jv4A0FbrQYmocs8CSRRyng/zh-cn_image_0000002829749097.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD2CADCF9FA36EC45E03AA6B194A9998E6CF60CD28E047EB6C24287791AA40BA)
 
 ### 示例8（设置定制内容区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[contentModifier](#contentmodifier12)接口，实现了定制量规图内容区的功能。
 
@@ -803,11 +803,11 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/PJBxLou1S4WctBoBxZDjLQ/zh-cn_image_0000002798153816.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7EA3ACC1A862F5FD4B7E6E51D0BA53651D2F29D7F6E92B4C8FA3CC157F9368B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/qYPw3wgeQjmTjlZjXqkKMg/zh-cn_image_0000002801309244.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=950033157647DB817280B34B322F1036291956C82746A65CB58E70A207120CBE)
 
 ### 示例9（设置隐私隐藏）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了[privacySensitive](#privacysensitive12)接口的调用方式。实际隐私隐藏效果需要卡片框架支持。
 
@@ -836,11 +836,11 @@ struct GaugeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/WsXfJVx3ShmD_aFrNVZIXg/zh-cn_image_0000002797993882.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1E682DF6994EDDEB3242267EC3212DF66DEC2D468DF498B3A35D39D4EA52253)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/rbtgTevxSAyzOsoVzO_p3A/zh-cn_image_0000002801149300.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=72973E00CB982BDA8FF33954F0CCB618B4B077DA620FC4A02527F9972DA21F3C)
 
 ### 示例10（设置自定义指针）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[indicator](#indicator11)接口，实现了自定义指针功能，开发者导入svg类型的图片以替换默认指针。
 
@@ -873,5 +873,5 @@ struct Gauge2 {
 </svg>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/oR4bLenPTmWppEa9UZ0O9g/zh-cn_image_0000002826633753.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=028F6124E21469C38B84F86F20AF9FFFCA7EF0EF93299640FC9AEA26CA3A19A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/VSealVY4T7OwnQMBrKTx1A/zh-cn_image_0000002829709153.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AA199A771B51961FD972A3AE62866C26F9C12D152C99C93D32343FF24E4AF24)
 

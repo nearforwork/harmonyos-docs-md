@@ -1,6 +1,6 @@
 # JSVM_DeserializeResult
 
-> phone 24+ | 2in1 24+ | tablet 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct JSVM_DeserializeResult__* JSVM_DeserializeResult
@@ -8,7 +8,7 @@ typedef struct JSVM_DeserializeResult__* JSVM_DeserializeResult
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 与JSVM_COMPILE_BACKGROUND_DESERIALIZE_RESULT一起传递的后台反序列化结果。
 

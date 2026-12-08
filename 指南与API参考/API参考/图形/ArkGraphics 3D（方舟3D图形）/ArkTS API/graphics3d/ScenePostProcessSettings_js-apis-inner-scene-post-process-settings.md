@@ -1,6 +1,6 @@
 # ScenePostProcessSettings
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供ArkGraphics 3D中的色调映射等图像后处理方法。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ToneMappingType, ToneMappingSettings, BloomSettings, VignetteSettings, ColorFringeSettings, PostProcessSettings } from '@kit.ArkGraphics3D';
@@ -17,7 +17,7 @@ import { ToneMappingType, ToneMappingSettings, BloomSettings, VignetteSettings, 
 
 ## ToneMappingType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 色调映射类型枚举。
 
@@ -31,7 +31,7 @@ import { ToneMappingType, ToneMappingSettings, BloomSettings, VignetteSettings, 
 
 ## ToneMappingSettings
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 色调映射设置。
 
@@ -44,7 +44,7 @@ import { ToneMappingType, ToneMappingSettings, BloomSettings, VignetteSettings, 
 
 ## BloomSettings^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 泛光设置。当[RenderingPipelineType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-types#renderingpipelinetype21)为FORWARD_LIGHTWEIGHT时，此功能不可用。
 
@@ -59,7 +59,7 @@ import { ToneMappingType, ToneMappingSettings, BloomSettings, VignetteSettings, 
 
 ## VignetteSettings^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 边缘暗角设置。
 
@@ -72,7 +72,7 @@ import { ToneMappingType, ToneMappingSettings, BloomSettings, VignetteSettings, 
 
 ## ColorFringeSettings^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 色晕设置。当[RenderingPipelineType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-types#renderingpipelinetype21)为FORWARD_LIGHTWEIGHT时，此功能不可用。
 
@@ -84,7 +84,7 @@ import { ToneMappingType, ToneMappingSettings, BloomSettings, VignetteSettings, 
 
 ## PostProcessSettings
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 后处理设置，用于配置相机渲染后的图像处理效果，包括色调映射、泛光、边缘暗角和色晕等，作为[Camera](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-nodes#camera)的postProcess属性来使用。
 

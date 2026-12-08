@@ -24,7 +24,7 @@ QUIC协议通过多路复用和拥塞控制等核心特性，在高并发、移�
 
 FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数据流、数据读写、关闭数据流等核心操作。整体流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/ox-H60iJTgeYIbAnGb4p6w/zh-cn_image_0000002594078330.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECF064441AA019BB877B0CBE2667ED19B0D3A72F43604466D04E55D9C145CC2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/MvZJ54jUTcCv5qS4moUduw/zh-cn_image_0000002829086277.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD12AE0E4FBE45B0F980BBB0E75408BC81109476411BC2967EA99DE74F3180B5)
 
 ## 实现流程
 
@@ -42,7 +42,7 @@ FFmpeg层QUIC传输的适配主要包含创建连接、终止连接、创建数�
 6. 使用[HMS_Rcp_QuicConnStreamSend](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#hms_rcp_quicconnstreamsend)()通过数据流发送数据。
 7. 传输完成之后使用[HMS_Rcp_QuicConnDestroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#hms_rcp_quicconndestroy)()销毁连接对象，关闭所有流并释放连接资源；使用[HMS_Rcp_QuicDestroySession](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/remote-communication-overview#hms_rcp_quicdestroysession)()销毁会话对象，释放全局资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/3q4aZSovQVObUWuYYFdsyA/zh-cn_image_0000002594238244.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AFE81F953EA0E1D41FCF74B36FDB7D314AA25E1CC6953C499BE270E789370E7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/AEB5jTAaRZq3d93ggD-oFA/zh-cn_image_0000002800686360.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=90EF30038A3BE646BE5DDD75D3C4F5F6C02F2067FA5A4E1B60514618D0972EBB "单击放大")
 
 ## FFmpeg支持QUIC传输
 

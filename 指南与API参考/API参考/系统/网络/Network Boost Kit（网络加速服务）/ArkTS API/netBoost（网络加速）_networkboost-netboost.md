@@ -1,6 +1,6 @@
 # netBoost（网络加速）
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 本模块提供应用场景描述接口，使系统能够结合应用上报的业务场景与实时网络状态，动态适配业务加速或低功耗传输策略，从而为用户提供高速、低时延的网络体验。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { netBoost } from '@kit.NetworkBoostKit';
@@ -16,7 +16,7 @@ import { netBoost } from '@kit.NetworkBoostKit';
 
 ## netBoost.setSceneDesc
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 setSceneDesc(sceneDesc : SceneDesc): void
 
@@ -67,7 +67,7 @@ try {
 
 ## netBoost.setLowPowerMode
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | car 26.0.1+
 
 setLowPowerMode(isEnable : boolean): void
 
@@ -112,7 +112,7 @@ try {
 
 ## netBoost.setDataFlowDesc
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 setDataFlowDesc(dataFlowDesc : DataFlowDesc): void
 
@@ -184,7 +184,7 @@ try {
 
 ## SceneDesc
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 业务场景描述信息。
 
@@ -207,7 +207,7 @@ try {
 
 ## DataFlowDesc
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 数据流描述信息。
 
@@ -228,7 +228,7 @@ try {
 
 ## DataFlowInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 数据流信息。
 
@@ -248,7 +248,7 @@ try {
 
 ## NetAddress
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 网络地址信息描述。
 
@@ -267,7 +267,7 @@ try {
 
 ## ExpectedDescription
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 数据流期望描述信息。
 
@@ -290,7 +290,7 @@ try {
 
 ## SocketFd
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 type SocketFd = number
 
@@ -308,7 +308,7 @@ Socket文件描述符。
 
 ## SceneEvent
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 表示业务事件枚举。
 
@@ -328,7 +328,7 @@ Socket文件描述符。
 
 ## ProtocolType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 网络协议类型枚举。
 
@@ -345,7 +345,7 @@ Socket文件描述符。
 
 ## PriorityLevel
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 优先级枚举。
 

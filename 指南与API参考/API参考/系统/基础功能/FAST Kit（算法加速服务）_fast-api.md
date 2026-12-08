@@ -1,6 +1,6 @@
 # FAST Kit（算法加速服务）
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 * **[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-arkts)**   
 * **[C API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-c)**   

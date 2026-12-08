@@ -42,7 +42,7 @@
     // 释放字体对象
     OH_Drawing_FontDestroy(font);
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/d3KXSIOATRGPqL6HgN2gPw/zh-cn_image_0000002798152386.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=7664668DCB3FB5F4A876A36B18CF1A3A5D844C9AF36B8C13E486CDD5A740D72D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/31llojQcQpKBQ-PMdgKb_g/zh-cn_image_0000002801307816.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5C538339B7E77CCEBB5568066246E7FC9E446DC56F354C24E52C83818C692AE)
 
 ## 文字描边
 
@@ -81,7 +81,7 @@
     OH_Drawing_FontDestroy(font);
     OH_Drawing_PenDestroy(pen);
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/BULhi7BqT3GzfHDEqVWi0g/zh-cn_image_0000002797992458.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=A07E48201205EB3A9D833B63EEDD8954E89FF44375B011A203E42C80BE0203A9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/3AysCLwJSrOaE4ZO2YQUbQ/zh-cn_image_0000002801147874.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=234974F169624D87D168C09FF63EB8BEC6304DC8511886E5D4D5AEEE7AB91E5C)
 
 ### 中文文字描边
 
@@ -129,7 +129,7 @@
     OH_Drawing_PenDestroy(pen);
     OH_Drawing_BrushDestroy(brush);
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/EaeMES4uRpiZXtAvNArdng/zh-cn_image_0000002826632325.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3323223C91139D69EF6B23997C76319D8B202BE4DC47B8C2E30D439AFD91D71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/6lEFjTOaQNCfMAb5XLrflw/zh-cn_image_0000002829707729.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=586CC9E96FA790781BDFB8CC4F7DEE5C65C121B68D4DF9022EEA5F550138F1CC)
 
 ## 文字渐变
 
@@ -174,7 +174,7 @@
     OH_Drawing_PointDestroy(startPt);
     OH_Drawing_PointDestroy(endPt);
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/gKzMmLjQRN2EByz_afNN6w/zh-cn_image_0000002826512385.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=377BBC06375ABC003C57DA7A8BB01A15681292B389D6C2256310F92952FE5B32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wkNIni4HR7i2pLxAisvzhw/zh-cn_image_0000002829747669.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E9426F30876B28B019D2545DC3B2795F99D173B11956CED7BE5F43F2E1F0F3)
 
 ## 主题字体
 
@@ -202,7 +202,7 @@
 
 |未跟随主题字体的效果图|跟随主题字体的效果图（不同主题字体显示效果不同，此处仅示意）|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/ySqTMcy9R1SIilS9Bq7vmQ/zh-cn_image_0000002826512375.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA9A0FA283739C0DE9A47D587B7D7E1F5C29EAC3617EB84FF58B87D17FA1911A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/dxeDb9eBThGDSHKgoQRafg/zh-cn_image_0000002798152378.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=02C632FA16A784CFE16DFD2E8CD72563505E8B2FF34708857B4FC55BF754E076)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/fBapTfIHQ8qMs5KozKzRJA/zh-cn_image_0000002829747659.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=33297A901D3ECC4DEDC743BD3FF8B4913FF3D6BB1F739B761BBBD1C365F700B6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/0nsn-55OSC2EUeogs8dPVg/zh-cn_image_0000002801307808.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=4118B743578863B0EF9E02573DCBE9DD9673E38C81352CACFFBE92A2D09DEAB6)|
 
 > 说明
 >
@@ -235,7 +235,7 @@
     // 释放字型对象
     OH_Drawing_FontDestroy(font);
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/QR6nG0rjQAyts0DIqdbCkQ/zh-cn_image_0000002797992450.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=0740E74039B3AAC078DA48193AAC5B57931302EAA98287E21F47BB4D19F53E55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/yvJfmgg3ReikNNgI6d9GaQ/zh-cn_image_0000002801147866.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFD3F23C81ED0035350AAC957DEA5CFBFBF007D14D1D59374D479AF540F060CF)
 
 进阶场景：绘制带字体特征的字符。
 
@@ -265,7 +265,7 @@
     // 释放字型对象
     OH_Drawing_FontDestroy(font);
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/TpgT0nGwTLCwdK2d_I4SDw/zh-cn_image_0000002826632317.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=F66781B2DBEDD6167BA83A99D142BCF1BE679BAFECC202B344EDE79FFE484FFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/9vqt0058TL-DM0qEmgC3VQ/zh-cn_image_0000002829707721.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=875A73ED50F019E3FE9537D739F0365E291900320CAD2E2AC47D0EF6FEEAF131)
 > 说明
 >
 > 如果 OH_Drawing_CanvasDrawSingleCharacterWithFeatures 与 OH_Drawing_FontMeasureSingleCharacter 混合使用，或者 OH_Drawing_CanvasDrawSingleCharacter 与 OH_Drawing_FontMeasureSingleCharacterWithFeatures 混合使用，字体绘制可能会重叠。
@@ -317,7 +317,7 @@
 
 |使用不回退接口OH_Drawing_TextBlobCreateFromString()的效果图|使用回退接口OH_Drawing_TextBlobCreateFromStringWithFallback()的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/bVX1rzTfRQq1ja4dYpnBjw/zh-cn_image_0000002798152388.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA7F4A4DB6982DDBE8D6AE6A4BD05ECCC33EF42C4D3F7F9B78669A061C54B3A5)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/30IUSyYxS0ijB4oPYXlvsw/zh-cn_image_0000002797992460.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B22DC02B188325CADCEFE6CEAACE08ED163B5FFBF3D7277F1855C492C1D5729)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xjQqhUexQLiDQCfn4ElfzQ/zh-cn_image_0000002801307818.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1E8823CB1D1690CE7702C7717E2BE9025DFC5BCCCC9BBD070F9C733D12DB90B)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/iIfLE_1sRxqELafHEUSA2w/zh-cn_image_0000002801147876.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F04A80550E321379E11E78D398B2701A59A0012AFB2BC889911D192CA17ACA2)|
 
 使用[OH_Drawing_TextBlobCreateFromTextWithFallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drawing-text-blob-h#oh_drawing_textblobcreatefromtextwithfallback)接口从文本创建支持字体回退的字块数组并绘制的示例代码如下：
 
@@ -352,7 +352,7 @@
 
 |使用不回退接口OH_Drawing_TextBlobCreateFromText()的效果图|使用回退接口OH_Drawing_TextBlobCreateFromTextWithFallback()的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/nHjACgw_SdKR-PGBdd7nCA/zh-cn_image_0000002826632327.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD47C9897D9F55C53116722533CD8FB7DABF1B48CE768EF81F0B559FED4DC782)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/086PgTBXRei5ciLuLlT9ww/zh-cn_image_0000002826512387.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=466D36D06E29D1E3738979CC980CD4608B666749B8BA79D0242EC43A64BFD090)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/kDpO_KdrSMio8o2JIufSng/zh-cn_image_0000002829707731.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=41B2D7EA64EED9B3A147D857B14EB35D93D2E745590AD0CB0A850942B7DD878F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/pJqDWJDmR2yM3OF7NWC6Nw/zh-cn_image_0000002829747671.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEAF18F5C7DFDC513C0F5CBDBB71CD223014F74A27B4347284D29E3BECDF3E37)|
 
 使用[OH_Drawing_TextBlobCreateFromPosTextWithFallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drawing-text-blob-h#oh_drawing_textblobcreatefrompostextwithfallback)接口从文本和坐标点数组创建支持字体回退的字块数组并绘制的示例代码如下：
 
@@ -406,7 +406,7 @@
 
 |使用不回退接口OH_Drawing_TextBlobCreateFromPosText()的效果图|使用回退接口OH_Drawing_TextBlobCreateFromPosTextWithFallback()的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/21yoEJEOR7awilqoQ1YIDg/zh-cn_image_0000002798152390.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=F52023C152D40D4643C457EF2AE91163E1514C52936282893913D7E294B7DB40)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/Xv99xCSwQM-JAK_DvkqVLg/zh-cn_image_0000002797992462.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=560C46DE485D24576B9415B0F5E3EC79296379D573704DB1178A30D38D893BA9)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/zrlQc_b_SJiDoJ8qFKGhCA/zh-cn_image_0000002801307822.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=81809F110D193635B0A597FAA71DF26E11DF78E54E21FDA0A238EA10A6ADA8E9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/4uoGVouvQyqp8yX1XZYwaA/zh-cn_image_0000002801147878.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E93E33CD78B6DAE67A0FB181D681B44AA150A74AD465482A83A29F589FE138C6)|
 
 > 说明
 >
@@ -462,7 +462,7 @@
 
 |使用不回退接口OH_Drawing_FontTextToGlyphs()的效果图|使用回退接口OH_Drawing_FontTextToGlyphsWithFallback()的效果图|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/qijTEMXURGmU2Ag1lY4Kjw/zh-cn_image_0000002826632329.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3FC93E823985ADAF4CD657375DE636E758565921F223AC51F86AE3B8820F149)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/DfVwkCcaQzyhdfnUI_OC5w/zh-cn_image_0000002826512389.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B3CBA1F3A91CE48B70D3773A6EDC5254A97AA5E6D1641621E59DDDD840113DD)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/UxhLSzDTROui0EwE-NRGBg/zh-cn_image_0000002829707733.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CB43BB97C37AD46034A56F7368EF287A33007C704B7B32193982BDF9350F2BF)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/JfloKrHLTvaykxaA0EqfLw/zh-cn_image_0000002829747673.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A39E6E92F4EFC569FEC0B5378C34092391E206C43D2EC8EED7DCA1B33A375E)|
 
 使用[OH_Drawing_FontMeasureTextWithFallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-drawing-font-h#oh_drawing_fontmeasuretextwithfallback)接口测量文本在字体回退后的实际宽度和边界框，并绘制文本与边界框的示例代码如下：
 

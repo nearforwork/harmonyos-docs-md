@@ -1,6 +1,6 @@
 # 模块描述
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块提供相册管理能力，包括创建相册、访问和修改相册中的媒体数据。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { photoAccessHelper } from '@kit.MediaLibraryKit';

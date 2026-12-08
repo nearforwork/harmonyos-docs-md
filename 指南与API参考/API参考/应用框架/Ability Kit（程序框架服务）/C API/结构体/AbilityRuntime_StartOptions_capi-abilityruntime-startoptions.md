@@ -1,6 +1,6 @@
 # AbilityRuntime_StartOptions
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct AbilityRuntime_StartOptions AbilityRuntime_StartOptions
@@ -8,7 +8,7 @@ typedef struct AbilityRuntime_StartOptions AbilityRuntime_StartOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示启动Ability时的配置选项结构体。开发者可以通过此结构体设置启动Ability时的窗口模式、显示ID、动画效果、窗口位置和大小、显示模式、启动图标、背景颜色、支持的窗口模式等配置参数。
 

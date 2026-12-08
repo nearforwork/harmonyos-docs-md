@@ -1,6 +1,6 @@
 # @ohos.app.ability.UIExtensionAbility (带界面的ExtensionAbility组件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIExtensionAbility组件是带界面的ExtensionAbility组件，继承自[ExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-extensionability)，提供了组件创建、销毁、前后台切换等基础生命周期。和UIAbility组件不同，UIExtensionAbility组件不会作为单独的任务在任务视图中体现。UIExtensionAbility组件被宿主窗口启动，该组件的前后台切换状态、以及是否可见均跟随宿主窗口。
 
@@ -15,7 +15,7 @@ UIExtensionAbility组件是带界面的ExtensionAbility组件，继承自[Extens
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { UIExtensionAbility } from '@kit.AbilityKit';
@@ -23,13 +23,13 @@ import { UIExtensionAbility } from '@kit.AbilityKit';
 
 ## UIExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示包含UI界面的扩展组件，提供组件创建、销毁、前后台切换等生命周期回调。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.AbilityCore
 
@@ -39,7 +39,7 @@ import { UIExtensionAbility } from '@kit.AbilityKit';
 
 ### onCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCreate(launchParam: AbilityConstant.LaunchParam): void
 
@@ -70,7 +70,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### onSessionCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSessionCreate(want: Want, session: UIExtensionContentSession): void
 
@@ -110,7 +110,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### onSessionDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSessionDestroy(session: UIExtensionContentSession): void
 
@@ -141,7 +141,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### onForeground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onForeground(): void
 
@@ -166,7 +166,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### onBackground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBackground(): void
 
@@ -191,7 +191,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### onDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDestroy(): void | Promise<void>
 

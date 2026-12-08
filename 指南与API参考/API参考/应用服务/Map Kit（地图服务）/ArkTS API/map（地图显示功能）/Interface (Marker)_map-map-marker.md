@@ -1,10 +1,10 @@
 # Interface (Marker)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## Marker
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 标记，继承[BaseOverlay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-baseoverlay)。在调用map.[MapComponentController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller)类的[addMarker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addmarker)方法时会返回该类型的实例。
 
@@ -38,7 +38,7 @@ let marker: map.Marker = await this.mapController.addMarker(markerOptions);
 
 ### getTitle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getTitle(): string
 
@@ -66,7 +66,7 @@ let title: string = marker.getTitle();
 
 ### getSnippet
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getSnippet(): string
 
@@ -94,7 +94,7 @@ let snippet: string = marker.getSnippet();
 
 ### getAlpha
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getAlpha(): number
 
@@ -122,7 +122,7 @@ let alpha: number = marker.getAlpha();
 
 ### getPosition
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getPosition(): mapCommon.LatLng
 
@@ -150,7 +150,7 @@ let position: mapCommon.LatLng = marker.getPosition();
 
 ### getRotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getRotation(): number
 
@@ -178,7 +178,7 @@ let rotation: number = marker.getRotation();
 
 ### isClickable
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isClickable(): boolean
 
@@ -206,7 +206,7 @@ let isClickable: boolean = marker.isClickable();
 
 ### isDraggable
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isDraggable(): boolean
 
@@ -234,7 +234,7 @@ let isDraggable: boolean = marker.isDraggable();
 
 ### isFlat
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isFlat(): boolean
 
@@ -262,7 +262,7 @@ let isFlat: boolean = marker.isFlat();
 
 ### setAlpha
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setAlpha(alpha: number): void
 
@@ -290,7 +290,7 @@ marker.setAlpha(0.5);
 
 ### setClickable
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setClickable(clickable: boolean): void
 
@@ -318,7 +318,7 @@ marker.setClickable(true);
 
 ### setDraggable
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setDraggable(draggable: boolean): void
 
@@ -346,7 +346,7 @@ marker.setDraggable(true);
 
 ### setFlat
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setFlat(flat: boolean): void
 
@@ -374,7 +374,7 @@ marker.setFlat(true);
 
 ### setIcon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setIcon(icon: string | image.PixelMap | Resource): Promise<void>
 
@@ -409,13 +409,13 @@ await marker.setIcon('icon/test.png');
 
 ### setMarkerAnchor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setMarkerAnchor(anchorU: number, anchorV: number): void
 
 设置标记的锚点位置。锚点是标记图标接触地图平面的点，图标的左顶点为（0, 0）点，右顶点为（1, 0）点，左底点为（0, 1）点，右底点为（1, 1）点。例如，在标记X（0.5, 0.3）处的锚点坐标如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/tPnxm4kfQL28eZYoAx_dkg/zh-cn_image_0000002826634501.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=42876D5F7C5AD1164C4B53D3FD334BE0FA4C1C0BD065688AA611E1E50CD80E03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/yHOV8uMGR4KxSzegu_NN7g/zh-cn_image_0000002801310324.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=A316F6C28EB7A4BF70A4FF3C3725A47893D00320A604ADF7F25ECC1D1524F00A)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -440,7 +440,7 @@ marker.setMarkerAnchor(1.0, 1.0);
 
 ### setPosition
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setPosition(latLng: mapCommon.LatLng): void
 
@@ -472,7 +472,7 @@ marker.setPosition(position);
 
 ### setRotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setRotation(rotation: number): void
 
@@ -500,7 +500,7 @@ marker.setRotation(30);
 
 ### setTitle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setTitle(title: string): void
 
@@ -528,7 +528,7 @@ marker.setTitle("title");
 
 ### setSnippet
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setSnippet(snippet: string): void
 
@@ -556,7 +556,7 @@ marker.setSnippet("su");
 
 ### setInfoWindowAnchor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setInfoWindowAnchor(anchorU: number, anchorV: number): void
 
@@ -585,7 +585,7 @@ marker.setInfoWindowAnchor(0.5, 0.5);
 
 ### setInfoWindowVisible
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setInfoWindowVisible(visible: boolean): void
 
@@ -613,7 +613,7 @@ marker.setInfoWindowVisible(true);
 
 ### isInfoWindowVisible
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isInfoWindowVisible(): boolean
 
@@ -641,7 +641,7 @@ let visible: boolean = marker.isInfoWindowVisible();
 
 ### setAnimation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setAnimation(animation: Animation): void
 
@@ -683,7 +683,7 @@ marker.setAnimation(animation);
 
 ### startAnimation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 startAnimation(): void
 
@@ -720,7 +720,7 @@ marker.startAnimation();
 
 ### clearAnimation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 clearAnimation(): void
 
@@ -742,7 +742,7 @@ marker.clearAnimation();
 
 ### getAltitude
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getAltitude(): number
 
@@ -770,7 +770,7 @@ let altitude: number = marker.getAltitude();
 
 ### setAltitude
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setAltitude(altitude: number): void
 
@@ -798,7 +798,7 @@ marker.setAltitude(500);
 
 ### setAnnotationVisible
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 setAnnotationVisible(visible: boolean): void
 
@@ -826,7 +826,7 @@ marker.setAnnotationVisible(true);
 
 ### isAnnotationVisible
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 isAnnotationVisible(): boolean
 
@@ -854,7 +854,7 @@ let isVisible = marker.isAnnotationVisible();
 
 ### setPriority
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 setPriority(priority: number): void
 
@@ -882,7 +882,7 @@ marker.setPriority(50);
 
 ### getPriority
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 getPriority(): number
 
@@ -910,7 +910,7 @@ let priority: number = marker.getPriority();
 
 ### setIconBuilder
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setIconBuilder(iconBuilder: CustomBuilder): Promise<void>
 
@@ -968,7 +968,7 @@ try {
 
 ### setOffset
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | wearable 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+ | wearable 6.0.2(22)+
 
 setOffset(x: number, y: number): void
 
@@ -997,7 +997,7 @@ marker.setOffset(20, 20);
 
 ### getOffsetX
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | wearable 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+ | wearable 6.0.2(22)+
 
 getOffsetX(): number
 
@@ -1025,7 +1025,7 @@ let X: number = marker.getOffsetX();
 
 ### getOffsetY
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | wearable 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+ | wearable 6.0.2(22)+
 
 getOffsetY(): number
 

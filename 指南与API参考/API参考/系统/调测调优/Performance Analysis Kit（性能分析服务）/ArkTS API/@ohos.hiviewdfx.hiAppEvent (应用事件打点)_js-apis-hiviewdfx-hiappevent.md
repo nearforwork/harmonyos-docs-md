@@ -1,6 +1,6 @@
 # @ohos.hiviewdfx.hiAppEvent (应用事件打点)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供应用打点和事件订阅能力，包括事件存储、事件订阅、事件清理、打点配置等功能。HiAppEvent将应用运行过程中触发的事件信息统一归纳到[AppEventInfo](#appeventinfo)中，并将事件分为系统事件和应用事件两类。
 
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
@@ -21,7 +21,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 
 ## hiAppEvent.addWatcher
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addWatcher(watcher: Watcher): AppEventPackageHolder
 
@@ -172,7 +172,7 @@ hiAppEvent.addWatcher({
 
 ## hiAppEvent.removeWatcher
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeWatcher(watcher: Watcher): void
 
@@ -214,7 +214,7 @@ hiAppEvent.removeWatcher(watcher);
 
 ## hiAppEvent.setEventParam^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setEventParam(params: Record<string, ParamType>, domain: string, name?: string): Promise<void>
 
@@ -273,7 +273,7 @@ hiAppEvent.setEventParam(params, "test_domain", "test_event").then(() => {
 
 ## hiAppEvent.setEventConfig^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setEventConfig(name: string, config: Record<string, ParamType>): Promise<void>
 
@@ -338,7 +338,7 @@ hiAppEvent.setEventConfig(hiAppEvent.event.MAIN_THREAD_JANK, params).then(() => 
 
 ## hiAppEvent.configEventPolicy^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 configEventPolicy(policy: EventPolicy): Promise<void>
 
@@ -389,7 +389,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 
 ## Watcher
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供事件观察者的参数选项。用于配置和管理事件的观察者，实现对特定事件的监听和处理。
 
@@ -411,7 +411,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 
 ## TriggerCondition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供设置[Watcher](#watcher)的onTrigger回调触发条件的参数选项。
 
@@ -427,7 +427,7 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 
 ## AppEventFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供设置[Watcher](#watcher)的订阅过滤条件的参数选项。用于在事件观察者中设置事件过滤条件，确保只有满足过滤条件的事件才会被监听处理。
 
@@ -447,13 +447,13 @@ hiAppEvent.configEventPolicy(policy).then(() => {
 
 ## AppEventPackageHolder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 订阅数据持有者类，用于对事件信息进行处理。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(watcherName: string)
 
@@ -488,7 +488,7 @@ let holder1: hiAppEvent.AppEventPackageHolder = new hiAppEvent.AppEventPackageHo
 
 ### setSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSize(size: number): void
 
@@ -524,7 +524,7 @@ holder2.setSize(1000);
 
 ### setRow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRow(size: number): void
 
@@ -560,7 +560,7 @@ holder3.setRow(1000);
 
 ### takeNext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 takeNext(): AppEventPackage
 
@@ -591,7 +591,7 @@ let eventPkg: hiAppEvent.AppEventPackage | null = holder4.takeNext();
 
 ## AppEventInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供事件信息的参数选项。
 
@@ -608,7 +608,7 @@ let eventPkg: hiAppEvent.AppEventPackage | null = holder4.takeNext();
 
 ## AppEventPackage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供订阅返回的事件包的参数定义。可用于获取事件包的详细信息，事件包由[takeNext](#takenext)接口获得。
 
@@ -624,7 +624,7 @@ let eventPkg: hiAppEvent.AppEventPackage | null = holder4.takeNext();
 
 ## AppEventGroup^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供订阅返回的事件组的参数定义。可用于获取事件组的详细信息，事件组常在[Watcher](#watcher)的onReceive回调中使用。
 
@@ -639,7 +639,7 @@ let eventPkg: hiAppEvent.AppEventPackage | null = holder4.takeNext();
 
 ## hiAppEvent.write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(info: AppEventInfo, callback: AsyncCallback<void>): void
 
@@ -705,7 +705,7 @@ hiAppEvent.write({
 
 ## hiAppEvent.write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(info: AppEventInfo): Promise<void>
 
@@ -774,7 +774,7 @@ hiAppEvent.write({
 
 ## hiAppEvent.addProcessor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addProcessor(processor: Processor): number
 
@@ -824,7 +824,7 @@ try {
 
 ## hiAppEvent.addProcessorFromConfig^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 addProcessorFromConfig(processorName: string, configName?: string): Promise<number>
 
@@ -872,7 +872,7 @@ hiAppEvent.addProcessorFromConfig("test_name").then((processorId) => {
 
 ## hiAppEvent.removeProcessor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeProcessor(id: number): void
 
@@ -915,7 +915,7 @@ try {
 
 ## hiAppEvent.setUserId^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setUserId(name: string, value: string): void
 
@@ -954,7 +954,7 @@ try {
 
 ## hiAppEvent.getUserId^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUserId(name: string): string
 
@@ -1000,7 +1000,7 @@ try {
 
 ## hiAppEvent.setUserProperty^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setUserProperty(name: string, value: string): void
 
@@ -1039,7 +1039,7 @@ try {
 
 ## hiAppEvent.getUserProperty^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUserProperty(name: string): string
 
@@ -1085,7 +1085,7 @@ try {
 
 ## hiAppEvent.clearData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearData(): void
 
@@ -1103,7 +1103,7 @@ hiAppEvent.clearData();
 
 ## hiAppEvent.configure
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 configure(config: ConfigOption): void
 
@@ -1146,7 +1146,7 @@ hiAppEvent.configure(config2);
 
 ## ConfigOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供对应用事件打点功能的配置选项。
 
@@ -1161,7 +1161,7 @@ hiAppEvent.configure(config2);
 
 ## EventPolicy^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 提供系统事件配置策略的定义，用于使用[configEventPolicy](#hiappeventconfigeventpolicy22)设置事件配置策略。
 
@@ -1178,7 +1178,7 @@ hiAppEvent.configure(config2);
 
 ## MainThreadJankPolicy^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 提供主线程超时事件配置策略的定义。
 
@@ -1197,7 +1197,7 @@ hiAppEvent.configure(config2);
 
 ## CpuUsageHighPolicy^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 提供CPU高负载事件配置策略的定义。
 > 注意
@@ -1218,7 +1218,7 @@ hiAppEvent.configure(config2);
 
 ## AppCrashPolicy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 提供崩溃事件配置策略的定义。
 
@@ -1234,7 +1234,7 @@ hiAppEvent.configure(config2);
 
 ## AppFreezePolicy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 提供应用冻屏事件配置策略的定义。
 
@@ -1248,7 +1248,7 @@ hiAppEvent.configure(config2);
 
 ## ResourceOverlimitPolicy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 提供资源泄漏事件配置策略的定义。
 
@@ -1262,7 +1262,7 @@ hiAppEvent.configure(config2);
 
 ## AddressSanitizerPolicy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 提供地址越界事件配置策略的定义。
 
@@ -1276,7 +1276,7 @@ hiAppEvent.configure(config2);
 
 ## Processor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 可以上报事件的数据处理者对象。用于事件的上报和管理，开发者可自定义数据处理配置，满足不同的数据处理需求。
 
@@ -1301,7 +1301,7 @@ hiAppEvent.configure(config2);
 
 ## AppEventReportConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据处理者可以上报事件的描述配置。
 
@@ -1317,7 +1317,7 @@ hiAppEvent.configure(config2);
 
 ## ParamType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ParamType = number | string | boolean | Array<string>
 
@@ -1336,7 +1336,7 @@ type ParamType = number | string | boolean | Array<string>
 
 ## EventType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事件类型枚举。
 
@@ -1353,11 +1353,11 @@ type ParamType = number | string | boolean | Array<string>
 
 ## domain^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供领域名称常量。
 
@@ -1371,11 +1371,11 @@ type ParamType = number | string | boolean | Array<string>
 
 ## event
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供事件名称常量。包含系统事件名称常量和应用事件名称常量，其中应用事件名称常量是为开发者在调用[Write](#hiappeventwrite-1)接口进行应用事件打点时预留的可选自定义事件名称。
 
@@ -1403,11 +1403,11 @@ type ParamType = number | string | boolean | Array<string>
 
 ## param
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供参数名称常量。
 
@@ -1423,7 +1423,7 @@ type ParamType = number | string | boolean | Array<string>
 
 ## ExternalLogManager
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 external_log日志管理者类，用于对当前应用的external_log进行管理。
 
@@ -1435,7 +1435,7 @@ external_log由[addWatcher](#hiappeventaddwatcher)接口订阅到的系统事件
 
 ### onCapacityReached
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 onCapacityReached(container: ExternalLogContainer): void
 
@@ -1470,7 +1470,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ## ExternalLogContainer
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 external_log容器，包含当前应用所有的external_log信息，支持获取应用内特定规格的external_log。
 
@@ -1480,7 +1480,7 @@ external_log容器，包含当前应用所有的external_log信息，支持获�
 
 ### getAllLogs
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getAllLogs(): Set<ExternalLogWrapper>
 
@@ -1512,7 +1512,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getAllLogFiles
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getAllLogFiles(): Set<string>
 
@@ -1544,7 +1544,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getLogFilesOfSysEvent
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getLogFilesOfSysEvent(event: string): Set<string>
 
@@ -1582,7 +1582,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getLogFilesGeneratedAfter
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getLogFilesGeneratedAfter(timePoint: number): Set<string>
 
@@ -1621,7 +1621,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getLogFilesGeneratedBefore
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getLogFilesGeneratedBefore(timePoint: number): Set<string>
 
@@ -1660,7 +1660,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getLogFilesLargerThan
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getLogFilesLargerThan(sizeKb: number): Set<string>
 
@@ -1698,7 +1698,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getLogFilesSmallerThan
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getLogFilesSmallerThan(sizeKb: number): Set<string>
 
@@ -1736,7 +1736,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getLogNumber
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getLogNumber(): number
 
@@ -1768,7 +1768,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getFirstGeneratedLogFiles
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getFirstGeneratedLogFiles(num: number): Set<string>
 
@@ -1806,7 +1806,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ## ExternalLogWrapper
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 external_log包装类，记录当前应用内external_log日志文件的路径、生成时间、事件类型、文件大小信息。
 
@@ -1816,7 +1816,7 @@ external_log包装类，记录当前应用内external_log日志文件的路径�
 
 ### getFilePath
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getFilePath(): string
 
@@ -1853,7 +1853,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getGenerationTime
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getGenerationTime(): number
 
@@ -1890,7 +1890,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getSizeInKb
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getSizeInKb(): number
 
@@ -1927,7 +1927,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ### getSysEvent
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getSysEvent(): string
 
@@ -1964,7 +1964,7 @@ let myLogManager: hiAppEvent.ExternalLogManager = {
 
 ## hiAppEvent.registerExternalLogManager
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 registerExternalLogManager(logMngr: ExternalLogManager): void
 
@@ -2014,7 +2014,7 @@ try {
 
 ## hiAppEvent.isExternalLogManagerRegistered
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 isExternalLogManagerRegistered(): boolean
 

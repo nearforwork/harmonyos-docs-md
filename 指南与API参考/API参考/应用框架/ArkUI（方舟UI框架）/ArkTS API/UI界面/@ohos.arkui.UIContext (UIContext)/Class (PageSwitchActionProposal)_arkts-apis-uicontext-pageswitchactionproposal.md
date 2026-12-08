@@ -1,6 +1,6 @@
 # Class (PageSwitchActionProposal)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 智慧手势翻页动作处理，默认方向为向前翻页，包括向右和向下。当通过[registerMonitor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-smartgesturecontroller#registermonitor)接口动态自定义智慧手势行为时，设置返回值[Class (GestureHandlingResolution)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-gesturehandlingresolution)的selectedProposal为该类型对象，会触发目标组件的翻页操作。
 
@@ -8,7 +8,7 @@
 
 ## constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(node: FrameNode, pageCount: number)
 
@@ -31,7 +31,7 @@ constructor(node: FrameNode, pageCount: number)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **起始版本：** 26.0.0
 
@@ -119,5 +119,5 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/j-3QFW-lQ2-X_6Oj4dGwFA/zh-cn_image_0000002798153238.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=19240FA9DA7217074EB84E0222B6A214F7A7A19FA96DE595618E8B4E72371783)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/z8hqh2EHTWOpeeTHZenWVw/zh-cn_image_0000002801308668.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=A578AADE551F438E8322CA88B1359FAAFEBD17D12B66C0A7AC04CD3971FBED18)
 

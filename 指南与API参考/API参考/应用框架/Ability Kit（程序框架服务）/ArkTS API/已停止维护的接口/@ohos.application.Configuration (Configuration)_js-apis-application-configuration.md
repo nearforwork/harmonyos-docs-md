@@ -1,6 +1,6 @@
 # @ohos.application.Configuration (Configuration)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义环境变化信息。Configuration是接口定义，仅做字段声明。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import Configuration from '@ohos.application.Configuration';
@@ -19,7 +19,7 @@ import Configuration from '@ohos.application.Configuration';
 
 ## Configuration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Ability.AbilityBase
 

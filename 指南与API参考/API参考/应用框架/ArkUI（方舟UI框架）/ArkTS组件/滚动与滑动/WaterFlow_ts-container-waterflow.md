@@ -1,6 +1,6 @@
 # WaterFlow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 瀑布流容器，由"行"和"列"分割的单元格所组成，通过容器自身的排列规则，将不同大小的"项目"自上而下，如瀑布般紧密布局。支持多列布局、分组混合布局、懒加载、自动计算列数和边缘渐隐等功能，适用于图片画廊、商品展示、内容信息流等需要展示不同尺寸内容的场景。
 > 说明
@@ -15,7 +15,7 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 仅支持[FlowItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-flowitem)子组件和[自定义组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-custom-components)。自定义组件在WaterFlow下使用时，建议使用FlowItem作为自定义组件的顶层组件，不建议给自定义组件设置属性和事件方法。
 
@@ -38,7 +38,7 @@
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WaterFlow(options?: WaterFlowOptions)
 
@@ -56,7 +56,7 @@ WaterFlow(options?: WaterFlowOptions)
 
 ## WaterFlowOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 瀑布流组件参数对象。
 
@@ -72,7 +72,7 @@ WaterFlow(options?: WaterFlowOptions)
 
 ## WaterFlowSections^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 瀑布流分组信息。
 > 说明
@@ -81,7 +81,7 @@ WaterFlow(options?: WaterFlowOptions)
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -95,7 +95,7 @@ constructor()
 
 ### splice^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 splice(start: number, deleteCount?: number, sections?: Array<SectionOptions>): boolean
 
@@ -123,7 +123,7 @@ splice(start: number, deleteCount?: number, sections?: Array<SectionOptions>): b
 
 ### push^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 push(section: SectionOptions): boolean
 
@@ -149,7 +149,7 @@ push(section: SectionOptions): boolean
 
 ### update^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(sectionIndex: number, section: SectionOptions): boolean
 
@@ -176,7 +176,7 @@ update(sectionIndex: number, section: SectionOptions): boolean
 
 ### values^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): Array<SectionOptions>
 
@@ -196,7 +196,7 @@ values(): Array<SectionOptions>
 
 ### length^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 length(): number
 
@@ -216,7 +216,7 @@ length(): number
 
 ## SectionOptions^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FlowItem分组配置信息。
 
@@ -237,7 +237,7 @@ FlowItem分组配置信息。
 
 ## GetItemMainSizeByIndex^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type GetItemMainSizeByIndex = (index: number) => number
 
@@ -263,7 +263,7 @@ type GetItemMainSizeByIndex = (index: number) => number
 
 ## WaterFlowLayoutMode^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 瀑布流组件布局模式枚举。
 
@@ -291,7 +291,7 @@ type GetItemMainSizeByIndex = (index: number) => number
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)和[滚动组件通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#属性)外，还支持以下属性：
 > 说明
@@ -302,7 +302,7 @@ type GetItemMainSizeByIndex = (index: number) => number
 
 ### columnsTemplate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 columnsTemplate(value: string)
 
@@ -328,7 +328,7 @@ columnsTemplate(value: string)
 
 ### columnsTemplate^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 columnsTemplate(value: string | ItemFillPolicy)
 
@@ -354,7 +354,7 @@ columnsTemplate(value: string | ItemFillPolicy)
 
 ### rowsTemplate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rowsTemplate(value: string)
 
@@ -380,7 +380,7 @@ rowsTemplate(value: string)
 
 ### itemConstraintSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 itemConstraintSize(value: ConstraintSizeOptions)
 
@@ -398,7 +398,7 @@ itemConstraintSize(value: ConstraintSizeOptions)
 
 ### columnsGap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 columnsGap(value: Length)
 
@@ -416,7 +416,7 @@ columnsGap(value: Length)
 
 ### rowsGap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rowsGap(value: Length)
 
@@ -434,7 +434,7 @@ rowsGap(value: Length)
 
 ### layoutDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layoutDirection(value: FlexDirection)
 
@@ -464,7 +464,7 @@ layoutDirection优先级高于rowsTemplate和columnsTemplate。根据layoutDirec
 
 ### enableScrollInteraction^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableScrollInteraction(value: boolean)
 
@@ -488,7 +488,7 @@ enableScrollInteraction(value: boolean)
 
 ### nestedScroll^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 nestedScroll(value: NestedScrollOptions)
 
@@ -508,7 +508,7 @@ nestedScroll(value: NestedScrollOptions)
 
 ### friction^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 friction(value: number | Resource)
 
@@ -528,7 +528,7 @@ friction(value: number | Resource)
 
 ### cachedCount^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cachedCount(value: number)
 
@@ -550,7 +550,7 @@ cachedCount(value: number)
 
 ### cachedCount^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cachedCount(count: number, show: boolean)
 
@@ -575,7 +575,7 @@ cachedCount(count: number, show: boolean)
 
 ### syncLoad^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 syncLoad(enable: boolean)
 
@@ -595,7 +595,7 @@ syncLoad(enable: boolean)
 
 ### supportEmptyBranchInLazyLoading
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 supportEmptyBranchInLazyLoading(supported: boolean | undefined)
 
@@ -620,13 +620,13 @@ supportEmptyBranchInLazyLoading(supported: boolean | undefined)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)和[滚动组件通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#事件)外，还支持以下事件：
 
 ### onReachStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReachStart(event: () => void)
 
@@ -644,7 +644,7 @@ onReachStart(event: () => void)
 
 ### onReachEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReachEnd(event: () => void)
 
@@ -662,7 +662,7 @@ onReachEnd(event: () => void)
 
 ### onScrollFrameBegin^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollFrameBegin(event: OnScrollFrameBeginCallback)
 
@@ -694,7 +694,7 @@ onScrollFrameBegin(event: OnScrollFrameBeginCallback)
 
 ### onScrollIndex^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollIndex(event: (first: number, last: number) => void)
 
@@ -730,7 +730,7 @@ onScrollIndex(event: (first: number, last: number) => void)
 
 ## UIWaterFlowEvent^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 frameNode中[getEvent('WaterFlow')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#geteventwaterflow19)方法的返回值，可用于给WaterFlow节点设置滚动事件。
 
@@ -738,7 +738,7 @@ UIWaterFlowEvent继承于[UIScrollableCommonEvent](https://developer.huawei.com/
 
 ### setOnWillScroll^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnWillScroll(callback: OnWillScrollCallback | undefined): void
 
@@ -760,7 +760,7 @@ setOnWillScroll(callback: OnWillScrollCallback | undefined): void
 
 ### setOnDidScroll^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnDidScroll(callback: OnScrollCallback | undefined): void
 
@@ -785,7 +785,7 @@ setOnDidScroll(callback: OnScrollCallback | undefined): void
 
 ### setOnScrollIndex^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnScrollIndex(callback: OnWaterFlowScrollIndexCallback | undefined): void
 
@@ -807,7 +807,7 @@ setOnScrollIndex(callback: OnWaterFlowScrollIndexCallback | undefined): void
 
 ## OnWaterFlowScrollIndexCallback^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 type OnWaterFlowScrollIndexCallback = (first: number, last: number) => void
 
@@ -828,11 +828,11 @@ WaterFlow组件可见区域item变化事件的回调类型。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用基本瀑布流）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了WaterFlow组件数据加载处理、属性设置和事件回调等基本使用场景。
 
@@ -1125,11 +1125,11 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/HfDMT9xITSGrIwcMTG3EfA/zh-cn_image_0000002826633453.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDD51C7D72438DD7713BE1C5C9E27B17A3CFDD535509DE360A76CEAF248F0592)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/TFEhJ83MSMScOWzdK9IpIw/zh-cn_image_0000002829708853.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E50F17106A2D06A0A8B2452656FEEC88894CBBD8F2EF44E18D7B4C30B33EA07)
 
 ### 示例2（自动计算列数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过auto-fill实现了自动计算列数的效果。
 
@@ -1199,11 +1199,11 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/2mzjJhB1QsOxNEwYtTJpqg/zh-cn_image_0000002826513513.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CAF35B12BAF63180C48332BACF861AAA20234A04CEBE505BE1E0CE4C6AD06CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/rYRRa7qoQFCHmG63etcPyA/zh-cn_image_0000002829748799.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=61A22B94A8D864DA0760519364D745BD4D7CC375DB5635A627D9EDFDB8973CBC)
 
 ### 示例3（使用分组）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了分组的初始化以及splice、update、values、length等接口的不同效果。
 
@@ -1458,11 +1458,11 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/Y6kn9icZSByhTBbrwj91vg/zh-cn_image_0000002798153518.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE7CE10B858AEC46DB62981E5D5B2793D8437BE106973066BAF966F905A3D90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/31dkSlgQTauW9sjDV0CaAQ/zh-cn_image_0000002801308944.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4C631166024CAE6817AB4756C581A9B2757852C7BA03AC093A6129CFB24F78A)
 
 ### 示例4（双指缩放改变列数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[priorityGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gesture-settings#prioritygesture)和[PinchGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pinchgesture)实现了双指缩放改变列数效果。
 
@@ -1662,11 +1662,11 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7atd423cRYi4tsxtN4jGZg/zh-cn_image_0000002797993584.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A0416FB1006ED2DA934715F17C6153E0A2BB260D10DC3E40D00E225F07073EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/VAqP-_o2SISVpMezn1dE2Q/zh-cn_image_0000002801149000.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2F3328CB1017476F2E8A2491EE39F521366175F52976B9BBC92B70D59A9B21)
 
 ### 示例5（设置边缘渐隐效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[fadingEdge](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#fadingedge14)实现了WaterFlow组件开启边缘渐隐效果，并通过fadingEdgeLength参数设置边缘渐隐长度。
 
@@ -1737,11 +1737,11 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/26UpG0GCRz2ywdgXViW7FA/zh-cn_image_0000002826633455.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=084CB528576A62203E8430F973C80E76C2EDC59D5FA37D685FE198FCE1393515)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ZXcH_SfXQ1amMlL1q1KiEQ/zh-cn_image_0000002829708855.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A900DA8C8A281BE75ADDEC2C89EC88149D800169D956B71D7E84A11FA2AFEF79)
 
 ### 示例6（单边边缘效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[edgeEffect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#edgeeffect11)接口，实现了WaterFlow组件设置单边边缘效果。
 
@@ -1812,11 +1812,11 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/QYrLacZnRsC2gFymnhljMA/zh-cn_image_0000002826513515.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6F6C913D25DC257C9C7E715C91E7951726DBCB9B6404AB59318C19A721F7DC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/uODF8mKbSUiJR194lJLX2w/zh-cn_image_0000002829748801.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=C349B6B6BF6B41A69E8A391CF8C6EC9C983B2CC2541333A92555920C7501AD3F)
 
 ### 示例7（WaterFlow组件设置和改变尾部组件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，该示例通过[WaterFlowOptions对象说明](#waterflowoptions对象说明)的footerContent接口，实现了WaterFlow组件设置尾部组件。通过[ComponentContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-componentcontent)的update函数更新尾部组件。
 
@@ -1925,11 +1925,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/orkxlsv1Riizoz-6tXrVOg/zh-cn_image_0000002798153520.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B1F04F7EEA39C8253E089B3F9A0550EC8CF7733F66E901E642AE40DEE631EB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ky5IP_jKTsiKPTwkAfK7tQ/zh-cn_image_0000002801308946.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=99C089956068CFFDD52D06CFDF5B109CABF09B89966F5B14B39B71B66F9EDF6D)
 
 ### 示例8（WaterFlow组件实现下拉刷新）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[Refresh](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-refresh)组件和WaterFlow组件，实现了下拉刷新瀑布流组件数据源。
 
@@ -2018,11 +2018,11 @@ struct WaterFlowDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/6etB2nqWQ5ueKDi4kCWzSg/zh-cn_image_0000002797993586.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E98EA6FC4D31016B6769259ADEF6531C5F44508439CC9905AB4A3F06F1EC65D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/IYI8GGa5ThmAgGz9dnGuRw/zh-cn_image_0000002801149002.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE09FB6E41E8E1F77546CA873223E23C82CEC93E3444B2DBBA5A1E7CA33048A)
 
 ### 示例9（WaterFlow组件基于断点配置列数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例展示了WaterFlow组件支持基于断点配置列数效果。
 
@@ -2092,19 +2092,19 @@ struct WaterFlowDemo {
 
 WaterFlow宽度属于sm及更小的断点区间时显示2列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/BfdPsVGWTbGZmQb_WJUazQ/zh-cn_image_0000002826633457.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB1A25B267B5253FEADEDB37022DE457BEF3AB28D345D4EF431466424719513F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/J2DbD8d8QKy2cNw1njp4DA/zh-cn_image_0000002829708857.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A46F6E0D6BE0F55805B90D1352561EE209FE4B186115ABE548C2C16E061C50C3)
 
 WaterFlow宽度属于md断点区间时显示3列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/TOOhpVY3R8CybqgpdS1NKA/zh-cn_image_0000002826513517.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C1CDDD63001B6A0B69B7A66BE6D9D467BC369E94B2E6487E410D31BA8E286A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/QpwfzGYKTy-GJN1OJXgP2A/zh-cn_image_0000002829748803.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6591AF48161A707BD226A48BD2C5CFA41D93A016F30D2BC1FC00D25138DC0AB4)
 
 WaterFlow宽度属于lg及更大的断点区间时显示5列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/odNzn8eTRw-5EtPg64H0gA/zh-cn_image_0000002798153522.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AD844321C259891EE24263EB2245DFB9B4956EE028DBEDE23EEB65C3C01632D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Lwc2V7LzTYqV1jQMc0SQZQ/zh-cn_image_0000002801308948.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=5307FFBF990885BCA949F45E721187A151B2A149415A577C4D033F2A3651A5F6)
 
 ### 示例10（WaterFlow组件实现获取内容高度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22 开始，该示例通过WaterFlow组件，实现了获取内容高度。
 
@@ -2207,11 +2207,11 @@ struct WaterFlowContentSizeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ypo0aOiIQzqknu4K6EOKgQ/zh-cn_image_0000002797993588.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=36341ECE792776520AD0279EB1D24CB61B1D92465F6ADDB66320E36721DC35D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/o2q8wmidSNiz2C7Xk2hkDA/zh-cn_image_0000002801149004.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECAD77A00E9390C0D21E6ADD540473D00DC4C0FCC738A259FFAA37B106AACD50)
 
 ### 示例11（设置滚动事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过FrameNode中的[getEvent('WaterFlow')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#geteventwaterflow19)获取[UIWaterFlowEvent](#uiwaterflowevent19)，并为WaterFlow设置滚动事件回调，用于事件监听方因无法直接修改页面代码而无法使用声明式接口设置回调的场景。
 

@@ -1,6 +1,6 @@
 # 禁用反色能力
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 设置组件是否使用反色能力，反色能力是在深浅色切换时自动对颜色值进行反色或变换，开发者可以通过主动设置不启用反色算法，以保持在深浅色切换时的原有逻辑。
 > 说明
@@ -11,7 +11,7 @@
 
 ## allowForceDark
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 allowForceDark(value: boolean): T
 
@@ -40,7 +40,7 @@ allowForceDark(value: boolean): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // 组件添加allowForceDark(false)属性后，说明对当前组件不使用反色相关能力。
@@ -76,5 +76,5 @@ struct ComponentPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/c4K1ZyQYSjyPP2-a_P5xkw/zh-cn_image_0000002798153336.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D363A66B3508F848B00C7FB58D9D46FA0FAF950A429049900E1B2EAB47235D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/84EKE4l-Qx62AOMeiZE4pw/zh-cn_image_0000002801308766.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EB39D3278BD5D84B51312E53C939EE116FF4D944A17F4A9C20715337648CB71)
 

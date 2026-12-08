@@ -1,10 +1,10 @@
 # 数据模型说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## orderStr
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 SDK华为支付接口入参**订单支付信息**。
 
@@ -30,7 +30,7 @@ SDK跳转三方支付接口入参**订单支付跳转信息**。
 
 ## reserved
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 orderStr扩展字段信息说明。
 
@@ -41,17 +41,17 @@ orderStr扩展字段信息说明。
 
 ## extraInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 SDK华为支付接口保留字段说明。
 
 |参数|是否必选|参数类型|描述|
-|:------------|:---|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|selectPayType|否|String|指定收银台展示的支付方式列表。多个支付方式通过竖线 "|" 分隔，支付方式为在申请[产品开通与配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-common-pay-introduction#产品开通与配置)中提供的支付方式。 **说明：** 例如商户配置3个支付方式（微信支付wechat_pay、支付宝ali_pay、支付宝沙盒ali_pay_sandbox），开发者可传入： 1. wechat_pay|ali_pay（收银台展示微信支付、支付宝） 2. wechat_pay|ali_pay_sandbox（收银台展示微信支付、支付宝沙盒）|
+|:------------|:---|:-----|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|selectPayType|否|String|指定收银台展示的支付方式列表。多个支付方式通过竖线 "|" 分隔，支付方式为在申请[产品开通与配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/payment-common-pay-introduction#产品开通与配置)中提供的支付方式。 **说明：** 例如商户配置3个支付方式（微信支付wechat_pay、支付宝ali_pay、其他三方支付xxx_pay），开发者可传入： - wechat_pay|ali_pay（收银台展示微信支付、支付宝） - wechat_pay|xxx_pay（收银台展示微信支付、其他三方支付）|
 
 ## payload
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 SDK华为支付接口预留信息字段payload说明。
 
@@ -61,7 +61,7 @@ SDK华为支付接口预留信息字段payload说明。
 
 ## contractStr
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 SDK签约接口入参说明。
 
@@ -72,7 +72,7 @@ SDK签约接口入参说明。
 
 ## PayMercAuth
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 PayMercAuth JSON类型保存了商户鉴权信息，用于请求头入参。
 
@@ -88,7 +88,7 @@ PayMercAuth JSON类型保存了商户鉴权信息，用于请求头入参。
 
 ## PayDevAuth
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
@@ -107,7 +107,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## PromotionItem
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 营销信息缓存模型。
 
@@ -120,7 +120,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## BillDownloadParam
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 账单下载地址信息。
 
@@ -132,7 +132,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## Map
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 账单下载信息请求头相关字段
 
@@ -149,7 +149,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## PayerIn
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 接口请求用户信息。
 
@@ -163,7 +163,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## PayerOut
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 用户信息。
 
@@ -177,7 +177,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## ContractInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 签约信息。
 
@@ -189,7 +189,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## GoodDetail
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 商品详情。
 
@@ -202,7 +202,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## SubMercOrder
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 子订单信息。
 
@@ -218,7 +218,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## SubOrderResult
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 子订单结果信息。
 
@@ -238,7 +238,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## payInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 三方支付服务接口入参payInfo说明，json字符串的格式。参考示例如下：
 
@@ -264,7 +264,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## SelectPromotions
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 平台券信息请求信息。
 
@@ -275,7 +275,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## PlatCoupon
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 平台券信息数据模型。
 
@@ -287,7 +287,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## RequestSceneInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 查询用户平台券信息。
 
@@ -298,7 +298,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## sceneParams
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 平台券场景参数。
 
@@ -313,7 +313,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## ServCouponInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 优惠券信息。
 
@@ -329,7 +329,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## SimpleDisplayInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 优惠券简易展示信息。
 
@@ -340,7 +340,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## SceneMatchedCouponNos
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 各场景匹配到的券号信息。
 
@@ -351,7 +351,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponSendRule
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 券发放规则。
 
@@ -366,7 +366,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponUseRuleMod
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 券核销相关规则。
 
@@ -377,7 +377,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## SendCountInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 批次已发放总量信息。
 
@@ -390,7 +390,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## DeviceInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 用户的设备信息。
 
@@ -406,7 +406,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponNotice
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 通知消息的附加信息。
 
@@ -418,7 +418,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## UploadFailReason
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 本次导入失败的code信息。
 
@@ -430,7 +430,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## DiscountCoupon
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 折扣券使用规则。
 
@@ -441,7 +441,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponSendRuleMod
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 券分发规则。
 
@@ -451,7 +451,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponUseRule
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 券核销相关规则。
 
@@ -466,7 +466,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 待发券的批次信息和券码。
 
@@ -496,7 +496,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponBatchDetailExtInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 券批次查询响应。
 
@@ -520,7 +520,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CurrentDayTime
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 当天可用时间。
 
@@ -531,7 +531,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## IrregularyTime
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 无规律的有效时间段。
 
@@ -542,7 +542,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## FailResult
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 失败发券的结果信息。
 
@@ -556,7 +556,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponDisplayInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 优惠券展示信息。
 
@@ -573,7 +573,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## ExchangeCoupon
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 换购券使用规则。
 
@@ -584,7 +584,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## NotifyConfig
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 通知回调配置。
 
@@ -595,7 +595,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## SendCouponInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 待发券的批次信息和券码。
 
@@ -607,7 +607,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponCodeCount
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 批次券code数量统计。
 
@@ -618,7 +618,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## FixedNormalCoupon
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 固定面额满减券使用规则。
 
@@ -629,7 +629,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## BatchCoupons
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 成功发券的结果信息。
 
@@ -640,7 +640,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponAvailableTime
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 优惠券的日期类核销条件。
 
@@ -655,7 +655,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## AvailableWeek
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 固定周期有效时间段。
 
@@ -666,7 +666,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponDisplayInfoMod
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 优惠券展示信息。
 
@@ -681,7 +681,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## CouponBatchAppendInfo
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 券批次附加信息。
 
@@ -691,7 +691,7 @@ JSON类型数据，保存了开发者鉴权信息，用于请求头入参。
 
 ## Tags
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 券标签信息。
 

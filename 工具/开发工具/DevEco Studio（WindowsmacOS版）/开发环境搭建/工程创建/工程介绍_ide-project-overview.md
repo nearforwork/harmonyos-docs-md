@@ -10,5 +10,5 @@ DevEco Studio工程目录结构提供工程视图和Ohos视图。工程视图（
 
 工程创建或打开后，默认显示工程视图，如果要切换到Ohos视图，在左上角单击**Project** > **Ohos** 进行切换**。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/tZbQr2bNSJaiTVDvj3yGNg/zh-cn_image_0000002792863344.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD02B57F5758F6ED6CF922313D8940DF79DFC4BBF673309D5DF0FB77FA5706D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/3fXKGq1BQNuSNXXH_53Gbg/zh-cn_image_0000002792863344.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F785BDA7A00D691F627D961E147263557ACDE264F34B1115B74FC06ADD2E2B)
 

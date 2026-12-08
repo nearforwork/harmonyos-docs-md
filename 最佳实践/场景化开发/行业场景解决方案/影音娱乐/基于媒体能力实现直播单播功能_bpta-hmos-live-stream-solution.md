@@ -6,7 +6,7 @@
 
 本文基于系统的媒体底座能力，为开发者提供媒体直播系统的解决方案。系统在音视频采集、编解码、播放等方面能够高效处理多种格式的音视频数据，有效提升了音视频的质量和流畅度，助力开发者构建高清采集、高效编码及流畅播放等能力。本文主要涉及开播端的音视频采集与编码、看播端的流媒体播放与音画同步等技术方案。关于直播推拉流协议、云上服务器转码与分发等内容，本文暂不涉及。直播系统的完整链路可参考下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/6_zN1R6jQKyVBJndDVCr-A/zh-cn_image_0000002455689320.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=344ECB57F71D4620F501DA976E64A9DBB378B8ECD16861595346C095ABE9CBF1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/BqAy8Z61SLaVTEiOc2LbPw/zh-cn_image_0000002829205515.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=62A3FD28D75F03E4D513C93D25A9299AF47305BCD7DA9F5EB2B932FCC9D68D78 "单击放大")
 
 ## 开播端解决方案
 
@@ -14,7 +14,7 @@
 
 ### 开播端架构设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/pxwant4XQ8OaOMLPnlyQlg/zh-cn_image_0000002488808969.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=A05EE666407189769916166D46F679E300CFA406C27670BEA1FAE250FE7525A5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/l7dcrWwzT86e3pZh3gYl6w/zh-cn_image_0000002800685658.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=C521BD542AA14A312ED82A49D5E1A7E05BF17130350B4BEF103A77576F8F1CA3 "单击放大")
 
 开播端架构设计如上图所示。图中将直播系统划分为云端、应用、系统与硬件四个逻辑层次。本文重点介绍应用SDK层如何通过调用底层媒体能力完成直播音视频基础能力的构建。应用SDK层主要为应用业务层提供平台技术的基础能力，通常可分为音频SDK和视频SDK两部分：
 
@@ -55,7 +55,7 @@
 
 音频采集开发流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/FFH7gXfETbuq0p6PzMk70Q/zh-cn_image_0000002455529676.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8DC017D69A06A3C12EDCF2A02A10C97751212509F32B02F71E8D436B7AA3EA0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5yYtP0M0RMeVqK9bP82G-g/zh-cn_image_0000002800525706.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEB825E02ED25F74F111CB686082BE7498F49981C47EE7E10C10B798335A3A5A "单击放大")
 
 音频采集开发详细步骤，可参考[推荐使用OHAudio开发音频录制功能（C/C++）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ohaudio-for-recording)。其中，开发者使用直播录音（AUDIOSTREAM_SOURCE_TYPE_LIVE）类型的回声消除能力的关键代码如下：
 
@@ -109,11 +109,11 @@ if (sampleInfo.audioInfo.isOpenEchoCancel) {
 
 **（1）音频文件 -> 解封装 -> 音频解码**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/uFNMuPs1TYuWUVtSwcNrvg/zh-cn_image_0000002488689009.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=F83FE80FEB6FDA0987107AA5DC30D5D6A49A31E2CA66944EA856BA6F39A522C4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/2s1MyfnnSjyyHYTsNhUfHQ/zh-cn_image_0000002829205519.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E84833FD249AA9CD1AD8DD7EFFEC91A1C984F787C25D8B6F6CCF7666B99994F "单击放大")
 
 **（2）音频解码 -> 播放**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/aUMVNNHSRs6j-iO2ytNSLQ/zh-cn_image_0000002455689324.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D84FF92A8A1966D1A359F48A626BBC0E373BD43F68A266786852A1E9065470F9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/tEF_vacNSUSRmDwe_zmf3Q/zh-cn_image_0000002829205513.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1A6EFB3AFEA591D7449F56BA86D72A43651CDF59DE2952D2D590364E5BE8A55 "单击放大")
 
 开播端主播可能会使用本机扬声器或耳机进行音频文件收听。若主播播放的音频文件由应用提供，则应用需同时将该音频文件编码后推流发送，以方便看播端的观众同步收听。
 
@@ -160,7 +160,7 @@ static int32_t OnRenderInterruptEvent(OH_AudioRenderer *renderer, [[maybe_unused
 
 在直播的视频采集场景中，建议应用仅采集一路预览流，以降低直播功耗和时延。同时，在SDR直播场景下，颜色空间可配置为BT709_LIMIT，以获得更广泛的设备支持。相机视频采集流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/g5Op-NOWS-24TPQR79qebQ/zh-cn_image_0000002488808973.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C5007648D392060BFFB56EDFB2BC85DEB91989DD776D225328B77346F941AC8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/wbc-aJzDRMSLLGSZmYAF1A/zh-cn_image_0000002829085573.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A761928C52E0153C500272881F5DABC4D59ED8FC7039657FB1841E37DABF58 "单击放大")
 
 关于相机视频采集的具体开发步骤，开发者可参考[录像实践（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/camera-recording-case)。其中，配置颜色空间的关键代码如下所示：
 
@@ -198,7 +198,7 @@ setColorSpaceBeforeCommitConfig(session: camera.VideoSession, isHdr: number): vo
 
 在视频处理过程中，开发者需要完成NativeImage的创建、SurfaceId的获取及帧可用性监听设置，为后续相机数据的处理（如美颜、滤镜等）提供基础图像载体，确保相机生产的数据能被正确接收与处理。本文建议开发者通过NativeImage绑定外部OpenGL纹理并关联相机采集数据，由系统完成视频数据的流转，开发者可重点关注shader算法的实现。具体流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/qISrv0pQSkuToa14v6eNhQ/zh-cn_image_0000002455529680.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=62E838FD593870BF28ECDC4FC6533CD669599B23902A8E34396EDD465F85D95E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/YuGL38qmR1ak1CVXAh7RXg/zh-cn_image_0000002800525712.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=3627DD4A8AF85587B4BD8016034E18547B6B8C62257769CCA17A9495619AA9C1 "单击放大")
 
 该环节的关键代码如下所示：
 
@@ -377,7 +377,7 @@ registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSession): vo
 
 该场景下，建议应用可在直播推后台时发送一张如"主播暂时离开"的画面垫片以告知看播端观众此时主播离开，音视频采集暂停。同时为满足后台存活需求，业务需向系统申请一个数据传输的[长时任务（ArkTS）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/continuous-task)，且持续发送直播画面垫片以满足数据传输长时任务的流量监控需求，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/G2oo36SIR9KY0O5VyFFTlQ/zh-cn_image_0000002488689013.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=38ADF748709EEA3C24092F2CA0407CD1E5E8CBEFD8B199EE829D828AAD77AC6D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/YHJyOeCeQhy4BR9ln48nOg/zh-cn_image_0000002800685652.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CCC7E831CFD7D5E226D3E1B90AC4785CB9423A5CE2A0F9B47978F1417864619 "单击放大")
 
 **（5）同一页面内的相机切换生命周期如何管理？**
 

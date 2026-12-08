@@ -1,6 +1,6 @@
 # @ohos.ability.wantConstant (wantConstant)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 wantConstant模块提供Want常量的操作方法，并说明Flags标志位的含义。
 > 说明
@@ -9,7 +9,7 @@ wantConstant模块提供Want常量的操作方法，并说明Flags标志位的�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import wantConstant from '@ohos.ability.wantConstant';
@@ -17,7 +17,7 @@ import wantConstant from '@ohos.ability.wantConstant';
 
 ## Action
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 want操作的常数。用于表示要执行的通用操作。
 
@@ -54,7 +54,7 @@ want操作的常数。用于表示要执行的通用操作。
 
 ## Entity
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 want实体的常数。用于表示目标Ability额外的类别信息。
 
@@ -70,7 +70,7 @@ want实体的常数。用于表示目标Ability额外的类别信息。
 
 ## Flags
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Flags说明。用于表示处理Want的方式。
 

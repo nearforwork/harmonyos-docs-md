@@ -1,10 +1,10 @@
 # AVCapability
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AVCapability模块提供用于编解码能力查询的函数。开发者通过本模块可以在运行时获取系统支持的编解码器信息，包括编解码器的基本信息、支持的参数范围、档次与级别组合以及可选编解码特性等，从而动态选择合适的编解码器并正确配置参数。
 
@@ -28,7 +28,7 @@ AVCapability模块提供用于编解码能力查询的函数。开发者通过�
 
 ## 文件汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------|:-----------------------|

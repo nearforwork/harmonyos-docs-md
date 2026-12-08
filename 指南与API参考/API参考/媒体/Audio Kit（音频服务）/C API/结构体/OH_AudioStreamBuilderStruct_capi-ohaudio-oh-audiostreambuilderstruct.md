@@ -1,6 +1,6 @@
 # OH_AudioStreamBuilderStruct
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_AudioStreamBuilderStruct OH_AudioStreamBuilder;
@@ -8,7 +8,7 @@ typedef struct OH_AudioStreamBuilderStruct OH_AudioStreamBuilder;
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明音频流的构造器。构造器实例用于设置音频流属性和创建音频流。
 

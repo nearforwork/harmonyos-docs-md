@@ -1,6 +1,6 @@
 # GridCol
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 栅格布局系统中的列组件，必须作为栅格容器组件([GridRow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow))的子组件使用。适用于响应式布局、多设备适配等需要动态调整列宽的场景。支持响应式断点配置、跨列布局、偏移和排序功能。使用GridCol组件可以快速实现响应式布局，简化多设备适配的开发工作。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含单个子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GridCol(option?: GridColOptions)
 
@@ -35,7 +35,7 @@ GridCol(option?: GridColOptions)
 
 ## GridColOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置栅格列布局组件布局选项。
 
@@ -57,13 +57,13 @@ API version 20之后，span的继承规则见[GridColColumnOption](#gridcolcolum
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### span
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 span(value: number | GridColColumnOption)
 
@@ -83,7 +83,7 @@ span(value: number | GridColColumnOption)
 
 ### gridColOffset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gridColOffset(value: number | GridColColumnOption)
 
@@ -103,7 +103,7 @@ gridColOffset(value: number | GridColColumnOption)
 
 ### order
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 order(value: number | GridColColumnOption)
 
@@ -123,7 +123,7 @@ order(value: number | GridColColumnOption)
 
 ## GridColColumnOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于自定义指定在不同宽度设备类型上，栅格子组件占据的栅格数量单位。
 
@@ -160,13 +160,13 @@ order(value: number | GridColColumnOption)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 GridCol的基本用法示例。
 
@@ -212,5 +212,5 @@ struct GridColExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/fMNltLLuR8qYvqHqqXb9vQ/zh-cn_image_0000002797993536.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=6469DC8A59A0A7B2AE3BB6DDB7A3C7B8F4ADDE312AE66021DA67BCF95D6A91F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/v0ybjMpvSYujRssoaTQsdA/zh-cn_image_0000002801148952.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FF6EED97A609B074ADA8AEC2A53B824C9F618B95AD21F0EF864D5ED9565331C)
 

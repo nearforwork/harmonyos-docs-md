@@ -12,7 +12,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_0ImwLCtRIOjo6oKdDHH7w/zh-cn_image_0000002797992100.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD52331E326A3F95E1175A6E7DB4E0DEB6A1E8A85CD060B1BC8A238E1A62857)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/5vJdY7jIS3uZ9CCt-jezrg/zh-cn_image_0000002801147494.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=B881B8D0E8602F5EFD67CA0457523B6E56EDF8762D95F405F2AB8D7B993D10DC)
 
 **流程说明：**
 
@@ -187,7 +187,7 @@
       |phishing|过去一段时间设备上发生了涉诈信息引导行为。命中一个或多个下面的风险因子： 近期接听过涉诈电话 近期接收到诈骗短信 近期访问涉诈网址|
       |malware|过去一段时间设备上安装/运行的应用可能成为诈骗分子使用的工具。命中一个或多个下面的风险因子： 近期安装过/正在运行小众聊天类APP 近期安装过/正在运行投资理财类APP 近期安装过/正在运行视频会议类APP|
       |interdiction|当前设备上存在阻碍用户接听电话的行为。命中一个或多个下面的风险因子： 近期开启过呼叫转移 近期开启过飞行模式 当前处于在电话语音中|
-      |control|当前设备上是否存在被操控的风险。命中一个或多个下面的风险因子： 当前启用了共享屏幕|
+      |control|当前设备上是否存在被操控的风险。命中一个或多个下面的风险因子： 当前启用了共享屏幕、投屏或录屏|
 
       |level值|含义|
       |:-----|:--------------|
@@ -196,7 +196,7 @@
       |high|当前风险标签对应的风险等级为高|
 
       |riskFactors值|含义|
-      |:-------------------------|:-----------|
+      |:-------------------------|:--------------|
       |answerSuspectedFraudCall|近期接听过疑似诈骗电话|
       |clickSuspectedFraudMessage|近期点击过疑似涉诈短信|
       |visitSuspectedFraudURL|近期访问过疑似诈骗网址|
@@ -206,5 +206,5 @@
       |inFlightMode|近期开启过飞行模式|
       |callForward|近期开启过呼叫转移|
       |videoCalling|当前处于在电话语音中|
-      |screenSharing|当前启用了共享屏幕|
+      |screenSharing|当前启用了共享屏幕、投屏或录屏|
 

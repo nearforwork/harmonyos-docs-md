@@ -1,6 +1,6 @@
 # 像素单位
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ArkUI为开发者提供4种像素单位，采用vp为基准数据单位。
 > 说明
@@ -13,7 +13,7 @@ ArkUI为开发者提供4种像素单位，采用vp为基准数据单位。
 
 ## 基本像素单位
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -24,7 +24,7 @@ ArkUI为开发者提供4种像素单位，采用vp为基准数据单位。
 
 ## vp2px^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 vp2px(value: number): number
 
@@ -55,7 +55,7 @@ vp2px(value: number): number
 
 ## px2vp^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 px2vp(value: number): number
 
@@ -86,7 +86,7 @@ px2vp(value: number): number
 
 ## fp2px^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fp2px(value: number): number
 
@@ -115,7 +115,7 @@ fp2px(value: number): number
 
 ## px2fp^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 px2fp(value: number): number
 
@@ -144,7 +144,7 @@ px2fp(value: number): number
 
 ## lpx2px^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lpx2px(value: number): number
 
@@ -173,7 +173,7 @@ lpx2px(value: number): number
 
 ## px2lpx^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 px2lpx(value: number): number
 
@@ -202,7 +202,7 @@ px2lpx(value: number): number
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -286,5 +286,5 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ukFv68niQ2e0wuj1M0z7Qg/zh-cn_image_0000002826514067.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=075667D7E17ADE2DDA5315A844509968501E2EA5C0926AF65BC440F6FBF19062)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Fzy9SRQdTBCUTJ2CGbaZHg/zh-cn_image_0000002829749347.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA500B82892A09E8DF284C3BE102507F821269B1F4DD40C19FEEFECFB1F66D9A)
 

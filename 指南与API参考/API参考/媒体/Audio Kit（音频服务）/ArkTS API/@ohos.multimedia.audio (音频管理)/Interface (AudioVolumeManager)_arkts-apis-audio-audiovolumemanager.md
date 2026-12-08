@@ -1,6 +1,6 @@
 # Interface (AudioVolumeManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AudioVolumeManager是音频系统中的音量管理模块。本模块提供音频音量管理能力，包括获取和设置应用级音量、获取音频流音量及音量范围、监听系统和应用级音量变化等。当需要精确控制应用音量或响应系统音量变化时，使用本模块接口完成相关操作。
 
@@ -12,7 +12,7 @@ AudioVolumeManager是音频系统中的音量管理模块。本模块提供音�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -20,7 +20,7 @@ import { audio } from '@kit.AudioKit';
 
 ## getVolumeGroupManager^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolumeGroupManager(groupId: number, callback: AsyncCallback<AudioVolumeGroupManager>): void
 
@@ -55,7 +55,7 @@ audioVolumeManager.getVolumeGroupManager(groupId, (err: BusinessError, value: au
 
 ## getVolumeGroupManager^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolumeGroupManager(groupId: number): Promise<AudioVolumeGroupManager>
 
@@ -93,7 +93,7 @@ audioVolumeManager.getVolumeGroupManager(groupId).then((value: audio.AudioVolume
 
 ## getVolumeGroupManagerSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolumeGroupManagerSync(groupId: number): AudioVolumeGroupManager
 
@@ -140,7 +140,7 @@ try {
 
 ## getAppVolumePercentage^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getAppVolumePercentage(): Promise<number>
 
@@ -170,7 +170,7 @@ audioVolumeManager.getAppVolumePercentage().then((value: number) => {
 
 ## setAppVolumePercentage^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setAppVolumePercentage(volume: number): Promise<void>
 
@@ -215,7 +215,7 @@ audioVolumeManager.setAppVolumePercentage(20).then(() => {
 
 ## on('volumeChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'volumeChange', callback: Callback<VolumeEvent>): void
 
@@ -252,7 +252,7 @@ audioVolumeManager.on('volumeChange', (volumeEvent: audio.VolumeEvent) => {
 
 ## off('volumeChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'volumeChange', callback?: Callback<VolumeEvent>): void
 
@@ -297,7 +297,7 @@ audioVolumeManager.off('volumeChange', volumeChangeCallback);
 
 ## on('appVolumeChange')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 on(type: 'appVolumeChange', callback: Callback<VolumeEvent>): void
 
@@ -330,7 +330,7 @@ audioVolumeManager.on('appVolumeChange', (volumeEvent: audio.VolumeEvent) => {
 
 ## off('appVolumeChange')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 off(type: 'appVolumeChange', callback?: Callback<VolumeEvent>): void
 
@@ -371,7 +371,7 @@ audioVolumeManager.off('appVolumeChange', appVolumeChangeCallback);
 
 ## getVolumeByStream^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getVolumeByStream(streamUsage: StreamUsage): number
 
@@ -418,7 +418,7 @@ try {
 
 ## getMinVolumeByStream^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getMinVolumeByStream(streamUsage: StreamUsage): number
 
@@ -465,7 +465,7 @@ try {
 
 ## getMaxVolumeByStream^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getMaxVolumeByStream(streamUsage: StreamUsage): number
 
@@ -512,7 +512,7 @@ try {
 
 ## isSystemMutedForStream^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isSystemMutedForStream(streamUsage: StreamUsage): boolean
 
@@ -557,7 +557,7 @@ try {
 
 ## getVolumeInUnitOfDbByStream^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getVolumeInUnitOfDbByStream(streamUsage: StreamUsage, volumeLevel: number, device: DeviceType): number
 
@@ -604,7 +604,7 @@ try {
 
 ## on('streamVolumeChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'streamVolumeChange', streamUsage: StreamUsage, callback: Callback<StreamVolumeEvent>): void
 
@@ -638,7 +638,7 @@ audioVolumeManager.on('streamVolumeChange', audio.StreamUsage.STREAM_USAGE_MUSIC
 
 ## off('streamVolumeChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'streamVolumeChange', callback?: Callback<StreamVolumeEvent>): void
 

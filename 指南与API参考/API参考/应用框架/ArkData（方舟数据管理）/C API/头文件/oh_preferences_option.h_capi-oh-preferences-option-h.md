@@ -1,10 +1,10 @@
 # oh_preferences_option.h
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供访问Preferences配置选项（PreferencesOption）的接口与数据结构。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------------------------------------------------------------|:-------------------|:----------------------|
@@ -32,7 +32,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------|:----------------------|:--------------|
@@ -40,7 +40,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -53,11 +53,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Preferences_StorageType
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Preferences_StorageType
@@ -76,11 +76,11 @@ enum Preferences_StorageType
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_PreferencesOption_Create()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 OH_PreferencesOption *OH_PreferencesOption_Create(void)
@@ -102,7 +102,7 @@ OH_PreferencesOption *OH_PreferencesOption_Create(void)
 
 ### OH_PreferencesOption_SetFileName()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_PreferencesOption_SetFileName(OH_PreferencesOption *option, const char *fileName)
@@ -133,7 +133,7 @@ int OH_PreferencesOption_SetFileName(OH_PreferencesOption *option, const char *f
 
 ### OH_PreferencesOption_SetBundleName()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_PreferencesOption_SetBundleName(OH_PreferencesOption *option, const char *bundleName)
@@ -160,7 +160,7 @@ int OH_PreferencesOption_SetBundleName(OH_PreferencesOption *option, const char 
 
 ### OH_PreferencesOption_SetDataGroupId()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_PreferencesOption_SetDataGroupId(OH_PreferencesOption *option, const char *dataGroupId)
@@ -191,7 +191,7 @@ int OH_PreferencesOption_SetDataGroupId(OH_PreferencesOption *option, const char
 
 ### OH_PreferencesOption_SetStorageType()
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_PreferencesOption_SetStorageType(OH_PreferencesOption *option, Preferences_StorageType type)
@@ -218,7 +218,7 @@ int OH_PreferencesOption_SetStorageType(OH_PreferencesOption *option, Preference
 
 ### OH_PreferencesOption_Destroy()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_PreferencesOption_Destroy(OH_PreferencesOption *option)

@@ -1,6 +1,6 @@
 # SymbolGlyph
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SymbolGlyph组件用于显示系统预置的图标小符号，支持设置颜色、大小、粗细、渲染策略、动效策略等样式属性，适用于需要在应用中展示系统图标的场景，如导航栏图标、按钮图标、状态指示图标等。相比使用图片资源，SymbolGlyph具有体积小、可动态着色、支持动效等优势。相关资源可参考[系统图标](https://developer.huawei.com/consumer/cn/doc/design-guides/system-icons-0000001929854962)。
 > 说明
@@ -11,13 +11,13 @@ SymbolGlyph组件用于显示系统预置的图标小符号，支持设置颜色
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SymbolGlyph(value?: Resource)
 
@@ -39,13 +39,13 @@ SymbolGlyph(value?: Resource)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)，不支持文本通用属性，仅支持以下特有属性：
 
 ### fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: Array<ResourceColor>)
 
@@ -68,7 +68,7 @@ fontColor(value: Array<ResourceColor>)
 
 ### fontColor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fontColor(value: Array<ResourceColor | ColorMetrics> | undefined)
 
@@ -93,7 +93,7 @@ fontColor(value: Array<ResourceColor | ColorMetrics> | undefined)
 
 ### fontSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontSize(value: number | string | Resource)
 
@@ -118,7 +118,7 @@ fontSize(value: number | string | Resource)
 
 ### fontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontWeight(value: number | FontWeight | string)
 
@@ -143,7 +143,7 @@ sys.symbol.ohos_lungs图标不支持设置fontWeight。
 
 ### fontWeight
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fontWeight(value: number | FontWeight | ResourceStr, fontWeightConfigs?: FontWeightConfigs)
 
@@ -166,7 +166,7 @@ fontWeight(value: number | FontWeight | ResourceStr, fontWeightConfigs?: FontWei
 
 ### renderingStrategy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderingStrategy(value: SymbolRenderingStrategy)
 
@@ -189,11 +189,11 @@ renderingStrategy(value: SymbolRenderingStrategy)
 
 不同渲染策略效果可参考以下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/c-gE9gvRSj2U7twp8-MsBQ/zh-cn_image_0000002826513713.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0330375AFD1C9B304AB0B7BBF87DBCC4F9FF7C3D03CF7F1AB7C640E43F4D969)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/D56Hzc2EQpyVyh1EWBeQPw/zh-cn_image_0000002829748999.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EDB280B0EA5A6D860AAC3095CA9006097E6FFF4E3B36F196386A1FE19CA0B54)
 
 ### effectStrategy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 effectStrategy(value: SymbolEffectStrategy)
 
@@ -220,7 +220,7 @@ effectStrategy(value: SymbolEffectStrategy)
 
 ### symbolEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 symbolEffect(symbolEffect: SymbolEffect, isActive?: boolean)
 
@@ -244,7 +244,7 @@ symbolEffect(symbolEffect: SymbolEffect, isActive?: boolean)
 
 ### symbolEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 symbolEffect(symbolEffect: SymbolEffect, triggerValue?: number)
 
@@ -269,7 +269,7 @@ symbolEffect(symbolEffect: SymbolEffect, triggerValue?: number)
 
 ### minFontScale^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minFontScale(scale: Optional<number | Resource>)
 
@@ -287,7 +287,7 @@ minFontScale(scale: Optional<number | Resource>)
 
 ### maxFontScale^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxFontScale(scale: Optional<number | Resource>)
 
@@ -305,7 +305,7 @@ maxFontScale(scale: Optional<number | Resource>)
 
 ### shaderStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 shaderStyle(shader: Array<ShaderStyle | undefined> | ShaderStyle)
 
@@ -325,7 +325,7 @@ shaderStyle(shader: Array<ShaderStyle | undefined> | ShaderStyle)
 
 ### symbolShadow^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 symbolShadow(shadow: Optional<ShadowOptions>)
 
@@ -345,7 +345,7 @@ symbolShadow(shadow: Optional<ShadowOptions>)
 
 ## ScaleSymbolEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ScaleSymbolEffect继承自父类SymbolEffect。
 
@@ -357,7 +357,7 @@ ScaleSymbolEffect继承自父类SymbolEffect。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------|:----------------------------------------|:-|:-|:------------------------------------------------------------|
@@ -366,7 +366,7 @@ ScaleSymbolEffect继承自父类SymbolEffect。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(scope?: EffectScope, direction?: EffectDirection)
 
@@ -387,7 +387,7 @@ ScaleSymbolEffect的构造函数，缩放动效。
 
 ## HierarchicalSymbolEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HierarchicalSymbolEffect继承自父类SymbolEffect。
 
@@ -399,7 +399,7 @@ HierarchicalSymbolEffect继承自父类SymbolEffect。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------|:----------------------------------------|:-|:-|:-----------------------------------|
@@ -407,7 +407,7 @@ HierarchicalSymbolEffect继承自父类SymbolEffect。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(fillStyle?: EffectFillStyle)
 
@@ -427,7 +427,7 @@ HierarchicalSymbolEffect的构造函数，层级动效。
 
 ## AppearSymbolEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AppearSymbolEffect继承自父类SymbolEffect。
 
@@ -439,7 +439,7 @@ AppearSymbolEffect继承自父类SymbolEffect。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:----|:--------------------------------|:-|:-|:-----------------------------------------------------|
@@ -447,7 +447,7 @@ AppearSymbolEffect继承自父类SymbolEffect。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(scope?: EffectScope)
 
@@ -467,7 +467,7 @@ AppearSymbolEffect的构造函数，出现动效。
 
 ## DisappearSymbolEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DisappearSymbolEffect继承自父类SymbolEffect。
 
@@ -479,7 +479,7 @@ DisappearSymbolEffect继承自父类SymbolEffect。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:----|:--------------------------------|:-|:-|:-----------------------------------------------------|
@@ -487,7 +487,7 @@ DisappearSymbolEffect继承自父类SymbolEffect。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(scope?: EffectScope)
 
@@ -507,7 +507,7 @@ DisappearSymbolEffect的构造函数，消失动效。
 
 ## BounceSymbolEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 BounceSymbolEffect继承自父类SymbolEffect。
 
@@ -519,7 +519,7 @@ BounceSymbolEffect继承自父类SymbolEffect。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------|:----------------------------------------|:-|:-|:------------------------------------------------------------|
@@ -528,7 +528,7 @@ BounceSymbolEffect继承自父类SymbolEffect。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(scope?: EffectScope, direction?: EffectDirection)
 
@@ -549,7 +549,7 @@ BounceSymbolEffect的构造函数，弹跳动效。
 
 ## ReplaceSymbolEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ReplaceSymbolEffect继承自父类SymbolEffect。
 
@@ -561,7 +561,7 @@ ReplaceSymbolEffect继承自父类SymbolEffect。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:---------------|:--------------------------------------------|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -570,7 +570,7 @@ ReplaceSymbolEffect继承自父类SymbolEffect。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(scope?: EffectScope)
 
@@ -590,7 +590,7 @@ ReplaceSymbolEffect的构造函数，替换动效。
 
 ### constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(scope?: EffectScope, replaceType?: ReplaceEffectType)
 
@@ -611,7 +611,7 @@ ReplaceSymbolEffect的构造函数，替换动效。支持指定具体的替换�
 
 ## SymbolEffectStrategy^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 动效类型的枚举值。设置动效后，动效启动即生效，无需触发。
 
@@ -629,7 +629,7 @@ ReplaceSymbolEffect的构造函数，替换动效。支持指定具体的替换�
 
 ## SymbolRenderingStrategy^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 渲染模式的枚举值。
 
@@ -647,7 +647,7 @@ ReplaceSymbolEffect的构造函数，替换动效。支持指定具体的替换�
 
 ## SymbolEffect^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义SymbolEffect类。
 
@@ -659,7 +659,7 @@ ReplaceSymbolEffect的构造函数，替换动效。支持指定具体的替换�
 
 ## PulseSymbolEffect^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PulseSymbolEffect继承自父类SymbolEffect，脉冲动效。
 
@@ -671,7 +671,7 @@ PulseSymbolEffect继承自父类SymbolEffect，脉冲动效。
 
 ## EffectDirection^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
@@ -686,7 +686,7 @@ PulseSymbolEffect继承自父类SymbolEffect，脉冲动效。
 
 ## EffectScope^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
@@ -701,7 +701,7 @@ PulseSymbolEffect继承自父类SymbolEffect，脉冲动效。
 
 ## EffectFillStyle^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
@@ -716,7 +716,7 @@ PulseSymbolEffect继承自父类SymbolEffect，脉冲动效。
 
 ## ReplaceEffectType^20+^枚举说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 替换动效类型的枚举值。
 
@@ -734,17 +734,17 @@ PulseSymbolEffect继承自父类SymbolEffect，脉冲动效。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置渲染和动效策略）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 11开始，该示例通过[renderingStrategy](#renderingstrategy)、[effectStrategy](#effectstrategy)属性展示了不同的渲染和动效策略。
 
@@ -831,11 +831,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/CZi5A4IORHWw8cGO8y7aZQ/zh-cn_image_0000002826513717.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FBC7C8E46CDC7A92078A85F996E7E4C95FB6451C1EFB82E3DF67E37F72EC001)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/Nejo9pywRSCjyF22dxwMDw/zh-cn_image_0000002829749001.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FF3D2EDB2DA8A63EBDC3928E1213DEA4FE64932C38DE88350EE3F10E6C90CB1)
 
 ### 示例2（设置动效和阴影）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[symbolEffect](#symboleffect12)属性展示了各种动效的效果以及结合[symbolShadow](#symbolshadow20)（从API version 20开始）的阴影效果。其中禁用动效和快速替换动效需要API version 20及以上版本支持。
 
@@ -937,11 +937,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Yd61HoBnQjqJZnt_X_Jb9w/zh-cn_image_0000002798153720.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DCC0C79BA7264E3639DC0B316074CBDE5B5C025CEC0A80D23ECC5152E3DDA99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/mgIoMCu1Tjqcu800hjCO4g/zh-cn_image_0000002801309146.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1C42FF78284877CA3D67FF96F882407490F0F3576312C7543745953BFFFE3CE)
 
 ### 示例3（设置颜色渐变）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[shaderStyle](#shaderstyle20)接口实现了SymbolGlyph组件显示为渐变色的功能。
 
@@ -1079,11 +1079,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/KIdpGN0gSY2OUkPylrO1xw/zh-cn_image_0000002797993786.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F98C6B75F5CD2D7F1D0990B7F010739A1D53F952A0955F957D342EC48F3CF4AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/riSNYJL7SviiskM6jyv5bA/zh-cn_image_0000002801149202.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3D174DF9D3722D4E646D0814351F729BE9334E5D22D0CC88C985B7883B8062)
 
 ### 示例4（设置SymbolGlyph颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[fontColor](#fontcolor-1)属性传入[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#colormetrics12)类型参数，设置SymbolGlyph组件的颜色。
 
@@ -1132,11 +1132,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/DLV6Aks2SYOzLYctl5vVIg/zh-cn_image_0000002826633657.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E15B44C94EE5D83CFBA8B9A35D972302F872990E359F3288171A3CF505BCC50)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ThcvxJxoRTqxsRL6o277pQ/zh-cn_image_0000002829709057.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=400D5BA51C738F2A4673AB935704C234B4F8C0CE273066E611542B838EA6E3F1)
 
 ### 示例5（设置字体粗细）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[fontWeight](#fontweight-1)属性展示SymbolGlyph不同粗细配置下的效果：第一行图标小符号展示启用可变字重后，分别设置字重值为220和660的效果；第二行图标小符号展示在将设备的系统字体粗细设置为粗体后，分别设置跟随和不跟随设备的字体粗细级别自动更新的效果。
 
@@ -1198,5 +1198,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/iesOCZySSnmHEeWdP1cjzg/zh-cn_image_0000002826513719.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4336A3882C05D3F0400C8EFAB0A82BB5473D66626AC9FD0587B96882A0DFECD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/RYMkGu7XSYKQm8W7hPa0IA/zh-cn_image_0000002829749003.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D60913C62652E46F157B0C02884AA6C297D8CEA8719EC4015F6C1FE9DD1151B)
 

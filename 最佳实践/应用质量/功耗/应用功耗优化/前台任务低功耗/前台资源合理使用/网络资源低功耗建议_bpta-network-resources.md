@@ -8,7 +8,7 @@
 
 提前下载视频资源可使用有prefetch前缀的预加载接口。例如，网页加载资源使用的示例如下：
 
-```typescript
+```TypeScript
 // Load web resources in advance
 this.webviewController.prefetchPage('url');
 ```

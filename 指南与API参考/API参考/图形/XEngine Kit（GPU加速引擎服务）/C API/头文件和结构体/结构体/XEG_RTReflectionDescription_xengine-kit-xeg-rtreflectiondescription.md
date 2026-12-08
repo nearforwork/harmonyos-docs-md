@@ -1,10 +1,10 @@
 # XEG_RTReflectionDescription
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述下发光线求交命令时的输入信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -36,11 +36,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### accelerationStructure
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkAccelerationStructureKHR XEG_RTReflectionDescription::accelerationStructure
@@ -52,7 +52,7 @@ VkAccelerationStructureKHR XEG_RTReflectionDescription::accelerationStructure
 
 ### inputRayDirectionImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_RTReflectionDescription::inputRayDirectionImage
@@ -64,7 +64,7 @@ VkImageView XEG_RTReflectionDescription::inputRayDirectionImage
 
 ### inputRayOriginImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_RTReflectionDescription::inputRayOriginImage
@@ -76,7 +76,7 @@ VkImageView XEG_RTReflectionDescription::inputRayOriginImage
 
 ### outputReflectionInfoImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_RTReflectionDescription::outputReflectionInfoImage
@@ -98,7 +98,7 @@ uint geometryIndex = (outputReflectionInfoImage.y) & 0xffff;
 
 ### pNext
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 const void* XEG_RTReflectionDescription::pNext
@@ -110,7 +110,7 @@ const void* XEG_RTReflectionDescription::pNext
 
 ### rayMax
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTReflectionDescription::rayMax
@@ -122,7 +122,7 @@ float XEG_RTReflectionDescription::rayMax
 
 ### rayMin
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTReflectionDescription::rayMin
@@ -134,7 +134,7 @@ float XEG_RTReflectionDescription::rayMin
 
 ### reflectionCullMask
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 uint32_t XEG_RTReflectionDescription::reflectionCullMask
@@ -146,7 +146,7 @@ uint32_t XEG_RTReflectionDescription::reflectionCullMask
 
 ### sType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 XEG_StructureType XEG_RTReflectionDescription::sType

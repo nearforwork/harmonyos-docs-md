@@ -70,7 +70,7 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 2. 点击开关弹窗确认允许后将其开启。
 3. 开启后胶囊实况窗会提示"报文分析运行中"，设备网络报文会被抓取到Windows PC Wireshark。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/NouBUGRCQW6bbGl7x-KUSQ/zh-cn_image_0000002826632035.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB1CDE0C55FBF1E761A4F237E68CF89AFF4AD72D0EF0C46C394D58FE753FEEA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/DfzNQglwRGmhLo8Wl_CI4w/zh-cn_image_0000002829707421.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=3558B4F111A4C8A664318180FB0193FBD4BD9F14801C5330FB73D8D732CE23CC)
 > 说明
 >
 > 1、USB调试过程中开启网络报文分析功能，USB调试功能将自动关闭。
@@ -87,7 +87,7 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 2. 在网卡列表中查找功能开启后新增的以太网卡，通常显示为"以太网 x"（如"以太网 2"）。
 3. 记录该以太网卡的名称。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/aDtkABdwRGi84NSG90sMWg/zh-cn_image_0000002826512095.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B8BEE2E0EEB58CB37442C2B4B8535587BFE92BFE8C8F2F477ECAD5D9B4A117)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/un9KvDq2T528mEa2qkF1oQ/zh-cn_image_0000002829747361.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=D129705CE2466D28BD73AD20B6688335FC5177883B40FF99543635AD8E5266DF)
 > 说明
 >
 > 如果看不到新增的以太网卡，请检查：
@@ -101,7 +101,7 @@ USB连接后系统自动识别设备并创建以太网卡，无需手动安装�
 1. 在Wireshark网卡列表中，双击选中的以太网卡，开始抓包。
 2. 报文数据会显示在抓包窗口中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/g6tDMXZaRAueBPewo-kyaA/zh-cn_image_0000002798152096.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB50BFB84AF602AA312A6F15664F08A9ECCC0005ED23DC3D75AFECDCACDA47D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/KvLSoX1eTCu4tg3ro1JNDQ/zh-cn_image_0000002801307510.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=47CB1F4B446FE97C0F202DB59ABD51466CB0B812856F9A5B047B8AB0755FBF48)
 
 步骤三：解读抓包结果
 
@@ -155,7 +155,7 @@ Wireshark通过颜色区分不同类型的报文：
 2. 使用Ctrl+Shift+S保存抓包文件。
 3. 选择保存路径和文件名。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/xwJfMOsAQTmyTtkfzX9IVw/zh-cn_image_0000002797992170.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD164C837849D20B0765D212B5FADF410CC82663102A84B5B536EB1FECC3708)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/0zduUk8YRKC5HlyJ7d-ftQ/zh-cn_image_0000002801147564.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB18F451B3B29EE4C3EB27A65E218DCC5CDB4BCC5182939086E0457DE530DD9C)
 
 ### 关闭网络报文分析步骤
 
@@ -201,7 +201,7 @@ Phone或Tablet设备的网络报文分析功能已开启，但Wireshark网卡列
 * 重新开启Phone或Tablet的网络报文分析功能。
 * 重启Wireshark并在Wireshark中点击刷新网卡列表按钮。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/QBa4VstiT_-dyuVU15i2aA/zh-cn_image_0000002826632037.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E7DDD6BAAF30C0910147B9AF096BBD146D3C23A86CCCCF53C9618A4F24F588A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/42Qk-JZEQr-lW91dhtGRjA/zh-cn_image_0000002829707423.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=B18A4339AA143996C6F9AEDC01808F3706EC3C98BC3064FD28D6C9152456AC2C)
 
 ### 抓包数据为空或很少
 
@@ -221,7 +221,7 @@ Wireshark过滤器设置过于严格，例如限制特定IP、端口等。
 * 检查Wireshark过滤器是否设置正确，尝试清除所有过滤器。
 * 确认以太网卡是否在接收数据（查看Wireshark底部状态栏的包统计）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ZYG-V1IjSkiF8siB5tRS0Q/zh-cn_image_0000002826512097.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=59D1DE058AFC797DE5AEF0F8C7DB46451BA4C4BE6448C6B21C8224B8DBEAE6DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ot9JfecrR2WSnrHVb79qnw/zh-cn_image_0000002829747363.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC57E93BB2B039061E6F45ADA43AD36D0C813316705A7E392B8CD752FFB8BB28)
 
 ### 功能使用期间出现中断
 

@@ -1,18 +1,18 @@
 # TSC错误码介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 TSC（TypeScript Compiler）的错误码以105开头，是TSC编译流程中的报错提示，会在编辑器、控制台或日志文件中显示输出错误码和相对应的报错描述。
 
 ## 10505001 TSC原生报错
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
-TSC原生报错：以001结尾，是TSC检查中已有的原生报错规则。在TSC的编译流程中，常见的TSC原生报错原因包括：关键字或符号的缺失、多个默认导出、赋值类型与接收类型不一致、js文件接口声明缺失等。这些问题通常是未按照[ArkTS语言规范](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/introduction-to-arkts)编写代码导致的，开发者可以根据报错描述修改代码。
+TSC原生报错：以001结尾，是TSC检查中已有的原生报错规则。在TSC的编译流程中，常见的TSC原生报错原因包括：关键字或符号的缺失、多个默认导出、赋值类型与接收类型不一致、js文件接口声明缺失等。这些问题通常是未按照[ArkTS语言规范](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/arkts-language-guide)编写代码导致的，开发者可以根据报错描述修改代码。
 
 ### 关键字或符号的缺失
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误示例场景：**
 
@@ -42,7 +42,7 @@ declare type Color = 'red';
 
 ### 多个默认导出
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误示例场景：**
 
@@ -75,7 +75,7 @@ export default config;
 
 ### 赋值类型与接收类型不一致
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误示例场景：**
 
@@ -109,7 +109,7 @@ count = amount;
 
 ### js文件接口声明缺失
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误示例场景：**
 

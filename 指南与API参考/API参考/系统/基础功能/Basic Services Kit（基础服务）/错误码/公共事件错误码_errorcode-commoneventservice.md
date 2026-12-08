@@ -1,6 +1,6 @@
 # 公共事件错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1500001 want中Action为空
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The action field in the want parameter is null.
 
 ## 1500002 沙箱应用无法发送公共事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ A sandbox application cannot send common events.
 
 ## 1500003 公共事件发送频率过高
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ The common event sending frequency too high.
 
 ## 1500004 无法发送系统公共事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ A third-party application cannot send system common events.
 
 ## 1500005 未找到订阅者
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ The subscriber is not found.
 
 ## 1500006 无效userId
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -129,7 +129,7 @@ Invalid userId.
 
 ## 1500007 IPC请求发送失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -149,7 +149,7 @@ IPC发送请求失败。
 
 ## 1500008 公共事件服务端初始化失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -169,7 +169,7 @@ Failed to initialize the common event service.
 
 ## 1500009 获取系统参数失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -189,7 +189,7 @@ Failed to obtain system parameters.
 
 ## 1500010 订阅者数量超限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

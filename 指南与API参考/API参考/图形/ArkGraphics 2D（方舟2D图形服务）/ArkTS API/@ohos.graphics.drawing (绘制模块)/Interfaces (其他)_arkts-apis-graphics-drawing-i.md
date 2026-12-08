@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供图形绘制相关的其他接口。
 > 说明
@@ -13,7 +13,7 @@
 
 ## TextBlobRunBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述一行文字中具有相同属性的连续字形。
 
@@ -27,7 +27,7 @@
 
 ## FontMetrics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述字形大小和布局的属性信息，同一种字体中的字符属性大致相同。
 
@@ -56,7 +56,7 @@
 
 ## FontFeature^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示字体特征。字体特征是字体内置的排版规则，用于控制字形的显示效果，具体包括连字、替代字形、上下标等功能。
 
@@ -71,7 +71,7 @@
 
 ## RecordCmd
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 描述一组已录制的绘制指令。该对象为不可变对象，由[RecordCmdUtils.finishRecording](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-recordcmdutils#finishrecording)创建，可传递给[Canvas.drawRecordCmd](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-canvas#drawrecordcmd)进行指令回放，从而复现已录制的绘制操作。
 
@@ -83,7 +83,7 @@
 
 ## TypefaceFallbackInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义字体回退信息的结构体，表示一组使用相同回退字体的字形片段。
 

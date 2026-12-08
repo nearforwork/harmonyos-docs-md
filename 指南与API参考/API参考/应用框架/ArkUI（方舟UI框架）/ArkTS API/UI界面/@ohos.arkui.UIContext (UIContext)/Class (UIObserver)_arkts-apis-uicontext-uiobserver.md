@@ -1,6 +1,6 @@
 # Class (UIObserver)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIObserver提供UI组件行为变化的无感监听能力。无感监听是指开发者注册回调函数后，无需手动轮询或主动查询组件状态；当目标组件状态变化时，系统会自动触发回调并返回变化信息。UIObserver支持监听Navigation页面状态变化（NavDestination）、滚动事件、路由页面状态、屏幕像素密度变化、绘制与布局完成情况、点击事件、手势触发信息、文本变化及组件内容切换等UI行为，适用于页面生命周期监控、滚动事件处理和渲染性能优化等场景。
 > 说明
@@ -17,7 +17,7 @@ UIObserver提供UI组件行为变化的无感监听能力。无感监听是指�
 
 ## on('navDestinationUpdate')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'navDestinationUpdate', callback: Callback<observer.NavDestinationInfo>): void
 
@@ -91,7 +91,7 @@ struct Index {
 
 ## off('navDestinationUpdate')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'navDestinationUpdate', callback?: Callback<observer.NavDestinationInfo>): void
 
@@ -114,7 +114,7 @@ off(type: 'navDestinationUpdate', callback?: Callback<observer.NavDestinationInf
 
 ## on('navDestinationUpdate')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'navDestinationUpdate', options: { navigationId: ResourceStr }, callback: Callback<observer.NavDestinationInfo>): void
 
@@ -190,7 +190,7 @@ struct Index {
 
 ## off('navDestinationUpdate')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'navDestinationUpdate', options: { navigationId: ResourceStr }, callback?: Callback<observer.NavDestinationInfo>): void
 
@@ -214,7 +214,7 @@ off(type: 'navDestinationUpdate', options: { navigationId: ResourceStr }, callba
 
 ## on('navDestinationUpdateByUniqueId')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'navDestinationUpdateByUniqueId', navigationUniqueId: number, callback: Callback<observer.NavDestinationInfo>): void
 
@@ -303,7 +303,7 @@ struct Index {
 
 ## off('navDestinationUpdateByUniqueId')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'navDestinationUpdateByUniqueId', navigationUniqueId: number, callback?: Callback<observer.NavDestinationInfo>): void
 
@@ -327,7 +327,7 @@ off(type: 'navDestinationUpdateByUniqueId', navigationUniqueId: number, callback
 
 ## on('scrollEvent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'scrollEvent', callback: Callback<observer.ScrollEventInfo>): void
 
@@ -421,7 +421,7 @@ struct Index {
 
 ## off('scrollEvent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'scrollEvent', callback?: Callback<observer.ScrollEventInfo>): void
 
@@ -444,7 +444,7 @@ off(type: 'scrollEvent', callback?: Callback<observer.ScrollEventInfo>): void
 
 ## on('scrollEvent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'scrollEvent', options: observer.ObserverOptions, callback: Callback<observer.ScrollEventInfo>): void
 
@@ -468,7 +468,7 @@ on(type: 'scrollEvent', options: observer.ObserverOptions, callback: Callback<ob
 
 ## off('scrollEvent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'scrollEvent', options: observer.ObserverOptions, callback?: Callback<observer.ScrollEventInfo>): void
 
@@ -492,7 +492,7 @@ off(type: 'scrollEvent', options: observer.ObserverOptions, callback?: Callback<
 
 ## on('routerPageUpdate')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'routerPageUpdate', callback: Callback<observer.RouterPageInfo>): void
 
@@ -560,7 +560,7 @@ struct Index {
 
 ## off('routerPageUpdate')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'routerPageUpdate', callback?: Callback<observer.RouterPageInfo>): void
 
@@ -583,7 +583,7 @@ off(type: 'routerPageUpdate', callback?: Callback<observer.RouterPageInfo>): voi
 
 ## on('densityUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'densityUpdate', callback: Callback<observer.DensityInfo>): void
 
@@ -646,7 +646,7 @@ struct Index {
 
 ## off('densityUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'densityUpdate', callback?: Callback<observer.DensityInfo>): void
 
@@ -669,7 +669,7 @@ off(type: 'densityUpdate', callback?: Callback<observer.DensityInfo>): void
 
 ## on('willDraw')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'willDraw', callback: Callback<void>): void
 
@@ -721,7 +721,7 @@ struct Index {
 
 ## off('willDraw')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'willDraw', callback?: Callback<void>): void
 
@@ -744,7 +744,7 @@ off(type: 'willDraw', callback?: Callback<void>): void
 
 ## on('didLayout')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'didLayout', callback: Callback<void>): void
 
@@ -796,7 +796,7 @@ struct Index {
 
 ## off('didLayout')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'didLayout', callback?: Callback<void>): void
 
@@ -819,7 +819,7 @@ off(type: 'didLayout', callback?: Callback<void>): void
 
 ## on('navDestinationSwitch')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'navDestinationSwitch', callback: Callback<observer.NavDestinationSwitchInfo>): void
 
@@ -900,7 +900,7 @@ struct Index {
 
 ## off('navDestinationSwitch')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'navDestinationSwitch', callback?: Callback<observer.NavDestinationSwitchInfo>): void
 
@@ -923,7 +923,7 @@ off(type: 'navDestinationSwitch', callback?: Callback<observer.NavDestinationSwi
 
 ## on('navDestinationSwitch')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'navDestinationSwitch', observerOptions: observer.NavDestinationSwitchObserverOptions, callback: Callback<observer.NavDestinationSwitchInfo>): void
 
@@ -1006,7 +1006,7 @@ struct Index {
 
 ## off('navDestinationSwitch')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'navDestinationSwitch', observerOptions: observer.NavDestinationSwitchObserverOptions, callback?: Callback<observer.NavDestinationSwitchInfo>): void
 
@@ -1030,7 +1030,7 @@ off(type: 'navDestinationSwitch', observerOptions: observer.NavDestinationSwitch
 
 ## on('willClick')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'willClick', callback: GestureEventListenerCallback): void
 
@@ -1137,7 +1137,7 @@ struct ClickExample {
 
 ## off('willClick')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'willClick', callback?: GestureEventListenerCallback): void
 
@@ -1160,7 +1160,7 @@ off(type: 'willClick', callback?: GestureEventListenerCallback): void
 
 ## on('didClick')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'didClick', callback: GestureEventListenerCallback): void
 
@@ -1183,7 +1183,7 @@ on(type: 'didClick', callback: GestureEventListenerCallback): void
 
 ## off('didClick')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'didClick', callback?: GestureEventListenerCallback): void
 
@@ -1206,7 +1206,7 @@ off(type: 'didClick', callback?: GestureEventListenerCallback): void
 
 ## on('willClick')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'willClick', callback: ClickEventListenerCallback): void
 
@@ -1229,7 +1229,7 @@ on(type: 'willClick', callback: ClickEventListenerCallback): void
 
 ## off('willClick')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'willClick', callback?: ClickEventListenerCallback): void
 
@@ -1252,7 +1252,7 @@ off(type: 'willClick', callback?: ClickEventListenerCallback): void
 
 ## on('didClick')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'didClick', callback: ClickEventListenerCallback): void
 
@@ -1275,7 +1275,7 @@ on(type: 'didClick', callback: ClickEventListenerCallback): void
 
 ## off('didClick')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'didClick', callback?: ClickEventListenerCallback): void
 
@@ -1298,7 +1298,7 @@ off(type: 'didClick', callback?: ClickEventListenerCallback): void
 
 ## on('tabContentUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'tabContentUpdate', callback: Callback<observer.TabContentInfo>): void
 
@@ -1375,7 +1375,7 @@ struct TabsExample {
 
 ## off('tabContentUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'tabContentUpdate', callback?: Callback<observer.TabContentInfo>): void
 
@@ -1398,7 +1398,7 @@ off(type: 'tabContentUpdate', callback?: Callback<observer.TabContentInfo>): voi
 
 ## on('tabContentUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'tabContentUpdate', options: observer.ObserverOptions, callback: Callback<observer.TabContentInfo>): void
 
@@ -1476,7 +1476,7 @@ struct TabsExample {
 
 ## off('tabContentUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'tabContentUpdate', options: observer.ObserverOptions, callback?: Callback<observer.TabContentInfo>): void
 
@@ -1500,7 +1500,7 @@ off(type: 'tabContentUpdate', options: observer.ObserverOptions, callback?: Call
 
 ## on('tabChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'tabChange', callback: Callback<observer.TabContentInfo>): void
 
@@ -1600,7 +1600,7 @@ struct TabsExample {
 
 ## off('tabChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'tabChange', callback?: Callback<observer.TabContentInfo>): void
 
@@ -1623,7 +1623,7 @@ off(type: 'tabChange', callback?: Callback<observer.TabContentInfo>): void
 
 ## on('tabChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'tabChange', config: observer.ObserverOptions, callback: Callback<observer.TabContentInfo>): void
 
@@ -1721,7 +1721,7 @@ struct TabsExample {
 
 ## off('tabChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'tabChange', config: observer.ObserverOptions, callback?: Callback<observer.TabContentInfo>): void
 
@@ -1745,7 +1745,7 @@ off(type: 'tabChange', config: observer.ObserverOptions, callback?: Callback<obs
 
 ## on('textChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'textChange', callback: Callback<observer.TextChangeEventInfo>): void
 
@@ -1852,7 +1852,7 @@ struct TextUiObserver {
 
 ## off('textChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'textChange', callback?: Callback<observer.TextChangeEventInfo>): void
 
@@ -1875,7 +1875,7 @@ off(type: 'textChange', callback?: Callback<observer.TextChangeEventInfo>): void
 
 ## on('textChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'textChange', identity: observer.ObserverOptions, callback: Callback<observer.TextChangeEventInfo>): void
 
@@ -1899,7 +1899,7 @@ on(type: 'textChange', identity: observer.ObserverOptions, callback: Callback<ob
 
 ## off('textChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'textChange', identity: observer.ObserverOptions, callback?: Callback<observer.TextChangeEventInfo>): void
 
@@ -1923,7 +1923,7 @@ off(type: 'textChange', identity: observer.ObserverOptions, callback?: Callback<
 
 ## on('beforePanStart')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 on(type: 'beforePanStart', callback: PanListenerCallback): void
 
@@ -2053,7 +2053,7 @@ struct PanExample {
 
 ## off('beforePanStart')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 off(type: 'beforePanStart', callback?: PanListenerCallback): void
 
@@ -2076,7 +2076,7 @@ off(type: 'beforePanStart', callback?: PanListenerCallback): void
 
 ## on('afterPanStart')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 on(type: 'afterPanStart', callback: PanListenerCallback): void
 
@@ -2099,7 +2099,7 @@ on(type: 'afterPanStart', callback: PanListenerCallback): void
 
 ## off('afterPanStart')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 off(type: 'afterPanStart', callback?: PanListenerCallback): void
 
@@ -2122,7 +2122,7 @@ off(type: 'afterPanStart', callback?: PanListenerCallback): void
 
 ## on('beforePanEnd')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 on(type: 'beforePanEnd', callback: PanListenerCallback): void
 
@@ -2145,7 +2145,7 @@ on(type: 'beforePanEnd', callback: PanListenerCallback): void
 
 ## off('beforePanEnd')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 off(type: 'beforePanEnd', callback?: PanListenerCallback): void
 
@@ -2168,7 +2168,7 @@ off(type: 'beforePanEnd', callback?: PanListenerCallback): void
 
 ## on('afterPanEnd')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 on(type: 'afterPanEnd', callback: PanListenerCallback): void
 
@@ -2191,7 +2191,7 @@ on(type: 'afterPanEnd', callback: PanListenerCallback): void
 
 ## off('afterPanEnd')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 off(type: 'afterPanEnd', callback?: PanListenerCallback): void
 
@@ -2214,7 +2214,7 @@ off(type: 'afterPanEnd', callback?: PanListenerCallback): void
 
 ## on('nodeRenderState')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'nodeRenderState', nodeIdentity: NodeIdentity, callback: NodeRenderStateChangeCallback): void
 
@@ -2358,11 +2358,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/dqPpmc__QaaPyLtkhFEQNA/zh-cn_image_0000002826513243.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=673F696A31C42DDA824011F8D15869E9DC42D97FE7F60DAF7607A03A27AB9594)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/X3Zavo0SSrGRohfg6z3kGw/zh-cn_image_0000002829748529.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=82FD99ADB66599D401ED225437847D2861088E8E4BD9066D988C737942B3F226)
 
 ## off('nodeRenderState')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'nodeRenderState', nodeIdentity: NodeIdentity, callback?: NodeRenderStateChangeCallback): void
 
@@ -2386,7 +2386,7 @@ off(type: 'nodeRenderState', nodeIdentity: NodeIdentity, callback?: NodeRenderSt
 
 ## addGlobalGestureListener^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 addGlobalGestureListener(type: GestureListenerType, option: GestureObserverConfigs, callback: GestureListenerCallback): void
 
@@ -2583,11 +2583,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/BmSv1MWzQMu5rjoBdd2qmw/zh-cn_image_0000002798153244.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=480E7D8302B3BFC0AFA56597662CD4C85D25E18C396ADE38A1D8690BE14A56AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/nIgXEuU0RsSJhSzfRM_-Sg/zh-cn_image_0000002801308674.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC12D1D4C575C4DD4A99102A08A4C262DA21DFAF1ED79788C2C118172E21B03D)
 
 ## removeGlobalGestureListener^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 removeGlobalGestureListener(type: GestureListenerType, callback?: GestureListenerCallback): void
 
@@ -2610,7 +2610,7 @@ removeGlobalGestureListener(type: GestureListenerType, callback?: GestureListene
 
 ## on('windowSizeLayoutBreakpointChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'windowSizeLayoutBreakpointChange', callback: Callback<observer.WindowSizeLayoutBreakpointInfo>): void
 
@@ -2682,7 +2682,7 @@ struct Index {
 
 ## off('windowSizeLayoutBreakpointChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'windowSizeLayoutBreakpointChange', callback?: Callback<observer.WindowSizeLayoutBreakpointInfo>): void
 
@@ -2705,7 +2705,7 @@ off(type: 'windowSizeLayoutBreakpointChange', callback?: Callback<observer.Windo
 
 ## onSwiperContentUpdate^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onSwiperContentUpdate(callback: Callback<SwiperContentInfo>): void
 
@@ -2775,7 +2775,7 @@ struct SwiperExample {
 
 ## offSwiperContentUpdate^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 offSwiperContentUpdate(callback?: Callback<SwiperContentInfo>): void
 
@@ -2797,7 +2797,7 @@ offSwiperContentUpdate(callback?: Callback<SwiperContentInfo>): void
 
 ## onSwiperContentUpdate^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onSwiperContentUpdate(config: observer.ObserverOptions, callback: Callback<SwiperContentInfo>): void
 
@@ -2869,7 +2869,7 @@ struct SwiperExample {
 
 ## offSwiperContentUpdate^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 offSwiperContentUpdate(config: observer.ObserverOptions, callback?: Callback<SwiperContentInfo>): void
 
@@ -2892,7 +2892,7 @@ offSwiperContentUpdate(config: observer.ObserverOptions, callback?: Callback<Swi
 
 ## onRouterPageSizeChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onRouterPageSizeChange(callback: Callback<observer.RouterPageInfo>): void
 
@@ -2945,7 +2945,7 @@ struct QueryRouterPageSize {
 
 ## offRouterPageSizeChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offRouterPageSizeChange(callback?: Callback<observer.RouterPageInfo>): void
 
@@ -2967,7 +2967,7 @@ offRouterPageSizeChange(callback?: Callback<observer.RouterPageInfo>): void
 
 ## onNavDestinationSizeChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onNavDestinationSizeChange(callback: Callback<observer.NavDestinationInfo>): void
 
@@ -3053,7 +3053,7 @@ struct QueryNavDestinationSize {
 
 ## offNavDestinationSizeChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offNavDestinationSizeChange(callback?: Callback<observer.NavDestinationInfo>): void
 
@@ -3075,7 +3075,7 @@ offNavDestinationSizeChange(callback?: Callback<observer.NavDestinationInfo>): v
 
 ## onNavDestinationSizeChangeByUniqueId^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onNavDestinationSizeChangeByUniqueId(navigationUniqueId: number, callback: Callback<observer.NavDestinationInfo>): void
 
@@ -3168,7 +3168,7 @@ struct QueryNavDestinationSize {
 
 ## offNavDestinationSizeChangeByUniqueId^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offNavDestinationSizeChangeByUniqueId(navigationUniqueId: number, callback?: Callback<observer.NavDestinationInfo>): void
 

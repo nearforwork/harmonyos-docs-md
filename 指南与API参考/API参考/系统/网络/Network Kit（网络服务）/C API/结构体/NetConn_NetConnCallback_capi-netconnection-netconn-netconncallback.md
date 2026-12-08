@@ -1,6 +1,6 @@
 # NetConn_NetConnCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct NetConn_NetConnCallback {...} NetConn_NetConnCallback
@@ -8,7 +8,7 @@ typedef struct NetConn_NetConnCallback {...} NetConn_NetConnCallback
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 网络状态监听回调集合，所有回调事件需全部注册，无需关注的回调可以设为空实现。
 
@@ -20,11 +20,11 @@ typedef struct NetConn_NetConnCallback {...} NetConn_NetConnCallback
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------|

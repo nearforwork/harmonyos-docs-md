@@ -1,6 +1,6 @@
 # OH_Rdb_Store
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```c
 typedef struct OH_Rdb_Store {...} OH_Rdb_Store
@@ -8,7 +8,7 @@ typedef struct OH_Rdb_Store {...} OH_Rdb_Store
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 表示数据库实例。需通过[OH_Rdb_GetOrOpen](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-relational-store-h#oh_rdb_getoropen)或[OH_Rdb_CreateOrOpen](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-relational-store-h#oh_rdb_createoropen)等函数获得。
 
@@ -20,11 +20,11 @@ typedef struct OH_Rdb_Store {...} OH_Rdb_Store
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|描述|
 |:---------|:---------------------|

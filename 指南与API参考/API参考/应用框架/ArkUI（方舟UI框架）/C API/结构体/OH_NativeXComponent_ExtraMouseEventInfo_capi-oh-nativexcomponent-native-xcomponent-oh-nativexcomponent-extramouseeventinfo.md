@@ -1,6 +1,6 @@
 # OH_NativeXComponent_ExtraMouseEventInfo
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_NativeXComponent_ExtraMouseEventInfo OH_NativeXComponent_ExtraMouseEventInfo
@@ -8,7 +8,7 @@ typedef struct OH_NativeXComponent_ExtraMouseEventInfo OH_NativeXComponent_Extra
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供扩展鼠标事件信息的封装类型，用于在鼠标事件回调中获取基础鼠标事件之外的额外鼠标事件属性，适用于需要处理更丰富鼠标交互信息的应用场景。
 

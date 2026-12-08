@@ -1,6 +1,6 @@
 # 滚动组件通用接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滚动组件通用接口目前只支持[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)、[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)和[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)组件，提供滚动条样式、边缘滑动效果、嵌套滚动、摩擦系数控制、内容裁剪等通用属性，以及滚动开始、停止、到达边界等事件回调。开发者可通过这些接口统一管理各类滚动组件的行为，适用于列表展示、网格布局、瀑布流排列和页面滚动等场景。
 > 说明
@@ -9,11 +9,11 @@
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### scrollBar^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollBar(barState: BarState): T
 
@@ -39,7 +39,7 @@ scrollBar(barState: BarState): T
 
 ### scrollBarColor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollBarColor(color: Color | number | string): T
 
@@ -65,7 +65,7 @@ scrollBarColor(color: Color | number | string): T
 
 ### scrollBarColor^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 scrollBarColor(color: Color | number | string | Resource): T
 
@@ -91,7 +91,7 @@ scrollBarColor(color: Color | number | string | Resource): T
 
 ### scrollBarWidth^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollBarWidth(value: number | string): T
 
@@ -117,7 +117,7 @@ scrollBarWidth(value: number | string): T
 
 ### scrollBarWidth
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 scrollBarWidth(value: number | string | Resource): T
 
@@ -147,7 +147,7 @@ scrollBarWidth(value: number | string | Resource): T
 
 ### scrollBarHeight
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 scrollBarHeight(height: LengthMetrics | undefined): T
 
@@ -180,7 +180,7 @@ scrollBarHeight(height: LengthMetrics | undefined): T
 
 ### edgeEffect^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 edgeEffect(edgeEffect: EdgeEffect, options?: EdgeEffectOptions): T
 
@@ -207,7 +207,7 @@ edgeEffect(edgeEffect: EdgeEffect, options?: EdgeEffectOptions): T
 
 ### nestedScroll^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 nestedScroll(value: NestedScrollOptions): T
 
@@ -233,7 +233,7 @@ nestedScroll(value: NestedScrollOptions): T
 
 ### enableScrollInteraction^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableScrollInteraction(value: boolean): T
 
@@ -259,7 +259,7 @@ enableScrollInteraction(value: boolean): T
 
 ### friction^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 friction(value: number | Resource): T
 
@@ -285,7 +285,7 @@ friction(value: number | Resource): T
 
 ### flingSpeedLimit^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flingSpeedLimit(speedLimit: number): T
 
@@ -320,7 +320,7 @@ flingSpeedLimit(speedLimit: number): T
 
 ### fadingEdge^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fadingEdge(enabled: Optional<boolean>, options?: FadingEdgeOptions): T
 
@@ -356,7 +356,7 @@ fadingEdge(enabled: Optional<boolean>, options?: FadingEdgeOptions): T
 
 ### clipContent^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clipContent(clip: ContentClipMode | RectShape): T
 
@@ -384,7 +384,7 @@ clipContent(clip: ContentClipMode | RectShape): T
 
 ### backToTop^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backToTop(backToTop: boolean): T
 
@@ -412,7 +412,7 @@ backToTop(backToTop: boolean): T
 
 ### scrollBarMargin^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 scrollBarMargin(margin: ScrollBarMargin): T
 
@@ -438,7 +438,7 @@ scrollBarMargin(margin: ScrollBarMargin): T
 
 ### autoAdjustScrollBarMargin
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 autoAdjustScrollBarMargin(enable: boolean | undefined): T
 
@@ -496,7 +496,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>): T
 
 ### contentStartOffset^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 contentStartOffset(offset: number | Resource): T
 
@@ -524,7 +524,7 @@ contentStartOffset + contentEndOffset超过滚动组件内容区长度后content
 
 ### contentEndOffset^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 contentEndOffset(offset: number | Resource): T
 
@@ -552,7 +552,7 @@ contentStartOffset + contentEndOffset超过滚动组件内容区长度后content
 
 ### enableScrollWithMouse
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableScrollWithMouse(enabled: boolean | undefined): T
 
@@ -580,11 +580,11 @@ enableScrollWithMouse(enabled: boolean | undefined): T
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onReachStart^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReachStart(event: () => void): T
 
@@ -612,7 +612,7 @@ onReachStart(event: () => void): T
 
 ### onReachEnd^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReachEnd(event: () => void): T
 
@@ -640,7 +640,7 @@ onReachEnd(event: () => void): T
 
 ### onScrollStart^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollStart(event: () => void): T
 
@@ -672,7 +672,7 @@ onScrollStart(event: () => void): T
 
 ### onScrollStop^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollStop(event: () => void): T
 
@@ -704,7 +704,7 @@ onScrollStop(event: () => void): T
 
 ### onWillScroll^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillScroll(handler: Optional<OnWillScrollCallback>): T
 
@@ -737,7 +737,7 @@ onWillScroll(handler: Optional<OnWillScrollCallback>): T
 
 ### onDidScroll^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDidScroll(handler: OnScrollCallback): T
 
@@ -768,7 +768,7 @@ onDidScroll(handler: OnScrollCallback): T
 
 ### onScroll^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScroll(event: (scrollOffset: number, scrollState: ScrollState) => void): T
 
@@ -797,7 +797,7 @@ onScroll(event: (scrollOffset: number, scrollState: ScrollState) => void): T
 
 ### onWillStartDragging^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 onWillStartDragging(handler: VoidCallback): T
 
@@ -825,7 +825,7 @@ onWillStartDragging(handler: VoidCallback): T
 
 ### onWillStopDragging^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onWillStopDragging(handler: OnWillStopDraggingCallback): T
 
@@ -853,7 +853,7 @@ onWillStopDragging(handler: OnWillStopDraggingCallback): T
 
 ### onDidStopDragging^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 onDidStopDragging(handler: OnDidStopDraggingCallback): T
 
@@ -881,7 +881,7 @@ onDidStopDragging(handler: OnDidStopDraggingCallback): T
 
 ### onWillStartFling^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 onWillStartFling(handler: VoidCallback): T
 
@@ -914,7 +914,7 @@ onWillStartFling(handler: VoidCallback): T
 
 ### onDidStopFling^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 onDidStopFling(handler: VoidCallback): T
 
@@ -942,7 +942,7 @@ onDidStopFling(handler: VoidCallback): T
 
 ## ItemDragInfo对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 拖拽点信息对象。
 
@@ -957,7 +957,7 @@ onDidStopFling(handler: VoidCallback): T
 
 ## NestedScrollOptions^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [nestedScroll](#nestedscroll11)属性参数对象。
 
@@ -974,7 +974,7 @@ onDidStopFling(handler: VoidCallback): T
 
 ## EdgeEffectOptions^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [edgeEffect](#edgeeffect11)属性参数对象。
 
@@ -989,7 +989,7 @@ onDidStopFling(handler: VoidCallback): T
 
 ## FadingEdgeOptions^14+^对象说明
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [fadingEdge](#fadingedge14)属性边缘渐隐参数对象。
 
@@ -1005,7 +1005,7 @@ onDidStopFling(handler: VoidCallback): T
 
 ## EditModeOptions^23+^对象说明
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 List/Grid组件编辑模式选项属性参数对象。
 
@@ -1022,7 +1022,7 @@ List/Grid组件编辑模式选项属性参数对象。
 
 ## EffectEdge^18+^枚举说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示当前边缘效果要生效的边缘。
 
@@ -1039,7 +1039,7 @@ List/Grid组件编辑模式选项属性参数对象。
 
 ## ContentClipMode^14+^枚举说明
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示滚动容器的内容裁剪模式。
 
@@ -1051,7 +1051,7 @@ List/Grid组件编辑模式选项属性参数对象。
 
 下图是组件配置了边距属性后的示意图，可理解每种枚举对应的裁剪区域。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/es_cztlZS-qtplv5ZctgNQ/zh-cn_image_0000002797993600.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CAFD00260E3C58EEF86F0E6E0DA219998428F479AD65B6996544B46C78188F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/IJtlq02DQHu4VBK-J3X2sQ/zh-cn_image_0000002801149016.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=609123A2FF9AE507481019CD5B192DC39719886BEF541C4F5F22A8772E425512)
 
 |名称|值|说明|
 |:-----------|:-|:------------------------------|
@@ -1061,7 +1061,7 @@ List/Grid组件编辑模式选项属性参数对象。
 
 ## OnWillScrollCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnWillScrollCallback = (scrollOffset: number, scrollState: ScrollState, scrollSource: ScrollSource) => void | ScrollResult
 
@@ -1089,7 +1089,7 @@ type OnWillScrollCallback = (scrollOffset: number, scrollState: ScrollState, scr
 
 ## OnScrollCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnScrollCallback = (scrollOffset: number, scrollState: ScrollState) => void
 
@@ -1112,7 +1112,7 @@ type OnScrollCallback = (scrollOffset: number, scrollState: ScrollState) => void
 
 ## OnItemDragStartCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type OnItemDragStartCallback = (event: ItemDragInfo, itemIndex: number) => CustomBuilder
 
@@ -1137,7 +1137,7 @@ type OnItemDragStartCallback = (event: ItemDragInfo, itemIndex: number) => Custo
 
 ## OnGetPreviewBadgeCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type OnGetPreviewBadgeCallback = () => boolean | number
 
@@ -1157,7 +1157,7 @@ type OnGetPreviewBadgeCallback = () => boolean | number
 
 ## ScrollResult^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [OnWillScrollCallback](#onwillscrollcallback12)返回值对象。
 
@@ -1173,7 +1173,7 @@ type OnGetPreviewBadgeCallback = () => boolean | number
 
 ## ChildrenMainSize^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 维护List组件或ListItemGroup组件的子组件在主轴方向的大小信息，仅支持一对一绑定到List组件或ListItemGroup组件。
 > 说明
@@ -1188,7 +1188,7 @@ type OnGetPreviewBadgeCallback = () => boolean | number
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(childDefaultSize: number)
 
@@ -1216,7 +1216,7 @@ ChildrenMainSize有参构造函数。
 
 ### childDefaultSize^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set childDefaultSize(value: number)
 
@@ -1258,7 +1258,7 @@ get childDefaultSize(): number
 
 ### splice^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 splice(start: number, deleteCount?: number, childrenSize?: Array<number>): void
 
@@ -1295,7 +1295,7 @@ splice(start: number, deleteCount?: number, childrenSize?: Array<number>): void
 
 ### update^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(index: number, childSize: number): void
 
@@ -1324,13 +1324,13 @@ update(index: number, childSize: number): void
 
 ## UIScrollableCommonEvent^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 用于设置滚动事件回调。
 
 ### setOnReachStart^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnReachStart(callback: Callback<void> | undefined): void
 
@@ -1352,7 +1352,7 @@ setOnReachStart(callback: Callback<void> | undefined): void
 
 ### setOnReachEnd^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnReachEnd(callback: Callback<void> | undefined): void
 
@@ -1374,7 +1374,7 @@ setOnReachEnd(callback: Callback<void> | undefined): void
 
 ### setOnScrollStart^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnScrollStart(callback: Callback<void> | undefined): void
 
@@ -1396,7 +1396,7 @@ setOnScrollStart(callback: Callback<void> | undefined): void
 
 ### setOnScrollStop^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnScrollStop(callback: Callback<void> | undefined): void
 
@@ -1418,7 +1418,7 @@ setOnScrollStop(callback: Callback<void> | undefined): void
 
 ### setOnScrollFrameBegin^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnScrollFrameBegin(callback: OnScrollFrameBeginCallback | undefined): void
 
@@ -1440,7 +1440,7 @@ setOnScrollFrameBegin(callback: OnScrollFrameBeginCallback | undefined): void
 
 ## OnWillStopDraggingCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type OnWillStopDraggingCallback = (velocity: number) => void
 
@@ -1462,7 +1462,7 @@ type OnWillStopDraggingCallback = (velocity: number) => void
 
 ## OnDidStopDraggingCallback^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 type OnDidStopDraggingCallback = (willFling: boolean) => void
 
@@ -1484,7 +1484,7 @@ type OnDidStopDraggingCallback = (willFling: boolean) => void
 
 ## OnVisibleIndexesChangeCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnVisibleIndexesChangeCallback = (start: number, end: number) => void
 
@@ -1511,11 +1511,11 @@ type OnVisibleIndexesChangeCallback = (start: number, end: number) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（支持滚动手势）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[enableScrollInteraction](#enablescrollinteraction11)属性，实现了使用手势滚动纵向列表，并在当前显示界面发生改变时回调索引。
 
@@ -1582,11 +1582,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/qDy4XyybQo-2QeFaHDYhPA/zh-cn_image_0000002826513469.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=381A13E327D30920771B815A30C664C1A58CE7419DB1070872DD65FCCF5BC751)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/U-8i1s8dTVaRpcwlMvlnQw/zh-cn_image_0000002829748755.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=249EFACE6258C5B6F3411266316863E1293A7D2294DD44D4EBCA9AE314A13505)
 
 ### 示例2（设置边缘渐隐）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[fadingEdge](#fadingedge14)属性，实现了[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件开启边缘渐隐效果并设置边缘渐隐长度。
 
@@ -1629,11 +1629,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/eLXu_fz-Ts-Cy_QC0kEDqQ/zh-cn_image_0000002797993542.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D0A9827D06E41535D5DE45357D73BBD4E630DBF1D039BDF11BC5AF8430F356)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/4fcDRsQfSMW6hSXjBqCMtQ/zh-cn_image_0000002801148958.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4DE8CC323594C45589B14473BDC1BF7C871595B55983B310EAA500167FC499)
 
 ### 示例3（设置裁剪区域）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[clipContent](#clipcontent14)属性，改变组件的内容层裁剪区域。
 
@@ -1692,11 +1692,11 @@ struct ScrollExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/tPsbyTfAR724KaVnPw13Yg/zh-cn_image_0000002826633471.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBDFBA52257CDEB967A470D7147AFEB082480E2E3DEC25A19E887846DCC31D87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/RflvbZW4R3aoM6knKiAe4Q/zh-cn_image_0000002829708871.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=89AE8F71B208C20322D8C29D8EA4CEACB2C0BD44605FCAFEF7033EDD7334089B)
 
 ### 示例4（设置滚动条边距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过设置[scrollBarMargin](#scrollbarmargin20)属性，调整滚动组件的滚动条边距。
 
@@ -1751,5 +1751,5 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/VMOQAoZcQkO7SxQLyyYlhg/zh-cn_image_0000002826513531.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAC5E0F6F282042F97B5256ACEE3A973700D3F15F34B7226886A3A9AC5A8E03B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Qs4s15TMQZepN1RdPZLxVA/zh-cn_image_0000002829748817.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D9A2DBF071D5CB4E25682D0B514CCF738676C046C359F09927603D4CE579259)
 

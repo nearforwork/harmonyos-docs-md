@@ -1,6 +1,6 @@
 # UIExtension错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1011 扩展Ability启动失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Failed to start the UIExtension ability.
 
 ## 1012 扩展Ability切后台失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -54,7 +54,7 @@ Failed to switch the UIExtension ability to the background.
 
 ## 1013 扩展Ability销毁失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -78,7 +78,7 @@ Failed to destroy the UIExtension ability.
 
 ## 100011 未注册同步回调
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -99,7 +99,7 @@ No callback has been registered to respond to this request.
 
 ## 100012 数据发送失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -125,7 +125,7 @@ Transferring data failed.
 
 ## 100013 禁止嵌套
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -145,7 +145,7 @@ UIExtension组件不允许嵌套使用；在特定页面布局或组件复用等
 
 ## 100014 Ability退出异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -169,7 +169,7 @@ The UIExtension ability exited unexpectedly.
 
 ## 100015 生命周期超时
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -193,7 +193,7 @@ The lifecycle of the UIExtension ability has timed out.
 
 ## 100016 Key事件处理超时
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -217,7 +217,7 @@ Key event processing by the UIExtension ability has timed out.
 
 ## 100018 扩展Ability启动失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -240,7 +240,7 @@ Start ui extension ability failed, please check the want of UIextensionAbility.
 
 ## 100019 扩展Ability切后台失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -260,7 +260,7 @@ background ui extension ability failed, please check AMS log.
 
 ## 100020 扩展Ability销毁失败（onTerminated场景）
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -280,7 +280,7 @@ terminate ui extension ability failed, please check AMS log.
 
 ## 100021 透明节点检测
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（表单类组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的表单类组件相关属性样式集合，包含Toggle、Button、CheckBox、CheckBoxGroup、Slider、Radio等组件属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_TOGGLE_SELECTED_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TOGGLE_SELECTED_COLOR = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TOGGLE = 5000
@@ -46,7 +46,7 @@ NODE_TOGGLE_SELECTED_COLOR = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TOGGLE = 5000
 
 ## NODE_TOGGLE_SWITCH_POINT_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TOGGLE_SWITCH_POINT_COLOR = 5001
@@ -72,7 +72,7 @@ Switch类型的圆形滑块颜色属性，支持属性设置，属性重置和�
 
 ## NODE_TOGGLE_VALUE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TOGGLE_VALUE = 5002
@@ -98,7 +98,7 @@ Switch类型的开关值，支持属性设置，属性重置和属性获取接�
 
 ## NODE_TOGGLE_UNSELECTED_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TOGGLE_UNSELECTED_COLOR = 5003
@@ -124,7 +124,7 @@ NODE_TOGGLE_UNSELECTED_COLOR = 5003
 
 ## NODE_BUTTON_LABEL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BUTTON_LABEL = MAX_NODE_SCOPE_NUM * ARKUI_NODE_BUTTON = 9000
@@ -150,7 +150,7 @@ button按钮的文本内容属性，支持属性设置，属性重置和属性�
 
 ## NODE_BUTTON_TYPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BUTTON_TYPE = 9001
@@ -176,7 +176,7 @@ Button按钮的类型属性，支持属性设置，属性重置和属性获取�
 
 ## NODE_BUTTON_MIN_FONT_SCALE
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BUTTON_MIN_FONT_SCALE = 9002
@@ -202,7 +202,7 @@ Button按钮的最小字体缩放倍数属性，支持属性设置，属性重�
 
 ## NODE_BUTTON_MAX_FONT_SCALE
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BUTTON_MAX_FONT_SCALE = 9003
@@ -228,7 +228,7 @@ Button按钮的最大字体缩放倍数属性，支持属性设置，属性重�
 
 ## NODE_CHECKBOX_SELECT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_SELECT = MAX_NODE_SCOPE_NUM * ARKUI_NODE_CHECKBOX = 11000
@@ -254,7 +254,7 @@ NODE_CHECKBOX_SELECT = MAX_NODE_SCOPE_NUM * ARKUI_NODE_CHECKBOX = 11000
 
 ## NODE_CHECKBOX_SELECT_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_SELECT_COLOR = 11001
@@ -280,7 +280,7 @@ NODE_CHECKBOX_SELECT_COLOR = 11001
 
 ## NODE_CHECKBOX_UNSELECT_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_UNSELECT_COLOR = 11002
@@ -306,7 +306,7 @@ NODE_CHECKBOX_UNSELECT_COLOR = 11002
 
 ## NODE_CHECKBOX_MARK
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_MARK = 11003
@@ -336,7 +336,7 @@ NODE_CHECKBOX_MARK = 11003
 
 ## NODE_CHECKBOX_SHAPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_SHAPE = 11004
@@ -362,7 +362,7 @@ CheckBox组件形状，支持属性设置，属性重置和属性获取。
 
 ## NODE_CHECKBOX_NAME
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_NAME = 11005
@@ -388,7 +388,7 @@ NODE_CHECKBOX_NAME = 11005
 
 ## NODE_CHECKBOX_GROUP
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_GROUP = 11006
@@ -414,7 +414,7 @@ NODE_CHECKBOX_GROUP = 11006
 
 ## NODE_SLIDER_BLOCK_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_BLOCK_COLOR = MAX_NODE_SCOPE_NUM * ARKUI_NODE_SLIDER = 17000
@@ -440,7 +440,7 @@ Slider滑块的颜色，支持属性设置，属性重置和属性获取。
 
 ## NODE_SLIDER_TRACK_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_TRACK_COLOR = 17001
@@ -466,7 +466,7 @@ Slider滑轨的背景颜色，支持属性设置，属性重置和属性获取�
 
 ## NODE_SLIDER_SELECTED_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_SELECTED_COLOR = 17002
@@ -492,7 +492,7 @@ Slider滑轨的已滑动部分颜色，支持属性设置，属性重置和属�
 
 ## NODE_SLIDER_SHOW_STEPS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_SHOW_STEPS = 17003
@@ -518,7 +518,7 @@ NODE_SLIDER_SHOW_STEPS = 17003
 
 ## NODE_SLIDER_BLOCK_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_BLOCK_STYLE = 17004
@@ -556,7 +556,7 @@ Slider滑块形状参数，支持属性设置，属性重置和属性获取。
 
 ## NODE_SLIDER_VALUE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_VALUE = 17005
@@ -582,7 +582,7 @@ slider进度值，支持属性设置，属性重置和属性获取。
 
 ## NODE_SLIDER_MIN_VALUE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_MIN_VALUE = 17006
@@ -608,7 +608,7 @@ slider最小值，支持属性设置，属性重置和属性获取。
 
 ## NODE_SLIDER_MAX_VALUE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_MAX_VALUE = 17007
@@ -634,7 +634,7 @@ slider最大值，支持属性设置，属性重置和属性获取。
 
 ## NODE_SLIDER_STEP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_STEP = 17008
@@ -660,7 +660,7 @@ Slider滑动步长，支持属性设置，属性重置和属性获取。
 
 ## NODE_SLIDER_DIRECTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_DIRECTION = 17009
@@ -686,7 +686,7 @@ Slider滑动条滑动方向，支持属性设置，属性重置和属性获取�
 
 ## NODE_SLIDER_REVERSE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_REVERSE = 17010
@@ -712,7 +712,7 @@ Slider滑动条取值范围是否反向，支持属性设置，属性重置和�
 
 ## NODE_SLIDER_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_STYLE = 17011
@@ -738,7 +738,7 @@ Slider的滑块与滑轨显示样式，支持属性设置，属性重置和属�
 
 ## NODE_SLIDER_TRACK_THICKNESS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_TRACK_THICKNESS = 17012
@@ -764,7 +764,7 @@ Slider滑块的滑轨粗细属性，支持属性设置，属性重置和属性�
 
 ## NODE_SLIDER_ENABLE_HAPTIC_FEEDBACK
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SLIDER_ENABLE_HAPTIC_FEEDBACK = 17013
@@ -792,7 +792,7 @@ NODE_SLIDER_ENABLE_HAPTIC_FEEDBACK = 17013
 
 ## NODE_SLIDER_PREFIX
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_SLIDER_PREFIX = 17014
@@ -812,7 +812,7 @@ NODE_SLIDER_PREFIX = 17014
 
 ## NODE_SLIDER_SUFFIX
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_SLIDER_SUFFIX = 17015
@@ -832,7 +832,7 @@ NODE_SLIDER_SUFFIX = 17015
 
 ## NODE_SLIDER_BLOCK_LINEAR_GRADIENT_COLOR
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_SLIDER_BLOCK_LINEAR_GRADIENT_COLOR = 17016
@@ -858,7 +858,7 @@ Slider滑块的线性渐变颜色，支持属性设置，属性重置和属性�
 
 ## NODE_SLIDER_TRACK_LINEAR_GRADIENT_COLOR
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_SLIDER_TRACK_LINEAR_GRADIENT_COLOR = 17017
@@ -884,7 +884,7 @@ Slider滑轨的背景线性渐变颜色，支持属性设置，属性重置和�
 
 ## NODE_SLIDER_SELECTED_LINEAR_GRADIENT_COLOR
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_SLIDER_SELECTED_LINEAR_GRADIENT_COLOR = 17018
@@ -910,7 +910,7 @@ Slider滑轨的已滑动部分线性渐变颜色，支持属性设置，属性�
 
 ## NODE_RADIO_CHECKED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RADIO_CHECKED = MAX_NODE_SCOPE_NUM * ARKUI_NODE_RADIO = 18000
@@ -936,7 +936,7 @@ NODE_RADIO_CHECKED = MAX_NODE_SCOPE_NUM * ARKUI_NODE_RADIO = 18000
 
 ## NODE_RADIO_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RADIO_STYLE = 18001
@@ -966,7 +966,7 @@ NODE_RADIO_STYLE = 18001
 
 ## NODE_RADIO_VALUE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RADIO_VALUE = 18002
@@ -992,7 +992,7 @@ NODE_RADIO_VALUE = 18002
 
 ## NODE_RADIO_GROUP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RADIO_GROUP = 18003
@@ -1018,7 +1018,7 @@ NODE_RADIO_GROUP = 18003
 
 ## NODE_CHECKBOX_GROUP_NAME
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_GROUP_NAME = MAX_NODE_SCOPE_NUM * ARKUI_NODE_CHECKBOX_GROUP = 21000
@@ -1044,7 +1044,7 @@ NODE_CHECKBOX_GROUP_NAME = MAX_NODE_SCOPE_NUM * ARKUI_NODE_CHECKBOX_GROUP = 2100
 
 ## NODE_CHECKBOX_GROUP_SELECT_ALL
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_GROUP_SELECT_ALL = 21001
@@ -1070,7 +1070,7 @@ NODE_CHECKBOX_GROUP_SELECT_ALL = 21001
 
 ## NODE_CHECKBOX_GROUP_SELECTED_COLOR
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_GROUP_SELECTED_COLOR = 21002
@@ -1096,7 +1096,7 @@ NODE_CHECKBOX_GROUP_SELECTED_COLOR = 21002
 
 ## NODE_CHECKBOX_GROUP_UNSELECTED_COLOR
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_GROUP_UNSELECTED_COLOR = 21003
@@ -1122,7 +1122,7 @@ NODE_CHECKBOX_GROUP_UNSELECTED_COLOR = 21003
 
 ## NODE_CHECKBOX_GROUP_MARK
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_GROUP_MARK = 21004
@@ -1152,7 +1152,7 @@ NODE_CHECKBOX_GROUP_MARK = 21004
 
 ## NODE_CHECKBOX_GROUP_SHAPE
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CHECKBOX_GROUP_SHAPE = 21005

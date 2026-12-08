@@ -20,8 +20,8 @@ Network模板支持的泳道包括：Network Traffic、Network Request、User Tr
 
 * **Summary** 区域可以查看按照网络接口（Network Interfaces）维度统计每个类型的流量消耗，展示信息包含平均下行流量、下行总流量、下行数据包数、网络接口、平均上行流量、上行总流量、上行数据包数。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/z9PnAN3mQ-aw9xgdShabSQ/zh-cn_image_0000002792862662.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DC7D49426BF21358D7FA268F54A61233A41B7A77A13B6E7E64312F1CA4AE2EC "点击放大")
-* **Details** 区域将展示按时间戳排序的周期上报的网络数据，每个网络数据包含上报时间戳、持续时间、下行流量、下行流量包数、网络接口、上行流量、上行流量包数。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/5cwvYvS6Tuu_vCGJHjHggg/zh-cn_image_0000002793022626.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=929E8893EA398524E312A46E83BCA40488C25B5BA6193FEF798B1C6D506F3B54 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/M7Dze28WQG-6Hf6BK1BIrQ/zh-cn_image_0000002792862662.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBED6874850AA77E44C8E31CC198E43CB57CCAF51AD62FF3C49EBB8D295BC2A5 "单击放大")
+* **Details** 区域将展示按时间戳排序的周期上报的网络数据，每个网络数据包含上报时间戳、持续时间、下行流量、下行流量包数、网络接口、上行流量、上行流量包数。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/HNqtGHZ1SESzHl1KI3IpBg/zh-cn_image_0000002793022626.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0E2D9C71CF869095F40F79B7326F83B87FB445126F631E19029E1C376276B9 "单击放大")
 
 ## 查看网络请求各阶段耗时
 
@@ -29,18 +29,18 @@ Network模板支持的泳道包括：Network Traffic、Network Request、User Tr
 
 * **Summary** 区域可查看按照域名（Domain）维度统计展示网络请求耗时，展示信息包含域名、线程名称、数量、平均耗时、最大耗时、DNS解析/TCP连接/TLS连接/等待响应/接收数据平均耗时、DNS解析/TCP连接/TLS连接/等待响应/接收数据最大耗时。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/I0oPv1akSF6ipS4wENmKDQ/zh-cn_image_0000002821822565.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F850FD164AA9FBABA8BB1A80FB799C9D26BE9EA4D898E673BE2373556460B50B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/swb17qBDQCuxsN3uFmgDGw/zh-cn_image_0000002821822565.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=3781185D4684F1990A69CF578508544DBD344B3B4240CB1E4FFC466668915C06 "单击放大")
 * 选择任意Domain，**Details** 区域将展示请求该Domain的所有网络请求耗时，展示信息包含请求ID、线程名称、请求url、重定向url、IP地址、总耗时、DNS 解析耗时、TCP连接耗时、TLS连接耗时、等待响应耗时、接收响应耗时、请求类型、状态码、使用的版本。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Eo3fg6a1S9a08rI8Lc5bBg/zh-cn_image_0000002821822563.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B47A2EAFEBF58AF38EAFAAD1A1E37253486CA58A563FAC43385A2E160BB59C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/eHqwH_qPThCi8i46tdOefQ/zh-cn_image_0000002821822563.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E44F308CF89558E8148CF695E354AA7C7E4DFE4660472382BDCD35BA997FB51 "单击放大")
 
   选择Details中某条数据，泳道区域将以虚线框展示其耗时方块，右侧**More**区域展示该请求的Request Headers、Response Headers、Response Body。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/9cmnUAqGS5yZlXXpqWV1nA/zh-cn_image_0000002821822567.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A3E55D36CAC5AD8295443BCF2455B6CD27880D625BACD1FF6CF2F383C3D3DE8 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/nTAqqfnDSQuOvV9wjY9e4Q/zh-cn_image_0000002821822567.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=23D7523DBBF4B0361B8E1435A7A28D8653EB6CAEC995516B602993A10507FB6E "单击放大")
 
   定位到可能造成网络卡顿的网络请求，点选其耗时方块，可以看见该请求各阶段耗时。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/BnkqDVUZTo-9AScY_7kM1Q/zh-cn_image_0000002793022634.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD9B4C05A9FCC75AB6747DA8A49DEBB3B589D3C66C730FB7A061591219AECBEB "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/yKbY316FTmC1r7tI1QJQlg/zh-cn_image_0000002793022634.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=797C9AF36E6AA0BD880CDB98B768AE633F50E2811C36A5E0D573C6CE198E7911 "单击放大")
 
 ## 分析启动过程网络问题
 
@@ -51,7 +51,7 @@ DevEco Profiler的Network分析任务，提供了启动过程网络问题分析�
 * 如选择的是已安装但未启动的应用，在启动该分析任务时，会自动拉起应用，进行数据录制，结束录制后可正常进入解析阶段。
 * 如选择的是正在运行的应用，在启动该分析任务时，会先将应用关停，再自动拉起应用，进行数据录制，结束录制后可正常进入解析阶段。
 
-具体操作方法为：在任务列表中单击Network任务后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/yIwgJhy1QMevttgi60akxg/zh-cn_image_0000002821822573.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BCADFADD1A52CD7A4E3BDE55127A424A7E64EE4124641FD685F8994A27232FE "点击放大")按钮。
+具体操作方法为：在任务列表中单击Network任务后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/1elNciHxQluSipPlXq_hhg/zh-cn_image_0000002821822573.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A7555EEE3053C1B8A7D9D011A6245732ED248A59E30DA2468DB84FCAFCEA469 "单击放大")按钮。
 
 在分析结束后，呈现出的数据类型以及相应的处理方法，与非启动过程的分析相同。
 

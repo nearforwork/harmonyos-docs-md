@@ -6,7 +6,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/DV5VpG3fTr6rKRw9xDIxTg/zh-cn_image_0000002826512519.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D89E4DA712D8A99D19D3CDB2EE2EEA16ABDAFAFC861352D2631F43D6E5F7D67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/eN7iiysVR4WR0yzy2gMX2A/zh-cn_image_0000002829747807.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDF38DF47A2D0F0DF4EBD41480C849C753275C4FE52914E16FE084B0F345EB0C)
 
 1. 用户需要查询应用/元服务自身场景值或者查询广告验签版本。
 

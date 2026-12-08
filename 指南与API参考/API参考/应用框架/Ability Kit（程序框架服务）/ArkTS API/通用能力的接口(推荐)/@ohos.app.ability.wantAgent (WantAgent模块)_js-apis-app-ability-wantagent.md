@@ -1,6 +1,6 @@
 # @ohos.app.ability.wantAgent (WantAgent模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WantAgent模块封装了[Want](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-want)对象，允许应用程序在未来的某个时间点触发WantAgent实例执行指定操作（如启动Ability、发送公共事件等）。
 
@@ -11,7 +11,7 @@ WantAgent模块封装了[Want](https://developer.huawei.com/consumer/cn/doc/harm
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { wantAgent } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { wantAgent } from '@kit.AbilityKit';
 
 ## wantAgent.getWantAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWantAgent(info: WantAgentInfo, callback: AsyncCallback<WantAgent>): void
 
@@ -102,7 +102,7 @@ wantAgent.getWantAgent(wantAgentInfo, getWantAgentCallback);
 
 ## wantAgent.getWantAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWantAgent(info: WantAgentInfo): Promise<WantAgent>
 
@@ -184,7 +184,7 @@ try {
 
 ## wantAgent.getBundleName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleName(agent: WantAgent, callback: AsyncCallback<string>): void
 
@@ -282,7 +282,7 @@ try {
 
 ## wantAgent.getBundleName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleName(agent: WantAgent): Promise<string>
 
@@ -380,7 +380,7 @@ try {
 
 ## wantAgent.getUid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUid(agent: WantAgent, callback: AsyncCallback<number>): void
 
@@ -482,7 +482,7 @@ try {
 
 ## wantAgent.getUid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUid(agent: WantAgent): Promise<number>
 
@@ -585,7 +585,7 @@ try {
 
 ## wantAgent.cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(agent: WantAgent, callback: AsyncCallback<void>): void
 
@@ -687,7 +687,7 @@ try {
 
 ## wantAgent.cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(agent: WantAgent): Promise<void>
 
@@ -790,7 +790,7 @@ try {
 
 ## wantAgent.trigger
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trigger(agent: WantAgent, triggerInfo: TriggerInfo, callback?: AsyncCallback<CompleteData>): void
 
@@ -897,7 +897,7 @@ try {
 
 ## wantAgent.equal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equal(agent: WantAgent, otherAgent: WantAgent, callback: AsyncCallback<boolean>): void
 
@@ -998,7 +998,7 @@ try {
 
 ## wantAgent.equal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equal(agent: WantAgent, otherAgent: WantAgent): Promise<boolean>
 
@@ -1100,7 +1100,7 @@ try {
 
 ## wantAgent.getOperationType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOperationType(agent: WantAgent, callback: AsyncCallback<number>): void
 
@@ -1199,7 +1199,7 @@ try {
 
 ## wantAgent.getOperationType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOperationType(agent: WantAgent): Promise<number>
 
@@ -1299,7 +1299,7 @@ try {
 
 ## WantAgentFlags
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示WantAgent行为控制标志，用于配置WantAgent的创建和触发行为。
 
@@ -1322,7 +1322,7 @@ try {
 
 ## OperationType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示WantAgent支持的操作类型。
 
@@ -1340,7 +1340,7 @@ try {
 
 ## CompleteData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示主动触发WantAgent返回的数据。
 
@@ -1358,7 +1358,7 @@ try {
 
 ## TriggerInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TriggerInfo = _TriggerInfo
 
@@ -1374,7 +1374,7 @@ TriggerInfo对象。
 
 ## WantAgentInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type WantAgentInfo = _WantAgentInfo
 
@@ -1390,7 +1390,7 @@ WantAgentInfo对象。
 
 ## WantAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type WantAgent = object
 

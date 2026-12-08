@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
@@ -16,7 +16,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 
 ## PhotoType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，媒体文件类型。
 
@@ -31,7 +31,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 
 ## PhotoSubtype^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoasset)类型的枚举。
 
@@ -47,7 +47,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## DynamicRangeType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，媒体文件的动态范围类型。
 
@@ -60,7 +60,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## AlbumType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，相册类型。例如，用户相册、系统预置相册或由应用创建的相册。
 
@@ -74,7 +74,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## AlbumSubtype
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，相册子类型，表示具体的相册类型。
 
@@ -92,7 +92,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## PositionType^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，文件位置，表示文件在本地或云端。
 
@@ -106,7 +106,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## PhotoKeys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，图片和视频文件关键信息。
 
@@ -146,7 +146,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## AlbumKeys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，相册关键信息。
 
@@ -161,7 +161,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## ResourceType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，写入资源的类型。
 
@@ -176,7 +176,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## ImageFileType^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，图片保存类型。
 
@@ -189,7 +189,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## NotifyType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，通知事件的类型。
 
@@ -205,7 +205,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## DefaultChangeUri
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，DefaultChangeUri子类型。
 
@@ -218,7 +218,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## PhotoViewMIMETypes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，可选择的媒体文件类型。
 
@@ -233,7 +233,7 @@ PhotoSubtype是不同[PhotoAsset](https://developer.huawei.com/consumer/cn/doc/h
 
 ## RecommendationType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，推荐的图片类型。
 > 说明
@@ -288,7 +288,7 @@ async function example() {
 
 ## SingleSelectionMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，单选模式类型。
 
@@ -304,7 +304,7 @@ async function example() {
 
 ## FilterOperator^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 枚举，支持进行过滤的操作符。
 
@@ -324,7 +324,7 @@ async function example() {
 
 ## DeliveryMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，资源分发模式。
 
@@ -340,7 +340,7 @@ async function example() {
 
 ## CompatibleMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 配置转码模式。
 
@@ -353,7 +353,7 @@ async function example() {
 
 ## CompleteButtonText^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 配置完成按钮显示内容。
 
@@ -369,7 +369,7 @@ async function example() {
 
 ## NotifyChangeType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 枚举，媒体资产（图片/视频）或相册变更事件的通知类型。
 
@@ -383,7 +383,7 @@ async function example() {
 
 ## PhotoSource^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 枚举，图片或者视频数据的来源类型。
 
@@ -397,7 +397,7 @@ async function example() {
 
 ## MovingPhotoBadgeStateType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 枚举，动态照片状态。
 
@@ -413,7 +413,7 @@ async function example() {
 
 ## SceneType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，动态照片播放的场景。
 
@@ -430,7 +430,7 @@ async function example() {
 
 ## PlayMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，是否支持动态照片自动播放。
 
@@ -447,7 +447,7 @@ async function example() {
 
 ## VideoMode^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 表示视频文件的log模式类型的枚举。
 
@@ -462,7 +462,7 @@ async function example() {
 
 ## OperationType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 表示各类谓词的枚举。
 
@@ -491,7 +491,7 @@ async function example() {
 
 ## GridLevel^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示设置拉起picker后的宫格列数档位的枚举。
 > 说明
@@ -514,7 +514,7 @@ async function example() {
 
 ## GridPinchModeType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，宫格捏合模式类型。
 
@@ -535,7 +535,7 @@ async function example() {
 
 ## AvailabilityStatus
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 枚举，媒体库可用性状态。
 
@@ -552,7 +552,7 @@ async function example() {
 
 ## MediaAssetPermissionState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 枚举，媒体库资产读权限状态。
 
@@ -571,7 +571,7 @@ async function example() {
 
 ## PreferredCompatibleMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 枚举，根据配置的资产兼容性执行转码。
 
@@ -591,7 +591,7 @@ async function example() {
 
 ## PickerColorMode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 表示Picker的颜色模式的枚举。
 

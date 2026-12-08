@@ -50,7 +50,7 @@
 
 **图1** 核函数调用关系图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/yK_tDz58RzCSABgoU2sciQ/zh-cn_image_0000002826513029.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6D9554394B109B5EE10E95D36E05F22A100009BE887B5AC755298F52AD21A63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/eAifIQf5SYaqk_J_2MuvWA/zh-cn_image_0000002829748317.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B68AC51128939565B937ED4837E60428238BCD94DB543712F3A3AC3DAD98FA6E)
 
 由此可见除了Init函数完成初始化外，Process中完成了对流水任务：搬入、计算、搬出的调用，开发者可以重点关注三个流水任务的实现。
 

@@ -1,6 +1,6 @@
 # Interface (AutoDeviceSwitch)
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 自动切换镜头类，继承自[AutoDeviceSwitchQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-autodeviceswitchquery)，用于使能或去使能自动切换镜头。自动切换镜头能力仅支持折叠屏设备使用，详细开发指导请参考[自动切换摄像头实践](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-auto-switch)。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## enableAutoDeviceSwitch^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 enableAutoDeviceSwitch(enabled: boolean): void
 

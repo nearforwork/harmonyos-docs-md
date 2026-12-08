@@ -830,7 +830,7 @@ struct Page {
 
 pause(): void
 
-关闭引擎，释放引擎资源。
+暂停语音播报，仅在语音播报时使用，在合成模式下调用此接口无作用。
 
 **系统能力：** SystemCapability.AI.TextToSpeech
 
@@ -889,7 +889,7 @@ struct Page {
 
 resume(): void
 
-关闭引擎，释放引擎资源。
+恢复语音播报，仅在语音播报被暂停之后调用，在合成模式下调用无作用。
 
 **系统能力：** SystemCapability.AI.TextToSpeech
 

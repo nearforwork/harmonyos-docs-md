@@ -1,6 +1,6 @@
 # 按键事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 按键事件是指组件与物理键盘、遥控器等按键设备交互时触发的事件，适用于所有可获焦组件，例如Button。对于默认不可获焦的组件，如Text、Image等，可以将[focusable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#focusable)属性设置为true后使用按键事件。
 
@@ -11,7 +11,7 @@
 
 ## onKeyEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onKeyEvent(event: (event: KeyEvent) => void): T
 
@@ -35,7 +35,7 @@ onKeyEvent(event: (event: KeyEvent) => void): T
 
 ## onKeyEvent^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onKeyEvent(event: Callback<KeyEvent, boolean>): T
 
@@ -61,7 +61,7 @@ onKeyEvent(event: Callback<KeyEvent, boolean>): T
 
 ## onKeyPreIme^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onKeyPreIme(event: Callback<KeyEvent, boolean>): T
 
@@ -89,7 +89,7 @@ onKeyPreIme(event: Callback<KeyEvent, boolean>): T
 
 ## onKeyEventDispatch^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onKeyEventDispatch(event: Callback<KeyEvent, boolean>): T
 
@@ -117,11 +117,11 @@ onKeyEventDispatch(event: Callback<KeyEvent, boolean>): T
 
 ## KeyEvent对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -143,7 +143,7 @@ onKeyEventDispatch(event: Callback<KeyEvent, boolean>): T
 
 ### getModifierKeyState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getModifierKeyState?(keys: Array<string>): boolean
 
@@ -177,7 +177,7 @@ getModifierKeyState?(keys: Array<string>): boolean
 
 ## IntentionCode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type IntentionCode = import('../api/@ohos.multimodalInput.intentionCode').IntentionCode
 
@@ -195,11 +195,11 @@ type IntentionCode = import('../api/@ohos.multimodalInput.intentionCode').Intent
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（触发onKeyEvent回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为按钮设置按键事件。按钮获焦时，按下按键可触发onKeyEvent回调。按键事件触发的流程和具体时机参考[按键事件数据流](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interaction-development-guide-keyboard#按键事件数据流)。
 
@@ -233,11 +233,11 @@ struct KeyEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/btm_MmfGSyij8KtGVH_OlA/zh-cn_image_0000002826633251.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=B472867F13485B9472CD9DC9848D4D44C7823DDB6E8622B27FBE1C80506DD330)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/cDQO6lr_Q_uibb7_ZFGuDw/zh-cn_image_0000002829708651.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2E2B8B1CA0A55501E3FE72E567F47A7027CF7EC1B6D0320205501A7AEDF0526)
 
 ### 示例2（获取Unicode码值）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过按键事件获取所按按键的Unicode码值。
 
@@ -280,11 +280,11 @@ struct KeyEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/HhZ15iTPRKe_tUNRq68kSw/zh-cn_image_0000002826513311.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7861A08D6DAA62864FD46E7EBC9830A83E2C8EDE1E297E21B2908B2A2C9FD594)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/KKssI4m6R1SIXoKGIR27Ww/zh-cn_image_0000002829748595.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A2E0D2923DCE8D3765490D770B41CA832C4E0D17C17DB46D107D83598B3E9A8)
 
 ### 示例3（触发onKeyPreIme回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用onKeyPreIme屏蔽输入框中的方向左键。
 
@@ -318,7 +318,7 @@ struct PreImeEventExample {
 
 ### 示例4（使用stopPropagation阻止冒泡）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用stopPropagation阻止事件冒泡。即，通过在Button的onKeyEvent回调中加入event.stopPropagation()方法，达到"仅Button响应键盘事件，Column不响应"的效果。
 > 说明
@@ -382,5 +382,5 @@ struct KeyEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/Zpu9J2HlTHmt8qV63tCCmw/zh-cn_image_0000002798153310.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=12CE09EC83D8540FFE98279FB1A97875FC4BB088988E785D9A13E8BC6D835E26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/kVXTbVPgRF-w9qhxg1mICQ/zh-cn_image_0000002801308740.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D3F7CC7070605CEABF6638DFBC9A23F7813BF165EF314EF94DE7EC4AFD573C)
 

@@ -1,6 +1,6 @@
 # OH_NativeXComponent_Callback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_NativeXComponent_Callback {...} OH_NativeXComponent_Callback
@@ -8,7 +8,7 @@ typedef struct OH_NativeXComponent_Callback {...} OH_NativeXComponent_Callback
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 OH_NativeXComponent_Callback用于注册XComponent的Surface生命周期（创建、改变、销毁）和触摸事件回调。适用于需要在Native侧感知Surface状态变化并处理用户触摸交互的场景。
 
@@ -20,11 +20,11 @@ OH_NativeXComponent_Callback用于注册XComponent的Surface生命周期（创�
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------|:-----------------|
@@ -35,11 +35,11 @@ OH_NativeXComponent_Callback用于注册XComponent的Surface生命周期（创�
 
 ## 成员函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OnSurfaceCreated()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void (*OnSurfaceCreated)(OH_NativeXComponent* component, void* window)
@@ -60,7 +60,7 @@ void (*OnSurfaceCreated)(OH_NativeXComponent* component, void* window)
 
 ### OnSurfaceChanged()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void (*OnSurfaceChanged)(OH_NativeXComponent* component, void* window)
@@ -81,7 +81,7 @@ void (*OnSurfaceChanged)(OH_NativeXComponent* component, void* window)
 
 ### OnSurfaceDestroyed()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void (*OnSurfaceDestroyed)(OH_NativeXComponent* component, void* window)
@@ -102,7 +102,7 @@ void (*OnSurfaceDestroyed)(OH_NativeXComponent* component, void* window)
 
 ### DispatchTouchEvent()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void (*DispatchTouchEvent)(OH_NativeXComponent* component, void* window)

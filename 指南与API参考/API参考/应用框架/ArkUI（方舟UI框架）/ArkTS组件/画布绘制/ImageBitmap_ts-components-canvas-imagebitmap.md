@@ -1,6 +1,6 @@
 # ImageBitmap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ImageBitmap对象可以存储canvas渲染的像素数据。从API version 11开始，当应用创建[Worker线程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/worker-introduction)，支持使用postMessage将ImageBitmap实例传到Worker中进行绘制，并使用onmessage接收Worker线程发送的绘制结果进行显示。
 > 说明
@@ -11,7 +11,7 @@ ImageBitmap对象可以存储canvas渲染的像素数据。从API version 11开�
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(src: string)
 
@@ -34,7 +34,7 @@ constructor(src: string)
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(data: PixelMap)
 
@@ -55,7 +55,7 @@ constructor(data: PixelMap)
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(src: string, unit: LengthMetricsUnit)
 
@@ -81,7 +81,7 @@ constructor(src: string, unit: LengthMetricsUnit)
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(data: PixelMap, unit: LengthMetricsUnit)
 
@@ -105,7 +105,7 @@ constructor(data: PixelMap, unit: LengthMetricsUnit)
 
 ## constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(data: Resource, unit?: LengthMetricsUnit)
 
@@ -131,7 +131,7 @@ constructor(data: Resource, unit?: LengthMetricsUnit)
 
 ## close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 
@@ -149,7 +149,7 @@ close(): void
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -164,11 +164,11 @@ close(): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（加载图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过ImageBitmap加载本地图片。
 > 说明
@@ -202,11 +202,11 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/265fZykySJaM2xySK7VDFw/zh-cn_image_0000002826633779.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7F0B834942380D802B0A2727783FEE7847A4732C6AE8C733CD526422660AB17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/hROf-skXQr2voG328hP75A/zh-cn_image_0000002829709179.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=227FD043E62D0D5886954B4651B61393F3D00DA54B522E7F8F090F6EE9F0E736)
 
 ### 示例2（创建ImageBitmap）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过PixelMap创建ImageBitmap对象。
 > 说明
@@ -242,11 +242,11 @@ struct Demo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/J4FzdLttSLePP2OfbBTJ_A/zh-cn_image_0000002826513841.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA4F1096006BD9C64C016AE73BF927302B243978EAEECC8D6E1A01866BBBD976)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/9QulaP2OQpSpSc6D5-kMhQ/zh-cn_image_0000002829749125.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=751C115C822DE58BE26B445846D488286DBB409F954A5E1A804C94EC3C6A3B4C)
 
 ### 示例3（支持并发线程绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过创建Worker线程，实现并发线程绘制。
 > 说明
@@ -305,11 +305,11 @@ workerPort.onmessage = (e: MessageEvents) => {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/fMqxqmtkTAWJxbTx5RAxNg/zh-cn_image_0000002826633779.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=203CC189DB545FE3D2E4C10329226AE5F4BAB563883D67AC11BBF182A22090C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/6PQxVnOHR0qbkJhFrbDLYw/zh-cn_image_0000002829709179.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BF847025DE47D101BB089733E13EB12A3B291BF11E47B6DB39C45DABC2C571F)
 
 ### 示例4（加载Resource图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过constructor接口创建Resource类型的ImageBitmap对象，用于Canvas绘制。
 
@@ -342,5 +342,5 @@ struct ImageBitmapResourceExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/G6X-eXJYSCCBPm7CQRKuog/zh-cn_image_0000002798153844.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=B170B8B4D46E9667DBCFE8843D4DCDE7E146D3C56B63E6B3027793F7FD5ED395)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Vkj2gWj5TTOuoOJIFQmQfg/zh-cn_image_0000002801309272.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E232733BFAF974EAA5AAC7EF2490908B2D9510E778B5C9EA429746CDFD38BBE7)
 

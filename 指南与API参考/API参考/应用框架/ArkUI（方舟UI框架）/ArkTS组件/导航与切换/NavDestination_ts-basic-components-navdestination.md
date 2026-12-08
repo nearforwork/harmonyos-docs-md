@@ -1,6 +1,6 @@
 # NavDestination
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 作为子页面的根容器，用于显示[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)的内容区。
 > 说明
@@ -19,7 +19,7 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > * 子组件类型：系统组件和自定义组件，支持渲染控制类型（[if/else](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-ifelse)、[ForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-foreach)和[LazyForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-lazyforeach)）。
@@ -27,7 +27,7 @@
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NavDestination()
 
@@ -39,13 +39,13 @@ NavDestination()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ### title
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 title(value: string | CustomBuilder | NavDestinationCommonTitle | NavDestinationCustomTitle | Resource, options?: NavigationTitleOptions)
 
@@ -67,7 +67,7 @@ title(value: string | CustomBuilder | NavDestinationCommonTitle | NavDestination
 
 ### hideTitleBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideTitleBar(value: boolean)
 
@@ -85,7 +85,7 @@ hideTitleBar(value: boolean)
 
 ### hideTitleBar^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideTitleBar(hide: boolean, animated: boolean)
 
@@ -106,7 +106,7 @@ hideTitleBar(hide: boolean, animated: boolean)
 
 ### fullScreenOverlay
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fullScreenOverlay(fullScreenOverlay: Optional<boolean>)
 
@@ -130,7 +130,7 @@ fullScreenOverlay(fullScreenOverlay: Optional<boolean>)
 
 ### toolbarConfiguration^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toolbarConfiguration(toolbarParam: Array<ToolbarItem> | CustomBuilder, options?: NavigationToolbarOptions)
 
@@ -156,7 +156,7 @@ toolbarConfiguration(toolbarParam: Array<ToolbarItem> | CustomBuilder, options?:
 
 ### hideToolBar^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideToolBar(hide: boolean, animated?: boolean)
 
@@ -177,7 +177,7 @@ hideToolBar(hide: boolean, animated?: boolean)
 
 ### mode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mode(value: NavDestinationMode)
 
@@ -200,7 +200,7 @@ mode(value: NavDestinationMode)
 
 ### backButtonIcon^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backButtonIcon(value: ResourceStr | PixelMap | SymbolGlyphModifier)
 
@@ -225,7 +225,7 @@ backButtonIcon(value: ResourceStr | PixelMap | SymbolGlyphModifier)
 
 ### backButtonIcon^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 backButtonIcon(icon: ResourceStr | PixelMap | SymbolGlyphModifier, accessibilityText?: ResourceStr)
 
@@ -251,7 +251,7 @@ backButtonIcon(icon: ResourceStr | PixelMap | SymbolGlyphModifier, accessibility
 
 ### menus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menus(value: Array<NavigationMenuItem> | CustomBuilder)
 
@@ -276,7 +276,7 @@ menus(value: Array<NavigationMenuItem> | CustomBuilder)
 
 ### menus^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 menus(items: Array<NavigationMenuItem> | CustomBuilder, options?: NavigationMenuOptions)
 
@@ -302,7 +302,7 @@ menus(items: Array<NavigationMenuItem> | CustomBuilder, options?: NavigationMenu
 
 ### ignoreLayoutSafeArea^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafeAreaEdge>)
 
@@ -331,7 +331,7 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
 
 ### systemBarStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 systemBarStyle(style: Optional<SystemBarStyle>)
 
@@ -358,7 +358,7 @@ systemBarStyle(style: Optional<SystemBarStyle>)
 
 ### systemTransition^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 systemTransition(type: NavigationSystemTransitionType)
 
@@ -378,7 +378,7 @@ systemTransition(type: NavigationSystemTransitionType)
 
 ### recoverable^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 recoverable(recoverable: Optional<boolean>)
 
@@ -399,7 +399,7 @@ recoverable(recoverable: Optional<boolean>)
 
 ### bindToScrollable^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindToScrollable(scrollers: Array<Scroller>)
 
@@ -426,7 +426,7 @@ bindToScrollable(scrollers: Array<Scroller>)
 
 ### bindToNestedScrollable^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindToNestedScrollable(scrollInfos: Array<NestedScrollInfo>)
 
@@ -453,7 +453,7 @@ bindToNestedScrollable(scrollInfos: Array<NestedScrollInfo>)
 
 ### hideBackButton^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideBackButton(hide: Optional<boolean>)
 
@@ -473,7 +473,7 @@ hideBackButton(hide: Optional<boolean>)
 
 ### customTransition^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 customTransition(delegate: NavDestinationTransitionDelegate)
 
@@ -498,7 +498,7 @@ customTransition(delegate: NavDestinationTransitionDelegate)
 
 ### preferredOrientation^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 preferredOrientation(orientation: Optional<Orientation>)
 
@@ -526,7 +526,7 @@ preferredOrientation(orientation: Optional<Orientation>)
 
 ### enableStatusBar^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 enableStatusBar(enabled: Optional<boolean>, animated?: boolean)
 
@@ -556,7 +556,7 @@ enableStatusBar(enabled: Optional<boolean>, animated?: boolean)
 
 ### enableNavigationIndicator^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 enableNavigationIndicator(enabled: Optional<boolean>)
 
@@ -586,7 +586,7 @@ enableNavigationIndicator(enabled: Optional<boolean>)
 
 ## NavDestinationMode枚举说明^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NavDestination类型。
 
@@ -603,7 +603,7 @@ NavDestination类型。
 
 ## NavigationSystemTransitionType^14+^枚举说明
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 系统转场动画类型。
 
@@ -635,13 +635,13 @@ NavDestination类型。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持如下事件：
 
 ### onShown^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onShown(callback: Callback<VisibilityChangeReason>)
 
@@ -661,7 +661,7 @@ onShown(callback: Callback<VisibilityChangeReason>)
 
 ### onHidden^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onHidden(callback: Callback<VisibilityChangeReason>)
 
@@ -681,7 +681,7 @@ onHidden(callback: Callback<VisibilityChangeReason>)
 
 ### onWillAppear^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillAppear(callback: Callback<void>)
 
@@ -704,7 +704,7 @@ onWillAppear(callback: Callback<void>)
 
 ### onWillShow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillShow(callback: Callback<void>)
 
@@ -727,7 +727,7 @@ onWillShow(callback: Callback<void>)
 
 ### onWillHide^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillHide(callback: Callback<void>)
 
@@ -750,7 +750,7 @@ onWillHide(callback: Callback<void>)
 
 ### onWillDisappear^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillDisappear(callback: Callback<void>)
 
@@ -773,7 +773,7 @@ onWillDisappear(callback: Callback<void>)
 
 ### onBackPressed^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBackPressed(callback: () => boolean)
 
@@ -795,7 +795,7 @@ onBackPressed(callback: () => boolean)
 
 ### onReady^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReady(callback: import('../api/@ohos.base').Callback<[NavDestinationContext](#navdestinationcontext11)>)
 
@@ -818,7 +818,7 @@ onReady(callback: import('../api/@ohos.base').Callback<[NavDestinationContext](#
 
 ### onSaveState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onSaveState(callback: Optional<SaveStateCallback>)
 
@@ -842,7 +842,7 @@ onSaveState(callback: Optional<SaveStateCallback>)
 
 ### onRestoreState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onRestoreState(callback: Optional<RestoreStateCallback>)
 
@@ -866,7 +866,7 @@ onRestoreState(callback: Optional<RestoreStateCallback>)
 
 ### onResult^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onResult(callback: Optional<Callback<ESObject>>)
 
@@ -889,7 +889,7 @@ NavDestination返回时触发该回调。
 
 ### onActive^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActive(callback: Optional<Callback<NavDestinationActiveReason>>)
 
@@ -918,7 +918,7 @@ NavDestination处于激活态（处于栈顶可操作，且上层无特殊组件
 
 ### onInactive^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onInactive(callback: Optional<Callback<NavDestinationActiveReason>>)
 
@@ -947,7 +947,7 @@ NavDestination处于非激活态（处于非栈顶不可操作，或处于栈顶
 
 ### onNewParam^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 onNewParam(callback: Optional<Callback<ESObject>>)
 
@@ -972,7 +972,7 @@ onNewParam(callback: Optional<Callback<ESObject>>)
 
 ## SaveStateCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type SaveStateCallback = () => Record<string, Object> | null
 
@@ -994,7 +994,7 @@ type SaveStateCallback = () => Record<string, Object> | null
 
 ## RestoreStateCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type RestoreStateCallback = (savedState: Record<string, Object> | null) => void
 
@@ -1016,7 +1016,7 @@ type RestoreStateCallback = (savedState: Record<string, Object> | null) => void
 
 ## NavDestinationCommonTitle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NavDestination通用标题。
 
@@ -1031,7 +1031,7 @@ NavDestination通用标题。
 
 ## NavDestinationCustomTitle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NavDestination自定义标题。
 
@@ -1046,7 +1046,7 @@ NavDestination自定义标题。
 
 ## NavDestinationContext^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NavDestination上下文信息。
 
@@ -1063,7 +1063,7 @@ NavDestination上下文信息。
 
 ### getConfigInRouteMap^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConfigInRouteMap(): RouteMapConfig | undefined
 
@@ -1083,7 +1083,7 @@ getConfigInRouteMap(): RouteMapConfig | undefined
 
 ## RouteMapConfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 路由配置信息。
 
@@ -1101,7 +1101,7 @@ getConfigInRouteMap(): RouteMapConfig | undefined
 
 ## NestedScrollInfo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 嵌套可滚动容器组件信息
 
@@ -1118,7 +1118,7 @@ getConfigInRouteMap(): RouteMapConfig | undefined
 
 ### NavDestinationActiveReason^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NavDestination激活态或者非激活态变化的原因。
 
@@ -1139,7 +1139,7 @@ NavDestination激活态或者非激活态变化的原因。
 
 ### VisibilityChangeReason^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 NavDestination可见性发生变化的原因。
 
@@ -1157,7 +1157,7 @@ NavDestination可见性发生变化的原因。
 
 ## NavDestinationTransition^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NavDestination自定义动画接口。
 
@@ -1177,7 +1177,7 @@ NavDestination自定义动画接口。
 
 ## NavDestinationTransitionDelegate^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NavDestinationTransitionDelegate = (operation: NavigationOperation, isEnter: boolean) => Array<NavDestinationTransition> | undefined
 
@@ -1204,7 +1204,7 @@ NavDestination自定义转场动画的代理函数。
 
 ## Orientation^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 type Orientation = import('../api/@ohos.window').default.Orientation
 
@@ -1222,11 +1222,11 @@ Orientation实例对象。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（标题栏工具栏与可滚动类组件联动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例主要演示NavDestination绑定可滚动容器组件来实现滚动内容时触发标题栏和工具栏显示隐藏的效果。
 
@@ -1370,11 +1370,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/cWML2nekTZivX2dlYw2Abw/zh-cn_image_0000002826513543.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32CDFB41820B3FCE073B6581DBAEF6EEAD8B39C21ED7EA8D1C00DCF204425CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/hUaiaZybQRGra2vxbjouQA/zh-cn_image_0000002829748829.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=423956F82D7A971E6DE569B7B1563CB08F5274CBB8B7459016CEFA065BCD4607)
 
 ### 示例2（设置NavDestination自定义转场）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例主要演示NavDestination设置自定义转场动画属性[customTransition](#customtransition15)的效果。
 
@@ -1513,11 +1513,11 @@ struct NavDest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/JlQiFovQTFOVEJeDejvqXA/zh-cn_image_0000002798153548.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FDE9AC853F4BB1B10B52ECDCE602641525620DAAE87B54275B2C12E8C6C8744)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/c3UGngBoTQ-qKnMoJZkgWw/zh-cn_image_0000002801308974.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=930F2A65DD8C8285C5E23AC3CD53809F51621B57932CFA5DE74FD39D67DDADD3)
 
 ### 示例3（设置指定的NavDestination系统转场）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例主要演示NavDestination设置系统转场动画[systemTransition](#systemtransition14)为Fade、Explode、SlideBottom与SlideRight时的转场效果。
 
@@ -1763,17 +1763,17 @@ struct HomeBody {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/v9zClrgsTNCQyoJMF9VnAg/zh-cn_image_0000002797993614.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E2165B8849653F3F45D1CF550006C746C6D83B04A7C7D1AB3F294B5085A793)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/V2TKKHm1SVCg_ls5k-Y4vw/zh-cn_image_0000002801149030.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BC52A14D5D93611AD8756A91AD74AE55EE1A975BDBF76A1A2074BF792569A83)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/3zOyWXR5SR2XH8JKPSh-kg/zh-cn_image_0000002826633485.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA3DAF7C2269A2547352C88FCA5489BCD41F0BE7A3734A0525CEEFFCA2F9EEC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/MXoND1fUT12pLMx4tpP5KA/zh-cn_image_0000002829708885.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E8F2E3C421C11334BB1550DF0A3FB66433C99A7ADB55179BFE2FC52F322F905)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/4uajTjGETCWI4A-TnUB5hg/zh-cn_image_0000002826513545.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE3DEB026662CF12D8C1911E35136CD16239513BF95134E65DA0764CAAAFFD0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/CAdbRo95Svi0AiQQQpWQKg/zh-cn_image_0000002829748831.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E828CDAE7CB24DF9E02C8F88956096F14162E3E8A85279FF831314BCD55535EC)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/gaZur1e2QMiT7X_72U3g0w/zh-cn_image_0000002798153550.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8CF5538D953F8A3611918D7487A2B280F24CD1FDE7E5FCD51853D2613D438F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/_RPsEG45QMa0IXBtpg9i5g/zh-cn_image_0000002801308976.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=30C1C6BFECC176086F8E560ECEEB176A1CBE0E31078D2354A8B7690CC94E5043)
 
 ### 示例4（NavDestination配置页面方向和对应状态栏、导航条显隐）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例主要演示每个NavDestination可以配置[preferredOrientation](#preferredorientation19)指定的页面方向和状态栏，导航条显隐状态。
 
@@ -1862,11 +1862,11 @@ struct ExamplePage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/G4fYv9KpQTqkv_Qeg_1IUg/zh-cn_image_0000002797993616.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42573A7FD7DD56CE9414F5402E0F1796782CE1FF3DB1A24B0B320D94B8D8A87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/E593kaqvTyqe6yjAXMK0PQ/zh-cn_image_0000002801149032.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D19675AB93B79F6F7042CA9C2AEF10926F7CC323F245845964B8174EAC9F2396)
 
 ### 示例5（NavDestination的onActive与onInActive生命周期）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 17开始，NavDestination新增[onActive](#onactive17)、[onInactive](#oninactive17)属性。该示例演示onActive与onInactive生命周期的各种触发场景。
 
@@ -2081,7 +2081,7 @@ struct NavBody {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/EHGwSJt4RcGNqx9R7Uy6xg/zh-cn_image_0000002826633487.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5717050692B025B598C0B2F328263F17096074F11A78030E18DB2376B00C5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/cJ7D6pjJR_OmZMXLjBKLqA/zh-cn_image_0000002829708887.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DA69C27A5422BC596FEC8697491AA63EB806A91F25CF0C37D661522997A30BB)
 
 NavDestination其他用法可参考[Navigation示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#示例)。
 

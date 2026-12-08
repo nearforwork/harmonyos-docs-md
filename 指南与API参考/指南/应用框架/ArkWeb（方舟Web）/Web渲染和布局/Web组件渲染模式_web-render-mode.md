@@ -13,7 +13,7 @@ Web组件提供了两种可配置的渲染模式，能够根据不同的容器�
 
 **图一 异步渲染模式场景**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/GYYd2WxrT5OJz0PA40XZpA/zh-cn_image_0000002826511765.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F004B89ADE6EC562D542AD5827DE4AA471D2C0762F3C66F17D8D1927C436512)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/LH-0x_xhRD691wMwvj2Yhg/zh-cn_image_0000002829747035.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E5FCDE92A664C2663D17DF9981AEB1ED3DD065E66A31171213FB5F9F6BF2F05)
 
 ## 同步渲染模式
 
@@ -27,7 +27,7 @@ Web组件提供了两种可配置的渲染模式，能够根据不同的容器�
 
 **图二 同步渲染模式场景**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YGT7RHGdQLKKBlZaQPfIlA/zh-cn_image_0000002798151768.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=46E6943276B3867179D1A7CF1F5FB6EC592588A7EFF5AE1A353DC29409BEEF05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Rmky5phcQbKg3Pw_CkvbeQ/zh-cn_image_0000002801307184.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B0F66EC99F4713EF064AC1CF295F58DF049600B01E362AC2FC5E46D5E5B7DA)
 
 ## 示例代码
 

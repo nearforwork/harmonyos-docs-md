@@ -40,7 +40,7 @@ self.web_tools.set_chromedriver_exe_search_path(r"D:\WebAutoTest\resource\web_de
 >
 > * 使用set_chromedriver_exe_search_path方法指定chromedriver所在文件夹的路径时，下层文件夹命名规则为chromedriver_版本号，参考下图。
 >
->   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/nSlS1s6PSQyHhD_mbMmp7Q/zh-cn_image_0000002826631765.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7BEC0B858F0874A09ADB31C4B24FD6FAC1BB5181B11E1A66F72170EC3E33F6C)
+>   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/sB2QiDoWTfm-Dqrqp52iXA/zh-cn_image_0000002829707151.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B5E4DE2623939441E9DDB836EFE7259EB06994B83E0110DDFA15BC3D93C4EE)
 
 ## 示例代码
 

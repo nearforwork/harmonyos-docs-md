@@ -1,10 +1,10 @@
 # NetworkBoost_NetworkQosArray
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 网络质量变化的详细信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------|
@@ -29,11 +29,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### networkQos
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 NetworkBoost_NetworkQos NetworkBoost_NetworkQosArray::networkQos[NETBOOST_MAX_PATH_NUM]
@@ -45,7 +45,7 @@ NetworkBoost_NetworkQos NetworkBoost_NetworkQosArray::networkQos[NETBOOST_MAX_PA
 
 ### pathNum
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint32_t NetworkBoost_NetworkQosArray::pathNum

@@ -1,6 +1,6 @@
 # @ohos.app.ability.EmbeddableUIAbility (可嵌入式UIAbility组件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 EmbeddableUIAbility组件是为元服务提供可嵌入式的UIAbility组件，继承自[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)。
 
@@ -15,7 +15,7 @@ EmbeddableUIAbility组件是为元服务提供可嵌入式的UIAbility组件，�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { EmbeddableUIAbility } from '@kit.AbilityKit';
@@ -23,7 +23,7 @@ import { EmbeddableUIAbility } from '@kit.AbilityKit';
 
 ## EmbeddableUIAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 

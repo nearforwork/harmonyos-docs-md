@@ -16,7 +16,7 @@
 
 * 支持添加点击事件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/XEG2eoCSSXeouRG2G36VqA/zh-cn_image_0000002797992870.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F843CB4CB2AD453A91D04D13548349F6086010BAC45E48E60380E97D5AA24279 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/aza6NvHlSkWZUiOsrhDxFw/zh-cn_image_0000002801148288.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3BCCD9492238C61B1F8FB6B56C919C6D01B6E8116E19F55E99CF00038C49A12 "单击放大")
 
 ## 接口说明
 
@@ -116,7 +116,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/dNX4EVxsT6-715DIFjmLQQ/zh-cn_image_0000002826632737.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABF57231DFDF7759F25D41CCBA9D8776F70361BA9C5837F1A8732EFFBBD76AC9 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/7iqqkOSkQKmUA4oAiO-vrw/zh-cn_image_0000002829708143.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF420B1085373195096B22A322E0CC25E92D3A00926F2842CC18DC067FE510B "单击放大")
 
 ### 设置监听气泡点击事件
 

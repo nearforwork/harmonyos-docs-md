@@ -12,3 +12,4 @@
 * **[应用程序包集成bin文件（PC/2in1）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-bin)**   
 * **[Native侧跨HAR/HSP模块接口调用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/native-cross-har-hsp-interface-call)**   
 * **[开发与使用应用插件（PC/2in1）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/plugin-package)**   
+* **[本地安装应用开发指导（PC/2in1）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/local-app-install)**   

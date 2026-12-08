@@ -1,6 +1,6 @@
 # 时间滑动选择器弹窗 (TimePickerDialog)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 以24小时的时间区间创建时间滑动选择器，展示在弹窗上。适用于需要用户选择时间的场景，如设置闹钟、日程安排、预约时间等。该组件提供直观的时间选择交互，支持12小时制和24小时制切换，并可自定义样式和布局，帮助应用快速实现时间选择功能，提升用户体验。
 > 说明
@@ -15,11 +15,11 @@
 
 ## TimePickerDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ### show^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static show(options?: TimePickerDialogOptions)
 
@@ -44,7 +44,7 @@ static show(options?: TimePickerDialogOptions)
 
 ## TimePickerDialogOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 时间选择器弹窗选项。
 
@@ -87,14 +87,14 @@ static show(options?: TimePickerDialogOptions)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 > 说明
 >
 > 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)中的[showTimePickerDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#showtimepickerdialog)来明确UI的执行上下文。
 
 ### 示例1（设置时间格式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过useMilitaryTime、dateTimeOptions、format设置时间格式。
 
@@ -161,11 +161,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/jPfx9ie3SkeRGYBMrXKwqQ/zh-cn_image_0000002798153950.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C6668D140CEE371972A038B55D1BCE3909168639B346CDFA66DC019705D373E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/ZiHLEHkVSNqPuKuwdbAT2w/zh-cn_image_0000002801309378.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=77DCA51BE307C420F1E392A42939FFC5A72D94BB369EC0ADECD8E2938CFF7878)
 
 ### 示例2（自定义样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置disappearTextStyle、textStyle、selectedTextStyle、acceptButtonStyle、cancelButtonStyle实现了自定义文本以及按钮样式。
 
@@ -222,11 +222,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Qs2qoDSiR9ixog2UZ3nX2Q/zh-cn_image_0000002797994018.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE8E2DA5ACC63081C1A4B31061964AAE9901BCE5A3449D16F24F33AE526A5AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/8zpXSLM7SD6fdixebvmg4A/zh-cn_image_0000002801149434.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDDD42CB723279BDDF52CFFAF969B1E42C3B908D5ABB7C65DFCE3326590E5899)
 
 ### 示例3（悬停态弹窗）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例展示了在折叠屏悬停态下设置dialog布局区域的效果。
 
@@ -280,11 +280,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/noWWsd2mQzqEWsM1ZOYZZA/zh-cn_image_0000002826633887.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF4DF501AA053E6EF00DE434C31C37F27986F860CF80DD2D76A49C9F5DF6B0A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Cjt3nTcgQvuKR7tJPOe7_w/zh-cn_image_0000002829709287.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CA1D187DE17F537CCD815926F7FB9B976616CB83D793574CAFA680682700C2C)
 
 ### 示例4（设置弹窗位置）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过alignment和offset设置弹窗的位置。
 
@@ -317,11 +317,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/ncaAqAheTUaXQItWukHXyQ/zh-cn_image_0000002826513951.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC27B7E8B056B7F1BD2DE7713B0FFE45E88D69EEDC680BA02D0DBE652AAD7236)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/FNF9vo2qQA2kTCx8vGfyNw/zh-cn_image_0000002829749233.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=31826EC76D02427B6B49D06AF903166A08744B1E5433B3CB3C18EEFF5BCBCEEE)
 
 ### 示例5（设置遮蔽区）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过maskRect设置遮蔽区。
 
@@ -353,11 +353,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/_EzoTjXySg2_QbwnUxCydw/zh-cn_image_0000002798153952.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCDC0C3CAA5BA42BA88F4BCFE87D8EFE44EE0DC2EF9BCA86376BC715464AD101)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/WrTd43gJTSubBN6q4slOog/zh-cn_image_0000002801309380.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4B7D5258222251EA822E8316DF1C66F564FF3CAFA9BAED46924AB8977A8C6F)
 
 ### 示例6（设置弹窗背板）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置[backgroundColor](#timepickerdialogoptions对象说明)和[shadow](#timepickerdialogoptions对象说明)，实现自定义背景效果。
 
@@ -391,11 +391,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/6BZWvFXYRNyxcPvJTGtlyA/zh-cn_image_0000002797994020.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=49CF7707F0CDFE5E28AAC06420C74F99FA637C3FAE828620069C1805D5D99D56)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/aN6tseADS2mCcuGKSBeLBw/zh-cn_image_0000002801149436.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEDD0EE8BA2D7B35AACEF303AE7DFC68E4073B863D0B5FBCC34CE23C13BD0B3A)
 
 ### 示例7（设置时间滑动选择器弹窗的起始时间）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例设置TimePickerDialog的起始时间。
 
@@ -430,11 +430,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/0h-PYb1QQGuDiIH6p0cpcQ/zh-cn_image_0000002826633889.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=60AAD7F108189ABC2B70653497060357276F34C12455624A50B0BC886D70DFC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/pCxxMvnvTtWZc4vEMVIVlQ/zh-cn_image_0000002829709289.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC53D5B66A342A38D15E343B76536F2B125D62CAB715CB9C2D886B9CC72BA1A5)
 
 ### 示例8（设置时间滑动选择器弹窗的结束时间）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例设置TimePickerDialog的结束时间。
 
@@ -469,11 +469,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/N5T9-cQDQ-SzppuD5OH76A/zh-cn_image_0000002826513953.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=9821EC92D20B64172DCB10956F53A29C93EAB2C1101CE194ED43BC1CA57EE94D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/KuQ8m4ucRES7eTpebZK_ug/zh-cn_image_0000002829749235.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBAAE6D1FACDADBB6CE60ED765145B3F5DF2B19EB88CCA9A2042CFEDBCCD95CC)
 
 ### 示例9（设置上午下午跟随时间联动）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置enableCascade实现12小时制时上午下午跟随时间联动。
 
@@ -507,11 +507,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/uhLNzkeuQd22wOnXhzYWGw/zh-cn_image_0000002798153954.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=A65299ED0C3A649D5DEC37B3F59142C9B544406D162BAEA570B8048647208BB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/64T92wjfRoWB-4rTUoX9lg/zh-cn_image_0000002801309382.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A99F14C9D7D7698EDE90F477B8BEF5264EBA23BD3B66AAC9A7463FA1EA6E747)
 
 ### 示例10（自定义背景模糊效果参数）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 19开始，该示例通过配置[backgroundBlurStyleOptions](#timepickerdialogoptions对象说明)，实现自定义背景模糊效果。
 
@@ -544,11 +544,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/vXVKWBEbS0WGeJ7mLNF1Ng/zh-cn_image_0000002797994022.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBC24BA1C15099F162BA923A600D91A09D4D482EA1E9BDC1652E41E6AB9C2CB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/HwL3PyEYS-Gm_xEibhyNag/zh-cn_image_0000002801149438.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C64F94E0F9CA599DB5390B676425C383243F5203A0ECDE952D3D90CC74BD90C4)
 
 ### 示例11（自定义背景效果参数）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 19开始，该示例通过配置[backgroundEffect](#timepickerdialogoptions对象说明)，实现自定义背景效果。
 
@@ -582,11 +582,11 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/zFeTR0zLQOe6P8rCpZx6oQ/zh-cn_image_0000002826633891.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=972B3DF86DA93D95D98EE110EB90E317B6CB0632AB47F74873FD81FB8EC8D28A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/oXMTFkEzT6myodGTh0VAoQ/zh-cn_image_0000002829709291.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=2695B081D371928D4F25E445EB9EA3C849E66DB7A57645D5238F3CA413C7C98C)
 
 ### 示例12（设置沉浸光感）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置[systemMaterial](#timepickerdialogoptions对象说明)，实现沉浸光感效果。
 
@@ -619,5 +619,5 @@ struct TimePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/6tO0ABePRrefHIuPJ5k5kw/zh-cn_image_0000002826513955.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8BBE8F53A776FD5678A2312134BDDB30D7451E00297C07E7F0718C8758B8F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/S0qts5PiR3K8axuE_ftgwg/zh-cn_image_0000002829749237.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=23F4AA541A83C7167DCD7C1D13ACBB67049F79655FB988D8F3E6B7FC161A4691)
 

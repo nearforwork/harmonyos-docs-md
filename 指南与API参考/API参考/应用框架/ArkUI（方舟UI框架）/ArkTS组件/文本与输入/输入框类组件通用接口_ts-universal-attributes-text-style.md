@@ -1,6 +1,6 @@
 # 输入框类组件通用接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为[TextInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput)、[TextArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textarea)组件提供获取文本和光标信息、插入和删除文本、设置计数器以及文本装饰线的能力，适用于需要通过程序化方式控制输入框文本内容和光标位置的场景。
 
@@ -13,7 +13,7 @@
 
 ## TextContentControllerBase
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextInput、TextArea、Search的基础控制器。
 
@@ -23,7 +23,7 @@ TextInput、TextArea、Search的基础控制器。
 
 ### getTextContentRect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTextContentRect(): RectResult
 
@@ -48,7 +48,7 @@ getTextContentRect(): RectResult
 
 ### getTextContentLineCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTextContentLineCount(): number
 
@@ -66,7 +66,7 @@ getTextContentLineCount(): number
 
 ### getCaretOffset^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCaretOffset(): CaretOffset
 
@@ -91,7 +91,7 @@ getCaretOffset(): CaretOffset
 
 ### addText^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addText(text: string, textOperationOptions?: TextContentControllerOptions): number
 
@@ -123,7 +123,7 @@ addText仅影响应用内部的UI表现，不影响输入法应用的内部逻�
 
 ### setStyledPlaceholder^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 setStyledPlaceholder(styledString: StyledString): void
 
@@ -144,7 +144,7 @@ setStyledPlaceholder(styledString: StyledString): void
 
 ### deleteText^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteText(range?: TextRange): void
 
@@ -175,7 +175,7 @@ deleteText仅影响应用内部的UI表现，不影响输入法应用的内部�
 
 ### getSelection^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSelection(): TextRange
 
@@ -193,7 +193,7 @@ getSelection(): TextRange
 
 ### clearPreviewText^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearPreviewText(): void
 
@@ -208,7 +208,7 @@ clearPreviewText(): void
 
 ### deleteBackward^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 deleteBackward(): void
 
@@ -227,7 +227,7 @@ deleteBackward仅影响应用内部的UI表现，不影响输入法应用的内�
 
 ### scrollToVisible^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 scrollToVisible(range?: TextRange): void
 
@@ -248,7 +248,7 @@ scrollToVisible(range?: TextRange): void
 
 ## InputCounterOptions^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 计数器的配置项。
 
@@ -263,7 +263,7 @@ scrollToVisible(range?: TextRange): void
 
 ## CaretOffset^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 光标相对输入框的位置信息。
 
@@ -279,7 +279,7 @@ scrollToVisible(range?: TextRange): void
 
 ## TextDecorationOptions^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本装饰线的配置项。
 
@@ -294,7 +294,7 @@ scrollToVisible(range?: TextRange): void
 
 ## SelectionOptions^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTextSelection选中文字时的配置。
 
@@ -308,7 +308,7 @@ setTextSelection选中文字时的配置。
 
 ## MenuPolicy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单弹出的策略。
 
@@ -324,7 +324,7 @@ setTextSelection选中文字时的配置。
 
 ## SymbolGlyphModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SymbolGlyphModifier = import('../api/arkui/SymbolGlyphModifier').SymbolGlyphModifier
 
@@ -340,7 +340,7 @@ SymbolGlyphModifier类型，用于设置自定义图标小符号。
 
 ## TextContentControllerOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置输入框插入字符时的配置选项。
 

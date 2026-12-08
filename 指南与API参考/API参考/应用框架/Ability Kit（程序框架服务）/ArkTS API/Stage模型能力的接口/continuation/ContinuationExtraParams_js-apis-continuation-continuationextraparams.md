@@ -1,6 +1,6 @@
 # ContinuationExtraParams
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 流转管理入口中设备选择模块所需的过滤参数，可以作为[startContinuationDeviceManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-continuation-continuationmanager#continuationmanagerstartcontinuationdevicemanagerdeprecated)的入参。
 > 说明
@@ -11,7 +11,7 @@
 
 ## ContinuationExtraParams^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 表示流转管理入口中设备选择模块所需的过滤参数。
 > 说明

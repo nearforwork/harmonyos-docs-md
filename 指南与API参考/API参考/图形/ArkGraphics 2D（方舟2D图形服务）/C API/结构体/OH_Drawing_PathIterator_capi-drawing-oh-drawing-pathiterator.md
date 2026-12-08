@@ -1,6 +1,6 @@
 # OH_Drawing_PathIterator
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_Drawing_PathIterator OH_Drawing_PathIterator
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_PathIterator OH_Drawing_PathIterator
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义为路径操作迭代器，可通过遍历迭代器读取path的操作指令。
 

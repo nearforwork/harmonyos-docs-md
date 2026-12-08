@@ -1,6 +1,6 @@
 # ColumnSplit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 将子组件纵向布局，并在每个子组件之间插入横向分割线。适用于需要垂直方向上多区域布局且支持动态调整区域大小的场景，如仪表盘界面、可调节高度的上下分区布局等。通过可拖拽的分割线，用户可以灵活调整各区域高度，提升界面交互性和用户体验。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
@@ -19,7 +19,7 @@ ColumnSplit通过分割线限制子组件的高度。初始化时，分割线位
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ColumnSplit()
 
@@ -31,7 +31,7 @@ ColumnSplit()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 > 说明
@@ -40,7 +40,7 @@ ColumnSplit()
 
 ### resizeable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resizeable(value: boolean)
 
@@ -61,7 +61,7 @@ resizeable(value: boolean)
 
 ### divider^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 divider(value: ColumnSplitDividerStyle | null)
 
@@ -81,7 +81,7 @@ divider(value: ColumnSplitDividerStyle | null)
 
 ## ColumnSplitDividerStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置子组件与上下分割线的距离。
 
@@ -104,17 +104,17 @@ divider(value: ColumnSplitDividerStyle | null)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置可拖动的ColumnSplit组件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示如何设置可拖动的ColumnSplit组件及其效果。
 
@@ -141,11 +141,11 @@ struct ColumnSplitExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/rTC-BsxcQy2q6V8-8FovKw/zh-cn_image_0000002826513467.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB346561CE8EA9EA29695DB57CA1E97182BE5FFB5077EE804A85027BCE18871)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/eAupxw4GQgSFAuBnA-gXXg/zh-cn_image_0000002829748753.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5402586967FE8AE853B196487C2C7C297C9EEDB6E198D05A25EDE368F0A27D0B)
 
 ### 示例2（设置带有间隔的ColumnSplit组件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示如何设置带有间隔的ColumnSplit组件及其效果。
 
@@ -173,5 +173,5 @@ struct ColumnSplitDividerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/D1XPbLG2Tpuz3PdAWVgyfQ/zh-cn_image_0000002798153472.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9C42949F736CD15DE84DA5CB3187E4BCCCBBAA9CCFB416FA15120083F4DFD1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/pNuhIJiYTuuuOdPyXXcbOQ/zh-cn_image_0000002801308898.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2489DD09054D759D1E177E06872D2AE70B9C1C127190185E297BEF4312A5BC3)
 

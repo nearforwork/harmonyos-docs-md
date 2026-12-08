@@ -10,7 +10,7 @@
 
 通用收银台纯外部支付页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/r6FUwfCfQde9z5vm9SNFHw/zh-cn_image_0000002797992926.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1F062BA7AEBC96E82BEA9B1AEAFAD9443100A09377E3ECF3F0419470098376E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/yvZtyCV1Q4Sn1QDTgzEC9A/zh-cn_image_0000002801148344.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA5CEB963C225D8E4DCE555DC26B7058A28FC55E5992C5FA12E39D87F4EF8E67)
 
 ## 接入流程
 
@@ -26,7 +26,7 @@
 
 纯外部支付模式下，收银台仅支持第三方平台支付，用户无法使用华为支付。具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/1vogVv56SeiErydhdGqWVw/zh-cn_image_0000002826632793.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F664F0550B7776C4E8F0F60A963BF923CD82EA0655A925F27587314A9C72A9EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/jiVkfqg3QfquzNzWYipevA/zh-cn_image_0000002829708199.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EFA751DA163A8640E1CE01D42743B5416D58105091A02B55FE87A761905BF74)
 
 1. 商户客户端根据商户已开通的支付模式构建[PaymentInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-paymentservice#paymentinfo)参数调用[cashierPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-paymentservice#cashierpicker)接口拉起Payment Kit通用收银台。
 

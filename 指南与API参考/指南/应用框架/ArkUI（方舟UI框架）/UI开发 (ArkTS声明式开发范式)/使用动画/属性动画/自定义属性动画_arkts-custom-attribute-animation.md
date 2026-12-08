@@ -36,7 +36,7 @@ struct AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/KEkNRMU4SkiMW3Of6bdw0g/zh-cn_image_0000002798151486.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D25BAECE998BC80F5EF64212CCCD0A16E746A608D25EF85DC113AA859C685518)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7loblu_YTk6j2wy2KyKIrw/zh-cn_image_0000002801306908.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=02595CAAB8E7301603D19A2DA46987ED5C2341EAA40E319F2CDB1FC179C524C7)
 
 ## 使用自定义数据类型改变图形形状
 
@@ -180,5 +180,5 @@ struct AnimatedShape {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xPF4oWksQXS-Y-6Af4OUGA/zh-cn_image_0000002797991556.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3A9161C5E6EFF58FF55F7F7DCDD127590FD30F5EE307BA499DAE324E8E62821)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/7LCkFxjuTBWwsOqgMan2jw/zh-cn_image_0000002801146964.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC63D55EF66D6A8A3516706B6E54F5B8F4B70147F2D10F3881C53CC07C483137)
 

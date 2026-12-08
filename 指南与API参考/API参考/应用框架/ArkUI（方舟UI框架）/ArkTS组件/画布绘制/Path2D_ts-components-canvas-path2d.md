@@ -1,6 +1,6 @@
 # Path2D
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 路径对象，支持通过对象的接口进行路径的描述和组合，并通过Canvas的stroke接口或者fill接口进行绘制。Path2D支持复用路径、组合多个路径、基于SVG路径字符串创建路径等功能，适用于需要多次绘制相同路径、动态组合复杂图形或基于SVG路径数据绘制图形的场景。
 > 说明
@@ -13,7 +13,7 @@
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -27,7 +27,7 @@ constructor()
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(unit: LengthMetricsUnit)
 
@@ -49,7 +49,7 @@ constructor(unit: LengthMetricsUnit)
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(path: Path2D)
 
@@ -69,7 +69,7 @@ constructor(path: Path2D)
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(path: Path2D, unit: LengthMetricsUnit)
 
@@ -92,7 +92,7 @@ constructor(path: Path2D, unit: LengthMetricsUnit)
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(d: string)
 
@@ -112,7 +112,7 @@ constructor(d: string)
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(description: string, unit: LengthMetricsUnit)
 
@@ -135,11 +135,11 @@ constructor(description: string, unit: LengthMetricsUnit)
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### addPath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addPath(path: Path2D, transform?: Matrix2D): void
 
@@ -187,11 +187,11 @@ struct AddPath {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/xUA4kjk4TJKU-Mh_kfJ2rw/zh-cn_image_0000002798153852.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A676DCE3359348D7A1133888DD6EE8BACA6B121AF6A4026C5EEA1209E313BEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/5sX5OITiQJqlIHWLGTvbrw/zh-cn_image_0000002801309280.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B195B45E505BAF43AE421A0EE5F77210A71B182BBAA53B32ECE9AEC59870E5C0)
 
 ### closePath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closePath(): void
 
@@ -234,11 +234,11 @@ struct ClosePath {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Ha4I5P6cSs2y-sjt3PpgeQ/zh-cn_image_0000002797993918.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=97E9A874F27A0304F7EBCC2762B9A63749374CC7C1F2C4CCC071DA18460071C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/8kZ7elMuSVGLY41eSPnqYw/zh-cn_image_0000002801149336.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B46DF9C316F97C36AE7B2DB7C2B9F85C0FF45E4E47284FCEFA91AC6D6B1EC4E8)
 
 ### moveTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveTo(x: number, y: number): void
 
@@ -294,11 +294,11 @@ struct MoveTo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/yu_zxqTmTRiN_UWTNqv1JQ/zh-cn_image_0000002826633789.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=350FF3303A5B79E5C20038F7BEB0D07A9EBD16A7CC7AB9038A10B010BF88B5E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/pBi_Ye28Qp-Twm9ui2cgVw/zh-cn_image_0000002829709189.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=866DE345F499501222EE41E9B3BAA1DC6F75F847D263BDC09551FF389F37FF94)
 
 ### lineTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lineTo(x: number, y: number): void
 
@@ -349,11 +349,11 @@ struct LineTo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/lKHPTkz_SeqCKAj3bmzffA/zh-cn_image_0000002826513851.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1E018E3F3B523A652755731C71FBE78A0A62F1730ACA28CFCB9CAE5503939DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/3BQJhMJ2TR61P12CjfjyrQ/zh-cn_image_0000002829749135.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=99DF298283AA34F527C7EE68846FD39F06484E63C7E13380038A91A0AA7417E0)
 
 ### bezierCurveTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bezierCurveTo(cp1x: number, cp1y: number, cp2x: number, cp2y: number, x: number, y: number): void
 
@@ -405,11 +405,11 @@ struct BezierCurveTo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/tJfo8C9qRE2zfy9wQT6ZcA/zh-cn_image_0000002798153854.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=78AABDF9AE738E86EF5D2198D857BA385467EA0869C0996C772F1DFD9C4AD96E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/-PufLjQHTBaYbt7NXD4q9A/zh-cn_image_0000002801309282.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FACCB21A513D7D0E950F4AF00EEAC01A8CAC15E26926B1FCC0EFEB64DF9B884C)
 
 ### quadraticCurveTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 quadraticCurveTo(cpx: number, cpy: number, x: number, y: number): void
 
@@ -459,11 +459,11 @@ struct QuadraticCurveTo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/GEqQzTg-SjKuqsQCt0wzYA/zh-cn_image_0000002797993920.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=07299D7F9DDA810AB793DA6E9CE66D00A2820428634C192ABCB8459295AFB50C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7juaF_HvQaiMM3IWM_V-7w/zh-cn_image_0000002801149338.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EF31ABDA84736DCDA12499C0AC397B191ADD06D4AD9B8E877F5EE65645FB562)
 
 ### arc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 arc(x: number, y: number, radius: number, startAngle: number, endAngle: number, counterclockwise?: boolean): void
 
@@ -514,11 +514,11 @@ struct Arc {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/HDMgevBURBSjdS6XSInsvQ/zh-cn_image_0000002826633791.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B806C7F3AD0195280BBC394F1AE13383C5442EC68CEFD799494C477757213C93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/hSf0lh0GT_O1x63A236asg/zh-cn_image_0000002829709191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF2563423DC9237DA7D559F4F5ED07C9A059D3B85C6D9D48CD2DA57BBA62DB0C)
 
 ### arcTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 arcTo(x1: number, y1: number, x2: number, y2: number, radius: number): void
 
@@ -569,11 +569,11 @@ struct ArcTo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/H9IpHVVLRh2xSW3uU0v7ew/zh-cn_image_0000002826513853.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C0ACF239732E1A1986FDEDA4645E871956DD56A6CCA9AC1B8D367B08E09C4B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/znIq1zIpRR6oeBZImJKr4w/zh-cn_image_0000002829749137.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6E7236C29F41E00F513DF31E8DD1081B0DB965A2FC7DDA09EE6D4A24B3962FF)
 
 ### ellipse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ellipse(x: number, y: number, radiusX: number, radiusY: number, rotation: number, startAngle: number, endAngle: number, counterclockwise?: boolean): void
 
@@ -626,11 +626,11 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/DMVaGhbFShWyxOHt_kbeJA/zh-cn_image_0000002798153856.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=60084538D595AA107821ABE304C257C6B32F39924C0B7B769E5BCF00290A14DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/awEbqgmqTQO9pKbKocl9Dg/zh-cn_image_0000002801309284.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=87658BC5AB5AA41FA9FA1FD2914F47664BEF14EECCAF1846CBAF3AFBA0C8A7ED)
 
 ### rect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rect(x: number, y: number, w: number, h: number): void
 
@@ -682,11 +682,11 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/bUctw60eRIW4TjzKywdlSg/zh-cn_image_0000002797993922.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5E842ADA4E1CDF6CB0D8B87D472880F4F3F8B66A322BEAA33B5CAA1BB0BB335)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/3bnQQ0ceRZ-uW731tTt5pA/zh-cn_image_0000002801149340.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=688DE733DBF5B50BEEE91402787D69E5803AEDD2BEBB953BF8B8558662EC8DC1)
 
 ### roundRect^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 roundRect(x: number, y: number, w: number, h: number, radii?: number | Array<number>): void
 
@@ -781,5 +781,5 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/9couDsyNRPyehy_9l-j62Q/zh-cn_image_0000002826633793.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CFE450A3429B246A71DE98F0A1C52D339558917EBC53B96D269F82E8EFB7CA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Z7CectHHSaeeYxjVm8U_3A/zh-cn_image_0000002829709193.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE5C255EC5C4B82EA9398820037161BED05571A1B271198349B70E3CC6280EF6)
 

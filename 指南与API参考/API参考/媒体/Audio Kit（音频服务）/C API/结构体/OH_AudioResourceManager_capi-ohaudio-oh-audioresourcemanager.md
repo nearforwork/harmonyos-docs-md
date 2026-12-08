@@ -1,6 +1,6 @@
 # OH_AudioResourceManager
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_AudioResourceManager OH_AudioResourceManager
@@ -8,7 +8,7 @@ typedef struct OH_AudioResourceManager OH_AudioResourceManager
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明音频资源管理器。用于管理音频资源相关功能。
 

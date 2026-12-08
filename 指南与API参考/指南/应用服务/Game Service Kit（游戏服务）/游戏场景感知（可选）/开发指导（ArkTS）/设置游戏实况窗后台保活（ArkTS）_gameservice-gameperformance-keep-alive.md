@@ -4,7 +4,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/YYWdwj6ASvmYMDLVAf0waQ/zh-cn_image_0000002797992724.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1CFE68F0E00E42CFDD13B21B0B9D3B6899E1783F644D39FB18051D1921938DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/8Rrd0H1FQbO1yg5EyGmZnw/zh-cn_image_0000002801148140.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=9260EEE5901117126DE8FD984D2A59429D80B0ACFF474F737ABC80D0BDEBDBEC)
 
 1. 游戏启动后调用[gamePerformance.init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance#gameperformanceinit)接口对游戏场景感知进行初始化。
 
@@ -59,7 +59,8 @@ try {
 
 初始化成功后，可以通过调用[updateGameInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance#gameperformanceupdategameinfo)接口上报游戏场景信息。当游戏切换至后台时，游戏场景感知服务将根据上报的场景ID展示对应ID下配置的实况窗内容，实况窗配置内容请参考[实况窗配置模板](#实况窗配置模板)。
 
-```typescript
+```TypeScript
+// 以更新游戏场景信息为例
 let gameSceneInfo: gamePerformance.GameSceneInfo = {
   messageType: 2,
   sceneID: 7,

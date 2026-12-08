@@ -1,6 +1,6 @@
 # Interface (SecureSession)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 SecureSession继承自[Session](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-session)、[Flash](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-flash)、[AutoExposure](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-autoexposure)、[WhiteBalance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalance)、[Focus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-focus)、[Zoom](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-zoom)。
 
@@ -16,7 +16,7 @@ SecureSession继承自[Session](https://developer.huawei.com/consumer/cn/doc/har
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -24,7 +24,7 @@ import { camera } from '@kit.CameraKit';
 
 ## addSecureOutput^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 addSecureOutput(previewOutput: PreviewOutput): void
 
@@ -68,7 +68,7 @@ function addSecureOutput(session: camera.SecureSession, previewOutput: camera.Pr
 
 ## on('error')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -104,7 +104,7 @@ function registerSessionError(secureSession: camera.SecureSession): void {
 
 ## off('error')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -131,7 +131,7 @@ function unregisterSessionError(secureSession: camera.SecureSession): void {
 
 ## on('focusStateChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'focusStateChange', callback: AsyncCallback<FocusState>): void
 
@@ -171,7 +171,7 @@ function registerFocusStateChange(secureSession: camera.SecureSession): void {
 
 ## off('focusStateChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'focusStateChange', callback?: AsyncCallback<FocusState>): void
 

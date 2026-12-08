@@ -1,18 +1,18 @@
 # Class (WebDataBase)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Web组件数据库管理对象。
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 WebDataBase是Web组件提供的数据库管理类，用于管理Web组件中的HTTP身份验证凭据，包括凭据的保存、查询、判断和删除操作。适用于需要自动管理Web应用HTTP身份验证凭据的场景，能够解决用户频繁输入用户名密码的问题，提升用户体验并减少重复操作。
 
 ### 基本概念
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **HTTP身份验证凭据**：包含用户名和密码的认证信息，用于访问受保护的HTTP资源。
 * **主机和认证域**：凭据应用的目标主机和认证域。
@@ -20,7 +20,7 @@ WebDataBase是Web组件提供的数据库管理类，用于管理Web组件中的
 
 ### 关键设计
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 WebDataBase采用静态类设计：
 
@@ -30,7 +30,7 @@ WebDataBase采用静态类设计：
 
 ### 主要方法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |方法名|说明|
 |:------------------------------------------------------|:---------------------------------------------------------------------------------|
@@ -41,7 +41,7 @@ WebDataBase采用静态类设计：
 
 ### 使用示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -71,7 +71,7 @@ webview.WebDataBase.deleteHttpAuthCredentials();
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -79,7 +79,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## getHttpAuthCredentials
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getHttpAuthCredentials(host: string, realm: string): Array<string>
 
@@ -142,7 +142,7 @@ struct WebComponent {
 
 ## saveHttpAuthCredentials
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static saveHttpAuthCredentials(host: string, realm: string, username: string, password: string): void
 
@@ -199,7 +199,7 @@ struct WebComponent {
 
 ## existHttpAuthCredentials
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static existHttpAuthCredentials(): boolean
 
@@ -247,7 +247,7 @@ struct WebComponent {
 
 ## deleteHttpAuthCredentials
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static deleteHttpAuthCredentials(): void
 

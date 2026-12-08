@@ -1,6 +1,6 @@
 # Class (WebDownloadManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebDownloadManager是ArkWeb框架下Web组件下载任务的静态管理类，负责管理所有通过Web组件触发的文件下载流程。开发者可以通过该类设置下载委托以接收下载进度回调，以及恢复失败的下载任务。该类的所有方法均为静态方法，在整个应用范围内全局生效。
 
@@ -15,7 +15,7 @@ WebDownloadManager与[WebDownloadDelegate](https://developer.huawei.com/consumer
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -23,7 +23,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## setDownloadDelegate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setDownloadDelegate(delegate: WebDownloadDelegate): void
 
@@ -131,7 +131,7 @@ struct WebComponent {
 
 ## resumeDownload^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static resumeDownload(webDownloadItem: WebDownloadItem): void
 

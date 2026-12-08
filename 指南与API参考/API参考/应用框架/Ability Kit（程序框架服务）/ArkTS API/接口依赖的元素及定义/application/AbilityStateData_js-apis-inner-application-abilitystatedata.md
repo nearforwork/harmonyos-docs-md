@@ -1,6 +1,6 @@
 # AbilityStateData
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AbilityStateData是Ability状态信息的数据结构。使用[on](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-appmanager#appmanageronapplicationstate14)注册生命周期变化监听后，可以通过[ApplicationStateObserver](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-applicationstateobserver)的onAbilityStateChanged回调的入参获取该数据结构。
 > 说明
@@ -9,7 +9,7 @@ AbilityStateData是Ability状态信息的数据结构。使用[on](https://devel
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { appManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { appManager } from '@kit.AbilityKit';
 
 ## AbilityStateData
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 
@@ -36,7 +36,7 @@ import { appManager } from '@kit.AbilityKit';
 
 ### UIAbility状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |值|说明|
 |:-|:--------------|
@@ -49,7 +49,7 @@ import { appManager } from '@kit.AbilityKit';
 
 ### ExtensionAbility状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |值|说明|
 |:-|:------------------------------------------------------|
@@ -62,7 +62,7 @@ import { appManager } from '@kit.AbilityKit';
 
 ### UIExtensionAbility状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |值|说明|
 |:-|:-----------------------|
@@ -74,7 +74,7 @@ import { appManager } from '@kit.AbilityKit';
 
 ### Ability状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |值|说明|
 |:-|:------------|
@@ -89,7 +89,7 @@ import { appManager } from '@kit.AbilityKit';
 
 ### Ability类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |值|说明|
 |:-|:----------------------------------------------------------------------------------------------------------------------------|

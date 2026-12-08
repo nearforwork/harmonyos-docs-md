@@ -1,6 +1,6 @@
 # ComposeListItemV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 该组件用于展示一系列宽度相同的列表项，适用于展示连续、多行的同类数据组合（如图片与文本）。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ComposeListItemV2, IconTypeV2, ContentItemV2, OperateItemV2 } from "@kit.ArkUI";
@@ -23,13 +23,13 @@ import { ComposeListItemV2, IconTypeV2, ContentItemV2, OperateItemV2 } from "@ki
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ComposeListItemV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ComposeListItemV2({ contentItemV2?: ContentItemV2, operateItemV2?: OperateItemV2 })
 
@@ -54,7 +54,7 @@ ComposeListItemV2({ contentItemV2?: ContentItemV2, operateItemV2?: OperateItemV2
 
 ## ContentItemV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 列表左侧显示的图标、图标大小以及中间元素文字内容。
 
@@ -62,7 +62,7 @@ ComposeListItemV2({ contentItemV2?: ContentItemV2, operateItemV2?: OperateItemV2
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -85,7 +85,7 @@ ComposeListItemV2({ contentItemV2?: ContentItemV2, operateItemV2?: OperateItemV2
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: ContentItemV2Options)
 
@@ -109,7 +109,7 @@ ContentItemV2的构造函数。
 
 ## ContentItemV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ContentItemV2构造函数的参数选项。
 
@@ -134,7 +134,7 @@ ContentItemV2构造函数的参数选项。
 
 ## IconTypeV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 列表左侧图标类型。
 
@@ -161,7 +161,7 @@ ContentItemV2构造函数的参数选项。
 
 ## OperateItemV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 列表项右侧显示的元素类型。
 
@@ -169,7 +169,7 @@ ContentItemV2构造函数的参数选项。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -196,7 +196,7 @@ ContentItemV2构造函数的参数选项。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: OperateItemV2Options)
 
@@ -220,7 +220,7 @@ OperateItemV2的构造函数。
 
 ## OperateItemV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 OperateItemV2构造函数的参数选项。
 
@@ -249,7 +249,7 @@ OperateItemV2构造函数的参数选项。
 
 ## OperateIconV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 列表项右侧图标元素的类型。
 
@@ -257,7 +257,7 @@ OperateItemV2构造函数的参数选项。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -280,7 +280,7 @@ OperateItemV2构造函数的参数选项。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: OperateIconV2Options)
 
@@ -304,7 +304,7 @@ OperateIconV2的构造函数。
 
 ## OperateIconV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 OperateIconV2构造函数的参数选项。
 
@@ -329,7 +329,7 @@ OperateIconV2构造函数的参数选项。
 
 ## OperateButtonV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 列表项右侧按钮元素的类型。
 
@@ -337,7 +337,7 @@ OperateIconV2构造函数的参数选项。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -358,7 +358,7 @@ OperateIconV2构造函数的参数选项。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: OperateButtonV2Options)
 
@@ -382,7 +382,7 @@ OperateButtonV2的构造函数。
 
 ## OperateButtonV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 OperateButtonV2构造函数的参数选项。
 
@@ -405,7 +405,7 @@ OperateButtonV2构造函数的参数选项。
 
 ## OperateCheckV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 列表项右侧元素为Switch、CheckBox、Radio的类型。当列表项右侧元素需要使用Switch、CheckBox、Radio时，可通过该类型配置对应属性。
 
@@ -413,7 +413,7 @@ OperateButtonV2构造函数的参数选项。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -435,7 +435,7 @@ OperateButtonV2构造函数的参数选项。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: OperateCheckV2Options)
 
@@ -459,7 +459,7 @@ OperateCheckV2的构造函数。
 
 ## OperateCheckV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 OperateCheckV2构造函数的参数选项。
 
@@ -483,7 +483,7 @@ OperateCheckV2构造函数的参数选项。
 
 ## OnActionCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type OnActionCallback = () => void
 
@@ -501,7 +501,7 @@ type OnActionCallback = () => void
 
 ## OnChangeCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type OnChangeCallback = (value: boolean) => void
 
@@ -525,17 +525,17 @@ type OnChangeCallback = (value: boolean) => void
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1(设置简单列表项)
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，通过组件ComposeListItemV2接口实现带有主标题、副标题、描述、右侧按钮及文本的简单列表项。
 
@@ -577,11 +577,11 @@ struct ComposeListItemV2Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/rymy68H1TiSsqNsAv9HFYQ/zh-cn_image_0000002826633939.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=466BD644D7EDF65481B8487B3E195A69EA70B02BA9F8672CCACEA7E9FE5DD79F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/MY_fV0ZfR6qgVOaSzvR6Tw/zh-cn_image_0000002829709339.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6BD5E5A7389AA5F1E323928F8ED5D3134381AD8661B6CDF6488BBE8AFBDE380)
 
 ### 示例2(设置列表项右侧不同元素自定义播报)
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，通过设置属性接口accessibilityText、accessibilityDescription、accessibilityLevel，实现列表项右侧图标、按钮、单选框自定义屏幕朗读播报文本。
 
@@ -671,11 +671,11 @@ struct ComposeListItemV2Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/V_Nf6fQUQuefmJroAvDhOA/zh-cn_image_0000002826514003.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7123519FA1E4690466D4639C4B29DE1328A102E6DBC09F64D8675E47D17ED20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/YxM89YjrSNartDVfAHKfxQ/zh-cn_image_0000002829749285.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C17DD183DCDD06F1EB45CDBF8506686BA8069675516D931EAB5A637207D1BC)
 
 ### 示例3(设置Symbol类型图标)
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，通过设置ContentItemV2、OperateItemV2、OperateIconV2的属性接口symbolStyle，实现Symbol类型图标参数设置。
 
@@ -756,5 +756,5 @@ struct ComposeListItemV2Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/2SQ0D58vRmqpPsplROnFUw/zh-cn_image_0000002798154004.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=502120E8322686A583A68241F1620DE08DF1D7699566B605A73E93B220ABAC6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/9vs8sNkHRmOmVdJLGM2d5Q/zh-cn_image_0000002801309432.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DA2993545A0FC13CE834B9B751EE8AF771F0CE9A4BE6093B70EA81FBF24972B)
 

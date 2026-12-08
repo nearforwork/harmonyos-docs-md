@@ -1,6 +1,6 @@
 # LazyLayoutAlgorithm
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 [LazyDynamicLayout](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazydynamiclayout)组件支持的懒加载布局算法，提供自定义子组件测量与排列、获取可视区域信息以及控制子组件激活状态等能力。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { LazyLayoutAlgorithm, LazyCustomLayoutAlgorithm, LazyLayoutHelper, LazyLayoutDirection } from '@kit.ArkUI';
@@ -19,7 +19,7 @@ import { LazyLayoutAlgorithm, LazyCustomLayoutAlgorithm, LazyLayoutHelper, LazyL
 
 ## LazyLayoutAlgorithm
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 懒加载动态布局容器[LazyDynamicLayout](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-lazydynamiclayout)的布局算法基础类型。
 > 说明
@@ -36,7 +36,7 @@ import { LazyLayoutAlgorithm, LazyCustomLayoutAlgorithm, LazyLayoutHelper, LazyL
 
 ## LazyLayoutDirection
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 懒加载布局方向枚举。
 
@@ -55,7 +55,7 @@ import { LazyLayoutAlgorithm, LazyCustomLayoutAlgorithm, LazyLayoutHelper, LazyL
 
 ## LazyLayoutHelper
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 懒加载布局辅助类，提供布局方向和可视区域位置信息。
 
@@ -69,7 +69,7 @@ import { LazyLayoutAlgorithm, LazyCustomLayoutAlgorithm, LazyLayoutHelper, LazyL
 
 ### getViewStart
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getViewStart(): number
 
@@ -91,7 +91,7 @@ getViewStart(): number
 
 ### getViewEnd
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getViewEnd(): number
 
@@ -113,7 +113,7 @@ getViewEnd(): number
 
 ### getLazyLayoutDirection
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getLazyLayoutDirection(): LazyLayoutDirection
 
@@ -135,7 +135,7 @@ getLazyLayoutDirection(): LazyLayoutDirection
 
 ### setAdjustedOffset
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setAdjustedOffset(offset: number): void
 
@@ -161,7 +161,7 @@ setAdjustedOffset(offset: number): void
 
 ### setChildrenInactive
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setChildrenInactive(children: number[]): void
 
@@ -191,7 +191,7 @@ setChildrenInactive(children: number[]): void
 
 ## LazyCustomLayoutAlgorithm
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 自定义懒加载布局算法类，支持通过重写[onMeasure](#onmeasure)和[onLayout](#onlayout)自定义子组件的测量和排列。
 > 说明
@@ -208,7 +208,7 @@ setChildrenInactive(children: number[]): void
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(option?: LazyCustomLayoutAlgorithmOptions)
 
@@ -230,7 +230,7 @@ constructor(option?: LazyCustomLayoutAlgorithmOptions)
 
 ### onMeasure
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onMeasure(self: FrameNode, constraint: LayoutConstraint, helper?: LazyLayoutHelper): void
 
@@ -258,7 +258,7 @@ onMeasure(self: FrameNode, constraint: LayoutConstraint, helper?: LazyLayoutHelp
 
 ### onLayout
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onLayout(self: FrameNode, position: Position): void
 
@@ -289,7 +289,7 @@ onLayout(self: FrameNode, position: Position): void
 
 ## LazyCustomLayoutAlgorithmOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 自定义懒加载布局算法的构造入参，设置布局算法的主轴方向。
 

@@ -1,10 +1,10 @@
 # scroll.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供滚动方向、边缘效果、滚动条状态、内容裁剪、嵌套滚动、滚动状态和滚动来源等枚举，用于配置和监听Scroll组件及相关可滚动组件的行为。
 
@@ -22,11 +22,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------|:-----------------------------|:----------------------------------------------------------------------------------------------------------|
@@ -46,11 +46,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### ArkUI_EdgeEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_EdgeEffect
@@ -70,7 +70,7 @@ enum ArkUI_EdgeEffect
 
 ### ArkUI_BarState
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 enum ArkUI_BarState
@@ -90,7 +90,7 @@ enum ArkUI_BarState
 
 ### ArkUI_EffectEdge
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_EffectEdge
@@ -109,7 +109,7 @@ enum ArkUI_EffectEdge
 
 ### ArkUI_ScrollDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_ScrollDirection
@@ -130,7 +130,7 @@ enum ArkUI_ScrollDirection
 
 ### ArkUI_ScrollSnapAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_ScrollSnapAlign
@@ -151,7 +151,7 @@ enum ArkUI_ScrollSnapAlign
 
 ### ArkUI_ScrollBarDisplayMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_ScrollBarDisplayMode
@@ -171,7 +171,7 @@ enum ArkUI_ScrollBarDisplayMode
 
 ### ArkUI_ContentClipMode
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_ContentClipMode
@@ -191,7 +191,7 @@ enum ArkUI_ContentClipMode
 
 ### ArkUI_ScrollNestedMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_ScrollNestedMode
@@ -212,7 +212,7 @@ enum ArkUI_ScrollNestedMode
 
 ### ArkUI_ScrollEdge
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_ScrollEdge
@@ -233,7 +233,7 @@ enum ArkUI_ScrollEdge
 
 ### ArkUI_ScrollAlignment
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_ScrollAlignment
@@ -254,7 +254,7 @@ enum ArkUI_ScrollAlignment
 
 ### ArkUI_ScrollState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_ScrollState
@@ -274,7 +274,7 @@ enum ArkUI_ScrollState
 
 ### ArkUI_ScrollSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_ScrollSource
@@ -299,7 +299,7 @@ enum ArkUI_ScrollSource
 
 ### ArkUI_ScrollSnapAnimationSpeed
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 enum ArkUI_ScrollSnapAnimationSpeed

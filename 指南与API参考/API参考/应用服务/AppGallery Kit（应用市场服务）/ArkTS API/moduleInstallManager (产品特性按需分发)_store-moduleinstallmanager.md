@@ -1,6 +1,6 @@
 # moduleInstallManager (产品特性按需分发)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 借助该模块，您可以从应用的基本模块中分离特定功能和资源，并将其包含在子模块的包中。用户在使用应用过程中，可以动态下载子模块包。该模块包含判断模块是否安装、请求按需加载任务、监听模块下载进度、流量提醒弹窗、取消按需加载任务等功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { moduleInstallManager } from '@kit.AppGalleryKit';
@@ -19,7 +19,7 @@ import { moduleInstallManager } from '@kit.AppGalleryKit';
 
 ## InstalledModule
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 当前模块的安装信息。
 
@@ -37,7 +37,7 @@ import { moduleInstallManager } from '@kit.AppGalleryKit';
 
 ## ModuleInstallSessionState
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 请求、监听/注销监听接口，接口调用结果。
 
@@ -59,7 +59,7 @@ import { moduleInstallManager } from '@kit.AppGalleryKit';
 
 ## InstallStatus
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 安装结果状态码类型的枚举。
 
@@ -76,7 +76,7 @@ import { moduleInstallManager } from '@kit.AppGalleryKit';
 
 ## ReturnCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 添加模块、取消下载、流量提醒弹窗接口，接口调用结果码类型的枚举。
 
@@ -93,7 +93,7 @@ import { moduleInstallManager } from '@kit.AppGalleryKit';
 
 ## RequestErrorCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 请求、监听/注销监听接口，接口调用结果码类型的枚举。
 
@@ -120,7 +120,7 @@ import { moduleInstallManager } from '@kit.AppGalleryKit';
 
 ## TaskStatus
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 请求、监听/注销监听接口，接口返回下载任务状态码类型的枚举。
 
@@ -150,7 +150,7 @@ import { moduleInstallManager } from '@kit.AppGalleryKit';
 
 ## moduleInstallManager.getInstalledModule
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getInstalledModule(moduleName: string): InstalledModule
 
@@ -218,7 +218,7 @@ struct LoadInstallService {
 
 ## InstallProvider
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 按需加载controller的父类对象。
 
@@ -230,7 +230,7 @@ struct LoadInstallService {
 
 ## InstallRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 按需加载请求的父类对象。
 
@@ -242,7 +242,7 @@ struct LoadInstallService {
 
 ## ModuleInstallProvider
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 实现按需加载的方法，提供创建按需加载请求对象能力，继承[InstallProvider](#installprovider)。
 
@@ -254,7 +254,7 @@ struct LoadInstallService {
 
 ### ModuleInstallProvider.createModuleInstallRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 createModuleInstallRequest(context: common.UIAbilityContext | common.ExtensionContext): ModuleInstallRequest
 
@@ -326,7 +326,7 @@ struct CreateModuleInstallRequest {
 
 ## ModuleInstallRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 按需下载请求对象，继承[InstallRequest](#installrequest)。
 
@@ -338,7 +338,7 @@ struct CreateModuleInstallRequest {
 
 ### ModuleInstallRequest.addModule
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 addModule(moduleName: string): ReturnCode
 
@@ -413,7 +413,7 @@ struct AddModule {
 
 ## moduleInstallManager.fetchModules
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fetchModules(moduleInstallRequest: ModuleInstallRequest): Promise<ModuleInstallSessionState>
 
@@ -500,7 +500,7 @@ struct FetchModules {
 
 ## moduleInstallManager.cancelTask
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 cancelTask(taskId: string): ReturnCode
 
@@ -554,7 +554,7 @@ try {
 
 ## moduleInstallManager.showCellularDataConfirmation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 showCellularDataConfirmation(context: common.UIAbilityContext | common.ExtensionContext,taskId: string): ReturnCode
 
@@ -630,7 +630,7 @@ struct ShowCellularDataConfirmation {
 
 ## moduleInstallManager.on('moduleInstallStatus')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 on(type: 'moduleInstallStatus', callback: Callback<ModuleInstallSessionState>, timeout: number): void
 
@@ -679,7 +679,7 @@ try {
 
 ## moduleInstallManager.off('moduleInstallStatus')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 off(type: 'moduleInstallStatus', callback?: Callback<ModuleInstallSessionState>): void
 
@@ -726,7 +726,7 @@ try {
 
 ## moduleInstallManager.pauseTask
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 pauseTask(taskId: string): ReturnCode
 

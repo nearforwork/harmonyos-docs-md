@@ -1,6 +1,6 @@
 # Marquee
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 跑马灯组件，用于滚动展示一段单行文本，支持自定义滚动速度、方向、循环次数等。仅当文本内容宽度大于等于跑马灯组件宽度时滚动，否则不滚动。适用于需要在有限空间内展示较长文本的场景，如新闻标题滚动、通知公告、广告轮播等，可以有效节省界面空间并吸引用户注意。
 > 说明
@@ -15,13 +15,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Marquee(options: MarqueeOptions)
 
@@ -41,7 +41,7 @@ Marquee(options: MarqueeOptions)
 
 ## MarqueeOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Marquee初始化参数。
 > 说明
@@ -64,13 +64,13 @@ Marquee初始化参数。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: ResourceColor)
 
@@ -90,7 +90,7 @@ fontColor(value: ResourceColor)
 
 ### fontSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontSize(value: Length)
 
@@ -110,7 +110,7 @@ fontSize(value: Length)
 
 ### fontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontWeight(value: number | FontWeight | string)
 
@@ -130,7 +130,7 @@ fontWeight(value: number | FontWeight | string)
 
 ### fontFamily
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontFamily(value: string | Resource)
 
@@ -150,7 +150,7 @@ fontFamily(value: string | Resource)
 
 ### allowScale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 allowScale(value: boolean)
 
@@ -170,7 +170,7 @@ allowScale(value: boolean)
 
 ### marqueeUpdateStrategy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 marqueeUpdateStrategy(value: MarqueeUpdateStrategy)
 
@@ -195,11 +195,11 @@ marqueeUpdateStrategy(value: MarqueeUpdateStrategy)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStart(event: () => void)
 
@@ -219,7 +219,7 @@ onStart(event: () => void)
 
 ### onBounce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBounce(event: () => void)
 
@@ -239,7 +239,7 @@ onBounce(event: () => void)
 
 ### onFinish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFinish(event: () => void)
 
@@ -259,7 +259,7 @@ onFinish(event: () => void)
 
 ### onStop
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onStop(event: Callback<void>| undefined)
 
@@ -285,11 +285,11 @@ onStop(event: Callback<void>| undefined)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（跑马灯内容动态更新）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了跑马灯内容动态更新时的运行效果，主要涉及start、step、loop、fromStart、src等属性以及[marqueeUpdateStrategy](#marqueeupdatestrategy12)属性的设置。
 
@@ -373,11 +373,11 @@ struct MarqueeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/p1njiNIgRUSqiq2a7GWzDg/zh-cn_image_0000002797993884.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=94B7DC7DE53C750277CE93AEF44EE74F1581AF46B84EE7DD81AD3DCDC0CBB46D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/ODSQ7Y1IQF6rj13bPezx-A/zh-cn_image_0000002801149302.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDDCBC72B69A20A6376475AF3DF46E2A8739B9A0CC776C4D15A0C8E3E685F9B9)
 
 ### 示例2（设置跑马灯停止回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过变更跑马灯状态来触发onStop回调，回调触发后使停止计数器numberStop的值加1。
 
@@ -452,5 +452,5 @@ struct MarqueeStop4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/8VkkMfFiRSemfjdR9Qzemw/zh-cn_image_0000002826633755.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=04937A63ECBDF00E324A1606807F8F11C4FD1CFBDFE1D67C43CE33D54CA11B01)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/kEIJ5KxvTeC9LpPNl62LYQ/zh-cn_image_0000002829709155.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CD0857C5F10A310CEAFC75CE8E483B271710FE804536D160CFA32C1075A824E)
 

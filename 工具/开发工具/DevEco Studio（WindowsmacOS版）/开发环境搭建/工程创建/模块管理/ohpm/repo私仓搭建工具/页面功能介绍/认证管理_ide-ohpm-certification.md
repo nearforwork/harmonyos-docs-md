@@ -10,13 +10,13 @@ AccessToken认证：将ohpm-repo生成的AccessToken配置到ohpm客户端配置
 
 使用ohpm发布包时，需要先在配置文件.ohpmrc文件中配置publish_id和key_path。publish_id对应发布码，key_path对应私钥的地址，其详细发布流程见[使用命令行工具发布](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo-quickstart#section182904013257)。认证管理主要是管理私钥对应的公钥信息，在用户使用ohpm发布包时进行校验。认证管理页面效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/64w8cMcTRFyEfiKjKGORrQ/zh-cn_image_0000002792863614.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B4DE435683D7BCC4C6EB9947148875DFFA4658F3ED65E50C3144274CE0696DE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/YLLdooDbT0SC6FUBYLslmg/zh-cn_image_0000002792863614.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=44C7BFF9270215D90FBAC31DE4B5821DAEB0AD11D188BE22D740BF7AB5B8C497 "单击放大")
 
-1. 点击新增，弹出添加公钥面板，可以添加公钥信息。一个用户最多可以添加十条公钥信息。通过配置不同的公钥信息，可以实现多人共享该用户使用ohpm进行发布包操作。页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/_oTukT9_SZWj70A53Kc8TA/zh-cn_image_0000002821823535.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D17F9F924FBAA3DDC51A8E2B0C332E13711720759A43DEDE09178ADA7FB9C2A "点击放大")
+1. 点击新增，弹出添加公钥面板，可以添加公钥信息。一个用户最多可以添加十条公钥信息。通过配置不同的公钥信息，可以实现多人共享该用户使用ohpm进行发布包操作。页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/-S3jGpG6S2KBCe1gGzh9sw/zh-cn_image_0000002821823535.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A409561CCAB29A3EAF9D3D997CC78863E697CFC1D3430F37745653E5A3A5158 "单击放大")
 
-2. 点击如何生成公钥，可查看公钥生成的说明，页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/04XljufQTbGsMrFMbIlfLw/zh-cn_image_0000002821823543.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB40FB78202BAD73F31C1F982C4FB777C8F1321C9E608CB44CE5180279128C90 "点击放大")
+2. 点击如何生成公钥，可查看公钥生成的说明，页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/9VIlpjjSS9-Yu5TTx6o_sA/zh-cn_image_0000002821823543.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=F161A1AF30C8EEEF9E25BF6C6CD1504727AFB3A0EEB374483D2EF1FDCF24AD26 "单击放大")
 
-3. 点击删除，可以删除已经存在的公钥信息，页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/gMu7aaUnR5a71C_T0s7NEw/zh-cn_image_0000002793023606.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=985BCB8130D4CD5F899786CFFBECD0E794ADD4394DEF4A088258B5F64F5DF527 "点击放大")
+3. 点击删除，可以删除已经存在的公钥信息，页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/utWXNKiFQIGGSsOu5Xv6nw/zh-cn_image_0000002793023606.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=C36C3B681411324348D5239D269132056A2CF5D3639229B09C3195ED284E018B "单击放大")
 
 ## AccessToken
 
@@ -24,17 +24,17 @@ AccessToken是ohpm-repo 2.1.0版本新引入的认证机制（需配套使用1.6
 
 该Token分两种权限等级：只读Token允许执行info和install操作；读写Token除了包含只读权限外，还支持publish，unpublish和dist-tags相关操作。每位用户每种权限类型的Token最多可生成10个，首次生成时系统自动复制到剪贴板，后续不再显示完整Token内容。AccessToken页面效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/V87jyDEIQ96nkEtl78IINw/zh-cn_image_0000002821823529.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1590E0875663511E0FF4D199C78AB12D6822EACE71A55F8787AE5975F9B7995 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/N_lFFC1LTSKxm7WWmUXsdw/zh-cn_image_0000002821823529.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=59891EB9C9DDFB42B1FFDA5059F1D55C6B1FA95E2E5788A6AE1140D606EADEB8 "单击放大")
 
-1. 点击生成只读Token，ohpm-repo将自动生成一个专用于ohpm客户端进行包信息查询（info）和安装包（install）操作的认证Token，页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/SjTX1CMsTfGI2xbfqAupXA/zh-cn_image_0000002793023590.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=4754D94259553083B83DE950011F1B617F789AD5A36508F1BA35EC0F93290309 "点击放大")
+1. 点击生成只读Token，ohpm-repo将自动生成一个专用于ohpm客户端进行包信息查询（info）和安装包（install）操作的认证Token，页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/eWqAhXOnTv6HKMjk4uvN2Q/zh-cn_image_0000002793023590.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC7BA3F118541A39F37E9FF90636DD0B83F883A51278E7EA8BF781A0981B6A14 "单击放大")
 
 2. 点击生成读写Token，ohpm-repo将自动生成一个专用于ohpm客户端进行包信息查询（info）、安装包（install）、发布包（publish）、下架包（unpublish）和版本标记（dist-tags）操作的认证Token。页面效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/c-FRBKWXTVOZTUmYTvQKmw/zh-cn_image_0000002821823547.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BA7F1849AA596F682051BDB035DC8AC19AEB90C52DFE14389B33932F216B649 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/bn1HkeuEQo-ZbPJp_XfkaQ/zh-cn_image_0000002821823547.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=93994352D50FF1F83AF76A504D274C4163FB2D0EBAA377ECBF97494F6CF0EB6D "单击放大")
 
-3. 点击AccessToken指南，随即显示使用教程，指导如何有效使用和配置AccessToken。页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/jbo49EfxTo-aW7VD1QsdTg/zh-cn_image_0000002821743539.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C241840AAC8705CD1E649531340069C724241E7A1205B7FD25E0D5ADCA87248 "点击放大")
+3. 点击AccessToken指南，随即显示使用教程，指导如何有效使用和配置AccessToken。页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/7kl0yXRrRM6S6TUhoUrLVA/zh-cn_image_0000002821743539.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=05B441D704BB9E2D0DA5367A3939E248662D09500BB43B9D990192BB4A76BDEE "单击放大")
 
-4. 点击删除，删除对应的Token。页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/QnBRIcf9Se-9I1uXeYzRAQ/zh-cn_image_0000002821823523.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0BFB5A93314F568F27B3DD491E423490D52193C6F0E19ECF058C5ED19D0BE3D "点击放大")
+4. 点击删除，删除对应的Token。页面效果如下图所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/JRtWFSY8Tw63Hk9ynuN5MQ/zh-cn_image_0000002821823523.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EA23F4BDF8DC096DCA47B63FA9B44C9CFF5B208EB3FD945ABB1850A9CC5FC4B "单击放大")
 
 5. AccessToken的使用：
    1. 通过ohpm-repo页面生成Token。

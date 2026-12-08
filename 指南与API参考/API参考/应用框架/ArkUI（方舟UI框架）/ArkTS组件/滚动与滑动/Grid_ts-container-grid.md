@@ -1,6 +1,6 @@
 # Grid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网格容器，由"行"和"列"分割的单元格所组成，通过指定"项目"所在的单元格做出各种各样的布局。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 仅支持[GridItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-griditem)子组件和[自定义组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-custom-components)。自定义组件在Grid下使用时，建议使用GridItem作为自定义组件的顶层组件，不建议给自定义组件设置属性和事件方法。
 
@@ -40,7 +40,7 @@
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Grid(scroller?: Scroller, layoutOptions?: GridLayoutOptions)
 
@@ -59,7 +59,7 @@ Grid(scroller?: Scroller, layoutOptions?: GridLayoutOptions)
 
 ## GridLayoutOptions^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Grid布局选项。其中，irregularIndexes和onGetIrregularSizeByIndex可对仅设置rowsTemplate或columnsTemplate的Grid使用，可以指定一个index数组，并为其中的index对应的GridItem设置其占据的行数与列数，使用方法参见[示例3](#示例3可滚动grid设置跨行跨列节点)；onGetRectByIndex可对同时设置rowsTemplate和columnsTemplate的Grid使用，为指定的index对应的GridItem设置位置和大小，使用方法参见[示例1](#示例1固定行列grid)。
 
@@ -78,7 +78,7 @@ Grid布局选项。其中，irregularIndexes和onGetIrregularSizeByIndex可对�
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)和[滚动组件通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#属性)外，还支持以下属性：
 > 说明
@@ -87,11 +87,11 @@ Grid布局选项。其中，irregularIndexes和onGetIrregularSizeByIndex可对�
 >
 > 设置Grid的padding后，如果子组件部分位于Grid内容区且部分位于padding区域内，则会显示；如果子组件完全位于padding区域内，则不会显示。如下图所示，GridItem1显示，而GridItem2不显示。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/u4Hi2frJTHKr1dd3aLZMSw/zh-cn_image_0000002826513485.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AE347F5A8C43A46CB2345C89F38F549DFF42118AA8DAADB5EAB6A721F57450D)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/sBwx_ErkQpm7y-Nym6iTRQ/zh-cn_image_0000002829748771.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9D710FB5D37EC8466D8DEEA78E4BB1E3A201637F674F41142557E17FF0A317)
 
 ### columnsTemplate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 columnsTemplate(value: string)
 
@@ -127,7 +127,7 @@ auto-fit模式和auto-stretch模式只支持track-size为一个有效列宽值�
 
 ### columnsTemplate^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 columnsTemplate(value: string | ItemFillPolicy)
 
@@ -153,7 +153,7 @@ columnsTemplate(value: string | ItemFillPolicy)
 
 ### rowsTemplate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rowsTemplate(value: string)
 
@@ -216,7 +216,7 @@ auto-fit模式和auto-stretch模式只支持track-size为一个有效行高值�
 
 ### columnsGap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 columnsGap(value: Length)
 
@@ -234,7 +234,7 @@ columnsGap(value: Length)
 
 ### rowsGap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rowsGap(value: Length)
 
@@ -252,7 +252,7 @@ rowsGap(value: Length)
 
 ### scrollBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollBar(value: BarState)
 
@@ -270,7 +270,7 @@ scrollBar(value: BarState)
 
 ### scrollBarColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollBarColor(value: Color | number | string)
 
@@ -288,7 +288,7 @@ scrollBarColor(value: Color | number | string)
 
 ### scrollBarColor^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 scrollBarColor(color: Color | number | string | Resource)
 
@@ -308,7 +308,7 @@ scrollBarColor(color: Color | number | string | Resource)
 
 ### scrollBarWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollBarWidth(value: number | string)
 
@@ -326,7 +326,7 @@ scrollBarWidth(value: number | string)
 
 ### scrollBarWidth
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 scrollBarWidth(value: number | string | Resource)
 
@@ -350,7 +350,7 @@ scrollBarWidth(value: number | string | Resource)
 
 ### cachedCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cachedCount(value: number)
 
@@ -372,7 +372,7 @@ cachedCount(value: number)
 
 ### cachedCount^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cachedCount(count: number, show: boolean)
 
@@ -395,7 +395,7 @@ cachedCount(count: number, show: boolean)
 
 ### editMode^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 editMode(value: boolean)
 
@@ -416,7 +416,7 @@ editMode(value: boolean)
 
 ### layoutDirection^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layoutDirection(value: GridDirection)
 
@@ -437,7 +437,7 @@ layoutDirection(value: GridDirection)
 
 ### maxCount^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxCount(value: number)
 
@@ -464,7 +464,7 @@ maxCount(value: number)
 
 ### minCount^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minCount(value: number)
 
@@ -491,7 +491,7 @@ minCount(value: number)
 
 ### cellLength^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cellLength(value: number)
 
@@ -516,7 +516,7 @@ cellLength(value: number)
 
 ### multiSelectable^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 multiSelectable(value: boolean)
 
@@ -534,7 +534,7 @@ multiSelectable(value: boolean)
 
 ### supportAnimation^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 supportAnimation(value: boolean)
 
@@ -556,7 +556,7 @@ supportAnimation动画效果参考[示例5（Grid拖拽场景）](#示例5grid�
 
 ### edgeEffect^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 edgeEffect(value: EdgeEffect, options?: EdgeEffectOptions)
 
@@ -577,7 +577,7 @@ edgeEffect(value: EdgeEffect, options?: EdgeEffectOptions)
 
 ### enableScrollInteraction^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableScrollInteraction(value: boolean)
 
@@ -601,7 +601,7 @@ enableScrollInteraction(value: boolean)
 
 ### nestedScroll^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 nestedScroll(value: NestedScrollOptions)
 
@@ -621,7 +621,7 @@ nestedScroll(value: NestedScrollOptions)
 
 ### friction^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 friction(value: number | Resource)
 
@@ -641,7 +641,7 @@ friction(value: number | Resource)
 
 ### alignItems^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignItems(alignment: Optional<GridItemAlignment>)
 
@@ -661,7 +661,7 @@ alignItems(alignment: Optional<GridItemAlignment>)
 
 ### focusWrapMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 focusWrapMode(mode: Optional<FocusWrapMode>)
 
@@ -681,7 +681,7 @@ focusWrapMode(mode: Optional<FocusWrapMode>)
 
 ### syncLoad^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 syncLoad(enable: boolean)
 
@@ -701,7 +701,7 @@ syncLoad(enable: boolean)
 
 ### supportEmptyBranchInLazyLoading^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 supportEmptyBranchInLazyLoading(supported: boolean | undefined)
 
@@ -721,7 +721,7 @@ supportEmptyBranchInLazyLoading(supported: boolean | undefined)
 
 ### editModeOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 editModeOptions(options?: EditModeOptions)
 
@@ -741,7 +741,7 @@ editModeOptions(options?: EditModeOptions)
 
 ### enableEditMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableEditMode(enabled: boolean | undefined)
 
@@ -763,7 +763,7 @@ enableEditMode(enabled: boolean | undefined)
 
 ## GridItemAlignment^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GridItem的对齐方式枚举。
 
@@ -790,7 +790,7 @@ GridItem的对齐方式枚举。
 
 ## GridDirection^8+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 主轴布局方向枚举。
 
@@ -807,13 +807,13 @@ GridItem的对齐方式枚举。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)和[滚动组件通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#事件)外，还支持以下事件：
 
 ### onScrollIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollIndex(event: (first: number, last: number) => void)
 
@@ -832,7 +832,7 @@ onScrollIndex(event: (first: number, last: number) => void)
 
 ### onItemDragStart^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDragStart(event: OnItemDragStartCallback)
 
@@ -860,7 +860,7 @@ onItemDragStart(event: OnItemDragStartCallback)
 
 ### onItemDragEnter^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDragEnter(event: (event: ItemDragInfo) => void)
 
@@ -878,7 +878,7 @@ onItemDragEnter(event: (event: ItemDragInfo) => void)
 
 ### onItemDragMove^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDragMove(event: (event: ItemDragInfo, itemIndex: number, insertIndex: number) => void)
 
@@ -898,7 +898,7 @@ onItemDragMove(event: (event: ItemDragInfo, itemIndex: number, insertIndex: numb
 
 ### onItemDragLeave^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDragLeave(event: (event: ItemDragInfo, itemIndex: number) => void)
 
@@ -917,7 +917,7 @@ onItemDragLeave(event: (event: ItemDragInfo, itemIndex: number) => void)
 
 ### onItemDrop^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDrop(event: (event: ItemDragInfo, itemIndex: number, insertIndex: number, isSuccess: boolean) => void)
 
@@ -940,7 +940,7 @@ onItemDrop(event: (event: ItemDragInfo, itemIndex: number, insertIndex: number, 
 
 ### onScrollBarUpdate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollBarUpdate(event: (index: number, offset: number) => ComputedBarAttribute)
 
@@ -969,7 +969,7 @@ onScrollBarUpdate(event: (index: number, offset: number) => ComputedBarAttribute
 
 ### onReachStart^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReachStart(event: () => void)
 
@@ -991,7 +991,7 @@ Grid初始化时会触发一次，Grid滚动到起始位置时触发一次。Gri
 
 ### onReachEnd^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReachEnd(event: () => void)
 
@@ -1013,7 +1013,7 @@ Grid边缘效果为弹簧效果时，滑动经过末尾位置时触发一次，�
 
 ### onScrollFrameBegin^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollFrameBegin(event: OnScrollFrameBeginCallback)
 
@@ -1045,7 +1045,7 @@ onScrollFrameBegin(event: OnScrollFrameBeginCallback)
 
 ### onScrollStart^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollStart(event: () => void)
 
@@ -1065,7 +1065,7 @@ onScrollStart(event: () => void)
 
 ### onScrollStop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollStop(event: () => void)
 
@@ -1085,7 +1085,7 @@ onScrollStop(event: () => void)
 
 ### onScroll^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScroll(event: (scrollOffset: number, scrollState: [ScrollState](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list#scrollstate枚举说明)) => void)
 
@@ -1109,7 +1109,7 @@ onScroll(event: (scrollOffset: number, scrollState: [ScrollState](https://develo
 
 ### onEditModeChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onEditModeChange(callback: Callback<boolean> | undefined)
 
@@ -1131,7 +1131,7 @@ onEditModeChange(callback: Callback<boolean> | undefined)
 
 ## ComputedBarAttribute^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滚动条位置和长度对象。
 
@@ -1148,7 +1148,7 @@ onEditModeChange(callback: Callback<boolean> | undefined)
 
 ## UIGridEvent^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 frameNode中[getEvent('Grid')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#geteventgrid19)方法的返回值，可用于给Grid节点设置滚动事件。
 
@@ -1156,7 +1156,7 @@ UIGridEvent继承于[UIScrollableCommonEvent](https://developer.huawei.com/consu
 
 ### setOnWillScroll^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnWillScroll(callback: OnWillScrollCallback | undefined): void
 
@@ -1178,7 +1178,7 @@ setOnWillScroll(callback: OnWillScrollCallback | undefined): void
 
 ### setOnDidScroll^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnDidScroll(callback: OnScrollCallback | undefined): void
 
@@ -1200,7 +1200,7 @@ setOnDidScroll(callback: OnScrollCallback | undefined): void
 
 ### setOnScrollIndex^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnScrollIndex(callback: OnGridScrollIndexCallback | undefined): void
 
@@ -1222,7 +1222,7 @@ setOnScrollIndex(callback: OnGridScrollIndexCallback | undefined): void
 
 ## OnGridScrollIndexCallback^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 type OnGridScrollIndexCallback = (first: number, last: number) => void
 
@@ -1243,11 +1243,11 @@ Grid组件可见区域item变化事件的回调类型。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（固定行列Grid）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以使用[GridLayoutOptions](#gridlayoutoptions10对象说明)中的onGetRectByIndex指定GridItem的位置和大小。
 
@@ -1329,11 +1329,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/5C_ku29_SI69VWdqNWNEnA/zh-cn_image_0000002798153490.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=49F1B95180D221787CA58A5AD373A90B63E804830A4EF2A0590CE93B6726A570)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/Sis1RhMhQXaA7FORM2-xeg/zh-cn_image_0000002801308916.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=4756469EFE257CD4CEF5F01EE00F3BA337C08A5148DD2A4581CDB286776B40E3)
 
 ### 示例2（可滚动Grid和滚动事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可滚动Grid，包括所有滚动属性和事件。
 
@@ -1480,11 +1480,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/nCpHtNwSTP-WzTXr1661Xg/zh-cn_image_0000002797993556.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=4979076FFE8CB6695A404181497DCE426950F1CCAEA95E0C896DD4AE9C80B512)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/jYYlzjNCRTaJNDxAa9j-6A/zh-cn_image_0000002801148972.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAA1A0CB97E35820EE9C02AA0CF092D24DB4FB4B24B1DBB214535B705DF61FA8)
 
 ### 示例3（可滚动Grid设置跨行跨列节点）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 [GridLayoutOptions](#gridlayoutoptions10对象说明)的使用：irregularIndexes与onGetIrregularSizeByIndex。
 
@@ -1575,11 +1575,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/pxRT7qqhRFWDhCaMYCsgIQ/zh-cn_image_0000002826633427.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=A345BA9CC69E61A4F3986FBD31C71DE049A9D787A58E03A1DE810D6A10481998)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/9_sATo8lSDKaVqGRLK3Ryg/zh-cn_image_0000002829708827.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB1EB45FD308FD08CDB98B1FD9407777D5AE8A6F12966A393621FFCDCEEE2B4)
 
 ### 示例4（Grid嵌套滚动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 [nestedScroll](#nestedscroll10)和[onScrollFrameBegin](#onscrollframebegin10)的使用。
 
@@ -1759,11 +1759,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ps9940xDT1u3x0gj2QjHHQ/zh-cn_image_0000002826513487.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=08A6B32DB602090975AB77BF15C6B4F7D1A7510A1C1A036E19E06B3632ACF0D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/JYRyNLMwSkSW8N56Pu_yuQ/zh-cn_image_0000002829748773.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F636BE17CC34A27827FF97EBF75B4DDE8392F807F9F5591BD0208235C1D4488C)
 
 ### 示例5（Grid拖拽场景）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 1. 通过属性[editMode](#editmode8)设置Grid是否进入编辑模式，进入编辑模式可以拖拽Grid组件内部GridItem。
 2. 在[onItemDragStart](#onitemdragstart8)回调中设置拖拽过程中显示的图片。
@@ -1852,23 +1852,23 @@ struct GridExample {
 
 网格子组件开始拖拽：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/xPLYV9JuQCSatUbpVted3Q/zh-cn_image_0000002798153492.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8EE0168FFAD101BC5E5062860772D80F4AAE75146A01406B69BA4D8B4CE3A1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/A5rTnGziRIWaVVNsi2EpGQ/zh-cn_image_0000002801308918.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=99F74D8ECF52B603831109FC0C2AD8FFD6D668F829C1A62EDF4524F2269ED358)
 
 网格子组件拖拽过程中：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/E_ZIeECMQL6H8x_IP8H5dg/zh-cn_image_0000002797993558.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE6DC178249EBFA5B7C73CCEB368E16E336DAF543F74B16DD19468ED2E9FA226)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/txJ56cztRrSQJvmTZK1EIw/zh-cn_image_0000002801148974.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=11FAD1D76F75C4FC4EBDBDEC0FD2F639F7AAD965E329CBF151B0C7238AC1056C)
 
 网格子组件1与子组件6拖拽交换位置后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/dDwtYtMmR06wLbQN_xHMcg/zh-cn_image_0000002826633429.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=C85AA39CAA5D4DD41BDE855A389E825ACF57734ED5CB546521F4EBABF489AFDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/-r27l8G1TyKdcV6hBtBZPg/zh-cn_image_0000002829708829.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D904506A64EBF5D95C3707FF727E276B029E02D944C630771DCA4388B7242DC)
 
 拖拽动画：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/Ato_xlLuRGac6OctcRBskw/zh-cn_image_0000002826513489.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=B40220B7642F15A44DB83828653A049E46445ED529A1083D015CA97231B4AFB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/B_c-CLe3SQerVD9XcHQ4MQ/zh-cn_image_0000002829748775.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=46F42171F09E81B4B8E64CFD57890B4CD4444FCD7B242ED72B16D5E1AF4B80EB)
 
 ### 示例6（自适应Grid）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 [layoutDirection](#layoutdirection8)、[maxCount](#maxcount8)、[minCount](#mincount8)、[cellLength](#celllength8)的使用。
 
@@ -1919,11 +1919,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/cycWk8GzQzCfun89GB_c-w/zh-cn_image_0000002798153494.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADFC95D03FC8687420007D747E124330840E40F72F34F80973BC60AF7808718)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/xMugeVUnQnm_zqp5zeNY3A/zh-cn_image_0000002801308920.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C67E0D6B0216A1DA2CA4222258C22B8DEB2B992886DDC42737C1E85A73B31860)
 
 ### 示例7（双指缩放修改Grid列数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 双指缩放修改Grid列数。
 
@@ -2007,11 +2007,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/ugwmBOFGTQepOxpWAPLpFg/zh-cn_image_0000002797993560.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=73965ABEA945E0AFB8268FF766F682ACA9D5885621C780806E96BBC71B41CE4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/LNYB8dBPRpuTSXNmVZWN3A/zh-cn_image_0000002801148976.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6080F78D4C181325F7973A28E28EF26410C9E69E656C109F35D3E6B1F0DDB64)
 
 ### 示例8（设置自适应列数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 属性[columnsTemplate](#columnstemplate)中auto-fill、auto-fit和auto-stretch的使用示例。
 
@@ -2079,11 +2079,11 @@ struct GridColumnsTemplate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/1iKmzcZNR3Kjl559eRBSeg/zh-cn_image_0000002826633431.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=50BDEC6C14F2CFDF51AE1036A7E669431831EBD133FAF20CE4F8A87DCB6B7AC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/W-Q692UxRRSloreHPPcR_g/zh-cn_image_0000002829708831.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=37B2470B48044131F250C1CA7CC408A265009B4C20E70A48CFF83CA6EEB7426F)
 
 ### 示例9（以当前行最高的GridItem的高度为其他GridItem的高度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 下面的Grid中包含两列，每列中的GridItem包括高度确定的两个Column和一个高度不确定的Text共三个子组件。
 
@@ -2150,11 +2150,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/FADmkhKNRmK5rxNVZafPEA/zh-cn_image_0000002826513491.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=94A81A47299193F85B64961F087D7422DC91A7F94E8526D926C787A67849A22F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/2jq3W0ZoSXq8qgub2vS47A/zh-cn_image_0000002829748777.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=41374731BBA19AF9DFD5CC5476A9C7C99180031831B97C10E5915A5329443F77)
 
 ### 示例10（设置边缘渐隐）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[fadingEdge](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#fadingedge14)属性来设置边缘渐隐效果。
 
@@ -2208,11 +2208,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ZG_ih-u_Swu1MNW4xbTAUQ/zh-cn_image_0000002798153496.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C9143BDEA7D4BD9225A1B5E98EB7D0D59C2B57FE5B27DAAF9E5B1320C6A4012)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/rFSRZSYuTa6Ae_0pOo1Zuw/zh-cn_image_0000002801308922.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9A6A540951FF00C99049EB0BFF27CFF3EE34777336D933068D54134B7D839B6)
 
 ### 示例11（单边边缘效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[edgeEffect](#edgeeffect10)接口，实现了Grid组件设置单边边缘效果。
 
@@ -2265,11 +2265,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/f2R1qYb3Qfe8-eemQKQJMQ/zh-cn_image_0000002797993562.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=19BF15E1A42E91730E7E70FB0D33ED31E0A1B011679517F4F0BE00D710BC4B85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/7kOrTr3NQFu5b9K_M-Z8uA/zh-cn_image_0000002801148978.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4DC0143B18D0565A9A58C4DCA0B67AAA5B5B1C030D80A7F7B279D0D67502FB)
 
 ### 示例12（方向键走焦换行模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[focusWrapMode](#focuswrapmode20)接口，实现了Grid组件方向键走焦换行效果。
 
@@ -2353,11 +2353,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/NnMM9gI8Q1yXAxEmFcvNYg/zh-cn_image_0000002826633433.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A0A646B88FBA9091194FFDDBC7DBB74B778D2410BA1B4F65CF008172E27ADF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ZmAPpQoYREuW0R3FgDDezQ/zh-cn_image_0000002829708833.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9D3D2DF08BCAF043159C1DB04EDE62CEE74EE59E5176C5D62072E442694118)
 
 ### 示例13（设置滚动事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过FrameNode中的[getEvent('Grid')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#geteventgrid19)获取[UIGridEvent](#uigridevent19)，并为Grid设置滚动事件回调，用于事件监听方因无法直接修改页面代码而无法使用声明式接口设置回调的场景。
 
@@ -2453,7 +2453,7 @@ struct Index {
 
 ### 示例14（滚动到指定位置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[scrollToIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#scrolltoindex)接口，实现了Grid组件滚动到指定位置。
 
@@ -2513,11 +2513,11 @@ struct GridScrollToIndexSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/CaXce6E9TVG5p7sxE9YbcQ/zh-cn_image_0000002826513493.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=207D0E1E05AAD047FC8E253B4ABB691F6DAEC0E0F341D39D8AC3EB95A94114AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/w-ePZl0gQ-C6ra-BmHRE2Q/zh-cn_image_0000002829748779.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99AB49E9ADA8D50F1BBDA687B7E808030BE8E6B984F0BEDE4986262F66A4B11)
 
 ### 示例15（实现Grid滑动选择）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture#pangesture-1)接口，实现了Grid组件一边滑动一边选择的效果。
 
@@ -2818,11 +2818,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/b7yMAOMwS4CLB8hMuaP9lQ/zh-cn_image_0000002798153498.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2397700922F05D6EAF350A6BC0CD98FEEDA6FAB33C3E49070DA79CC0501DDB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/DuGe44c2RCaypdnoFRDrXQ/zh-cn_image_0000002801308924.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E825AEE3B003AEB65D6289AD9D2AC2A441567F139A62715A151A4E09572B2C8)
 
 ### 示例16（实现GridItem自定义拖拽）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[gesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gesture-settings#gesture)接口，实现了GridItem组件自定义拖拽效果。
 
@@ -3090,11 +3090,11 @@ struct GridItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/zzl7vHkOTiab3qaw2sJaSg/zh-cn_image_0000002797993564.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=0262F31F3C21FD21E84FE50D708B5EFD4B6592DA64EF87BC9D718F21E2DC5808)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/FlRcZhyBRC2wFkYPMRoNJQ/zh-cn_image_0000002801148980.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1C077AC13157ED1C45A710754D7D8937817CB0AB81438D29F062080A7109952)
 
 ### 示例17（通过拖拽事件实现GridItem拖拽）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[拖拽事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop)实现拖拽GridItem到Grid边缘时Grid自动滚动的功能。
 
@@ -3164,11 +3164,11 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/65ggLb7wSySaoq3_m1LUJw/zh-cn_image_0000002826633435.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=0101688FB1B85EB31E4F05BF18AF7F0F14418617824AE366FEC2A79E2F500E4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/-qeZ01dVRI6KHC-tL2vNDg/zh-cn_image_0000002829708835.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=492641B7DC249EF9381837AFFA584318E067FB92E1E2F5EAD5BC07B6B8B42AC6)
 
 ### 示例18（Grid组件基于断点配置列数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例展示了Grid组件支持基于断点配置列数效果。
 
@@ -3220,19 +3220,19 @@ struct GridExample {
 
 Grid宽度属于sm及更小的断点区间时显示2列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/rJDuK78dTfKkVV67AhEEMA/zh-cn_image_0000002826513495.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAF543C001C66664D1A744C8D47EDA8B6749097BC5DB5A7376DE785000380FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/MPtmg0HMSHGLiiFpWDnToQ/zh-cn_image_0000002829748781.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=96502B36C4F83E9A0660503D51324D69195A34F929B5E173E8A45662F4F3C278)
 
 Grid宽度属于md断点区间时显示3列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/3NwcTE8CQBCVa_e24szk_g/zh-cn_image_0000002798153500.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E5846F6683FE76D493100B0798E36FDB197FFAC65D2F8D99170D3331CD35BF2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Q0pszSTLRSmttm2AtWhlbg/zh-cn_image_0000002801308926.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=055087C5B8DA8491002F3B5E6420FCD6F46EAFFCF97F014C768D52820AFB45F3)
 
 Grid宽度属于lg及更大的断点区间时显示5列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/cS8HBeU0QlC3Q6wvisLCnw/zh-cn_image_0000002797993566.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3B418A663B1285F0C52C5FF5A1E136C9D53C13BDE561BF8933F3E9ACE87C140)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/aHJmYCehR8O7eGzZ4H2rIw/zh-cn_image_0000002801148982.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=DED9201703F9BAAD7B12D3B52B20DE71B168F2901932FDCA9E224AC4D03BD411)
 
 ### 示例19（获取内容总大小）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22 开始，该示例实现了获取内容总大小的功能。
 
@@ -3316,11 +3316,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/282zeeeSRe-b8L2zrjnElw/zh-cn_image_0000002826633437.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF8D4B08D1E82D0415FF8BFC91D075F6538621710779F3ADE4E50CECF371916)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/_lg6gMErSbyvdll65Cg0pw/zh-cn_image_0000002829708837.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEA85E840C728C10759B1F0C69F06CF5566453FF091AA38AAC91DCCE088EF84D)
 
 ### 示例20（设置多选聚拢动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过打开Grid多选聚拢动画开关，实现了在GridItem上长按弹出菜单时，通过[bindContextMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-menu#bindcontextmenu8)聚拢显示范围内被选中的GridItem的效果。
 
@@ -3422,11 +3422,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/NhI9Y9PdTQyb2k4DTfAyyA/zh-cn_image_0000002826513497.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=76857A0D478E7ACC736A00729C83A29A1B119285FC1BF394527A5ABC40FA4E3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/IYR4UbgOSYulJvE3DA6aMw/zh-cn_image_0000002829748783.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=7536C87B97FFBC5197FB5DD4344AC033FD8DED9CF84DA24C379933FDB5F66300)
 
 ### 示例21（设置滑动多选）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过使用enableEditMode双向绑定和onEditModeChange事件监听在Grid上双指滑动进入多选模式的通知，实现了在Grid上边滑动边选择的效果。
 
@@ -3521,11 +3521,11 @@ struct GridExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/Xf_0eD23RwGyNMeK-zU4tA/zh-cn_image_0000002798153502.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77E7323F3F5851FED94BC4FD8D27DCA27BA2908511783A09B45D7E2B6193E03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/ZX99yZbNTKe0mvS_lGUcJg/zh-cn_image_0000002801308928.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B2D79770F073F74AF3D63519B329E1590B59F1C287E79E7450DEF782E703872)
 
 ### 示例22（使用OnMove进行拖拽）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API版本26.0.0开始，该示例展示了Grid使用LazyForEach的[onMove](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-drag-sorting#onmove)接口进行拖拽排序的效果，支持拖动到Grid边缘时触发Grid的自动滚动，同时Grid存在跨行跨列节点。
 
@@ -3736,5 +3736,5 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/utu88xAXTUa-QPCYwZ_V8A/zh-cn_image_0000002797993568.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D1D95E8FA8B5920E4E5735EFBCAC46573599BAF6D20FFDFDEFFA20AD4370ED7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/eg50MUyJS2-LICMeN7xw7g/zh-cn_image_0000002801148984.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=61D0A2C4E388052057D410658A74960976549ED393716FCCF9812DC09EF28ED6)
 

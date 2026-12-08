@@ -146,9 +146,9 @@
 开启开关后，可通过[excludeNodeByName()方法](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-api#section14183309272)排除一个不存在的模块。
 
 1. 按照以上方式开启开关**Enable ohpm execution by hvigor**。
-2. 在工程级build-profile.json5的module字段下，添加工程中不存在的模块，如testModule。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/uZ1NtCcDTYC6RbYohi9mDQ/zh-cn_image_0000002792862904.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=050E10EBE7471EDB77BFFBC235082070DBCE6BA6E5261C8D6ACE86E33AC663CD)
+2. 在工程级build-profile.json5的module字段下，添加工程中不存在的模块，如testModule。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/U5mIvilzTeSaZIGuOso-WQ/zh-cn_image_0000002792862904.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE6783E29964AE0225237AA6D7BAD15BF6DCF7EFB8CF6CA5646411AA0DBD6F83)
 
-3. 调用excludeNodeByName方法，排除不存在的模块testModule。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/bRfEr0FyTJGtpaUeY2_6ng/zh-cn_image_0000002821742811.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A2DF30C5198FE99430E1802679D13A423397CF62B99ED2402C8DE6DD27FB464)
+3. 调用excludeNodeByName方法，排除不存在的模块testModule。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/7VX8Kb6eRgW9Tj216IkeMA/zh-cn_image_0000002821742811.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=E711DC91407100A4D99C9272B899416E0A0D73781EE82582E5156809ABE491A5)
 
 4. 执行构建成功。
 
@@ -156,7 +156,7 @@
 
 调用[setDependenciesOpt()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-build-expanding-context#section18789410129)、[setOverrides()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-build-expanding-context#section469812496459)等方法动态修改oh-package.json5中的依赖信息后，执行sync或build等操作时，DevEco Studio会执行两次ohpm install操作，开启开关后，Hvigor仅执行一次ohpm install，可提升构建的效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/CcpOTdCeQWiO0AI8KW22cg/zh-cn_image_0000002821822815.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=26943E8DDE147E01E9E08E2A8E09527468986EF88C249B64758B21BABB49EE27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/uTIbBUdTSuGiY5XALA1_zw/zh-cn_image_0000002821822815.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F4BBDEFA071CCC93541D0CD65A8600F3E0B7E786B8588C6BACE89743E521A0A)
 
 ## 通过IClang提升C++增量编译效率
 

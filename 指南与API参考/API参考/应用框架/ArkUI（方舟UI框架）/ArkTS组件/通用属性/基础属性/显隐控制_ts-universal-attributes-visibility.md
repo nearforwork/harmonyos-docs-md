@@ -1,6 +1,6 @@
 # 显隐控制
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 控制组件是否可见，适用于根据业务状态动态调整组件显示效果和页面布局的场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## visibility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 visibility(value: Visibility): T
 
@@ -35,7 +35,7 @@ visibility(value: Visibility): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置visibility的不同值，实现不同的显隐控制效果。
 
@@ -64,5 +64,5 @@ struct VisibilityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/y20dI0mSSxWDJnCT8VmpJA/zh-cn_image_0000002826633265.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=E23D1D4F5B77E8718E69C8FEF07B4E9FA651A0279E38081CDE86B8FFE2C947C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/S6jVy8srQhSMOd2E8P25Jw/zh-cn_image_0000002829708665.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=76351D2ADF31F32D220E090F45F8E08CA86EBA3102AEF3A342E1D743BCC73F30)
 

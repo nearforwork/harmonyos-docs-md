@@ -1163,10 +1163,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 将设备侧应用包名定义为remoteBundleName
         let remoteBundleName: string = '';
 
@@ -1175,16 +1177,17 @@ try {
         }).catch((error: BusinessError) => {
           console.error(`Failed to check remote app install. Code is ${error.code}, message is ${error.message}.`);
         })
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is ${error.message}`);
 }
@@ -1251,10 +1254,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 将设备侧应用包名定义为remoteBundleName
         let remoteBundleName: string = '';
 
@@ -1263,16 +1268,17 @@ try {
         }).catch((error: BusinessError) => {
           console.error(`Failed to check get remote app version. Code is ${error.code}, message is${error.message}.`);
         })
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is${error.message}`);
 }
@@ -1340,10 +1346,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 将设备侧应用包名定义为remoteBundleName
         let remoteBundleName: string = '';
 
@@ -1353,16 +1361,17 @@ try {
         }).catch((error: BusinessError) => {
           console.error(`Failed to start remote app. Code is ${error.code}, message is${error.message}.`);
         })
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is${error.message}`);
 }
@@ -1515,10 +1524,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 设置设备侧应用的应用信息：包名与指纹
         // 包名与指纹，可在华为开发者联盟获取
         let appInfo: wearEngine.AppInfo = {
@@ -1542,16 +1553,17 @@ try {
         }).catch((error: BusinessError) => {
           console.error(`Failed to send message. Code is ${error.code}, message is ${error.message}.`);
         })
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is ${error.message}`);
 }
@@ -1613,10 +1625,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 设置设备侧应用的应用信息：包名与指纹
         // 包名与指纹，可在华为开发者联盟获取
         let appInfo: wearEngine.AppInfo = {
@@ -1666,20 +1680,21 @@ try {
                 console.info(`Succeeded in transferring file, the progress is ${p2pResult.progress}.`);
               }
             });
-          } catch (fileErr) {
-            console.error(`Failed to open file. Code is ${fileErr.code}, message is${fileErr.message}`);
-            if (file) fileIo.closeSync(file);
-          }
+        } catch (fileErr) {
+          console.error(`Failed to open file. Code is ${fileErr.code}, message is${fileErr.message}`);
+          if (file) fileIo.closeSync(file);
         }
-      } catch (error) {
-        console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
+        break;
+      }
+    } catch (error) {
+      console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is ${error.message}`);
 }
@@ -1749,10 +1764,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 设置设备侧应用的应用信息：包名与指纹
         // 包名与指纹，可在华为开发者联盟获取
         let appInfo: wearEngine.AppInfo = {
@@ -1781,16 +1798,17 @@ try {
           console.error(`Failed to cancel transfer file. Code is ${error.code}, message is ${error.message}.`);
         })
         fileIo.close(p2pFile.file);
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is ${error.message}`);
 }
@@ -1856,10 +1874,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 设置设备侧应用的应用信息：包名与指纹
         // 包名与指纹，可在华为开发者联盟获取
         let appInfo: wearEngine.AppInfo = {
@@ -1881,16 +1901,17 @@ try {
         }).catch((error: BusinessError) => {
           console.error(`Failed to register message receiver. Code is ${error.code}, message is ${error.message}.`);
         })
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is ${error.message}`);
 }
@@ -1956,10 +1977,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 设置设备侧应用的应用信息：包名与指纹
         // 包名与指纹，可在华为开发者联盟获取
         let appInfo: wearEngine.AppInfo = {
@@ -1981,16 +2004,17 @@ try {
         }).catch((error: BusinessError) => {
           console.error(`Failed to register file receiver. Code is ${error.code}, message is ${error.message}.`);
         })
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is ${error.message}`);
 }
@@ -2057,10 +2081,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 设置设备侧应用的应用信息：包名与指纹
         // 包名与指纹，可在华为开发者联盟获取
         let appInfo: wearEngine.AppInfo = {
@@ -2086,16 +2112,17 @@ try {
         }).catch((error: BusinessError) => {
           console.error(`Failed to register file receiver. Code is ${error.code}, message is ${error.message}.`);
         })
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is ${error.message}`);
 }
@@ -2160,10 +2187,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 设置设备侧应用的应用信息：包名与指纹
         // 包名与指纹，可在华为开发者联盟获取
         let appInfo: wearEngine.AppInfo = {
@@ -2191,16 +2220,17 @@ try {
         }).catch((error: BusinessError) => {
           console.error(`Failed to register message receiver. Code is ${error.code}, message is ${error.message}.`);
         })
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is ${error.message}`);
 }
@@ -2265,10 +2295,12 @@ let p2pClient: wearEngine.P2pClient = wearEngine.getP2pClient(this.getUIContext(
 try {
   let deviceList: wearEngine.Device[] = await deviceClient.getConnectedDevices();
 
-  deviceList.forEach(async (device, idx) => {
+  let targetDevice: wearEngine.Device | undefined;
+  for (const device of deviceList) {
     try {
       // 挑选支持应用安装的设备
       if (await device.isDeviceCapabilitySupported(wearEngine.DeviceCapability.APP_INSTALLATION)) {
+        targetDevice = device;
         // 设置设备侧应用的应用信息：包名与指纹
         // 包名与指纹，可在华为开发者联盟获取
         let appInfo: wearEngine.AppInfo = {
@@ -2296,16 +2328,17 @@ try {
         }).catch((error: BusinessError) => {
           console.error(`Failed to register file receiver. Code is ${error.code}, message is ${error.message}.`);
         })
+        break;
       }
     } catch (error) {
       console.error(`Failed to check device capability. Code is ${error.code}, message is ${error.message}.`);
     }
+  }
 
-    if (idx === deviceList.length - 1) {
-      // 若不存在目标设备则抛出错误
-      throw new Error('Cannot find target device');
-    }
-  })
+  if (!targetDevice) {
+    // 若不存在目标设备则抛出错误
+    throw new Error('Cannot find target device');
+  }
 } catch (error) {
   console.error(`Failed to get connected devices. Code is ${error.code}, message is ${error.message}`);
 }

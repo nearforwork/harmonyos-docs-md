@@ -1,6 +1,6 @@
 # AbilityBase_Element
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct AbilityBase_Element {...} AbilityBase_Element
@@ -8,7 +8,7 @@ typedef struct AbilityBase_Element {...} AbilityBase_Element
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明[Want](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-want-h)中Element结构体。
 
@@ -20,11 +20,11 @@ typedef struct AbilityBase_Element {...} AbilityBase_Element
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------|:---------|

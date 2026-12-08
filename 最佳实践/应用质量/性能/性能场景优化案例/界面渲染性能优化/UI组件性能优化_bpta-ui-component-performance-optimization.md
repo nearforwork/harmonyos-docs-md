@@ -2,26 +2,31 @@
 
 应用启动到UI页面展示过程包含框架初始化、页面加载和布局渲染三个步骤。其中页面加载和布局渲染的主要流程如下：
 
-**图1**页面首次加载过程流程图
+**图1** 页面首次加载过程流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/oiSB9xNlQ0ChL6-3E_KNqQ/zh-cn_image_0000002229336857.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0785D54FF8EE9EA56F8BB3B55EB1A886ADC94BB46294C4F36ED74026E853066 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/yMbcQWK2Sv-hAiADFOL3Cw/zh-cn_image_0000002800943490.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=973FCE167D4500DE8CE6DE6250C961936EC888EDFBFD57848B1801EA2513295E)
 
 * 在执行页面文件时，前端UI描述会在后端创建相应的FrameNode节点树。该树主要用于处理UI组件属性更新、布局测算、事件处理。每个树节点和前端UI组件是一一对应的关系。
+
 * FrameNode节点树生成之后，根节点开始创建布局任务。该任务遍历所有子节点并创建子节点的布局包装任务。布局包装任务包括执行相关测算和布局任务。
+
 * 布局包装任务完成后，每个FrameNode将创建相应的渲染包装任务并进行内容绘制。
 
 可以看到，应用启动后页面加载和渲染的性能与FrameNode树上的节点数量以及每个节点上的属性相关。因此，为缩短页面加载和布局渲染时长，在前端使用UI组件时可以考虑以下优化方案：
 
 * 避免在自定义组件的生命周期内执行高耗时操作：自定义组件创建后在渲染前会调用其生命周期回调函数，若函数中包含高耗时操作将阻塞UI渲染，将增加主线程负担。
+
 * 按需注册组件属性：后端在创建FrameNode节点树时，对于组件上注册的每个属性也会保存在FrameNode节点上，包括渲染类属性集合（如颜色）和布局类属性集合（如长宽，对齐方式）。在FrameNode执行布局包装任务和渲染包装任务时，属性集合将作为输入参与。因此，在应用开发中应按需注册组件属性，避免设置冗余属性。
+
 * 使用@Builder函数代替自定义组件：前端定义的每一个自定义组件都会在后端FrameNode节点树上创建一对一的CustomNode类型的节点。CustomNode类作为FrameNode的子类，用于处理自定义组件相关业务逻辑。当在页面上大量使用自定义组件时，会成倍增加FrameNode节点树上CustomNode类型的节点数量，增加页面创建和渲染时长。因此，在满足业务需求的前提下，可以优先使用@Builder函数代替自定义组件。
+
 * 合理使用布局容器组件：ArkUI提供了一系列布局容器组件用于开发者快速搭建页面，具体可参考[构建布局](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-build-layout)。不同的业务场景应选择合适的布局容器组件，并合理使用该组件的特性功能可以有效缩短页面布局时长。
 
 ## 避免在自定义组件的生命周期内执行高耗时操作
 
-**图2**自定义组件生命周期流程图
+**图2** 自定义组件生命周期流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/QCE3LBMgQQ6UEoFG9lh7Pg/zh-cn_image_0000002229451353.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA6DA47A567CABA6A145EC161FA63C4F4AA1E6C2F130879B5303DAA5DB299D72 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/RzmVAbr0SnOngJfaGI0ZTQ/zh-cn_image_0000002800783562.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BAF3C4143A4D901DDADB7F177BF7C7EC64047FB58B89FB70D4FA56318C2DFC)
 
 如上图所示，自定义组件创建完成之后，在build函数执行之前，将先执行aboutToAppear()生命周期回调函数。此时若在该函数中执行耗时操作，将阻塞UI渲染，增加UI主线程负担。因此，应尽量避免在自定义组件的生命周期内执行高耗时操作。对于复杂计算的耗时场景，可以将计算结果进行缓存处理。对于不需要等待结果的高耗时任务，可以采用多线程处理该任务，通过并发的方式避免主线程阻塞。在aboutToAppear()生命周期函数内建议只做当前组件的初始化逻辑，其他业务逻辑可以按需提前或延后处理。假设在首页视频列表中的子组件内需要初始化创建一个复杂播放器对象，该对象的创建非常耗时。若在该组件的aboutToAppear()函数中创建该对象，当首页加载渲染时，列表内每个子组件的渲染都将等待相应的播放器对象初始化创建完成，此时页面加载将非常耗时甚至可能出现白屏。伪代码如下:
 
@@ -137,7 +142,7 @@ struct Index {
 
 可以通过[冷启动分析：Launch分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-launch-overview)工具抓取Trace，根据hiTraceMeter性能打点，查看耗时为1.956ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/s5Ume7MLQ9-wzxDRqsVaLg/zh-cn_image_0000002193851480.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC5395981F72CEC45FC240422BE7ECA41A12757F28CF9EDA0CB5612F07630D9C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/uV8uFeHlSO67qSxgcD15OQ/zh-cn_image_0000002829343421.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D8860283365D7FB52A16F84EE27A9F3F98F9682005BD189DC243EB52E6A185)
 
 **正例**
 
@@ -178,13 +183,14 @@ struct Index {
 
 可以通过[冷启动分析：Launch分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-launch-overview)工具抓取Trace，根据hiTraceMeter性能打点，查看耗时为0.071ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/yiNYMqr3QtavaM8IZtPHAA/zh-cn_image_0000002229451345.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=61093BF9660E52E689581AE17706644FF08A219CEA30A97040C7599EED7BD065 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/kIksBzJ5SW2G-wFThfaF0g/zh-cn_image_0000002829303373.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEFC2871AE2D039AB1509FC89A29308F03765B2AF29C6B351D6609C84C9A08ED)
+
+**表1** 耗时统计
 
 |写法|耗时情况|
 |:--------------------------------------------------|:------|
 |资源信息为参数：getStringSync($r('app.string.app_name'))|1.956ms|
 |资源ID为参数：getStringSync($r('app.string.app_name').id)|0.071ms|
-[**表1**耗时统计]
 
 可得出结论：参数为资源信息时比参数为资源ID值时耗时更多。所以当需要使用类似方法时，使用资源ID值作为参数更优，可有效减少自定义组件生命周期耗时。
 
@@ -222,14 +228,15 @@ build() {
 
 使用AttributeModifier动态注册组件属性相比于直接在组件上使用属性方法静态注册组件属性，主要存在以下两点区别：
 
-* 动态注册属性：系统提供AttributeModifier接口，支持开发者自定义AttributeModifier接口的实现类。 当应用运行时，系统调用AttributeModifier接口的实现类中与组件样式相关的方法，在该方法内按照开发者自定义的业务逻辑动态设置组件属性。
+* 动态注册属性：系统提供AttributeModifier()接口，支持开发者自定义AttributeModifier()接口的实现类。当应用运行时，系统调用AttributeModifier()接口的实现类中与组件样式相关的方法，在该方法内按照开发者自定义的业务逻辑动态设置组件属性。
+
 * Diff更新属性：当组件创建或者更新时，重新执行组件的样式属性对象的更新接口。属性Diff逻辑基于Map实现，其中key值是属性类型，value值是属性修改器对象。更新场景下，通过key找到对应的属性修改器对象进行Diff对比，若有更新变化再通知native侧进行属性更新。
 
 以一个简单的公共头像组件为例演示AttributeModifier方案的性能收益。公共头像组件要求对于有用户头像的数据，界面展示用户头像图片。对于没有用户头像的数据，界面展示灰色背景和用户名的第一个字符。现列表展示1000个头像组件，界面效果如下：
 
-**图3**表格展示头像组件界面
+**图3** 表格展示头像组件界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/ziU-xkU3QMmdkFlfaC0Ysg/zh-cn_image_0000002193851484.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC0A34DA9D8332869CA66F791E0680EFA16C263E3FE52BB2020FA46BDC6698E6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/7_bBEm1dT8y6sJp01yW_cg/zh-cn_image_0000002800943492.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F8040A5EE03E52044819EDB7FB32B124532C5E0C2AF359F490D0A3AA6B6A387)
 
 使用属性方法的方式给头像组件设置属性，代码如下：
 
@@ -322,7 +329,7 @@ struct Avatar {
 }
 ```
 
-将方案改为采用AttributeModifier动态注册属性的方式，需要新增自定义类实现AttributeModifier接口，并修改Avatar组件的属性注册逻辑。具体改动代码如下：
+将方案改为采用AttributeModifier动态注册属性的方式，需要新增自定义类实现AttributeModifier()接口，并修改Avatar组件的属性注册逻辑。具体改动代码如下：
 
 ```typescript
 // 1.Custom Attribute Modifier, this class implements the AttributeModifier interface
@@ -400,18 +407,29 @@ struct Avatar {
 
 对于上述两种方案，逐渐增加注册的属性个数，通过DevEco Studio提供的Launch场景分析能力获取两个方案的页面加载耗时（PageRouterManager::LoadPage）和应用侧首帧耗时（First Frame - App Phase），对比如下：
 
-|  |静态注册属性||||动态注册属性||||
-|:--------------------------|:---------|----------|----------|----------|:---------|----------|----------|----------|
-|注册的属性个数|6个|12个|18个|24个|6个|12个|18个|24个|
-|PageRouterManager::LoadPage|639ms900μs|668ms624μs|719ms139μs|764ms437μs|640ms989μs|662ms112μs|705ms407μs|717ms294μs|
-|First Frame - App Phase|45ms554μs|45ms638μs|52ms918μs|52ms643μs|44ms603μs|43ms923μs|46ms709μs|46ms355μs|
-[**表2**静态注册属性和动态注册属性在不同属性数量下耗时]
+**表2** 静态注册属性和动态注册属性在不同属性数量下耗时
 
-**图4**静态注册属性和动态注册属性在不同属性数量下LoadPage耗时   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/c9KYIbELTTarOYgKwC5MzQ/zh-cn_image_0000002193851492.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=32C1642B8C63631E24B8C99FB04B16391BE7727661A07B210DFE576D585FA571 "点击放大")
+**静态注册属性**
 
-**图5**静态注册属性和动态注册属性在不同属性数量下First Frame - App Phase耗时   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/riEm5m2vSFmKSt6_kB7Lmg/zh-cn_image_0000002229451349.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=90CA8B0A729580EAE50C8153CB4FE0EA414B976D7DAD4EE85564ECCF13FDD2EC "点击放大")
+|注册的属性个数|6个|12个|18个|24个|
+|:--------------------------|:---------|:---------|:---------|:---------|
+|PageRouterManager::LoadPage|639ms900μs|668ms624μs|719ms139μs|764ms437μs|
+|First Frame - App Phase|45ms554μs|45ms638μs|52ms918μs|52ms643μs|
+
+**动态注册属性**
+
+|注册的属性个数|6个|12个|18个|24个|
+|:--------------------------|:---------|:---------|:---------|:---------|
+|PageRouterManager::LoadPage|640ms989μs|662ms112μs|705ms407μs|717ms294μs|
+|First Frame - App Phase|44ms603μs|43ms923μs|46ms709μs|46ms355μs|
+
+**图4** 静态注册属性和动态注册属性在不同属性数量下LoadPage耗时
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/eP8uMwutSn6QJHETg3Atgg/zh-cn_image_0000002800783564.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=262427A1130B310381949009165960E31073C61C58C64145BCAA391B12B67778)
+
+**图5** 静态注册属性和动态注册属性在不同属性数量下First Frame - App Phase耗时
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/4P7l_hYkREiGqWj_ZlH1Fg/zh-cn_image_0000002829343423.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE33F170A0A1762FC4E3183D8116CEEB6CEB084B9568CDCF1CED0329F47901BE)
 
 可以看到，当注册的属性个数较少时，使用动态注册的方案收益并不明显。当注册的属性个数递增时，动态注册的收益效果同步线性递增。
 
@@ -419,12 +437,16 @@ struct Avatar {
 
 在ArkUI中使用自定义组件时，在build阶段将在后端FrameNode树创建一个相应的CustomNode节点，在渲染阶段时也会创建对应的RenderNode节点，如下图所示。
 
-**图6**前后端UI组件树关系图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/w7p4FDl7TR6nPPq0b5vYnA/zh-cn_image_0000002229336861.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=17179554489115E86ADEC3C13D377C5BA985F0C7F3AE711767AE208399480C67 "点击放大")
+**图6** 前后端UI组件树关系图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Kqk-mAfWRIeJFyFqYIl6iQ/zh-cn_image_0000002829303375.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F94E0EA16D96A91BA1EEF8D747CBD34F87AB60F2ED6ECAAF52A99066188AA08D)
 
 * 前端UI描述结构会在后端创建相应的FrameNode节点树；
+
 * FrameNode节点树主要用于处理UI组件属性更新、布局测算、事件处理等业务逻辑；
+
 * CustomNode作为FrameNode的子类，用于处理自定义组件相关业务逻辑，比如执行build函数。
+
 * FrameNode节点树在渲染阶段生成后端渲染树进行UI渲染。
 
 因此，在应用开发时，减少自定义组件的使用，尤其是自定义组件在循环中的使用，将成倍减少FrameNode节点树上CustomNode节点数量，有效缩短页面的加载和渲染时长。当在应用中使用自定义组件时，可以优先考虑使用@Builder函数代替自定义组件，@Builder函数不会在后端FrameNode节点树上创建一个新的树节点。
@@ -436,9 +458,9 @@ struct Avatar {
 
 例如，在使用ForEach循环展示卡片列表信息时，界面展示如下：
 
-**图7**卡片列表界面
+**图7** 卡片列表界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lbuoO55gS7yZF2szBPDcjA/zh-cn_image_0000002194011052.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A4855C504F34385E9FFC4BF0948C776926C9BBFB7AE9AE184FE6B638E0C17E5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/KvQXB5kpSiWCc4jQ2sWdXA/zh-cn_image_0000002800943494.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFCF65DAA4665F0F347D0E4D296FDCCFEC8DFC8D4735B5232828AF69E6D278CD)
 
 使用自定义组件方案，示例代码如下：
 
@@ -570,11 +592,13 @@ export struct UserCardList {
 
 将组件数量从30个递增到3000个，通过profiler获取页面加载标签PageRouterManager::LoadPage和页面UI刷新任务标签UITaskScheduler::FlushTask的耗时，对比两种方案的耗时如下：
 
-**图8**两种方案LoadPage标签耗时对比   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/unh5c37eS4qhoeqkAPBNRA/zh-cn_image_0000002193851476.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=03925B45D27AFAB2F1065124370771E9C6A5C2B55168F5F734355CD77DC65680 "点击放大")
+**图8** 两种方案LoadPage标签耗时对比
 
-**图9**两种方案UITaskSchedule标签耗时对比   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/20vAs3J3RriatuYXjHOASQ/zh-cn_image_0000002229451369.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=C729B5D9ED68835B9226BB4F339F5FB5E8D7499BEF7CFC3CD908C3EC8BD50184 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WKk-HZ0-TNCIl0lomxYWHw/zh-cn_image_0000002800783566.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=67B0D09262BB164AF38B4E98EB9AB0A893C41388CFE4D7C7A932A8C2B4BB1C97)
+
+**图9** 两种方案UITaskSchedule标签耗时对比
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/woHrwuDOTwi-_0osG3POew/zh-cn_image_0000002829343425.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=41EAB0B57C9DBCE08494C03F21ED4F1E02C4F241887E95752E59E50BAD0A9E20)
 
 通过对比图可以看到，@Builder方案在页面加载和刷新UI页面（包括布局、渲染和动画）方面优于自定义组件方案。随着组件个数增加，收益也线性增加。
 

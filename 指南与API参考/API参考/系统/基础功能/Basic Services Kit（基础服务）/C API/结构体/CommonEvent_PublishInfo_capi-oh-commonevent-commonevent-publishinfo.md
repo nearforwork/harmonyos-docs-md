@@ -1,6 +1,6 @@
 # CommonEvent_PublishInfo
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct CommonEvent_PublishInfo CommonEvent_PublishInfo
@@ -8,7 +8,7 @@ typedef struct CommonEvent_PublishInfo CommonEvent_PublishInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 发布公共事件时使用的公共事件属性对象。该对象封装了发布公共事件所需的各项属性配置，适用于应用需要发布自定义公共事件并指定发布参数的场景。
 

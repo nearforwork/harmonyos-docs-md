@@ -1,6 +1,6 @@
 # @ohos.accessibility.GesturePath (手势路径)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 GesturePath表示手势路径信息。
 
@@ -11,7 +11,7 @@ GesturePath表示手势路径信息。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```ts
 import { GesturePath } from '@kit.AccessibilityKit';
@@ -19,7 +19,7 @@ import { GesturePath } from '@kit.AccessibilityKit';
 
 ## GesturePath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示手势路径信息，用于无障碍服务中模拟用户触摸手势（如点击、滑动等）。
 
@@ -27,7 +27,7 @@ import { GesturePath } from '@kit.AccessibilityKit';
 
 ### 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-----------|:---------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:--------------------------------------------------|
@@ -36,7 +36,7 @@ import { GesturePath } from '@kit.AccessibilityKit';
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 constructor(durationTime: number)
 

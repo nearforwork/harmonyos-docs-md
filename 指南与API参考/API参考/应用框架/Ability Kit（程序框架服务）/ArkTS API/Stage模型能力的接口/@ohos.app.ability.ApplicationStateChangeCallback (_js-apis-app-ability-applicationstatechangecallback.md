@@ -1,6 +1,6 @@
 # @ohos.app.ability.ApplicationStateChangeCallback (应用进程状态变化监听器)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块用于监听当前应用进程的状态变化。为了便于表述，下文中将"应用进程"简称为"进程"。
 
@@ -13,7 +13,7 @@
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该模块仅支持监听当前进程的前后台状态变化。如果需要监听整个应用的前后台状态变化，可使用[ApplicationStateObserver.onForegroundApplicationChanged](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-applicationstateobserver#applicationstateobserveronforegroundapplicationchanged)。
 > 说明
@@ -25,7 +25,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ApplicationStateChangeCallback } from '@kit.AbilityKit';
@@ -33,7 +33,7 @@ import { ApplicationStateChangeCallback } from '@kit.AbilityKit';
 
 ## ApplicationStateChangeCallback.onApplicationForeground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onApplicationForeground(): void
 
@@ -49,7 +49,7 @@ onApplicationForeground(): void
 
 ## ApplicationStateChangeCallback.onApplicationBackground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onApplicationBackground(): void
 

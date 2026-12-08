@@ -1,6 +1,6 @@
 # @ohos.util.stream (数据流基类stream)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供基本流类型的处理能力，支持数据分块读取或写入，避免一次性加载整个数据到内存。
 
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { stream } from '@kit.ArkTS';
@@ -19,13 +19,13 @@ import { stream } from '@kit.ArkTS';
 
 ## Writable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 可写入数据的流。可写流允许将数据写入到目标中，这个目标可以是文件、HTTP 响应、标准输出、另一个流等。可写流采用缓冲区机制：数据通过[write()](#write)写入缓冲区，缓冲区数据通过[doWrite()](#dowrite)自动写出到目标，开发者需实现doWrite以定义数据写出的具体行为。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -43,7 +43,7 @@ import { stream } from '@kit.ArkTS';
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -61,7 +61,7 @@ let writableStream = new stream.Writable();
 
 ### write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(chunk?: string | Uint8Array, encoding?: string, callback?: Function): boolean
 
@@ -115,7 +115,7 @@ writableStream.write("test", "utf8");
 
 ### end
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 end(chunk?: string | Uint8Array, encoding?: string, callback?: Function): Writable
 
@@ -172,7 +172,7 @@ writableStream.end("finish", "utf8", () => {
 
 ### setDefaultEncoding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDefaultEncoding(encoding?: string): boolean
 
@@ -214,7 +214,7 @@ console.info("Writable is result", result); // Writable is result true
 
 ### cork
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cork(): boolean
 
@@ -250,7 +250,7 @@ console.info("Writable cork result", result); // Writable cork result true
 
 ### uncork
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uncork(): boolean
 
@@ -292,7 +292,7 @@ writableStream.on("finish", () => {
 
 ### on
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: string, callback: Callback<emitter.EventData>): void
 
@@ -333,7 +333,7 @@ writableStream.write("hello", "utf8", () => {
 
 ### off
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: string, callback?: Callback<emitter.EventData>): void
 
@@ -379,7 +379,7 @@ setTimeout(() => {
 
 ### doInitialize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doInitialize(callback: Function): void
 
@@ -414,7 +414,7 @@ new MyWritable();
 
 ### doWrite
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doWrite(chunk: string | Uint8Array, encoding: string, callback: Function): void
 
@@ -452,7 +452,7 @@ writableStream.write("data", "utf8");
 
 ### doWritev
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doWritev(chunks: string[] | Uint8Array[], callback: Function): void
 
@@ -494,7 +494,7 @@ writableStream.end();
 
 ## ReadableOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Readable构造函数的选项信息。
 
@@ -508,13 +508,13 @@ Readable构造函数的选项信息。
 
 ## Readable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示可读取数据的流。可读流用于从数据源（如文件、网络套接字等）读取数据。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -532,7 +532,7 @@ Readable构造函数的选项信息。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -550,7 +550,7 @@ let readableStream = new stream.Readable();
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options: ReadableOptions)
 
@@ -577,7 +577,7 @@ let readableStream = new stream.Readable(option);
 
 ### read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 read(size?: number): string | null
 
@@ -628,7 +628,7 @@ console.info("Readable data is", dataChunk); // Readable data is test
 
 ### resume
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resume(): Readable
 
@@ -663,7 +663,7 @@ console.info("Readable test resume", !readableStream.isPaused()); // 切换流�
 
 ### pause
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): Readable
 
@@ -698,7 +698,7 @@ console.info("Readable test pause", readableStream.isPaused()); // Readable test
 
 ### setEncoding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setEncoding(encoding?: string): boolean
 
@@ -741,7 +741,7 @@ console.info("Readable result", result); // Readable result true
 
 ### isPaused
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isPaused(): boolean
 
@@ -777,7 +777,7 @@ console.info("Readable isPaused", readableStream.isPaused()); // Readable isPaus
 
 ### pipe
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pipe(destination: Writable, options?: Object): Writable
 
@@ -832,7 +832,7 @@ readableStream.pipe(writableStream);
 
 ### unpipe
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unpipe(destination?: Writable): Readable
 
@@ -890,7 +890,7 @@ readableStream.on("data", () => {
 
 ### on
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: string, callback: Callback<emitter.EventData>): void
 
@@ -929,7 +929,7 @@ readableStream.on("error", () => {
 
 ### off
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: string, callback?: Callback<emitter.EventData>): void
 
@@ -973,7 +973,7 @@ readableStream.push("test");
 
 ### doInitialize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doInitialize(callback: Function): void
 
@@ -1009,7 +1009,7 @@ myReadable.on("data", () => {
 
 ### doRead
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doRead(size: number): void
 
@@ -1045,7 +1045,7 @@ readableStream.on("data", () => {
 
 ### push
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 push(chunk: Uint8Array | string | undefined | null, encoding?: string): boolean
 
@@ -1088,7 +1088,7 @@ console.info("Readable push test", readableStream.readableLength); // Readable p
 
 ## Duplex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 双工流是一个同时支持可读和可写能力的流。双工流允许数据在两个方向上进行传输，既可以读取数据，又可以写入数据。
 
@@ -1096,7 +1096,7 @@ Duplex类继承[Readable](#readable)，支持Readable中所有的方法。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -1114,7 +1114,7 @@ Duplex类继承[Readable](#readable)，支持Readable中所有的方法。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1132,7 +1132,7 @@ let duplex = new stream.Duplex();
 
 ### write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(chunk?: string | Uint8Array, encoding?: string, callback?: Function): boolean
 
@@ -1190,7 +1190,7 @@ console.info("duplexStream result", result); // duplexStream result true
 
 ### end
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 end(chunk?: string | Uint8Array, encoding?: string, callback?: Function): Writable
 
@@ -1247,7 +1247,7 @@ duplexStream.end("test", "utf8", () => {
 
 ### setDefaultEncoding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDefaultEncoding(encoding?: string): boolean
 
@@ -1292,7 +1292,7 @@ console.info("duplexStream is result", result); // duplexStream is result true
 
 ### cork
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cork(): boolean
 
@@ -1318,7 +1318,7 @@ console.info("duplexStream cork result", result); // duplexStream cork result tr
 
 ### uncork
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uncork(): boolean
 
@@ -1362,7 +1362,7 @@ console.info("Duplex test uncork", dataWritten); // Duplex test uncork ab
 
 ### doWrite
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doWrite(chunk: string | Uint8Array, encoding: string, callback: Function): void
 
@@ -1403,7 +1403,7 @@ duplexStream.write("data", "utf8");
 
 ### doWritev
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doWritev(chunks: string[] | Uint8Array[], callback: Function): void
 
@@ -1451,13 +1451,13 @@ duplexStream.end();
 
 ## Transform
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 转换流是一个特殊的双工流，支持可读和可写能力的流，可以对数据进行转换并输出结果。Transform类继承[Duplex](#duplex)，支持Duplex中所有的方法。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1475,7 +1475,7 @@ let transformStream = new stream.Transform();
 
 ### doTransform
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doTransform(chunk: string, encoding: string, callback: Function): void
 
@@ -1515,7 +1515,7 @@ transformStream.write("hello");
 
 ### doFlush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFlush(callback: Function): void
 

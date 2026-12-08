@@ -1,6 +1,6 @@
 # 动态手势设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 动态设置组件绑定的手势，支持在属性设置时使用if/else语法，适用于需要根据组件状态或用户操作切换手势绑定的场景，可提升手势配置的灵活性。
 > 说明
@@ -11,7 +11,7 @@
 
 ## gestureModifier
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gestureModifier(modifier: GestureModifier): T
 
@@ -40,13 +40,13 @@ gestureModifier(modifier: GestureModifier): T
 
 ## GestureModifier
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GestureModifier用于封装组件手势的动态设置逻辑，开发者需自定义class实现GestureModifier接口，并在applyGesture中根据需要设置或切换组件绑定的手势。
 
 ### applyGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyGesture(event: UIGestureEvent): void
 
@@ -66,11 +66,11 @@ applyGesture(event: UIGestureEvent): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（动态绑定手势）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过gestureModifier动态设置组件绑定的手势。
 
@@ -132,11 +132,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Mekm7MspSDGhqHM0MjG_gA/zh-cn_image_0000002798153440.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCEACE47B5681877B581EA865598607444BB506E9E65B58F5015415B9138C460)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/nIXFKztdTRyORkVDSUpmWw/zh-cn_image_0000002801308866.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4B8C0215919428164D139D49A5DD89C8807FC939A3E8EF5EAB3EB95EB72178C)
 
 ### 示例2（动态绑定手势组）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过gestureModifier动态设置组件绑定的手势组。
 
@@ -212,5 +212,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Ak7pVCOwTAuUzbHJssxPCQ/zh-cn_image_0000002797993506.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3934B9BDA63420169AA54260FE17033B0F5884075B6E11D45448A4A7FFB45D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/bQc1ya6mRBu0bowNet3PSw/zh-cn_image_0000002801148922.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA5FD623FC73B32B2DCB2ECBE90C7F43F4F0313426594BB2EDD9FC9CCC6FD50A)
 

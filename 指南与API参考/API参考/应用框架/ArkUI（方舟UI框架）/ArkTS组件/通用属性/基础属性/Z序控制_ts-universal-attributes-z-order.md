@@ -1,6 +1,6 @@
 # Z序控制
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件的Z序，设置同一容器中兄弟组件的堆叠顺序。
 > 说明
@@ -9,7 +9,7 @@
 
 ## zIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 zIndex(value: number): T
 
@@ -35,11 +35,11 @@ zIndex(value: number): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置组件堆叠顺序）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过zIndex设置组件堆叠顺序。
 
@@ -72,15 +72,15 @@ struct ZIndexExample {
 
 Stack容器内子组件不设置zIndex时，默认按照声明顺序显示，后声明的组件会覆盖在先声明的组件上方。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/iNPRdltlStuuFINg823uVg/zh-cn_image_0000002797993402.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4F80923371BE5D69B353A334A0B329A852B30C8D0255E235A57C452F4E96219)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/7sIFgS6wQhyfghICbimDSw/zh-cn_image_0000002801148818.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=23179EB35B7122304150B72581C810DD44B9D21E168C6945116D722EE728A9D5)
 
 Stack容器子组件设置zIndex后的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/xWrP1K3eSyuN7WbgZO8fUA/zh-cn_image_0000002826633273.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=020E269072C44B4BBAB4C08EF2848EB361249C8D5DCAC874E510CA96867F41E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/SDM-LQr7ToGM8yIMdRe3gA/zh-cn_image_0000002829708673.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C51BF0D0FB8E254056647BBCCB26F87C172ABA76F88512C7EC2D6372DA7AD12)
 
 ### 示例2（动态修改zIndex属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用Button组件动态修改zIndex属性。
 
@@ -115,19 +115,19 @@ struct ZIndexExample {
 
 不点击Button修改zIndex值的效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Ns0wi5T0QIqWTImaHJN2Jw/zh-cn_image_0000002826513333.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A0AAF954312745FA233E66D1D21A20264E03E6B4B1B6D3910F0965ED43F59E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/sZe43OFYQvOEwBqqSmHXgg/zh-cn_image_0000002829748617.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=1172C09AFA6E7F1B98CCFAC46F24BBF1B9D749E07ABC97B0816E8ADA376502A6)
 
 点击Button动态修改zIndex，使Text1和Text2的zIndex相等，因为在点击Button前的层级顺序上根据zIndex进行稳定排序，层级顺序不发生改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/gwKYd8VxQ5Kejp8gqoAmwA/zh-cn_image_0000002798153334.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B1F4265652568519E6FBED1CFCAE67FA4D9C6FE85FCAC29AFCB4CCD3D8B0B65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/EqpbF7wxRQ64rr25W_mCEg/zh-cn_image_0000002801308764.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB70931A12744BFEB73A4998016186AD9C8B44C22FD9A0A6B15D9B563C04AD42)
 
 点击Button动态修改zIndex，使Text2的zIndex大于Text1，层级顺序发生改变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/S21k41-CR42FRrKzT2i4lg/zh-cn_image_0000002797993404.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9566725DF32667DB2684CF5ABABCE31A3B47383FD3F85F0FF4900B8AE2E2443)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/LyCeIgdsSC23FIov-4l18A/zh-cn_image_0000002801148820.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=40359B580CD3889958689832C70F9DCDC0129D1768CCD4A2E81B99FA502A21AD)
 
 ### 示例3（设置不同容器内组件的zIndex属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例在不同容器内设置zIndex属性。其中，Text1、Text2在同一个Stack容器内，Text3在另一个Stack容器内。虽然Text3的zIndex值最小，但Text1、Text2仍无法根据zIndex值显示在Text3的上方。
 
@@ -161,5 +161,5 @@ struct ZIndexExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/BCE4GxfnRaKrALOu-HF_cQ/zh-cn_image_0000002826633275.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=93062BD431D42E8706CEF1D579E7B91713DCF12C0299199EC4AFAED6E252397D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/EztmpAjzRM6YxlL7nV9SIw/zh-cn_image_0000002829708675.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC396BA1E3959CD06C2438726A55999C438E184990BDDC4CAB22889D0324C131)
 

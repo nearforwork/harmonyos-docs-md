@@ -1,6 +1,6 @@
 # @ohos.ai.mindSporeLite (端侧AI框架)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 MindSpore Lite是一个轻量化、高性能的端侧AI引擎，提供了标准的模型推理和训练接口，内置通用硬件高性能算子库，支持Neural Network Runtime Kit使能AI专用芯片加速推理，助力打造全场景智能应用。
 
@@ -13,7 +13,7 @@ MindSpore Lite是一个轻量化、高性能的端侧AI引擎，提供了标准�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { mindSporeLite } from '@kit.MindSporeLiteKit';
@@ -21,7 +21,7 @@ import { mindSporeLite } from '@kit.MindSporeLiteKit';
 
 ## mindSporeLite.loadModelFromFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadModelFromFile(model: string, callback: Callback<Model>): void
 
@@ -54,7 +54,7 @@ mindSporeLite.loadModelFromFile(modelFile, (mindSporeLiteModel: mindSporeLite.Mo
 
 ## mindSporeLite.loadModelFromFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadModelFromFile(model: string, context: Context, callback: Callback<Model>): void
 
@@ -90,7 +90,7 @@ mindSporeLite.loadModelFromFile(modelFile, context, (mindSporeLiteModel: mindSpo
 
 ## mindSporeLite.loadModelFromFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadModelFromFile(model: string, context?: Context): Promise<Model>
 
@@ -131,7 +131,7 @@ mindSporeLite.loadModelFromFile(modelFile).then((mindSporeLiteModel: mindSporeLi
 
 ## mindSporeLite.loadModelFromBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadModelFromBuffer(model: ArrayBuffer, callback: Callback<Model>): void
 
@@ -176,7 +176,7 @@ globalContext.getApplicationContext()
 
 ## mindSporeLite.loadModelFromBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadModelFromBuffer(model: ArrayBuffer, context: Context, callback: Callback<Model>): void
 
@@ -225,7 +225,7 @@ globalContext.getApplicationContext()
 
 ## mindSporeLite.loadModelFromBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadModelFromBuffer(model: ArrayBuffer, context?: Context): Promise<Model>
 
@@ -278,7 +278,7 @@ globalContext.getApplicationContext()
 
 ## mindSporeLite.loadModelFromFd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadModelFromFd(model: number, callback: Callback<Model>): void
 
@@ -314,7 +314,7 @@ mindSporeLite.loadModelFromFd(file.fd, (mindSporeLiteModel: mindSporeLite.Model)
 
 ## mindSporeLite.loadModelFromFd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadModelFromFd(model: number, context: Context, callback: Callback<Model>): void
 
@@ -353,7 +353,7 @@ mindSporeLite.loadModelFromFd(file.fd, context, (mindSporeLiteModel: mindSporeLi
 
 ## mindSporeLite.loadModelFromFd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadModelFromFd(model: number, context?: Context): Promise<Model>
 
@@ -397,7 +397,7 @@ mindSporeLite.loadModelFromFd(file.fd).then((mindSporeLiteModel: mindSporeLite.M
 
 ## mindSporeLite.loadTrainModelFromFile^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadTrainModelFromFile(model: string, trainCfg?: TrainCfg, context?: Context): Promise<Model>
 
@@ -439,7 +439,7 @@ mindSporeLite.loadTrainModelFromFile(modelFile).then((mindSporeLiteModel: mindSp
 
 ## mindSporeLite.loadTrainModelFromBuffer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadTrainModelFromBuffer(model: ArrayBuffer, trainCfg?: TrainCfg, context?: Context): Promise<Model>
 
@@ -488,7 +488,7 @@ globalContext.getApplicationContext()
 
 ## mindSporeLite.loadTrainModelFromFd^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 loadTrainModelFromFd(model: number, trainCfg?: TrainCfg, context?: Context): Promise<Model>
 
@@ -526,7 +526,7 @@ mindSporeLite.loadTrainModelFromFd(file.fd).then((mindSporeLiteModel: mindSporeL
 
 ## mindSporeLite.getAllNNRTDeviceDescriptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getAllNNRTDeviceDescriptions() : NNRTDeviceDescription[]
 
@@ -557,7 +557,7 @@ try {
 
 ## Context
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 定义运行环境的配置信息。
 
@@ -578,7 +578,7 @@ context.target = ['cpu','nnrt'];
 
 ## CpuDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 CPU后端设备选项。
 
@@ -607,7 +607,7 @@ context.cpu.threadAffinityCoreList = [0, 1, 2];
 
 ## ThreadAffinityMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 设置运行时的CPU绑核策略模式，有效值为0-2，0为默认不绑核，1为绑大核，2为绑中核。
 
@@ -621,7 +621,7 @@ context.cpu.threadAffinityCoreList = [0, 1, 2];
 
 ## NNRTDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 Neural Network Runtime表示神经网络运行时，简称NNRt。作为中间桥梁，连通上层 AI 推理框架和底层加速芯片，实现 AI 模型的跨芯片推理计算。MindSpore Lite 可配置NNRt后端。
 
@@ -636,7 +636,7 @@ Neural Network Runtime表示神经网络运行时，简称NNRt。作为中间桥
 
 ## PerformanceMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 NNRt设备的工作性能模式枚举。
 
@@ -652,7 +652,7 @@ NNRt设备的工作性能模式枚举。
 
 ## Priority^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 NNRt推理任务优先级枚举。
 
@@ -667,7 +667,7 @@ NNRt推理任务优先级枚举。
 
 ## Extension^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 定义NNRt设备的扩展信息。
 
@@ -680,7 +680,7 @@ NNRt推理任务优先级枚举。
 
 ## NNRTDeviceDescription^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 NNRt设备信息描述，包含设备ID、设备名称等信息。
 
@@ -688,7 +688,7 @@ NNRt设备信息描述，包含设备ID、设备名称等信息。
 
 ### deviceID^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 deviceID() : bigint
 
@@ -721,7 +721,7 @@ if (allDevices == null || allDevices.length === 0) {
 
 ### deviceType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 deviceType() : NNRTDeviceType
 
@@ -754,7 +754,7 @@ if (allDevices == null || allDevices.length === 0) {
 
 ### deviceName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 deviceName() : string
 
@@ -787,7 +787,7 @@ if (allDevices == null || allDevices.length === 0) {
 
 ## NNRTDeviceType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 NNRt设备类型枚举。
 
@@ -802,7 +802,7 @@ NNRt设备类型枚举。
 
 ## TrainCfg^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 端侧训练相关参数的配置文件。
 
@@ -823,7 +823,7 @@ cfg.optimizationLevel = mindSporeLite.OptimizationLevel.O0;
 
 ## OptimizationLevel^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 端侧训练的网络优化等级枚举。
 
@@ -838,7 +838,7 @@ cfg.optimizationLevel = mindSporeLite.OptimizationLevel.O0;
 
 ## QuantizationType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 量化类型信息，有效值为0-2。
 
@@ -852,7 +852,7 @@ cfg.optimizationLevel = mindSporeLite.OptimizationLevel.O0;
 
 ## Model
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 模型实例。描述Model对象的属性和方法。
 
@@ -860,7 +860,7 @@ cfg.optimizationLevel = mindSporeLite.OptimizationLevel.O0;
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.AI.MindSporeLite
 
@@ -871,7 +871,7 @@ cfg.optimizationLevel = mindSporeLite.OptimizationLevel.O0;
 
 ### getInputs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getInputs(): MSTensor[]
 
@@ -905,7 +905,7 @@ mindSporeLite.loadModelFromFile(modelFile).then((mindSporeLiteModel: mindSporeLi
 
 ### predict
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 predict(inputs: MSTensor[], callback: Callback<MSTensor[]>): void
 
@@ -969,7 +969,7 @@ globalContext.getApplicationContext()
 
 ### predict
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 predict(inputs: MSTensor[]): Promise<MSTensor[]>
 
@@ -1040,7 +1040,7 @@ globalContext.getApplicationContext()
 
 ### resize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 resize(inputs: MSTensor[], dims: Array<Array<number>>): boolean
 
@@ -1085,7 +1085,7 @@ mindSporeLite.loadModelFromFile(modelFile).then((mindSporeLiteModel: mindSporeLi
 
 ### runStep^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 runStep(inputs: MSTensor[]): boolean
 
@@ -1132,7 +1132,7 @@ mindSporeLite.loadTrainModelFromFile(modelFile).then((mindSporeLiteModel: mindSp
 
 ### getWeights^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getWeights(): MSTensor[]
 
@@ -1185,7 +1185,7 @@ globalContext.getApplicationContext()
 
 ### updateWeights^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 updateWeights(weights: MSTensor[]): boolean
 
@@ -1247,7 +1247,7 @@ globalContext.getApplicationContext()
 
 ### setupVirtualBatch^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setupVirtualBatch(virtualBatchMultiplier: number, lr: number, momentum: number): boolean
 
@@ -1309,7 +1309,7 @@ globalContext.getApplicationContext()
 
 ### exportModel^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 exportModel(modelFile: string, quantizationType?: QuantizationType, exportInferenceOnly?: boolean, outputTensorName?: string[]): boolean
 
@@ -1355,7 +1355,7 @@ mindSporeLite.loadTrainModelFromFile(modelFile).then((mindSporeLiteModel: mindSp
 
 ### exportWeightsCollaborateWithMicro^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 exportWeightsCollaborateWithMicro(weightFile: string, isInference?: boolean, enableFp16?: boolean, changeableWeightsName?: string[]): boolean
 
@@ -1399,7 +1399,7 @@ mindSporeLite.loadTrainModelFromFile(modelFile).then((mindSporeLiteModel: mindSp
 
 ## MSTensor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 模型张量实例。描述MSTensor对象的属性和方法。它与数组和矩阵非常相似，是MindSpore Lite网络运算中的基本数据结构。
 
@@ -1407,7 +1407,7 @@ mindSporeLite.loadTrainModelFromFile(modelFile).then((mindSporeLiteModel: mindSp
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.AI.MindSporeLite
 
@@ -1440,7 +1440,7 @@ mindSporeLite.loadModelFromFile(modelFile).then((mindSporeLiteModel: mindSporeLi
 
 ### getData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getData(): ArrayBuffer
 
@@ -1505,7 +1505,7 @@ globalContext.getApplicationContext()
 
 ### setData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setData(inputArray: ArrayBuffer): void
 
@@ -1556,7 +1556,7 @@ globalContext.getApplicationContext()
 
 ## DataType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 张量的数据类型。
 
@@ -1579,7 +1579,7 @@ globalContext.getApplicationContext()
 
 ## Format
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 张量的数据排布方式。
 

@@ -25,7 +25,7 @@ picker是滑动选择器组件，类型支持普通选择器、日期选择器�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/sWLYPZs3SOmwMSoRYLV2Zg/zh-cn_image_0000002826511649.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=7723696579EE0D9CA7AAB8918B21F0CB838EAF8C59CFD6DDE67A6744E59BDB20)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/pZoB_QAdTKat5-TX-BPODA/zh-cn_image_0000002829746921.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EF3EB5EAAB04E97F0565D5DDF36C47F6B7A939260CFD4974B9691EA3B36E231)
 
 ## 设置picker类型
 
@@ -65,7 +65,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/agMUXkgDQISnXhEaq-d95A/zh-cn_image_0000002798151650.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=65DA0EB365275D9F6FA382CC7156EDDEE5D4386AD100CFF55FCD004711168271)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/rSsmA5ZYQo27cPFjj4Sjsw/zh-cn_image_0000002801307070.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8D62C2F2A6A49993F2D62510F51ED78B00B1FC9603D844753BA36C51240AD4C)
 > 说明
 >
 > 普通选择器设置取值范围时，需要使用数据绑定的方式。
@@ -99,7 +99,7 @@ picker组件的hours属性用于设置时间显示格式，支持12小时制和2
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/NGhJgbp6SGOhzllZgdO1Sw/zh-cn_image_0000002797991720.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=F274D3028845899F116FCC82909B2D31829B745C3E8D6C5719182F881DD26B9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/J-i9Z4nmSAOqa_8yWJgmfw/zh-cn_image_0000002801147124.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F758762689888305F3FCD4A3C1B017DDC8E07A86B5CD16C49CCA9058D526DD6)
 > 说明
 >
 > * hours属性为12：按照12小时制显示，用上午和下午进行区分。
@@ -156,7 +156,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/I8YqLdmyS1ao6OTX_1Gf-A/zh-cn_image_0000002826631591.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=4170B5036F0F17DEDC6BB49A5773473EB36A8294DD890295BEA41CCB9E271290)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/NyPQzizzRcKeylxA0tH7Zw/zh-cn_image_0000002829706981.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=246BD4BF7B33396972C636F967BA302E070C23F31941A64E3028059EF41F5584)
 
 ## 场景示例
 
@@ -283,5 +283,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/NipXwdWGR1Cx5tVhfskPhw/zh-cn_image_0000002826511651.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=C51064C1EDD2C73859F85089FAC9F7302E88EAFC673BD53D63D4EB5DDEE6AAFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/DnoW292hStmdQydtwu-yGg/zh-cn_image_0000002829746923.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=59AF610EDFB0664F9C23F854514B373E1D08F5948AD8CDCEEAF5FADDFD026AC9)
 

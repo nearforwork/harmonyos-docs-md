@@ -1,8 +1,8 @@
 # Image
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
-Image为图片组件，常用于在应用中显示图片。Image支持加载[PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)、[ResourceStr](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcestr)和[DrawableDescriptor](#drawabledescriptor10)类型的数据源，支持svg格式，其他需要解码的图片格式请参考[ImageSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource#属性)的supportedFormats属性说明。
+Image为图片组件，常用于在应用中显示图片。Image支持加载[PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)、[ResourceStr](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcestr)和[DrawableDescriptor](#drawabledescriptor10)类型的数据源，支持svg格式，其他需要解码的图片格式请参考[ImageSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource#属性)的supportedFormats属性说明。支持的PixelMap类型请参考[图片绘制（ArkTS）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pixelmap-drawing-arkts)。
 > 说明
 >
 > * 该组件从API version 7开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -21,23 +21,23 @@ Image为图片组件，常用于在应用中显示图片。Image支持加载[Pix
 
 ## 需要权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用网络图片时，需要申请权限ohos.permission.INTERNET。具体申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Image
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Image(src: PixelMap | ResourceStr | DrawableDescriptor)
 
@@ -78,7 +78,7 @@ Image加载成功且组件不设置宽高时，其显示大小自适应父组件
 
 ### Image^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Image(src: PixelMap | ResourceStr | DrawableDescriptor | ImageContent)
 
@@ -100,7 +100,7 @@ src新增[ImageContent](#imagecontent12)类型，可指定对应的图形内容�
 
 ### Image^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Image(src: PixelMap | ResourceStr | DrawableDescriptor, imageAIOptions: ImageAIOptions)
 
@@ -121,7 +121,7 @@ Image新增[ImageAIOptions](https://developer.huawei.com/consumer/cn/doc/harmony
 
 ### Image
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 Image(src: PixelMap | ResourceStr | DrawableDescriptor | ImageContent, reloadKey?: string)
 
@@ -146,7 +146,7 @@ Image(src: PixelMap | ResourceStr | DrawableDescriptor | ImageContent, reloadKey
 
 ### Image
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 Image(src: PixelMap | ResourceStr | DrawableDescriptor, imageAIOptions?: ImageAIOptions, reloadKey?: string)
 
@@ -170,7 +170,7 @@ Image(src: PixelMap | ResourceStr | DrawableDescriptor, imageAIOptions?: ImageAI
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 属性的详细使用指导请参考[添加属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-graphics-display#添加属性)。除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 > 说明
@@ -179,7 +179,7 @@ Image(src: PixelMap | ResourceStr | DrawableDescriptor, imageAIOptions?: ImageAI
 
 ### alt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alt(value: string | Resource | PixelMap)
 
@@ -203,7 +203,7 @@ alt(value: string | Resource | PixelMap)
 
 ### alt^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 alt(src: ResourceStr | PixelMap | ImageAlt)
 
@@ -232,7 +232,7 @@ alt(src: ResourceStr | PixelMap | ImageAlt)
 
 ### objectFit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 objectFit(value: ImageFit)
 
@@ -252,7 +252,7 @@ objectFit(value: ImageFit)
 
 ### imageMatrix^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 imageMatrix(matrix: ImageMatrix)
 
@@ -276,7 +276,7 @@ imageMatrix(matrix: ImageMatrix)
 
 ### objectRepeat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 objectRepeat(value: ImageRepeat)
 
@@ -298,7 +298,7 @@ objectRepeat(value: ImageRepeat)
 
 ### interpolation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 interpolation(value: ImageInterpolation)
 
@@ -320,7 +320,7 @@ interpolation(value: ImageInterpolation)
 
 ### renderMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderMode(value: ImageRenderMode)
 
@@ -344,7 +344,7 @@ renderMode(value: ImageRenderMode)
 
 ### sourceSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sourceSize(value: ImageSourceSize)
 
@@ -366,7 +366,7 @@ sourceSize(value: ImageSourceSize)
 
 ### matchTextDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 matchTextDirection(value: boolean)
 
@@ -388,7 +388,7 @@ matchTextDirection(value: boolean)
 
 ### fitOriginalSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fitOriginalSize(value: boolean)
 
@@ -412,7 +412,7 @@ fitOriginalSize(value: boolean)
 
 ### fillColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fillColor(value: ResourceColor)
 
@@ -434,7 +434,7 @@ fillColor(value: ResourceColor)
 
 ### fillColor^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fillColor(color: ResourceColor|ColorContent)
 
@@ -456,7 +456,7 @@ fillColor(color: ResourceColor|ColorContent)
 
 ### fillColor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 fillColor(color: ResourceColor|ColorContent|ColorMetrics)
 
@@ -478,7 +478,7 @@ fillColor(color: ResourceColor|ColorContent|ColorMetrics)
 
 ### autoResize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 autoResize(value: boolean)
 
@@ -506,7 +506,7 @@ autoResize(value: boolean)
 
 ### syncLoad^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 syncLoad(value: boolean)
 
@@ -532,7 +532,7 @@ syncLoad(value: boolean)
 
 ### copyOption^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copyOption(value: CopyOptions)
 
@@ -554,7 +554,7 @@ copyOption(value: CopyOptions)
 
 ### colorFilter^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 colorFilter(value: ColorFilter | DrawingColorFilter)
 
@@ -582,19 +582,19 @@ colorFilter(value: ColorFilter | DrawingColorFilter)
 
 如果输入的滤镜矩阵如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/POBWwogwRgC0kqo_5etZPQ/zh-cn_image_0000002797993776.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C00DC595931F4F48466D793D82E94A3A99BBFCCE9C2C5F610F41D15C082F09C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/yWY9pBEDRaKxOY-jtGfVrA/zh-cn_image_0000002801149192.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE166C2A03E9B410AD58459A41D56FE30888E94312BC53CA10AC8B4319E0AC9)
 
 像素点为[R, G, B, A]，色值的范围[0, 255]
 
 则过滤后的颜色为 [R', G', B', A']
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/-mGd38PsQVmjsYfqareg0A/zh-cn_image_0000002826633647.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9C9C03A8D8A23BA34226FCE157732FCBC0B594624CE204E109C43AB5804807D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/mZb2Hok8QqWrjlh82ZQUeA/zh-cn_image_0000002829709047.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6D1E363E1665FFB31A2A4EE97DF49C75703B2EB59AEACDBFF958D4377A17C5E)
 
 该属性的具体使用可以参考[示例9](#示例9为图像设置颜色滤镜效果)。
 
 ### colorFilter
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 colorFilter(value: ColorFilter | DrawingColorFilter | ResourceColor)
 
@@ -622,7 +622,7 @@ colorFilter(value: ColorFilter | DrawingColorFilter | ResourceColor)
 
 ### draggable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 draggable(value: boolean)
 
@@ -643,7 +643,7 @@ draggable(value: boolean)
 
 ### enableAnalyzer^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAnalyzer(enable: boolean)
 
@@ -678,7 +678,7 @@ enableAnalyzer(enable: boolean)
 
 ### resizable^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resizable(value: ResizableOptions)
 
@@ -707,7 +707,7 @@ resizable(value: ResizableOptions)
 
 ### privacySensitive^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 privacySensitive(supported: boolean)
 
@@ -751,7 +751,7 @@ dynamicRangeMode(value: DynamicRangeMode)
 
 ### orientation^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orientation(orientation: ImageRotateOrientation)
 
@@ -775,7 +775,7 @@ orientation(orientation: ImageRotateOrientation)
 
 ### hdrBrightness^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 hdrBrightness(brightness: number)
 
@@ -799,7 +799,7 @@ SVG类型图源不支持该属性。
 
 ### supportSvg2^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 supportSvg2(enable: boolean)
 
@@ -823,7 +823,7 @@ Image组件创建后，不支持动态修改该属性的值。
 
 ### contentTransition^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 contentTransition(transition: ContentTransitionEffect)
 
@@ -843,7 +843,7 @@ contentTransition(transition: ContentTransitionEffect)
 
 ### antialiased^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 antialiased(isAntialiased: Optional<boolean>)
 
@@ -868,7 +868,7 @@ antialiased(isAntialiased: Optional<boolean>)
 
 ## ImageContent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定图像内容。
 
@@ -886,7 +886,7 @@ antialiased(isAntialiased: Optional<boolean>)
 
 ## ImageInterpolation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片的插值效果。
 
@@ -905,7 +905,7 @@ antialiased(isAntialiased: Optional<boolean>)
 
 ## ImageRenderMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片的渲染模式。
 
@@ -922,7 +922,7 @@ antialiased(isAntialiased: Optional<boolean>)
 
 ## ResizableOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像拉伸时可调整大小的图像选项。
 
@@ -939,11 +939,11 @@ antialiased(isAntialiased: Optional<boolean>)
 
 **图1** 设置EdgeWidths效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/QsHXiVFGTKeQNSx1tBuyKQ/zh-cn_image_0000002826633669.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=397724D2EEFDDFF9558E59B362427334C0104DAF7E76DAEDFCF6CDC2A11DEEEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/-HqyNXFoTTaDArVpf1qYkQ/zh-cn_image_0000002829709069.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF25FFC93644E0B4B9EFE789CB70391642B78B406C5193786D91E0C2790EE101)
 
 ## ImageAlt^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 设置图片占位图。
 
@@ -962,7 +962,7 @@ antialiased(isAntialiased: Optional<boolean>)
 
 ## DynamicRangeMode^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 期望展示的图像动态范围。
 
@@ -980,7 +980,7 @@ antialiased(isAntialiased: Optional<boolean>)
 
 ## ImageRotateOrientation^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 期望的图像内容显示方向。
 
@@ -992,19 +992,19 @@ antialiased(isAntialiased: Optional<boolean>)
 
 |名称|值|说明|
 |:------------------|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|AUTO|0|读取图片携带的EXIF元数据作为显示方向，支持旋转和镜像。 [PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)和[DrawableDescriptor](#drawabledescriptor10)类型的图片不包含头信息，调用该接口时图片显示效果不变化。 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/eS8j-r4KSZCobmzv403bZA/zh-cn_image_0000002826513731.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=F92E95774CCC2D10ABF5167F26F67F956D6EA6B7B883A74B00D8CF68F648D047)|
+|AUTO|0|读取图片携带的EXIF元数据作为显示方向，支持旋转和镜像。 [PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)和[DrawableDescriptor](#drawabledescriptor10)类型的图片不包含头信息，调用该接口时图片显示效果不变化。 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ZeUy3Gb3S0yEummfHasEoA/zh-cn_image_0000002829749015.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF39F521F0900D5D5141C86ADF706E3FA12E24D908CB8C95399EF2BAF8AE7CF0)|
 |UP|1|默认按照当前图片的像素数据进行显示，不做任何处理。 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。|
-|RIGHT|2|将当前图片顺时针旋转90度后显示。 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/6NGYvji9QfeIzP7K8BuhtA/zh-cn_image_0000002798153734.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A14A2BAE90AE467A6BFA4AD2EBEEFC7FBF69080114C413BCAD7CCF6CF6C8994)|
-|DOWN|3|将当前图片顺时针旋转180度后显示。 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/WKovZSwHTvi6bZU5_WfJcA/zh-cn_image_0000002797993800.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=52199859B5E14F475C3EA3B108B8CC40D397580CC9434A2E3820C9CBFC20F8CB)|
-|LEFT|4|将当前图片顺时针旋转270度后显示。 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/UYrl-DPvScCScc5cIKbhZQ/zh-cn_image_0000002826633671.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE3E8F98E0000DB21EC351FB854FAD2CFA1DED5A3FC83249B0B2D584D3E0410)|
-|UP_MIRRORED^20+^|5|将当前图片水平翻转后显示。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1uEKa1R8Sny8gDQNiA8Sow/zh-cn_image_0000002826513733.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=39E0FFD195F74F7BABB78F78ECC2469A105068EF010F7768147B92D3C7012FD5)|
-|RIGHT_MIRRORED^20+^|6|将当前图片水平翻转再顺时针旋转90度后显示。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/pNrzyOXbScasA3lIdC0kFw/zh-cn_image_0000002798153736.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=A95734CE2A3D1F3C309EE344E5A418704C90D07F8ED488AE00BD819A64768B8D)|
-|DOWN_MIRRORED^20+^|7|将当前图片垂直翻转后显示。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/wI_-WLwjSrefxcuULybmEQ/zh-cn_image_0000002797993802.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A4714DFF6F98FB6E69EFBD27E11DE2D6B2FCCD24236F22F60113D3F1B9E82E7)|
-|LEFT_MIRRORED^20+^|8|将当前图片水平翻转再顺时针旋转270度后显示。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/dpNhgG3jTvaZneuPU7zp3A/zh-cn_image_0000002826633673.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3DF867EA728AF36737BF08CEBB4C272EA282733429BF9D79D3199E81767896)|
+|RIGHT|2|将当前图片顺时针旋转90度后显示。 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/xEXdGDkMSTKZJHrmcBSGDA/zh-cn_image_0000002801309160.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CE1D15783E883DD6D29E0AA522F6C568CBFD31C4D62A7E1DE1D578D113D320F)|
+|DOWN|3|将当前图片顺时针旋转180度后显示。 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Zy7RMlgwSdSg-BLTHREMoQ/zh-cn_image_0000002801149216.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AFA33053E58A926758679A250FE9C6A92B89D6874CD5AE055544BFEC1EF482F)|
+|LEFT|4|将当前图片顺时针旋转270度后显示。 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/jQSXvSwNRpuTd7vIqFHrpA/zh-cn_image_0000002829709071.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B2561723CA1D31D720461117C8048919648976386F70BEAB717B057A75EE45)|
+|UP_MIRRORED^20+^|5|将当前图片水平翻转后显示。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/h9VcSjzQSxay2qrK_k32PA/zh-cn_image_0000002829749017.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=B99F6B0A728F0CF814E66A50208C04DB409AFB3E7F46A4EF9833BD1DE8ABB3E3)|
+|RIGHT_MIRRORED^20+^|6|将当前图片水平翻转再顺时针旋转90度后显示。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/5Xl0b46bTbiyZJTVXWcxwQ/zh-cn_image_0000002801309162.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=053CBBC690412EA38DBCC1F22DA3FCBA7CC86B066DA06BFBA90C09506FD4258D)|
+|DOWN_MIRRORED^20+^|7|将当前图片垂直翻转后显示。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/yA5SnPb_TEqXhwxODP7SgQ/zh-cn_image_0000002801149218.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E77810B9C565000610237DB601B18946DCACD46788A7F160BE08C15675A197B)|
+|LEFT_MIRRORED^20+^|8|将当前图片水平翻转再顺时针旋转270度后显示。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/zByeFQUbT8WpQoNMDCXt2Q/zh-cn_image_0000002829709073.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C840A78FD39D4530B99353D1D08E0C5E687A22A893B2AD0BF23DAB5EBFF831D)|
 
 ## ImageSourceSize^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片解码尺寸。
 > 说明
@@ -1026,7 +1026,7 @@ antialiased(isAntialiased: Optional<boolean>)
 
 ## DrawableDescriptor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DrawableDescriptor = import ('../api/@ohos.arkui.drawableDescriptor').DrawableDescriptor
 
@@ -1044,7 +1044,7 @@ type DrawableDescriptor = import ('../api/@ohos.arkui.drawableDescriptor').Drawa
 
 ## DrawingColorFilter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DrawingColorFilter = import('../api/@ohos.graphics.drawing').default.ColorFilter
 
@@ -1062,7 +1062,7 @@ type DrawingColorFilter = import('../api/@ohos.graphics.drawing').default.ColorF
 
 ## DrawingLattice^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DrawingLattice = import('../api/@ohos.graphics.drawing').default.Lattice
 
@@ -1080,7 +1080,7 @@ type DrawingLattice = import('../api/@ohos.graphics.drawing').default.Lattice
 
 ## ImageMatrix^15+^对象说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type ImageMatrix = Matrix4Transit
 
@@ -1098,7 +1098,7 @@ type ImageMatrix = Matrix4Transit
 
 ## ColorContent^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定颜色填充内容。
 
@@ -1114,13 +1114,13 @@ type ImageMatrix = Matrix4Transit
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onComplete
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 onComplete(callback: (event?: { width: number, height: number, componentWidth: number, componentHeight: number, loadingStatus: number,contentWidth: number, contentHeight: number, contentOffsetX: number, contentOffsetY: number }) => void)
 
@@ -1150,7 +1150,7 @@ onComplete(callback: (event?: { width: number, height: number, componentWidth: n
 
 ### onError^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onError(callback: ImageErrorCallback)
 
@@ -1172,7 +1172,7 @@ onError(callback: ImageErrorCallback)
 
 ### onFinish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFinish(event: () => void)
 
@@ -1194,7 +1194,7 @@ onFinish(event: () => void)
 
 ## ImageErrorCallback^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ImageErrorCallback = (error: ImageError) => void
 
@@ -1216,7 +1216,7 @@ type ImageErrorCallback = (error: ImageError) => void
 
 ## ImageError^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片加载异常时触发回调的返回对象。
 
@@ -1234,7 +1234,7 @@ type ImageErrorCallback = (error: ImageError) => void
 
 ## BusinessError^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type BusinessError<T = void> = import('../api/@ohos.base').BusinessError<T>
 
@@ -1282,7 +1282,7 @@ type BusinessError<T = void> = import('../api/@ohos.base').BusinessError<T>
 
 ## RequestDownloadInfo^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type RequestDownloadInfo = import('../api/@ohos.request.cacheDownload').default.DownloadInfo
 
@@ -1302,11 +1302,11 @@ type RequestDownloadInfo = import('../api/@ohos.request.cacheDownload').default.
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（加载基本类型图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过传入[Resource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resource)资源，加载png、gif、svg和jpg等基本类型的图片。
 
@@ -1347,11 +1347,11 @@ struct ImageExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/-mkOBfIJT1mEJ4Ow4k3F7A/zh-cn_image_0000002826513735.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C9D8F02FC14B5D1421E224EEB02A8D3D5BFE8CF2A02B5BCED305F1B589F17E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/wJWUvbCvSBmzHSLix8U27Q/zh-cn_image_0000002829749019.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=931C5C5A121DC7E2D32E3E4B76E78E7603702A6B3824B00E70A2745982933227)
 
 ### 示例2（下载与显示静态网络图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 加载网络图片时，默认网络超时是5分钟，建议使用alt配置加载时的占位图。使用[HTTP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/http-request)工具包发送网络请求，接着将返回的数据解码为Image组件中的PixelMap，加载gif到PixelMap时，gif显示为静态图。图片开发可参考[Image Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/image-overview)。
 
@@ -1414,11 +1414,11 @@ struct ImageExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/DC-FuF8fQ-qZuB7gYveVig/zh-cn_image_0000002798153738.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=07538011FDB5DE3FA5463226A7E95F0448ACF51D4BDCEFA7606D1EEAC7D0D73B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/7eBMj279QOapxYMNbJoNaA/zh-cn_image_0000002801309164.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA68C8889D7CEA1FC7BFE7F23919FF476373ACD4C6D8925C657F5849BBAD40AF)
 
 ### 示例3（下载与显示网络gif图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用[cacheDownload.download](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-request-cachedownload#cachedownloaddownload)接口下载网络gif图片。
 
@@ -1461,7 +1461,7 @@ struct Index {
 
 ### 示例4（为图片添加事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为图片添加[onClick](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#onclick)和[onFinish](#onfinish)事件。
 
@@ -1500,11 +1500,11 @@ struct ImageExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Aa7msILyTByBMpOP9YphWw/zh-cn_image_0000002797993804.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=5ABB1C31E1B0AE0DA84B9721C4457073B1CB4CC439E7BE0B2C3113A33236C822)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eSDGf_6iShCj_jOIATYy_A/zh-cn_image_0000002801149220.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97C89BDA29FFB94A6B97B799C5D9162B2000236FE0D95696928428EA09C3B62)
 
 ### 示例5（开启图像AI分析）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用[enableAnalyzer](#enableanalyzer11)接口开启图像AI分析。
 
@@ -1555,11 +1555,11 @@ struct ImageExample4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/2zCI7ZRjRe2gNEJdOXtvGQ/zh-cn_image_0000002826633675.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8B564A6A4398AA150BE87E646A241E5D8EBCC926F696E343B1C0098D4CA853F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/ef6EYAyeRGehHAvGKIsgVA/zh-cn_image_0000002829709075.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0FDDF260F2CB5CB50CC916AE9593B08181E850EB3AA014E440F0CB778A6B3F0)
 
 ### 示例6（通过slice拉伸图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[resizable](#resizable11)属性的slice选项，调整不同方向对图片进行拉伸。
 
@@ -1626,11 +1626,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/4maaMnuCTxmAq0gxqNqlZg/zh-cn_image_0000002826513737.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF1BCA15D7BC3240CDAD6A6E545F96DADF4AF23B07C77A13732BA45461CFCA0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/NvACUtGAS8ScqR-68XULIg/zh-cn_image_0000002829749021.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF4C5E79927BBD26C55B1132E557C400D86225E177EFFB9935104BE0C23533A)
 
 ### 示例7（通过lattice拉伸图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用[resizable](#resizable11)属性的lattice选项，使用矩形网格对象对图片进行拉伸。
 
@@ -1674,11 +1674,11 @@ struct drawingLatticeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/dYJqsAbjS762O3nTeN-A3A/zh-cn_image_0000002798153740.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=46442C1336898393C8CFD2D4B31A64C0188ABCCDBC18F75D9ABE330105C4A00C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/_SFqT1JPRCu_8wavYIzDgg/zh-cn_image_0000002801309166.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA841E48C9BCA2E7A46CF01978D92DE16CA67342E77A36AFC1C7E628756582EA)
 
 ### 示例8（播放PixelMap数组动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[AnimatedDrawableDescriptor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-drawabledescriptor#animateddrawabledescriptor12)对象播放PixelMap数组动画。
 
@@ -1756,11 +1756,11 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/zOX9f8asQ422ldUXIl-1Qg/zh-cn_image_0000002797993806.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F92E6A4BDBF9F63953C0168142072626794040A634DA300D69B4CF188291E19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/WnDRDlqxSiCVQW5wZH8OOw/zh-cn_image_0000002801149222.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=A453C7A8098E68E9F8B113DC6D538E68F1B1ABA34A4ABCA26BFAE5E867F78B94)
 
 ### 示例9（为图像设置颜色滤镜效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[colorFilter](#colorfilter9)属性实现了给图像设置颜色滤镜效果。
 
@@ -1826,11 +1826,11 @@ struct ImageExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/NjRX-rvpSiy4gZksP9bDkg/zh-cn_image_0000002826633677.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1C36D72D14C3E02B0AE84EC43E1B4B497C12C11F5C1C3C4E5BEAF8DF47B148C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/B3Qy4MTwQu6CuIK6nEoiWw/zh-cn_image_0000002829709077.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E103E63CAB32DC202B4B20BE4121877C09F764C7BAB054E1A96A5A69C96EA6E)
 
 ### 示例10（为图像设置填充效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[objectFit](#objectfit)属性为图像设置填充效果。
 
@@ -1879,11 +1879,11 @@ struct ImageExample{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/3C5RK3BpTNqndKIYmox4eg/zh-cn_image_0000002826513739.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=936F5EACA0D6557711B3629CBD2993BE2DE18805A36A49C3FFFAA81F417ADD8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/pcFfWlY-TzC69thCv_ExvQ/zh-cn_image_0000002829749023.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=6064EFE0565C46B162775106CF7BDC1A4D0042039F7F5F53201E6FABB26200F7)
 
 ### 示例11（切换显示不同类型图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了[ResourceStr](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcestr)类型与[ImageContent](#imagecontent12)类型作为数据源的显示图片效果。
 
@@ -1911,11 +1911,11 @@ struct ImageContentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/28CRgxmWSB-BeBl_RxBJ6Q/zh-cn_image_0000002798153742.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=87EB7C2E7001079C7E3656AB611DC2986AD0413ABF954148E73FA92E6D9ECCB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/1SHI_uKFTqmu_C5vumZbrA/zh-cn_image_0000002801309168.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5AB2A56B8B45AEE6EBC6E7F9A1C57FE08EF5341A60989F6741BCD7D4769487A)
 
 ### 示例12（配置隐私隐藏）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[privacySensitive](#privacysensitive12)属性展示了如何配置隐私隐藏，效果展示需要卡片框架支持。
 
@@ -1938,11 +1938,11 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/efz-LRITT62d1YPF6dFkjg/zh-cn_image_0000002797993808.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AFC6D0BF8644A62A6F515C39699F59CB034B1CB4D275D4EDC5C4F8BC896F923)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/IsdhEZ4fTgWc0VGz0pkxQg/zh-cn_image_0000002801149224.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA6FD6AA295827AC77B25AD44B11B37F22A1EC2668177EF304FA8FFDF1D8643B)
 
 ### 示例13（为图片设置扫光效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[linearGradient](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-datapanel#lineargradient10)接口和[animateTo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#animateto)接口实现了给图片设置扫光效果。
 
@@ -2029,11 +2029,11 @@ struct ImageExample11 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/4goJn9qiRv6Jvzj_38bwlw/zh-cn_image_0000002826633679.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A350B46C9AA1CD7A434869EE1EC16ECEDA10BD263BD100BF6E6BD45488A2876)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/DzW9GEaHTim3-nFhIvlyeg/zh-cn_image_0000002829709079.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C41E66DFD308B6FE1D89F83A5C3F5D5A00234583B5F249CA9F1B376E4C21B14)
 
 ### 示例14（为图片添加变换效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[imageMatrix](#imagematrix15)和[objectFit](#objectfit)属性，为图片添加旋转和平移的效果。
 
@@ -2100,11 +2100,11 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/3qBVCQJqQkqxxViCTRJCkQ/zh-cn_image_0000002826513741.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFD903AF067A757276C7570A8FBFE869D27090B5ECBEAD42A039074CB4D3DE41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/sVcCLDbFR32jrw2IAti2Gg/zh-cn_image_0000002829749025.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7DA605DBA018D54D5BAC390198858C65ECC363BBD1031800E5A8F27DDBED225)
 
 ### 示例15（通过sourceSize设置图片解码尺寸）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[sourceSize](#sourcesize)接口自定义图片的解码尺寸。
 
@@ -2135,11 +2135,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/dbQ3aEP-RfuiW--wBmAT8g/zh-cn_image_0000002798153744.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=53D13EA430BC59CEF8D04AEF201452CA8320E5AEFC0C4C6308DA52A747654B24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/q-HL2u4fSoOhE7auxfuYKQ/zh-cn_image_0000002801309170.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=70579FE1AB5EE9BBD2599F7A82417A014F8EC91F14B4C8FB53DA027D8E5277F0)
 
 ### 示例16（通过renderMode设置图片的渲染模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[renderMode](#rendermode)接口设置图片渲染模式为黑白模式。
 
@@ -2163,11 +2163,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Irs6RFGDSaGz8o9urVIi3g/zh-cn_image_0000002797993810.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CACD1A38BBF3F3B03354EC48A4B5A28CDC15B2BE24AB61B2FC04F776CBD9EC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Vh-hoYxfRpOll-luhIzzwA/zh-cn_image_0000002801149226.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A750EA0927A07D835EC5C651AAB2961FF81D8B725FBDF8BA9DB0D6A8F3E736)
 
 ### 示例17（通过objectRepeat设置图片的重复样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[objectRepeat](#objectrepeat)接口在竖直轴上重复绘制图片。
 
@@ -2191,11 +2191,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/CwnrQcfhS_uBkCuxSAHUGQ/zh-cn_image_0000002826633681.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=6170E97FE99C74B2160239BDA3B74CC6CF366CEEA86E175193FF569988D9DFDA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/Ktke4ZVWTHuxe9nuIGtAlw/zh-cn_image_0000002829709081.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A2E0BBECC97EE9CA47A4AB4EDBDE9B59E4DEB9B7FC0F26A3D50467D12F139DF)
 
 ### 示例18（设置SVG图片的填充颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[fillColor](#fillcolor15)属性为SVG图片设置不同颜色的填充效果。
 
@@ -2243,11 +2243,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ct4-Cr8gTxyPKGCg_1fgtw/zh-cn_image_0000002826513743.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=75ED819D49B78A9459AD35F95B2AC5668229FD44941C46C46EBD815D3E29047A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ZEMqUPXhTNyB942Fw8iynA/zh-cn_image_0000002829749027.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2729472CE785EC8D1CD89AD8B33CCEB2DBC67FE22BCCDD0A298E84BC3B3DC69)
 
 ### 示例19（设置HDR图源动态提亮）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[hdrBrightness](#hdrbrightness19)属性调整HDR图源的亮度，将hdrBrightness从0调整到1。
 
@@ -2307,7 +2307,7 @@ struct Index {
 
 ### 示例20（设置图片是否跟随系统语言方向）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[matchTextDirection](#matchtextdirection)接口，设置手机语言为维语时图片是否显示镜像翻转显示效果。
 
@@ -2338,11 +2338,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/tQzPr_IdRtCTdVk1dEYx8A/zh-cn_image_0000002798153746.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=22CFAC43A8278A4256BEBF86340DD51FF59A688173B2B77AB15DABFA36709501)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/Xnd8prD9RM6bx7X__DpFGA/zh-cn_image_0000002801309172.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1202A146358ED0BB8DB6CF61ED394363E7C3089FA34717B870186A68F9A3ED9)
 
 ### 示例21（设置图像内容的显示方向）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[orientation](#orientation14)属性，设置图像内容的显示方向。
 
@@ -2434,11 +2434,11 @@ struct OrientationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/TO4bk9wASZyduHBh7DoeQg/zh-cn_image_0000002797993812.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C4B2F5C38779E978CFF1212009A55B679A17AD081C3A6BF2E5A185CFD2EB0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/UA4M85eoSBC97RoXSY-qXw/zh-cn_image_0000002801149228.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B580E796661D25CEC318DB3F1602D7D6E81EE59C59E9A4319B311F3535E0DF5)
 
 ### 示例22（获取图片的exif信息并设置图像内容的显示方向）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[getImageProperty](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource#getimageproperty11)接口，获取图片的exif信息，再根据获取到的exif信息，通过[orientation](#orientation14)属性设置图像内容显示为正确方向。
 
@@ -2556,11 +2556,11 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/rSiC9UWbSlGmlJRaPze2zQ/zh-cn_image_0000002826633683.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=9211DAA9CE45ADBC261B5E99ED4A4B68D2BDB1B4F1CC158466B87CCB19AF7BDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/bkB1IlDqR0muCuCN7v438Q/zh-cn_image_0000002829709083.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=F01758ED6263A2B37263F8E2A3C7CB033116FE5AA59E5DC77CC5D4FAFE427A3A)
 
 ### 示例23（动态切换SVG图片的填充颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过按钮切换不同色域下的颜色值，动态改变SVG图片的填充颜色效果，以展示[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#colormetrics12)类型的使用方式和显示差异。
 
@@ -2618,11 +2618,11 @@ struct fillColorMetricsDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/wcDB0lF3TtuFH9F-kIzFdQ/zh-cn_image_0000002826513745.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=566C9F5D7106FC65A18BED48402591770722B83D9F2EFB431DFA430F30D19694)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/8hklakSmSmWNq606BXfhIA/zh-cn_image_0000002829749029.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=B895EE817F413B730063E287AE07984048BE593834CF317A9221C1A32A049AFC)
 
 ### 示例24（使用应用沙箱路径显示图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在当前应用的haps/entry/files目录下预置一张名为cloud.png的图片，随后使用应用沙箱路径显示该图片。
 
@@ -2655,11 +2655,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/0zULnRggTGSq8TwEUijhWQ/zh-cn_image_0000002798153748.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B78A22C6855976108B9A1234F5D3EF55DF1548540731DF84FCE5D0A67179F16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/NJmqERNmTJ2R3XpLi2qDEA/zh-cn_image_0000002801309174.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=993C77D14F315587FD3E5D05B122DDDECA0CEA38F1AC69307B67CCB2317F6417)
 
 ### 示例25（使用相对路径显示图片）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在工程pages目录同级位置创建common目录，在common目录下预置一张名为cloud1.png的图片，随后使用相对路径显示该图片。
 
@@ -2679,11 +2679,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/7YtBzBcUSFyKgnokzG46aA/zh-cn_image_0000002798153748.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC676A37930B8FBBD654F329453461E6986F6E0688C53D1B28290F13B40F890)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/3ZhFEQmqQT-UsGHmaHmong/zh-cn_image_0000002801309174.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=260E0C546AC59A8C7CCED69F5C748B3E0FBF8D3BD1E550D3773D631D69081DFB)
 
 ### 示例26（使用supportSvg2属性时，SVG图片的显示效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[supportSvg2](#supportsvg221)属性，使SVG标签解析能力增强功能生效。
 
@@ -2718,11 +2718,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/QQlkS35aQ1m8qU2AeSa6pg/zh-cn_image_0000002797993814.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=E55AD7705D91DBF3D440ACEC4EF8566FD0A2F1950DD5015549EA4FC798FF245C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/b5D95X4dTlSNE---6Ut__A/zh-cn_image_0000002801149230.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=368E56BE3ACC790F64F6E5E31581E57DFDD7D39D9C90A79BC162E6CB81E5108C)
 
 ### 示例27（使用ContentTransition属性实现图片淡入淡出切换效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 21开始，该示例演示了在点击图片切换图源时，通过[contentTransition](#contenttransition21)属性实现淡入淡出效果，完成图片的平滑过渡。
 
@@ -2753,11 +2753,11 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/wELZDHCBTjqtoJxoISAOng/zh-cn_image_0000002826633685.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F09B4D477AD7A7EE972BB112220F1CF25A5696FB7C199868E33B8D896A3B74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/XPI7LFaPR4auNouC8ASu6g/zh-cn_image_0000002829709085.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D262D847DD7986FBF022A54F1B6E5CA2456BE157C1E930A6D050F900CD21D3A)
 
 ### 示例28（使用alt属性设置加载过程中和加载失败时的占位图）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了在图片加载过程中和加载失败时，通过设置[alt](#alt22)属性实现图片加载过程中和图片加载失败时显示指定图片
 
@@ -2794,11 +2794,11 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/1YkWmjPeQV2Bf_eJKL5l1w/zh-cn_image_0000002826513747.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EC85DA3C4FADECDD55FBA958262803268C5BE96F6F857EF59CF6209FBDDA3DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/egtx6R4wS4GgzdeEi7fYeg/zh-cn_image_0000002829749031.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=E941596CCE83E95CA7B9971CCCDE8D7A3FB0262C1E5C226B8F780D28018EC5CF)
 
 ### 示例29（使用onError回调监听网络图片加载异常信息）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示如何通过[onError](#onerror9)回调获取网络图片加载异常时的详细下载信息[ImageError](#imageerror9)。当图片加载失败时，可通过ImageError中的downloadInfo属性获取网络图片下载的详细信息，包括下载的资源信息、网络请求信息以及性能统计信息，有助于快速定位网络异常或资源错误原因。
 
@@ -2825,7 +2825,7 @@ struct Index {
 
 ### 示例30（设置位图图片边缘抗锯齿）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了如何通过设置[antialiased](#antialiased23)接口开启位图图片边缘的抗锯齿功能。
 
@@ -2870,5 +2870,5 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/N1rEtpA0QyiVjKcoEooLSQ/zh-cn_image_0000002798153750.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=20584E92F98D88E330070BF7F133638515CE2A009F72D478A9EAC517F7B014C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zkcs8fLjQKqJOkSdHfaRog/zh-cn_image_0000002801309176.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=688904EB747683EB5319624EEEB57DE5F75B799ADDF9EFE2DBAEE9CF53C32E3A)
 

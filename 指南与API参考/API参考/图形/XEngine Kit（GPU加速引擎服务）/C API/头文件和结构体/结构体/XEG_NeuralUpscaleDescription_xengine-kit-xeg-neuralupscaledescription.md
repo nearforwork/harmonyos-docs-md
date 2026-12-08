@@ -1,10 +1,10 @@
 # XEG_NeuralUpscaleDescription
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述下发空域AI超分渲染命令时需要的图像信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:--------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -32,11 +32,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### sType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 XEG_StructureType XEG_NeuralUpscaleDescription::sType
@@ -48,7 +48,7 @@ XEG_StructureType XEG_NeuralUpscaleDescription::sType
 
 ### pNext
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 const void* XEG_NeuralUpscaleDescription::pNext
@@ -60,7 +60,7 @@ const void* XEG_NeuralUpscaleDescription::pNext
 
 ### inputImage
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NeuralUpscaleDescription::inputImage
@@ -72,7 +72,7 @@ VkImageView XEG_NeuralUpscaleDescription::inputImage
 
 ### outputImage
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NeuralUpscaleDescription::outputImage
@@ -84,7 +84,7 @@ VkImageView XEG_NeuralUpscaleDescription::outputImage
 
 ### sharpness
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 float XEG_NeuralUpscaleDescription::sharpness

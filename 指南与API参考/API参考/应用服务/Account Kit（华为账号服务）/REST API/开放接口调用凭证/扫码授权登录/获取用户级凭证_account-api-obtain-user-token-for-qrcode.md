@@ -1,6 +1,6 @@
 # 获取用户级凭证
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 注意
 >
@@ -10,19 +10,19 @@
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过设备码获取用户级Access Token、Refresh Token、ID Token。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 [扫码授权登录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-authorize-by-qrcode)场景下，应用服务端通过设备码轮询该接口，获取Access Token、Refresh Token、ID Token。
 
 ## 使用约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 需确保调用端网络正常。
 
@@ -34,7 +34,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -50,11 +50,11 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Request Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:-----------------------------------------------------------------------------------------------------------|
@@ -62,7 +62,7 @@
 
 ### Request Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------------|:---|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -74,7 +74,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```http
 POST /oauth2/v3/token HTTP/1.1
@@ -86,11 +86,11 @@ grant_type=device_code&code=<device_code>&client_id=<client_id>&client_secret=<c
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Response Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:----------------------------------|
@@ -98,7 +98,7 @@ grant_type=device_code&code=<device_code>&client_id=<client_id>&client_secret=<c
 
 ### Response Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 调用成功时，响应消息体返回如下：
 
@@ -122,11 +122,11 @@ grant_type=device_code&code=<device_code>&client_id=<client_id>&client_secret=<c
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 请求成功时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```http
 HTTP/1.1 200 OK
@@ -145,7 +145,7 @@ Content-Type: application/json;charset=utf-8
 
 ### 请求失败时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```http
 HTTP/1.1 400 Bad Request
@@ -160,7 +160,7 @@ Content-Type: application/json
 
 ## 示例代码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Java示例代码如下，运行前需要进行[示例代码环境配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-common#示例代码环境配置)（请将此示例代码与工具类CallUtils放于同一路径下，如不在同一路径，请手动添加import）
 
@@ -225,7 +225,7 @@ public class UserTokenAPIDemo {
 
 ## 错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |HTTP响应码|描述|解决方法|
 |:------|:-----------------|:--------------------------------------------------------------------------------------------------------------|

@@ -4,11 +4,11 @@ DevEco Studio提供Kit Assistant能力，支持通过拖拽方式将基础的场
 
 1. 在菜单栏点击**View > Tool Windows > Kit Assistant** ，或使用快捷键**Alt + K** （macOS为**O** **ption + K**），进入Kit Assistant页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/wOSmH8smSn2ivMNl6phMmg/zh-cn_image_0000002821823355.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB28B103BA4A1D0A724063AE997C7C3A60E5167B0AB7A90B3AB62FF9FF0F0A2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/PTohkmgISdeHce_u7OGtmg/zh-cn_image_0000002821823355.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C8DE6B969CDDF9897B0655681DAEDC9C2AE0DC2FA306D098F50337D5B6A981)
 
 2. 在左侧目录中支持搜索、查看不同Kit提供的场景化控件或代码片段。Kit Assistant面板右侧展示该控件的使用约束、适用场景等详细信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/Jw0vrjYKTFuX94FaQi3UVA/zh-cn_image_0000002792863442.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=413AD275E71CF0762F191F113A2FDE5E5BB56A6F2A95D7095C28E49DCDA06B99)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/u092q3VOSRyarZIp7aNolg/zh-cn_image_0000002792863442.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FEBB84AB2DB6D599657C58AD41CBB02DAC309D6B4CDA845FF86BC390DD974CE)
 
 3. 在目录中点击选中需要的控件或功能代码，并拖拽至.ets文件中适当位置，即可在当前位置插入相应的代码片段。
 

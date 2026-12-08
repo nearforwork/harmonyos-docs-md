@@ -1,10 +1,10 @@
 # ArkUI_RenderNodeUtils
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供ArkUI在Native侧的RenderNode能力，适用于需要在Native侧创建、销毁和管理RenderNode渲染节点的场景。开发者可以通过ArkUI_RenderNodeHandle组织RenderNode节点树，并设置背景色、尺寸、位置等渲染属性。
 
@@ -12,7 +12,7 @@
 
 ## 文件汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------|:-------------------------------------|

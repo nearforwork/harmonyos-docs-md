@@ -1,6 +1,6 @@
 # ShortcutInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用配置文件中定义的快捷方式信息，[FA模型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ability-terminology#fa模型)配置在[config.json](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/application-configuration-file-overview-fa)文件中进行配置，[Stage模型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ability-terminology#stage模型)配置在开发视图的resources/base/profile下面定义配置文件即可。
 > 说明
@@ -11,7 +11,7 @@
 
 ## ShortcutInfo^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 从API version 7开始支持，从API version 9开始废弃，建议使用[bundleManager-ShortcutInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager-shortcutinfo#shortcutinfo-1)替代。

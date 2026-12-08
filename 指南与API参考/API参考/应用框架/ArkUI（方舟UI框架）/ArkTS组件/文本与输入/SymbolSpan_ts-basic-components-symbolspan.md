@@ -1,6 +1,6 @@
 # SymbolSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SymbolSpan作为Text组件的子组件，用于在文本中显示系统预置的图标小符号（Symbol图标）。支持设置颜色、大小、粗细、渲染策略和动效策略等属性，适用于需要在文本中嵌入图标符号的场景，如状态指示、功能标识等。SymbolSpan仅支持系统预置的symbol资源，可继承父组件Text的属性设置。
 > 说明
@@ -15,13 +15,13 @@ SymbolSpan作为Text组件的子组件，用于在文本中显示系统预置的
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SymbolSpan(value: Resource)
 
@@ -43,13 +43,13 @@ SymbolSpan(value: Resource)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)，支持以下属性：
 
 ### fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: Array<ResourceColor>)
 
@@ -72,7 +72,7 @@ fontColor(value: Array<ResourceColor>)
 
 ### fontSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontSize(value: number | string | Resource)
 
@@ -95,7 +95,7 @@ fontSize(value: number | string | Resource)
 
 ### fontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontWeight(value: number | FontWeight | string)
 
@@ -120,7 +120,7 @@ sys.symbol.ohos_lungs图标不支持设置fontWeight。
 
 ### fontWeight
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fontWeight(value: number | FontWeight | ResourceStr, fontWeightConfigs?: FontWeightConfigs)
 
@@ -147,7 +147,7 @@ sys.symbol.ohos_lungs图标不支持设置fontWeight。
 
 ### renderingStrategy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderingStrategy(value: SymbolRenderingStrategy)
 
@@ -172,11 +172,11 @@ SINGLE表示单色渲染，适用于需要统一颜色的图标显示场景；MU
 
 不同渲染策略效果可参考以下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/FYv2VDjVSeyG2M_OGC5CxA/zh-cn_image_0000002826513713.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=C30BAE38A952C3C68F46960C0305696E8C717688F1F9DF0990F6D3637892AD6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LtPD-JuAR82bqnN--lT-xw/zh-cn_image_0000002829748999.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA71EEB6A16D1D63B4714376020D864BC18D00EA948599EA317C39EF422F8A44)
 
 ### effectStrategy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 effectStrategy(value: SymbolEffectStrategy)
 
@@ -203,7 +203,7 @@ NONE表示无动效，适用于静态展示场景；SCALE表示整体缩放动�
 
 ### attributeModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attributeModifier(modifier: AttributeModifier<SymbolSpanAttribute>)
 
@@ -221,17 +221,17 @@ attributeModifier(modifier: AttributeModifier<SymbolSpanAttribute>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置渲染和动效策略）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 11开始，该示例通过[renderingStrategy](#renderingstrategy)、[effectStrategy](#effectstrategy)属性展示了不同的渲染和动效策略。
 
@@ -336,11 +336,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/0wEbOuFQTqG7GHY7Y3YnNQ/zh-cn_image_0000002798153718.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=68B6503EBAED39D653E81DD26F3122F0DD37BD43347699225272E647EE2A0CEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/F58M4KZgT4qAURSXx9k9yw/zh-cn_image_0000002801309144.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=997BD6E0F99700F2D8C0CAC94555F3E5B234C8EC5EA21FD1E57D8920E336BFB4)
 
 ### 示例2（设置动态属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[attributeModifier](#attributemodifier12)属性创建指定样式图标。
 
@@ -372,11 +372,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/FrdhK5KcSu2p-FIFznQ0ag/zh-cn_image_0000002797993784.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A0440A1C726E473B16A49C8EF26E8DAEE602B1799BEC95782849C811E01662C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/ade1CltUSgW4IyTf3jgbSA/zh-cn_image_0000002801149200.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E37433C87037CE6E8CC05889EE99D068D2492E832001256E58EBE8E8916A0C2)
 
 ### 示例3（设置字体粗细）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[fontWeight](#fontweight-1)属性展示SymbolSpan不同粗细配置下的效果：第一行图标小符号展示启用可变字重后，分别设置字重值为220和660的效果；第二行图标小符号展示在将设备的系统字体粗细设置为粗体后，分别设置跟随和不跟随设备的字体粗细级别自动更新的效果。
 
@@ -446,5 +446,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/wOHZIiVUQQ6EYrXfwoGbMw/zh-cn_image_0000002826633655.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD4B237837DBAD36C6076216BB0662A91C4B8184AC2C337C223B7148D1F6BC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7g2o5CzDQ9SDgM4uZDd2hA/zh-cn_image_0000002829709055.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EBFA551B933B753365A6E20FECC1FC1D23F39E4E88151CB5B9723D31A80AC6E)
 

@@ -1,6 +1,6 @@
 # image-animator
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 图片帧动画播放器。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:-----------|:----------------|:-------|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -42,7 +42,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:--------|:----------------------------------------------------------------------------------------------------|:----------|
@@ -53,7 +53,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:------------------------------|:--------------------------|:----|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -73,7 +73,7 @@
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-------|:-|:----------------------------------------------------|
@@ -85,7 +85,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -208,5 +208,5 @@ export default {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/7cifky9pRy2pnmV2R1kdaw/zh-cn_image_0000002797994408.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FE52F41CCBD8658F6E02DE63432974FF2312D5E8B752DD34416C85BDFCC7CB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/srjthMPvRP-q5uaF8cFYXw/zh-cn_image_0000002801149814.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E96E0763EEAB6D677B2CB0C143F4CBAA0A132E0FC8AA4A656EAABA0450A8F64D)
 

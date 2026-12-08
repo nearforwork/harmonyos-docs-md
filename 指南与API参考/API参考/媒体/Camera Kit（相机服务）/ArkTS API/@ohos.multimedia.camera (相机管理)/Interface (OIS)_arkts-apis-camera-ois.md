@@ -1,6 +1,6 @@
 # Interface (OIS)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 OIS继承自[OISQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-oisquery)。
 
@@ -12,7 +12,7 @@ OIS继承自[OISQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-re
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## setOISMode^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setOISMode(mode: OISMode): void
 
@@ -68,7 +68,7 @@ function setOISMode(photoSession: camera.PhotoSession, mode: camera.OISMode): vo
 
 ## setOISModeCustom^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setOISModeCustom(pitch: number, yaw: number): void
 

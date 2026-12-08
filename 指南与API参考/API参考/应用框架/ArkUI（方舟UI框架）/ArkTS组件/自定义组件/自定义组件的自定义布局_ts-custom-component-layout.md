@@ -1,6 +1,6 @@
 # 自定义组件的自定义布局
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义组件的自定义布局允许开发者通过onMeasureSize和onPlaceChildren接口，以数据计算的方式精确控制子组件的位置和尺寸，实现更灵活的布局效果。适用于需要实现复杂非标准布局、内置布局组件无法满足特定排列需求、需要根据动态数据计算子组件位置和尺寸等场景。
 > 说明
@@ -15,7 +15,7 @@
 
 ## onMeasureSize^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onMeasureSize?(selfLayoutInfo: GeometryInfo, children: Array<Measurable>, constraint: ConstraintSizeOptions): SizeResult
 
@@ -48,7 +48,7 @@ ArkUI（方舟UI框架）会在自定义组件确定尺寸时，将该自定义�
 
 ## onPlaceChildren^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPlaceChildren?(selfLayoutInfo: GeometryInfo, children: Array<Layoutable>, constraint: ConstraintSizeOptions): void
 
@@ -74,7 +74,7 @@ ArkUI框架会在自定义组件确定位置时，将该自定义组件的子节
 
 ## GeometryInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 父组件（自定义组件）布局信息，继承自[SizeResult](#sizeresult10)。在onMeasureSize和onPlaceChildren方法中，可通过selfLayoutInfo参数获取GeometryInfo对象，其中包含父组件的边框宽度、外边距和内边距信息，开发者在计算子组件布局时需要考虑这些信息。
 
@@ -92,7 +92,7 @@ ArkUI框架会在自定义组件确定位置时，将该自定义组件的子节
 
 ## Layoutable^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子组件布局信息。Layoutable对象由ArkUI框架在onPlaceChildren调用时创建并传入，包含子组件的测量结果和唯一标识。开发者通过Layoutable的layout方法设置子组件位置，通过getMargin、getPadding、getBorderWidth方法获取子组件的边距信息用于精确布局计算。
 
@@ -104,7 +104,7 @@ ArkUI框架会在自定义组件确定位置时，将该自定义组件的子节
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------------|:--------------------------------|:-|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -113,7 +113,7 @@ ArkUI框架会在自定义组件确定位置时，将该自定义组件的子节
 
 ### layout^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layout(position: Position): void
 
@@ -133,7 +133,7 @@ layout(position: Position): void
 
 ### getMargin^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMargin(): DirectionalEdgesT<number>
 
@@ -153,7 +153,7 @@ getMargin(): DirectionalEdgesT<number>
 
 ### getPadding^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPadding(): DirectionalEdgesT<number>
 
@@ -173,7 +173,7 @@ getPadding(): DirectionalEdgesT<number>
 
 ### getBorderWidth^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBorderWidth(): DirectionalEdgesT<number>
 
@@ -193,7 +193,7 @@ getBorderWidth(): DirectionalEdgesT<number>
 
 ## Measurable^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子组件测量信息。Measurable对象由ArkUI框架在onMeasureSize调用时创建并传入，用于测量阶段。与Layoutable（用于布局阶段）不同，Measurable主要用于测量子组件尺寸，开发者通过measure方法设置约束条件并获取测量结果。Measurable和Layoutable是同一子组件在不同布局阶段的两种表示形式。
 
@@ -205,7 +205,7 @@ getBorderWidth(): DirectionalEdgesT<number>
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -217,7 +217,7 @@ getBorderWidth(): DirectionalEdgesT<number>
 
 ### measure^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 measure(constraint: ConstraintSizeOptions) : MeasureResult
 
@@ -243,7 +243,7 @@ measure(constraint: ConstraintSizeOptions) : MeasureResult
 
 ### getMargin^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMargin(): DirectionalEdgesT<number>
 
@@ -263,7 +263,7 @@ getMargin(): DirectionalEdgesT<number>
 
 ### getPadding^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPadding(): DirectionalEdgesT<number>
 
@@ -283,7 +283,7 @@ getPadding(): DirectionalEdgesT<number>
 
 ### getBorderWidth^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBorderWidth(): DirectionalEdgesT<number>
 
@@ -303,7 +303,7 @@ getBorderWidth(): DirectionalEdgesT<number>
 
 ## MeasureResult^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 测量后的组件布局信息。继承自[SizeResult](#sizeresult10)。
 
@@ -315,7 +315,7 @@ getBorderWidth(): DirectionalEdgesT<number>
 
 ## SizeResult^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件尺寸信息。
 > 说明
@@ -337,7 +337,7 @@ getBorderWidth(): DirectionalEdgesT<number>
 
 ## onLayout^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onLayout?(children: Array<LayoutChild>, constraint: ConstraintSizeOptions): void
 
@@ -359,7 +359,7 @@ ArkUI框架会在自定义组件确定子组件位置时，将该自定义组件
 
 ## onMeasure^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onMeasure?(children: Array<LayoutChild>, constraint: ConstraintSizeOptions): void
 
@@ -381,7 +381,7 @@ ArkUI框架会在自定义组件确定尺寸时，将该自定义组件的子节
 
 ## LayoutChild^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子组件布局信息。
 > 说明
@@ -390,7 +390,7 @@ ArkUI框架会在自定义组件确定尺寸时，将该自定义组件的子节
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -406,7 +406,7 @@ ArkUI框架会在自定义组件确定尺寸时，将该自定义组件的子节
 
 ### measure^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 measure(childConstraint: ConstraintSizeOptions)
 
@@ -427,7 +427,7 @@ measure(childConstraint: ConstraintSizeOptions)
 
 ### layout^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layout(childLayoutInfo: LayoutInfo)
 
@@ -448,7 +448,7 @@ layout(childLayoutInfo: LayoutInfo)
 
 ## LayoutBorderInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子组件border信息。
 > 说明
@@ -467,7 +467,7 @@ layout(childLayoutInfo: LayoutInfo)
 
 ## LayoutInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子组件layout信息。
 > 说明
@@ -485,11 +485,11 @@ layout(childLayoutInfo: LayoutInfo)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（自定义布局代码示例）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 自定义布局代码示例。
 
@@ -563,11 +563,11 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/2lDt4ea0QJmAKuO10mE8cg/zh-cn_image_0000002826633921.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DACBDE2FD0A54E40DE39204E9DFA1085DCC041CB001A427B34400B1C07B6E42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/pRz5yd03SbKNg20emSmqSw/zh-cn_image_0000002829709321.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D99282C7FE109F459860DEDE4243E81260585E44ECD3DB8EC860E012CA0C658D)
 
 ### 示例2（判断是否参与布局计算）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过组件的位置灵活判断是否参与布局计算。
 
@@ -668,11 +668,11 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/RgL0sKkXQnizZjSYYDJMwg/zh-cn_image_0000002826513985.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DA3128F1D06ACB3359E38A96DC579C3B9749069F292EEDD797A929073600B1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/LgtoMycuRIGtR93rTXRojQ/zh-cn_image_0000002829749267.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F113DD959BC07F05173B8C56F437D76B89445C6D634CF467534418005F12C3E0)
 
 ### 示例3（获取子组件FrameNode并设置相关属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过uniqueId获取子组件的[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)，并调用FrameNode的API接口修改尺寸、背景颜色。
 
@@ -747,11 +747,11 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/2kXkiDWGSkOS_4RMXA2cFg/zh-cn_image_0000002798153986.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=A369837E5DDD3F5F58374549AA50AB075DB072496628402FB41D77E8E56166C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_Y0Tp6XrQ_WyJvBMXjJACQ/zh-cn_image_0000002801309414.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=8962C6101DEA68A47A2896A8355C31292C9D28E32F277D2473585AA8016A03B5)
 
 ### 示例4（子组件超过父组件大小约束）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在自定义布局的自定义组件中，为子组件设置了[LayoutPolicy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutpolicy15)对象的fixAtIdealSize属性。
 
@@ -823,5 +823,5 @@ struct CustomLayoutText {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/VvvWumlJS7GzOlHwuwSXkQ/zh-cn_image_0000002797994054.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A483F4FFBCCC4B92D1D213AB375D0A4D1CA8D18CFDC381988D77E454A32821)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/wwpNAyLcQyq61ajUgXhKng/zh-cn_image_0000002801149470.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5C577C45522513879141D231E78EA813787FD391E923770598B8BA797C4E56A)
 

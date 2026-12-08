@@ -1,6 +1,6 @@
 # Class (AVCastPickerHelper)
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 26.0.0+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 投播选择器对象，样式显示为半模态，实际会绑定全模态页面，可用于选择本地和投播设备。在使用前，需要创建AVCastPickerHelper实例。
 > 说明
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { avSession } from '@kit.AVSessionKit';
@@ -20,7 +20,7 @@ import { avSession } from '@kit.AVSessionKit';
 
 ## constructor^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 26.0.0+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(context: Context)
 
@@ -75,7 +75,7 @@ struct Index {
 
 ## select^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 26.0.0+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 select(options?: AVCastPickerOptions): Promise<void>
 
@@ -132,7 +132,7 @@ this.avCastPicker.select(avCastPickerOptions).then(() => {
 
 ## resetCommunicationDevice^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+
 
 resetCommunicationDevice(): Promise<void>
 
@@ -164,7 +164,7 @@ async function avCastPicker(context: common.Context) {
 
 ## on('pickerStateChange')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 26.0.0+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 on(type: 'pickerStateChange', callback: Callback<AVCastPickerState>) : void
 
@@ -209,7 +209,7 @@ async function onPickerStateChange(context: common.Context) {
 
 ## off('pickerStateChange')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 26.0.0+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 off(type: 'pickerStateChange', callback?: Callback<AVCastPickerState>) : void
 

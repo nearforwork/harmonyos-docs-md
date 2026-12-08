@@ -45,7 +45,7 @@ AVCodec支持的视频解码格式请参考[视频解码](https://developer.huaw
 
 **图1** 状态机调用关系示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/MGf455URQKunmn5E_LumUA/zh-cn_image_0000002826512209.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=971B0F6D49BF1B65F4133126FC3A9D9A2A906B0520F9718C93810F1BC41C089D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/h_xL7qBBQzaDEPp48ane9g/zh-cn_image_0000002829747489.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D78EFEABBAD08E7053A69F9777BC825C696250964AF93FC960AD4B921F9B3C)
 
 ## 开发指导
 
@@ -59,7 +59,7 @@ AVCodec支持的视频解码格式请参考[视频解码](https://developer.huaw
 
 * 实线表示必选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/QH6UiYLdRw6q8TKFi-iw_Q/zh-cn_image_0000002826512217.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A63C0FF7DAC52E8FF266272C9E6A2657453DE82990BF8E5FDB246B0B222ED3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/NVaMEMCxQUuks1kfvDVuYg/zh-cn_image_0000002829747497.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E1D96CCBA63C52FB92404213E02541AD46A46B00E2EE433DA3574A9FA83FDF6)
 
 ### 在 CMake 脚本中链接动态库
 
@@ -1072,7 +1072,7 @@ target_link_libraries(sample PUBLIC libnative_media_vdec.so)
     * OH_MD_KEY_VIDEO_STRIDE表示wStride；
     * OH_MD_KEY_VIDEO_SLICE_HEIGHT表示hStride。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/CDjrWnDARd-H0z-aEOJ3gg/zh-cn_image_0000002798152218.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FD426AA25C30358DA8D202F81BF63ADF21C01B769D26C7094141A32F3CC0A0B)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/VN61HWvxSQ6m9piPeSV7oA/zh-cn_image_0000002801307646.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DE7A3578D2A6DE6C4261D37BCFD579A24C70072771F8858911C775DCDD6D088)
 
     添加头文件。
 

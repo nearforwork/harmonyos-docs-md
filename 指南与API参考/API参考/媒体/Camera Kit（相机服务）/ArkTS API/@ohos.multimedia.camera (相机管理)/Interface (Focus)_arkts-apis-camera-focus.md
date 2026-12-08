@@ -1,6 +1,6 @@
 # Interface (Focus)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 Focus继承自[FocusQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-focusquery)。
 
@@ -12,7 +12,7 @@ Focus继承自[FocusQuery](https://developer.huawei.com/consumer/cn/doc/harmonyo
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## setFocusMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setFocusMode(afMode: FocusMode): void
 
@@ -66,7 +66,7 @@ function setFocusMode(photoSession: camera.PhotoSession): void {
 
 ## getFocusMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getFocusMode(): FocusMode
 
@@ -110,7 +110,7 @@ function getFocusMode(photoSession: camera.PhotoSession): camera.FocusMode | und
 
 ## setFocusPoint^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setFocusPoint(point: Point): void
 
@@ -155,7 +155,7 @@ function setFocusPoint(photoSession: camera.PhotoSession): void {
 
 ## getFocusPoint^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getFocusPoint(): Point
 
@@ -199,7 +199,7 @@ function getFocusPoint(photoSession: camera.PhotoSession): camera.Point | undefi
 
 ## getFocalLength^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getFocalLength(): number
 
@@ -244,7 +244,7 @@ function getFocalLength(photoSession: camera.PhotoSession): number {
 
 ## lockFocusTracking
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 lockFocusTracking(focusPoint: Point): void
 
@@ -295,7 +295,7 @@ function lockFocusTracking(focusPoint: camera.Point, photoSession: camera.PhotoS
 
 ## unlockFocusTracking
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 unlockFocusTracking(): void
 

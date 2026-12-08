@@ -1,6 +1,6 @@
 # 边框设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件边框样式。
 > 说明
@@ -9,7 +9,7 @@
 
 ## border
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 border(value: BorderOptions): T
 
@@ -39,7 +39,7 @@ border(value: BorderOptions): T
 
 ## borderStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderStyle(value: BorderStyle | EdgeStyles): T
 
@@ -65,7 +65,7 @@ borderStyle(value: BorderStyle | EdgeStyles): T
 
 ## borderWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderWidth(value: Length | EdgeWidths | LocalizedEdgeWidths): T
 
@@ -91,7 +91,7 @@ borderWidth(value: Length | EdgeWidths | LocalizedEdgeWidths): T
 
 ## borderColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderColor(value: ResourceColor | EdgeColors | LocalizedEdgeColors): T
 
@@ -120,7 +120,7 @@ borderColor(value: ResourceColor | EdgeColors | LocalizedEdgeColors): T
 
 ## borderRadius
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderRadius(value: Length | BorderRadiuses | LocalizedBorderRadiuses): T
 
@@ -149,7 +149,7 @@ borderRadius(value: Length | BorderRadiuses | LocalizedBorderRadiuses): T
 
 ## borderRadius^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 borderRadius(value: Length | BorderRadiuses | LocalizedBorderRadiuses, type?: RenderStrategy): T
 
@@ -181,11 +181,11 @@ borderRadius(value: Length | BorderRadiuses | LocalizedBorderRadiuses, type?: Re
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（基本样式用法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置边框的宽度、颜色、圆角半径以及点、线样式。
 
@@ -258,11 +258,11 @@ struct BorderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/kzaKCh48QtKqm54vMx2nYA/zh-cn_image_0000002798153352.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=36BF76740DCCFF3FEDABE24FCC798481DC91A57290DF899BB5D45B6BD6826B71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/vg9vjEB9QJOd2FxBuluJxw/zh-cn_image_0000002801308782.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F96D83AF8AAB3B560932CA1CE2F68CFD84B2F5A745121AA2BC0FF66CD6C5D71)
 
 ### 示例2（边框宽度、圆角半径和颜色类型）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 border属性的width、radius、color属性值分别使用LocalizedEdgeWidths类型、LocalizedBorderRadiuses类型和LocalizedEdgeColors类型。
 
@@ -339,15 +339,15 @@ struct BorderExample {
 
 从左至右（LTR）显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/ey_DQ3Z2Se-Q94rR_Har4g/zh-cn_image_0000002797993422.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D66CC17EA9E6892F1864C676B4C531C6E8EBF79C111CC4B91C1DE51679015A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/LUOjpSj0TtKTS1m2Asd6Sw/zh-cn_image_0000002801148838.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEA0E5C51E9250F86FBBE7CE6919CA4B5CA8DEC1AF33397AB49CD627483876F5)
 
 从右至左（RTL）显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/POThx8epQUiOl3Aa2ix9kA/zh-cn_image_0000002826633293.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=707F3815F9BD30E21550DB56D020E343689E5B0D012BD3E6686711DBAD6DF030)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/gtciVGeKTR-aja7Y5RRMTg/zh-cn_image_0000002829708693.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EE449ECB10CB21C84890839A107AF8EAF5E5E7364B79318CAECFB5E97F8D77E)
 
 ### 示例3（设置离屏圆角）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例支持设置组件绘制圆角的模式。
 
@@ -426,11 +426,11 @@ struct RenderStrategyExample {
 
 快速绘制模式（RenderStrategy.FAST）通过GPU硬件加速进行实时绘制，适用于普通圆角场景；离屏绘制模式（RenderStrategy.OFFSCREEN）将组件先绘制到离屏缓冲区再合成，适用于包含模糊、滚动等复杂内容的圆角场景，可避免圆角裁剪异常。设置在线绘制模式（上方）以及离屏绘制模式（下方）的示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/5aiderpxQP2R5Ht9kzU2RA/zh-cn_image_0000002826513353.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=83764EA5C69C1DE89493E8860E8D7E4857EFC6F14BA78EF009FF77C981B78DA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/dB-dpGsxRASEXJUykWschQ/zh-cn_image_0000002829748637.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CB7BC2F362AD4655E87C6767E8DA716145E24D09B7F0CFEA77805CEFE594002)
 
 ### 示例4（设置异形圆角）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[borderRadius](#borderradius)设置四个不同圆角值。当其中一个圆角值超过高度或宽度最小值的一半时，按值的比例绘制异形圆角。
 
@@ -462,5 +462,5 @@ struct BorderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/GQmLAfTHSk6J4nGA2EcSuA/zh-cn_image_0000002798153354.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=6806224B873323BC21124C0958CDD4811E04FB5D968D2938D34F27EEC2C04F9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/-JKIszboTua-1LzfX_ofzg/zh-cn_image_0000002801308784.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D6372559F1FCE26C3E6E985E5009FCE812C688A723EBE3897532BA364AA1AB4)
 

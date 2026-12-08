@@ -1,6 +1,6 @@
 # 设备管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 11600101 服务调用异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Failed to execute the function.
 
 ## 11600102 获取服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Failed to obtain the service.
 
 ## 11600103 认证业务不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ Authentication unavailable.
 
 ## 11600104 发现业务不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ Discovery unavailable.
 
 ## 11600105 发布业务不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ Publish unavailable.
 
 ## 11600106 从云端获取数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -128,7 +128,7 @@ Failed to get data from the cloud.
 
 ## 11600107 需要登录账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -148,7 +148,7 @@ A login account is required.
 
 ## 11600108 设备名称含非法信息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -168,7 +168,7 @@ The device name contains non-compliant content.
 
 ## 11600110 无效的网络ID
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Invalid network ID.
 
 ## 32300001 重复创建传输流
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -208,7 +208,7 @@ Only one stream can be created for the current session.
 
 ## 32300002 流接收端未启动
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -228,7 +228,7 @@ The stream at the receive end is not started.
 
 ## 32300003 比特率不支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -248,7 +248,7 @@ Bitrate not supported.
 
 ## 32300004 色彩空间不支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

@@ -1,6 +1,6 @@
 # divider
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 分隔器组件，分隔不同内容块/内容元素。可用于列表或界面布局。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-service-widget-common-attributes)外，还支持如下属性：
 
@@ -19,7 +19,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 仅支持如下样式：
 
@@ -39,13 +39,13 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```html
 <!-- xxx.hml -->
@@ -84,5 +84,5 @@
 
 **4*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/5CnPs46yRPiOgi4wSeuEHA/zh-cn_image_0000002797994430.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AEAEFBEDBC21B1AC4590E6B60512867EB00330EBFB00688672BBA88C6C4868E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/CNNb9sWlTTK8gl7YIG7dAQ/zh-cn_image_0000002801149836.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C106375452DF799B24A2961BA2CABEB19D3D5C6AEEF5EF186E08F6595016D5D)
 

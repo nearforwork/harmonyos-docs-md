@@ -1,10 +1,10 @@
 # trace.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 HiTraceMeter和HiTraceChain模块接口定义，通过这些接口实现性能打点和分布式跟踪功能。支持应用性能分析、跨服务调用链追踪、性能瓶颈定位等场景，能够解决分布式系统中调用链路难以追踪、性能问题难以定位的问题，提升系统可观测性和问题排查效率。性能打点通过在代码关键位置插入标记，记录函数执行时间；分布式跟踪通过HiTraceId实现跨线程、跨进程、跨设备的调用链追踪。
 > 说明
@@ -26,11 +26,11 @@ HiTraceMeter和HiTraceChain模块接口定义，通过这些接口实现性能�
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------------------------------------|:---------|:-----------|
@@ -38,7 +38,7 @@ HiTraceMeter和HiTraceChain模块接口定义，通过这些接口实现性能�
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------------|:-------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -51,7 +51,7 @@ HiTraceMeter和HiTraceChain模块接口定义，通过这些接口实现性能�
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -93,11 +93,11 @@ HiTraceMeter和HiTraceChain模块接口定义，通过这些接口实现性能�
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### HiTraceId_Valid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum HiTraceId_Valid
@@ -116,7 +116,7 @@ HiTraceId是否有效标志。
 
 ### HiTrace_Version
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum HiTrace_Version
@@ -134,7 +134,7 @@ HiTrace版本号。
 
 ### HiTrace_Flag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum HiTrace_Flag
@@ -159,7 +159,7 @@ HiTrace跟踪标志。
 
 ### HiTrace_Tracepoint_Type
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum HiTrace_Tracepoint_Type
@@ -181,7 +181,7 @@ enum HiTrace_Tracepoint_Type
 
 ### HiTrace_Communication_Mode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum HiTrace_Communication_Mode
@@ -202,7 +202,7 @@ enum HiTrace_Communication_Mode
 
 ### HiTrace_Output_Level
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 enum HiTrace_Output_Level
@@ -224,11 +224,11 @@ HiTrace输出级别。低于系统跟踪输出级别阈值的打点将不会生�
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_HiTrace_TraceEventListener()
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 typedef void (*OH_HiTrace_TraceEventListener)(bool traceStatus)
@@ -248,7 +248,7 @@ typedef void (*OH_HiTrace_TraceEventListener)(bool traceStatus)
 
 ### OH_HiTrace_BeginChain()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 HiTraceId OH_HiTrace_BeginChain(const char *name, int flags)
@@ -277,7 +277,7 @@ HiTraceId OH_HiTrace_BeginChain(const char *name, int flags)
 
 ### OH_HiTrace_EndChain()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_EndChain()
@@ -293,7 +293,7 @@ void OH_HiTrace_EndChain()
 
 ### OH_HiTrace_GetId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 HiTraceId OH_HiTrace_GetId()
@@ -315,7 +315,7 @@ HiTraceId OH_HiTrace_GetId()
 
 ### OH_HiTrace_SetId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_SetId(const HiTraceId *id)
@@ -337,7 +337,7 @@ void OH_HiTrace_SetId(const HiTraceId *id)
 
 ### OH_HiTrace_ClearId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_ClearId(void)
@@ -353,7 +353,7 @@ void OH_HiTrace_ClearId(void)
 
 ### OH_HiTrace_CreateSpan()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 HiTraceId OH_HiTrace_CreateSpan(void)
@@ -375,7 +375,7 @@ HiTraceId OH_HiTrace_CreateSpan(void)
 
 ### OH_HiTrace_Tracepoint()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_Tracepoint(HiTrace_Communication_Mode mode, HiTrace_Tracepoint_Type type, const HiTraceId *id, const char *fmt, ...)
@@ -403,7 +403,7 @@ type为客户端发送[HITRACE_TP_CS](https://developer.huawei.com/consumer/cn/d
 
 ### OH_HiTrace_InitId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_InitId(HiTraceId *id)
@@ -423,7 +423,7 @@ void OH_HiTrace_InitId(HiTraceId *id)
 
 ### OH_HiTrace_IdFromBytes()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_IdFromBytes(HiTraceId *id, const uint8_t *pIdArray, int len)
@@ -447,7 +447,7 @@ void OH_HiTrace_IdFromBytes(HiTraceId *id, const uint8_t *pIdArray, int len)
 
 ### OH_HiTrace_IsIdValid()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 bool OH_HiTrace_IsIdValid(const HiTraceId *id)
@@ -473,7 +473,7 @@ bool OH_HiTrace_IsIdValid(const HiTraceId *id)
 
 ### OH_HiTrace_IsFlagEnabled()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 bool OH_HiTrace_IsFlagEnabled(const HiTraceId *id, HiTrace_Flag flag)
@@ -500,7 +500,7 @@ bool OH_HiTrace_IsFlagEnabled(const HiTraceId *id, HiTrace_Flag flag)
 
 ### OH_HiTrace_EnableFlag()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_EnableFlag(const HiTraceId *id, HiTrace_Flag flag)
@@ -521,7 +521,7 @@ void OH_HiTrace_EnableFlag(const HiTraceId *id, HiTrace_Flag flag)
 
 ### OH_HiTrace_GetFlags()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_HiTrace_GetFlags(const HiTraceId *id)
@@ -547,7 +547,7 @@ int OH_HiTrace_GetFlags(const HiTraceId *id)
 
 ### OH_HiTrace_SetFlags()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_SetFlags(HiTraceId *id, int flags)
@@ -568,7 +568,7 @@ void OH_HiTrace_SetFlags(HiTraceId *id, int flags)
 
 ### OH_HiTrace_GetChainId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 uint64_t OH_HiTrace_GetChainId(const HiTraceId *id)
@@ -594,7 +594,7 @@ uint64_t OH_HiTrace_GetChainId(const HiTraceId *id)
 
 ### OH_HiTrace_SetChainId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_SetChainId(HiTraceId *id, uint64_t chainId)
@@ -615,7 +615,7 @@ void OH_HiTrace_SetChainId(HiTraceId *id, uint64_t chainId)
 
 ### OH_HiTrace_GetSpanId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 uint64_t OH_HiTrace_GetSpanId(const HiTraceId *id)
@@ -641,7 +641,7 @@ uint64_t OH_HiTrace_GetSpanId(const HiTraceId *id)
 
 ### OH_HiTrace_SetSpanId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_SetSpanId(HiTraceId *id, uint64_t spanId)
@@ -662,7 +662,7 @@ void OH_HiTrace_SetSpanId(HiTraceId *id, uint64_t spanId)
 
 ### OH_HiTrace_GetParentSpanId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 uint64_t OH_HiTrace_GetParentSpanId(const HiTraceId *id)
@@ -688,7 +688,7 @@ uint64_t OH_HiTrace_GetParentSpanId(const HiTraceId *id)
 
 ### OH_HiTrace_SetParentSpanId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_SetParentSpanId(HiTraceId *id, uint64_t parentSpanId)
@@ -709,7 +709,7 @@ void OH_HiTrace_SetParentSpanId(HiTraceId *id, uint64_t parentSpanId)
 
 ### OH_HiTrace_IdToBytes()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_HiTrace_IdToBytes(const HiTraceId* id, uint8_t* pIdArray, int len)
@@ -741,7 +741,7 @@ int OH_HiTrace_IdToBytes(const HiTraceId* id, uint8_t* pIdArray, int len)
 
 ### OH_HiTrace_StartTrace()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_StartTrace(const char *name)
@@ -767,7 +767,7 @@ void OH_HiTrace_StartTrace(const char *name)
 
 ### OH_HiTrace_FinishTrace()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_FinishTrace(void)
@@ -785,7 +785,7 @@ void OH_HiTrace_FinishTrace(void)
 
 ### OH_HiTrace_StartAsyncTrace()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_StartAsyncTrace(const char *name, int32_t taskId)
@@ -816,7 +816,7 @@ void OH_HiTrace_StartAsyncTrace(const char *name, int32_t taskId)
 
 ### OH_HiTrace_FinishAsyncTrace()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_FinishAsyncTrace(const char *name, int32_t taskId)
@@ -843,7 +843,7 @@ void OH_HiTrace_FinishAsyncTrace(const char *name, int32_t taskId)
 
 ### OH_HiTrace_CountTrace()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_HiTrace_CountTrace(const char *name, int64_t count)
@@ -868,7 +868,7 @@ void OH_HiTrace_CountTrace(const char *name, int64_t count)
 
 ### OH_HiTrace_StartTraceEx()
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 void OH_HiTrace_StartTraceEx(HiTrace_Output_Level level, const char *name, const char *customArgs)
@@ -894,7 +894,7 @@ void OH_HiTrace_StartTraceEx(HiTrace_Output_Level level, const char *name, const
 
 ### OH_HiTrace_FinishTraceEx()
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 void OH_HiTrace_FinishTraceEx(HiTrace_Output_Level level)
@@ -918,7 +918,7 @@ void OH_HiTrace_FinishTraceEx(HiTrace_Output_Level level)
 
 ### OH_HiTrace_StartAsyncTraceEx()
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 void OH_HiTrace_StartAsyncTraceEx(HiTrace_Output_Level level, const char *name, int32_t taskId, const char *customCategory, const char *customArgs)
@@ -952,7 +952,7 @@ void OH_HiTrace_StartAsyncTraceEx(HiTrace_Output_Level level, const char *name, 
 
 ### OH_HiTrace_FinishAsyncTraceEx()
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 void OH_HiTrace_FinishAsyncTraceEx(HiTrace_Output_Level level, const char *name, int32_t taskId)
@@ -978,7 +978,7 @@ void OH_HiTrace_FinishAsyncTraceEx(HiTrace_Output_Level level, const char *name,
 
 ### OH_HiTrace_CountTraceEx()
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 void OH_HiTrace_CountTraceEx(HiTrace_Output_Level level, const char *name, int64_t count)
@@ -1000,7 +1000,7 @@ void OH_HiTrace_CountTraceEx(HiTrace_Output_Level level, const char *name, int64
 
 ### OH_HiTrace_IsTraceEnabled()
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 bool OH_HiTrace_IsTraceEnabled(void)
@@ -1020,7 +1020,7 @@ bool OH_HiTrace_IsTraceEnabled(void)
 
 ### OH_HiTrace_RegisterTraceListener()
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 int32_t OH_HiTrace_RegisterTraceListener(OH_HiTrace_TraceEventListener callback)
@@ -1050,7 +1050,7 @@ int32_t OH_HiTrace_RegisterTraceListener(OH_HiTrace_TraceEventListener callback)
 
 ### OH_HiTrace_UnregisterTraceListener()
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 int32_t OH_HiTrace_UnregisterTraceListener(int32_t index)

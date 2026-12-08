@@ -72,7 +72,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/mZZUUYikT-OvdYlK0tLfHA/zh-cn_image_0000002826510923.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=038F0BF9D1D45F8FCDDD90F910A1EBCCBAEA2CC50DC5597AC8F1132B48DAE2A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/lYocquiFRGW6XnlpJEtzFw/zh-cn_image_0000002829746201.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=62B431791C965ECE3A20EB47552FD03EC59393913B0894062A1047EAE551B2DE)
 > 说明
 >
 > 当UI刷新时，会执行组件的属性设置方法，利用这一机制可以通过观察getFontSize方法是否被调用来判断当前组件是否刷新。
@@ -193,7 +193,7 @@ struct AddLog {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/jvBKjdljRSubdD6u37KRxg/zh-cn_image_0000002798150926.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD22808918122C4A504D711D1E3B8ABFA32FE8787568B450BF63F6815EE4C973)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/uFhTUCY2SqiKOjGG9u5-Ug/zh-cn_image_0000002801306346.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=49311372A908A6200E1BB1E75B172E1C7C2DC2EF298603A3504C45BAFA8F250A)
 
 在上面的示例中：
 
@@ -276,7 +276,7 @@ struct AddLog {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/376A76bST0Gk82BOCt5Wkg/zh-cn_image_0000002797990996.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=A481FAA14D0A7AF69FBB5D9473662429C9D9CC34458F0C13EA3E81EEED274E64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/8k1zbu4jQ0qA0m0pWHdzRA/zh-cn_image_0000002801146404.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A9F288E7F6FBA029D10EC1C63E8E3403D32EC92BF66A123722332DF11204A62)
 
 处理步骤：
 

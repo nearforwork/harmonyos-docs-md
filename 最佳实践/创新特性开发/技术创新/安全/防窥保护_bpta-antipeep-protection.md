@@ -18,11 +18,11 @@ HarmonyOS自发布以来持续深化安全与隐私能力体系建设：从早�
 
 以下列举了防窥保护能力的典型应用场景。需要注意的是，这些场景仅为示例，开发者应根据应用的实际业务特点和用户隐私需求，灵活运用防窥保护能力，而不必局限于这些场景。任何涉及敏感信息展示的应用场景都可以考虑接入防窥保护。
 
-1. 金融类应用汇集了大量的财务敏感信息------账户余额、收益曲线、持仓明细，每一项都是不希望被他人知晓的隐私数据。在地铁、咖啡厅等人流密集的公共场所，用户往往无暇顾及身旁是否有人窥视屏幕。接入dlpAntiPeep能力后，应用可在检测到窥视的瞬间自动将敏感数字替换为 ****，并可选触发系统级防窥蒙层，让用户在任何环境下都能放心查看财务信息，效果如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/IBzMZKKeThq8zKe88lU0bg/zh-cn_image_0000002624454639.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A3AD85B1243BF9690AF6717EC66D74BC9366EB823D913C9C2929EC0B8B9E8B "点击放大")
+1. 金融类应用汇集了大量的财务敏感信息------账户余额、收益曲线、持仓明细，每一项都是不希望被他人知晓的隐私数据。在地铁、咖啡厅等人流密集的公共场所，用户往往无暇顾及身旁是否有人窥视屏幕。接入dlpAntiPeep能力后，应用可在检测到窥视的瞬间自动将敏感数字替换为 ****，并可选触发系统级防窥蒙层，让用户在任何环境下都能放心查看财务信息，效果如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/NyC8PiBPTXK5tgejYf2ksQ/zh-cn_image_0000002829084917.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C5F95240FC00F73F10290187B3168CE2FFC4E969B0336BF0FC9FB9C40AF8B6A "单击放大")
 
-2. 短视频内容往往折射出用户的个人偏好、生活习惯乃至私密时刻，这些信息在公共场所被他人看到，会带来不同程度的隐私不适感。接入dlpAntiPeep能力后，应用可在检测到窥视时暂停定制化推送内容的展示，或对关注列表进行模糊隐藏，待窥视解除后自动恢复，在不打断用户使用节奏的前提下，为内容浏览筑起一道隐形屏障，效果如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/diKFzNVpRBmiYyvZWNnTwA/zh-cn_image_0000002594175038.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB1D5F0A6AB3D695D58704BC2E05FAF2D36D0A7D30D77F45ADEF8E7DBFC07DA "点击放大")
+2. 短视频内容往往折射出用户的个人偏好、生活习惯乃至私密时刻，这些信息在公共场所被他人看到，会带来不同程度的隐私不适感。接入dlpAntiPeep能力后，应用可在检测到窥视时暂停定制化推送内容的展示，或对关注列表进行模糊隐藏，待窥视解除后自动恢复，在不打断用户使用节奏的前提下，为内容浏览筑起一道隐形屏障，效果如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/zzcbeblgQRiwvmxDpBikjQ/zh-cn_image_0000002800684998.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=6436E9D34121D0BE3AD9257224604FD485E03411D1265D300FF19624B643F206 "单击放大")
 
-3. 即时通讯是隐私敏感度最高的应用场景之一------消息列表中的联系人姓名、消息预览，聊天详情中的情感交流、商业沟通，任何一条信息被旁观者读取都可能造成难以挽回的隐私损失。接入dlpAntiPeep能力后，应用可在检测到窥视时将消息内容隐藏或替换为自定义不敏感内容，确保私密对话只属于对话双方，效果如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/_pPwqy9ZSturKS1RsTdaSw/zh-cn_image_0000002624574493.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE685C2999B0A9E6AB4ACD756C242A0D4E02BFD7A48340B0DCF0B8A018A44E1F "点击放大")
+3. 即时通讯是隐私敏感度最高的应用场景之一------消息列表中的联系人姓名、消息预览，聊天详情中的情感交流、商业沟通，任何一条信息被旁观者读取都可能造成难以挽回的隐私损失。接入dlpAntiPeep能力后，应用可在检测到窥视时将消息内容隐藏或替换为自定义不敏感内容，确保私密对话只属于对话双方，效果如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/ZwrQyDSmTPyw5SeRx9QyXA/zh-cn_image_0000002800525050.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2DCCD38C24145FE46F75D8B3C8B3BAA50AB93553EF34984EA60C8609B13B53D "单击放大")
 
 ## 案例实现
 
@@ -34,7 +34,7 @@ dlpAntiPeep能力属于[Device Security Kit（设备安全服务）](https://dev
 
 整体实现流程如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/A6FtkJeDRg2X1CaZOv37Rg/zh-cn_image_0000002594015116.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8E62A6FA9481318A0E785CA641A720E8474F247A0A1DCF735AADC04223F321A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/QuWRPhLtQJ2Nc2GWh3q2xQ/zh-cn_image_0000002829084913.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B8A2E092CCBC316D0908E893B5F7CFB9D64E15B539C35BD8CCD41EF992CBDF "单击放大")
 
 #### 开发前置条件
 
@@ -256,7 +256,7 @@ export function listenOffAntiPeepStatus() {
 
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |**正常显示**|**窥视隐藏**|**系统防窥蒙层**|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/z4o1A-KvRxWAwzoD_fY5Eg/zh-cn_image_0000002624454647.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2E6035B4E82A653E97B96FDF5E73E1E2DC176311D88982C6C036532ECFE2FB "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/PVZk4xWkQwSqSFzJKSqq3g/zh-cn_image_0000002594175040.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB3A3B58074DE5B9693AAEE9799A7E04E7DFF4BC07C7141E063E648A0579F059 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/3gzGJLkbSL2BoCcDsj772Q/zh-cn_image_0000002624574495.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=68108EAD8E782D6FE0ED5C5E4D9FD42A700FE958B5D138B28349E651AAFE29A0 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/m5wX9nIbSfC4m7w7iLSfbQ/zh-cn_image_0000002829084911.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3B412ACE03D6C46FE66DC5426998DB85FBBF8CDC8613825C25C48A163365D0 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/MyJLPUvkQ36kdI2fUiJYww/zh-cn_image_0000002829204857.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F67942FE53BBBC645A078BDB727907CCFF9D102261F6D5A868BD508EC3BDEB2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/dH4BsfVtTWmWvii0Y1FPIQ/zh-cn_image_0000002800685000.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D5C4B58ADE7198761E43C064C1BD187F8CD6BF623B3DED66B28E034A7837D35 "单击放大")|
 
 > 注意
 >

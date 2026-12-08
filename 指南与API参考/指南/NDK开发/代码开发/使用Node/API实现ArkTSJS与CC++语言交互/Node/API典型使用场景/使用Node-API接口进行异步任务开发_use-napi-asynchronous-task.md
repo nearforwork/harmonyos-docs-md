@@ -16,11 +16,11 @@ napi_queue_async_work接口使用uv_queue_work能力，并管理回调中napi_va
 
 异步调用支持callback和Promise两种方式，选择哪种方式由开发者决定。以下是两种方式的示例代码：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/Ov9f8g5bT0uXe5617JLqow/zh-cn_image_0000002826633099.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=3840529F9EF1F99CCEEBC31D98D853261E7925B19A274B5030DB55018CAB917A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/vYmLgQYyTju0Rxy_PXtwvg/zh-cn_image_0000002829708501.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B3987910D2E787BE25740F6C5BE66753E4D60A949E9AD9EDC31A8056820C10C)
 
 ## 使用Promise方式示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/8cwZnE4gQP-eL_co5I8Q4g/zh-cn_image_0000002826513159.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=74DBFD1B130F154C13275E045FABF470BD9F9B1B59C89D1458BC1367B87B122C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/VYKljhxdSQuEWwyglDW1Nw/zh-cn_image_0000002829748445.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=53FB12EC56FD220879A69B4878B23546CCFF04394504A21798F9D32AB1530BB1)
 
 1. CMakeLists.txt配置
 
@@ -147,7 +147,7 @@ napi_queue_async_work接口使用uv_queue_work能力，并管理回调中napi_va
 
 ## 使用callback方式示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/P7vFohE_SreLgQWDJaptpw/zh-cn_image_0000002798153158.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1FC62FE23B21E261A4A708F7D2584EDCD44E5245F66B874230D346006B815AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/5DaczRl5R027t8gaWk5QEg/zh-cn_image_0000002801308590.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=280455ACE6605F8E6F95CA4C30655E579B3A93C1DFA7C958CBC8F4EF97E79082)
 
 1. 使用napi_create_async_work创建异步任务，并使用napi_queue_async_work将异步任务加入队列，等待执行。
 

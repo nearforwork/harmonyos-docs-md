@@ -1,6 +1,6 @@
 # 输入事件注入错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 3800001 多模输入服务内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -31,7 +31,7 @@ Input service exception. Possible causes: 1. Memory allocation failure. 2. Threa
 
 ## 4300001 状态错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -100,7 +100,7 @@ Status error. The specific scenario varies by interface and context.
 
 ## 4300002 显示器不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

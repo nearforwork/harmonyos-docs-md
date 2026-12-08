@@ -1,10 +1,10 @@
 # camera.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义相机的基本接口和功能。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -60,7 +60,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------------------------------------|:-------------------------------------|:----------------------------------------|
@@ -103,7 +103,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------|:-----------------|
@@ -112,11 +112,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Camera_ErrorCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_ErrorCode
@@ -149,7 +149,7 @@ enum Camera_ErrorCode
 
 ### Camera_Status
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_Status
@@ -170,7 +170,7 @@ enum Camera_Status
 
 ### Camera_SceneMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_SceneMode
@@ -190,7 +190,7 @@ enum Camera_SceneMode
 
 ### Camera_Position
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_Position
@@ -210,7 +210,7 @@ enum Camera_Position
 
 ### Camera_Type
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_Type
@@ -232,7 +232,7 @@ enum Camera_Type
 
 ### Camera_Connection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_Connection
@@ -252,7 +252,7 @@ enum Camera_Connection
 
 ### OH_Camera_SensorColorFilterArrangement
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 enum OH_Camera_SensorColorFilterArrangement
@@ -273,7 +273,7 @@ enum OH_Camera_SensorColorFilterArrangement
 
 ### Camera_Format
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_Format
@@ -298,7 +298,7 @@ enum Camera_Format
 
 ### Camera_FlashMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_FlashMode
@@ -319,7 +319,7 @@ enum Camera_FlashMode
 
 ### OH_Camera_FlashState
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 enum OH_Camera_FlashState
@@ -339,7 +339,7 @@ enum OH_Camera_FlashState
 
 ### Camera_ExposureMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_ExposureMode
@@ -361,7 +361,7 @@ enum Camera_ExposureMode
 
 ### OH_Camera_ExposureMeteringMode
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 enum OH_Camera_ExposureMeteringMode
@@ -381,7 +381,7 @@ enum OH_Camera_ExposureMeteringMode
 
 ### Camera_FocusMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_FocusMode
@@ -402,7 +402,7 @@ enum Camera_FocusMode
 
 ### Camera_FocusState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_FocusState
@@ -422,7 +422,7 @@ enum Camera_FocusState
 
 ### Camera_VideoStabilizationMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_VideoStabilizationMode
@@ -444,7 +444,7 @@ enum Camera_VideoStabilizationMode
 
 ### Camera_ImageRotation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_ImageRotation
@@ -469,7 +469,7 @@ enum Camera_ImageRotation
 
 ### Camera_QualityLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_QualityLevel
@@ -489,7 +489,7 @@ enum Camera_QualityLevel
 
 ### Camera_MetadataObjectType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_MetadataObjectType
@@ -516,7 +516,7 @@ enum Camera_MetadataObjectType
 
 ### Camera_TorchMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_TorchMode
@@ -539,7 +539,7 @@ enum Camera_TorchMode
 
 ### Camera_SmoothZoomMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_SmoothZoomMode
@@ -558,7 +558,7 @@ enum Camera_SmoothZoomMode
 
 ### Camera_SystemPressureLevel
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_SystemPressureLevel
@@ -580,7 +580,7 @@ enum Camera_SystemPressureLevel
 
 ### Camera_PreconfigType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_PreconfigType
@@ -602,7 +602,7 @@ enum Camera_PreconfigType
 
 ### Camera_PreconfigRatio
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_PreconfigRatio
@@ -622,7 +622,7 @@ enum Camera_PreconfigRatio
 
 ### Camera_HostDeviceType
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 23+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_HostDeviceType
@@ -643,7 +643,7 @@ enum Camera_HostDeviceType
 
 ### Camera_FoldStatus
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_FoldStatus
@@ -666,7 +666,7 @@ enum Camera_FoldStatus
 
 ### Camera_QualityPrioritization
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 23+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_QualityPrioritization
@@ -685,7 +685,7 @@ enum Camera_QualityPrioritization
 
 ### Camera_ConcurrentType
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 23+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_ConcurrentType
@@ -704,7 +704,7 @@ enum Camera_ConcurrentType
 
 ### Camera_WhiteBalanceMode
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_WhiteBalanceMode
@@ -728,7 +728,7 @@ enum Camera_WhiteBalanceMode
 
 ### Camera_ControlCenterEffectType
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_ControlCenterEffectType
@@ -749,7 +749,7 @@ enum Camera_ControlCenterEffectType
 
 ### Camera_PhotoQualityPrioritization
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 23+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum Camera_PhotoQualityPrioritization
@@ -768,7 +768,7 @@ enum Camera_PhotoQualityPrioritization
 
 ### OH_Camera_OISMode
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 enum OH_Camera_OISMode
@@ -788,7 +788,7 @@ enum OH_Camera_OISMode
 
 ### OH_Camera_OISAxes
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 enum OH_Camera_OISAxes
@@ -807,7 +807,7 @@ enum OH_Camera_OISAxes
 
 ### OH_Camera_ExposureState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 enum OH_Camera_ExposureState
@@ -826,7 +826,7 @@ enum OH_Camera_ExposureState
 
 ### OH_Camera_MetadataObjectEmotion
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 enum OH_Camera_MetadataObjectEmotion
@@ -847,7 +847,7 @@ enum OH_Camera_MetadataObjectEmotion
 
 ### OH_Camera_AutomotiveCameraPosition
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 enum OH_Camera_AutomotiveCameraPosition
@@ -879,7 +879,7 @@ Car设备摄像头位置的枚举。
 
 ### OH_Camera_AuxiliaryPhotoType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 enum OH_Camera_AuxiliaryPhotoType
@@ -898,11 +898,11 @@ enum OH_Camera_AuxiliaryPhotoType
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Camera_GetCameraManager()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_Camera_GetCameraManager(Camera_Manager** cameraManager)
@@ -928,7 +928,7 @@ Camera_ErrorCode OH_Camera_GetCameraManager(Camera_Manager** cameraManager)
 
 ### OH_Camera_DeleteCameraManager()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 Camera_ErrorCode OH_Camera_DeleteCameraManager(Camera_Manager* cameraManager)

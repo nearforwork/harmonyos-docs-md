@@ -1,6 +1,6 @@
 # 分布式键值数据库错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 15100000 无效的参数
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -32,7 +32,7 @@ Parameter error. Possible causes:
 
 ## 15100001 超过最大订阅数量或结果集数量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -54,7 +54,7 @@ Over max limits.
 
 ## 15100002 打开已有数据库时参数配置发生变化
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -78,7 +78,7 @@ Open existed database with changed options.
 
 ## 15100003 数据库损坏
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -99,7 +99,7 @@ Database corrupted.
 
 ## 15100004 未找到相关数据
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -125,7 +125,7 @@ Not found.
 
 ## 15100005 数据库或查询结果集已关闭
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -146,7 +146,7 @@ Database or result set already closed.
 
 ## 15100006 更新数据库加密密钥失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

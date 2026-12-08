@@ -1,6 +1,6 @@
 # 媒体库错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 23800108 指定的资产不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -29,7 +29,7 @@ The specified asset does not exist.
 
 ## 23800301 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -85,7 +85,7 @@ MediaLibrary inner fail.
 
 ## 23800151 场景参数校验不通过
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -109,7 +109,7 @@ Invalid parameter.
 
 ## 23800104 传入参数校验不通过
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -129,7 +129,7 @@ Invalid input parameter.
 
 ## 23800202 非法场景调用错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

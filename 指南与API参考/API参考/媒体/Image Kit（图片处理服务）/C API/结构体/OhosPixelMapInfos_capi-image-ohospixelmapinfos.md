@@ -1,6 +1,6 @@
 # OhosPixelMapInfos
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OhosPixelMapInfos {...} OhosPixelMapInfos
@@ -8,7 +8,7 @@ typedef struct OhosPixelMapInfos {...} OhosPixelMapInfos
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用于描述PixelMap的基本属性信息，包括图片宽高、内存行字节数和像素格式。开发者在调用PixelMap属性查询相关接口时，可通过该结构体获取PixelMap的宽、高、行字节数及像素格式等信息，便于统一读取和管理图片属性。适用于需要查询并使用PixelMap属性信息的场景。
 
@@ -20,11 +20,11 @@ typedef struct OhosPixelMapInfos {...} OhosPixelMapInfos
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------|:-----------------------------------------------------------------------------------------------------------------------------------|

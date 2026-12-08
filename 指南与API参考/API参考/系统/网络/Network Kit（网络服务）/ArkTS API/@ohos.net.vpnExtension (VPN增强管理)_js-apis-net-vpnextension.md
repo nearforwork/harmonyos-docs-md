@@ -1,6 +1,6 @@
 # @ohos.net.vpnExtension (VPN增强管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 三方VPN管理模块，支持三方VPN的启动和停止功能。三方VPN是指由第三方提供的VPN服务，它们通常提供更多的功能和更广泛的网络连接选项，包括更多的安全和隐私功能，以及更全面的定制选项。当前提供三方VPN能力主要用于创建虚拟网卡及配置VPN路由信息，连接隧道过程及内部连接的协议需要应用内部自行实现。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为保障系统安全性和稳定性，防止VpnExtensionAbility滥用系统资源，系统对其能力进行管控，不支持部分模块的引用，详情请参考[附录](#附录)。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { vpnExtension } from '@kit.NetworkKit';
@@ -23,7 +23,7 @@ import { vpnExtension } from '@kit.NetworkKit';
 
 ## LinkAddress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LinkAddress = connection.LinkAddress
 
@@ -37,7 +37,7 @@ type LinkAddress = connection.LinkAddress
 
 ## RouteInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RouteInfo = connection.RouteInfo
 
@@ -51,7 +51,7 @@ type RouteInfo = connection.RouteInfo
 
 ## VpnExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type VpnExtensionContext = _VpnExtensionContext
 
@@ -65,7 +65,7 @@ VPN扩展的上下文。它允许访问serviceExtension特定资源。
 
 ## vpnExtension.startVpnExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startVpnExtensionAbility(want: Want): Promise<void>
 
@@ -145,7 +145,7 @@ struct Index {
 
 ## vpnExtension.stopVpnExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopVpnExtensionAbility(want: Want): Promise<void>
 
@@ -233,7 +233,7 @@ struct Index {
 
 ## vpnExtension.createVpnObserver
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 createVpnObserver(): VpnObserver
 
@@ -261,13 +261,13 @@ let vpnObserver: vpnExtension.VpnObserver = vpnExtension.createVpnObserver();
 
 ## VpnObserver
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 VPN观察者对象。用于监听VPN相关事件。在调用VpnObserver的方法前，需要先通过[vpnExtension.createVpnObserver](#vpnextensioncreatevpnobserver)创建VPN连接对象。
 
 ### onAuthorizationResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onAuthorizationResult(callback: Callback<boolean>): void
 
@@ -305,7 +305,7 @@ vpnObserver.onAuthorizationResult((result: boolean) => {
 
 ### offAuthorizationResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 offAuthorizationResult(callback?: Callback<boolean>): void
 
@@ -348,7 +348,7 @@ vpnObserver.offAuthorizationResult();
 
 ## vpnExtension.createVpnConnection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+
 
 createVpnConnection(context: VpnExtensionContext): VpnConnection
 
@@ -400,13 +400,13 @@ export default class MyVpnExtAbility extends VpnExtensionAbility {
 
 ## VpnConnection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+
 
 VPN连接对象。在调用VpnConnection的方法前，需要先通过vpnExt.createVpnConnection创建VPN连接对象。
 
 ### create
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+
 
 create(config: VpnConfig): Promise<number>
 
@@ -525,7 +525,7 @@ export default class MyVpnExtAbility extends VpnExtensionAbility {
 
 ### protect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+
 
 protect(socketFd: number): Promise<void>
 
@@ -591,7 +591,7 @@ export default class MyVpnExtAbility extends VpnExtensionAbility {
 
 ### destroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+
 
 destroy(): Promise<void>
 
@@ -638,7 +638,7 @@ export default class MyVpnExtAbility extends VpnExtensionAbility {
 
 ### destroy^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 26.0.0+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 26.0.0+ | car 26.0.1+
 
 destroy(vpnId: string): Promise<void>
 
@@ -690,7 +690,7 @@ export default class MyVpnExtAbility extends VpnExtensionAbility {
 
 ### generateVpnId^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 26.0.0+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 26.0.0+ | car 26.0.1+
 
 generateVpnId(): Promise<string>
 
@@ -740,7 +740,7 @@ export default class MyVpnExtAbility extends VpnExtensionAbility {
 
 ### protectProcessNet^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 26.0.0+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 26.0.0+ | car 26.0.1+
 
 protectProcessNet(): Promise<void>
 
@@ -785,7 +785,7 @@ export default class MyVpnExtAbility  extends VpnExtensionAbility {
 
 ## VpnConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+
 
 三方VPN配置参数。
 
@@ -853,7 +853,7 @@ function vpnCreate(){
 
 ## 附录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 VpnExtensionAbility不支持以下模块的引用。
 

@@ -1,6 +1,6 @@
 # ArkUI_CircleShape
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_CircleShape ArkUI_CircleShapeOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_CircleShape ArkUI_CircleShapeOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义圆形形状配置项，用于在ArkUI_RenderNodeUtils中创建圆形形状，并配置圆心坐标和半径，作为RenderNode的遮罩或裁剪形状。
 

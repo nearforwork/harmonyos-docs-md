@@ -1,6 +1,6 @@
 # OH_UsbManager_UsbDevice
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef struct OH_UsbManager_UsbDevice {...} OH_UsbManager_UsbDevice
@@ -8,7 +8,7 @@ typedef struct OH_UsbManager_UsbDevice {...} OH_UsbManager_UsbDevice
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义USB设备的扁平化表示。
 
@@ -20,11 +20,11 @@ typedef struct OH_UsbManager_UsbDevice {...} OH_UsbManager_UsbDevice
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------|

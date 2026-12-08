@@ -1,6 +1,6 @@
 # @ohos.arkui.uiMaterial (系统材质)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 本模块提供系统材质的接口定义。不同的系统材质对应不同的UI效果，包括背景色[backgroundColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-background#backgroundcolor)、边框颜色[borderColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-border#bordercolor)、边框宽度[borderWidth](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-border#borderwidth)、阴影[shadow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#shadow)、材质层滤镜[materialFilter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-filter-effect#materialfilter23)效果。当前提供的系统材质为沉浸式材质类型[ImmersiveMaterial](#immersivematerial)，其设备兼容性和算力分档表现，请参考[ImmersiveMaterial](#immersivematerial)的描述。
 
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { uiMaterial } from '@kit.ArkUI';
@@ -18,7 +18,7 @@ import { uiMaterial } from '@kit.ArkUI';
 
 ## ImmersiveMaterial
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 沉浸式材质类，继承自[Material](#material)。
 
@@ -39,7 +39,7 @@ import { uiMaterial } from '@kit.ArkUI';
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(options?: ImmersiveOptions)
 
@@ -61,7 +61,7 @@ ImmersiveMaterial的构造函数。创建的ImmersiveMaterial对象需通过组�
 
 ## Material
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 系统材质对象基类。
 
@@ -77,7 +77,7 @@ ImmersiveMaterial的构造函数。创建的ImmersiveMaterial对象需通过组�
 
 ### empty
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static get empty(): Material
 
@@ -101,7 +101,7 @@ static get empty(): Material
 
 ## MaterialType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 系统材质类型枚举。
 
@@ -119,7 +119,7 @@ static get empty(): Material
 
 ## MaterialState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 材质使能状态枚举，表示应用级沉浸式系统材质配置的状态。
 
@@ -139,7 +139,7 @@ static get empty(): Material
 
 ## MaterialInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 材质配置信息，包含材质使能状态和材质类型。
 
@@ -158,7 +158,7 @@ static get empty(): Material
 
 ## uiMaterial.getMaterialInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getMaterialInfo(): MaterialInfo
 
@@ -180,7 +180,7 @@ getMaterialInfo(): MaterialInfo
 
 ## ImmersiveStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 沉浸式材质样式枚举。不同的材质样式对应不同的材质参数，主要包括材质的模糊程度、高光效果等。开发者可根据UI场景需要选择合适的材质样式：悬浮按钮和轻量提示建议使用ULTRA_THIN或THIN样式，常规内容区域和卡片建议使用REGULAR样式，需要强调层次感或遮挡背景的场景建议使用THICK或ULTRA_THICK样式。
 
@@ -202,7 +202,7 @@ getMaterialInfo(): MaterialInfo
 
 ## MaterialLevel
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 材质等级枚举，表示设备的算力等级。可通过[uiMaterial.getGlobalMaterialLevel](#uimaterialgetglobalmateriallevel)获取当前设备的材质等级。
 
@@ -222,7 +222,7 @@ getMaterialInfo(): MaterialInfo
 
 ## uiMaterial.getGlobalMaterialLevel
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getGlobalMaterialLevel(): MaterialLevel
 
@@ -244,7 +244,7 @@ getGlobalMaterialLevel(): MaterialLevel
 
 ## uiMaterial.isImmersiveMaterialSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isImmersiveMaterialSupported(): boolean
 
@@ -266,7 +266,7 @@ isImmersiveMaterialSupported(): boolean
 
 ## LightEffectOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 沉浸式材质的光感交互反馈配置。光感交互反馈是指组件在用户触摸交互时，材质表面呈现动态光感变化的视觉效果。用于自定义反馈光感的颜色。
 
@@ -284,7 +284,7 @@ isImmersiveMaterialSupported(): boolean
 
 ## ImmersiveOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 沉浸式材质参数。
 
@@ -338,11 +338,11 @@ isImmersiveMaterialSupported(): boolean
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置沉浸式系统材质）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例介绍如何将沉浸式材质的[ImmersiveMaterial](#immersivematerial)对象通过[systemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#systemmaterial)属性设置给组件。
 
@@ -441,71 +441,71 @@ struct SystemMaterialPage {
 
 ULTRA_THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/_idGI2UDRwu5nxRtFjd6sA/zh-cn_image_0000002797993316.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=0570F53B989ECBFC8D5CD9B876C364B9117D9C6310287210BD1A96E3A537B135)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/D6KNHQe6TVqFQfTicw2_eQ/zh-cn_image_0000002801148732.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D3B37ADBF4783CE9FC85E4E65883131E844BF6F15D58F9844126BC212FBE267)
 
 THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/iVryF6F7RxK9jQq0pE3m7w/zh-cn_image_0000002826633187.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=24A120D12123DCCBF185E7627583DA16367107290DD68EFB1FDE7CC945496A3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/BtvM32fDSFmgteCOQ-WlNg/zh-cn_image_0000002829708587.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C70631AC2BC5EF8E6BE64E9F090437DA73DDAAC0D7DCC5D1C590B1BBDB713CB1)
 
 REGULAR样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/hhtXZIpoTS-uGZ1hZltOEQ/zh-cn_image_0000002826513245.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C3AAFC0BFA32DF2A81C504DCD193DFC272F25BBB6FCD9EBD7D541EC9FD46CE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/hfY1NaPUTAG7Y_VqzQufCA/zh-cn_image_0000002829748531.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E08976D824F3BE546895B7A62B468D0B9C59BD3656DB8FEA6E01DD784A923CC)
 
 THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/u086TRutTMKm1PrmdNHOsA/zh-cn_image_0000002798153246.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=727AAED317A9EF471F95372D161E8970DBC438FEF194F5E1CCBF573111159A96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/jywFZgbsS5eyrWxZ6thGXw/zh-cn_image_0000002801308676.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=41589924DBB8A93AF20175E13B8268EC5E85370F3EBE937B203720A76B4371C3)
 
 ULTRA_THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/7MeSrgR8RT-ldi2LDzMasQ/zh-cn_image_0000002797993318.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=28B7395EA6B8E2CD31396FDA924A595199FAC6C80A70E76412A0D5E49D42006F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ACYQVUvPRRC57RRklqR6gQ/zh-cn_image_0000002801148734.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C5AF22B64625AB6A67E55146D84E82B267618BB355EC84FF195855E780771D)
 
 在支持沉浸式材质的中算力设备上表现：
 
 ULTRA_THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Kr505r7HSV2vaKzR4TuIUQ/zh-cn_image_0000002826633189.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D16590697D21A0EE13310CD13328A42F1D7EE4E9C3AEA6F6A0FB84B758ECD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/zQiyXCuAT92euc5Wv_630g/zh-cn_image_0000002829708589.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BE9977365F2D47F6D515A18671F2BCEB2EF1C297839AEB16242CF39F843369F)
 
 THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/of6F4YfMR3a7LEeHueW27Q/zh-cn_image_0000002826513247.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EFF481DD865AEFAB9B73737593BDFBBB1FB6DFF169DF8F6A76761D3276A5BF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/1jYzmk6EQQm_wT1xeDirqw/zh-cn_image_0000002829748533.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=856C0B41EFA610B221FA3C2116D51D27EE5730243FEDF33987CADBBDA37B2D4D)
 
 REGULAR样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/GrW3oNdaTHu6xx2dQtnBRQ/zh-cn_image_0000002798153248.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=554B52E74652CF50843963E89648AD14DF24174463EC5DEAC98AE896390521A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/uFp_rjSKSGS3ami1VticsQ/zh-cn_image_0000002801308678.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF0AF0D497CA569885DB9996EE46815CADFA10C608001F1E306FE2B2CC1A3CB9)
 
 THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/rCpQW6vQSaqO9ufgdeDN2w/zh-cn_image_0000002797993320.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A763CE1408BB82794962144C000E724EF7E6E6BB7DBC66FD76B9D703F01DE391)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/t7_kCBh9QmCdHOqBiqWTPQ/zh-cn_image_0000002801148736.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D72E600D0D46B2E88F4DC18B9F589A118ED489871CDF45F20C1FAAA1E73C86C)
 
 ULTRA_THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/Y0BwQvMZQ3GoHFNe9WsjRg/zh-cn_image_0000002826633191.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE9943BB9BD80CF32C9FDD4E4961A9DA9399330311195010E932D78AE89836E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/99_t7ApATDWWYyHXHqdlsg/zh-cn_image_0000002829708591.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=69525F6E8EE1B2AF1827F03AB435E2A97D8C595EAFCE07168D53B4E1D6331138)
 
 在支持沉浸式材质的高算力设备上表现：
 
 ULTRA_THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/CY0PzM6YQJaJ3aujmBiH_Q/zh-cn_image_0000002826513249.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F76FDC64F06A2000C35F961662454C739B86388ED4887F3E3C8548CD5A693A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Fn9zyaM-RumhsyusFIpRtA/zh-cn_image_0000002829748535.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FA1DBEBF371262B638BCADBDAEC49C4EEB2F27C5BD8DFB5F3C0FB70182A68BE)
 
 THIN样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/KVJ9Rb-GTreVeTdNwLRHiA/zh-cn_image_0000002798153250.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=36076D24EFB6CD891FB6585746333D996549E9F2F7DCF06E6A643DD13E84E553)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/a0bq3v4WQjy10HDFpgIscA/zh-cn_image_0000002801308680.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BF06228F842E923C562883FD3E489DB2F54D99701F5ED0C6DDB429E2B086331)
 
 REGULAR样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/L2wpZ0OGQbuY90kkyo4VeA/zh-cn_image_0000002797993322.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DC527E6F24385E2E700F2EC8DF3B2FCA71F8070D4D725861A0C99D065C11339)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/jh3r6qv4S523mxgdMExFMQ/zh-cn_image_0000002801148738.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A1237B6A2821DC79C33A2EE9E3562BD56FCE2B30EE01929946F4CB2212EEF0)
 
 THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/gQGMCpKkTgOmlvoc8WFX5Q/zh-cn_image_0000002826633193.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=29DD449380C12A9FB271D5396C51F095EB6EDAF1887661B92B70636E79E2C6D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/t_Wpz1pHQBmL-Zg7yj13Uw/zh-cn_image_0000002829708593.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=28FBAE231FD7F2F5679F8CD19CB194B812B687F4082BF03A41486344AD3359B2)
 
 ULTRA_THICK样式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/y2jWoFJiSwmniviSDKHQwQ/zh-cn_image_0000002826513251.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE10192A59BC09E8BB021BAE7DD552553E219B0D913EBE018AAACF0DC6BB3CA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/MJR3-RcXTM2SvilancRnUQ/zh-cn_image_0000002829748537.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=458E29B4AE95D7D61E6CB9DB2927ACF94E33E3A0A3DA6BBC51EE10ADC839856B)
 
 ### 示例2（获取材质配置信息并使用空材质关闭沉浸式系统材质）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例介绍如何通过[uiMaterial.getMaterialInfo](#uimaterialgetmaterialinfo)获取当前应用的材质配置信息，并根据配置状态使用[empty](#empty)关闭特定组件的沉浸式系统材质效果。
 
@@ -577,19 +577,19 @@ struct MaterialInfoPage {
 
 在支持沉浸式材质的高算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/YQ33qUWzS6-rFEXT7dEqcg/zh-cn_image_0000002798153252.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD45F5D881A241BA00623E2B43C24A49C067A36F5445A786A8DF061691520C3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/UdeV591MQqyusDE_uAX17w/zh-cn_image_0000002801308682.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8CF9333DB70E389DDC9EE60D84F97814601EBC580DA42AD8CC022EAEC025EB9)
 
 在支持沉浸式材质的中算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/j7SBz4T3Qlu4seqR1khLLQ/zh-cn_image_0000002797993324.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=99A6803B65F0317F1C1897F08140DA84AA7310BDDAADFEEC216CA90737EA4452)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/l7F7lCWHSEixhe8q5g5O_Q/zh-cn_image_0000002801148740.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=10F156932BA3470D65B67819BBD29953D5F7673E0B54232F139D019498625569)
 
 在支持沉浸式材质的低算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/aPBVedeEQaGZeRy_chTyQQ/zh-cn_image_0000002826633195.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEB10103BFAE98B08AC706C262189C0CF7E0DBDA96DA43D95F9CD3E7AA6B68BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/lSveRMuzTjiFF_o39rdidw/zh-cn_image_0000002829708595.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F36C3FF080129A034A4D6D6C59540C2DF4741D7C63E6CFDA1B9BA756F274E123)
 
 ### 示例3（设置组件材质的交互形变效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例介绍如何通过[ImmersiveOptions](#immersiveoptions)中的interactive接口使组件实现交互形变效果。
 
@@ -633,19 +633,19 @@ struct Index {
 
 在支持沉浸式材质的高算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/nwkV2SYLQuem1j_C-f2jSg/zh-cn_image_0000002826513253.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4411EDDCF39FD51E149D7641915C46DCB8F7034F28E3ECE0AACB2D33FEEC2DFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/W83W1AdBTpaP_tLmJW-y7Q/zh-cn_image_0000002829748539.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6C4574BA99D032C2A981180FDCD73DB8A66F18BF0B5F6BCD875E1C2AAE2479D)
 
 在支持沉浸式材质的中算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/zP0IIKZjSK-5ac_RjB3pCA/zh-cn_image_0000002798153254.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4866DA224CE3953FACB3723963EB5C610ECBEC3F96BDAFF6D921A671147A1AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/eHTZWsrZS52BNc7kXp_59w/zh-cn_image_0000002801308684.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=14025F63E746063F6C7764A8AE405BB643279472C2AD6CB73E84432D0AB36DC8)
 
 在支持沉浸式材质的低算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/QWth58wXRbCR_urL6-cbRA/zh-cn_image_0000002797993326.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=90CE3335DC8BB4A3EAA96669A538388351B05E53325C8770802611CF70C8A073)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/EfkxiZ5uQLGl97Bgmqvp_g/zh-cn_image_0000002801148742.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=462567A34751DDDCC08E8D8E951967B06AD2DBE789C6379353213BE4800B5FED)
 
 ### 示例4（设置组件材质的光感交互反馈效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例介绍如何通过[ImmersiveOptions](#immersiveoptions)中的lightEffect接口使组件实现光感交互反馈效果。
 
@@ -720,19 +720,19 @@ struct NavigationTitleMaterialDemo {
 
 在支持沉浸式材质的高算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/1YoD_RBSTiq3GtFCQ9dFDg/zh-cn_image_0000002826633197.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A8FE357FA25B4910D2C6D633847F2E8C84D6DE4A4A0C43A35417F2C74BBA6E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/67e0PNSGQhCqulfAmDUM0w/zh-cn_image_0000002829708597.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E0EE07DCED9D51D4F02D9C56ACF07108757E06A25297C8E5368A85395825B6C)
 
 在支持沉浸式材质的中算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/PFrv4DHdSOqtGCI30G7A3Q/zh-cn_image_0000002826513255.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB5384DCA7328FF4E064805E046352CE94430A826673FEC72AC64A5D48A8742)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/uowoNlumS1ycJ59TUZzE8g/zh-cn_image_0000002829748541.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DBA2E811C695A32360391112E99BF761E43124FB6E35659018BAFF2480B1E33)
 
 在支持沉浸式材质的低算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/DQZ3c7G8RNmOCofnk4rzxg/zh-cn_image_0000002798153256.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0A484BD249E1FAFB497FF8FF9F075CBB4DD541B657CA0A8AC8E864CCB2FE153)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Z_TN-Bl0THuPp0MpYrSCaA/zh-cn_image_0000002801308686.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=025E6F3900427D6B6BB35F6C34885E2A0F6209C44F9D17283270C5936E061FE1)
 
 ### 示例5（查询材质等级与是否支持沉浸式材质）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例介绍如何通过[getGlobalMaterialLevel](#uimaterialgetglobalmateriallevel)获取设备的材质等级，并通过[isImmersiveMaterialSupported](#uimaterialisimmersivematerialsupported)判断设备是否支持沉浸式材质，据此决定是否为组件设置沉浸式材质。通过此种适配方式，应用可以在支持和不支持沉浸式材质的不同设备上复用同一套代码，在不支持沉浸式材质的设备上自动降级为普通样式，无需为不同设备编写不同代码。
 
@@ -832,17 +832,17 @@ struct NavigationTitleMaterialDemo {
 
 在支持沉浸式材质的高算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Zq1B4l9FRCqpmnppiFmV9Q/zh-cn_image_0000002797993328.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=E279264C742D1459506F6D4C06F858F4D58E3BF68BC65B30C5CF6BD478193050)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/c6-xbZE4TfqvoNTV1FqQlg/zh-cn_image_0000002801148744.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F280195AE0123B4EA6A22270DF32581CBEC399E17E43F9C87538D1812757E01E)
 
 在支持沉浸式材质的中算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/iyjszzwwSdat8Km_TMK3yw/zh-cn_image_0000002826633199.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=713F1712B554DFD14F63EC9091A327CBB3D43958B1E70E0470F9E435772E73A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/3dmASzbEQd6ADZNJCAzUVQ/zh-cn_image_0000002829708599.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D80DFEF29CF18EF77939BED3D3D901EC613C05A5E31D7A9ED05689FABA37538)
 
 在支持沉浸式材质的低算力设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/zGSze27iQOyrjZQLryO7pw/zh-cn_image_0000002826513257.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7CDAE841A6736FF2DFDE58B49F8CC7B95E7C0AA2575F6D968193DA089497606)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/22yTDAa4RlCrYN2RRcArRw/zh-cn_image_0000002829748543.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AE9C1A86AD9CBE3BC3DE4E464863B1462161D40E872E0F918DD100A00C63262)
 
 在不支持沉浸式材质的设备上表现：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/IqQ87kDEQXuTHlsXE5hbig/zh-cn_image_0000002798153258.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=534182A00BA29F32B982C2BEB3BDDCDA8244CEF302D864121A48F7764DA28F17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/8sj3oEM-RF64TDUiYTQfTw/zh-cn_image_0000002801308688.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=499B7F98790D5C056E6C6F5BA86A93155B12EE2B53002D466759CFA02053F809)
 

@@ -1,6 +1,6 @@
 # 编译错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 10905301 @Watch装饰器回调函数未定义
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@
 
 ## 10905101 @BuilderParam初始化异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@
 
 ## 10905302 多状态管理装饰器异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ The property 'xxx' cannot have multiple state management decorators.
 
 ## 10905303 @State变量初始化校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ The 'xxx' property 'yyy' must be specified a default value.
 
 ## 10905304 特定装饰器变量初始化校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ The 'xxx' property cannot be specified a default value.
 
 ## 10905305 变量类型校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -128,7 +128,7 @@ The property 'xxx' must specify a type.
 
 ## 10905307 特定装饰器变量类型校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -148,7 +148,7 @@ The property 'xxx' must specify a type.
 
 ## 10905308 特定变量类型装饰器校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -168,7 +168,7 @@ The 'xxx' property 'yyy' cannot be a 'zzz' object.
 
 ## 10905309 自定义装饰器命名校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -188,7 +188,7 @@ The decorator 'xxx' cannot have the same name as the built-in style attribute 'y
 
 ## 10905310 @Watch装饰器校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -208,7 +208,7 @@ Regular variable 'xxx' can not be decorated with '@Watch'.
 
 ## 10905311 @Watch装饰器参数校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -228,7 +228,7 @@ Regular variable 'xxx' can not be decorated with '@Watch'.
 
 ## 10905312 自定义装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -248,7 +248,7 @@ The inner decorator 'xxx' cannot be used together with custom decorator.
 
 ## 10905201 父组件校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -268,7 +268,7 @@ The 'xxx' component can only be nested in the 'yyy' parent component.
 
 ## 10905202 Button组件子组件校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -288,7 +288,7 @@ Button组件同时包含了标签与子组件导致报错。
 
 ## 10905203 .stateStyles语法校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -308,7 +308,7 @@ stateStyles属性使用不符合语法。
 
 ## 10905204 UI组件语法校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -328,7 +328,7 @@ stateStyles属性使用不符合语法。
 
 ## 10905207 if语句then部分校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -348,7 +348,7 @@ if语法then语句部分没有内容导致报错。
 
 ## 10905208 if语句判断条件校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -368,7 +368,7 @@ if语法判断条件部分没有内容导致报错。
 
 ## 10905102 @BuilderParam尾随闭包场景校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -388,7 +388,7 @@ In the trailing lambda case, 'xxx' must have one and only one property decorated
 
 ## 10905209 build()方法UI语法校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -408,7 +408,7 @@ Only UI component syntax can be written here.
 
 ## 10905210 build()方法根容器校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -428,7 +428,7 @@ build()方法内有多个根容器。
 
 ## 10905103 build()方法校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -448,7 +448,7 @@ The struct 'xxx' must have at least and at most one 'build' method.
 
 ## 10905211 @CustomDialog成员属性校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -468,7 +468,7 @@ The '@CustomDialog' decorated custom component must contain a property of the Cu
 
 ## 10905212 struct校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -488,7 +488,7 @@ struct不允许扩展其他类或实现其它接口。
 
 ## 10905104 自定义组件静态方法装饰器校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -508,7 +508,7 @@ Static methods in custom components cannot be decorated by '@LocalBuilder'.
 
 ## 10905105 @Styles装饰器校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -528,7 +528,7 @@ Static methods in custom components cannot be decorated by '@LocalBuilder'.
 
 ## 10905106 build()方法校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -548,7 +548,7 @@ build()方法不能有参数。
 
 ## 10905313 struct变量校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -568,7 +568,7 @@ struct的静态变量不能与内置装饰器一起使用。
 
 ## 10905314 $使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -588,7 +588,7 @@ $只能用在修饰子组件@Link上。
 
 ## 10905315 父子组件赋值校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -608,7 +608,7 @@ The 'xxx' property 'yyy' cannot be assigned to the 'zzz' property 'nnn'.
 
 ## 10905316 @Link装饰变量初始化校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -628,7 +628,7 @@ The property 'xxx' in the custom component 'yyy' is missing (mandatory to specif
 
 ## 10905317 装饰器变量初始化校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -648,7 +648,7 @@ The property 'xxx' in the custom component 'yyy' cannot be initialized here (for
 
 ## 10905318 V2场景使用!!父传子校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -668,7 +668,7 @@ V2组件在使用!!父传子的时候只能使用变量。
 
 ## 10905319 V2场景使用!!子组件变量校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -688,7 +688,7 @@ V2组件在使用!!时必须使用@Param且配合@Event使用。
 
 ## 10905320 V2场景下@Param初始化校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -708,7 +708,7 @@ V2组件不可使用可选符号传入子组件定义的@Param装饰的变量。
 
 ## 10905321 @Prop和@BuilderParam装饰变量初始化校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -728,7 +728,7 @@ V2组件不可使用可选符号传入子组件定义的@Param装饰的变量。
 
 ## 10905213 V2、V1混用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -748,7 +748,7 @@ V2组件不能和V1组件的@Link装饰器一起使用。
 
 ## 10905323 V1组件赋值V2属性校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -768,7 +768,7 @@ V1组件不允许赋予V2属性。
 
 ## 10905324 特定装饰器变量初始化校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -788,7 +788,7 @@ The 'xxx' property 'yyy' in the custom component 'zzz' cannot be initialized her
 
 ## 10905325 V2场景@Require校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -808,7 +808,7 @@ V2组件中，@Require只能与特定装饰器一起使用。
 
 ## 10905326 V2场景@Once校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -828,7 +828,7 @@ V2组件中，使用@Once装饰时，它也必须被@Param装饰。
 
 ## 10905327 V2场景@Param默认值校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -848,7 +848,7 @@ V2组件中@Param装饰的变量没有被赋予默认值时，它也必须用@Re
 
 ## 10905107 @BuilderParam初始化校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -868,7 +868,7 @@ V2组件中@Param装饰的变量没有被赋予默认值时，它也必须用@Re
 
 ## 10905328 状态变量成员类型校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -888,7 +888,7 @@ The property 'xxx' must specify a type.
 
 ## 10906217 卡片参数校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -908,7 +908,7 @@ The property 'xxx' must specify a type.
 
 ## 10905108 @Extend装饰器参数校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -928,7 +928,7 @@ The property 'xxx' must specify a type.
 
 ## 10903329 资源名称使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -948,7 +948,7 @@ Unknown resource name 'xxx'.
 
 ## 10903330 资源类型使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -968,7 +968,7 @@ Unknown resource type 'xxx'.
 
 ## 10903331 资源来源使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -988,7 +988,7 @@ Unknown resource source 'xxx'.
 
 ## 10905332 资源范式使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1008,7 +1008,7 @@ Invalid resource file parameter. Enter a value in the format of 'xxx.yyy.zzz'.
 
 ## 10904333 资源存在校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1028,7 +1028,7 @@ No such 'xxx' resource in current module.
 
 ## 10905109 wrapBuilder参数校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1048,7 +1048,7 @@ wrapBuilder的参数必须为全局@Builder函数。
 
 ## 10905110 @Styles校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1068,7 +1068,7 @@ wrapBuilder的参数必须为全局@Builder函数。
 
 ## 10905111 @AnimatedExtend和@Extend混用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1088,7 +1088,7 @@ The function can not be decorated by '@Extend' and '@AnimatedExtend' at the same
 
 ## 10905112 装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1108,7 +1108,7 @@ The function can not be decorated by '@Extend' and '@AnimatedExtend' at the same
 
 ## 10905219 特定组件子组件校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1128,7 +1128,7 @@ ContainerSpan等组件只允许特定组件作为子组件。
 
 ## 10905220 Button等组件子组件校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1148,7 +1148,7 @@ Button等组件只能出现一个子组件。
 
 ## 10905221 特定组件属性子组件数量校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1168,7 +1168,7 @@ When the component 'xxx' set 'yyy' as 'zzz', it can only have a single child com
 
 ## 10905222 image等组件校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1188,7 +1188,7 @@ image等组件不能有大括号（子组件）。
 
 ## 10905223 特定组件属性子组件校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1208,7 +1208,7 @@ When the component 'xxx' set 'yyy' as 'zzz', it can't have any child.
 
 ## 10905113 @Extend等装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1228,7 +1228,7 @@ Use the 'xxx' decorator only in the global scope.
 
 ## 10905337 装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1248,7 +1248,7 @@ The 'xxx' decorator can only be used with 'struct'.
 
 ## 10905338 V2装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1268,7 +1268,7 @@ V2的成员装饰器只能用在@ComponentV2装饰的struct中。
 
 ## 10905339 V1装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1288,7 +1288,7 @@ V1的成员装饰器只能在用'@Component'装饰的'struct'中使用。
 
 ## 10905224 @Observed类继承@ObservedV2类校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1308,7 +1308,7 @@ A class decorated by '@Observed' cannot inherit from a class decorated by '@Obse
 
 ## 10905225 @ObservedV2类继承@Observed类校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1328,7 +1328,7 @@ A class decorated by '@ObservedV2' cannot inherit from a class decorated by '@Ob
 
 ## 10905226 @Observed、@ObservedV2同时使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1348,7 +1348,7 @@ A class can not be decorated by '@Observed' and '@ObservedV2' at the same time.
 
 ## 10905340 @Type等装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1368,7 +1368,7 @@ The 'xxx' can decorate only member variables in a 'class'.
 
 ## 10905341 @Type等装饰器与@Observed同时使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1388,7 +1388,7 @@ The 'xxx' decorator can not be used in a 'class' decorated with '@Observed'.
 
 ## 10905342 @Type等装饰器与@Sendable共同使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1408,7 +1408,7 @@ The 'xxx' decorator can not be used in a 'class' decorated with '@Sendable'.
 
 ## 10905343 @Monitor等装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1428,7 +1428,7 @@ The 'xxx' can decorate only member 'yyy' within a 'class' decorated with '@Obser
 
 ## 10905344 @Track等装饰器V2使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1448,7 +1448,7 @@ The 'xxx' can decorate only member 'yyy' within a 'class' decorated with '@Obser
 
 ## 10905345 @Track等装饰器class使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1468,7 +1468,7 @@ The 'xxx' decorator can decorate only member variables of a class.
 
 ## 10905346 V2装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1488,7 +1488,7 @@ The 'xxx' decorator can decorate only member variables of a class.
 
 ## 10905115 @LocalBuilder、@Monitor等装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1508,7 +1508,7 @@ The 'xxx' decorator can decorate only member variables of a class.
 
 ## 10905116 @Computed装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1528,7 +1528,7 @@ The 'xxx' decorator can decorate only member variables of a class.
 
 ## 10905117 方法装饰器混用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1548,7 +1548,7 @@ A function can only be decorated by one of the '@AnimatedExtend', '@Builder', '@
 
 ## 10905119 装饰器重复校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1568,7 +1568,7 @@ Duplicate 'xxx' decorators for method are not allowed.
 
 ## 10905121 内置装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1588,7 +1588,7 @@ The member property or method can not be decorated by multiple built-in decorato
 
 ## 10905348 状态变量类型校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1608,7 +1608,7 @@ The type of the 'xxx' property can not be a class decorated with '@ObservedV2'.
 
 ## 10905122 @Concurrent装饰器使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1628,7 +1628,7 @@ The type of the 'xxx' property can not be a class decorated with '@ObservedV2'.
 
 ## 10905123 @Concurrent装饰方法校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1648,7 +1648,7 @@ The type of the 'xxx' property can not be a class decorated with '@ObservedV2'.
 
 ## 10905227 自定义组件命名同内置组件校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1668,7 +1668,7 @@ The struct 'xxx' cannot have the same name as the built-in component 'xxx'.
 
 ## 10905228 自定义组件命名同内置组件属性方法校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1688,7 +1688,7 @@ The struct 'xxx' cannot have the same name as the built-in attribute 'xxx'.
 
 ## 10905229 struct装饰器校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1708,7 +1708,7 @@ struct不能同时使用 '@ComponentV2'、'@Component'、'@Reusable'和'@CustomD
 
 ## 10905230 子组件调用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1728,7 +1728,7 @@ Decorator '@Component', '@ComponentV2', or '@CustomDialog' is missing for struct
 
 ## 10905402 @Entry装饰器校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1748,7 +1748,7 @@ A page configured in 'main_pages.json' or 'build-profile.json5' must have one an
 
 ## 10905231 @Entry装饰器数量校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1768,7 +1768,7 @@ A page can't contain more than one '@Entry' decorator.
 
 ## 10905404 @Preview装饰器数量校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1788,7 +1788,7 @@ A page can contain at most 10 '@Preview' decorators.
 
 ## 10905232 struct命名校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1808,7 +1808,7 @@ struct必须有名称。
 
 ## 10905233 子组件调用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1828,7 +1828,7 @@ Decorator '@Component', '@ComponentV2', or '@CustomDialog' is missing for struct
 
 ## 10905125 成员属性方法装饰器校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1848,7 +1848,7 @@ The member property or method can not be decorated by multiple decorators.
 
 ## 10905235 组件命名校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1868,7 +1868,7 @@ The module name 'xxx' can not be the same as the inner component name.
 
 ## 10905236 组件使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1888,7 +1888,7 @@ ArkUI系统组件使用限制。
 
 ## 10905237 组件命名校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1908,7 +1908,7 @@ The struct name cannot contain reserved tag name: 'xxx'.
 
 ## 10905127 @Styles声明校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1928,7 +1928,7 @@ Should not add return type to the function that is decorated by Styles.
 
 ## 10905238 struct声明校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1948,7 +1948,7 @@ A struct declaration without the 'default' modifier must have a name.
 
 ## 10905128 @Extend声明校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1968,7 +1968,7 @@ Should not add return type to the function that is decorated by Extend.
 
 ## 10905129 @Computed装饰器与!!同时使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1988,7 +1988,7 @@ A property decorated by 'xxx' cannot be used with two-bind syntax.
 
 ## 10905130 @Computed装饰set方法使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2008,7 +2008,7 @@ A property decorated by 'xxx' cannot define a set method.
 
 ## 10905358 !!语法校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2028,7 +2028,7 @@ When the two-way binding syntax is used, do not assign a value to 'xxx' variable
 
 ## 10905241 @Reusable和@ReusableV2混用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2048,7 +2048,7 @@ The '@Reusable' and '@ReusableV2' decorators cannot be applied simultaneously.
 
 ## 10905242 @ReusableV2使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2068,7 +2068,7 @@ The '@Reusable' and '@ReusableV2' decorators cannot be applied simultaneously.
 
 ## 10905244 @ReusableV2使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2088,7 +2088,7 @@ A custom component decorated with '@Component' cannot contain child components d
 
 ## 10905245 @ReusableV2使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2108,7 +2108,7 @@ A custom component decorated with '@Reusable' cannot contain any child component
 
 ## 10905246 @Reusable使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2128,7 +2128,7 @@ A custom component decorated with '@ReusableV2' cannot contain child components 
 
 ## 10905359 组件构造初始化校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2148,7 +2148,7 @@ Property 'xxx' must be initialized through the component constructor.
 
 ## 10905247 @ReusableV2使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2168,7 +2168,7 @@ Repeat.template不能包含@ReusableV2装饰的自定义组件。
 
 ## 10905248 reuse属性使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2188,7 +2188,7 @@ reuse只能用于@ReusableV2装饰的@ComponentV2自定义组件。
 
 ## 10905249 reuseId属性使用校验异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2208,7 +2208,7 @@ reuseId属性不能用于@ReusableV2装饰的@ComponentV2自定义组件。
 
 ## 10905363 V1装饰器不能装饰类型为Function或者() => void的变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2228,7 +2228,7 @@ ArkUI状态管理V1装饰器不能用于Function类型或者() => void类型的�
 
 ## 10905360 @Extend函数名不可以与属性名相同
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2248,7 +2248,7 @@ The '@Extend' function cannot have the same name as the built-in style attribute
 
 ## 10905361 @Env装饰的变量不可以有初始值
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2268,7 +2268,7 @@ The '@Env' property cannot be specified a default value.
 
 ## 10905250 @Env装饰器只能在@Component和@ComponentV2装饰的struct中使用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2288,7 +2288,7 @@ The '@Env' decorator can only be used in structs decorated by '@Component' or '@
 
 ## 10905251 @Env装饰器只能用于声明特定类型或者其子类类型实例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2308,7 +2308,7 @@ The '@Env' decorator can only decorate 'WindowSizeLayoutBreakpointInfo', 'SizeIn
 
 ## 10905252 构造@ComponentV2装饰的struct时，@Env装饰的变量仅能初始化@Param装饰的状态变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2328,7 +2328,7 @@ Within structs decorated with '@ComponentV2', '@Env' can only initialize variabl
 
 ## 10905253 构造@Component装饰的struct时， @Env装饰的变量仅能初始化普通变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2348,7 +2348,7 @@ Within structs decorated with '@Component', '@Env' can only initialize regular (
 
 ## 10905364 @Link状态变量数据源增强校验
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2368,7 +2368,7 @@ The type of the parent component's state variable initializing the '@Link' varia
 
 ## 10905365 @SyncMonitor装饰器仅接受常量字符串作为参数，不允许传入变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2388,7 +2388,7 @@ Only constant expressions are supported as parameters in '@SyncMonitor'. Variabl
 
 ## 10905366 @SyncMonitor无法观测不存在的变量或者非状态变量（通配符模式除外）
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2408,7 +2408,7 @@ Only constant expressions are supported as parameters in '@SyncMonitor'. Variabl
 
 ## 10905367 在@SyncMonitor与@Monitor的通配符观测场景下， '.*'符号必须配置在字符串的末尾
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2428,7 +2428,7 @@ In wildcard-based monitoring scenarios with 'xxx', the .* pattern must be placed
 
 ## 10905368 @Env装饰器的参数与装饰的变量类型有严格键值匹配
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2448,7 +2448,7 @@ Invalid parameter. State variables decorated with '@Env' of type 'xxx' can only 
 
 ## 10905369 在@Component装饰的struct中，@ComponentReuse装饰的函数需要定义特定的形参类型
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2468,7 +2468,7 @@ In a struct decorated with '@Component', the function decorated with '@Component
 
 ## 10905370 在@ComponentV2装饰的struct中，@ComponentReuse装饰的函数不能有入参
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2488,7 +2488,7 @@ Methods decorated with '@ComponentReuse' in '@ComponentV2' cannot have input par
 
 ## 10905371 特定生命周期装饰器装饰的方法不能有入参
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2508,7 +2508,7 @@ Methods decorated with 'xxx' cannot have input parameters.
 
 ## 10905372 @Monitor使用通配符场景下传给enableWildcard的值必须是布尔关键字
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2528,7 +2528,7 @@ The value of 'enableWildcard' must be a Boolean keyword.
 
 ## 10905373 全局复用poolAccepts属性无法接受一个非复用组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2548,7 +2548,7 @@ The value of 'enableWildcard' must be a Boolean keyword.
 
 ## 10905374 全局复用poolAccepts属性无法传入组件本身
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2568,7 +2568,7 @@ The value of 'enableWildcard' must be a Boolean keyword.
 
 ## 10905375 组件开启全局复用时必须同时传入reusePool属性和poolAccepts属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2588,7 +2588,7 @@ The value of 'enableWildcard' must be a Boolean keyword.
 
 ## 10905376 全局复用池poolAccepts不可以是空数组
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2608,7 +2608,7 @@ PoolAccepts cannot be an empty array. Provide at least one '@Reusable' or '@Reus
 
 ## 10905377 全局复用池reusePool属性须传入正确类型
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2628,7 +2628,7 @@ ReusePool must be either 'shared' or 'perInstance'. The value 'xxx' is not valid
 
 ## 10905378 全局复用池reusePool属性须传入字符串
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2648,7 +2648,7 @@ ReusePool can only accept string literal.
 
 ## 10905381 @CustomEnv或@Env装饰器装饰的变量类型需要与装饰器参数泛型一致
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -2668,7 +2668,7 @@ The type of the property decorated with 'xxx' must be consistent with the generi
 
 ## 10905382 @CustomEnv装饰器参数需要符合特定语法格式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

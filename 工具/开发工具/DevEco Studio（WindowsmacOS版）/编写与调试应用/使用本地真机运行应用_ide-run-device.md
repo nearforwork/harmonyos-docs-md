@@ -17,11 +17,11 @@
 2. 在**设置 > 系统 > 开发者选项** 中，打开**USB调试**开关（确保设备已连接USB）。
 3. 在真机设备中会弹出"允许USB调试"的弹框，单击**允许**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/sHkwzrZ7TMybQtmjItZtOQ/zh-cn_image_0000002792864006.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F23790338E0F3C575E660BEC54FA09B71C23DC91A39F944990E982EE2DDACA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/prO1bIh0RCGjdA4M1RG0Mg/zh-cn_image_0000002792864006.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FC89F67A27C3F7F7FCF0CBD9A3ECD86881E267182AD3D80D55BFCF135C8EAF6)
 
-4. 在菜单栏中，单击**Run>Run '模块名称'** 或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/-CSDuFo-S9u8G-S3crgZfQ/zh-cn_image_0000002793023966.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A9BE94DFB2EC71365ABE749CA544645464707D8F3166C018023422C4672F715)，或使用默认快捷键**Shift+F10** （macOS为**Control+R**）运行应用/元服务。
+4. 在菜单栏中，单击**Run>Run '模块名称'** 或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/vpmb3JvkRzivXuk22_yqMQ/zh-cn_image_0000002793023966.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=259140EDA03754ECC8855AF38FE4253BD0E76E42D633E12EBFBF9F99B87F1148)，或使用默认快捷键**Shift+F10** （macOS为**Control+R**）运行应用/元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/XQcmyrbGSEK_evV3G6EDvw/zh-cn_image_0000002821823917.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DE81428CD33184FEE82039E7B7F0A3ED2EB1C275679AF7D56630EE02FE2A8F0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/gtAsx0T6SH2Pc18HFemPtw/zh-cn_image_0000002821823917.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F63159CAB782893893CCD25B850F1B0C836DEB9493CD9B4EE981227353B6AA)
 
 5. DevEco Studio启动HAP的编译构建和安装。安装成功后，设备会自动运行安装的HarmonyOS应用/元服务。
 
@@ -37,7 +37,7 @@
 
 如果重启后仍识别不到设备，请参考[真机设备识别常见问题](https://developer.huawei.com/consumer/cn/doc/harmonyos-faqs/app-debugging-faq-0012)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/6VgKmVD-RP-w7zaS12TMWw/zh-cn_image_0000002793023970.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=439B739988A4DCB88EA91AFB58BC047B2B9186032F78D14EB7062594708D0C18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/B9GTcJSATmKeCnVI9AOB7w/zh-cn_image_0000002793023970.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=46FAD18CB2C05E101FD13295A834C94869C19578C1196E9963C958DFB35DBBC6)
 
 **DevEco Studio 6.1.1 Release** **以下版本**
 
@@ -52,7 +52,7 @@
 1. 将真机设备和PC连接到同一WLAN网络。
 2. 在**设置 > 系统 >** **开发者选项** 中，打开**无线调试** 或**通过WLAN调试**（Wearable设备）开关，并获取设备端的IP地址和端口号。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/-nu5AZT0RgGczUzvX636qQ/zh-cn_image_0000002821823915.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=398EF54182A52BC98198DE62ECF1C1EA1315F1F60A4171E4FA985F4F35D594C7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/xIwupzIiQRSdr3J6o3tJSA/zh-cn_image_0000002821823915.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=C33CA0D51860DB9F67410041366AFCCF9F1119294B55A355730C5B2488B24DEB "单击放大")
 
 3. 连接设备，有两种方式。
 
@@ -67,19 +67,19 @@
 
        退出后，DevEco Studio将停止发送亮屏指令，设备可正常进入休眠。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Rr0PgVsySVG-ZWHjPV37Mw/zh-cn_image_0000002821743915.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D0EB855653709177CE76F22FA7369B3DC44A79D5CFAF7E00848FF613AAFEB24)
-     * **6.1.1 Release以下版本：** 单击菜单栏**Tools > IP Connection** ，输入连接设备的IP地址和端口号，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/8nLNd7GzRQ2p4WbFjiThuQ/zh-cn_image_0000002821743911.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE968548C9432F6C8522351892DE4CD6D08BECD92AB955815A759B33D1BEB3B8)，连接正常后，设备状态为**online** 。
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/xcEbUp0LSiG7tP9gyamjDQ/zh-cn_image_0000002821743915.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=460B8F005212BEF95DF1E375316DECAA90984219FA11EFF2E743B63A84BE3F87)
+     * **6.1.1 Release以下版本：** 单击菜单栏**Tools > IP Connection** ，输入连接设备的IP地址和端口号，单击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/63ri8AprQqydTlctfB6lTA/zh-cn_image_0000002821743911.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=C383A7E28A7DCDE812FC476403EDD9142557F918311CC10B14D247149594CA74)，连接正常后，设备状态为**online** 。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/_u4A_lNWQ1uky0hg4WIHsQ/zh-cn_image_0000002821823913.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=46E133B2A1CFCFC713ED5751C0A50DA792FAA6780764808FB631A1EBC6E01E8E)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/jkl7SzSaTQ2o0_uguVyXCA/zh-cn_image_0000002821823913.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0A593F2A62116591E1BFBCC80183E935654DB1BC5C7F2B9FA7C52DC7EED1009)
    * 通过hdc连接，关于hdc工具的使用指导请参考[hdc](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hdc)。
 
      ```bash
      hdc tconn 设备IP地址:端口号
      ```
 
-4. 在菜单栏中，单击**Run>Run'模块名称'** 或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/gpBG6rXcQwOJrF8i4n_ILA/zh-cn_image_0000002821743913.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=773C26BB1AEA419310C31CF32410BCD9272D5F06AEF8E545662A6A0432CDF77D)，或使用默认快捷键**Shift+F10** （macOS为**Control+R**）运行应用/元服务。
+4. 在菜单栏中，单击**Run>Run'模块名称'** 或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/giyCig-qShSnfH5xut0Cbg/zh-cn_image_0000002821743913.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=64029D7A9C40E760CF526BE60A3775285A815B1A07B856341FB5BF03EBEF9D31)，或使用默认快捷键**Shift+F10** （macOS为**Control+R**）运行应用/元服务。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/NOZ4WF2YQbaNZGeoqV2oDQ/zh-cn_image_0000002793023968.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=58F2A7646D2EC05C07256FD3CB69BF4DD01F2F8EF1613AFC4B4C257050FFA78E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/E_teFcK1TeWKWcDxIdw44w/zh-cn_image_0000002793023968.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B2E8D0F35A3283CE29AB18F72A389B1304B369BE97B3FF97BD96112F9859369)
 
 5. DevEco Studio启动HAP的编译构建和安装。安装成功后，设备会自动运行安装的HarmonyOS应用/元服务。
 

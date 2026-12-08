@@ -30,7 +30,7 @@ ArkWeb同层渲染特性主要提供两种能力：同层标签生命周期和�
 
 **图1** 同层渲染整体架构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ssjUAeO1QmiirisjOu4zrA/zh-cn_image_0000002798151808.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=F25E4BE1D49DF1E31C5F9906300466E686425E318AC82978632C14BB7502C1C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/3Rm2rUaDTVq4KIZkWZrm9g/zh-cn_image_0000002801307222.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F3BFDE49EF99A2B59D7E461EDDF0B34E2A57FD8501B3DB0C1EFE110CE83CC59)
 
 ## 规格约束
 
@@ -130,11 +130,11 @@ display，position，z-index，visibility，opacity, background-color，backgrou
 
   **图2** 未使用Stack包裹，TextInput的位置错位
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/0tRulY4iQzSIAFrOmohmEA/zh-cn_image_0000002797991876.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=AADF68DEF6E4234549936F27B60467ED511EB7D87F4A0ED20D747FE3BF49C079)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/KU6CJG_NS1idsZAMUJl5sA/zh-cn_image_0000002801147276.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9ACABAE9550D34AEEB42582B5347C0FDD547514C6CFCD6C1F1BC111D42F327E)
 
   **图3** 使用Stack包裹，TextInput的位置正常
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ZYM7IuKwTSSwlbDDj2ysdQ/zh-cn_image_0000002826631747.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF13191DAD9583A81CB7C25E3FABE12E39331F66561BCFF92D8D49A2D7A7F2D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/wHki-VX-RbG1neyehhZrOQ/zh-cn_image_0000002829707135.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=8689F8DEF8CAA3B2357A52D844B39B82FF0E5F961D73DE92053BBECBBFB2F109)
 
 ## Web页面中同层渲染输入框
 
@@ -142,7 +142,7 @@ display，position，z-index，visibility，opacity, background-color，backgrou
 
 **图4** 同层渲染输入框
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/g0m8F3vhSyGsFwYbCziQHg/zh-cn_image_0000002826511807.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BA79707FFEDD58169F6112EC554D4DE6AB89D20BA9DAF510CDC6B9430324440)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/B9Fn0t4RTY2Rsg-6YGzX9A/zh-cn_image_0000002829747075.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDE96D4C46176ED0E2DED3D5F0DCEBF639C81D97FA339E209ABBD59A4EBA3910)
 
 1. 在Web页面中标记需要同层渲染的HTML标签。
 
@@ -1077,7 +1077,7 @@ struct Page{
 
 * 实现效果：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/gRRR8qOLRPuXfraIAdobbA/zh-cn_image_0000002798151810.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D78FF8D2E909FD4436B0875A935244943D06BCA96E062063F50DD3D1FFE3CB9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Uah2aRvMTSqTSdiwUuWVPA/zh-cn_image_0000002801307224.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8477ED0128708C9771BDE482246CE680F5230320A10219E56CF59E36C19E7EE)
 
 ## 同层标签设置为最高层级
 
@@ -1375,11 +1375,11 @@ struct Page{
 
   未设置arkwebnativestyle的display属性：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/Nf4Qcle4Qo-rueUx9fbnsw/zh-cn_image_0000002797991878.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=9119B7F7A4FCC7BFA05DB561B8F18791CEBC613BB9B8C2914E4BAB2CC7870FCF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Xk7kjZIbTqqo5BTbMHQaLg/zh-cn_image_0000002801147278.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=089C1023ED02162BD1B1A25E92311F4EEBE965D55612B362280BB65F69AC34D5)
 
   设置arkwebnativestyle的display属性：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Hr_ercUERaqYhUMJPxQEgA/zh-cn_image_0000002826631751.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B9D0A69E1692DB792DC3E272192875D3FC0E3B87A55F1C7DA5691E0B99C5118)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/s0kl9_A_RDi1WPA5CmtnzA/zh-cn_image_0000002829707137.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF82A3B761EB38EC58F3C01C8804230E058BE6AA949C1D167589066F769CD43)
 
 ## 同层渲染纹理贴图对齐方式
 
@@ -1471,7 +1471,7 @@ ArkWeb同层渲染场景下的私有属性arkwebnativestyle，仅在开启同层
   @Component
   struct ImageComponent {
     @Prop params: Params
-    private imageOne: Resource = $rawfile('demo.PNG');
+    private imageOne: Resource = $rawfile('demo.png');
     @State src: Resource = this.imageOne
     build() {
       Column(){
@@ -1598,7 +1598,7 @@ ArkWeb同层渲染场景下的私有属性arkwebnativestyle，仅在开启同层
 
 ## 常见问题
 
-### 同层渲染组件被拉伸该如何解决？
+### 同层渲染组件被拉伸的解决方法
 
 * 组件高度过大
 
@@ -1637,11 +1637,11 @@ ArkWeb同层渲染场景下的私有属性arkwebnativestyle，仅在开启同层
   }
   ```
 
-### 如何将同层渲染组件捕获到的事件透传到Web前端？
+### 将同层渲染组件捕获到的事件透传到Web前端的方法
 
 同层渲染手势事件通过[setGestureEventResult()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-eventresult#setgestureeventresult14)设置手势事件消费结果，可以选择系统组件侧或ArkWeb侧消费手势事件。如果要实现系统组件侧和ArkWeb侧同时消费手势事件，可以在[setGestureEventResult()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-eventresult#setgestureeventresult14)中将stopPropagation设置为false，即系统组件侧消费的同时可以将手势事件向上冒泡给ArkWeb。
 
-### 同层渲染页面显示该插件不支持该如何解决？
+### 同层渲染页面显示该插件不支持的解决方法
 
 * 同层渲染开关[enableNativeEmbedMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#enablenativeembedmode11)未开启
 
@@ -1658,7 +1658,7 @@ ArkWeb同层渲染场景下的私有属性arkwebnativestyle，仅在开启同层
 
   如果使用<embed>标签，需要显式书写embed，并且type类型以"native/"开头；如果使用<object>标签，需要注册<object>标签及type类型。
 
-### 涉及界面交互的ArkUI组件（如TextInput等）光标与输入框错位该如何解决？
+### 涉及界面交互的ArkUI组件（如TextInput等）光标与输入框错位的解决方法
 
 首先，需使用Stack包裹同层组件容器和BuilderNode。其次，同层组件容器NodeContainer应与同层标签的位置绑定。示例如下：
 

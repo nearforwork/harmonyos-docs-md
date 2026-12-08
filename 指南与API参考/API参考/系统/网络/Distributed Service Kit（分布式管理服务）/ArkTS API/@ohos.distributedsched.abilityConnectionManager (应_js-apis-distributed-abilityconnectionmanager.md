@@ -1,12 +1,12 @@
 # @ohos.distributedsched.abilityConnectionManager (应用多端协同管理)
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abilityConnectionManager模块提供了应用协同接口管理能力。设备组网成功后，系统应用和三方应用可以跨设备拉起同应用的一个[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)，拉起并连接成功后可实现跨设备数据传输（文本信息）。
 
 多端协同的逻辑分层架构视图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/dnGUNxAGQOufu_9VQyKcZg/zh-cn_image_0000002826514469.png?HW-CC-KV=V1&HW-CC-Date=20261130T072824Z&HW-CC-Expire=31536000000&HW-CC-Sign=B53E9CB9B7F9B078A3C1ED52FB5E0DC422CA3D9DE1763FA081A4D32F4A390B7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/xlShkZRsSPun86NutFf9qg/zh-cn_image_0000002829749745.png?HW-CC-KV=V1&HW-CC-Date=20261208T060850Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6C2D963C38FAEB98063A023768ECD1C95870252E9F9A7494434D900AF400DF0)
 
 逻辑分层架构视图的关键原理说明如下：
 
@@ -23,7 +23,7 @@ abilityConnectionManager模块提供了应用协同接口管理能力。设备�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { abilityConnectionManager } from '@kit.DistributedServiceKit';
@@ -31,7 +31,7 @@ import { abilityConnectionManager } from '@kit.DistributedServiceKit';
 
 ## abilityConnectionManager.createAbilityConnectionSession
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAbilityConnectionSession(serviceName: string, context: Context, peerInfo: PeerInfo, connectOptions: ConnectOptions): number
 
@@ -189,7 +189,7 @@ createAbilityConnectionSession(serviceName: string, context: Context, peerInfo: 
 
 ## abilityConnectionManager.destroyAbilityConnectionSession
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroyAbilityConnectionSession(sessionId: number): void
 
@@ -220,7 +220,7 @@ abilityConnectionManager.destroyAbilityConnectionSession(sessionId);
 
 ## abilityConnectionManager.getPeerInfoById
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPeerInfoById(sessionId: number): PeerInfo | undefined
 
@@ -267,7 +267,7 @@ const peerInfo = abilityConnectionManager.getPeerInfoById(sessionId);
 
 ## abilityConnectionManager.connect
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(sessionId: number): Promise<ConnectResult>
 
@@ -320,7 +320,7 @@ abilityConnectionManager.connect(sessionId).then((ConnectResult) => {
 
 ## abilityConnectionManager.acceptConnect
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 acceptConnect(sessionId: number, token: string): Promise<void>
 
@@ -410,7 +410,7 @@ export default class EntryAbility extends UIAbility {
 
 ## abilityConnectionManager.disconnect
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnect(sessionId: number): void
 
@@ -441,7 +441,7 @@ abilityConnectionManager.disconnect(sessionId);
 
 ## abilityConnectionManager.reject
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reject(token: string, reason: string): void;
 
@@ -490,7 +490,7 @@ export default class EntryAbility extends UIAbility {
 
 ## abilityConnectionManager.on('connect')
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connect', sessionId: number, callback: Callback<EventCallbackInfo>): void
 
@@ -533,7 +533,7 @@ abilityConnectionManager.on("connect", sessionId,(callbackInfo) => {
 
 ## abilityConnectionManager.off('connect')
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connect', sessionId: number, callback?: Callback<EventCallbackInfo>): void
 
@@ -573,7 +573,7 @@ abilityConnectionManager.off("connect", sessionId);
 
 ## abilityConnectionManager.on('disconnect')
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'disconnect', sessionId: number, callback: Callback<EventCallbackInfo>): void
 
@@ -616,7 +616,7 @@ abilityConnectionManager.on("disconnect", sessionId,(callbackInfo) => {
 
 ## abilityConnectionManager.off('disconnect')
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'disconnect', sessionId: number, callback?: Callback<EventCallbackInfo>): void
 
@@ -657,7 +657,7 @@ abilityConnectionManager.off("disconnect", sessionId);
 
 ## abilityConnectionManager.on('receiveMessage')
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'receiveMessage', sessionId: number, callback: Callback<EventCallbackInfo>): void
 
@@ -700,7 +700,7 @@ abilityConnectionManager.on("receiveMessage", sessionId,(callbackInfo) => {
 
 ## abilityConnectionManager.off('receiveMessage')
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'receiveMessage', sessionId: number, callback?: Callback<EventCallbackInfo>): void
 
@@ -741,7 +741,7 @@ abilityConnectionManager.off("receiveMessage", sessionId);
 
 ## abilityConnectionManager.on('receiveData')
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'receiveData', sessionId: number, callback: Callback<EventCallbackInfo>): void
 
@@ -784,7 +784,7 @@ abilityConnectionManager.on("receiveData", sessionId,(callbackInfo) => {
 
 ## abilityConnectionManager.off('receiveData')
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'receiveData', sessionId: number, callback?: Callback<EventCallbackInfo>): void
 
@@ -825,7 +825,7 @@ abilityConnectionManager.off("receiveData", sessionId);
 
 ## abilityConnectionManager.sendMessage
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendMessage(sessionId: number, msg: string): Promise<void>
 
@@ -874,7 +874,7 @@ abilityConnectionManager.sendMessage(sessionId, "message send success").then(() 
 
 ## abilityConnectionManager.sendData
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendData(sessionId: number, data: ArrayBuffer): Promise<void>
 
@@ -927,7 +927,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## PeerInfo
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用协同信息。
 
@@ -947,7 +947,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## ConnectOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用连接时所需的连接选项。
 
@@ -965,7 +965,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## ConnectResult
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 连接的结果。
 
@@ -983,7 +983,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## EventCallbackInfo
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 回调方法的接收信息。
 
@@ -1002,7 +1002,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## CollaborateEventInfo
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 协同事件信息。
 
@@ -1019,7 +1019,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## ConnectErrorCode
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 连接的错误码。
 
@@ -1040,7 +1040,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## StartOptionParams
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 启动选项参数的枚举。
 
@@ -1056,7 +1056,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## CollaborateEventType
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 协同事件类型的枚举。
 
@@ -1073,7 +1073,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## DisconnectReason
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前断连原因的枚举。
 
@@ -1091,7 +1091,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## CollaborationKeys
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供应用协作键值的枚举。
 
@@ -1109,7 +1109,7 @@ abilityConnectionManager.sendData(sessionId, arrayBuffer.buffer).then(() => {
 
 ## CollaborationValues
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **设备行为差异：** 该接口在不支持分布式业务的Wearable设备或被企业策略管控设备中调用会返回401错误码。
 

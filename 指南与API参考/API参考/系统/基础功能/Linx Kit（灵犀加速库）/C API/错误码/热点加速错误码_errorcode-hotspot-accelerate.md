@@ -1,6 +1,6 @@
 # 热点加速错误码
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 501 资源被其他线程占用
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Resource occupied by another thread.
 
 ## 1026800001 API 未正确初始化
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -52,7 +52,7 @@ API not initialized properly.
 
 ## 1026800002 无效的上下文索引
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 

@@ -1,6 +1,6 @@
 # 获取OpenID Connect配置公开信息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 注意
 >
@@ -10,25 +10,25 @@
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 获取OpenID Connect配置公开信息。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用通过该API获取OAuth2服务的一些公开配置信息，如授权、获取Token、取消授权、JWT公钥信息等接入地址信息。
 
 ## 使用约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 需确保调用端网络正常。
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST/GET
 
@@ -42,13 +42,13 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请通过POST方式调用，示例如下：
 
@@ -66,11 +66,11 @@ Host: oauth-login.cloud.huawei.com
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Response Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:--------------------|
@@ -78,7 +78,7 @@ Host: oauth-login.cloud.huawei.com
 
 ### Response Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |**参数**|是否必选|参数类型|描述|
 |:------------------------------------|:---|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -98,7 +98,7 @@ Host: oauth-login.cloud.huawei.com
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 HTTP/1.1 200 OK
@@ -154,7 +154,7 @@ Content-Type: application/json
 
 ## 示例代码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Java示例代码如下，运行前需要进行[示例代码环境配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-common#示例代码环境配置)（请将此示例代码与工具类CallUtils放于同一路径下，如不在同一路径，请手动添加import）
 
@@ -205,7 +205,7 @@ public class GetOpenIdConnect {
 
 ## 错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |HTTP响应码|描述|解决方法|
 |:------|:-----------------|:--------------------------------------------------------------------------------------------------------------|

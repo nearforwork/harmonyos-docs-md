@@ -1,6 +1,6 @@
 # @ohos.matrix4 (矩阵变换)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于对组件进行[图形变换](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-transformation)的各种操作，为组件提供矩阵变换能力，支持对图形进行平移、旋转和缩放等。
 
@@ -13,7 +13,7 @@ Matrix4的使用场景包括：
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { matrix4 } from '@kit.ArkUI';
@@ -21,7 +21,7 @@ import { matrix4 } from '@kit.ArkUI';
 
 ## matrix4.init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(options: [number,number,number,number,number,number,number,number,number,number,number,number,number,number,number,number]): Matrix4Transit
 
@@ -93,7 +93,7 @@ struct Tests {
 
 ## matrix4.identity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 identity(): Matrix4Transit
 
@@ -145,7 +145,7 @@ struct Tests {
 
 ## Matrix4Transit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 矩阵对象。支持通过链式调用translate、scale、rotate、skew等方法组合多种变换效果。
 > 说明
@@ -160,7 +160,7 @@ struct Tests {
 
 ### copy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copy(): Matrix4Transit
 
@@ -213,11 +213,11 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/iVNcnIHFS4WGBkc9l-K7mQ/zh-cn_image_0000002826633201.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=1428D071329EB268CAFEA6781269795DBA1A04D5CA20466EE44B651646F99C0E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/_5z9y4pYSiuuozTokMd8dg/zh-cn_image_0000002829708601.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB5A037A6BFB8C98E59C2C3307BFFD697B8E482DA9F897E12CAF7714DF9D5A9)
 
 ### combine
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 combine(options: Matrix4Transit): Matrix4Transit
 
@@ -271,11 +271,11 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/mr4UpW1BT-umndiwmTK3pw/zh-cn_image_0000002826513259.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA88EA10DDE306CAD0C4F2B385FA7FAA5045EC09938CAEB9BF432086A1112993)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/S0477RqUQSyLh6SkRp8YKw/zh-cn_image_0000002829748545.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D865BDCCF76FC913FBDF464F7F69DFF3EAAD18E16D570397F308B0F4434BBEF)
 
 ### invert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invert(): Matrix4Transit
 
@@ -324,7 +324,7 @@ struct Tests {
 
 ### translate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(options: TranslateOption): Matrix4Transit
 
@@ -368,11 +368,11 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UX_owAfLQGC4M4cFw_3TbQ/zh-cn_image_0000002798153260.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=87BDB33DE8C959DDAE237DACE2E594554B12A1176D33E0E4D60B1FFC4C4C226F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/d5waLnIHTWSbf2bJr9sGFQ/zh-cn_image_0000002801308690.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B95A46DA0F0AFD3B4A8CA78D69D8454844EA58E73739E25D63BF869431636CE)
 
 ### scale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(options: ScaleOption): Matrix4Transit
 
@@ -423,11 +423,11 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/dw25dwQWSb2wofzXOzWYdw/zh-cn_image_0000002797993332.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=5590449856B8A22A0675DA3FADB4013F8077E9F8D98FF1526AC6908AAC7388B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/vdX7eg6DSSqb5ezvbZJubA/zh-cn_image_0000002801148748.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F2185DDCBAA6C98A1B5BC9F7591EEB5187F1B1B461FF6D88B26F06B0246EB62)
 
 ### skew^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 skew(x: number, y: number): Matrix4Transit
 
@@ -478,11 +478,11 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/z7lTqRj6SJetGzLAjWmsYw/zh-cn_image_0000002826633203.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=42B64285EEDE2714AF7A49AD52A6C53C21EB8955D3AD47ECB8B6C0809AB96499)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/no5UOlzdT86HNJxTzU_QAA/zh-cn_image_0000002829708603.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3BDC724ED9EBE5B059A22DA5225C706DC9C4E3CF60BDF594B4CA0BC2D63D06A)
 
 ### rotate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(options: RotateOption): Matrix4Transit
 
@@ -532,11 +532,11 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/8UaIt9FeT5aKtEx4Uq7XsA/zh-cn_image_0000002826513261.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEBD06B06EE359007C863F6BD278FA69AD3F0F01178AB295AB83C3218C594021)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/qJ60WLe7Sm65630bIvfq7w/zh-cn_image_0000002829748547.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EB92120A7B566EAE08C0A787CE055B25DB4B7150946C9061BFB5EE0C0216135)
 
 ### transformPoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transformPoint(options: [number, number]): [number, number]
 
@@ -595,11 +595,11 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/n19qp2F7TPuvNLf2p7O8ZA/zh-cn_image_0000002798153262.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=53DF5D5453C695E5FD60BAC4D4BA502875D2968299050FBEFA448DA530320D87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/rBCq6HNqRE-rb3Xj_4C5nw/zh-cn_image_0000002801308692.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CBD2BB329360EB0F639F06F24D1B0C733B46B1B10E7167344284A248784B9E4)
 
 ### setPolyToPoly^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPolyToPoly(options: PolyToPolyOptions): Matrix4Transit
 
@@ -656,11 +656,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/nwfU_zjZRaWOlrgdpKlkhw/zh-cn_image_0000002797993334.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F2FDBA87BB531BD383839CEA581C97156E1BB11A8F0C3BF3EE1D746E1616F88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/9gpLg_wWR8-088aSiuJacQ/zh-cn_image_0000002801148750.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E658F698D304E62DEBD958CC09A6E66BDCD194609982B6167CB3152E980BC8C)
 
 ## TranslateOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 平移参数。
 
@@ -676,7 +676,7 @@ struct Index {
 
 ## ScaleOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 缩放参数。
 
@@ -694,7 +694,7 @@ struct Index {
 
 ## RotateOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 旋转参数。
 
@@ -713,7 +713,7 @@ struct Index {
 
 ## PolyToPolyOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 多边形到多边形的映射选项。
 
@@ -733,7 +733,7 @@ struct Index {
 
 ## Point^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 坐标点的数据结构。
 
@@ -750,7 +750,7 @@ struct Index {
 
 ## matrix4.copy^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copy(): Matrix4Transit
 
@@ -799,11 +799,11 @@ struct Test {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/fhl3LmnyT7iFjHLlnT3doA/zh-cn_image_0000002826633205.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2EBDB44BF9D2A4C4585F67C873EE424ED5A4EAB568BB90F89687EFFEB361767)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/64myNp2bTDuXL7UfageGrg/zh-cn_image_0000002829708605.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7EC200EFF60C3FE94FD2B6950396ED281EC65646632AC5B44408001A8B73664)
 
 ## matrix4.invert^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invert(): Matrix4Transit
 
@@ -822,7 +822,7 @@ Matrix的逆函数，可以返回一个当前矩阵对象的逆矩阵，即效�
 
 ## matrix4.combine^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 combine(options: Matrix4Transit): Matrix4Transit
 
@@ -850,7 +850,7 @@ Matrix的叠加函数，可以将两个矩阵的效果叠加起来作用于当�
 
 ## matrix4.translate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(options: TranslateOption): Matrix4Transit
 
@@ -875,7 +875,7 @@ Matrix的平移函数，可以为当前矩阵增加x轴/y轴/z轴平移效果。
 
 ## matrix4.scale^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(options: ScaleOption): Matrix4Transit
 
@@ -900,7 +900,7 @@ Matrix的缩放函数，可以为当前矩阵增加x轴/y轴/z轴缩放效果。
 
 ## matrix4.rotate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(options: RotateOption): Matrix4Transit
 
@@ -925,7 +925,7 @@ Matrix的旋转函数，可以为当前矩阵增加x轴/y轴/z轴旋转效果。
 
 ## matrix4.transformPoint^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transformPoint(options: [number, number]): [number, number]
 

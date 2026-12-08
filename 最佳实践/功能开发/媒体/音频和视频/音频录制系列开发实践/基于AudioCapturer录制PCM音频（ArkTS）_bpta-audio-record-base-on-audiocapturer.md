@@ -6,7 +6,7 @@ AudioCapturer（[Interface (AudioCapturer)](https://developer.huawei.com/consume
 
 基于AudioCapturer录制PCM音频（ArkTS）实现的功能效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/jpjel5wITayPXJo_XfBQzg/zh-cn_image_0000002524061072.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A123CC3C9E33375A1DA09AC36F56F88884A9F7C8D5F0A1C420FA44FC0D8A717 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/SVtzZ5qoSoag0HZyTkRHtw/zh-cn_image_0000002829205239.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8F2E43850C83C6617FDAA7575ECB66E1CE355872FBE858A11A8EE435029E54 "单击放大")
 
 本文的主要内容如下：
 
@@ -20,7 +20,7 @@ AudioCapturer可以录制PCM（Pulse Code Modulation）音频数据，能够快�
 
 **图1**AudioCapturer状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/yGY_QqjbTmqvvscU9iiwrw/zh-cn_image_0000002555220981.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=485106FA26DC98CC2B2B0DA083E199CC43E5B1A361D1FC70C98F2268D0092237 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/7TsuZg9cTfu7Fa3EpwW6Vg/zh-cn_image_0000002800525426.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=98594D97F23EA919547C2EFD8ECFF20BD8ADCB0543AA0439823347F3FD2A9142 "单击放大")
 
 ### 开发步骤
 

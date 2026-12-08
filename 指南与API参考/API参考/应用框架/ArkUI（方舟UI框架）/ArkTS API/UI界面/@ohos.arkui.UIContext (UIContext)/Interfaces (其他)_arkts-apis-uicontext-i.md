@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本文汇总ArkUI UIContext相关的其他接口，用于描述组件目标节点、页面信息、OverlayManager初始化参数、手势触发信息及Swiper内容区信息等。
 > 说明
@@ -11,7 +11,7 @@
 
 ## TargetInfo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定组件绑定的目标节点。
 
@@ -28,7 +28,7 @@
 
 ## PageInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Router和NavDestination等页面信息，若无对应的Router或NavDestination页面信息，则对应属性为undefined。
 
@@ -43,7 +43,7 @@ Router和NavDestination等页面信息，若无对应的Router或NavDestination�
 
 ## OverlayManagerOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 初始化[OverlayManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-overlaymanager)时所用参数。
 
@@ -57,7 +57,7 @@ Router和NavDestination等页面信息，若无对应的Router或NavDestination�
 
 ## GestureTriggerInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 特定手势回调函数触发时的信息。
 
@@ -74,7 +74,7 @@ Router和NavDestination等页面信息，若无对应的Router或NavDestination�
 
 ## GestureObserverConfigs^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 该参数用于指定需要监听的手势回调阶段（传入空数组时不监听任何手势回调阶段），仅当手势触发指定阶段时才会发送通知。
 
@@ -88,7 +88,7 @@ Router和NavDestination等页面信息，若无对应的Router或NavDestination�
 
 ## SwiperContentInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 Swiper组件的内容区信息。
 
@@ -104,7 +104,7 @@ Swiper组件的内容区信息。
 
 ## SwiperItemInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 Swiper子组件的信息。
 

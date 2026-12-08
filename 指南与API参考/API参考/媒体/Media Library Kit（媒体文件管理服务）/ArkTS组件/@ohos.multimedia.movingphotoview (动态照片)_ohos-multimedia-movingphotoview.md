@@ -1,6 +1,6 @@
 # @ohos.multimedia.movingphotoview (动态照片)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于播放动态照片文件并控制其播放状态的组件。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > * MovingPhotoViewAttribute是用于配置MovingPhotoView组件属性的关键接口。API version 21及之前版本，导入MovingPhotoView组件后需要开发者手动导入MovingPhotoViewAttribute，否则会编译报错。从API version 22开始，编译工具链识别到导入MovingPhotoView组件后，会自动导入MovingPhotoViewAttribute，无需开发者手动导入。
@@ -31,7 +31,7 @@ import { MovingPhotoView, MovingPhotoViewController } from '@kit.MediaLibraryKit
 
 ## MovingPhotoView
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > * 当前不支持动态属性设置。
@@ -49,7 +49,7 @@ MovingPhotoView(options: MovingPhotoViewOptions)
 
 ## MovingPhotoViewOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 |名称|类型|只读|可选|说明|
 |:------------------|:------------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -59,13 +59,13 @@ MovingPhotoView(options: MovingPhotoViewOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### muted
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 muted(isMuted: boolean)
 
@@ -83,7 +83,7 @@ muted(isMuted: boolean)
 
 ### objectFit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 objectFit(value: ImageFit)
 
@@ -101,7 +101,7 @@ objectFit(value: ImageFit)
 
 ### autoPlayPeriod^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 autoPlayPeriod(startTime: number, endTime: number)
 
@@ -122,7 +122,7 @@ autoPlayPeriod(startTime: number, endTime: number)
 
 ### autoPlay^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 autoPlay(isAutoPlay: boolean)
 
@@ -142,7 +142,7 @@ autoPlay(isAutoPlay: boolean)
 
 ### repeatPlay^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 repeatPlay(isRepeatPlay: boolean)
 
@@ -160,7 +160,7 @@ repeatPlay(isRepeatPlay: boolean)
 
 ### enableAnalyzer^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAnalyzer(enabled: boolean)
 
@@ -178,13 +178,13 @@ enableAnalyzer(enabled: boolean)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onComplete^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onComplete(callback: MovingPhotoViewEventCallback)
 
@@ -202,7 +202,7 @@ onComplete(callback: MovingPhotoViewEventCallback)
 
 ### onStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStart(callback: MovingPhotoViewEventCallback)
 
@@ -220,7 +220,7 @@ onStart(callback: MovingPhotoViewEventCallback)
 
 ### onPause
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPause(callback: MovingPhotoViewEventCallback)
 
@@ -238,7 +238,7 @@ onPause(callback: MovingPhotoViewEventCallback)
 
 ### onFinish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFinish(callback: MovingPhotoViewEventCallback)
 
@@ -256,7 +256,7 @@ onFinish(callback: MovingPhotoViewEventCallback)
 
 ### onError
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onError(callback: MovingPhotoViewEventCallback)
 
@@ -274,7 +274,7 @@ onError(callback: MovingPhotoViewEventCallback)
 
 ### onStop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStop(callback: MovingPhotoViewEventCallback)
 
@@ -292,7 +292,7 @@ onStop(callback: MovingPhotoViewEventCallback)
 
 ### onPrepared^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onPrepared(callback: MovingPhotoViewEventCallback)
 
@@ -310,7 +310,7 @@ onPrepared(callback: MovingPhotoViewEventCallback)
 
 ## MovingPhotoViewEventCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 declare type MovingPhotoViewEventCallback = () => void
 
@@ -322,13 +322,13 @@ declare type MovingPhotoViewEventCallback = () => void
 
 ## MovingPhotoViewController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 一个MovingPhotoViewController对象可以控制一个MovingPhotoView，可用视频播放实例请参考[@ohos.multimedia.media](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media)。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -340,7 +340,7 @@ MovingPhotoViewController的构造函数。
 
 ### startPlayback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startPlayback()
 
@@ -352,7 +352,7 @@ startPlayback()
 
 ### stopPlayback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopPlayback()
 
@@ -364,7 +364,7 @@ stopPlayback()
 
 ### refreshMovingPhoto^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 refreshMovingPhoto()
 
@@ -376,7 +376,7 @@ refreshMovingPhoto()
 
 ## 示例1：多种形式播放动态照片
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -524,11 +524,11 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/sHQX2y2DQLKO25bk-PTUqA/zh-cn_image_0000002797994582.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072754Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BCDBD26543227815B7C24969A4A86813DB2086F79AC1C44805DB2D233EF4964)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/dAMiA8KySPCP4zlPBwi9Kw/zh-cn_image_0000002829750123.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060814Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BEBD99E44C31932FA4242AD01F3A603DD8996942063DB861FBD425FF0CDFBEB)
 
 ## 示例2：在元服务中使用动态照片
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -622,11 +622,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/vp_w6DwARseitNhcUMbLEg/zh-cn_image_0000002826634449.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072754Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFD1941F95792C5DE9C43FC8CE50EB04FB87A6520F458527EA55634483099761)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/2bShejDPQW27T1J9YQHwYA/zh-cn_image_0000002801310272.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060814Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F6EED05029A714D05BE252D9492F3E0B8F635911F7ED2561FF23D908D0F014)
 
 ## 示例3：图像分析功能使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -780,5 +780,5 @@ class MediaDataHandlerMovingPhoto implements photoAccessHelper.MediaAssetDataHan
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/8WLIjFtVQRCV7kMAdfhGbQ/zh-cn_image_0000002826514511.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072754Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A4606786BAC719CAA72B35B86FAFB7594226CD07FBF97F3C25E0C73F9AD33B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/KjgGR5_mQ_OV8fDYiH3paw/zh-cn_image_0000002801150326.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060814Z&HW-CC-Expire=31536000000&HW-CC-Sign=E70A2A60566360D4CA565DDE164D901A84C6BF749982A539D2CBA90FBCC7EBED)
 

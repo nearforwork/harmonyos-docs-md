@@ -1,6 +1,6 @@
 # RemoteNotificationExtensionAbility（通知扩展Ability）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 用户收到应用发送的语音播报消息（如订单、物流类语音提醒）时，若应用进程不在前台，Push Kit将拉起应用子进程并将消息内容传递到该进程。开发者可在该进程中完成业务处理（如语音播报），并返回自定义消息内容，Push Kit将根据该内容展示通知。开发者需在10秒内返回自定义消息内容，否则将默认展示发送消息时携带的原始内容。
 
@@ -24,13 +24,13 @@ RemoteNotificationExtensionAbility为通知扩展Ability，提供获取消息数
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为保障系统安全性和稳定性，防止RemoteNotificationExtensionAbility滥用系统资源，系统对其能力进行管控， 不支持部分模块的引用，详情请参考[附录](#附录)。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { RemoteNotificationExtensionAbility } from '@kit.PushKit';
@@ -38,7 +38,7 @@ import { RemoteNotificationExtensionAbility } from '@kit.PushKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **模型约束：** 属性仅可在Stage模型下使用。
 
@@ -52,7 +52,7 @@ import { RemoteNotificationExtensionAbility } from '@kit.PushKit';
 
 ## onReceiveMessage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 onReceiveMessage(remoteNotificationInfo: pushCommon.RemoteNotificationInfo): Promise<pushCommon.RemoteNotificationContent>
 
@@ -127,7 +127,7 @@ export default class RemoteNotificationExtAbility extends RemoteNotificationExte
 
 ## onDestroy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 onDestroy(): void
 
@@ -173,7 +173,7 @@ export default class RemoteNotificationExtAbility extends RemoteNotificationExte
 
 ## 附录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 RemoteNotificationExtensionAbility不支持以下模块的引用。
 

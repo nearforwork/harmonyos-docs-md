@@ -1,6 +1,6 @@
 # Interface (VideoOutput)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 录像会话中使用的输出信息，继承[CameraOutput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-cameraoutput)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -17,7 +17,7 @@ import { camera } from '@kit.CameraKit';
 
 ## start
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(callback: AsyncCallback<void>): void
 
@@ -60,7 +60,7 @@ function startVideoOutput(videoOutput: camera.VideoOutput): void {
 
 ## start
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(): Promise<void>
 
@@ -101,7 +101,7 @@ function startVideoOutput(videoOutput: camera.VideoOutput): void {
 
 ## stop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -129,7 +129,7 @@ function stopVideoOutput(videoOutput: camera.VideoOutput): void {
 
 ## stop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(): Promise<void>
 
@@ -161,7 +161,7 @@ function stopVideoOutput(videoOutput: camera.VideoOutput): void {
 
 ## on('frameStart')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'frameStart', callback: AsyncCallback<void>): void
 
@@ -201,7 +201,7 @@ function registerVideoOutputFrameStart(videoOutput: camera.VideoOutput): void {
 
 ## off('frameStart')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'frameStart', callback?: AsyncCallback<void>): void
 
@@ -231,7 +231,7 @@ function unregisterVideoOutputFrameStart(videoOutput: camera.VideoOutput): void 
 
 ## on('frameEnd')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'frameEnd', callback: AsyncCallback<void>): void
 
@@ -268,7 +268,7 @@ function registerVideoOutputFrameEnd(videoOutput: camera.VideoOutput): void {
 
 ## off('frameEnd')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'frameEnd', callback?: AsyncCallback<void>): void
 
@@ -295,7 +295,7 @@ function unregisterVideoOutputFrameEnd(videoOutput: camera.VideoOutput): void {
 
 ## on('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -331,7 +331,7 @@ function registerVideoOutputError(videoOutput: camera.VideoOutput): void {
 
 ## off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -358,7 +358,7 @@ function unregisterVideoOutputError(videoOutput: camera.VideoOutput): void {
 
 ## getSupportedFrameRates^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getSupportedFrameRates(): Array<FrameRateRange>
 
@@ -385,7 +385,7 @@ function getSupportedFrameRates(videoOutput: camera.VideoOutput): Array<camera.F
 
 ## setFrameRate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setFrameRate(minFps: number, maxFps: number): void
 
@@ -428,7 +428,7 @@ function setFrameRateRange(videoOutput: camera.VideoOutput, frameRateRange: Arra
 
 ## getActiveFrameRate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getActiveFrameRate(): FrameRateRange
 
@@ -457,7 +457,7 @@ function getActiveFrameRate(videoOutput: camera.VideoOutput): camera.FrameRateRa
 
 ## getActiveProfile^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getActiveProfile(): VideoProfile
 
@@ -501,7 +501,7 @@ function testGetActiveProfile(videoOutput: camera.VideoOutput): camera.Profile |
 
 ## isMirrorSupported^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 23+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isMirrorSupported(): boolean
 
@@ -528,7 +528,7 @@ function testIsMirrorSupported(videoOutput: camera.VideoOutput): boolean {
 
 ## enableMirror^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 23+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 enableMirror(enabled: boolean): void
 
@@ -576,7 +576,7 @@ function enableMirror(videoOutput: camera.VideoOutput, mirrorMode: boolean, aVRe
 
 ## getVideoRotation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getVideoRotation(deviceDegree?: number): ImageRotation
 

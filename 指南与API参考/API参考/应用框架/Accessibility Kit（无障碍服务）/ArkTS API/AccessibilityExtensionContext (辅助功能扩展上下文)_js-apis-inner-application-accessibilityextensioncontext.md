@@ -1,6 +1,6 @@
 # AccessibilityExtensionContext (辅助功能扩展上下文)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 AccessibilityExtensionContext是AccessibilityExtensionAbility上下文环境，继承自ExtensionContext。
 
@@ -11,7 +11,7 @@ AccessibilityExtensionContext是AccessibilityExtensionAbility上下文环境，�
 
 ## 使用说明
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 使用AccessibilityExtensionContext功能前，通过AccessibilityExtensionAbility子类实例获取AccessibilityExtensionContext实例。
 
@@ -27,7 +27,7 @@ class EntryAbility extends AccessibilityExtensionAbility {
 
 ## ElementAttributeValues
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 节点元素具备的属性名称及属性值类型信息。
 
@@ -37,7 +37,7 @@ class EntryAbility extends AccessibilityExtensionAbility {
 
 ### 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------------------------------|:---------------------------------------------------------------------------------------------------------------------------------|:-|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -100,7 +100,7 @@ class EntryAbility extends AccessibilityExtensionAbility {
 
 ## FocusDirection
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type FocusDirection = 'up' | 'down' | 'left' | 'right' | 'forward' | 'backward'
 
@@ -119,7 +119,7 @@ type FocusDirection = 'up' | 'down' | 'left' | 'right' | 'forward' | 'backward'
 
 ## FocusType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type FocusType = 'accessibility' | 'normal'
 
@@ -134,7 +134,7 @@ type FocusType = 'accessibility' | 'normal'
 
 ## Rect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示矩形区域。
 
@@ -149,7 +149,7 @@ type FocusType = 'accessibility' | 'normal'
 
 ## WindowType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type WindowType = 'application' | 'system'
 
@@ -164,13 +164,13 @@ type WindowType = 'application' | 'system'
 
 ## AccessibilityExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 辅助功能扩展的上下文环境。通过AccessibilityExtensionAbility子类实例获取AccessibilityExtensionContext实例。
 
 ### setTargetBundleName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 setTargetBundleName(targetNames: Array<string>): Promise<void>
 
@@ -217,7 +217,7 @@ axContext.setTargetBundleName(targetNames).then(() => {
 
 ### setTargetBundleName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 setTargetBundleName(targetNames: Array<string>, callback: AsyncCallback<void>): void
 
@@ -265,7 +265,7 @@ try {
 
 ### getFocusElement^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getFocusElement(isAccessibilityFocus?: boolean): Promise<AccessibilityElement>
 
@@ -316,7 +316,7 @@ axContext.getFocusElement().then((data: AccessibilityElement) => {
 
 ### getFocusElement^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getFocusElement(callback: AsyncCallback<AccessibilityElement>): void
 
@@ -363,7 +363,7 @@ axContext.getFocusElement((err: BusinessError, data: AccessibilityElement) => {
 
 ### getFocusElement^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getFocusElement(isAccessibilityFocus: boolean, callback: AsyncCallback<AccessibilityElement>): void
 
@@ -412,7 +412,7 @@ axContext.getFocusElement(isAccessibilityFocus, (err: BusinessError, data: Acces
 
 ### getWindowRootElement^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getWindowRootElement(windowId?: number): Promise<AccessibilityElement>
 
@@ -463,7 +463,7 @@ axContext.getWindowRootElement().then((data: AccessibilityElement) => {
 
 ### getWindowRootElement^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getWindowRootElement(callback: AsyncCallback<AccessibilityElement>): void
 
@@ -510,7 +510,7 @@ axContext.getWindowRootElement((err: BusinessError, data: AccessibilityElement) 
 
 ### getWindowRootElement^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getWindowRootElement(windowId: number, callback: AsyncCallback<AccessibilityElement>): void
 
@@ -559,7 +559,7 @@ axContext.getWindowRootElement(windowId, (err: BusinessError, data: Accessibilit
 
 ### getWindows^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getWindows(displayId?: number): Promise<Array<AccessibilityElement>>
 
@@ -607,7 +607,7 @@ axContext.getWindows().then((data: AccessibilityElement[]) => {
 
 ### getWindows^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getWindows(callback: AsyncCallback<Array<AccessibilityElement>>): void
 
@@ -651,7 +651,7 @@ axContext.getWindows((err: BusinessError, data: AccessibilityElement[]) => {
 
 ### getWindows^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getWindows(displayId: number, callback: AsyncCallback<Array<AccessibilityElement>>): void
 
@@ -697,7 +697,7 @@ axContext.getWindows(displayId, (err: BusinessError, data: AccessibilityElement[
 
 ### injectGesture^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 injectGesture(gesturePath: GesturePath): Promise<void>
 
@@ -751,7 +751,7 @@ axContext.injectGesture(gesturePath).then(() => {
 
 ### injectGesture^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 injectGesture(gesturePath: GesturePath, callback: AsyncCallback<void>): void
 
@@ -801,7 +801,7 @@ axContext.injectGesture(gesturePath, (err: BusinessError) => {
 
 ### injectGestureSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 injectGestureSync(gesturePath: GesturePath): void
 
@@ -843,7 +843,7 @@ axContext.injectGestureSync(gesturePath);
 
 ## AccessibilityElement
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 无障碍节点元素，提供查询父/子元素、按内容或焦点方向查找元素、执行无障碍操作等能力，适用于无障碍辅助应用需要与界面节点交互和操作的场景。
 
@@ -851,7 +851,7 @@ axContext.injectGestureSync(gesturePath);
 
 ### attributeNames^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 attributeNames<T extends keyof ElementAttributeValues>() : Promise<Array<T>>
 
@@ -884,7 +884,7 @@ rootElement.attributeNames().then((data: ElementAttributeKeys[]) => {
 
 ### attributeNames^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 attributeNames<T extends keyof ElementAttributeValues>(callback: AsyncCallback<Array<T>>): void
 
@@ -919,7 +919,7 @@ rootElement.attributeNames((err: BusinessError, data: ElementAttributeKeys[]) =>
 
 ### attributeValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 attributeValue<T extends keyof ElementAttributeValues>(attributeName: T): Promise<ElementAttributeValues[T]>
 
@@ -969,7 +969,7 @@ rootElement.attributeValue(attributeName).then((data: string) => {
 
 ### attributeValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 attributeValue<T extends keyof ElementAttributeValues>(attributeName: T, callback: AsyncCallback<ElementAttributeValues[T]>): void
 
@@ -1016,7 +1016,7 @@ rootElement.attributeValue(attributeName, (err: BusinessError, data: string) => 
 
 ### actionNames^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 actionNames(): Promise<Array<string>>
 
@@ -1048,7 +1048,7 @@ rootElement.actionNames().then((data: string[]) => {
 
 ### actionNames^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 actionNames(callback: AsyncCallback<Array<string>>): void
 
@@ -1082,7 +1082,7 @@ rootElement.actionNames((err: BusinessError, data: string[]) => {
 
 ### performAction^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 performAction(actionName: string, parameters?: object): Promise<void>
 
@@ -1167,7 +1167,7 @@ performAction(actionName: string, parameters?: object): Promise<void>
 
 ### performAction^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 performAction(actionName: string, callback: AsyncCallback<void>): void
 
@@ -1213,7 +1213,7 @@ rootElement.performAction(actionName, (err: BusinessError) => {
 
 ### performAction^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 performAction(actionName: string, parameters: object, callback: AsyncCallback<void>): void
 
@@ -1261,7 +1261,7 @@ rootElement.performAction(actionName, parameters, (err: BusinessError) => {
 
 ### findElement('content')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 findElement(type: 'content', condition: string): Promise<Array<AccessibilityElement>>
 
@@ -1311,7 +1311,7 @@ rootElement.findElement('content', condition).then((data: AccessibilityElement[]
 
 ### findElement('content')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 findElement(type: 'content', condition: string, callback: AsyncCallback<Array<AccessibilityElement>>): void
 
@@ -1358,7 +1358,7 @@ rootElement.findElement('content', condition, (err: BusinessError, data: Accessi
 
 ### findElement('focusType')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 findElement(type: 'focusType', condition: FocusType): Promise<AccessibilityElement>
 
@@ -1408,7 +1408,7 @@ rootElement.findElement('focusType', condition).then((data: AccessibilityElement
 
 ### findElement('focusType')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 findElement(type: 'focusType', condition: FocusType, callback: AsyncCallback<AccessibilityElement>): void
 
@@ -1455,7 +1455,7 @@ rootElement.findElement('focusType', condition, (err: BusinessError, data: Acces
 
 ### findElement('focusDirection')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 findElement(type: 'focusDirection', condition: FocusDirection): Promise<AccessibilityElement>
 
@@ -1505,7 +1505,7 @@ rootElement.findElement('focusDirection', condition).then((data: AccessibilityEl
 
 ### findElement('focusDirection')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 findElement(type: 'focusDirection', condition: FocusDirection, callback: AsyncCallback<AccessibilityElement>): void
 

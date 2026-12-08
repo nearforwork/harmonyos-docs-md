@@ -1,6 +1,6 @@
 # OH_AVCodecBufferAttr
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_AVCodecBufferAttr {...} OH_AVCodecBufferAttr
@@ -8,7 +8,7 @@ typedef struct OH_AVCodecBufferAttr {...} OH_AVCodecBufferAttr
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义OH_AVCodec的缓冲区描述信息。
 
@@ -20,11 +20,11 @@ typedef struct OH_AVCodecBufferAttr {...} OH_AVCodecBufferAttr
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------|

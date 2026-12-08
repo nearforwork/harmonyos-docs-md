@@ -1,6 +1,6 @@
 # @ohos.reminderAgent (后台代理提醒)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供后台代理提醒的能力。
 
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import reminderAgent from '@ohos.reminderAgent';
@@ -21,7 +21,7 @@ import reminderAgent from '@ohos.reminderAgent';
 
 ## reminderAgent.publishReminder^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 publishReminder(reminderReq: ReminderRequest, callback: AsyncCallback<number>): void
 
@@ -59,7 +59,7 @@ reminderAgent.publishReminder(timer, (err: BusinessError, reminderId: number) =>
 
 ## reminderAgent.publishReminder^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 publishReminder(reminderReq: ReminderRequest): Promise<number>
 
@@ -101,7 +101,7 @@ reminderAgent.publishReminder(timer).then((reminderId: number) => {
 
 ## reminderAgent.cancelReminder^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelReminder(reminderId: number, callback: AsyncCallback<void>): void
 
@@ -132,7 +132,7 @@ reminderAgent.cancelReminder(1, (err: BusinessError, data: void) => {
 
 ## reminderAgent.cancelReminder^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelReminder(reminderId: number): Promise<void>
 
@@ -167,7 +167,7 @@ reminderAgent.cancelReminder(1).then(() => {
 
 ## reminderAgent.getValidReminders^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValidReminders(callback: AsyncCallback<Array<ReminderRequest>>): void
 
@@ -217,7 +217,7 @@ reminderAgent.getValidReminders((err: BusinessError, reminders: Array<reminderAg
 
 ## reminderAgent.getValidReminders^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValidReminders(): Promise<Array<ReminderRequest>>
 
@@ -266,7 +266,7 @@ reminderAgent.getValidReminders().then((reminders: Array<reminderAgent.ReminderR
 
 ## reminderAgent.cancelAllReminders^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelAllReminders(callback: AsyncCallback<void>): void
 
@@ -296,7 +296,7 @@ reminderAgent.cancelAllReminders((err: BusinessError, data: void) =>{
 
 ## reminderAgent.cancelAllReminders^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelAllReminders(): Promise<void>
 
@@ -325,7 +325,7 @@ reminderAgent.cancelAllReminders().then(() => {
 
 ## reminderAgent.addNotificationSlot^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addNotificationSlot(slot: NotificationSlot, callback: AsyncCallback<void>): void
 
@@ -361,7 +361,7 @@ reminderAgent.addNotificationSlot(mySlot, (err: BusinessError, data: void) => {
 
 ## reminderAgent.addNotificationSlot^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addNotificationSlot(slot: NotificationSlot): Promise<void>
 
@@ -401,7 +401,7 @@ reminderAgent.addNotificationSlot(mySlot).then(() => {
 
 ## reminderAgent.removeNotificationSlot^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeNotificationSlot(slotType: notification.SlotType, callback: AsyncCallback<void>): void
 
@@ -433,7 +433,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION, 
 
 ## reminderAgent.removeNotificationSlot^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeNotificationSlot(slotType: notification.SlotType): Promise<void>
 
@@ -469,7 +469,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## ActionButtonType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 按钮的类型。
 > 说明
@@ -485,7 +485,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## ReminderType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提醒的类型。
 > 说明
@@ -502,7 +502,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## ActionButton^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置弹出的提醒通知信息上显示的按钮类型和标题。
 > 说明
@@ -518,7 +518,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## WantAgent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 点击提醒通知后跳转的目标ability信息。
 > 说明
@@ -534,7 +534,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## MaxScreenWantAgent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 全屏显示提醒到达时自动拉起的目标ability信息，该接口预留。
 > 说明
@@ -550,7 +550,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## ReminderRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提醒实例对象，用于设置提醒类型、响铃时长等具体信息。
 > 说明
@@ -577,7 +577,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## ReminderRequestCalendar^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 日历实例对象，用于设置提醒的时间。
 > 说明
@@ -594,7 +594,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## ReminderRequestAlarm^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 闹钟实例对象，用于设置提醒的时间。
 > 说明
@@ -611,7 +611,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## ReminderRequestTimer^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 倒计时实例对象，用于设置提醒的时间。
 > 说明
@@ -626,7 +626,7 @@ reminderAgent.removeNotificationSlot(notification.SlotType.CONTENT_INFORMATION).
 
 ## LocalDateTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于日历类提醒设置时指定时间信息。
 > 说明

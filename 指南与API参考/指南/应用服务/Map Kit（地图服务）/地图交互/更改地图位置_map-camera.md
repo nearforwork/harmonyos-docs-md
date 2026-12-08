@@ -8,11 +8,11 @@
 
 **图1** 相机移动前
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/ASPyZ8r3TSeC_jETRYhWnA/zh-cn_image_0000002826632717.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA59638BEDDD6A61BBEC11534103BF080EA7375F9B84D23D8CE127B9C3991C5B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/ApRup2BLRmaPNCzeZ3YrKw/zh-cn_image_0000002829708123.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E9191A5199F22E51A9C63D371FD8D735B52128C20D46C94D5A3629DB7B9DAF2 "单击放大")
 
 **图2** 相机移动后
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/9_vaX07sS12DLThynWo0qQ/zh-cn_image_0000002826512775.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD9102B743061790D55E7675C89F5B8E6D545CA5D334BEDE7E3F9E7E929C3FEB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/qa5RlJSOT6ekOgEWWbiIBg/zh-cn_image_0000002829748065.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF18D2A0783C49CEAF83395D986B270A0BD50959E1DFA1B940DD7FD671063FD "单击放大")
 
 ## 接口说明
 
@@ -77,11 +77,11 @@
 
    **图3** 相机移动前
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/QOe5ZRS_RN63Kn_TsAeVqQ/zh-cn_image_0000002798152780.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FD8E1B34E9ABAC2C1A7D54F50668A675553F6EA928172CC6907D8A6AC5EC87D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/IerZzNnfRVeEFKdOWbQVAg/zh-cn_image_0000002801308210.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF82E3BE42C568833B4D6BBA111D4D00726B17F9BE8958E8C091ECE1C2833E21 "单击放大")
 
    **图4** 相机移动后
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/OwUSIvMERTSIqkZr3w2Pxw/zh-cn_image_0000002797992852.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=93D5F44A304379B056F233FADFA901C72DEB9140E488E8795E9093FE9CDD19D6 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/ftL7xww_TK69Wa6F5TBLbg/zh-cn_image_0000002801148270.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=E851DE99E2246A415DD6572535ED48C104114B5E09F8EE3BAB8E294051D00F82 "单击放大")
 4. 您还可以通过以下方式创建[CameraUpdate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-cameraupdate)对象。
 
    ```typescript

@@ -1,6 +1,6 @@
 # @arkts.math.Decimal (高精度数学库Decimal)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Decimal用于提供高精度数学运算的能力，支持高精度浮点计算。
 > 说明
@@ -11,7 +11,7 @@ Decimal用于提供高精度数学运算的能力，支持高精度浮点计算�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { Decimal } from '@kit.ArkTS';
@@ -19,7 +19,7 @@ import { Decimal } from '@kit.ArkTS';
 
 ## Value
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Value = string | number | Decimal
 
@@ -39,7 +39,7 @@ type Value = string | number | Decimal
 
 ## Rounding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Rounding = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 
@@ -65,7 +65,7 @@ type Rounding = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 
 ## Modulo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Modulo = Rounding | 9
 
@@ -84,7 +84,7 @@ type Modulo = Rounding | 9
 
 ## DecimalConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置Decimal的配置属性，可使用[Decimal.set](#set)方法进行配置。
 
@@ -106,13 +106,13 @@ type Modulo = Rounding | 9
 
 ## Decimal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 任意精度的Decimal类型。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 12 开始，该接口支持在元服务中使用。
 
@@ -126,7 +126,7 @@ type Modulo = Rounding | 9
 
 ### 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 12 开始，该接口支持在元服务中使用。
 
@@ -147,7 +147,7 @@ type Modulo = Rounding | 9
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(n: Value)
 
@@ -180,7 +180,7 @@ console.info("test Decimal constructor:" + data.toString()); // 'test Decimal co
 
 ### abs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abs(): Decimal
 
@@ -205,7 +205,7 @@ console.info("test Decimal abs:" + data.toString()); // 'test Decimal abs:0.5'
 
 ### floor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 floor(): Decimal
 
@@ -230,7 +230,7 @@ console.info("test Decimal floor:" + data.toString()); // 'test Decimal floor:1'
 
 ### ceil
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ceil(): Decimal
 
@@ -255,7 +255,7 @@ console.info("test Decimal ceil:" + data.toString()); // 'test Decimal ceil:2'
 
 ### trunc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trunc(): Decimal
 
@@ -280,7 +280,7 @@ console.info("test Decimal trunc:" + data.toString()); // 'test Decimal trunc:2'
 
 ### clamp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clamp(min: Value, max: Value): Decimal
 
@@ -327,7 +327,7 @@ console.info("test Decimal clamp:" + data3.toString()); // 'test Decimal clamp:7
 
 ### add
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 add(n: Value): Decimal
 
@@ -366,7 +366,7 @@ console.info("test Decimal add:" + data.toString()); // 'test Decimal add:1'
 
 ### sub
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sub(n: Value): Decimal
 
@@ -405,7 +405,7 @@ console.info("test Decimal sub:" + data.toString()); // 'test Decimal sub:0.5'
 
 ### mul
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mul(n: Value): Decimal
 
@@ -444,7 +444,7 @@ console.info("test Decimal mul:" + data.toString()); // 'test Decimal mul:0.5'
 
 ### div
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 div(n: Value): Decimal
 
@@ -483,7 +483,7 @@ console.info("test Decimal div:" + data.toString()); // 'test Decimal div:2'
 
 ### mod
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mod(n: Value): Decimal
 
@@ -522,7 +522,7 @@ console.info("test Decimal mod:" + data.toString()); // 'test Decimal mod:0'
 
 ### sqrt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sqrt(): Decimal
 
@@ -547,7 +547,7 @@ console.info("test Decimal sqrt:" + data.toString()); // 'test Decimal sqrt:1.73
 
 ### cbrt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cbrt(): Decimal
 
@@ -572,7 +572,7 @@ console.info("test Decimal cbrt:" + data.toString()); // 'test Decimal cbrt:1.44
 
 ### pow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pow(n: Value): Decimal
 
@@ -612,7 +612,7 @@ console.info("test Decimal pow:" + data.toString()); // 'test Decimal pow:0.1111
 
 ### exp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 exp(): Decimal
 
@@ -645,7 +645,7 @@ console.info("test Decimal exp:" + data.toString()); // 'test Decimal exp:7.3890
 
 ### log
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 log(n: Value): Decimal
 
@@ -685,7 +685,7 @@ console.info("test Decimal log:" + data.toString()); // 'test Decimal log:0.125'
 
 ### ln
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ln(): Decimal
 
@@ -718,7 +718,7 @@ console.info("test Decimal ln:" + data.toString()); // 'test Decimal ln:69.28456
 
 ### cos
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cos(): Decimal
 
@@ -743,7 +743,7 @@ console.info("test Decimal cos:" + data.toString()); // 'test Decimal cos:0.9689
 
 ### sin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sin(): Decimal
 
@@ -768,7 +768,7 @@ console.info("test Decimal sin:" + data.toString()); // 'test Decimal sin:0.6816
 
 ### tan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tan(): Decimal
 
@@ -793,7 +793,7 @@ console.info("test Decimal tan:" + data.toString()); // 'test Decimal tan:0.9315
 
 ### cosh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cosh(): Decimal
 
@@ -818,7 +818,7 @@ console.info("test Decimal cosh:" + data.toString()); // 'test Decimal cosh:1.12
 
 ### sinh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sinh(): Decimal
 
@@ -843,7 +843,7 @@ console.info("test Decimal sinh:" + data.toString()); // 'test Decimal sinh:0.52
 
 ### tanh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tanh(): Decimal
 
@@ -868,7 +868,7 @@ console.info("test Decimal tanh:" + data.toString()); // 'test Decimal tanh:0.46
 
 ### acos
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 acos(): Decimal
 
@@ -901,7 +901,7 @@ console.info("test Decimal acos:" + data.toString()); // 'test Decimal acos:1.04
 
 ### asin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 asin(): Decimal
 
@@ -934,7 +934,7 @@ console.info("test Decimal asin:" + data.toString()); // 'test Decimal asin:0.84
 
 ### atan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 atan(): Decimal
 
@@ -967,7 +967,7 @@ console.info("test Decimal atan:" + data.toString()); // 'test Decimal atan:0.64
 
 ### acosh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 acosh(): Decimal
 
@@ -1000,7 +1000,7 @@ console.info("test Decimal acosh:" + data.toString()); // 'test Decimal acosh:4.
 
 ### asinh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 asinh(): Decimal
 
@@ -1033,7 +1033,7 @@ console.info("test Decimal asinh:" + data.toString()); // 'test Decimal asinh:4.
 
 ### atanh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 atanh(): Decimal
 
@@ -1066,7 +1066,7 @@ console.info("test Decimal atanh:" + data.toString()); // 'test Decimal atanh:0.
 
 ### comparedTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 comparedTo(n: Value): number
 
@@ -1110,7 +1110,7 @@ console.info("test Decimal comparedTo:" + data3); // 'test Decimal comparedTo:-1
 
 ### equals
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equals(n: Value): boolean
 
@@ -1150,7 +1150,7 @@ console.info("test Decimal equals:" + data1); // 'test Decimal equals:false'
 
 ### greaterThan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThan(n: Value): boolean
 
@@ -1190,7 +1190,7 @@ console.info("test Decimal greaterThan:" + data1); // 'test Decimal greaterThan:
 
 ### greaterThanOrEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThanOrEqualTo(n: Value): boolean
 
@@ -1230,7 +1230,7 @@ console.info("test Decimal greaterThanOrEqualTo:" + data1); // 'test Decimal gre
 
 ### lessThan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThan(n: Value): boolean
 
@@ -1270,7 +1270,7 @@ console.info("test Decimal lessThan:" + data1); // 'test Decimal lessThan:false'
 
 ### lessThanOrEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThanOrEqualTo(n: Value): boolean
 
@@ -1310,7 +1310,7 @@ console.info("test Decimal lessThanOrEqualTo:" + data1); // 'test Decimal lessTh
 
 ### isFinite
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFinite(): boolean
 
@@ -1336,7 +1336,7 @@ console.info("test Decimal isFinite:" + data1); // 'test Decimal isFinite:true'
 
 ### isInteger
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isInteger(): boolean
 
@@ -1362,7 +1362,7 @@ console.info("test Decimal isInteger:" + data1); // 'test Decimal isInteger:fals
 
 ### isNaN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNaN(): boolean
 
@@ -1388,7 +1388,7 @@ console.info("test Decimal isNaN:" + data1); // 'test Decimal isNaN:true'
 
 ### isNegative
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNegative(): boolean
 
@@ -1418,7 +1418,7 @@ console.info("test Decimal isNegative:" + data3); // 'test Decimal isNegative:tr
 
 ### isPositive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isPositive(): boolean
 
@@ -1448,7 +1448,7 @@ console.info("test Decimal isPositive:" + data3); // 'test Decimal isPositive:tr
 
 ### isZero
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isZero(): boolean
 
@@ -1474,7 +1474,7 @@ console.info("test Decimal isZero:" + data1.toString()); // 'test Decimal isZero
 
 ### dividedToIntegerBy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dividedToIntegerBy(n: Value): Decimal
 
@@ -1515,7 +1515,7 @@ console.info("test Decimal dividedToIntegerBy:" + data2.toString()); // 'test De
 
 ### negate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 negate(): Decimal
 
@@ -1541,7 +1541,7 @@ console.info("test Decimal negate:" + data1.toString()); // 'test Decimal negate
 
 ### toBinary
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toBinary(): string
 
@@ -1567,7 +1567,7 @@ console.info("test Decimal toBinary:" + data1); // 'test Decimal toBinary:0b1000
 
 ### toBinary
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toBinary(significantDigits: number): string
 
@@ -1609,7 +1609,7 @@ console.info("test Decimal toBinary:" + data1); // 'test Decimal toBinary:0b1p+8
 
 ### toBinary
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toBinary(significantDigits: number, rounding: Rounding): string
 
@@ -1650,7 +1650,7 @@ console.info("test Decimal toBinary:" + data1); // 'test Decimal toBinary:0b1p+8
 
 ### toOctal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toOctal(): string
 
@@ -1676,7 +1676,7 @@ console.info("test Decimal toOctal:" + data1); // 'test Decimal toOctal:0o400'
 
 ### toOctal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toOctal(significantDigits: number): string
 
@@ -1718,7 +1718,7 @@ console.info("test Decimal toOctal:" + data1); // 'test Decimal toOctal:0o1p+8'
 
 ### toOctal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toOctal(significantDigits: number, rounding: Rounding): string
 
@@ -1759,7 +1759,7 @@ console.info("test Decimal toOctal:" + data1); // 'test Decimal toOctal:0o1p+8'
 
 ### toHexadecimal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toHexadecimal(): string
 
@@ -1785,7 +1785,7 @@ console.info("test Decimal toHexadecimal:" + data1); // 'test Decimal toHexadeci
 
 ### toHexadecimal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toHexadecimal(significantDigits: number): string
 
@@ -1827,7 +1827,7 @@ console.info("test Decimal toHexadecimal:" + data1); // 'test Decimal toHexadeci
 
 ### toHexadecimal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toHexadecimal(significantDigits: number, rounding: Rounding): string
 
@@ -1868,7 +1868,7 @@ console.info("test Decimal toHexadecimal:" + data1); // 'test Decimal toHexadeci
 
 ### toDecimalPlaces
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toDecimalPlaces(): Decimal
 
@@ -1894,7 +1894,7 @@ console.info("test Decimal toDecimalPlaces:" + data1.toString()); // 'test Decim
 
 ### toDecimalPlaces
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toDecimalPlaces(decimalPlaces: number): Decimal
 
@@ -1936,7 +1936,7 @@ console.info("test Decimal toDecimalPlaces:" + data1.toString()); // 'test Decim
 
 ### toDecimalPlaces
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toDecimalPlaces(decimalPlaces: number, rounding: Rounding): Decimal
 
@@ -1978,7 +1978,7 @@ data1 = data.toDecimalPlaces(1, Decimal.ROUND_DOWN); // data1：'9876.5'
 
 ### toExponential
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toExponential(): string
 
@@ -2004,7 +2004,7 @@ console.info("test Decimal toExponential:" + data1); // 'test Decimal toExponent
 
 ### toExponential
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toExponential(decimalPlaces: number): string
 
@@ -2048,7 +2048,7 @@ data1 = data.toExponential(3); // data1：'4.560e+1'
 
 ### toExponential
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toExponential(decimalPlaces: number, rounding: Rounding): string
 
@@ -2089,7 +2089,7 @@ console.info("test Decimal toExponential:" + data1); // 'test Decimal toExponent
 
 ### toFixed
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toFixed(): string
 
@@ -2115,7 +2115,7 @@ console.info("test Decimal toFixed:" + data1); // 'test Decimal toFixed:3.456'
 
 ### toFixed
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toFixed(decimalPlaces: number): string
 
@@ -2159,7 +2159,7 @@ data1 = data.toFixed(5); // data1：'3.45600'
 
 ### toFixed
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toFixed(decimalPlaces: number, rounding: Rounding): string
 
@@ -2200,7 +2200,7 @@ console.info("test Decimal toFixed:" + data1); // data1：'test Decimal toFixed:
 
 ### toFraction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toFraction(): Decimal[]
 
@@ -2226,7 +2226,7 @@ console.info("test Decimal toFraction:" + data1.toString()); // 'test Decimal to
 
 ### toFraction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toFraction(maxDenominator: Value): Decimal[]
 
@@ -2270,7 +2270,7 @@ data1 = pi.toFraction(1); // data1：'3, 1'
 
 ### toNearest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toNearest(n: Value): Decimal
 
@@ -2310,7 +2310,7 @@ console.info("test Decimal toNearest:" + data1.toString()); // 'test Decimal toN
 
 ### toNearest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toNearest(n: Value, rounding: Rounding): Decimal
 
@@ -2352,7 +2352,7 @@ data1 = data.toNearest(0.5, Decimal.ROUND_DOWN); // data1：'9'
 
 ### toPrecision
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toPrecision(): string
 
@@ -2378,7 +2378,7 @@ console.info("test Decimal toPrecision:" + data1); // 'test Decimal toPrecision:
 
 ### toPrecision
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toPrecision(significantDigits: number): string
 
@@ -2421,7 +2421,7 @@ data1 = data.toPrecision(5); // data1：'45.600'
 
 ### toPrecision
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toPrecision(significantDigits: number, rounding: Rounding): string
 
@@ -2462,7 +2462,7 @@ data1 = data.toPrecision(2, Decimal.ROUND_DOWN); // data1：'45'
 
 ### toSignificantDigits
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toSignificantDigits(): Decimal
 
@@ -2488,7 +2488,7 @@ console.info("test Decimal toSignificantDigits:" + data1.toString()); // 'test D
 
 ### toSignificantDigits
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toSignificantDigits(significantDigits: number): Decimal
 
@@ -2530,7 +2530,7 @@ console.info("test Decimal toSignificantDigits:" + data1.toString()); // 'test D
 
 ### toSignificantDigits
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toSignificantDigits(significantDigits: number, rounding: Rounding): Decimal
 
@@ -2571,7 +2571,7 @@ console.info("test Decimal toSignificantDigits:" + data1.toString()); // 'test D
 
 ### toNumber
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toNumber(): number
 
@@ -2597,7 +2597,7 @@ console.info("test Decimal toNumber:" + data1.toString()); // 'test Decimal toNu
 
 ### toString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -2632,7 +2632,7 @@ data1 = data2.toString(); // data1:'1.23e-7'
 
 ### valueOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 valueOf(): string
 
@@ -2658,7 +2658,7 @@ console.info("test Decimal valueOf:" + data1); // 'test Decimal valueOf:-0'
 
 ### decimalPlaces
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decimalPlaces(): number
 
@@ -2684,7 +2684,7 @@ console.info("test Decimal decimalPlaces:" + data1); // 'test Decimal decimalPla
 
 ### precision
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 precision(): number
 
@@ -2710,7 +2710,7 @@ console.info("test Decimal precision:" + data1); // 'test Decimal precision:4'
 
 ### precision
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 precision(includeZeros: boolean | number): number
 
@@ -2751,7 +2751,7 @@ data1 = data.precision(true); // data1:'6'
 
 ### abs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static abs(n: Value): Decimal
 
@@ -2790,7 +2790,7 @@ console.info("test Decimal abs:" + data.toString()); // 'test Decimal abs:0.5'
 
 ### floor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static floor(n: Value): Decimal
 
@@ -2829,7 +2829,7 @@ console.info("test Decimal floor:" + data.toString()); // 'test Decimal floor:1'
 
 ### ceil
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static ceil(n: Value): Decimal
 
@@ -2868,7 +2868,7 @@ console.info("test Decimal ceil:" + data.toString()); // 'test Decimal ceil:2'
 
 ### trunc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static trunc(n: Value): Decimal
 
@@ -2907,7 +2907,7 @@ console.info("test Decimal trunc:" + data.toString()); // 'test Decimal trunc:2'
 
 ### clamp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clamp(n: Value, min: Value, max: Value): Decimal
 
@@ -2949,7 +2949,7 @@ console.info("test Decimal clamp:" + data.toString()); // 'test Decimal clamp:10
 
 ### add
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static add(x: Value, y: Value): Decimal
 
@@ -2989,7 +2989,7 @@ console.info("test Decimal add:" + data.toString()); // 'test Decimal add:1'
 
 ### sum
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static sum(...n: Value[]): Decimal
 
@@ -3028,7 +3028,7 @@ console.info("test Decimal sum:" + data.toString()); // 'test Decimal sum:1'
 
 ### sub
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static sub(x: Value, y: Value): Decimal
 
@@ -3068,7 +3068,7 @@ console.info("test Decimal sub:" + data.toString()); // 'test Decimal sub:0.5'
 
 ### mul
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static mul(x: Value, y: Value): Decimal
 
@@ -3108,7 +3108,7 @@ console.info("test Decimal mul:" + data.toString()); // 'test Decimal mul:0.5'
 
 ### div
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static div(x: Value, y: Value): Decimal
 
@@ -3148,7 +3148,7 @@ console.info("test Decimal div:" + data.toString()); // 'test Decimal div:2'
 
 ### mod
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static mod(x: Value, y: Value): Decimal
 
@@ -3188,7 +3188,7 @@ console.info("test Decimal mod:" + data.toString()); // 'test Decimal mod:0'
 
 ### sqrt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static sqrt(n: Value): Decimal
 
@@ -3227,7 +3227,7 @@ console.info("test Decimal sqrt:" + data.toString()); // 'test Decimal sqrt:1.73
 
 ### cbrt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static cbrt(n: Value): Decimal
 
@@ -3266,7 +3266,7 @@ console.info("test Decimal cbrt:" + data.toString()); // 'test Decimal cbrt:1.44
 
 ### pow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static pow(base: Value, exponent: Value): Decimal
 
@@ -3307,7 +3307,7 @@ console.info("test Decimal pow:" + data.toString()); // 'test Decimal pow:0.1111
 
 ### exp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static exp(n: Value): Decimal
 
@@ -3347,7 +3347,7 @@ console.info("test Decimal exp:" + data.toString()); // 'test Decimal exp:7.3890
 
 ### log
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static log(n: Value, base: Value): Decimal
 
@@ -3388,7 +3388,7 @@ console.info("test Decimal log:" + data.toString()); // 'test Decimal log:0.125'
 
 ### ln
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static ln(n: Value): Decimal
 
@@ -3428,7 +3428,7 @@ console.info("test Decimal ln:" + data.toString()); // 'test Decimal ln:69.28456
 
 ### log2
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static log2(n: Value): Decimal
 
@@ -3468,7 +3468,7 @@ console.info("test Decimal log2:" + data.toString()); // 'test Decimal log2:2'
 
 ### log10
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static log10(n: Value): Decimal
 
@@ -3508,7 +3508,7 @@ console.info("test Decimal log10:" + data.toString()); // 'test Decimal log10:4'
 
 ### cos
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static cos(n: Value): Decimal
 
@@ -3547,7 +3547,7 @@ console.info("test Decimal cos:" + data.toString()); // 'test Decimal cos:0.9689
 
 ### sin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static sin(n: Value): Decimal
 
@@ -3586,7 +3586,7 @@ console.info("test Decimal sin:" + data.toString()); // 'test Decimal sin:0.6816
 
 ### tan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static tan(n: Value): Decimal
 
@@ -3625,7 +3625,7 @@ console.info("test Decimal tan:" + data.toString()); // 'test Decimal tan:0.9315
 
 ### cosh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static cosh(n: Value): Decimal
 
@@ -3664,7 +3664,7 @@ console.info("test Decimal cosh:" + data.toString()); // 'test Decimal cosh:1.12
 
 ### sinh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static sinh(n: Value): Decimal
 
@@ -3703,7 +3703,7 @@ console.info("test Decimal sinh:" + data.toString()); // 'test Decimal sinh:0.52
 
 ### tanh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static tanh(n: Value): Decimal
 
@@ -3742,7 +3742,7 @@ console.info("test Decimal tanh:" + data.toString()); // 'test Decimal tanh:0.46
 
 ### acos
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static acos(n: Value): Decimal
 
@@ -3782,7 +3782,7 @@ console.info("test Decimal acos:" + data.toString()); // 'test Decimal acos:1.04
 
 ### asin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static asin(n: Value): Decimal
 
@@ -3822,7 +3822,7 @@ console.info("test Decimal asin:" + data.toString()); // 'test Decimal asin:0.84
 
 ### atan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static atan(n: Value): Decimal
 
@@ -3862,7 +3862,7 @@ console.info("test Decimal atan:" + data.toString()); // 'test Decimal atan:0.64
 
 ### acosh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static acosh(n: Value): Decimal
 
@@ -3902,7 +3902,7 @@ console.info("test Decimal acosh:" + data.toString()); // 'test Decimal acosh:4.
 
 ### asinh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static asinh(n: Value): Decimal
 
@@ -3942,7 +3942,7 @@ console.info("test Decimal asinh:" + data.toString()); // 'test Decimal asinh:4.
 
 ### atanh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static atanh(n: Value): Decimal
 
@@ -3982,7 +3982,7 @@ console.info("test Decimal atanh:" + data.toString()); // 'test Decimal atanh:0.
 
 ### atan2
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static atan2(y: Value, x: Value): Decimal
 
@@ -4023,7 +4023,7 @@ console.info("test Decimal atan2:" + data.toString()); // 'test Decimal atan2:0.
 
 ### hypot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static hypot(...n: Value[]): Decimal
 
@@ -4062,7 +4062,7 @@ console.info("test Decimal hypot:" + data.toString()); // 'test Decimal hypot:5.
 
 ### max
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static max(...n: Value[]): Decimal
 
@@ -4101,7 +4101,7 @@ console.info("test Decimal max:" + data.toString()); // 'test Decimal max:4'
 
 ### min
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static min(...n: Value[]): Decimal
 
@@ -4140,7 +4140,7 @@ console.info("test Decimal min:" + data.toString()); // 'test Decimal min:2'
 
 ### random
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static random(): Decimal
 
@@ -4172,7 +4172,7 @@ let data: Decimal = Decimal.random();
 
 ### random
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static random(significantDigits: number): Decimal
 
@@ -4211,7 +4211,7 @@ let data: Decimal = Decimal.random(20);
 
 ### sign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static sign(n: Value): number
 
@@ -4272,7 +4272,7 @@ console.info("test Decimal sign:" + data8); // 'test Decimal sign:NaN'
 
 ### round
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static round(n: Value): Decimal
 
@@ -4312,7 +4312,7 @@ console.info("test Decimal round:" + data.toString()); // 'test Decimal round:3'
 
 ### set
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static set(config: DecimalConfig):void
 

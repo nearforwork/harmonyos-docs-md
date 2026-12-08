@@ -1,6 +1,6 @@
 # Functions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drm } from '@kit.DrmKit';
@@ -16,7 +16,7 @@ import { drm } from '@kit.DrmKit';
 
 ## drm.createMediaKeySystem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createMediaKeySystem(name: string): MediaKeySystem
 
@@ -61,7 +61,7 @@ console.info(`createMediaKeySystem success, name: ${name}`);
 
 ## drm.isMediaKeySystemSupported
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMediaKeySystemSupported(name: string): boolean
 
@@ -104,7 +104,7 @@ console.info("isMediaKeySystemSupported: ", supported);
 
 ## drm.isMediaKeySystemSupported
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMediaKeySystemSupported(name: string, mimeType: string): boolean
 
@@ -148,7 +148,7 @@ console.info("isMediaKeySystemSupported: ", supported);
 
 ## drm.isMediaKeySystemSupported
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMediaKeySystemSupported(name: string, mimeType: string, level: ContentProtectionLevel): boolean
 
@@ -193,7 +193,7 @@ console.info("isMediaKeySystemSupported: ", supported);
 
 ## drm.getMediaKeySystemUuid^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaKeySystemUuid(name: string): string
 
@@ -236,7 +236,7 @@ console.info("getMediaKeySystemUuid: ", uuid);
 
 ## drm.getMediaKeySystems^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaKeySystems(): MediaKeySystemDescription[]
 

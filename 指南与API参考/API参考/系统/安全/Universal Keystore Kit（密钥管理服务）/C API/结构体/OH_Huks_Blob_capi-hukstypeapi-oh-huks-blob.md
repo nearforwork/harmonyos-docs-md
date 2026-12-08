@@ -1,6 +1,6 @@
 # OH_Huks_Blob
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```c
 struct OH_Huks_Blob {...}
@@ -8,7 +8,7 @@ struct OH_Huks_Blob {...}
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 定义存放数据的结构体类型。
 
@@ -20,11 +20,11 @@ struct OH_Huks_Blob {...}
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|描述|
 |:------------|:-------|

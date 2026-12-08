@@ -1,6 +1,6 @@
 # ImageAnimator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供帧动画组件来实现逐帧播放图片的能力，可以配置需要播放的图片列表，每张图片可以配置时长。
 > 说明
@@ -11,13 +11,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ImageAnimator()
 
@@ -29,13 +29,13 @@ ImageAnimator()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### images
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 images(value: Array<ImageFrameInfo>)
 
@@ -55,7 +55,7 @@ images(value: Array<ImageFrameInfo>)
 
 ### state
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 state(value: AnimationStatus)
 
@@ -75,7 +75,7 @@ state(value: AnimationStatus)
 
 ### duration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 duration(value: number)
 
@@ -95,7 +95,7 @@ duration(value: number)
 
 ### reverse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reverse(value: boolean)
 
@@ -115,7 +115,7 @@ reverse(value: boolean)
 
 ### fixedSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fixedSize(value: boolean)
 
@@ -135,7 +135,7 @@ fixedSize(value: boolean)
 
 ### preDecode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 preDecode(value: number)
 
@@ -154,7 +154,7 @@ preDecode(value: number)
 
 ### fillMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fillMode(value: FillMode)
 
@@ -174,7 +174,7 @@ fillMode(value: FillMode)
 
 ### interpolation
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 interpolation(value: ImageInterpolation)
 
@@ -196,7 +196,7 @@ interpolation(value: ImageInterpolation)
 
 ### iterations
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 iterations(value: number)
 
@@ -214,7 +214,7 @@ iterations(value: number)
 
 ### monitorInvisibleArea^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 monitorInvisibleArea(monitorInvisibleArea: boolean)
 
@@ -234,7 +234,7 @@ monitorInvisibleArea(monitorInvisibleArea: boolean)
 
 ## ImageFrameInfo对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片帧信息集合。
 
@@ -253,13 +253,13 @@ monitorInvisibleArea(monitorInvisibleArea: boolean)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStart(event: () => void)
 
@@ -279,7 +279,7 @@ onStart(event: () => void)
 
 ### onPause
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPause(event: () => void)
 
@@ -299,7 +299,7 @@ onPause(event: () => void)
 
 ### onRepeat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRepeat(event: () => void)
 
@@ -317,7 +317,7 @@ onRepeat(event: () => void)
 
 ### onCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCancel(event: () => void)
 
@@ -337,7 +337,7 @@ onCancel(event: () => void)
 
 ### onFinish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFinish(event: () => void)
 
@@ -357,11 +357,11 @@ onFinish(event: () => void)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（播放Resource动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过ImageAnimator组件播放Resource动画。从API版本26.0.1开始支持[interpolation](#interpolation)接口。
 
@@ -448,11 +448,11 @@ struct ImageAnimatorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/LtTOohR-QamwB2t2-qrwJg/zh-cn_image_0000002797993816.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=915C9CEF52154B253233C4E2C34FA7F2005B2B665685AE8EA7E7198977ACB17A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/gD18oYaTTo2CrGy8RZ8YFA/zh-cn_image_0000002801149232.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0BF78A74E37FB812755B4B0FE4FD282A65D82E606255792CEEA7DF2654C4A7)
 
 ### 示例2（播放PixelMap动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过ImageAnimator组件播放PixelMap动画。
 
@@ -550,11 +550,11 @@ struct ImageAnimatorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/H61dNfbST2uLNe6xXXF1OQ/zh-cn_image_0000002826633687.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFAD259C3ABF5A2F34E5CED5D7EA9FF0355D0C96A127586D86931B83773F5603)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/kA6FGaN2QneA2U-QgEPVAQ/zh-cn_image_0000002829709087.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBB7B2614AC72FD1FA606E7ED36D4086C76D54E87F4D16B1BF632B86B28B4E16)
 
 ### 示例3（设置不可见自动停播）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[monitorInvisibleArea](#monitorinvisiblearea17)属性实现了当ImageAnimator的[state](#state)属性为AnimationStatus.Running时，控制组件在不可见时停止播放，在可见时恢复播放。
 
@@ -655,5 +655,5 @@ struct ImageAnimatorAutoPauseTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Zl7qiduITJOTHVzVT5DiWA/zh-cn_image_0000002826513749.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=99BC6D8A64ED0EB3988EDBD7CB88175EBDC80D9FE43E550A26FC3D3C94B9D8C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/UQPIDOSeRwSQDmvytdg2fQ/zh-cn_image_0000002829749033.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C710D19AC9ACC791E3FCA537CF30C82D0DC38BDB917D08C6CF5BEAE499F3CABA)
 

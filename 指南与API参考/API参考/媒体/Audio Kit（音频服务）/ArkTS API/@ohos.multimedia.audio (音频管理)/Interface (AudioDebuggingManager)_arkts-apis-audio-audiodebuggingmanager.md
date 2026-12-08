@@ -1,6 +1,6 @@
 # Interface (AudioDebuggingManager)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 音频调试管理器，用于音频运行时调试，包括获取快照信息等功能，用于定位音频播放、录音、耳返、会话等场景中的异常问题。
 
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -19,7 +19,7 @@ import { audio } from '@kit.AudioKit';
 
 ## printAppInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 printAppInfo(fd: number): void
 
@@ -51,7 +51,7 @@ debugManager.printAppInfo(-1);
 
 ## printRendererInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 printRendererInfo(renderer: AudioRenderer, fd: number): void
 
@@ -108,7 +108,7 @@ audio.createAudioRenderer(audioRendererOptions).then((data) => {
 
 ## printCapturerInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 printCapturerInfo(capturer: AudioCapturer, fd: number): void
 
@@ -165,7 +165,7 @@ audio.createAudioCapturer(audioCapturerOptions).then((data) => {
 
 ## printLoopbackInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 printLoopbackInfo(loopback: AudioLoopback, fd: number): void
 
@@ -205,7 +205,7 @@ audio.createAudioLoopback(audio.AudioLoopbackMode.HARDWARE).then((data) => {
 
 ## printSessionInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 printSessionInfo(session: AudioSessionManager, fd: number): void
 

@@ -1,6 +1,6 @@
 # CliToolEvent (CLI工具会话事件)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 CliToolEvent用于描述CLI工具进程运行期间产生的会话事件信息。
 
@@ -8,7 +8,7 @@ CliToolEvent用于描述CLI工具进程运行期间产生的会话事件信息�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -16,7 +16,7 @@ import { common } from '@kit.AbilityKit';
 
 ## CliToolEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 CLI工具会话事件信息。
 
@@ -33,7 +33,7 @@ CLI工具会话事件信息。
 
 ## ToolEventType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 CLI工具会话事件类型。
 

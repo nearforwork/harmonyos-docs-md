@@ -1,6 +1,6 @@
 # @system.package (应用管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import Package from '@system.package';
@@ -18,7 +18,7 @@ import Package from '@system.package';
 
 ## package.hasInstalled^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasInstalled(options: CheckPackageHasInstalledOptions): void
 
@@ -61,7 +61,7 @@ struct MainPage {
 
 ## CheckPackageHasInstalledResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 3开始支持，从API version 9开始废弃。
@@ -76,7 +76,7 @@ struct MainPage {
 
 ## CheckPackageHasInstalledOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 3开始支持，从API version 9开始废弃。

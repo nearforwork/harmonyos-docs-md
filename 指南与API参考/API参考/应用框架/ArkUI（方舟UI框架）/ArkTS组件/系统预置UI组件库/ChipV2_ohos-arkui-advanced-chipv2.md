@@ -1,6 +1,6 @@
 # ChipV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2是提供丰富样式和交互能力的操作块组件，支持前缀图标、后缀图标、激活状态、关闭按钮等特性，支持Symbol和Image两种图标类型，并提供完善的无障碍访问能力。该组件适用于搜索历史记录、邮件发送列表、标签选择、过滤器、联系人展示等场景。
 
@@ -15,7 +15,7 @@ ChipV2是提供丰富样式和交互能力的操作块组件，支持前缀图�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ChipV2, ChipV2Options, ChipV2Size } from '@kit.ArkUI';
@@ -23,13 +23,13 @@ import { ChipV2, ChipV2Options, ChipV2Size } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ChipV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2({ chipV2Options: ChipV2Options })
 
@@ -51,7 +51,7 @@ ChipV2({ chipV2Options: ChipV2Options })
 
 ### build
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 build(): void
 
@@ -69,7 +69,7 @@ build函数用于构造ChipV2高级组件的UI结构。
 
 ## ChipV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2Options定义ChipV2的样式及具体样式参数。
 
@@ -87,7 +87,7 @@ ChipV2Options定义ChipV2的样式及具体样式参数。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -127,7 +127,7 @@ ChipV2Options定义ChipV2的样式及具体样式参数。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: IChipV2OptionsConfig)
 
@@ -151,7 +151,7 @@ ChipV2Options的构造函数。
 
 ## IChipV2OptionsConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 IChipV2OptionsConfig定义ChipV2选项的配置接口。
 
@@ -193,7 +193,7 @@ IChipV2OptionsConfig定义ChipV2选项的配置接口。
 
 ## ChipV2Label
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2Label定义文本属性类。
 
@@ -211,7 +211,7 @@ ChipV2Label定义文本属性类。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -236,7 +236,7 @@ ChipV2Label定义文本属性类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipV2LabelConfig)
 
@@ -260,7 +260,7 @@ ChipV2Label的构造函数。
 
 ## ChipV2LabelConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2LabelConfig定义文本属性配置。
 
@@ -287,7 +287,7 @@ ChipV2LabelConfig定义文本属性配置。
 
 ## ChipV2LabelMarginConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2LabelMarginConfig定义文本与左右侧图标之间间距配置。
 
@@ -308,7 +308,7 @@ ChipV2LabelMarginConfig定义文本与左右侧图标之间间距配置。
 
 ## ChipV2LocalizedLabelMarginConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2LocalizedLabelMarginConfig用于定义本地化文本与左右侧图标之间间距配置。
 
@@ -329,7 +329,7 @@ ChipV2LocalizedLabelMarginConfig用于定义本地化文本与左右侧图标之
 
 ## ChipV2Icon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2Icon定义图标的基类。
 
@@ -347,7 +347,7 @@ ChipV2Icon定义图标的基类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor()
 
@@ -365,7 +365,7 @@ ChipV2Icon的构造函数。
 
 ## ChipV2SymbolIcon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2SymbolIcon定义Symbol图标类。
 
@@ -385,7 +385,7 @@ ChipV2SymbolIcon定义Symbol图标类。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -404,7 +404,7 @@ ChipV2SymbolIcon定义Symbol图标类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipV2SymbolIconConfig)
 
@@ -428,7 +428,7 @@ ChipV2SymbolIcon的构造函数。
 
 ## ChipV2SymbolIconConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2SymbolIconConfig定义Symbol图标的属性配置。
 
@@ -449,7 +449,7 @@ ChipV2SymbolIconConfig定义Symbol图标的属性配置。
 
 ## ChipV2PrefixSymbolIcon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2PrefixSymbolIcon定义前缀Symbol图标类。
 
@@ -469,7 +469,7 @@ ChipV2PrefixSymbolIcon定义前缀Symbol图标类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipV2PrefixSymbolIconConfig)
 
@@ -493,7 +493,7 @@ ChipV2PrefixSymbolIcon的构造函数。
 
 ## ChipV2PrefixSymbolIconConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2PrefixSymbolIconConfig定义前缀Symbol图标的属性配置。
 
@@ -511,7 +511,7 @@ ChipV2PrefixSymbolIconConfig定义前缀Symbol图标的属性配置。
 
 ## ChipV2SuffixSymbolIcon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2SuffixSymbolIcon定义后缀Symbol图标类。
 
@@ -531,7 +531,7 @@ ChipV2SuffixSymbolIcon定义后缀Symbol图标类。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -551,7 +551,7 @@ ChipV2SuffixSymbolIcon定义后缀Symbol图标类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipV2SuffixSymbolIconConfig)
 
@@ -575,7 +575,7 @@ ChipV2SuffixSymbolIcon的构造函数。
 
 ## ChipV2SuffixSymbolIconConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2SuffixSymbolIconConfig定义后缀Symbol图标的属性配置。
 
@@ -599,7 +599,7 @@ ChipV2SuffixSymbolIconConfig定义后缀Symbol图标的属性配置。
 
 ## ChipV2ImageIcon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2ImageIcon定义图标图片的基类。
 
@@ -619,7 +619,7 @@ ChipV2ImageIcon定义图标图片的基类。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -641,7 +641,7 @@ ChipV2ImageIcon定义图标图片的基类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipV2ImageIconConfig)
 
@@ -665,7 +665,7 @@ ChipV2ImageIcon的构造函数。
 
 ## ChipV2ImageIconConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2ImageIconConfig定义图标的通用属性配置。
 
@@ -689,7 +689,7 @@ ChipV2ImageIconConfig定义图标的通用属性配置。
 
 ## ChipV2PrefixImageIcon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2PrefixImageIcon定义前缀图标类。
 
@@ -709,7 +709,7 @@ ChipV2PrefixImageIcon定义前缀图标类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipV2PrefixImageIconConfig)
 
@@ -733,7 +733,7 @@ ChipV2PrefixImageIcon的构造函数。
 
 ## ChipV2PrefixImageIconConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2PrefixImageIconConfig定义前缀图标的属性配置。
 
@@ -751,7 +751,7 @@ ChipV2PrefixImageIconConfig定义前缀图标的属性配置。
 
 ## ChipV2SuffixImageIcon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2SuffixImageIcon定义后缀图标类。
 
@@ -771,7 +771,7 @@ ChipV2SuffixImageIcon定义后缀图标类。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -792,7 +792,7 @@ ChipV2SuffixImageIcon定义后缀图标类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipV2SuffixImageIconConfig)
 
@@ -816,7 +816,7 @@ ChipV2SuffixImageIcon的构造函数。
 
 ## ChipV2SuffixImageIconConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2SuffixImageIconConfig定义后缀图标的属性配置。
 
@@ -838,7 +838,7 @@ ChipV2SuffixImageIconConfig定义后缀图标的属性配置。
 
 ## ChipV2CloseIcon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2CloseIcon用于定义ChipV2组件关闭图标的功能属性类，包括无障碍功能属性。
 
@@ -858,7 +858,7 @@ ChipV2CloseIcon用于定义ChipV2组件关闭图标的功能属性类，包括�
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -876,7 +876,7 @@ ChipV2CloseIcon用于定义ChipV2组件关闭图标的功能属性类，包括�
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipV2CloseConfig)
 
@@ -900,7 +900,7 @@ ChipV2CloseIcon的构造函数。
 
 ## ChipV2CloseConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2CloseConfig用于定义ChipV2组件关闭图标的功能属性配置，包括无障碍功能属性。
 
@@ -922,7 +922,7 @@ ChipV2CloseConfig用于定义ChipV2组件关闭图标的功能属性配置，包
 
 ## ChipV2Accessibility
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2Accessibility定义无障碍属性类。
 
@@ -940,7 +940,7 @@ ChipV2Accessibility定义无障碍属性类。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -960,7 +960,7 @@ ChipV2Accessibility定义无障碍属性类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipV2AccessibilityConfig)
 
@@ -984,7 +984,7 @@ ChipV2Accessibility的构造函数。
 
 ## ChipV2AccessibilityConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2AccessibilityConfig定义无障碍属性配置。
 
@@ -1006,7 +1006,7 @@ ChipV2AccessibilityConfig定义无障碍属性配置。
 
 ## ChipV2Size
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2Size是ChipV2可指定的尺寸类型，如普通型ChipV2。
 
@@ -1027,7 +1027,7 @@ ChipV2Size是ChipV2可指定的尺寸类型，如普通型ChipV2。
 
 ## ChipV2AccessibilitySelectedType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipV2AccessibilitySelectedType是ChipV2可指定的选中态类型，用于控制无障碍辅助服务如何向用户传达组件的选中状态。不同的选中态类型提供了不同的语义和用户体验。
 
@@ -1049,11 +1049,11 @@ ChipV2AccessibilitySelectedType是ChipV2可指定的选中态类型，用于控�
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（设置自定义图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过[ChipV2Options](#chipv2options)的prefixIcon、suffixIcon属性设置了自定义图标。
 
@@ -1109,11 +1109,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/6hR9ZwoCRLupTIcBe4Af4g/zh-cn_image_0000002826633929.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C5906D1CFA5B7BCA6AE306659BCF43701507A082ACB975B5A9EA653EFCB1E13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/GGj6FRiyRbKZVCvl8RhAXg/zh-cn_image_0000002829709329.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B1C646BB60B39D2763B5DA690F2A9A301097E0BEEF4E596231D10D4809AA1E3)
 
 ### 示例2（设置ChipV2激活状态）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过[ChipV2Options](#chipv2options)的activated属性设置了[ChipV2](#chipv2-1)的激活状态。
 
@@ -1176,11 +1176,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/LIlh5FaZQ7KuRZzMTFG3cA/zh-cn_image_0000002826513993.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA9F39FB4FB83C387E7EDC716BF1B0A356642D182692FDB9DCE569F061BE669)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/66Estb4hQLeP3FBaKRGgpw/zh-cn_image_0000002829749275.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC283F7212D2616F763C08965EEB1628FFDD6FA7CF07866EF019D8EB927137C4)
 
 ### 示例3（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过[SymbolGlyphModifier](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-attribute-symbolglyphmodifier#symbolglyphmodifier)实现了[ChipV2](#chipv2-1)设置Symbol类型图标。
 
@@ -1237,11 +1237,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/VH7uvkeVS1-5b8T6OwbXEQ/zh-cn_image_0000002798153994.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=367BD30F4FAAA357D7DB266854D3351AD9BED348A358BE1ED8BCE2F695621692)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZTfaHDUlT229Sw9-472lCw/zh-cn_image_0000002801309422.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=628CBA157E524FAE4F7B78D27AEA09EA0A74C6ADD87D02556A864D07E805B97C)
 
 ### 示例4（监听ChipV2Options内对象类型属性的内部属性变化）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 [ChipV2Options](#chipv2options)使用了@ObservedV2装饰器，[ChipV2](#chipv2-1)组件通过@Param接收ChipV2Options对象。对于@Trace装饰的基本类型属性，@Param已能观测到属性变化并触发UI刷新。但对于对象类型属性（如padding、label的labelMargin等）的内部属性（如padding的start、end），这些对象类型本身未被@ObservedV2装饰。因此其内部属性变化无法被@Param感知，修改内部属性时UI不会自动刷新。使用[makeObserved](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#makeobserved)对对象类型属性（如padding）进行包裹，可为其内部属性补充深度观察能力。这样修改内部属性（如start、end）时，框架能监听到变化并触发UI刷新。makeObserved接口的详细说明请参考[makeObserved接口：将非观察数据变为可观察数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-makeobserved)。
 
@@ -1282,11 +1282,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/wUMKghu9TBaQUQ7EaBLghA/zh-cn_image_0000002797994062.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EEE621BAF19764AE5EEF0F40310E1468F137252EA889EEB4B57316968B88699)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/mcLQOZjIT9674K3H2LVTEQ/zh-cn_image_0000002801149478.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=999FE87BAECBA5C84CCEC44E81B6FE87F7194E81340C48255FA93E9B0BCC1B44)
 
 ### 示例5（设置系统材质样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过设置[ChipV2Options](#chipv2options)的backgroundSystemMaterial属性，实现了[ChipV2](#chipv2-1)的系统材质样式效果，包括沉浸式材质和自动反色功能。组件需放置在Navigation的标题栏中，沉浸光感效果才会生效。
 
@@ -1343,5 +1343,5 @@ struct Index {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/alkqC8MxQdu20haM2fvMSQ/zh-cn_image_0000002826633931.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=A48D4B037BB9C9F8E3BC54F8F7619B81295E73A55CFAE3DF301C2354C0F0FFFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/8Hb1sGYHRk29uY_NlGjmAw/zh-cn_image_0000002829709331.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=D33011F9F47B3428D1B57647886996800510C0FA4F9095764E23580DB5885E25)
 

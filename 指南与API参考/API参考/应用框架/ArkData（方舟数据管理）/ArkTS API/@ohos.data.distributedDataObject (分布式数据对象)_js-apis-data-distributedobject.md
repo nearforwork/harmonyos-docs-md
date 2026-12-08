@@ -1,6 +1,6 @@
 # @ohos.data.distributedDataObject (分布式数据对象)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供管理基本数据对象的相关能力，包括创建、查询、删除、修改、订阅等；同时支持相同应用多设备间的分布式数据对象协同能力。分布式数据对象处理数据时，不会解析用户数据的内容，存储路径安全性较低，不建议传输个人敏感数据和隐私数据。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { distributedDataObject } from '@kit.ArkData';
@@ -17,7 +17,7 @@ import { distributedDataObject } from '@kit.ArkData';
 
 ## distributedDataObject.create^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 create(context: Context, source: object): DataObject
 
@@ -103,7 +103,7 @@ class EntryAbility extends UIAbility {
 
 ## distributedDataObject.genSessionId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 genSessionId(): string
 
@@ -125,7 +125,7 @@ let sessionId: string = distributedDataObject.genSessionId();
 
 ## SaveSuccessResponse^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [save](#save9)接口回调信息。
 
@@ -139,7 +139,7 @@ let sessionId: string = distributedDataObject.genSessionId();
 
 ## RevokeSaveSuccessResponse^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [revokeSave](#revokesave9)接口回调信息。
 
@@ -151,7 +151,7 @@ let sessionId: string = distributedDataObject.genSessionId();
 
 ## BindInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据库的绑定信息。当前版本只支持关系型数据库的绑定。
 
@@ -167,7 +167,7 @@ let sessionId: string = distributedDataObject.genSessionId();
 
 ## DataObserver^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type DataObserver = (sessionId: string, fields: Array<string>) => void
 
@@ -184,7 +184,7 @@ type DataObserver = (sessionId: string, fields: Array<string>) => void
 
 ## StatusObserver^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type StatusObserver = (sessionId: string, networkId: string, status: string) => void
 
@@ -202,7 +202,7 @@ type StatusObserver = (sessionId: string, networkId: string, status: string) => 
 
 ## ProgressObserver^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type ProgressObserver = (sessionId: string, progress: number) => void
 
@@ -219,7 +219,7 @@ type ProgressObserver = (sessionId: string, progress: number) => void
 
 ## DataObject^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示一个分布式数据对象。在使用以下接口前，需调用[create()](#distributeddataobjectcreate9)获取DataObject对象。
 
@@ -227,7 +227,7 @@ type ProgressObserver = (sessionId: string, progress: number) => void
 
 ### setSessionId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSessionId(sessionId: string, callback: AsyncCallback<void>): void
 
@@ -269,7 +269,7 @@ g_object.setSessionId('', () => {
 
 ### setSessionId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSessionId(callback: AsyncCallback<void>): void
 
@@ -313,7 +313,7 @@ g_object.setSessionId(() => {
 
 ### setSessionId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSessionId(sessionId?: string): Promise<void>
 
@@ -364,7 +364,7 @@ g_object.setSessionId().then(() => {
 
 ### on('change')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'change', callback: (sessionId: string, fields: Array<string>) => void): void
 
@@ -402,7 +402,7 @@ g_object.on('change', (sessionId: string, fields: Array<string>) => {
 
 ### off('change')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'change', callback?: (sessionId: string, fields: Array<string>) => void): void
 
@@ -443,7 +443,7 @@ g_object.off('change');
 
 ### on('status')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'status', callback: (sessionId: string, networkId: string, status: 'online' | 'offline' ) => void): void
 
@@ -476,7 +476,7 @@ g_object.on('status', (sessionId: string, networkId: string, status: 'online' | 
 
 ### off('status')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'status', callback?:(sessionId: string, networkId: string, status: 'online' | 'offline') => void): void
 
@@ -512,7 +512,7 @@ g_object.off('status');
 
 ### save^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 save(deviceId: string, callback: AsyncCallback<SaveSuccessResponse>): void
 
@@ -562,7 +562,7 @@ g_object.save('local', (err: BusinessError, result:distributedDataObject.SaveSuc
 
 ### save^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 save(deviceId: string): Promise<SaveSuccessResponse>
 
@@ -615,7 +615,7 @@ g_object.save('local').then((callbackInfo: distributedDataObject.SaveSuccessResp
 
 ### revokeSave^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 revokeSave(callback: AsyncCallback<RevokeSaveSuccessResponse>): void
 
@@ -670,7 +670,7 @@ g_object.revokeSave((err: BusinessError, result: distributedDataObject.RevokeSav
 
 ### revokeSave^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 revokeSave(): Promise<RevokeSaveSuccessResponse>
 
@@ -720,7 +720,7 @@ g_object.revokeSave().then((result: distributedDataObject.RevokeSaveSuccessRespo
 
 ### bindAssetStore^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindAssetStore(assetKey: string, bindInfo: BindInfo, callback: AsyncCallback<void>): void
 
@@ -805,7 +805,7 @@ class EntryAbility extends UIAbility {
 
 ### bindAssetStore^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindAssetStore(assetKey: string, bindInfo: BindInfo): Promise<void>
 
@@ -893,7 +893,7 @@ class EntryAbility extends UIAbility {
 
 ### on('change')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'change', callback: DataObserver): void
 
@@ -931,7 +931,7 @@ try {
 
 ### off('change')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'change', callback?: DataObserver): void
 
@@ -986,7 +986,7 @@ try {
 
 ### on('status')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'status', callback: StatusObserver): void
 
@@ -1019,7 +1019,7 @@ try {
 
 ### off('status')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'status', callback?: StatusObserver): void
 
@@ -1063,7 +1063,7 @@ try {
 
 ### on('progressChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'progressChanged', callback: ProgressObserver): void
 
@@ -1097,7 +1097,7 @@ try {
 
 ### off('progressChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'progressChanged', callback?: ProgressObserver): void
 
@@ -1143,7 +1143,7 @@ try {
 
 ### setAsset^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setAsset(assetKey: string, uri: string): Promise<void>
 
@@ -1233,7 +1233,7 @@ class EntryAbility extends UIAbility {
 
 ### setAssets^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setAssets(assetsKey: string, uris: Array<string>): Promise<void>
 
@@ -1325,7 +1325,7 @@ class EntryAbility extends UIAbility {
 
 ## distributedDataObject.createDistributedObject^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createDistributedObject(source: object): DistributedObject
 
@@ -1369,7 +1369,7 @@ let g_object: distributedDataObject.DistributedObject = distributedDataObject.cr
 
 ## DistributedObject^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示一个分布式数据对象。在使用以下接口前，需调用[createDistributedObject()](#distributeddataobjectcreatedistributedobjectdeprecated)获取DistributedObject对象。
 > 说明
@@ -1378,7 +1378,7 @@ let g_object: distributedDataObject.DistributedObject = distributedDataObject.cr
 
 ### setSessionId^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSessionId(sessionId?: string): boolean
 
@@ -1428,7 +1428,7 @@ g_object.setSessionId('');
 
 ### on('change')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'change', callback: (sessionId: string, fields: Array<string>) => void): void
 
@@ -1475,7 +1475,7 @@ g_object.on('change', (sessionId: string, fields: Array<string>) => {
 
 ### off('change')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'change', callback?: (sessionId: string, fields: Array<string>) => void): void
 
@@ -1525,7 +1525,7 @@ g_object.off('change');
 
 ### on('status')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'status', callback: (sessionId: string, networkId: string, status: 'online' | 'offline' ) => void): void
 
@@ -1568,7 +1568,7 @@ g_object.on('status', (sessionId: string, networkId: string, status: 'online' | 
 
 ### off('status')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'status', callback?: (sessionId: string, networkId: string, status: 'online' | 'offline' ) => void): void
 

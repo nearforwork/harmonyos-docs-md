@@ -70,11 +70,11 @@ ASHMEM内存泄漏问题，通常情况下，有如下几种常见原因：
 3. 先排查Physical_size较大或者存在大量重复Physical_size的ASHMEM内存，筛选出可疑内存块的Ashmem_name为dev/ashmem/ashmem_leak。开发者可以根据ASHMEM内存标签在代码搜索排查相关业务，分析是否存在未调用释放接口或异常分支未走到释放程序等问题。
 4. 如果无法直接通过ASHMEM内存标签定位到具体泄漏业务，可以通过[内存栈日志获取方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-ashmemleak-fault-mode-overreview#section2689241446)获取ASHMEM内存栈日志后，将内存栈日志导入DevEco Studio并参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-ashmemleak-fault-mode-overreview#section94641340515)定位到ASHMEM内存申请的调用栈如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/CMJxvbRGTdKWwiVC__vksg/zh-cn_image_0000002729491147.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE8F842B041A4F867CF3B3797C1ACDA7EE68D2F589B7CE3274C63DFBDB1A1FB8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/NFr0Wo8GR4-pqCzXpYOxIA/zh-cn_image_0000002800526088.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=79B871D651D2C7CC7BB2240DB3816525BF44659D48DA530C9A06B6E8E146DE86 "单击放大")
 
 5. 分析内存栈指向的代码段，发现应用在StartInjectAshmem()函数中通过Ashmem.create()方法创建了一块ASHMEM内存，并将ashmem_leak_XXX_X作为标签对这块ASHMEM内存进行了命名，创建完成后未执行unmapAshmem()和closeAshmem()方法释放这些ASHMEM内存。泄漏点代码如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/CZ1g4rqyTbWUZEPXu9Cj0w/zh-cn_image_0000002729611107.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBB230F1DB01E841139B97DF1D61A1C95E089C9486DAA5CF78CD2A8CE6262A7E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/eedAp-FKRnqZNYW_UYuLUg/zh-cn_image_0000002829085959.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=595FCA6BFCFE4D840263C28FC6D60CD7C79EBCCD0AC2D3EBCF7E5239E40110D3)
 
 **开发态分析思路**
 
@@ -83,15 +83,15 @@ ASHMEM内存泄漏问题，通常情况下，有如下几种常见原因：
 1. 启动录制后，遍历可疑的泄漏场景以复现ASHMEM内存泄漏问题。
 2. 完成录制后，在下图1处Memory的options按钮中选择下图2处FilePage Other复选框，观察下图3处FilePage Other内存占用，如果FilePage Other内存的占用存在明显增长，那么说明可能抓到了ASHMEM的内存泄漏点：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/pTD6tTG0RVqUNVJHbukPXg/zh-cn_image_0000002699891780.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBE001F80085EB717ED08ABF651E82C2BBCE96B08016EEDB0692C0B05CBF0286 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/Sm_WN1muT6eX5ApxThTc3Q/zh-cn_image_0000002829205901.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=851FC050E2F7063F396B45F527129A1F93B818E5D5885A333CC495A82F829B6B "单击放大")
 
 3. 选择下图1处ALL Anonymous VM中的VM:ASHMem泳道（下图2处），单击下图3处Call Trees查看内存申请调用栈，而后单击下图4处筛选Created & Existing可以找到内存增长点的内存申请调用栈，内存申请调用栈如下图5、6处框中所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/aEc8xiUvQPqtpaSsHaYtlw/zh-cn_image_0000002699731894.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D157750765BE98EDADE714EC8038BB660FFA9800D771827265A63040137B655 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/0QGhlaxkQXmx0M55WfgNKg/zh-cn_image_0000002800686040.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD8A6F2953C3516EDE171C4E28982AAC649A6B5F4AAAFA43D43EE2E698645930 "单击放大")
 
 4. 根据调用栈能够找到具体的代码行，通过分析业务代码可以找到ASHMEM内存创建业务如下：应用在StartInjectAshmem()函数中通过Ashmem.create()方法创建了一块ASHMEM内存，并将ashmem_leak_XXX_X作为标签对这块ASHMEM内存进行了命名，创建完成后未执行unmapAshmem()和closeAshmem()方法释放这些ASHMEM内存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/SnpHRAJtRYORWqSaaEsYYw/zh-cn_image_0000002729491149.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=549EF04396607BADB1F5DD39C87ED572680A07DB5BC4455E43437831E418D76D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/CSN-ocCaTCiyHd9ZncXkvw/zh-cn_image_0000002829085953.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DF5C91026A0410EC8B6671E5547F4F1137A80277A4137C348A15601C9EFEDF2)
 
 ## 修复建议
 

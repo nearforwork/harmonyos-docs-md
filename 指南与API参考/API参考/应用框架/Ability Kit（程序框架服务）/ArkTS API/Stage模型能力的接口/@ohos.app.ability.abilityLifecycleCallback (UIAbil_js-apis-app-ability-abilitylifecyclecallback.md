@@ -1,6 +1,6 @@
 # @ohos.app.ability.abilityLifecycleCallback (UIAbility生命周期回调监听器)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)从创建到销毁过程其生命周期是动态变化的。AbilityLifecycleCallback模块提供监听[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)生命周期变化的能力，可用于统计每个UIAbility的运行时长、执行与UIAbility业务逻辑解耦的数据加载等场景。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 1. 应用创建AbilityLifecycleCallback对象，并调用[ApplicationContext.on('abilityLifecycle')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-applicationcontext#applicationcontextonabilitylifecycle)接口注册UIAbility生命周期变化监听。
 2. 当UIAbility生命周期变化时，应用可以通过已注册的AbilityLifecycleCallback对象接收到UIAbility生命周期的变化通知。
@@ -21,7 +21,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AbilityLifecycleCallback } from '@kit.AbilityKit';
@@ -29,11 +29,11 @@ import { AbilityLifecycleCallback } from '@kit.AbilityKit';
 
 ## AbilityLifecycleCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### onAbilityCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityCreate(ability: UIAbility): void
 
@@ -55,7 +55,7 @@ onAbilityCreate(ability: UIAbility): void
 
 ### onWindowStageCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageCreate(ability: UIAbility, windowStage: window.WindowStage): void
 
@@ -78,7 +78,7 @@ onWindowStageCreate(ability: UIAbility, windowStage: window.WindowStage): void
 
 ### onWindowStageActive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageActive(ability: UIAbility, windowStage: window.WindowStage): void
 
@@ -101,7 +101,7 @@ onWindowStageActive(ability: UIAbility, windowStage: window.WindowStage): void
 
 ### onWindowStageInactive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageInactive(ability: UIAbility, windowStage: window.WindowStage): void
 
@@ -124,7 +124,7 @@ onWindowStageInactive(ability: UIAbility, windowStage: window.WindowStage): void
 
 ### onWindowStageDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageDestroy(ability: UIAbility, windowStage: window.WindowStage): void
 
@@ -147,7 +147,7 @@ onWindowStageDestroy(ability: UIAbility, windowStage: window.WindowStage): void
 
 ### onAbilityDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityDestroy(ability: UIAbility): void
 
@@ -169,7 +169,7 @@ onAbilityDestroy(ability: UIAbility): void
 
 ### onAbilityForeground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityForeground(ability: UIAbility): void
 
@@ -191,7 +191,7 @@ onAbilityForeground(ability: UIAbility): void
 
 ### onAbilityBackground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityBackground(ability: UIAbility): void
 
@@ -213,7 +213,7 @@ onAbilityBackground(ability: UIAbility): void
 
 ### onAbilityContinue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityContinue(ability: UIAbility): void
 
@@ -235,7 +235,7 @@ onAbilityContinue(ability: UIAbility): void
 
 ### onAbilityWillCreate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityWillCreate?(ability: UIAbility): void
 
@@ -257,7 +257,7 @@ onAbilityWillCreate?(ability: UIAbility): void
 
 ### onWindowStageWillCreate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageWillCreate?(ability: UIAbility, windowStage: window.WindowStage): void
 
@@ -280,7 +280,7 @@ onWindowStageWillCreate?(ability: UIAbility, windowStage: window.WindowStage): v
 
 ### onWindowStageWillDestroy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageWillDestroy?(ability: UIAbility, windowStage: window.WindowStage): void
 
@@ -303,7 +303,7 @@ onWindowStageWillDestroy?(ability: UIAbility, windowStage: window.WindowStage): 
 
 ### onAbilityWillForeground^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityWillForeground?(ability: UIAbility): void
 
@@ -325,7 +325,7 @@ onAbilityWillForeground?(ability: UIAbility): void
 
 ### onAbilityWillDestroy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityWillDestroy?(ability: UIAbility): void
 
@@ -347,7 +347,7 @@ onAbilityWillDestroy?(ability: UIAbility): void
 
 ### onAbilityWillBackground^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityWillBackground?(ability: UIAbility): void
 
@@ -369,7 +369,7 @@ onAbilityWillBackground?(ability: UIAbility): void
 
 ### onWillNewWant^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillNewWant?(ability: UIAbility): void
 
@@ -391,7 +391,7 @@ onWillNewWant?(ability: UIAbility): void
 
 ### onNewWant^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onNewWant?(ability: UIAbility): void
 
@@ -413,7 +413,7 @@ onNewWant?(ability: UIAbility): void
 
 ### onAbilityWillContinue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityWillContinue?(ability: UIAbility): void
 
@@ -435,7 +435,7 @@ onAbilityWillContinue?(ability: UIAbility): void
 
 ### onWindowStageWillRestore^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageWillRestore?(ability: UIAbility, windowStage: window.WindowStage): void
 
@@ -458,7 +458,7 @@ onWindowStageWillRestore?(ability: UIAbility, windowStage: window.WindowStage): 
 
 ### onWindowStageRestore^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageRestore?(ability: UIAbility, windowStage: window.WindowStage): void
 
@@ -481,7 +481,7 @@ onWindowStageRestore?(ability: UIAbility, windowStage: window.WindowStage): void
 
 ### onAbilityWillSaveState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityWillSaveState?(ability: UIAbility): void
 
@@ -503,7 +503,7 @@ onAbilityWillSaveState?(ability: UIAbility): void
 
 ### onAbilitySaveState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilitySaveState?(ability: UIAbility): void
 
@@ -525,7 +525,7 @@ onAbilitySaveState?(ability: UIAbility): void
 
 ### AbilityLifecycleCallback使用示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了生命周期监听机制的部分使用场景：
 

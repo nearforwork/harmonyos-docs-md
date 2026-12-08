@@ -1,6 +1,6 @@
 # MediaLibrary_RequestId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct MediaLibrary_RequestId {...} MediaLibrary_RequestId
@@ -8,7 +8,7 @@ typedef struct MediaLibrary_RequestId {...} MediaLibrary_RequestId
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义请求ID。
 
@@ -26,11 +26,11 @@ typedef struct MediaLibrary_RequestId {...} MediaLibrary_RequestId
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------|:-------------------------|

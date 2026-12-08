@@ -1,16 +1,16 @@
 # 归因结果回传
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用归因服务将满足隐私要求的归因结果回传给开发者、获胜的分发平台以及分发平台配置的归因监测平台。
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -26,7 +26,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Request Body**
 
@@ -48,7 +48,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 Content-Type: application/json
@@ -67,7 +67,7 @@ Content-Type: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Response Header**
 
@@ -84,7 +84,7 @@ Content-Type: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 HTTP/1.1 200 OK
@@ -97,7 +97,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 回传结果验签方法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 1. 您需要在pom.xml文件中引入最新版本的开源密码算法包[Bouncy Castle](https://www.bouncycastle.org/download/bouncy-castle-java/)。
 

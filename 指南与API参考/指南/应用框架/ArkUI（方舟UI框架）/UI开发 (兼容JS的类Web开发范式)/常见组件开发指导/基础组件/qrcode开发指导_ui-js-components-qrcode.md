@@ -25,7 +25,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Y_FC9H1nQ-uvnSYQLxAhww/zh-cn_image_0000002798151670.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A88FC7E705993E9F51604A29557BCCABA2C7856A70161DF506867B043F54CA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/rZXiaJ3hTe-UAyyJXmNi-g/zh-cn_image_0000002801307090.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FC0E8464A8822095A94513F54168296639F7A6223440D77C7ABAD488033F8B1)
 > 说明
 >
 > qrcode组件在创建的时候value的值为必填项。
@@ -73,7 +73,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/-lqHXovKQPW83rG8GVXG0g/zh-cn_image_0000002797991742.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=641C211F04C43ABA11019DAE3968FFB69BFD85CF17898948854D8EDB5B45DF6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/C5yMHB9VTjaaH4nUsnixYA/zh-cn_image_0000002801147144.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7E56D778350CD6C56A3B53CE7404F76B64031D04D8372345924EE65077A6446)
 
 ## 设置样式
 
@@ -103,7 +103,7 @@ qrcode{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/3J80ow0jShKKzBJGWwhB2w/zh-cn_image_0000002826631611.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=1062B73B423A445B465207FB20632F726E240229178E1F72A372A0DD672B8055)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/6j7AVfcARZ-l9oPR06xWFA/zh-cn_image_0000002829707003.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3E7A97B91F0AC20B66DD635272046EA283D88B4E46838A18D4B92740D8F80E2)
 > 说明
 >
 > * width和height不一致时，取二者较小值作为二维码的边长，且最终生成的二维码居中显示。
@@ -150,5 +150,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/lao5I3r5RvSYWi0aXUEHyQ/zh-cn_image_0000002826511671.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=E358A69CE1949C547AFA3DF8C2D13B9CF6C197322CB1C9B99412277AFC733468)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/yCSLWDSjSAyj1yirsYQ0rQ/zh-cn_image_0000002829746943.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2310EB89173E9F7DB1B6394A80375B019A1FCC26F9CE276ED2F4DF04784E3EE)
 

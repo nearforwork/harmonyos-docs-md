@@ -1,6 +1,6 @@
 # Functions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -16,7 +16,7 @@ import { audio } from '@kit.AudioKit';
 
 ## audio.getAudioManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioManager(): AudioManager
 
@@ -42,7 +42,7 @@ let audioManager = audio.getAudioManager();
 
 ## audio.createAudioRenderer^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAudioRenderer(options: AudioRendererOptions, callback: AsyncCallback<AudioRenderer>): void
 
@@ -93,7 +93,7 @@ audio.createAudioRenderer(audioRendererOptions,(err, data) => {
 
 ## audio.createAudioRenderer^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAudioRenderer(options: AudioRendererOptions): Promise<AudioRenderer>
 
@@ -148,7 +148,7 @@ audio.createAudioRenderer(audioRendererOptions).then((data) => {
 
 ## audio.createAudioCapturer^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAudioCapturer(options: AudioCapturerOptions, callback: AsyncCallback<AudioCapturer>): void
 
@@ -203,7 +203,7 @@ audio.createAudioCapturer(audioCapturerOptions, (err, data) => {
 
 ## audio.createAudioCapturer^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAudioCapturer(options: AudioCapturerOptions): Promise<AudioCapturer>
 
@@ -262,7 +262,7 @@ audio.createAudioCapturer(audioCapturerOptions).then((data) => {
 
 ## audio.createAudioLoopback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createAudioLoopback(mode: AudioLoopbackMode): Promise<AudioLoopback>
 

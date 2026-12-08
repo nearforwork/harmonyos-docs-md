@@ -8,12 +8,14 @@
 
 在实现如下图所示可滚动布局效果时，可能会通过columnStart/columnEnd[设置子组件所占行列数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-create-grid#设置子组件所占行列数)，实现不规则的布局效果。
 
-**图1**columnStart/columnEnd实现不规则网格布局   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/cHBN-fQrR3GLYOGlm09F4Q/zh-cn_image_0000002194010632.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D95BB8CD5D929E28E6F461A8B65644A3924B9ABA46CECFD83EDF2DAA40FDEA0)
+**图1** columnStart/columnEnd实现不规则网格布局
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/sSKG3YsHS8Ghanr0Oaj0tg/zh-cn_image_0000002829303353.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=96C8B36BC60A2BB5D09D19C9F975B815AC025FF7667BD38400090E6616CD9DE9)
 
 在以下使用场景中，使用columnStart或columnEnd可能会导致性能问题：
 
 1. **删除或拖拽等改变GridItem位置**
+
 2. **使用scrollToIndex滑动到指定GridItem**
 
 在Grid中存在多个GridItem时，如果使用columnStart/columnEnd或rowStart/rowEnd设置GridItem的大小，可能会导致性能问题。在这种情况下，建议使用GridLayoutOptions来提升性能。使用columnStart/columnEnd或rowStart/rowEnd布局时，如果调用scrollToIndex滑动到指定索引，Grid会遍历所有GridItem以查找位置。而使用GridLayoutOptions布局时，通过计算方式查找位置，效率更高。因此，可以通过设置GridLayoutOptions，并结合rowsTemplate或columnsTemplate来替代使用columnStart/columnEnd控制GridItem占用多列的情况。
@@ -24,7 +26,7 @@
 
 介绍Grid中使用scrollToIndex滑动到指定位置的场景。案例中，columnStart/columnEnd设置不规则宫格布局的反例，与GridLayoutOption的正例对比，示例代码如下：
 
-**反例：**使用columnStart/columnEnd设置GridItem大小。
+**反例：** 使用columnStart/columnEnd设置GridItem大小。
 
 ```typescript
 // Import performance dot modules
@@ -117,9 +119,9 @@ struct GridExample {
 }
 ```
 
-**正例：**使用GridLayoutOptions设置GridItem大小，布局效果和反例保持一致。
+**正例：** 使用GridLayoutOptions设置GridItem大小，布局效果和反例保持一致。
 
-```screen
+```typescript
 // Import performance dot modules
 import { hiTraceMeter } from '@kit.PerformanceAnalysisKit';
 
@@ -218,13 +220,18 @@ struct GridExample2 {
 
 正反例采用相同的操作步骤，收集跳转过程中的性能参数并进行对比：
 
-1. 打开Profiler工具，连接设备，选择对应的应用进程。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/GPn84BaNTQazRVgbNm4VzA/zh-cn_image_0000002229450913.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8C86D60D09325F35534A86C18EE83555DB08F1F4408A26F7B54C975020B057)
+1. 打开Profiler工具，连接设备，选择对应的应用进程。
 
-2. 选择Frame，点击Create Session以开始数据测量。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/1BnErb7aSqGqowr4vfMB2w/zh-cn_image_0000002194010628.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AFECB335BCD6E7EB59F69777A433B1D20D102EAC6D53A98CC4D28D89B951B92)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/0hV3L3DLRymMhWyyA5Z3gA/zh-cn_image_0000002800943472.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A6874A8A53A905453F1577C577ED25D6C7621F00CE589152DCB3FDA8FDC3D54)
+2. 选择Frame，点击Create Session以开始数据测量。
 
-3. 通过点击按钮，先使用startTrace开始性能打点跟踪，再调用scrollToIndex。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/-eBQ-vtoRWKsSwGwa-i3Bg/zh-cn_image_0000002194010644.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F174552999E2C6269C09A587D9A6605ABE5A52FEBDC0B4BABCEDDD1F873191 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/rDhUPtflTWiibn3Xg0gGkA/zh-cn_image_0000002800783544.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D28B9D158BFF10C764168407966FE2370F21F6BBAE9C748B6176403D48523069)
+3. 通过点击按钮，先使用startTrace开始性能打点跟踪，再调用scrollToIndex。
 
-4. 查看对应应用进程下的自定义打点事件，包括反例代码中定义的"useColumnStartColumnEnd"和正例代码中的"useGridLayoutOptions"下的trace图。 说明
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/5Qoaolz6R1yTHpfyQDqEBA/zh-cn_image_0000002829343403.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DA41555DFA03F42282379718E9AD0C315258F6C4BD2F345B957239ECDA64B69)
+4. 查看对应应用进程下的自定义打点事件，包括反例代码中定义的"useColumnStartColumnEnd"和正例代码中的"useGridLayoutOptions"下的trace图。
+
+   > 说明
    >
    > **打点事件说明** ：Grid查找到指定GridItem位置，准备渲染节点前，进入GridItem组件的生命周期回调aboutToAppear，使用finishTrace停止性能打点。通过startTrace标记调用scrollToIndex，finishTrace标记查找到指定位置后准备渲染首个GridItem节点，对比正反例场景下的耗时数据。关于性能打点的介绍，请参考[@ohos.hiTraceMeter (性能打点)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-hitracemeter)
 
@@ -232,25 +239,27 @@ struct GridExample2 {
 
 如图所示，使用columnStart和columnEnd设置GridItem大小的布局方式。从自定义打点标签"H:useColumnStartColumnEndGrid"可以看出，从调用scrollToIndex到查找到指定索引并准备构建GridItem节点耗时447ms。
 
-**图2**使用columnStart，columnEnd的打点信息
+**图2** 使用columnStart，columnEnd的打点信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/vseMpWaUThOWW7Ghw3Ve4w/zh-cn_image_0000002194010648.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB3F0A8C96AC2E92C34CF0B0EA837F6D712AAC82F66C6D1323B404404F63F176 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/h9IJGaX9QMOVX8U9eKvn4g/zh-cn_image_0000002829303355.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBE1B6E0522E4758AEC434F427FD53A7D8C848AA3A9FF8AA1F5DE43D16AB259B)
 
 如图3所示，使用GridLayoutOptions设置GridItem大小的布局方式。从自定义打点标签"H:useGridLayoutOptions"可以看出，从调用scrollToIndex到查找到指定Index并准备构建GridItem节点耗时12ms。
 
-**图3**使用GridLayoutOptions的打点信息
+**图3** 使用GridLayoutOptions的打点信息
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/_0qIy7PARfiPIOumYdDbfg/zh-cn_image_0000002194010620.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=94148A6E63DF53D2D2E4B04AC6808FA1A53C702F6DEC7EEFEBF52846060E3331 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/agnQpNz6Re21-vYyaADhcQ/zh-cn_image_0000002800943474.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B67A0AE40CD5DAEFC71F93F8135AAD95BBE7AC16456DF901F21D02F982585617)
 
 通过详细的trace分析可以发现，在"H:useColumnStartColumnEndGrid"打点标签时间段中，存在大量"H:Builder:BuildLazyItem"标签。这表明Grid在查找指定的Index 1900时，是通过依次遍历Index来实现的。
 
-**图4**使用columnStart，columnEnd的放大trace标签信息   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/fqOTXTiHRZKoNvQGeMxqrg/zh-cn_image_0000002229450897.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=97FEB08261A78F73AF1DA237C3203BA452947077A52F05A3784A97CB5156C670 "点击放大")
+**图4** 使用columnStart，columnEnd的放大trace标签信息
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/_Yi4RWnPT8mC1qu-efCX4A/zh-cn_image_0000002800783546.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD5F60EE6157C72CA4F35375DF67DC3D6B814B5A98E62CD9E4BA91E47B5CF691)
 
 在使用GridLayoutOptions的示例中，"H:useGridLayoutOptions"打点标签时间段内仅出现一个"H:Builder:BuildLazyItem"标签。这表明Grid在查找指定索引1900时，能够直接一次性找到指定索引。
 
-**图5**使用GridLayoutOptions的放大trace标签信息   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/XI9zFFEcR0G5dbGZVguuVw/zh-cn_image_0000002229450909.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E6839F5292614F89BC99BB64CFC919219472DEE70AAC8E0B7E6785FE4302DAE "点击放大")
+**图5** 使用GridLayoutOptions的放大trace标签信息
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/WeuccE3lSheNepaXTGFGAg/zh-cn_image_0000002829343405.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B45BD30FFA1616FB302DE0AD5AF5443189C6B0ACAA0D6B7C550D1B5D35C0E57)
 
 在相同布局情况下，使用columnStart和columnEnd设置GridItem大小时，Grid在使用scrollToIndex查找指定索引时，会依次遍历GridItem节点，导致查找过程耗时较长。而使用GridLayoutOptions设置GridItem大小时，直接一次性计算找到指定索引，查找过程耗时较短。因此，使用GridLayoutOptions设置GridItem大小可以显著减少Grid加载时间，提升应用性能。
 

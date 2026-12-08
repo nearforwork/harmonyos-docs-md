@@ -1,6 +1,6 @@
 # XComponent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供用于图形绘制和媒体数据写入的Surface，XComponent负责将其嵌入到视图中，支持应用自定义Surface位置和大小。同时支持AI图像分析、HDR视频亮度调节、防截屏录屏隐私保护、画布自绘制等能力，适用于视频播放、相机预览、游戏渲染、图像AI识别等需要高性能自绘制和媒体内容展示的场景。具体指南请参考[自定义渲染（XComponent）文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/napi-xcomponent-guidelines)。
 > 说明
@@ -9,17 +9,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### XComponent^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 XComponent(params: NativeXComponentParameters)
 
@@ -39,7 +39,7 @@ XComponent(params: NativeXComponentParameters)
 
 ### XComponent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 XComponent(options: XComponentOptions)
 
@@ -59,7 +59,7 @@ XComponent(options: XComponentOptions)
 
 ### XComponent^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 XComponent(value: {id: string, type: XComponentType, libraryname?: string, controller?: XComponentController})
 
@@ -84,7 +84,7 @@ XComponent(value: {id: string, type: XComponentType, libraryname?: string, contr
 
 ### XComponent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 XComponent(value: {id: string, type: string, libraryname?: string, controller?: XComponentController})
 > 说明
@@ -104,7 +104,7 @@ XComponent(value: {id: string, type: string, libraryname?: string, controller?: 
 
 ## XComponentOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义XComponent的具体配置参数。
 
@@ -122,7 +122,7 @@ XComponent(value: {id: string, type: string, libraryname?: string, controller?: 
 
 ## NativeXComponentParameters^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 定义XComponent的具体配置参数。通过这种构造参数创建的XComponent，可以将其对应的[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode)对象传递至Native侧，使用NDK接口进行Surface生命周期的相关设置和[添加事件监听](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-add-component-events)。
 
@@ -139,7 +139,7 @@ XComponent(value: {id: string, type: string, libraryname?: string, controller?: 
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持通用属性外，还支持以下属性：
 > 说明
@@ -154,7 +154,7 @@ XComponent(value: {id: string, type: string, libraryname?: string, controller?: 
 
 ### enableAnalyzer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAnalyzer(enable: boolean)
 
@@ -182,7 +182,7 @@ enableAnalyzer(enable: boolean)
 
 ### enableSecure^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableSecure(isSecure: boolean)
 
@@ -208,7 +208,7 @@ enableSecure(isSecure: boolean)
 
 ### hdrBrightness^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 hdrBrightness(brightness: number)
 
@@ -233,7 +233,7 @@ hdrBrightness(brightness: number)
 
 ### hdrBrightness^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 hdrBrightness(brightness: number, type?: HdrType)
 
@@ -270,7 +270,7 @@ hdrBrightness(brightness: number, type?: HdrType)
 
 ## HdrType^24+^枚举说明
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 HDR内容的高动态范围渲染类型。
 
@@ -285,7 +285,7 @@ HDR内容的高动态范围渲染类型。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，type为SURFACE或TEXTURE时，支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 > 说明
@@ -296,7 +296,7 @@ HDR内容的高动态范围渲染类型。
 
 ### onLoad
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onLoad(callback: OnNativeLoadCallback)
 
@@ -317,7 +317,7 @@ Native加载完成时回调事件。
 
 ### onDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDestroy(event: VoidCallback)
 
@@ -335,7 +335,7 @@ Native卸载完成时回调事件。与[onSurfaceDestroyed](#onsurfacedestroyed1
 
 ## OnNativeLoadCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnNativeLoadCallback = (event?: object) => void
 
@@ -355,7 +355,7 @@ XComponent的Native加载完成后回调事件，用于向开发者传递XCompon
 
 ## XComponentController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 XComponent组件的控制器，可以将此对象绑定至XComponent组件，然后通过控制器来调用组件方法。
 
@@ -365,7 +365,7 @@ XComponent组件的控制器，可以将此对象绑定至XComponent组件，然
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -383,7 +383,7 @@ xComponentController: XComponentController = new XComponentController();
 
 ### getXComponentSurfaceId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getXComponentSurfaceId(): string
 
@@ -432,7 +432,7 @@ struct Index {
 
 ### setXComponentSurfaceSize^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setXComponentSurfaceSize(value: {surfaceWidth: number, surfaceHeight: number}): void
 
@@ -452,7 +452,7 @@ setXComponentSurfaceSize(value: {surfaceWidth: number, surfaceHeight: number}): 
 
 ### getXComponentContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getXComponentContext(): Object
 
@@ -470,7 +470,7 @@ getXComponentContext(): Object
 
 ### setXComponentSurfaceRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setXComponentSurfaceRect(rect: SurfaceRect): void
 
@@ -498,7 +498,7 @@ setXComponentSurfaceRect(rect: SurfaceRect): void
 
 ### getXComponentSurfaceRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getXComponentSurfaceRect(): SurfaceRect
 
@@ -518,7 +518,7 @@ getXComponentSurfaceRect(): SurfaceRect
 
 ### onSurfaceCreated^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSurfaceCreated(surfaceId: string): void
 
@@ -542,7 +542,7 @@ onSurfaceCreated(surfaceId: string): void
 
 ### onSurfaceChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSurfaceChanged(surfaceId: string, rect: SurfaceRect): void
 
@@ -567,7 +567,7 @@ onSurfaceChanged(surfaceId: string, rect: SurfaceRect): void
 
 ### onSurfaceDestroyed^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSurfaceDestroyed(surfaceId: string): void
 
@@ -591,7 +591,7 @@ onSurfaceDestroyed(surfaceId: string): void
 
 ### startImageAnalyzer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startImageAnalyzer(config: ImageAnalyzerConfig): Promise<void>
 
@@ -636,7 +636,7 @@ startImageAnalyzer(config: ImageAnalyzerConfig): Promise<void>
 
 ### stopImageAnalyzer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopImageAnalyzer(): void
 
@@ -655,7 +655,7 @@ stopImageAnalyzer(): void
 
 ### setXComponentSurfaceRotation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setXComponentSurfaceRotation(rotationOptions: SurfaceRotationOptions): void
 
@@ -685,7 +685,7 @@ setXComponentSurfaceRotation(rotationOptions: SurfaceRotationOptions): void
 
 ### getXComponentSurfaceRotation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getXComponentSurfaceRotation(): Required<SurfaceRotationOptions>
 
@@ -705,7 +705,7 @@ getXComponentSurfaceRotation(): Required<SurfaceRotationOptions>
 
 ### lockCanvas^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 lockCanvas(): DrawingCanvas | null
 
@@ -739,7 +739,7 @@ lockCanvas(): DrawingCanvas | null
 
 ### unlockCanvasAndPost^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 unlockCanvasAndPost(canvas: DrawingCanvas): void
 
@@ -769,7 +769,7 @@ unlockCanvasAndPost(canvas: DrawingCanvas): void
 
 ### setXComponentSurfaceConfig^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 setXComponentSurfaceConfig(config: SurfaceConfig): void
 
@@ -792,7 +792,7 @@ setXComponentSurfaceConfig(config: SurfaceConfig): void
 
 ## SurfaceRotationOptions^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述XComponent持有Surface在屏幕旋转时是否锁定方向的设置。
 
@@ -808,7 +808,7 @@ setXComponentSurfaceConfig(config: SurfaceConfig): void
 
 ## SurfaceRect^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述XComponent持有Surface的显示区域。
 
@@ -835,7 +835,7 @@ setXComponentSurfaceConfig(config: SurfaceConfig): void
 
 ## SurfaceConfig^22+^对象说明
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 用于描述XComponent持有的Surface在渲染时是否需要被视为不透明。
 
@@ -851,13 +851,13 @@ setXComponentSurfaceConfig(config: SurfaceConfig): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例效果请以真机运行为准，当前DevEco Studio预览器不支持。
 
 ### 示例1（图像AI分析功能）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用enableAnalyzer属性开启图像AI分析功能。可通过XComponentController控制开始、停止图像AI分析。
 > 说明
@@ -986,11 +986,11 @@ struct XComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/JEEEfHV-QGetdp9napmH-A/zh-cn_image_0000002797993970.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=16796B18E8C7B6D561B5EBDF4915FCD8E8B27240272D27C8850C0C368383E52F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/ncWHzdapRUqIgBo8zO7Rrg/zh-cn_image_0000002801149388.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDEED88FB3FCC39AB85FF5A2AB4A35F58F080EC8C278BB33D9F0CD1F832D090D)
 
 ### 示例2（在Surface旋转过程中锁定）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过setXComponentSurfaceRotation设置Surface在屏幕旋转过程中锁定方向，不跟随屏幕进行旋转。
 > 说明
@@ -1052,7 +1052,7 @@ struct Index {
 
 ### 示例3（使用画布对象在XComponent上绘制内容）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过调用[lockCanvas](#lockcanvas20)返回画布对象，通过画布对象调用对应的绘制接口，再调用[unlockCanvasAndPost](#unlockcanvasandpost20)在XComponent上绘制内容。
 
@@ -1104,11 +1104,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/FtVffBfQTM2BOGUCW89ZwA/zh-cn_image_0000002826633841.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD5411AC9ECDBCDF6D43AE0446BE10AE6DDD3834656A38698A74CEF8F284BD71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/CsHMqicpQjKiVGQADKpXsg/zh-cn_image_0000002829709241.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE386CCA1E83DF60365F24FBF79C2F10A902E0DA1ED5B860B213BBDB06CF18C5)
 
 ### 示例4（XComponent实现沉浸式效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，在示例3的基础上，调用setXComponentSurfaceRect接口主动设置Surface显示区域达到沉浸式效果。
 
@@ -1153,11 +1153,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/LTr4j48RSDu86HjDE7Uujg/zh-cn_image_0000002826513905.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=63CE34E5CA1CE48821D6C25867D87B40A37571B4E9D7B1C1B53866C5745871E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/s7UwXf2qSEOMzl3hC9CsDQ/zh-cn_image_0000002829749187.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=8242AE1AF78BB01D225AA1446B568AF2F616827D4A0C3BC0282E5B4A203EE8FB)
 
 ### 示例5（设置XComponent持有Surface在渲染时是否需要被视为不透明）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例通过调用[setXComponentSurfaceConfig](#setxcomponentsurfaceconfig22)接口设置XComponent持有的Surface在渲染时是否需要被视为不透明。
 > 说明
@@ -1258,5 +1258,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/l3nx2VVYR1Wx-qEDjDfR2Q/zh-cn_image_0000002798153906.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=00015F790F86B64FE8FD3214CB6DC203329912656847499CE639EF221D57C8A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/FrDjdKYfSIGHM1wiu99QTQ/zh-cn_image_0000002801309334.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=70EA9A23D70F725A193118ADB2A406ACEECAA05D71596BB45130DF6A4342E7D5)
 

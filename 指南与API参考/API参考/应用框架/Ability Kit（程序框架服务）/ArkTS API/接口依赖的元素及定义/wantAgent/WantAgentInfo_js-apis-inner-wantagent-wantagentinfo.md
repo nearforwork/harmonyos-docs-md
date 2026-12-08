@@ -1,6 +1,6 @@
 # WantAgentInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WantAgentInfo用于定义触发WantAgent所需要的信息，可作为[getWantAgent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-wantagent#wantagentgetwantagent)的入参创建指定的WantAgent对象。适用于需要延迟执行Ability启动、发送公共事件等场景，支持自定义请求码和动作执行属性，帮助开发者灵活控制WantAgent的行为。
 > 说明
@@ -9,7 +9,7 @@ WantAgentInfo用于定义触发WantAgent所需要的信息，可作为[getWantAg
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { wantAgent } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { wantAgent } from '@kit.AbilityKit';
 
 ## WantAgentInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义触发WantAgent所需要的信息，可以作为[getWantAgent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-wantagent#wantagentgetwantagent)的入参创建指定的WantAgent对象。
 

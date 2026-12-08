@@ -2,7 +2,7 @@
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产查询接口的详细说明：异步接口[query(query: AssetMap)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetquery)、同步接口[querySync(query: AssetMap)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetquerysync12)。
+开发者可以查阅API文档，获取关键资产查询接口的详细说明：异步接口[query()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetquery)、同步接口[querySync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetquerysync12)。
 
 在查询关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 > 注意

@@ -1,6 +1,6 @@
 # Interface (MediaKeySystem)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支持MediaKeySystem实例管理、设备证书申请与处理、会话创建、离线媒体密钥管理、获取DRM度量记录、设备属性等。在调用MediaKeySystem方法之前，必须使用[createMediaKeySystem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-drm-f#drmcreatemediakeysystem)创建一个MediaKeySystem实例。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drm } from '@kit.DrmKit';
@@ -17,7 +17,7 @@ import { drm } from '@kit.DrmKit';
 
 ## setConfigurationString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setConfigurationString(configName: string, value: string): void
 
@@ -55,7 +55,7 @@ mediaKeySystem.setConfigurationString('stringConfigName', 'stringConfigValue'); 
 
 ## getConfigurationString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConfigurationString(configName: string): string
 
@@ -98,7 +98,7 @@ let configValue: string = mediaKeySystem.getConfigurationString('vendor');
 
 ## setConfigurationByteArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setConfigurationByteArray(configName: string, value: Uint8Array): void
 
@@ -139,7 +139,7 @@ mediaKeySystem.setConfigurationByteArray('byteArrayConfigName', configValue);
 
 ## getConfigurationByteArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConfigurationByteArray(configName: string): Uint8Array
 
@@ -182,7 +182,7 @@ let configValue: Uint8Array = mediaKeySystem.getConfigurationByteArray('deviceUn
 
 ## getStatistics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStatistics(): StatisticKeyValue[]
 
@@ -218,7 +218,7 @@ let statisticKeyValue: drm.StatisticKeyValue[] = mediaKeySystem.getStatistics();
 
 ## getMaxContentProtectionLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxContentProtectionLevel(): ContentProtectionLevel
 
@@ -254,7 +254,7 @@ let maxLevel: drm.ContentProtectionLevel = mediaKeySystem.getMaxContentProtectio
 
 ## generateKeySystemRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKeySystemRequest(): Promise<ProvisionRequest>
 
@@ -296,7 +296,7 @@ mediaKeySystem.generateKeySystemRequest().then((provisionRequest: drm.ProvisionR
 
 ## processKeySystemResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 processKeySystemResponse(response: Uint8Array): Promise<void>
 
@@ -345,7 +345,7 @@ mediaKeySystem.processKeySystemResponse(keySystemResponse).then(() => {
 
 ## getCertificateStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertificateStatus(): CertificateStatus
 
@@ -381,7 +381,7 @@ let certificateStatus: drm.CertificateStatus = mediaKeySystem.getCertificateStat
 
 ## on('keySystemRequired')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'keySystemRequired', callback: (eventInfo: EventInfo) => void): void
 
@@ -420,7 +420,7 @@ mediaKeySystem.on('keySystemRequired', (eventInfo: drm.EventInfo) => {
 
 ## off('keySystemRequired')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'keySystemRequired', callback?: (eventInfo: EventInfo) => void): void
 
@@ -457,7 +457,7 @@ mediaKeySystem.off('keySystemRequired');
 
 ## createMediaKeySession
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createMediaKeySession(level: ContentProtectionLevel): MediaKeySession
 
@@ -501,7 +501,7 @@ let mediaKeySession: drm.MediaKeySession = mediaKeySystem.createMediaKeySession(
 
 ## createMediaKeySession
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createMediaKeySession(): MediaKeySession
 
@@ -538,7 +538,7 @@ let mediaKeySession: drm.MediaKeySession = mediaKeySystem.createMediaKeySession(
 
 ## getOfflineMediaKeyIds
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOfflineMediaKeyIds(): Uint8Array[]
 
@@ -574,7 +574,7 @@ let offlineMediaKeyIds: Uint8Array[] = mediaKeySystem.getOfflineMediaKeyIds();
 
 ## getOfflineMediaKeyStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOfflineMediaKeyStatus(mediaKeyId: Uint8Array): OfflineMediaKeyStatus
 
@@ -619,7 +619,7 @@ let configValue: drm.OfflineMediaKeyStatus = mediaKeySystem.getOfflineMediaKeySt
 
 ## clearOfflineMediaKeys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearOfflineMediaKeys(mediaKeyId: Uint8Array): void
 
@@ -658,7 +658,7 @@ mediaKeySystem.clearOfflineMediaKeys(mediaKeyId);
 
 ## destroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(): void
 

@@ -1,10 +1,10 @@
 # XEG_NeuralUpscaleCreateInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述创建[XEG_NeuralUpscale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_neuralupscale)对象的信息，当结构体中的信息变化时，需要创建新的[XEG_NeuralUpscale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_neuralupscale)对象。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -34,11 +34,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### sType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 XEG_StructureType XEG_NeuralUpscaleCreateInfo::sType
@@ -50,7 +50,7 @@ XEG_StructureType XEG_NeuralUpscaleCreateInfo::sType
 
 ### pNext
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 const void* XEG_NeuralUpscaleCreateInfo::pNext
@@ -62,7 +62,7 @@ const void* XEG_NeuralUpscaleCreateInfo::pNext
 
 ### inputSize
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VkExtent2D XEG_NeuralUpscaleCreateInfo::inputSize
@@ -74,7 +74,7 @@ VkExtent2D XEG_NeuralUpscaleCreateInfo::inputSize
 
 ### inputRegion
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VkRect2D XEG_NeuralUpscaleCreateInfo::inputRegion
@@ -86,7 +86,7 @@ VkRect2D XEG_NeuralUpscaleCreateInfo::inputRegion
 
 ### outputSize
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VkExtent2D XEG_NeuralUpscaleCreateInfo::outputSize
@@ -98,7 +98,7 @@ VkExtent2D XEG_NeuralUpscaleCreateInfo::outputSize
 
 ### outputRegion
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VkRect2D XEG_NeuralUpscaleCreateInfo::outputRegion
@@ -110,7 +110,7 @@ VkRect2D XEG_NeuralUpscaleCreateInfo::outputRegion
 
 ### outputFormat
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```cpp
 VkFormat XEG_NeuralUpscaleCreateInfo::outputFormat

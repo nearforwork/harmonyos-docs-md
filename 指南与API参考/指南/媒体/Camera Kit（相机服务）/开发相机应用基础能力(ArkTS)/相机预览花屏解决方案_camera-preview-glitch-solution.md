@@ -17,7 +17,7 @@
 
 **图 1** 需正确处理stride
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/870m7nS0RR6TkSz8Xo0uNQ/zh-cn_image_0000002798152278.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DADF241D5FA30AD90A8362C39344712C312B0D90A97A896E43DEB5B189B94AB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/7lfJDgtYSlS7KWaPKvmtfQ/zh-cn_image_0000002801307706.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=765FBD9C47AB25661CDFEA6F438553D4D416ACD6D00A46910489B140AE1CC95D)
 
 如果开发者根据width和height数据去处理像素数据，即把0x00-0x09地址的数据当做像素去处理，就会出现解析了错误的像素数据的问题，并且使用了无效的像素0x03，0x07，会导致图片无法正常显示导致"相机花屏"现象。因此，要根据stride值处理预览数据流，去除无效的像素后送显，才能获取正确的预览流图像。
 
@@ -223,7 +223,7 @@
 
 |（反例）未处理 stride|（正例）处理 stride 的方案一|（正例）处理 stride 的方案二|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xeT5FyhJRty2ExZpTT9kog/zh-cn_image_0000002797992350.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=770768F4E59BF319644967B6A3F38F3976796FDF223995D4D5D11AEFAFF49288)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QHmNGnbUSsWf9mJ8-cnSUg/zh-cn_image_0000002826632217.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8D2CFC74ADDC7541A3F3D0DA73CB52893258504786D9AA88F623C4E7C5A29A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/v2FkQh1PSk-8Ta85KdfRKg/zh-cn_image_0000002826512277.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=F359D9CB3694DD4940D0C4DEB44C8DC319542F32AB1AE552488FB715DD411D53)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/kpMuqhr-QFes3l46w585hQ/zh-cn_image_0000002801147760.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=70B9238B5FC70F59CD50989D8A06F3472E6630CAA25EAF5BA428A0CB161BAF48)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vBaP1AqXQgaIUJOdZWohNQ/zh-cn_image_0000002829707617.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD48E895138B59CFCB116083C166E1742F262AA83683D0BB9FC046661960D779)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/P0hLkJXhSJGJmjSwpQkJeg/zh-cn_image_0000002829747559.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=139D86C4C54C73EC37DE8D6C0557D9BEFDF7687EE6741617D6940B3AF7D37E1B)|
 
 ## 常见问题
 

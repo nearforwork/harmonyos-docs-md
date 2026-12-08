@@ -1,6 +1,6 @@
 # 焦点控制
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 焦点控制用于管理组件的获焦能力和焦点移动行为，支持设置组件是否可获焦、默认焦点、点击获焦、焦点框样式、焦点组与获焦优先级、Tab键和方向键走焦顺序、走焦停留规则，以及通过接口主动请求焦点和自定义走焦逻辑，适用于键盘、遥控器等非触控交互场景，帮助提升复杂页面的焦点导航效率。
 > 说明
@@ -15,7 +15,7 @@
 
 ## focusable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 focusable(value: boolean): T
 
@@ -39,7 +39,7 @@ focusable(value: boolean): T
 
 ## tabIndex^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tabIndex(index: number): T
 
@@ -66,7 +66,7 @@ tabIndex(index: number): T
 
 ## defaultFocus^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 defaultFocus(value: boolean): T
 
@@ -93,7 +93,7 @@ defaultFocus(value: boolean): T
 
 ## groupDefaultFocus^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 groupDefaultFocus(value: boolean): T
 
@@ -117,7 +117,7 @@ groupDefaultFocus(value: boolean): T
 
 ## focusOnTouch^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 focusOnTouch(value: boolean): T
 
@@ -141,7 +141,7 @@ focusOnTouch(value: boolean): T
 
 ## focusBox^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 focusBox(style: FocusBoxStyle): T
 
@@ -167,7 +167,7 @@ focusBox(style: FocusBoxStyle): T
 
 ## focusControl^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 焦点控制模块，用于通过接口主动请求指定组件获焦，适用于需要在代码中主动控制焦点转移的场景。
 > 说明
@@ -180,7 +180,7 @@ focusBox(style: FocusBoxStyle): T
 
 ### requestFocus^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestFocus(value: string): boolean
 
@@ -210,7 +210,7 @@ requestFocus(value: string): boolean
 
 ## FocusBoxStyle^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置当前组件系统焦点框样式。
 
@@ -228,7 +228,7 @@ requestFocus(value: string): boolean
 
 ## focusScopePriority^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 focusScopePriority(scopeId: string, priority?: FocusPriority): T
 
@@ -255,7 +255,7 @@ focusScopePriority(scopeId: string, priority?: FocusPriority): T
 
 ## FocusPriority^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件获焦优先级。
 
@@ -273,7 +273,7 @@ focusScopePriority(scopeId: string, priority?: FocusPriority): T
 
 ## KeyProcessingMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置按键事件处理的模式。
 
@@ -290,7 +290,7 @@ focusScopePriority(scopeId: string, priority?: FocusPriority): T
 
 ## focusScopeId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 focusScopeId(id: string, isGroup?: boolean): T
 
@@ -317,7 +317,7 @@ focusScopeId(id: string, isGroup?: boolean): T
 
 ## focusScopeId^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 focusScopeId(id: string, isGroup?: boolean, arrowStepOut?: boolean): T
 
@@ -345,7 +345,7 @@ focusScopeId(id: string, isGroup?: boolean, arrowStepOut?: boolean): T
 
 ## tabStop^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tabStop(isTabStop: boolean): T
 
@@ -371,13 +371,13 @@ tabStop(isTabStop: boolean): T
 
 **描述走焦时的按键以及获焦组件**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/f6IBk9B8RjmhjtjKxY-Jfw/zh-cn_image_0000002797993446.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=70BCC731DE41B80C0CC26E9DE3C8A4B754F18E6D1AF1849300B8B3D2C58C4382)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/4F-ApzSKQumghd_MQmuDlQ/zh-cn_image_0000002801148862.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B74224EC61336F7EED8BC89B632134782C47C0064B266825F2BADBED2C4A4AD)
 
 如果当前焦点停留在button2上，按下Tab键将会走焦到Column3，再按下Tab键会循环走焦到button1。
 
 ## nextFocus^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 nextFocus(nextStep: Optional<FocusMovement>): T
 
@@ -403,7 +403,7 @@ nextFocus(nextStep: Optional<FocusMovement>): T
 
 ## FocusMovement^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置对应的按键对应的走焦目的组件，缺省则遵循默认走焦规则。
 
@@ -424,11 +424,11 @@ nextFocus(nextStep: Optional<FocusMovement>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置组件获焦和走焦的效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[defaultFocus](#defaultfocus9)可以使绑定的组件成为[层级页面](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-common-events-focus-event#基础概念)创建后首次获焦的焦点，配置[groupDefaultFocus](#groupdefaultfocus9)可以使绑定的组件成为tabIndex容器创建后首次获焦的焦点，配置[focusOnTouch](#focusontouch9)可以使绑定的组件点击后立即获焦。
 
@@ -567,27 +567,27 @@ struct FocusableExample {
 
 首次进入时，焦点默认在defaultFocus绑定的TextInput组件上：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/UK7A9TlwT0WlxVi3SP3nIA/zh-cn_image_0000002826633317.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C1656E6A0C0C542562EE6ADC27CEEDB77C92146B6EF1E5E04513FAA3E444AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/V8xTnnzvRTGp2Ogl97ildQ/zh-cn_image_0000002829708717.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B366EC6EDF8F932B4880CF357E6041024A27376321DB016993D5F3ABB45862)
 
 首次按Tab键，焦点切换到tabIndex(1)的容器上，且自动走焦到内部第一个可获焦组件上：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/rBXl1Gk9R66XvRy5JGbwCQ/zh-cn_image_0000002826513377.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F5CF57FA45197F2523B5DA31923C1EC79E8FA645B4FAE2D14DC86137DBEC0F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/YqXhFEe7Q_SUe0049AxrLA/zh-cn_image_0000002829748663.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=03EE5A8ABC4EF6C9AEAA0111E72BBE3D7216C82F09380819EAE3DCADA61A642D)
 
 第二次按Tab键，焦点切换到tabIndex(2)的容器上，且自动走焦到其内部的groupDefaultFocus绑定的组件上：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/oLu_gj0JQsKm01p8IAQabQ/zh-cn_image_0000002798153380.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=D83BEC7BFFC99D03BB4AA642F5D72DFBC44EA61173F16364948FEE01B5030B69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/ppm5EpgmTrCgGiO5b-xlmQ/zh-cn_image_0000002801308808.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=10FD79A5578162124AA667C7C72D852A737D45CCE5656D3F36A33B95C489E03C)
 
 第三次按Tab键，焦点切换到tabIndex(3)的容器上，且自动走焦到内部配置了defaultFocus的组件上：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/DR_i7jkHTxGhw_EO24GPbw/zh-cn_image_0000002797993448.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC3E5DC0E78A8CA2FA566E394A44B60E71E3F3D71E72C265E26B2B05E38786CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/GdMyjJjxTcqD3Va2_8qKMg/zh-cn_image_0000002801148864.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=860B2120C6942F9872092A2A91F8BD7BBAA982AA3762605FB90008333AFB6976)
 
 点击绑定了focusOnTouch的组件，组件自身获焦，焦点框被清除，再按下Tab键后，显示焦点框：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/on2Yf5KyTCSNMhk-NeFs7A/zh-cn_image_0000002826633319.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4C2F4C428B1D77F11BD66A918410FF7A8A1FA6CE0BC83E86AD69223F7E6CCA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/EkRNzqMsS7yZJeXId2xYBQ/zh-cn_image_0000002829708719.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=3079959DF132D4DA48E56489314E0DA48855407E6FA9B77A0965735D18CDDF1F)
 
 ### 示例2（设置指定组件获焦）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[focusControl.requestFocus](#requestfocus9)使指定组件获取焦点。
 
@@ -666,19 +666,19 @@ struct RequestFocusExample {
 
 申请不存在的组件获焦：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/lXyVQz-WQYWL175M0cmylg/zh-cn_image_0000002826513379.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2C48EFB46FA08513A8BE80D5E73885B363EE213ACB765A5B9523E3776BBE015)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/6-dgmXNHTBSbIBkpNKYmMQ/zh-cn_image_0000002829748665.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E75851A26E743AE07F0FE2B8E9CC3FC4649623C95BBADB540CD86AD65ADD6745)
 
 申请不可获焦的组件获焦：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/s_O-vndSQieYCJfJ3RZhJA/zh-cn_image_0000002798153382.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E949E6EF0F930BF9EC0AE99A33A475855B933DAE400D49CA0CF0990F6215872)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/C07wby58Sjq_-w4HnMW-Tw/zh-cn_image_0000002801308810.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=54DDD0F475E585A3DFB24D67ABCB222E8E1AD690195715D7929BE6DB71A8B009)
 
 申请存在且可获焦的组件获焦：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/5CKxpdyrSD2dKDUj2INMeg/zh-cn_image_0000002797993450.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BDCA30868768B9A89ED4A4D89EA10C33270E008E58EB7A0057E92B6E65B2485)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/sJYOvy4rTqqKkrqiJZRl2w/zh-cn_image_0000002801148866.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=476E4006EC69E7D99916D529CF684380470140517F49E973CEAC839B62969473)
 
 ### 示例3（设置焦点框样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[focusBox](#focusbox12)修改组件的焦点框样式。
 
@@ -708,11 +708,11 @@ struct FocusBoxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/BxSEEnFcQs6-fxhaSUMMZQ/zh-cn_image_0000002826633321.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=1656C4189CF441F453C36D595A95D69C5919A0C60238E33C4FE8FA00740EFDE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/_S8QqhzSRNGAN0Ck7jFjWQ/zh-cn_image_0000002829708721.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=58DDE22F28E91636D89377C26580ACF452E3384018E162EEFDE2EF949D70156A)
 
 ### 示例4（设置焦点组走焦）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[focusScopePriority](#focusscopepriority12)，可以使绑定的组件在所属容器首次获焦时成为焦点，配置[focusScopeId](#focusscopeid12)，可以使绑定的容器组件成为焦点组。
 
@@ -849,27 +849,27 @@ struct FocusableExample {
 
 首次按下Tab键时，焦点转移到容器1中绑定focusScopePriority的组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/EKXB1JJeRCWsos-XxUhqpg/zh-cn_image_0000002826513381.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED74655083942B45E525D54716BAB16EF58D144E3AAECF1E2ADF10F5D3C363F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/UJsXmcJeSLigm1VjPKkREA/zh-cn_image_0000002829748667.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EC7BDA2A45988F1685C779DE073E2E5871B064C0C87D18C3662EF717F087CFD)
 
 继续按下Tab键，焦点转移到容器1下一个组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/PHmJmHNXR_uerHD39M3y8Q/zh-cn_image_0000002798153384.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=16EEDDE55ED42D41612B543C9BF8A25C0C9BD0B6C911ED10B3D67A90C2511762)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/TPl5UYg1TvuM6YxPWgy16Q/zh-cn_image_0000002801308812.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=48AEA00DB5A1B43A43FD8F12240B2EC3B359A21C89192C1D3CB2CC627288688A)
 
 再次按下Tab键，焦点转移到容器1下一个组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/8OUlF4gvSdWBzxDagHY08Q/zh-cn_image_0000002797993452.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F0C792C843E426A4754249BA819C775C5F80166721813B5807F67D3307ABFE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/3-iA9Y9SQOiSMh1Ix03yRg/zh-cn_image_0000002801148868.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C85447F896A5BAEF48CBDECA6ED3C260E69E1BDCFA244EF2CFDD41F0D274072)
 
 继续按下Tab键，焦点转移到容器2中配置了focusScopePriority的组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/gg_CQTcsSCuUbulq6bfPbw/zh-cn_image_0000002826633323.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EA5F5915E306EC13651D5C91B0F28BF0E31B71C16D1BB8267F0FBA31222A163)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/cPVISnZ8QCO-5Hl6yngB-Q/zh-cn_image_0000002829708723.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=4893ABC6BF225890F8DBAF76D94248DD2E05F78FB3C9B21170BC7C55A9AF29FF)
 
 继续按下Tab键，焦点转移到容器1中名为Group1的组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/liIb1EEHRBiRE8Mnm1axEg/zh-cn_image_0000002826513383.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=56291A91582357BE49AF6B39B8FE55F48662A946F86D7A3E2645220F310C913A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/j8foPuN4Qcul0TSCVlwV7A/zh-cn_image_0000002829748669.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9255A9A884289BE52296E6FF24A4884EF6A165F82FE87A4A4680D814121FCC6)
 
 ### 示例5（设置Tab走焦停留）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[tabStop](#tabstop14)实现使用Tab走焦停留在组件上。
 
@@ -941,27 +941,27 @@ struct TabStop {
 
 连续按下两次Tab键，焦点转移到button2上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Gl0zhuC7Riih49IhVbCajQ/zh-cn_image_0000002798153386.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F59A7BCC59B7CB4C3D9E42D8838D490B01CB8E9FAD87A4070FB860392E54BA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/v-1CMTI6Tgms_95oy3INaA/zh-cn_image_0000002801308814.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3DB96A2241085395456239C9BC7BD9B6E908467434976431B73557E853919B9)
 
 接着按下Tab键，焦点转移到配置了tabStop的组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/SksVoDSWSVKBl7p7dsvjyg/zh-cn_image_0000002797993454.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=969E8700A0E95642ED3537839B86D9A557A485A2CD5840CF80A0E330E9B04E30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/_1KocPcZRluM-sIvbUSzpA/zh-cn_image_0000002801148870.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=85A17FBA3B2F3DA4FCBFAAA8CCD5E79DD1A1D3C5C1A169DEF7FD5BAB145997C9)
 
 再按下Enter键，焦点转移至内部button3上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/oyqq-aMiTC-PB4pm-QS3bw/zh-cn_image_0000002826633325.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=380D9F41CBB5D50CB247C3E509260B08EBEEDDB9752494CC3F1A15733D5B961C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/BEFBudS4TzmEe8tY0VG2mA/zh-cn_image_0000002829708725.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=C521D002C2724B62EE68F7DE7C0FD78D5EA52E65AFF2CDBCC13E1DCD0D3BC02F)
 
 再按下ESC键，焦点转移到配置了tabStop的组件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/PfAmO2L0RFCULjcDM-xpog/zh-cn_image_0000002797993454.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD346E6F0F3623D583EB8EAC9523063116F04E96B1390E6C3E69AEC6EB16A5A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/MfrzhJqGT9i9oOio-tfioQ/zh-cn_image_0000002801148870.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=558500B6E1B89603102C48815703D3C07559C882AD7270380B23BAD24DF104A7)
 
 再按下Tab键，焦点循环走焦到button1上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/QM6DQbJPSXig79F7ch-N3g/zh-cn_image_0000002826513385.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C6751EFEE8B0E08454D07C225DA32784ACB261742232199595E511429BCDC55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/OUOsX3FLQYywMWggSPtAiA/zh-cn_image_0000002829748671.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D033D97D72E0BCAB8752B2059CBFB47D6C71D5BC0591943046FED7F369686EE)
 
 ### 示例6（设置自定义走焦）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，该示例通过配置[nextFocus](#nextfocus18)实现自定义走焦规则。
 
@@ -1020,5 +1020,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/9khqEj5UTOeoprFu-gDgXQ/zh-cn_image_0000002798153388.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B43E34EFAD2D5D51FB7788FF238C16A3FB1376A889D001BE2AB32E0A8309304)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/LailhUC1TbWaN6L7LmxHhg/zh-cn_image_0000002801308816.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2948CF036D9A3396307434E599B5D5559F3390DE14533ED7EA002E2D57D2D0)
 

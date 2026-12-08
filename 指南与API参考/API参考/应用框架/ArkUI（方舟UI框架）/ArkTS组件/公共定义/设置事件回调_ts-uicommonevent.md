@@ -1,6 +1,6 @@
 # 设置事件回调
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -10,13 +10,13 @@
 
 ## UICommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置组件基础事件回调，覆盖点击、触摸、显示/消失、按键、焦点、悬浮、鼠标、组件区域变化和可见区域变化等事件；方法入参为undefined时，重置对应的事件回调，适用于集中配置和清理组件基础事件处理逻辑的场景。
 
 ### setOnClick
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnClick(callback: Callback<ClickEvent> | undefined): void
 
@@ -34,7 +34,7 @@ setOnClick(callback: Callback<ClickEvent> | undefined): void
 
 ### setOnTouch
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnTouch(callback: Callback<TouchEvent> | undefined): void
 
@@ -52,7 +52,7 @@ setOnTouch(callback: Callback<TouchEvent> | undefined): void
 
 ### setOnAppear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnAppear(callback: Callback<void> | undefined): void
 
@@ -70,7 +70,7 @@ setOnAppear(callback: Callback<void> | undefined): void
 
 ### setOnDisappear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnDisappear(callback: Callback<void> | undefined): void
 
@@ -88,7 +88,7 @@ setOnDisappear(callback: Callback<void> | undefined): void
 
 ### setOnKeyEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnKeyEvent(callback: Callback<KeyEvent> | undefined): void
 
@@ -106,7 +106,7 @@ setOnKeyEvent(callback: Callback<KeyEvent> | undefined): void
 
 ### setOnFocus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnFocus(callback: Callback<void> | undefined): void
 
@@ -124,7 +124,7 @@ setOnFocus(callback: Callback<void> | undefined): void
 
 ### setOnBlur
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnBlur(callback: Callback<void> | undefined): void
 
@@ -142,7 +142,7 @@ setOnBlur(callback: Callback<void> | undefined): void
 
 ### setOnHover
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnHover(callback: HoverCallback | undefined): void
 
@@ -160,7 +160,7 @@ setOnHover(callback: HoverCallback | undefined): void
 
 ### setOnMouse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnMouse(callback: Callback<MouseEvent> | undefined): void
 
@@ -178,7 +178,7 @@ setOnMouse(callback: Callback<MouseEvent> | undefined): void
 
 ### setOnSizeChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnSizeChange(callback: SizeChangeCallback | undefined): void
 
@@ -196,7 +196,7 @@ setOnSizeChange(callback: SizeChangeCallback | undefined): void
 
 ### setOnVisibleAreaApproximateChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOnVisibleAreaApproximateChange(options: VisibleAreaEventOptions, event: VisibleAreaChangeCallback | undefined): void
 
@@ -221,7 +221,7 @@ setOnVisibleAreaApproximateChange(options: VisibleAreaEventOptions, event: Visib
 
 ## HoverCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type HoverCallback = (isHover: boolean, event: HoverEvent)=> void
 

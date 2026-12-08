@@ -4,7 +4,7 @@
 
 例如下图，播放暂停按钮对应着两种状态，在状态切换时需要实时变化对应的标注信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/vbGlhggKS4qggs7_YoSxcQ/zh-cn_image_0000002798150768.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=10065846B3CD6475F16EBE61FDFE80C3D684DEF79697229AE4D2901214961F5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/CcTmDhOlRnGcZW_c6NrIWA/zh-cn_image_0000002801306190.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E1A5BC11BE844BEC36925C1F7352EB8991A80E0458D4795247AAD09566B50EE)
 
 ```TypeScript
 import { PromptAction } from "@kit.ArkUI"

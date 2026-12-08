@@ -1,6 +1,6 @@
 # Chip
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 Chip组件用于标签展示和交互场景，支持自定义样式、图标、激活态等功能，适用于搜索框历史记录、邮件发送列表等场景，可快速实现标签的创建、删除和交互能力。
 > 说明
@@ -13,7 +13,7 @@ Chip组件用于标签展示和交互场景，支持自定义样式、图标、�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { Chip, ChipOptions, ChipSize } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { Chip, ChipOptions, ChipSize } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## Chip
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 Chip(options:ChipOptions): void
 
@@ -49,7 +49,7 @@ Chip(options:ChipOptions): void
 
 ## ChipOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ChipOptions定义Chip的样式及具体样式参数。
 
@@ -102,7 +102,7 @@ ChipOptions定义Chip的样式及具体样式参数。
 
 ## ChipSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ChipSize定义Chip组件可指定的尺寸类型，如普通型和小尺寸型。
 
@@ -119,7 +119,7 @@ ChipSize定义Chip组件可指定的尺寸类型，如普通型和小尺寸型�
 
 ## AccessibilitySelectedType^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 AccessibilitySelectedType定义Chip可指定的选中态类型，用于控制无障碍服务如何向用户传达组件的选中状态。不同的选中态类型提供了不同的语义和用户体验。
 
@@ -137,7 +137,7 @@ AccessibilitySelectedType定义Chip可指定的选中态类型，用于控制无
 
 ## IconCommonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 IconCommonOptions定义图标的共通属性。
 
@@ -160,7 +160,7 @@ IconCommonOptions定义图标的共通属性。
 
 ## PrefixIconOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 PrefixIconOptions定义前缀图标的属性。
 
@@ -174,7 +174,7 @@ PrefixIconOptions定义前缀图标的属性。
 
 ## SuffixIconOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 SuffixIconOptions定义后缀图标的属性。
 
@@ -193,7 +193,7 @@ SuffixIconOptions定义后缀图标的属性。
 
 ## AccessibilityOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 后缀图标的无障碍朗读功能属性。
 
@@ -211,7 +211,7 @@ SuffixIconOptions定义后缀图标的属性。
 
 ## ChipSuffixSymbolGlyphOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 symbol类型后缀图标的无障碍朗读功能属性及点击事件回调。
 
@@ -229,7 +229,7 @@ symbol类型后缀图标的无障碍朗读功能属性及点击事件回调。
 
 ## ChipSymbolGlyphOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ChipSymbolGlyphOptions定义前缀图标和后缀图标的属性。
 
@@ -250,7 +250,7 @@ ChipSymbolGlyphOptions定义前缀图标和后缀图标的属性。
 
 ## LabelOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 LabelOptions定义文本属性。
 
@@ -276,7 +276,7 @@ LabelOptions定义文本属性。
 
 ## CloseOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 CloseOptions用于定义Chip组件默认的关闭图标功能属性，包括无障碍功能属性，其中accessibilityText默认为"删除"。
 
@@ -292,7 +292,7 @@ CloseOptions用于定义Chip组件默认的关闭图标功能属性，包括无�
 
 ## LabelMarginOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 LabelMarginOptions用于定义文本与左右侧图标之间间距。
 
@@ -309,7 +309,7 @@ LabelMarginOptions用于定义文本与左右侧图标之间间距。
 
 ## LocalizedLabelMarginOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 LocalizedLabelMarginOptions用于定义本地化文本与左右侧图标之间间距。
 
@@ -326,11 +326,11 @@ LocalizedLabelMarginOptions用于定义本地化文本与左右侧图标之间�
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（自定义后缀图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过配置suffixIcon实现自定义操作块的后缀图标。
 
@@ -383,11 +383,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/EE7tsGrWRNisdHZntSmlCQ/zh-cn_image_0000002798153988.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BD2241089BFBE446EDAFDEB8C9B148BB7C080D6B2DF09C7E9A1C3F3D8DA8895)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/as11bDNvQzSAKh0vaNmoBQ/zh-cn_image_0000002801309416.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=55C2573A12F5DAB231B735E3FF08717041903BA7163BE6FCC8859D7705842E46)
 
 ### 示例2（设置默认后缀图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 配置allowClose为true，显示关闭图标。
 
@@ -434,11 +434,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/WlowSJY_QzSGUo4OcJoilQ/zh-cn_image_0000002797994056.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB60FBED4185D880B1B811C16191D9FE7FA8DF23EE122BAD242181FF0EAA2F25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/uLsA-HyqSSycco72x9MteA/zh-cn_image_0000002801149472.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=06FFCE8A9D586F7FEE6365D95B3E27A47365AEFB137A0CA5CB2417AF0D2BD228)
 
 ### 示例3（不显示后缀图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 配置allowClose为false，隐藏关闭图标。
 
@@ -484,11 +484,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/yM90vJkNSOqfHJtPADYhxQ/zh-cn_image_0000002826633925.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=6071F58835E2AB6BEEA273E4E322E79BD5AC60B25331228D17664E599FC4DC65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/ARFs4qC2R_iLoXTdTrmXuA/zh-cn_image_0000002829709325.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=E734C32301F37113ED15DC774026D7A10FEA5862A399B992DE62D7742B0B5740)
 
 ### 示例4（激活态操作块）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置activated实现激活态操作块。
 
@@ -544,11 +544,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/FpAyU0SfSG-273Gt2NNopQ/zh-cn_image_0000002826513989.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=E462094C0BF2DDC610C06416D08CB613AF99B77C4B9DB87DB9FF52189A7E7185)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/29f0n-zLQhSN5v7f88k67g/zh-cn_image_0000002829749271.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=66DDCD4C2BC3E22507B80110ADD5AEA3E25722AA328EA018D499494BD6B772D8)
 
 ### 示例5（设置symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 Chip组件的前缀图标使用symbol类型资源展示。
 
@@ -601,11 +601,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/lK_jHueZQACvbm6QZCmEzA/zh-cn_image_0000002798153990.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=04951E809C1F587FBB4A5E919C11E8B041318752FC8AFF9C7A8AEBBC19F13691)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/VKEjUHEsSoK5oe1deT6Q-A/zh-cn_image_0000002801309418.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=660D517252080D5188F7718DD1FE7C0FD9288E1A7A4D78B4EA917E018902EA76)
 
 ### 示例6（设置镜像效果）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 配置direction实现Chip布局镜像化展示。
 
@@ -655,11 +655,11 @@ struct ChipPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/vg9jgUAOTV26aDXEuhxLmQ/zh-cn_image_0000002797994058.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=231431EDAA8A3CB9B00A5B6328EAFA1EF42AE64072D696918A0237C8FB61F873)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/CHcq0M5KSyyHJG4Sjd7MTw/zh-cn_image_0000002801149474.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=41751A4547B21548D3F90F6A338C6A63F8D7D7157841CA9281F123F290104198)
 
 ### 示例7（Image类型无障碍朗读）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例代码实现Chip组件Image类型后缀图标的无障碍朗读功能，点击后缀图标播报"图标，按钮，新手提醒"。
 
@@ -749,11 +749,11 @@ struct ChipExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/xkHXDo9ET7Cz6mcneZLMJg/zh-cn_image_0000002826633927.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=77AE52DD54B79B45F2C2E20080928F9B359A78FB9E29B9D3F766AA71621E76C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/oPLs9l-yRqCk63E2sDzk7w/zh-cn_image_0000002829709327.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=527A6F09C8BD7766BD0A791439B3E53492063DAEF27EB521AD002A96535E9F23)
 
 ### 示例8（symbol类型无障碍朗读）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例代码实现Chip组件symbol类型后缀图标的无障碍朗读功能，点击后缀图标播报"音乐，按钮，新手提醒"。
 
@@ -881,11 +881,11 @@ struct ChipExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/wKA6Xas1QKa_JhzIjlAh-w/zh-cn_image_0000002826513991.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF8E5AEC57FA6A80EB4888C1B962F6E7DB8A9EF3D3C03529A8915714738E6AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/pQeWmBobRy-Nu98STxXmrw/zh-cn_image_0000002829749273.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=22C87F9D5D609C46AB00A891860C6DD554393EB4A11CBCF2D6CB798AD81300EF)
 
 ### 示例9（Chip组件无障碍朗读）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 示例展示Chip组件的无障碍属性设置，包括不同的accessibilitySelectedType类型和各种无障碍属性。
 
@@ -985,11 +985,11 @@ struct ChipAccessibilityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/5-lNiDaUT2mksmi51ciPxA/zh-cn_image_0000002798153992.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6580FB722C67563904BF09B806EF7DD935D31DCAD1F3632DCA96D1A74259F6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/SSA-TALOSdK1c3dNjpi5NQ/zh-cn_image_0000002801309420.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=69609D3535AC297EBF015E23E1578CA78D6C79711A703B9EF08676BF9196FC61)
 
 ### 示例10（设置系统材质样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置backgroundSystemMaterial和activatedBackgroundSystemMaterial实现系统材质样式，启用自动反色功能适配标签文本颜色。
 
@@ -1056,5 +1056,5 @@ struct ChipMaterialExample {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Xss4nbh7T_KFBHmvf1pHhg/zh-cn_image_0000002797994060.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D4255D1FA81CC672F90A4F0CFB12DE67E5C8D098713611226FE3A43E52AC4A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/NMzr7Ce_SBaWTuRLnDjQxQ/zh-cn_image_0000002801149476.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6F346F308C9882F81437CD94D25D9E3149A69100E7E4FF2B157DA8DDEDB5C75)
 

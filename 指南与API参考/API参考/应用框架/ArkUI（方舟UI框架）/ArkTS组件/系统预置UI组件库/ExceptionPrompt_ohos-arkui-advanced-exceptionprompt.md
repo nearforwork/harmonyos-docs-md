@@ -1,6 +1,6 @@
 # ExceptionPrompt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 异常提示，适用于有异常需要提示异常内容的情况。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ExceptionPrompt, PromptOptions, MarginType } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { ExceptionPrompt, PromptOptions, MarginType } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## ExceptionPrompt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ExceptionPrompt({ options: PromptOptions, onTipClick?: ()=>void, onActionTextClick?: ()=>void })
 
@@ -49,7 +49,7 @@ ExceptionPrompt({ options: PromptOptions, onTipClick?: ()=>void, onActionTextCli
 
 ## PromptOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 PromptOptions定义options的类型。
 
@@ -69,7 +69,7 @@ PromptOptions定义options的类型。
 
 ## MarginType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 MarginType定义marginType的类型。
 
@@ -86,17 +86,17 @@ MarginType定义marginType的类型。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置异常提示）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了如何设置异常提示的异常图标、异常提示的文字、边距样式和右侧图标按钮的文字内容。
 
@@ -131,11 +131,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/q7-JslkSQl-ZytAwcNPeOg/zh-cn_image_0000002798154016.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D79AD1A3A60C1ABBD7B4859B16C5C93064E397CACC9B918BC60DD3B6C881ECE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/lKam9szIRH-uNV-SY285WQ/zh-cn_image_0000002801309444.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=939055B2E3C7F31A0DE81B9D3019556737CDD0C2E497C1272AE6532597C6A24F)
 
 ### 示例2（设置弹窗类型的异常提示）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用自定义弹窗设置弹窗类型的异常提示。
 
@@ -251,11 +251,11 @@ struct Index1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/LAY7yJzTQ-i4m5eEgDHUeA/zh-cn_image_0000002797994086.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=3257F02F6A5964BF6FEA70E547E79923682A6EC874A3CA27A078EBB5407F9021)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/QmTiC2stTAa0TPmdEh70NQ/zh-cn_image_0000002801149500.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5201C3F2222F82A21D55C360320BF2EC52B6A4DA854B77C53B9DF9962668D30)
 
 ### 示例3（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，该示例通过设置PromptOptions的属性symbolStyle，展示了自定义Symbol类型图标。
 
@@ -293,5 +293,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/2vecW1YERs-i9FFqaBY0jQ/zh-cn_image_0000002826633953.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCBB77DADC0EE8CC405DEDC39FB313E1449A179D1CAF01722E6273AB4EB1F8B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/BrwUn9c1QYWyx6lBtfsWKQ/zh-cn_image_0000002829709353.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD0A9C19D2E3D8BEFDF62208BDF0E072461E89B594DC94F3888B21CE75F87291)
 

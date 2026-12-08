@@ -1,6 +1,6 @@
 # ArkUI_ListItemSwipeActionItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_ListItemSwipeActionItem ArkUI_ListItemSwipeActionItem
@@ -8,7 +8,7 @@ typedef struct ArkUI_ListItemSwipeActionItem ArkUI_ListItemSwipeActionItem
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义列表项侧滑操作项的配置信息。
 

@@ -1,6 +1,6 @@
 # @ohos.inputMethod.ExtraConfig (输入法扩展信息)
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 @ohos.inputMethod.ExtraConfig模块提供输入法扩展信息的数据定义，支持ArkUI编辑框在拉起输入法时传递自定义配置信息给输入法应用。
 
@@ -52,7 +52,7 @@ struct Index2 {
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { InputMethodExtraConfig } from '@kit.IMEKit';
@@ -60,7 +60,7 @@ import { InputMethodExtraConfig } from '@kit.IMEKit';
 
 ## CustomValueType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type CustomValueType = number | string | boolean
 
@@ -76,7 +76,7 @@ type CustomValueType = number | string | boolean
 
 ## InputMethodExtraConfig
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 输入法扩展信息。用于编辑框应用向输入法应用传递自定义键值对配置数据，实现编辑框应用对输入法行为的个性化定制。
 

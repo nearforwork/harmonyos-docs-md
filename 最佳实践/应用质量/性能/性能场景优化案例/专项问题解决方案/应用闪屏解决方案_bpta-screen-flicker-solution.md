@@ -7,6 +7,7 @@
 本文概述几种常见的闪屏场景，分析其成因，并提供针对性解决方案，帮助开发者有效应对这些问题。
 
 * 动画过程闪屏
+
 * 刷新过程闪屏
 
 ## 常见问题
@@ -17,9 +18,9 @@
 
 连续点击后，图标大小会异常变化，导致闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/pBjFpk6QQOuudNK8VPR5ig/zh-cn_image_0000002229337129.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A76544FEA7BB3820B0235993BD1C89F8FA8C252994FC0611F6D61A3560F0674 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/R3xaIJUHSvykx64bqd_OIA/zh-cn_image_0000002800783588.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EE6CE4A68149303170C06D7E4ECB3B451CD547D8BAF8DF25CA37392A9AA3996)
 
-```screen
+```typescript
 @Entry
 @Component
 struct ClickError {
@@ -78,9 +79,10 @@ struct ClickError {
 **解决措施**
 
 * 如果在动画结束回调中设值，可以通过计数器等方法判断属性上是否还有动画。
+
 * 仅在属性上最后一个动画结束时，结束回调中才设值，避免因动画打断导致异常。
 
-  ```screen
+  ```typescript
   @Entry
   @Component
   struct ClickRight {
@@ -143,7 +145,7 @@ struct ClickError {
 
 运行效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/D8Ti5j9tRmenL6Mb8HRlOg/zh-cn_image_0000002229337141.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7AD3D066CDEA7694B1BAAD16692A613C2F3467A2E755E5FE7A75EAC871D930C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/yY0I-PDWTlm6VfWDLasenA/zh-cn_image_0000002829343447.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B580ECEBC6E60485CB4AE2AE1F90F046BF0E020B3333C058419EAD59021C3A4)
 
 ### 动画过程中，Tabs页签切换场景下的闪屏问题
 
@@ -151,9 +153,9 @@ struct ClickError {
 
 滑动Tabs组件时，上方标签不能同步更新。下方内容完全切换后，标签闪动跳转，产生闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/jXv5OO-hRJ-0v3J8zjr4iA/zh-cn_image_0000002229451637.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=6649E85AD88CCF18F500D42CBD2822F85AA351954E4AC941C50B83D47A9950A1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/wHO2ItbSScOEaVne2tluZw/zh-cn_image_0000002829303399.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F899655B27DB5FEDFD5254F77365A273EF009B75555F963FDAE4ADD428BC53BC)
 
-```screen
+```typescript
 @Entry
 @Component
 struct TabsContainer {
@@ -245,7 +247,7 @@ struct TabsContainer {
 
 在左右跟手翻页过程中，通过TabsAnimationEvent事件获取手指滑动距离，改变下划线在前后两个子页签间的位置。离手触发翻页动画时，同步触发下划线动画，确保下划线与页面左右转场动画同步。事件具体请参阅[TabsAnimationEvent对象说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#tabsanimationevent11对象说明)。
 
-```screen
+```typescript
 build() {
   Stack({ alignContent: Alignment.TopStart }) {
     Tabs({ barPosition: BarPosition.Start }) {
@@ -324,7 +326,7 @@ build() {
 
 TabsAnimationEvent方法如下所示。
 
-```screen
+```typescript
 private getCurrentIndicatorInfo(index: number, event: TabsAnimationEvent): Record<string, number> {
   let nextIndex = index;
   if (index > 0 && event.currentOffset > 0) {
@@ -362,7 +364,7 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
 
 运行效果如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/46RVYfHjS26N-qRcOrkG-A/zh-cn_image_0000002229337133.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=5698E7B283D44791C23DD3E444A10660A987BE5E852C6DF2A48F51F46C64A99C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/MsUvk-DnSS2D-NAP0RehcA/zh-cn_image_0000002800943518.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B47A6477064EB6556D1D55346794A0A8465561EB25F2FBE6C82055D9BBD43DC0)
 
 ### 刷新过程中，ForEach键值生成函数未设置导致的闪屏问题
 
@@ -370,9 +372,9 @@ private startAnimateTo(duration: number, leftMargin: number, width: number) {
 
 下拉刷新时，应用卡顿，出现闪屏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/4lsy3urcSDm1eTGkx7cPYQ/zh-cn_image_0000002229337137.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=A55127192FCC717E8BCC66B661804D9460BD293C681CFF4B0EA0F79E410F40F6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/hA2ZRFnkS4W2sU0JMAm-WQ/zh-cn_image_0000002800783590.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BAF4A7F2748F510A9B4C1F5105F3558D000ACED764D9C006B63BF50EA68D2AC)
 
-```screen
+```typescript
 @Builder
 private getListView() {
   List({
@@ -410,7 +412,7 @@ ForEach提供了一个名为keyGenerator的参数，这是一个函数，开发�
 
 在ForEach第三个参数中定义自定义键值的生成规则，即(item: NewsData, index?: number) => item.id，这样可以在渲染时降低重复组件的渲染开销，从而消除闪屏问题。可参考ForEach组件[使用建议](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-rendering-control-foreach#使用建议)。
 
-```screen
+```typescript
 @Builder
 private getListView() {
   List({
@@ -440,14 +442,16 @@ private getListView() {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/yFMxnfv4QP-fHuMHBNEk-A/zh-cn_image_0000002194011344.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55E048614339FA7ECE9D7593585B5E54A05A0164855227D57567C50112E4E1C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/AEgLQrYrR76xK_hBGPNVfQ/zh-cn_image_0000002829343449.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=33EA7EDFF729314F4A4713F2F145A0A06E9054948EED0DFC60ECE5A276945E5F)
 
 ## 总结
 
 当出现应用闪屏问题时，首先确定可能的原因，分别测试每个原因。找到问题后，尝试使用相应的解决方案，以消除问题现象。
 
 * 在应用连续点击场景下，通过计数器优化动画逻辑。
+
 * 在Tabs页签切换场景下，完善动画细粒度，提高流畅表现。
+
 * 在ForEach刷新内容过程中，根据业务场景调整键值生成函数。
 
 ## 示例代码

@@ -10,7 +10,7 @@ Native代码调试依赖LLDB调试器，请参考[LLDB高性能调试器](https:
 >
 > * 如果调试时启用编译器优化，增加编译优化选项或使用[release编译模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-compilation-options-customizing-guide#section192461528194916)等，编译器会对编译后的汇编指令进行更改，从而使得代码运行更加高效。但优化后的指令难以与原始代码形成映射关系，可能会导致在调试的过程中出现异常或错误信息，例如局部变量信息被删除、无法正确跳转到期望的代码行等。因此，在调试的过程中需要关闭编译优化选项或者使用debug编译模式，避免因优化而导致的异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/WdwY2VwdQyaYnaLcjh0A1g/zh-cn_image_0000002821823335.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=913BE6E123C93BFC291985C9114F96E31DEF575DBA8F42B14AF2DC442F2B92B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/kjgRXuoGS0O-2N4K9IXkQw/zh-cn_image_0000002821823335.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB4BAD93C482602B520B3044BE7D5408C3AC5C60C89BFAA0B2915AA78870A5D3)
 
 **Debugger**页签中还支持自定义以下配置：
 

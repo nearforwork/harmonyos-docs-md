@@ -27,7 +27,7 @@
    >
    > * 如果开发者应用的compatibleSdkVersion>=14，则接入IAP Kit不要求开发者[添加公钥指纹](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview#条件必选添加公钥指纹)以及配置应用身份信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Lo04FBl_SgKOvJ1oU2QcFw/zh-cn_image_0000002798152512.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=195D902625A976C72C634B48D55C1C498FF86719A46A3FAA566E83471382AED0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/aCyiLvV_TFOhHK4I1k54zQ/zh-cn_image_0000002801307942.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=30278CBE2AAF36F11EE1BE6B31DAE8843DC392AFC036AA30F5E0544D845AE115)
 2. 在工程"entry/src/main/module.json5"的**module** 节点增加如下**client_id**属性配置，用于数字商品服务接口的应用身份鉴权。
 
    ```JSON5

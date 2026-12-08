@@ -19,28 +19,28 @@ Map Kit提供2种方式开通地图服务：
 
 1. 登录DevEco Studio应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/XdVQdytUTvqMeIi4AJevFg/zh-cn_image_0000002797992824.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAA808FD7EB2A533A27F3FFBF6C199C54A295162B1716AA4AA07F5EFC69CA92E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/0V9M_S_iQq6ADqkErtZaEA/zh-cn_image_0000002801148242.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=F294505D46E0941C616747A3C2CCF94E8522A02ED32D4D1E18701D1E26F44A17)
 2. 选择文件，点击项目结构。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/6UTuQXsVTNykORY8ImChfQ/zh-cn_image_0000002826632691.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5B7396F48F0B2879A736DF09E965D670060EF66C26086A6213DF30F5A389DBC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/xv3SmKUeQOe4ydV9rOCMmg/zh-cn_image_0000002829708097.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=375F22267C7A8F1C533F4EADA7E2557E0DE92E7D17D5D0B3C0C50735A8422B2D)
 3. 进入"Signing Configs"页面，点击"Enable open capabilities"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/9rM74Xn0S3eZj50Yl5BarA/zh-cn_image_0000002826512749.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ACC7C0FBE2B15465F4F02F40CBD2EB793C523699857C2BB2F442BB1BB22EEE9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/ZHHOfebySFCJ5_PpJAYQKg/zh-cn_image_0000002829748039.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=73D9B048EACE6B2FC496BB80C72060FB11AF7726C3C26B912BA57CAAA2F841FA)
 4. 勾选"Map Kit"选项，点击"OK"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/emHVOHsXRdyn1e0yuNLBPA/zh-cn_image_0000002798152754.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B67C194A30C3D49CFA3CC56954BFFD5844892AD1EC3D595619BAC3ED2691154C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/NOrUxP5kQQ-w1Pbwbtyfog/zh-cn_image_0000002801308184.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=903BA723970B69EDD736355D2256469D9DF8ABA10AF28178318AB8B9C3438AD5)
 5. 选择"Apply"应用地图服务配置，点击"OK"完成地图服务配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/wDxmPk38QpCIUh3A1Ihxwg/zh-cn_image_0000002797992826.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=38EA5A9D0E4E6910A8B41D6CA651854EF5C4C1B3F08E5B94B8B4994E88607C2D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/HsRv05ZxQvi3taTldz_7gA/zh-cn_image_0000002801148244.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F9AE7158D38F20AF378FFBE161A342ED34AE4B2BFB020ECE00EEBA92E62C872)
 
 方式二：通过HarmonyOS 开发者中心网站开通地图服务。
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)网站，选择"应用管理"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/45bFl9JoS12llH9k20s6pw/zh-cn_image_0000002826632693.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6650F7BAA0F69CD6B24A6D4F4E96D6BF0C58CEC2772A527060CEF08C57C9DB2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/qnr4D_TgSWiFejKtN_V8IQ/zh-cn_image_0000002829708099.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3F4803B1B88CFDE33C0CAC06046A5B60BF2E81D24A26C705F010EB5A5F1CB68)
 2. 选择开放能力管理，找到"地图服务"开关，打开开关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/z3ZiD5kBR9uxmWXYMDiXuA/zh-cn_image_0000002826512751.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=11BDAA04F48DAD206E4C7BDE2AD89048293C89F7B5677B315EBB2EF810440051)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/WZyM6sbuQBm5xBEpEixv2Q/zh-cn_image_0000002829748041.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F3B4A44110F44999BA5030719B97467229B9C7DE78320814E4677031A8FA7B6)
 3. 确认已经开启"地图服务"开放能力，并完成签名。
 
    * 调试阶段必须[申请调试证书](https://developer.huawei.com/consumer/cn/doc/app/agc-help-add-debugcert-0000001914263178)、[注册设备](https://developer.huawei.com/consumer/cn/doc/app/agc-help-add-device-0000002283189937)、开启"地图服务"后重新[申请调试Profile文件](https://developer.huawei.com/consumer/cn/doc/app/agc-help-debug-profile-0000002248181278)，并完成[手动签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing-manual)。

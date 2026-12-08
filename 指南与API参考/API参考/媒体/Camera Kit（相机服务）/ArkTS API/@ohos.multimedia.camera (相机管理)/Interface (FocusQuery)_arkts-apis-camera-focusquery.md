@@ -1,6 +1,6 @@
 # Interface (FocusQuery)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 提供了查询是否支持当前对焦模式的方法。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -18,7 +18,7 @@ import { camera } from '@kit.CameraKit';
 
 ## isFocusModeSupported^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isFocusModeSupported(afMode: FocusMode): boolean
 
@@ -68,7 +68,7 @@ function isFocusModeSupported(photoSession: camera.PhotoSession): boolean {
 
 ## isLockFocusTrackingSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isLockFocusTrackingSupported(): boolean
 

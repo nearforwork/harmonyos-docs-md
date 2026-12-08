@@ -128,7 +128,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2,"params":{
 6. 单击想要排查的句柄，展开其调用栈，如下图6处。
 7. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/qZL0nmD-RCaGsQ4Ict6Uag/zh-cn_image_0000002729611109.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE7C746C383AE1B259B5ABAA12FC85EBFF6D0BE8DC0F59110D91C9079DC5900D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/M0-N9EGLQZmIEIwQurKCLg/zh-cn_image_0000002829085843.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B615CD1D03A26A3F8D7CC3BFF92E07EC84D46C5AA920E9F2D225FF22CCD86A)
 
 ## 开发态分析方法
 

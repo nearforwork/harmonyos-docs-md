@@ -1,6 +1,6 @@
 # OH_ImagePackerNative
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_ImagePackerNative OH_ImagePackerNative
@@ -8,7 +8,7 @@ typedef struct OH_ImagePackerNative OH_ImagePackerNative
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 OH_ImagePackerNative用于将ImageSource、PixelMap、Picture或PixelMap序列编码为图片数据或文件。
 

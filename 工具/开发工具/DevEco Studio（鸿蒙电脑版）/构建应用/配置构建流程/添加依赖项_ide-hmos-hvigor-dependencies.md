@@ -85,7 +85,7 @@
 
 对比步骤2和3的构建日志，您会发现，步骤2会打印HAR相关的日志，如下图红框所示，步骤3并没有任何关于HAR的日志打印。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/20lhuXYBQ3S94jQ5QOpQ6g/zh-cn_image_0000002820681053.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF70E15D58BDACA87C6EDFEEEBF0BD8162846FBF01E76FBC962C9124502D644D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/L0Pm8XoWQReYkNBB7GvQew/zh-cn_image_0000002827031303.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=F09106925C85D569893360365E10EF71BB618B397F199DD6ED8E693B1C1A69B4)
 
 以上仅仅是日志的差异，为了确保编译正常，不建议将依赖项配置在工程级oh-package.json5中，下文将通过表格说明编译时具体的处理逻辑和可能造成的异常结果。
 

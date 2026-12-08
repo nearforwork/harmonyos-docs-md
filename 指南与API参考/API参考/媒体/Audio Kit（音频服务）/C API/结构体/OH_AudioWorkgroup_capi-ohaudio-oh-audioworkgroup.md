@@ -1,6 +1,6 @@
 # OH_AudioWorkgroup
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_AudioWorkgroup OH_AudioWorkgroup;
@@ -8,7 +8,7 @@ typedef struct OH_AudioWorkgroup OH_AudioWorkgroup;
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明音频工作组。用于对关键音频线程进行分组管理。
 

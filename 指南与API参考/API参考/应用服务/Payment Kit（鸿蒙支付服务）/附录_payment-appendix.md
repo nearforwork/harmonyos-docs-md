@@ -1,10 +1,10 @@
 # 附录
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 获取对应的UTC过期时间示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```Java
 /**

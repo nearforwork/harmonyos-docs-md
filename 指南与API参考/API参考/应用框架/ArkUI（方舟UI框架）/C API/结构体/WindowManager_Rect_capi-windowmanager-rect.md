@@ -1,6 +1,6 @@
 # WindowManager_Rect
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} WindowManager_Rect
@@ -8,7 +8,7 @@ typedef struct {...} WindowManager_Rect
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义窗口矩形结构体，包含窗口位置和宽高信息。
 
@@ -20,11 +20,11 @@ typedef struct {...} WindowManager_Rect
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------|:--------------------|

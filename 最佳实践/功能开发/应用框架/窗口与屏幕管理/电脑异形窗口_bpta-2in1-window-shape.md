@@ -174,10 +174,10 @@
 ### 实现效果
 
 **图1**圆形子窗口效果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/mrtC7jrnRtuXh_xGXTkc3A/zh-cn_image_0000002229337273.png?HW-CC-KV=V1&HW-CC-Date=20261201T094830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2753914F640DDE3D92CF4F3FA59C00FAE268E380998A98C1F67A27CA2D93CB12 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/oc3A1IExSE-4-U7PullRMA/zh-cn_image_0000002829086139.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B5E5334586B284407338B194A1351254A142D61F6EEFCABBD650CC9C00C90A9 "单击放大")
 
 **图2**三角形子窗口效果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/4t7v5HznS5yWJFHTF8eAzw/zh-cn_image_0000002194011476.png?HW-CC-KV=V1&HW-CC-Date=20261201T094830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB2C35599711EB19CD230125AD67A449B99388D84AE8219CD871A043D76C4AC8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/D5uomB3WQOi7zo70sFakRA/zh-cn_image_0000002800526274.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CD63880D5913BD7CB913B169E003CFA33BAADE2A4E69CD5356CB987F60BA371 "单击放大")
 
 ## 不规则形状窗口
 
@@ -186,7 +186,7 @@
 待开发的异形窗口，呈现出不规则的形状。这种情况通常先由设计人员提供图形文件，开发人员以文件为输入，基于ArkUI提供的图片处理能力，转化为相应的形状掩码，最后实现不规则的窗口形状。
 
 **图3**不规则示例图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/UciLkl7HSKaG3aFd2oiCvQ/zh-cn_image_0000002229451765.png?HW-CC-KV=V1&HW-CC-Date=20261201T094830Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B8023037AF64CF16B239366A12D6A9168A3B44C64AB1B1F95A19F4AD775E7C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/N0dcWQVBTbCEUfNqg6DdFA/zh-cn_image_0000002829206081.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DFC5A07E95C7C25C82D599692810F7B98A3D31BF841170BC41EE686B54E28C6)
 
 本节以上图为例说明不规则形状窗口的实现过程。
 
@@ -297,7 +297,7 @@
 ### 实现效果
 
 **图4**不规则形状子窗口效果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/7xsccFViQx-nBXk9Pct1uA/zh-cn_image_0000002193851884.png?HW-CC-KV=V1&HW-CC-Date=20261201T094830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D62D1FAF666CCE8B04C3BEAD1895C0C0031153070A6E337B28EE1BFED3A32680 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/eJaSfl3gQhe-kzY8Bj3cXA/zh-cn_image_0000002829206079.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6CE99FEDE0FE4E25B0098DD7787894A6315108DD36150004E9D0E996E597C5 "单击放大")
 
 ## **示例代码**
 

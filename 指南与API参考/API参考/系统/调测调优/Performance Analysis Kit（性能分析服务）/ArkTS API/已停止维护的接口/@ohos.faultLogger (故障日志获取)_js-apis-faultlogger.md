@@ -1,6 +1,6 @@
 # @ohos.faultLogger (故障日志获取)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用可以使用faultLogger接口查询系统侧缓存的当前应用的故障日志。接口以应用包名和系统分配的UID作为唯一键值。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { FaultLogger } from '@kit.PerformanceAnalysisKit';
@@ -25,7 +25,7 @@ import { FaultLogger } from '@kit.PerformanceAnalysisKit';
 
 ## FaultType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 故障类型枚举。
 
@@ -40,7 +40,7 @@ import { FaultLogger } from '@kit.PerformanceAnalysisKit';
 
 ## FaultLogInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 故障信息数据结构，获取到的故障信息的数据结构。
 
@@ -59,7 +59,7 @@ import { FaultLogger } from '@kit.PerformanceAnalysisKit';
 
 ## FaultLogger.query^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(faultType: FaultType, callback: AsyncCallback<Array<FaultLogInfo>>) : void
 
@@ -118,7 +118,7 @@ try {
 
 ## FaultLogger.query^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(faultType: FaultType) : Promise<Array<FaultLogInfo>>
 
@@ -180,7 +180,7 @@ async function getLog() {
 
 ## FaultLogger.querySelfFaultLog^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySelfFaultLog(faultType: FaultType, callback: AsyncCallback<Array<FaultLogInfo>>) : void
 > 说明
@@ -228,7 +228,7 @@ FaultLogger.querySelfFaultLog(FaultLogger.FaultType.JS_CRASH, queryFaultLogCallb
 
 ## FaultLogger.querySelfFaultLog^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySelfFaultLog(faultType: FaultType) : Promise<Array<FaultLogInfo>>
 > 说明

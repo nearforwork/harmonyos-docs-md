@@ -18,15 +18,15 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ### 摘要算法（一次性传入）
 
-1. 调用[OH_CryptoDigest_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_create)，指定摘要算法SHA3-256，生成摘要实例（OH_CryptoDigest）。
+1. 调用[OH_CryptoDigest_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_create)，指定摘要算法SHA3-256，生成摘要实例（OH_CryptoDigest）。
 
-2. 调用[OH_CryptoDigest_Update](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_update)，传入自定义消息，进行摘要更新计算。单次update长度没有限制。
+2. 调用[OH_CryptoDigest_Update()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_update)，传入自定义消息，进行摘要更新计算。单次update长度没有限制。
 
-3. 调用[OH_CryptoDigest_Final](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_final)，获取摘要计算结果。
+3. 调用[OH_CryptoDigest_Final()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_final)，获取摘要计算结果。
 
-4. 调用[OH_CryptoDigest_GetLength](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_getlength)，获取摘要计算长度，单位为字节。
+4. 调用[OH_CryptoDigest_GetLength()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_getlength)，获取摘要计算长度，单位为字节。
 
-5. 调用[OH_DigestCrypto_Destroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_digestcrypto_destroy)，销毁摘要实例（OH_CryptoDigest）。
+5. 调用[OH_DigestCrypto_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_digestcrypto_destroy)，销毁摘要实例（OH_CryptoDigest）。
 
 以单次传入数据获取摘要计算结果为例：
 
@@ -34,7 +34,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
     #include "CryptoArchitectureKit/crypto_digest.h"
     #include <cstring>
 
-    OH_Crypto_ErrCode doTestSha3Md()
+    OH_Crypto_ErrCode DoTestSha3Md()
     {
         OH_Crypto_ErrCode ret;
         OH_CryptoDigest *ctx = nullptr;
@@ -64,15 +64,15 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ### 分段摘要算法
 
-1. 调用[OH_CryptoDigest_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_create)，指定摘要算法SHA3-256，生成摘要实例（OH_CryptoDigest）。
+1. 调用[OH_CryptoDigest_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_create)，指定摘要算法SHA3-256，生成摘要实例（OH_CryptoDigest）。
 
-2. 传入自定义消息，将一次传入数据量设置为20字节，多次调用[OH_CryptoDigest_Update](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_update)，进行摘要更新计算。
+2. 传入自定义消息，将一次传入数据量设置为20字节，多次调用[OH_CryptoDigest_Update()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_update)，进行摘要更新计算。
 
-3. 调用[OH_CryptoDigest_Final](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_final)，获取摘要计算结果。
+3. 调用[OH_CryptoDigest_Final()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_final)，获取摘要计算结果。
 
-4. 调用[OH_CryptoDigest_GetLength](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_getlength)，获取摘要计算长度，单位为字节。
+4. 调用[OH_CryptoDigest_GetLength()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_cryptodigest_getlength)，获取摘要计算长度，单位为字节。
 
-5. 调用[OH_DigestCrypto_Destroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_digestcrypto_destroy)，销毁摘要实例（OH_CryptoDigest）。
+5. 调用[OH_DigestCrypto_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-digest-h#oh_digestcrypto_destroy)，销毁摘要实例（OH_CryptoDigest）。
 
 以下使用分段传入数据，获取摘要计算结果为例：
 
@@ -83,7 +83,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
     static constexpr int INT_640 = 640;
 
-    OH_Crypto_ErrCode doLoopSha3Md()
+    OH_Crypto_ErrCode DoLoopSha3Md()
     {
         OH_Crypto_ErrCode ret;
         OH_CryptoDigest *ctx = nullptr;

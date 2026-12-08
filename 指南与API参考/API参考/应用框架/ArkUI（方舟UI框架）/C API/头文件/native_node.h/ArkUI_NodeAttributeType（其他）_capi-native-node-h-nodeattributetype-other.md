@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（其他）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的其他属性样式集合，包含组件交互、获焦、离屏渲染和点击距离等属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_ENABLED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ENABLED = 6
@@ -46,7 +46,7 @@ NODE_ENABLED = 6
 
 ## NODE_FOCUSABLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FOCUSABLE = 39
@@ -72,7 +72,7 @@ NODE_FOCUSABLE = 39
 
 ## NODE_RENDER_GROUP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RENDER_GROUP = 80
@@ -98,7 +98,7 @@ NODE_RENDER_GROUP = 80
 
 ## NODE_CLICK_DISTANCE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CLICK_DISTANCE = 97
@@ -118,7 +118,7 @@ NODE_CLICK_DISTANCE = 97
 
 ## NODE_ALLOW_FORCE_DARK
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_ALLOW_FORCE_DARK = 108

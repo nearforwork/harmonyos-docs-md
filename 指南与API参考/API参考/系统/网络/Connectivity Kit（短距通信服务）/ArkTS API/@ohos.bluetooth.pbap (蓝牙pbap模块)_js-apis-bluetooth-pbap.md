@@ -1,6 +1,6 @@
 # @ohos.bluetooth.pbap (蓝牙pbap模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供基于电话簿访问协议（Phone Book Access Profile，[PBAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#pbap)）的蓝牙电话簿访问能力，支持创建[PSE](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#pse)服务端实例、获取设备间蓝牙电话簿服务连接状态等，适用于本端设备作为PSE对外提供电话簿访问服务的场景，可帮助开发者快速实现蓝牙电话簿的共享与连接管理功能。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { pbap } from '@kit.ConnectivityKit';
@@ -17,7 +17,7 @@ import { pbap } from '@kit.ConnectivityKit';
 
 ## BaseProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BaseProfile = baseProfile.BaseProfile
 
@@ -31,7 +31,7 @@ type BaseProfile = baseProfile.BaseProfile
 
 ## pbap.createPbapServerProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPbapServerProfile(): PbapServerProfile
 
@@ -69,7 +69,7 @@ try {
 
 ## pbap.createPbapClientProfile
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 createPbapClientProfile(): PbapClientProfile
 

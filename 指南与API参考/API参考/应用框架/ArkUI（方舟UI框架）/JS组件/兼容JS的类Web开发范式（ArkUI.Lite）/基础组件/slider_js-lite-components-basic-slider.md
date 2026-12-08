@@ -1,6 +1,6 @@
 # slider
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动条组件，用来快速调节设置值，如音量、亮度等。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|默认值|必填|描述|
 |:----|:-----|:--|:-|:-------------------------------------|
@@ -29,7 +29,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|参数|描述|
 |:--------|:---------------------------------------------------------------------------------------------------------------|:-------------|
@@ -47,7 +47,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|默认值|必填|描述|
 |:------------------------------|:--------------------------|:------|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -68,7 +68,7 @@
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|参数|描述|
 |:-------|:-----------------|:-------------------------------------------------------------------------------------------|
@@ -76,7 +76,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```html
 <!-- xxx.hml -->
@@ -121,5 +121,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/A498o1beSk2T_qLwLF1IWQ/zh-cn_image_0000002797994412.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE1C23BD715E79AFB4A69FF65DFE254FE1A4F288701F3573469216DF4D933C76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/uwlEiVx9TKecrsBfCF2fBA/zh-cn_image_0000002801149818.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3FDA517AB905E92D73443161AADC1258D08ADD52821B67F18150110B4AA5D67)
 

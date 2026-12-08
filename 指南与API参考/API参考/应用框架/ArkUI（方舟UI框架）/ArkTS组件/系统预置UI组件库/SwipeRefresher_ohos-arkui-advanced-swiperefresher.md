@@ -1,6 +1,6 @@
 # SwipeRefresher
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 内容加载指获取内容并加载出来，常用于衔接展示下拉加载的内容。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { SwipeRefresher } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { SwipeRefresher } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## SwipeRefresher
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 SwipeRefresher({content?: ResourceStr, isLoading: boolean})
 
@@ -48,7 +48,7 @@ SwipeRefresher({content?: ResourceStr, isLoading: boolean})
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 展示设置属性content为空字符串及不为空、isLoading为true和false的不同加载效果。
 
@@ -77,5 +77,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/fBEBlU49Q8mHiQKzTJ80EA/zh-cn_image_0000002826514055.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A117B08B6D449AC4DB9B8B2299E9A4970BFF9DAF28459BBB17F92AA8AD9FA93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/XlrYHqQ6Qfu3u3Ped_zbPw/zh-cn_image_0000002829749335.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8ACCFEDFFEF24D3C067A92053D4F664631E469852D15E83E591AA76582CB2C7)
 

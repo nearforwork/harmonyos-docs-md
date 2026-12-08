@@ -1,6 +1,6 @@
 # div
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 基础容器，用作页面结构的根节点或将内容进行分组。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:----|:-----|:--|:-|:-------------------------------------|
@@ -26,7 +26,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:--------|:---------------------------------------------------------------------------------------------------------------|:----------|
@@ -36,7 +36,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:------------------------------|:--------------------------|:--------------------------|:-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -60,7 +60,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 1. Flex样式
 
@@ -107,7 +107,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/-sn2zOXoS5CY7RFY-fAKKA/zh-cn_image_0000002797994404.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A45F69162045BF76AB36C552A720A68E900E6867E5DF314AD862B8A1042E2CE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/Qiz0xB_vSbyeUy1XwpRIBA/zh-cn_image_0000002801149810.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FA56BBC6F283739CC2838E3CC3873D9394114003CEDB1E030CB8E37CC2008BA)
 2. Flex Wrap样式
 
    ```html
@@ -154,5 +154,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/fueq_o-7QPy4v5m-LaOHBA/zh-cn_image_0000002826634273.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3C360DCBB8DFB865BF9AF1714D2030D43BD6CE7F97211172E75D43184865988)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/TQ6mrfgkRjyFwO6aEfAuyQ/zh-cn_image_0000002829709665.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F8729DB121D796BB698DEF901DDFC2368B038A5F7AA368119A76F4581EA9843)
 

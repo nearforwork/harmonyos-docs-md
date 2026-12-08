@@ -4,7 +4,7 @@
 
 HAR模块的工程结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/HxGMpf4jQXu5UYCB1WCe1A/zh-cn_image_0000002821743337.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=33258CEF2312029CD6BEC4E74163B97D523B571B6D32614EB33076C1B8568AC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/hSmi_nNKR92f_Ewz8hIlMw/zh-cn_image_0000002821743337.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=500D7C5CB03B1F43DACB62ADA081CB84694D9D539EF0B94A696D9D7F04610A33)
 
 相关字段的描述如下，其余字段与Entry或Feature模块相关字段相同，可参考[工程介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-project-overview)。
 
@@ -23,7 +23,7 @@ HAR模块的工程结构如下图所示：
 1. 鼠标移到工程目录顶部，单击右键，选择**New > Module**，在工程中添加模块。
 2. 在**Choose Your Ability Template** 界面中，选择**Static Library** ，并单击**Next**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/4Tyl-KpsSC2RqvVbCoB_aw/zh-cn_image_0000002821823341.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=07CFD2BDEDD698FF3EB8169E96FE3283C94DFD750B84B0180E2086F082B1FFCA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Obcfq_ETTbKJv-NMf-oJbA/zh-cn_image_0000002821823341.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFB0C1776F39FB695F514EA356B019595C483DF9B0A095D5F8673A3375430A29)
 
 3. 在**Configure New Module** 界面中，设置新添加的模块信息，设置完成后，单击**Finish**完成创建。
 
@@ -32,21 +32,21 @@ HAR模块的工程结构如下图所示：
    * **Enable native**：创建用于调用C++代码的模块。
    * **C++ Standard：**C++标准库，取值包括：Toolchain Default、C++11、C++14，仅打开Enable native时需要配置。从DevEco Studio 6.0.1 Beta1开始支持。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/UWqjnmQxTtWlGK9xsmsK3g/zh-cn_image_0000002792863422.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AEEB98821CD7A92EA34E06CBB7B4A0F43361B39438212F6EBDED49A532921AA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/H7X-R0xnT6iDREbUqT9SIQ/zh-cn_image_0000002792863422.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEA60D37CD271567D6B624BB7037DBB9D2B08A36B2192782B491F986D9F9F795)
 
    创建完成后，会在工程目录中生成HAR模块及相关文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/SgQuq2G7TSqLi3w06sBfqg/zh-cn_image_0000002821743329.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4CB6BA2E4491E7CB8DCB5EE7078BEFF0A5B7D76A267E65F3C2F7B47695C5BE8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/kSpyOKmXQy-D8DB8GpkJSQ/zh-cn_image_0000002821743329.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=71401105102CA512DA9FB2C48E6F3A9F4506DD7732111C9F11047654DA3CFE43)
 
 ## 编译HAR模块
 
 开发完HAR模块后，选中模块名，然后通过DevEco Studio菜单栏的**Build > Make Module ${libraryName}** 进行编译构建，生成HAR。HAR可供工程其他模块引用，或将HAR上传至ohpm仓库，供其他开发者下载使用。更多使用说明请参考[构建HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-har)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/v5zbnnRnS9S-GqTk1olQAg/zh-cn_image_0000002793023388.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B649A224BBED8516AD9A0C63AD2B22175697E20BB1C574976444029BA05ED3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/v7nMzbusTDaQjLt-_Qyipg/zh-cn_image_0000002793023388.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EF7CC60AD8A0B3460A8385818C82377CBB0D3F9609FD80B26FAE4DAB3C5F4B)
 
 编译构建的HAR可在模块下的build目录下获取，包格式为*.har。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/7GCo84VyRw2RgKMgeDbxWA/zh-cn_image_0000002793023390.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=E28E4CF40D29FE41D867711997C5B0176A1047B351D7E1EFA3A7448F81C0FA60)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/XuLOcjdZS4mdVxGx-yPWZA/zh-cn_image_0000002793023390.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ACD22E31A337081B62DA42C90A7D10E9D451609AFC895C3C0EBFD2BA8DC1502)
 
 在编译构建HAR时，请注意以下事项：
 

@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## MessageLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ConsoleMessage的信息级别。
 > 说明
@@ -27,7 +27,7 @@ ConsoleMessage的信息级别。
 
 ## ConsoleMessageSource^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ConsoleMessage的日志来源。
 
@@ -51,7 +51,7 @@ ConsoleMessage的日志来源。
 
 ## MixedMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 混合内容模式。
 
@@ -65,7 +65,7 @@ ConsoleMessage的日志来源。
 
 ## HitTestType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 点击事件检测结果类型。
 
@@ -87,7 +87,7 @@ ConsoleMessage的日志来源。
 
 ## CacheMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 缓存模式。
 
@@ -102,7 +102,7 @@ ConsoleMessage的日志来源。
 
 ## OverScrollMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置Web的过滚动模式为关闭或开启。
 
@@ -115,7 +115,7 @@ ConsoleMessage的日志来源。
 
 ## BlurOnKeyboardHideMode^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置手动收起软键盘时Web元素是否失焦。
 
@@ -130,7 +130,7 @@ ConsoleMessage的日志来源。
 
 ## WebDarkMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Web深色模式的配置，用于控制网页内容的深色主题显示，帮助开发者根据用户偏好和系统主题提升视觉体验和可读性。
 
@@ -144,7 +144,7 @@ Web深色模式的配置，用于控制网页内容的深色主题显示，帮�
 
 ## WebCaptureMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Web屏幕捕获模式。
 
@@ -156,7 +156,7 @@ Web屏幕捕获模式。
 
 ## ThreatType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义网站风险类型。
 
@@ -173,7 +173,7 @@ Web屏幕捕获模式。
 
 ## RenderExitReason^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRenderExited接口返回的渲染进程退出的具体原因。
 
@@ -189,7 +189,7 @@ onRenderExited接口返回的渲染进程退出的具体原因。
 
 ## SslError^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSslErrorEventReceive接口返回的SSL错误的具体原因。
 
@@ -204,7 +204,7 @@ onSslErrorEventReceive接口返回的SSL错误的具体原因。
 
 ## FileSelectorMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文件选择器的模式，用于控制文件选择器的打开方式和行为，帮助开发者实现文件上传等文件操作场景。
 
@@ -219,7 +219,7 @@ onSslErrorEventReceive接口返回的SSL错误的具体原因。
 
 ## WebLayoutMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Web布局模式的配置，用于控制Web内容的页面布局方式，帮助开发者根据屏幕尺寸和显示需求优化网页的适配性和用户体验。
 
@@ -232,7 +232,7 @@ Web布局模式的配置，用于控制Web内容的页面布局方式，帮助�
 
 ## RenderProcessNotRespondingReason^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触发渲染进程无响应回调的原因。
 
@@ -245,7 +245,7 @@ Web布局模式的配置，用于控制Web内容的页面布局方式，帮助�
 
 ## ProtectedResourceType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类型，用于控制MIDI、相机、麦克风、传感器等敏感资源的访问权限，帮助开发者在保护用户隐私的同时提供丰富的Web功能。
 
@@ -260,7 +260,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## ContextMenuSourceType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触发上下文菜单的事件来源。
 
@@ -274,7 +274,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## ContextMenuMediaType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触发上下文菜单的网页元素类型。
 
@@ -287,7 +287,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## ContextMenuDataMediaType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 触发上下文菜单的网页元素类型（增强获取类型能力）。
 
@@ -303,7 +303,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## ContextMenuInputFieldType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入框类型。
 
@@ -320,7 +320,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## NativeEmbedStatus^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义同层标签生命周期，当加载页面中有同层标签会触发CREATE，同层标签移动或者放大会触发UPDATE，退出页面会触发DESTROY。
 
@@ -336,7 +336,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## NativeEmbedParamStatus^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 定义同层渲染object标签内嵌param元素的状态变化类型，当添加param元素时触发ADD，修改param元素属性触发UPDATE，删除param元素触发DELETE。
 
@@ -350,7 +350,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## ContextMenuEditStateFlags^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支持以按位或的方式使用此枚举。例如，如果需要同时支持CAN_CUT、CAN_COPY和CAN_SELECT_ALL，可使用CAN_CUT | CAN_COPY | CAN_SELECT_ALL或11。
 
@@ -366,7 +366,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## WebNavigationType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义navigation类型。
 
@@ -382,7 +382,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## RenderMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义Web组件的渲染方式，默认为异步渲染模式。
 
@@ -397,7 +397,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## ViewportFit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网页meta中viewport-fit配置的视口类型。
 
@@ -411,7 +411,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## WebKeyboardAvoidMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 软键盘避让的模式。
 
@@ -426,7 +426,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## WebElementType^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网页元素信息。
 
@@ -442,7 +442,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## WebResponseType^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单的响应类型。
 
@@ -457,7 +457,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## AudioSessionType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 应用中Web音频类型，用于控制Web音频的音频流类型和行为，帮助开发者根据应用场景优化音频体验，如支持网页游戏声音与系统音乐同时播放。
 
@@ -471,7 +471,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## GestureFocusMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 手势获焦的模式。
 
@@ -484,7 +484,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## WebRotateEffect^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 组件旋转时，宽高动画过程中组件内容如何填充以适应新尺寸的方式。
 
@@ -497,7 +497,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## WebBypassVsyncCondition^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 跳过渲染vsync条件。
 
@@ -510,7 +510,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## PdfLoadResult^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 定义PDF页面的加载结果，用于标识PDF文件加载过程中的各种状态和错误类型，帮助开发者在PDF显示失败时进行错误诊断和用户提示。
 
@@ -526,7 +526,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## DetectedBlankScreenReason^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 白屏的具体原因，用于标识页面白屏现象的底层原因，帮助开发者快速定位问题来源，提升页面加载问题的排查效率和用户体验。
 
@@ -539,7 +539,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## BlankScreenDetectionMethod^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 白屏检测使用的检测策略的方法，用于定义页面内容检测的具体算法和点位，帮助开发者在检测准确性和性能开销之间取得平衡，及时发现页面渲染异常。
 
@@ -551,7 +551,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## BlankScreenReason
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 白屏的具体原因。从网络层、资源层、渲染与 JS 层、内核与进程层、容器层五个维度进行归因。
 
@@ -592,7 +592,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## CredentialType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 凭证类型，用于定义身份认证中使用的凭证种类。
 
@@ -606,7 +606,7 @@ ProtectedResourceType枚举定义了Web组件需要访问的受保护资源类�
 
 ## PinVerifyResult^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 PIN码认证结果，用于标识PIN码验证的执行状态。
 
@@ -619,7 +619,7 @@ PIN码认证结果，用于标识PIN码验证的执行状态。
 
 ## CameraCaptureState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义摄像头使用状态的值，用于标识摄像头的当前工作状态，帮助开发者实时监控摄像头资源使用情况，优化资源管理和用户隐私保护。
 
@@ -633,7 +633,7 @@ PIN码认证结果，用于标识PIN码验证的执行状态。
 
 ## MicrophoneCaptureState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义麦克风使用状态的值，用于标识麦克风的当前工作状态，帮助开发者实时监控麦克风资源使用情况，优化资源管理和用户隐私保护。
 
@@ -647,7 +647,7 @@ PIN码认证结果，用于标识PIN码验证的执行状态。
 
 ## NavigationPolicy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 WebView中新窗口的打开方式，支持弹窗、新窗口、前台和后台标签页等多种方式。
 
@@ -662,7 +662,7 @@ WebView中新窗口的打开方式，支持弹窗、新窗口、前台和后台�
 
 ## ScrollDirectionalLockType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义滑动方向锁定的场景类型。
 
@@ -679,7 +679,7 @@ WebView中新窗口的打开方式，支持弹窗、新窗口、前台和后台�
 
 ## ScrollbarLayoutPolicy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义滚动条布局模式控制参数的枚举类型。
 
@@ -696,7 +696,7 @@ WebView中新窗口的打开方式，支持弹窗、新窗口、前台和后台�
 
 ## AISessionType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 支持的AI会话类型。
 
@@ -718,7 +718,7 @@ WebView中新窗口的打开方式，支持弹窗、新窗口、前台和后台�
 
 ## AISessionResultType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 AI会话操作的结果状态。
 
@@ -736,7 +736,7 @@ AI会话操作的结果状态。
 
 ## WebKeyboardAppearanceMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 WebView中输入法沉浸模式，用于控制软键盘的显示风格，帮助开发者根据应用主题和用户偏好提供一致性的视觉体验，支持默认外观、系统跟随、浅色和深色沉浸式风格。
 

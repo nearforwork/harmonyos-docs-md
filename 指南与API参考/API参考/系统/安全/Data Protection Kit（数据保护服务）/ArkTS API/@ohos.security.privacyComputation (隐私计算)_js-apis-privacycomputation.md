@@ -1,16 +1,16 @@
 # @ohos.security.privacyComputation (隐私计算)
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 本模块提供隐私保护的计算能力，包括隐私目标生成、隐私搜索、搜索结果检索等，可用于在不向对方透露原始数据与数据集内容的前提下完成数据比对与检索。
 
-一次完整的隐私计算包含三个步骤：发起端调用[genPrivacyTarget](#privacycomputationgenprivacytarget)生成隐私目标，响应端调用[privacySearch](#privacycomputationprivacysearch)执行隐私搜索并返回结果密文，发起端调用[getSearchResult](#privacycomputationgetsearchresult)解密结果密文得到命中结果及响应端的原始附加值。
+一次完整的隐私计算包含三个步骤：发起端调用[genPrivacyTarget()](#privacycomputationgenprivacytarget)生成隐私目标，响应端调用[privacySearch()](#privacycomputationprivacysearch)执行隐私搜索并返回结果密文，发起端调用[getSearchResult()](#privacycomputationgetsearchresult)解密结果密文得到命中结果及响应端的原始附加值。
 
 **起始版本**：26.0.1
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { privacyComputation } from '@kit.DataProtectionKit';
@@ -18,7 +18,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 
 ## HashAlg
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义用于隐私保护计算的哈希算法枚举。用于对目标元素或数据集元素计算哈希值。
 
@@ -37,7 +37,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 
 ## DataSetSize
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 枚举隐私协议支持的数据集大小。数据集大小定义单个结果密文可以包含的比较次数，生成的结果密文总数由⌈elements.size/dataSetSize⌉决定。
 
@@ -57,7 +57,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 
 ## ProtocolType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 隐私协议类型的枚举，决定了隐私保护搜索的算法。
 
@@ -74,7 +74,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 
 ## PrivacyProtocol
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义隐私协议配置，包括数据集大小与协议类型。
 
@@ -91,7 +91,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 
 ## TargetElement
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义隐私计算的目标元素，包括原始元素数据与可选的哈希算法。
 
@@ -108,7 +108,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 
 ## Element
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义隐私搜索使用的数据集元素。每个元素包含一个用于匹配的键、可选的哈希算法，以及用于PIR协议检索的可选附加值。
 
@@ -126,7 +126,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 
 ## PrivacySearchResult
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义隐私搜索操作的结果，包含结果密文与可选的附加值密文。
 
@@ -137,13 +137,13 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 **系统能力**：SystemCapability.Security.Asset
 
 |名称|类型|只读|可选|说明|
-|:---------------|:-----------|:-|:-|:--------------------------------------------------------------------------|
-|resultCipherText|Uint8Array[]|否|否|隐私搜索生成的结果密文数组。可通过[getSearchResult](#privacycomputationgetsearchresult)进行解密。|
+|:---------------|:-----------|:-|:-|:----------------------------------------------------------------------------|
+|resultCipherText|Uint8Array[]|否|否|隐私搜索生成的结果密文数组。可通过[getSearchResult()](#privacycomputationgetsearchresult)进行解密。|
 |valueCipherText|Uint8Array[]|否|是|使用PIR协议进行隐私搜索时生成的值密文数组。这些密文包含与匹配元素相关的加密值。 **说明：** 仅PIR协议下存在，PSI协议不读取该值。|
 
 ## SearchResult
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义解密后的最终搜索结果，指示是否找到匹配项以及与匹配元素关联的可选附加值。
 
@@ -160,7 +160,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 
 ## privacyComputation.genPrivacyTarget
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 genPrivacyTarget(targetElement: TargetElement, privacyProtocol: PrivacyProtocol): Promise<Uint8Array>
 
@@ -219,7 +219,7 @@ async function genTarget() {
 
 ## privacyComputation.privacySearch
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 privacySearch(privacyTarget: Uint8Array, elements: Element[], privacyProtocol: PrivacyProtocol): Promise<PrivacySearchResult>
 
@@ -234,8 +234,8 @@ privacySearch(privacyTarget: Uint8Array, elements: Element[], privacyProtocol: P
 **参数**：
 
 |参数名|类型|必填|说明|
-|:--------------|:----------------------------------|:-|:-----------------------------------------------------------------|
-|privacyTarget|Uint8Array|是|由[genPrivacyTarget](#privacycomputationgenprivacytarget)生成的加密隐私目标。|
+|:--------------|:----------------------------------|:-|:-------------------------------------------------------------------|
+|privacyTarget|Uint8Array|是|由[genPrivacyTarget()](#privacycomputationgenprivacytarget)生成的加密隐私目标。|
 |elements|[Element](#element)[]|是|要搜索的数据集元素。|
 |privacyProtocol|[PrivacyProtocol](#privacyprotocol)|是|隐私协议配置，需与生成隐私目标时一致。|
 
@@ -287,11 +287,11 @@ async function search(privacyTarget: Uint8Array) {
 
 ## privacyComputation.getSearchResult
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getSearchResult(privacySearchResult: PrivacySearchResult, privacyProtocol: PrivacyProtocol): Promise<SearchResult>
 
-获取隐私搜索结果与最终搜索结果。解密[privacySearch](#privacycomputationprivacysearch)返回的结果密文，获取最终匹配结果与可选的附加值。使用Promise异步回调。
+获取隐私搜索结果与最终搜索结果。解密[privacySearch()](#privacycomputationprivacysearch)返回的结果密文，获取最终匹配结果与可选的附加值。使用Promise异步回调。
 
 **起始版本**：26.0.1
 
@@ -302,8 +302,8 @@ getSearchResult(privacySearchResult: PrivacySearchResult, privacyProtocol: Priva
 **参数**：
 
 |参数名|类型|必填|说明|
-|:------------------|:------------------------------------------|:-|:------------------------------------------------------|
-|privacySearchResult|[PrivacySearchResult](#privacysearchresult)|是|[privacySearch](#privacycomputationprivacysearch)返回的结果。|
+|:------------------|:------------------------------------------|:-|:--------------------------------------------------------|
+|privacySearchResult|[PrivacySearchResult](#privacysearchresult)|是|[privacySearch()](#privacycomputationprivacysearch)返回的结果。|
 |privacyProtocol|[PrivacyProtocol](#privacyprotocol)|是|隐私协议配置，需与生成隐私目标时一致。|
 
 **返回值**：

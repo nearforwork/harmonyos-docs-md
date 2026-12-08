@@ -3,14 +3,16 @@
 ## 规则
 
 * 音乐类应用静音时关闭音效处理算法。
+
 * 音乐类应用播放时设置正确应用类型，走系统低功耗方案。
+
 * 音乐类应用在后台播放时无需设置播放状态，通过接入[AVSession Kit（音视频播控服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-kit)，设置资源的时长、播放状态（暂停、播放）、播放位置、倍速即可，不需要应用实时更新播放进度。
 
 ## 开发步骤
 
 为了避免静音播放时冗余音效处理算法导致的快速耗电，可以通过设置当前播放实例的音效模式来解决。关闭应用音效的方法如下所示：
 
-```typescript
+```TypeScript
 import { audio } from '@kit.AudioKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 audioRenderer!.setAudioEffectMode(audio.AudioEffectMode.EFFECT_NONE, (err: BusinessError) => {
@@ -25,7 +27,7 @@ audioRenderer!.setAudioEffectMode(audio.AudioEffectMode.EFFECT_NONE, (err: Busin
 
 设置音乐播放的usage类型为audio.[StreamUsage](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/arkts-apis-audio-e#streamusage).STREAM_USAGE_MUSIC，确保音乐类应用能使用系统低功耗方案。
 
-```typescript
+```TypeScript
 import { audio } from '@kit.AudioKit';
 let audioStreamInfo: audio.AudioStreamInfo = {
   samplingRate: audio.AudioSamplingRate.SAMPLE_RATE_44100,
@@ -54,7 +56,7 @@ audio.createAudioRenderer(audioRendererOptions, (err, data) => {
 
 设置音乐应用后台播放时，需指定播放位置。播控中心将利用这些信息展示进度，无需频繁更新进度条，从而避免增加binder负载。
 
-```typescript
+```TypeScript
 import { avSession } from '@kit.AVSessionKit';
 
 const uiContext: UIContext | undefined = AppStorage.get('uiContext');
@@ -109,5 +111,5 @@ hilog | grep usage
 
 执行效果示意如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Yuds8-c5St-YStsreA0Cbg/zh-cn_image_0000002193850672.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=39B2CCBA6723D96D0CA2C13BAD7740537E87AD7500F1F5871CBDB68247128AB4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/JfmfsfBhQIq790Vd0irI-w/zh-cn_image_0000002800782372.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9CAB7C14110FECB65014A2D988470F8C439331A7AC018042079A9F77F2BDAB)
 

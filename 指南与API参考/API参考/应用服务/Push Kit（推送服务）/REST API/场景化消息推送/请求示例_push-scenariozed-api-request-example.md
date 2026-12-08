@@ -1,10 +1,10 @@
 # 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 通知消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json5
 // Request URL
@@ -37,7 +37,7 @@ push-type:0
 
 ### 应用在前台时接收通知消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用只在后台展示通知消息；应用在前台时，通知消息将不会展示，但可以接收通知消息后自行完成业务处理，详情请参见[应用在前台时处理通知消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-send-alert#应用在前台时处理通知消息)。
 
@@ -75,7 +75,7 @@ push-type:0
 
 ## 角标刷新消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 开发者可单独下发角标刷新消息，通过携带badge字段指定角标数值，接收该消息后，将以数字形式展示桌面应用角标，以此提醒用户及时查看消息。
 
@@ -109,7 +109,7 @@ push-type:0
 
 ## 卡片刷新消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json5
 // Request URL
@@ -153,7 +153,7 @@ push-type:1
 
 ## 语音播报消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json5
 // Request URL
@@ -187,7 +187,7 @@ push-type:2
 
 ## 后台消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json5
 // Request URL
@@ -211,11 +211,11 @@ push-type:6
 
 ## 创建实况窗消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 航班场景（event为FLIGHT）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 计划出发，使用左右文本模板。
 
@@ -298,7 +298,7 @@ push-type:7
 
 ### 出行打车场景（event为TAXI）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 司机正在赶来，使用进度可视化模板。
 
@@ -387,7 +387,7 @@ push-type:7
 
 ### 高铁/火车场景（event为TRAIN）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 计划出发，使用左右文本模板。
 
@@ -472,11 +472,11 @@ push-type:7
 
 ## 更新实况窗消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 航班场景（event为FLIGHT）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 已值机，使用左右文本模板。
 
@@ -560,7 +560,7 @@ push-type:7
 
 ### 出行打车场景（event为TAXI）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 正在去往目的地，使用进度可视化模板。
 
@@ -717,7 +717,7 @@ push-type:7
 
 ### 高铁/火车场景（event为TRAIN）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 列车运行中，使用左右文本模板。
 
@@ -800,7 +800,7 @@ push-type:7
 
 ### 赛事比分场景（event为SCORE）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 推送赛事最新比分，使用赛事比分模板。
 
@@ -883,7 +883,7 @@ push-type:7
 
 ## 应用内通话消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json5
 // Request URL
@@ -913,7 +913,7 @@ push-type:10
 
 ## MDM消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json5
 // Request URL

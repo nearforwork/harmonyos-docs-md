@@ -1,6 +1,6 @@
 # Polyline
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 折线绘制组件。
 > 说明
@@ -11,17 +11,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Polyline
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 new Polyline(options?: PolylineOptions)
 
@@ -41,7 +41,7 @@ new Polyline(options?: PolylineOptions)
 
 ### Polyline
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Polyline(options?: PolylineOptions)
 
@@ -61,7 +61,7 @@ Polyline(options?: PolylineOptions)
 
 ## PolylineOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述Polyline组件绘制属性。
 > 说明
@@ -83,13 +83,13 @@ Polyline(options?: PolylineOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)以及[图形绘制通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common)外，还支持以下属性：
 
 ### points
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 points(value: Array<any>)
 
@@ -109,11 +109,11 @@ points(value: Array<any>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（组件属性绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过points、fillOpacity、stroke、strokeWidth、strokeLineJoin、strokeLineCap属性分别绘制折线的经过坐标、透明度、边框颜色、边框宽度、拐角样式、端点样式。
 
@@ -147,11 +147,11 @@ struct PolylineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/4qJyOQgrSOynWQfFYPmX9g/zh-cn_image_0000002826633833.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C6B1C7AFAD4B5188A7EBF2E0231E618EEA7E19C36D33F49955BB2B15B3242BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/MU3IDL9_T5CpWcya7zitJw/zh-cn_image_0000002829709233.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DE1FDD4D78B8B67ED6CC4CCEE09C2927CA51BFC9D53A9F701ABF7588745EA0B)
 
 ### 示例2（宽和高使用不同参数类型绘制折线）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 width、height属性分别使用不同的长度类型绘制图形。
 
@@ -183,11 +183,11 @@ struct PolylineTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/0r0OodP3Tr6tsPIVDYicGQ/zh-cn_image_0000002826513897.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5F9673A0B82138F21F9E2E0569DE1E25DBD9507F2552DD7AF4331CCFCEC6E2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/xwHS9h0JThOwT9hTTz6Ogg/zh-cn_image_0000002829749179.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3F6969BC040BF35216AF23767EA5E9CD17430FE33BB3D3E9A2F762BBDD384F9)
 
 ### 示例3（使用attributeModifier动态设置Polyline组件的属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何使用attributeModifier动态设置Polyline组件的points、fill、fillOpacity、stroke、strokeDashArray、strokeDashOffset、strokeLineCap、strokeLineJoin、strokeMiterLimit、strokeOpacity、strokeWidth和antiAlias属性。
 
@@ -228,5 +228,5 @@ struct PolylineModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/e3i-N97mQ_mMAl110n24_w/zh-cn_image_0000002798153898.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=44FC1D8EE24C7ABE29975379EFBB6FCB0653C92AF4C7DF7F9AE07435B7DEC334)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/FWrYQKlJQTqHfjCI51jOUg/zh-cn_image_0000002801309326.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=782B84ABAA973AF3094C775107B3477DD1DA6DE46BEF8DD6C51079B0B24944AE)
 

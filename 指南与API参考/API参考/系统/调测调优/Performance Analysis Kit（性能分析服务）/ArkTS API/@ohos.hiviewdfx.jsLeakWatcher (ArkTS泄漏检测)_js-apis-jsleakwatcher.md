@@ -1,6 +1,6 @@
 # @ohos.hiviewdfx.jsLeakWatcher (ArkTS泄漏检测)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供了监控ArkTS对象是否发生泄漏的能力，可在应用开发、测试阶段发现并定位ArkTS对象的内存泄漏问题。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { jsLeakWatcher } from '@kit.PerformanceAnalysisKit';
@@ -17,7 +17,7 @@ import { jsLeakWatcher } from '@kit.PerformanceAnalysisKit';
 
 ## jsLeakWatcher.enable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enable(isEnable: boolean): void
 
@@ -47,7 +47,7 @@ jsLeakWatcher.enable(true);
 
 ## jsLeakWatcher.watch
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 watch(obj: object, msg: string): void
 
@@ -77,7 +77,7 @@ jsLeakWatcher.watch(obj, "Trace Object");
 
 ## jsLeakWatcher.check
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 check(): string
 
@@ -105,7 +105,7 @@ let leakObjlist:string = jsLeakWatcher.check();
 
 ## jsLeakWatcher.dump
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dump(filePath: string): Array<string>
 
@@ -134,7 +134,7 @@ let files: Array<string> = jsLeakWatcher.dump(context?.filesDir);
 
 ## jsLeakWatcher.enableLeakWatcher^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 enableLeakWatcher(isEnabled: boolean, configs: Array<string>, callback: Callback<Array<string>>): void
 
@@ -183,7 +183,7 @@ jsLeakWatcher.enableLeakWatcher(true, config, (filePath: Array<string>) => {
 
 ## jsLeakWatcher.enableLeakWatcher^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 enableLeakWatcher(isEnabled: boolean, configs: LeakWatcherConfig, callback: Callback<Array<string>>): void
 
@@ -245,7 +245,7 @@ jsLeakWatcher.enableLeakWatcher(true, config, (filePath : Array<string>) => {
 
 ## LeakWatcherConfig^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 LeakWatcherConfig对象类型，对象中包含多个用于内存泄漏监测的可配置属性。
 
@@ -264,7 +264,7 @@ LeakWatcherConfig对象类型，对象中包含多个用于内存泄漏监测的
 
 ## MonitorObjectType^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 需要监控的组件对象类型枚举。
 

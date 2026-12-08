@@ -1,6 +1,6 @@
 # OH_TrafficFilter_PortRange
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_PortRange {...} OH_TrafficFilter_PortRange
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_PortRange {...} OH_TrafficFilter_PortRange
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 范围匹配的端口匹配值。
 
@@ -20,11 +20,11 @@ typedef struct OH_TrafficFilter_PortRange {...} OH_TrafficFilter_PortRange
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------|:------------------------|

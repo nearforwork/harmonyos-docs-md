@@ -1,6 +1,6 @@
 # hdsDrawable (图标处理)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 本模块提供图标处理能力，包括对前后景合成、剪切、缩放、描边处理，支持分层图标和单层图标处理。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { hdsDrawable } from '@kit.UIDesignKit';
@@ -16,7 +16,7 @@ import { hdsDrawable } from '@kit.UIDesignKit';
 
 ## hdsDrawable.getHdsLayeredIcon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getHdsLayeredIcon(bundleName: string, layeredDrawableDescriptor: LayeredDrawableDescriptor, size: number, hasBorder?: boolean): image.PixelMap
 
@@ -89,11 +89,11 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/wuEt3jhuRmqQf_wa-jdtnA/zh-cn_image_0000002826514449.png?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5AA8FF937230A960210D2D62744C4F3E41B239D7C72642D16B9C180F440CF7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/mprtI0CbReaZU2GuKbxBiA/zh-cn_image_0000002829749723.png?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F943CE7FBF355CE5C109863974293EACEF93B38B95A285A470722A9B26C634C)
 
 ## hdsDrawable.getHdsLayeredIconAsync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getHdsLayeredIconAsync(bundleName: string, layeredDrawableDescriptor: LayeredDrawableDescriptor, size: number, hasBorder?: boolean): Promise<image.PixelMap>
 
@@ -156,11 +156,11 @@ hdsDrawable.getHdsLayeredIconAsync(bundleName, layeredDrawableDescriptor, 48, tr
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/MSrmfjlVRxK4tNy2C7-LsQ/zh-cn_image_0000002826514449.png?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E64C212BBBC6F1FBC0E97CDA909E057ACB1696C860B642B10DDA89149BC46A16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/5GH9gzZhQxa3YSkhxJvusg/zh-cn_image_0000002829749723.png?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=1426F9D2C43E8FEAF65FCE55B020965A1A9C07FD473164AA2529770621AACC5C)
 
 ## hdsDrawable.getHdsIcon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getHdsIcon(bundleName: string, pixelMap: image.PixelMap, size: number, mask: image.PixelMap, hasBorder?: boolean): image.PixelMap
 
@@ -230,11 +230,11 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/SUpb_dlUQm6i3Vpp2gCAuw/zh-cn_image_0000002798154452.png?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=450DBF8A27E6D0EB9B12A46690BA46B50AB4AE0F966CB3A41BF2AA9FDDE7F9B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QMQWTk66QgyRLn9EiizXSA/zh-cn_image_0000002801309870.png?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A782C0798EB396C64691E98EB945D59302936A6AD184105A7D0FBB2141CFB62)
 
 ## hdsDrawable.getHdsIconAsync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getHdsIconAsync(bundleName: string, pixelMap: image.PixelMap, size: number, mask: image.PixelMap, hasBorder?: boolean): Promise<image.PixelMap>
 
@@ -307,11 +307,11 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/R3lbUC-BQxefD5mEDBvDmw/zh-cn_image_0000002798154452.png?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=004D8082E6853E8BD529AEF43BF43DE75EF42D5DF5A2ED1F14D520505B7509C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/1VyrBDfAT8Kpk_X1wM0q2Q/zh-cn_image_0000002801309870.png?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=78A4096DF502D8756CB175CC99305D52D3FF67AB7D5EA96A53C1FA02ABDDDFE7)
 
 ## hdsDrawable.getHdsLayeredIcons
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getHdsLayeredIcons(icons: Array<LayeredIcon>, options: Options): Promise<Array<ProcessedIcon>>
 
@@ -392,11 +392,11 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/mK4k1jEbREORQpNgm-4cPg/zh-cn_image_0000002826514449.png?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=5876DA58F5912A07CC798E793B42994091F7233943ED5B845748E89DE6E476B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ezALZ_GyQJuvtbuvt5vsjw/zh-cn_image_0000002829749723.png?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=14803B1644680EEB63CAD092C6E7AE9CBE58E8BD4573F30B72323D1AACE4605C)
 
 ## hdsDrawable.getHdsIcons
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getHdsIcons(icons: Array<Icon>, mask: image.PixelMap, options: Options): Promise<Array<ProcessedIcon>>
 
@@ -481,11 +481,11 @@ try {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/95UBPhURRJmmy3hmoGz9fQ/zh-cn_image_0000002798154452.png?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F808FF0771D485612D64AE8556D4FBF5AC8F62E0B838340E66356E5618C2DA63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/Xiz-OQbHTLqtPGmw3BPG2g/zh-cn_image_0000002801309870.png?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=878C484C88724FBDB49962462EC3AA9EC851638BB72F00768EC5D9F5A8C192A2)
 
 ## LayeredIcon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 分层图标数据对象。
 
@@ -506,7 +506,7 @@ try {
 
 ## Options
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 图标数据处理接口对应的配置项信息。
 
@@ -528,7 +528,7 @@ try {
 
 ## ProcessedIcon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 处理后的图标对象。
 
@@ -549,7 +549,7 @@ try {
 
 ## Icon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 单层图标数据对象。
 

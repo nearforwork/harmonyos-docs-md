@@ -1,6 +1,6 @@
 # 挂载卸载事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 挂载卸载事件指组件从组件树上挂载、卸载时触发的事件，可用于监听组件挂载与卸载过程中的生命周期变化，并在相应时机执行相关业务处理。
 > 说明
@@ -9,7 +9,7 @@
 
 ## onAttach^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAttach(callback: Callback<void>): T
 
@@ -40,7 +40,7 @@ onAttach(callback: Callback<void>): T
 
 ## onDetach^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDetach(callback: Callback<void>): T
 
@@ -66,7 +66,7 @@ onDetach(callback: Callback<void>): T
 
 ## onAppear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAppear(event: () => void): T
 
@@ -95,7 +95,7 @@ onAppear(event: () => void): T
 
 ## onDisAppear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDisAppear(event: () => void): T
 
@@ -121,7 +121,7 @@ onDisAppear(event: () => void): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过按钮控制组件的挂载和卸载，触发onAttach和onDetach事件。
 
@@ -162,5 +162,5 @@ struct AppearExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/MsMyKmjnSuCC6RedBIW8EA/zh-cn_image_0000002798153322.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=273CB708AEF6F9BB24A73D7BE2A42401F3F576570705C8B0FF601DC6832D2F9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/s_566u6_QqyKecOvVDtCAw/zh-cn_image_0000002801308750.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=278787696438EC9C7A51319DF31783DD3C0A81822135A95A7C37BF0ABFF45091)
 

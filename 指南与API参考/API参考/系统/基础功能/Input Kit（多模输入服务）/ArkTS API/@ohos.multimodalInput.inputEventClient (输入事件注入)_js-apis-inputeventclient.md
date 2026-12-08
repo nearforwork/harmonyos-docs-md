@@ -1,6 +1,6 @@
 # @ohos.multimodalInput.inputEventClient (输入事件注入)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 输入事件注入模块，提供输入按键、鼠标/触控板、触屏输入事件注入能力。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { inputEventClient } from '@kit.InputKit';
@@ -689,7 +689,7 @@ endAxis(axis: Axis): Promise<void>
 
 ## TouchPoint
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示屏幕上的单个触点信息。
 

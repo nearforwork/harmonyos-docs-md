@@ -1,6 +1,6 @@
 # PluginBundleInfo
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 插件信息，通过接口[pluginBundleManager.getAllLocalPluginInfoForSelf](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-pluginbundlemanager#pluginbundlemanagergetalllocalplugininfoforself)获取当前应用已通过自分发方式安装的所有插件信息。该信息包含插件的名称、图标、版本号及模块信息，用于管理已安装的插件，并基于版本号和模块信息进行兼容性检查与更新。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { pluginBundleManager } from '@kit.AbilityKit';
@@ -16,7 +16,7 @@ import { pluginBundleManager } from '@kit.AbilityKit';
 
 ## PluginBundleInfo
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 插件信息。用于管理已安装的插件，并基于其版本号和模块信息进行兼容性检查与更新。
 
@@ -37,7 +37,7 @@ import { pluginBundleManager } from '@kit.AbilityKit';
 
 ## PluginModuleInfo
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 插件的模块信息。用于描述插件模块的名称和功能说明。
 

@@ -55,7 +55,7 @@ HdsNavDestination()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
@@ -396,7 +396,7 @@ titleMode(value: HdsNavDestinationTitleMode)
 
 ### withTheme
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 withTheme(value: WithThemeOptions)
 
@@ -414,7 +414,7 @@ withTheme(value: WithThemeOptions)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### onShown
 
@@ -436,7 +436,7 @@ onShown(callback: Callback<void>)
 
 ### onShown
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 onShown(callback: Callback<VisibilityChangeReason>)
 
@@ -472,7 +472,7 @@ onHidden(callback: Callback<void>)
 
 ### onHidden
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 onHidden(callback: Callback<VisibilityChangeReason>)
 
@@ -636,7 +636,7 @@ HdsNavDestination处于非激活态（处于非栈顶不可操作，或处于栈
 
 ### onResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onResult(callback: Optional<Callback<ESObject>>)
 
@@ -656,7 +656,7 @@ HdsNavDestination返回时触发该回调。
 
 ### onNewParam
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onNewParam(callback: Optional<Callback<ESObject>>)
 
@@ -799,7 +799,7 @@ struct PageOne {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/zX1aJD5wQ8SMJgioHFTbbA/zh-cn_image_0000002798154460.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC957A60C0465C0C5ED2F68E35B35A605576912DAE2F5F0A0D34BC0B9493AF4E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/xMo-M8RyTTevlfWTjXtYkQ/zh-cn_image_0000002801309878.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060825Z&HW-CC-Expire=31536000000&HW-CC-Sign=D31AF1830534790FBCE130D20CCD9AED7EE821CFAFE0364CD832C369221BA3FC)
 
 HdsNavDestination更多示例可以参考HdsNavigation[示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#示例)。
 

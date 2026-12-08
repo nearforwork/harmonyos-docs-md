@@ -162,7 +162,7 @@
 
 ## 常见问题
 
-### 为什么H5向应用侧发送消息接收不到？
+### H5向应用侧发送消息接收不到
 
 检查传递的数据类型是否正确，WebMessage支持的数据类型有string和ArrayBuffer。
 
@@ -179,7 +179,7 @@
   }
 ```
 
-### onControllerAttached与javaScriptOnDocumentStart的执行顺序是什么？
+### onControllerAttached与javaScriptOnDocumentStart的执行顺序
 
 [javaScriptOnDocumentStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#javascriptondocumentstart11)在[onControllerAttached](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#oncontrollerattached10)之后执行。
 

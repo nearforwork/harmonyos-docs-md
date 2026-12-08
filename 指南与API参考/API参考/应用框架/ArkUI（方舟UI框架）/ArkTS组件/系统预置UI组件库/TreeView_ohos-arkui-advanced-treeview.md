@@ -1,6 +1,6 @@
 # TreeView
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 树视图作为一种分层显示的列表，适合显示嵌套结构。拥有父列表项和子列表项，可展开或折叠。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { TreeView } from "@kit.ArkUI";
@@ -23,13 +23,13 @@ import { TreeView } from "@kit.ArkUI";
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## TreeView
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 TreeView({ treeController: TreeController })
 
@@ -47,7 +47,7 @@ TreeView({ treeController: TreeController })
 
 ## TreeController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 树视图组件的控制器，可以将此对象绑定至树视图组件，然后通过它控制树的节点信息，同一个控制器不可以控制多个树视图组件。
 
@@ -59,7 +59,7 @@ TreeView({ treeController: TreeController })
 
 ### addNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 addNode(nodeParam?: NodeParam): TreeController
 
@@ -85,7 +85,7 @@ addNode(nodeParam?: NodeParam): TreeController
 
 ### removeNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 removeNode(): void
 
@@ -99,7 +99,7 @@ removeNode(): void
 
 ### modifyNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 modifyNode(): void
 
@@ -113,7 +113,7 @@ modifyNode(): void
 
 ### buildDone
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 buildDone(): void
 
@@ -127,7 +127,7 @@ buildDone(): void
 
 ### refreshNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 refreshNode(parentId: number, parentSubTitle: ResourceStr, currentSubtitle: ResourceStr): void
 
@@ -149,7 +149,7 @@ refreshNode(parentId: number, parentSubTitle: ResourceStr, currentSubtitle: Reso
 
 ## NodeParam
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -172,7 +172,7 @@ refreshNode(parentId: number, parentSubTitle: ResourceStr, currentSubtitle: Reso
 
 ## TreeListenerManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 树视图组件的监听器，可以将此对象绑定至树视图组件，然后通过它监听树的节点的变化，同一个监听器不可以控制多个树视图组件。
 
@@ -180,7 +180,7 @@ refreshNode(parentId: number, parentSubTitle: ResourceStr, currentSubtitle: Reso
 
 ### getInstance
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static getInstance(): TreeListenerManager
 
@@ -200,7 +200,7 @@ static getInstance(): TreeListenerManager
 
 ### getTreeListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getTreeListener(): TreeListener
 
@@ -220,13 +220,13 @@ getTreeListener(): TreeListener
 
 ## TreeListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 树视图组件的监听器，可以将此对象绑定至树视图组件，然后通过它监听树的节点的变化，同一个监听器不可以控制多个树视图组件。
 
 ### on
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: TreeListenType, callback: (callbackParam: CallbackParam) => void): void;
 
@@ -247,7 +247,7 @@ on(type: TreeListenType, callback: (callbackParam: CallbackParam) => void): void
 
 ### once
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 once(type: TreeListenType, callback: (callbackParam: CallbackParam) => void): void;
 
@@ -268,7 +268,7 @@ once(type: TreeListenType, callback: (callbackParam: CallbackParam) => void): vo
 
 ### off
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: TreeListenType, callback?: (callbackParam: CallbackParam) => void): void;
 
@@ -289,7 +289,7 @@ off(type: TreeListenType, callback?: (callbackParam: CallbackParam) => void): vo
 
 ## TreeListenType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 定义树视图节点的监听事件类型。
 
@@ -309,7 +309,7 @@ off(type: TreeListenType, callback?: (callbackParam: CallbackParam) => void): vo
 
 ## CallbackParam
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -325,17 +325,17 @@ off(type: TreeListenType, callback?: (callbackParam: CallbackParam) => void): vo
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（设置简单树视图）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过树视图组件的控制器对树的节点进行新增、删除、重命名，展示新增不同参数节点的实现效果。
 
@@ -450,11 +450,11 @@ struct TreeViewDemo {
   }}
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ouWvLBOOSUmn6Fc_LE41Og/zh-cn_image_0000002826633995.png?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC5A335A85112D4C16514BAB6E27A8C520A349F484ACD810ED59080557CC3B41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/DMpw6MqeTDaNccpAFyYKCQ/zh-cn_image_0000002829709395.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=A70EC2A4960A7052C19AB7F43D0F4807EAB67D10E5562AB8DB822C413F2495F4)
 
 ### 示例2（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过设置NodeParam的属性symbolIconStyle、symbolEditIconStyle、symbolSelectedIconStyle，展示了自定义Symbol类型图标。
 
@@ -578,5 +578,5 @@ struct TreeViewDemo {
   }}
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/rheA_xddRRmC34mIxosvug/zh-cn_image_0000002826514059.png?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C401937DA14F8676412DEFAF1686680755AE69B3E0794AB09AA40C7DA5C266)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/3tYdX89lS0qqw_vSEwwdPQ/zh-cn_image_0000002829749339.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20A9FE6702E384FB977EBED5789F1D188E963117530E41B8EC9DA94BD356FD7)
 

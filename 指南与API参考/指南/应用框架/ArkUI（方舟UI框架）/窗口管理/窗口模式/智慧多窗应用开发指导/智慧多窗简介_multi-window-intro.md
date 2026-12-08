@@ -14,10 +14,10 @@
 
 * 竖向悬浮窗：一般用于新闻资讯、社交以及购物类应用等场景。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/apxYdu4ETXGovsw0K5Z-kw/zh-cn_image_0000002826631671.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC778F4656D1E6136D65CA745AF8D842F92DE2DBEFEA55E0A63F7E2D3A26632)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/hUAFNLPQQviyi5R-RO0fTQ/zh-cn_image_0000002829707061.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3464E133751A65860FE2894AF941C51D1EFF9A9DB302CBC78B5FA683FB9E909)
 * 横向悬浮窗：主要用于横向游戏和视频全屏播放的场景。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/5SztLavAQaK5F5oYorPbHg/zh-cn_image_0000002826511731.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D43830D9F8489691F6C45CF75729D6E52FBFB2EE6FEB662BC5372CFB9B77945)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/bK1LJ1PfQQ2SgaOg-Icmuw/zh-cn_image_0000002829747001.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCC6D754FB96AE77CED8A5B55A003D184857842EF2D7FCABE4DCFBF56BF2AAD1)
 
 ### 悬浮窗的触发及恢复方式
 
@@ -25,28 +25,28 @@
 
 * 手势触发：应用全屏时从屏幕底部向上滑至右上方热区，松手后可开启悬浮窗模式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Hq8d_5eESL2F60k32745Jw/zh-cn_image_0000002798151732.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=E50E757D6EA55A2A61F475ADEF87D36AC0C910D7F64E3E3860C4C9A23D58C73F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/9MYvNocyQwqO0xvIVvh1IQ/zh-cn_image_0000002801307150.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E6D8E7B805D65CA30888D0AC6B4D8E2128079C6395A97CB7AE2AEF910250892)
 * 通知消息下拉触发：在系统接收到通知消息未收起时，可直接下拉此通知消息开启悬浮窗模式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/6icOIg5_T-uVMBbPUtps-Q/zh-cn_image_0000002797991802.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9C43A4857D85A12B474EC40839B877CB42FFCCBD377B85049177C1466243D2A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/opNyNJzJRqSozlfp5ksuKw/zh-cn_image_0000002801147204.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C439650C699A079DB738C494B516D779300B51C55550DC7463EA2D4B99786E7)
 * 侧边Dock触发：侧滑调出侧边Dock栏，点击Dock上的应用，支持悬浮窗的应用以悬浮窗模式开启。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/NLFwA6gRQM60BFkiu7a4EA/zh-cn_image_0000002826631673.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=07EB11F84B3E1DAA958F139D2E9022DF107129066901E443791A0A71AB64A14C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/asMox5G4QTaM5Iz8jFJX2w/zh-cn_image_0000002829707063.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=69D53DA222357199378CF5DD67497B32D67916977C7A0705E0636DE8A51AFEB2)
 * 分屏切换悬浮窗，支持以下两种方式：
 
   * 分屏时，按住分屏应用顶部横条，拖拽到相应的热区，应用从分屏切换到悬浮窗模式。
   * 分屏时，点击顶部横条显示菜单，点击切换悬浮窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/GATsE3kDQ82qKHRc5dtwQA/zh-cn_image_0000002826511733.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=5827BD89DB33395D526931C9B50DE1EAD027EDDD71565DC7E25ABDB06535C536)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/AORjFY6XToeslWC2HWkKzA/zh-cn_image_0000002829747003.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAA280025EFA677E31869497A01F809F6555044D7399CFD7E880DE3F974BA38A)
 
 **悬浮窗的恢复方式主要有以下两种：**
 
 * 多任务中心中恢复：对于已开启悬浮窗模式的应用，在进入多任务中心时，悬浮窗应用同全屏应用一起显示在多任务中心，用户选择点击悬浮窗应用卡片时可恢复悬浮窗模式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/hplQ5IgDQvWUxfrARE_tAw/zh-cn_image_0000002798151734.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C74F2B04DF0A987BA20B6A825EF4142586774988D0ABAFB6834280C3BAD4A9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/bTUt0JbYToG3eL9d1afRUQ/zh-cn_image_0000002801307152.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=896F2EC60781A030C7892BC239F51E3098BB2B12BDE28C1FF6F957BFFE83FB4B)
 * 侧边条恢复：对于已开启悬浮窗模式的应用，其最小化后会暂存在屏幕上的侧边条中，点击或者长按侧边条可展开任务选择界面，选择点击侧边条中悬浮窗应用卡片时可恢复悬浮窗模式。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/UUEEJ8X_QvifT3ez_67viw/zh-cn_image_0000002797991804.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3A222C87E1D55668CEEF6E7648B953ADD7B7412AAD0FE1003D2B05CB0AFBF5)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/IXA-dI_dQgyb9MbZL6jeCQ/zh-cn_image_0000002801147206.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=A611790136ECAEF2219CC64A1981F96082579A2EDE5A92D2848757C3BF2FACAF)
 
 ### 适配注意事项
 
@@ -63,15 +63,15 @@
 
 * 分屏通过手势触发：应用全屏时，从屏幕底部向上滑至左上方热区，进入待分屏状态，点击桌面另一个支持分屏的应用图标或卡片，可形成分屏。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/lklr8-SEQyec_0rseQgLKQ/zh-cn_image_0000002826631675.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6C0A0FFC322A5BC615041A9FBD2EDE5512ABC1FF371E1715200197F82CF980B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/KlG-nFuJTDWeMLc6201TgA/zh-cn_image_0000002829707065.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=4081534615A4CF1A62EF8F884E45B8D49E5A84F03A1FFBE3A75BD3AFF1EA07DE)
 * 应用自主启动分屏：除了通过手势触发分屏之外，应用可以自主选择启动分屏，具体步骤可见[应用内分屏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multi-window-support#应用内分屏)。
 
 * 侧边Dock栏触发：长按Dock栏中的应用图标并拖出，和前台支持分屏的全屏应用形成分屏。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/TftWQxu_RTqyTXWZ2k5Fzg/zh-cn_image_0000002826511735.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9BDEB371625F07D87D129520D3924BEC2576CAF861563590E449F74AB1176D9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/E66BB6CYR5KVlHDqW7Dbgg/zh-cn_image_0000002829747005.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=E745731ABF8AE405BD75DA55A0D889F38179B68916288E016B875D9FE45F8C61)
 * 悬浮窗切分屏：按住悬浮窗顶部横条，拖到相应热区，悬浮窗和前台全屏应用形成分屏。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/oJUEiLi7Rcawdt0dkP5UcQ/zh-cn_image_0000002798151736.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C210EE028CDECF3937034C0C059079BB172B12A685B1BCE0AA496701B95AD6C9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/qyYcUJUVQS-vCTGZpYgXDQ/zh-cn_image_0000002801307154.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9EEE2BA8305148AF0AC0C45BD5F7730C84BFCCA14BF0A76694AD72197061EEB)
 
 ### 适配注意事项
 
@@ -91,13 +91,13 @@
 
 * 双折叠设备全景多窗窗口档位及窗口宽高比：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/fWPNFGi8QzajIBZ_6vG7uw/zh-cn_image_0000002797991806.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=572A310B05949D67BAC5B23717EEEF88624DF8C325D5DEC9CB9B6532C347D787)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/L913mu04TrCgDj3c-WoULA/zh-cn_image_0000002801147208.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B2BBD698A0BD3A1F3C0A3906B629713C347D942C9B2627A7F80C57F68651AE8)
 * 三折叠与Tablet设备全景多窗窗口档位及窗口宽高比：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/CxmCbYpMQfGdm58KG4lR-g/zh-cn_image_0000002826631677.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=59B91D3FB863CF131DCD32D44B6609D30FE14B6E5E26EBB99CFC87AD1E4B5067)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/cI4sTA4xRJqnIvGCzLBSBQ/zh-cn_image_0000002829707067.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=91B512C524D5731897A72C040BACC33E6BEE143258BDACE5F4802BC9EA90A6F5)
 * 窗口状态分为平铺和侧身两种状态：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/6K-yahRfRryYhbQ1XmGewA/zh-cn_image_0000002826511737.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=172C86CB9848508F18FCD871E2A449816DEDC06AFAD60E46F59F4A249FEDAA6B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/4-GDN3hdRZOkjo8gxCU70w/zh-cn_image_0000002829747007.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=01962582006CA0D72D58772EEB9722152C83949A1152649F25D44319EA7E831F)
 
 ### 全景多窗的进入方式
 
@@ -105,27 +105,27 @@
 
   应用全屏时，从屏幕底部向上滑至上方中间热区，点击桌面另一个支持全景多窗的应用图标或卡片，可形成全景多窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/hhhNiBymRRaFlqPE5oKoOw/zh-cn_image_0000002798151738.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E48879ED8ED54D7CE9D841E403386C149E60ECCB2AED0406A95CE2F850FCA01)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ks5-foT3TQqz_Zri0Mr6uA/zh-cn_image_0000002801307156.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9CCEBF07B0C40AC63B58C515618957C1DCD369911894D0A062769DE5A0E7BE1)
 
   应用分屏时，从屏幕底部向上滑至上方中间热区，点击桌面另一个支持全景多窗的应用图标或卡片，可形成全景多窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/RII-YgtyQh2UVj8HyvZsbw/zh-cn_image_0000002797991808.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A76C2A897C2CF804D50AA844F7DA1ED0A1E22E02C3352C32DCCA00C0C94D4DD)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/-IQV8G92R9-OFwtik89orQ/zh-cn_image_0000002801147210.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=889B0B3EDD3D4DF079182AD5BF6C40347F291E504AE82AD8521C4ADFEF18BD78)
 
   应用分屏时，从屏幕底部向上滑至左上方热区，点击桌面另一个支持全景多窗的应用图标或卡片，可形成三小窗全景多窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/ChzWwvhHSq2VBxjABc1pNA/zh-cn_image_0000002826631679.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DF45EB8774F41D4DE902D049F6BEC23D3D5F430EFF754825B8C5DBAA52EEC8D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/dIB-3H4uSdqAUKGaq8QSFA/zh-cn_image_0000002829707069.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=019C3FCED105565AF1D456F7E709F6C6B2CB21FD0E8AE5F0E4E1099598B6D144)
 * 全景多窗通过顶部横条触发：
 
   应用全屏时，点击全屏应用顶部横条，选择"全景多窗"，点击桌面另一个支持全景多窗的应用图标或卡片，可形成全景多窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/3_19JMMoRYGJOdOYW1OlVg/zh-cn_image_0000002826511739.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2472E4737F12F48940BCF2B56562F78B51C6A36EEEE94584EABC92878AD536E2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/A0EsuxA8R1e6oYWMEVgAJA/zh-cn_image_0000002829747009.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C3E1B1982D4C6AA3C1BF793F3588436D61961847D9D1646F519F3A2BCC4CF4)
 
   应用分屏时，点击分屏应用顶部横条，选择"增加窗口"，点击桌面另一个支持全景多窗的应用图标或卡片，可形成全景多窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/8rgWGJ5dSIqrDYG3ZaaviA/zh-cn_image_0000002798151740.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=D211CD9150BFB9B7CCE1D9BD677FA1B568901686DBB38B5815BC44FCCC3DFC52)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/4_eEbf9dRzidtlk__tm68w/zh-cn_image_0000002801307158.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9BCB4D009A685F2E16810024818641566DA0BA14AC7AE0F71A8F4F97504EC59)
 * 全景多窗通过分屏拖拽触发：应用分屏时，调节分屏比例到相应热区，进入全景多窗。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/lMcRHtGwSLuTo71bGub5Rg/zh-cn_image_0000002797991810.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=709B34E774409A50A8F362ED1D5FAADB1558B6F7358D8AF64E79F662747E76BA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/0GpN18ELSKKwKFIHScKdgg/zh-cn_image_0000002801147212.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=03D9987AE27B312B843F7D794ED68B1AE8C99D4141844C9FCCB8F8A21A14ADDC)
 
 ### 适配注意事项
 

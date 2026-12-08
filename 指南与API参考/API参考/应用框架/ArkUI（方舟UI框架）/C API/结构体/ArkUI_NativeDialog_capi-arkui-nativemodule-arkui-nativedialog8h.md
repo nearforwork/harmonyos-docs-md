@@ -1,6 +1,6 @@
 # ArkUI_NativeDialog*
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_NativeDialog* ArkUI_NativeDialogHandle
@@ -8,7 +8,7 @@ typedef struct ArkUI_NativeDialog* ArkUI_NativeDialogHandle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 指向ArkUI Native侧自定义弹窗控制器对象的指针类型，用于标识和操作自定义弹窗实例。
 

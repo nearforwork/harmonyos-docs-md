@@ -1,6 +1,6 @@
 # Class (WebSchemeHandler)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebSchemeHandler是用于拦截指定scheme（协议）的网络请求的拦截器类，支持自定义协议处理、本地资源替换、特定请求拦截等场景。开发者通过实现onRequestStart回调来决定是否拦截某个请求，被拦截的请求可通过WebResourceHandler自定义响应内容。通过WebviewController的[setWebSchemeHandler](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#setwebschemehandler12)方法将WebSchemeHandler实例注册到指定的scheme上，从而实现对该scheme所有请求的截获和处理。
 
@@ -15,7 +15,7 @@ WebSchemeHandler与[WebSchemeHandlerRequest](https://developer.huawei.com/consum
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -23,7 +23,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## onRequestStart^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRequestStart(callback: (request: WebSchemeHandlerRequest, handler: WebResourceHandler) => boolean): void
 
@@ -147,7 +147,7 @@ struct WebComponent {
 
 ## onRequestStop^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRequestStop(callback: Callback<WebSchemeHandlerRequest>): void
 

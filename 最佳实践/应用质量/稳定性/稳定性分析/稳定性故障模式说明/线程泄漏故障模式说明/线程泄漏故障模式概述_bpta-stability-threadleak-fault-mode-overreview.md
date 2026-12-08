@@ -177,7 +177,7 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
 5. 将抓取的线程栈按照Count列排序，筛选出申请次数异常的线程及其调用栈，如下图5、6处框选内容。
 6. 结合调用栈对代码进行分析，找到泄漏原因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/AHCXoAfuThmTe9Wu-khcmg/zh-cn_image_0000002729597777.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=90B6592B00C40ABD20E135CBBE7376CA92DAC087AAD6EF8FE5462AB20BCEBBDA "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/mJLwsKpbQ7ODnb7v0pdsdw/zh-cn_image_0000002800686414.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B85CEF27711C7C64DDA3109BBFE81B565F92F849A6CCD6B16A4A08D5C791977 "单击放大")
 
 ## 开发态问题分析方法
 
@@ -227,11 +227,11 @@ HiAppEvent eventInfo={"domain":"OS","name":"APP_KILLED","eventType":2, "params":
    * 单击图1处选择监控应用进程，单击图2处选择Allocation功能，单击图3处创建Session。
    * 单击图4处过滤泳道按钮，单击图5处选择System Resources泳道。
    * 单击图6处开始执行录制。
-   * 应用执行可能发生线程泄漏的业务，等待业务执行完成，停止录制，获得录制结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/01RR_mD2Sx6bDVj9FgJMAw/zh-cn_image_0000002699878452.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C305BB65FFF459B65C0730F7BF73588685F79E2360A89D532FF252EE083AF52C "点击放大")
+   * 应用执行可能发生线程泄漏的业务，等待业务执行完成，停止录制，获得录制结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/ltHSgmTaScmCwsl2cOCpkA/zh-cn_image_0000002800526462.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAE658E1E9EAE3342080AE92F2372D3C0A71D92F1C4C02A320F7F225CDC32A35 "单击放大")
 
 2. 获得录制结果如下图所示：单击下图1处展开Threads泳道，再单击下图2处的Call Trees，即可在图3中查看线程数量。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/9awgKcMzQ4C48MgQ9spI6Q/zh-cn_image_0000002699718588.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F61F6E8B5CC755823FDAB0FB8F681F16FA832C2CC1A4E5C1CDD654D1D65511D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/QTuIRB1-SGuViN33BHcqmg/zh-cn_image_0000002829086329.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=50A038E3987A50EC41DE84108E7F743DF08E4A3E96123CC18DFC4AFB1E253E45 "单击放大")
 
 3. 最后，发现线程数量异常，通过结合[线程泄漏调用栈日志分析方法](#section19835127163117)定位线程泄漏点。
 

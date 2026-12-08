@@ -122,19 +122,19 @@ let result: ESObject = conv.convertToJSObject(xml, options);
 
 当开发者使用的是源码HAR时使用router.getState()方法获取的是**相对路径**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/RKJZVd48SSmT_EUUXAwjKg/zh-cn_image_0000002082259974.png?HW-CC-KV=V1&HW-CC-Date=20261130T094509Z&HW-CC-Expire=31536000000&HW-CC-Sign=15D1B2342BE5B5BA7DC5A2C12D70367F233373AA0F5BF7ED40D32F27B8D9B121)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/UaykW99WQjy_VpeTcaaPNw/zh-cn_image_0000002082259974.png?HW-CC-KV=V1&HW-CC-Date=20261203T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=C53F625E7216C610B578DACBA0876E07271F0551FB783884F78B3B02D90F866D)
 
 通过router.getState()方法获取的path信息为"../../../../library/src/main/ets/components/"。
 
 当开发者把源码HAR升级为字节码HAR时，通过router.getState()方法获取的path信息为"/__harDefaultPagePath__"，不能获取正确的name和path值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/WDb9dIEqRm-QNRaY_Agh9g/zh-cn_image_0000002082105210.png?HW-CC-KV=V1&HW-CC-Date=20261130T094509Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA9A63C3FCBE3DB9A66549656FE407D0F8B89B1BF9E4A21B78D166F1A1301122)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/2ZW_UNpHQlSLPjMKvOkpRA/zh-cn_image_0000002082105210.png?HW-CC-KV=V1&HW-CC-Date=20261203T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD103D8DB7FF5B58C73CC148A564CBEC16F8D289B7D206734778D4D597FEAD12)
 
 变更后：
 
 当开发者把源码HAR升级为字节码HAR时使用router.getState()方法获取的是**绝对路径**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/TTV5Hbd9QyS1kebsT3Pzpw/zh-cn_image_0000002117819161.png?HW-CC-KV=V1&HW-CC-Date=20261130T094509Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDC74337020668BABDDC27AA5944992C8859CFFB776193ECE95B9BDEB2403D7A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/IANajcc-Q7Kj8ew_HG6vtQ/zh-cn_image_0000002117819161.png?HW-CC-KV=V1&HW-CC-Date=20261203T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=E76F2931D8604BD92314D73D59EE64D10F685AC85E6A18700E1BB420C31BC458)
 
 通过router.getState()方法获取的path信息为"library/src/main/ets/components/"。
 
@@ -144,19 +144,19 @@ let result: ESObject = conv.convertToJSObject(xml, options);
 
 当开发者使用的是中间码HAR时使用router.getState()方法获取的是**相对路径**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/n7s6ziF2TmypfTtqTUcQuQ/zh-cn_image_0000002117784217.png?HW-CC-KV=V1&HW-CC-Date=20261130T094509Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFDE68333325B6359B9EDC0147E8E6909CC1BC9FD9ADCF637F24674308ABFF51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/foZ9Uv_wTr6uLTLx4rVDig/zh-cn_image_0000002117784217.png?HW-CC-KV=V1&HW-CC-Date=20261203T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=882F07ECC10F49B720E46F8B479AB8DBA0F593B03D15E5FE0BA31DC1B9184563)
 
 通过router.getState()方法获取的path信息为"../../../../ + 哈希值 + library/src/main/ets/components/"。
 
 当开发者把中间码HAR升级为字节码HAR时，通过router.getState()方法获取的path信息为"/__harDefaultPagePath__"，不能获取正确的name和path值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/vQhtQw_0SPKEnsfVw766sw/zh-cn_image_0000002082105210.png?HW-CC-KV=V1&HW-CC-Date=20261130T094509Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF9B20DBD962A35BE55E95E1872B136865077980A7A7A1DBD3F8C631DB23AB6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/m2eI-WXSTH6W_O0CKUjhKA/zh-cn_image_0000002082105210.png?HW-CC-KV=V1&HW-CC-Date=20261203T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB6065445A3FD00D74D715819205F80DB00CA6B408D1C4C85DA809282F2A2DF6)
 
 变更后：
 
 当开发者把中间码HAR升级为字节码HAR时使用router.getState()方法获取的是**绝对路径**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/5uyW2j91SQyyrdmColZFgw/zh-cn_image_0000002117819161.png?HW-CC-KV=V1&HW-CC-Date=20261130T094509Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FB866B89DF70E81A812CE17D670A972B7CE7460D3F64A639BAF87DD8EAFC081)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/7a6sxUBzRmeiQiWaGuve-Q/zh-cn_image_0000002117819161.png?HW-CC-KV=V1&HW-CC-Date=20261203T083106Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA75C7CB015E7BDBFB6A9669A8189D252D970C64E92247EF072A3E09CED326D0)
 
 通过router.getState()方法获取的path信息为"library/src/main/ets/components/"。
 

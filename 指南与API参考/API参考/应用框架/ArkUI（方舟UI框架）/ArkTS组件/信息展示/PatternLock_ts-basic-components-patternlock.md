@@ -1,6 +1,6 @@
 # PatternLock
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图案密码锁组件，以九宫格图案的方式输入密码，用于密码验证场景。组件支持自定义九宫格尺寸、圆点及连线样式、选中/激活状态颜色等外观属性，支持密码输入过程中的实时反馈以及密码验证结果（正确/错误）的状态设置。手指在PatternLock组件区域按下时开始进入输入状态，手指离开屏幕时结束输入状态完成密码输入。
 > 说明
@@ -11,13 +11,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PatternLock(controller?: PatternLockController)
 
@@ -35,13 +35,13 @@ PatternLock(controller?: PatternLockController)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### sideLength
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sideLength(value: Length)
 
@@ -62,7 +62,7 @@ sideLength(value: Length)
 
 ### circleRadius
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 circleRadius(value: Length)
 
@@ -80,7 +80,7 @@ circleRadius(value: Length)
 
 ### backgroundColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundColor(value: ResourceColor)
 
@@ -101,7 +101,7 @@ backgroundColor(value: ResourceColor)
 
 ### regularColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 regularColor(value: ResourceColor)
 
@@ -119,7 +119,7 @@ regularColor(value: ResourceColor)
 
 ### selectedColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedColor(value: ResourceColor)
 
@@ -137,7 +137,7 @@ selectedColor(value: ResourceColor)
 
 ### activeColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 activeColor(value: ResourceColor)
 
@@ -155,7 +155,7 @@ activeColor(value: ResourceColor)
 
 ### pathColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pathColor(value: ResourceColor)
 
@@ -173,7 +173,7 @@ pathColor(value: ResourceColor)
 
 ### pathStrokeWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pathStrokeWidth(value: number | string)
 
@@ -191,7 +191,7 @@ pathStrokeWidth(value: number | string)
 
 ### autoReset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 autoReset(value: boolean)
 
@@ -209,7 +209,7 @@ autoReset(value: boolean)
 
 ### activateCircleStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 activateCircleStyle(options: Optional<CircleStyleOptions>)
 
@@ -229,7 +229,7 @@ activateCircleStyle(options: Optional<CircleStyleOptions>)
 
 ### skipUnselectedPoint^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 skipUnselectedPoint(skipped: boolean)
 
@@ -249,13 +249,13 @@ skipUnselectedPoint(skipped: boolean)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onPatternComplete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPatternComplete(callback: (input: Array<number>) => void)
 
@@ -276,7 +276,7 @@ onPatternComplete(callback: (input: Array<number>) => void)
 
 ### onDotConnect^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDotConnect(callback: import('../api/@ohos.base').Callback<number>)
 
@@ -299,7 +299,7 @@ onDotConnect(callback: import('../api/@ohos.base').Callback<number>)
 
 ## CircleStyleOptions^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 圆环样式的参数说明。
 
@@ -316,13 +316,13 @@ onDotConnect(callback: import('../api/@ohos.base').Callback<number>)
 
 ## PatternLockController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PatternLock组件的控制器，用于重置组件状态和设置图案密码状态。
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 let patternLockController: PatternLockController = new PatternLockController();
@@ -330,7 +330,7 @@ let patternLockController: PatternLockController = new PatternLockController();
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -342,7 +342,7 @@ PatternLockController的构造函数。
 
 ### reset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset()
 
@@ -354,7 +354,7 @@ reset()
 
 ### setChallengeResult^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setChallengeResult(result: PatternLockChallengeResult): void
 
@@ -374,7 +374,7 @@ setChallengeResult(result: PatternLockChallengeResult): void
 
 ## PatternLockChallengeResult^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图案密码状态。
 
@@ -391,11 +391,11 @@ setChallengeResult(result: PatternLockChallengeResult): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（创建图案密码锁）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了PatternLock组件的基本使用方法。
 
@@ -429,11 +429,11 @@ struct PatternLockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/URYZcab1SIGuf15eIPE55A/zh-cn_image_0000002826513817.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A46433898616ADA99D10D5E297E53DAD39EB906B76056600C050FCE9262E4C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/fP9HD9-ITUKjz3jU9bw2Ug/zh-cn_image_0000002829749101.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0C2A76506A0960F1B7C3C3888F64D5ED0A7E3FF183A0BD7EDCA0A9DAE4CC894)
 
 ### 示例2（判断密码是否正确）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[sideLength](#sidelength)属性设置九宫格的大小、[circleRadius](#circleradius)属性设置宫格中圆点的半径、[onPatternComplete](#onpatterncomplete)属性设置密码输入完成时的回调。
 
@@ -506,5 +506,5 @@ struct PatternLockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ZXVmUSmmRQmT1ACaQ5CFvg/zh-cn_image_0000002798153820.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD4E6EDC0CAF625094962EFD95AEE26A0284163CD4596BA6690203ED0DCFDADB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/9f83bSbwS0mWCzALf1vHsA/zh-cn_image_0000002801309248.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD536782D0EB0DE244BEACC5C8AF69D23968359E26A4EF90E6356AF0A90D9C2B)
 

@@ -8,17 +8,19 @@
 
 ### ArkUI框架执行流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/8oHytAktROetK0CHeAkhxg/zh-cn_image_0000002427576872.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=F86A1768A6AE822E859577E2535CE1D69C8ED5ECE18189B214A27AB5074A7BF4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/4ODS5KrhTtWuX99QuLEZpA/zh-cn_image_0000002829303345.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F54792BFF808B152D1BE5771F3321452D7643DFCBC55478150B16455FED263A4)
 
 如上图所示，可以看到ArkUI框架的执行顺序：
 
 1. 执行ArkTS中的UI描述信息，通过UI描述API创建后端的页面节点树，其中包含了处理UI组件属性更新、布局测算、事件处理等业务逻辑；
+
 2. 通过FrameNode生成当前的界面描述数据结构------渲染树RenderTree，RenderTree描述了具体的元素在屏幕上的布局信息，包含大小、位置以及一些其他属性；
+
 3. 最后渲染线程会根据RenderTree的信息执行相应的绘制工作。
 
 ### 自定义组件的生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/V0OZdK9zSQmrxMR2bAOWHA/zh-cn_image_0000002229451945.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=79CB579C9B1EB60A2F3BF446E9E6EF5A1E570B5D98990E625EAE7FCD08A52CF3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/a2zl0D9ISD2xl4UhN9Nd6g/zh-cn_image_0000002800943464.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=703E22ABCDC074BA4C7BE842CB17B59033D10BE312FFC4BA6AD1696AB459784F)
 
 如上图所示，自定义组件创建完成之后，在build函数执行之前，将先执行aboutToAppear()生命周期回调函数。执行完build函数后，还会有一些事件监听函数，例如可以使用onPageShow监听页面显示事件，onPageHide函数可以监听页面隐藏事件。最终在自定义组件析构销毁前执行aboutToDisappear函数。
 
@@ -47,9 +49,13 @@
 自定义组件和自定义构建函数（@Builder）的主要区别如下：
 
 1. 自定义构建函数（@Builder）更轻量，其作为UI元素抽象的方法，实现和调用相较于自定义组件比较简洁。
+
 2. 在自定义组件中，可以定义成员函数/变量、自定义组件生命周期等。自定义构建函数（@Builder）不支持定义状态变量和自定义生命周期。
+
 3. 在自定义组件中，可直接通过状态变量的改变，来驱动UI的刷新。而自定义构建函数（@Builder）默认的按值参数传递方式不支持动态改变组件，当传递的参数为状态变量时，状态变量的改变不会引起@Builder方法内的UI刷新，要实现UI动态刷新需要按引用传递参数。
+
 4. 在自定义组件中要实现插槽功能，需要使用@Builder和@BuilderParam实现。具体实现可参考：[@BuilderParam装饰器：引用@Builder函数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-builderparam)。
+
 5. 自定义构建函数（@Builder）中使用了自定义组件，那么该方法每次被调用时，对应的自定义组件均会重新创建。
 
 整体上，自定义组件在实际应用开发场景中更加通用、灵活。自定义构建函数（@Builder）由于不支持定义变量和生命周期等限制，在使用场景上灵活性受限，多用在插槽或系统提供的组件/方法里面属性传值类型为Builder类型场景中。
@@ -86,16 +92,17 @@ export function example1(){
 }
 ```
 
-具体可以参考[优先使用@Builder方法代替自定义组件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ui-component-performance-optimization#section18773182614502)。
+具体可以参考[优先使用@Builder方法代替自定义组件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ui-component-performance-optimization#优先使用builder方法代替自定义组件)。
 
 ### 减少自定义组件产生多余节点
 
 自定义组件自身为非渲染节点，仅是组件树和状态数据的组合，常规使用自定义组件时并不会产生多余的节点。但是给自定义组件添加属性后，会将自定义组件作为一个整体节点进行处理。对内部的组件树进行操作，如背景色绘制、圆角绘制等都会作用在该节点上。
 
-通过DevEco Studio内置ArkUI Inspector工具，查看组件树结构可以看到，相比使用@Builder方法，组件树多一个自定义组件节点，所以[优先使用@Builder方法代替自定义组件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ui-component-performance-optimization#section18773182614502)减少了自定义组件节点数量。而给自定义组件添加属性，会在自定义组件外部会创建一个"__Common__"类型的节点，如下图所示。为了避免这类"__Common__"节点的创建，可以将自定义组件的属性移至内部，或者动态设置自定义组件的属性。减少自定义组件产生多余节点，可以使总节点数量降低，从而提升性能。
+通过DevEco Studio内置ArkUI Inspector工具，查看组件树结构可以看到，相比使用@Builder方法，组件树多一个自定义组件节点，所以[优先使用@Builder方法代替自定义组件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-ui-component-performance-optimization#优先使用builder方法代替自定义组件)减少了自定义组件节点数量。而给自定义组件添加属性，会在自定义组件外部会创建一个"__Common__"类型的节点，如下图所示。为了避免这类"__Common__"节点的创建，可以将自定义组件的属性移至内部，或者动态设置自定义组件的属性。减少自定义组件产生多余节点，可以使总节点数量降低，从而提升性能。
 
-**图1**自定义组件树变化示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/tvsRiS-FTfmOglOQ4ObpLw/zh-cn_image_0000002229337457.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D9CAA42A6085240A267CC6DF1D22E8D43D65A6D7539FBAC6C369CC1525EA207 "点击放大")
+**图1** 自定义组件树变化示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/iLExK38qQOy1fICeA0TT9Q/zh-cn_image_0000002800783536.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C779392D10EFC3C96FF373ABE4A26CD864A7081F79AEA84CA4986902C2396005)
 
 **将自定义组件的属性移至内部**
 
@@ -190,7 +197,9 @@ class ColumnModifier implements AttributeModifier<ColumnAttribute> {
 优化策略：
 
 * 在相同嵌套层级的情况下，如果多种布局方式可以实现相同布局效果，优选低耗时的布局，如使用Column、Row替代Flex实现相同的单行布局。
+
 * 在能够通过其他布局大幅优化节点数的情况下，可以使用高级组件替代，如使用RelativeContainer替代Row、Column实现扁平化布局，此时其收益大于布局组件本身的性能差距。
+
 * 仅在必要的场景下使用高耗时的布局组件，如使用Flex实现折行布局、使用Grid实现二维网格布局等。
 
 具体可以参考[合理使用布局组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-optimization-guidance#合理使用布局组件)。
@@ -246,8 +255,9 @@ export struct example2 {
 
 在实现文本浮层、按压遮罩或颜色叠加等场景时，通常会采用Stack布局嵌套组件的方式。实际上有些场景直接使用组件属性或借助系统API的能力就能实现，例如使用[overlay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-overlay#overlay)属性可以实现浮层场景，使用[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#colormetrics12)可以实现颜色叠加效果。直接使用组件属性的方式可以减少Stack布局嵌套组件的使用，从而减少嵌套组件带来的节点数。以文本浮层场景为例，如下图所示，使用overlay属性实现文本浮层比Stack组件嵌套方式少了一层Stack节点。开发这一类场景时，推荐优先使用组件属性代替嵌套组件。
 
-**图2**使用组件属性代替嵌套组件示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/4DX--PokS0W8lsGOyeHCHg/zh-cn_image_0000002194011652.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5EA97E28A422AF3E60D9D05AE457B176AC31CCC54E7648F82AD6D49BE69B0F1 "点击放大")
+**图2** 使用组件属性代替嵌套组件示意图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/0hwR0hUeQfG-buUo2WJvAQ/zh-cn_image_0000002829343395.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBF38B99DB6E2507DA8DD7B049E1F75A65D211EE618A4981F1EAC653AFA8ED96)
 
 **使用overlay属性实现浮层**
 
@@ -296,7 +306,7 @@ struct OverlayExample {
 }
 ```
 
-**使用** **ColorMetrics** **实现** **颜色叠加**
+**使用ColorMetrics实现颜色叠加**
 
 系统通过[ColorMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-graphics#colormetrics12)接口提供了颜色计算能力，可以用于颜色叠加显示的场景。同样，与Stack布局嵌套组件的方式相比，直接使用ColorMetrics能力可以减少Stack层的布局节点，具体优化示例如下所示。
 

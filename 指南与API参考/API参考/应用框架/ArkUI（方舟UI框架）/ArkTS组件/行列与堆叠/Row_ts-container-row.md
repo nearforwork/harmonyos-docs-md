@@ -1,6 +1,6 @@
 # Row
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 沿水平方向布局的容器，支持设置子组件间距、对齐方式，适用于需要横向排列多个子组件的场景，如工具栏、标签栏、按钮组等。
 > 说明
@@ -11,17 +11,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Row
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Row(options?: RowOptions)
 
@@ -44,7 +44,7 @@ Row(options?: RowOptions)
 
 ### Row^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Row(options?: RowOptions | RowOptionsV2)
 
@@ -69,7 +69,7 @@ Row(options?: RowOptions | RowOptionsV2)
 
 ## RowOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置Row组件的子组件间距属性。
 > 说明
@@ -90,7 +90,7 @@ Row(options?: RowOptions | RowOptionsV2)
 
 ## RowOptionsV2^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置Row组件的子组件间距属性。间距类型SpaceType支持number、string或Resource类型。
 
@@ -108,13 +108,13 @@ Row(options?: RowOptions | RowOptionsV2)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### alignItems
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignItems(value: VerticalAlign)
 
@@ -134,7 +134,7 @@ alignItems(value: VerticalAlign)
 
 ### justifyContent^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 justifyContent(value: FlexAlign)
 
@@ -158,7 +158,7 @@ justifyContent(value: FlexAlign)
 
 ### reverse^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reverse(isReversed: Optional<boolean>)
 
@@ -186,17 +186,17 @@ reverse(isReversed: Optional<boolean>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置Row组件的布局属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示设置Row组件的布局属性，如间距、对齐方式等属性后的效果。
 
@@ -268,11 +268,11 @@ struct RowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/fpyv9Q0TQrakS_jc9uTARg/zh-cn_image_0000002797993526.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=D71D4B668682FBDB143DFF7DDEB8CD474F48CF8782704A9231718A1146D19E1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/zfFTmRGsQ4Kn-78hgrXSyA/zh-cn_image_0000002801148942.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=94884A4C864F9BC5136AF1255BC1AF1094621CB47BB603928C3F050D9D96B9F5)
 
 ### 示例2（设置反转属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示设置Row组件的reverse属性后的效果，演示如何实现子组件排列顺序的反转。
 
@@ -300,5 +300,5 @@ struct RowReverseSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qdJXyLJTSpq6d9BDKkHz6A/zh-cn_image_0000002826633397.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=945FC67B74DDB13B7FCE265BAAE2DF0074F911A3FA7031668F7E3077C57D9157)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/s2PjItaDR5S3SpemrEBDfw/zh-cn_image_0000002829708797.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F7E17820C7567CA42564D279ED5BEEC0E94B2732559D84D8DEAEE4DDB86E2CD)
 

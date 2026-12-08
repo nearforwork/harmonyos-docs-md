@@ -1,6 +1,6 @@
 # @ohos.inputMethod (输入法框架)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @ohos.inputMethod模块是面向普通前台应用（如备忘录、短信、设置等应用）的输入法客户端模块，提供输入法控制和管理能力。
 
@@ -104,7 +104,7 @@ inputMethod.switchInputMethod(targetProperty);  // 切换到目标输入法
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { inputMethod } from '@kit.IMEKit';
@@ -112,7 +112,7 @@ import { inputMethod } from '@kit.IMEKit';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 常量值。
 
@@ -124,7 +124,7 @@ import { inputMethod } from '@kit.IMEKit';
 
 ## InputMethodProperty^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法应用属性。
 
@@ -145,7 +145,7 @@ import { inputMethod } from '@kit.IMEKit';
 
 ## CapitalizeMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 枚举，定义了文本首字母大写的不同模式。
 
@@ -160,7 +160,7 @@ import { inputMethod } from '@kit.IMEKit';
 
 ## inputMethod.getController^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getController(): InputMethodController
 
@@ -196,7 +196,7 @@ let inputMethodController: inputMethod.InputMethodController = inputMethod.getCo
 
 ## inputMethod.getDefaultInputMethod^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDefaultInputMethod(): InputMethodProperty
 
@@ -226,7 +226,7 @@ let defaultIme: inputMethod.InputMethodProperty = inputMethod.getDefaultInputMet
 
 ## inputMethod.getSystemInputMethodConfigAbility^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemInputMethodConfigAbility(): ElementName
 
@@ -258,7 +258,7 @@ let inputMethodConfig: bundleManager.ElementName = inputMethod.getSystemInputMet
 
 ## inputMethod.getSetting^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSetting(): InputMethodSetting
 
@@ -294,7 +294,7 @@ let inputMethodSetting: inputMethod.InputMethodSetting = inputMethod.getSetting(
 
 ## inputMethod.switchInputMethod^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 switchInputMethod(target: InputMethodProperty, callback: AsyncCallback<boolean>): void
 
@@ -305,11 +305,6 @@ switchInputMethod(target: InputMethodProperty, callback: AsyncCallback<boolean>)
 使用场景：当前输入法应用需要切换到另一个输入法时使用（如用户在输入法设置中选择了新的输入法）。
 
 使用后效果：成功时系统将当前输入法切换为目标输入法，目标输入法成为新的当前输入法；失败时当前输入法不变。
-
-**需要权限：**
-
-* API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-* API版本11+：N/A
 
 **需要权限：**
 
@@ -361,7 +356,7 @@ inputMethod.switchInputMethod(currentIme, (err: BusinessError, result: boolean) 
 
 ## inputMethod.switchInputMethod^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 switchInputMethod(target: InputMethodProperty): Promise<boolean>
 
@@ -372,11 +367,6 @@ switchInputMethod(target: InputMethodProperty): Promise<boolean>
 使用场景：当前输入法应用需要切换到另一个输入法时使用。
 
 使用后效果：成功时系统将当前输入法切换为目标输入法；失败时当前输入法不变。
-
-**需要权限：**
-
-* API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-* API版本11+：N/A
 
 **需要权限：**
 
@@ -431,7 +421,7 @@ inputMethod.switchInputMethod(currentIme).then((result: boolean) => {
 
 ## inputMethod.getCurrentInputMethod^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentInputMethod(): InputMethodProperty
 
@@ -459,16 +449,11 @@ let currentIme: inputMethod.InputMethodProperty = inputMethod.getCurrentInputMet
 
 ## inputMethod.switchCurrentInputMethodSubtype^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 switchCurrentInputMethodSubtype(target: InputMethodSubtype, callback: AsyncCallback<boolean>): void
 
 切换当前输入法的子类型。使用callback异步回调。
-
-**需要权限：**
-
-* API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-* API版本11+：N/A
 
 **需要权限：**
 
@@ -531,16 +516,11 @@ inputMethod.switchCurrentInputMethodSubtype({
 
 ## inputMethod.switchCurrentInputMethodSubtype^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 switchCurrentInputMethodSubtype(target: InputMethodSubtype): Promise<boolean>
 
 切换当前输入法的子类型。使用promise异步回调。
-
-**需要权限：**
-
-* API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-* API版本11+：N/A
 
 **需要权限：**
 
@@ -606,7 +586,7 @@ inputMethod.switchCurrentInputMethodSubtype({
 
 ## inputMethod.getCurrentInputMethodSubtype^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentInputMethodSubtype(): InputMethodSubtype
 
@@ -630,16 +610,11 @@ let currentImeSubType: InputMethodSubtype = inputMethod.getCurrentInputMethodSub
 
 ## inputMethod.switchCurrentInputMethodAndSubtype^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 switchCurrentInputMethodAndSubtype(inputMethodProperty: InputMethodProperty, inputMethodSubtype: InputMethodSubtype, callback: AsyncCallback<boolean>): void
 
 切换至指定输入法的指定子类型，适用于跨输入法切换子类型。使用callback异步回调。
-
-**需要权限：**
-
-* API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-* API版本11+：N/A
 
 **需要权限：**
 
@@ -694,16 +669,11 @@ inputMethod.switchCurrentInputMethodAndSubtype(currentIme, imSubType, (err: Busi
 
 ## inputMethod.switchCurrentInputMethodAndSubtype^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 switchCurrentInputMethodAndSubtype(inputMethodProperty: InputMethodProperty, inputMethodSubtype: InputMethodSubtype): Promise<boolean>
 
 切换至指定输入法的指定子类型，适用于跨输入法切换子类型。使用promise异步回调。
-
-**需要权限：**
-
-* API版本9-10：ohos.permission.CONNECT_IME_ABILITY
-* API版本11+：N/A
 
 **需要权限：**
 
@@ -761,7 +731,7 @@ inputMethod.switchCurrentInputMethodAndSubtype(currentIme, imSubType).then((resu
 
 ## inputMethod.getInputMethodController^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInputMethodController(): InputMethodController
 
@@ -786,7 +756,7 @@ let inputMethodController: inputMethod.InputMethodController = inputMethod.getIn
 
 ## inputMethod.getInputMethodSetting^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInputMethodSetting(): InputMethodSetting
 
@@ -811,7 +781,7 @@ let inputMethodSetting: inputMethod.InputMethodSetting = inputMethod.getInputMet
 
 ## inputMethod.setSimpleKeyboardEnabled^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setSimpleKeyboardEnabled(enable: boolean): void
 
@@ -834,7 +804,7 @@ setSimpleKeyboardEnabled(enable: boolean): void
 
 ## inputMethod.onAttachmentDidFail^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onAttachmentDidFail(callback: Callback<AttachFailureReason>): void
 
@@ -865,7 +835,7 @@ inputMethod.onAttachmentDidFail(attachmentDidFailCallback);
 
 ## inputMethod.offAttachmentDidFail^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 offAttachmentDidFail(callback?: Callback<AttachFailureReason>): void
 
@@ -897,7 +867,7 @@ inputMethod.offAttachmentDidFail(attachmentDidFailCallback);
 
 ## TextInputType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本输入类型。
 
@@ -923,7 +893,7 @@ inputMethod.offAttachmentDidFail(attachmentDidFailCallback);
 
 ## EnterKeyType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Enter键的功能类型。
 
@@ -943,7 +913,7 @@ Enter键的功能类型。
 
 ## KeyboardStatus^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法软键盘状态。
 
@@ -957,7 +927,7 @@ Enter键的功能类型。
 
 ## Direction^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 光标移动方向。
 
@@ -972,7 +942,7 @@ Enter键的功能类型。
 
 ## ExtendAction^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 编辑框中文本的扩展编辑操作类型，如剪切、复制等。
 
@@ -987,7 +957,7 @@ Enter键的功能类型。
 
 ## FunctionKey^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法功能键类型。
 
@@ -999,7 +969,7 @@ Enter键的功能类型。
 
 ## InputAttribute^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 编辑框属性，包含文本输入类型和Enter键功能类型。
 
@@ -1015,7 +985,7 @@ Enter键的功能类型。
 
 ## TextConfig^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 编辑框的配置信息。
 
@@ -1032,7 +1002,7 @@ Enter键的功能类型。
 
 ## CursorInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 光标信息。
 
@@ -1048,7 +1018,7 @@ Enter键的功能类型。
 
 ## Range^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本的选中范围。
 
@@ -1061,7 +1031,7 @@ Enter键的功能类型。
 
 ## Movement^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 选中文本时，光标移动的方向。
 
@@ -1073,7 +1043,7 @@ Enter键的功能类型。
 
 ## InputWindowInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法软键盘的窗口信息。
 
@@ -1090,7 +1060,7 @@ Enter键的功能类型。
 
 ## EnabledState^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法启用状态。
 
@@ -1104,7 +1074,7 @@ Enter键的功能类型。
 
 ## RequestKeyboardReason^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 请求键盘输入的原因。
 
@@ -1119,7 +1089,7 @@ Enter键的功能类型。
 
 ## MessageHandler^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义通信对象。
 > 说明
@@ -1132,7 +1102,7 @@ Enter键的功能类型。
 
 ### onMessage^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onMessage(msgId: string, msgParam?: ArrayBuffer): void
 
@@ -1170,7 +1140,7 @@ inputMethodController.recvMessage(messageHandler);
 
 ### onTerminated^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onTerminated(): void
 
@@ -1201,7 +1171,7 @@ inputMethodController.recvMessage(messageHandler);
 
 ## SetPreviewTextCallback^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SetPreviewTextCallback = (text: string, range: Range) => void
 
@@ -1218,7 +1188,7 @@ type SetPreviewTextCallback = (text: string, range: Range) => void
 
 ## AttachFailureReason^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 枚举，绑定失败的原因。
 
@@ -1232,7 +1202,7 @@ type SetPreviewTextCallback = (text: string, range: Range) => void
 
 ## AttachOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 绑定输入法的附加选项。
 
@@ -1247,7 +1217,7 @@ type SetPreviewTextCallback = (text: string, range: Range) => void
 
 ## InputMethodController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下列API示例中都需使用[getController](#inputmethodgetcontroller9)获取到InputMethodController实例，再通过实例调用对应方法。
 
@@ -1265,7 +1235,7 @@ InputMethodController是输入法客户端控制器，面向前台应用提供�
 
 ### attach^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attach(showKeyboard: boolean, textConfig: TextConfig, callback: AsyncCallback<void>): void
 
@@ -1334,7 +1304,7 @@ inputMethod.getController().attach(true, textConfig, (err: BusinessError) => {
 
 ### attach^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attach(showKeyboard: boolean, textConfig: TextConfig): Promise<void>
 
@@ -1389,7 +1359,7 @@ inputMethod.getController().attach(true, textConfig).then(() => {
 
 ### attach^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attach(showKeyboard: boolean, textConfig: TextConfig, requestKeyboardReason: RequestKeyboardReason): Promise<void>
 
@@ -1447,7 +1417,7 @@ inputMethod.getController().attach(true, textConfig, requestKeyboardReason).then
 
 ### attachWithUIContext^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 attachWithUIContext(uiContext: UIContext, textConfig: TextConfig, attachOptions?: AttachOptions): Promise<void>
 
@@ -1505,7 +1475,7 @@ inputMethod.getController().attachWithUIContext(uiContext, textConfig, attachOpt
 
 ### discardTypingText^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 discardTypingText(): Promise<void>
 
@@ -1546,7 +1516,7 @@ inputMethod.getController().discardTypingText().then(() => {
 
 ### showTextInput^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showTextInput(callback: AsyncCallback<void>): void
 
@@ -1606,7 +1576,7 @@ inputMethod.getController().showTextInput((err: BusinessError) => {
 
 ### showTextInput^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showTextInput(): Promise<void>
 
@@ -1647,7 +1617,7 @@ inputMethod.getController().showTextInput().then(() => {
 
 ### showTextInput^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showTextInput(requestKeyboardReason: RequestKeyboardReason): Promise<void>
 
@@ -1696,7 +1666,7 @@ inputMethod.getController().showTextInput(requestKeyboardReason).then(() => {
 
 ### hideTextInput^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideTextInput(callback: AsyncCallback<void>): void
 
@@ -1758,7 +1728,7 @@ inputMethod.getController().hideTextInput((err: BusinessError) => {
 
 ### hideTextInput^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideTextInput(): Promise<void>
 
@@ -1801,7 +1771,7 @@ inputMethod.getController().hideTextInput().then(() => {
 
 ### detach^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 detach(callback: AsyncCallback<void>): void
 
@@ -1848,7 +1818,7 @@ inputMethod.getController().detach((err: BusinessError) => {
 
 ### detach^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 detach(): Promise<void>
 
@@ -1893,7 +1863,7 @@ inputMethod.getController().detach().then(() => {
 
 ### setCallingWindow^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCallingWindow(windowId: number, callback: AsyncCallback<void>): void
 
@@ -1941,7 +1911,7 @@ inputMethod.getController().setCallingWindow(windowId, (err: BusinessError) => {
 
 ### setCallingWindow^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCallingWindow(windowId: number): Promise<void>
 
@@ -1990,7 +1960,7 @@ inputMethod.getController().setCallingWindow(windowId).then(() => {
 
 ### updateCursor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateCursor(cursorInfo: CursorInfo, callback: AsyncCallback<void>): void
 
@@ -2041,7 +2011,7 @@ inputMethod.getController().updateCursor(cursorInfo, (err: BusinessError) => {
 
 ### updateCursor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateCursor(cursorInfo: CursorInfo): Promise<void>
 
@@ -2095,7 +2065,7 @@ inputMethod.getController().updateCursor(cursorInfo).then(() => {
 
 ### changeSelection^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 changeSelection(text: string, start: number, end: number, callback: AsyncCallback<void>): void
 
@@ -2142,7 +2112,7 @@ inputMethod.getController().changeSelection('text', 0, 5, (err: BusinessError) =
 
 ### changeSelection^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 changeSelection(text: string, start: number, end: number): Promise<void>
 
@@ -2192,7 +2162,7 @@ inputMethod.getController().changeSelection('test', 0, 5).then(() => {
 
 ### updateAttribute^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateAttribute(attribute: InputAttribute, callback: AsyncCallback<void>): void
 
@@ -2235,7 +2205,7 @@ inputMethod.getController().updateAttribute(inputAttribute, (err: BusinessError)
 
 ### updateAttribute^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateAttribute(attribute: InputAttribute): Promise<void>
 
@@ -2284,7 +2254,7 @@ inputMethod.getController().updateAttribute(inputAttribute).then(() => {
 
 ### stopInputSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopInputSession(callback: AsyncCallback<boolean>): void
 
@@ -2340,7 +2310,7 @@ inputMethod.getController().stopInputSession((err: BusinessError, result: boolea
 
 ### stopInputSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopInputSession(): Promise<boolean>
 
@@ -2384,7 +2354,7 @@ inputMethod.getController().stopInputSession().then((result: boolean) => {
 
 ### showSoftKeyboard^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showSoftKeyboard(callback: AsyncCallback<void>): void
 
@@ -2444,7 +2414,7 @@ inputMethod.getController().showSoftKeyboard((err: BusinessError) => {
 
 ### showSoftKeyboard^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showSoftKeyboard(): Promise<void>
 
@@ -2487,7 +2457,7 @@ inputMethod.getController().showSoftKeyboard().then(() => {
 
 ### hideSoftKeyboard^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideSoftKeyboard(callback: AsyncCallback<void>): void
 
@@ -2547,7 +2517,7 @@ inputMethod.getController().hideSoftKeyboard((err: BusinessError) => {
 
 ### hideSoftKeyboard^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideSoftKeyboard(): Promise<void>
 
@@ -2590,7 +2560,7 @@ inputMethod.getController().hideSoftKeyboard().then(() => {
 
 ### sendMessage^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
 
@@ -2645,7 +2615,7 @@ inputMethod.getController().sendMessage(msgId, msgParam).then(() => {
 
 ### recvMessage^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 recvMessage(msgHandler?: MessageHandler): void
 
@@ -2693,7 +2663,7 @@ inputMethodController.recvMessage();
 
 ### stopInput^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopInput(callback: AsyncCallback<boolean>): void
 
@@ -2732,7 +2702,7 @@ inputMethod.getController().stopInput((err: BusinessError, result: boolean) => {
 
 ### stopInput^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopInput(): Promise<boolean>
 
@@ -2769,7 +2739,7 @@ inputMethod.getController().stopInput().then((result: boolean) => {
 
 ### on('insertText')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'insertText', callback: (text: string) => void): void
 
@@ -2816,7 +2786,7 @@ inputMethodController.off('insertText');
 
 ### off('insertText')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'insertText', callback?: (text: string) => void): void
 
@@ -2847,7 +2817,7 @@ inputMethodController.off('insertText');
 
 ### on('deleteLeft')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'deleteLeft', callback: (length: number) => void): void
 
@@ -2881,7 +2851,7 @@ inputMethod.getController().on('deleteLeft', (length: number) => {
 
 ### off('deleteLeft')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'deleteLeft', callback?: (length: number) => void): void
 
@@ -2912,7 +2882,7 @@ inputMethodController.off('deleteLeft');
 
 ### on('deleteRight')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'deleteRight', callback: (length: number) => void): void
 
@@ -2946,7 +2916,7 @@ inputMethod.getController().on('deleteRight', (length: number) => {
 
 ### off('deleteRight')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'deleteRight', callback?: (length: number) => void): void
 
@@ -2976,7 +2946,7 @@ inputMethodController.off('deleteRight');
 
 ### on('sendKeyboardStatus')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'sendKeyboardStatus', callback: (keyboardStatus: KeyboardStatus) => void): void
 
@@ -3010,7 +2980,7 @@ inputMethod.getController().on('sendKeyboardStatus', (keyboardStatus: inputMetho
 
 ### off('sendKeyboardStatus')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'sendKeyboardStatus', callback?: (keyboardStatus: KeyboardStatus) => void): void
 
@@ -3041,7 +3011,7 @@ inputMethodController.off('sendKeyboardStatus');
 
 ### on('sendFunctionKey')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'sendFunctionKey', callback: (functionKey: FunctionKey) => void): void
 
@@ -3075,7 +3045,7 @@ inputMethod.getController().on('sendFunctionKey', (functionKey: inputMethod.Func
 
 ### off('sendFunctionKey')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'sendFunctionKey', callback?: (functionKey: FunctionKey) => void): void
 
@@ -3106,7 +3076,7 @@ inputMethodController.off('sendFunctionKey');
 
 ### on('moveCursor')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'moveCursor', callback: (direction: Direction) => void): void
 
@@ -3140,7 +3110,7 @@ inputMethod.getController().on('moveCursor', (direction: inputMethod.Direction) 
 
 ### off('moveCursor')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'moveCursor', callback?: (direction: Direction) => void): void
 
@@ -3171,7 +3141,7 @@ inputMethodController.off('moveCursor');
 
 ### on('handleExtendAction')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'handleExtendAction', callback: (action: ExtendAction) => void): void
 
@@ -3205,7 +3175,7 @@ inputMethod.getController().on('handleExtendAction', (action: inputMethod.Extend
 
 ### off('handleExtendAction')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'handleExtendAction', callback?: (action: ExtendAction) => void): void
 
@@ -3236,7 +3206,7 @@ inputMethodController.off('handleExtendAction');
 
 ### on('selectByRange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'selectByRange', callback: Callback<Range>): void
 
@@ -3269,7 +3239,7 @@ inputMethod.getController().on('selectByRange', (range: inputMethod.Range) => {
 
 ### off('selectByRange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'selectByRange', callback?: Callback<Range>): void
 
@@ -3300,7 +3270,7 @@ inputMethodController.off('selectByRange');
 
 ### on('selectByMovement')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'selectByMovement', callback: Callback<Movement>): void
 
@@ -3333,7 +3303,7 @@ inputMethod.getController().on('selectByMovement', (movement: inputMethod.Moveme
 
 ### off('selectByMovement')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'selectByMovement', callback?: Callback<Movement>): void
 
@@ -3364,7 +3334,7 @@ inputMethodController.off('selectByMovement');
 
 ### on('getLeftTextOfCursor')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'getLeftTextOfCursor', callback: (length: number) => string): void
 
@@ -3400,7 +3370,7 @@ inputMethod.getController().on('getLeftTextOfCursor', (length: number) => {
 
 ### off('getLeftTextOfCursor')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'getLeftTextOfCursor', callback?: (length: number) => string): void
 
@@ -3431,7 +3401,7 @@ inputMethodController.off('getLeftTextOfCursor');
 
 ### on('getRightTextOfCursor')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'getRightTextOfCursor', callback: (length: number) => string): void
 
@@ -3467,7 +3437,7 @@ inputMethod.getController().on('getRightTextOfCursor', (length: number) => {
 
 ### off('getRightTextOfCursor')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'getRightTextOfCursor', callback?: (length: number) => string): void
 
@@ -3498,7 +3468,7 @@ inputMethodController.off('getRightTextOfCursor');
 
 ### on('getTextIndexAtCursor')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'getTextIndexAtCursor', callback: () => number): void
 
@@ -3534,7 +3504,7 @@ inputMethod.getController().on('getTextIndexAtCursor', () => {
 
 ### off('getTextIndexAtCursor')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'getTextIndexAtCursor', callback?: () => number): void
 
@@ -3565,7 +3535,7 @@ inputMethodController.off('getTextIndexAtCursor');
 
 ### on('setPreviewText')^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'setPreviewText', callback: SetPreviewTextCallback): void
 
@@ -3617,7 +3587,7 @@ console.info(`All callbacks unsubscribed from setPreviewText`);
 
 ### off('setPreviewText')^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'setPreviewText', callback?: SetPreviewTextCallback): void
 
@@ -3658,7 +3628,7 @@ console.info(`All callbacks unsubscribed from setPreviewText`);
 
 ### on('finishTextPreview')^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'finishTextPreview', callback: Callback<void>): void
 
@@ -3711,7 +3681,7 @@ console.info(`All callbacks unsubscribed from finishTextPreview`);
 
 ### off('finishTextPreview')^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'finishTextPreview', callback?: Callback<void>): void
 
@@ -3753,7 +3723,7 @@ console.info(`All callbacks unsubscribed from finishTextPreview`);
 
 ## InputMethodSetting^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 InputMethodSetting提供输入法配置与查询能力，面向前台应用提供以下功能：
 
@@ -3768,7 +3738,7 @@ InputMethodSetting提供输入法配置与查询能力，面向前台应用提�
 
 ### on('imeChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'imeChange', callback: (inputMethodProperty: InputMethodProperty, inputMethodSubtype: InputMethodSubtype) => void): void
 
@@ -3797,7 +3767,7 @@ inputMethod.getSetting()
 
 ### off('imeChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'imeChange', callback?: (inputMethodProperty: InputMethodProperty, inputMethodSubtype: InputMethodSubtype) => void): void
 
@@ -3820,7 +3790,7 @@ inputMethod.getSetting().off('imeChange');
 
 ### listInputMethodSubtype^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listInputMethodSubtype(inputMethodProperty: InputMethodProperty, callback: AsyncCallback<Array<InputMethodSubtype>>): void
 
@@ -3871,7 +3841,7 @@ inputMethodSetting.listInputMethodSubtype(inputMethodProperty,
 
 ### listInputMethodSubtype^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listInputMethodSubtype(inputMethodProperty: InputMethodProperty): Promise<Array<InputMethodSubtype>>
 
@@ -3924,7 +3894,7 @@ inputMethodSetting.listInputMethodSubtype(inputMethodProperty).then((data: Array
 
 ### listCurrentInputMethodSubtype^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listCurrentInputMethodSubtype(callback: AsyncCallback<Array<InputMethodSubtype>>): void
 
@@ -3965,7 +3935,7 @@ inputMethodSetting.listCurrentInputMethodSubtype((err: BusinessError, data: Arra
 
 ### listCurrentInputMethodSubtype^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listCurrentInputMethodSubtype(): Promise<Array<InputMethodSubtype>>
 
@@ -4005,7 +3975,7 @@ inputMethodSetting.listCurrentInputMethodSubtype().then((data: Array<InputMethod
 
 ### getInputMethods^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInputMethods(enable: boolean, callback: AsyncCallback<Array<InputMethodProperty>>): void
 
@@ -4051,7 +4021,7 @@ inputMethod.getSetting().getInputMethods(true, (err: BusinessError, data: Array<
 
 ### getInputMethods^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInputMethods(enable: boolean): Promise<Array<InputMethodProperty>>
 
@@ -4100,7 +4070,7 @@ inputMethod.getSetting().getInputMethods(true).then((data: Array<inputMethod.Inp
 
 ### getInputMethodsSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInputMethodsSync(enable: boolean): Array<InputMethodProperty>
 
@@ -4145,7 +4115,7 @@ let imeProperty: Array<inputMethod.InputMethodProperty> = inputMethod.getSetting
 
 ### getAllInputMethods^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllInputMethods(callback: AsyncCallback<Array<InputMethodProperty>>): void
 
@@ -4184,7 +4154,7 @@ inputMethod.getSetting().getAllInputMethods((err: BusinessError, data: Array<inp
 
 ### getAllInputMethods^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllInputMethods(): Promise<Array<InputMethodProperty>>
 
@@ -4221,7 +4191,7 @@ inputMethod.getSetting().getAllInputMethods().then((data: Array<inputMethod.Inpu
 
 ### getAllInputMethodsSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllInputMethodsSync(): Array<InputMethodProperty>
 
@@ -4255,7 +4225,7 @@ let imeProperty: Array<inputMethod.InputMethodProperty> = inputMethod.getSetting
 
 ### showOptionalInputMethods^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showOptionalInputMethods(callback: AsyncCallback<boolean>): void
 
@@ -4300,7 +4270,7 @@ inputMethod.getSetting().showOptionalInputMethods((err: BusinessError, result: b
 
 ### showOptionalInputMethods^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showOptionalInputMethods(): Promise<boolean>
 
@@ -4343,7 +4313,7 @@ inputMethod.getSetting().showOptionalInputMethods().then((result: boolean) => {
 
 ### listInputMethod^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listInputMethod(callback: AsyncCallback<Array<InputMethodProperty>>): void
 
@@ -4376,7 +4346,7 @@ inputMethod.getSetting().listInputMethod((err: BusinessError, data: Array<inputM
 
 ### listInputMethod^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listInputMethod(): Promise<Array<InputMethodProperty>>
 
@@ -4407,7 +4377,7 @@ inputMethod.getSetting().listInputMethod().then((data: Array<inputMethod.InputMe
 
 ### displayOptionalInputMethod^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 displayOptionalInputMethod(callback: AsyncCallback<void>): void
 
@@ -4440,7 +4410,7 @@ inputMethod.getSetting().displayOptionalInputMethod((err: BusinessError) => {
 
 ### displayOptionalInputMethod^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 displayOptionalInputMethod(): Promise<void>
 
@@ -4471,7 +4441,7 @@ inputMethod.getSetting().displayOptionalInputMethod().then(() => {
 
 ### getInputMethodState^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInputMethodState(): Promise<EnabledState>
 

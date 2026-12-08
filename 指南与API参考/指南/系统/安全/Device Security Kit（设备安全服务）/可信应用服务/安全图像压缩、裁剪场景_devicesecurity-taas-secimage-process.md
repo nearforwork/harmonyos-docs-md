@@ -10,7 +10,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/GQacBpykS8CnWqtYhogEAA/zh-cn_image_0000002798152014.jpg?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8B3F0CD19B1A6BAC7CEDB373D5D5EA22078628E1448F8F1FF166B62EA7121D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/rkCkOx9LTSeqaIHvVy8zuA/zh-cn_image_0000002801307428.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5AEE2868D93AE3F3A4F2E0886235FB6D8BB6CDD24AF65848ADF9C91B7BB7DC7)
 
 ## 接口说明
 

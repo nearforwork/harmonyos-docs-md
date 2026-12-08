@@ -1,6 +1,6 @@
 # Canvas
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供画布组件，用于自定义绘制图形。
 > 说明
@@ -9,17 +9,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Canvas^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 Canvas(params: CanvasParams)
 
@@ -46,7 +46,7 @@ Canvas(params: CanvasParams)
 
 ### Canvas
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Canvas(context?: CanvasRenderingContext2D | DrawingRenderingContext)
 
@@ -68,7 +68,7 @@ Canvas(context?: CanvasRenderingContext2D | DrawingRenderingContext)
 
 ### Canvas^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Canvas(context: CanvasRenderingContext2D | DrawingRenderingContext, imageAIOptions: ImageAIOptions)
 
@@ -91,7 +91,7 @@ Canvas(context: CanvasRenderingContext2D | DrawingRenderingContext, imageAIOptio
 
 ## CanvasParams^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义Canvas的具体配置参数。
 
@@ -108,13 +108,13 @@ Canvas(context: CanvasRenderingContext2D | DrawingRenderingContext, imageAIOptio
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### enableAnalyzer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAnalyzer(enable: boolean)
 
@@ -141,13 +141,13 @@ enableAnalyzer(enable: boolean)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持如下事件：
 
 ### onReady
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReady(event: VoidCallback)
 
@@ -169,7 +169,7 @@ Canvas组件初始化完成或者发生大小变化时的事件回调，支持[a
 
 ### onReady^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onReady(event: Callback<DrawingRenderingContext | undefined> | undefined)
 
@@ -193,11 +193,11 @@ Canvas组件初始化完成或者发生大小变化时的事件回调，支持[a
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用CanvasRenderingContext2D中的方法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了如何在Canvas组件使用[CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-canvasrenderingcontext2d)中的方法进行绘制。
 
@@ -225,11 +225,11 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/ogZ3K_9FQViODovam2Ebrg/zh-cn_image_0000002798153834.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8D2CF3915B1EBA32DDC4EB641A1CDE170D39E297E8FB80FCEF153D1873AE79E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/9dU2XVwkRlijQUI3Nu6ctw/zh-cn_image_0000002801309262.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DC4C34F074EF3ECB81FD35762CE5ECD9E923A7B75415EB832BE27232BAFB5BB)
 
 ### 示例2（使用DrawingRenderingContext中的方法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了如何在Canvas组件使用[DrawingRenderingContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawingrenderingcontext)中的方法进行绘制。
 
@@ -257,11 +257,11 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/wqew4q8sTyG8kjwsEfKowg/zh-cn_image_0000002797993900.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=22FDCE9D7BADFE808DA301247CFAD6E208F53CB5138EBCBEA4DA9B982D3A666A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/BkK09iYVQ7mhcQSjJtGPYQ/zh-cn_image_0000002801149318.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAC229A1F88F613DBD55C8F8FD5D56274C3FFBCD64DA9752B6FD74BF89B1A818)
 
 ### 示例3（使用attributeModifier动态设置Canvas组件的属性及方法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了如何使用[attributeModifier](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置Canvas组件的[enableAnalyzer](#enableanalyzer12)属性和[onReady](#onready)方法。
 > 说明
@@ -346,11 +346,11 @@ struct attributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/KHVtR_LaRqeb-2u0tCt8xw/zh-cn_image_0000002826633771.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=559F95FC9268045F54562393AD553C681D7F70537A122C2D45AD33C8862A71C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/attGq4BeSaW90vZN69IPfg/zh-cn_image_0000002829709171.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=13CEAF3A86EC49B6E0BE4E155ADAFA4F58185B427F7BC1A32994ACCC223BBDC7)
 
 ### 示例4（创建不缓存指令Canvas并进行绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例介绍了如何使用[CanvasParams](#canvasparams23)创建不缓存指令的Canvas组件并进行绘制。
 
@@ -396,5 +396,5 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/NLKtb6QeQpGLIwyIHJYqXA/zh-cn_image_0000002826513833.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97718EB8344D6A215A9913959D7969ABB0EF26675439422E382CE8875D23B23)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/axbnh6FzRwC4TxTFRPJncw/zh-cn_image_0000002829749117.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=E61B49A800CFFF74AE2A32A8DC4683270DC63C6E38AE924F9EB6D7693610D37B)
 

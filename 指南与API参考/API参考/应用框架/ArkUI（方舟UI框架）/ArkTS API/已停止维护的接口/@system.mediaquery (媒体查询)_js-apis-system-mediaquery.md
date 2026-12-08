@@ -1,6 +1,6 @@
 # @system.mediaquery (媒体查询)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供根据不同媒体类型定义不同的样式。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import mediaquery from '@system.mediaquery';
@@ -18,7 +18,7 @@ import mediaquery from '@system.mediaquery';
 
 ## MediaQuery
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义MediaQuery接口。
 
@@ -28,7 +28,7 @@ import mediaquery from '@system.mediaquery';
 
 ### matchMedia
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 matchMedia(condition: string): MediaQueryList
 
@@ -58,7 +58,7 @@ let mMediaQueryList = mediaquery.matchMedia('(max-width: 466)');
 
 ## MediaQueryEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义MediaQuery事件。
 
@@ -72,13 +72,13 @@ let mMediaQueryList = mediaquery.matchMedia('(max-width: 466)');
 
 ## MediaQueryList
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义MediaQuery列表信息。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -92,7 +92,7 @@ let mMediaQueryList = mediaquery.matchMedia('(max-width: 466)');
 
 ### MediaQueryList.addListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addListener(callback: (event: MediaQueryEvent) => void): void
 
@@ -124,7 +124,7 @@ mMediaQueryList.addListener(maxWidthMatch);
 
 ### MediaQueryList.removeListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeListener(callback: (event: MediaQueryEvent) => void): void
 

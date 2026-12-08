@@ -20,7 +20,7 @@
 
 ## React Native输入框效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/56hUr2pRRxuKWjt_KtXqnQ/zh-cn_image_0000002826632867.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=598268D9109E890169099FBC0FDCDA0D1583131728A4E3879E29B103D871C3B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/xRos9RN4TVaYcHJassmTHg/zh-cn_image_0000002829708273.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=93853DFA8B0B242379027517EBD3B331EF37E64C8E6DCAE36C4B7F159BF0C759)
 
 ## 示例代码
 
@@ -100,7 +100,7 @@ export default RNTesterApp;
 
 ## React Native框架中加载的H5页面效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/VonSYSMMRPi1YTHzGYH6mQ/zh-cn_image_0000002826512925.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=90DE979282CFF64E0F6B63AE79095B77BE2D43C634F98F8544457B837677B3B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/sxiOjHF0R0OfHn07GM2NzQ/zh-cn_image_0000002829748215.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=65C111A9D543EE99858F0A71E32CA3DEE2AE14D3482E442E739953F2923C8ACE)
 
 React Native框架加载H5页面场景，通过给form表单的input输入框（form表单的子节点）配置[autocomplete](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scenario-fusion-mappingrelationship#h5-autocomplete和harmonyos的contenttype的映射关系)属性来支持智能填充，代码如下：
 

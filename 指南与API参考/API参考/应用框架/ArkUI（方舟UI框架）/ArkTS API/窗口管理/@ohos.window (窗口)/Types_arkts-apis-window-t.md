@@ -1,6 +1,6 @@
 # Types
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## SpecificSystemBar^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SpecificSystemBar = 'status' | 'navigation' | 'navigationIndicator'
 
@@ -28,7 +28,7 @@ type SpecificSystemBar = 'status' | 'navigation' | 'navigationIndicator'
 
 ## WindowAnimationCurveParam^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type WindowAnimationCurveParam = Array<number>
 
@@ -71,7 +71,7 @@ type WindowAnimationCurveParam = Array<number>
 
 ## RotationChangeCallback^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 type RotationChangeCallback<T, U> = (info: T) => U
 
@@ -97,7 +97,7 @@ type RotationChangeCallback<T, U> = (info: T) => U
 
 ## WindowEventListener
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type WindowEventListener = (windowId: number, event: window.WindowEventType) => void
 

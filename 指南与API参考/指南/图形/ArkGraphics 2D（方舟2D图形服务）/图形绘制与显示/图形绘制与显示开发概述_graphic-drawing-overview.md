@@ -8,7 +8,7 @@
 
 **图1** 图形绘制主要能力
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/kImVRqPpQ-SXXZUa4dXQ-Q/zh-cn_image_0000002798152348.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B91E86B524405DBE65385F55ACB0C2A9337321A33C7C166D0FD5D7E38FADA8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/T6kJoFlET4WGKEUwfS42uQ/zh-cn_image_0000002801307778.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0DEB5D89F1723FDC93EBD6CE7D4EF1EFBF72DE2690592FA296CC9974296CBF0)
 
 ArkGraphics 2D基于2D图像渲染引擎为开发者提供了一系列灵活多样的图形绘制接口。主要分为画布操作、绘制效果、图元绘制几方面，各部分支持能力关键列举如上图所示，后续可能支持更多相关能力，此处不再一一呈现，具体可关注对应API参考文档。
 
@@ -16,7 +16,7 @@ ArkGraphics 2D基于2D图像渲染引擎为开发者提供了一系列灵活多�
 
 **图2** 图形绘制的实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/nOCRrp4ZRza41243OCQjvA/zh-cn_image_0000002797992420.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEFC25CF607677A8BC2AE39F8A693360689D3A47717F4E4ADCB1901373DFE32A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/vUI6S3vjT7aiEICdnV6_nA/zh-cn_image_0000002801147832.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=D71E9F453128A8103BE82CE8787E2465A7CE193F1CC5947782B784BA79062AD6)
 
 2D图形绘制过程和实际作画的过程是相似的，上图即以绘制经过旋转的红色填充矩形为例，提供了图形绘制的流程。主要实现流程和步骤如下：
 

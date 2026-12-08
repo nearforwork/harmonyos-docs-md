@@ -1,6 +1,6 @@
 # HdsListItemCard (列表卡片)
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | wearable 6.0.0(20)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 本模块提供一个HdsListItemCard组件，提升视觉体验，统一组件风格样式，应用使用HdsListItemCard组件实现多设备上的系统列表样式。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { HdsListItemCard } from '@kit.UIDesignKit';
@@ -38,7 +38,7 @@ HdsListItemCard列表项组件。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 当前仅支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 > 说明
@@ -1616,7 +1616,7 @@ HdsListItemCard中下拉按钮样式选项。
 
 ## HdsRadioStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 HdsListItemCard中单选框的样式选项。
 
@@ -1716,7 +1716,7 @@ PrefixIcon图标大小枚举。
 
 ## HdsRadioIndicatorType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 单选框选中样式枚举。
 
@@ -1820,7 +1820,7 @@ applyNormalAttribute?(instance: HdsListItemCardAttribute): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以设置简单的列表项为例
 
@@ -1940,5 +1940,5 @@ struct HdsListItemCardExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/BzyvQbqtSQqVwIR3jQv1gA/zh-cn_image_0000002797994534.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=B72F7B16A614038A3B7CBBD1CB3F5144BBCB49B2C634CFAAB844BF979AC3E767)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/KSfIL0f6SL6RXNMGkLXjvg/zh-cn_image_0000002801149940.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F202C985221A500F7CA6071418D1B0097782776A1451F43F80A235876A7D3DE)
 

@@ -1,6 +1,6 @@
 # Interface (ImageCreator)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ImageCreator类，作为图片的生产者，用于将图片写入到Surface中。
 
@@ -14,7 +14,7 @@ ImageCreator类，作为图片的生产者，用于将图片写入到Surface中�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -22,7 +22,7 @@ import { image } from '@kit.ImageKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Image.ImageCreator
 
@@ -33,7 +33,7 @@ import { image } from '@kit.ImageKit';
 
 ## dequeueImage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dequeueImage(callback: AsyncCallback<Image>): void
 
@@ -65,7 +65,7 @@ async function DequeueImage(creator : image.ImageCreator) {
 
 ## dequeueImage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dequeueImage(): Promise<Image>
 
@@ -95,7 +95,7 @@ async function DequeueImage(creator : image.ImageCreator) {
 
 ## queueImage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queueImage(image: Image, callback: AsyncCallback<void>): void
 
@@ -140,7 +140,7 @@ async function QueueImage(creator : image.ImageCreator) {
 
 ## queueImage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queueImage(image: Image): Promise<void>
 
@@ -188,7 +188,7 @@ async function QueueImage(creator : image.ImageCreator) {
 
 ## on^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'imageRelease', callback: AsyncCallback<void>): void
 
@@ -221,7 +221,7 @@ async function On(creator : image.ImageCreator) {
 
 ## off^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'imageRelease', callback?: AsyncCallback<void>): void
 
@@ -250,7 +250,7 @@ async function Off(creator : image.ImageCreator) {
 
 ## release^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -286,7 +286,7 @@ async function Release(creator : image.ImageCreator) {
 
 ## release^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 

@@ -6,7 +6,7 @@
 
 6.0.0(20)开始，支持海量点图层功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LNh30S_FRYG_NMOy2IoY9Q/zh-cn_image_0000002798152804.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=6511D2C166796D8DC5E6CDD9AB8FD1590F50C1BAC07A7CF3FF787234E76E12BE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/k5EbigkxQzSxOyBLHU8jdQ/zh-cn_image_0000002801308234.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=0679AD1908AA6E10C1C1858A7E88113FC53147E589DA07F013A38298DB20B430 "单击放大")
 
 ## 接口说明
 

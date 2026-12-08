@@ -1,6 +1,6 @@
 # @system.cipher (加密算法)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import cipher from '@system.cipher';
@@ -18,7 +18,7 @@ import cipher from '@system.cipher';
 
 ## CipherResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 调用cipher接口后，返回的内容。
 
@@ -30,7 +30,7 @@ import cipher from '@system.cipher';
 
 ## CipherRsaOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 调用cipher rsa方法时，传入的参数。
 
@@ -48,7 +48,7 @@ import cipher from '@system.cipher';
 
 ## CipherAesOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 调用cipher aes方法时，传入的参数。
 
@@ -69,7 +69,7 @@ import cipher from '@system.cipher';
 
 ## cipher.rsa
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rsa(options: CipherRsaOptions): void
 
@@ -148,7 +148,7 @@ export default {
 
 ## cipher.aes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aes(options: CipherAesOptions): void
 

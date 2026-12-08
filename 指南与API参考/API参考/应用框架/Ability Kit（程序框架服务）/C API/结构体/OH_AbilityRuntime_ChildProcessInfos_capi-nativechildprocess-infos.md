@@ -1,6 +1,6 @@
 # OH_AbilityRuntime_ChildProcessInfos*
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_AbilityRuntime_ChildProcessInfos *OH_AbilityRuntime_ChildProcessInfosHandle;
@@ -8,7 +8,7 @@ typedef struct OH_AbilityRuntime_ChildProcessInfos *OH_AbilityRuntime_ChildProce
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 指向子进程信息集合的句柄。
 

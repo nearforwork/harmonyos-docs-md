@@ -1,6 +1,6 @@
 # 组件内容填充方式
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于决定在组件的宽高动画过程中，动画终态的组件内容在组件上的填充方式。适用于卡片展开、弹窗缩放等需要控制动画内容填充方式的场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## renderFit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderFit(fitMode: RenderFit): T
 
@@ -37,7 +37,7 @@ renderFit(fitMode: RenderFit): T
 
 ## renderFit^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderFit(fitMode: Optional<RenderFit>): T
 
@@ -73,7 +73,7 @@ renderFit(fitMode: Optional<RenderFit>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过renderFit设置宽高动画过程中的组件内容不同填充方式。
 
@@ -122,5 +122,5 @@ struct RenderFitExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/sBMxyPw8RY6lUylrygtKoA/zh-cn_image_0000002826513375.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=F40FFCF4018E7027CE6E7518CAB3A035CEBE2B9DD47E66708A342D32807A98B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/QHoyi8XhSJuUaqFBFsysTg/zh-cn_image_0000002829748661.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D2DA027DEACC0309219101559B6A0F87DF651823416F04BF4C9DEEE4DA32AD)
 

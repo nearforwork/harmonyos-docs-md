@@ -1,6 +1,6 @@
 # 通用样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 组件普遍支持的可以在style或css中设置组件外观样式，均不是必填项。
 > 说明

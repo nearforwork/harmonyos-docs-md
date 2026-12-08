@@ -1,6 +1,6 @@
 # ArkUI_AccessibilityValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_AccessibilityValue ArkUI_AccessibilityValue
@@ -8,7 +8,7 @@ typedef struct ArkUI_AccessibilityValue ArkUI_AccessibilityValue
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义组件的无障碍信息值，用于描述组件的无障碍状态，如范围类组件的最小值、最大值、当前值以及文本描述等，适用于需要向无障碍服务提供组件当前状态信息的场景。
 

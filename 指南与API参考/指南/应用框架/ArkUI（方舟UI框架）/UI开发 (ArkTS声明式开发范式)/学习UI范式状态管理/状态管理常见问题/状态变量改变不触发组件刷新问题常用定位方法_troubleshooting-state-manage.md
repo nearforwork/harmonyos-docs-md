@@ -135,7 +135,7 @@ struct Child {
 
 * ArkUI State泳道没有状态变量变化的上报信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qutp-6ulRniKy3cFdxBWyQ/zh-cn_image_0000002826630979.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=764CD1A70284187F8D65050BFFAAA2BA5528A9D3CF4D279082764F23CD1D8392)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/CbRBpdEhQJmAeN-e6b394w/zh-cn_image_0000002829706373.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E23056D5F9A0BA066AD95588760B7B027ECF84D630EC173A14FAEA249DFB3A1)
 
 需要注意，并非所有的类对象都需要被@Observed装饰。[@State](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state)装饰器会默认对复杂对象包装第一层代理，而对嵌套对象，则需要在内层对象的类声明上增加@Observed装饰。
 
@@ -204,7 +204,7 @@ struct InnerDisplay {
 
 * ArkUI State泳道有状态变量变化的上报信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xhIrqRgCQf6V3hUMZ6tmTA/zh-cn_image_0000002826511037.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=2576AB4DBFB6A1A2856AAF3102DC143EC5C0CC6C5F4858FDEA316C70DCF61722)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/zZM9E8vlQDWIX7e6eiMgSA/zh-cn_image_0000002829746317.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D7FA4EBB2A76AF7129D485C8085F315A16D02E8B526A5247962D8BB77F46F1)
 
 **状态管理V2**
 
@@ -271,7 +271,7 @@ struct ObservabilityV2Page {
 
 基于上面的示例，观察ArkUI State泳道，有两次状态变量的变化上报，即this.info.value和this.info.numberArr。count不是@Trace装饰的，所以不会被观察到变化，也不会在Profiler上报状态变量的变化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/RoIxwqSOSxyv242Ncm8z_A/zh-cn_image_0000002798151040.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2C934FD5B75877CF0F3E6F206396ED8BA1AA4DB7C3A54475B3FA52D9A7F976E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/0xGL2x87QlaRUDM9uYs-pw/zh-cn_image_0000002801306460.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=94D0FA34804D2E4C8BDE4B74E7679E63F2537900116B1BD925A5F25C74989C03)
 
 ### 第四步：数据源和被同步的对象是否有关联关系
 

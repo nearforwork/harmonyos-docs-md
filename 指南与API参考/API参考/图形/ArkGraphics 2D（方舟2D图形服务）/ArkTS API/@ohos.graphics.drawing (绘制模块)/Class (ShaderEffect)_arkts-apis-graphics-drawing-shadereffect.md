@@ -1,6 +1,6 @@
 # Class (ShaderEffect)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 着色器。画刷和画笔设置着色器后，会使用着色器效果而不是颜色属性去绘制，但此时画笔和画刷的透明度属性仍然生效。
 > 说明
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -23,7 +23,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## createComposeShader^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static createComposeShader(dstShaderEffect: ShaderEffect, srcShaderEffect: ShaderEffect, blendMode: BlendMode): ShaderEffect
 
@@ -65,7 +65,7 @@ let shader = drawing.ShaderEffect.createComposeShader(dstShader, srcShader, draw
 
 ## createImageShader^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static createImageShader(pixelmap: image.PixelMap, tileX: TileMode, tileY: TileMode, samplingOptions: SamplingOptions, matrix?: Matrix | null): ShaderEffect
 
@@ -139,7 +139,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## createColorShader^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createColorShader(color: number): ShaderEffect
 
@@ -177,7 +177,7 @@ let shaderEffect = drawing.ShaderEffect.createColorShader(0xFFFF0000);
 
 ## createLinearGradient^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createLinearGradient(startPt: common2D.Point, endPt: common2D.Point, colors: Array<number>, mode: TileMode, pos?: Array<number> | null, matrix?: Matrix | null): ShaderEffect
 
@@ -196,7 +196,7 @@ static createLinearGradient(startPt: common2D.Point, endPt: common2D.Point, colo
 |pos|Array<number> |null|否|表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在起点和终点之间。|
 |matrix|[Matrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-matrix) | null|否|矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/0gMUjHJzQGe0JnoPQ7Itig/zh-cn_image_0000002797994592.png?HW-CC-KV=V1&HW-CC-Date=20261130T072748Z&HW-CC-Expire=31536000000&HW-CC-Sign=821D692765E7058E1A87E381A1C7AB90E1DEDD468B4D9F6D79E0CA6DECDF6055)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/5aR5vzOzQvKnoXFBLVO5hA/zh-cn_image_0000002829750133.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=20EEA663D7FAB37346F24B201ED8E9BEAFBB5D7735E61951B446308BC4911940)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0后的显示效果。三角下标表示对应颜色的起始点和终点之间的相对位置，颜色之间使用渐变填充。
 
@@ -226,7 +226,7 @@ let shaderEffect = drawing.ShaderEffect.createLinearGradient(startPt, endPt, [0x
 
 ## createRadialGradient^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createRadialGradient(centerPt: common2D.Point, radius: number, colors: Array<number>, mode: TileMode, pos?: Array<number> | null, matrix?: Matrix | null): ShaderEffect
 
@@ -245,7 +245,7 @@ static createRadialGradient(centerPt: common2D.Point, radius: number, colors: Ar
 |pos|Array<number> | null|否|表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在圆心和圆边界之间。|
 |matrix|[Matrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-matrix) | null|否|矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/izDsayWvRkuO4cVUGit70w/zh-cn_image_0000002826634459.png?HW-CC-KV=V1&HW-CC-Date=20261130T072748Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF336C05F7930A3C6F176BACA44CAB0AD200E2CE71AF9C37FCF61D649471135)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/NQbK0a93R7y-7uAJqZi6bg/zh-cn_image_0000002801310284.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=578AF6BD056C5D00F4145163E5598DFA6CE3E4D85F4875472BAE068D50A0F43B)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0后的显示效果。三角下标表示对应颜色所在圆心和圆边界之间的相对位置，颜色之间使用渐变填充。
 
@@ -274,7 +274,7 @@ let shaderEffect = drawing.ShaderEffect.createRadialGradient(centerPt, 100, [0xF
 
 ## createSweepGradient^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createSweepGradient(centerPt: common2D.Point, colors: Array<number>, mode: TileMode, startAngle: number, endAngle: number, pos?: Array<number> | null, matrix?: Matrix | null): ShaderEffect
 
@@ -294,7 +294,7 @@ static createSweepGradient(centerPt: common2D.Point, colors: Array<number>, mode
 |pos|Array<number> | null|否|表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在起始角度和结束角度之间。|
 |matrix|[Matrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-matrix) | null|否|矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/qYivQ_3uRhWf7WSluQT6Tg/zh-cn_image_0000002826514521.png?HW-CC-KV=V1&HW-CC-Date=20261130T072748Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A0F447C50F22529BF601F4B308E85CCEFE98CFBCC97BF6C62ED08C956CE225)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/1BzUnNmAQkmwLJauMtfkKw/zh-cn_image_0000002801150336.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A673754336CAFFD87868FF67EA7D9EB284B15698F3BBDB8FF9AEE1CF46BDCC1)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.75和1.0，起始角度设置为0度，结束角度设置为180度后的显示效果。0.0对应0度的位置，0.75对应135度的位置，1.0对应180度的位置，颜色之间使用渐变填充。
 
@@ -323,7 +323,7 @@ let shaderEffect = drawing.ShaderEffect.createSweepGradient(centerPt, [0xFF00FF0
 
 ## createConicalGradient^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createConicalGradient(startPt: common2D.Point, startRadius: number, endPt: common2D.Point, endRadius: number, colors: Array<number>, mode: TileMode, pos?: Array<number> | null, matrix?: Matrix | null): ShaderEffect
 
@@ -344,7 +344,7 @@ static createConicalGradient(startPt: common2D.Point, startRadius: number, endPt
 |pos|Array<number> | null|否|表示每种对应颜色在颜色数组中的相对位置。数组长度需和colors保持一致，数组的首个元素应当是0.0，末尾元素应当是1.0，中间的元素应当在0与1之间并且逐下标递增，表示colors中每个对应颜色的相对位置。默认为null，表示颜色均匀分布在起始圆和结束圆之间。|
 |matrix|[Matrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-matrix) | null|否|矩阵对象，用于对着色器做矩阵变换。默认为null，表示单位矩阵。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/kR22IRcoQCicbsfhTygxYQ/zh-cn_image_0000002798154526.png?HW-CC-KV=V1&HW-CC-Date=20261130T072748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D1B6DDA26FBD3B4303811360B0ACD8F44BDCE37EB8A77881210A81C5C0D67CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/sEFXsy0qQlWQLUlwUkrLpQ/zh-cn_image_0000002829710195.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B8BDB653C508F227A7D30D79F7D87DDB2220330C4746E6B8C4F6D84542CA69)
 
 如上图所示，设置颜色数组为红绿蓝，位置数组为0.0、0.5和1.0的绘制结果。左侧为起始圆不在结束圆内的绘制结果，右侧为起始圆在结束圆内的绘制结果。
 

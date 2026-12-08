@@ -1,6 +1,6 @@
 # @ohos.net.vpn (VPN管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块是操作系统提供的内置VPN功能，允许用户通过系统的网络设置进行VPN连接，通常提供的功能较少，而且有比较严格的限制。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { vpn } from '@kit.NetworkKit';
@@ -17,7 +17,7 @@ import { vpn } from '@kit.NetworkKit';
 
 ## LinkAddress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LinkAddress = connection.LinkAddress
 
@@ -31,7 +31,7 @@ type LinkAddress = connection.LinkAddress
 
 ## RouteInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RouteInfo = connection.RouteInfo
 
@@ -45,7 +45,7 @@ type RouteInfo = connection.RouteInfo
 
 ## AbilityContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityContext = _AbilityContext
 

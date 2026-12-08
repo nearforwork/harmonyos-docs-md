@@ -9,15 +9,15 @@
 >
 > 若已勾选代码补全按最近使用排序但未生效，请检查**Code Completion**页面，确保"Sort suggestions alphabetically"已取消勾选。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/RHmHwK4RQRyNe9gziQDSTw/zh-cn_image_0000002793023770.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B959A75602A7CA0FB7AB9C85F68D8E52C511AD2208A2889800CDFD3A33B84E15)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/JpO6-Pq_TW2bA-rQENR0HA/zh-cn_image_0000002793023770.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8AE364F81F5C08B45D20A401B3AC8B03BB1D0F2D9BD0FA78F789FAE31C2F778)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/hsV4p-wYSoun00XiKoIrGw/zh-cn_image_0000002821823721.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBD0AC463BC895851A706E0A8399B8A09378FFC676DD95810E5CE63AE20ADE9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/D8kNrW0ETu-yveqZQJ3jmQ/zh-cn_image_0000002821823721.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=10CD838A66C2F2E2A4BE02B0A645D3897DA86E6AA3FCE65CDC3B4AF605E09F25)
 
 ## 快速覆写父类
 
 DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生成子类中的方法，提升开发效率。将光标放于子类定义位置，使用**快捷键Ctrl+O** （macOS为**Control+O** ），或右键单击**Generate** ...，选择**Override Methods** ，指定需要覆写的对象（方法、变量等），点击**OK**将自动生成该对象的覆写代码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/14PJnCjKTlyI-_-4QRHAew/zh-cn_image_0000002793023766.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=77DF0C320DFFAF3E80AE801F0D44CC106E6D66E21D2E19D5A31B7469110E0006)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/wRS7Die6QbG8-gWpXQDUng/zh-cn_image_0000002793023766.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B44DA41A57900A0B8778A163E148D13888FBFBA218E8AADB058801E508D85C4)
 
 ## 快速生成构造器
 
@@ -25,7 +25,7 @@ DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生
 
 在类中使用**快捷键Alt+Insert** （macOS为**Command+N** ），或单击鼠标右键选择**Generate** ...，在弹窗中选择**Constructor** ，选择一个或多个需要生成构造函数的参数，点击**OK** 。若选择**Select None**，则生成不带参数的构造器。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/xHlaOqART5OVqO5BM_8Azg/zh-cn_image_0000002821823717.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=05B33FBAB7F0CF6834827C3544A0F0244CB80F91BFBA2EBBF4A36AB887716B8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LpMzGbBbRLClVmfwT8Cn9A/zh-cn_image_0000002821823717.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=587F2E8D4910843549C3FDFBB6F6B2CA4BFD263868DA87ACFB7C0DE92BB98BF2)
 
 ## 快速生成get和set方法
 
@@ -33,7 +33,7 @@ DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生
 
 将光标放置在当前类中，单击右键选择**Generate...>Getter and Setter** ，或者使用快捷键**Alt+Insert** （macOS为**Command+N** ），在菜单中选择**Getter and Setter**，快速生成get()和set()方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/ObSxcUIGS6OIp9e3YrHfuQ/zh-cn_image_0000002793023768.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A03CEEA4FCF68B586466D504837D6E5857312BBDE387565DA9B43FFBEF429DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ILy3bZ6UTIaYeUjHr2Py6A/zh-cn_image_0000002793023768.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97E8F4B1217009A2548DD6CB9F72385C95BDF0DBB63366158B4223312C09A62)
 
 ## 快速生成声明信息到Index文件
 
@@ -41,5 +41,5 @@ DevEco Studio提供Override Methods，辅助开发者根据父类模板快速生
 
 在HSP或HAR模块内的文件编辑界面，单击右键选择**Generate...>** **Declarations** ，或者使用快捷键**Alt+Insert** （macOS为****Command+N**** ），在菜单中选择**Declarations**，按住快捷键Ctrl并选择需要声明的变量名、方法名、接口名、类名等，即可在模块的Index.ets文件中批量生成相应的声明信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/GSfn90KAQbaoi7ANZU3nvw/zh-cn_image_0000002821823719.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=00CE5930EF6C7C3D17989545464C4611ABB58BFD5324B003D02BC658A4A7D1AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/R-5t6LgITXin0M9P6-dvUA/zh-cn_image_0000002821823719.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC038D9B3A8551E2B234B5C177DCF4138A98A4300C9272E0FBC58E381A08601)
 

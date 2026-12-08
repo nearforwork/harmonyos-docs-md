@@ -1,6 +1,6 @@
 # DataPanel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据面板组件，用于将多个数据占比情况使用占比图进行展示，支持环形和线性两种展示类型，可自定义颜色、阴影、底板等视觉效果，适用于存储容量、任务进度、资源占比等数据可视化场景，帮助用户直观了解数据分布情况。
 > 说明
@@ -11,13 +11,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DataPanel(options: DataPanelOptions)
 
@@ -37,7 +37,7 @@ DataPanel(options: DataPanelOptions)
 
 ## DataPanelOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据面板选项。
 
@@ -55,7 +55,7 @@ DataPanel(options: DataPanelOptions)
 
 ## DataPanelType^8+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据面板的类型。
 
@@ -72,13 +72,13 @@ DataPanel(options: DataPanelOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### closeEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeEffect(value: boolean)
 
@@ -98,7 +98,7 @@ closeEffect(value: boolean)
 
 ### valueColors^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 valueColors(value: Array<ResourceColor | LinearGradient>)
 
@@ -118,7 +118,7 @@ valueColors(value: Array<ResourceColor | LinearGradient>)
 
 ### trackBackgroundColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trackBackgroundColor(value: ResourceColor)
 
@@ -138,7 +138,7 @@ trackBackgroundColor(value: ResourceColor)
 
 ### strokeWidth^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 strokeWidth(value: Length)
 
@@ -158,7 +158,7 @@ strokeWidth(value: Length)
 
 ### trackShadow^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trackShadow(value: DataPanelShadowOptions)
 
@@ -178,7 +178,7 @@ trackShadow(value: DataPanelShadowOptions)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: ContentModifier<DataPanelConfiguration>)
 
@@ -198,7 +198,7 @@ contentModifier(modifier: ContentModifier<DataPanelConfiguration>)
 
 ## DataPanelShadowOptions^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DataPanelShadowOptions继承自[MultiShadowOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-information-display-common#multishadowoptions)，具有MultiShadowOptions的全部属性。
 
@@ -214,11 +214,11 @@ DataPanelShadowOptions继承自[MultiShadowOptions](https://developer.huawei.com
 
 ## LinearGradient^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(colorStops: ColorStop[])
 
@@ -238,7 +238,7 @@ constructor(colorStops: ColorStop[])
 
 ## ColorStop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 颜色断点类型，用于描述渐变色颜色断点。
 
@@ -255,7 +255,7 @@ constructor(colorStops: ColorStop[])
 
 ## DataPanelConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。继承自[CommonConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-content-modifier#commonconfigurationt)。
 
@@ -272,11 +272,11 @@ constructor(colorStops: ColorStop[])
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置数据面板类型）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[DataPanelOptions](#datapaneloptions对象说明)的type属性，实现了设置数据面板的类型的功能。
 
@@ -330,11 +330,11 @@ struct DataPanelExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/uwSu0Dz2TOOnN62IY99T9A/zh-cn_image_0000002797993876.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=1962F26C97858A5F9977E0EB518F4B48C147D3FE1A91360D63C6E3BC14900130)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/3T_Hdmq1SHSGKaZR5h6tXg/zh-cn_image_0000002801149294.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=1281E1D862C7CE2A90B424A91D2D52BAC1E645063C5BE04114638108490860C2)
 
 ### 示例2（设置渐变色和阴影）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[valueColors](#valuecolors10)和[trackShadow](#trackshadow10)接口设置[LinearGradient](#lineargradient10)颜色，实现了设置渐变色效果和阴影效果。
 
@@ -391,11 +391,11 @@ struct LinearGradientDataPanelExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/xGSLZwBqTOOjHQ3eSyUqEA/zh-cn_image_0000002826633747.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=25054AA84B41568959F4A834E8F9CD341FCD741782C16430F78820A3B3030B68)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/4p-bcnYVQLurhEWaUEEvYg/zh-cn_image_0000002829709147.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A80D482815C7BEE1EFAA812F3DD5E5AAF055DF5E104BDAD2A3E54C376D84970)
 
 ### 示例3（设置关闭动画和阴影）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[closeEffect](#closeeffect)接口，实现了关闭数据占比图表旋转动效和投影效果的功能。
 
@@ -434,11 +434,11 @@ struct LinearGradientDataPanelExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/0B8M_K4yQ1yh5KSzCaC3Tw/zh-cn_image_0000002826513809.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=3935FE4E40719C632285C385E98AC43A50E204316F871528BF154FACBA4BF868)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/IG4n1Uu4S8q4qhlvc-6TiA/zh-cn_image_0000002829749093.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE60ED71DD721818E654AF9C8BEB4A3032C51E9F17DBD43ED5731DC33712400E)
 
 ### 示例4（设置定制内容区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[contentModifier](#contentmodifier12)接口，实现了定制数据面板内容区的功能。
 
@@ -522,5 +522,5 @@ struct ChildItem {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/y6y1w1pITnOtMPJRvzmcGw/zh-cn_image_0000002798153812.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6F961EF1EC8E4B08C0F4CEEF7D16B6C6620706500876681D5DFD2672C0A5E64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/zNaXbrf5QCmiwON1S5n7NA/zh-cn_image_0000002801309240.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=557B2E1D2683AE14EF6FF53D561CC66724AAF04ACF7B7E61D04687019D5CD081)
 

@@ -1,6 +1,6 @@
 # 尺寸设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的宽高、边距。通过设置组件尺寸相关属性，可以实现灵活的页面布局和响应式设计，常见场景包括固定组件大小、按比例分配布局空间、设置组件内外边距、实现安全区域适配等。
 > 说明
@@ -13,7 +13,7 @@
 
 ## width
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 width(value: Length): T
 
@@ -49,7 +49,7 @@ width(value: Length): T
 
 ## height
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 height(value: Length): T
 
@@ -81,7 +81,7 @@ height(value: Length): T
 
 ## width^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 width(widthValue: Length | LayoutPolicy): T
 
@@ -111,7 +111,7 @@ width(widthValue: Length | LayoutPolicy): T
 
 ## height^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 height(heightValue: Length | LayoutPolicy): T
 
@@ -141,7 +141,7 @@ height(heightValue: Length | LayoutPolicy): T
 
 ## size
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 size(value: SizeOptions): T
 
@@ -169,7 +169,7 @@ size(value: SizeOptions): T
 
 ## padding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 padding(value: Padding | Length | LocalizedPadding): T
 
@@ -197,7 +197,7 @@ padding(value: Padding | Length | LocalizedPadding): T
 
 ## margin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 margin(value: Margin | Length | LocalizedMargin): T
 
@@ -225,7 +225,7 @@ margin(value: Margin | Length | LocalizedMargin): T
 
 ## safeAreaPadding^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 safeAreaPadding(paddingValue: Padding | LengthMetrics | LocalizedPadding): T
 
@@ -262,7 +262,7 @@ safeAreaPadding(paddingValue: Padding | LengthMetrics | LocalizedPadding): T
 
 ## layoutWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layoutWeight(value: number | string): T
 
@@ -288,7 +288,7 @@ layoutWeight(value: number | string): T
 
 ## constraintSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constraintSize(value: ConstraintSizeOptions): T
 
@@ -330,7 +330,7 @@ constraintSize(value: ConstraintSizeOptions): T
 
 ## LayoutPolicy^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于组件宽度和高度的布局策略。提供matchParent、wrapContent、fixAtIdealSize三种布局策略选项，分别用于组件自适应父组件布局、根据内容自适应但不超过父组件尺寸、根据内容自适应且可超过父组件尺寸的场景。
 
@@ -360,11 +360,11 @@ constraintSize(value: ConstraintSizeOptions): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置组件的宽高和边距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置组件的宽度、高度、内边距及外边距。
 
@@ -461,11 +461,11 @@ struct SizeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/9uXcvomEQ_yoaM1aj3aCaQ/zh-cn_image_0000002797993406.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BB0584450E1DD38379A88A59C0E73B1274E9CD96F681C40F6F89A969C9B8EAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/c8d41vWuTQuKZGXjsMZNYA/zh-cn_image_0000002801148822.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AD0E8BCD026B7C2AF72205C9B83EA7A02D438E3558A02896176322CC5E8980F)
 
 ### 示例2（LocalizedPadding和LocalizedMargin类型的使用）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用LocalizedPadding类型和LocalizedMargin类型定义padding和margin属性。
 
@@ -515,15 +515,15 @@ struct SizeExample {
 
 从左至右显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/FKoX-iwLRwKUwDMj40Av4A/zh-cn_image_0000002826633277.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=F795E6B75FE062BFDFA2F619B9A31D360CB2308BE53CFC4D71C7AC9C7BC5B101)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/6YxOi1pZQky-uu-rP2hFiw/zh-cn_image_0000002829708677.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3F2317D719B6CF6ACF9FCD82C6C563DC4D64935ACAAA36EC55E96106292E2F1)
 
 从右至左显示语言示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/rneCos63SCKHXwTgFPMHFQ/zh-cn_image_0000002826513337.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE48DB288F0AE1087C9B56C383B4B188BD7EF061AC73C28DA3834AB76EDCFD0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/OarzJUewQjCNkCs4ozaysw/zh-cn_image_0000002829748621.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D7D83A60A2782AE5AC67BA652E8FE986A15564442229607A1F2762062D19711)
 
 ### 示例3（设置组件级安全区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 对容器设置组件级安全区。
 
@@ -555,11 +555,11 @@ struct SafeAreaPaddingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/oMmnXyxzTpyLJQyqw0xeiQ/zh-cn_image_0000002798153338.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEC3D2C40EF16B4792800B5FE5F7DEC45F3B1A7BCFF41E2A1DBF2136792BB22F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/imDX3OsTR1WlyEVLecHKyw/zh-cn_image_0000002801308768.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B1E1ADE49FB149959EB74907C8540BF901246BE068456992E24FB241045FC6)
 
 ### 示例4（使用attributeModifier动态设置安全区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用attributeModifier对容器设置组件级安全区。
 
@@ -602,11 +602,11 @@ struct SafeAreaPaddingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/7-0ESBa_T0uFUGh-HpZ6ug/zh-cn_image_0000002797993408.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=80052F352C55833869DD4F023D3C44355224BAD14E261FCD57016FDE7891F6B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/_MVZYEOwROmpM6JNv9ruHA/zh-cn_image_0000002801148824.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=D585C114FDFD11B06BC70677226D41A4E149266F41D8F2A68BCF1425DFEC055F)
 
 ### 示例5（设置布局策略）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 对容器大小设置布局策略。
 
@@ -661,11 +661,11 @@ struct LayoutPolicyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/LFErMIVhSBa88grx4XM-uw/zh-cn_image_0000002826633279.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=950898647F210FF870EEBAB1A709FA30A633CCE52E317FB5719C9D75698F3A13)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/_LWdr4fcQDKDec2lTOgztg/zh-cn_image_0000002829708679.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=44CF56B7C8FAD1F58E82F9264F9C6C575B8A918042E9754B1262CE4ECF65E242)
 
 ### 示例6（子组件单方向设置matchParent效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示Column组件自适应子组件且子组件仅单方向设置matchParent时的布局效果。从API版本26.0.0开始，Column组件高度自适应第一个和第二个子组件，宽度自适应第一个和第三个子组件。
 
@@ -703,6 +703,6 @@ struct Demo {
 ```
 
 |API版本26.0.0前|从API版本26.0.0开始|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/IhJfib5qTX6iMpu3qc0kpA/zh-cn_image_0000002826513339.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=331D4F9CF18A2D3EC529736B0C935F8438C67A5B8FA9121EF3B3534F7A3BA62A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/U8e8nvtySsehMJHMvcKRfQ/zh-cn_image_0000002798153340.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D0905697990553B5BA1C1301202588CAB4015C9002EA7992695AA84BB81A2EF)|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/YW5LeH4XSl69FimyHPVJyg/zh-cn_image_0000002829748623.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=15519718E3AA1C36040494F1B4F58A932DCF50358401FF5FE94F85906E478E93)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/syoXomDURt2aKpyOsiboGg/zh-cn_image_0000002801308770.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EDDD1EF92DF74D64B1FF16ED7AB1CC3C1D1E098DFFCCEA07B479713576E0401)|
 

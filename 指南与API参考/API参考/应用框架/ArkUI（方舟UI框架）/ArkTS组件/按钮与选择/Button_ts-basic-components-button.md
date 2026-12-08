@@ -1,6 +1,6 @@
 # Button
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 按钮组件，可快速创建不同样式的按钮。
 > 说明
@@ -9,17 +9,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含单个子组件。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Button
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Button(options: ButtonOptions)
 
@@ -39,7 +39,7 @@ Button(options: ButtonOptions)
 
 ### Button
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Button(label: ResourceStr, options?: ButtonOptions)
 
@@ -62,7 +62,7 @@ Button(label: ResourceStr, options?: ButtonOptions)
 
 ### Button
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Button()
 
@@ -76,7 +76,7 @@ Button()
 
 ## ButtonOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 按钮的样式。
 
@@ -92,13 +92,13 @@ Button()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### type
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type(value: ButtonType)
 
@@ -118,7 +118,7 @@ type(value: ButtonType)
 
 ### fontSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontSize(value: Length)
 
@@ -138,7 +138,7 @@ fontSize(value: Length)
 
 ### fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: ResourceColor)
 
@@ -158,7 +158,7 @@ fontColor(value: ResourceColor)
 
 ### fontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontWeight(value: number | FontWeight | string)
 
@@ -178,7 +178,7 @@ fontWeight(value: number | FontWeight | string)
 
 ### fontStyle^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontStyle(value: FontStyle)
 
@@ -198,7 +198,7 @@ fontStyle(value: FontStyle)
 
 ### stateEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stateEffect(value: boolean)
 
@@ -222,7 +222,7 @@ stateEffect(value: boolean)
 
 ### fontFamily^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontFamily(value: string | Resource)
 
@@ -242,7 +242,7 @@ fontFamily(value: string | Resource)
 
 ### labelStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 labelStyle(value: LabelStyle)
 
@@ -265,7 +265,7 @@ labelStyle(value: LabelStyle)
 
 ### buttonStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 buttonStyle(value: ButtonStyleMode)
 
@@ -290,7 +290,7 @@ buttonStyle(value: ButtonStyleMode)
 
 ### controlSize^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 controlSize(value: ControlSize)
 
@@ -315,7 +315,7 @@ controlSize(value: ControlSize)
 
 ### role^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 role(value: ButtonRole)
 
@@ -337,7 +337,7 @@ role(value: ButtonRole)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: ContentModifier<ButtonConfiguration>)
 
@@ -357,7 +357,7 @@ contentModifier(modifier: ContentModifier<ButtonConfiguration>)
 
 ### minFontScale^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minFontScale(scale: number | Resource)
 
@@ -377,7 +377,7 @@ minFontScale(scale: number | Resource)
 
 ### maxFontScale^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxFontScale(scale: number | Resource)
 
@@ -397,7 +397,7 @@ maxFontScale(scale: number | Resource)
 
 ## ButtonType枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 按钮的类型。
 
@@ -422,7 +422,7 @@ maxFontScale(scale: number | Resource)
 
 ## LabelStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Button组件的label文本及其字体样式。
 
@@ -442,7 +442,7 @@ Button组件的label文本及其字体样式。
 
 ## ButtonStyleMode^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 按钮的重要程度。
 
@@ -462,7 +462,7 @@ Button组件的label文本及其字体样式。
 
 ## ControlSize^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 按钮的尺寸。
 
@@ -481,7 +481,7 @@ Button组件的label文本及其字体样式。
 
 ## ButtonRole^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 按钮的角色。
 
@@ -500,7 +500,7 @@ Button组件的label文本及其字体样式。
 
 ## ButtonConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。继承自[CommonConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-content-modifier#commonconfigurationt)。
 
@@ -518,7 +518,7 @@ Button组件的label文本及其字体样式。
 
 ## ButtonTriggerClickCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ButtonTriggerClickCallback = (xPos: number, yPos: number) => void
 
@@ -539,17 +539,17 @@ type ButtonTriggerClickCallback = (xPos: number, yPos: number) => void
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置按钮的显示样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示两种创建按钮的方式：包含子组件或使用文本内容。
 
@@ -609,11 +609,11 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/-gSmOEI6QeWlChLGNBBGyg/zh-cn_image_0000002797993638.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=2655904276E4130B0A0ACE84B245918AEA03B1AADB0A93C47F4A5821D0D6EEA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/1_Z27JK-ROK8NXQuqhlEDg/zh-cn_image_0000002801149054.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E007150284BFA3DE99D7B21C00880EB1DAE777824637AF525E36D8A4637E50F)
 
 ### 示例2 （为按钮添加渲染控制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过if/else控制按钮的显示文本。
 
@@ -643,11 +643,11 @@ struct ButtonRenderControlExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/L-LjIZqCSCGkKodPSmqxEQ/zh-cn_image_0000002826633509.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE99B4F0903F4E4186D1686541D762F1A0706CCCF345E041FA4736C72788EFE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/HtiG3u8oQ1yGCPZyxTgsqg/zh-cn_image_0000002829708909.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D79126154311F21783A6BD1722F5A12C916202770B5C56898110D2D9F368D7A)
 
 ### 示例3 （设置按钮文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置labelStyle自定义按钮文本的显示样式。
 
@@ -687,11 +687,11 @@ struct ButtonTestDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/6c2XIxdsQAuF3cg4Mb6VOQ/zh-cn_image_0000002826513569.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C8CB5FE163456A34564B2591D85C99898ECD4B0E4784F31BDE4DD81893A1C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/z3OtNNakTDCZG7k8hDbEzA/zh-cn_image_0000002829748855.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=1956202B31C80A62090B867528A131F22DBFB0C88B1116E8175ACA0974D866A6)
 
 ### 示例4（设置不同尺寸按钮的重要程度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置controlSize、buttonStyle展示不同尺寸和样式的按钮。
 
@@ -728,11 +728,11 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/b2H_LoWESlKX9j_rLdhMKA/zh-cn_image_0000002798153574.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4CCAA4CC161BD6DC21BDC56AF595D85F8F745F75DC73A1BE96287C6F03F3410)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/Fk16Z6LwRPurKUbkl99L-A/zh-cn_image_0000002801309000.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=424068F8B5C4CABEBBEB2D4FF0049640B15418D578AB631BD6D9DBB0AFEBAB13)
 
 ### 示例5（设置按钮的角色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置role设置按钮的角色。
 
@@ -760,11 +760,11 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/d_zO-eADQ-q1_Z1be3H6lg/zh-cn_image_0000002797993640.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD97626C356BA4CD603EAE35BD3EA0925047BBBC35E50271DFBD0229718BD83A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/TN5NsPoITe6rs9X5ho1zBw/zh-cn_image_0000002801149056.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=61456CA98266BF9A95D97AFBF4E8015D5165951820AF68708673A533EF75E17B)
 
 ### 示例6（设置自定义样式按钮）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过自定义样式用一个圆圈替换原本的按钮样式。如果按压，圆圈将变成红色，标题会显示按压字样；如果没有按压，圆圈将变成黑色，标题会显示非按压字样。
 
@@ -831,11 +831,11 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/YuB63y5ER_Gq6pd9afg9Mw/zh-cn_image_0000002826633511.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=40DDBB5B29BD03850CC2FDFA69063F4653825EC479E3F565984CC3155159D31C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/mQXtdbD6RamBQpG_5o0QqQ/zh-cn_image_0000002829708911.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B45F3D146F7A895401992D12ED70F9562E6FE26F44F031C113BD38140E93591)
 
 ### 示例7（设置圆角矩形按钮）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示圆角矩形按钮的创建、圆角大小设置及长文本截断效果。
 
@@ -875,11 +875,11 @@ struct ButtonExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/CuzwhnZjSA67USENCntzNw/zh-cn_image_0000002826513571.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=40F11FD8022A314153368196836BB08B4EDCA72532420F6A7332491B74F23500)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/_Ax0g830S3yhi13pk_8eew/zh-cn_image_0000002829748857.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=B737772242C47E2939478C499218A4A40331FF52490471E9788BB5F7C2F44CAC)
 
 ### 示例8（设置label文本水平对齐方式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[LabelStyle](#labelstyle10对象说明)的textAlign，设置文本对齐方式。
 
@@ -903,11 +903,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/1uCVKjinRg-oHSlqzX0baw/zh-cn_image_0000002798153576.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=499B6CDAC6785FED3110F3B5F5AECA39399331323DCFF5D8D0BE2CCFAAE25040)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/e--fFcfdQXmhqzMc0_iWDA/zh-cn_image_0000002801309002.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDDE93DD1FA9515CE3091105CA295903989C95F6195715DCFAD537FB9FE3D1A1)
 
 ### 示例9（设置按钮的沉浸光感效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用通用属性[systemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#systemmaterial)接口来设置组件的系统材质，以实现沉浸光感效果。
 
@@ -980,9 +980,9 @@ struct Index {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Tl5EFDj7SBqySDUQ4ZcA3A/zh-cn_image_0000002797993642.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=30CDE0CFC66BD5E1FC6A167D84598C000AD6FB50DCD6B73BF2E6DE3AB25362BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/7cJITxU_Q1WMOq0kJ1BivQ/zh-cn_image_0000002801149058.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=5376945B2063161AC20C2E95EEF6AC6F272B6CC9E87ED49FAB2B07A7E330C3F9)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/GwgA5ZVJQnOHmYpy0VgGjQ/zh-cn_image_0000002826633513.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E83996CE3AE31CA35D3780D47FA32CF8C14EB6735CEBF56F36D2401AA1D886A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/oUtZfptLSwGrYGMOfhl8eQ/zh-cn_image_0000002829708913.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB21D15C7B99BD4E57837092F5DAB071ADAC909AAE89C9ECA8DE283B6D0358C0)
 

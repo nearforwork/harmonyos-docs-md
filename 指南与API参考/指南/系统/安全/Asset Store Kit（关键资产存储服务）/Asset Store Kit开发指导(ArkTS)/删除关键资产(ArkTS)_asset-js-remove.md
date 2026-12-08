@@ -2,7 +2,7 @@
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产删除接口的详细说明：异步接口[remove(query: AssetMap)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetremove)、同步接口[removeSync(query: AssetMap)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetremovesync12)。
+开发者可以查阅API文档，获取关键资产删除接口的详细说明：异步接口[remove()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetremove)、同步接口[removeSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetremovesync12)。
 
 在删除关键资产时，关键资产属性的内容（AssetMap）参数如下表所示：
 > 注意

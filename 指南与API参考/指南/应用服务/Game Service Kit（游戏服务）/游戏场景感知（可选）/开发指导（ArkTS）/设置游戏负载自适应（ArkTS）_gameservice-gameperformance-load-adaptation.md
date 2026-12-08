@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/KiT3lwtfTaS2KKLwc7Ab-w/zh-cn_image_0000002826632585.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E32A44A3374CD2336BFFE8ED6211D365453D38B418347EFD3693A0B95A37608)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/nG8nTJaQQuelPQr29ugehg/zh-cn_image_0000002829707989.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=3113283727FFE5003719295B250CC9CBD02969A33A3E2A381E4206C850C0F2A0)
 
 1. 游戏启动后调用[gamePerformance.init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance#gameperformanceinit)接口对游戏场景感知进行初始化。
 
@@ -64,10 +64,10 @@ import { BusinessError } from '@kit.BasicServicesKit';
 >
 > init接口是调用其他接口的前提，如果未初始化或初始化失败，将无法调用其他接口。
 
-```typescript
+```TypeScript
 let gamePackageInfo: gamePerformance.GamePackageInfo = {
   messageType: 0,
-  bundleName: 'com.example.demo', // 请替换为实际的游戏包名
+  bundleName: 'com.example.demo', // 仅示例，请替换为实际的游戏包名
   appVersion: '1.0'
 };
 try {
@@ -104,7 +104,7 @@ try {
 
 目前支持订阅GPU和温度变化趋势两种类型的设备状态数据，也可以调用[on()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance#gameperformanceondevicestatechanged-1)接口按需订阅，如只订阅GPU数据：
 
-```typescript
+```TypeScript
 function onDeviceStateChange(data:gamePerformance.DeviceInfo) {
   // data中仅含有gpuInfo
   hilog.info(0x0001, 'demo', `device state changed. tempLevel is ${data.tempLevel}`);
@@ -112,7 +112,7 @@ function onDeviceStateChange(data:gamePerformance.DeviceInfo) {
 
 // 订阅deviceStateChanged事件
 try {
-  let types:Array<gamePerformance.DeviceInfoType> = [gamePerformance.DeviceInfoType.GPU];
+  let types: gamePerformance.DeviceInfoType[]= [gamePerformance.DeviceInfoType.GPU];
   gamePerformance.on('deviceStateChanged', onDeviceStateChange, types);
 } catch (error) {
   // 订阅失败
@@ -122,6 +122,8 @@ try {
 ```
 
 ### 上报游戏信息
+
+从API版本5.1.0(18)开始，游戏场景感知服务支持上报自定义数据。
 
 初始化成功后，可以通过调用[updateGameInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance#gameperformanceupdategameinfo)接口上报游戏信息（包信息、配置信息、场景信息和网络信息等）。若需上报自定义数据，可调用[addGameCustomData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance#gameperformanceaddgamecustomdata)接口。
 
@@ -177,7 +179,7 @@ try {
 
 除订阅设备状态变化的方式外，也可以通过调用[getDeviceInfoByScope()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameperformance#gameperformancegetdeviceinfobyscope)接口主动查询设备状态：
 
-```typescript
+```TypeScript
 // 查询设备状态
 try {
   let gpuParam: gamePerformance.DeviceInfoParameter = {
@@ -186,9 +188,11 @@ try {
   let thermalParam: gamePerformance.DeviceInfoParameter = {
     deviceInfoType: gamePerformance.DeviceInfoType.THERMAL
   };
-  let gameInfos: Array<gamePerformance.DeviceInfoParameter> = [gpuParam, thermalParam];
+  let gameInfos: gamePerformance.DeviceInfoParameter[] = [gpuParam, thermalParam];
   gamePerformance.getDeviceInfoByScope(gameInfos).then((deviceInfo:gamePerformance.DeviceInfo) => {
     hilog.info(0x0001, 'demo', `Succeeded in querying device info. tempLevel is ${deviceInfo.tempLevel}`);
+  }).catch((error: BusinessError) => {
+    hilog.error(0x0001, 'demo', `Failed to query. Code: ${error.code}, message: ${error.message}`);
   });
 } catch (error) {
   // 查询失败
@@ -199,16 +203,18 @@ try {
 
 主动查询接口同样支持按需查询，如只查询温度变化趋势数据：
 
-```typescript
+```TypeScript
 // 只查询设备温度数据
 try {
   let thermalParam: gamePerformance.DeviceInfoParameter = {
     deviceInfoType: gamePerformance.DeviceInfoType.THERMAL
   };
-  let gameInfos: Array<gamePerformance.DeviceInfoParameter> = [thermalParam];
+  let gameInfos: gamePerformance.DeviceInfoParameter[] = [thermalParam];
   gamePerformance.getDeviceInfoByScope(gameInfos).then((deviceInfo:gamePerformance.DeviceInfo) => {
     // 此处的查询结果中将不含有gpuInfo
     hilog.info(0x0001, 'demo', `Succeeded in querying device info. tempLevel is ${deviceInfo.tempLevel}`);
+  }).catch((error: BusinessError) => {
+    hilog.error(0x0001, 'demo', `Failed to query. Code: ${error.code}, message: ${error.message}`);
   });
 } catch (error) {
   // 查询失败

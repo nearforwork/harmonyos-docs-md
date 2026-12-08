@@ -1,6 +1,6 @@
 # 基本概念
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 提供栅格布局效果，通过栅格系统进行元素布局，主要提供<grid-container>、<grid-row>、<grid-col>栅格容器组件。
 
@@ -14,7 +14,7 @@
 
 ## 栅格系统的概念
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 栅格系统有Margins、Gutters、Columns三个属性。
 
@@ -28,7 +28,7 @@
 
    是用来辅助布局的主要定位工具，不同的屏幕尺寸匹配不同的Columns数量来辅助布局定位。Columns的宽度在保证Margins和Gutters符合规范的情况下，根据实际设备的宽度和Columns数量自动计算每一个Columns的宽度。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/HY_IIboiTLqph38CFmtIhA/zh-cn_image_0000002826514167.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=09BF5A8A394AED7B7A9133089AF3122629A71D0A8191030B6668A969BEDBFBF1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/9Rp_qeAXQ_edEvBFj1tMgQ/zh-cn_image_0000002829749445.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE99A16438F881DBB15CE23570D039A2EC71361D492A9703CA15DEA7E50C3913)
 
    **栅格断点系统**
 

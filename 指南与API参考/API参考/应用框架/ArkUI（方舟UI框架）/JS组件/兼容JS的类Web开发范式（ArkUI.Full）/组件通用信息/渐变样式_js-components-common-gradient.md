@@ -1,6 +1,6 @@
 # 渐变样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -12,13 +12,13 @@
 
 ## 线性渐变/重复线性渐变
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 使用渐变样式，需要定义过渡方向和过渡颜色。
 
 ### 过渡方向
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 通过direction或者angle指定过渡方向。
 
@@ -34,7 +34,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
 
 ### 过渡颜色
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持以下四种方式：#ff0000、#ffff0000、rgb(255, 0, 0)、rgba(255, 0, 0, 1)，需要指定至少两种颜色。
 
@@ -59,7 +59,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/UTDxMSIzTCmv3PJ6quz3Pg/zh-cn_image_0000002826514097.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EE85AD39B284B9F68E5FD7B578342B77330AA2119415AF58B8A0F6C70D5DA62)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/jVQM0a_0TPKS8slW-SWgeA/zh-cn_image_0000002829749377.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD14799376EA78050AF7F386DC3DCCF271C628B5959DAF3436339050A06C0183)
 2. 45度夹角渐变。
 
    ```css
@@ -67,7 +67,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    background: linear-gradient(45deg, rgb(255,0,0),rgb(0, 255, 0));
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ll8CrW0bQq-9Fdj8LeIOtQ/zh-cn_image_0000002798154098.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DCE2626F5921992E53C7F379A2B8ED15FB81F863781A976ACF79BB501535497)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/40hN9WT-TdqYqa6HC9O5ZA/zh-cn_image_0000002801309526.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F51D449E2509753051FA10B0F54985C8DFB2217882C167EDC11BCBBE9F7D318)
 3. 设置方向从左向右渐变。
 
    ```css
@@ -75,7 +75,7 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    background: linear-gradient(to right, rgb(255,0,0) 90px, rgb(0, 255, 0) 60%);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/EtZu-EvdTiyRpTSF8xUNEQ/zh-cn_image_0000002797994166.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEB338EC44112518A4FA378A882B62FF0B4C72C7D824F333086B8577612C9600)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/UsWV3aJrT5eonwjiM3imHg/zh-cn_image_0000002801149580.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=290B16B49A2EA70304FBBE14EA23221C21467E9554A75C53D6832C71A563EE6F)
 4. 重复渐变。
 
    ```css
@@ -83,5 +83,5 @@ background: repeating-linear-gradient(direction/angle, color, color, ...);
    background: repeating-linear-gradient(to right, rgba(255, 255, 0, 1) 30px,rgba(0, 0, 255, .5) 60px);
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/FzfRLST2Qcuu5duZ4OWxbg/zh-cn_image_0000002826634035.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1AF225714F96813AC8F6A613ACF86F392DE013FC9CA6AFE0415DCEA8D9A82C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/_ocQ2faTS-GzbUMa-yakpA/zh-cn_image_0000002829709435.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=227440B3E01C342290FE5490735F731D578D88F9B8A245E7916F0E4C3712F66F)
 

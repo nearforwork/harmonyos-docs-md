@@ -1,6 +1,6 @@
 # ArkUI_SnapshotOptions
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_SnapshotOptions ArkUI_SnapshotOptions
@@ -8,7 +8,7 @@ typedef struct ArkUI_SnapshotOptions ArkUI_SnapshotOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义截图的可选项，用于在执行组件截图时配置截图行为，适用于需要按业务需求控制截图输出效果的场景。
 

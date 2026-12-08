@@ -1,6 +1,6 @@
 # 自定义属性设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当开发者希望在组件上设置自定义的属性时，可以使用自定义属性设置功能。这些自定义属性可以在组件对应的FrameNode上获取，从而便于根据自定义属性管理组件。
 > 说明
@@ -11,7 +11,7 @@
 
 ## customProperty
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 customProperty(name: string, value: Optional<Object>): T
 
@@ -42,7 +42,7 @@ API版本26.0.0之前，[自定义组件](https://developer.huawei.com/consumer/
 
 ## Optional<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Optional<T> = T | undefined
 
@@ -61,11 +61,11 @@ type Optional<T> = T | undefined
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（系统组件设置自定义属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)组件上设置自定义属性，并在其对应的[FrameNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#framenode-1)上获取所设置的自定义属性。
 
@@ -115,7 +115,7 @@ struct CustomPropertyExample {
 
 ### 示例2（自定义组件设置自定义属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API版本26.0.0开始，自定义组件支持通过[customProperty](#customproperty)接口设置自定义属性。本示例以[自定义组件的自定义布局](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-page-custom-components-layout)场景为例，在自定义组件上设置自定义属性，并在其[onMeasureSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-layout#onmeasuresize10)回调中获取所设置的自定义属性。
 
@@ -187,5 +187,5 @@ struct CustomLayout {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/0D4vQkXDQH-FgyGYr54hdw/zh-cn_image_0000002826633379.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E14C247E11594EA4FB07991286F16F75349FE2718B0A1D955B30DFDC3B53D22)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Ybmv-zDhTca3igvrwkL3jw/zh-cn_image_0000002829708779.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=38C29238C77090D8FF356AB3AC8098FA846F5010523A3D419C2B309E00C94ECD)
 

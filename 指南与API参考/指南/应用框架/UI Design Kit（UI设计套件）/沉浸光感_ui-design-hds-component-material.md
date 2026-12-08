@@ -324,5 +324,5 @@
 
    **沉浸光感材质效果展示**
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/0LPMDcskR2OFpz4q0Aa2Yw/zh-cn_image_0000002798151972.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E94024E9D223280A7B4882F40EF38CCF2C3454D5DB8FDAE1EB9A54CF58B6CDA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/223biNooS9K-16obtQkVJg/zh-cn_image_0000002801307386.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BB55589F6A6B873E349E33A0D545C275CB9084B6E9575AAD970ADCC2A41AA88)
 

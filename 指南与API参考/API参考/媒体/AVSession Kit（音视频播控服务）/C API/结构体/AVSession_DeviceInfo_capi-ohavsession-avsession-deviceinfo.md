@@ -1,6 +1,6 @@
 # AVSession_DeviceInfo
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct AVSession_DeviceInfo AVSession_DeviceInfo
@@ -8,7 +8,7 @@ typedef struct AVSession_DeviceInfo AVSession_DeviceInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设备信息的结构体声明。该结构体用于存储设备的详细属性。
 

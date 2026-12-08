@@ -10,7 +10,7 @@
 
 本模块的外设访问能力需要多个 API 组合完成，典型调用流程为：**查询设备 → 绑定设备获取通信对象 → 通过通信对象与驱动交互 → 解绑设备释放资源**。设备绑定的生命周期视图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/HV6T-4-tT1KxBq_N2eX81w/zh-cn_image_0000002826514509.png?HW-CC-KV=V1&HW-CC-Date=20261130T072824Z&HW-CC-Expire=31536000000&HW-CC-Sign=76F6A60D5C0B32BE1AA933A104B26752B0B029FFBB3BADE2B0DF31A9ED8DE35A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/E4Kkpze3RYaDoQtH_wIP6Q/zh-cn_image_0000002801150324.png?HW-CC-KV=V1&HW-CC-Date=20261208T060850Z&HW-CC-Expire=31536000000&HW-CC-Sign=996A19BBC164D964662CDE4DD8F4502C003E7427E1B041A890F8797EA332CF21)
 > 说明
 >
 > 本模块首批接口从API version 10开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。调用本模块接口需要申请权限 ohos.permission.ACCESS_EXTENSIONAL_DEVICE_DRIVER（查询/绑定/解绑）或 ohos.permission.ACCESS_DDK_DRIVERS（新版本的绑定/解绑接口）。

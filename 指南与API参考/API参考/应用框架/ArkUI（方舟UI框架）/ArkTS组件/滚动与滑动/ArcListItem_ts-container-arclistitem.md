@@ -1,6 +1,6 @@
 # ArcListItem
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 用于展示弧形列表的子组件，必须配合[ArcList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-arclist)使用。
 > 说明
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > * ArcListItemAttribute是用于配置ArcListItem组件属性的关键接口。API version 21及之前版本，导入ArcListItem组件后需要开发者手动导入ArcListItemAttribute，否则会编译报错。从API version 22开始，编译工具链识别到导入ArcListItem组件后，会自动导入ArcListItemAttribute，无需开发者手动导入ArcListItemAttribute。
@@ -33,13 +33,13 @@ import { ArcListItem } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含单个子组件。
 
 ## 接口
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcListItem()
 
@@ -51,13 +51,13 @@ ArcListItem()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### autoScale
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 autoScale(enable: Optional<boolean>)
 
@@ -75,7 +75,7 @@ autoScale(enable: Optional<boolean>)
 
 ### swipeAction
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 swipeAction(options: Optional<SwipeActionOptions>)
 
@@ -93,7 +93,7 @@ swipeAction(options: Optional<SwipeActionOptions>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了子项关闭自动缩放和开启自动缩放后的对比效果。
 
@@ -151,5 +151,5 @@ struct ArcListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/7OIGqLabTjCBCcsyB1GrMA/zh-cn_image_0000002826633425.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B992A229851F27485F85277C3765FBBA5FB5D22D191BA5F765537D813D3F762)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/DEM4YSB0R6S6G8_GLgj_FA/zh-cn_image_0000002829708825.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=B17968C87D9F352207C512B022E0FB5274070532B52282C15F111CCF42427F78)
 

@@ -1,6 +1,6 @@
 # OH_CryptoSign
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_CryptoSign OH_CryptoSign
@@ -8,7 +8,7 @@ typedef struct OH_CryptoSign OH_CryptoSign
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 签名结构体，表示签名上下文。
 

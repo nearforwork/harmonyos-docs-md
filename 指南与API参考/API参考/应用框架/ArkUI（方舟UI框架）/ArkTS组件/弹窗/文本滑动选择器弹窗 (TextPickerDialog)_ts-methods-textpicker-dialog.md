@@ -1,6 +1,6 @@
 # 文本滑动选择器弹窗 (TextPickerDialog)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 根据指定的选择范围创建文本滑动选择器，展示在弹窗上。该组件适用于设置页面、表单录入、数据筛选等需要用户从预设选项中选择文本的场景。
 > 说明
@@ -15,11 +15,11 @@
 
 ## TextPickerDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ### show^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static show(options?: TextPickerDialogOptions)
 
@@ -44,7 +44,7 @@ static show(options?: TextPickerDialogOptions)
 
 ## TextPickerDialogOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文本选择器弹窗的参数继承自[TextPickerOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textpicker#textpickeroptions对象说明)。
 
@@ -87,7 +87,7 @@ static show(options?: TextPickerDialogOptions)
 
 ## TextPickerDialogOptionsExt^20+^对象说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 文本选择器弹窗的参数继承自[TextPickerOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textpicker#textpickeroptions对象说明)。
 
@@ -133,7 +133,7 @@ static show(options?: TextPickerDialogOptions)
 
 ## TextPickerResult对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文本选择器结果。
 
@@ -150,14 +150,14 @@ static show(options?: TextPickerDialogOptions)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 > 说明
 >
 > 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)中的[showTextPickerDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#showtextpickerdialog)来明确UI的执行上下文。
 
 ### 示例1（弹出文本选择弹窗）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过点击按钮弹出文本选择弹窗。
 
@@ -218,11 +218,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/3YBSUettToeD2oTsyIT1ow/zh-cn_image_0000002798153956.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=549F81EBBDE71E7BA21819FB31EE6828FA938C28D786CD60ECD5A551FFE092D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/CTlcEtI0TBy490RyQzIXRQ/zh-cn_image_0000002801309384.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=379EA92BF1EBC9B5616D78E93A56D6F7D5772B9446F293648D936EDB8602D534)
 
 ### 示例2（自定义样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置disappearTextStyle、textStyle、selectedTextStyle、acceptButtonStyle、cancelButtonStyle实现了自定义文本和按钮样式。
 
@@ -308,11 +308,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/6myGPTOKSNCvdpZsNiYIiw/zh-cn_image_0000002797994024.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=951E9B0249485BE41C744331A746ED44846E6E512A023C3C72623201B02B7703)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/1wP4ldZSSemRneLJh9Z6AA/zh-cn_image_0000002801149440.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=30AC23DD36A922BE23EEF1840E6D111B6DE55506329B492B4D2D874C74750BA8)
 
 ### 示例3（悬停态弹窗）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例展示了在折叠屏悬停态下设置dialog布局区域的效果。
 
@@ -375,11 +375,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/N-Wuc-89TaWCZIHmAUnSQg/zh-cn_image_0000002826633893.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=6786270536F399CBAA166078C442C96E720A6A4A15DE02939FC8F1D5547A3EED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Z1RewEYuQ7ii6hA0vWRBIQ/zh-cn_image_0000002829709293.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=85AC530E3B3526E569E2FDFDA785DDB78455E2CA79C5904DC400D06E72C9DA27)
 
 ### 示例4（设置弹窗位置）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过alignment、offset设置弹窗的位置。
 
@@ -419,11 +419,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/hbl8OG9bRxGpDUQ8C0gcVQ/zh-cn_image_0000002826513957.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBC7374960B95198830DA054D3D7D9C4F07B4294C22D7233F052B8D74E8D561E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Vl76J-OqRbWN2ub0FU_taQ/zh-cn_image_0000002829749239.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA2B90BF1D8D288F82CA32D3823D77DE8021BB36F188BEEB15A6E69C14516FEA)
 
 ### 示例5（设置遮蔽区）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过maskRect设置遮蔽区。
 
@@ -467,11 +467,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/8Lyvk6QgSKm9NnFWArvfLQ/zh-cn_image_0000002798153958.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2C740DF1C4ED19815C86076D6CBDD150B77E5523818A5001A3ECB8A9D0EDFF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/sU9sDzWPRAqmbq6CGDFADw/zh-cn_image_0000002801309386.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A1391AEACEF9439CC30F5E9E4E2B12BD570EA52394A9792A8E6A2C4612CE56F)
 
 ### 示例6（设置弹窗背板）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过backgroundColor、backgroundBlurStyle和shadow设置弹窗背板。
 
@@ -512,11 +512,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/EntLrTxFQf6Eopa9tbe7VQ/zh-cn_image_0000002797994026.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFFDAC0E7764C5C64D7780104F91FC0047C2F23D9F1CB3C51BEEC500B7052DF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/XLAkqfyVSaeWoPGR5vHHPg/zh-cn_image_0000002801149442.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF52A1F5F2F18109131BE835CA05F9F5F3787F919E65AA2EDB7C80AA6442979)
 
 ### 示例7（设置循环滚动）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置canLoop设置是否循环滚动。
 
@@ -556,11 +556,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/ygB21ihuQYS385Ehnc5zyw/zh-cn_image_0000002826633895.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=A871B86C9BF85F5900ABF1877442618EA38670C4C892E939164B89680350023D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/5sZdSOkhQ1SJM9kusI8PTQ/zh-cn_image_0000002829709295.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF740F6876E3FE2EB0BC8369E2EE5E4FF5B7F810869535F334B81CAE9A778F2)
 
 ### 示例8（设置选中项的背景样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过selectedBackgroundStyle属性设置文本选择器选中项的背景样式。
 
@@ -597,11 +597,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/AkXs7vnlSGuG2zWUSLJZfw/zh-cn_image_0000002826513959.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=07C708A756278426D10CB6E922CA7BE333E9240AB4C19A4F2545585CB29E40EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/TeoziC2pTMGqMEHdFb-86g/zh-cn_image_0000002829749241.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E85CCA979400BC78288281C8A98CD3F1E9E67D324CA68606D02382F7EE072535)
 
 ### 示例9（自定义背景模糊效果参数）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 19开始，该示例通过配置[backgroundBlurStyleOptions](#textpickerdialogoptions对象说明)，实现自定义背景模糊效果。
 
@@ -637,11 +637,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/qyV7JIwcTuqlzVOvWigP-w/zh-cn_image_0000002798153960.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B727D577C65B06883AB073A02FA3C892D71A027DD89B58CDBFA6D02721BAD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/OoEKDUuSQaGMsQKYlTSkaw/zh-cn_image_0000002801309388.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4215CC8219FC8A0092AFA1E6E6194BC70031E2CEFB801685CFC3570071D00930)
 
 ### 示例10（自定义背景效果参数）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 19开始，该示例通过配置[backgroundEffect](#textpickerdialogoptions对象说明)，实现自定义背景效果。
 
@@ -678,11 +678,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/-OSFXwziSrKa2XnObNjhIg/zh-cn_image_0000002797994028.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE73DA7583F247403498ADBA1BFB40ADD845F8D3E5777F60CE55D055F7310D96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/gP6nQX80SzOzfn9y2gqw4A/zh-cn_image_0000002801149444.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=50C1A4D0E1F10CA28544879D87F673FB4F917CBF3165E4B6BF9A1FD5D59CD8D1)
 
 ### 示例11（设置沉浸光感）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置[systemMaterial](#textpickerdialogoptionsext20对象说明)，实现沉浸光感效果。
 
@@ -719,5 +719,5 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/dB8p0BFSSm2E13CKCDqiSg/zh-cn_image_0000002826633897.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=6047DE6B426379FA98AD2F2659FA0112344989FC4F849B0DD5C15E4B969746D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Zf42lZgbTou16quKCEKBGQ/zh-cn_image_0000002829709297.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C404E15DA6EB633F0949EA6077959DC1B11F28DE901B4CB52124477178629305)
 

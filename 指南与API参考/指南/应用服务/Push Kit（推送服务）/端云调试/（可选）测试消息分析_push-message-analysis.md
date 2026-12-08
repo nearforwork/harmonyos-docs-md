@@ -51,7 +51,7 @@
 
    * 实际下发category：消息下发时真正生效的category值。该值可能与发送时指定的category不同，参考[典型场景](#典型场景)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/DScFxwFDSOKR4HfuEfPgxg/zh-cn_image_0000002826632843.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED20BF8F3FE33FD86A0E9E502193DE167F82EB487F139103AC3F09031EA60B26)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/vk5zC9VCRsCb5kcyBt84IQ/zh-cn_image_0000002829708249.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=A571A52434C9F89F606CBF4EDBE4329076C96F743EE9FBE8B19A702D7B41ADA3)
 
 ## 典型场景
 
@@ -59,5 +59,5 @@
 
 因此，当您的请求体中需要使用某个category值时，请提前确认该category对应的权益已开通。如未开通，请前往申请对应[推送场景化消息权益](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-apply-right#申请通知消息自分类权益)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/BE4zBA_WRm6eduN-FrfJ3g/zh-cn_image_0000002826512901.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4939EF3BE904B41B0B4E70680A7B82116004B693B44B8540615B866BE8BBCC8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/81bod3tdQCiiK9JUgsQk8w/zh-cn_image_0000002829748191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2ED95847D31E1DDCC043DA28CB613CB45C29DD6721852ABEBBA153A98B16330)
 

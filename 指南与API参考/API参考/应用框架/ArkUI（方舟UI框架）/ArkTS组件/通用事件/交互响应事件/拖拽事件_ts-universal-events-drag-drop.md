@@ -1,6 +1,6 @@
 # 拖拽事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 拖拽事件是指在用户界面中，当用户拖动某个对象（如文件、控件或元素）时触发的一系列事件。这些事件允许开发者自定义拖拽行为，实现诸如拖放、调整位置等功能。
 > 说明
@@ -24,7 +24,7 @@ Text、TextInput、TextArea、Hyperlink、Image、RichEditor和Web组件的dragg
 
 ## onDragStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 onDragStart(event: (event: DragEvent, extraParams?: string) => CustomBuilder | DragItemInfo): T
 
@@ -60,7 +60,7 @@ onDragStart(event: (event: DragEvent, extraParams?: string) => CustomBuilder | D
 
 ## onDragEnter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDragEnter(event: (event: DragEvent, extraParams?: string) => void): T
 
@@ -84,7 +84,7 @@ onDragEnter(event: (event: DragEvent, extraParams?: string) => void): T
 
 ## onDragMove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDragMove(event: (event: DragEvent, extraParams?: string) => void): T
 
@@ -108,7 +108,7 @@ onDragMove(event: (event: DragEvent, extraParams?: string) => void): T
 
 ## onDragLeave
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDragLeave(event: (event: DragEvent, extraParams?: string) => void): T
 
@@ -132,7 +132,7 @@ onDragLeave(event: (event: DragEvent, extraParams?: string) => void): T
 
 ## onDrop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDrop(event: (event: DragEvent, extraParams?: string) => void): T
 
@@ -156,7 +156,7 @@ onDrop(event: (event: DragEvent, extraParams?: string) => void): T
 
 ## onDrop^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDrop(eventCallback: OnDragEventCallback, dropOptions?: DropOptions): T
 
@@ -183,7 +183,7 @@ onDrop(eventCallback: OnDragEventCallback, dropOptions?: DropOptions): T
 
 ## onDragEnd^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDragEnd(event: (event: DragEvent, extraParams?: string) => void): T
 
@@ -209,7 +209,7 @@ onDragEnd(event: (event: DragEvent, extraParams?: string) => void): T
 
 ## onPreDrag^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPreDrag(callback: Callback<PreDragStatus>): T
 
@@ -238,7 +238,7 @@ onPreDrag(callback: Callback<PreDragStatus>): T
 
 ## onDragSpringLoading^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onDragSpringLoading(callback: Callback<SpringLoadingContext> | null, configuration?: DragSpringLoadingConfiguration): T
 
@@ -267,7 +267,7 @@ onDragSpringLoading(callback: Callback<SpringLoadingContext> | null, configurati
 
 ## DragItemInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义拖拽过程中拖拽项的相关信息。
 
@@ -283,7 +283,7 @@ onDragSpringLoading(callback: Callback<SpringLoadingContext> | null, configurati
 
 ## PreviewConfiguration^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 配置自定义拖拽过程中的预览图样式。
 
@@ -300,7 +300,7 @@ onDragSpringLoading(callback: Callback<SpringLoadingContext> | null, configurati
 
 ## extraParams说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用于返回组件在拖拽中需要用到的额外信息。
 
@@ -313,13 +313,13 @@ extraParams是由JSON对象转换得到的string，可通过JSON.parse解析后�
 
 ## DragEvent^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -333,7 +333,7 @@ extraParams是由JSON对象转换得到的string，可通过JSON.parse解析后�
 
 ### setData^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setData(unifiedData: UnifiedData): void
 
@@ -353,7 +353,7 @@ setData(unifiedData: UnifiedData): void
 
 ### getData^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getData(): UnifiedData
 
@@ -382,7 +382,7 @@ getData(): UnifiedData
 
 ### getSummary^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSummary(): Summary
 
@@ -402,7 +402,7 @@ getSummary(): Summary
 
 ### setResult^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setResult(dragResult: DragResult): void
 
@@ -422,7 +422,7 @@ setResult(dragResult: DragResult): void
 
 ### getResult^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResult(): DragResult
 
@@ -442,7 +442,7 @@ getResult(): DragResult
 
 ### getPreviewRect^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreviewRect(): Rectangle
 
@@ -462,7 +462,7 @@ getPreviewRect(): Rectangle
 
 ### getVelocityX^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVelocityX(): number
 
@@ -482,7 +482,7 @@ getVelocityX(): number
 
 ### getVelocityY^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVelocityY(): number
 
@@ -502,7 +502,7 @@ getVelocityY(): number
 
 ### getVelocity^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVelocity(): number
 
@@ -522,7 +522,7 @@ getVelocity(): number
 
 ### getWindowX^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowX(): number
 
@@ -542,7 +542,7 @@ getWindowX(): number
 
 ### getWindowY^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowY(): number
 
@@ -562,7 +562,7 @@ getWindowY(): number
 
 ### getDisplayX^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayX(): number
 
@@ -582,7 +582,7 @@ getDisplayX(): number
 
 ### getDisplayY^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayY(): number
 
@@ -602,7 +602,7 @@ getDisplayY(): number
 
 ### getModifierKeyState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getModifierKeyState?(keys: Array<string>): boolean
 
@@ -636,7 +636,7 @@ getModifierKeyState?(keys: Array<string>): boolean
 
 ### startDataLoading^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startDataLoading(options: DataSyncOptions): string
 
@@ -671,7 +671,7 @@ startDataLoading(options: DataSyncOptions): string
 
 ### executeDropAnimation^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeDropAnimation(customDropAnimation: Callback<void>): void
 
@@ -691,7 +691,7 @@ executeDropAnimation(customDropAnimation: Callback<void>): void
 
 ### getDisplayId^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDisplayId(): number
 
@@ -711,7 +711,7 @@ getDisplayId(): number
 
 ### getDragSource^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDragSource(): string
 
@@ -731,7 +731,7 @@ getDragSource(): string
 
 ### isRemote^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isRemote(): boolean
 
@@ -751,7 +751,7 @@ isRemote(): boolean
 
 ### setDataLoadParams^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setDataLoadParams(dataLoadParams: DataLoadParams): void
 
@@ -771,7 +771,7 @@ setDataLoadParams(dataLoadParams: DataLoadParams): void
 
 ### getX^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getX(): number
 
@@ -790,7 +790,7 @@ getX(): number
 
 ### getY^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getY(): number
 
@@ -809,7 +809,7 @@ getY(): number
 
 ### getGlobalDisplayX^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getGlobalDisplayX(): number
 
@@ -829,7 +829,7 @@ getGlobalDisplayX(): number
 
 ### getGlobalDisplayY^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getGlobalDisplayY(): number
 
@@ -849,7 +849,7 @@ getGlobalDisplayY(): number
 
 ## DragResult^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义拖拽操作的结果及组件的落入选定状态。
 
@@ -868,7 +868,7 @@ getGlobalDisplayY(): number
 
 ## DragBehavior^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当设置[DragResult](#dragresult10枚举说明)为DROP_ENABLED后，可设置DragBehavior为复制（COPY）或剪切（MOVE）。当DragBehavior为复制（COPY）时，拖拽对象的角标会显示加号；为剪切（MOVE）时，拖拽对象的角标不会显示加号。DragBehavior用来向开发者描述数据的处理方式是复制（COPY）还是剪切（MOVE），但无法最终决定对数据的实际处理方式。DragBehavior会通过onDragEnd带回给数据拖出方，发起拖拽的一方可通过DragBehavior区分数据处理方式是复制（COPY）还是剪切（MOVE）。
 
@@ -885,7 +885,7 @@ getGlobalDisplayY(): number
 
 ## PreDragStatus^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义拖拽手势触发前的各阶段状态。
 
@@ -906,7 +906,7 @@ getGlobalDisplayY(): number
 
 ## UnifiedData^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UnifiedData = import('../api/@ohos.data.unifiedDataChannel').default.UnifiedData
 
@@ -924,7 +924,7 @@ type UnifiedData = import('../api/@ohos.data.unifiedDataChannel').default.Unifie
 
 ## Summary^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Summary = import('../api/@ohos.data.unifiedDataChannel').default.Summary
 
@@ -942,7 +942,7 @@ type Summary = import('../api/@ohos.data.unifiedDataChannel').default.Summary
 
 ## DataLoadParams^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type DataLoadParams = import('../api/@ohos.data.unifiedDataChannel').default.DataLoadParams
 
@@ -960,7 +960,7 @@ type DataLoadParams = import('../api/@ohos.data.unifiedDataChannel').default.Dat
 
 ## DataSyncOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DataSyncOptions = import('../api/@ohos.data.unifiedDataChannel').default.GetDataParams
 
@@ -978,7 +978,7 @@ type DataSyncOptions = import('../api/@ohos.data.unifiedDataChannel').default.Ge
 
 ## OnDragEventCallback^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnDragEventCallback = (event: DragEvent, extraParams?: string) => void
 
@@ -999,7 +999,7 @@ type OnDragEventCallback = (event: DragEvent, extraParams?: string) => void
 
 ## DropOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置落入过程的参数。
 
@@ -1015,7 +1015,7 @@ type OnDragEventCallback = (event: DragEvent, extraParams?: string) => void
 
 ## DragSpringLoadingConfiguration^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type DragSpringLoadingConfiguration = import('../api/@ohos.arkui.dragController').default.DragSpringLoadingConfiguration
 
@@ -1033,7 +1033,7 @@ type DragSpringLoadingConfiguration = import('../api/@ohos.arkui.dragController'
 
 ## SpringLoadingContext^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type SpringLoadingContext = import('../api/@ohos.arkui.dragController').default.SpringLoadingContext
 
@@ -1051,11 +1051,11 @@ type SpringLoadingContext = import('../api/@ohos.arkui.dragController').default.
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置组件拖拽和落入）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例1展示了部分组件（如Image和Text等）拖拽和可落入区域的设置。
 
@@ -1245,11 +1245,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/xk3BDVy1ThmLeMK_piQopg/zh-cn_image_0000002826513313.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F9BF0ED93C54F89CA6D276FBD7422E363B7337AF61EEB49FA4E03401039A5FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/tGMimRF_Toqh7UeMAK9vqA/zh-cn_image_0000002829748597.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=99E934729EB4702271A5F9873E03628F6E55A991993193A80764CD38477046B6)
 
 ### 示例2（自定义落位动效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，示例2展示了通过[executeDropAnimation](#executedropanimation18)接口，实现自定义落位动效。
 
@@ -1332,11 +1332,11 @@ struct DropAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/aFVIoZYhSjuTtYSTOIWoZA/zh-cn_image_0000002798153312.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=03D62F04A09135792825118D683A6987CCB1575B77D0C6DCCCF0A01D0BBFE314)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/V_LzKOANS7qX6FXGukIfPg/zh-cn_image_0000002801308742.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=40F6953BEFD44058028A46AA1BC1A8A72C180D60163FFB010716333F1B676CF0)
 
 ### 示例3（拖拽异步获取数据）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 15开始，示例3展示了通过[startDataLoading](#startdataloading15)实现拖拽异步获取数据。
 
@@ -1471,7 +1471,7 @@ struct ImageExample {
 
 ### 示例4（获取当前拖拽的屏幕ID）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，示例4展示了通过onDragXXX（不支持onDragEnd）接口获取拖拽事件，并调用拖拽事件的[getDisplayId](#getdisplayid20)接口获取屏幕ID。
 
@@ -1637,11 +1637,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/iyLf3JK1QZeTPL8KoDRJMA/zh-cn_image_0000002797993384.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=69AA803390D63E1FD0E043F44A707594C0D9FEB121D3C50B57ADB9C3335699D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/_JyyJeu_RKyeb8Vd6O6mKQ/zh-cn_image_0000002801148800.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=1890418D3626D3F946045076263D44B15C1421781AF08F6080E4D3CCC4AE2D12)
 
 ### 示例5（获取包名和是否是跨设备）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，示例5展示了通过onDragXXX接口获取拖拽事件，调用拖拽事件的[getDragSource](#getdragsource20)接口获取包名，调用isRemote接口判断是否为跨设备拖拽。
 
@@ -1722,11 +1722,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/wloCgrKkQdKr2MJOX4hsBw/zh-cn_image_0000002826633255.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=10B496B2D59B930E34527F881203FCBE1C27B84A133437384415EEFC3E1E3C90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/iyGlEMDmQGKbvjfpV3Sqjw/zh-cn_image_0000002829708655.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=2263819EB612B1E880C6ACC4B1670A80FA2C2DE1EAB69A4CAE6D8C1827AE18C1)
 
 ### 示例6（拖拽支持悬停检测）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，示例6展示了通过[onDragSpringLoading](#ondragspringloading20)接口注册回调，并通过回调中的[SpringLoadingContext](#springloadingcontext20)获取上下文信息（当前状态、通知序列）。
 
@@ -1808,11 +1808,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/I8xk0FruQT-kVzIYzEnUKg/zh-cn_image_0000002826513315.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC35D729D343EF31CAA13C74339C5D7C92F7A2B26B192611CAFC2BAC93B88832)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/W1nh9FC0QWi9yasQ7bHUEw/zh-cn_image_0000002829748599.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=974306CD720974FC84C2064A1BF58F296525751B069847B3FEABE8DFE8C1ACAE)
 
 ### 示例7（拖起方延迟提供数据）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，示例7展示了在[onDragStart](#ondragstart)中调用[setDataLoadParams](#setdataloadparams20)延迟提供数据接口，并在[onDrop](#ondrop)中调用[startDataLoading](#startdataloading15)异步获取数据接口。
 
@@ -1965,11 +1965,11 @@ struct VideoExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/aW39r0KDSJuMOk3BUR8oXQ/zh-cn_image_0000002798153314.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=42F8E3E90B7A2A41B15ACC021EF9438D7C12E81D580263188CA802FC313E47BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/cxP5cFrYQZy6wJ2e-tHO-g/zh-cn_image_0000002801308744.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=32089533371BC30F95564DD1DAF89E1E8925557CE3F6BC756A87E88BD60FCF45)
 
 ### 示例8（拖拽自动隐藏指定组件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过DragEvent的[autoHideComponentUniqueIds](#属性)属性，在拖拽成功发起后自动隐藏指定组件。
 
@@ -2093,5 +2093,5 @@ struct DragEventAutoHideSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/zPIpdnCJSZqJME5wUSWxpw/zh-cn_image_0000002797993386.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=10676F2323F9E1AC777B5AE8FF41C7DF2F6CB317CC1BB66BD25B867D0AFFD5B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/4iWozc6zQqSV4Og00A-Wrw/zh-cn_image_0000002801148802.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5911A70E8C19DC705655AE9C6D8EE8B58D8DF8255611F1BD4D9FD4F24037F342)
 

@@ -1,6 +1,6 @@
 # PushExtensionContext（推送扩展Context）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 PushExtensionContext是[PushExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-extension-ability)的上下文环境，继承自[ExtensionContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-extensioncontext)，未新增内容。PushExtensionContext模块提供访问PushExtensionAbility资源的能力。
 
@@ -12,7 +12,7 @@ PushExtensionContext是[PushExtensionAbility](https://developer.huawei.com/consu
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { PushExtensionContext } from '@kit.PushKit';
@@ -20,7 +20,7 @@ import { PushExtensionContext } from '@kit.PushKit';
 
 ## PushExtensionContext
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 **模型约束：** 属性仅可在Stage模型下使用。
 

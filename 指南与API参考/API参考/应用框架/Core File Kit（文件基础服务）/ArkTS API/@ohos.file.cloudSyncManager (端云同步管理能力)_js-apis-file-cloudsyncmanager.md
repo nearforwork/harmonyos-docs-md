@@ -1,6 +1,6 @@
 # @ohos.file.cloudSyncManager (端云同步管理能力)
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 该模块向云盘管理应用提供端云同步管理能力：包括全量下载的状态和停止原因，以及应用本地和云端文件数量信息。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```ts
 import { cloudSyncManager } from '@kit.CoreFileKit';
@@ -17,7 +17,7 @@ import { cloudSyncManager } from '@kit.CoreFileKit';
 
 ## DownloadStopReason^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 全量下载停止原因的枚举，默认值为NO_STOP。
 
@@ -35,7 +35,7 @@ import { cloudSyncManager } from '@kit.CoreFileKit';
 
 ## DownloadState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 全量下载任务状态的枚举。
 
@@ -49,7 +49,7 @@ import { cloudSyncManager } from '@kit.CoreFileKit';
 
 ## DownloadProgress^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 全量下载任务的进度信息。
 
@@ -57,7 +57,7 @@ import { cloudSyncManager } from '@kit.CoreFileKit';
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:--------------|:------------------------------------------|:-|:-|:------------------------------------------------------|
@@ -71,7 +71,7 @@ import { cloudSyncManager } from '@kit.CoreFileKit';
 
 ## CloudFileInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 应用本地和云端文件个数以及大小信息。
 
@@ -79,7 +79,7 @@ import { cloudSyncManager } from '@kit.CoreFileKit';
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:-----------------|:-----|:-|:-|:----------------------------------------|

@@ -1,6 +1,6 @@
 # ArkTS API 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1011301001 数组大小不匹配
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -28,7 +28,7 @@ pageIndices和matrices数组长度不一致。
 
 ## 1011301002 页码值超出范围
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -50,7 +50,7 @@ pageIndices中的页码值不在合理范围。
 
 ## 1011301003 尺寸超出最大值
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -70,7 +70,7 @@ The number of pixels in the bitmap exceeds the upper limit.
 
 ## 1011301004 创建bitmap失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -92,7 +92,7 @@ Failed to create a bitmap.
 
 ## 1011301005 bitmap渲染失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -113,7 +113,7 @@ PDF文档不完整。
 
 ## 1011301006 PDF文档未加载
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -133,7 +133,7 @@ PDF文档未加载，无法访问指定的PDF文档。
 
 ## 1011302001 页码值错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -155,7 +155,7 @@ Invalid page number.
 
 ## 1011302002 加载的文档未释放
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -175,7 +175,7 @@ The loaded document has not been freed.
 
 ## 1011302003 加载的二进制流为空或超出范围
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -197,7 +197,7 @@ The input ArrayBuffer is empty or exceeds the maximum limit.
 
 ## 1011302004 渲染忙碌
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -217,7 +217,7 @@ The rendering thread is busy.
 
 ## 1011302005 无效渲染模式
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -237,7 +237,7 @@ Unknown rendering mode.
 
 ## 1011302006 加载忙碌
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -257,7 +257,7 @@ Another document is being loaded.
 
 ## 1011302007 HighlightRect数量超过上限
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

@@ -1,10 +1,10 @@
 # native_audiostream_base.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明OHAudio基础的数据结构。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|:--------------------------------------------------------------------------------|
@@ -37,7 +37,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------------------|:---------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -58,7 +58,7 @@
 |[OH_AudioStream_AudioEffectMode](#oh_audiostream_audioeffectmode)|OH_AudioStream_AudioEffectMode|定义音效模式。|
 |[OH_AudioStream_FastStatus](#oh_audiostream_faststatus)|OH_AudioStream_FastStatus|定义低时延状态。|
 |[OH_AudioStream_DeviceChangeReason](#oh_audiostream_devicechangereason)|OH_AudioStream_DeviceChangeReason|流设备变更原因。|
-|[OH_AudioStream_PrivacyType](#oh_audiostream_privacytype)|OH_AudioStream_PrivacyType|用于标识对应播放音频流是否支持被其他应用录制。|
+|[OH_AudioStream_PrivacyType](#oh_audiostream_privacytype)|OH_AudioStream_PrivacyType|用于标识对应播放音频流是否允许被其他应用录制，以及是否允许通过屏幕投射。|
 |[OH_AudioData_Callback_Result](#oh_audiodata_callback_result)|OH_AudioData_Callback_Result|定义音频数据回调结果。|
 |[OH_AudioStream_LatencyType](#oh_audiostream_latencytype)|OH_AudioStream_LatencyType|定义音频时延类型。|
 |[OH_AudioStream_PlaybackCaptureMode](#oh_audiostream_playbackcapturemode)|OH_AudioStream_PlaybackCaptureMode|表示内录（录制设备内部应用的声音）的过滤类型，每种过滤类型可录制不同的播放流类型。该API最初仅对特定系统应用可用，从API版本26.0.0开始，支持任意应用使用。|
@@ -66,7 +66,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -77,11 +77,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_AudioStream_Result
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_Result
@@ -105,7 +105,7 @@ enum OH_AudioStream_Result
 
 ### OH_AudioStream_Type
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_Type
@@ -124,7 +124,7 @@ enum OH_AudioStream_Type
 
 ### OH_AudioStream_SampleFormat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_SampleFormat
@@ -146,7 +146,7 @@ enum OH_AudioStream_SampleFormat
 
 ### OH_AudioStream_EncodingType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_EncodingType
@@ -166,7 +166,7 @@ enum OH_AudioStream_EncodingType
 
 ### OH_AudioStream_Usage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_Usage
@@ -199,7 +199,7 @@ enum OH_AudioStream_Usage
 
 ### OH_AudioStream_LatencyMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_LatencyMode
@@ -218,7 +218,7 @@ enum OH_AudioStream_LatencyMode
 
 ### OH_AudioStream_DirectPlaybackMode
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 enum OH_AudioStream_DirectPlaybackMode
@@ -238,7 +238,7 @@ enum OH_AudioStream_DirectPlaybackMode
 
 ### OH_AudioStream_VolumeMode
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 enum OH_AudioStream_VolumeMode
@@ -257,7 +257,7 @@ enum OH_AudioStream_VolumeMode
 
 ### OH_AudioStream_State
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_State
@@ -281,7 +281,7 @@ enum OH_AudioStream_State
 
 ### OH_AudioStream_SourceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_SourceType
@@ -310,7 +310,7 @@ enum OH_AudioStream_SourceType
 
 ### OH_AudioStream_Event
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_Event
@@ -332,7 +332,7 @@ enum OH_AudioStream_Event
 
 ### OH_AudioInterrupt_ForceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioInterrupt_ForceType
@@ -355,7 +355,7 @@ enum OH_AudioInterrupt_ForceType
 
 ### OH_AudioInterrupt_Hint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioInterrupt_Hint
@@ -386,7 +386,7 @@ enum OH_AudioInterrupt_Hint
 
 ### OH_AudioInterrupt_Mode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioInterrupt_Mode
@@ -405,7 +405,7 @@ enum OH_AudioInterrupt_Mode
 
 ### OH_AudioStream_AudioEffectMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_AudioEffectMode
@@ -424,7 +424,7 @@ enum OH_AudioStream_AudioEffectMode
 
 ### OH_AudioStream_FastStatus
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum OH_AudioStream_FastStatus
@@ -443,7 +443,7 @@ enum OH_AudioStream_FastStatus
 
 ### OH_AudioStream_DeviceChangeReason
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_DeviceChangeReason
@@ -466,7 +466,7 @@ enum OH_AudioStream_DeviceChangeReason
 
 ### OH_AudioStream_PrivacyType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioStream_PrivacyType
@@ -474,19 +474,19 @@ enum OH_AudioStream_PrivacyType
 
 **描述**
 
-用于标识对应播放音频流是否支持被其他应用录制。
+用于标识播放音频流是否允许被其他应用录制、是否允许通过屏幕投射。
 
 **起始版本：** 12
 
 |枚举项|描述|
-|:------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|AUDIO_STREAM_PRIVACY_TYPE_PUBLIC = 0|表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流。|
+|:----------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|AUDIO_STREAM_PRIVACY_TYPE_PUBLIC = 0|表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流，为默认值。媒体类音频（如[AUDIOSTREAM_USAGE_MUSIC](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_MOVIE](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_GAME](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_AUDIOBOOK](#oh_audiostream_usage)）可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如[AUDIOSTREAM_USAGE_VOICE_COMMUNICATION](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_VIDEO_COMMUNICATION](#oh_audiostream_usage)），这些VoIP类音频流也不会被屏幕投射。|
 |AUDIO_STREAM_PRIVACY_TYPE_PRIVATE = 1|表示音频流不可以被其他应用录制或屏幕投射。|
-|AUDIO_STREAM_PRIVACY_TYPE_SHARED = 2|表示音频流可以被屏幕投射，包含隐私类型的流。 例如，在PRIVACY_TYPE_PUBLIC策略下，[AUDIOSTREAM_USAGE_VOICE_COMMUNICATION](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-audiostream-base-h#oh_audiostream_usage)类型音频流不会被屏幕投射。然而，在PRIVACY_TYPE_SHARED策略下，这些音频流将会允许被屏幕投射。 **起始版本：** 21|
+|AUDIO_STREAM_PRIVACY_TYPE_SHARED^21+^ = 2|表示音频流可以被屏幕投射，包含隐私类型的流。仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频（如[AUDIOSTREAM_USAGE_VOICE_COMMUNICATION](#oh_audiostream_usage)、[AUDIOSTREAM_USAGE_VIDEO_COMMUNICATION](#oh_audiostream_usage)）可以被屏幕投射，但不可以被其他应用录制。|
 
 ### OH_AudioData_Callback_Result
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_AudioData_Callback_Result
@@ -505,7 +505,7 @@ enum OH_AudioData_Callback_Result
 
 ### OH_AudioStream_LatencyType
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AudioStream_LatencyType
@@ -525,7 +525,7 @@ enum OH_AudioStream_LatencyType
 
 ### OH_AudioStream_PlaybackCaptureMode
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AudioStream_PlaybackCaptureMode
@@ -545,7 +545,7 @@ enum OH_AudioStream_PlaybackCaptureMode
 
 ### OH_AudioStream_PlaybackCaptureStartState
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum OH_AudioStream_PlaybackCaptureStartState
@@ -565,11 +565,11 @@ enum OH_AudioStream_PlaybackCaptureStartState
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_AudioRenderer_OutputDeviceChangeCallback()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_AudioRenderer_OutputDeviceChangeCallback)(OH_AudioRenderer* renderer, void* userData, OH_AudioStream_DeviceChangeReason reason)
@@ -591,7 +591,7 @@ typedef void (*OH_AudioRenderer_OutputDeviceChangeCallback)(OH_AudioRenderer* re
 
 ### OH_AudioRenderer_OnMarkReachedCallback()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_AudioRenderer_OnMarkReachedCallback)(OH_AudioRenderer* renderer, uint32_t samplePos, void* userData)
@@ -613,7 +613,7 @@ typedef void (*OH_AudioRenderer_OnMarkReachedCallback)(OH_AudioRenderer* rendere
 
 ### OH_AudioRenderer_WriteDataWithMetadataCallback()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef int32_t (*OH_AudioRenderer_WriteDataWithMetadataCallback)(OH_AudioRenderer* renderer, void* userData, void* audioData, int32_t audioDataSize, void* metadata, int32_t metadataSize)
@@ -644,7 +644,7 @@ typedef int32_t (*OH_AudioRenderer_WriteDataWithMetadataCallback)(OH_AudioRender
 
 ### OH_AudioRenderer_OnWriteDataCallback()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef OH_AudioData_Callback_Result (*OH_AudioRenderer_OnWriteDataCallback)(OH_AudioRenderer* renderer, void* userData, void* audioData, int32_t audioDataSize)

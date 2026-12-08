@@ -1,6 +1,6 @@
 # @ohos.data.preferences (用户首选项)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用户首选项为应用提供Key-Value键值型的数据处理能力，支持应用持久化轻量级数据，并对其修改和查询。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { preferences } from '@kit.ArkData';
@@ -23,7 +23,7 @@ import { preferences } from '@kit.ArkData';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -36,7 +36,7 @@ import { preferences } from '@kit.ArkData';
 
 ## preferences.getPreferences
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreferences(context: Context, name: string, callback: AsyncCallback<Preferences>): void
 
@@ -111,7 +111,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.getPreferences
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreferences(context: Context, name: string): Promise<Preferences>
 
@@ -190,7 +190,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.getPreferences^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreferences(context: Context, options: Options, callback: AsyncCallback<Preferences>): void
 
@@ -271,7 +271,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.getPreferences^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreferences(context: Context, options: Options): Promise<Preferences>
 
@@ -355,7 +355,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.getPreferencesSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreferencesSync(context: Context, options: Options): Preferences
 
@@ -425,7 +425,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.deletePreferences
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deletePreferences(context: Context, name: string, callback: AsyncCallback<void>): void
 
@@ -499,7 +499,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.deletePreferences
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deletePreferences(context: Context, name: string): Promise<void>
 
@@ -576,7 +576,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.deletePreferences^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deletePreferences(context: Context, options: Options, callback: AsyncCallback<void>): void
 
@@ -655,7 +655,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.deletePreferences^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deletePreferences(context: Context, options: Options): Promise<void>
 
@@ -737,7 +737,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.removePreferencesFromCache
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removePreferencesFromCache(context: Context, name: string, callback: AsyncCallback<void>): void
 
@@ -811,7 +811,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.removePreferencesFromCache
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removePreferencesFromCache(context: Context, name: string): Promise<void>
 
@@ -888,7 +888,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.removePreferencesFromCacheSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removePreferencesFromCacheSync(context: Context, name: string): void
 
@@ -947,7 +947,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.removePreferencesFromCache^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removePreferencesFromCache(context: Context, options: Options, callback: AsyncCallback<void>): void
 
@@ -1026,7 +1026,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.removePreferencesFromCache^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removePreferencesFromCache(context: Context, options: Options): Promise<void>
 
@@ -1108,7 +1108,7 @@ class EntryAbility extends UIAbility {
 
 ## preferences.removePreferencesFromCacheSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removePreferencesFromCacheSync(context: Context, options: Options): void
 
@@ -1172,7 +1172,7 @@ class EntryAbility extends UIAbility {
 
 ## StorageType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Preferences的存储模式枚举。
 
@@ -1194,7 +1194,7 @@ Preferences的存储模式枚举。
 
 ## preferences.isStorageTypeSupported^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isStorageTypeSupported(type: StorageType): boolean
 
@@ -1237,7 +1237,7 @@ console.info("Is gskv supported in current platform: " + isGskvSupported);
 
 ## Options^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Preferences实例配置选项。
 
@@ -1251,7 +1251,7 @@ Preferences实例配置选项。
 
 ## Preferences
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 首选项实例，提供获取和修改存储数据的接口。
 
@@ -1259,7 +1259,7 @@ Preferences实例配置选项。
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: string, defValue: ValueType, callback: AsyncCallback<ValueType>): void
 
@@ -1302,7 +1302,7 @@ dataPreferences.get('startup', 'default', (err: BusinessError, val: preferences.
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: string, defValue: ValueType): Promise<ValueType>
 
@@ -1349,7 +1349,7 @@ data.then((data: preferences.ValueType) => {
 
 ### getSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSync(key: string, defValue: ValueType): ValueType
 
@@ -1389,7 +1389,7 @@ let value: preferences.ValueType = dataPreferences.getSync('startup', 'default')
 
 ### getAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAll(callback: AsyncCallback<Object>): void
 
@@ -1439,7 +1439,7 @@ dataPreferences.getAll((err: BusinessError, value: Object) => {
 
 ### getAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAll(): Promise<Object>
 
@@ -1487,7 +1487,7 @@ allData.then((value: Object) => {
 
 ### getAllSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllSync(): Object
 
@@ -1529,7 +1529,7 @@ console.info("getAll object = " + JSON.stringify(value));
 
 ### put
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: string, value: ValueType, callback: AsyncCallback<void>): void
 
@@ -1577,7 +1577,7 @@ dataPreferences.put('startup', 'auto', (err: BusinessError) => {
 
 ### put
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: string, value: ValueType): Promise<void>
 
@@ -1629,7 +1629,7 @@ putStartupPref.then(() => {
 
 ### putSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 putSync(key: string, value: ValueType): void
 
@@ -1668,7 +1668,7 @@ dataPreferences.putSync('startup', 'auto');
 
 ### has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(key: string, callback: AsyncCallback<boolean>): void
 
@@ -1714,7 +1714,7 @@ dataPreferences.has('startup', (err: BusinessError, val: boolean) => {
 
 ### has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(key: string): Promise<boolean>
 
@@ -1764,7 +1764,7 @@ isStartupSet.then((val: boolean) => {
 
 ### hasSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasSync(key: string): boolean
 
@@ -1808,7 +1808,7 @@ if (isExist) {
 
 ### delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(key: string, callback: AsyncCallback<void>): void
 
@@ -1850,7 +1850,7 @@ dataPreferences.delete('startup', (err: BusinessError) => {
 
 ### delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(key: string): Promise<void>
 
@@ -1896,7 +1896,7 @@ deleteStartupPromise.then(() => {
 
 ### deleteSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteSync(key: string): void
 
@@ -1929,7 +1929,7 @@ dataPreferences.deleteSync('startup');
 
 ### flush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flush(callback: AsyncCallback<void>): void
 
@@ -1975,7 +1975,7 @@ dataPreferences.flush((err: BusinessError) => {
 
 ### flush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flush(): Promise<void>
 
@@ -2019,7 +2019,7 @@ flushResult.then(() => {
 
 ### flushSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flushSync(): void
 
@@ -2048,7 +2048,7 @@ dataPreferences.flushSync();
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(callback: AsyncCallback<void>): void
 
@@ -2089,7 +2089,7 @@ dataPreferences.clear((err: BusinessError) =>{
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): Promise<void>
 
@@ -2128,7 +2128,7 @@ promise.then(() => {
 
 ### clearSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearSync(): void
 
@@ -2146,7 +2146,7 @@ dataPreferences.clearSync();
 
 ### on('change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'change', callback: Callback<string>): void
 
@@ -2204,7 +2204,7 @@ dataPreferences.flush((err: BusinessError) => {
 
 ### on('multiProcessChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'multiProcessChange', callback: Callback<string>): void
 
@@ -2259,7 +2259,7 @@ dataPreferences.flush((err: BusinessError) => {
 
 ### on('dataChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'dataChange', keys: Array<string>, callback: Callback<Record<string, ValueType>>): void
 
@@ -2315,7 +2315,7 @@ dataPreferences.flush((err: BusinessError) => {
 
 ### off('change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'change', callback?: Callback<string>): void
 
@@ -2363,7 +2363,7 @@ dataPreferences.off('change', observer);
 
 ### off('multiProcessChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'multiProcessChange', callback?: Callback<string>): void
 
@@ -2413,7 +2413,7 @@ dataPreferences.off('multiProcessChange', observer);
 
 ### off('dataChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'dataChange', keys: Array<string>, callback?: Callback<Record<string, ValueType>>): void
 
@@ -2472,7 +2472,7 @@ dataPreferences.off('dataChange', keys, observer);
 
 ## ValueType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValueType = number | string | boolean | Array<number> | Array<string> | Array<boolean> | Uint8Array | object | bigint
 

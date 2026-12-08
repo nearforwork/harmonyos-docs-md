@@ -1,22 +1,22 @@
 # 人脸核身实人预验证
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 开发者可以调用该接口发起人脸核身实人验证预验证，获取预验证ID（preVerifyId）。
 
 ## 场景描述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 开发者需要验证用户的实人身份信息，可以调用该接口获取到preVerifyId，然后返回给客户端调用应用端人脸核身实人验证接口拉起华为支付用户人脸核身实人验证页面。
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS POST
 
@@ -32,7 +32,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -52,7 +52,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 POST /api/v1/realname/face-verification/preverify HTTP/1.1
@@ -69,7 +69,7 @@ Accept: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -90,7 +90,7 @@ Accept: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK
@@ -105,7 +105,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请查看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)。
 

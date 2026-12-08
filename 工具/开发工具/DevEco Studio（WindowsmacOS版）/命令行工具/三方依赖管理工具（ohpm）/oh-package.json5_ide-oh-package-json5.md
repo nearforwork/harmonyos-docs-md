@@ -668,7 +668,7 @@ OHPM客户端在1.7.0版本开始支持使用overrideDependencyMap机制重写�
 
 通过在.ohpmrc文件中配置projectPackageJson，可同时实现对overrides、overrideDependencyMap字段配置的效果，替换项目级oh-package.json5文件中相应的配置，方便开发者在不同使用场景下快速切换使用。配置格式及使用约束如下所示：
 
-* 配置格式 projectPackageJson:<project_root>=<config_path>, 其中 projectPackageJson:<project_root> 部分视做key, config_path 部分视做value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
+* 配置格式 projectPackageJson:<project_root>=<config_path>, 其中 projectPackageJson:<project_root> 部分视作key, config_path 部分视作value。配置key指定项目根目录路径（绝对路径），配置value指定json5格式配置文件路径用以覆盖项目级oh-package.json5中的配置。
 
 * 配置示例 projectPackageJson:D:\test\TestProject=projectPackageJson.json5
 

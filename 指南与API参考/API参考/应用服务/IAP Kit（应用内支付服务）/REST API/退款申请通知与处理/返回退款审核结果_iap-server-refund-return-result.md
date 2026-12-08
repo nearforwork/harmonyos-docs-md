@@ -1,22 +1,22 @@
 # 返回退款审核结果
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 此接口用于开发者将退款审核结果返回给IAP服务器。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用户申请退款后，IAP服务会将退款审核信息回调给开发者服务器，开发者服务器根据退款审核信息处理退款后，调用该接口将退款审核结果告知IAP服务器。
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -33,11 +33,11 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Request Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------------|:---|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------|
@@ -46,7 +46,7 @@
 
 ### Request Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----------------|:---|:----------------------------|:------------------------------------------------------|
@@ -61,7 +61,7 @@
 
 ### ReviewResult
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|类型|说明|
 |:----------------|:---|:------|:----------------------------------------------------------------------------------------------------------------------------------|
@@ -74,7 +74,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```javascript
 POST /post-sales/harmony/v1/transactions/refund/result
@@ -100,11 +100,11 @@ Accept: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Response Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:---------------------------------|
@@ -112,7 +112,7 @@ Accept: application/json
 
 ### Response Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:---------|:---|:-----|:----------------------------------------------------------------------------------------------|
@@ -122,7 +122,7 @@ Accept: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```javascript
 HTTP/1.2 200 OK

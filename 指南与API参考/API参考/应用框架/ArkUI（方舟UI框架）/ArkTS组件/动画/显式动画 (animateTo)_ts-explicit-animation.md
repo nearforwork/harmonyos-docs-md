@@ -1,6 +1,6 @@
 # 显式动画 (animateTo)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供全局animateTo显式动画接口，为闭包内的状态变化添加过渡动效。与属性动画相同，对于改变布局类属性（如宽高）的动画，内容通常会直接跳转到最终状态，例如文字或[Canvas](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvas)中的内容。如果希望内容跟随宽高变化，可以使用[renderFit](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-renderfit#renderfit)属性进行配置。
 > 说明
@@ -11,7 +11,7 @@
 
 ## AnimateParam对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 动画效果相关参数。
 
@@ -37,13 +37,13 @@
 
 ## ICurve^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 曲线对象。
 
 ### interpolate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 interpolate(fraction: number): number
 
@@ -69,7 +69,7 @@ interpolate(fraction: number): number
 
 ## FinishCallbackType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 动画中定义onFinish回调的类型。
 
@@ -88,7 +88,7 @@ interpolate(fraction: number): number
 
 ## ExpectedFrameRateRange^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置动画期望的帧率。
 
@@ -106,7 +106,7 @@ interpolate(fraction: number): number
 
 ## animateTo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 animateTo(value: AnimateParam, event: () => void): void
 
@@ -137,11 +137,11 @@ animateTo(value: AnimateParam, event: () => void): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（在组件出现时创建动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 直接使用animateTo可能导致[UI上下文不明确](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-global-interface#ui上下文不明确)的问题，建议使用getUIContext()获取[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)实例，并使用[animateTo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#animateto)调用绑定实例的animateTo。
@@ -221,11 +221,11 @@ struct AnimateToExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/YzrMx2GvSPqwyJavo56KRQ/zh-cn_image_0000002797993976.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB7E19311457CB6F82B980E4A7AEDE887A21201160E9C49D83217D2020DF350B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/P2veBSWGT7CfkgcZ9NYvMQ/zh-cn_image_0000002801149394.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BE686E8BD8213AF0B754D38E25264058573F59CFC20D6850D02ABF868C4CD2D)
 
 ### 示例2（动画执行结束后组件消失）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示如何实现在动画执行结束后组件消失。
 
@@ -278,5 +278,5 @@ struct AttrAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/hTDT6bWOQ7a5qFIuTZSXMA/zh-cn_image_0000002826633847.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F3981D9538064E6782698BA6FDD77087641BAD9B792ADC7CB5BBC75BFB093A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/CWDiU49YSVW4tLuRDFFOdg/zh-cn_image_0000002829709247.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB3E1F7ECC2DBD0765F2107E9503106027551B1F5B52F94E97C066D4ABBA5793)
 

@@ -165,7 +165,7 @@
   * 名称映射表文件：nameCache.json，该文件记录了源码名称混淆的映射关系。
   * 系统API白名单文件：systemApiCache.json，该文件记录了SDK中的接口与属性名称，工程源码中与其重名的元素不会被混淆。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/3Pasvq5bS6mZqHx9G5pRXg/zh-cn_image_0000002826510807.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=58CD2B11E74DB0CBA5E4FA5EAE450E434CC19A9E6B1EC631BC31ED436CFCB69E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/uB3XZr3ERDG-HrcoQPw8Aw/zh-cn_image_0000002829746085.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=67769B1C9111A7553F4406D4D79195A5EFA1B01EEA3DF9C782ACA1901DBBA0A7)
 
 ## 报错栈还原
 
@@ -177,5 +177,5 @@
 
 源代码映射信息文件：sourceMaps.map，该文件记录了压缩/转换后的代码到原始源代码之间的映射关系。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/eX_84-QlTDa0-3XehiOE-w/zh-cn_image_0000002798150810.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D23F2EFF877B2E50C74A8C805FACCE3E54A281A739F8CCF83DCB8E0A8C6276FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/G6lsLOqzSLyC0BjFPWRUNg/zh-cn_image_0000002801306230.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=4481D946EAD9F154829D68B3AE6E74E453C376BCD70643A6534F620940B7F2DC)
 

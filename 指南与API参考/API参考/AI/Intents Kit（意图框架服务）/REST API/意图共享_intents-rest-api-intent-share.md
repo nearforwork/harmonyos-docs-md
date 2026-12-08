@@ -1,16 +1,16 @@
 # 意图共享
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用/元服务通过意图共享接口，把对应意图的相关事件数据共享给Intents Kit，用于事件提醒服务。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **用户事件：** 由用户主动行为触发，应用/元服务通过意图共享接口，把对应意图的相关用户事件数据共享给Intents Kit。
 
@@ -18,7 +18,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **承载协议：** HTTPS POST
 
@@ -30,7 +30,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Request Header**
 
@@ -112,7 +112,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 完整的请求头样例如下：
 
@@ -140,7 +140,7 @@ Content-Type: application/json
     "sid": "0bda3b89e3f44a44940eaad6b863dcc6", // 华为分配的第三方账号与华为账号的关联ID（非账号绑定场景）
     "overwriteByEventName": false, // 是否根据事件名覆盖本用户同Ability的其他卡片。默认不覆盖
     "overwriteByAbility": false, // 是否覆盖本用户同Ability的其他卡片。默认为true
-    "content": { // 事件内容数据列表
+    "content": { // 事件内容数据
       "contentData": [{ // 事件内容数据列表
         "header": { // 内容定义信息
           "namespace": "Intent", // 内容定义命名空间，填写Intent
@@ -171,7 +171,7 @@ Content-Type: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Response Header**
 
@@ -201,7 +201,7 @@ Content-Type: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 调用成功，响应码为200，响应体为空。
 

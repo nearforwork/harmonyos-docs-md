@@ -1,6 +1,6 @@
 # 无障碍属性
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的无障碍属性和事件，以充分利用无障碍功能。支持设置无障碍分组、无障碍文本、无障碍说明、无障碍重要性、无障碍虚拟子节点、无障碍组件类型、屏幕朗读焦点控制、状态播报、自定义无障碍操作等能力，适用于需要为视障用户提供屏幕朗读辅助、提升应用无障碍可达性的场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## accessibilityGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityGroup(value: boolean): T
 
@@ -44,7 +44,7 @@ accessibilityGroup(value: boolean): T
 
 ## accessibilityGroup^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityGroup(isGroup: boolean, accessibilityOptions: AccessibilityOptions): T
 
@@ -82,7 +82,7 @@ accessibilityGroup(isGroup: boolean, accessibilityOptions: AccessibilityOptions)
 
 ## accessibilityText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityText(value: string): T
 
@@ -111,7 +111,7 @@ accessibilityText(value: string): T
 
 ## accessibilityText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityText(text: Resource): T
 
@@ -140,7 +140,7 @@ accessibilityText(text: Resource): T
 
 ## accessibilityDescription
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityDescription(value: string): T
 
@@ -169,7 +169,7 @@ accessibilityDescription(value: string): T
 
 ## accessibilityDescription^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityDescription(description: Resource): T
 
@@ -198,7 +198,7 @@ accessibilityDescription(description: Resource): T
 
 ## accessibilityLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityLevel(value: string): T
 
@@ -224,7 +224,7 @@ accessibilityLevel(value: string): T
 
 ## accessibilityVirtualNode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityVirtualNode(builder: CustomBuilder): T
 
@@ -253,7 +253,7 @@ accessibilityVirtualNode(builder: CustomBuilder): T
 
 ## accessibilityChecked^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityChecked(isCheck: boolean): T
 
@@ -282,7 +282,7 @@ accessibilityChecked(isCheck: boolean): T
 
 ## accessibilitySelected^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilitySelected(isSelect: boolean): T
 
@@ -311,7 +311,7 @@ accessibilitySelected(isSelect: boolean): T
 
 ## accessibilityRole^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityRole(role: AccessibilityRoleType): T
 
@@ -337,7 +337,7 @@ accessibilityRole(role: AccessibilityRoleType): T
 
 ## AccessibilityRoleType^18+^枚举说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义组件的屏幕朗读功能角色类型。
 
@@ -477,7 +477,7 @@ accessibilityRole(role: AccessibilityRoleType): T
 
 ## accessibilityNextFocusId^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityNextFocusId(nextId: string): T
 
@@ -503,7 +503,7 @@ accessibilityNextFocusId(nextId: string): T
 
 ## accessibilityNextFocusId
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 accessibilityNextFocusId(nextId: string, nextFocusParams: AccessibilityNextFocusParams | undefined): T
 
@@ -534,7 +534,7 @@ accessibilityNextFocusId(nextId: string, nextFocusParams: AccessibilityNextFocus
 
 ## accessibilityDefaultFocus^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityDefaultFocus(focus: boolean): T
 
@@ -560,7 +560,7 @@ accessibilityDefaultFocus(focus: boolean): T
 
 ## accessibilityUseSamePage^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityUseSamePage(pageMode: AccessibilitySamePageMode): T
 
@@ -588,7 +588,7 @@ accessibilityUseSamePage(pageMode: AccessibilitySamePageMode): T
 
 ## AccessibilitySamePageMode^18+^枚举说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前跨进程嵌入式显示的组件和宿主应用的同page模式。
 
@@ -605,7 +605,7 @@ accessibilityUseSamePage(pageMode: AccessibilitySamePageMode): T
 
 ## accessibilityScrollTriggerable^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityScrollTriggerable(isTriggerable: boolean): T
 
@@ -631,7 +631,7 @@ accessibilityScrollTriggerable(isTriggerable: boolean): T
 
 ## accessibilityTextHint^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessibilityTextHint(value: string): T
 
@@ -660,7 +660,7 @@ accessibilityTextHint(value: string): T
 
 ## accessibilityFocusDrawLevel^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 accessibilityFocusDrawLevel(drawLevel: FocusDrawLevel): T
 
@@ -691,7 +691,7 @@ accessibilityFocusDrawLevel(drawLevel: FocusDrawLevel): T
 
 ## accessibilityStateDescription^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 accessibilityStateDescription(description: string | Resource | undefined): T
 
@@ -717,7 +717,7 @@ accessibilityStateDescription(description: string | Resource | undefined): T
 
 ## accessibilityActionOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 accessibilityActionOptions(option: AccessibilityActionOptions | undefined): T
 
@@ -743,7 +743,7 @@ accessibilityActionOptions(option: AccessibilityActionOptions | undefined): T
 
 ## accessibilityCustomActions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 accessibilityCustomActions(actions: Array<AccessibilityCustomAction> | undefined): T
 
@@ -773,11 +773,11 @@ accessibilityCustomActions(actions: Array<AccessibilityCustomAction> | undefined
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置无障碍文本和无障碍说明）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示accessibilityText无障碍文本和accessibilityDescription无障碍说明的播报内容。
 
@@ -821,7 +821,7 @@ struct Index {
 
 ### 示例2（设置无障碍组）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示优先使用子组件的无障碍文本进行朗读。
 
@@ -853,7 +853,7 @@ struct Index {
 
 ### 示例3（设置首焦点和组件的下一个焦点）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示accessibilityDefaultFocus屏幕朗读当前页默认首焦点和accessibilityNextFocusId走焦过程中组件的下一个焦点。
 
@@ -892,7 +892,7 @@ struct Index {
 
 ### 示例4（设置无障碍组件类型和文本提示信息）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示accessibilityRole无障碍组件类型和accessibilityTextHint供无障碍辅助应用查询的组件的文本提示信息。
 
@@ -931,7 +931,7 @@ struct Index {
 
 ### 示例5（设置无障碍屏幕朗读滚动和焦点绿框绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示accessibilityScrollTriggerable设置无障碍节点是否支持屏幕朗读滚动、accessibilityFocusDrawLevel设置无障碍焦点绿框的绘制层级和accessibilityUseSamePage为跨进程嵌入式显示的组件（如[EmbeddedComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-embedded-component)）设置同page模式。
 
@@ -1036,11 +1036,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/qs0fpSY3Qxi1jMJw9lSUXg/zh-cn_image_0000002826633361.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=849832159786C76C566829AB86A63E85688CCEF3C2A572630E80A024D29EAEB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Wg_Sv2hGQqSku_MLvkwq-w/zh-cn_image_0000002829708761.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3128B02D477F964A07A14D132B060C5ACE6ECBC9F3CF3EE51FC3981D9B9DCAE)
 
 ### 示例6（设置无障碍聚合功能下的子组件状态和操作接管功能）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示使用accessibilityGroup的可选参数stateControllerRoleType或者stateControllerId来选择一个特定子组件接管其无障碍状态信息，可选参数actionControllerRoleType或者actionControllerId来选择一个特定子组件接管其无障碍控制操作。
 
@@ -1094,7 +1094,7 @@ struct Index {
 
 ### 示例7（设置无障碍组件状态播报信息）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要通过[accessibilityStateDescription](#accessibilitystatedescription23)接口修改组件的状态播报。在开启无障碍功能后，组件发生聚焦或者点击后，屏幕朗读进行组件的状态信息播报。
 
@@ -1124,7 +1124,7 @@ struct Index {
 
 ### 示例8（设置无障碍操作选项修改组件滚动步长）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例主要演示如何通过[accessibilityActionOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#accessibilityactionoptions23对象说明)中的scrollStep参数，自定义组件的滚动步长。以下将以slider组件在屏幕朗读场景下滑动距离变化为例进行说明。
 
@@ -1156,7 +1156,7 @@ struct Index {
 
 ### 示例9（设置自定义无障碍操作）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例主要演示如何使用[accessibilityCustomActions](#accessibilitycustomactions)为组件设置自定义无障碍操作。开发者可以按操作名为组件进行自定义操作的回调绑定。
 

@@ -1,6 +1,6 @@
 # @ohos.file.volumeManager (卷管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 该模块提供外置存储磁盘设备和卷设备信息查询的相关功能，包括获取外置存储物理磁盘信息和外置存储卷设备信息等。适用于外置存储设备管理、存储空间查询等场景，帮助开发者获取外置存储设备的磁盘和卷设备详情。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { volumeManager } from '@kit.CoreFileKit';
@@ -16,7 +16,7 @@ import { volumeManager } from '@kit.CoreFileKit';
 
 ## volumeManager.getExternalDiskInfos
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 getExternalDiskInfos(): Promise<Array<ExternalDiskInfo>>
 
@@ -59,7 +59,7 @@ volumeManager.getExternalDiskInfos().then((disks: Array<volumeManager.ExternalDi
 
 ## volumeManager.getExternalVolumeInfos
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 getExternalVolumeInfos(): Promise<Array<ExternalVolumeInfo>>
 
@@ -102,7 +102,7 @@ volumeManager.getExternalVolumeInfos().then((volumes: Array<volumeManager.Extern
 
 ## ExternalDiskInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 外置磁盘信息。
 
@@ -122,7 +122,7 @@ volumeManager.getExternalVolumeInfos().then((volumes: Array<volumeManager.Extern
 
 ## ExternalVolumeInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 外置卷设备信息。
 

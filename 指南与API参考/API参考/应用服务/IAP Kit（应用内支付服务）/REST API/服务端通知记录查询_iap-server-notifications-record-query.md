@@ -1,16 +1,16 @@
 # 服务端通知记录查询
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 查询历史的服务端通知记录。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 开发者可以通过此接口查询历史的服务端通知记录，来确保不会漏处理服务端通知。
 > 说明
@@ -23,7 +23,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -40,11 +40,11 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Request Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------------|:---|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------|
@@ -53,7 +53,7 @@
 
 ### Request Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------------------|:---|:-----------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -66,7 +66,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```javascript
 POST /harmony/v1/application/notifications/query
@@ -81,11 +81,11 @@ Accept: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Response Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:---------------------------------|
@@ -93,7 +93,7 @@ Accept: application/json
 
 ### Response Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------------------|:---|:-----------|:---------------------------------------------------------------------------------------------------------------|
@@ -104,7 +104,7 @@ Accept: application/json
 
 ## NotificationHistory
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------|:---|:------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -113,7 +113,7 @@ Accept: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```javascript
 HTTP/1.2 200 OK

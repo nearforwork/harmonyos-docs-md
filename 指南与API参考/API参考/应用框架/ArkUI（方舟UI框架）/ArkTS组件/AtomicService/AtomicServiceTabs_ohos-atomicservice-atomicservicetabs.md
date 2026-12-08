@@ -1,6 +1,6 @@
 # AtomicServiceTabs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AtomicServiceTabs高级组件，对Tabs组件中不需要暴露给用户进行自定义的属性进行简化，限制最多显示5个页签，固定页签的样式、位置和大小。
 > 说明
@@ -9,7 +9,7 @@ AtomicServiceTabs高级组件，对Tabs组件中不需要暴露给用户进行�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AtomicServiceTabs, TabBarOptions, TabBarPosition, OnContentWillChangeCallback } from '@kit.ArkUI';
@@ -17,19 +17,19 @@ import { AtomicServiceTabs, TabBarOptions, TabBarPosition, OnContentWillChangeCa
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## AtomicServiceTabs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```ts
 AtomicServiceTabs({
@@ -81,7 +81,7 @@ AtomicServiceTabs({
 
 ## TabContentBuilder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TabContentBuilder = () => void
 
@@ -93,13 +93,13 @@ type TabContentBuilder = () => void
 
 ## TabBarOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页签选项。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(icon: ResourceStr | TabBarSymbol, text: ResourceStr, unselectedColor?: ResourceColor, selectedColor?: ResourceColor)
 
@@ -120,7 +120,7 @@ TabBarOptions的构造函数。
 
 ## TabBarPosition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置页签栏位置，默认值为TabBarPosition.BOTTOM。
 
@@ -135,7 +135,7 @@ TabBarOptions的构造函数。
 
 ## OnContentWillChangeCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnContentWillChangeCallback = (currentIndex: number, comingIndex: number) => boolean
 
@@ -160,11 +160,11 @@ type OnContentWillChangeCallback = (currentIndex: number, comingIndex: number) =
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1(纯文本样式)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // Index.ets
@@ -234,11 +234,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/KoZHQNHVTDui_fVyZHplIQ/zh-cn_image_0000002798153980.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A41C4EA2BAC72C21346E53A28763AFFEBC1F62043CFD8CB38A8847FCE191554)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/6abIKJjJQAScmBHV25DqwA/zh-cn_image_0000002801309408.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1F1C932963A0CB9C76B1A8767B665FA012C6464C867F09D1984305FEBB0413)
 
 ### 示例2(纯图标样式)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // Index.ets
@@ -308,11 +308,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/syWgqT7rQTWo2FkHgXPzFA/zh-cn_image_0000002797994048.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=E96691A76FA5DC11AEAD095F2C1D04F2FB53D5164A3DE11582A1DAD0A72CFDAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/9HHBQSenRCiUMODrU8BqHg/zh-cn_image_0000002801149464.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=13471833A08FD02B97655A4DFFE62480B04591EEAC7AA3D292D5B639F29AB6DC)
 
 ### 示例3(图标加文本，自定义图文排布)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // Index.ets
@@ -402,5 +402,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/sPOoayPeSX6EH8g5gTm6vQ/zh-cn_image_0000002826633917.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF7A3D544E6AE829976E88C2FE89BE1AAB3D5CA8F4E6F89060D545DAFBCBF6EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/XAm3zh7zQlqSPr5TDorTjQ/zh-cn_image_0000002829709317.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0EB54D524CB714AE5AB4E9368EE3B1A4AC24941ABD4FD6714A9581A1CA2A56C)
 

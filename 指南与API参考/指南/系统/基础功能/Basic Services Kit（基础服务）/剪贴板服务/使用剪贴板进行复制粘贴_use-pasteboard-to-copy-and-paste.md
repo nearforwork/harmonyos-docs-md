@@ -16,7 +16,7 @@
 
 * 剪贴板数据定义对应PasteData，复制应用通过向剪贴板服务写入PasteData实现数据复制，粘贴应用通过读取剪贴板服务的PasteData实现数据粘贴，PasteData整体结构示意如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/6gxa3QwiQh2DEv0DOVzX9Q/zh-cn_image_0000002798152100.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=7744037C28F318A17F48C38F184C0527DA92A173DCEF68AEE6445266C6B8E678)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/ReROK-8BTSaF9kY440gxVg/zh-cn_image_0000002801307514.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F66EC42F3AF40E07410BC2BF6928DC4C393FA5E7FE6B5CBDA3EDD573C4A5795)
 
 * Record对应复制数据的不同内容片段；
 

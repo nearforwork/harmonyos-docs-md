@@ -1,6 +1,6 @@
 # @system.app (应用上下文)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```ts
 import app, { AppResponse } from '@system.app';
@@ -16,11 +16,11 @@ import app, { AppResponse } from '@system.app';
 
 ## App
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 ### getInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 static getInfo(): AppResponse
 
@@ -155,7 +155,7 @@ export default {
 
 ### terminate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 static terminate(): void
 
@@ -248,7 +248,7 @@ export default {
 
 ### setImageCacheCount^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setImageCacheCount(value: number): void
 
@@ -299,7 +299,7 @@ struct Index {
 
 ### setImageRawDataCacheSize^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setImageRawDataCacheSize(value: number): void
 
@@ -348,7 +348,7 @@ struct Index {
 
 ### setImageFileCacheSize^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setImageFileCacheSize(value: number): void
 
@@ -384,7 +384,7 @@ export default class OnC {
 
 ### ScreenOnVisible^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static screenOnVisible(options?: ScreenOnVisibleOptions): void
 
@@ -400,7 +400,7 @@ static screenOnVisible(options?: ScreenOnVisibleOptions): void
 
 ### requestFullWindow^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static requestFullWindow(options?: RequestFullWindowOptions): void
 
@@ -431,7 +431,7 @@ export default class Req {
 
 ## AppResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 定义AppResponse信息。
 
@@ -448,7 +448,7 @@ export default class Req {
 
 ## ScreenOnVisibleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义屏幕上可见接口的选项。
 
@@ -463,7 +463,7 @@ export default class Req {
 
 ## RequestFullWindowOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义RequestFullWindow接口的选项。
 

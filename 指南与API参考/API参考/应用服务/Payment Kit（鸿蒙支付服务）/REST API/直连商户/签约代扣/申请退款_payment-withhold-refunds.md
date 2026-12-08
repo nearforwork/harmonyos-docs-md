@@ -1,10 +1,10 @@
 # 申请退款
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 开发者可以调用该接口完成交易订单的退款。退款规则如下：
 
@@ -18,13 +18,13 @@
 
 ## 使用场景
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 在产生成功交易订单的前提下，开发者的应用/元服务可以通过该接口完成某笔订单的退款申请，退款成功后华为支付会回调退款结果给商户服务器。
 
 ## 使用约束
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 换单重试，视为新的业务订单，需开发者自行将新的业务订单关联业务原订单。接口重入规则说明如下（供参考）：
 
@@ -34,7 +34,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS POST
 
@@ -50,7 +50,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -73,7 +73,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 POST /api/v1/aggr/transactions/refunds HTTP/1.1
@@ -92,7 +92,7 @@ Accept: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -118,7 +118,7 @@ Accept: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK
@@ -138,7 +138,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请查看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)。
 

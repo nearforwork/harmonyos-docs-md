@@ -1,6 +1,6 @@
 # SE(secureElement)错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 3300101 SE服务状态异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ SE服务状态异常。
 
 ## 3300102 找不到对应SE安全单元异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -53,7 +53,7 @@ NoSuchElementError, the AID on the SE is not available or cannot be selected.
 
 ## 3300103 无法获取访问控制规则异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -74,7 +74,7 @@ SecurityError, the calling application cannot be granted access to this AID or t
 
 ## 3300104 SE芯片IO异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

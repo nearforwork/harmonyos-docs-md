@@ -1,6 +1,6 @@
 # JSVM_Ref__*
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct JSVM_Ref__* JSVM_Ref
@@ -8,7 +8,7 @@ typedef struct JSVM_Ref__* JSVM_Ref
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 表示JavaScript值的引用。
 

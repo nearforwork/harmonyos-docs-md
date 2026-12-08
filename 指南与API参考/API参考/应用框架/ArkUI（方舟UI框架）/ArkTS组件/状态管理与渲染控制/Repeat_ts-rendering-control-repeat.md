@@ -1,6 +1,6 @@
 # Repeat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Repeat基于数组类型数据来进行循环渲染，一般与滚动容器组件配合使用。
 
@@ -13,11 +13,11 @@ Repeat基于数组类型数据来进行循环渲染，一般与滚动容器组�
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Repeat
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Repeat<T>(arr: Array<T>)
 
@@ -42,7 +42,7 @@ Repeat<string>(this.arr)
 
 ### Repeat^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Repeat<T>(arr: RepeatArray<T>)
 > 说明
@@ -63,13 +63,13 @@ Repeat<T>(arr: RepeatArray<T>)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[拖拽排序](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-drag-sorting)属性外，还支持以下属性。
 
 ### each
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 each(itemGenerator: (repeatItem: RepeatItem<T>) => void)
 
@@ -104,7 +104,7 @@ Repeat<string>(this.arr)
 
 ### key
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 key(keyGenerator: (item: T, index: number) => string)
 
@@ -137,7 +137,7 @@ Repeat<string>(this.arr)
 
 ### virtualScroll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 virtualScroll(virtualScrollOptions?: VirtualScrollOptions)
 
@@ -170,7 +170,7 @@ List() {
 
 ### template
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 template(type: string, itemBuilder: RepeatItemBuilder<T>, templateOptions?: TemplateOptions)
 
@@ -211,7 +211,7 @@ List() {
 
 ### templateId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 templateId(typedFunc: TemplateTypedFunc<T>)
 
@@ -248,7 +248,7 @@ List() {
 
 ## RepeatArray<T>^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RepeatArray<T> = Array<T> | ReadonlyArray<T> | Readonly<Array<T>>
 
@@ -268,7 +268,7 @@ Repeat数据源参数联合类型。
 
 ## RepeatItem<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。
 
@@ -283,13 +283,13 @@ Repeat数据源参数联合类型。
 
 ## VirtualScrollOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 配置懒加载模式下期望加载的数据项总数、复用能力、数据精准懒加载能力。从API版本26.0.0开始，支持配置内存优化策略。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -315,7 +315,7 @@ List() {
 
 ### onTotalCount^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 onTotalCount?(): number
 
@@ -342,7 +342,7 @@ onTotalCount()不同返回值的数据加载处理规则与totalCount一致，�
 
 ### onLazyLoading^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 onLazyLoading?(index: number): void
 
@@ -384,7 +384,7 @@ List() {
 
 ## RepeatItemBuilder<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RepeatItemBuilder<T> = (repeatItem: RepeatItem<T>) => void
 
@@ -400,7 +400,7 @@ type RepeatItemBuilder<T> = (repeatItem: RepeatItem<T>) => void
 
 ## TemplateOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -435,7 +435,7 @@ List() {
 
 ## TemplateTypedFunc<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TemplateTypedFunc<T> = (item: T, index: number) => string
 
@@ -460,7 +460,7 @@ type TemplateTypedFunc<T> = (item: T, index: number) => string
 
 ## RepeatMemOptStrategy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 Repeat内存优化策略枚举。
 
@@ -479,11 +479,11 @@ Repeat内存优化策略枚举。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用自动内存优化策略）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例中，通过[VirtualScrollOptions](#virtualscrolloptions)的memoryOptimizationStrategy属性使用了自动内存优化策略。点击Scroll按钮，使列表跳转，旧节点进入缓存池。应用退后台时，清理缓存。应用恢复前台时，恢复缓存。
 

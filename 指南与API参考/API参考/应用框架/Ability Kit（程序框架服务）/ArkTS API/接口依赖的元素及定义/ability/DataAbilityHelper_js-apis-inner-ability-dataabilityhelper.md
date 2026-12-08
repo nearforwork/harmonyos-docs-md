@@ -1,6 +1,6 @@
 # DataAbilityHelper
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 可以通过[acquireDataAbilityHelper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-ability-featureability#featureabilityacquiredataabilityhelper7)接口获取DataAbilityHelper对象。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import ability from '@ohos.ability.ability';
@@ -17,7 +17,7 @@ import ability from '@ohos.ability.ability';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用前根据具体情况引入如下模块
 
@@ -28,7 +28,7 @@ import relationalStore from '@ohos.data.relationalStore';
 
 ## DataAbilityHelper.openFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openFile(uri: string, mode: string, callback: AsyncCallback<number>): void
 
@@ -67,7 +67,7 @@ DAHelper.openFile('dataability:///com.example.DataAbility', mode, (error, data) 
 
 ## DataAbilityHelper.openFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openFile(uri: string, mode: string): Promise<number>
 
@@ -107,7 +107,7 @@ DAHelper.openFile('dataability:///com.example.DataAbility', mode).then((data) =>
 
 ## DataAbilityHelper.on('dataChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'dataChange', uri: string, callback: AsyncCallback<void>): void
 
@@ -146,7 +146,7 @@ DAHelper.on(
 
 ## DataAbilityHelper.off('dataChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'dataChange', uri: string, callback?: AsyncCallback<void>): void
 
@@ -189,7 +189,7 @@ DAHelper.off(
 
 ## DataAbilityHelper.getType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getType(uri: string, callback: AsyncCallback<string>): void
 
@@ -226,7 +226,7 @@ DAHelper.getType('dataability:///com.example.DataAbility', (error, data) => {
 
 ## DataAbilityHelper.getType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getType(uri: string): Promise<string>
 
@@ -264,7 +264,7 @@ DAHelper.getType('dataability:///com.example.DataAbility').then((data) => {
 
 ## DataAbilityHelper.getFileTypes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFileTypes(uri: string, mimeTypeFilter: string, callback: AsyncCallback<Array<string>>): void
 
@@ -302,7 +302,7 @@ DAHelper.getFileTypes( 'dataability:///com.example.DataAbility', 'image/*', (err
 
 ## DataAbilityHelper.getFileTypes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFileTypes(uri: string, mimeTypeFilter: string): Promise<Array<string>>
 
@@ -341,7 +341,7 @@ DAHelper.getFileTypes('dataability:///com.example.DataAbility', 'image/*').then(
 
 ## DataAbilityHelper.normalizeUri
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 normalizeUri(uri: string, callback: AsyncCallback<string>): void
 
@@ -378,7 +378,7 @@ DAHelper.normalizeUri('dataability:///com.example.DataAbility', (error, data) =>
 
 ## DataAbilityHelper.normalizeUri
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 normalizeUri(uri: string): Promise<string>
 
@@ -416,7 +416,7 @@ DAHelper.normalizeUri('dataability:///com.example.DataAbility').then((data) => {
 
 ## DataAbilityHelper.denormalizeUri
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 denormalizeUri(uri: string, callback: AsyncCallback<string>): void
 
@@ -453,7 +453,7 @@ DAHelper.denormalizeUri('dataability:///com.example.DataAbility', (error, data) 
 
 ## DataAbilityHelper.denormalizeUri
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 denormalizeUri(uri: string): Promise<string>
 
@@ -491,7 +491,7 @@ DAHelper.denormalizeUri('dataability:///com.example.DataAbility').then((data) =>
 
 ## DataAbilityHelper.notifyChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notifyChange(uri: string, callback: AsyncCallback<void>): void
 
@@ -528,7 +528,7 @@ DAHelper.notifyChange('dataability:///com.example.DataAbility', (error) => {
 
 ## DataAbilityHelper.notifyChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notifyChange(uri: string): Promise<void>
 
@@ -566,7 +566,7 @@ DAHelper.notifyChange('dataability:///com.example.DataAbility').then(() => {
 
 ## DataAbilityHelper.insert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(uri: string, valuesBucket: [rdb.ValuesBucket](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-rdb#valuesbucket), callback: AsyncCallback<number>): void
 
@@ -611,7 +611,7 @@ DAHelper.insert('dataability:///com.example.DataAbility', valueBucket, (error, d
 
 ## DataAbilityHelper.insert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(uri: string, valuesBucket: [rdb.ValuesBucket](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-rdb#valuesbucket)): Promise<number>
 
@@ -657,7 +657,7 @@ DAHelper.insert('dataability:///com.example.DataAbility', valueBucket).then((dat
 
 ## DataAbilityHelper.batchInsert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsert(uri: string, valuesBuckets: Array<rdb.ValuesBucket>, callback: AsyncCallback<number>): void
 
@@ -699,7 +699,7 @@ DAHelper.batchInsert('dataability:///com.example.DataAbility', cars, (error, dat
 
 ## DataAbilityHelper.batchInsert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsert(uri: string, valuesBuckets: Array<rdb.ValuesBucket>): Promise<number>
 
@@ -742,7 +742,7 @@ DAHelper.batchInsert('dataability:///com.example.DataAbility', cars).then((data)
 
 ## DataAbilityHelper.delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(uri: string, predicates: dataAbility.DataAbilityPredicates, callback: AsyncCallback<number>): void
 
@@ -782,7 +782,7 @@ DAHelper.delete('dataability:///com.example.DataAbility', da, (error, data) => {
 
 ## DataAbilityHelper.delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(uri: string, predicates?: dataAbility.DataAbilityPredicates): Promise<number>
 
@@ -823,7 +823,7 @@ DAHelper.delete('dataability:///com.example.DataAbility', da).then((data) => {
 
 ## DataAbilityHelper.delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(uri: string, callback: AsyncCallback<number>): void
 
@@ -860,7 +860,7 @@ DAHelper.delete('dataability:///com.example.DataAbility', (error, data) => {
 
 ## DataAbilityHelper.update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(uri: string, valuesBucket: rdb.ValuesBucket, predicates: dataAbility.DataAbilityPredicates, callback: AsyncCallback<number>): void
 
@@ -908,7 +908,7 @@ DAHelper.update('dataability:///com.example.DataAbility', va, da, (error, data) 
 
 ## DataAbilityHelper.update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(uri: string, valuesBucket: rdb.ValuesBucket, predicates?: dataAbility.DataAbilityPredicates): Promise<number>
 
@@ -957,7 +957,7 @@ DAHelper.update('dataability:///com.example.DataAbility', va, da).then((data) =>
 
 ## DataAbilityHelper.update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(uri: string, valuesBucket: rdb.ValuesBucket, callback: AsyncCallback<number>): void
 
@@ -1002,7 +1002,7 @@ DAHelper.update('dataability:///com.example.DataAbility', va, (error, data) => {
 
 ## DataAbilityHelper.query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(uri: string, columns: Array<string>, predicates: dataAbility.DataAbilityPredicates, callback: AsyncCallback<ResultSet>): void
 
@@ -1044,7 +1044,7 @@ DAHelper.query('dataability:///com.example.DataAbility', cars, da, (error, data)
 
 ## DataAbilityHelper.query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(uri: string, callback: AsyncCallback<ResultSet>): void
 
@@ -1081,7 +1081,7 @@ DAHelper.query('dataability:///com.example.DataAbility', (error, data) => {
 
 ## DataAbilityHelper.query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(uri: string, columns: Array<string>, callback: AsyncCallback<ResultSet>): void
 
@@ -1120,7 +1120,7 @@ DAHelper.query('dataability:///com.example.DataAbility', cars, (error, data) => 
 
 ## DataAbilityHelper.query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(uri: string, predicates: dataAbility.DataAbilityPredicates, callback: AsyncCallback<ResultSet>): void
 
@@ -1160,7 +1160,7 @@ DAHelper.query('dataability:///com.example.DataAbility', da, (error, data) => {
 
 ## DataAbilityHelper.query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(uri: string, columns?: Array<string>, predicates?: dataAbility.DataAbilityPredicates): Promise<ResultSet>
 
@@ -1203,7 +1203,7 @@ DAHelper.query('dataability:///com.example.DataAbility', cars, da).then((data) =
 
 ## DataAbilityHelper.call
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 call(uri: string, method: string, arg: string, extras: PacMap, callback: AsyncCallback<PacMap>): void
 
@@ -1244,7 +1244,7 @@ dataAbilityHelper.call('dataability:///com.example.jsapidemo.UserDataAbility',
 
 ## DataAbilityHelper.call
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 call(uri: string, method: string, arg: string, extras: PacMap): Promise<PacMap>
 
@@ -1289,7 +1289,7 @@ dataAbilityHelper.call('dataability:///com.example.jsapidemo.UserDataAbility',
 
 ## DataAbilityHelper.executeBatch
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeBatch(uri: string, operations: Array<DataAbilityOperation>, callback: AsyncCallback<Array<DataAbilityResult>>): void
 
@@ -1329,7 +1329,7 @@ dataAbilityHelper.executeBatch('dataability:///com.example.jsapidemo.UserDataAbi
 
 ## DataAbilityHelper.executeBatch
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeBatch(uri: string, operations: Array<DataAbilityOperation>): Promise<Array<DataAbilityResult>>
 
@@ -1373,7 +1373,7 @@ dataAbilityHelper.executeBatch('dataability:///com.example.jsapidemo.UserDataAbi
 
 ## PacMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于存储数据的PacMap类型。
 

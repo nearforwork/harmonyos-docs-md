@@ -1,6 +1,6 @@
 # Wi-Fi错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 2401000 STA内部异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -30,13 +30,13 @@ Operation failed.
 
 ## 2501000 STA内部异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 根据实际错误原因的不同，系统会上报不同的错误信息，具体如下。
 
 ### 操作失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -72,7 +72,7 @@ Operation failed.
 
 ### 飞行模式已开启
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -93,7 +93,7 @@ Flight mode is enabled.
 
 ### 因服务正在关闭导致操作失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -114,7 +114,7 @@ p2p或热点服务正在停止，Wi-Fi服务正在被关闭或重启过程中。
 
 ### 扫描服务未启用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -135,7 +135,7 @@ Scanning service is not enabled.
 
 ### AP服务未启用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -156,7 +156,7 @@ AP服务未开启导致功能异常。
 
 ### 配置无效
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -177,7 +177,7 @@ Configuration is invalid.
 
 ### 未找到P2P MAC地址
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -198,7 +198,7 @@ P2P功能未启用或P2P未初始化。
 
 ### P2P MAC 地址格式错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -219,7 +219,7 @@ MAC地址为空。
 
 ### P2P 内部服务异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -240,7 +240,7 @@ P2P服务异常，Wi-Fi P2P内部服务进程崩溃或无响应。
 
 ### P2P参数大小错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -261,7 +261,7 @@ P2P参数大小错误导致功能异常。
 
 ### 静止扫描管控
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -281,7 +281,7 @@ moving freeze scanning control.
 
 ## 2501001 STA功能未打开
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -301,7 +301,7 @@ Wi-Fi功能被关闭。
 
 ## 2501005 用户未响应连接请求
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -322,7 +322,7 @@ The user does not respond.
 
 ## 2501006 用户拒绝连接请求
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -342,7 +342,7 @@ The user refused the action.
 
 ## 2501007 参数校验失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -362,7 +362,7 @@ Parameter validation failed.
 
 ## 2601000 Hotspot模块异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -384,7 +384,7 @@ Wi-Fi服务内部执行Hotspot相关操作时出现未知错误。
 
 ## 2701000 AP扩展模块异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -406,7 +406,7 @@ Wi-Fi服务内部执行AP扩展相关操作时出现未知错误。
 
 ## 2801000 P2P模块异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -428,7 +428,7 @@ Wi-Fi服务内部执行P2P相关操作时出现未知错误。
 
 ## 2801001 P2P功能未打开
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -450,7 +450,7 @@ Wi-Fi服务内部执行P2P相关操作时出现错误。
 
 ## 2501003 服务打开失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -470,7 +470,7 @@ Operation failed because the service is being closed.
 
 ## 2501004 服务关闭失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

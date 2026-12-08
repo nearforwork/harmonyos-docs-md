@@ -1,6 +1,6 @@
 # OH_NativeBundle_ElementName
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 struct OH_NativeBundle_ElementName {...}
@@ -9,7 +9,7 @@ typedef struct OH_NativeBundle_ElementName OH_NativeBundle_ElementName
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 elementName信息。
 
@@ -21,11 +21,11 @@ elementName信息。
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------|:---------|

@@ -1,6 +1,6 @@
 # OH_OnFrameAvailableListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_OnFrameAvailableListener {...} OH_OnFrameAvailableListener
@@ -8,7 +8,7 @@ typedef struct OH_OnFrameAvailableListener {...} OH_OnFrameAvailableListener
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 一个OH_NativeImage的监听者，通过[OH_NativeImage_SetOnFrameAvailableListener](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-image-h#oh_nativeimage_setonframeavailablelistener)接口注册该监听结构体，当有buffer可获取时，将触发回调给用户。
 
@@ -20,11 +20,11 @@ typedef struct OH_OnFrameAvailableListener {...} OH_OnFrameAvailableListener
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------|
@@ -33,7 +33,7 @@ typedef struct OH_OnFrameAvailableListener {...} OH_OnFrameAvailableListener
 
 ### 成员函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:-------------------------------------------------------------------------|:--------------------|:----------------------------------------------------------------------------------------|
@@ -41,11 +41,11 @@ typedef struct OH_OnFrameAvailableListener {...} OH_OnFrameAvailableListener
 
 ## 成员函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_OnFrameAvailable()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef void (*OH_OnFrameAvailable)(void *context)

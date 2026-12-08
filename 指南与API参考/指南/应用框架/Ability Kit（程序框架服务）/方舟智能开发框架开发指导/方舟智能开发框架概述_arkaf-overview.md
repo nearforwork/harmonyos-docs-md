@@ -20,7 +20,7 @@ ArkAF提供三种核心能力框架，为开发者提供标准化的能力开放
 
 **图1** ArkAF架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/T6Etp-VLSxuiBSqy6ZE6aQ/zh-cn_image_0000002797990832.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=457CB9D4D01B2F7BD2B14AD4CC2B27F007403B33CB7D25C6CC01BF8C0FDADB5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/3klHRjQoQEC8McrjmmjJxQ/zh-cn_image_0000002801146240.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D12D8F4F2AEEEAC4D44E0FD485AD418E0567D4DB59403E05A4DE382071B850)
 
 工作流程分为四个阶段：
 

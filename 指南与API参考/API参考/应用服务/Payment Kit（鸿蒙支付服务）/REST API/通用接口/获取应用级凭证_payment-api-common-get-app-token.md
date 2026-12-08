@@ -1,12 +1,12 @@
 # 获取应用级凭证
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 此接口用于获取访问token，该token相当于一个访问许可，部分接口请求时华为支付服务器会对其进行校验。
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS POST
 
@@ -22,7 +22,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -40,7 +40,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 POST /oauth2/v3/token?grant_type=client_credentials&client_id=<客户端ID>&client_secret=<客户端密钥> HTTP/1.1
@@ -49,7 +49,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -67,7 +67,7 @@ Content-Type: application/x-www-form-urlencoded
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK

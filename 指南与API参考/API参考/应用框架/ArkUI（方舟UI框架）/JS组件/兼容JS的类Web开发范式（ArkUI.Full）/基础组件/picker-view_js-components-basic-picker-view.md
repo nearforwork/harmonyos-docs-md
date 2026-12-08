@@ -1,6 +1,6 @@
 # picker-view
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,13 +10,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-attributes)外，还支持如下属性：
 
@@ -26,7 +26,7 @@
 
 ### 文本选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:--------------|:-----|:--|:-|:-----------------------------------------------------------------------------|
@@ -37,7 +37,7 @@
 
 ### 时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:------------|:------|:------------|:-|:------------------------------------------------------------------------------------------------------------------------|
@@ -47,7 +47,7 @@
 
 ### 日期选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:----------|:------|:---------|:-|:--------------------------------------------------------------------------|
@@ -59,7 +59,7 @@
 
 ### 日期时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:----------|:------|:------------|:-|:--------------------------------------------------------------------------------------------------------------------------|
@@ -70,7 +70,7 @@
 
 ### 多列文本选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:-------|:------|:----------|:-|:------------------------------------------------------------------------------------------------------------------------------------------|
@@ -80,7 +80,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用样式](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-styles)外，还支持如下样式：
 
@@ -96,13 +96,13 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 仅支持如下事件：
 
 ### 文本选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----|:-----------------------------------------------|:--------------|
@@ -110,7 +110,7 @@
 
 ### 时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----|:---------------------------------------------|:--------------------------|
@@ -118,7 +118,7 @@
 
 ### 日期选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----|:----------------------------------|:--------------|
@@ -126,7 +126,7 @@
 
 ### 日期时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----|:------------------------------------------------------------|:----------------|
@@ -134,7 +134,7 @@
 
 ### 多列文本选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-----------|:------------------------------------------------------------|:--------------------------------------------------------------------|
@@ -142,17 +142,17 @@
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 不支持。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 文本选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -195,11 +195,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/YNhj_bd4Rai_Xt0_Bl7sFQ/zh-cn_image_0000002826634055.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=77DE6D46C599EBA867B95A14DC29129C6340580D15DF58A8A05BECD9F4B47514)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/D5l5AWCiSASW27FXx-PRNQ/zh-cn_image_0000002829709455.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BFF2C52A0818F700BF1D1DB733064EF110A7D9536F68E16B3498455655534F4)
 
 ### 时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -255,11 +255,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5bdBgzt1RF-zJB7gEIYSdg/zh-cn_image_0000002826514119.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=D09CF6E2B3751F51766C8C677CB0FB58A2E63BDE3CB6D54A25A95950804464A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/8Ve2HS3NR-uOgIORjqjJzA/zh-cn_image_0000002829749401.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EB9924E898B5248FA237AA8930A8C2E55020E41A5C83698FBB3029DFF4BED7B)
 
 ### 日期选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -299,11 +299,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/CFc17FvNToCnToniKBduGA/zh-cn_image_0000002798154120.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A917101993755F725D108C84CB1C6152097F494CCCFFB102943E3BBF74DAE32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ZNHqdwO-RVqV5I7ZsQ038A/zh-cn_image_0000002801309548.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=C119F914DD73F91DDC84453DB4A4CC7EC8DD73FEE345AA85126BE72D49F958D4)
 
 ### 日期时间选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -343,11 +343,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/Y4NpAYAMSGG7zhrTtnp8Ig/zh-cn_image_0000002797994190.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=5068C897A6B21C866CAB21803309E6697474A1CAEB655E1203055699B8A19823)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/lTQ-z5paTZSX3eKyoBG6gg/zh-cn_image_0000002801149602.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF34CFAD52A7FE443FD4C33599E2BDB356C509EB6F52B6E3E2A0EAA7FBF863C7)
 
 ### 多列文本选择器
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -392,5 +392,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/_mKhNUc9RE22k5t9ovSSrg/zh-cn_image_0000002826634057.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=31B4FC50306081996FA756363A5B1B2A452568FADB54FBC2DFBF16E370222400)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/uqQX2Q7YQvyAUBYqhHCWdg/zh-cn_image_0000002829709457.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87ACD8A235D8D5338A42B3A325CF46D4D654C57A3DA75099D879B69D93ACAF0)
 

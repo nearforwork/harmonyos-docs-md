@@ -1,6 +1,6 @@
 # Class (WebviewController)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebviewController是Web组件各种行为的核心控制器，提供网页加载与导航控制、JavaScript交互、生命周期、滚动控制、页面缩放与内容查找、消息端口通信、缓存与证书管理等广泛功能。一个WebviewController对象只能控制一个Web组件，且必须在Web组件和WebviewController绑定后，才能调用WebviewController上的方法（静态方法除外）。
 > 说明
@@ -13,7 +13,7 @@ WebviewController是Web组件各种行为的核心控制器，提供网页加载
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -21,7 +21,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## constructor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(webTag?: string)
 
@@ -127,7 +127,7 @@ struct WebComponent {
 
 ## initializeWebEngine
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static initializeWebEngine(): void
 
@@ -159,7 +159,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setHttpDns^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setHttpDns(secureDnsMode:SecureDnsMode, secureDnsConfig:string): void
 
@@ -207,7 +207,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWebDebuggingAccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setWebDebuggingAccess(webDebuggingAccess: boolean): void
 
@@ -261,7 +261,7 @@ struct WebComponent {
 
 ## loadUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadUrl(url: string | Resource, headers?: Array<WebHeader>): void
 
@@ -452,7 +452,7 @@ struct WebComponent {
 
 ## loadData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadData(data: string, mimeType: string, encoding: string, baseUrl?: string, historyUrl?: string): void
 
@@ -663,7 +663,7 @@ struct WebComponent {
 
 ## accessForward
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessForward(): boolean
 
@@ -718,7 +718,7 @@ struct WebComponent {
 
 ## forward
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forward(): void
 
@@ -764,7 +764,7 @@ struct WebComponent {
 
 ## accessBackward
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessBackward(): boolean
 
@@ -824,7 +824,7 @@ struct WebComponent {
 
 ## backward
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backward(): void
 
@@ -870,7 +870,7 @@ struct WebComponent {
 
 ## onActive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActive(): void
 
@@ -920,7 +920,7 @@ struct WebComponent {
 
 ## onInactive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onInactive(): void
 
@@ -968,7 +968,7 @@ struct WebComponent {
 
 ## refresh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 refresh(): void
 
@@ -1014,7 +1014,7 @@ struct WebComponent {
 
 ## refresh^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 refresh(ignoreCache: boolean): void
 
@@ -1066,7 +1066,7 @@ struct WebComponent {
 
 ## accessStep
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessStep(step: number): boolean
 
@@ -1127,7 +1127,7 @@ struct WebComponent {
 
 ## clearHistory
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearHistory(): void
 
@@ -1173,7 +1173,7 @@ struct WebComponent {
 
 ## registerJavaScriptProxy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerJavaScriptProxy(jsObject: object, name: string, methodList: Array<string>, asyncMethodList?: Array<string>, permission?: string): void
 
@@ -1356,7 +1356,7 @@ struct Index {
 
 ## runJavaScript
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 runJavaScript(script: string, callback : AsyncCallback<string>): void
 
@@ -1455,7 +1455,7 @@ struct WebComponent {
 
 ## runJavaScript
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 runJavaScript(script: string): Promise<string>
 
@@ -1553,7 +1553,7 @@ struct WebComponent {
 
 ## runJavaScriptExt^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 runJavaScriptExt(script: string | ArrayBuffer, callback : AsyncCallback<JsMessageExt>): void
 
@@ -1781,7 +1781,7 @@ function test() {
 
 ## runJavaScriptExt^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 runJavaScriptExt(script: string | ArrayBuffer): Promise<JsMessageExt>
 
@@ -2001,7 +2001,7 @@ function test() {
 
 ## deleteJavaScriptRegister
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteJavaScriptRegister(name: string): void
 
@@ -2109,7 +2109,7 @@ struct WebComponent {
 
 ## zoom
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 zoom(factor: number): void
 
@@ -2170,7 +2170,7 @@ struct WebComponent {
 
 ## searchAllAsync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 searchAllAsync(searchString: string): void
 
@@ -2242,7 +2242,7 @@ struct WebComponent {
 
 ## clearMatches
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearMatches(): void
 
@@ -2290,7 +2290,7 @@ struct WebComponent {
 
 ## searchNext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 searchNext(forward: boolean): void
 
@@ -2345,7 +2345,7 @@ struct WebComponent {
 
 ## clearSslCache
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearSslCache(): void
 
@@ -2391,7 +2391,7 @@ struct WebComponent {
 
 ## clearClientAuthenticationCache
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearClientAuthenticationCache(): void
 
@@ -2437,7 +2437,7 @@ struct WebComponent {
 
 ## createWebMessagePorts
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createWebMessagePorts(isExtentionType?: boolean): Array<WebMessagePort>
 
@@ -2472,7 +2472,7 @@ createWebMessagePorts(isExtentionType?: boolean): Array<WebMessagePort>
 
 ## postMessage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(name: string, ports: Array<WebMessagePort>, uri: string): void
 
@@ -2637,7 +2637,7 @@ function PostMsgToEts(data) {
 
 ## requestFocus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestFocus(): void
 
@@ -2683,7 +2683,7 @@ struct WebComponent {
 
 ## zoomIn
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 zoomIn(): void
 
@@ -2730,7 +2730,7 @@ struct WebComponent {
 
 ## zoomOut
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 zoomOut(): void
 
@@ -2777,7 +2777,7 @@ struct WebComponent {
 
 ## getWebId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWebId(): number
 
@@ -2830,7 +2830,7 @@ struct WebComponent {
 
 ## getUserAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUserAgent(): string
 
@@ -2918,7 +2918,7 @@ struct WebComponent {
 
 ## getTitle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTitle(): string
 
@@ -2971,7 +2971,7 @@ struct WebComponent {
 
 ## getPageHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPageHeight(): number
 
@@ -3024,7 +3024,7 @@ struct WebComponent {
 
 ## storeWebArchive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 storeWebArchive(baseName: string, autoName: boolean, callback: AsyncCallback<string>): void
 
@@ -3088,7 +3088,7 @@ struct WebComponent {
 
 ## storeWebArchive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 storeWebArchive(baseName: string, autoName: boolean): Promise<string>
 
@@ -3157,7 +3157,7 @@ struct WebComponent {
 
 ## getUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUrl(): string
 
@@ -3210,7 +3210,7 @@ struct WebComponent {
 
 ## stop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): void
 
@@ -3256,7 +3256,7 @@ struct WebComponent {
 
 ## backOrForward
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backOrForward(step: number): void
 
@@ -3312,7 +3312,7 @@ struct WebComponent {
 
 ## scrollTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollTo(x:number, y:number, duration?:number): void
 
@@ -3399,7 +3399,7 @@ Scroll Test
 
 ## scrollBy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollBy(deltaX:number, deltaY:number,duration?:number): void
 
@@ -3490,7 +3490,7 @@ Scroll Test
 
 ## scrollByWithResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollByWithResult(deltaX: number, deltaY: number): boolean
 
@@ -3582,7 +3582,7 @@ Scroll Test
 
 ## slideScroll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 slideScroll(vx:number, vy:number): void
 
@@ -3660,7 +3660,7 @@ Scroll Test
 
 ## getOriginalUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOriginalUrl(): string
 
@@ -3715,7 +3715,7 @@ struct WebComponent {
 
 ## getFavicon
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFavicon(): image.PixelMap
 
@@ -3769,7 +3769,7 @@ struct WebComponent {
 
 ## setNetworkAvailable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setNetworkAvailable(enable: boolean): void
 
@@ -3846,7 +3846,7 @@ struct WebComponent {
 
 ## hasImage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasImage(callback: AsyncCallback<boolean>): void
 
@@ -3905,7 +3905,7 @@ struct WebComponent {
 
 ## hasImage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasImage(): Promise<boolean>
 
@@ -3962,7 +3962,7 @@ struct WebComponent {
 
 ## removeCache
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeCache(clearRom: boolean): void
 
@@ -4015,7 +4015,7 @@ struct WebComponent {
 
 ## removeAllCache^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static removeAllCache(clearRom: boolean): void
 
@@ -4067,7 +4067,7 @@ struct WebComponent {
 
 ## pageUp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pageUp(top: boolean): void
 
@@ -4153,7 +4153,7 @@ struct WebComponent {
 
 ## pageDown
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pageDown(bottom: boolean): void
 
@@ -4241,7 +4241,7 @@ struct WebComponent {
 
 ## getBackForwardEntries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBackForwardEntries(): BackForwardList
 
@@ -4296,7 +4296,7 @@ struct WebComponent {
 
 ## serializeWebState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 serializeWebState(): Uint8Array
 
@@ -4375,7 +4375,7 @@ serializeWebState(): Uint8Array
 
 ## restoreWebState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restoreWebState(state: Uint8Array): void
 
@@ -4466,7 +4466,7 @@ restoreWebState(state: Uint8Array): void
 
 ## customizeSchemes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static customizeSchemes(schemes: Array<WebCustomScheme>): void
 
@@ -4529,7 +4529,7 @@ struct WebComponent {
 
 ## customizeSchemes^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 static customizeSchemes(schemes: Array<WebCustomScheme>, lazyInitWebEngine: boolean): void
 
@@ -4587,7 +4587,7 @@ struct WebComponent {
 
 ## getCertificate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertificate(): Promise<Array<cert.X509Cert>>
 
@@ -4750,7 +4750,7 @@ struct Index {
 
 ## getCertificate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertificate(callback: AsyncCallback<Array<cert.X509Cert>>): void
 
@@ -4914,7 +4914,7 @@ struct Index {
 
 ## setAudioMuted^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAudioMuted(mute: boolean): void
 
@@ -4966,7 +4966,7 @@ struct WebComponent {
 
 ## prefetchPage^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 prefetchPage(url: string, additionalHeaders?: Array<WebHeader>, prefetchOptions?: PrefetchOptions): void
 
@@ -5034,7 +5034,7 @@ struct WebComponent {
 
 ## prefetchPage^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prefetchPage(url: string, additionalHeaders?: Array<WebHeader>): void
 
@@ -5104,7 +5104,7 @@ struct WebComponent {
 
 ## prefetchResource^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static prefetchResource(request: RequestInfo, additionalHeaders?: Array<WebHeader>, cacheKey?: string, cacheValidTime?: number): void
 
@@ -5164,7 +5164,7 @@ export default class EntryAbility extends UIAbility {
 
 ## clearPrefetchedResource^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearPrefetchedResource(cacheKeyList: Array<string>): void
 
@@ -5217,7 +5217,7 @@ struct WebComponent {
 
 ## prepareForPageLoad^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static prepareForPageLoad(url: string, preconnectable: boolean, numSockets: number): void
 
@@ -5264,7 +5264,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setCustomUserAgent^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCustomUserAgent(userAgent: string): void
 
@@ -5328,7 +5328,7 @@ struct WebComponent {
 
 ## setDownloadDelegate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDownloadDelegate(delegate: WebDownloadDelegate): void
 
@@ -5381,7 +5381,7 @@ struct WebComponent {
 
 ## startDownload^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startDownload(url: string): void
 
@@ -5444,7 +5444,7 @@ struct WebComponent {
 
 ## getCustomUserAgent^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCustomUserAgent(): string
 
@@ -5500,7 +5500,7 @@ struct WebComponent {
 
 ## setAppCustomUserAgent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static setAppCustomUserAgent(userAgent: string): void
 
@@ -5551,7 +5551,7 @@ struct WebComponent {
 
 ## setUserAgentForHosts^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static setUserAgentForHosts(userAgent: string, hosts: Array<string>): void
 
@@ -5609,7 +5609,7 @@ struct WebComponent {
 
 ## setConnectionTimeout^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setConnectionTimeout(timeout: number): void
 
@@ -5668,7 +5668,7 @@ struct WebComponent {
 
 ## warmupServiceWorker^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static warmupServiceWorker(url: string): void
 
@@ -5712,7 +5712,7 @@ export default class EntryAbility extends UIAbility {
 
 ## enableSafeBrowsing^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableSafeBrowsing(enable: boolean): void
 
@@ -5770,7 +5770,7 @@ struct WebComponent {
 
 ## isSafeBrowsingEnabled^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSafeBrowsingEnabled(): boolean
 
@@ -5810,7 +5810,7 @@ struct WebComponent {
 
 ## enableIntelligentTrackingPrevention^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 enableIntelligentTrackingPrevention(enable: boolean): void
 
@@ -5867,7 +5867,7 @@ struct WebComponent {
 
 ## isIntelligentTrackingPreventionEnabled^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 isIntelligentTrackingPreventionEnabled(): boolean
 
@@ -5923,7 +5923,7 @@ struct WebComponent {
 
 ## addIntelligentTrackingPreventionBypassingList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static addIntelligentTrackingPreventionBypassingList(hostList: Array<string>): void
 
@@ -5979,7 +5979,7 @@ struct WebComponent {
 
 ## removeIntelligentTrackingPreventionBypassingList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static removeIntelligentTrackingPreventionBypassingList(hostList: Array<string>): void
 
@@ -6035,7 +6035,7 @@ struct WebComponent {
 
 ## clearIntelligentTrackingPreventionBypassingList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static clearIntelligentTrackingPreventionBypassingList(): void
 
@@ -6078,7 +6078,7 @@ struct WebComponent {
 
 ## getDefaultUserAgent^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getDefaultUserAgent(): string
 
@@ -6115,7 +6115,7 @@ export default class EntryAbility extends UIAbility {
 
 ## enableAdsBlock^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAdsBlock(enable: boolean): void
 
@@ -6176,7 +6176,7 @@ struct WebComponent {
 
 ## isAdsBlockEnabled^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 isAdsBlockEnabled() : boolean
 
@@ -6232,7 +6232,7 @@ struct WebComponent {
 
 ## isAdsBlockEnabledForCurPage^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAdsBlockEnabledForCurPage() : boolean
 
@@ -6290,7 +6290,7 @@ struct WebComponent {
 
 ## setRenderProcessMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setRenderProcessMode(mode: RenderProcessMode): void
 
@@ -6342,7 +6342,7 @@ struct WebComponent {
 
 ## getRenderProcessMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getRenderProcessMode(): RenderProcessMode
 
@@ -6382,7 +6382,7 @@ struct WebComponent {
 
 ## terminateRenderProcess^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateRenderProcess(): boolean
 
@@ -6432,7 +6432,7 @@ struct WebComponent {
 
 ## postUrl^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postUrl(url: string, postData: ArrayBuffer): void
 
@@ -6505,7 +6505,7 @@ struct WebComponent {
 
 ## createWebPrintDocumentAdapter^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createWebPrintDocumentAdapter(jobName: string): print.PrintDocumentAdapter
 
@@ -6565,7 +6565,7 @@ struct WebComponent {
 
 ## isIncognitoMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isIncognitoMode(): boolean
 
@@ -6618,7 +6618,7 @@ struct WebComponent {
 
 ## getSecurityLevel^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSecurityLevel(): SecurityLevel
 
@@ -6666,7 +6666,7 @@ struct WebComponent {
 
 ## setScrollable^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setScrollable(enable: boolean, type?: ScrollType): void
 
@@ -6720,7 +6720,7 @@ struct WebComponent {
 
 ## getScrollable^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getScrollable(): boolean
 
@@ -6773,7 +6773,7 @@ struct WebComponent {
 
 ## setPrintBackground^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPrintBackground(enable: boolean): void
 
@@ -6825,7 +6825,7 @@ struct WebComponent {
 
 ## getPrintBackground^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrintBackground(): boolean
 
@@ -6877,7 +6877,7 @@ struct WebComponent {
 
 ## getLastJavascriptProxyCallingFrameUrl^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastJavascriptProxyCallingFrameUrl(): string
 
@@ -7026,7 +7026,7 @@ struct Index {
 
 ## pauseAllTimers^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static pauseAllTimers(): void
 
@@ -7097,7 +7097,7 @@ struct WebComponent {
 
 ## resumeAllTimers^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static resumeAllTimers(): void
 
@@ -7172,7 +7172,7 @@ struct WebComponent {
 
 ## stopAllMedia^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopAllMedia(): void
 
@@ -7218,7 +7218,7 @@ struct WebComponent {
 
 ## pauseAllMedia^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pauseAllMedia(): void
 
@@ -7264,7 +7264,7 @@ struct WebComponent {
 
 ## resumeAllMedia^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resumeAllMedia(): void
 
@@ -7310,7 +7310,7 @@ struct WebComponent {
 
 ## closeAllMediaPresentations^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeAllMediaPresentations(): void
 
@@ -7356,7 +7356,7 @@ struct WebComponent {
 
 ## getMediaPlaybackState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaPlaybackState(): MediaPlaybackState
 
@@ -7408,7 +7408,7 @@ struct WebComponent {
 
 ## setWebSchemeHandler^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWebSchemeHandler(scheme: string, handler: WebSchemeHandler): void
 
@@ -7463,7 +7463,7 @@ struct WebComponent {
 
 ## clearWebSchemeHandler^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearWebSchemeHandler(): void
 
@@ -7509,7 +7509,7 @@ struct WebComponent {
 
 ## setServiceWorkerWebSchemeHandler^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setServiceWorkerWebSchemeHandler(scheme: string, handler: WebSchemeHandler): void
 
@@ -7563,7 +7563,7 @@ struct WebComponent {
 
 ## clearServiceWorkerWebSchemeHandler^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearServiceWorkerWebSchemeHandler(): void
 
@@ -7596,7 +7596,7 @@ struct WebComponent {
 
 ## startCamera^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startCamera(): void
 
@@ -7725,7 +7725,7 @@ struct WebComponent {
 
 ## stopCamera^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopCamera(): void
 
@@ -7747,7 +7747,7 @@ stopCamera(): void
 
 ## closeCamera^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeCamera(): void
 
@@ -7769,7 +7769,7 @@ closeCamera(): void
 
 ## precompileJavaScript^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 precompileJavaScript(url: string, script: string | Uint8Array, cacheOptions: CacheOptions): Promise<number>
 
@@ -8016,7 +8016,7 @@ precompileJavaScript(url: string, script: string | Uint8Array, cacheOptions: Cac
 
 ## onCreateNativeMediaPlayer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCreateNativeMediaPlayer(callback: CreateNativeMediaPlayerCallback): void
 
@@ -8242,7 +8242,7 @@ function shouldHandle(mediaInfo: webview.MediaInfo) {
 
 ## enableWholeWebPageDrawing^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static enableWholeWebPageDrawing(): void
 
@@ -8280,7 +8280,7 @@ struct WebComponent {
 
 ## webPageSnapshot^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 webPageSnapshot(info: SnapshotInfo, callback: AsyncCallback<SnapshotResult>): void
 
@@ -8341,7 +8341,7 @@ struct WebComponent {
 
 ## injectOfflineResources^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 injectOfflineResources(resourceMaps: Array<[OfflineResourceMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-i#offlineresourcemap12)>): void
 
@@ -8625,7 +8625,7 @@ injectOfflineResources(resourceMaps: Array<[OfflineResourceMap](https://develope
 
 ## setHostIP^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setHostIP(hostName: string, address: string, aliveTime: number): void
 
@@ -8655,7 +8655,7 @@ static setHostIP(hostName: string, address: string, aliveTime: number): void
 
 ## clearHostIP^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearHostIP(hostName: string): void
 
@@ -8716,7 +8716,7 @@ struct WebComponent {
 
 ## getSurfaceId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSurfaceId(): string
 
@@ -8773,7 +8773,7 @@ struct Example{
 
 ## setUrlTrustList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setUrlTrustList(urlTrustList: string): void
 
@@ -8871,7 +8871,7 @@ struct WebComponent {
 
 ## setPathAllowingUniversalAccess^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPathAllowingUniversalAccess(pathList: Array<string>): void
 
@@ -9010,7 +9010,7 @@ body.appendChild(element);
 
 ## enableBackForwardCache^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static enableBackForwardCache(features: BackForwardCacheSupportedFeatures): void
 
@@ -9051,7 +9051,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setBackForwardCacheOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBackForwardCacheOptions(options: BackForwardCacheOptions): void
 
@@ -9110,7 +9110,7 @@ struct Index {
 
 ## trimMemoryByPressureLevel^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trimMemoryByPressureLevel(level: PressureLevel): void
 
@@ -9165,7 +9165,7 @@ struct WebComponent {
 
 ## createPdf^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPdf(configuration: PdfConfiguration, callback: AsyncCallback<PdfData>): void
 
@@ -9249,7 +9249,7 @@ struct Index {
 
 ## createPdf^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPdf(configuration: PdfConfiguration): Promise<PdfData>
 
@@ -9333,7 +9333,7 @@ struct Index {
 
 ## getScrollOffset^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getScrollOffset(): ScrollOffset
 
@@ -9429,7 +9429,7 @@ Scroll Test
 
 ## getPageOffset^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getPageOffset(): ScrollOffset
 
@@ -9514,7 +9514,7 @@ struct WebComponent {
 
 ## getLastHitTest^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastHitTest(): HitTestValue
 
@@ -9568,7 +9568,7 @@ struct WebComponent {
 
 ## getAttachState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttachState(): ControllerAttachState
 
@@ -9618,7 +9618,7 @@ struct WebComponent {
 
 ## on('controllerAttachStateChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'controllerAttachStateChange', callback: Callback<ControllerAttachState>): void
 
@@ -9639,7 +9639,7 @@ on(type: 'controllerAttachStateChange', callback: Callback<ControllerAttachState
 
 ## off('controllerAttachStateChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'controllerAttachStateChange', callback?: Callback<ControllerAttachState>): void
 
@@ -9711,7 +9711,7 @@ struct WebComponent {
 
 ## waitForAttached^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 waitForAttached(timeout: number):Promise<ControllerAttachState>
 
@@ -9772,7 +9772,7 @@ struct WebComponent {
 
 ## setWebDebuggingAccess^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static setWebDebuggingAccess(webDebuggingAccess: boolean, port: number): void
 
@@ -9832,7 +9832,7 @@ struct WebComponent {
 
 ## getProgress^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getProgress(): number
 
@@ -9878,7 +9878,7 @@ struct WebComponent {
 
 ## getHitTest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHitTest(): WebHitTestType
 
@@ -9934,7 +9934,7 @@ struct WebComponent {
 
 ## getHitTestValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHitTestValue(): HitTestValue
 
@@ -9991,7 +9991,7 @@ struct WebComponent {
 
 ## avoidVisibleViewportBottom^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 avoidVisibleViewportBottom(avoidHeight: number): void
 
@@ -10058,7 +10058,7 @@ struct WebComponent {
 
 ## setErrorPageEnabled^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setErrorPageEnabled(enable: boolean): void
 
@@ -10107,7 +10107,7 @@ struct WebComponent {
 
 ## getErrorPageEnabled^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getErrorPageEnabled(): boolean
 
@@ -10154,7 +10154,7 @@ struct WebComponent {
 
 ## enablePrivateNetworkAccess^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static enablePrivateNetworkAccess(enable: boolean): void
 
@@ -10197,7 +10197,7 @@ struct WebComponent {
 
 ## isPrivateNetworkAccessEnabled^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static isPrivateNetworkAccessEnabled(): boolean
 
@@ -10590,7 +10590,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWebDestroyMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setWebDestroyMode(mode: WebDestroyMode): void
 
@@ -10627,7 +10627,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setScrollbarMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 static setScrollbarMode(scrollbarMode: ScrollbarMode): void
 
@@ -10695,7 +10695,7 @@ Scroll Test
 
 ## setActiveWebEngineVersion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static setActiveWebEngineVersion(engineVersion: ArkWebEngineVersion): void
 
@@ -10742,7 +10742,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getActiveWebEngineVersion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static getActiveWebEngineVersion(): ArkWebEngineVersion
 
@@ -10762,7 +10762,7 @@ static getActiveWebEngineVersion(): ArkWebEngineVersion
 
 ## isActiveWebEngineEvergreen^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 static isActiveWebEngineEvergreen(): boolean
 
@@ -10798,7 +10798,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setAutoPreconnect^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 static setAutoPreconnect(enabled: boolean): void
 
@@ -10832,7 +10832,7 @@ export default class EntryAbility extends UIAbility {
 
 ## isAutoPreconnectEnabled^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 static isAutoPreconnectEnabled(): boolean
 
@@ -10875,7 +10875,7 @@ struct WebComponent {
 
 ## getSiteIsolationMode^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 static getSiteIsolationMode(): SiteIsolationMode
 
@@ -10915,13 +10915,13 @@ struct WebComponent {
 
 ## setSiteIsolationMode^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 setSiteIsolationMode(mode: SiteIsolationMode): void
 
 设置站点隔离模式。站点隔离机制将不同源的网站隔离在不同的渲染进程中，减少跨域攻击面。例如：PC等设备上，在未启用站点隔离模式时，原有进程模型是每一个Tab对应一个渲染进程，开启站点隔离后，一个Tab下不同源的Iframe可在独立的渲染进程中运行。
 
-对于仅加载可信网页的第三方应用，可以关闭此功能，以提升性能并减少内存占用，同时减少跨域访问的拦截。默认值根据不同的设备而定，PC/Table采用严格站点隔离[SiteIsolationMode.STRICT](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#siteisolationmode21)，Phone默认部分站点隔离[SiteIsolationMode.PARTIAL](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#siteisolationmode21)。[坚盾守护模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-secure-shield-mode)下采用严格站点隔离。
+对于仅加载可信网页的第三方应用，可以关闭此功能，以提升性能并减少内存占用，同时减少跨域访问的拦截。默认值根据不同的设备而定，PC/Tablet采用严格站点隔离[SiteIsolationMode.STRICT](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#siteisolationmode21)，Phone默认部分站点隔离[SiteIsolationMode.PARTIAL](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-e#siteisolationmode21)。[坚盾守护模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-secure-shield-mode)下采用严格站点隔离。
 > 说明
 >
 > 不能在单子进程模式下设置严格站点隔离。
@@ -10974,7 +10974,7 @@ struct WebComponent {
 
 ## setSocketIdleTimeout^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 static setSocketIdleTimeout(timeout: number): void
 
@@ -11007,7 +11007,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setSoftKeyboardBehaviorMode^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 setSoftKeyboardBehaviorMode(mode: WebSoftKeyboardBehaviorMode): void
 
@@ -11054,7 +11054,7 @@ struct WebComponent {
 
 ## resumeMicrophone^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 resumeMicrophone(): void
 
@@ -11190,7 +11190,7 @@ struct WebComponent {
 
 ## pauseMicrophone^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 pauseMicrophone(): void
 
@@ -11217,7 +11217,7 @@ pauseMicrophone(): void
 
 ## stopMicrophone^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 stopMicrophone(): void
 
@@ -11239,7 +11239,7 @@ stopMicrophone(): void
 
 ## setUserAgentClientHintsEnabled^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 static setUserAgentClientHintsEnabled(enabled: boolean): void
 
@@ -11347,7 +11347,7 @@ struct WebComponent {
 
 ## getUserAgentClientHintsEnabled^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 static getUserAgentClientHintsEnabled(): boolean
 
@@ -11367,7 +11367,7 @@ static getUserAgentClientHintsEnabled(): boolean
 
 ## setUserAgentMetadata^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setUserAgentMetadata(userAgent: string, metaData: UserAgentMetadata): void
 
@@ -11397,7 +11397,7 @@ setUserAgentMetadata(userAgent: string, metaData: UserAgentMetadata): void
 
 ## getUserAgentMetadata^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getUserAgentMetadata(userAgent: string): UserAgentMetadata
 
@@ -11423,7 +11423,7 @@ getUserAgentMetadata(userAgent: string): UserAgentMetadata
 
 ## setUrlTrustList^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setUrlTrustList(urlTrustList: string, allowOpaqueOrigin: boolean, supportWildcard: boolean): void
 
@@ -11533,7 +11533,7 @@ struct WebComponent {
 
 ## enableAdvancedSecurityMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static enableAdvancedSecurityMode(securityParams: SecurityParams): void
 
@@ -11588,7 +11588,7 @@ struct WebComponent {
 
 ## executeAIPageCommand
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 executeAIPageCommand(command: string): Promise<string>
 
@@ -11662,7 +11662,7 @@ struct WebComponent {
 
 ## setErrorPageEnabled
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setErrorPageEnabled(enable: boolean, includeSubframe: boolean): void
 
@@ -11749,7 +11749,7 @@ struct WebComponent {
 
 ## getSubframeErrorPageEnabled
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getSubframeErrorPageEnabled(): boolean
 

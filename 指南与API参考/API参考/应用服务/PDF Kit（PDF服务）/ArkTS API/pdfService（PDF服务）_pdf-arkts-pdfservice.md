@@ -1,6 +1,6 @@
 # pdfService（PDF服务）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 本模块为应用提供统一的管理PDF页面的页眉页脚、水印和背景、文档的多种批注风格和书签等便捷的PDF能力。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { pdfService } from '@kit.PDFKit';
@@ -23,7 +23,7 @@ import { pdfService } from '@kit.PDFKit';
 
 ## PdfDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF文档类。
 
@@ -35,7 +35,7 @@ PDF文档类。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -55,7 +55,7 @@ let pdfDocument = new pdfService.PdfDocument();
 
 ### loadDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 loadDocument(path: string, password?: string, onProgress?: (progress: number) => number): ParseResult
 
@@ -95,7 +95,7 @@ let loadResult = pdfDocument.loadDocument(tempFilePath, '');
 
 ### releaseDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 releaseDocument(): void
 
@@ -124,7 +124,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### saveDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 saveDocument(path: string, onProgress?: (progress: number) => number): boolean
 
@@ -196,7 +196,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### createDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 createDocument(width: number, height: number): boolean
 
@@ -232,7 +232,7 @@ pdfDocument.createDocument(600, 900);
 
 ### isEncrypted
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 isEncrypted(path: string): boolean
 
@@ -272,7 +272,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### removeSecurity
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 removeSecurity(): boolean
 
@@ -306,7 +306,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPageCount
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPageCount(): number
 
@@ -340,7 +340,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPage(index: number): PdfPage
 
@@ -381,7 +381,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### insertBlankPage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 insertBlankPage(index: number, width: number, height: number): PdfPage
 
@@ -424,7 +424,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### insertPageFromDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 insertPageFromDocument(document: PdfDocument, fromIndex: number, pageCount: number, index: number): PdfPage
 
@@ -474,7 +474,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult1) {
 
 ### deletePage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deletePage(index: number, count: number): void
 
@@ -510,7 +510,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### movePage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 movePage(index: number, dest: number): boolean
 
@@ -561,7 +561,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getFontWeight
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getFontWeight(): number
 
@@ -596,7 +596,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setFontWeight
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setFontWeight(weight: number): void
 
@@ -631,7 +631,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getMetadata
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getMetadata(): Metadata
 
@@ -666,7 +666,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### convertToImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 convertToImage(path: string, format: ImageFormat, onProgress?: (progress: number) => number): boolean
 
@@ -713,7 +713,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getRootBookmark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getRootBookmark(): Bookmark
 
@@ -748,7 +748,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getRootBookmarks
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getRootBookmarks(): Array<Bookmark>
 
@@ -783,7 +783,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### createBookmark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 createBookmark(): Bookmark
 
@@ -818,7 +818,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### removeBookmark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 removeBookmark(bookmark: Bookmark): boolean
 
@@ -862,7 +862,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### insertBookmark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 insertBookmark(bookmark: Bookmark, parent: Bookmark, position: number): boolean
 
@@ -910,7 +910,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### addHeaderFooter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 addHeaderFooter(info: HeaderFooterInfo, startIndex: number, endIndex: number, oddPages: boolean, evenPages: boolean): void
 
@@ -967,7 +967,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getHeaderFooter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getHeaderFooter(): HeaderFooterInfo
 
@@ -1000,7 +1000,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### hasHeaderFooter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasHeaderFooter(): boolean
 
@@ -1033,7 +1033,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### removeHeaderFooter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 removeHeaderFooter(): boolean
 
@@ -1068,7 +1068,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### addWatermark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 addWatermark(info: WatermarkInfo, startIndex: number, endIndex: number, oddPages: boolean, evenPages: boolean): void
 
@@ -1148,7 +1148,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getWatermark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getWatermark(): WatermarkInfo
 
@@ -1181,7 +1181,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### hasWatermark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasWatermark(): boolean
 
@@ -1214,7 +1214,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### removeWatermark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 removeWatermark(): boolean
 
@@ -1250,7 +1250,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### addBackground
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 addBackground(info: BackgroundInfo, startIndex: number, endIndex: number, oddPages: boolean, evenPages: boolean): void
 
@@ -1298,7 +1298,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getBackground
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getBackground(): BackgroundInfo
 
@@ -1333,7 +1333,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### hasBackground
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasBackground(): boolean
 
@@ -1366,7 +1366,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### removeBackground
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 removeBackground(): boolean
 
@@ -1401,7 +1401,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setPdfPassword
 
-> phone 5.0.5(17)+ | 2in1 5.0.5(17)+ | tablet 5.0.5(17)+
+> phone 5.0.5(17)+ | 2in1 5.0.5(17)+ | tablet 5.0.5(17)+ | car 26.0.1+
 
 setPdfPassword(password: string): boolean
 
@@ -1443,7 +1443,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPixelMapWithPages
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 getPixelMapWithPages(pageIndices: number[], matrices: PdfMatrix[], bitmapWidth: number, bitmapHeight: number, options?: PixelOptions): image.PixelMap
 
@@ -1520,7 +1520,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### searchKey
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | car 26.0.1+
 
 searchKey(text: string, listener: SearchKeyCallback, options?: SearchOptions): Promise<void>
 
@@ -1579,7 +1579,7 @@ if (loadResult === pdfService.ParseResult.PARSE_SUCCESS) {
 
 ## SearchKeyCallback
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | car 26.0.1+
 
 type SearchKeyCallback = (results: SearchResultData[]) => boolean
 
@@ -1605,7 +1605,7 @@ type SearchKeyCallback = (results: SearchResultData[]) => boolean
 
 ## SearchOptions
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | car 26.0.1+
 
 搜索设置项。
 
@@ -1625,7 +1625,7 @@ type SearchKeyCallback = (results: SearchResultData[]) => boolean
 
 ## SearchResultData
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | car 26.0.1+
 
 搜索关键词的结果数据。
 
@@ -1643,7 +1643,7 @@ type SearchKeyCallback = (results: SearchResultData[]) => boolean
 
 ## Metadata
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF元数据类型。
 
@@ -1666,7 +1666,7 @@ PDF元数据类型。
 
 ## PdfAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的批注类。
 
@@ -1678,7 +1678,7 @@ PDF页面的批注类。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:-------|:--------------------------------|:-|:-|:----|
@@ -1687,7 +1687,7 @@ PDF页面的批注类。
 
 ### getPdfPage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPdfPage(): PdfPage
 
@@ -1723,7 +1723,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getAnnotationIndex
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAnnotationIndex(): number
 
@@ -1759,7 +1759,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAnnotationInfo(): PdfAnnotationInfo
 
@@ -1803,7 +1803,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### moveTo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 moveTo(x: number, y: number): void
 
@@ -1844,7 +1844,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### isMarkup
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 isMarkup(): boolean
 
@@ -1884,7 +1884,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ## PdfAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的批注信息。
 
@@ -1910,7 +1910,7 @@ PDF页面的批注信息。
 
 ## TextAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的文本批注类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -1930,7 +1930,7 @@ PDF页面的文本批注类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
 ## LinkAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的链接类型注释的信息，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -1951,7 +1951,7 @@ PDF页面的链接类型注释的信息，继承[PdfAnnotationInfo](#pdfannotati
 
 ## FreeTextAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的自由文本类型注释的信息，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -1972,7 +1972,7 @@ PDF页面的自由文本类型注释的信息，继承[PdfAnnotationInfo](#pdfan
 
 ## SquareAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的方块类型标注信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -1993,7 +1993,7 @@ PDF页面的方块类型标注信息类，继承[PdfAnnotationInfo](#pdfannotati
 
 ## OvalAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的椭圆型标注的信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -2014,7 +2014,7 @@ PDF页面的椭圆型标注的信息类，继承[PdfAnnotationInfo](#pdfannotati
 
 ## PolygonAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的多边形批注信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -2032,7 +2032,7 @@ PDF页面的多边形批注信息类，继承[PdfAnnotationInfo](#pdfannotationi
 
 ## LineAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的线型标注信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -2054,7 +2054,7 @@ PDF页面的线型标注信息类，继承[PdfAnnotationInfo](#pdfannotationinfo
 
 ## PolylineAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的折线类型标注的信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -2071,7 +2071,7 @@ PDF页面的折线类型标注的信息类，继承[PdfAnnotationInfo](#pdfannot
 
 ## HighlightAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的高亮类型标注信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -2088,7 +2088,7 @@ PDF页面的高亮类型标注信息类，继承[PdfAnnotationInfo](#pdfannotati
 
 ## UnderlineAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的下划线类型标注的信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -2104,7 +2104,7 @@ PDF页面的下划线类型标注的信息类，继承[PdfAnnotationInfo](#pdfan
 
 ## StrikethroughAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的删除线类型批注的信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -2120,7 +2120,7 @@ PDF页面的删除线类型批注的信息类，继承[PdfAnnotationInfo](#pdfan
 
 ## InkAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的墨水类型注释信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -2137,7 +2137,7 @@ PDF页面的墨水类型注释信息类，继承[PdfAnnotationInfo](#pdfannotati
 
 ## StampAnnotationInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的图章类型注释的信息类，继承[PdfAnnotationInfo](#pdfannotationinfo)。
 
@@ -2157,7 +2157,7 @@ PDF页面的图章类型注释的信息类，继承[PdfAnnotationInfo](#pdfannot
 
 ## PdfPoint
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的点位置类。
 
@@ -2169,7 +2169,7 @@ PDF页面的点位置类。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:-|:-----|:-|:-|:---------------------------------------|
@@ -2178,7 +2178,7 @@ PDF页面的点位置类。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -2200,7 +2200,7 @@ let pdfPoint = new pdfService.PdfPoint();
 
 ## PdfBorder
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的边框类。
 
@@ -2212,7 +2212,7 @@ PDF页面的边框类。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:----------|:--------------------------|:-|:-|:---------------------------------------------------------------|
@@ -2222,7 +2222,7 @@ PDF页面的边框类。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -2244,7 +2244,7 @@ let pdfBorder = new pdfService.PdfBorder();
 
 ## PdfRect
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的矩形类。
 
@@ -2256,7 +2256,7 @@ PDF页面的矩形类。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:-----|:-----|:-|:-|:------------------------------------|
@@ -2267,7 +2267,7 @@ PDF页面的矩形类。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -2289,7 +2289,7 @@ let pdfRect = new pdfService.PdfRect();
 
 ## PdfMatrix
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面的坐标变换矩阵。包含 x, y, width, height,rotate。x, y指定图像左上角相对于页面的偏移；width, height指定图像的宽度和高度，单位为Points；rotate指定旋转角度。
 
@@ -2301,7 +2301,7 @@ PDF页面的坐标变换矩阵。包含 x, y, width, height,rotate。x, y指定�
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:-----|:-----|:-|:-|:-----------------------------------------------------------------|
@@ -2313,7 +2313,7 @@ PDF页面的坐标变换矩阵。包含 x, y, width, height,rotate。x, y指定�
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -2335,7 +2335,7 @@ let pdfMatrix = new pdfService.PdfMatrix();
 
 ## PdfPage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面类。
 
@@ -2347,7 +2347,7 @@ PDF页面类。
 
 ### getDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getDocument(): PdfDocument
 
@@ -2381,7 +2381,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getAnnotations
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAnnotations(): Array<PdfAnnotation>
 
@@ -2415,7 +2415,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### addAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 addAnnotation(annotationInfo: PdfAnnotationInfo): PdfAnnotation
 
@@ -2461,7 +2461,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setAnnotation(annotation: PdfAnnotation, annotationInfo: PdfAnnotationInfo): void
 
@@ -2512,7 +2512,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### removeAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 removeAnnotation(annotation: PdfAnnotation): void
 
@@ -2554,7 +2554,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getIndex
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getIndex(): number
 
@@ -2588,7 +2588,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getWidth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getWidth(): number
 
@@ -2622,7 +2622,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getHeight
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getHeight(): number
 
@@ -2656,7 +2656,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setBox
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setBox(boxtype: BoxType, rect: PdfRect): void
 
@@ -2696,7 +2696,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getBox
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getBox(boxtype: BoxType): PdfRect
 
@@ -2736,7 +2736,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setRotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setRotation(rotation: RotationAngle): void
 
@@ -2770,7 +2770,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getRotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getRotation(): RotationAngle
 
@@ -2804,7 +2804,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPagePixelMap
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPagePixelMap(): image.PixelMap
 
@@ -2838,7 +2838,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getCustomPagePixelMap
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getCustomPagePixelMap(matrix: PdfMatrix, isGray: boolean, drawAnnotations: boolean): image.PixelMap
 
@@ -2882,7 +2882,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getAreaPixelMap
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAreaPixelMap(matrix: PdfMatrix, bitmapwidth: number, bitmapHeight: number, isGray: boolean, drawAnnotations: boolean): image.PixelMap
 
@@ -2928,7 +2928,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### addTextObject
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 addTextObject(text: string, x: number, y: number, style: TextStyle): void
 
@@ -2977,7 +2977,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### addImageObject
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 addImageObject(path: string, x: number, y: number, width: number, height: number): void
 
@@ -3019,7 +3019,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getGraphicsObjects
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getGraphicsObjects(): Array<GraphicsObject>
 
@@ -3053,7 +3053,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### deleteGraphicsObject
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deleteGraphicsObject(object: GraphicsObject): void
 
@@ -3091,7 +3091,7 @@ pdfDocument.releaseDocument();
 
 ### release
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 release(): void
 
@@ -3119,7 +3119,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getAreaPixelMapWithOptions
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 getAreaPixelMapWithOptions(matrix: PdfMatrix,bitmapwidth: number,bitmapHeight: number,options?: PixelOptions): image.PixelMap
 
@@ -3173,7 +3173,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getTextContent
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 getTextContent(): string
 
@@ -3216,7 +3216,7 @@ if (loadResult === pdfService.ParseResult.PARSE_SUCCESS) {
 
 ## GraphicsObject
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 图形对象的类型。
 
@@ -3240,7 +3240,7 @@ if (loadResult === pdfService.ParseResult.PARSE_SUCCESS) {
 
 ## TextObject
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 文本对象的类型，继承[GraphicsObject](#graphicsobject)。
 
@@ -3262,7 +3262,7 @@ if (loadResult === pdfService.ParseResult.PARSE_SUCCESS) {
 
 ## ImageObject
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 图片对象的类型，继承[GraphicsObject](#graphicsobject)。
 
@@ -3280,7 +3280,7 @@ if (loadResult === pdfService.ParseResult.PARSE_SUCCESS) {
 
 ## Bookmark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 书签对象的相关方法。
 
@@ -3292,7 +3292,7 @@ if (loadResult === pdfService.ParseResult.PARSE_SUCCESS) {
 
 ### isRootBookmark
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 isRootBookmark(): boolean
 
@@ -3329,7 +3329,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getParent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getParent(): Bookmark
 
@@ -3366,7 +3366,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### hasChild
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasChild(): boolean
 
@@ -3403,7 +3403,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getChildren
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getChildren(): Array<Bookmark>
 
@@ -3440,7 +3440,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getDestInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getDestInfo(): DestInfo
 
@@ -3489,7 +3489,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setDestInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setDestInfo(info: DestInfo): void
 
@@ -3538,7 +3538,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getBookmarkInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getBookmarkInfo(): BookmarkInfo
 
@@ -3587,7 +3587,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setBookmarkInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setBookmarkInfo(info: BookmarkInfo): void
 
@@ -3636,7 +3636,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ## BookmarkInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 书签类的相关属性。
 
@@ -3648,7 +3648,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:---------|:------|:-|:-|:----------------------------------------------------------------------------|
@@ -3659,7 +3659,7 @@ if(pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -3681,7 +3681,7 @@ let bookmarkInfo = new pdfService.BookmarkInfo();
 
 ## HeaderFooterInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 页眉页脚类的相关属性。
 
@@ -3693,7 +3693,7 @@ let bookmarkInfo = new pdfService.BookmarkInfo();
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:---------------|:--------------------------|:-|:-|:--------------------------------------------------------------------------|
@@ -3715,7 +3715,7 @@ let bookmarkInfo = new pdfService.BookmarkInfo();
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -3737,7 +3737,7 @@ let headerFooterInfo = new pdfService.HeaderFooterInfo();
 
 ## WatermarkInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 水印类的相关属性，自己属于父类。
 
@@ -3749,7 +3749,7 @@ let headerFooterInfo = new pdfService.HeaderFooterInfo();
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:------------------|:----------------------------------------|:-|:-|:-------------------------------------------------------------|
@@ -3765,7 +3765,7 @@ let headerFooterInfo = new pdfService.HeaderFooterInfo();
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -3785,7 +3785,7 @@ let watermarkInfo = new pdfService.WatermarkInfo();
 
 ## TextWatermarkInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 文本水印类的相关属性，继承[WatermarkInfo](#watermarkinfo)。当前在PC/2in1设备上暂不支持中文文本水印。
 
@@ -3804,7 +3804,7 @@ let watermarkInfo = new pdfService.WatermarkInfo();
 
 ## ImageWatermarkInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 图片水印类的相关属性，继承[WatermarkInfo](#watermarkinfo)。
 
@@ -3820,7 +3820,7 @@ let watermarkInfo = new pdfService.WatermarkInfo();
 
 ## BackgroundInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 背景类的相关属性。
 
@@ -3832,7 +3832,7 @@ let watermarkInfo = new pdfService.WatermarkInfo();
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:------------------|:------------------------------------------|:-|:-|:---------------------------------------------------------------------------------------|
@@ -3849,7 +3849,7 @@ let watermarkInfo = new pdfService.WatermarkInfo();
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -3871,7 +3871,7 @@ let backgroundInfo = new pdfService.BackgroundInfo();
 
 ## PdfAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 批注链接跳转，属于父类。
 
@@ -3883,7 +3883,7 @@ let backgroundInfo = new pdfService.BackgroundInfo();
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:---|:------------------------------|:-|:-|:--------|
@@ -3891,7 +3891,7 @@ let backgroundInfo = new pdfService.BackgroundInfo();
 
 ### constructor
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 constructor()
 
@@ -3913,7 +3913,7 @@ let pdfAction = new pdfService.PdfAction();
 
 ## PdfActionGoTo
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 页面内的跳转，继承[PdfAction](#pdfaction)。
 
@@ -3929,7 +3929,7 @@ let pdfAction = new pdfService.PdfAction();
 
 ## PdfActionHyperlink
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 超链接跳转，继承[PdfAction](#pdfaction)。
 
@@ -3945,7 +3945,7 @@ let pdfAction = new pdfService.PdfAction();
 
 ## PixelOptions
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 PDF页面转图片相关参数选项。
 
@@ -3957,7 +3957,7 @@ PDF页面转图片相关参数选项。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:--------------|:------|:-|:-|:-------------------------------------|
@@ -3967,7 +3967,7 @@ PDF页面转图片相关参数选项。
 
 ### constructor
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 constructor()
 
@@ -3987,7 +3987,7 @@ let pixelOptions = new pdfService.PixelOptions();
 
 ## FontInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 字体类。
 
@@ -3999,7 +3999,7 @@ let pixelOptions = new pdfService.PixelOptions();
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:-------|:-----|:-|:-|:-----|
@@ -4008,7 +4008,7 @@ let pixelOptions = new pdfService.PixelOptions();
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -4030,7 +4030,7 @@ let fontInfo = new pdfService.FontInfo();
 
 ## DestInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 书签跳转信息。
 
@@ -4042,7 +4042,7 @@ let fontInfo = new pdfService.FontInfo();
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:--------|:------------------|:-|:-|:--------------------------------------------------------------------------------------------------|
@@ -4056,7 +4056,7 @@ let fontInfo = new pdfService.FontInfo();
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -4078,7 +4078,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## TextStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 文本样式的类型。
 
@@ -4100,7 +4100,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## BorderStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 线框枚举类型。
 
@@ -4121,7 +4121,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## AnnotationFlag
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 批注标识举类型枚举。
 
@@ -4139,7 +4139,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## TextAnnotationState
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 文本批注状态类型枚举。
 
@@ -4156,7 +4156,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## HighlightMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 文本高亮模式类型枚举。
 
@@ -4175,7 +4175,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## AlignmentType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 文本对齐方式枚举。
 
@@ -4193,7 +4193,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## LineEndStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 线条端点的线条样式枚举。
 
@@ -4218,7 +4218,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## ParseResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 打开文档返回值枚举。
 
@@ -4239,7 +4239,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## PageLayout
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 页面布局显示方式枚举。
 
@@ -4256,7 +4256,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## PageFit
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 页面适配方式枚举。
 
@@ -4275,7 +4275,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## RotationAngle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 旋转角度枚举。
 
@@ -4294,7 +4294,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## ImageFormat
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 图片类型枚举。
 
@@ -4312,7 +4312,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## AnnotationType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 批注类型枚举。
 
@@ -4342,7 +4342,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## BoxType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 页边界枚举。
 
@@ -4362,7 +4362,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## GraphicsObjectType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 图形对象类型枚举。
 
@@ -4382,7 +4382,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## CharsetType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 字符集对象类型枚举。
 
@@ -4414,7 +4414,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## FitMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 页面适合模式枚举。
 
@@ -4433,7 +4433,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## WatermarkType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 页面水印类型枚举。
 
@@ -4450,7 +4450,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## WatermarkAlignment
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 文档水印位置类型枚举
 
@@ -4471,7 +4471,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## BackgroundAlignment
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 文档背景位置类型枚举。
 
@@ -4492,7 +4492,7 @@ let destInfo = new pdfService.DestInfo();
 
 ## PdfActionType
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 链接跳转类型。
 

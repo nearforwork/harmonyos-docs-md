@@ -1,6 +1,6 @@
 # Socket错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -19,7 +19,7 @@
 
 ## 2301001 操作不允许
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -39,7 +39,7 @@ Operation not permitted.
 
 ## 2301002 文件不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -59,7 +59,7 @@ No such file or directory.
 
 ## 2301003 进程不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -79,7 +79,7 @@ No such process.
 
 ## 2301004 系统调用中断
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -103,7 +103,7 @@ TCP/UDP Socket其余错误码映射形式为：2301000 + Linux系统内核错误
 
 ## 2300002 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -127,7 +127,7 @@ System internal error.
 
 ## 2301206 SOCKS5连接代理服务器失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -147,7 +147,7 @@ SOCKS5客户端连接代理服务器失败。
 
 ## 2301207 SOCKS5认证用户名或密码无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -167,7 +167,7 @@ SOCKS5使用用户名密码认证方式时，用户名或者密码无效。
 
 ## 2301208 SOCKS5连接远程服务器失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -187,7 +187,7 @@ SOCKS5代理连接远程服务器失败。
 
 ## 2301209 SOCKS5协商认证方式失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -207,7 +207,7 @@ SOCKS5协商认证方式失败。
 
 ## 2301210 SOCKS5发送消息失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -227,7 +227,7 @@ SOCKS5因系统调用错误，发送消息失败。
 
 ## 2301211 SOCKS5接收消息失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -247,7 +247,7 @@ SOCKS5因系统调用错误，接收消息失败。
 
 ## 2301212 SOCKS5消息序列化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -267,7 +267,7 @@ SOCKS5消息序列化失败。
 
 ## 2301213 SOCKS5消息反序列化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -287,7 +287,7 @@ SOCKS5消息反序列化失败。
 
 ## 2303104 中断系统调用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -307,7 +307,7 @@ Interrupted system call.
 
 ## 2303109 错误文件编号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -327,7 +327,7 @@ socket fd可能被关闭了，所以发生参数无效的错误。
 
 ## 2301009 错误文件描述符
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -357,7 +357,7 @@ Bad file descriptor.
 
 ## 2301013 权限不足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -381,7 +381,7 @@ Insufficient permissions.
 
 ## 2301032 连接已断开仍发送数据
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -405,7 +405,7 @@ Broken pipe.
 
 ## 2301100 网络已关闭
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -429,7 +429,7 @@ Network is down.
 
 ## 2301101 网络不可达
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -453,7 +453,7 @@ Network is unreachable.
 
 ## 2301104 连接被对端重置
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -477,7 +477,7 @@ Connection reset by peer.
 
 ## 2301108 连接已关闭仍发送数据
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -499,7 +499,7 @@ Cannot send after transport endpoint shutdown.
 
 ## 2301110 连接超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -523,7 +523,7 @@ Connection timed out.
 
 ## 2301113 主机不可达
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -547,7 +547,7 @@ No route to host.
 
 ## 2301115 连接正在进行或连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -573,7 +573,7 @@ TCP异步连接正在进行，或连接超时/失败时框架返回的兼容错�
 
 ## 2301011 操作将阻塞
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -597,7 +597,7 @@ Operation would block.
 
 ## 2301022 参数无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -621,7 +621,7 @@ Invalid argument.
 
 ## 2301088 非套接字的套接字操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -645,7 +645,7 @@ Not a socket.
 
 ## 2301098 网络地址已被使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -669,7 +669,7 @@ Address already in use.
 
 ## 2301099 不能分配请求的地址
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -693,7 +693,7 @@ Cannot assign requested address.
 
 ## 2301111 连接被拒绝
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -717,7 +717,7 @@ Connection refused.
 
 ## 2303111 资源暂时不可用，请重试
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -737,7 +737,7 @@ Resource temporarily unavailable. Try again.
 
 ## 2303188 非套接字的套接字操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -757,7 +757,7 @@ Socket operation on non-socket.
 
 ## 2303191 socket协议类型错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -777,7 +777,7 @@ Incorrect socket protocol type.
 
 ## 2303198 网络地址已被使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -797,7 +797,7 @@ Address already in use.
 
 ## 2303199 不能分配请求的地址
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -817,7 +817,7 @@ Cannot assign requested address.
 
 ## 2303200 网络已关闭
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -837,7 +837,7 @@ Network is down.
 
 ## 2303207 套接字未连接
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -861,7 +861,7 @@ Socket is not connected.
 
 ## 2303210 连接超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -881,7 +881,7 @@ Connection timed out.
 
 ## 2303501 SSL为空
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -911,7 +911,7 @@ SSL对象为空。
 
 ## 2303502 TLS读取错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -931,7 +931,7 @@ An error occurred when reading data on the TLS socket.
 
 ## 2303503 TLS写入错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -951,7 +951,7 @@ An error occurred when writing data on the TLS socket.
 
 ## 2303504 查找x509时出错
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -971,7 +971,7 @@ An error occurred when verifying the X.509 certificate.
 
 ## 2303505 TLS系统调用错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1001,7 +1001,7 @@ TLS系统调用发生不可恢复的致命I/O错误。
 
 ## 2303506 关闭TLS连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1021,7 +1021,7 @@ Failed to close the TLS connection.
 
 ## 2303601 Socket文件描述符无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1045,7 +1045,7 @@ Socket文件描述符无效。
 
 ## 2303602 套接字未连接
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

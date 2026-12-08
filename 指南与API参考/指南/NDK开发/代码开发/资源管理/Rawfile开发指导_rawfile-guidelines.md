@@ -31,7 +31,7 @@
 
 **1. 创建工程**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/74wLUExrR4WbBjh8viD8pw/zh-cn_image_0000002826633115.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE50905D17E5CD9EE11AAE676E322828012FD14268F67FC94EFC874E0D13B456)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/W84SkvfCQ3SSIu-tsYyqJg/zh-cn_image_0000002829708517.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B43C6C111D1ACCBADC43CA53E9540AAC53E8352578B9320AA1790A9F7C298A31)
 
 **2. 添加依赖**
 

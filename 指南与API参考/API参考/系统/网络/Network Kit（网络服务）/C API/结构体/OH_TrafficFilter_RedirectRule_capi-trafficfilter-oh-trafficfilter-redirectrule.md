@@ -1,6 +1,6 @@
 # OH_TrafficFilter_RedirectRule
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_RedirectRule {...} OH_TrafficFilter_RedirectRule
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_RedirectRule {...} OH_TrafficFilter_RedirectRule
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 流量重定向规则。定义TCP流量重定向规则，将匹配的流量重定向到指定的代理服务器。
 
@@ -26,11 +26,11 @@ typedef struct OH_TrafficFilter_RedirectRule {...} OH_TrafficFilter_RedirectRule
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

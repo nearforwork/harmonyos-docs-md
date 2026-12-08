@@ -1,6 +1,6 @@
 # @ohos.fileshare (文件分享)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块提供文件分享能力，支持系统应用将公共目录文件统一资源标识符（Uniform Resource Identifier，URI）按指定访问模式授权给其他应用，并支持持久化授权、权限激活和授权状态查询。授权后，应用可通过[@ohos.file.fs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-file-fs)的相关接口进行open、read、write等操作，实现应用间文件共享、跨应用文件编辑、文档协作等场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { fileShare } from '@kit.CoreFileKit';

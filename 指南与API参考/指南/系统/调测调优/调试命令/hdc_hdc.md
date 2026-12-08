@@ -12,7 +12,7 @@ hdc包含三部分：
 
 如图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/2v11K4BOSWqIyHch8TU8oA/zh-cn_image_0000002826512163.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0411332A9C627F3225C251CF00E8477CA7F35006AC424C48D70C7B90356C17C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/lK0bCuTPSuuCuwvIm5VnZg/zh-cn_image_0000002829747441.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A11E2D438F607AB269CE0DE41F2C8D86F5D6BC7731C6D073F4F8C8BEB4F720)
 > 说明
 >
 > 客户端进程在启动时，默认会判断服务器进程是否正在运行。如果没有运行则会启动一个新的hdc进程作为服务器进程，运行在后台。
@@ -402,7 +402,7 @@ $ hdc -t connect-key1 wait # 多设备需使用-t指定连接设备。
 
 远程连接场景指客户端（通常是开发者使用的本地电脑）通过网络与服务器（通常是连接了调试设备的服务器或开发机）建立连接，实现客户端对目标设备的远程调试，控制和管理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/jnWFHJtMT3yjKLh48i3cBA/zh-cn_image_0000002798152164.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB55FA914160C8047850790BF9DEFE9EA8D306FF64501F51D3BED178BF3A72FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/bieKkILQR5OltZaoicge7w/zh-cn_image_0000002801307590.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFA90AF1F3A93283F9824B2F686C4BE24737FE023BFFDFAC02B349F08FD2287B)
 
 远程连接使用-s参数来指定服务器的网络参数，包括地址和端口号，该设置只在当前命令执行期间有效，命令格式如下：
 
@@ -1893,7 +1893,7 @@ Linux和MacOS系统非管理员角色运行hdc后，使用USB方式连接设备�
 
 hdc文件传输命令执行出现乱码，如使用file recv从设备端发送带有中文名称的文件到本地，报错提示[Fail]Error opening file: no such file or directory, path:XXXXX，其中path显示中文乱码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ZC4PbJNlS3SCYU_ObbDwfA/zh-cn_image_0000002797992238.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B6D62855434F4BF372CF65A6B03F8DF4A9A6B2D19DEBCF9C48791A17793F121)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/AKF87cK0SAmDP6j2Q6rvmg/zh-cn_image_0000002801147644.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDFC7E01F4F814997CDA1D3006045DA4A0ADC0691A46EB8F4286ACD9B5FCC139)
 
 **可能原因&解决方法**
 
@@ -1907,7 +1907,7 @@ API版本12开始，文件传输命令支持参数路径中包含中文，版本
 
 使用hdc list targets命令查询已连接设备，连接设备标识后显示Unauthorized。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/G8-5KmHxQSeZONvlMXS3qQ/zh-cn_image_0000002826632105.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FF2CF82BD9C3600A05A71FADA1DBC2D7338E8E4E031F6BC513F5AD8EAD58441)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Hgbr5M6XTmyJkbx56fP_wg/zh-cn_image_0000002829707503.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF16C0AF18062EA1165D6366C591CEE76AD2B86119EB6DB0208B29265962F3F)
 
 **可能原因&解决方法**
 

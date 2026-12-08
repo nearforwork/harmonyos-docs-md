@@ -6,7 +6,7 @@
 
 Hvigor将工程解析为一个树形结构，项目为树的根节点，项目中的每个模块为树的叶子节点，树最多为两层，模块中不能包含其他模块，在Hvigor的定义中统称项目或模块为一个node(节点)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/65sWFHm2ROi14oIUg5PLUg/zh-cn_image_0000002792862900.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7B84E6C45318731ACC6CC9666DAE3A1DECBCC3D2BE5FA2C22ED9FDA1F21456E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/2Qvz5oR3SZegvcS7dIpmbw/zh-cn_image_0000002792862900.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA5D99601B401355B44789009228931F4A700FFE37471FF385CEF19FDFC6E653)
 
 在构建最开始的[初始化阶段](#section19246144681710)，会通过[hvigorconfig.ts文件](#section810245135914)以及工程级build-profile.json5文件中的配置来构造出一个树形结构存储项目的工程结构，工程级build-profile.json5文件和hvigorconfig.ts文件均可以[配置多模块](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-multi-module#section99251918477)。
 
@@ -23,7 +23,7 @@ Hvigor是基于任务对您的项目进行自动化构建的，任务（Task）�
 
 需要注意的一点是，任务是存在依赖关系的，Hvigor在执行任何任务之前会构建任务依赖图，所有任务会形成一个有向无环图（DAG），如下示例图，任务之间的依赖关系用箭头进行表示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/u8YHXpE-T9CyDE0Z8icJtw/zh-cn_image_0000002821822811.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA01F9E9AB40B645E622391E216ECB0B5584B1417493789FDB47D523AFDF69C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/pIHg19owQkWNkzMG0QrD8Q/zh-cn_image_0000002821822811.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8D00FE7A92F3F7DCB3D7478DE30459767FE8E8ACE4137709A2B306CCF38059)
 
 hvigor插件（hvigor-ohos-plugin）和hvigorfile.ts文件中的构建脚本都将通过任务依赖机制对任务依赖图做出影响。
 
@@ -39,7 +39,7 @@ Hvigor和hvigor-ohos-plugin的关系可以通过下图来说明，Hvigor接受�
 
 在Hvigor执行构建的过程中，hvigor-ohos-plugin会向Hvigor进行任务的注册，Hvigor会根据构建的[任务依赖图](#section194191858161220)依次调用对应的插件来执行相应任务，在完成编译、打包、签名等一系列任务后，Hvigor也就正式完成了构建。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/qpQSbin0Rti_ElNMvBtZag/zh-cn_image_0000002793022864.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=470E36687D0F7FBC5BBE78CD80F8EFB2436294B36CAC0F878E0207FDFCE18002)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/C5zJBJyCR02gPwVPduZQsA/zh-cn_image_0000002793022864.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=21832D5C9AAFD0498ED2C8965B395A52D637409543F150D0091EB79034EF73EE)
 
 ## Hvigor生命周期
 
@@ -79,5 +79,5 @@ Hvigor和hvigor-ohos-plugin的关系可以通过下图来说明，Hvigor接受�
 
 在下图中所有绿色标记的线框为可以使用的hook点。每个hook点的使用方式请参考[基础构建能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-api)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/LC2O499jSZ2GcwfWN7weVQ/zh-cn_image_0000002821742803.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=81569A1398110381D9D61141DDFAD95D1E12E365642915709225DE7355EAB7B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/hnRZjb-bTFefbSSwdYJM2g/zh-cn_image_0000002821742803.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=493B0014A341627F4F65CBB02FDEA78C60A3B87CD23D0908F352988EABB09D63)
 

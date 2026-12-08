@@ -1,6 +1,6 @@
 # 账号管理错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 12300001 系统服务异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -36,7 +36,7 @@ The system service works abnormally.
 
 ## 12300002 无效参数
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -77,7 +77,7 @@ Invalid parameter.
 
 ## 12300003 账号不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -105,7 +105,7 @@ The account does not exist.
 
 ## 12300004 账号已存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -121,43 +121,9 @@ The account already exists.
 
 请取消创建，或使用其他账号名重试。
 
-## 12300005 不支持多用户
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-Multi-user is not supported.
-
-**可能原因**
-
-该错误码表示不支持多用户，可能原因如下：
-
-当前设备不支持多用户，无法创建账号。
-
-**处理步骤**
-
-无法创建其他账号，请取消创建。
-
-## 12300006 不支持的账号类型
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The account type is not supported.
-
-**可能原因**
-
-该错误码表示提供了不支持的账号类型，可能原因如下：当前设备不支持创建指定类型的账号。
-
-**处理步骤**
-
-请创建其他类型的账号。
-
 ## 12300007 账号数量已达上限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -173,7 +139,7 @@ The number of accounts has reached the upper limit.
 
 ## 12300008 受限的账号
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -191,27 +157,9 @@ The specified account is restricted.
 
 指定id为系统保留用户，无法操作。
 
-## 12300009 账号已激活
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The account has been activated.
-
-**可能原因**
-
-该错误码表示账号已激活，可能原因如下：
-
-激活已激活的账号。
-
-**处理步骤**
-
-当前账号已激活，请勿重复操作。
-
 ## 12300010 账号服务忙碌
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -228,137 +176,9 @@ The account service is busy.
 
 请等待一段时间后重试，并降低调用频率。
 
-## 12300011 事件监听器已注册
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The event listener has been registered.
-
-**可能原因**
-
-该错误码表示监听器已注册，可能原因如下：
-
-当前应用向系统注册一个已经注册过的监听器，无法重复注册。
-
-**处理步骤**
-
-请取消注册，或使用未注册过的监听器重新注册。
-
-## 12300012 事件监听器未注册
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The event listener has not been registered.
-
-**可能原因**
-
-该错误码表示监听器未注册，可能原因如下：
-
-解注册一个未注册过的监听器。
-
-**处理步骤**
-
-请使用已注册的监听器执行解注册操作。
-
-## 12300013 网络异常
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-Network exception.
-
-**可能原因**
-
-该错误码表示网络异常，可能原因如下：
-
-1. 未连接网络。
-2. 联网异常。
-3. 应用无联网权限。
-4. 未知的网络错误。
-
-**处理步骤**
-
-1. 连接网络。
-2. 确保网络可以正常联网。
-3. 确保应用具有联网权限。
-4. 重试相关操作。
-
-## 12300014 域账号未认证
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The domain account is not authenticated.
-
-**可能原因**
-
-域账号未登录。
-
-**处理步骤**
-
-先登录域账号。
-
-## 12300015 短名称已存在
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The short name already exists.
-
-**可能原因**
-
-创建账号使用的短名称已经存在。
-
-**处理步骤**
-
-更换别的不存在的短名称。
-
-## 12300016 账号登录数已达上限
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The number of logged in accounts reaches the upper limit.
-
-**可能原因**
-
-登录的账号数已经达到上限，不能再登录新账号。
-
-**处理步骤**
-
-将已经登录的账号退出，再登录新的账号。
-
-## 12300101 凭据不正确
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The credential is incorrect.
-
-**可能原因**
-
-该错误码表示凭据不正确，可能原因如下：
-
-1. 密码输入错误；
-2. 生物特征不匹配；
-3. 令牌失效；
-
-**处理步骤**
-
-请输入正确有效的凭据重试。
-
 ## 12300102 凭据不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -376,81 +196,9 @@ The credential does not exist.
 
 请确认凭据类型是否存在。
 
-## 12300103 凭据输入器已注册
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The credential inputer already exists.
-
-**可能原因**
-
-该错误码表示凭据输入器已注册，可能原因如下：
-
-PIN码输入器已注册，解注册之前无法重复注册。
-
-**处理步骤**
-
-凭据输入器已存在，请勿重复操作。
-
-## 12300104 凭据输入器不存在
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The credential inputer is not found.
-
-**可能原因**
-
-该错误码表示凭据输入器不存在，可能原因如下：
-
-认证、添加、修改凭据时，未注册凭据输入器。
-
-**处理步骤**
-
-注册凭据输入器。
-
-## 12300105 可信等级不支持
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The trust level is not supported.
-
-**可能原因**
-
-该错误码表示可信等级不支持，可能原因如下：
-
-传入系统不支持的可信等级。
-
-**处理步骤**
-
-请输入正确的可信等级。
-
-## 12300106 认证类型不支持
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The authentication type is not supported.
-
-**可能原因**
-
-该错误码表示认证类型不支持，可能原因如下：
-
-传入系统不支持的认证类型。
-
-**处理步骤**
-
-请提供系统支持的认证类型。
-
 ## 12300107 认证类型不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -468,7 +216,7 @@ The authentication type does not exist.
 
 ## 12300108 认证会话不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -484,86 +232,9 @@ The authentication session does not exist.
 
 请使用已成功打开的会话标识查询会话回调。
 
-## 12300109 认证、凭据录入、更新等操作被取消
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The authentication, enrollment, or update operation is canceled.
-
-**可能原因**
-
-该错误码表示认证、凭据录入、更新等操作被取消，可能原因如下：
-
-1. 认证过程中，用户取消认证操作。
-2. 录入凭据过程中，用户取消录入操作。
-3. 录入凭据过程中，用户取消更新操作。
-
-**处理步骤**
-
-重新或结束认证操作。
-
-## 12300110 认证被锁定
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The authentication is locked.
-
-**可能原因**
-
-该错误码表示认证被锁定，可能原因如下：
-
-认证类型错误次数超过上限。
-
-**处理步骤**
-
-认证错误次数超过上限，请在freezingTime之后重试。
-
-## 12300111 认证超时
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The authentication time out.
-
-**可能原因**
-
-该错误码表示认证超时，可能原因如下：
-
-1. 对于系统账号，认证、录入超过三分钟。
-2. 认证服务因网络原因无法及时响应而超时。
-
-**处理步骤**
-
-1. 认证录入超时，请重试。
-2. 请确认网络环境无问题后重试。
-
-## 12300112 认证服务忙
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The authentication service is busy.
-
-**可能原因**
-
-该错误码表示认证服务忙，可能原因如下：
-
-1. 系统账号认证时，认证总数超过5个。
-2. 应用账号认证时，三方应用的认证器服务忙碌（根据实际情况决定）。
-
-**处理步骤**
-
-当前认证服务忙，请稍后重试。
-
 ## 12300113 认证服务不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -587,7 +258,7 @@ The account authentication service does not exist.
 
 ## 12300114 认证服务异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -605,59 +276,9 @@ The account authentication service works abnormally.
 1. 请重试或重启系统。
 2. 请按照规范开发应用认证器。
 
-## 12300115 用户认证密码个数达到上限
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The number of credentials reaches the upper limit.
-
-**可能原因**
-
-1. 身份认证服务出现未知错误。
-2. 用户已有对应类型的密码，不能再添加密码。
-
-**处理步骤**
-
-1. 请重试或重启系统。
-2. 请修改密码或删除已有密码。
-
-## 12300116 凭证复杂度验证失败
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-Credential complexity verification failed.
-
-**可能原因**
-
-设置的凭证太过简单。
-
-**处理步骤**
-
-按照要求录入包含特定字符的凭证。
-
-## 12300117 PIN码过期
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-PIN is expired.
-
-**可能原因**
-
-用户认证的PIN码过期。
-
-**处理步骤**
-
-重新设置PIN码。
-
 ## 12300211 服务器不可达
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -681,7 +302,7 @@ Server unreachable.
 
 ## 12300212 服务器配置信息未找到
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -701,7 +322,7 @@ Server config not found.
 
 ## 12300213 服务器配置信息已存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -721,7 +342,7 @@ Server config already exists.
 
 ## 12300214 服务器配置信息已与账号绑定
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -741,7 +362,7 @@ Server config has been associated with an account.
 
 ## 12300215 服务器配置信息数量已达上限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -761,7 +382,7 @@ The number of server config reaches the upper limit.
 
 ## 12300302 授权操作需要用户交互，但当前交互操作受限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -780,7 +401,7 @@ User interaction is required but not allowed.
 
 ## 12300304 授权服务忙
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -794,90 +415,9 @@ Authorization service is busy.
 
 请等待一段时间后重试，并降低调用频率。
 
-## 12300401 系统账号子身份资料不存在
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-OS account sub-profile not found.
-
-**可能原因**
-
-未指定有效的系统账号子身份资料标识符。
-
-**处理步骤**
-
-指定合法的子身份资料。
-
-## 12300402 系统账号下的子身份资料数量已达到上限
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The number of sub-profiles under the OS account has reached limit.
-
-**可能原因**
-
-目标系统账号下创建了过多的子身份资料。
-
-**处理步骤**
-
-删除存在的子身份资料后重试，或者停止创建新的子身份资料。
-
-## 12300403 受限的系统账号子身份资料
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-Restricted OS account sub-profile.
-
-**可能原因**
-
-1. 目标子身份资料不允许删除；
-2. 目标子身份资料不允许切换；
-
-**处理步骤**
-
-停止对目标子身份资料的操作。
-
-## 12300404 系统账号的前台子身份资料不允许被删除
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The foreground sub-profile of the OS account cannot be deleted.
-
-**可能原因**
-
-删除的系统账号子身份资料当前正处于前台。
-
-**处理步骤**
-
-停止删除系统账号子身份资料的操作。
-
-## 12300405 已登录分布式账号的前台子身份不可直接切换到后台
-
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
-
-**错误信息**
-
-The foreground sub-profile with a logged-in distributed account cannot be directly switched to the background.
-
-**可能原因**
-
-前台子身份资料关联的分布式账号还处在登录状态。
-
-**处理步骤**
-
-将前台子身份资料关联的分布式账号登出后，再触发切换操作。
-
 ## 12300406 该分布式账号信息已经与目标系统账号的其他子身份资料绑定
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -893,7 +433,7 @@ The distributed account information has already been bound to a sub-profile of t
 
 ## 12400001 应用不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -912,7 +452,7 @@ The application does not exist.
 
 ## 12400002 自定义数据不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -928,7 +468,7 @@ The custom data does not exist.
 
 ## 12400003 自定义数据的数量已达上限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -944,7 +484,7 @@ The number of custom data records reaches the upper limit.
 
 ## 12400004 令牌数量已达上限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -960,7 +500,7 @@ The number of tokens reaches the upper limit.
 
 ## 12400005 授权列表已达上限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

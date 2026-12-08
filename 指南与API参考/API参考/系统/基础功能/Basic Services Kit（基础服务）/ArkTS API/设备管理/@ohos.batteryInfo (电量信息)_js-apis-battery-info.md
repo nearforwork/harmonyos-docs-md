@@ -1,6 +1,6 @@
 # @ohos.batteryInfo (电量信息)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 该模块主要提供电池状态和充放电状态的查询接口。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```js
 import {batteryInfo} from '@kit.BasicServicesKit';
@@ -17,22 +17,22 @@ import {batteryInfo} from '@kit.BasicServicesKit';
 
 ## 常量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 描述电池信息。
 
 **系统能力**：SystemCapability.PowerManager.BatteryManager.Core
 
 |名称|类型|只读|说明|
-|:-----------------------|:---------------------------------------------|:-|:------------------------------------------------------------------------|
+|:-----------------------|:---------------------------------------------|:-|:------------------------------------------------------------------------------------|
 |batterySOC|number|是|表示当前设备剩余电池电量百分比，取值范围是[0，100]。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
-|chargingStatus|[BatteryChargeState](#batterychargestate)|是|表示当前设备电池的充电状态。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
-|healthStatus|[BatteryHealthState](#batteryhealthstate)|是|表示当前设备电池的健康状态。|
-|pluggedType|[BatteryPluggedType](#batterypluggedtype)|是|表示当前设备连接的充电器类型。|
+|chargingStatus|[BatteryChargeState](#batterychargestate)|是|表示当前设备电池的充电状态。返回枚举值以外的值表示获取当前设备电池的充电状态失败。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
+|healthStatus|[BatteryHealthState](#batteryhealthstate)|是|表示当前设备电池的健康状态。返回枚举值以外的值表示获取当前设备电池的健康状态失败。|
+|pluggedType|[BatteryPluggedType](#batterypluggedtype)|是|表示当前设备连接的充电器类型。返回枚举值以外的值表示获取当前设备连接的充电器类型失败。|
 |voltage|number|是|表示当前设备电池的电压，单位微伏。|
 |technology|string|是|表示当前设备电池的技术型号。|
 |batteryTemperature|number|是|表示当前设备电池的温度，单位0.1摄氏度。|
-|isBatteryPresent^7+^|boolean|是|表示当前设备是否支持电池或者电池是否在位。true表示支持电池或电池在位，false表示不支持电池或电池不在位，默认为true。|
+|isBatteryPresent^7+^|boolean|是|表示当前设备是否支持电池或者电池是否在位。true表示支持电池或电池在位，false表示不支持电池或电池不在位。|
 |batteryCapacityLevel^9+^|[BatteryCapacityLevel](#batterycapacitylevel9)|是|表示当前设备电池电量的等级。|
 |nowCurrent^12+^|number|是|表示当前设备电池的电流，单位毫安。|
 
@@ -74,7 +74,7 @@ console.info("The nowCurrentInfo is: " + nowCurrentInfo);
 
 ## BatteryPluggedType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示连接的充电器类型的枚举。
 
@@ -89,7 +89,7 @@ console.info("The nowCurrentInfo is: " + nowCurrentInfo);
 
 ## BatteryChargeState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示电池充电状态的枚举。
 
@@ -106,7 +106,7 @@ console.info("The nowCurrentInfo is: " + nowCurrentInfo);
 
 ## BatteryHealthState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示电池健康状态的枚举。
 
@@ -123,7 +123,7 @@ console.info("The nowCurrentInfo is: " + nowCurrentInfo);
 
 ## BatteryCapacityLevel^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示电池电量等级的枚举。
 
@@ -142,7 +142,7 @@ console.info("The nowCurrentInfo is: " + nowCurrentInfo);
 
 ## CommonEventBatteryChangedKey^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示COMMON_EVENT_BATTERY_CHANGED通用事件附加信息的查询键。
 

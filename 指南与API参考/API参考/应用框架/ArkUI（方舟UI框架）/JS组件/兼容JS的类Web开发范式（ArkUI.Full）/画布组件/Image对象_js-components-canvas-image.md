@@ -1,6 +1,6 @@
 # Image对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |属性|类型|默认值|必填|描述|
 |:------|:-------|:--|:-|:----------------|
@@ -22,7 +22,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -51,5 +51,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/65LOHPyLRaiXWIWTTRonAQ/zh-cn_image_0000002826634093.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8042629DFF26AD640EF100D3237FB006524039BC5886077F822FF643F7CCFEF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/brFrw20KTP-dm1Xih_0fDQ/zh-cn_image_0000002829709491.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5CFE0D495C16499B63190EB24E79D526D3C19D83751FCB85B0782F964505388)
 

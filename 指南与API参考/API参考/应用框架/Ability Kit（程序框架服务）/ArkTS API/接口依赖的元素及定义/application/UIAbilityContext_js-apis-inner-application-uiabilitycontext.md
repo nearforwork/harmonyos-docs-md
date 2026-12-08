@@ -1,6 +1,6 @@
 # UIAbilityContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIAbilityContext是[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)组件的上下文，继承自[Context](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-context)。各类Context之间的关联与差异详见[应用上下文Context](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage)。
 
@@ -13,7 +13,7 @@ UIAbilityContext是[UIAbility](https://developer.huawei.com/consumer/cn/doc/harm
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -21,11 +21,11 @@ import { common } from '@kit.AbilityKit';
 
 ## UIAbilityContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 
@@ -38,7 +38,7 @@ import { common } from '@kit.AbilityKit';
 
 ### startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(want: Want, callback: AsyncCallback<void>): void
 
@@ -127,7 +127,7 @@ export default class EntryAbility extends UIAbility {
 
 ### startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(want: Want, options: StartOptions, callback: AsyncCallback<void>): void
 
@@ -225,7 +225,7 @@ export default class EntryAbility extends UIAbility {
 
 ### startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(want: Want, options?: StartOptions): Promise<void>
 
@@ -327,7 +327,7 @@ export default class EntryAbility extends UIAbility {
 
 ### startAbilityForResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityForResult(want: Want, callback: AsyncCallback<AbilityResult>): void
 
@@ -424,7 +424,7 @@ export default class EntryAbility extends UIAbility {
 
 ### startAbilityForResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityForResult(want: Want, options: StartOptions, callback: AsyncCallback<AbilityResult>): void
 
@@ -525,7 +525,7 @@ export default class EntryAbility extends UIAbility {
 
 ### startAbilityForResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityForResult(want: Want, options?: StartOptions): Promise<AbilityResult>
 
@@ -630,7 +630,7 @@ export default class EntryAbility extends UIAbility {
 
 ### terminateSelf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(callback: AsyncCallback<void>): void
 
@@ -711,7 +711,7 @@ terminateSelf(callback: AsyncCallback<void>): void
 
 ### terminateSelf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(): Promise<void>
 
@@ -791,7 +791,7 @@ terminateSelf(): Promise<void>
 
 ### terminateSelfWithResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelfWithResult(parameter: AbilityResult, callback: AsyncCallback<void>): void
 
@@ -868,7 +868,7 @@ export default class EntryAbility extends UIAbility {
 
 ### terminateSelfWithResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelfWithResult(parameter: AbilityResult): Promise<void>
 
@@ -950,7 +950,7 @@ export default class EntryAbility extends UIAbility {
 
 ### connectServiceExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connectServiceExtensionAbility(want: Want, options: ConnectOptions): number
 
@@ -1038,7 +1038,7 @@ export default class EntryAbility extends UIAbility {
 
 ### disconnectServiceExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnectServiceExtensionAbility(connection: number): Promise<void>
 
@@ -1103,7 +1103,7 @@ export default class EntryAbility extends UIAbility {
 
 ### disconnectServiceExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnectServiceExtensionAbility(connection: number, callback: AsyncCallback<void>): void
 
@@ -1165,7 +1165,7 @@ export default class EntryAbility extends UIAbility {
 
 ### startAbilityByCall
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityByCall(want: Want): Promise<Caller>
 
@@ -1357,7 +1357,7 @@ export default class EntryAbility extends UIAbility {
 
 ### setMissionLabel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMissionLabel(label: string, callback: AsyncCallback<void>): void
 
@@ -1404,7 +1404,7 @@ export default class EntryAbility extends UIAbility {
 
 ### setMissionLabel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMissionLabel(label: string): Promise<void>
 
@@ -1460,7 +1460,7 @@ export default class EntryAbility extends UIAbility {
 
 ### setMissionContinueState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMissionContinueState(state: AbilityConstant.ContinueState, callback: AsyncCallback<void>): void
 
@@ -1506,7 +1506,7 @@ export default class EntryAbility extends UIAbility {
 
 ### setMissionContinueState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMissionContinueState(state: AbilityConstant.ContinueState): Promise<void>
 
@@ -1559,7 +1559,7 @@ export default class EntryAbility extends UIAbility {
 
 ### restoreWindowStage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restoreWindowStage(localStorage: LocalStorage): void
 
@@ -1600,7 +1600,7 @@ export default class EntryAbility extends UIAbility {
 
 ### isTerminating
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isTerminating(): boolean
 
@@ -1639,7 +1639,7 @@ export default class EntryAbility extends UIAbility {
 
 ### requestDialogService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestDialogService(want: Want, result: AsyncCallback<dialogRequest.RequestResult>): void
 
@@ -1717,7 +1717,7 @@ export default class EntryAbility extends UIAbility {
 
 ### requestDialogService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestDialogService(want: Want): Promise<dialogRequest.RequestResult>
 
@@ -1799,7 +1799,7 @@ export default class EntryAbility extends UIAbility {
 
 ### reportDrawnCompleted^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reportDrawnCompleted(callback: AsyncCallback<void>): void
 
@@ -1862,7 +1862,7 @@ export default class EntryAbility extends UIAbility {
 
 ### startAbilityByType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityByType(type: string, wantParam: Record<string, Object>, abilityStartCallback: AbilityStartCallback, callback: AsyncCallback<void>) : void
 
@@ -1927,7 +1927,7 @@ export default class EntryAbility extends UIAbility {
 
 ### startAbilityByType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityByType(type: string, wantParam: Record<string, Object>, abilityStartCallback: AbilityStartCallback) : Promise<void>
 
@@ -2275,7 +2275,7 @@ struct Index {
 
 ### openAtomicService^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openAtomicService(appId: string, options?: AtomicServiceOptions): Promise<AbilityResult>
 
@@ -2360,7 +2360,7 @@ export default class EntryAbility extends UIAbility {
 
 ### openLink^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openLink(link: string, options?: OpenLinkOptions, callback?: AsyncCallback<AbilityResult>): Promise<void>
 
@@ -2473,7 +2473,7 @@ struct Index {
 
 ### backToCallerAbilityWithResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backToCallerAbilityWithResult(abilityResult: AbilityResult, requestCode: string): Promise<void>
 
@@ -2623,7 +2623,7 @@ export default class EntryAbility extends UIAbility {
 
 ### setRestoreEnabled^14+^
 
-> phone 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRestoreEnabled(enabled: boolean): void
 
@@ -3147,7 +3147,7 @@ export default class EntryAbility extends UIAbility {
 
 ### revokeDelegator^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 revokeDelegator(): Promise<void>
 
@@ -3219,7 +3219,7 @@ revokeDelegator(): Promise<void>
 
 ### setColorMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorMode(colorMode: ConfigurationConstant.ColorMode): void
 
@@ -3584,7 +3584,7 @@ export default class EntryAbility extends UIAbility {
 
 ### setOnNewWantSkipScenarios^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setOnNewWantSkipScenarios(scenarios: number): Promise<void>
 

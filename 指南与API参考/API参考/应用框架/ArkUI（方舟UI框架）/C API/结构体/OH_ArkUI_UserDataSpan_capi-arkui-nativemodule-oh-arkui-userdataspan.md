@@ -1,6 +1,6 @@
 # OH_ArkUI_UserDataSpan
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_UserDataSpan OH_ArkUI_UserDataSpan
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_UserDataSpan OH_ArkUI_UserDataSpan
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义用户数据Span样式，用于在富文本中为属性字符串附加自定义用户数据，以便在文本交互或自定义渲染时进行数据标识与关联。例如，在即时通讯应用中可为消息文本Span附加消息ID，在富文本编辑器中可为文本片段附加自定义样式标签等场景中使用。
 

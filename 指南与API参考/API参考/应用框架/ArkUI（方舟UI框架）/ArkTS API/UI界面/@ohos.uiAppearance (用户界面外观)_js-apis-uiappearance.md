@@ -1,6 +1,6 @@
 # @ohos.uiAppearance (用户界面外观)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用户界面外观提供获取系统外观的一些基础能力，包括获取深浅色模式、字体大小缩放比例、字体粗细缩放比例。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { uiAppearance } from '@kit.ArkUI';
@@ -17,7 +17,7 @@ import { uiAppearance } from '@kit.ArkUI';
 
 ## DarkMode
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 深色模式枚举。
 
@@ -30,7 +30,7 @@ import { uiAppearance } from '@kit.ArkUI';
 
 ## uiAppearance.getDarkMode
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDarkMode(): DarkMode
 
@@ -69,7 +69,7 @@ try {
 
 ## uiAppearance.getFontScale
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getFontScale(): number
 
@@ -108,7 +108,7 @@ try {
 
 ## uiAppearance.getFontWeightScale
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getFontWeightScale(): number
 

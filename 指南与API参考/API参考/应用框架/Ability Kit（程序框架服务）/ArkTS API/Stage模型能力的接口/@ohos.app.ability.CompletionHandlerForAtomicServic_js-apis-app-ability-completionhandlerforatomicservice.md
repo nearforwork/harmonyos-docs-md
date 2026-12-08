@@ -1,6 +1,6 @@
 # @ohos.app.ability.CompletionHandlerForAtomicService (打开元服务结果的操作类)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 CompletionHandlerForAtomicService作为[AtomicServiceOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-atomicserviceoptions)的可选参数，用于接收打开元服务请求的结果。
 > 说明
@@ -11,7 +11,7 @@ CompletionHandlerForAtomicService作为[AtomicServiceOptions](https://developer.
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { CompletionHandlerForAtomicService } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { CompletionHandlerForAtomicService } from '@kit.AbilityKit';
 
 ## FailureCode
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 打开元服务失败的特定错误码。
 
@@ -35,13 +35,13 @@ import { CompletionHandlerForAtomicService } from '@kit.AbilityKit';
 
 ## CompletionHandlerForAtomicService
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 CompletionHandlerForAtomicService提供了[onAtomicServiceRequestSuccess](#onatomicservicerequestsuccess)和[onAtomicServiceRequestFailure](#onatomicservicerequestfailure)两个回调函数，分别在打开元服务成功和失败时回调。
 
 ### onAtomicServiceRequestSuccess
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onAtomicServiceRequestSuccess(appId: string): void
 
@@ -63,7 +63,7 @@ onAtomicServiceRequestSuccess(appId: string): void
 
 ### onAtomicServiceRequestFailure
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onAtomicServiceRequestFailure(appId: string, failureCode: FailureCode, failureMessage: string): void
 
@@ -87,7 +87,7 @@ onAtomicServiceRequestFailure(appId: string, failureCode: FailureCode, failureMe
 
 ### CompletionHandlerForAtomicService示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AbilityConstant, AtomicServiceOptions, common, UIAbility, Want, CompletionHandlerForAtomicService, FailureCode } from '@kit.AbilityKit';

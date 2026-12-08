@@ -6,7 +6,7 @@
 
 **图1** 地点详情
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/VQ6KbJ84Q2KAm4IIvkNgBA/zh-cn_image_0000002826512801.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=202E515961B21583955B050FBE5C119C8ABD705129020F04054C555F1A416008 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/_7_3M7g9SAackHLCsqGnNg/zh-cn_image_0000002829748091.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C99E4F070D98264CF11A0F23029910B658B1DD6D08742164191D9026CD227C1 "单击放大")
 
 ## 约束与限制
 

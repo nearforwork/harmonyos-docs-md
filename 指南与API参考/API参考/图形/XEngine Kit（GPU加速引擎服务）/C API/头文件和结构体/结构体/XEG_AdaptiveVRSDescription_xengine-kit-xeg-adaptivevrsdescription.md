@@ -1,10 +1,10 @@
 # XEG_AdaptiveVRSDescription
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述下发绘制着色率纹理命令需要的参数信息，每一帧都需要进行更新。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:------------------------------------------------------------|:-----------------------------------------------------------------------------------------|
@@ -37,11 +37,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### inputColorImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_AdaptiveVRSDescription::inputColorImage
@@ -53,7 +53,7 @@ VkImageView XEG_AdaptiveVRSDescription::inputColorImage
 
 ### inputDepthImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_AdaptiveVRSDescription::inputDepthImage
@@ -65,7 +65,7 @@ VkImageView XEG_AdaptiveVRSDescription::inputDepthImage
 
 ### outputShadingRateImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_AdaptiveVRSDescription::outputShadingRateImage
@@ -77,7 +77,7 @@ VkImageView XEG_AdaptiveVRSDescription::outputShadingRateImage
 
 ### reprojectionMatrix
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 float* XEG_AdaptiveVRSDescription::reprojectionMatrix

@@ -1,6 +1,6 @@
 # @ohos.multimedia.avVolumePanel (音量面板)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 本模块提供创建音量面板AVVolumePanel的功能，提供展示和调节系统音量的统一面板。
 
@@ -18,7 +18,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```js
 import { AVVolumePanel } from '@kit.AudioKit';
@@ -26,13 +26,13 @@ import { AVVolumePanel } from '@kit.AudioKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## AVVolumePanel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 AVVolumePanel({volumeLevel?: number, volumeParameter?: AVVolumePanelParameter})
 
@@ -51,7 +51,7 @@ AVVolumePanel({volumeLevel?: number, volumeParameter?: AVVolumePanelParameter})
 
 ## AVVolumePanelParameter
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 音量面板参数设置。
 
@@ -65,13 +65,13 @@ AVVolumePanel({volumeLevel?: number, volumeParameter?: AVVolumePanelParameter})
 
 ## 事件
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 使用建议
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 1. 应用在实现自定义音量面板的过程中，建议使用音频框架的音量变化监听接口，通过接口回调的音量类型volumeEvent.volumeType，音量等级volumeEvent.volume以及是否显示音量面板volumeEvent.updateUi等信息，应用可以判断是否需要处理当前数据和显示自定义的音量面板，具体可参考[on('streamVolumeChange')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiovolumemanager#onstreamvolumechange20)介绍。
 2. 为确保用户能感知音量变化，不允许应用后台调节音量，系统会做出对应的控制措施。
@@ -79,7 +79,7 @@ AVVolumePanel({volumeLevel?: number, volumeParameter?: AVVolumePanelParameter})
 
 ## 示例
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 音量面板功能的示例说明参考如下。需要实际修改volume值或者按压音量按键体验调节音量效果。
 

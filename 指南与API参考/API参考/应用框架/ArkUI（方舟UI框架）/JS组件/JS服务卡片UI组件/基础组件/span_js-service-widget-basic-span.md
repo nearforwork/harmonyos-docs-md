@@ -1,6 +1,6 @@
 # span
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 作为<[text](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-service-widget-basic-text)>子组件提供文本修饰能力。
 > 说明
@@ -9,19 +9,19 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-service-widget-common-attributes)。
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|默认值|必填|描述|
 |:--------------|:--------------|:---------|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -34,13 +34,13 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 详见[text示例](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-service-widget-basic-text#示例)。
 

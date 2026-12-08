@@ -4,7 +4,7 @@
 
 **图1** Ascend C API层次结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/45AgsVUlRnaFbAA4PzSIcQ/zh-cn_image_0000002826632999.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=C434A22BAE6CE3C7ECA94D50CC526C49AC4A02962640DA6A935F75FBBD4DA5C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/5xf10RDPR22_6f0uexfZPQ/zh-cn_image_0000002829708403.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B1B8C35B14B579801D05D8CD6F90118D788A34B8F402CE3CDF1AA051745A9E)
 
 **表1** Ascend C API兼容策略
 

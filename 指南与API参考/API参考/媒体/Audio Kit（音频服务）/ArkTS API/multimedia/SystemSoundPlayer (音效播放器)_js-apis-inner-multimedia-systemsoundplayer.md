@@ -1,6 +1,6 @@
 # SystemSoundPlayer (音效播放器)
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 本模块提供系统音效播放能力，包括系统声音的加载、卸载和播放等，支持拍照、录制视频等系统音效的播放。当需要在应用中集成标准的系统提示音以提升用户体验一致性时，使用本模块接口完成相关操作。
 
@@ -11,7 +11,7 @@ SystemSoundPlayer需要和[@ohos.multimedia.systemSoundManager](https://develope
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { systemSoundManager } from '@kit.AudioKit';
@@ -19,13 +19,13 @@ import { systemSoundManager } from '@kit.AudioKit';
 
 ## SystemSoundPlayer
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 系统音效播放器提供了拍照和录制视频音效的播放功能。在调用SystemSoundPlayer的接口前，需要先通过[createSystemSoundPlayer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-systemsoundmanager#systemsoundmanagercreatesystemsoundplayer)创建系统音效播放器对象。
 
 ### load
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 load(soundType: systemSoundManager.SystemSoundType): Promise<void>
 
@@ -71,7 +71,7 @@ systemSoundPlayer?.load(systemSoundManager.SystemSoundType.PHOTO_SHUTTER).then((
 
 ### play
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 play(soundType: systemSoundManager.SystemSoundType): Promise<void>
 
@@ -117,7 +117,7 @@ systemSoundPlayer?.play(systemSoundManager.SystemSoundType.PHOTO_SHUTTER).then((
 
 ### unload
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 unload(soundType: systemSoundManager.SystemSoundType): Promise<void>
 
@@ -162,7 +162,7 @@ systemSoundPlayer?.unload(systemSoundManager.SystemSoundType.PHOTO_SHUTTER).then
 
 ### release
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 release(): Promise<void>
 

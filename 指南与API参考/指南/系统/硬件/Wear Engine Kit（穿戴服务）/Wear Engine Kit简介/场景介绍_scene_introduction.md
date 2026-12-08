@@ -4,13 +4,13 @@
 
 * 重要通知实现腕上提醒，实现即时通知推送，如：在手机侧App中设置日程提醒、用药提醒、任务提醒等数据，可以同步到穿戴设备侧App中，不用打开手机，也可以随时在穿戴设备上查看重要信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/FNbKeEU2T0WTB6YNGv8u1Q/zh-cn_image_0000002798152136.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=20364EDC9D96C07D49E7AA8B7F02A1C7D9F03FE8B06ACF711D02F1387B801C22)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/ylt_9ZSwRn-f7I_oD4XuCw/zh-cn_image_0000002829707473.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CD2C1085B92641678791DB2950E628E729BF5BE08FF386D83493D4FE32954EB)
 * 为手机应用带来全新的"腕上交互"，如：用手机侧App看视频、听音频时，可以通过穿戴设备侧App操控手机侧App，比如暂停，下一首，停止等。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/GpeDbKX1Q3S8lubJS9_thQ/zh-cn_image_0000002797992210.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF07A49E2F9207EFDC0C77C82FDA5E1A7280AAE28F14E1096EEAAC770D45295E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/zQcECepdSJaLN4_qe4OnAg/zh-cn_image_0000002829747413.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E4743535036BDE9288B0271C99757AF757A11F9568D911AE9DB8241341AE0CE)
 * 手机侧和穿戴侧的实时协同体验。如：在手机侧App开启导航，可以通过穿戴设备侧App提示用户左转、直行、右转等。在走路或骑行时，不用每次拿出手机查看路线。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/AUs2xvHyQ9KIkf3LPBGsHg/zh-cn_image_0000002826632077.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C8169CE5C58A61635C0B11A42A84F0F00EDEDBFEA0DF638E2DCCA371DDB7F1F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/1iGAppzQRrGeC1gdMiYciQ/zh-cn_image_0000002801307562.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE16754FD42D4FEEFC5C2C52E846473069D350ADE9BE6AAEC960DA82B5B4704)
 
 ## 手机与穿戴设备虚拟化
 
@@ -18,7 +18,7 @@
 
 * 穿戴设备状态实时掌握，如：手机侧App实时获取穿戴设备侧连接状态、佩戴状态、电量状态等，给用户提供更多增值服务。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/9xTOxO6ETPmSpQ3J7kRz7g/zh-cn_image_0000002826512137.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3061989B57E6DFE4CF6723E01C2C7DF5FB090CDE9073B9653FEF33D9317B389)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/4w2KfehISEiXMstgA8rg2Q/zh-cn_image_0000002801147614.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=73BDFCEE57624952E112BF759D772228D73C7ADC147A93B4A439B2F963E0F3F7)
 * 穿戴设备传感器：手机侧App读取穿戴设备的传感器数据（如ECG、PPG、ACC数据等）。
 
   > 说明

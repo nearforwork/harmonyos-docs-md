@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## SecurityLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据库的安全级别枚举。请使用枚举名称而非枚举值。数据库的安全等级仅支持由低向高设置，不支持由高向低设置。
 > 说明
@@ -26,7 +26,7 @@
 
 ## EncryptionAlgo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据库的加密方式枚举。请使用枚举名称而非枚举值。
 
@@ -40,7 +40,7 @@
 
 ## HmacAlgo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据库的HMAC算法枚举。请使用枚举名称而非枚举值。
 
@@ -54,7 +54,7 @@
 
 ## KdfAlgo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据库的PBKDF2算法枚举。请使用枚举名称而非枚举值。
 
@@ -68,7 +68,7 @@
 
 ## Tokenizer^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述fts（全文搜索）场景下使用的分词器枚举。请使用枚举名称而非枚举值。
 
@@ -192,7 +192,7 @@ export default class EntryAbility extends UIAbility {
 
 ## AssetStatus^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述资产附件的状态枚举。请使用枚举名称而非枚举值。
 
@@ -210,7 +210,7 @@ export default class EntryAbility extends UIAbility {
 
 ## SyncMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指数据库同步模式。请使用枚举名称而非枚举值。
 
@@ -224,7 +224,7 @@ export default class EntryAbility extends UIAbility {
 
 ## Origin^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 表示数据来源。请使用枚举名称而非枚举值。
 
@@ -238,7 +238,7 @@ export default class EntryAbility extends UIAbility {
 
 ## Field^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 用于谓词查询条件的特殊字段。请使用枚举名称而非枚举值。
 
@@ -256,7 +256,7 @@ export default class EntryAbility extends UIAbility {
 
 ## SubscribeType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述订阅类型。请使用枚举名称而非枚举值。
 
@@ -269,7 +269,7 @@ export default class EntryAbility extends UIAbility {
 
 ## RebuildType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述数据库重建类型的枚举。请使用枚举名称而非枚举值。
 
@@ -283,7 +283,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ChangeType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述数据变更类型的枚举。请使用枚举名称而非枚举值。
 
@@ -296,7 +296,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DistributedType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述表的分布式类型的枚举。请使用枚举名称而非枚举值。
 
@@ -307,7 +307,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ConflictResolution^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 插入和修改接口的冲突解决模式。请使用枚举名称而非枚举值。
 
@@ -324,7 +324,7 @@ export default class EntryAbility extends UIAbility {
 
 ## AssetConflictPolicy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 资产冲突策略枚举。请使用枚举名称而非枚举值。
 
@@ -342,7 +342,7 @@ export default class EntryAbility extends UIAbility {
 
 ## Progress^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述端云同步过程的枚举。请使用枚举名称而非枚举值。
 
@@ -356,7 +356,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ProgressCode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示端云同步过程的状态。请使用枚举名称而非枚举值。
 
@@ -376,7 +376,7 @@ export default class EntryAbility extends UIAbility {
 
 ## TransactionType^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述创建事务对象的枚举。请使用枚举名称而非枚举值。
 
@@ -390,7 +390,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ColumnType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述数据库列存储类型的枚举。请使用枚举名称而非枚举值。
 
@@ -410,7 +410,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DistributedTableType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 分布式表类型的枚举。请使用枚举名称而非枚举值。此配置项为数据库级配置，如果数据库中有多张分布式表，则所有表必须使用相同的分布式表类型，且不支持切换升级。
 
@@ -425,7 +425,7 @@ export default class EntryAbility extends UIAbility {
 
 ## SyncResultCode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述设备同步状态的枚举。请使用枚举名称而非枚举值。
 

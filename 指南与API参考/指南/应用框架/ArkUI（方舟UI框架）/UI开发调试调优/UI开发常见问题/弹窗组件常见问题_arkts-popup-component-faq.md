@@ -16,7 +16,7 @@ Popup气泡优先在开发者设置的placement位置显示，当空间不足时
 
 1. Popup气泡的默认显示区域是绑定组件以外的窗口区域，如下示意图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/8lgxCSuXS-eT1634H-1VFg/zh-cn_image_0000002798151712.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=42CC92F7D375FA63A83F78D0B2977E2BB6AAAD07981AB32ACBD7274298732112)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/e4AQbrkVTMehRqvZenyDLg/zh-cn_image_0000002801307130.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0150A960EB5DB5DF98F6EB5261700F11BCFBE69F2AE48D054C6FB0DEF18BC1DA)
 2. 如果设置的位置可用空间不够完整显示气泡，ArkUI框架会判断该位置的镜像位置是否可以显示。例如Placement.Bottom的镜像位置是Placement.Top，Placement.Left的镜像位置是Placement.Right。
 
 3. 如果镜像位置的空间仍然不足，会切换到另一轴方向的位置显示，即跨轴避让（cross-axis fallback）。例如垂直方向（Top/Bottom）都不够时，会尝试水平方向（Left/Right），反之亦然。

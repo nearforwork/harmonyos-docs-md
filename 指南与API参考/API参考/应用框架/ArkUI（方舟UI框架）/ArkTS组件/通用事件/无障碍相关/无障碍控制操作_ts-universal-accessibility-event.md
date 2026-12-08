@@ -1,6 +1,6 @@
 # 无障碍控制操作
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 在开启无障碍模式后，本模块提供无障碍控制操作拦截和无障碍节点获焦/失焦状态监听能力。开发者可通过onAccessibilityFocus监听组件的获焦与失焦状态变化，通过onAccessibilityActionIntercept在无障碍控制操作触发前进行拦截判断，适用于需要在无障碍模式下自定义组件交互逻辑的场景。
 > 说明
@@ -13,7 +13,7 @@
 
 ## onAccessibilityFocus
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAccessibilityFocus(callback: AccessibilityFocusCallback): T
 
@@ -39,7 +39,7 @@ onAccessibilityFocus(callback: AccessibilityFocusCallback): T
 
 ## AccessibilityFocusCallback
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AccessibilityFocusCallback = (isFocus: boolean) => void
 
@@ -59,7 +59,7 @@ type AccessibilityFocusCallback = (isFocus: boolean) => void
 
 ## onAccessibilityActionIntercept^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onAccessibilityActionIntercept(callback: AccessibilityActionInterceptCallback): T
 
@@ -85,7 +85,7 @@ onAccessibilityActionIntercept(callback: AccessibilityActionInterceptCallback): 
 
 ## AccessibilityActionInterceptCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type AccessibilityActionInterceptCallback = (action: AccessibilityAction) => AccessibilityActionInterceptResult
 
@@ -111,7 +111,7 @@ type AccessibilityActionInterceptCallback = (action: AccessibilityAction) => Acc
 
 ## AccessibilityAction^20+^枚举说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 定义组件当前触发的无障碍控制操作类型。
 
@@ -128,7 +128,7 @@ type AccessibilityActionInterceptCallback = (action: AccessibilityAction) => Acc
 
 ## AccessibilityActionInterceptResult^20+^枚举说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 定义AccessibilityActionInterceptCallback的无障碍控制操作拦截结果。
 
@@ -146,11 +146,11 @@ type AccessibilityActionInterceptCallback = (action: AccessibilityAction) => Acc
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置onAccessibilityActionIntercept拦截点击事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示在无障碍模式下，通过onAccessibilityActionIntercept事件在Toggle组件点击事件触发前进行拦截，并由开发者确认是否放行该点击事件。
 
@@ -205,7 +205,7 @@ struct OnAccessibilityActionInterceptExample {
 
 ### 示例2（设置onAccessibilityFocus回调函数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，当获焦、失焦状态发生变化时，触发该回调函数。本示例展示了[onAccessibilityFocus](#onaccessibilityfocus)的基本用法，聚焦到"onAccessibilityFocus takes effect"时，会打印"[testingTag] isFocus current is true"，当聚焦到"onAccessibilityFocus takes effect"以外的位置时，会打印"[testingTag] isFocus current is false"。
 

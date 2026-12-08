@@ -1,6 +1,6 @@
 # DRM_MediaKeySystemInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct DRM_MediaKeySystemInfo DRM_MediaKeySystemInfo
@@ -8,7 +8,7 @@ typedef struct DRM_MediaKeySystemInfo DRM_MediaKeySystemInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 DRM_MediaKeySystemInfo类型，DRM媒体密钥系统信息结构体，用于存储和管理DRM媒体密钥系统相关信息。
 

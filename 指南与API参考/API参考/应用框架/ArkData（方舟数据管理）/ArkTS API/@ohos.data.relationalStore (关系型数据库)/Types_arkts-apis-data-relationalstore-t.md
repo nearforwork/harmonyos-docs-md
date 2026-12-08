@@ -1,6 +1,6 @@
 # Types
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## Assets^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Assets = Asset[]
 
@@ -22,7 +22,7 @@ type Assets = Asset[]
 
 ## ValueType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValueType = null | number | string | boolean | Uint8Array | Asset | Assets | Float32Array | bigint
 
@@ -44,7 +44,7 @@ type ValueType = null | number | string | boolean | Uint8Array | Asset | Assets 
 
 ## ValuesBucket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValuesBucket = Record<string, ValueType>
 
@@ -58,7 +58,7 @@ type ValuesBucket = Record<string, ValueType>
 
 ## PRIKeyType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PRIKeyType = number | string
 
@@ -73,7 +73,7 @@ type PRIKeyType = number | string
 
 ## UTCTime^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UTCTime = Date
 
@@ -87,7 +87,7 @@ type UTCTime = Date
 
 ## ModifyTime^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ModifyTime = Map<PRIKeyType, UTCTime>
 
@@ -101,7 +101,7 @@ type ModifyTime = Map<PRIKeyType, UTCTime>
 
 ## RowData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type RowData = Array<ValueType>
 
@@ -117,7 +117,7 @@ type RowData = Array<ValueType>
 
 ## RowsData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type RowsData = Array<RowData>
 

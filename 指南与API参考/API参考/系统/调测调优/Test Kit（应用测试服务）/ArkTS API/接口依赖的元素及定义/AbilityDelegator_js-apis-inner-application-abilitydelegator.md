@@ -1,6 +1,6 @@
 # AbilityDelegator
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AbilityDelegator是用于调度和管理UIAbility测试生命周期的代理控制器，它通过AbilityMonitor机制来监听和管理[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)生命周期的变化。例如获取UIAbility当前状态（如是否已创建/是否在前台等）、查询当前获焦的UIAbility、等待UIAbility进入某个生命周期节点（如等待UIAbility进入onForeground）、启动指定UIAbility、设置超时机制等功能。
 
@@ -13,7 +13,7 @@ AbilityDelegator是用于调度和管理UIAbility测试生命周期的代理控�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { abilityDelegatorRegistry } from '@kit.TestKit';
@@ -21,11 +21,11 @@ import { abilityDelegatorRegistry } from '@kit.TestKit';
 
 ## AbilityDelegator
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### addAbilityMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 addAbilityMonitor(monitor: AbilityMonitor, callback: AsyncCallback<void>): void
 
@@ -80,7 +80,7 @@ abilityDelegator.addAbilityMonitor(monitor, (error: BusinessError) => {
 
 ### addAbilityMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 addAbilityMonitor(monitor: AbilityMonitor): Promise<void>
 
@@ -134,7 +134,7 @@ abilityDelegator.addAbilityMonitor(monitor).then(() => {
 
 ### addAbilityMonitorSync^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 addAbilityMonitorSync(monitor: AbilityMonitor): void
 
@@ -182,7 +182,7 @@ abilityDelegator.addAbilityMonitorSync(monitor);
 
 ### removeAbilityMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 removeAbilityMonitor(monitor: AbilityMonitor, callback: AsyncCallback<void>): void
 
@@ -234,7 +234,7 @@ abilityDelegator.removeAbilityMonitor(monitor, (error: BusinessError) => {
 
 ### removeAbilityMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 removeAbilityMonitor(monitor: AbilityMonitor): Promise<void>
 
@@ -289,7 +289,7 @@ abilityDelegator.removeAbilityMonitor(monitor).then(() => {
 
 ### removeAbilityMonitorSync^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 removeAbilityMonitorSync(monitor: AbilityMonitor): void
 
@@ -336,7 +336,7 @@ abilityDelegator.removeAbilityMonitorSync(monitor);
 
 ### waitAbilityMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 waitAbilityMonitor(monitor: AbilityMonitor, callback: AsyncCallback<UIAbility>): void
 
@@ -391,7 +391,7 @@ abilityDelegator.waitAbilityMonitor(monitor, (error: BusinessError, data: UIAbil
 
 ### waitAbilityMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 waitAbilityMonitor(monitor: AbilityMonitor, timeout: number, callback: AsyncCallback<UIAbility>): void
 
@@ -453,7 +453,7 @@ abilityDelegator.waitAbilityMonitor(monitor, timeout, (error: BusinessError, dat
 
 ### waitAbilityMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 waitAbilityMonitor(monitor: AbilityMonitor, timeout?: number): Promise<UIAbility>
 
@@ -509,7 +509,7 @@ abilityDelegator.waitAbilityMonitor(monitor).then((data: UIAbility) => {
 
 ### getAppContext
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getAppContext(): Context
 
@@ -539,7 +539,7 @@ let context = abilityDelegator.getAppContext();
 
 ### getAbilityState
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getAbilityState(ability: UIAbility): number
 
@@ -593,7 +593,7 @@ abilityDelegator.getCurrentTopAbility((err: BusinessError, data: UIAbility) => {
 
 ### getCurrentTopAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getCurrentTopAbility(callback: AsyncCallback<UIAbility>): void
 
@@ -637,7 +637,7 @@ abilityDelegator.getCurrentTopAbility((err: BusinessError, data: UIAbility) => {
 
 ### getCurrentTopAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getCurrentTopAbility(): Promise<UIAbility>
 
@@ -679,7 +679,7 @@ abilityDelegator.getCurrentTopAbility().then((data: UIAbility) => {
 
 ### startAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 startAbility(want: Want, callback: AsyncCallback<void>): void
 
@@ -744,7 +744,7 @@ abilityDelegator.startAbility(want, (err: BusinessError, data: void) => {
 
 ### startAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 startAbility(want: Want): Promise<void>
 
@@ -809,7 +809,7 @@ abilityDelegator.startAbility(want).then((data: void) => {
 
 ### doAbilityForeground
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 doAbilityForeground(ability: UIAbility, callback: AsyncCallback<void>): void
 
@@ -865,7 +865,7 @@ abilityDelegator.getCurrentTopAbility((err: BusinessError, data: UIAbility) => {
 
 ### doAbilityForeground
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 doAbilityForeground(ability: UIAbility): Promise<void>
 
@@ -918,7 +918,7 @@ abilityDelegator.getCurrentTopAbility((err: BusinessError, data: UIAbility) => {
 
 ### doAbilityBackground
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 doAbilityBackground(ability: UIAbility, callback: AsyncCallback<void>): void
 
@@ -966,7 +966,7 @@ abilityDelegator.getCurrentTopAbility((err: BusinessError, data: UIAbility) => {
 
 ### doAbilityBackground
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 doAbilityBackground(ability: UIAbility): Promise<void>
 
@@ -1019,7 +1019,7 @@ abilityDelegator.getCurrentTopAbility((err: BusinessError, data: UIAbility) => {
 
 ### printSync
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 printSync(msg: string): void
 
@@ -1057,7 +1057,7 @@ abilityDelegator.printSync(msg);
 
 ### print
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 print(msg: string, callback: AsyncCallback<void>): void
 
@@ -1091,7 +1091,7 @@ abilityDelegator.print(msg, (err: BusinessError) => {
 
 ### print
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 print(msg: string): Promise<void>
 
@@ -1129,7 +1129,7 @@ abilityDelegator.print(msg).then(() => {
 
 ### executeShellCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 executeShellCommand(cmd: string, callback: AsyncCallback<ShellCmdResult>): void
 
@@ -1168,7 +1168,7 @@ abilityDelegator.executeShellCommand(cmd, (err: BusinessError, data: abilityDele
 
 ### executeShellCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 executeShellCommand(cmd: string, timeoutSecs: number, callback: AsyncCallback<ShellCmdResult>): void
 
@@ -1206,7 +1206,7 @@ abilityDelegator.executeShellCommand(cmd, timeout, (err: BusinessError, data: ab
 
 ### executeShellCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 executeShellCommand(cmd: string, timeoutSecs?: number): Promise<ShellCmdResult>
 
@@ -1248,7 +1248,7 @@ abilityDelegator.executeShellCommand(cmd, timeout).then((data) => {
 
 ### finishTest
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 finishTest(msg: string, code: number, callback: AsyncCallback<void>): void
 
@@ -1292,7 +1292,7 @@ abilityDelegator.finishTest(msg, 0, (err: BusinessError) => {
 
 ### finishTest
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 finishTest(msg: string, code: number): Promise<void>
 
@@ -1340,7 +1340,7 @@ abilityDelegator.finishTest(msg, 0).then(() => {
 
 ### addAbilityStageMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 addAbilityStageMonitor(monitor: AbilityStageMonitor, callback: AsyncCallback<void>): void
 
@@ -1385,7 +1385,7 @@ abilityDelegator.addAbilityStageMonitor({
 
 ### addAbilityStageMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 addAbilityStageMonitor(monitor: AbilityStageMonitor): Promise<void>
 
@@ -1434,7 +1434,7 @@ abilityDelegator.addAbilityStageMonitor({
 
 ### addAbilityStageMonitorSync^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 addAbilityStageMonitorSync(monitor: AbilityStageMonitor): void
 
@@ -1475,7 +1475,7 @@ abilityDelegator.addAbilityStageMonitorSync({
 
 ### removeAbilityStageMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 removeAbilityStageMonitor(monitor: AbilityStageMonitor, callback: AsyncCallback<void>): void
 
@@ -1520,7 +1520,7 @@ abilityDelegator.removeAbilityStageMonitor({
 
 ### removeAbilityStageMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 removeAbilityStageMonitor(monitor: AbilityStageMonitor): Promise<void>
 
@@ -1569,7 +1569,7 @@ abilityDelegator.removeAbilityStageMonitor({
 
 ### removeAbilityStageMonitorSync^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 removeAbilityStageMonitorSync(monitor: AbilityStageMonitor): void
 
@@ -1610,7 +1610,7 @@ abilityDelegator.removeAbilityStageMonitorSync({
 
 ### waitAbilityStageMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 waitAbilityStageMonitor(monitor: AbilityStageMonitor, callback: AsyncCallback<AbilityStage>): void
 
@@ -1656,7 +1656,7 @@ abilityDelegator.waitAbilityStageMonitor({
 
 ### waitAbilityStageMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 waitAbilityStageMonitor(monitor: AbilityStageMonitor, timeout?: number): Promise<AbilityStage>
 
@@ -1707,7 +1707,7 @@ abilityDelegator.waitAbilityStageMonitor({
 
 ### waitAbilityStageMonitor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 waitAbilityStageMonitor(monitor: AbilityStageMonitor, timeout: number, callback: AsyncCallback<AbilityStage>): void
 
@@ -1755,7 +1755,7 @@ abilityDelegator.waitAbilityStageMonitor({
 
 ### setMockList^11+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 setMockList(mockList: Record<string, string>): void
 

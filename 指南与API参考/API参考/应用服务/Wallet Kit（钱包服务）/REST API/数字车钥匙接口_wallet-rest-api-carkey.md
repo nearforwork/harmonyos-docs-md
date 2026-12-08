@@ -618,7 +618,7 @@ Content-Type: application/json; charset=UTF-8
 |:-------------|:-----------------|:-----|:---|:--------------------------------------------------------|
 |requestBody|passTypeIdentifier|String|是|创建Wallet Kit服务时注册的服务号，需要开发者到华为AGC网站申请。|
 |requestBody|serialNumber|String|是|车钥匙卡片在华为钱包云服务器中的卡号，回调时以便发卡方根据此值识别具体的卡券记录。|
-|requestBody|transPublicKey|String|是|用于加密返回的对称秘钥，用于对返回的数据做数字信封。|
+|requestBody|transPublicKey|String|是|对称密钥，用于对返回的数据做数字信封。|
 |requestBody|userDeviceId|String|是|用户在当前设备上的唯一标识。|
 |requestBody|transId|String|是|请求唯一标识，为随机数。|
 |requestBody|vehicleType|String|否|车辆标识类型，mac：车端蓝牙MAC地址、vin：车辆VIN码、readerId：NFC读头标识。默认值为mac。|
@@ -714,7 +714,7 @@ Content-Type: application/json; charset=UTF-8
 |:----------|:---|:-----|:----------------------------|
 |signType|是|String|签名方式，固定值：'SHA256WithRSA/PSS'。|
 |sign|是|String|对整个消息体的签名值。|
-|signVersion|否|String|本次签名使用的秘钥版本号，默认值为0。|
+|signVersion|否|String|本次签名使用的密钥版本号，默认值为0。|
 |version|是|String|接口版本号，固定值：'V2'。|
 
 **Request Body**

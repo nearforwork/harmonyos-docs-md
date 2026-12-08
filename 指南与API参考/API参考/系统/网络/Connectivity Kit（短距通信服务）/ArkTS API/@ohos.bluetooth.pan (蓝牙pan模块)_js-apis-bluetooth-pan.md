@@ -1,6 +1,6 @@
 # @ohos.bluetooth.pan (蓝牙pan模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供基于蓝牙个人局域网协议（Personal Area Networking，[PAN](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#pan)）的蓝牙共享网络能力，支持本端作为[NAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#nap)设备和[PANU](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#panu)设备查询PAN支持状态、网络共享状态及获取连接状态等，适用于需要通过蓝牙实现个人局域网共享网络的场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { pan } from '@kit.ConnectivityKit';
@@ -17,7 +17,7 @@ import { pan } from '@kit.ConnectivityKit';
 
 ## BaseProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BaseProfile = baseProfile.BaseProfile
 
@@ -33,7 +33,7 @@ type BaseProfile = baseProfile.BaseProfile
 
 ## pan.createPanProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPanProfile(): PanProfile
 
@@ -71,7 +71,7 @@ try {
 
 ## PanProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示蓝牙PAN通信的实例，提供查询本端PAN支持状态、网络共享状态等能力，适用于蓝牙个人局域网共享网络场景。
 
@@ -80,7 +80,7 @@ try {
 
 ### isPanSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isPanSupported(): boolean
 

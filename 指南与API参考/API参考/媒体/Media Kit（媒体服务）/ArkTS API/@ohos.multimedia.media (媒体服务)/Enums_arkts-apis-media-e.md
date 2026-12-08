@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## AVErrorCode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Media错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-media)类型枚举。
 
@@ -46,7 +46,7 @@
 
 ## MediaType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体类型枚举。
 
@@ -65,7 +65,7 @@
 
 ## CodecMimeType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Codec MIME类型枚举。
 
@@ -90,7 +90,7 @@ Codec MIME类型枚举。
 
 ## AacProfile^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 高级音频编码（AAC）类型枚举。
 
@@ -106,7 +106,7 @@ Codec MIME类型枚举。
 
 ## MediaDescriptionKey^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体信息描述枚举。
 
@@ -136,7 +136,7 @@ Codec MIME类型枚举。
 
 ## FetchResult^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示批量获取缩略图操作结果的枚举。
 
@@ -152,7 +152,7 @@ Codec MIME类型枚举。
 
 ## PlaybackInfoKey^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放信息描述枚举。
 
@@ -168,7 +168,7 @@ Codec MIME类型枚举。
 
 ## PlaybackMetricsKey^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示播放器指标信息的枚举。
 
@@ -190,7 +190,7 @@ Codec MIME类型枚举。
 
 ## BufferingInfoType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 缓存事件类型枚举。
 
@@ -207,7 +207,7 @@ Codec MIME类型枚举。
 
 ## SoundInterruptMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示在SoundPool中，同一ID的音频在播放时的打断模式的枚举。
 
@@ -222,7 +222,7 @@ Codec MIME类型枚举。
 
 ## StateChangeReason^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示播放或录制实例状态机切换原因的枚举，伴随state一起上报。
 
@@ -237,7 +237,7 @@ Codec MIME类型枚举。
 
 ## SeekMode^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频播放的Seek模式枚举，可通过seek方法作为参数传递下去。
 
@@ -252,7 +252,7 @@ Codec MIME类型枚举。
 
 ## SwitchMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示视频播放的selectTrack模式枚举。
 
@@ -268,7 +268,7 @@ Codec MIME类型枚举。
 
 ## PlaybackSpeed^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频播放的倍速枚举，可通过setSpeed方法作为参数传递下去。
 
@@ -291,7 +291,7 @@ Codec MIME类型枚举。
 
 ## VideoScaleType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，视频缩放模式。
 
@@ -307,7 +307,7 @@ Codec MIME类型枚举。
 
 ## AudioSourceType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示视频录制中音频源类型的枚举。
 
@@ -324,7 +324,7 @@ Codec MIME类型枚举。
 
 ## VideoSourceType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示视频录制中视频源类型的枚举。
 
@@ -337,7 +337,7 @@ Codec MIME类型枚举。
 
 ## ContainerFormatType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示容器格式类型的枚举，缩写为CFT。
 
@@ -354,7 +354,7 @@ Codec MIME类型枚举。
 
 ## FileGenerationMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示创建媒体文件模式的枚举。
 
@@ -367,7 +367,7 @@ Codec MIME类型枚举。
 
 ## HdrType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示视频HDR类型的枚举。
 
@@ -380,7 +380,7 @@ Codec MIME类型枚举。
 
 ## AVImageQueryOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 需要获取的缩略图时间点与视频帧的对应关系。
 
@@ -397,7 +397,7 @@ Codec MIME类型枚举。
 
 ## LoadingRequestError^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，数据加载过程中状态变化的原因。
 
@@ -417,7 +417,7 @@ Codec MIME类型枚举。
 
 ## AVMimeTypes^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体MIME类型，通过[setMimeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-mediasource#setmimetype12)设置。
 
@@ -431,7 +431,7 @@ Codec MIME类型枚举。
 
 ## AVScreenCaptureRecordPreset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 进行屏幕录制时的编码、封装格式参数的枚举。
 
@@ -444,7 +444,7 @@ Codec MIME类型枚举。
 
 ## AVScreenCaptureStateCode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 屏幕录制的状态回调。
 
@@ -470,7 +470,7 @@ Codec MIME类型枚举。
 
 ## AVScreenCaptureFillMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 进行屏幕录制时视频填充模式的枚举。
 
@@ -483,7 +483,7 @@ Codec MIME类型枚举。
 
 ## PickerMode^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+
 
 表示屏幕录制Picker模式的枚举。
 
@@ -501,7 +501,7 @@ Codec MIME类型枚举。
 
 ## AVMetricsEventType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示媒体服务支持的指标事件的枚举。
 
@@ -519,7 +519,7 @@ Codec MIME类型枚举。
 
 ## PlaylistLoopMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示播放列表循环模式的枚举。
 
@@ -540,7 +540,7 @@ Codec MIME类型枚举。
 
 ## AudioEncoder^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 6开始支持，从API version 8开始废弃，建议使用[CodecMimeType](#codecmimetype8)替代。
@@ -559,7 +559,7 @@ Codec MIME类型枚举。
 
 ## AudioOutputFormat^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 6开始支持，从API version 8开始废弃，建议使用[ContainerFormatType](#containerformattype8)替代。
@@ -578,7 +578,7 @@ Codec MIME类型枚举。
 
 ## MediaErrorCode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体服务错误类型枚举。
 > 说明

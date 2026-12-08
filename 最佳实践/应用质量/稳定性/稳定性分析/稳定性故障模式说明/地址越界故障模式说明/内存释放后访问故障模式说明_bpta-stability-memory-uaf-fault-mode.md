@@ -114,7 +114,7 @@
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/5ReOgVFrSJCfNpoXdXf3uQ/zh-cn_image_0000002729491381.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB66805D8A133378830BCC1B1619645E452020AD77FAE14BD7D7874794249CE1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/1x_n2VdmQjCznS0EtKX5ZQ/zh-cn_image_0000002829205155.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=70E466F337321FDC04FBA8A3E8ABCF712AF8ED633691983379B5AD4D4C7B263F)
 
    1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过*ptr读取堆内存。
 
@@ -196,7 +196,7 @@
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/tDNFHqstTr-qubvrMYPZcA/zh-cn_image_0000002699892008.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=B747D8C1F9181E897B16B2DC6C4C5DA7DFC02E9D943ADE721635F041BA7FEC15 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Qg9Rld0VR8iLIDZvB8y5uQ/zh-cn_image_0000002800685290.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=01FB8D3F3200D65039803BEFCC6CA75B438CE6057F70814A244A42BD669F88EB "单击放大")
 
    1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
 
@@ -327,7 +327,7 @@
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/lGZ7D71XTJ-wj1tbuvoiWQ/zh-cn_image_0000002729611335.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E55D565058A005336CC3144C19EFE0C320A6887084E834DA7C73E21DF7E847)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/3i2v-1IZTJCM4VtHmRoEIg/zh-cn_image_0000002800525342.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=27A8C645D9CBBF95D04C42B97DB88D9056C56FFB70D2F1F62FE58A22FA33C4F7)
 
    1号位置对应分配栈，通过new int(42)申请堆内存；2号位置对应释放栈，通过delete ptr释放堆内存；3号位置对应报错栈，通过*ptr读取堆内存。
 
@@ -439,7 +439,7 @@
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/jJZg1q3lRpSGibGJSxDAWw/zh-cn_image_0000002699732126.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=E88648FA91EA575E376C7E46F22C6CAE6816C3AFE70B1764DD573580B9723390 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/MFG-icyCRgS2UMmWEOvbOA/zh-cn_image_0000002829085205.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E8643A408191ADA94BE4A67C1FB20CD015465B57AB34DB6FBDDCF0D27FBE115 "单击放大")
 
    1号位置对应报错栈，通过ptr[0] = 42写入堆内存；2号位置对应分配栈，通过new char[50]申请堆内存；3号位置提交异步任务；4号位置对应释放栈，通过delete[] buffer释放堆内存。
 
@@ -540,7 +540,7 @@
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/agLVnbFzSAezg7KhHKR06Q/zh-cn_image_0000002729491383.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2590A7F9CD29FBDE60954B4EEB780CDF18160C6B6AABEB2DC4BC8D5B0C9B0FCF "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/cBgUWkIYTkmIsISCi7GErg/zh-cn_image_0000002800685292.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=33084B059B8ACCE6978BC972C6EF2EE44F0E3FCD01B5C9A4851C71A4019C25F6 "单击放大")
 
    1号位置对应分配栈，通过malloc(1024)申请1024字节堆内存；2号位置对应释放栈，通过free(ptr)释放该内存；3号位置对应报错栈，通过ptr[0] = 1再次访问已经释放的内存。
 
@@ -599,7 +599,7 @@
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等解析工具，定位到具体业务代码行，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/MwPRKfLpR8uP4RVdTHTu-g/zh-cn_image_0000002699892010.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC305B1258D86F5E697EB3E36AD28EB4E6CBD27FED2F7F4AE937C8DFD5E35232 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/dBvzG7SiS7SBqjzcGTz02Q/zh-cn_image_0000002829205157.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=043111BAFE80C05F219F4B95549CD31AA7D6A41BDCF7EB200AAF834550ACB864 "单击放大")
 
    1号位置通过new char[UAF_ALLOC_SIZE]申请50字节堆内存，2号位置提交异步任务，3号位置通过delete[]释放堆内存，4号位置对应报错栈，在异步回调中通过ctx->freed_ptrs[i][0] = 42再次访问已经释放的内存。
 
@@ -722,7 +722,7 @@
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/rmwzH6vLTmahcCPDgStzow/zh-cn_image_0000002729611337.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F60EF18E4867CBC9CA8B611320B34BCB8EB225E4752D99EA805CF9692343BD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/hID6FzxRR-idy4EI_1w1AQ/zh-cn_image_0000002800525344.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=A17C1ADD2A7516BB000A3831C4F29138C899DFB1AA0ACCD792B35629AC479BDB "单击放大")
    1. 定义函数内局部指针ptr。
    2. 在代码块中，定义局部数组local。
    3. 在代码块中，将局部数组local的0号元素的地址赋值给指针对象ptr。
@@ -793,7 +793,7 @@
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/bSm6SYhbRYeMtBj0yy5YNA/zh-cn_image_0000002699732128.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=38B113126167D598117CB43F7B00B4D328166E776136568918DB734DEB30FEBD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/xuW2V50uSxO9-zzJ3r079A/zh-cn_image_0000002800525338.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=61DECCD4BEA0F09B6FCE983B71C5300D0E2809427791DFC43CA45D4264768303 "单击放大")
    1. 定义全局指针gp。
    2. 在代码块中，定义局部数组x。
    3. 在代码块中，将局部数组1号元素的地址赋值给指针对象gp。
@@ -862,7 +862,7 @@
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ep1x1TSxTSmX6GzMgPntyw/zh-cn_image_0000002729491385.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=67770A275F48AA04465453CCCE0EADB920D1201C2305B86A94478A2A1EC52FF4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/fDLPKu4yRO6Ke45h43zGjQ/zh-cn_image_0000002829085207.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=486A37C8211C3F070E3AA8BF52823196FA389809954A443C781995AF9C75D409 "单击放大")
    1. 定义指针heapP，并通过new int[100]申请堆内存。
    2. 在代码块中，定义局部数组x。
    3. 将局部数组x的偏移地址赋值给heapP，此时heapP转而指向栈对象x。
@@ -963,7 +963,7 @@
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/X4YSM61aSsSQmHSotlhMPQ/zh-cn_image_0000002699892012.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=84D57DC7F9F7E1D313E3984F51076F02BEA113F10EB2EBCB52406190AC18276A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/ZezWtcDQS6iBGz9naB49uQ/zh-cn_image_0000002800685294.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=F64AACD72F5E61AE501364FADB3B0138846998B43D8FE0BF93FE6F54207A464F "单击放大")
    1. 定义函数内局部指针对象ptr。
    2. 在代码块中定义局部数组local。
    3. 在代码块中，将local的0号元素地址赋值给ptr。
@@ -1064,7 +1064,7 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/W7QAOZW8Tp686SXsescN5w/zh-cn_image_0000002729611339.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=B37A05474F2D12CF6CE785AF289890ACC4FF1C5C3BAB21954C6FFBC07A47117D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/gkKbveNQQuymiNw1x4YfuA/zh-cn_image_0000002800685288.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=63B334E9AB43D3FC7A17961C11DE27AFFD7ECA7E8B063DD896AD7B2E6C758E46 "单击放大")
    1. TriggerStackUseAfterReturn()调用LeafFuncOfTriggerStackUseAfterReturn()。
    2. LeafFuncOfTriggerStackUseAfterReturn()在函数栈中定义局部变量local_buffer。
    3. 将local_buffer的地址保存到全局指针g_ptr中。
@@ -1137,7 +1137,7 @@ TriggerStackUseAfterScope()将代码块内局部数组local的地址保存到函
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/99T6Wv5nTb--tdR7dfizdQ/zh-cn_image_0000002699732130.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C1DAF2A0E8A64D40A1EAA5B46B9F9665EB449856051D7CE2ECA34FC72F8D661 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/YFxNZbodT9mv20aB-OkNGQ/zh-cn_image_0000002800525340.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDF17A5B785DA39C8B60EBE7D8751BE8FDB568B4E7AC8638BA950C9D4556475D "单击放大")
    1. 在StackUseAfterReturn()中定义局部指针ptr，并通过new int申请堆内存，使ptr初始指向该堆对象。
    2. 调用FunctionThatEscapesLocalObject()并传入ptr的地址，在函数内定义局部数组local。
    3. 将local的1号元素地址赋值给ptr，此时ptr转而指向局部栈对象local。

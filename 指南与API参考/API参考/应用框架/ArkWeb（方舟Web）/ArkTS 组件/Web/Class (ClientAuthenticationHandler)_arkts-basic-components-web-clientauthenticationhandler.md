@@ -1,6 +1,6 @@
 # Class (ClientAuthenticationHandler)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ClientAuthenticationHandler是Web组件中处理SSL客户端证书认证请求的类。当服务器请求客户端证书进行TLS双向认证时，该处理器通过onClientAuthenticationRequest事件回调提供给应用，允许应用选择合适的证书凭据进行响应。示例代码参考[onClientAuthenticationRequest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-events#onclientauthenticationrequest9)事件。
 > 说明
@@ -13,7 +13,7 @@ ClientAuthenticationHandler是Web组件中处理SSL客户端证书认证请求�
 
 ## constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -23,7 +23,7 @@ ClientAuthenticationHandler的构造函数。
 
 ## confirm^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 confirm(priKeyFile : string, certChainFile : string): void
 
@@ -40,7 +40,7 @@ confirm(priKeyFile : string, certChainFile : string): void
 
 ## confirm^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 confirm(authUri : string): void
 
@@ -73,7 +73,7 @@ confirm(authUri : string): void
 
 ## confirm^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 confirm(identity: string, credentialTypeOrCertChainFile: CredentialType | string): void
 
@@ -101,7 +101,7 @@ confirm(identity: string, credentialTypeOrCertChainFile: CredentialType | string
 
 ## cancel^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(): void
 
@@ -111,7 +111,7 @@ cancel(): void
 
 ## ignore^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ignore(): void
 

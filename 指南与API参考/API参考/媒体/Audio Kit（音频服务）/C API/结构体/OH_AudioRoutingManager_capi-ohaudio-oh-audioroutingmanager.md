@@ -1,6 +1,6 @@
 # OH_AudioRoutingManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_AudioRoutingManager OH_AudioRoutingManager
@@ -8,7 +8,7 @@ typedef struct OH_AudioRoutingManager OH_AudioRoutingManager
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明音频路由管理器。该结构体用于管理音频路由及设备相关功能。
 

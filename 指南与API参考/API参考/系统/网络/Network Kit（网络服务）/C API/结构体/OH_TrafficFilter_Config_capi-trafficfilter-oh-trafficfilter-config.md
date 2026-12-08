@@ -1,6 +1,6 @@
 # OH_TrafficFilter_Config
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_Config {...} OH_TrafficFilter_Config
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_Config {...} OH_TrafficFilter_Config
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 NFQueue（Netfilter 框架里的一个"数据包排队通道"）配置结构体。
 
@@ -24,11 +24,11 @@ NFQueue（Netfilter 框架里的一个"数据包排队通道"）配置结构体�
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|

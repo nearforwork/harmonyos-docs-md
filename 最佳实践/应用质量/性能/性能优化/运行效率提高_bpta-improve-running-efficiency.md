@@ -5,22 +5,27 @@
 ## 变量声明
 
 * 对于初期明确不会改变的变量，尽量[使用const声明常量](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high-performance#section11738469467)。这里的常量包括基础类型和引用类型。通过const声明，可以确保地址不会变化，减少因误操作导致的赋值错误，从而避免逻辑改变，并在编辑时及时发现错误。
+
 * 对于number类型，编译器在优化时会区分int和double类型。开发者在初始化number类型的变量时[指定number的类型](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high-performance#section999716366470)，如果预期是整数类型就初始化为0，小数类型就初始化为0.0，避免将一个number类型初始化为undefined或者null。
+
 * ESObject主要用于ArkTS和TS/JS跨语言调用的类型标注。在非跨语言场景中使用ESObject会引入不必要的跨语言调用，造成额外性能开销。建议在非跨语言调用的场景下[减少使用ESObject](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high-performance#section7831352488)，引入明确的类型进行注释。
 
 ## 属性访问
 
 * 在要求性能的场景下，建议通过使用将全局变量存储为局部变量的方式来[减少变量的属性查找](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high-performance#section1754105654816)，访问局部变量比访问全局变量更快。重复访问同一变量会造成不必要的消耗，尤其是在循环中，对性能的影响更大。
+
 * 在ArkTS中，类结构的属性支持private、protected和public可访问修饰符。默认情况下，属性的可访问修饰符为public。[给类属性添加访问修饰符](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high-performance#section743155016482)选取适当的可访问修饰符可以提升代码的安全性、可读性。
 
 ## 数值计算与数据结构
 
 * 如果是纯数值计算的场合，推荐[数值计算使用TypedArray](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high-performance#section1169143314502)数据结构。TypedArray类型化数组是一种类似数组的对象，提供在内存缓冲区中访问原始二进制数据的机制。在图像数据处理和加解密计算中使用TypedArray可以提高数据处理效率，因为TypedArray基于ArrayBuffer实现，性能方面有显著提升。
+
 * 通过[选取合适的数据结构](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high-performance#section941819318528)提高运行效率。例如，使用Record作为临时容器处理属性存取逻辑，或使用HashMap实现快速读写键值。HashMap是ArkTS提供的高性能容器类，底层使用红黑树实现，支持高效的数据读写操作。
 
 ## 减少同文件大量export *导出方式和延迟加载
 
 * 由于依赖模块解析采用深度优先遍历，会从入口文件的第一个导入语句开始逐层查找，直到最后一个没有导入语句的模块。连接好该模块的导出变量后，再回到上一级模块重复此步骤。因此[减少同文件大量export *导出方式](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-high-performance#section1218510102815)，降低依赖模块解析、文件执行阶段耗时增长。
+
 * 当工具类中存在较多暴露函数或变量时，推荐按需引用使用到的变量，[延迟加载 (lazy import)](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-lazy-import)可以减少该阶段中.ets文件执行耗时，即减少文件中所有export变量的初始化过程。
 
 ## 通过路径展开提升运行效率
@@ -69,7 +74,7 @@ struct Index {
 }
 ```
 
-```screen
+```typescript
 // library\src\main\ets\Animals.ets
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -136,7 +141,7 @@ oh-package.json如下增加模块依赖library包：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/Eh_zopcIQGy5wHb5fvuaBg/zh-cn_image_0000002515417448.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=A82F9D71904FBF854D06A16C64C41A04BB408B5FCE77BFAD8586184849CB3D36 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/bKHFsw_yR1GQw3mKHmUf2A/zh-cn_image_0000002829303291.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B96F635AB14FB581CE494D266D64A2DE8182FFABB28A13647F4CAD3E0B49A902)
 
 **使用路径展开**
 
@@ -175,5 +180,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/tuzXMu2zRSacHvm31DbU6g/zh-cn_image_0000002515577362.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=78B0F8E6AB220505B47233110F700D4C6FB21CE0484D5457A4399862DE263B57 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HtrPtLVTTWqYAzyuBs0LNw/zh-cn_image_0000002800943410.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C034A239BF402DFA06A1419BA7EC1FF3AC571E512258CEE670C5FDCE5BC6EF17)
 

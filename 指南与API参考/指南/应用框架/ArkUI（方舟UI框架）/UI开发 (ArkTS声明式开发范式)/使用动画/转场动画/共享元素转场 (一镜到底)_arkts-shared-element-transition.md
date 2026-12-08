@@ -6,7 +6,7 @@
 
 |一帧切换效果|一镜到底效果|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/1EczzC-VRd-cp0s83ysN7Q/zh-cn_image_0000002826631431.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B0FC7786130AA6A69E0C5F1BC3FE512CB718D8B87839E58A27464FD63365B53)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/hoSjA1yFRHucEbvdXgV9ag/zh-cn_image_0000002826511489.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFB426035D63DC458E9D64FE9C7177958706249823448FF7B80018F2940C0F2F)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/QLs0xRUXTWCABN94e4x5PQ/zh-cn_image_0000002829706823.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=300C9A6C4BB19543F167DD8F5BFFE0478D6B6E8E017F2B42A3974AB6C130A4C8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/FmX7t6OSQx-4GrLFZ-eM7A/zh-cn_image_0000002829746767.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CEB16D8F9F23185B6FC1D13A8B30D4957FB05D79141B313649F258F5A68D124)|
 
 一镜到底的动效有多种实现方式，在实际开发过程中，应根据具体场景选择合适的方法进行实现。
 
@@ -185,7 +185,7 @@ export default struct Post {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/VYRRio9SRnaj_kiD1mmK5w/zh-cn_image_0000002798151492.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA7C0FD2BC4F6F76C1A5BD7E9A2550A2B9A717CA15BE8F8E790CACB76B0ACD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/m6PSN1T1QIa__8x6teuoYg/zh-cn_image_0000002801306914.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FC545DC3CE53B6D784563287336AD424910CF4A95B1F068CD2C06DDBD0AC873)
 
 ## 新建容器并跨容器迁移组件
 
@@ -569,7 +569,7 @@ export const deleteNode = (id: string) => {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/iz1zYQxwRdydICfrXfffIQ/zh-cn_image_0000002797991562.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=7371C0AAFE32C452B86BE21375CFE3BED54494C5AABABD7044A0D2218B12093C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/NMKGMWobQgauBHy_yLSgIg/zh-cn_image_0000002801146970.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9704478350B6195CDCB2CD2EC080A0E66D1A599C9DC0CB41248A1FEE8F408487)
 
 ### 结合Navigation使用
 
@@ -1341,7 +1341,7 @@ export const getMyNode = (): MyNodeController | undefined => {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/FT_ds5iMQCS9GuaZ81hPpg/zh-cn_image_0000002826631433.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1578A76DF88599FA5384BA029BABE6CF6590373BFD980B32DB449C7D2B7E281)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/VTTDnhC3SWqbGpPpQz8xbA/zh-cn_image_0000002829706825.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E1D88457DBD083FBC94843D6709873842809A20C095DF71E6E4513CBBCA8868)
 
 ### 结合BindSheet使用
 
@@ -1887,7 +1887,7 @@ export default class EntryAbility extends UIAbility {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/93IlKG4BSo-5UKKnouyhdw/zh-cn_image_0000002826511491.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA871EE62BF499E0D2D118D020462BC334DC0419112D2DC9BCE676A1F3C8E35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/1zgpiHmtRrujPAffavyEYA/zh-cn_image_0000002829746769.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB083624364187E97613C9E74B8038F2067ABE752384342EBA88184480D7B5F)
 
 ## 使用geometryTransition共享元素转场
 
@@ -1974,7 +1974,7 @@ struct IfElseGeometryTransition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/nI4xYnxhTn-cMLxSWDoEUA/zh-cn_image_0000002798151494.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=49DBF055758EFE843C0C31C62E44621B0A37BB663DA02B755BD76F9812916DD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/CMP8IdwRR4GAIEaPP_1YIQ/zh-cn_image_0000002801306916.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3474AC9F83B8BF5CE6B2B3F7B6CBF9838C95852D021E86C070C35C929B7B54A)
 
 ### geometryTransition结合模态转场使用
 
@@ -2183,7 +2183,7 @@ export default struct Post {
 
 效果为点击主页的头像后，弹出模态页面显示个人信息，并且两个页面之间的头像做一镜到底动效：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/udEI_33YRVqBjxbHOVpMaw/zh-cn_image_0000002797991564.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCEC93A2431A9E1F15985ADE2DE0AB94857F9A9664A7B443410668D0E1C7F14E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/HFi_TjIQRTyyrG_AG4fP4Q/zh-cn_image_0000002801146972.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E457D9DA6890A840440FB39D0801480A4822AF13BA0E972F57BB8A93F62B2329)
 
 ## 元素转场案例
 
@@ -2193,7 +2193,7 @@ export default struct Post {
 
   图片使用双指放大转场显示图片详情页。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xIwSMoC3QAOYkHIn9aVOyw/zh-cn_image_0000002826631435.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=21611D5E60123AA74F59489F91B1F21E2D3DD4015961FC9E15098351F40736D7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/wnONVNKcTX6--Mb6Vtlltg/zh-cn_image_0000002829706827.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8B5082293DF0BD68A4699E28F08CA7E3D66245E832F298FE8E0751ABD3A5E7)
 
   通过NodeContainer组件实现跨节点迁移，通过手势捏合来控制节点的上下树，达成一镜到底动效。
   1. 小图模式和大图模式分别为两个页面，通过监听expand值来进行页面切换。
@@ -2296,7 +2296,7 @@ export default struct Post {
 
   比如图片在九宫格中显示，点击查看大图，同时还支持手势下拉返回到九宫格。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/8AoZY-fNTrq3U7t5R9Gmsg/zh-cn_image_0000002826511493.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0B6200EC011ECBB54D599AEF2E8445A67174AC2E092C036E4B26FB550D9706F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/LnsFJxCORGScPIkIHjTiJw/zh-cn_image_0000002829746771.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD69E7EAB5C50A1926B520AA46C4B5CA0C06D525C21E3E54CEA9C89BCDE24F19)
 
   设置geometryTransition属性将图片首页和大图页面的图片绑定同一id值，结合属性动画效果实现一镜到底效果。核心代码如下：
   1. 首页通过网格布局实现三行三列图片布局，并给每个图片设置geometryTransition属性，绑定唯一id值，绑定共享的两个图片组件。
@@ -2372,7 +2372,7 @@ export default struct Post {
 
   图片从页面向半模态弹窗中转场显示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/cU4RubdWSJqcaW2UMfYMZw/zh-cn_image_0000002798151496.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=4221F3DED3EB6C7B06206ED285FFAF8EE8174FD25C3DCB3ACC68F378FC9798CA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/szRarTE5Rae4VzLQ-9yhow/zh-cn_image_0000002801306918.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=692B757BA656406494558F3DD71985B016842B7E97CC59E43440A8238819337C)
 
   利用NodeContainer组件实现跨节点迁移，将半模态SheetOptions()中的mode设置为SheetMode.EMBEDDED，该模式下新起的页面可以覆盖在半模态弹窗上，页面返回后该半模态依旧存在，半模态面板内容不丢失。通过属性动画，展示组件从初始界面至半模态页面的一镜到底动效，并在动画结束时关闭页面，并将该组件迁移至半模态页面。
   1. 创建NodeContainer节点类。
@@ -2474,7 +2474,7 @@ export default struct Post {
 
 搜索框点击后，转场到搜索结果页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/HPLnMdiiQN6GjQ8JJAEA3Q/zh-cn_image_0000002797991566.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED986B64A9C0D3B35C472D5A9B445A259816ED1D87918E851F4166623E6AB64B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/dEy4VJ0RRP65tUgRPvtV2Q/zh-cn_image_0000002801146974.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=27581B3C4D7EECF14FFE337E185B60F5E7232A05F5966C88652038C6EC750197)
 
 将搜索框首页与搜索框页面的Search组件同时设置geometryTransition属性，并绑定同一id值。设置显式动画和transition属性的转场效果，实现搜索框的一镜到底效果。
 
@@ -2511,7 +2511,7 @@ export default struct Post {
 
 在瀑布流或列表流布局中，当用户点击其中一个卡片或列表项时，应用将执行平滑的转场动画，引导用户从概览页面切换到详情页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/Aoujo8z0TbOpQXCJXXeYdA/zh-cn_image_0000002826631437.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B97BF42DAB70FE3FC174282BE6F7E8F7E7571B1CCA8FC2B0EB0C610928946CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/M9bumNr_TfGTQK_xIcvb5w/zh-cn_image_0000002829706829.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A521BD6EA08C20F4923B667FD210B8949C6DC0A037C58C21FFD7AA60DACB0C)
 
 使用WaterFlow()和LazyForEach()实现卡片列表瀑布流。利用Navigation的自定义导航转场动画能力，通过customNavContentTransition()配置列表页与详情页的自定义导航转场动画，结合componentSnapshot()将卡片进行截图避免跳转页面白屏。
 
@@ -2642,7 +2642,7 @@ export default struct Post {
 
 列表一镜到底效果图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/GbVyyFtEROGyg_9XOmX8EA/zh-cn_image_0000002826511495.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=210C786D2785969178B7C37C46D99B5912A0878668C2B365611A1CE18C40AA96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/fUkOnYemRYGT3TEtXwiEoQ/zh-cn_image_0000002829746773.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=18BC28106B0189566D3AE76046557DF11A604A6B85EB2D6A303BD7E223D89AB6)
 
 将列表项与详情页面同时设置geometryTransition属性，并绑定同一id值。每个列表项设置显式动画和transition属性的转场效果，实现列表展开的一镜到底效果。
 
@@ -2769,7 +2769,7 @@ export default struct Post {
 
 阅读类应用中，点击一本"图书"的图标后，模拟图书翻页展开的效果，转场到书本内容页面，同时支持手势返回。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/YEbO4B4ERJOGFhAmMZpBfg/zh-cn_image_0000002798151498.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=5140FE710204B0EC14E1D65E8A8E57BF688BB01551FCECF3907D1E3A0A28AB2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/fO8tI-WRQYKQFRYq_HGaTQ/zh-cn_image_0000002801306920.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFDDA2E2FC9E0429F0FA02C932D5AFF771349B4EF0A11DFDD69374B482B55AB2)
 
 利用Navigation的自定义导航转场动画能力，通过customNavContentTransition()配置书籍页与详情页的自定义导航转场动画实现图书翻页一镜到底效果。使用rotate属性实现书籍翻页的旋转效果。
 
@@ -2951,7 +2951,7 @@ export default struct Post {
 
 视频组件从一个页面向目标页面的转场，在一镜到底的过程中，视频需要持续播放。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/qMFQK6nhTiC1HYmARzRYSA/zh-cn_image_0000002797991568.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBDD1E320C56998DB2985B93CFA6A85D72C463C862193C64D7B593329863C4A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/XC5liTz2TfeeUfu2CVRCig/zh-cn_image_0000002801146976.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4970E66B5DD3FD72014648BA07DE7C84C928F5A33239C5680CC25B8165CD7F13)
 
 使用WaterFlow()和LazyForEach()实现卡片列表瀑布流。利用NodeController实现组件的跨节点迁移，通过customNavContentTransition配置概览页与视频详情的自定义导航转场动画，给节点的迁移过程赋予一镜到底效果。
 

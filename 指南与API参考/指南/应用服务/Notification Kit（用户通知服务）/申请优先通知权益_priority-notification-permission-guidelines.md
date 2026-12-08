@@ -16,26 +16,26 @@
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择"开发与服务"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/e47XPA1MTs6h9YZXa1ds-A/zh-cn_image_0000002826632761.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A0B2630505F1BF7B9E5AABF814AD440B5F17484BA924997270040A7980F2E0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/n7RjpAZFQqyf-Y184hsr_g/zh-cn_image_0000002829708167.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A440F5F0B4FB917ADE5C13C1D87C9C55AF08904DBDB8ED2514E2B7A2A43275C)
 2. 在项目列表中找到您的项目，在项目下的应用列表中选择需要申请优先通知权益的应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/wAK7X_GVS0CmoSXGL9mMdQ/zh-cn_image_0000002826512819.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADDBC9AD7A17D149D9D493F5C99DCBFEADBB0B364E1F14AD393B36332C48182D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/6QXhB99GSCakp-veQVm2TQ/zh-cn_image_0000002829748109.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=D370EC771D7E064A8DF98CDA08866C77C384008AA2DE7A691DC9915EA2C5B4A7)
 3. 进入"项目设置 > 开放能力管理"页面，点击"优先通知"的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/f1fRmpmsRhutwEvjHF2wHQ/zh-cn_image_0000002798152824.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3B65CA89945A479C623E9C26227E05EDCF623C80C09414FDCFAD93732A3E769)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/hSxdLvkqQ2G2Gyawa9iOMA/zh-cn_image_0000002801308254.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D3B18B5D5D9EFC8F358FFB9E2BA42F924E518E965E526369771BCCF38B84A8F)
 4. 开发者可参考"申请原因"中的模板，提供申请必须的相关信息，包括应用介绍、使用场景、申请用途、附件、承诺信息，然后点击"提交"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/BXfLz9wIRh2CouRn4jIHXw/zh-cn_image_0000002797992896.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED2817779203D3F6AADB375C6206F4B9B1595590DF0F8F86CCEDEF457F6D48A2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ks6keNCKTJOyrFUHYLKxfg/zh-cn_image_0000002801148314.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B15C72AF4B162D6D90706CA3DE34FEAC517B99C4922A20249BBEECD8D2354D4F)
 5. 开发者可通过互动中心的"服务开通申请"消息获取优先通知权益申请结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/wTJ7_lvrRgK2T70iAQ5_9A/zh-cn_image_0000002826632763.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4D85930C9E1B37FB2320E22D1C2C2C17D2095AC306F8128D76DB554C0A5AE7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/m-iOc0p4SAWpDmsXf9DBgg/zh-cn_image_0000002829708169.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=06070A187F01AF0F0BA716C06D5960D9B741791B8B4456498648638218E18E7A)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/C8PyC0PbRjmMBYuF3J955Q/zh-cn_image_0000002826512821.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F46962D5225B08DA676CAB6849988D00010322F1E8E22FCAA5AC3C05551D1BB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/vW4wc0CLRpesGv_ztnqaag/zh-cn_image_0000002829748111.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=531A452CD2E3D95ACB77C5AFCEE01FB6BFC3D0D6D7F7FBBDDF593B4340076CF6)
 6. 优先通知权益申请通过后，须在"证书、APP ID和Profile"页面下左侧树形菜单的"Profile"页签，点击"添加"重新生成Profile文件，并下载Profile文件到本地，然后在"[发布应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-publish-app)"时，须将该Profile打包到应用包中。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/3FLBHPwPTzqL8jvnuv3Jnw/zh-cn_image_0000002798152826.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B0668ADCCB8EB20B95C5252CA66C6C42982D576EFE97A2BFF6493D3D0942329)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/0yaEzUxtSfyBAkdaygx2Cg/zh-cn_image_0000002801308256.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D7D8336E7F2BEA00634586391218EBC362BEE5E41F11450C0EADC4B4A9329F)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/a8kvQLPcTS-BXjXDnbFArQ/zh-cn_image_0000002797992898.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=43318FAB298AF6341FB510CD85EC902A871F94DC82D8A3BC0FB7E1105795AC8F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/tI0iQXLUTu6MkSIuECrKCA/zh-cn_image_0000002801148316.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=09FD32B272A321F5F00054E343B176A96A6CF148DE778849EF90A0EA93A3C836)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/vZpns7ohTXeCIRoVqJBaQQ/zh-cn_image_0000002826632765.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A6D2089E1A309D87DBB948FEF830899710A44FA7834F294B301E616C11B8214)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/re2I55SGTiikisDGYs9yeg/zh-cn_image_0000002829708171.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1412522A3543799E2D8127D4C8A7DF7BC151F7371AC22C672D85FD4EDEC06A8F)
 

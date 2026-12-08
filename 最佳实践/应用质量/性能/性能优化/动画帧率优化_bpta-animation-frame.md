@@ -4,7 +4,7 @@
 
 ## 使用系统提供的动画接口
 
-在HarmonyOS应用开发中，动画可通过自定义动画或系统提供的动画接口两种方式实现。优先选用系统动画接口------这类接口经过HarmonyOS平台级的底层性能调优，能够自动适配不同设备的硬件能力与系统特性，相较于自定义动画可显著降低渲染开销，有效减少丢帧率、规避卡顿，保障动画效果的稳定流畅。
+在HarmonyOS应用开发中，动画可通过自定义动画或系统提供的动画接口两种方式实现。**优先选用系统动画接口**------这类接口经过HarmonyOS平台级的底层性能调优，能够自动适配不同设备的硬件能力与系统特性，相较于自定义动画可显著降低渲染开销，有效减少丢帧率、规避卡顿，保障动画效果的稳定流畅。
 
 ## 使用图形变换属性变化组件
 
@@ -13,9 +13,10 @@
 ## 合理使用animateTo
 
 * 每次调用animateTo方法都会触发属性变化，增加布局计算和绘制开销，降低性能。多个属性需要相同动画参数时，推荐使用同一个动画闭包。
+
 * 在进行多次动画操作时，统一更新状态变量可以避免不必要的状态更新和重复渲染，从而减少性能开销。如果多个animateTo之间存在状态更新，会导致执行下一个animateTo之前又存在需要更新的脏节点，可能造成冗余更新，因此应该[多次animateTo时统一更新状态变量](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-animation-usage-guide#多次animateto时统一更新状态变量)。
 
 ## 使用renderGroup缓存动效
 
-页面上存在大量动效组件时，可[使用renderGroup](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-animation-usage-guide#使用rendergroup)解决卡顿问题，提升动画性能。启用renderGroup后，组件首次绘制时会进行离屏绘制并完成缓存；后续重新绘制时将优先复用已缓存的内容，大幅降低绘制负载，进而优化渲染性能。
+当页面上存在大量动效组件时，可[使用renderGroup](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-animation-usage-guide#使用rendergroup)解决卡顿问题，提升动画性能。启用renderGroup后，组件首次绘制时会进行离屏绘制并完成缓存；后续重新绘制时将优先复用已缓存的内容，大幅降低绘制负载，进而优化渲染性能。
 

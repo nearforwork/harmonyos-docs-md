@@ -1,6 +1,6 @@
 # ArkUI_Context
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_Context ArkUI_Context
@@ -8,7 +8,7 @@ typedef struct ArkUI_Context ArkUI_Context
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ArkUI native UI的上下文实例对象，用于表示组件所在页面的UIContext。其指针类型为[ArkUI_ContextHandle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-context8h)，开发者可通过[OH_ArkUI_GetContextByNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-node-h#oh_arkui_getcontextbynode)获取对应上下文，并将其作为拖拽操作、动画、UI任务调度等接口的上下文入参。
 

@@ -1,6 +1,6 @@
 # ArkUI_EmbeddedComponentOption
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_EmbeddedComponentOption ArkUI_EmbeddedComponentOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_EmbeddedComponentOption ArkUI_EmbeddedComponentOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为EmbeddedComponent定义配置参数ArkUI_EmbeddedComponentOption，用于在创建或配置EmbeddedComponent时设置该组件的配置选项，适用于需要在页面中嵌入并管理其他组件的嵌入式UI开发场景。
 

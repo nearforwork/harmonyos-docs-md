@@ -88,7 +88,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/nTvH6xOISwi1D23O-RAmEQ/zh-cn_image_0000002797991758.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=943E8E43770AD5CB5EE890E3D75DB095AF9B569BF703D8D82FD9736E2899AE4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/adzf-FzsR062-9WWkqzXuQ/zh-cn_image_0000002801147160.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF7FF92A9C71173E84542C3609690FE658EC8A82B9C14717CDF803207F3513E)
 
 ## 设置平移动画
 
@@ -166,7 +166,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/4Xd5ti2VSOahkdLLC7IxCg/zh-cn_image_0000002826631627.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C72D978A656842E7D32DAE085C2AD05C82DB1B453AC10F0DA681E7AEB5A3F3F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/pX_DLNFsSji68EcpJfRhsg/zh-cn_image_0000002829707019.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D1F57BF214680B9B0A146D0D310E5E593E9953053389A72BC4C999029F5A51C)
 
 ## 设置旋转动画
 
@@ -298,7 +298,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/N8HlMIDqS4q4ZkoPXHilmw/zh-cn_image_0000002826511689.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=40E2BEEF8B2F702BE551CC0DAF4C6D346BE78F2FD1D9B006A4D2FDBDC5B03697)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/QeFWvSsOQfSEpp0NgPrAAw/zh-cn_image_0000002829746959.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=844A553926A797377B7B747D6EC93194952F3DF77BFB0BE3B73CC9F858BFD927)
 > 说明
 >
 > transform-origin变换对象的原点位置，如果仅设置一个值，另一个值为50%，若设置两个值第一个值表示X轴的位置，第二个值表示Y轴的位置。
@@ -409,7 +409,7 @@ text{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fxZT7_a8SsKM0fdfVeiAVQ/zh-cn_image_0000002798151688.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=83E708CCDF0DE11423C0988A12DF19BDD46985E1ED40DFE328B7474500FF6B99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/nxYaQ8oqSwSv_5qKc2_2ow/zh-cn_image_0000002801307108.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1ABAA2EF14FD686A34E03059DDBF3952906D170600CA170ACC33208C73AF79A)
 > 说明
 >
 > 设置transform属性值后，子元素会跟着父元素一起改变，若只改变父元素其他属性值时（如：height，width），子元素不会改变。
@@ -456,7 +456,7 @@ matrix是一个参数为六个值的矩阵，6个值分别代表：scaleX, skewY
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/nL7jsuQlRqOsLzh0TJReUA/zh-cn_image_0000002797991760.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BFE1764FE14073EAD02165A631DB324BAD9AAECF6F7FF2D257D117A71510E86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/IwLhK-VTRl-o2q5pwlxKCw/zh-cn_image_0000002801147162.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=91E36B1044660E76365F4D5BD843141792B66B81D2EBACF584A2FF24D448E01D)
 
 ## 整合transform属性
 
@@ -565,7 +565,7 @@ transform可以设置多个值并且多个值可同时设置，下面案例中�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/4UZQfKjxQRynmHFyUmse9A/zh-cn_image_0000002826631629.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=736FF952447DCE267BC89DC209ECFE10279820C08669C7B3A0E1B547F0119E06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/aFJPXy--TOCF4zUabFaZVw/zh-cn_image_0000002829707021.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5C8091559C45EB68D22A887CB8E595B7A2F9D2C24AE2003D61C31C45A5A283C)
 > 说明
 >
 > * 当设置多个transform时，后续的transform值会把前面的覆盖掉。若想同时使用多个动画样式可用复合写法，例：transform: scale(1) rotate(0) translate(0,0)。

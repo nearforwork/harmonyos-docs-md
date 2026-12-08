@@ -1,6 +1,6 @@
 # Functions
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 > 说明
 >
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 ```ts
 import { avMusicTemplate } from '@kit.AVSessionKit';
@@ -17,7 +17,7 @@ import { avMusicTemplate } from '@kit.AVSessionKit';
 
 ## avMusicTemplate.createAVMusicTemplate
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 createAVMusicTemplate(accessType: AVMusicTemplateType): AVMusicTemplate
 

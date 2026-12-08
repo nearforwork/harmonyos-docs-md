@@ -711,7 +711,7 @@ struct Demo {
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/q1hqab5CSIG70EWCPeusqA/zh-cn_image_0000002577173244.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF57B9F7B41E8B07172D5190400E5CCFBCB5E526D48BB7495033E9CC98B2BDBC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/XL8Xx3FySMWW7KBv5EcfbQ/zh-cn_image_0000002577333222.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B82CB89075BEF7F316DB2983914A19FDC9B329B0C452EB589CD3C2DEF08C1C)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/4UF6cY1ETQa9T4gbUEj5Ig/zh-cn_image_0000002577173244.png?HW-CC-KV=V1&HW-CC-Date=20261203T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=773F6AA4143212E239849334618AD10DE8C63BB56319FE527FBF171C00C4DF11)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/RX7pZOruT-mdeDchfH-bDQ/zh-cn_image_0000002577333222.png?HW-CC-KV=V1&HW-CC-Date=20261203T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8557194A35D8F0E8DB03F62995CB47149208E360CC9098193909AA8A9E970B4)|
 
 **起始 API Level**
 
@@ -1508,7 +1508,7 @@ struct Index {
 
 |变更前|变更后|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/bryhFglhS0-EBkkUVWNpcg/zh-cn_image_0000002620757869.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9FBFD76962C4D8389E27E6EFB8FAAD3E8D7EA19062710FB2F95D7B10469EE7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/vd45c4hJRBSrJr9hN9oO0w/zh-cn_image_0000002620677993.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=593E5A74B9ABD70A9D813C5EDF3CD16325581B50F6FEE527EF3C462EDCD0ECCC)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/q-HuAHQ6SkSQCyza7MjBpQ/zh-cn_image_0000002620757869.png?HW-CC-KV=V1&HW-CC-Date=20261203T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=12AE8A4874FEE5F442BC24A2CFC58F3B8E4440A39EF29F2F814F5E787BA5F2E4)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/ImgjpZ5XR6OV9xJnGGy8aQ/zh-cn_image_0000002620677993.png?HW-CC-KV=V1&HW-CC-Date=20261203T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BB18540DEB2AFBE0C3083A447F45D200876C2BA40AE7F71476F140DCB8B73D4)|
 
 **起始 API Level**
 
@@ -1698,7 +1698,7 @@ Binary（可执行二进制，以下简称bin）是操作系统中可通过execv
 
 下图流程供应用参考进行排查，如果需要适配，则根据下文中的具体步骤进行适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/rACynNuTRm6cqKcFsR5Zog/zh-cn_image_0000002623074963.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE60AF676AC8B16380BF69D0A17C303DF9F38B0BE33788C917A0FA1C88E8E3B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/1YUXGhLdQ_SVN337LXowjw/zh-cn_image_0000002623074963.png?HW-CC-KV=V1&HW-CC-Date=20261203T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BEE560BCEAF837C9964BE90815698E3E8D8CB29A61F134F94B644E095FBF086)
 
 适配步骤：
 

@@ -1,6 +1,6 @@
 # OH_UDMF_Summary
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef struct OH_UDMF_Summary OH_UDMF_Summary
@@ -8,7 +8,7 @@ typedef struct OH_UDMF_Summary OH_UDMF_Summary
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 描述统一数据对象的数据摘要，包括数据类型和大小。
 

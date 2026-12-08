@@ -1,6 +1,6 @@
 # ApplicationStateObserver
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用状态监听器，可以作为入参传入[on('applicationState')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-appmanager#appmanageronapplicationstate14)方法，监听应用的生命周期变化。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { appManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { appManager } from '@kit.AbilityKit';
 
 ## ApplicationStateObserver.onForegroundApplicationChanged
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onForegroundApplicationChanged(appStateData: AppStateData): void
 
@@ -33,7 +33,7 @@ onForegroundApplicationChanged(appStateData: AppStateData): void
 
 ## ApplicationStateObserver.onAbilityStateChanged
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAbilityStateChanged(abilityStateData: AbilityStateData): void
 
@@ -49,7 +49,7 @@ Ability状态发生变化时执行的回调函数。
 
 ## ApplicationStateObserver.onProcessCreated
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onProcessCreated(processData: ProcessData): void
 
@@ -65,7 +65,7 @@ onProcessCreated(processData: ProcessData): void
 
 ## ApplicationStateObserver.onProcessDied
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onProcessDied(processData: ProcessData): void
 
@@ -81,7 +81,7 @@ onProcessDied(processData: ProcessData): void
 
 ## ApplicationStateObserver.onProcessStateChanged
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onProcessStateChanged(processData: ProcessData): void
 
@@ -97,7 +97,7 @@ onProcessStateChanged(processData: ProcessData): void
 
 ## ApplicationStateObserver.onAppStarted
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAppStarted(appStateData: AppStateData): void
 
@@ -113,7 +113,7 @@ onAppStarted(appStateData: AppStateData): void
 
 ## ApplicationStateObserver.onAppStopped
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAppStopped(appStateData: AppStateData): void
 
@@ -129,7 +129,7 @@ onAppStopped(appStateData: AppStateData): void
 
 ## ProcessData
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProcessData = _ProcessData.default
 

@@ -1,6 +1,6 @@
 # Types
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本文件介绍ArkUI UIContext相关类型，包括自定义组件构建、UIObserver事件监听回调、节点标识、光标样式和上下文等类型。
 > 说明
@@ -9,7 +9,7 @@
 
 ## CustomBuilderWithId^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CustomBuilderWithId = (id: number) => void
 
@@ -29,7 +29,7 @@ type CustomBuilderWithId = (id: number) => void
 
 ## ClickEventListenerCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ClickEventListenerCallback = (event: ClickEvent, node?: FrameNode) => void
 
@@ -50,7 +50,7 @@ type ClickEventListenerCallback = (event: ClickEvent, node?: FrameNode) => void
 
 ## PanListenerCallback^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 type PanListenerCallback = (event: GestureEvent, current: GestureRecognizer, node?: FrameNode) => void
 
@@ -72,7 +72,7 @@ Pan手势事件监听函数类型，可用于需要监听组件拖拽、平移�
 
 ## GestureEventListenerCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type GestureEventListenerCallback = (event: GestureEvent, node?: FrameNode) => void
 
@@ -93,7 +93,7 @@ type GestureEventListenerCallback = (event: GestureEvent, node?: FrameNode) => v
 
 ## NodeIdentity^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type NodeIdentity = string | number
 
@@ -112,7 +112,7 @@ type NodeIdentity = string | number
 
 ## NodeRenderStateChangeCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type NodeRenderStateChangeCallback = (state: NodeRenderState, node?: FrameNode) => void
 
@@ -133,7 +133,7 @@ type NodeRenderStateChangeCallback = (state: NodeRenderState, node?: FrameNode) 
 
 ## GestureListenerCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type GestureListenerCallback = (info: GestureTriggerInfo) => void
 
@@ -169,7 +169,7 @@ type PointerStyle = pointer.PointerStyle
 
 ## Context
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Context = common.Context
 
@@ -187,7 +187,7 @@ type Context = common.Context
 
 ## OnOverlayBackPressCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnOverlayBackPressCallback = () => boolean
 

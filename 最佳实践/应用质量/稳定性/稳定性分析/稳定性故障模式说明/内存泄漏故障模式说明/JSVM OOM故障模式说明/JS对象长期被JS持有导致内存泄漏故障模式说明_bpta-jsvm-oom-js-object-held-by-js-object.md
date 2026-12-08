@@ -97,15 +97,15 @@ heapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。首次�
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Fr43zYWvTiiPwfFwl207SQ/zh-cn_image_0000002707578265.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=613E0226E802BA619C6A6BC149EB4B1CB989F0B27520DC539CAD2E81CC32FFEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/JRi5dAFtTWiSt-9IJims5w/zh-cn_image_0000002829085835.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D8B2C0162AFCD3DCC4E72E1A88ED8ECCBAFAEC45C68BB3F2D680694C8030087)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见100%的内存分布在Array对象中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/LxN72iyeSq6n5ZlB-pqkrA/zh-cn_image_0000002677658554.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=8610BB34760D6EA773EE267FF03A335893847A1AC1DD1B502F0B09511DA283A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YNkxLcGJQ4eXujNnTQO5tQ/zh-cn_image_0000002800685918.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=47BD315B74925BAF9BDF33D2AAE4B2281F79594714C0F4C9CEE88E94A81130C1)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/aXFphgGRQTqqYmNs-Opx9g/zh-cn_image_0000002707458415.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4B37E32738AD8DF5F9446C91727C6648F57BD1EC0E7E6325CCDB5952476560)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/pH2PEuvhTDqfIcR8J5YLLQ/zh-cn_image_0000002800685924.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=27B8FB29C98F4D577A6EF6FB9221A531656E0AAB05F97B247F720BA40A353E57)
 
 可见大量内存被Stack roots引用，表明当前内存分布主要集中在栈上局部变量。
 
@@ -200,15 +200,15 @@ heapMgmtTest()函数封装了OH_JSVM_TakeHeapSnapshot()的调用细节。foo()�
 
 2. 在Memory页中，单击Load profile，上传内存快照文件，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/QK_nzbvESHylWpX6rL_eIQ/zh-cn_image_0000002677818404.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DFC6A23FBFD396599BED46E68697AD3AE309E0441B036233944171EE44CD441)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/vO8aQTn8QEOM1a9oRBW19A/zh-cn_image_0000002800525972.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DBAA5E84A4C1F3D63FFAA583FD85B915AD8571C76E3448547186C490D3C6A9B)
 
 3. 打开后，默认显示Summary视图（按对象构造函数分组），按Retained size从大到小排序，可见98%的内存分布在bigObject对象中，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/0S1cYJvPReeStYQzBlg_AA/zh-cn_image_0000002707578267.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=17D65678C7665F8E2FE095AC468A49C9FEEBFF8F3C052C184097CDDC2CA7BB83)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/VFgV7bjxQqaJ7YqoNmFlig/zh-cn_image_0000002829085839.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=5264E4D7DBD028D63043353AEC04369EA14E7870A604F26462E76BB0F7FEB10E)
 
 4. 切换至Containment视图（按引用关系追溯），按Retained size从大到小排序，依次展开Retained size最大的节点，直至无法进一步细分，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/0V2Ckn7NSiCFRqlOTxaX1w/zh-cn_image_0000002677658556.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB1263ACE144A1AF407C5639B719ACD2EC3FABA30588AEED1FDDF37A987C0777)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/yHSLVWEVQCCDLF59BU2aWQ/zh-cn_image_0000002829205777.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E942F8DB5D25EB2A458B302D458BE919D339D06D4B035528FF6049139510ACC)
 
 可见大量内存被Micro tasks引用，表明当前内存分布集中在微任务所引用的变量。
 

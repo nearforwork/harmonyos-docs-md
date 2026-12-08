@@ -1,12 +1,12 @@
 # ArkUI_TouchTestInfoItemHandle*
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
     typedef ArkUI_TouchTestInfoItemHandle* ArkUI_TouchTestInfoItemArray
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义触摸测试信息项句柄数组，用于聚合触摸命中测试过程中产生的信息项句柄，便于批量访问触摸测试信息。具体接口请参见[native_gesture.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-gesture-h)。
 

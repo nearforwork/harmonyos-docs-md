@@ -127,7 +127,7 @@ startAbilityByType接口中type字段为navigation，支持路线规划、导航
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/NZcoUC7XRbOapTNAkDzlMw/zh-cn_image_0000002826510743.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F273F176E11BFA972822956694927CF8562CB83A03E3814DB650CC365AC9A86A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/VsA48_CnQwKiwmuDU6PvMw/zh-cn_image_0000002829746023.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E45E47AC0B152136259118E27D2987CACD42D514328F2078F980991A221150)
 
 ## 目标方开发步骤
 

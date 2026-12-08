@@ -1,6 +1,6 @@
 # Class (Magnifier)
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 提供控制放大镜的显示与隐藏的能力，放大镜会对组件内容进行放大显示，便于查看组件细节。适用于非文本类组件（如图片）需要查看细节的场景。
 > 说明
@@ -15,7 +15,7 @@
 
 ## bind
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 bind(id: string): void
 
@@ -77,11 +77,11 @@ struct MagnifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/Uemst_X9S5-tQrZaXYpZ_Q/zh-cn_image_0000002798153232.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=B228B398BE21BFE3A22CE452DE1CCC9D9B796F9BC3A586CBD9BECCF9CCC3BD87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/aheNqrSlQtCD4YyKJ7wRZg/zh-cn_image_0000002801308662.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ABA560F1254EC849EE3280DD9ED76CA60450FA222188BE5B6A0B7F501319586)
 
 ## show
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 show(x: number, y: number): void
 
@@ -113,7 +113,7 @@ show(x: number, y: number): void
 
 ## unbind
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 unbind(): void
 

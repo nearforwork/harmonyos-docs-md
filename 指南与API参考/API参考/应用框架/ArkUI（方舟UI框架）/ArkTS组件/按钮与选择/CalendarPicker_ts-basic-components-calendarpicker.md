@@ -1,6 +1,6 @@
 # CalendarPicker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 日历选择器组件，提供下拉日历弹窗，用户可快速选择日期。适用于需要用户选择具体日期的场景，如预订系统、日程安排、日期筛选等，提供直观的日历视图，提升用户日期输入体验。
 > 说明
@@ -11,13 +11,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 CalendarPicker(options?: CalendarOptions)
 
@@ -39,13 +39,13 @@ CalendarPicker(options?: CalendarOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### edgeAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 edgeAlign(alignType: CalendarAlign, offset?: Offset)
 
@@ -68,7 +68,7 @@ edgeAlign(alignType: CalendarAlign, offset?: Offset)
 
 ### edgeAlign^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 edgeAlign(alignType: Optional<CalendarAlign>, offset?: Offset)
 
@@ -91,7 +91,7 @@ edgeAlign(alignType: Optional<CalendarAlign>, offset?: Offset)
 
 ### textStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 textStyle(value: PickerTextStyle)
 
@@ -113,7 +113,7 @@ textStyle(value: PickerTextStyle)
 
 ### textStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 textStyle(style: Optional<PickerTextStyle>)
 
@@ -135,7 +135,7 @@ textStyle(style: Optional<PickerTextStyle>)
 
 ### markToday^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+
 
 markToday(enabled: boolean)
 
@@ -157,13 +157,13 @@ markToday(enabled: boolean)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)，还支持以下事件：
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 onChange(callback: Callback<Date>)
 
@@ -185,7 +185,7 @@ onChange(callback: Callback<Date>)
 
 ### onChange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 onChange(callback: Optional<Callback<Date>>)
 
@@ -210,7 +210,7 @@ onChange(callback: Optional<Callback<Date>>)
 
 ## CalendarOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 日历选择器组件的参数说明。
 
@@ -230,7 +230,7 @@ onChange(callback: Optional<Callback<Date>>)
 
 ### start和end设置规则
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |场景|说明|
 |:----------------------|:--------------------------|
@@ -243,7 +243,7 @@ onChange(callback: Optional<Callback<Date>>)
 
 ## CalendarAlign枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 对齐方式类型。
 
@@ -263,11 +263,11 @@ onChange(callback: Optional<Callback<Date>>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（设置下拉日历弹窗）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过calendarPicker实现了日历选择器组件，提供下拉日历弹窗。
 
@@ -296,11 +296,11 @@ struct CalendarPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/z3JLPteKTCCLi2gSCSex1w/zh-cn_image_0000002798153590.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD049C85433A5E31FD0EE4B238724B994DF5026ECBB3C93778A996614ECCBC12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/ivElBJ3nQYKeCSAtBhJXLg/zh-cn_image_0000002801309016.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DDC6357D9F2F27CFCD3DD4D3676C8784391FC77FD59DA5A33FEBBAD42E83D01)
 
 ### 示例2（设置开始日期和结束日期）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过start和end设置日历选择器的开始日期和结束日期。
 
@@ -331,11 +331,11 @@ struct CalendarPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/M6lKLCPwS2eR2LACrxloxQ/zh-cn_image_0000002797993656.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A5A393900CDDE8CB40793E4CEE0D59DD28C145E106170652735D4FD72D82478)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/N6pQdd5XQ1aSRtPCyU-_3g/zh-cn_image_0000002801149072.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE39DC7B4FB2677E59DFFEA07FAC11C7F2527CE810FA1141CD0E1CF0E0F48FB)
 
 ### 示例3（设置日历选择器在系统当前日期时，保持高亮显示和禁用日期区间）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过markToday设置日历选择器在系统当前日期时，开启保持高亮显示，同时，通过disabledDateRange设置日历选择器的禁用日期区间。
 
@@ -367,5 +367,5 @@ struct CalendarPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/kwqDYJzeTwepRDH4hUlGSA/zh-cn_image_0000002826633527.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=85BC79B80B57CF1B9F254FC4F1E68A7642BCD3BB5D1007FEE6478FD857F859DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/mN-eS3k9QJm4FJdxe-pJuw/zh-cn_image_0000002829708927.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D41B0B2B9F6F41E9B22C61816F9434FD7879BDB75DB97F48680C59E57676574A)
 

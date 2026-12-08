@@ -1,6 +1,6 @@
 # rcp（数据请求）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块提供HTTP数据请求功能。应用程序可通过HTTP发起数据请求。常见的HTTP方法包括GET、POST、HEAD、PUT、DELETE、PATCH、OPTIONS等。
 
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { rcp } from '@kit.RemoteCommunicationKit';
@@ -18,7 +18,7 @@ import { rcp } from '@kit.RemoteCommunicationKit';
 
 ## createSession
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 createSession(sessionConfiguration?: SessionConfiguration): Session
 
@@ -59,7 +59,7 @@ const session = rcp.createSession();
 
 ## Session
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 Session类表示可用于发出HTTP请求的通信会话。它提供了各种HTTP方法（FETCH、GET、POST、PUT、HEAD、DELETE、CANCEL、CLOSE）。
 
@@ -71,7 +71,7 @@ Session类表示可用于发出HTTP请求的通信会话。它提供了各种HTT
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------------|:--------------------------------------------------------|:-|:-|:---------|
@@ -80,7 +80,7 @@ Session类表示可用于发出HTTP请求的通信会话。它提供了各种HTT
 
 ### fetch
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 fetch(request: Request): Promise<Response>
 
@@ -127,7 +127,7 @@ session.fetch(req).then((response) => {
 
 ### fetchForSendable
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 fetchForSendable(request: Request): Promise<ResponseSendable>
 
@@ -196,7 +196,7 @@ async function test() {
 
 ### get
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 get(url: URLOrString, destination?: ResponseBodyDestination): Promise<Response>
 
@@ -243,7 +243,7 @@ session.get('http://example.com/get').then((response) => {
 
 ### post
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 post(url: URLOrString, content?: RequestContent, destination?: ResponseBodyDestination): Promise<Response>
 
@@ -291,7 +291,7 @@ session.post('http://example.com/post', 'data to send').then((response) => {
 
 ### put
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 put(url: URLOrString, content?: RequestContent, destination?: ResponseBodyDestination): Promise<Response>
 
@@ -339,7 +339,7 @@ session.put('http://example.com/put', 'data to send').then((response) => {
 
 ### downloadToFile
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 downloadToFile(url: URLOrString, downloadTo: DownloadToFile): Promise<Response>
 
@@ -390,7 +390,7 @@ session.downloadToFile('http://www.example.com', downloadToFile).then((response)
 
 ### uploadFromFile
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 uploadFromFile(url: URLOrString, uploadFrom: UploadFromFile): Promise<Response>
 
@@ -441,7 +441,7 @@ session.uploadFromFile('http://example.com/head', uploadFromFile).then((response
 
 ### downloadToStream
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 downloadToStream(url: URLOrString, downloadTo: DownloadToStream): Promise<Response>
 
@@ -498,7 +498,7 @@ session.downloadToStream('http://example.com/head', downloadToStream).then((resp
 
 ### uploadFromStream
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 uploadFromStream(url: URLOrString, uploadFrom: UploadFromStream): Promise<Response>
 
@@ -548,7 +548,7 @@ session.uploadFromStream('http://example.com/head', uploadFromStream).then((resp
 
 ### head
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 head(url: URLOrString): Promise<Response>
 
@@ -594,7 +594,7 @@ session.head('http://example.com/head').then((response) => {
 
 ### delete
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 delete(url: URLOrString): Promise<Response>
 
@@ -640,7 +640,7 @@ session.delete('http://example.com/delete').then((response) => {
 
 ### cancel
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 cancel(requestToCancel?: Request | Request[]): void
 
@@ -684,7 +684,7 @@ session.fetch(req).then((response) => {
 
 ### close
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 close(): void
 
@@ -715,7 +715,7 @@ session.fetch(req).then((response) => {
 
 ## getDefaultSession
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 getDefaultSession(): DefaultSession
 
@@ -743,7 +743,7 @@ const defaultSession = rcp.getDefaultSession();
 
 ## DefaultSession
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 DefaultSession类表示一个默认的通信会话，可用于发送HTTP请求。如果不需要定制Session的配置，可以使用DefaultSession便捷地发起网络请求。
 
@@ -755,7 +755,7 @@ DefaultSession类表示一个默认的通信会话，可用于发送HTTP请求�
 
 ### fetch
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 fetch(request: Request): Promise<Response>
 
@@ -802,7 +802,7 @@ defaultSession.fetch(req).then((response) => {
 
 ### fetchForSendable
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 fetchForSendable(request: Request): Promise<ResponseSendable>
 
@@ -871,7 +871,7 @@ async function test() {
 
 ### get
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 get(url: URLOrString, destination?: ResponseBodyDestination): Promise<Response>
 
@@ -918,7 +918,7 @@ defaultSession.get('http://example.com/get').then((response) => {
 
 ### post
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 post(url: URLOrString, content?: RequestContent, destination?: ResponseBodyDestination): Promise<Response>
 
@@ -966,7 +966,7 @@ defaultSession.post('http://example.com/post', 'data to send').then((response) =
 
 ### put
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 put(url: URLOrString, content?: RequestContent, destination?: ResponseBodyDestination): Promise<Response>
 
@@ -1014,7 +1014,7 @@ defaultSession.put('http://example.com/put', 'data to send').then((response) => 
 
 ### downloadToFile
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 downloadToFile(url: URLOrString, downloadTo: DownloadToFile): Promise<Response>
 
@@ -1065,7 +1065,7 @@ defaultSession.downloadToFile('http://www.example.com', downloadToFile).then((re
 
 ### uploadFromFile
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 uploadFromFile(url: URLOrString, uploadFrom: UploadFromFile): Promise<Response>
 
@@ -1116,7 +1116,7 @@ defaultSession.uploadFromFile('http://example.com/head', uploadFromFile).then((r
 
 ### downloadToStream
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 downloadToStream(url: URLOrString, downloadTo: DownloadToStream): Promise<Response>
 
@@ -1173,7 +1173,7 @@ defaultSession.downloadToStream('http://example.com/head', downloadToStream).the
 
 ### uploadFromStream
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 uploadFromStream(url: URLOrString, uploadFrom: UploadFromStream): Promise<Response>
 
@@ -1223,7 +1223,7 @@ defaultSession.uploadFromStream('http://example.com/head', uploadFromStream).the
 
 ### head
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 head(url: URLOrString): Promise<Response>
 
@@ -1269,7 +1269,7 @@ defaultSession.head('http://example.com/head').then((response) => {
 
 ### delete
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 delete(url: URLOrString): Promise<Response>
 
@@ -1315,7 +1315,7 @@ defaultSession.delete('http://example.com/delete').then((response) => {
 
 ### cancel
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 cancel(requestToCancel?: Request | Request[]): void
 
@@ -1355,7 +1355,7 @@ defaultSession.fetch(req).then((response) => {
 
 ## RequestHandler
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 拦截器的请求处理器。
 
@@ -1367,7 +1367,7 @@ defaultSession.fetch(req).then((response) => {
 
 ### handle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 handle(context: RequestContext): Promise<Response>
 
@@ -1399,7 +1399,7 @@ handle(context: RequestContext): Promise<Response>
 
 ## RequestContext
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 拦截器请求上下文。
 
@@ -1416,7 +1416,7 @@ handle(context: RequestContext): Promise<Response>
 
 ## Interceptor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 拦截器。
 
@@ -1428,7 +1428,7 @@ handle(context: RequestContext): Promise<Response>
 
 ### intercept
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 intercept(context: RequestContext, next: RequestHandler): Promise<Response>
 
@@ -1517,7 +1517,7 @@ function testInterceptor() {
 
 ## SessionConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 定义会话的配置参数，为开发者提供了对HTTP会话各个方面的详细控制。
 
@@ -1642,7 +1642,7 @@ function testInterceptor() {
 
 ## Configuration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 Configuration接口包含一组配置参数，开发者可以利用这些参数来微调会话中HTTP请求的行为。这包括传输、跟踪、代理、DNS和安全配置的设置。
 
@@ -1717,7 +1717,7 @@ const session = rcp.createSession({ requestConfiguration: requestConfig });
 
 ## ConnectionConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ConnectionConfiguration接口包含两个参数，开发者可以调整最大并发TCP的连接数也可以对单个主机或此次会话中的TCP最大连接数进行调整。
 
@@ -1746,7 +1746,7 @@ const session = rcp.createSession({ connectionConfiguration: connectionConfig })
 
 ## TcpConfiguration
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 TcpConfiguration接口为开发者提供设置TCP选项的能力。
 
@@ -1795,7 +1795,7 @@ request.configuration = {
 
 ## CookieRepository
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 cookie仓库。cookie仓库能够自动存储HTTP响应中的cookie，自动在HTTP请求中携带cookie，也支持手动管理仓库中的cookie。cookie仓库约每30秒将现有的cookie存储到本地，也可以使用[setCookies](#setcookies)主动将cookie存储到本地。使用cookie仓库的[Session](#session)实际上都会通过[DefaultSession](#defaultsession)处理请求。
 
@@ -1807,7 +1807,7 @@ cookie仓库。cookie仓库能够自动存储HTTP响应中的cookie，自动在H
 
 ### create
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 static create(identifier?: string): CookieRepository
 
@@ -1853,7 +1853,7 @@ try {
 
 ### setCookies
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 setCookies(cookies: ResponseCookie | ResponseCookie[]): Promise<void>
 
@@ -1909,7 +1909,7 @@ cookieRepository.setCookies(cookie).then(() => {
 
 ### getAllCookies
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 getAllCookies(): Promise<ResponseCookie[]>
 
@@ -1951,7 +1951,7 @@ cookieRepository.getAllCookies().then((cookies) => {
 
 ### getCookiesByUrl
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 getCookiesByUrl(url: URL): Promise<ResponseCookie[]>
 
@@ -2000,7 +2000,7 @@ cookieRepository.getCookiesByUrl(url.URL.parseURL('https://www.example.com')).th
 
 ### deleteCookies
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 deleteCookies(cookies?: ResponseCookie | ResponseCookie[]): Promise<void>
 
@@ -2056,7 +2056,7 @@ cookieRepository.deleteCookies(cookie).then(() => {
 
 ### deleteCookiesByUrl
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 deleteCookiesByUrl(url: URL): Promise<void>
 
@@ -2105,7 +2105,7 @@ cookieRepository.deleteCookiesByUrl(url.URL.parseURL('https://www.example.com'))
 
 ### identifier
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 get identifier(): string
 
@@ -2135,7 +2135,7 @@ console.info(`identifier is: ${identifier}`);
 
 ## SessionPathPreference
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type SessionPathPreference = 'auto' | 'cellular-if-could' | 'mptcp'
 
@@ -2155,7 +2155,7 @@ type SessionPathPreference = 'auto' | 'cellular-if-could' | 'mptcp'
 
 ## TransferConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 TransferConfiguration接口为开发者提供了一组选项，用于调整会话中HTTP请求期间的数据传输行为。这包括与自动重定向和超时配置相关的设置。
 
@@ -2204,7 +2204,7 @@ const session = rcp.createSession({ requestConfiguration: { transfer: transferCo
 
 ## TracingConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 TracingConfiguration接口使开发者能够在会话中的HTTP请求期间捕获详细的跟踪信息。跟踪有助于调试、性能分析和深入了解通信过程中的数据流。
 
@@ -2283,7 +2283,7 @@ console.info(`session id: ${session.id}`);
 
 ## ProxyConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ProxyConfiguration = 'system' | 'no-proxy' | WebProxy
 
@@ -2347,7 +2347,7 @@ console.info(`sessionWithNoProxy id: ${sessionWithNoProxy.id}`);
 
 ## DnsConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 允许开发者为会话中的HTTP请求配置域名系统（DNS）设置。它提供了指定DNS规则的灵活性，包括自定义DNS服务器或静态DNS规则。
 
@@ -2421,7 +2421,7 @@ request.configuration = {
 
 ## DnsOverHttpsConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 允许开发者配置HTTPS上的DNS（DOH）设置，从而通过HTTPS端点实现安全的DNS解析。
 
@@ -2453,7 +2453,7 @@ const sessionWithDoh = rcp.createSession({ requestConfiguration: { dns: { dnsOve
 
 ## SecurityConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 SecurityConfiguration接口允许开发者在会话中配置与安全相关的设置，包括证书和服务器身份验证。
 
@@ -2509,7 +2509,7 @@ const sessionWithSecurityConfig = rcp.createSession({ requestConfiguration: { se
 
 ## CertificateAuthority
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 证书颁发机构（CA）用于验证远程服务器的身份。
 
@@ -2527,7 +2527,7 @@ const sessionWithSecurityConfig = rcp.createSession({ requestConfiguration: { se
 
 ## ClientCertificate
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 客户端证书。
 
@@ -2547,7 +2547,7 @@ const sessionWithSecurityConfig = rcp.createSession({ requestConfiguration: { se
 
 ## ServerAuthentication
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HTTP服务器身份验证。
 
@@ -2564,7 +2564,7 @@ HTTP服务器身份验证。
 
 ## TlsVersionRangeOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 TLS版本可用范围配置属性，开发者能够设置安全相关TLS版本的上限和下限，并指定该范围内加密套件列表。如果最小版本大于最大版本，发起请求时抛出[401](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section401-参数检查失败)错误。
 
@@ -2582,7 +2582,7 @@ TLS版本可用范围配置属性，开发者能够设置安全相关TLS版本�
 
 ## OnAuthenticationChallenge
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 type OnAuthenticationChallenge = (info: AuthenticationChallengeInfo[], response: Response, challengeCount: number) => ServerAuthentication | null
 
@@ -2610,7 +2610,7 @@ type OnAuthenticationChallenge = (info: AuthenticationChallengeInfo[], response:
 
 ## SecurityLayerType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type SecurityLayerType = 'ssl-tls' | 'tlcp'
 
@@ -2629,7 +2629,7 @@ type SecurityLayerType = 'ssl-tls' | 'tlcp'
 
 ## CertificateDecompress
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type CertificateDecompress = 'zlib' | 'brotli'
 
@@ -2648,7 +2648,7 @@ type CertificateDecompress = 'zlib' | 'brotli'
 
 ## AuthenticationChallengeInfo
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 type AuthenticationChallengeInfo = Record<string, string>
 
@@ -2666,7 +2666,7 @@ type AuthenticationChallengeInfo = Record<string, string>
 
 ## Request
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HTTP请求。
 
@@ -2692,7 +2692,7 @@ HTTP请求。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 constructor(url: URLOrString, method?: HttpMethod, headers?: RequestHeaders, content?: RequestContent, cookies?: RequestCookies, transferRange?: TransferRange | TransferRange[], configuration?: Configuration)
 
@@ -2737,7 +2737,7 @@ let req = new rcp.Request('http://example.com', 'POST', headers, content, cookie
 
 ## URL
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type URL = url.URL
 
@@ -2755,7 +2755,7 @@ type URL = url.URL
 
 ## X509Cert
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type X509Cert = cert.X509Cert
 
@@ -2773,7 +2773,7 @@ type X509Cert = cert.X509Cert
 
 ## File
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type File = fs.File
 
@@ -2791,7 +2791,7 @@ type File = fs.File
 
 ## RandomAccessFile
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type RandomAccessFile = fs.RandomAccessFile
 
@@ -2809,7 +2809,7 @@ type RandomAccessFile = fs.RandomAccessFile
 
 ## Stream
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type Stream = fs.Stream
 
@@ -2827,7 +2827,7 @@ type Stream = fs.Stream
 
 ## RawDataContent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type RawDataContent = string | ArrayBuffer | object
 
@@ -2847,7 +2847,7 @@ ArkTs的基本类型数据。
 
 ## FileDescriptor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type FileDescriptor = number
 
@@ -2865,7 +2865,7 @@ type FileDescriptor = number
 
 ## LocalFile
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type LocalFile = FileDescriptor | File | RandomAccessFile
 
@@ -2885,7 +2885,7 @@ type LocalFile = FileDescriptor | File | RandomAccessFile
 
 ## WriteFile
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 提供向文件写入数据的函数。
 
@@ -2897,7 +2897,7 @@ type LocalFile = FileDescriptor | File | RandomAccessFile
 
 ### write
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 write(buffer: ArrayBuffer): Promise<void | number>
 
@@ -2923,7 +2923,7 @@ write(buffer: ArrayBuffer): Promise<void | number>
 
 ## ReadFile
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 提供从文件中读取数据的函数。
 
@@ -2935,7 +2935,7 @@ write(buffer: ArrayBuffer): Promise<void | number>
 
 ### read
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 read(buffer: ArrayBuffer): Promise<number>
 
@@ -2961,7 +2961,7 @@ read(buffer: ArrayBuffer): Promise<number>
 
 ## WriteStream
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 提供将数据写入流中的函数。
 
@@ -2973,7 +2973,7 @@ read(buffer: ArrayBuffer): Promise<number>
 
 ### write
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 write(buffer: ArrayBuffer): Promise<void | number>
 
@@ -2999,7 +2999,7 @@ write(buffer: ArrayBuffer): Promise<void | number>
 
 ## SyncWriteStream
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 提供同步将数据写入流中的函数。
 
@@ -3011,7 +3011,7 @@ write(buffer: ArrayBuffer): Promise<void | number>
 
 ### writeSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 writeSync(buffer: ArrayBuffer): void | number
 
@@ -3037,7 +3037,7 @@ writeSync(buffer: ArrayBuffer): void | number
 
 ## ReadStream
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 提供从流中读取数据的函数。
 
@@ -3049,7 +3049,7 @@ writeSync(buffer: ArrayBuffer): void | number
 
 ### read
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 read(buffer: ArrayBuffer): Promise<number>
 
@@ -3075,7 +3075,7 @@ read(buffer: ArrayBuffer): Promise<number>
 
 ## SyncReadStream
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 提供同步从流中读取数据的函数。
 
@@ -3087,7 +3087,7 @@ read(buffer: ArrayBuffer): Promise<number>
 
 ### readSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 readSync(buffer: ArrayBuffer): number
 
@@ -3113,7 +3113,7 @@ readSync(buffer: ArrayBuffer): number
 
 ## DownloadedTo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 用户在发起请求时通过[DownloadToFile](#downloadtofile)指定的路径。
 
@@ -3130,7 +3130,7 @@ readSync(buffer: ArrayBuffer): number
 
 ## TargetFile
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 下载后的数据存放在本地设备的指定目录中，通常是下载文件夹或指定的默认存储位置。
 
@@ -3147,7 +3147,7 @@ readSync(buffer: ArrayBuffer): number
 
 ## TargetFileCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type TargetFileCallback = (request: Request, suggestedPath: Path) => TargetFile | Promise<TargetFile>
 
@@ -3174,7 +3174,7 @@ type TargetFileCallback = (request: Request, suggestedPath: Path) => TargetFile 
 
 ## IncomingDataCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type IncomingDataCallback = (incomingData: ArrayBuffer) => void | Promise<void>
 
@@ -3200,7 +3200,7 @@ type IncomingDataCallback = (incomingData: ArrayBuffer) => void | Promise<void>
 
 ## UploadFromFile
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 UploadFromFile表示一种文件上传的方式，允许客户端将本地计算机上的文件上传到服务器。
 
@@ -3216,7 +3216,7 @@ UploadFromFile表示一种文件上传的方式，允许客户端将本地计算
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 constructor(fileOrPath: Path | LocalFile | ReadFile)
 
@@ -3236,7 +3236,7 @@ constructor(fileOrPath: Path | LocalFile | ReadFile)
 
 ## UploadFromStream
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 UploadFromStream表示以流的形式进行上传操作。
 
@@ -3252,7 +3252,7 @@ UploadFromStream表示以流的形式进行上传操作。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 constructor(stream: Stream | ReadStream | SyncReadStream)
 
@@ -3272,7 +3272,7 @@ constructor(stream: Stream | ReadStream | SyncReadStream)
 
 ## DownloadToFile
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type DownloadToFile = { kind: 'file'; file: TargetFileCallback; } | { kind: 'file'; file: Path; keepLocal?: boolean; } | { kind: 'file'; file: LocalFile | WriteFile; } | { kind: 'folder'; path: Path; keepLocal?: boolean; }
 
@@ -3295,7 +3295,7 @@ type DownloadToFile = { kind: 'file'; file: TargetFileCallback; } | { kind: 'fil
 
 ## DownloadToStream
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type DownloadToStream = { kind: 'stream'; stream: Stream | WriteStream | SyncWriteStream; }
 
@@ -3313,7 +3313,7 @@ type DownloadToStream = { kind: 'stream'; stream: Stream | WriteStream | SyncWri
 
 ## PausePolicy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 请求的暂停策略。
 
@@ -3330,7 +3330,7 @@ type DownloadToStream = { kind: 'stream'; stream: Stream | WriteStream | SyncWri
 
 ## ReceivingPauseByTimeout
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 暂停接收流程的按超时的策略。
 
@@ -3347,7 +3347,7 @@ type DownloadToStream = { kind: 'stream'; stream: Stream | WriteStream | SyncWri
 
 ## ReceivingPauseByCache
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 暂停接收流程的按缓存的策略。
 
@@ -3364,7 +3364,7 @@ type DownloadToStream = { kind: 'stream'; stream: Stream | WriteStream | SyncWri
 
 ## ReceivingPausePolicy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ReceivingPausePolicy = ReceivingPauseByCache | ReceivingPauseByTimeout
 
@@ -3383,7 +3383,7 @@ type ReceivingPausePolicy = ReceivingPauseByCache | ReceivingPauseByTimeout
 
 ## NetworkOutputQueue
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 const NetworkOutputQueue: NetworkOutputQueueConstructor
 
@@ -3397,7 +3397,7 @@ const NetworkOutputQueue: NetworkOutputQueueConstructor
 
 ## NetworkOutputQueueConstructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 NetworkOutputQueueConstructor是一个[INetworkOutputQueue](#inetworkoutputqueue)的构造函数。
 
@@ -3409,7 +3409,7 @@ NetworkOutputQueueConstructor是一个[INetworkOutputQueue](#inetworkoutputqueue
 
 ### new
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 new (): INetworkOutputQueue
 
@@ -3429,7 +3429,7 @@ new (): INetworkOutputQueue
 
 ### new
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 new (maxSize: number): INetworkOutputQueue
 
@@ -3455,7 +3455,7 @@ new (maxSize: number): INetworkOutputQueue
 
 ### new
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 new (maxSize: number, pausePolicyOverride: ReceivingPausePolicy): INetworkOutputQueue
 
@@ -3482,7 +3482,7 @@ new (maxSize: number, pausePolicyOverride: ReceivingPausePolicy): INetworkOutput
 
 ## INetworkOutputQueue
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 INetworkOutputQueue是用读响应体的同步读队列。通过new [NetworkOutputQueue](#networkoutputqueue)()来构造。
 
@@ -3494,7 +3494,7 @@ INetworkOutputQueue是用读响应体的同步读队列。通过new [NetworkOutp
 
 ### read
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 read(maxBytesToRead: number): ArrayBuffer
 
@@ -3528,7 +3528,7 @@ read(maxBytesToRead: number): ArrayBuffer
 
 ### readInto
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 readInto(buffer: ArrayBuffer): number
 
@@ -3562,7 +3562,7 @@ readInto(buffer: ArrayBuffer): number
 
 ### getStoredBytes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getStoredBytes(): number
 
@@ -3582,7 +3582,7 @@ getStoredBytes(): number
 
 ## ResponseBodyDestination
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ResponseBodyDestination = 'array-buffer'| IncomingDataCallback | DownloadToFile | DownloadToStream | INetworkOutputQueue
 
@@ -3604,7 +3604,7 @@ ResponseBodyDestination类型指定了响应的目标位置或目的地，指示
 
 ## URLOrString
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type URLOrString = URL | string
 
@@ -3623,7 +3623,7 @@ URLOrString类型是表示URL对象或表示URL的字符串的并集类型。可
 
 ## PathPreference
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type PathPreference = 'auto' | 'cellular'
 
@@ -3642,7 +3642,7 @@ HTTP请求路径偏好配置。此配置仅为开发者的建议，实际使用�
 
 ## ConnectionReusePolicy
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 type ConnectionReusePolicy = 'balanced' | 'forbidden' | 'naive'
 
@@ -3662,7 +3662,7 @@ HTTP连接复用方式。
 
 ## HttpVersionSelectCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type HttpVersionSelectCallback = (url: URL) => HttpVersion
 
@@ -3688,7 +3688,7 @@ type HttpVersionSelectCallback = (url: URL) => HttpVersion
 
 ## IpAddress
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type IpAddress = string
 
@@ -3706,7 +3706,7 @@ IP地址类型。
 
 ## DnsServers
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type DnsServers = IpAndPort[]
 
@@ -3724,7 +3724,7 @@ DnsServers接口允许开发者在DnsConfiguration中配置DNS设置时，指定
 
 ## IpAndPort
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 IpAndPort接口允许开发者定义IP地址和可选端口号。它通常用于需要同时指定IP地址和端口的情况，例如在DnsServers接口中配置自定义DNS服务器时。
 
@@ -3741,7 +3741,7 @@ IpAndPort接口允许开发者定义IP地址和可选端口号。它通常用于
 
 ## ServiceType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ServiceType = 'default' | 'background' | 'realtimeVoice' | 'realtimeVideo' | 'callSignaling' | 'realtimeGame' | 'normalGame' | 'shortVideo' | 'longVideo' | 'livestreamingAnchor' | 'livestreamingWatcher' | 'download' | 'upload' | 'browser'
 
@@ -3772,7 +3772,7 @@ type ServiceType = 'default' | 'background' | 'realtimeVoice' | 'realtimeVideo' 
 
 ## HttpMethod
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type HttpMethod = 'GET' | 'POST' | 'HEAD' | 'PUT' | 'DELETE' | 'PATCH' | 'OPTIONS' | (string & NonNullable<unknown>)
 
@@ -3797,7 +3797,7 @@ HttpMethod是HTTP库中的一种类型，代表网络请求中使用的各种HTT
 
 ## RequestHeaders
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type RequestHeaders = { [k: string]: string | string[] | undefined; 'authorization'?: string; 'accept'?: ContentType | ContentType[]; 'accept-charset'?: string | string[]; 'accept-encoding'?: ContentCoding | ContentCoding[]; 'accept-language'?: string | string[]; 'cache-control'?: string | string[]; 'cookie'?: string | string[]; 'range'?: string | string[]; 'upgrade'?: string | string[]; 'user-agent'?: string; 'content-type'?: ContentType; }
 
@@ -3815,7 +3815,7 @@ type RequestHeaders = { [k: string]: string | string[] | undefined; 'authorizati
 
 ## SendingPausePolicy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 暂停发送流程的策略。
 
@@ -3832,7 +3832,7 @@ type RequestHeaders = { [k: string]: string | string[] | undefined; 'authorizati
 
 ## NetworkInputQueue
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 const NetworkInputQueue: NetworkInputQueueConstructor
 
@@ -3846,7 +3846,7 @@ const NetworkInputQueue: NetworkInputQueueConstructor
 
 ## NetworkInputQueueConstructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 NetworkInputQueueConstructor是一个[INetworkInputQueue](#inetworkinputqueue)的构造函数。
 
@@ -3858,7 +3858,7 @@ NetworkInputQueueConstructor是一个[INetworkInputQueue](#inetworkinputqueue)�
 
 ### new
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 new (): INetworkInputQueue
 
@@ -3878,7 +3878,7 @@ new (): INetworkInputQueue
 
 ### new
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 new (maxSize: number): INetworkInputQueue
 
@@ -3904,7 +3904,7 @@ new (maxSize: number): INetworkInputQueue
 
 ### new
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 new (maxSize: number, pausePolicyOverride: SendingPausePolicy): INetworkInputQueue
 
@@ -3931,7 +3931,7 @@ new (maxSize: number, pausePolicyOverride: SendingPausePolicy): INetworkInputQue
 
 ## INetworkInputQueue
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 INetworkInputQueue是用于写请求体的同步写队列。通过new [NetworkInputQueue](#networkinputqueue)()来构造。
 
@@ -3943,7 +3943,7 @@ INetworkInputQueue是用于写请求体的同步写队列。通过new [NetworkIn
 
 ### write
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 write(buffer: string | ArrayBuffer): void
 
@@ -3971,7 +3971,7 @@ write(buffer: string | ArrayBuffer): void
 
 ### close
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 close(): void
 
@@ -3985,7 +3985,7 @@ close(): void
 
 ### getFreeSpace
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getFreeSpace(): number
 
@@ -4005,7 +4005,7 @@ getFreeSpace(): number
 
 ## RequestContent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type RequestContent = RawDataContent | Form | MultipartForm | GetDataCallback | UploadFromFile | UploadFromStream | INetworkInputQueue
 
@@ -4029,7 +4029,7 @@ RequestContent是HTTP模块中的一种类型，代表HTTP请求的内容。
 
 ## Form
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HTTP简单的表格数据。
 
@@ -4041,7 +4041,7 @@ HTTP简单的表格数据。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-----|:------------------------|:-|:-|:---------------------------------------------------------------------------------------|
@@ -4050,7 +4050,7 @@ HTTP简单的表格数据。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 constructor(fields: FormFields)
 
@@ -4095,7 +4095,7 @@ req.content = simpleForm;
 
 ## MultipartForm
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HTTP多部分表格数据。
 
@@ -4107,7 +4107,7 @@ HTTP多部分表格数据。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------|:------------------------------------------|:-|:-|:----------------------------------------------------------------------------------------------------|
@@ -4125,7 +4125,7 @@ HTTP多部分表格数据。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 constructor(fields: MultipartFormFields)
 
@@ -4175,7 +4175,7 @@ req.content = multiForm;
 
 ### constructor
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 constructor(fields: MultipartFormFields, boundary: string)
 
@@ -4228,7 +4228,7 @@ req.content = multiForm;
 
 ## MultipartFormFields
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type MultipartFormFields = { [k: string]: MultipartFormFieldValue | MultipartFormFieldValue[]; }
 
@@ -4246,7 +4246,7 @@ HTTP多部分表单数据字段。
 
 ## MultipartFormFieldValue
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type MultipartFormFieldValue = FormFieldValue | FormFieldFileValue
 
@@ -4265,7 +4265,7 @@ HTTP多部分表单数据字段值。
 
 ## FormFields
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type FormFields = { [k: string]: FormFieldValue | FormFieldValue[]; }
 
@@ -4294,7 +4294,7 @@ const simpleForm: rcp.FormFields = {
 
 ## FormFieldValue
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type FormFieldValue = string | number | boolean | bigint
 
@@ -4315,7 +4315,7 @@ HTTP简单表单数据字段值。
 
 ## Path
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type Path = string
 
@@ -4333,7 +4333,7 @@ HTTP表单数据内容中的文件路径类型。
 
 ## FileContent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HTTP表单数据内容中的文件内容类型。
 
@@ -4349,7 +4349,7 @@ HTTP表单数据内容中的文件内容类型。
 
 ## FormFieldFileValue
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 文件表单数据接口。
 
@@ -4379,7 +4379,7 @@ const formFieldFileValue: rcp.FormFieldFileValue = {
 
 ## RequestCookies
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 RequestCookies是HTTP模块中的一个接口，用于表示HTTP请求中包含的cookie。
 
@@ -4407,7 +4407,7 @@ const cookies: rcp.RequestCookies = {
 
 ## TransferRange
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 设置传输数据范围。HTTP范围请求要求服务器只将HTTP消息的一部分发回客户端。
 
@@ -4424,7 +4424,7 @@ const cookies: rcp.RequestCookies = {
 
 ## Response
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HTTP请求的响应数据。
 
@@ -4436,7 +4436,7 @@ HTTP请求的响应数据。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-----------|:----------------------------------|:-|:-|:----------------------------------------------------------------------------------------------------------------------|
@@ -4485,7 +4485,7 @@ async function TestRcp() {
 
 ### toString
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 toString(): string | null
 
@@ -4522,7 +4522,7 @@ session.fetch(request).then((response: rcp.Response) => {
 
 ### toJSON
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 toJSON(): object | null
 
@@ -4560,7 +4560,7 @@ session.fetch(request).then((response: rcp.Response) => {
 
 ### toJSON
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 toJSON(param: json.ParseOptions): object | null
 
@@ -4605,7 +4605,7 @@ session.fetch(request).then((response: rcp.Response) => {
 
 ## ResponseSendable
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 HTTP请求的响应数据，该响应数据支持[Sendable](https://developer.huawei.com/consumer/cn/doc/HarmonyOS-Guides/arkts-sendable)。
 
@@ -4632,7 +4632,7 @@ HTTP请求的响应数据，该响应数据支持[Sendable](https://developer.hu
 
 ## ResponseHeaders
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ResponseHeaders = { [k: string]: string | string[] | undefined; 'accept-ranges'?: 'none' | 'bytes' | (string & NonNullable<unknown>); 'allow'?: HttpMethod | HttpMethod[]; 'cache-control'?: string | string[]; 'content-encoding'?: ContentCoding; 'content-range'?: string; 'content-type'?: ContentType; 'date'?: string; 'etag'?: string; 'expires'?: string; 'location'?: string; 'retry-after'?: string; 'set-cookie'?: string | string[]; 'server'?: string; 'www-authenticate'?: string | string[]; }
 
@@ -4650,7 +4650,7 @@ type ResponseHeaders = { [k: string]: string | string[] | undefined; 'accept-ran
 
 ## ResponseCookie
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HTTP响应的cookie接口。
 
@@ -4676,7 +4676,7 @@ HTTP响应的cookie接口。
 
 ## DebugInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 请求/响应处理调试信息的接口。
 
@@ -4693,7 +4693,7 @@ HTTP响应的cookie接口。
 
 ## HttpVersion
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type HttpVersion = '1.0' | '1.1' | '2' | '3' | 'unknown'
 
@@ -4715,7 +4715,7 @@ HTTP的版本。
 
 ## TimeInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HTTP请求各阶段相关的时间信息的接口。
 
@@ -4789,7 +4789,7 @@ session.fetch(request).then((response: rcp.Response) => {
 
 ## CookieAttributes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type CookieAttributes = { [k: string]: string | undefined; }
 
@@ -4807,7 +4807,7 @@ Cookie属性类型。
 
 ## ContentType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ContentType = 'application/json' | 'text/plain' | 'multipart/form-data' | 'application/octet-stream' | 'application/x-www-form-urlencoded' | (string & NonNullable<unknown>)
 
@@ -4830,7 +4830,7 @@ type ContentType = 'application/json' | 'text/plain' | 'multipart/form-data' | '
 
 ## ValidationContext
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 证书上下文。
 
@@ -4849,7 +4849,7 @@ type ContentType = 'application/json' | 'text/plain' | 'multipart/form-data' | '
 
 ## ValidationCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ValidationCallback = (context: ValidationContext) => boolean | Promise<boolean>
 
@@ -4875,7 +4875,7 @@ type ValidationCallback = (context: ValidationContext) => boolean | Promise<bool
 
 ## TlsV13SpecificCipherSuite
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type TlsV13SpecificCipherSuite = 'TLS_AES_128_GCM_SHA256' | 'TLS_AES_256_GCM_SHA384' | 'TLS_CHACHA20_POLY1305_SHA256'
 
@@ -4895,7 +4895,7 @@ TLS1.3及以上版本支持的加密套件。本框架有内置的优先顺序�
 
 ## TlsV12SpecificCipherSuite
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type TlsV12SpecificCipherSuite = 'TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256' | 'TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256' | 'TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384' | 'TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384' | 'TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256' | 'TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256' | 'TLS_RSA_WITH_AES_128_GCM_SHA256' | 'TLS_RSA_WITH_AES_256_GCM_SHA384'
 
@@ -4920,7 +4920,7 @@ TLS1.2及以上版本支持的加密套件。
 
 ## TlsV10SpecificCipherSuite
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type TlsV10SpecificCipherSuite = 'TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA' | 'TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA' | 'TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA' | 'TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA' | 'TLS_RSA_WITH_AES_128_CBC_SHA' | 'TLS_RSA_WITH_AES_256_CBC_SHA' | 'TLS_RSA_WITH_3DES_EDE_CBC_SHA'
 
@@ -4944,7 +4944,7 @@ TLS1.0及以上版本支持的加密套件。
 
 ## CipherSuite
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type CipherSuite = TlsV13CipherSuite
 
@@ -4962,7 +4962,7 @@ type CipherSuite = TlsV13CipherSuite
 
 ## TlsV13CipherSuite
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type TlsV13CipherSuite = TlsV12CipherSuite | TlsV13SpecificCipherSuite
 
@@ -4981,7 +4981,7 @@ TLS1.3的加密套件声明函数，支持TLS1.3版本，兼容TLS1.2版本。
 
 ## TlsV12CipherSuite
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type TlsV12CipherSuite = TlsV11CipherSuite | TlsV12SpecificCipherSuite
 
@@ -5000,7 +5000,7 @@ TLS1.2的加密套件声明函数，支持TLS1.2版本，兼容TLS1.1版本。
 
 ## TlsV11CipherSuite
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type TlsV11CipherSuite = TlsV10CipherSuite
 
@@ -5018,7 +5018,7 @@ TLS1.1的加密套件声明函数，与TLS1.0相同。
 
 ## TlsV10CipherSuite
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type TlsV10CipherSuite = TlsV10SpecificCipherSuite
 
@@ -5036,7 +5036,7 @@ TLS1.0的加密套件声明函数。
 
 ## TlsV13Option
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 TLS1.3选择器，用来选择Tls的使用版本，以及配套加密套件。
 
@@ -5053,7 +5053,7 @@ TLS1.3选择器，用来选择Tls的使用版本，以及配套加密套件。
 
 ## TlsV12Option
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 TLS1.2选择器，用来选择Tls的使用版本，以及配套加密套件。
 
@@ -5070,7 +5070,7 @@ TLS1.2选择器，用来选择Tls的使用版本，以及配套加密套件。
 
 ## TlsV11Option
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 TLS1.1选择器，用来选择Tls的使用版本，以及配套加密套件。
 
@@ -5087,7 +5087,7 @@ TLS1.1选择器，用来选择Tls的使用版本，以及配套加密套件。
 
 ## TlsV10Option
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 TLS1.0选择器，用来选择Tls的使用版本，以及配套加密套件。
 
@@ -5104,7 +5104,7 @@ TLS1.0选择器，用来选择Tls的使用版本，以及配套加密套件。
 
 ## ContentCoding
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ContentCoding = 'aes128gcm' | 'br' | 'compress' | 'deflate' | 'exi' | 'gzip' | 'pack200-gzip' | 'x-compress' | 'x-gzip' | 'zstd' | (string & NonNullable<unknown>)
 
@@ -5132,7 +5132,7 @@ type ContentCoding = 'aes128gcm' | 'br' | 'compress' | 'deflate' | 'exi' | 'gzip
 
 ## ResponseValidationCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ResponseValidationCallback = (response: Response) => boolean | Promise<boolean>
 
@@ -5158,7 +5158,7 @@ type ResponseValidationCallback = (response: Response) => boolean | Promise<bool
 
 ## ProcessingConfiguration
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 请求处理配置。
 
@@ -5174,7 +5174,7 @@ type ResponseValidationCallback = (response: Response) => boolean | Promise<bool
 
 ## GetDataCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type GetDataCallback = (maxSize: number) => ArrayBuffer | Promise<ArrayBuffer>
 
@@ -5242,7 +5242,7 @@ function testGetDataCallback() {
 
 ## DynamicExclusionRule
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type DynamicExclusionRule = (url: URLOrString) => boolean
 
@@ -5268,7 +5268,7 @@ type DynamicExclusionRule = (url: URLOrString) => boolean
 
 ## StaticDnsRule
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 StaticDnsRule接口表示一个单独的静态DNS规则，将特定的IP地址与主机名和端口相关联。此配置是StaticDnsRule接口的一部分，用于自定义DNS映射。
 
@@ -5286,7 +5286,7 @@ StaticDnsRule接口表示一个单独的静态DNS规则，将特定的IP地址�
 
 ## StaticDnsRules
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type StaticDnsRules = StaticDnsRule[]
 
@@ -5304,7 +5304,7 @@ type StaticDnsRules = StaticDnsRule[]
 
 ## DynamicDnsRule
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type DynamicDnsRule = (host: string, port: number) => IpAddress[]
 
@@ -5331,7 +5331,7 @@ type DynamicDnsRule = (host: string, port: number) => IpAddress[]
 
 ## WebProxy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 WebProxy接口使开发者能够在[ProxyConfiguration](#proxyconfiguration)中配置自定义代理时定义自定义代理设置。它允许指定代理URL、排除和其他安全配置。
 
@@ -5350,7 +5350,7 @@ WebProxy接口使开发者能够在[ProxyConfiguration](#proxyconfiguration)中�
 
 ## InfoToCollect
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 InfoToCollect接口可以帮助开发者收集信息事件。收集到的信息事件会在[Response](#response)的debugInfo字段中返回。InfoToCollect开启后会占用内存，建议仅在开发调试阶段使用。
 
@@ -5375,7 +5375,7 @@ InfoToCollect接口可以帮助开发者收集信息事件。收集到的信息�
 
 ## HttpEventsHandler
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HttpEventsHandler接口使开发者能够定义自定义逻辑，用于处理会话中HTTP请求/响应过程中的各种操作。
 
@@ -5398,7 +5398,7 @@ HttpEventsHandler接口使开发者能够定义自定义逻辑，用于处理会
 
 ## Timeout
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 配置HTTP请求的超时值，允许开发者定义连接和传输数据所允许的最长时间。
 
@@ -5416,7 +5416,7 @@ HttpEventsHandler接口使开发者能够定义自定义逻辑，用于处理会
 
 ## CertificatePinning
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 证书锁定是校验服务器的证书的公钥SHA-256哈希值是否与设置的值匹配。
 
@@ -5434,7 +5434,7 @@ HttpEventsHandler接口使开发者能够定义自定义逻辑，用于处理会
 
 ## SessionListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 定义会话监听器。
 
@@ -5451,7 +5451,7 @@ HttpEventsHandler接口使开发者能够定义自定义逻辑，用于处理会
 
 ## Credential
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 凭据接口表示会话中服务器身份验证设置中使用的身份验证凭据，包括用户名和密码。
 
@@ -5468,7 +5468,7 @@ HttpEventsHandler接口使开发者能够定义自定义逻辑，用于处理会
 
 ## TlsVersion
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 type TlsVersion = 'TlsV1.0' | 'TlsV1.1' | 'TlsV1.2' | 'TlsV1.3'
 
@@ -5489,7 +5489,7 @@ type TlsVersion = 'TlsV1.0' | 'TlsV1.1' | 'TlsV1.2' | 'TlsV1.3'
 
 ## DebugEvent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type DebugEvent = 'text' | 'headerIn' | 'headerOut' | 'dataIn' | 'dataOut' | 'sslDataIn' | 'sslDataOut' | 'srcAddr' | 'dstAddr' | 'redirectCount'
 
@@ -5516,7 +5516,7 @@ type DebugEvent = 'text' | 'headerIn' | 'headerOut' | 'dataIn' | 'dataOut' | 'ss
 
 ## AuthenticationType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type AuthenticationType = 'basic' | 'ntlm' | 'digest'
 
@@ -5536,7 +5536,7 @@ type AuthenticationType = 'basic' | 'ntlm' | 'digest'
 
 ## OnCanceled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type OnCanceled = (request?: Request) => void
 
@@ -5556,7 +5556,7 @@ type OnCanceled = (request?: Request) => void
 
 ## OnClosed
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type OnClosed = () => void
 
@@ -5570,7 +5570,7 @@ type OnClosed = () => void
 
 ## OnDataReceive
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type OnDataReceive = (incomingData: ArrayBuffer, request?: Request) => number | void | Promise<void>
 
@@ -5598,7 +5598,7 @@ type OnDataReceive = (incomingData: ArrayBuffer, request?: Request) => number | 
 
 ## OnUploadProgress
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type OnUploadProgress = (totalSize: number, transferredSize: number, request?: Request) => void
 
@@ -5620,7 +5620,7 @@ type OnUploadProgress = (totalSize: number, transferredSize: number, request?: R
 
 ## OnDownloadProgress
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type OnDownloadProgress = (totalSize: number, transferredSize: number, request?: Request) => void
 
@@ -5642,7 +5642,7 @@ type OnDownloadProgress = (totalSize: number, transferredSize: number, request?:
 
 ## OnHeaderReceive
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type OnHeaderReceive = (headers: ResponseHeaders, request?: Request) => void
 
@@ -5663,7 +5663,7 @@ type OnHeaderReceive = (headers: ResponseHeaders, request?: Request) => void
 
 ## OnDataEnd
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type OnDataEnd = (request?: Request) => void
 
@@ -5683,7 +5683,7 @@ type OnDataEnd = (request?: Request) => void
 
 ## OnTimeInfo
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type OnTimeInfo = (timeInfo: TimeInfo, request?: Request) => void
 
@@ -5742,7 +5742,7 @@ session.fetch(request).then((response) => {
 
 ## OnStatusCodeReceive
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 type OnStatusCodeReceive = (statusCode: number, request?: Request) => void
 
@@ -5763,7 +5763,7 @@ type OnStatusCodeReceive = (statusCode: number, request?: Request) => void
 
 ## CacheControl
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 缓存控制，用于配置HTTP缓存行为和策略，包括资源缓存策略、更新机制及存储规则等。
 
@@ -5787,7 +5787,7 @@ type OnStatusCodeReceive = (statusCode: number, request?: Request) => void
 
 ## CacheInfo
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 缓存信息，包含该缓存对应的原始HTTP请求ID和已存在时长。
 
@@ -5804,7 +5804,7 @@ type OnStatusCodeReceive = (statusCode: number, request?: Request) => void
 
 ## ExpirationPolicy
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 type ExpirationPolicy = NeverExpirationPolicy | TimeLimitedExpirationPolicy
 
@@ -5823,7 +5823,7 @@ type ExpirationPolicy = NeverExpirationPolicy | TimeLimitedExpirationPolicy
 
 ## NeverExpirationPolicy
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 缓存记录永不过期的过期策略。缓存记录会一直停留在缓存中，直到超过缓存大小限制。
 
@@ -5839,7 +5839,7 @@ type ExpirationPolicy = NeverExpirationPolicy | TimeLimitedExpirationPolicy
 
 ## TimeLimitedExpirationPolicy
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 type TimeLimitedExpirationPolicy = AbsoluteTimeExpirationPolicy | RelativeTimeExpirationPolicy | SlidingTimeExpirationPolicy
 
@@ -5859,7 +5859,7 @@ type TimeLimitedExpirationPolicy = AbsoluteTimeExpirationPolicy | RelativeTimeEx
 
 ## AbsoluteTimeExpirationPolicy
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 绝对时间过期策略。到达指定时间，该缓存记录过期。
 
@@ -5876,7 +5876,7 @@ type TimeLimitedExpirationPolicy = AbsoluteTimeExpirationPolicy | RelativeTimeEx
 
 ## RelativeTimeExpirationPolicy
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 相对时间过期策略。经过指定的时间间隔后，该缓存记录过期。
 
@@ -5893,7 +5893,7 @@ type TimeLimitedExpirationPolicy = AbsoluteTimeExpirationPolicy | RelativeTimeEx
 
 ## SlidingTimeExpirationPolicy
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 滑动时间过期策略。指定的时间间隔期间，若无任何访问，该缓存记录过期；若有访问，则重置过期时间。
 
@@ -5910,7 +5910,7 @@ type TimeLimitedExpirationPolicy = AbsoluteTimeExpirationPolicy | RelativeTimeEx
 
 ## TimeInterval
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 时间间隔。
 
@@ -5927,7 +5927,7 @@ type TimeLimitedExpirationPolicy = AbsoluteTimeExpirationPolicy | RelativeTimeEx
 
 ## TimeIntervalUnits
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 type TimeIntervalUnits = 'seconds' | 'minutes' | 'hours' | 'days'
 
@@ -5948,7 +5948,7 @@ type TimeIntervalUnits = 'seconds' | 'minutes' | 'hours' | 'days'
 
 ## CachedResponse
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 缓存中存储的HTTP响应数据。
 
@@ -5972,7 +5972,7 @@ type TimeIntervalUnits = 'seconds' | 'minutes' | 'hours' | 'days'
 
 ## ResponseCacheKey
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 标识HTTP响应缓存记录的键。
 
@@ -5990,7 +5990,7 @@ type TimeIntervalUnits = 'seconds' | 'minutes' | 'hours' | 'days'
 
 ## ResponseCacheRecord
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 缓存记录。
 
@@ -6008,7 +6008,7 @@ type TimeIntervalUnits = 'seconds' | 'minutes' | 'hours' | 'days'
 
 ## CacheConfiguration
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 缓存配置。开发者可以通过该接口控制缓存行为，包括内存和磁盘缓存配置、缓存内存和条数上限、默认过期策略等。
 
@@ -6028,7 +6028,7 @@ type TimeIntervalUnits = 'seconds' | 'minutes' | 'hours' | 'days'
 
 ## PersistentStorageConfiguration
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 type PersistentStorageConfiguration = FileSystemStorageConfiguration
 
@@ -6046,7 +6046,7 @@ type PersistentStorageConfiguration = FileSystemStorageConfiguration
 
 ## FileSystemStorageConfiguration
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 基于文件系统的缓存存储配置。
 
@@ -6063,7 +6063,7 @@ type PersistentStorageConfiguration = FileSystemStorageConfiguration
 
 ## InMemoryCacheConfiguration
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 基于内存的缓存存储配置。
 
@@ -6080,7 +6080,7 @@ type PersistentStorageConfiguration = FileSystemStorageConfiguration
 
 ## CacheState
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 缓存状态信息。包含当前缓存条数、缓存大小和缓存命中数。
 
@@ -6098,7 +6098,7 @@ type PersistentStorageConfiguration = FileSystemStorageConfiguration
 
 ## ResponseCache
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 HTTP响应缓存，为开发者提供了记录和操作HTTP缓存的能力。Remote Communication Kit不为HTTP响应缓存加密，开发者应结合自身需要选择是否使用HTTP响应缓存功能。
 
@@ -6110,7 +6110,7 @@ HTTP响应缓存，为开发者提供了记录和操作HTTP缓存的能力。Rem
 
 ### constructor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 constructor(configuration: CacheConfiguration)
 
@@ -6147,7 +6147,7 @@ const cache = new rcp.ResponseCache({
 
 ### close
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 close(): Promise<void>
 
@@ -6193,7 +6193,7 @@ try {
 
 ### set
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 set(key: ResponseCacheKey, response: CachedResponse, expirationPolicy?: ExpirationPolicy): Promise<void>
 
@@ -6266,7 +6266,7 @@ try {
 
 ### get
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 get(key: ResponseCacheKey): Promise<ResponseCacheRecord>
 
@@ -6322,7 +6322,7 @@ try {
 
 ### clear
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 clear(): Promise<void>
 
@@ -6368,7 +6368,7 @@ try {
 
 ### getState
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 getState(): Promise<CacheState>
 
@@ -6414,7 +6414,7 @@ try {
 
 ### remove
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 remove(key: ResponseCacheKey): Promise<boolean>
 
@@ -6471,7 +6471,7 @@ try {
 
 ### removeMultiple
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 removeMultiple(url: URLOrString, matchKind: URLMatchKind, method?: HttpMethod): Promise<boolean>
 
@@ -6526,7 +6526,7 @@ try {
 
 ## URLMatchKind
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 type URLMatchKind = 'exact' | 'as-substring'
 
@@ -6545,7 +6545,7 @@ URL匹配类型。
 
 ## createResponse
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 createResponse(request: Request, cachedResponse: CachedResponse, currentTime: Date): Response
 
@@ -6605,7 +6605,7 @@ try {
 
 ## createCachedResponse
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 createCachedResponse(response: Response, timeStamp?: Date): CachedResponse
 

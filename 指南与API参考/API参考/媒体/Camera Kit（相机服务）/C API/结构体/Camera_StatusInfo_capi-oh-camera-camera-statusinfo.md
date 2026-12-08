@@ -1,6 +1,6 @@
 # Camera_StatusInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct Camera_StatusInfo {...} Camera_StatusInfo
@@ -8,7 +8,7 @@ typedef struct Camera_StatusInfo {...} Camera_StatusInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 相机状态信息。
 
@@ -20,11 +20,11 @@ typedef struct Camera_StatusInfo {...} Camera_StatusInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------|:------|

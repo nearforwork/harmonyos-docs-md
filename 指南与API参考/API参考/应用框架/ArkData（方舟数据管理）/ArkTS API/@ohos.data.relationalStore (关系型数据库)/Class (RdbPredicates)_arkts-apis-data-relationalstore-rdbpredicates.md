@@ -1,6 +1,6 @@
 # Class (RdbPredicates)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示关系型数据库（RDB）的谓词。该类确定RDB中条件表达式的值是true还是false。谓词间支持多语句拼接，拼接时默认使用and()连接。不支持Sendable跨线程传递。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { relationalStore } from '@kit.ArkData';
@@ -17,7 +17,7 @@ import { relationalStore } from '@kit.ArkData';
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(name: string)
 
@@ -47,7 +47,7 @@ let predicates = new relationalStore.RdbPredicates("EMPLOYEE");
 
 ## inDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inDevices(devices: Array<string>): RdbPredicates
 
@@ -107,7 +107,7 @@ predicates.inDevices(deviceIds);
 
 ## inAllDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inAllDevices(): RdbPredicates
 
@@ -130,7 +130,7 @@ predicates.inAllDevices();
 
 ## equalTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equalTo(field: string, value: ValueType): RdbPredicates
 
@@ -169,7 +169,7 @@ predicates.equalTo("NAME", "Lisa");
 
 ## notEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notEqualTo(field: string, value: ValueType): RdbPredicates
 
@@ -208,7 +208,7 @@ predicates.notEqualTo("NAME", "Lisa");
 
 ## beginWrap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginWrap(): RdbPredicates
 
@@ -236,7 +236,7 @@ predicates.equalTo("NAME", "Lisa")
 
 ## endWrap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endWrap(): RdbPredicates
 
@@ -264,7 +264,7 @@ predicates.equalTo("NAME", "Lisa")
 
 ## or
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 or(): RdbPredicates
 
@@ -290,7 +290,7 @@ predicates.equalTo("NAME", "Lisa")
 
 ## and
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 and(): RdbPredicates
 
@@ -316,7 +316,7 @@ predicates.equalTo("NAME", "Lisa")
 
 ## contains
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(field: string, value: string): RdbPredicates
 
@@ -355,7 +355,7 @@ predicates.contains("NAME", "os");
 
 ## beginsWith
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginsWith(field: string, value: string): RdbPredicates
 
@@ -394,7 +394,7 @@ predicates.beginsWith("NAME", "Li");
 
 ## endsWith
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endsWith(field: string, value: string): RdbPredicates
 
@@ -433,7 +433,7 @@ predicates.endsWith("NAME", "se");
 
 ## isNull
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNull(field: string): RdbPredicates
 
@@ -470,7 +470,7 @@ predicates.isNull("NAME");
 
 ## isNotNull
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNotNull(field: string): RdbPredicates
 
@@ -507,7 +507,7 @@ predicates.isNotNull("NAME");
 
 ## like
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 like(field: string, value: string): RdbPredicates
 
@@ -546,7 +546,7 @@ predicates.like("NAME", "%os%");
 
 ## glob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 glob(field: string, value: string): RdbPredicates
 
@@ -585,7 +585,7 @@ predicates.glob("NAME", "?h*g");
 
 ## between
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 between(field: string, low: ValueType, high: ValueType): RdbPredicates
 
@@ -625,7 +625,7 @@ predicates.between("AGE", 10, 50);
 
 ## notBetween
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notBetween(field: string, low: ValueType, high: ValueType): RdbPredicates
 
@@ -665,7 +665,7 @@ predicates.notBetween("AGE", 10, 50);
 
 ## greaterThan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThan(field: string, value: ValueType): RdbPredicates
 
@@ -704,7 +704,7 @@ predicates.greaterThan("AGE", 18);
 
 ## lessThan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThan(field: string, value: ValueType): RdbPredicates
 
@@ -743,7 +743,7 @@ predicates.lessThan("AGE", 20);
 
 ## greaterThanOrEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThanOrEqualTo(field: string, value: ValueType): RdbPredicates
 
@@ -782,7 +782,7 @@ predicates.greaterThanOrEqualTo("AGE", 18);
 
 ## lessThanOrEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThanOrEqualTo(field: string, value: ValueType): RdbPredicates
 
@@ -821,7 +821,7 @@ predicates.lessThanOrEqualTo("AGE", 20);
 
 ## orderByAsc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByAsc(field: string): RdbPredicates
 
@@ -858,7 +858,7 @@ predicates.orderByAsc("NAME");
 
 ## orderByDesc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByDesc(field: string): RdbPredicates
 
@@ -895,7 +895,7 @@ predicates.orderByDesc("AGE");
 
 ## distinct
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 distinct(): RdbPredicates
 
@@ -918,7 +918,7 @@ predicates.equalTo("NAME", "Rose").distinct(); // 对NAME列值为Rose的结果�
 
 ## limitAs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 limitAs(value: number): RdbPredicates
 
@@ -955,7 +955,7 @@ predicates.equalTo("NAME", "Rose").limitAs(3);
 
 ## offsetAs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 offsetAs(rowOffset: number): RdbPredicates
 
@@ -992,7 +992,7 @@ predicates.equalTo("NAME", "Rose").limitAs(-1).offsetAs(3);
 
 ## groupBy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 groupBy(fields: Array<string>): RdbPredicates
 
@@ -1029,7 +1029,7 @@ predicates.groupBy(["AGE", "NAME"]);
 
 ## indexedBy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indexedBy(field: string): RdbPredicates
 
@@ -1066,7 +1066,7 @@ predicates.indexedBy("SALARY");
 
 ## in
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 in(field: string, value: Array<ValueType>): RdbPredicates
 
@@ -1108,7 +1108,7 @@ predicates.in("AGE", [18, 20]);
 
 ## notIn
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notIn(field: string, value: Array<ValueType>): RdbPredicates
 
@@ -1147,7 +1147,7 @@ predicates.notIn("NAME", ["Lisa", "Rose"]);
 
 ## notContains^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notContains(field: string, value: string): RdbPredicates
 
@@ -1186,7 +1186,7 @@ predicates.notContains("NAME", "os");
 
 ## notLike^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notLike(field: string, value: string): RdbPredicates
 
@@ -1225,7 +1225,7 @@ predicates.notLike("NAME", "%os%");
 
 ## having^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 having(conditions: string, args?: Array<ValueType>): RdbPredicates
 

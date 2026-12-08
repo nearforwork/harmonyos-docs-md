@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { photoAccessHelper } from '@kit.MediaLibraryKit';
@@ -16,7 +16,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 
 ## MediaChangeRequest^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体变更请求，资产变更请求和相册变更请求的父类型。
 > 注意
@@ -25,7 +25,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -39,7 +39,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 
 ## CreateOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片或视频的创建选项。
 
@@ -57,7 +57,7 @@ title参数的规格如下：
 
 ## FetchOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 检索条件。
 
@@ -70,7 +70,7 @@ title参数的规格如下：
 
 ## RequestOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 请求策略。
 
@@ -84,7 +84,7 @@ title参数的规格如下：
 
 ## ChangeData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 监听器回调函数的返回值。
 
@@ -98,7 +98,7 @@ title参数的规格如下：
 
 ## TextContextInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本信息，用于推荐图片的文本信息。
 
@@ -144,7 +144,7 @@ async function example() {
 
 ## PhotoCreationConfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 保存图片/视频到媒体库的配置，包括保存的文件名等。
 
@@ -161,7 +161,7 @@ async function example() {
 
 ## CreationSetting^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 保存图片或视频到媒体库时的配置项，包括保存的文件名、文件类型。
 
@@ -179,7 +179,7 @@ async function example() {
 
 ## PhotoAssetChangeInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 媒体资产（图片/视频）信息。
 
@@ -194,7 +194,7 @@ async function example() {
 
 ## PhotoAssetChangeData^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 媒体资产（图片/视频）的具体变更数据。
 
@@ -209,7 +209,7 @@ async function example() {
 
 ## PhotoAssetChangeInfos^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 媒体资产（图片/视频）的变更通知信息。
 
@@ -223,7 +223,7 @@ async function example() {
 
 ## AlbumChangeInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 相册信息。
 
@@ -242,7 +242,7 @@ async function example() {
 
 ## AlbumChangeData^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 相册的具体变更数据。
 
@@ -255,7 +255,7 @@ async function example() {
 
 ## AlbumChangeInfos^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 相册的变更通知信息。
 
@@ -269,7 +269,7 @@ async function example() {
 
 ## GridPinchMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 picker内宫格的捏合模式。配置后支持通过捏合手势调整宫格显示密度，便于用户在不同场景下快速浏览或详细查看媒体资产缩略图。
 
@@ -286,7 +286,7 @@ picker内宫格的捏合模式。配置后支持通过捏合手势调整宫格�
 
 ## AssetCompatibleCapability^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 资产兼容能力。
 
@@ -301,7 +301,7 @@ picker内宫格的捏合模式。配置后支持通过捏合手势调整宫格�
 
 ## MediaLibraryAvailability
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 媒体库可用性信息。
 

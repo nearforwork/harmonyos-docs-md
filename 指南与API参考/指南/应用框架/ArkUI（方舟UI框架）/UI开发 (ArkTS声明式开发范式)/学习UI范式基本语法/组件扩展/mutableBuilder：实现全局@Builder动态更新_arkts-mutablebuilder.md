@@ -209,7 +209,7 @@ struct MyApp {
 
 点击Button，可将textBuilder动态更改为buttonBuilder，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/yrqO4yKvTT2-zN-a03o56g/zh-cn_image_0000002826630821.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E27EC9A2FE057B4C1B88520AEF4719D06C6E7A19E4A52A7306F7E659F78F6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/MrwlUFMDSWaNS8ulkpswkg/zh-cn_image_0000002829706213.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B79AB488DFCA4811DC769B2B27599C96528B4130C814430C7D4F3D690CC2C838)
 
 ## 使用mutableBuilder显示弹出菜单
 
@@ -311,7 +311,7 @@ struct MyApp {
 
 点击Click to change按钮，可将textBuilder动态切换为buttonBuilder，this.message将自动加B，界面会显示initB按钮。点击initB按钮，buttonBuilder中的p.value将自动加b，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/FKfPo7p1RqSYGKfdrufeig/zh-cn_image_0000002826510879.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=181EED6D17A0665D99474A1BA75E52DBDB1C471D099E5D055F227373BB71240B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/F1J31CnbRTW5WzFjDZSgMg/zh-cn_image_0000002829746157.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=49FE03918D2EE4D20D9F42D183D41553B0AAE9F4B51DA6A1D46D0FE24E00FA4D)
 
 点击Click to change按钮将textBuilder动态切换为buttonBuilder时，@Monitor将监听到全局@Builder的变化，并打印日志Builder changed. is buttonBuilder: true。
 

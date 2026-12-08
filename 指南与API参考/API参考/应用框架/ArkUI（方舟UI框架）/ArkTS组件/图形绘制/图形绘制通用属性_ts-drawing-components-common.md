@@ -1,6 +1,6 @@
 # 图形绘制通用属性
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图形绘制组件的通用属性。
 > 说明
@@ -9,7 +9,7 @@
 
 ## fill
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fill(value: ResourceColor): T
 
@@ -35,7 +35,7 @@ fill(value: ResourceColor): T
 
 ## fillOpacity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fillOpacity(value: number | string | Resource): T
 
@@ -61,7 +61,7 @@ fillOpacity(value: number | string | Resource): T
 
 ## stroke
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stroke(value: ResourceColor): T
 
@@ -87,7 +87,7 @@ stroke(value: ResourceColor): T
 
 ## strokeDashArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 strokeDashArray(value: Array<any>): T
 
@@ -113,7 +113,7 @@ strokeDashArray(value: Array<any>): T
 
 ## strokeDashOffset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 strokeDashOffset(value: number | string): T
 
@@ -139,7 +139,7 @@ strokeDashOffset(value: number | string): T
 
 ## strokeLineCap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 strokeLineCap(value: LineCapStyle): T
 
@@ -165,7 +165,7 @@ strokeLineCap(value: LineCapStyle): T
 
 ## strokeLineJoin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 strokeLineJoin(value: LineJoinStyle): T
 
@@ -191,7 +191,7 @@ strokeLineJoin(value: LineJoinStyle): T
 
 ## strokeMiterLimit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 strokeMiterLimit(value: number | string): T
 
@@ -219,7 +219,7 @@ strokeMiterLimit(value: number | string): T
 
 ## strokeOpacity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 strokeOpacity(value: number | string | Resource): T
 
@@ -245,7 +245,7 @@ strokeOpacity(value: number | string | Resource): T
 
 ## strokeWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 strokeWidth(value: Length): T
 
@@ -271,7 +271,7 @@ strokeWidth(value: Length): T
 
 ## antiAlias
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 antiAlias(value: boolean): T
 

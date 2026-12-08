@@ -1,6 +1,6 @@
 # 城市码及区划代码表
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 城市码(cityCode)是指用于标识城市级别的编码；区划代码(adminCode)是指用于标识行政区划级别的编码。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 北京市
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -33,7 +33,7 @@
 
 ## 天津市
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -57,7 +57,7 @@
 
 ## 河北省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:------------|:--------------|:------------|
@@ -245,7 +245,7 @@
 
 ## 山西省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -381,7 +381,7 @@
 
 ## 内蒙古自治区
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:---------------|:--------------|:------------|
@@ -506,7 +506,7 @@
 
 ## 辽宁省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------------|:--------------|:------------|
@@ -628,7 +628,7 @@
 
 ## 吉林省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------------|:--------------|:------------|
@@ -705,7 +705,7 @@
 
 ## 黑龙江省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:------------|:--------------|:------------|
@@ -847,7 +847,7 @@
 
 ## 上海市
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -871,7 +871,7 @@
 
 ## 江苏省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:--------|:--------------|:------------|
@@ -988,7 +988,7 @@
 
 ## 浙江省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:---------|:--------------|:------------|
@@ -1097,7 +1097,7 @@
 
 ## 安徽省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -1225,7 +1225,7 @@
 
 ## 福建省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -1326,7 +1326,7 @@
 
 ## 江西省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -1445,7 +1445,7 @@
 
 ## 山东省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -1605,7 +1605,7 @@
 
 ## 河南省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -1787,7 +1787,7 @@
 
 ## 湖北省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:------------|:--------------|:------------|
@@ -1911,7 +1911,7 @@
 
 ## 湖南省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:------------|:--------------|:------------|
@@ -2055,7 +2055,7 @@
 
 ## 广东省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:---------------------------|:--------------|:------------|
@@ -2207,7 +2207,7 @@
 
 ## 广西壮族自治区
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:----------|:--------------|:------------|
@@ -2340,7 +2340,7 @@
 
 ## 海南省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:--------|:--------------|:------------|
@@ -2377,7 +2377,7 @@
 
 ## 重庆市
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:------------|:--------------|:------------|
@@ -2422,7 +2422,7 @@
 
 ## 四川省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------------|:--------------|:------------|
@@ -2634,7 +2634,7 @@
 
 ## 贵州省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:----------------|:--------------|:------------|
@@ -2739,7 +2739,7 @@
 
 ## 云南省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:--------------------|:--------------|:------------|
@@ -2892,7 +2892,7 @@
 
 ## 西藏自治区
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -2981,7 +2981,7 @@
 
 ## 陕西省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -3106,7 +3106,7 @@
 
 ## 甘肃省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:---------------------|:--------------|:------------|
@@ -3214,7 +3214,7 @@
 
 ## 青海省
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-----------------|:--------------|:------------|
@@ -3275,7 +3275,7 @@
 
 ## 宁夏回族自治区
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-------|:--------------|:------------|
@@ -3310,7 +3310,7 @@
 
 ## 新疆维吾尔自治区
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:----------------|:--------------|:------------|
@@ -3440,7 +3440,7 @@
 
 ## 香港特别行政区
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:----------|:--------------|:------------|
@@ -3466,7 +3466,7 @@
 
 ## 澳门特别行政区
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |区划名称(中文)|区划代码(adminCode)|城市码(cityCode)|
 |:-----------|:--------------|:------------|

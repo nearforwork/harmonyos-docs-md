@@ -1,6 +1,6 @@
 # OH_AudioRendererStruct
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_AudioRendererStruct OH_AudioRenderer;
@@ -8,7 +8,7 @@ typedef struct OH_AudioRendererStruct OH_AudioRenderer;
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明输出音频渲染器。输出音频渲染器的实例被用来播放音频数据。
 

@@ -1,10 +1,10 @@
 # POI类型值
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## HwLocationType
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 华为地点类型的枚举类。
 
@@ -18,7 +18,7 @@
 
 ### EATING_DRINKING
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|Level 4|
 |:-----------------|:----------------------------------------|:--------------------------------|:--------------------------------|
@@ -267,7 +267,7 @@
 
 ### SHOPPING
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|Level 4|
 |:----------|:---------------------------------|:----------------------------------------------|:----------------------------------------|
@@ -403,7 +403,7 @@
 
 ### LEISURE
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|Level 4|
 |:---------|:-----------------------------------------|:------------------------------------------|:---------------------------|
@@ -500,7 +500,7 @@
 
 ### SPORT_FITNESS
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|
 |:-----------------|:----------------------------------------|:---------------------------|
@@ -537,7 +537,7 @@
 
 ### TOURISM
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|
 |:---------|:--------------------------------|:-------------------------------|
@@ -587,7 +587,7 @@
 
 ### HEALTH_CARE
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|
 |:---------------|:--------------------------------------|:------------------------------------|
@@ -624,7 +624,7 @@
 
 ### ACCOMMODATION
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|Level 4|
 |:---------------|:--------------------------------------|:-----------------------------|:---------------------|
@@ -663,7 +663,7 @@
 
 ### TRANSPORT
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|Level 4|
 |:-------------|:------------------------------------------|:--------------------------------------------------|:---------------------------------------------|
@@ -754,7 +754,7 @@
 
 ### GOVERNMENT_PUBLIC_SERVICE
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|Level 4|
 |:-------------------------------|:------------------------------------------------|:-----------------------------------------|:-------------------------|
@@ -840,7 +840,7 @@
 
 ### BUSINESS
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|Level 4|
 |:----------|:---------------------------------------|:--------------------------------------------------------|:-------------------|
@@ -965,7 +965,7 @@
 
 ### AUTOMOTIVE
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|
 |:------------|:-----------------------------------------|:------------------------------------------|
@@ -1017,7 +1017,7 @@
 
 ### MISCELLANEOUS
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|Level 2|Level 3|
 |:---------------|:----------------------|:------------------------------------|
@@ -1086,7 +1086,7 @@
 
 ### CITY_WALK
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|
 |:-------------|
@@ -1094,7 +1094,7 @@
 
 ### OTHERS
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Level 1|
 |:---------------------------------|

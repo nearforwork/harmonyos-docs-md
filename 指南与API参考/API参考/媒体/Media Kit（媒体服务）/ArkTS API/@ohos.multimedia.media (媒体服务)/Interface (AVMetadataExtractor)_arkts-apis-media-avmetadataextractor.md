@@ -1,6 +1,6 @@
 # Interface (AVMetadataExtractor)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 元数据获取类，用于从媒体资源中获取元数据、缩略图。在调用AVMetadataExtractor的方法前，需要先通过[media.createAVMetadataExtractor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-f#mediacreateavmetadataextractor11)构建一个AVMetadataExtractor实例。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -20,7 +20,7 @@ import { media } from '@kit.MediaKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Media.AVMetadataExtractor
 
@@ -31,7 +31,7 @@ import { media } from '@kit.MediaKit';
 
 ## setUrlSource^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setUrlSource(url: string, headers?: Record<string, string>): void
 
@@ -71,7 +71,7 @@ media.createAVMetadataExtractor((error: BusinessError, extractor: media.AVMetada
 
 ## fetchFrameByTime^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 fetchFrameByTime(timeUs: number, options: AVImageQueryOptions, param: PixelMapParams): Promise<image.PixelMap>
 
@@ -139,7 +139,7 @@ media.createAVMetadataExtractor((error: BusinessError, extractor: media.AVMetada
 
 ## fetchFrameByTimeWithTimeout
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fetchFrameByTimeWithTimeout(timeUs: number, options: AVImageQueryOptions, param: PixelMapParams, timeoutMs: number): Promise<image.PixelMap | undefined>
 
@@ -214,7 +214,7 @@ media.createAVMetadataExtractor((error: BusinessError, extractor: media.AVMetada
 
 ## fetchFramesByTimes^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 fetchFramesByTimes(timesUs: number[], queryOption: AVImageQueryOptions, param: PixelMapParams, callback: OnFrameFetched): void
 
@@ -284,7 +284,7 @@ async function fetchFramesByTimesDemo() {
 
 ## fetchFramesByTimesWithTimeout
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fetchFramesByTimesWithTimeout(timesUs: number[], queryOption: AVImageQueryOptions, param: PixelMapParams, timeoutMs: number, callback: OnFrameFetched): void
 
@@ -359,7 +359,7 @@ async function fetchFramesByTimesDemo() {
 
 ## cancelAllFetchFrames^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 cancelAllFetchFrames(): void
 
@@ -390,7 +390,7 @@ media.createAVMetadataExtractor((error: BusinessError, extractor: media.AVMetada
 
 ## fetchMetadata^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fetchMetadata(callback: AsyncCallback<AVMetadata>): void
 
@@ -435,7 +435,7 @@ async function test() {
 
 ## fetchMetadata^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fetchMetadata(): Promise<AVMetadata>
 
@@ -478,7 +478,7 @@ async function test() {
 
 ## fetchMetadataWithTimeout
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fetchMetadataWithTimeout(timeoutMs: number): Promise<AVMetadata | undefined>
 
@@ -536,7 +536,7 @@ async function test() {
 
 ## fetchAlbumCover^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fetchAlbumCover(callback: AsyncCallback<image.PixelMap>): void
 
@@ -583,7 +583,7 @@ async function test() {
 
 ## fetchAlbumCover^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fetchAlbumCover(): Promise<image.PixelMap>
 
@@ -628,7 +628,7 @@ async function test() {
 
 ## release^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -671,7 +671,7 @@ async function test() {
 
 ## release^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 

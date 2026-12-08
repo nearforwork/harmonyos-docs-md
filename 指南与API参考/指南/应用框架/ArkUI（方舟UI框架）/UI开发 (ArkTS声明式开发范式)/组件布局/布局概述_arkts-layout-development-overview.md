@@ -16,7 +16,7 @@
 
 **图1** 常见页面结构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/MZRbhh_xSG2-rCqIPaIcfg/zh-cn_image_0000002798151102.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=E149DD31C5C2B62F9397FCEF8421BA430970F15F09C55A5D0354CC512F8F1E3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/f40gYeaJSq22t_YqSDIIDg/zh-cn_image_0000002801306522.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=819707C874234D608C654610A84587CC3AC8B09633A8CA082F8A2D06242AAD89)
 
 为实现上述效果，开发者需要在页面中声明对应的元素。其中，Page表示页面的根节点，[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)/[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)等元素为系统组件。针对不同的页面结构，ArkUI提供了不同的布局组件来帮助开发者实现对应布局的效果，例如Row用于实现线性布局。
 
@@ -26,7 +26,7 @@
 
 **图2** 布局元素组成图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/NcyFOUX8TMSci_ur0dXGeg/zh-cn_image_0000002797991172.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6C98BA5A7D694631C4395F857C2EE02206E56BDF81037976FC65F50ED565BA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/_F3l5BpER0isJL4hNwK32w/zh-cn_image_0000002801146580.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1897822D7B238ACA8EB1BF7E10B89004DF7ABCAF78DE24C30A5202E30BC8B587)
 
 * 组件区域（蓝色方块）：组件区域表示组件的大小，[width](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#width)、[height](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#height)属性用于设置组件区域的大小。
 
@@ -76,11 +76,11 @@ position、offset等属性影响了布局容器相对于自身或其他组件的
   1. 子组件的宽高设置为百分比。
 
      |父组件与祖先组件宽高设置情况|子组件百分比|
-     |:------------------------|:-----------------------------------|
+     |:------------------------|:--------------------------------|
      |父组件设置宽或高 & 祖先组件未指定父组件宽或高|参考父组件的宽高|
      |父组件设置宽或高 & 祖先组件指定父组件宽或高|参考祖先组件指定的父组件宽高|
      |父组件未设置宽或高 & 祖先组件指定父组件宽或高|参考祖先组件指定的父组件宽高|
-     |父组件未设置宽或高 & 祖先组件未指定父组件宽或高|参考父组件的百分比参照。由于父组件未指定宽高，该百分比参照传递自祖先组件|
+     |父组件未设置宽或高 & 祖先组件未指定父组件宽或高|沿用父组件的百分比参照。由于父组件未指定宽高，该参照传递自祖先组件|
 
   2. [layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)属性，使得子元素自适应占满剩余空间。
 

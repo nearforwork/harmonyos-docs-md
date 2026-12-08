@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/_ceH0o0MQbSzXOeO19GlwA/zh-cn_image_0000002826632267.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE245B477B28BFF8ED2EC08E175131022853A0C7A285A916015A8E3C8BD85DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/nZkQgHAbQwmW3ZC10Aocqw/zh-cn_image_0000002829707669.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=B00154453B40FE13C9D2ABA32339893DB5B3C9236EB8B301FC97B8BD737BAFBF)
 
 1. 用户向开发者的应用发起图片识码请求。
 

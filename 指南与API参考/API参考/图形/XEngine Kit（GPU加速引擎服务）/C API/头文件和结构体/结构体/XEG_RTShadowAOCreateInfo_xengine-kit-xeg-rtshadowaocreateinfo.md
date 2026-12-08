@@ -1,10 +1,10 @@
 # XEG_RTShadowAOCreateInfo
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述创建支持光线追踪阴影和环境光遮蔽效果[XEG_RTVisibleMask](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_rtvisiblemask)实例的初始化信息。当结构体中的信息变化时，需要创建新的[XEG_RTVisibleMask](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_rtvisiblemask)对象。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:---------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -37,11 +37,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### aoOnlyInShadow
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 bool XEG_RTShadowAOCreateInfo::aoOnlyInShadow
@@ -53,7 +53,7 @@ bool XEG_RTShadowAOCreateInfo::aoOnlyInShadow
 
 ### denoiseMode
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 XEG_DenoiseQualityMode XEG_RTShadowAOCreateInfo::denoiseMode
@@ -65,7 +65,7 @@ XEG_DenoiseQualityMode XEG_RTShadowAOCreateInfo::denoiseMode
 
 ### enableRTAO
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 bool XEG_RTShadowAOCreateInfo::enableRTAO
@@ -77,7 +77,7 @@ bool XEG_RTShadowAOCreateInfo::enableRTAO
 
 ### enableRTShadow
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 bool XEG_RTShadowAOCreateInfo::enableRTShadow
@@ -89,7 +89,7 @@ bool XEG_RTShadowAOCreateInfo::enableRTShadow
 
 ### pNext
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 const void* XEG_RTShadowAOCreateInfo::pNext
@@ -101,7 +101,7 @@ const void* XEG_RTShadowAOCreateInfo::pNext
 
 ### reverseZ
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 bool XEG_RTShadowAOCreateInfo::reverseZ
@@ -113,7 +113,7 @@ bool XEG_RTShadowAOCreateInfo::reverseZ
 
 ### rtInputGbufferSize
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkExtent2D XEG_RTShadowAOCreateInfo::rtInputGbufferSize
@@ -125,7 +125,7 @@ VkExtent2D XEG_RTShadowAOCreateInfo::rtInputGbufferSize
 
 ### rtShadowAOSize
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkExtent2D XEG_RTShadowAOCreateInfo::rtShadowAOSize
@@ -137,7 +137,7 @@ VkExtent2D XEG_RTShadowAOCreateInfo::rtShadowAOSize
 
 ### sType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 XEG_StructureType XEG_RTShadowAOCreateInfo::sType
@@ -149,7 +149,7 @@ XEG_StructureType XEG_RTShadowAOCreateInfo::sType
 
 ### traversalMode
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 XEG_TraversalMode XEG_RTShadowAOCreateInfo::traversalMode

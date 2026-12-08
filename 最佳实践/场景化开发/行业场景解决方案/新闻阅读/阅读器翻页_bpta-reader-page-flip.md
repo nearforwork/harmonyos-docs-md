@@ -16,7 +16,7 @@
 
 上下翻页时，页面内容沿着垂直方向移动。当用户向上滑动时，当前页面内容向上滑出屏幕顶部，同时下一页内容从屏幕底部滑入；向下滑动则相反（当前页向下滑出，上一页从顶部滑入）。实现效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/cXS34VGBRRqNVjKPxFJ9og/zh-cn_image_0000002329710386.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D34ACF4679474FEB8C4F29DF5FF50E0C89142D8B5231D26A5F52504F47D0E92 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/kL0zrRJLTiuWWSA_0zFSnQ/zh-cn_image_0000002829085289.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F18ACFEDA82D26A3764FD9D169ADACD7F03D462835F187B35363836B1A9F8C3 "单击放大")
 
 ### 实现原理
 
@@ -63,13 +63,13 @@
 
 覆盖翻页效果模拟卡片切换，新页面（上一页）从屏幕的左侧水平滑入，完全覆盖当前页面。当前页支持从屏幕另一侧滑出，滑出时显示下层新页面。在整个过程中页面没有弯曲或折叠效果，页面作为一个整体平面进行移动。效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/GNXk30A4R8KxtNC1P9CC-g/zh-cn_image_0000002329870186.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=48B7E27B85AB3145998EF2026A17D10F8568F177D9E3B11995CEABF1965F53DD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/igDK7bZjRqipu_XEhJqhYA/zh-cn_image_0000002800685374.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BAA0BABA74FEF0F72A9AC1ABA104938AC0E4792FD4FA5A316747A4853C2E984 "单击放大")
 
 ### 实现原理
 
 使用[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)堆叠容器，存放1、2、3三个页面，借助图形变换的[translate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-transformation#translate)平移属性，将上层页面向左平移屏幕宽度移至窗口左侧。使用[PanGesture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-gestures-pangesture)滑动手势事件判断手势滑动方向及平移距离，依据滑动方向及平移距离，执行1页面向右平移滑入屏幕，或2页面向左平移滑出屏幕。滑动手势结束后通过[显式动画 (animateTo)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-explicit-animation)完成页面平移至窗口边缘，并重新渲染1、2、3页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ACLwH4gBSpiAkr6hQn0vOA/zh-cn_image_0000002427853450.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=A410037208AF0652261BDE93B3E326C69594E65433B5D33424B412A4ACFDF3F8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/noSDaTqrTgm7fx7UKBOlTA/zh-cn_image_0000002829205235.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=29CD41E622A39782B8BD7D7F905C762A2BD21A85625E23ED2AD4458F38F1097D "单击放大")
 
 ### 开发步骤
 
@@ -154,7 +154,7 @@
 
 仿真翻页效果模拟真实纸质书的翻页体验。用户拖动页面的角落（右上角或右下角），被拖动的页面会随着手指的移动而卷曲、折叠。在翻动过程中，可以看到当前页的背面（为当前页的翻转显示效果）以及被翻页覆盖的下一页内容逐渐显露出来。翻页轨迹遵循贝塞尔曲线，并伴有阴影效果增强立体感。翻页效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/gdCeFHqjRJm6W8Hejp4YTw/zh-cn_image_0000002363628777.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86309E09EC5B2F18182F89CDB3E26C8F1830ED3680F6C90A536545920E3B0F2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Z_ALPex6Q_GRkHc9JbDdBw/zh-cn_image_0000002800685372.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=112914F532871CF4A95247458E252ADC412E9F759D744E9D76369C07E4824DDC "单击放大")
 
 ### 实现原理
 
@@ -162,7 +162,7 @@
 
 **仿真翻页绘制实现关键点**
 
-1. 仿真翻页控制点。仿真翻页可以看作下图三个区域组合而成。要绘制出其中曲线及直线，需要计算出一组特定的坐标点（参考下图），计算公式详见开发步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/Os7BRa0ZSeyljyYxx7XVxQ/zh-cn_image_0000002329710434.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1B47526AF7865919F6D3576F25029E09E6DC815BFDCB8C06A39E6F6B13CE306 "点击放大")
+1. 仿真翻页控制点。仿真翻页可以看作下图三个区域组合而成。要绘制出其中曲线及直线，需要计算出一组特定的坐标点（参考下图），计算公式详见开发步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/skMYH0seTwywVA8R1gyujw/zh-cn_image_0000002829085291.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=9471912824A977B0FA55E0B88A773D48277A6CBA341651818A37DEE33C45065F "单击放大")
 
 2. 曲线绘制。为使用上述坐标点绘制出曲线，需要使用[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-graphics-drawing)的相关接口实现，如Path.[lineTo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-path#lineto)连接线段；Path.[quadTo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-path#quadto)实现二阶贝塞尔曲线；Canvas.[clipPath()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-canvas#clippath12)实现对画布裁剪等。
 3. 内容绘制。仿真翻页绘制的内容来源于使用[@ohos.arkui.componentSnapshot (组件截图)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-componentsnapshot)的[componentSnapshot.getSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-componentsnapshot#componentsnapshotgetsync12)接口获取的组件截图pixelMap，然后使用[@ohos.graphics.drawing (绘制模块)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-graphics-drawing)的Canvas.[drawPixelMapMesh()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-canvas#drawpixelmapmesh12)实现绘制。

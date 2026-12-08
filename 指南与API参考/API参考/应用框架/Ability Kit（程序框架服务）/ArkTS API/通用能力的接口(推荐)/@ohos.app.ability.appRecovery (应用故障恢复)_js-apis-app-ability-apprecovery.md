@@ -1,6 +1,6 @@
 # @ohos.app.ability.appRecovery (应用故障恢复)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 appRecovery模块提供了应用在故障状态下的恢复能力。从API version 11开始，支持应用崩溃（JS_CRASH）、应用冻屏（APP_FREEZE）故障场景下的应用自恢复；从API version 24开始，支持进程崩溃（CPP_CRASH）故障场景下的应用自恢复。同时，支持应用状态保存及恢复功能，帮助开发者提升应用稳定性。
 > 说明
@@ -15,7 +15,7 @@ appRecovery模块提供了应用在故障状态下的恢复能力。从API versi
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { appRecovery } from '@kit.AbilityKit';
@@ -23,7 +23,7 @@ import { appRecovery } from '@kit.AbilityKit';
 
 ## RestartFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用重启标志，[enableAppRecovery](#apprecoveryenableapprecovery)接口重启选项参数，该类型为枚举。
 
@@ -39,7 +39,7 @@ import { appRecovery } from '@kit.AbilityKit';
 
 ## SaveOccasionFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 保存条件标志，[enableAppRecovery](#apprecoveryenableapprecovery)接口状态保存时的选项参数，该类型为枚举。
 
@@ -54,7 +54,7 @@ import { appRecovery } from '@kit.AbilityKit';
 
 ## SaveModeFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 状态保存标志，[enableAppRecovery](#apprecoveryenableapprecovery)接口状态保存方式的参数，该类型为枚举。
 
@@ -69,7 +69,7 @@ import { appRecovery } from '@kit.AbilityKit';
 
 ## appRecovery.enableAppRecovery
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAppRecovery(restart?: [RestartFlag](#restartflag), saveOccasion?: [SaveOccasionFlag](#saveoccasionflag), saveMode?: [SaveModeFlag](#savemodeflag)) : void
 
@@ -107,7 +107,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ## appRecovery.restartApp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restartApp(): void
 
@@ -151,7 +151,7 @@ try {
 
 ## appRecovery.saveAppState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 saveAppState(): boolean
 
@@ -191,7 +191,7 @@ try {
 
 ## appRecovery.saveAppState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 saveAppState(context?: UIAbilityContext): boolean
 
@@ -238,7 +238,7 @@ try {
 
 ## appRecovery.setRestartWant^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRestartWant(want: Want): void
 

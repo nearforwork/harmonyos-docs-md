@@ -1,6 +1,6 @@
 # Class (WebSchemeHandlerResponse)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebSchemeHandlerResponse是自定义scheme拦截场景中用于构造HTTP响应数据的类。开发者通过该类创建Response对象，设置HTTP状态码、状态文本、媒体类型、字符集、自定义响应头、网络错误码以及重定向URL等属性，然后通过WebResourceHandler将自定义响应返回给Web组件。该类是自定义资源拦截的核心数据载体。
 
@@ -15,7 +15,7 @@ WebSchemeHandlerResponse与WebResourceHandler配合使用：开发者构造WebSc
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -23,7 +23,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -77,7 +77,7 @@ struct WebComponent {
 
 ## setUrl^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setUrl(url: string): void
 
@@ -105,7 +105,7 @@ setUrl(url: string): void
 
 ## setNetErrorCode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setNetErrorCode(code: WebNetErrorList): void
 
@@ -133,7 +133,7 @@ setNetErrorCode(code: WebNetErrorList): void
 
 ## setStatus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setStatus(code: number): void
 
@@ -161,7 +161,7 @@ setStatus(code: number): void
 
 ## setStatusText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setStatusText(text: string): void
 
@@ -189,7 +189,7 @@ setStatusText(text: string): void
 
 ## setMimeType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMimeType(type: string): void
 
@@ -217,7 +217,7 @@ setMimeType(type: string): void
 
 ## setEncoding^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setEncoding(encoding: string): void
 
@@ -245,7 +245,7 @@ setEncoding(encoding: string): void
 
 ## setHeaderByName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setHeaderByName(name: string, value: string, overwrite: boolean): void
 
@@ -275,7 +275,7 @@ setHeaderByName(name: string, value: string, overwrite: boolean): void
 
 ## getUrl^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUrl(): string
 
@@ -297,7 +297,7 @@ getUrl(): string
 
 ## getNetErrorCode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNetErrorCode(): WebNetErrorList
 
@@ -317,7 +317,7 @@ getNetErrorCode(): WebNetErrorList
 
 ## getStatus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStatus(): number
 
@@ -337,7 +337,7 @@ getStatus(): number
 
 ## getStatusText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStatusText(): string
 
@@ -357,7 +357,7 @@ getStatusText(): string
 
 ## getMimeType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMimeType(): string
 
@@ -377,7 +377,7 @@ getMimeType(): string
 
 ## getEncoding^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoding(): string
 
@@ -397,7 +397,7 @@ getEncoding(): string
 
 ## getHeaderByName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHeaderByName(name: string): string
 
@@ -423,7 +423,7 @@ getHeaderByName(name: string): string
 
 ## setCustomErrorCode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 setCustomErrorCode(customErrorCode: number): void
 
@@ -447,7 +447,7 @@ setCustomErrorCode(customErrorCode: number): void
 
 ## getCustomErrorCode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getCustomErrorCode(): number
 

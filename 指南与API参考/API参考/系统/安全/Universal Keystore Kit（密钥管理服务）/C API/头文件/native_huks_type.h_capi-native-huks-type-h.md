@@ -1,10 +1,10 @@
 # native_huks_type.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 提供通用密钥库（HUKS）中的枚举变量、结构体定义、宏定义与错误码。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------|:-----------------------|:-----------------|
@@ -44,7 +44,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------|:------------------------|:--------------------------------------------------------|
@@ -75,7 +75,7 @@
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|描述|
 |:--------------------------------------------|:-------------------------------|
@@ -98,11 +98,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Huks_KeyPurpose
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_KeyPurpose
@@ -128,7 +128,7 @@ enum OH_Huks_KeyPurpose
 
 ### OH_Huks_KeyDigest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_KeyDigest
@@ -153,7 +153,7 @@ enum OH_Huks_KeyDigest
 
 ### OH_Huks_KeyPadding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_KeyPadding
@@ -178,7 +178,7 @@ enum OH_Huks_KeyPadding
 
 ### OH_Huks_CipherMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_CipherMode
@@ -202,7 +202,7 @@ enum OH_Huks_CipherMode
 
 ### OH_Huks_KeySize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_KeySize
@@ -242,7 +242,7 @@ enum OH_Huks_KeySize
 
 ### OH_Huks_KeyAlg
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_KeyAlg
@@ -276,7 +276,7 @@ enum OH_Huks_KeyAlg
 
 ### OH_Huks_AlgSuite
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_AlgSuite
@@ -322,7 +322,7 @@ OH_HUKS_UNWRAP_SUITE_SM2_SM4_ECB_NOPADDING对应的密钥材料格式：
 
 ### OH_Huks_KeyGenerateType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_KeyGenerateType
@@ -342,7 +342,7 @@ enum OH_Huks_KeyGenerateType
 
 ### OH_Huks_KeyFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_KeyFlag
@@ -363,7 +363,7 @@ enum OH_Huks_KeyFlag
 
 ### OH_Huks_KeyStorageType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_KeyStorageType
@@ -384,7 +384,7 @@ enum OH_Huks_KeyStorageType
 
 ### OH_Huks_ImportKeyType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_ImportKeyType
@@ -404,7 +404,7 @@ enum OH_Huks_ImportKeyType
 
 ### OH_Huks_RsaPssSaltLenType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_RsaPssSaltLenType
@@ -423,7 +423,7 @@ RSA算法PSS填充模式下盐值长度类型。
 
 ### OH_Huks_ErrCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_ErrCode
@@ -469,7 +469,7 @@ enum OH_Huks_ErrCode
 
 ### OH_Huks_TagType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_TagType
@@ -496,7 +496,7 @@ enum OH_Huks_TagType
 
 ### OH_Huks_UserAuthType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_UserAuthType
@@ -517,7 +517,7 @@ enum OH_Huks_UserAuthType
 
 ### OH_Huks_AuthAccessType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_AuthAccessType
@@ -537,7 +537,7 @@ enum OH_Huks_AuthAccessType
 
 ### OH_Huks_AuthStorageLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_AuthStorageLevel
@@ -561,7 +561,7 @@ enum OH_Huks_AuthStorageLevel
 
 ### OH_Huks_ChallengeType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_ChallengeType
@@ -585,7 +585,7 @@ enum OH_Huks_ChallengeType
 
 ### OH_Huks_UserAuthMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_UserAuthMode
@@ -604,7 +604,7 @@ enum OH_Huks_UserAuthMode
 
 ### OH_Huks_ChallengePosition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_ChallengePosition
@@ -625,7 +625,7 @@ challenge类型为用户自定义类型时，生成的challenge有效长度仅�
 
 ### OH_Huks_SecureSignType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_SecureSignType
@@ -643,7 +643,7 @@ enum OH_Huks_SecureSignType
 
 ### OH_Huks_KeyClassType
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 enum OH_Huks_KeyClassType
@@ -662,7 +662,7 @@ enum OH_Huks_KeyClassType
 
 ### OH_Huks_KeyWrapType
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum OH_Huks_KeyWrapType
@@ -680,7 +680,7 @@ enum OH_Huks_KeyWrapType
 
 ### OH_Huks_Tag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum OH_Huks_Tag

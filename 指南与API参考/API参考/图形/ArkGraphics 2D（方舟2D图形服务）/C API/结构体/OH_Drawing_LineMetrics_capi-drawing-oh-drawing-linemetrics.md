@@ -1,6 +1,6 @@
 # OH_Drawing_LineMetrics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_LineMetrics {...} OH_Drawing_LineMetrics
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_LineMetrics {...} OH_Drawing_LineMetrics
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 文字行位置信息。
 
@@ -20,11 +20,11 @@ typedef struct OH_Drawing_LineMetrics {...} OH_Drawing_LineMetrics
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------|

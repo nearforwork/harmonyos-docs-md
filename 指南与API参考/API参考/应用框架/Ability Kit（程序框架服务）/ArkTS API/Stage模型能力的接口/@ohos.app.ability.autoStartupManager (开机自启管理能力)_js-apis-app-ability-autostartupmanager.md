@@ -1,6 +1,6 @@
 # @ohos.app.ability.autoStartupManager (开机自启管理能力)
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 26.0.0+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 26.0.0+ | car 26.0.1+ | wearable 21+
 
 autoStartupManager模块提供获取自身应用的开机自启状态。
 > 说明
@@ -11,7 +11,7 @@ autoStartupManager模块提供获取自身应用的开机自启状态。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { autoStartupManager } from '@kit.AbilityKit';
@@ -69,7 +69,7 @@ export default class EntryAbility extends UIAbility {
 
 ## autoStartupManager.isAutoStartupSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isAutoStartupSupported(): boolean
 

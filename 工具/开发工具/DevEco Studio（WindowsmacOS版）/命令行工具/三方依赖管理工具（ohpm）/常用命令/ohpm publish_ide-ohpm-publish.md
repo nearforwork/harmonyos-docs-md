@@ -167,5 +167,5 @@ ohpm publish publish_test.har
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/xQpHgYHZTFC_TfjXmTjzRw/zh-cn_image_0000002821742461.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=00D96E89ACCB6959870FA6F48F495687FA1834AA2D6FF65F7344A75A28707CCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/sVcwfh3TRPOujebw3a0RRw/zh-cn_image_0000002821742461.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=A386F69D75E0C15D76654F45DC24263BA69AD86AA0436698C9E2CE6725615758)
 

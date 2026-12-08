@@ -1,6 +1,6 @@
 # UIPickerComponent
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 UIPickerComponent容器是用于实现用户选择操作的组件。它支持从一组有限的选项中让用户进行单选，采用立体滚轮样式提供直观的视觉反馈和流畅的滑动体验。该组件支持选项按需定制，包括文本类型、图片类型和图文组合类型，可根据业务需求提供更丰富的信息展示，可广泛应用于时间选择、日期选择、地区选择、状态选择等多种场景。
 > 说明
@@ -21,7 +21,7 @@ UIPickerComponent容器是用于实现用户选择操作的组件。它支持从
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 支持多个子组件。
 
@@ -45,7 +45,7 @@ UIPickerComponent容器是用于实现用户选择操作的组件。它支持从
 
 ## 接口
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 UIPickerComponent(options?: UIPickerComponentOptions)
 
@@ -65,7 +65,7 @@ UIPickerComponent(options?: UIPickerComponentOptions)
 
 ## UIPickerComponentOptions对象说明
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 UIPickerComponent容器的参数说明。
 
@@ -81,13 +81,13 @@ UIPickerComponent容器的参数说明。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### canLoop
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 canLoop(isLoop: Optional<boolean>)
 
@@ -107,7 +107,7 @@ canLoop(isLoop: Optional<boolean>)
 
 ### enableHapticFeedback
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 enableHapticFeedback(enable: Optional<boolean>)
 
@@ -137,7 +137,7 @@ enableHapticFeedback(enable: Optional<boolean>)
 
 ### selectionIndicator
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 selectionIndicator(style: Optional<PickerIndicatorStyle>)
 
@@ -157,7 +157,7 @@ selectionIndicator(style: Optional<PickerIndicatorStyle>)
 
 ### itemHeight
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 itemHeight(height: Optional<LengthMetrics>)
 
@@ -179,7 +179,7 @@ itemHeight(height: Optional<LengthMetrics>)
 
 ### displayedItemCount
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 displayedItemCount(count: Optional<number>)
 
@@ -201,13 +201,13 @@ displayedItemCount(count: Optional<number>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onChange(callback: Optional<OnUIPickerComponentCallback>)
 
@@ -232,7 +232,7 @@ onChange(callback: Optional<OnUIPickerComponentCallback>)
 
 ### onScrollStop
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onScrollStop(callback: Optional<OnUIPickerComponentCallback>)
 
@@ -260,7 +260,7 @@ onScrollStop(callback: Optional<OnUIPickerComponentCallback>)
 
 ## PickerIndicatorStyle对象说明
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 选中项指示器样式的参数说明。
 
@@ -282,7 +282,7 @@ onScrollStop(callback: Optional<OnUIPickerComponentCallback>)
 
 ## PickerIndicatorType枚举说明
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 设置选中项指示器的类型。
 
@@ -299,7 +299,7 @@ onScrollStop(callback: Optional<OnUIPickerComponentCallback>)
 
 ## OnUIPickerComponentCallback
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type OnUIPickerComponentCallback = (selectedIndex: number) => void
 
@@ -319,11 +319,11 @@ type OnUIPickerComponentCallback = (selectedIndex: number) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（切换循环滚动和开关触控反馈）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例通过点击按钮的方式实现切换UIPickerComponent容器的循环滚动和开启/关闭触控反馈功能。
 
@@ -384,11 +384,11 @@ struct UIPickerComponentAttrsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/6AKIHZJIROaOLm8u4FNGCA/zh-cn_image_0000002826633521.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B5FADDF28D164800286E2B2FC78B45B34D646373C97E99CCE971BF059F3DF64)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/oGaDut7USPOJVtxbwXrHOg/zh-cn_image_0000002829708921.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=01B1DA556E973B0E35BBB68126F84096345B41C5DAF4001EC9831F85F34CF6D5)
 
 ### 示例2（设置事件回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例基于状态选择实现UIPickerComponent容器的onChange和onScrollStop事件回调。
 
@@ -436,11 +436,11 @@ struct UIPickerComponentEventsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/wh66eahaQSaj5icTw8Ckww/zh-cn_image_0000002826513581.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=764B5CEA5E383C8C7DB674E491689955700A589C01485D6153AF1667E8F7850E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/uC3a6P5sRz6EHQnY6Rqs_g/zh-cn_image_0000002829748867.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0115E57F134960943EAE3A0051749461327D5DA34900A617CB1EBFD15E219ACB)
 
 ### 示例3（设置选中项索引值）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例实现了设置UIPickerComponent容器的选中项索引值。
 
@@ -489,11 +489,11 @@ struct UIPickerComponentSelectedIndexExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ucx3OuG5QoixxVnDNwN0Zg/zh-cn_image_0000002798153586.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=F972F3F49C1BAF91EB4A61A1596FA12CA3F9749FB7C08D09381DB1B2AD6DD2DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/--lgWq0FQqmmrxstXVxbyQ/zh-cn_image_0000002801309012.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAD49722618D94EC6DEE6617904204608BC197A71DBD493B940AD3F364D9867)
 
 ### 示例4（设置选中项指示器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例实现了设置UIPickerComponent容器的选中项指示器。具体包括：在使用背景指示器时，设置[PickerIndicatorStyle](#pickerindicatorstyle对象说明)的backgroundColor、borderRadius；在使用分割线指示器时，设置[PickerIndicatorStyle](#pickerindicatorstyle对象说明)的strokeWidth、dividerColor、startMargin、endMargin。
 
@@ -790,11 +790,11 @@ struct UIPickerComponentIndicatorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/6vqCQ_-qTOKFsyL3s0_zrA/zh-cn_image_0000002797993652.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=929557F176D6482386EFCB42552B6725AC1B021927F8087D61CED2F97AEE2A11)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/K_o9VlqRTMiiCsn9dgUHVg/zh-cn_image_0000002801149068.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FE808A4C1BBEF4EFBB52241B15F39AECA1D886AB5EDA469C7BA6E2785103B2A)
 
 ### 示例5（自定义月份选择器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例使用UIPickerComponent容器嵌套文本子组件的方式实现月份选择器。
 
@@ -844,11 +844,11 @@ struct MonthUIPickerComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/qzpBjFZtR8mQf-lZ1PoXuQ/zh-cn_image_0000002826633523.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F4042745724B8EBB848F0131E0B39DBB3D174E0B483E2FD1FE3A0E6E9BE1C5B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/2zX9M5chQziSRtOf5CUXlA/zh-cn_image_0000002829708923.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E6976269F05BA9C9CB94FF7E81E79C1E2EAC3C5E33FA4889C0F84BFABF9DCE2)
 
 ### 示例6（自定义地区选择器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例使用多列UIPickerComponent容器组合实现地区选择器。
 
@@ -964,11 +964,11 @@ struct RegionUIPickerComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/WlnCetPiT4KLIrYMAsxsUA/zh-cn_image_0000002826513583.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC740B934B6793C99B3831E268D15F92E673A9209AA142D027C7783CB6CBFADF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/zFG2FNLWRU6K-eptvtDuuA/zh-cn_image_0000002829748869.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=30F604ED471C9DB1FA021569F448CA6F13DA7BD05A4E2E7876F5CEFB5A1A0102)
 
 ### 示例7（自定义选项类型）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例使用UIPickerComponent容器实现不同选项类型的选择器，包含文本选择器、图片选择器、图文组合选择器。
 
@@ -1063,11 +1063,11 @@ struct UIPickerComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/KXBSRlosQJm1bgiP_eKkfg/zh-cn_image_0000002798153588.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=83001ACE389318F0D5971B25FE66554F3DC41BE565B70FFA295579867F5E34C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/UC98sVw9RlW_9Qq57jrF6w/zh-cn_image_0000002801309014.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBD235D19D69BEA4A3878A3650B99EF1334C2FF9FE2B41D6DF9201725A7D6CC1)
 
 ### 示例8（自定义时间选择器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例实现了一个时间选择器，功能包含设置切换是否循环滚动、切换是否显示秒数、切换是否使用24小时制、切换是否显示前导0，还可按照当前系统语言显示对应语言的内容，并根据语言习惯调整各列的显示顺序。
 > 说明
@@ -1540,11 +1540,11 @@ struct TimeUIPickerComponentExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/SgQDpgMiQBOnuNtjujiCiw/zh-cn_image_0000002797993654.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D81837FB9BAAA722D10E320BF28509ABF95A262C25027B9A6B2C57B62898B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/mw5kwy80SWaez095e_zv-Q/zh-cn_image_0000002801149070.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6E9020E5F461AD0D38C24828936BD72B478CCE230AA9F96BB8303DB7C4118CB)
 
 ### 示例9（设置选项高度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[itemHeight](#itemheight)设置UIPickerComponent容器的选项高度。
 
@@ -1606,11 +1606,11 @@ struct UIPickerComponentItemHeightExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/dNg9W9V0Rku4Ndp125kuig/zh-cn_image_0000002826633525.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B29A0D6C9F0D75C6FF7F56288827E13357165932187E652CE2429857DDA9183E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/9rPM8QxFR_KvNBVnLEoFhQ/zh-cn_image_0000002829708925.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1E03A7B63886528467EE55AEF16D6FB21D250B3279BCF0C98C61ACFEE6D34E0)
 
 ### 示例10（设置可见选项数量）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[displayedItemCount](#displayeditemcount)设置UIPickerComponent容器的可见选项数量。
 
@@ -1676,5 +1676,5 @@ struct UIPickerComponentDisplayedCountExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/9zRn2kC2QryfQPvsiBcRHw/zh-cn_image_0000002826513585.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1022719F8D11D471A7555B69D8AD45F00CDBD5E596D8163D37CAFE4F4A56C09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/VuQlZeV4QL6qJZY9H_X3hQ/zh-cn_image_0000002829748871.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D94DCCA7A0D48EFB862020E1B23CC74E0E23A7E64DA351D2EBFD754A66AD43B)
 

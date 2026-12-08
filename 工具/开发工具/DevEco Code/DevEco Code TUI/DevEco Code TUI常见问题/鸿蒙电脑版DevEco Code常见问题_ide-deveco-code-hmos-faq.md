@@ -6,7 +6,7 @@
 
 执行安装命令或检验环境搭建等命令时，提示没有node权限。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/MXkcYd4jSuCH2zLy0IQCgQ/zh-cn_image_0000002821822629.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=18C9084D5A2BC23D909047C439F3EF11B622212A466C9EB367C0E4C66CBF4BD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/tBFteFz9QlGLVJewKn9Gig/zh-cn_image_0000002821822629.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=1854F5ACA3291D4CF1E6FDB3EFB561934880F0CEC32C46B67E190512F7EAEE5C)
 
 **可能原因**
 
@@ -24,7 +24,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 **问题现象**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/DRIwBz6ISNSRMgM2klrzsQ/zh-cn_image_0000002821822625.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=57936A91A1A24125A96D019E95DA7FA42E33574009853669EE4596F328296507)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/gToKiLnySeCX5lmgdoQSpQ/zh-cn_image_0000002821822625.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C182EB35A4A19623FFDB5B1B9C9AA3291E6B0740271555ED9151213661147CF)
 
 **可能原因**
 
@@ -58,7 +58,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 在鸿蒙电脑上执行npm install -g @deveco/deveco-code@stable命令安装DevEco Code时，有报错提示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/GhVQFdtCTYi6HASbV64K3w/zh-cn_image_0000002821742627.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC25E1B592465CC66BF7D6F23422A6EA1C908D4F6BDBF157DDF5CA92EF0928E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/JthyhVdFRHSTTj7I_aIpHQ/zh-cn_image_0000002821742627.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE3F5C706DE9E52A470DEF9B51FF2472CB469BC7ED8FACECC53FFD4BCF4E69F)
 
 **可能原因**
 
@@ -74,7 +74,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 在鸿蒙电脑DevEco Studio中安装DevEco Code时，弹窗提示"无法运行来自非应用市场的扩展程序"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/3LQnQz4rQ2S-RYLgkyhLPA/zh-cn_image_0000002793022688.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AB6DB6BE7C90F59679D736DC4E81A8E6C73E75FA36E33346339C302160EFBA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/3VLFD128Tq28Ycy8Lji0IA/zh-cn_image_0000002793022688.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8E34327B23661D289842B6D897E51A9E89F587C0F9E4AECBC08F198219E56F2)
 
 **可能原因**
 
@@ -84,7 +84,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 点击弹窗中的**去设置 >** **隐私和安全** ，开启**运行来自非应用市场的扩展程序**后，重新安装DevEco Code。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/Ud76Lny7S0axii2k75oaNQ/zh-cn_image_0000002821742631.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E92F1A5D9490C5F6D4CA5F0E5FC88AD70BD3BE21F04CB54EAF1FAF70877A016)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/fZ2gQ_sdRuKjJrRnnA1U8A/zh-cn_image_0000002821742631.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C7370F9ECA81E1B33BE7911ED325721BF0DD543E7E13F25A15E79304E00E5B7)
 
 ## 在鸿蒙电脑DevEco Studio中安装DevEco Code时，提示"由于网络问题，DevEco Code安装失败，请调整网络后再次尝试"
 
@@ -92,7 +92,7 @@ tar -zxvf commandline-tools-harmonyos-xxx.tar.gz
 
 在鸿蒙电脑DevEco Studio中安装DevEco Code时，报安装失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/HEf0XAU4SyC4h3v9rHkj_A/zh-cn_image_0000002792862714.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=64E0E2C1B30935314CB3013ADDB94FAB737D1DD18524B1E50C83E90C063F8EB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/taYQ0ymdQo-Twdb_ts4I2Q/zh-cn_image_0000002792862714.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99AA889C2D591E2DC232C5C772AD5CF387CFC47BED81091C88437E043C0C420)
 
 **可能原因**
 
@@ -121,9 +121,9 @@ npm install -g @deveco/deveco-code
 
 在鸿蒙电脑DevEco Studio中升级或卸载DevEco Code失败，显示method为unknown。
 
-* 升级： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/_IN0Tq6UQLmKaEftOqxivw/zh-cn_image_0000002793022684.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6C7113B3A1481129C2BD83B13BC60A5B49C364132EAF0B2AEC296EF6A4AA812)
+* 升级： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/TjWJQNxDQbGcLKYaG5GT3Q/zh-cn_image_0000002793022684.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=7588B99A4055D843288C6052CA2DBD6D4241F94B9015F2206873C9EF68F72710)
 
-* 卸载： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/O3EN1BWjTCSx_LxkZc_Cqw/zh-cn_image_0000002792862718.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7159590670F0346EFCA0192854C25D95743141BEEAF5545FEE081EE2A7A494)
+* 卸载： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/WIpZUGinTR6XaVtKse_HbA/zh-cn_image_0000002792862718.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8E425E0441F92ABC82FB034C4FC7E4218EC771B2493DEB4880AB81781C06E0D)
 
 **可能原因**
 
@@ -139,7 +139,7 @@ npm install -g @deveco/deveco-code
 
 在鸿蒙电脑DevEco Code中，实名后依然无法通过实名制验证, 登录已经实名的账号后，界面依然进入到实名制界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/2dKrpWuUR7WdtZDuyyWe1A/zh-cn_image_0000002792862720.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A54AAFE5F2C66C3354FFF15E123BE2103CC536537D8EFE9277C6C897F84B916 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/p0b0SNWpRian3Xl3FW6aDg/zh-cn_image_0000002792862720.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2E865CCA07C91D6D28481CE4E37F69C2F8D5C744E6589013A97F3FEE17057B6 "单击放大")
 
 **可能原因**
 
@@ -149,5 +149,5 @@ npm install -g @deveco/deveco-code
 
 在终端中输入deveco auth reset重置认证信息后，重新登录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/1XbdHD7zRfy38Bp_o59eww/zh-cn_image_0000002793022690.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=609113C01118B1AA8916C1D972F682D8F24E9A767CABD2DE8FBF0F43D08505DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/4toMdHO3RY2WfF_J5OWimw/zh-cn_image_0000002793022690.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A33CCA6AA036AA9957C7B70C375FBFEBE037D5AE2A7558312BD1BCCA24F9275 "单击放大")
 

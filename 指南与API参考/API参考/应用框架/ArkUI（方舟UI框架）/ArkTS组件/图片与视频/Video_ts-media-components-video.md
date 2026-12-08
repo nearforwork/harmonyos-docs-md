@@ -1,6 +1,6 @@
 # Video
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Video组件用于播放视频文件并控制其播放状态，支持播放、暂停、进度控制、倍速播放、全屏切换等功能。
 > 说明
@@ -13,23 +13,23 @@ Video组件用于播放视频文件并控制其播放状态，支持播放、暂
 
 ## 权限列表
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用网络视频时，需要申请权限ohos.permission.INTERNET。具体申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持子组件。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Video
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Video(value: VideoOptions)
 
@@ -45,7 +45,7 @@ Video(value: VideoOptions)
 
 ## VideoOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义Video的具体配置参数。
 
@@ -63,7 +63,7 @@ Video(value: VideoOptions)
 
 ## PlaybackSpeed^8+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频播放倍速选项。
 
@@ -84,13 +84,13 @@ Video(value: VideoOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### muted
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 muted(value: boolean)
 
@@ -112,7 +112,7 @@ muted(value: boolean)
 
 ### autoPlay
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 autoPlay(value: boolean)
 
@@ -130,7 +130,7 @@ autoPlay(value: boolean)
 
 ### controls
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 controls(value: boolean)
 
@@ -152,7 +152,7 @@ controls(value: boolean)
 
 ### objectFit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 objectFit(value: ImageFit)
 
@@ -170,7 +170,7 @@ objectFit(value: ImageFit)
 
 ### loop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loop(value: boolean)
 
@@ -188,7 +188,7 @@ loop(value: boolean)
 
 ### enableAnalyzer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAnalyzer(enable: boolean)
 
@@ -221,7 +221,7 @@ enableAnalyzer(enable: boolean)
 
 ### analyzerConfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 analyzerConfig(config: ImageAnalyzerConfig)
 
@@ -244,7 +244,7 @@ analyzerConfig(config: ImageAnalyzerConfig)
 
 ### enableShortcutKey^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableShortcutKey(enabled: boolean)
 
@@ -266,13 +266,13 @@ enableShortcutKey(enabled: boolean)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStart(event: VoidCallback)
 
@@ -290,7 +290,7 @@ onStart(event: VoidCallback)
 
 ### onPause
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPause(event: VoidCallback)
 
@@ -308,7 +308,7 @@ onPause(event: VoidCallback)
 
 ### onFinish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFinish(event: VoidCallback)
 
@@ -326,7 +326,7 @@ onFinish(event: VoidCallback)
 
 ### onError
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onError(event: VoidCallback | import('../api/@ohos.base').ErrorCallback)
 
@@ -347,7 +347,7 @@ onError(event: VoidCallback | import('../api/@ohos.base').ErrorCallback)
 
 ### onStop^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStop(event: Callback<void>)
 
@@ -367,7 +367,7 @@ onStop(event: Callback<void>)
 
 ### onPrepared
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPrepared(callback: Callback<PreparedInfo>)
 
@@ -385,7 +385,7 @@ onPrepared(callback: Callback<PreparedInfo>)
 
 ### onSeeking
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSeeking(callback: Callback<PlaybackInfo>)
 
@@ -403,7 +403,7 @@ onSeeking(callback: Callback<PlaybackInfo>)
 
 ### onSeeked
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSeeked(callback: Callback<PlaybackInfo>)
 
@@ -421,7 +421,7 @@ onSeeked(callback: Callback<PlaybackInfo>)
 
 ### onUpdate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onUpdate(callback: Callback<PlaybackInfo>)
 
@@ -439,7 +439,7 @@ onUpdate(callback: Callback<PlaybackInfo>)
 
 ### onFullscreenChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFullscreenChange(callback: Callback<FullscreenInfo>)
 
@@ -457,7 +457,7 @@ onFullscreenChange(callback: Callback<FullscreenInfo>)
 
 ## FullscreenInfo^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述当前视频是否进入全屏播放状态。
 > 说明
@@ -476,7 +476,7 @@ onFullscreenChange(callback: Callback<FullscreenInfo>)
 
 ## PreparedInfo^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述当前视频的时长。
 > 说明
@@ -495,7 +495,7 @@ onFullscreenChange(callback: Callback<FullscreenInfo>)
 
 ## PlaybackInfo^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述当前视频播放的进度。
 > 说明
@@ -514,7 +514,7 @@ onFullscreenChange(callback: Callback<FullscreenInfo>)
 
 ## PosterOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述当前视频是否配置首帧送显。
 
@@ -529,7 +529,7 @@ onFullscreenChange(callback: Callback<FullscreenInfo>)
 
 ## VideoController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 一个VideoController对象可以控制一个或多个Video。
 
@@ -539,7 +539,7 @@ onFullscreenChange(callback: Callback<FullscreenInfo>)
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 let controller: VideoController = new VideoController();
@@ -547,7 +547,7 @@ let controller: VideoController = new VideoController();
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -559,7 +559,7 @@ VideoController的构造函数。
 
 ### start
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start()
 
@@ -571,7 +571,7 @@ start()
 
 ### pause
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause()
 
@@ -583,7 +583,7 @@ pause()
 
 ### stop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop()
 
@@ -595,7 +595,7 @@ stop()
 
 ### reset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): void
 
@@ -609,7 +609,7 @@ reset(): void
 
 ### setCurrentTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCurrentTime(value: number)
 
@@ -630,7 +630,7 @@ setCurrentTime(value: number)
 
 ### requestFullscreen
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestFullscreen(value: boolean)
 
@@ -652,7 +652,7 @@ requestFullscreen(value: boolean)
 
 ### exitFullscreen
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 exitFullscreen()
 
@@ -664,7 +664,7 @@ exitFullscreen()
 
 ### setCurrentTime^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCurrentTime(value: number, seekMode: SeekMode)
 
@@ -686,7 +686,7 @@ setCurrentTime(value: number, seekMode: SeekMode)
 
 ## VideoControllerAsync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 VideoControllerAsync是VideoController的异步版本，可以通过Promise获取部分播控命令的结果。不支持同时控制多个Video。
 > 说明
@@ -703,7 +703,7 @@ VideoControllerAsync是VideoController的异步版本，可以通过Promise获�
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 let controllerAsync: VideoControllerAsync = new VideoControllerAsync();
@@ -711,7 +711,7 @@ let controllerAsync: VideoControllerAsync = new VideoControllerAsync();
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor()
 
@@ -727,7 +727,7 @@ VideoControllerAsync的构造函数。
 
 ### start
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 start(): Promise<void>
 
@@ -751,7 +751,7 @@ start(): Promise<void>
 
 ### pause
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 pause(): Promise<void>
 
@@ -775,7 +775,7 @@ pause(): Promise<void>
 
 ### stop
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 stop(): Promise<void>
 
@@ -797,7 +797,7 @@ stop(): Promise<void>
 
 ### reset
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 reset(): Promise<void>
 
@@ -819,7 +819,7 @@ reset(): Promise<void>
 
 ### requestFullscreen
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 requestFullscreen(value: boolean)
 
@@ -844,7 +844,7 @@ requestFullscreen(value: boolean)
 
 ### exitFullscreen
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 exitFullscreen()
 
@@ -860,7 +860,7 @@ exitFullscreen()
 
 ### setCurrentTime
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setCurrentTime(value: number, seekMode?: SeekMode)
 
@@ -886,7 +886,7 @@ setCurrentTime(value: number, seekMode?: SeekMode)
 
 ## SeekMode^8+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频跳转模式选项。
 
@@ -903,11 +903,11 @@ setCurrentTime(value: number, seekMode?: SeekMode)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（视频播放基础用法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 基础用法包括：控制栏、预览图、自动播放、播放速度、响应快捷键（从API version 15开始，支持通过[enableShortcutKey](#enableshortcutkey15)设置组件开启快捷键响应）、控制器（开始播放、暂停播放、停止播放、重置视频播放器、跳转等）、首帧送显（从API version 18开始，支持通过[posterOptions](#posteroptions18对象说明)设置视频播放的首帧送显选项。从API version 21开始，posterOptions支持通过[PosterOptions](#posteroptions18对象说明)的contentTransitionEffect参数来设置当前视频的预览图内容变化时的转场动效。）以及一些状态回调方法。
 
@@ -1043,11 +1043,11 @@ interface FullscreenObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/LBgMy6HOSNCWYGf970Pj_w/zh-cn_image_0000002798153752.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=D57EF462FC2D5E6E4A348A8F7FF4C711493B4E1F8770C6CD9B86BBDA1FA3FF45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/sbXXsXiVQC-1USL5JzlAKg/zh-cn_image_0000002801309178.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=787868E36DB0570E2B7B8A801536C916C41F6B050DC46335052C70FC38128E17)
 
 ### 示例2（图像分析功能）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过enableAnalyzer属性开启图像AI分析。
 
@@ -1107,7 +1107,7 @@ struct ImageAnalyzerExample {
 
 ### 示例3（播放拖入的视频）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何使Video组件能够播放拖入的视频。
 
@@ -1150,7 +1150,7 @@ struct Index {
 
 ### 示例4（视频填充模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过objectFit属性设置视频填充模式。
 
@@ -1207,11 +1207,11 @@ struct VideoObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/hInGP1YrTxSZWsciRm-M-A/zh-cn_image_0000002797993818.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=613AB5620805EF6F045854A708F8D9D0B113FF315289D517524A3388210DB3B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/eFu5A_Z5SvWG0hc66PQbgA/zh-cn_image_0000002801149234.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=90A3137F7B4E5330EA01A66801DC48907DC18E1B527384037638DD201D5B707A)
 
 ### 示例5（onError事件上报错误码）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，支持通过[onError](#onerror)获取错误信息，该示例以传入不存在的视频资源路径为例。
 
@@ -1252,11 +1252,11 @@ struct VideoErrorComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/P91bvsNdTBOzLEopkpo5BA/zh-cn_image_0000002826633689.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=49697704E88F53E9AAB459AF1E611D07DEDA7EE171789A0AD366B8D92A5017C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/FL0AlXkfSIemt8l4b4OHGQ/zh-cn_image_0000002829709089.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=23A2AB2AF29B8B678D7A2E506E07D96D28931A6DED491C5AAA12CE77D7AD6A57)
 
 ### 示例6（使用attributeModifier动态设置Video组件的属性及方法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何使用attributeModifier动态设置Video组件的enableAnalyzer、analyzerConfig属性和onStart、onPause、onFinish、onError、onStop、onPrepared、onSeeking、onSeeked、onUpdate、onFullscreenChange方法。
 
@@ -1376,11 +1376,11 @@ interface FullscreenObject {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/cESP1MnQRduITriJGFK-Ng/zh-cn_image_0000002826513751.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC534156D6C1B65B4AFF0D942C9F2A45B6AC7D17CEA98329EA08B5F3A568842F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/i8zLpB2_QAaDb8JQEz-aiQ/zh-cn_image_0000002829749035.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE5297AF32324C344E1C369185B7372E0A1124E591E6D30E201CADE57BA400E0)
 
 ### 示例7（VideoControllerAsync用法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示VideoControllerAsync的[start](#start-1)、[pause](#pause-1)、[stop](#stop-1)、[reset](#reset)接口用法，通过Promise异步回调获取命令执行状态。
 

@@ -1,6 +1,6 @@
 # atomicService（融合场景化API）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块为开发者提供获取系统信息、系统设置、关注组件等能力。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { atomicService } from '@kit.ScenarioFusionKit';
@@ -16,7 +16,7 @@ import { atomicService } from '@kit.ScenarioFusionKit';
 
 ## SystemSettingInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 该类提供获取系统设置属性的对象。
 
@@ -37,7 +37,7 @@ import { atomicService } from '@kit.ScenarioFusionKit';
 
 ## SystemInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 该类提供获取系统信息属性的对象。
 
@@ -59,7 +59,7 @@ import { atomicService } from '@kit.ScenarioFusionKit';
 |screenSafeArea|[window.AvoidArea](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-i#avoidarea7)|否|是|竖屏正方向下的安全区域。|
 |language|string|否|是|系统语言。|
 |osFullName|string|否|是|系统版本。|
-|fontSizeSetting|number|否|是|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/m3CjsP-eRyKDOwaT1t0kOw/zh-cn_image_0000002826634517.png?HW-CC-KV=V1&HW-CC-Date=20261130T072756Z&HW-CC-Expire=31536000000&HW-CC-Sign=59EBC5041F43C00FC1E2265A1F47778F0EDB061638A6C0C5BDA234B9DC7B92A6) 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)。|
+|fontSizeSetting|number|否|是|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/cCoMVpBjSZ2xCcG38dvRQQ/zh-cn_image_0000002801310340.png?HW-CC-KV=V1&HW-CC-Date=20261208T060819Z&HW-CC-Expire=31536000000&HW-CC-Sign=D211F1656C91608DCB38B8D454491501B0898363BD7BBBE4FC66EA66AEAEB0B1) 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)。|
 |sdkApiVersion|number|否|是|系统软件API版本。|
 |bluetoothEnabled|boolean|否|是|蓝牙系统开关。true表示开关已打开，false表示开关已关闭。|
 |locationEnabled|boolean|否|是|地理位置的系统开关。true表示开关已打开，false表示开关已关闭。|
@@ -152,7 +152,7 @@ import { atomicService } from '@kit.ScenarioFusionKit';
 
 ## SystemInfoType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type SystemInfoType = 'brand' | 'deviceModel' | 'screenWidth' | 'screenHeight' | 'statusBarHeight' | 'screenSafeArea' | 'language' | 'osFullName' | 'fontSizeSetting' | 'sdkApiVersion' | 'bluetoothEnabled' | 'locationEnabled' | 'wifiEnabled' | 'deviceOrientation' | 'theme' | 'windowWidth' | 'windowHeight'
 
@@ -178,7 +178,7 @@ type SystemInfoType = 'brand' | 'deviceModel' | 'screenWidth' | 'screenHeight' |
 |'screenSafeArea'|竖屏正方向下的安全区域。|
 |'language'|系统语言。|
 |'osFullName'|系统版本。|
-|'fontSizeSetting'|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/6z7JjKlgTYe2sZr3WqeHnw/zh-cn_image_0000002826514579.png?HW-CC-KV=V1&HW-CC-Date=20261130T072756Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B8896385AFF21BAFCE0C3AB8D7A44014AFD12D35DDB95C1322C0264B42A485A) 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)。|
+|'fontSizeSetting'|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/m-8WUtBzSsqHVQKs-rT7ZA/zh-cn_image_0000002801150394.png?HW-CC-KV=V1&HW-CC-Date=20261208T060819Z&HW-CC-Expire=31536000000&HW-CC-Sign=5206FE3A10785661537BBDB6F10F4B02AC4B6620458EF78DDA199CB55EB27221) 该参数为浮点数，受[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)范围限制，取值范围在[0.5，4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的[densityDPI](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#display)。|
 |'sdkApiVersion'|系统软件API版本。|
 |'bluetoothEnabled'|蓝牙系统开关。|
 |'locationEnabled'|地理位置的系统开关。|
@@ -190,7 +190,7 @@ type SystemInfoType = 'brand' | 'deviceModel' | 'screenWidth' | 'screenHeight' |
 
 ## SystemSettingType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type SystemSettingType = 'bluetoothEnabled' | 'locationEnabled' | 'wifiEnabled' | 'deviceOrientation'
 
@@ -215,7 +215,7 @@ type SystemSettingType = 'bluetoothEnabled' | 'locationEnabled' | 'wifiEnabled' 
 
 ## getSystemInfoSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getSystemInfoSync(properties?: Array<SystemInfoType>): SystemInfo
 
@@ -279,7 +279,7 @@ try {
 
 ## getSystemInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getSystemInfo(properties?: Array<SystemInfoType>): Promise<SystemInfo>
 
@@ -350,7 +350,7 @@ atomicService.getSystemInfo(stateArray).then((data: atomicService.SystemInfo) =>
 
 ## getSystemSetting
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getSystemSetting(properties?: Array<SystemSettingType>): SystemSettingInfo
 

@@ -1,6 +1,6 @@
 # 组件区域变化事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件区域变化事件指组件显示的尺寸、位置等发生变化时触发的事件，适用于需要监听组件布局变化并获取变化前后区域信息的场景，帮助开发者根据组件尺寸或位置变化及时更新页面内容或执行相关业务逻辑。
 > 说明
@@ -11,7 +11,7 @@
 
 ## onAreaChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAreaChange(event: (oldValue: Area, newValue: Area) => void): T
 
@@ -40,7 +40,7 @@ onAreaChange(event: (oldValue: Area, newValue: Area) => void): T
 
 ## onAreaChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onAreaChange(event: AreaChangeCallback, options?: AreaChangeOptions): T
 
@@ -72,7 +72,7 @@ onAreaChange(event: AreaChangeCallback, options?: AreaChangeOptions): T
 
 ## AreaChangeCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type AreaChangeCallback = (oldValue: Area, newValue: Area) => void
 
@@ -95,7 +95,7 @@ type AreaChangeCallback = (oldValue: Area, newValue: Area) => void
 
 ## AreaChangeOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 区域变化相关的参数。
 
@@ -113,11 +113,11 @@ type AreaChangeCallback = (oldValue: Area, newValue: Area) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用onAreaChange监听区域变化）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Text组件设置组件区域变化事件，当Text布局变化时可以触发onAreaChange事件，获取相关参数。
 
@@ -149,11 +149,11 @@ struct AreaExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/8vMPHE8aSH2O0vPZcf-C2Q/zh-cn_image_0000002797993392.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=138EDECA190915BACC450DEDD9A42636249A0837E7EFE1CB1FDD5DB4749F8F75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/eFfro2jWRvyxfV0prOavyg/zh-cn_image_0000002801148808.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA7B808882063332E9ACA1796F64673BAA08B43132BC05FE9919132006795A99)
 
 ### 示例2（使用onAreaChange自定义间隔监听区域变化）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[expectedUpdateInterval](#areachangeoptions)，当Text布局变化时可以触发[onAreaChange](#onareachange-1)事件，达到间隔回调的效果。
 
@@ -188,5 +188,5 @@ struct AreaExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/7XdsMBwgS16humWiQnPfUg/zh-cn_image_0000002826633263.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DB3A80A73558393132A50AE1E66B18D6B3C8A1E243E990662919763A0FAF0AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Wtg6IPmDQ3eG82KGxJ6IKg/zh-cn_image_0000002829708663.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=7844AE9BF176E9E2554BDEA8E971C1DA18747C22C45D46F71913EB2FFCA5EDF0)
 

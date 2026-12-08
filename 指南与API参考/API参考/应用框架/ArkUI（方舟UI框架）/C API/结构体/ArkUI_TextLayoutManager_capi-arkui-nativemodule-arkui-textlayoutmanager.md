@@ -1,6 +1,6 @@
 # ArkUI_TextLayoutManager
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 typedef struct ArkUI_TextLayoutManager ArkUI_TextLayoutManager
@@ -8,7 +8,7 @@ typedef struct ArkUI_TextLayoutManager ArkUI_TextLayoutManager
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义文本布局管理器对象，用于对文本进行布局处理，适用于需要精细控制文本显示和排版效果的场景，可帮助开发者实现自定义的文本布局需求。
 

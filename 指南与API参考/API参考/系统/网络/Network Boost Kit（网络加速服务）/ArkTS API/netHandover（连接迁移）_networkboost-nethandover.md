@@ -1,6 +1,6 @@
 # netHandover（连接迁移）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 本模块提供网络连接迁移能力，以便在弱网环境下，系统发起多网迁移（Wi-Fi与蜂窝网络切换，主卡与副卡切换等）的过程中，给应用提供连接迁移开始和完成通知，应用根据连接迁移通知的建议进行重建，快速恢复业务，给用户带来平滑、高速、低时延的上网体验。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { netHandover } from '@kit.NetworkBoostKit';
@@ -16,7 +16,7 @@ import { netHandover } from '@kit.NetworkBoostKit';
 
 ## netHandover.on('handoverChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 on(type: 'handoverChange', callback: Callback<HandoverInfo>): void
 
@@ -71,7 +71,7 @@ try {
 
 ## netHandover.off('handoverChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 off(type: 'handoverChange', callback?: Callback<HandoverInfo>): void
 
@@ -118,7 +118,7 @@ try {
 
 ## netHandover.setHandoverMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setHandoverMode(mode: HandoverMode): void
 
@@ -166,7 +166,7 @@ try {
 
 ## netHandover.getMultiPathQuotaStats
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 getMultiPathQuotaStats(): MultiPathQuota
 
@@ -214,7 +214,7 @@ try {
 
 ## netHandover.requestMultiPath
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 requestMultiPath(callback: Callback<MultiPathRequestResult>): void
 
@@ -270,7 +270,7 @@ try {
 
 ## netHandover.releaseMultiPath
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 releaseMultiPath(): void
 
@@ -310,7 +310,7 @@ try {
 
 ## netHandover.on('multiPathStateChange')
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 on(type: 'multiPathStateChange', callback: Callback<MultiPathStateInfo>): void
 
@@ -362,7 +362,7 @@ try {
 
 ## netHandover.off('multiPathStateChange')
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 off(type: 'multiPathStateChange', callback?: Callback<MultiPathStateInfo>): void
 
@@ -407,7 +407,7 @@ try {
 
 ## netHandover.on('multiPathRecommendation')
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 on(type: 'multiPathRecommendation', callback: Callback<MultiPathRecommendationInfo>): void
 
@@ -455,7 +455,7 @@ try {
 
 ## netHandover.off('multiPathRecommendation')
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 off(type: 'multiPathRecommendation', callback?: Callback<MultiPathRecommendationInfo>): void
 
@@ -500,7 +500,7 @@ try {
 
 ## HandoverInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 连接迁移回调信息。
 
@@ -519,7 +519,7 @@ try {
 
 ## HandoverStart
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 连接迁移开始信息。
 
@@ -538,7 +538,7 @@ try {
 
 ## HandoverComplete
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 连接迁移完成信息。
 
@@ -563,7 +563,7 @@ try {
 
 ## DataSpeedAction
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 发包速率建议。
 
@@ -583,7 +583,7 @@ try {
 
 ## MultiPathStateInfo
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 多网状态信息。
 
@@ -603,7 +603,7 @@ try {
 
 ## MultiPathRecommendationInfo
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 多网推荐信息。
 
@@ -619,7 +619,7 @@ try {
 
 ## MultiPathQuota
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 应用配额使用信息。
 
@@ -636,7 +636,7 @@ try {
 
 ## MultiPathQuotaInfo
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 配额信息。
 
@@ -653,7 +653,7 @@ try {
 
 ## MultiPathRequestResult
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 多网请求结果。
 
@@ -669,7 +669,7 @@ try {
 
 ## MultiPathAction
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 多网推荐动作的枚举。
 
@@ -686,7 +686,7 @@ try {
 
 ## MultiPathErrorResult
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 多网建立结果的枚举。
 
@@ -705,7 +705,7 @@ try {
 
 ## MultiPathState
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 多网状态。
 
@@ -724,7 +724,7 @@ try {
 
 ## PathState
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 多网链路状态。
 
@@ -742,7 +742,7 @@ try {
 
 ## MultiPathChangeCause
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 多网变化原因的枚举。
 
@@ -770,7 +770,7 @@ try {
 
 ## HandoverMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 表示连接迁移模式枚举。
 
@@ -789,7 +789,7 @@ try {
 
 ## ReEstAction
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 表示重建枚举。
 
@@ -811,7 +811,7 @@ try {
 
 ## ErrorResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 表示连接迁移结果枚举。
 

@@ -1,6 +1,6 @@
 # Interface (NativeMediaPlayerHandler)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NativeMediaPlayerHandler 是[CreateNativeMediaPlayerCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-t#createnativemediaplayercallback12)回调函数的参数。当应用使用[NativeMediaPlayerBridge](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-nativemediaplayerbridge)接管网页媒体播放时，需要通过将播放器的各种状态变化实时同步给 ArkWeb 内核，确保网页 JavaScript 能够获取正确的播放器状态，ArkWeb 内核会将这些状态转换为标准的 HTML5 Media Events，触发网页中注册的事件监听器，从而保证网页功能的正常运行。
 > 说明
@@ -13,7 +13,7 @@ NativeMediaPlayerHandler 是[CreateNativeMediaPlayerCallback](https://developer.
 
 ## handleStatusChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleStatusChanged(status: PlaybackStatus): void
 
@@ -33,7 +33,7 @@ handleStatusChanged(status: PlaybackStatus): void
 
 ## handleVolumeChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleVolumeChanged(volume: number): void
 
@@ -53,7 +53,7 @@ handleVolumeChanged(volume: number): void
 
 ## handleMutedChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleMutedChanged(muted: boolean): void
 
@@ -73,7 +73,7 @@ handleMutedChanged(muted: boolean): void
 
 ## handlePlaybackRateChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handlePlaybackRateChanged(playbackRate: number): void
 
@@ -93,7 +93,7 @@ handlePlaybackRateChanged(playbackRate: number): void
 
 ## handleDurationChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleDurationChanged(duration: number): void
 
@@ -113,7 +113,7 @@ handleDurationChanged(duration: number): void
 
 ## handleTimeUpdate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleTimeUpdate(currentPlayTime: number): void
 
@@ -133,7 +133,7 @@ handleTimeUpdate(currentPlayTime: number): void
 
 ## handleBufferedEndTimeChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleBufferedEndTimeChanged(bufferedEndTime: number): void
 
@@ -153,7 +153,7 @@ handleBufferedEndTimeChanged(bufferedEndTime: number): void
 
 ## handleEnded^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleEnded(): void
 
@@ -167,7 +167,7 @@ handleEnded(): void
 
 ## handleNetworkStateChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleNetworkStateChanged(state: NetworkState): void
 
@@ -187,7 +187,7 @@ handleNetworkStateChanged(state: NetworkState): void
 
 ## handleReadyStateChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleReadyStateChanged(state: ReadyState): void
 
@@ -207,7 +207,7 @@ handleReadyStateChanged(state: ReadyState): void
 
 ## handleFullscreenChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleFullscreenChanged(fullscreen: boolean): void
 
@@ -227,7 +227,7 @@ handleFullscreenChanged(fullscreen: boolean): void
 
 ## handleSeeking^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleSeeking(): void
 
@@ -241,7 +241,7 @@ handleSeeking(): void
 
 ## handleSeekFinished^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleSeekFinished(): void
 
@@ -255,7 +255,7 @@ handleSeekFinished(): void
 
 ## handleError^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleError(error: MediaError, errorMessage: string): void
 
@@ -276,7 +276,7 @@ handleError(error: MediaError, errorMessage: string): void
 
 ## handleVideoSizeChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 handleVideoSizeChanged(width: number, height: number): void
 

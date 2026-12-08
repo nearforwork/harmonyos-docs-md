@@ -1,6 +1,6 @@
 # Flex布局
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Flex布局提供灵活的组件排列和对齐能力，可以动态分配容器内的子组件空间，使元素根据可用空间自动扩展或收缩。适用于响应式UI布局、动态内容布局、复杂布局实现等场景，能解决传统布局在多设备适配困难、内容变化导致布局错位、复杂对齐需求难以实现等问题。
 > 说明
@@ -19,7 +19,7 @@ Flex布局提供灵活的组件排列和对齐能力，可以动态分配容器�
 
 ## flexBasis
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flexBasis(value: number | string): T
 
@@ -45,7 +45,7 @@ flexBasis(value: number | string): T
 
 ## flexGrow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flexGrow(value: number): T
 
@@ -71,7 +71,7 @@ flexGrow(value: number): T
 
 ## flexShrink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flexShrink(value: number): T
 
@@ -100,7 +100,7 @@ flexShrink(value: number): T
 
 ## alignSelf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignSelf(value: ItemAlign): T
 
@@ -129,7 +129,7 @@ alignSelf(value: ItemAlign): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过配置flexBasis/flexGrow/flexShrink/alignSelf属性设置Flex布局。
 
@@ -220,5 +220,5 @@ struct FlexExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/AHja18HHT5uNcIzCg6Hehg/zh-cn_image_0000002826513345.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97DDAA0A9F3E9A6D547D40F909D8B8A22CD50C8818A95FA3100786D3EA86929)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/hNE32N41S_COS6scnp5W2g/zh-cn_image_0000002829748629.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D240E88623B606C27CB1C3AB5136D07A0D7020678C21BB94AA6AF9478DBC8768)
 

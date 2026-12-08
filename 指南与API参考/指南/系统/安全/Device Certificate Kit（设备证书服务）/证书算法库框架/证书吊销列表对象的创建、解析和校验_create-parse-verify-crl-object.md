@@ -11,23 +11,23 @@
    import { cryptoFramework } from '@kit.CryptoArchitectureKit';
    ```
 
-2. 基于已有的CRL数据，调用[cert.createX509CRL](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509crl11)创建X.509证书吊销列表的对象。
+2. 基于已有的CRL数据，调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509crl11)创建X.509证书吊销列表的对象。
 
 3. 解析证书吊销列表信息。
 
    此处以获取证书吊销列表版本、证书吊销列表类型、证书吊销列表颁发者名称、证书吊销列表对象的字符串类型数据为例，更多字段信息获取接口请查看API参考文档[X509CRL](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#x509crl11)。
 4. 基于已有公钥信息，创建PublicKey公钥对象。
 
-   具体可参考加解密算法库框架-指定二进制数据生成非对称密钥对[convertKey](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#convertkey-3)。
-5. 调用[X509CRL.verify](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#verify11)校验签名合法性。
+   具体可参考加解密算法库框架-指定二进制数据生成非对称密钥对[convertKey()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#convertkey-3)。
+5. 调用[X509CRL.verify()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#verify11)校验签名合法性。
 
-6. 基于已有的X.509证书数据，调用[cert.createX509Cert](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert)创建证书对象。
+6. 基于已有的X.509证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert)创建证书对象。
 
-7. 调用[X509CRL.isRevoked](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#isrevoked11)判断X.509证书是否已被吊销。
+7. 调用[X509CRL.isRevoked()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#isrevoked11)判断X.509证书是否已被吊销。
 
-8. 调用[X509CRL.getRevokedCert](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#getrevokedcert11)获取被吊销证书对象。
+8. 调用[X509CRL.getRevokedCert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#getrevokedcert11)获取被吊销证书对象。
 
-9. 调用[X509CRLEntry.getRevocationDate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#getrevocationdate11)获取被吊销日期。
+9. 调用[X509CRLEntry.getRevocationDate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#getrevocationdate11)获取被吊销日期。
 
 ```TypeScript
 import { cert } from '@kit.DeviceCertificateKit';

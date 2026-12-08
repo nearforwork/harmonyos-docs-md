@@ -1,10 +1,10 @@
 # hiappevent_param.h
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义所有预定义的参数名称。开发者可以使用特定预定义的参数名称进行打点或对系统事件进行自定义参数规格设置。
 
@@ -22,11 +22,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------|
@@ -47,11 +47,11 @@
 
 ## 宏定义说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### PARAM_USER_ID
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define PARAM_USER_ID "user_id"
@@ -65,7 +65,7 @@
 
 ### PARAM_DISTRIBUTED_SERVICE_NAME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define PARAM_DISTRIBUTED_SERVICE_NAME "ds_name"
@@ -79,7 +79,7 @@
 
 ### PARAM_DISTRIBUTED_SERVICE_INSTANCE_ID
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define PARAM_DISTRIBUTED_SERVICE_INSTANCE_ID "ds_instance_id"
@@ -93,7 +93,7 @@
 
 ### MAIN_THREAD_JANK_PARAM_LOG_TYPE
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define MAIN_THREAD_JANK_PARAM_LOG_TYPE "log_type"
@@ -107,7 +107,7 @@
 
 ### MAIN_THREAD_JANK_PARAM_SAMPLE_INTERVAL
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define MAIN_THREAD_JANK_PARAM_SAMPLE_INTERVAL "sample_interval"
@@ -121,7 +121,7 @@
 
 ### MAIN_THREAD_JANK_PARAM_IGNORE_STARTUP_TIME
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define MAIN_THREAD_JANK_PARAM_IGNORE_STARTUP_TIME "ignore_startup_time"
@@ -135,7 +135,7 @@
 
 ### MAIN_THREAD_JANK_PARAM_SAMPLE_COUNT
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define MAIN_THREAD_JANK_PARAM_SAMPLE_COUNT "sample_count"
@@ -149,7 +149,7 @@
 
 ### MAIN_THREAD_JANK_PARAM_REPORT_TIMES_PER_APP
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define MAIN_THREAD_JANK_PARAM_REPORT_TIMES_PER_APP "report_times_per_app"
@@ -163,7 +163,7 @@
 
 ### MAIN_THREAD_JANK_PARAM_AUTO_STOP_SAMPLING
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define MAIN_THREAD_JANK_PARAM_AUTO_STOP_SAMPLING "auto_stop_sampling"
@@ -177,7 +177,7 @@
 
 ### OH_APP_CRASH_PARAM_EXTEND_PC_LR_PRINTING
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define OH_APP_CRASH_PARAM_EXTEND_PC_LR_PRINTING "extend_pc_lr_printing"
@@ -191,7 +191,7 @@
 
 ### OH_APP_CRASH_PARAM_LOG_FILE_CUTOFF_SZ_BYTES
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define OH_APP_CRASH_PARAM_LOG_FILE_CUTOFF_SZ_BYTES "log_file_cutoff_sz_bytes"
@@ -205,7 +205,7 @@
 
 ### OH_APP_CRASH_PARAM_SIMPLIFY_VMA_PRINTING
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define OH_APP_CRASH_PARAM_SIMPLIFY_VMA_PRINTING "simplify_vma_printing"
@@ -219,7 +219,7 @@
 
 ### OH_APP_CRASH_PARAM_MERGE_CPPCRASH_APP_LOG
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define OH_APP_CRASH_PARAM_MERGE_CPPCRASH_APP_LOG "merge_cppcrash_app_log"
@@ -233,7 +233,7 @@
 
 ### OH_APP_CRASH_PARAM_COLLECT_MINIDUMP
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 #define OH_APP_CRASH_PARAM_COLLECT_MINIDUMP "collect_minidump"

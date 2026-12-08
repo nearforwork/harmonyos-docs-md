@@ -1,6 +1,6 @@
 # 共享元素转场 (sharedTransition)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 共享元素转场（sharedTransition）用于在页面跳转时实现共享元素位置、大小等的平滑过渡动画，使同一元素在不同页面间保持视觉连续性，提升用户体验和转场流畅度。可以通过设置组件的sharedTransition属性将该元素标记为共享元素并设置对应的共享元素转场动效。sharedTransition仅发生在[@ohos.router (页面路由)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-router)跳转时。
 > 说明
@@ -9,7 +9,7 @@
 
 ## sharedTransition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sharedTransition(id: string, options?: sharedTransitionOptions): T
 
@@ -39,7 +39,7 @@ sharedTransition(id: string, options?: sharedTransitionOptions): T
 
 ## sharedTransitionOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 共享元素转场动效参数。
 > 说明
@@ -63,7 +63,7 @@ sharedTransition(id: string, options?: sharedTransitionOptions): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例代码为点击图片所在区域跳转页面时，显示共享元素图片的自定义转场动效。
 
@@ -111,5 +111,5 @@ struct PageBExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/mnbOfLObRAyUbuKEbazMZQ/zh-cn_image_0000002798153916.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=57EE0D6ED289C4E10EB8B4D4B9A8D3EFD45232975EA07F1F71DC19DE5EB61AC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/8MduIf1dRD-FirPaug7Qhw/zh-cn_image_0000002801309344.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5B2B348D62021C679C24BD27E39E9B925D216224C32E3068224F33A8DB019D3)
 

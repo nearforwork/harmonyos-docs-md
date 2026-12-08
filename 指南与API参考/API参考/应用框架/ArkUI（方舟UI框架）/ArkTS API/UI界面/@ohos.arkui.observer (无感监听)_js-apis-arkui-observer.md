@@ -1,6 +1,6 @@
 # @ohos.arkui.observer (无感监听)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供UI组件行为变化的无感监听能力，包括监听页面状态、滚动事件、页面路由、屏幕像素密度、布局和绘制、页面切换以及TabContent状态变化等。适用于需要在不侵入组件业务逻辑的情况下感知UI状态变化的场景。推荐使用[UIObserver](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uiobserver)进行组件监听。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { uiObserver } from '@kit.ArkUI';
@@ -21,7 +21,7 @@ import { uiObserver } from '@kit.ArkUI';
 
 ## NavDestinationState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NavDestination组件状态。
 
@@ -43,7 +43,7 @@ NavDestination组件状态。
 
 ## ScrollEventType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滚动事件的类型。
 
@@ -58,7 +58,7 @@ NavDestination组件状态。
 
 ## RouterPageState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 routerPage生命周期触发时对应的状态。RouterPageState用于[RouterPageInfo](#routerpageinfo)中，作为[routerPageUpdate](#uiobserveronrouterpageupdate)无感监听的返回值。
 
@@ -76,7 +76,7 @@ routerPage生命周期触发时对应的状态。RouterPageState用于[RouterPag
 
 ## TabContentState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TabContent组件的状态。
 
@@ -91,7 +91,7 @@ TabContent组件的状态。
 
 ## NavDestinationInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NavDestination组件信息，由系统返回给开发者。
 
@@ -111,7 +111,7 @@ NavDestination组件信息，由系统返回给开发者。
 
 ## NavigationInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation组件信息。
 
@@ -125,7 +125,7 @@ Navigation组件信息。
 
 ## ScrollEventInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ScrollEvent滚动信息。
 
@@ -141,7 +141,7 @@ ScrollEvent滚动信息。
 
 ## ObserverOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Observer选项。
 
@@ -155,7 +155,7 @@ Observer选项。
 
 ## RouterPageInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RouterPageInfo包含的信息，由系统返回给开发者。
 
@@ -173,7 +173,7 @@ RouterPageInfo包含的信息，由系统返回给开发者。
 
 ## DensityInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 屏幕像素密度变化回调包含的信息。
 
@@ -188,7 +188,7 @@ RouterPageInfo包含的信息，由系统返回给开发者。
 
 ## NavDestinationSwitchInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation组件页面切换的信息。
 
@@ -205,7 +205,7 @@ Navigation组件页面切换的信息。
 
 ## NavDestinationSwitchObserverOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation组件页面切换事件的监听选项。
 
@@ -219,7 +219,7 @@ Navigation组件页面切换事件的监听选项。
 
 ## TextChangeEventInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 输入框文本变化的信息。
 
@@ -235,7 +235,7 @@ Navigation组件页面切换事件的监听选项。
 
 ## TabContentInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TabContent页面的切换信息。
 
@@ -253,7 +253,7 @@ TabContent页面的切换信息。
 
 ## WindowSizeLayoutBreakpointInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 窗口尺寸布局断点变化回调的信息。
 
@@ -268,7 +268,7 @@ TabContent页面的切换信息。
 
 ## uiObserver.on('navDestinationUpdate')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'navDestinationUpdate', callback: Callback<NavDestinationInfo>): void
 
@@ -342,7 +342,7 @@ struct Index {
 
 ## uiObserver.off('navDestinationUpdate')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'navDestinationUpdate', callback?: Callback<NavDestinationInfo>): void
 
@@ -365,7 +365,7 @@ off(type: 'navDestinationUpdate', callback?: Callback<NavDestinationInfo>): void
 
 ## uiObserver.on('navDestinationUpdate')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'navDestinationUpdate', options: { navigationId: ResourceStr }, callback: Callback<NavDestinationInfo>): void
 
@@ -441,7 +441,7 @@ struct Index {
 
 ## uiObserver.off('navDestinationUpdate')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'navDestinationUpdate', options: { navigationId: ResourceStr }, callback?: Callback<NavDestinationInfo>): void
 
@@ -465,7 +465,7 @@ off(type: 'navDestinationUpdate', options: { navigationId: ResourceStr }, callba
 
 ## uiObserver.on('scrollEvent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'scrollEvent', callback: Callback<ScrollEventInfo>): void
 
@@ -488,7 +488,7 @@ on(type: 'scrollEvent', callback: Callback<ScrollEventInfo>): void
 
 ## uiObserver.off('scrollEvent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'scrollEvent', callback?: Callback<ScrollEventInfo>): void
 
@@ -511,7 +511,7 @@ off(type: 'scrollEvent', callback?: Callback<ScrollEventInfo>): void
 
 ## uiObserver.on('scrollEvent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'scrollEvent', options: ObserverOptions, callback: Callback<ScrollEventInfo>): void
 
@@ -535,7 +535,7 @@ on(type: 'scrollEvent', options: ObserverOptions, callback: Callback<ScrollEvent
 
 ## uiObserver.off('scrollEvent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'scrollEvent', options: ObserverOptions, callback?: Callback<ScrollEventInfo>): void
 
@@ -624,7 +624,7 @@ struct Index {
 
 ## uiObserver.on('routerPageUpdate')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'routerPageUpdate', context: UIAbilityContext | UIContext, callback: Callback<RouterPageInfo>): void
 
@@ -680,7 +680,7 @@ export default class EntryAbility extends UIAbility {
 
 ## uiObserver.off('routerPageUpdate')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'routerPageUpdate', context: UIAbilityContext | UIContext, callback?: Callback<RouterPageInfo>): void
 
@@ -727,7 +727,7 @@ export default class EntryAbility extends UIAbility {
 
 ## uiObserver.on('densityUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'densityUpdate', context: UIContext, callback: Callback<DensityInfo>): void
 
@@ -778,7 +778,7 @@ struct Index {
 
 ## uiObserver.off('densityUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'densityUpdate', context: UIContext, callback?: Callback<DensityInfo>): void
 
@@ -833,7 +833,7 @@ struct Index {
 
 ## uiObserver.on('willDraw')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'willDraw', context: UIContext, callback: Callback<void>): void
 
@@ -875,7 +875,7 @@ struct Index {
 
 ## uiObserver.off('willDraw')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'willDraw', context: UIContext, callback?: Callback<void>): void
 
@@ -921,7 +921,7 @@ struct Index {
 
 ## uiObserver.on('didLayout')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'didLayout', context: UIContext, callback: Callback<void>): void
 
@@ -963,7 +963,7 @@ struct Index {
 
 ## uiObserver.off('didLayout')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'didLayout', context: UIContext, callback?: Callback<void>): void
 
@@ -1009,7 +1009,7 @@ struct Index {
 
 ## uiObserver.on('navDestinationSwitch')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'navDestinationSwitch', context: UIAbilityContext | UIContext, callback: Callback<NavDestinationSwitchInfo>): void
 
@@ -1137,7 +1137,7 @@ struct Index {
 
 ## uiObserver.off('navDestinationSwitch')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'navDestinationSwitch', context: UIAbilityContext | UIContext, callback?: Callback<NavDestinationSwitchInfo>): void
 
@@ -1161,7 +1161,7 @@ off(type: 'navDestinationSwitch', context: UIAbilityContext | UIContext, callbac
 
 ## uiObserver.on('navDestinationSwitch')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'navDestinationSwitch', context: UIAbilityContext | UIContext, observerOptions: NavDestinationSwitchObserverOptions, callback: Callback<NavDestinationSwitchInfo>): void
 
@@ -1295,7 +1295,7 @@ struct Index {
 
 ## uiObserver.off('navDestinationSwitch')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'navDestinationSwitch', context: UIAbilityContext | UIContext, observerOptions: NavDestinationSwitchObserverOptions, callback?: Callback<NavDestinationSwitchInfo>): void
 
@@ -1320,7 +1320,7 @@ off(type: 'navDestinationSwitch', context: UIAbilityContext | UIContext, observe
 
 ## uiObserver.on('tabContentUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'tabContentUpdate', callback: Callback<TabContentInfo>): void
 
@@ -1390,7 +1390,7 @@ struct TabsExample {
 
 ## uiObserver.off('tabContentUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'tabContentUpdate', callback?: Callback<TabContentInfo>): void
 
@@ -1413,7 +1413,7 @@ off(type: 'tabContentUpdate', callback?: Callback<TabContentInfo>): void
 
 ## uiObserver.on('tabContentUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'tabContentUpdate', options: ObserverOptions, callback: Callback<TabContentInfo>): void
 
@@ -1484,7 +1484,7 @@ struct TabsExample {
 
 ## uiObserver.off('tabContentUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'tabContentUpdate', options: ObserverOptions, callback?: Callback<TabContentInfo>): void
 

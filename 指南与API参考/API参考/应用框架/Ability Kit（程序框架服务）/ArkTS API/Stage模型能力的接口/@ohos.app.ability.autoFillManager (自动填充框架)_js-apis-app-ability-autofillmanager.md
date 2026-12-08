@@ -1,6 +1,6 @@
 # @ohos.app.ability.autoFillManager (自动填充框架)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 autoFillManager模块为应用提供账号、密码、地址、电话号码等用户信息的自动填充能力。
 
@@ -11,7 +11,7 @@ autoFillManager模块为应用提供账号、密码、地址、电话号码等�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { autoFillManager } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { autoFillManager } from '@kit.AbilityKit';
 
 ## OnFillSuccessFn
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnFillSuccessFn = (viewData: ViewData) => void
 
@@ -41,7 +41,7 @@ type OnFillSuccessFn = (viewData: ViewData) => void
 
 ## OnFillFailureFn
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnFillFailureFn = (result: FillFailureResult) => void
 
@@ -63,7 +63,7 @@ type OnFillFailureFn = (result: FillFailureResult) => void
 
 ## AutoSaveCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当保存请求完成时所触发的回调接口。
 
@@ -75,7 +75,7 @@ type OnFillFailureFn = (result: FillFailureResult) => void
 
 ### onSuccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSuccess(): void
 
@@ -93,7 +93,7 @@ onSuccess(): void
 
 ### onFailure
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFailure(): void
 
@@ -111,7 +111,7 @@ onFailure(): void
 
 ## AutoFillCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 当填充请求完成时所触发的回调接口。
 
@@ -137,7 +137,7 @@ onFailure(): void
 
 ## autoFillManager.requestAutoSave
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestAutoSave(context: UIContext, callback?: AutoSaveCallback): void
 
@@ -266,7 +266,7 @@ struct Index {
 
 ## autoFillManager.requestAutoSave
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 requestAutoSave(context: UIContext, request: SaveRequest, callback?: AutoSaveCallback): void
 
@@ -378,7 +378,7 @@ struct Index {
 
 ## autoFillManager.requestAutoFill
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 requestAutoFill(context: UIContext, request: FillRequest, callback?: AutoFillCallback): void
 
@@ -491,7 +491,7 @@ struct Index {
 
 ## ViewData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type ViewData = _ViewData.default
 
@@ -511,7 +511,7 @@ type ViewData = _ViewData.default
 
 ## PageNodeInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type PageNodeInfo = _PageNodeInfo.default
 
@@ -531,7 +531,7 @@ type PageNodeInfo = _PageNodeInfo.default
 
 ## FillRequest
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type FillRequest = _AutoFillRequest.FillRequest
 
@@ -551,7 +551,7 @@ type FillRequest = _AutoFillRequest.FillRequest
 
 ## SaveRequest
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type SaveRequest = _AutoFillRequest.SaveRequest
 
@@ -571,7 +571,7 @@ type SaveRequest = _AutoFillRequest.SaveRequest
 
 ## AutoFillRect
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type AutoFillRect = _AutoFillRect.default
 
@@ -591,7 +591,7 @@ type AutoFillRect = _AutoFillRect.default
 
 ## FillFailureResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type FillFailureResult = _FillFailureResult
 

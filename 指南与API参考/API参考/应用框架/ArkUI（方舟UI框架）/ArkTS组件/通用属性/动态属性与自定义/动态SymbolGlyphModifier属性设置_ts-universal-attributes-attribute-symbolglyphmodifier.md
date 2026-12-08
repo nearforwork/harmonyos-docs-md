@@ -1,6 +1,6 @@
 # 动态SymbolGlyphModifier属性设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SymbolGlyphModifier用于动态设置SymbolGlyph组件的属性和样式，支持使用if/else语句根据条件动态调整组件样式，适用于需要根据应用状态或用户交互动态改变图标外观的场景。[SymbolGlyph](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-symbolglyph)是一个用于展示图标符号的组件。
 > 说明
@@ -11,7 +11,7 @@ SymbolGlyphModifier用于动态设置SymbolGlyph组件的属性和样式，支�
 
 ## SymbolGlyphModifier
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义SymbolGlyphModifier。
 
@@ -21,7 +21,7 @@ SymbolGlyphModifier用于动态设置SymbolGlyph组件的属性和样式，支�
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(src?: Resource)
 
@@ -39,7 +39,7 @@ SymbolGlyphModifier的构造函数。
 
 ### applyNormalAttribute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyNormalAttribute?(instance: SymbolGlyphAttribute): void
 
@@ -57,7 +57,7 @@ applyNormalAttribute?(instance: SymbolGlyphAttribute): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[SymbolGlyphModifier](#symbolglyphmodifier)和TextInput组件的[cancelButton](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-textinput#cancelbutton18)属性展示了自定义右侧symbol类型清除按钮样式的效果。
 
@@ -85,5 +85,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/orw5rHE4QbW9TnCuuLfEhA/zh-cn_image_0000002826513439.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=73FAB98FFC582ED403823E22350DBB99986672FD26F19E7629CD3F0D42C4D11E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/e6BKeh6DSgiDIwsRdbMs0A/zh-cn_image_0000002829748725.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BBB8D361F6361FC47770226FF94434964D121265F45A45196D682D565F304C5)
 

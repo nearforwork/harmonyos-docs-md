@@ -1,6 +1,6 @@
 # Class (RectUtils)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 提供处理矩形的工具，支持矩形的快速构建与基本属性获取、边界计算与调整、平移与状态判断、边界规范化等功能。
 
@@ -26,7 +26,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -34,7 +34,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## makeEmpty^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static makeEmpty(): common2D.Rect
 
@@ -58,7 +58,7 @@ let rect = drawing.RectUtils.makeEmpty();
 
 ## makeLtrb^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static makeLtrb(left: number, top: number, right: number, bottom: number): common2D.Rect
 
@@ -91,7 +91,7 @@ let rect = drawing.RectUtils.makeLtrb(10, 10, 20, 20);
 
 ## makeCopy^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static makeCopy(src: common2D.Rect): common2D.Rect
 
@@ -126,7 +126,7 @@ console.info('rect2.bottom: ', rect2.bottom);
 
 ## getWidth^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static getWidth(rect: common2D.Rect): number
 
@@ -158,7 +158,7 @@ console.info('width:', width);
 
 ## getHeight^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static getHeight(rect: common2D.Rect): number
 
@@ -189,7 +189,7 @@ let height = drawing.RectUtils.getHeight(rect);
 
 ## centerX^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static centerX(rect: common2D.Rect): number
 
@@ -220,7 +220,7 @@ let x = drawing.RectUtils.centerX(rect);
 
 ## centerY^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static centerY(rect: common2D.Rect): number
 
@@ -251,7 +251,7 @@ let y = drawing.RectUtils.centerY(rect);
 
 ## contains^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static contains(rect: common2D.Rect, other: common2D.Rect): boolean
 
@@ -285,7 +285,7 @@ console.info('isContains: ', isContains);
 
 ## contains^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static contains(rect: common2D.Rect, left: number, top: number, right: number, bottom: number): boolean
 
@@ -321,7 +321,7 @@ console.info('isContains: ', isContains);
 
 ## contains^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static contains(rect: common2D.Rect, x: number, y: number): boolean
 
@@ -355,7 +355,7 @@ console.info('isContains: ', isContains);
 
 ## inset^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static inset(rect: common2D.Rect, left: number, top: number, right: number, bottom: number): void
 
@@ -388,7 +388,7 @@ console.info('rect.bottom: ', rect.bottom);
 
 ## intersect^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static intersect(rect: common2D.Rect, other: common2D.Rect): boolean
 
@@ -426,7 +426,7 @@ console.info('rect.bottom: ', rect.bottom);
 
 ## isIntersect^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static isIntersect(rect: common2D.Rect, other: common2D.Rect): boolean
 
@@ -460,7 +460,7 @@ console.info('isIntersect:', isIntersect);
 
 ## union^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static union(rect: common2D.Rect, other: common2D.Rect): void
 
@@ -491,7 +491,7 @@ console.info('rect.bottom: ', rect.bottom);
 
 ## isEmpty^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static isEmpty(rect: common2D.Rect): boolean
 
@@ -526,7 +526,7 @@ console.info('isEmpty:', isEmpty);
 
 ## offset^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static offset(rect: common2D.Rect, dx: number, dy: number): void
 
@@ -557,7 +557,7 @@ console.info('rect.bottom: ', rect.bottom);
 
 ## offsetTo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static offsetTo(rect: common2D.Rect, newLeft: number, newTop: number): void
 
@@ -588,7 +588,7 @@ console.info('rect.bottom: ', rect.bottom);
 
 ## setRect^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static setRect(rect: common2D.Rect, other: common2D.Rect): void
 
@@ -619,7 +619,7 @@ console.info('rect2.bottom: ', rect2.bottom);
 
 ## setLtrb^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static setLtrb(rect: common2D.Rect, left: number, top: number, right: number, bottom: number): void
 
@@ -652,7 +652,7 @@ console.info('rect.bottom: ', rect.bottom);
 
 ## setEmpty^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static setEmpty(rect: common2D.Rect): void
 
@@ -681,7 +681,7 @@ console.info('rect.bottom: ', rect.bottom);
 
 ## sort^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static sort(rect: common2D.Rect): void
 
@@ -712,7 +712,7 @@ console.info('rect.bottom: ', rect.bottom);
 
 ## isEqual^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static isEqual(rect: common2D.Rect, other: common2D.Rect): boolean
 

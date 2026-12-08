@@ -1,13 +1,13 @@
 # UI预览
 
-DevEco Studio为开发者提供了UI预览功能，方便查看UI效果并随时调整页面布局。预览支持页面预览和组件预览。图1中左侧图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/Ib20BerWQnaqkgNNGnbHjA/zh-cn_image_0000002798151700.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=07D4A315F20EB2AE489F5E936486D4F09783A1A21D2FB214AFF794B2F0A4B40C)表示页面预览，右侧图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/4Kbebm0gSpuGVxYfKvLQOA/zh-cn_image_0000002797991772.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A0D0F29C417E09DDC389012C2B334DFF3E16EC6A11A7598768B60D13994F49E)表示组件预览。
+DevEco Studio为开发者提供了UI预览功能，方便查看UI效果并随时调整页面布局。预览支持页面预览和组件预览。图1中左侧图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/B1SD0OH9Qp6JyQre-OuDMg/zh-cn_image_0000002801307120.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=A418582B3F74CAB5602F3868EF30B227D93424CFED233CEFC61AE7BD1B92BE3A)表示页面预览，右侧图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/kpS9M8Q4Tnqk-XBszTDtfg/zh-cn_image_0000002801147174.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5EF3E9D5E4564D41BF6EDA2E3D8418607C204BF1EF7F512CC500556E7C59BD6)表示组件预览。
 > 说明
 >
 > 操作系统和真机设备的差异可能导致预览效果与真机效果不同。预览效果仅作参考，实际效果以真机为准。
 
 **图1** 预览图标
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/YdNcP3gOQxq1dk55kaBWhQ/zh-cn_image_0000002826631641.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F79356877DE1D06C1FD49F57E94DBC98D2E38BA9DDDFE0886FBE6E6A507AA78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/vqhwrwE-QcS_aOaY8I4VZQ/zh-cn_image_0000002829707033.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=488A2C2097CF7100398AB08C8D5ED4FAE895F59453944D120253BB5C3B721A34)
 
 ## 页面预览
 
@@ -23,7 +23,7 @@ ArkTS应用/元服务均支持页面预览。页面预览通过在工程的ets�
 
 ### 极速预览
 
-支持在修改组件的属性时，无需使用Ctrl+S进行保存，可以直接观察到修改后的预览效果。极速预览默认开启，若需关闭，点击预览器右上角按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/DUmTfV6BTuiRdwr-EwXl2g/zh-cn_image_0000002826511703.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EBC201E1903E7E835224B9BBE8EA07F5A983A840B971B0EE1143A8D49491D46)即可。
+支持在修改组件的属性时，无需使用Ctrl+S进行保存，可以直接观察到修改后的预览效果。极速预览默认开启，若需关闭，点击预览器右上角按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/w-KZVnrHTGGNp68WJDFMGw/zh-cn_image_0000002829746973.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFB7E13C01D9A1188071C91930EF6036DE75E134F82190A938E6B30A57B19074)即可。
 > 注意
 >
 > 部分应用场景不支持极速预览：
@@ -39,11 +39,11 @@ ArkTS应用/元服务均支持页面预览。页面预览通过在工程的ets�
 
 **图2** 极速预览演示图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/SxaAELIwTy-xgULBDqJWoQ/zh-cn_image_0000002798151702.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F4663FDDFF99A8301C8B92A72645EA8D25070CC28E16B44A7ED41B9D91A0E0F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/oyQ8jrThR7GaR_SpPc3dKg/zh-cn_image_0000002801307122.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=E65605830C2070892C155969F0EF13D5AC7DAE254B6B4C7DEE7FD2FF2B8E8043)
 
 ### Inspector双向预览
 
-支持ets文件与预览器的双向预览。使用时，点击预览器界面图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/8M2bEahsSfm_kXw9dHJLaQ/zh-cn_image_0000002797991774.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=88A7BCABA72B002E4E8E89126DB633D6FC3EC5FB695D5B203EBD72673C48B312)开启双向预览功能。
+支持ets文件与预览器的双向预览。使用时，点击预览器界面图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/04V6udj0T4GEcGLhA_s-YQ/zh-cn_image_0000002801147176.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BE6228C4E4FCCBC3AC66179E4951B8E60F22054EB679451F6D5D82303EB02BF)开启双向预览功能。
 
 开启双向预览功能后，支持代码编辑器、UI界面和组件树之间的联动：
 
@@ -59,13 +59,13 @@ ArkTS应用/元服务均支持页面预览。页面预览通过在工程的ets�
 
 **图3** Inspector双向预览演示图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/S76mpKuQS2eAWtwDEp9dNA/zh-cn_image_0000002826631643.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EAC9365B58539C8699C4F9EC03528A78EBEC2555ED1543D31DEF7549DF63C1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/0D56-ooFTfqdPknwQ6QddA/zh-cn_image_0000002829707035.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=598D48FAB1D5FEE1BA4861B582545C64247D1A2318720E131CDBD46BFC96D5A0)
 
 ## 组件预览
 
 ArkTS应用/元服务支持组件预览功能。组件预览通过在自定义组件前添加[@Preview装饰器](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-component-previewer#preview装饰器)装饰器实现。在单个源文件中，最多可以使用10个@Preview装饰自定义组件。启动方式：
 
-* 当组件被@Entry和@Preview装饰时，点击右侧侧边栏的Previewer按钮，启动页面预览，页面加载成功后，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/GRJGk1HXR6S4R-IcKtP8Hw/zh-cn_image_0000002797991772.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=433067573E24572536800658DFA54EE3C9EF19690A622EB99B595D9982521C44)，切换到组件预览。
+* 当组件被@Entry和@Preview装饰时，点击右侧侧边栏的Previewer按钮，启动页面预览，页面加载成功后，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/y7CUGQuXRma2pRwEqnaEZg/zh-cn_image_0000002801147174.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=C47380C5A668661FAC1FC238D6477F4493CF943AE34FD425ADBC736DACF2246F)，切换到组件预览。
 * 当组件仅被@Preview装饰时，点击右侧侧边栏的Previewer按钮，则默认为组件预览。
 
 组件预览时，使用@Preview装饰器的默认属性（请参考[PreviewParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-component-previewer#previewparams9)）进行效果显示。可以通过设置@Preview的参数，指定预览设备的相关属性，包括设备类型、屏幕形状等。
@@ -112,15 +112,15 @@ struct ComponentPreviewTwo {
 
 **图4** 组件预览效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/e86G73K7RNKFUlZZk5-ewg/zh-cn_image_0000002826511705.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E938C6673828A5F73970ADE79ECEAC27DB45F4CD39FC39F6EEBE6E8CBA166F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/h-bJ_iPSRFKa-vy3xkkY3Q/zh-cn_image_0000002829746975.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=F82D3B93DF0DD727B13EE4A14E4AE488ED5B5CF82FE25D096644963DF19FB7B6)
 
 ## 动态修改分辨率
 
-同一个应用/元服务可以运行在多个设备上，因不同设备的屏幕分辨率、形状、大小等不同，开发者需要在不同的设备上查看应用/元服务的UI布局和交互效果。预览支持动态修改分辨率，方便开发者随时查看不同设备上的页面显示效果。启动方式：启动页面预览后，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/RmdqMT_fSLunmmnUsPDktg/zh-cn_image_0000002798151704.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=714C4F865A8CB8EFF3B9E6BB39AFE85078A079B11B41225BE4744A1A46B17340)，即可拖动页面选中框动态修改当前设备的屏幕大小。
+同一个应用/元服务可以运行在多个设备上，因不同设备的屏幕分辨率、形状、大小等不同，开发者需要在不同的设备上查看应用/元服务的UI布局和交互效果。预览支持动态修改分辨率，方便开发者随时查看不同设备上的页面显示效果。启动方式：启动页面预览后，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Ls8sWbgmQDegcweNqVKDYA/zh-cn_image_0000002801307124.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=08855D891CD15C33DEF8D824AC366BD90D50B42E660C4CC2EBF5370E58662336)，即可拖动页面选中框动态修改当前设备的屏幕大小。
 
 效果如图5所示：
 
 **图5** 动态修改分辨率效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/FuqelCykQ0aYsHS5X7k3CA/zh-cn_image_0000002797991776.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BFA2A11BA91874B13297A978A1BE9AF3F260B7B6184CC3268012D89F1AA2963)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/eDr4jorAS9CUaGwmPbWnzg/zh-cn_image_0000002801147178.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=87ABC78A70F7C86C7A806B3400FD039CA1BF33D526FA59B1AE7F43C354166981)
 

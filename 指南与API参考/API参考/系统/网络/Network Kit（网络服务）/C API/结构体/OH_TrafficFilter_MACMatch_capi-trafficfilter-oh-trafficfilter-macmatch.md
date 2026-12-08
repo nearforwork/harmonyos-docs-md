@@ -1,6 +1,6 @@
 # OH_TrafficFilter_MACMatch
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_MACMatch {...} OH_TrafficFilter_MACMatch
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_MACMatch {...} OH_TrafficFilter_MACMatch
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 MAC地址匹配条件。
 
@@ -20,11 +20,11 @@ MAC地址匹配条件。
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------|:---------------------------------------------|

@@ -1,6 +1,6 @@
 # @ohos.sendableResourceManager (资源管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供[Resource](#resource)对象与[SendableResource](#sendableresource)对象之间的相互转换功能。SendableResource实现了[ISendable](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable#isendable)接口，支持跨线程传输。跨线程传输后，SendableResource对象可以再转换为Resource对象，作为参数传递给[资源管理](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-resource-manager)接口以获取资源。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { sendableResourceManager } from '@kit.LocalizationKit';
@@ -17,7 +17,7 @@ import { sendableResourceManager } from '@kit.LocalizationKit';
 
 ## sendableResourceManager.resourceToSendableResource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resourceToSendableResource(resource: Resource): SendableResource
 
@@ -76,7 +76,7 @@ try {
 
 ## sendableResourceManager.sendableResourceToResource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendableResourceToResource(resource: SendableResource): Resource
 
@@ -135,7 +135,7 @@ try {
 
 ## Resource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Resource = _Resource
 
@@ -151,7 +151,7 @@ type Resource = _Resource
 
 ## SendableResource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SendableResource = _SendableResource
 

@@ -10,7 +10,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ObmRImJ3Q-6Q_J96g0lf8Q/zh-cn_image_0000002826632455.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA94B3CE86D7A990BE07460A30248E77D2EA86F025CF718D91C85A245E75F962)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/KgPpZ2GMRL69oARCpF85eg/zh-cn_image_0000002829707861.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=C88377893ACFF3E22A3198AA5BD3DECB4DC45E35EDFCBBD327C30EB864B3CC6D)
 
 1. 用户需要查询当前应用的快捷方式。
 

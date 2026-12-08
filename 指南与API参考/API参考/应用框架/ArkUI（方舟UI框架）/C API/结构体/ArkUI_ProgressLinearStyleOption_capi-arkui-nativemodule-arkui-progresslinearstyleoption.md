@@ -1,6 +1,6 @@
 # ArkUI_ProgressLinearStyleOption
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_ProgressLinearStyleOption ArkUI_ProgressLinearStyleOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_ProgressLinearStyleOption ArkUI_ProgressLinearStyleOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义线性进度条的样式选项，适用于需要自定义线性进度条显示样式的场景。
 

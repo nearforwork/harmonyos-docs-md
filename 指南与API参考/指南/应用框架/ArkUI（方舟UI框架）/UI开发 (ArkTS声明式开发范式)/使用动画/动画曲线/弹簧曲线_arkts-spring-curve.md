@@ -136,5 +136,5 @@ export struct SpringCurve {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/nA4AgXWbRHCNM1Oowtp4Kg/zh-cn_image_0000002826511503.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1419104E07B8ACFD6F5121E1ACD0A85AA1FB403DF79E1541DBDA80C6D513A03)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/xwWZdAYCR_W-ENH_dGax6A/zh-cn_image_0000002829746781.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CFC8A169FA462A6432057E4228B234DD84F9D59D8D7D096E01B64FF3580B7A6)
 

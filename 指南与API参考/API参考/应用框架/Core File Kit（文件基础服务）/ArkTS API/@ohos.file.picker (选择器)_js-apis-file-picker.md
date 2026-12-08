@@ -1,6 +1,6 @@
 # @ohos.file.picker (选择器)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 Picker（选择器）是一个封装DocumentViewPicker、AudioViewPicker、PhotoViewPicker的API模块，具有选择与保存的能力。通过Picker拉起系统文件选择界面，用户可在安全可控的环境下选择或保存文件，应用无需申请权限即可使用该接口。应用可以选择使用以下API来实现文件的选择和保存的功能。该类接口需要应用在UIAbility界面中调用，否则无法拉起FilePicker应用、AudioPicker应用或PhotoPicker应用。
 
@@ -11,7 +11,7 @@ Picker（选择器）是一个封装DocumentViewPicker、AudioViewPicker、Photo
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { picker } from '@kit.CoreFileKit';
@@ -19,7 +19,7 @@ import { picker } from '@kit.CoreFileKit';
 
 ## DocumentViewPicker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文件选择器对象，用来支撑选择和保存各种格式文档。在使用前，需要先创建DocumentViewPicker实例。
 
@@ -27,7 +27,7 @@ import { picker } from '@kit.CoreFileKit';
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor(context: Context)
 
@@ -73,7 +73,7 @@ struct Index {
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor()
 
@@ -91,7 +91,7 @@ let documentPicker = new picker.DocumentViewPicker(); // 不推荐使用无参�
 
 ### constructor^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 constructor(context: Context, window: window.Window)
 
@@ -139,7 +139,7 @@ struct Index {
 
 ### select
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 select(option?: DocumentSelectOptions): Promise<Array<string>>
 
@@ -185,7 +185,7 @@ async function example07(context: common.UIAbilityContext) { // 需确保 contex
 
 ### select
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 select(option: DocumentSelectOptions, callback: AsyncCallback<Array<string>>): void
 
@@ -228,7 +228,7 @@ async function example08(context: common.UIAbilityContext) { // 需确保 contex
 
 ### select
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 select(callback: AsyncCallback<Array<string>>): void
 
@@ -269,7 +269,7 @@ async function example09(context: common.UIAbilityContext) { // 需确保 contex
 
 ### save
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 save(option?: DocumentSaveOptions): Promise<Array<string>>
 
@@ -316,7 +316,7 @@ async function example10(context: common.UIAbilityContext) { // 需确保 contex
 
 ### save
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 save(option: DocumentSaveOptions, callback: AsyncCallback<Array<string>>): void
 
@@ -360,7 +360,7 @@ async function example11(context: common.UIAbilityContext) { // 需确保 contex
 
 ### save
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 save(callback: AsyncCallback<Array<string>>): void
 
@@ -456,7 +456,7 @@ async function exampleIndex(context: common.UIAbilityContext) { // 需确保 con
 
 ## AudioViewPicker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 音频选择器对象，用来支撑选择和保存音频类文件等用户场景。在使用前，需要先创建AudioViewPicker实例。
 
@@ -464,7 +464,7 @@ async function exampleIndex(context: common.UIAbilityContext) { // 需确保 con
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor(context: Context)
 
@@ -510,7 +510,7 @@ struct Index {
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor()
 
@@ -528,7 +528,7 @@ let audioPicker = new picker.AudioViewPicker(); // 不推荐使用无参构造�
 
 ### select
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 select(option?: AudioSelectOptions): Promise<Array<string>>
 
@@ -574,7 +574,7 @@ async function example13(context: common.UIAbilityContext) { // 需确保 contex
 
 ### select
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 select(option: AudioSelectOptions, callback: AsyncCallback<Array<string>>): void
 
@@ -615,7 +615,7 @@ async function example14(context: common.UIAbilityContext) { // 需确保 contex
 
 ### select
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 select(callback: AsyncCallback<Array<string>>): void
 
@@ -654,7 +654,7 @@ async function example15(context: common.UIAbilityContext) { // 需确保 contex
 
 ### save
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 save(option?: AudioSaveOptions): Promise<Array<string>>
 
@@ -701,7 +701,7 @@ async function example16(context: common.UIAbilityContext) { // 需确保 contex
 
 ### save
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 save(option: AudioSaveOptions, callback: AsyncCallback<Array<string>>): void
 
@@ -743,7 +743,7 @@ async function example17(context: common.UIAbilityContext) { // 需确保 contex
 
 ### save
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 save(callback: AsyncCallback<Array<string>>): void
 
@@ -798,7 +798,7 @@ async function example18(context: common.UIAbilityContext) { // 需确保 contex
 
 ## DocumentSelectOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文档选择选项。
 
@@ -817,7 +817,7 @@ async function example18(context: common.UIAbilityContext) { // 需确保 contex
 
 ## DocumentPickerMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 枚举，Picker保存的模式。
 
@@ -852,7 +852,7 @@ async function example18(context: common.UIAbilityContext) { // 需确保 contex
 
 ## DocumentSaveOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文档保存选项。
 
@@ -866,7 +866,7 @@ async function example18(context: common.UIAbilityContext) { // 需确保 contex
 
 ## AudioSelectOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 音频选择选项。
 
@@ -880,7 +880,7 @@ async function example18(context: common.UIAbilityContext) { // 需确保 contex
 
 ## AudioSaveOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 音频保存选项。
 
@@ -894,7 +894,7 @@ async function example18(context: common.UIAbilityContext) { // 需确保 contex
 
 ## PhotoViewPicker^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 图库选择器对象，用来支撑选择图片/视频和保存图片/视频等用户场景。选择文件推荐使用PhotoAccessHelper的[PhotoViewPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-photoviewpicker)。在使用前，需要先创建PhotoViewPicker实例。
 > 说明
@@ -905,7 +905,7 @@ async function example18(context: common.UIAbilityContext) { // 需确保 contex
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor(context: Context)
 
@@ -952,7 +952,7 @@ struct Index {
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor()
 
@@ -973,7 +973,7 @@ let photoPicker = new picker.PhotoViewPicker(); // 不推荐使用无参构造�
 
 ### select^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 select(option?: PhotoSelectOptions): Promise<PhotoSelectResult>
 
@@ -1024,7 +1024,7 @@ async function example01(context: common.UIAbilityContext) { // 需确保 contex
 
 ### select^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 select(option: PhotoSelectOptions, callback: AsyncCallback<PhotoSelectResult>): void
 
@@ -1072,7 +1072,7 @@ async function example02(context: common.UIAbilityContext) { // 需确保 contex
 
 ### select^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 select(callback: AsyncCallback<PhotoSelectResult>): void
 
@@ -1116,7 +1116,7 @@ async function example03(context: common.UIAbilityContext) { // 需确保 contex
 
 ### save^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 save(option?: PhotoSaveOptions): Promise<Array<string>>
 
@@ -1164,7 +1164,7 @@ async function example04(context: common.UIAbilityContext) { // 需确保 contex
 
 ### save^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 save(option: PhotoSaveOptions, callback: AsyncCallback<Array<string>>): void
 
@@ -1209,7 +1209,7 @@ async function example05(context: common.UIAbilityContext) { // 需确保 contex
 
 ### save^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 save(callback: AsyncCallback<Array<string>>): void
 
@@ -1251,7 +1251,7 @@ async function example06(context: common.UIAbilityContext) { // 需确保 contex
 
 ## PhotoViewMIMETypes^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 枚举，可选择的媒体文件类型。
 > 说明
@@ -1270,7 +1270,7 @@ async function example06(context: common.UIAbilityContext) { // 需确保 contex
 
 ## PhotoSelectOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 图库选择选项。
 > 说明
@@ -1288,7 +1288,7 @@ async function example06(context: common.UIAbilityContext) { // 需确保 contex
 
 ## PhotoSelectResult^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 返回图库选择后的结果集。
 > 说明
@@ -1306,7 +1306,7 @@ async function example06(context: common.UIAbilityContext) { // 需确保 contex
 
 ## PhotoSaveOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 图片或视频的保存选项。
 > 说明

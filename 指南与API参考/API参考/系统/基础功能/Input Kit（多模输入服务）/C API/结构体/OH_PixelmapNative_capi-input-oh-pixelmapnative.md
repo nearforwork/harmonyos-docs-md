@@ -1,6 +1,6 @@
 # OH_PixelmapNative
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 typedef struct OH_PixelmapNative OH_PixelmapNative
@@ -8,7 +8,7 @@ typedef struct OH_PixelmapNative OH_PixelmapNative
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 像素图，用于表示和操作像素图像数据，支持图像的创建、读取、修改和渲染等操作。
 

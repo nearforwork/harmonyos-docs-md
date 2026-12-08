@@ -1,6 +1,6 @@
 # ArkUI_TextMenuItem
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 typedef struct ArkUI_TextMenuItem ArkUI_TextMenuItem
@@ -8,7 +8,7 @@ typedef struct ArkUI_TextMenuItem ArkUI_TextMenuItem
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义文本菜单项，用于在文本选择菜单中表示单个菜单项。支持设置菜单项的标题、图标、启用状态等属性，适用于开发者需要自定义文本选择菜单内容、扩展菜单项功能的场景，帮助开发者灵活定制文本选择菜单。
 

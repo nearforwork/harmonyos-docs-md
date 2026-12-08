@@ -1,12 +1,12 @@
 # 通用属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 通用属性用于描述组件普遍支持的基础配置能力，包括组件标识、样式引用、引用关系以及渲染控制等，适用于统一设置组件基础外观和显示行为的场景，帮助开发者以一致方式管理组件的基础属性。
 
 ## 常规属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 常规属性指的是组件普遍支持的用来设置组件基本标识和外观显示特征的属性。
 
@@ -19,7 +19,7 @@
 
 ## 渲染属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 组件普遍支持的用来设置组件是否渲染的属性。
 

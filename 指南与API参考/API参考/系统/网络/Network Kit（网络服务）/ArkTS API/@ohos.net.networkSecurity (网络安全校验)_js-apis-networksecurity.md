@@ -1,6 +1,6 @@
 # @ohos.net.networkSecurity (网络安全校验)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供网络安全校验能力。应用可以通过证书校验API完成证书校验功能。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { networkSecurity } from '@kit.NetworkKit';
@@ -17,7 +17,7 @@ import { networkSecurity } from '@kit.NetworkKit';
 
 ## 完整示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { networkSecurity } from '@kit.NetworkKit';
@@ -49,7 +49,7 @@ networkSecurity.certVerification(cert, caCert)
 
 ## CertType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书编码类型。
 
@@ -62,7 +62,7 @@ networkSecurity.certVerification(cert, caCert)
 
 ## CertBlob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书数据。
 
@@ -75,7 +75,7 @@ networkSecurity.certVerification(cert, caCert)
 
 ## networkSecurity.certVerification
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 certVerification(cert: CertBlob, caCert?: CertBlob): Promise<number>
 
@@ -157,7 +157,7 @@ networkSecurity.certVerification(cert, caCert)
 
 ## networkSecurity.certVerificationSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 certVerificationSync(cert: CertBlob, caCert?: CertBlob): number
 
@@ -243,7 +243,7 @@ console.info('Synchronous Verification Result:', resultSync);
 
 ## networkSecurity.verifyCertChain
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 verifyCertChain(cert: CertBlob[], caCert?: CertBlob, hostname?: string): Promise<CertBlob[]>
 
@@ -333,7 +333,7 @@ networkSecurity.verifyCertChain([cert1, cert2], caCert, "example.com")
 
 ## networkSecurity.isCleartextPermitted^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isCleartextPermitted(): boolean
 
@@ -372,7 +372,7 @@ try {
 
 ## networkSecurity.isCleartextPermittedByHostName^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isCleartextPermittedByHostName(hostName: string): boolean
 

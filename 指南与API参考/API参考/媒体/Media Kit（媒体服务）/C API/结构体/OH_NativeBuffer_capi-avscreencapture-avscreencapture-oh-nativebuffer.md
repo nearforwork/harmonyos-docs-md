@@ -1,6 +1,6 @@
 # OH_NativeBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_NativeBuffer OH_NativeBuffer
@@ -8,7 +8,7 @@ typedef struct OH_NativeBuffer OH_NativeBuffer
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 提供录屏的视频原始数据缓冲区结构体。OH_NativeBuffer提供录屏的视频原始数据处理能力，支持对录屏过程中产生的视频原始数据进行封装、传输和管理。
 

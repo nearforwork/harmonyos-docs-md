@@ -1,6 +1,6 @@
 # 属性字符串错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 属性字符串错误码定义了属性字符串在转换、解码、序列化等操作过程中可能出现的错误信息及对应的处理建议，帮助开发者快速定位和解决属性字符串相关问题。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 170001 转换错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ fromHtml无法将传入的字符串转换为属性字符串。
 
 ## 180101 无效的属性字符串
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

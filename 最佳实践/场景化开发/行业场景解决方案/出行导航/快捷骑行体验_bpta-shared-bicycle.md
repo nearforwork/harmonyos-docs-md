@@ -6,7 +6,7 @@
 
 ## 效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/nPjzSOEpQmaaiO5M36fw5w/zh-cn_image_0000002229450033.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC8B287B839C1A5D8FC0E55936CAC30F5364D5A6C6D052B6207DE0B54C314F72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/_nlsM7zTSsKjQ8LVp-ZtBw/zh-cn_image_0000002800526040.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA7B1B1449B4340C641A6FE00FAB6F5072D4714D5237D5A0EB0FC43DB8AC88CA)
 
 ## 场景说明
 
@@ -44,15 +44,15 @@
 
 左图展示了当前骑行场景的流程，右图展示了优化后的流程。优化后，省去了在应用间切换和寻找功能入口的步骤，简化了用户操作，提升了用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/xSZchNvwRBWxTtibaP69Iw/zh-cn_image_0000002193850172.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D9CCD344FBBEA52E2D7FAA989F926AE60B47DA3E72A4F5A1850AA8983E9DD9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/uWUb4kSaTC--RiNAaVcLyg/zh-cn_image_0000002829205857.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=128BB1A72DAFB1BEC0B4D21900890FEE5AE48515888CC95ADFA3593130477429)
 
 ### 骑行状态图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/XWZfGdjdQJq-6Mz_Em7ChA/zh-cn_image_0000002194009740.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=743AF87EA91A32EA5E13878F62468691895D9787F8C30A385F7C90DC37AABF5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/R9zAPTK-Ra-0N3PQzCVEUw/zh-cn_image_0000002829085905.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=57DE6939FFEBD00D18F45670C84D3782A3DEB5DD462B2B77FE9FCBB28FA9C42C)
 
 ### 时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/n1VJbAqqRWG1iEDDHOhNig/zh-cn_image_0000002193850156.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DA09C61AA024C89B8B600130AFA866A2BC781FBEDD830A47102FAB2361A5F49 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/1uYGPcCYSrGGj-DWVQkTpw/zh-cn_image_0000002829085907.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F0B8315219EB7D22B577E14A3D3104FD6571C75FEBFA84C90B36EEDAF00B14C "单击放大")
 
 ## 扫码解锁
 
@@ -60,13 +60,13 @@
 
 在首页或者共享单车页面，点击扫码进入扫码界面，可以使用后置摄像头进行扫码，也可以点击图库选择二维码图片进行扫码。"扫码直达"相关的使用请参见[接入"扫码直达"服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/scan-directservice)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/D0xu8PqKTV6ut7ZFANmU7w/zh-cn_image_0000002229335549.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0E41C4B0BC6DDF5B4FB5ED24F9919FA4DCBD4A935719C832431C9B677DABA3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/Nzw5KvykRbSH8wt3lHk2jQ/zh-cn_image_0000002800685994.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=04B331C53A3AC278E23E5AC0F7413BF55A4698A3B5AE51511DAAA6ED327EA3CF)
 
 ### 时序图
 
 主要业务流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/_g4036bJTQqakIp3Klo0jA/zh-cn_image_0000002193850148.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0CE63E13976AB850DE31BD5F4812E184531B4EBE2E2F1DD5A256980DFA96135 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/MMKekMCBTVuws7NjcaaPYw/zh-cn_image_0000002800685996.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=9101A25658B68F45A457FB04B3164E9D51218680EC06C675B2ACD12A343768FC "单击放大")
 
 ### 关键点说明
 
@@ -131,11 +131,11 @@ export class ScanUtil {
 
 进入找车页面后，可以点击任意位置模拟自行车的所在地，地图将进行步行路线规划并增加标记点。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/kt38pVESTUqa1iP0GMZZTw/zh-cn_image_0000002193850168.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=82CB0F1CCEA3E0E1529EC4275188B1D087EAA4A4B779CCEC35728E01EE696FB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/wQtFXxqSQWSBWBeSdFtypg/zh-cn_image_0000002829205847.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3BDAF9C46E97282C673F77D09C316E38C43A74EF1E1287E3FD2A59D9B953DCF)
 
 ### 时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ZXCqwafgTkmC9VzSzUO5Rg/zh-cn_image_0000002194009744.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D103831E228D36582081BAF7A91E02B6F7DACE4456CAD2F880C28DFE5092F1C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/hwjLoqlsRMSkArR3FkzcJQ/zh-cn_image_0000002800526048.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCCF1F2DC802DAACD3362ECA2B6EDF3018A035BC2F93B090FB37E9A866F2CDA6 "单击放大")
 
 ### 关键点说明
 
@@ -342,11 +342,11 @@ public static async paintRoute(routeResult: navi.RouteResult, mapPolyline?: map.
 
 点击解锁后，实况窗显示骑行状态。完成还车、支付等操作后，实况窗的状态实时更新。支持在锁屏、通知中心显示卡片，状态栏显示胶囊形态。点击状态栏的胶囊后，展开悬浮卡片，方便用户查看骑行状态。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/EXrRbJFYQSO3j0Ikwo6R3g/zh-cn_image_0000002229335553.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3FB07487C217F95E4643AFC75D083275EDA7EFB1E01F561A8F432310388F8A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/4DCSDHbIQo2wQz-mB7B1hQ/zh-cn_image_0000002800686000.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=F07513B3824B8A006E0D6487DD0A6698CD5562585AEBF520DE0A7B0709371698)
 
 ### 时序图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/UvDzzWXpStylBFrVPz0rmg/zh-cn_image_0000002194009760.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5CDFE5B067B60113D44F9E9691009E1CE80CA1888F5C2804FED24C0CEEF12AF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/hN3JgojIQCSjc3edKoK6Fw/zh-cn_image_0000002829205853.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B69F718BD438EED1E48BCF97FD0EAA30A0FA343E89CD5596563A91874945629C "单击放大")
 
 ### 关键点说明
 

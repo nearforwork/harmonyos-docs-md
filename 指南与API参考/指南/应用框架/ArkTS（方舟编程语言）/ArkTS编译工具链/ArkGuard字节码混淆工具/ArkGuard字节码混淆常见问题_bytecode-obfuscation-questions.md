@@ -17,7 +17,7 @@
 
 **目录差异**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/OQnyK2XPQIWQkQTTvybXoQ/zh-cn_image_0000002797990882.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=66D9727C1F25BB48C821299AA96E9A148815D730761D73A26F2DE14240D3A661) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/YVZeMK4hQeehUf-1N0sYZQ/zh-cn_image_0000002826630755.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD1B492DD37EFB4E20122E36029E7A1FA34A9C010B5AC90B8C225FF51F35F01D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/I1QEDcpxQhuiQytbZFPM_w/zh-cn_image_0000002801146290.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53ED034D352C81B358EDCFAFB6EE85EE9D0A86E596AA223E29697400D5301AE) ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Qf3zOs4ZTfeMmEORUvMWlw/zh-cn_image_0000002829706147.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A7596023C85D7DF21EE0B9776FC36F829F068A2C328796563288AD7C67360C)
 
 字节码混淆后，obfuscation目录中多了obf、origin文件夹和config.json文件，具体详见[混淆效果](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfuscation-guide#查看混淆效果)。
 
@@ -217,7 +217,7 @@ callargs2 0x2e, v2, v3
 * 混淆后的文件目录：build/default/[...]/release/obfuscation/obf。
 * 混淆名称映射表及系统API白名单目录：build/default/[...]/release/obfuscation。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/lreSALRORn2vMhhH6XemJQ/zh-cn_image_0000002826510811.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D25CCBD23A617CBAC88EB9CEC19D7533B72D814D60A25EDFA1877525808EB1C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/ErHsa9D9QISM-cdYsVr2iw/zh-cn_image_0000002829746089.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6453C80AAF726515C9FE4E5DB5B83BF75CFD2E590866FCEF34832D85079FBCB)
 
 * 名称映射表文件：nameCache.json，该文件记录了字节码名称混淆的映射关系。
 * 系统API白名单文件：systemApiCache.json，该文件记录了SDK中的接口与属性名称，与其重名的源码不会被混淆。
@@ -510,7 +510,7 @@ city1
 
 HSP需要将给其他模块用的方法配置到白名单中。因为主模块里也需要配置相同的白名单，所以推荐将HSP配置了白名单的混淆文件（假设名称为hsp-white-list.txt）添加到依赖它的模块的混淆配置项里，即下图files字段里。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/29WrCjTtQSe6iDAFGyUqAA/zh-cn_image_0000002826510813.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BB21F1F3949BDA83888A1DBD5C4F37DE4DD32393F69D869C1133E5702557A6A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/XO1FWsHfSMKw3woGCxpx3A/zh-cn_image_0000002829746091.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F480521D810633BDD5C8FB20CE4E9432B48E28B435F64AF53809A6ED97BDA42)
 
 **案例一：动态导入某个类，类定义的地方被混淆，导入类名时却没有混淆，导致报错**
 
@@ -702,7 +702,7 @@ person["m"] = 20;
 
 工程的目录结构如下图所示，模块library1的外层还有目录"directory"，开启文件名混淆后，"directory" 被混淆为f12，导致路径找不到。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/isvYZzKpTR6GpQN-2gkldA/zh-cn_image_0000002798150816.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FF8750E54CBF93949DAB20AC3AA245BAFD96E4458F6B25D0D55148D890E0CF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/skexhHxLSJO48BGiHTESgw/zh-cn_image_0000002801306236.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DED46500C74F13E3441F7D16E9295DB3EF34E23A162C537CE9093555E711BB7)
 
 **解决方案**：
 

@@ -1,6 +1,6 @@
 # LazyForEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -12,11 +12,11 @@ LazyForEach是一种懒加载渲染控制组件，从提供的数据源中按需
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### LazyForEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LazyForEach(dataSource: IDataSource, itemGenerator: (item: any, index: number) => void, keyGenerator?: (item: any, index: number) => string)
 
@@ -36,7 +36,7 @@ LazyForEach从提供的数据源中按需迭代数据，并在每次迭代过程
 
 ### LazyForEach
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 LazyForEach(dataSource: IDataSource, itemGenerator: (item: any, index: number) => void, keyGenerator?: (item: any, index: number) => string, options?: LazyForEachOptions)
 
@@ -64,13 +64,13 @@ LazyForEach从提供的数据源中按需迭代数据，并在每次迭代过程
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[拖拽排序](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-drag-sorting)属性。
 
 ## IDataSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LazyForEach的数据源，开发者需要实现该接口以提供数据访问和数据变化通知能力，包括获取数据总数、按索引获取数据、注册和注销数据变化监听器等。
 
@@ -80,7 +80,7 @@ LazyForEach的数据源，开发者需要实现该接口以提供数据访问和
 
 ### totalCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 totalCount(): number
 
@@ -98,7 +98,7 @@ totalCount(): number
 
 ### getData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getData(index: number): any
 
@@ -126,7 +126,7 @@ getData(index: number): any
 
 ### registerDataChangeListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerDataChangeListener(listener: DataChangeListener): void
 
@@ -144,7 +144,7 @@ registerDataChangeListener(listener: DataChangeListener): void
 
 ### unregisterDataChangeListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unregisterDataChangeListener(listener: DataChangeListener): void
 
@@ -162,7 +162,7 @@ unregisterDataChangeListener(listener: DataChangeListener): void
 
 ## DataChangeListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据变化监听器，用于在数据源发生变化时通知LazyForEach组件进行相应的渲染更新，支持数据添加、删除、改变、移动、交换、重载等多种数据变化类型的监听。
 > 说明
@@ -175,7 +175,7 @@ unregisterDataChangeListener(listener: DataChangeListener): void
 
 ### onDataReloaded
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataReloaded(): void
 
@@ -190,7 +190,7 @@ onDataReloaded(): void
 
 ### onDataReloaded
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 onDataReloaded(reuseImmediately: boolean): void
 
@@ -218,7 +218,7 @@ onDataReloaded(reuseImmediately: boolean): void
 
 ### onDataAdded^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataAdded(index: number): void
 
@@ -237,7 +237,7 @@ onDataAdded(index: number): void
 
 ### onDataMoved^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataMoved(from: number, to: number): void
 
@@ -259,7 +259,7 @@ onDataMoved(from: number, to: number): void
 
 ### onDataDeleted^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataDeleted(index: number): void
 
@@ -278,7 +278,7 @@ onDataDeleted(index: number): void
 
 ### onDataChanged^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataChanged(index: number): void
 
@@ -297,7 +297,7 @@ onDataChanged(index: number): void
 
 ### onDataAdd^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataAdd(index: number): void
 
@@ -318,7 +318,7 @@ onDataAdd(index: number): void
 
 ### onDataMove^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataMove(from: number, to: number): void
 
@@ -341,7 +341,7 @@ onDataMove(from: number, to: number): void
 
 ### onDataDelete^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataDelete(index: number): void
 
@@ -363,7 +363,7 @@ onDataDelete(index: number): void
 
 ### onDataChange^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataChange(index: number): void
 
@@ -384,7 +384,7 @@ onDataChange(index: number): void
 
 ### onDatasetChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDatasetChange(dataOperations: DataOperation[]): void
 
@@ -407,7 +407,7 @@ onDatasetChange(dataOperations: DataOperation[]): void
 
 ## DataOperation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperation | DataMoveOperation | DataExchangeOperation | DataReloadOperation
 > 说明
@@ -431,7 +431,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ### DataAddOperation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 添加数据操作。
 
@@ -450,7 +450,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ### DataDeleteOperation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 删除数据操作。
 
@@ -468,7 +468,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ### DataChangeOperation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 改变数据操作。
 
@@ -486,7 +486,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ### DataMoveOperation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 移动数据操作。
 
@@ -504,7 +504,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ### DataExchangeOperation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 交换数据操作。
 
@@ -522,7 +522,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ### DataReloadOperation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 重载所有数据操作，并配置是否允许在更新过程中复用旧的子组件。当onDatasetChange含有DataOperationType.RELOAD操作时，其余操作全部失效，框架会自己调用keyGenerator进行键值比对。
 
@@ -545,7 +545,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ### DataOperationType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举类型，数据操作说明。
 
@@ -566,7 +566,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ## MoveIndex^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -581,7 +581,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ## ExchangeIndex^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -596,7 +596,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ## ExchangeKey^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -611,7 +611,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ## LazyForEachOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 用于配置LazyForEach的资源释放策略、内存优化策略，以及是否使能自定义组件冻结。
 > 说明
@@ -638,7 +638,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ## LazyForEachCustomComponentFreezeMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 选择是否使能自定义组件冻结。
 > 说明
@@ -661,7 +661,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ## LazyForEachReleaseStrategy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 选择LazyForEach的资源释放策略。
 
@@ -680,7 +680,7 @@ type DataOperation = DataAddOperation | DataDeleteOperation | DataChangeOperatio
 
 ## LazyForEachMemOptStrategy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 LazyForEach内存优化策略枚举。
 
@@ -699,11 +699,11 @@ LazyForEach内存优化策略枚举。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用自动内存优化策略）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例中，通过[LazyForEachOptions](#lazyforeachoptions)的memoryOptimizationStrategy属性使用了自动内存优化策略。应用退后台时，清理缓存。应用恢复前台时，恢复缓存。
 

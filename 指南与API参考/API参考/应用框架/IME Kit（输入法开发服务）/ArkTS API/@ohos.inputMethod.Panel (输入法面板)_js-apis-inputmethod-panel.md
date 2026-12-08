@@ -1,6 +1,6 @@
 # @ohos.inputMethod.Panel (输入法面板)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @ohos.inputMethod.Panel模块提供输入法面板属性的数据定义，支持配置面板的类型和显示状态，适用于需要精细化控制输入法面板显示行为的场景。
 
@@ -54,7 +54,7 @@ let candidatePanel = {
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { PanelInfo, PanelType, PanelFlag } from '@kit.IMEKit';
@@ -62,7 +62,7 @@ import { PanelInfo, PanelType, PanelFlag } from '@kit.IMEKit';
 
 ## PanelInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法面板属性信息。用于描述输入法面板的类型和显示状态，在创建输入法面板时作为配置参数传入。
 
@@ -101,7 +101,7 @@ PanelInfo参数使用建议：
 
 ## PanelType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法面板类型枚举。定义面板的类别，决定面板是软键盘还是状态栏。
 
@@ -120,7 +120,7 @@ PanelType使用建议：
 
 ## PanelFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法面板状态类型枚举。定义面板的显示状态形态，决定面板是固定态、悬浮态还是候选词态。
 > 说明

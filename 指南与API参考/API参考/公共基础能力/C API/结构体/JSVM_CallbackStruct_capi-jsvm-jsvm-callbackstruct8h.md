@@ -1,6 +1,6 @@
 # JSVM_CallbackStruct*
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef JSVM_CallbackStruct* JSVM_Callback
@@ -8,7 +8,7 @@ typedef JSVM_CallbackStruct* JSVM_Callback
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 用户提供的native函数的函数指针类型，这些函数通过JSVM-API接口暴露给JavaScript。
 

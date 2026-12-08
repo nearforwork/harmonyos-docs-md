@@ -1,6 +1,6 @@
 # Class (PrefetchOptions)
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 PrefetchOptions是ArkWeb框架中用于自定义网页预取行为的配置类，通过[prefetchPage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#prefetchpage21)的预取相关接口设置，自定义内容包括是否忽略响应头中的Cache-Control: no-store和设置两次预取间的最小时间间隔。
 > 说明
@@ -13,7 +13,7 @@ PrefetchOptions是ArkWeb框架中用于自定义网页预取行为的配置类�
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Web.Webview.Core
 
@@ -24,7 +24,7 @@ PrefetchOptions是ArkWeb框架中用于自定义网页预取行为的配置类�
 
 ## constructor^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 constructor()
 

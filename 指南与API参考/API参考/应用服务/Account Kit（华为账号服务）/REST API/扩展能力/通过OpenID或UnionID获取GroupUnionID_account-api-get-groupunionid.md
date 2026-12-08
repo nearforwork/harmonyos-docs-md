@@ -1,6 +1,6 @@
 # 通过OpenID或UnionID获取GroupUnionID
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 注意
 >
@@ -10,19 +10,19 @@
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用服务端调用华为账号服务的接口，通过用户的OpenID或UnionID获取GroupUnionID信息。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不同开发者的应用可通过GroupUnionID关联用户数据，实现数据互通。如果需要实现数据互通的不同开发者应用已具备用户OpenID或UnionID，可以通过该接口批量将用户OpenID或UnionID转换为GroupUnionID。
 
 ## 使用约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 需确保调用端网络正常。
 
@@ -34,7 +34,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -50,11 +50,11 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Request Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------------|:---|:-----|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -63,7 +63,7 @@
 
 ### Request Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----------|:---|:-----------|:-----------------------------------------------------------------------------------------|
@@ -72,7 +72,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请通过POST方式调用，示例如下：
 
@@ -89,11 +89,11 @@ Authorization: Bearer <access_token>
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Response Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:-----------------------------------|
@@ -101,7 +101,7 @@ Authorization: Bearer <access_token>
 
 ### Response Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 调用成功时，响应消息体返回如下：
 
@@ -123,7 +123,7 @@ Authorization: Bearer <access_token>
 
 ### OpenIdToGroupUnionIdInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |**参数**|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:------------------------------------------------------------------------------------------------------------------------------------------|
@@ -132,7 +132,7 @@ Authorization: Bearer <access_token>
 
 ### UnionIdToGroupUnionIdInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |**参数**|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:------------------------------------------------------------------------------------------------------------------------------------------|
@@ -141,11 +141,11 @@ Authorization: Bearer <access_token>
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 请求成功时（入参为openIdList场景）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 HTTP/1.1 200 OK
@@ -161,7 +161,7 @@ Content-Type: application/json; charset=utf-8
 
 ### 请求成功时（入参为unionIdList场景）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 HTTP/1.1 200 OK
@@ -177,7 +177,7 @@ Content-Type: application/json; charset=utf-8
 
 ### 请求失败时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 HTTP/1.1 200 OK
@@ -191,7 +191,7 @@ Content-Type: application/json; charset=utf-8
 
 ## 示例代码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Java示例代码如下，运行前需要进行[示例代码环境配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-common#示例代码环境配置)（请将此示例代码与工具类CallUtils放于同一路径下，如不在同一路径，请手动添加import）
 
@@ -289,7 +289,7 @@ public class GroupUnionIdBatchGetDemo {
 
 ## 错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |HTTP响应码|描述|解决方法|
 |:------|:--------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------|

@@ -1,10 +1,10 @@
 # XEG_SpatialUpscaleCreateInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述创建[XEG_SpatialUpscale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_spatialupscale)对象的信息，当结构体中的信息变化时，需要创建新的[XEG_SpatialUpscale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_spatialupscale)对象。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------|
@@ -33,11 +33,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### format
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkFormat XEG_SpatialUpscaleCreateInfo::format
@@ -49,7 +49,7 @@ VkFormat XEG_SpatialUpscaleCreateInfo::format
 
 ### inputRegion
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkRect2D XEG_SpatialUpscaleCreateInfo::inputRegion
@@ -61,7 +61,7 @@ VkRect2D XEG_SpatialUpscaleCreateInfo::inputRegion
 
 ### inputSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkExtent2D XEG_SpatialUpscaleCreateInfo::inputSize
@@ -73,7 +73,7 @@ VkExtent2D XEG_SpatialUpscaleCreateInfo::inputSize
 
 ### outputRegion
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkRect2D XEG_SpatialUpscaleCreateInfo::outputRegion
@@ -85,7 +85,7 @@ VkRect2D XEG_SpatialUpscaleCreateInfo::outputRegion
 
 ### outputSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkExtent2D XEG_SpatialUpscaleCreateInfo::outputSize
@@ -97,7 +97,7 @@ VkExtent2D XEG_SpatialUpscaleCreateInfo::outputSize
 
 ### sharpness
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 float XEG_SpatialUpscaleCreateInfo::sharpness

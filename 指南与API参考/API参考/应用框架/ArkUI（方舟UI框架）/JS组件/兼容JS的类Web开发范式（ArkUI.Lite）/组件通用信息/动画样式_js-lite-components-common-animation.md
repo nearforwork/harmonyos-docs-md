@@ -1,6 +1,6 @@
 # 动画样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 组件支持通过style或css设置动态的旋转及平移效果。
 
@@ -51,7 +51,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/mCtyrehTQq60FMojiGBmVA/zh-cn_image_0000002798154334.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=23EB566CFB0ED5ACA1874BF56BAA7316CD4BD05798962720C39CBC975C6BBF72)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/0LEpremXTBeofCkGzKBKNw/zh-cn_image_0000002801309756.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=680E785B6EC2F11859F5F1FFF79A22EA1835EBEFE4DD1C9F4142B66D0B1673FF)
 > 说明
 >
 > @keyframes的from/to不支持动态绑定。

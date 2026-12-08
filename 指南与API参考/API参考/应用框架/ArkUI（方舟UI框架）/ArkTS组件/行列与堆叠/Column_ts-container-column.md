@@ -1,6 +1,6 @@
 # Column
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 沿垂直方向布局的容器。适用于需要将多个子组件按垂直方向依次排列的场景，如列表项、表单项、卡片内容等。支持设置子组件间距、对齐方式等属性，能够快速实现垂直方向的线性布局。
 > 说明
@@ -11,17 +11,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Column
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Column(options?: ColumnOptions)
 
@@ -44,7 +44,7 @@ Column(options?: ColumnOptions)
 
 ### Column^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Column(options?: ColumnOptions | ColumnOptionsV2)
 
@@ -69,7 +69,7 @@ Column(options?: ColumnOptions | ColumnOptionsV2)
 
 ## ColumnOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置Column组件的子组件间距属性。
 > 说明
@@ -90,7 +90,7 @@ Column(options?: ColumnOptions | ColumnOptionsV2)
 
 ## ColumnOptionsV2^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置Column组件的子组件间距属性。间距类型SpaceType支持number、string或Resource类型。
 
@@ -108,7 +108,7 @@ Column(options?: ColumnOptions | ColumnOptionsV2)
 
 ## SpaceType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SpaceType = string | number | Resource
 
@@ -130,13 +130,13 @@ Column组件构造函数中space支持的数据类型，取值类型为下表类
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### alignItems
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignItems(value: HorizontalAlign)
 
@@ -156,7 +156,7 @@ alignItems(value: HorizontalAlign)
 
 ### justifyContent^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 justifyContent(value: FlexAlign)
 
@@ -180,7 +180,7 @@ justifyContent(value: FlexAlign)
 
 ### reverse^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reverse(isReversed: Optional<boolean>)
 
@@ -208,17 +208,17 @@ reverse(isReversed: Optional<boolean>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置Column组件的布局属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示设置Column组件的布局属性，如间距、对齐方式等属性后的效果。
 
@@ -293,11 +293,11 @@ struct ColumnExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/0AL12rD7Tu-UkZMBxKyhLQ/zh-cn_image_0000002826513455.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4928FBEE81051199D7834E102EEAD074CB971C9B2824C3158D05A1E482298C8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/21znrN2tTAGSFswP1oJjZg/zh-cn_image_0000002829748741.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0964DD76126273DDC3CB444B5B8F8E1BCFF5DD63AD96BC98434DBCF96EE3B3C)
 
 ### 示例2（设置反转属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示设置Column组件的reverse属性后的效果。
 
@@ -325,5 +325,5 @@ struct ColumnReverseSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/gCIwUFgIQZuVqwco_TiCow/zh-cn_image_0000002798153460.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA63BE1B7C89C920EBEB89F73C98FA67C7E793094B3FED8C872BE5C6BC65B1EC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/Yo_ABFIhSay2s5NuAr7hUA/zh-cn_image_0000002801308886.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=498F3C0B5AFE1F5C2852E31AA06369EFBC87CBA81A559234FB04626082261EA6)
 

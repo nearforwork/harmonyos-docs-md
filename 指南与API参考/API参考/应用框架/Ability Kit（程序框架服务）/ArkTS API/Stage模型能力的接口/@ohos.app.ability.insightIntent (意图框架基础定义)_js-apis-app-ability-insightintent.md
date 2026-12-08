@@ -1,6 +1,6 @@
 # @ohos.app.ability.insightIntent (意图框架基础定义)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供[意图框架](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/insight-intent-overview)基础定义。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { insightIntent } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ## ExecuteMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 意图执行模式。表示系统入口触发意图执行时传递的执行模式，每个意图支持的执行模式在意图开发时定义。
 
@@ -33,7 +33,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ## ExecuteResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 意图执行的返回结果。
 
@@ -48,7 +48,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ## IntentEntity^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 意图实体结构体定义，用于定义意图执行过程中涉及的关键信息对象，包括意图参数和意图执行结果等。
 
@@ -62,7 +62,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ## IntentResult<T>^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 意图执行的返回结果，支持[泛型类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-language-guide-generics#泛型类和泛型接口)。
 
@@ -75,7 +75,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ## ReturnMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 意图执行结果返回给意图拉起方的返回形式。
 
@@ -88,7 +88,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ## QueryType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 意图实体的查询方式。
 
@@ -107,7 +107,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ## QueryEntityParam
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 意图实体的查询参数。
 
@@ -126,7 +126,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ## AppIntentEntity
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 支持查询应用内数据的意图实体定义，继承自[IntentEntity](#intententity20)。用于定义应用需要开放的信息对象。
 
@@ -144,7 +144,7 @@ import { insightIntent } from '@kit.AbilityKit';
 
 ### onQueryEntity
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 abstract onQueryEntity(params: QueryEntityParam): Promise<Array<T>>
 

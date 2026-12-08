@@ -1,6 +1,6 @@
 # @ohos.usb (USB管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 本模块主要提供管理USB设备的相关功能，包括查询USB设备列表、批量数据传输、控制命令传输、权限控制等。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```js
 import usb from "@ohos.usb";
@@ -19,7 +19,7 @@ import usb from "@ohos.usb";
 
 ## usb.getDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getDevices(): Array<Readonly<USBDevice>>
 
@@ -94,7 +94,7 @@ console.info(`devicesList = ${devicesList}`);
 
 ## usb.connectDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 connectDevice(device: USBDevice): Readonly<USBDevicePipe>
 
@@ -125,7 +125,7 @@ console.info(`devicepipe = ${devicepipe}`);
 
 ## usb.hasRight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 hasRight(deviceName: string): boolean
 
@@ -155,7 +155,7 @@ console.info(`hasRight = ${bool}`);
 
 ## usb.requestRight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 requestRight(deviceName: string): Promise<boolean>
 
@@ -186,7 +186,7 @@ usb.requestRight(devicesName).then((ret) => {
 
 ## usb.claimInterface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 claimInterface(pipe: USBDevicePipe, iface: USBInterface, force ?: boolean): number
 
@@ -219,7 +219,7 @@ console.info(`claimInterface = ${ret}`);
 
 ## usb.releaseInterface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 releaseInterface(pipe: USBDevicePipe, iface: USBInterface): number
 
@@ -251,7 +251,7 @@ console.info(`releaseInterface = ${ret}`);
 
 ## usb.setConfiguration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setConfiguration(pipe: USBDevicePipe, config: USBConfig): number
 
@@ -283,7 +283,7 @@ console.info(`setConfiguration = ${ret}`);
 
 ## usb.setInterface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setInterface(pipe: USBDevicePipe, iface: USBInterface): number
 
@@ -315,7 +315,7 @@ console.info(`setInterface = ${ret}`);
 
 ## usb.getRawDescriptor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getRawDescriptor(pipe: USBDevicePipe): Uint8Array
 
@@ -345,7 +345,7 @@ let ret = usb.getRawDescriptor(devicepipe);
 
 ## usb.getFileDescriptor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getFileDescriptor(pipe: USBDevicePipe): number
 
@@ -375,7 +375,7 @@ let ret = usb.getFileDescriptor(devicepipe);
 
 ## usb.controlTransfer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 controlTransfer(pipe: USBDevicePipe, controlparam: USBControlParams, timeout ?: number): Promise<number>
 
@@ -417,7 +417,7 @@ usb.controlTransfer(devicepipe, param).then((ret) => {
 
 ## usb.bulkTransfer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 bulkTransfer(pipe: USBDevicePipe, endpoint: USBEndpoint, buffer: Uint8Array, timeout ?: number): Promise<number>
 
@@ -455,7 +455,7 @@ usb.bulkTransfer(devicepipe, endpoint, buffer).then((ret) => {
 
 ## usb.closePipe
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 closePipe(pipe: USBDevicePipe): number
 
@@ -486,7 +486,7 @@ console.info(`closePipe = ${ret}`);
 
 ## USBEndpoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 通过USB发送和接收数据的端口。通过[USBInterface](#usbinterface)获取。
 
@@ -505,7 +505,7 @@ console.info(`closePipe = ${ret}`);
 
 ## USBInterface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 一个[USBConfig](#usbconfig)中可以含有多个USBInterface，每个USBInterface提供一个功能。
 
@@ -523,7 +523,7 @@ console.info(`closePipe = ${ret}`);
 
 ## USBConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 USB配置，一个[USBDevice](#usbdevice)中可以含有多个配置。
 
@@ -541,7 +541,7 @@ USB配置，一个[USBDevice](#usbdevice)中可以含有多个配置。
 
 ## USBDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 USB设备信息。
 
@@ -565,7 +565,7 @@ USB设备信息。
 
 ## USBDevicePipe
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 USB设备消息传输通道，用于确定设备。
 
@@ -578,7 +578,7 @@ USB设备消息传输通道，用于确定设备。
 
 ## USBControlParams
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 控制传输参数。
 
@@ -595,7 +595,7 @@ USB设备消息传输通道，用于确定设备。
 
 ## USBRequestTargetType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 请求目标类型。
 
@@ -610,7 +610,7 @@ USB设备消息传输通道，用于确定设备。
 
 ## USBControlRequestType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 控制请求类型。
 
@@ -624,7 +624,7 @@ USB设备消息传输通道，用于确定设备。
 
 ## USBRequestDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 请求方向。
 

@@ -12,7 +12,7 @@
 
 2. 基于已有的证书数据，创建待校验[X509Cert](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#x509cert)证书对象。
 
-3. 调用[cert.createCertChainValidator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecertchainvalidator)接口创建证书链校验器对象。
+3. 调用[cert.createCertChainValidator()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecertchainvalidator)接口创建证书链校验器对象。
 
 4. 创建[CertValidationParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certvalidationparams)校验参数对象。
 

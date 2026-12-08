@@ -1,6 +1,6 @@
 # @ohos.app.ability.EmbeddedUIExtensionAbility (支持跨进程界面嵌入的ExtensionAbility组件)
 
-> 2in1 13+ | tablet 12+
+> 2in1 13+ | tablet 12+ | car 26.0.1+
 
 EmbeddedUIExtensionAbility为开发者提供了跨进程界面嵌入的能力，继承自[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)。
 
@@ -15,7 +15,7 @@ EmbeddedUIExtensionAbility为开发者提供了跨进程界面嵌入的能力，
 
 ## 导入模块
 
-> 2in1 | tablet
+> 2in1 | tablet | car
 
 ```ts
 import { EmbeddedUIExtensionAbility } from '@kit.AbilityKit';
@@ -23,7 +23,7 @@ import { EmbeddedUIExtensionAbility } from '@kit.AbilityKit';
 
 ## EmbeddedUIExtensionAbility
 
-> 2in1 13+ | tablet 12+
+> 2in1 13+ | tablet 12+ | car 26.0.1+
 
 EmbeddedUIExtensionAbility为开发者提供了跨进程界面嵌入的能力，继承自[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)。
 > 说明

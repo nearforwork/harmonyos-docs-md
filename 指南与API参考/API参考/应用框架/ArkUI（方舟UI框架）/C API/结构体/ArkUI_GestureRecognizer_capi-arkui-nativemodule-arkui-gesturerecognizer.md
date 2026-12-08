@@ -1,6 +1,6 @@
 # ArkUI_GestureRecognizer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_GestureRecognizer ArkUI_GestureRecognizer
@@ -8,7 +8,7 @@ typedef struct ArkUI_GestureRecognizer ArkUI_GestureRecognizer
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供手势组件实例对象定义，用于在ArkUI手势识别相关接口中表示手势识别器对象，帮助开发者理解和使用组件手势识别能力。
 

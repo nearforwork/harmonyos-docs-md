@@ -4,11 +4,11 @@
 
 ### 目标
 
-本文旨在指导应用开发者在Hybrid混合应用开发模式下安全地使用ArkWeb组件。Hybrid混合开发指，开发者通过Web H5技术构建可动态加载与渲染的页面（如商品推广、隐私政策等），并通过应用内置的ArkWeb组件进行展示。同时，开发者可依托[JSBridge](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section58781855115017)的能力，让Web页面能够方便地使用应用原生功能，例如获取地理位置、调用摄像头甚至移动支付等功能。
+本文旨在指导应用开发者在Hybrid混合应用开发模式下安全地使用ArkWeb组件。Hybrid混合开发指，开发者通过Web H5技术构建可动态加载与渲染的页面（如商品推广、隐私政策等），并通过应用内置的ArkWeb组件进行展示。同时，开发者可依托[JSBridge](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#jsbridge)的能力，让Web页面能够方便地使用应用原生功能，例如获取地理位置、调用摄像头甚至移动支付等功能。
 
 该模式在提升开发灵活性与Web交互能力的同时，也使大量敏感能力暴露至Web侧，显著扩大攻击面。此外，诸如跨站脚本攻击、身份混淆、明文数据传输等常见Web漏洞，会进一步削弱混合应用的整体安全性，增加了恶意代码注入、权限滥用、敏感信息泄露等高危风险的发生概率。
 
-因此，本文基于大量真实漏洞案例，为应用开发者提供了若干关于ArkWeb安全开发的最佳实践，涵盖[安全的Web资源访问](#section37021234194614)、[恰当的权限管控](#section18547133101712)、[确保敏感数据传输安全](#section74092496444)三种典型开发场景，以系统性提升应用的整体安全水平。
+因此，本文基于大量真实漏洞案例，为应用开发者提供了若干关于ArkWeb安全开发的最佳实践，涵盖[安全的Web资源访问](#安全的web资源访问)、[恰当的权限管控](#恰当的权限管控)、[确保敏感数据传输安全](#确保敏感数据的传输安全)三种典型开发场景，以系统性提升应用的整体安全水平。
 
 ### 适用范围
 
@@ -32,7 +32,7 @@
 
 **【正例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -93,7 +93,7 @@ struct WebComponent {
 
 **【反例】**
 
-```screen
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -138,7 +138,7 @@ struct WebComponent {
 
 **【反例】**
 
-```typescript
+```TypeScript
 Web({ src: $rawfile('index.html'), controller: this.controller })
   .javaScriptAccess(true)
   .onPageEnd(error => {
@@ -162,22 +162,24 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
 
 index.html内容如下：
 
-    <html>
-    <meta charset="UTF-8">
-    <body>
-    Hello world!
-    </body>
-    <script type="text/javascript">
-        function test() {
-            console.log('Ark WebComponent')
-            return "This value is from index.html"
-        }
-    </script>
-    </html>
+```HTML
+<html>
+<meta charset="UTF-8">
+<body>
+Hello world!
+</body>
+<script type="text/javascript">
+    function test() {
+        console.log('Ark WebComponent')
+        return "This value is from index.html"
+    }
+</script>
+</html>
+```
 
 **【正例】**
 
-```typescript
+```TypeScript
 Web({ src: $rawfile('index.html'), controller: this.controller })
   .javaScriptAccess(true)
   .onPageEnd(event => {
@@ -209,7 +211,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
 
 **【描述】**
 
-通过[OnInterceptRequestEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-i#oninterceptrequestevent12)拦截URL资源访问，可以定制返回状态、内容等Response报文。若应用需要通过[getRequestUrl()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webresourcerequest#getrequesturl)打开本地文件，务必对URL进行路径检查，并判断是否存在路径遍历符号"../"，防止目录穿越。
+通过[OnInterceptRequestEvent()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-i#oninterceptrequestevent12)拦截URL资源访问，可以定制返回状态、内容等Response报文。若应用需要通过[getRequestUrl()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-webresourcerequest#getrequesturl)打开本地文件，务必对URL进行路径检查，并判断是否存在路径遍历符号"../"，防止目录穿越。
 
 **【风险说明】**
 
@@ -217,7 +219,7 @@ Web({ src: $rawfile('index.html'), controller: this.controller })
 
 **【正例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { fileIo } from '@kit.CoreFileKit';
 import { util } from '@kit.ArkTS';
@@ -308,14 +310,14 @@ ArkWeb默认不允许跨域访问本地文件资源，除非使用[setPathAllowi
 
 **【反例】**
 
-```typescript
+```TypeScript
 Web({ src: 'www.huawei.com', controller: this.controller })
   .mixedMode(MixedMode.All)
 ```
 
 **【正例】**
 
-```typescript
+```TypeScript
 Web({ src: 'www.huawei.com', controller: this.controller })
   .mixedMode(MixedMode.None)
 ```
@@ -330,11 +332,11 @@ Web({ src: 'www.huawei.com', controller: this.controller })
 
 如果在SSL校验出错时忽略SSL错误并继续加载，容易导致中间人攻击等风险。
 
-**例外情况：**用于加载全网URL的应用（例如浏览器）可以例外，但需要在页面显式告知用户待加载页面存在安全风险。
+**例外情况：** 用于加载全网URL的应用（例如浏览器）可以例外，但需要在页面显式告知用户待加载页面存在安全风险。
 
 **【反例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -356,7 +358,7 @@ struct WebComponent {
 
 **【正例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -412,7 +414,7 @@ struct WebComponent {
 
 **【反例】**
 
-```typescript
+```TypeScript
 try {
   webview.WebviewController.setWebDebuggingAccess(true);
 } catch (error) {
@@ -451,7 +453,7 @@ try {
 
 **【反例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -495,7 +497,7 @@ struct WebComponent {
 
 **【反例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -537,7 +539,7 @@ struct WebComponent {
 
 **【反例】**
 
-```typescript
+```TypeScript
 let url: string = this.controller.getUrl();
 if (url === 'https://www.huawei.com') {
   hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
@@ -549,7 +551,7 @@ if (url === 'https://www.huawei.com') {
 
 **【正例】**
 
-```typescript
+```TypeScript
 let url: string = this.controller.getLastJavascriptProxyCallingFrameUrl();
 if (url === 'https://www.huawei.com') {
   hilog.info(0x0000, 'ArkWebSecurity', 'Pass the check');
@@ -571,7 +573,7 @@ if (url === 'https://www.huawei.com') {
 
 **【反例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -624,7 +626,7 @@ struct WebComponent {
 
 **【反例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -681,7 +683,7 @@ Web页面能够通过getUserMedia()标准接口访问设备摄像头/麦克风�
 
 **【反例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { abilityAccessCtrl, common } from '@kit.AbilityKit';
@@ -720,38 +722,40 @@ struct WebComponent {
 
 index.html内容如下：
 
-    <html>
-    <head>
-        <meta charset="UTF-8">
-    </head>
-    <body>
-    <video id="video" width="500px" height="500px" autoplay="autoplay"></video>
-    <canvas id="canvas" width="500px" height="500px"></canvas>
-    <br>
-    <input type="button" title="HTML5 Camera" value="Open Camera" onclick="getMedia()">
-    <script>
-        function getMedia() {
-            let constraints = {
-                video: {width: 500, height: 500},
-                audio: true
-            };
-            // Get video
-            let video = document.getElementById("video");
-            // Return Promise object
-            let promise = navigator.mediaDevices.getUserMedia(constraints);
-            // then() sync，invoke MediaStream as param
-            promise.then(function (MediaStream) {
-                video.srcObject = MediaStream;
-                video.play();
-            });
-        }
-    </script>
-    </body>
-    </html>
+```HTML
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+<video id="video" width="500px" height="500px" autoplay="autoplay"></video>
+<canvas id="canvas" width="500px" height="500px"></canvas>
+<br>
+<input type="button" title="HTML5 Camera" value="Open Camera" onclick="getMedia()">
+<script>
+    function getMedia() {
+        let constraints = {
+            video: {width: 500, height: 500},
+            audio: true
+        };
+        // Get video
+        let video = document.getElementById("video");
+        // Return Promise object
+        let promise = navigator.mediaDevices.getUserMedia(constraints);
+        // then() sync，invoke MediaStream as param
+        promise.then(function (MediaStream) {
+            video.srcObject = MediaStream;
+            video.play();
+        });
+    }
+</script>
+</body>
+</html>
+```
 
 **【正例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { abilityAccessCtrl, common } from '@kit.AbilityKit';
@@ -820,7 +824,7 @@ struct WebComponent {
 
 **【反例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -842,7 +846,7 @@ struct WebComponent {
 
 **【正例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -888,7 +892,7 @@ struct WebComponent {
 
 **【反例】**
 
-```typescript
+```TypeScript
 this.controller.runJavaScript(
   // Trusting data_from_H5 passed through web pages will result in the execution of arbitrary JS code,
   // e.g., enclose the alert and execute other JS code through data_from_H5.
@@ -908,7 +912,7 @@ this.controller.runJavaScript(
 
 **【正例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -960,18 +964,20 @@ struct WebComponent {
 
 index.html内容如下：
 
-    <html>
-    <meta charset="UTF-8">
-    <body>
-    Hello world!
-    </body>
-    <script type="text/javascript">
-        function test() {
-            console.log('Ark WebComponent')
-            return "This value is from index.html"
-        }
-    </script>
-    </html>
+```HTML
+<html>
+<meta charset="UTF-8">
+<body>
+Hello world!
+</body>
+<script type="text/javascript">
+    function test() {
+        console.log('Ark WebComponent')
+        return "This value is from index.html"
+    }
+</script>
+</html>
+```
 
 ## 确保敏感数据的传输安全
 
@@ -991,7 +997,7 @@ index.html内容如下：
 
 **【反例】**
 
-```screen
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -1022,7 +1028,7 @@ struct WebComponent {
 
 **【正例】**
 
-```screen
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
@@ -1074,7 +1080,7 @@ struct WebComponent {
 
 **【反例】**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 
 @Entry
@@ -1105,7 +1111,7 @@ struct WebComponent {
 
 **【反例】**
 
-```typescript
+```TypeScript
 this.ports = this.controller.createWebMessagePorts();
 this.controller.postMessage('__init_port__', [this.ports[0]], '*');
 this.ports[1].postMessageEvent('Post message event to html');
@@ -1113,7 +1119,7 @@ this.ports[1].postMessageEvent('Post message event to html');
 
 **【正例】**
 
-```typescript
+```TypeScript
 this.ports = this.controller.createWebMessagePorts();
 this.controller.postMessage('__init_port__', [this.ports[0]], this.url_in_whitelist);
 ```

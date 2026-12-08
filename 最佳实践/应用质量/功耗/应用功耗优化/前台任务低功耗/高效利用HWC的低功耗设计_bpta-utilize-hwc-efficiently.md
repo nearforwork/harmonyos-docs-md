@@ -2,11 +2,12 @@
 
 ## 概述
 
-在应用开发中，开发者可以自由组合ArkUI定义控件、视频、图片、Web网页以及第三方渲染框架生成内容，以满足应用UI界面的需求。同时，HarmonyOS系统基于的芯片平台除了通用的CPU/GPU计算单元外，还提供了[Hardware Composer](#li10223152812152)（下文简称HWC）专用硬件辅助系统进行图形渲染送显，相对于通用计算单元，在图层叠加场景具有更高的处理效率和更低的能耗。作为专用硬件单元，HWC需要满足一定条件才能充分发挥其硬件能力，降低系统CPU/GPU开销，减少发热和卡顿现象的出现。
+在应用开发中，开发者可以自由组合ArkUI定义控件、视频、图片、Web网页以及第三方渲染框架生成内容，以满足应用UI界面的需求。同时，HarmonyOS系统基于的芯片平台除了通用的CPU/GPU计算单元外，还提供了Hardware Composer（下文简称HWC，参考[图形渲染系统工作流程](#图形渲染系统工作流程)）专用硬件辅助系统进行图形渲染送显，相对于通用计算单元，在图层叠加场景具有更高的处理效率和更低的能耗。作为专用硬件单元，HWC需要满足一定条件才能充分发挥其硬件能力，降低系统CPU/GPU开销，减少发热和卡顿现象的出现。
 
 因此，在开发类似Web界面、视频播放等多图层叠加场景时，如果存在自渲染图层，可以通过以下两种方式调整视效设计，扩大HWC的生效范围：
 
 * 避免非必要高阶视效控件与自渲染内容区域产生交叠。
+
 * 合理调整ArkUI定义控件与自渲染图层间的交叠关系。
 
 开发者可以根据实际业务适当调整界面视效设计，使系统能够充分发挥HWC的能效优势，降低对应操作场景的功耗，提升操作流畅性。
@@ -20,7 +21,7 @@
 
 1. 直接调用ArkUI接口定义的控件，例如Row、Column、Text等。
 
-   ```typescript
+   ```TypeScript
    @Entry
    @Component
    struct ArkUISample {
@@ -41,6 +42,7 @@
 
    该内容将由系统根据组件定义及布局进行绘制，用户应用程序不感知具体的绘制过程。
 2. 应用自渲染内容。
+
    * Web页面：此时页面内容将直接替换为url地址传递的内容，使用示例见：[前端页面调用应用侧函数](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-in-page-app-function-invoking)。
    * 视频场景：常见的视频播放场景。
    * 三方或者自有渲染框架生成内容：使用Native XComponent组件和接口直接传递内容，使用示例见[OH_NativeXComponent Native XComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-oh-nativexcomponent-native-xcomponent)。
@@ -53,10 +55,11 @@
 
 下图介绍了图形渲染系统从应用界面内容到最终屏幕显示的工作流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/FhGm5MNlRlSFMKtaqj6hyw/zh-cn_image_0000002194011600.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=632C09BD44581DF8FAE12D45158BE1106BEA8035CA87E3597ABF7EE0B346B954 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Ry6e7jgYQASErePfTFQv9A/zh-cn_image_0000002829302169.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=3170676507C2BB9016E281AC5DCFF8F4DB91AD564CC15DEE4BD16A69047E2019)
 
-* **RenderService (RS) ：**系统渲染服务进程，接收来自于其他系统服务进程（如桌面进程）及用户进程（如应用）的自渲染图层及ArkUI控件绘制指令，进行统一的组合以及渲染控制。其渲染调用CPU/GPU等计算器件，能力灵活，兼容性强，但功耗和性能开销较大。
-* **Hardware Composer (HWC)：**HWC基于专用硬件构建，主要用于多图层叠加送显。接受RS绘制的图层和应用自渲染图层，将多个图层叠加后传递至屏幕。相对于GPU，HWC功耗和性能优势明显，但不具备复杂渲染能力。
+* **RenderService (RS) ：** 系统渲染服务进程，接收来自于其他系统服务进程（如桌面进程）及用户进程（如应用）的自渲染图层及ArkUI控件绘制指令，进行统一的组合以及渲染控制。其渲染调用CPU/GPU等计算器件，能力灵活，兼容性强，但功耗和性能开销较大。
+
+* **Hardware Composer (HWC)：** HWC基于专用硬件构建，主要用于多图层叠加送显。接受RS绘制的图层和应用自渲染图层，将多个图层叠加后传递至屏幕。相对于GPU，HWC功耗和性能优势明显，但不具备复杂渲染能力。
 
 ### 图形渲染送显策略
 
@@ -79,10 +82,10 @@ RS进程将ArkUI控件统一绘制到UI图层。UI内容来自应用定义的Ark
   >
   > 上述优化建议仅从功耗优化角度出发，需要调整界面的视效设计，开发者可根据需要自行选择。
 
-  **注** **：** **典型高阶视效动作** **列表**
+  **注：典型高阶视效动作列表**
 
-  |--------|-----------------------|
-  |**视效类型**|**A** **rkUI接口**|
+  |**视效类型**|**ArkUI接口**|
+  |:-------|:----------------------|
   |背景模糊|.blur()；.backdropBlur()|
   |提亮|.backgroundBrightness()|
   |灰阶|.grayscale()|
@@ -93,9 +96,12 @@ RS进程将ArkUI控件统一绘制到UI图层。UI内容来自应用定义的Ark
 * **在存在自渲染图层的情况下，合理调整ArkUI定义控件与自渲染图层间的交叠关系**
 
   这里存在以下两种情况：
-  1. UI控件定义在自渲染图层下方，且自渲染图层设置了一定透明度，导致自渲染图层无法完全遮挡UI控件。进行渲染处理时，需要额外处理透明度，此时只能使用GPU，无法使能HWC叠加能力。 建议开发者评估自渲染图层设定透明度的必要性。若全透明，应及时下树。若UI控件需位于自渲染图层下方，建议该控件也使用自渲染形式实现。
+  1. UI控件定义在自渲染图层下方，且自渲染图层设置了一定透明度，导致自渲染图层无法完全遮挡UI控件。进行渲染处理时，需要额外处理透明度，此时只能使用GPU，无法使能HWC叠加能力。
 
-  2. 两个或以上自渲染图层所在控件设定圆角且存在区域交叠时，进行自渲染图层处理需要GPU额外绘制圆角，这会导致无法使能HWC叠加能力。 建议评估是否需要多个自渲染图层交叠及底部图层圆角是否可以去除。
+     建议开发者评估自渲染图层设定透明度的必要性。若全透明，应及时下树。若UI控件需位于自渲染图层下方，建议该控件也使用自渲染形式实现。
+  2. 两个或以上自渲染图层所在控件设定圆角且存在区域交叠时，进行自渲染图层处理需要GPU额外绘制圆角，这会导致无法使能HWC叠加能力。
+
+     建议评估是否需要多个自渲染图层交叠及底部图层圆角是否可以去除。
 
   以下是一些典型场景：
   1. UI控件上方的视频图层具有一定透明度。
@@ -108,7 +114,7 @@ RS进程将ArkUI控件统一绘制到UI图层。UI内容来自应用定义的Ark
 
 **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/7cgbm5Q5TT-v4IQx6OF_-g/zh-cn_image_0000002775096927.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2773A87F9141FD10CF886B839016B818737163F02A20A7A46871924489AF9ADC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/in__HLEgTfOcuo9hFiljtA/zh-cn_image_0000002800942296.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE8ACBD7B663267D6C5DE09569B93023594FC9F77CD7C79CFCD7E00DE754B640)
 
 如上图，视频区域左上角的返回按钮控件带有模糊效果，需要进行视频图层采样，无法使能HWC叠加。可以通过移除控件的模糊效果或将其移动到非视频区域来使能HWC。
 
@@ -116,7 +122,7 @@ RS进程将ArkUI控件统一绘制到UI图层。UI内容来自应用定义的Ark
 
 **视频上方叠加带有模糊效果的Image组件**
 
-```typescript
+```TypeScript
 @Entry
 @Component
 struct VideoWithBlur {
@@ -168,7 +174,7 @@ struct VideoWithBlur {
 
 **视频上方Image组件去除模糊效果**
 
-```typescript
+```TypeScript
 @Component
 struct NormalVideo {
   // ...
@@ -217,17 +223,18 @@ struct NormalVideo {
 
 去除模糊后的效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/hZ-8107cSLqb5AFYS48YEg/zh-cn_image_0000002745497866.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=00DBD46793DE2AD07A43A009BF5FDAE23CAF9926F317756E5A61F75821972D1F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/3VViYq0YTZ2VaQJleTYU6w/zh-cn_image_0000002800782368.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=37460C223C6E4D42CBE090B744D80FD5CF19BE0AA2D25F5366B67C4BBF83A21C)
 
 **功耗对比**
 
 同一界面下，测试视频区域上方控件去除模糊效果前后的CPU模块、GPU模块的功耗，以及设备总功耗。测试方式为视频播放30s，以3s为一个节点，取设备从6s运行到21s5个节点的平均功耗。最终，使用DevEco Studio的Profiler工具检测得到的数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/rBMOtsBYR6uIFRIc8r5pJg/zh-cn_image_0000002194011620.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A43262DC7D3B63590DE132A4B69F7C10957DE19D77691C79CF84CFD3F517A85C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/K3zIZiQrQ-eY9UmvwH2S5Q/zh-cn_image_0000002829342227.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=91C4E4A8931F90768CBAE7F7B91856D56EA136500FB800A0BAB258E283CF61A5)
 
 从测试数据可以看出：
 
 1. 视频区域上方控件去除模糊效果后，CPU模块功耗下降64.7%，GPU模块功耗降至0，降幅100%。
+
 2. 视频区域上方控件去除模糊效果后，总功耗明显下降，降幅约为22.8%。
 
 测试数据表明，在视频播放场景下，去除视频区域上方控件的模糊效果并使能HWC，可以大幅减少GPU和CPU的功耗，同时显著降低设备总体功耗。
@@ -236,7 +243,7 @@ struct NormalVideo {
 
 **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/GUKqmlFgSNK_ZEpdCqIa-w/zh-cn_image_0000002229337409.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB094B9694EAB28D3D53825564ECD0AA1E9F5B618E6DDE411F5AEF666FD14D8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/RmFi4umfS4mzsd6_4BMJfw/zh-cn_image_0000002829302171.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E82B1B6973E17A7E3333B9B420A8891031E0FEC85F2CE7E85A98B0A9F7055CD)
 
 在该场景下，底部TabBar区域使用模糊，且背景区域使用Web类组件或者Native XComponent组件导入自渲染内容，同样导致UI图层与自渲染内容无法使能HWC叠加。对此开发者可以通过去除TabBar区域的模糊视效或者裁剪组件区域避免Web内容与模糊控件相交两种方式进行修改，以达到使能HWC降低功耗的目的。
 
@@ -244,7 +251,7 @@ struct NormalVideo {
 
 **Web组件上方TabBar控件模糊**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 // ...
 @Entry
@@ -279,7 +286,7 @@ struct WebWithBlur {
 
 **Web组件上方TabBar控件去除模糊效果**
 
-```typescript
+```TypeScript
 import { webview } from '@kit.ArkWeb';
 // ...
 @Entry
@@ -315,17 +322,18 @@ struct NormalWeb {
 
 去除模糊后的效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/jWJL35UmR_Su9Lqu9a9Sng/zh-cn_image_0000002229451905.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA50D0D1FABE9EC802CB5AEE56497B6C547809D48B75BD9489A9C6B69602C7C2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/WUnuEJv7R2ONZnhPfAhphg/zh-cn_image_0000002800942298.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=5924227CDDF56F50AA14DD0207F1C5EC32EA923739E741A625DBF4A3EF7F1E06)
 
 **功耗对比**
 
 同一界面下，测试Web组件上方控件去除模糊效果前后的CPU模块、GPU模块的功耗，以及设备总功耗。测试方式为同样频率滑动界面30s，以3s为一个节点，取设备从6s运行到21s5个节点的平均功耗。最终，使用DevEco Studio的Profiler工具检测得到的数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/hq8NTAePRPmh0wzzfKJxMA/zh-cn_image_0000002229451901.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECF8F563836004A650430BCFD3EA96DCE334077C637D7D17437FD3CAE7ADA589 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Y4OtOxs7T-mAwCmvCvLD2A/zh-cn_image_0000002800782370.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F1587F1784EF466DCEE0A4294D79F07937B01A7EA7C7AB61C5B4F179ABCD8F5)
 
 从测试数据可以看出：
 
 1. Web组件上方控件去除模糊效果的效用主要体现在GPU模块，降幅约为70.4%。
+
 2. Web组件上方控件去除模糊效果后，总功耗和CPU模块功耗均有下降，总功耗下降约25.5%，CPU模块下降约30.7%。
 
 测试数据表明，在Web场景下，去除Web上方控件的模糊效果并启用HWC可以显著降低GPU模块的功耗，同时也能有效减少CPU模块和设备总体的功耗。
@@ -334,7 +342,7 @@ struct NormalWeb {
 
 **效果图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/sBUCjw_vQ0eEnqfWaczRhg/zh-cn_image_0000002775217029.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F2D915DE43EF03171A0E6BEEA6F1568498FFC2667D30ECAEF5817DAD6CA9049 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/E6FbE-j0Q2G-U3AKs0EUjQ/zh-cn_image_0000002829342229.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF4A36F8244B35F33FE014673FE002C63E1E8BBEE2D5CCC45A457B09B881F94)
 
 视频图层设置透明度后，可以透视底部UI控件，但需要GPU进行额外处理，无法使能HWC叠加。建议评估透明度设置的必要性，考虑调整视频图层为不透明。若必须设置透明度，可将UI控件置于视频图层上方或使用自绘制方式实现UI控件，以支持HWC。
 
@@ -342,7 +350,7 @@ struct NormalWeb {
 
 **视频图层设置透明度**
 
-```typescript
+```TypeScript
 @Entry
 @Component
 struct TransparentVideo {
@@ -382,7 +390,7 @@ struct TransparentVideo {
 
 **视频图层不透明**
 
-```typescript
+```TypeScript
 @Entry
 @Component
 struct OpaqueVideo {
@@ -422,17 +430,18 @@ struct OpaqueVideo {
 
 设置视频不透明后的效果图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/wwZ28kGXTkyvQAsDqZhZ9Q/zh-cn_image_0000002775097021.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F349410D9AAB496F4ED353EA4B049404EC4C08252759BD6DDABA76A687633F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/nCXrABgfQsOUeGKm05nnzQ/zh-cn_image_0000002829302173.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB05320AD062E5FA094095F6C9D47D0B1EB567EA10DF1FA6837986AB9B58FDF0)
 
 **功耗对比**
 
 同一界面下，测试视频图层设置不透明前后的CPU模块、GPU模块的功耗，以及设备总功耗。测试方式为视频播放30s，以3s为一个节点，取设备从6s运行到21s5个节点的平均功耗。最终，使用DevEco Studio的Profiler工具检测得到的数据如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/9Cz8APguQ-ydq25ysvOCrw/zh-cn_image_0000002193852016.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD2B237FF8DBAED0188699E7C1197618CAA7F6A7EC901B51A7BDE69B720C4E32 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/bWmkrALWTseTYhM1Nn-h7w/zh-cn_image_0000002800942300.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DA89AB9D719EEF331276A59DCEC89203AF032F77689DE89858B1B9FB540E9C0)
 
 从测试数据可以看出：
 
 1. 视频图层设置为不透明后，CPU模块功耗下降约64.7%，GPU模块功耗降至0，降幅为100%。
+
 2. 视频图层设置为不透明后，设备总功耗下降约10.7%。
 
 测试数据表明，视频位于UI控件上方播放时，设置视频不透明并启用HWC可以显著降低GPU和CPU的功耗，从而有效降低设备总体功耗。

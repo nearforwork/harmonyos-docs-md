@@ -9,7 +9,7 @@
 
 下图展示了 NODE_TEXT_CONTENT_WITH_STYLED_STRING 接口的主要使用流程。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/flnMOWBZSH-TrWVLWaAthg/zh-cn_image_0000002797991678.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC13249BC71D8233BD49AF2AB261AEEA4D87906B2082B912F8F70F0181ED110)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/rXPfoT8eQC6-WzliJcqTRQ/zh-cn_image_0000002801147082.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B066C484A9F2934DA137B4D4CB19BC30995B7CA47C167D886F06BA10CE40D4)
 
 ## 创建StyledString对象
 
@@ -80,7 +80,7 @@ StyledString支持为文本中的不同部分设置不同的样式，包括段�
     OH_ArkUI_StyledString_AddText(styledString, "World!");
     OH_ArkUI_StyledString_PopTextStyle(styledString);
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/Z7iJPzkwQYWN6r7qWW1oTA/zh-cn_image_0000002826631547.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFDC1D8C6D8B1F5BC010CCBDE8867BAF17658D8EAD82C218381460CD3DD7851D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Y27ZKQ3fT3eeQncXZ34uxg/zh-cn_image_0000002829706939.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBA3107DF82D5DB68C7E3409B5C2F8D2DD7A3F5B8BE64D9DDD68011FFCB6A328)
 
 ## 添加占位符
 

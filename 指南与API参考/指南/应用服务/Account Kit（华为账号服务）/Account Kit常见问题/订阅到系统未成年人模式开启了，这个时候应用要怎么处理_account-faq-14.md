@@ -4,5 +4,5 @@
 
 如果应用处于前台（用户正在浏览内容或播放音视频等场景），可以在监听到状态变化后回到应用的主页，并将主页内容刷新为当前模式下的适龄内容。如果未及时刷新，可能存在未成年用户浏览到非适龄内容绕过管控，或成年用户仍浏览未成年人模式下的内容，无法关闭未成年人模式的情况。刷新后的未成年人模式主页可参考如下设计：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/V1Kuh-VyQQ6MmHBdP2efJw/zh-cn_image_0000002826632437.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D7318FFD5D2166E9FC4514B49F1C2B8F81FB57403D21F706722C7A9ED2A223B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/tCXv0fieSlyEkJLgOtvipg/zh-cn_image_0000002829707843.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E5C6826823EAB23D7B1DAD2E41768102D1E3570F020D0C45E97646D47F7B9A5 "单击放大")
 

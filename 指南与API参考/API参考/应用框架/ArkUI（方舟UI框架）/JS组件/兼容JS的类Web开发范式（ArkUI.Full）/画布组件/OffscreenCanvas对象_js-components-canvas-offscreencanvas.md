@@ -1,6 +1,6 @@
 # OffscreenCanvas对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |属性|类型|描述|
 |:-----|:-----|:---------------------|
@@ -19,11 +19,11 @@
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### getContext
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 getContext(contextId: string, options?: CanvasRenderingContext2DSettings): OffscreenCanvasRenderingContext2D
 
@@ -44,7 +44,7 @@ getContext(contextId: string, options?: CanvasRenderingContext2DSettings): Offsc
 
 ### CanvasRenderingContext2DSettings
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 CanvasRenderingContext2DSettings(antialias?: boolean)
 
@@ -56,7 +56,7 @@ CanvasRenderingContext2DSettings(antialias?: boolean)
 
 ### toDataURL
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 toDataURL(type?: string, quality?:number): string
 
@@ -77,7 +77,7 @@ toDataURL(type?: string, quality?:number): string
 
 ### transferToImageBitmap
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 transferToImageBitmap(): ImageBitmap
 
@@ -91,7 +91,7 @@ transferToImageBitmap(): ImageBitmap
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->

@@ -6,5 +6,5 @@
 
 2. 选择"构建 > 游戏服务"，记录下游戏密钥信息。若需要刷新密钥信息，请通过[在线提单](https://developer.huawei.com/consumer/cn/support/feedback/#/add/121769590374599033?level2=101704353626565886&level3=101704354579010004&keyWord=Game Service Kit)方式联系华为工作人员。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/wGldw03sSW29ZRc5H-VEgA/zh-cn_image_0000002797992728.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF41C503A63EDB272F079BF2087EBA4DD50617A9C4725F4CE221148A8B78CA66)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/39sS4qttRciyT2vVg9AC9A/zh-cn_image_0000002801148144.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=02308653FCBCC18427D61F7F6F2D620CAE1DBE59E96E92CA2DDED3E9BB15AA65)
 

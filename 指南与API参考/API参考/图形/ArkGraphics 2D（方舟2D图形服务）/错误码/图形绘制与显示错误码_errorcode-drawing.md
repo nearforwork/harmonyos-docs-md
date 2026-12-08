@@ -1,6 +1,6 @@
 # 图形绘制与显示错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 图形绘制与显示错误码定义了图形2D绘制过程中的异常情况，包括参数校验、文件操作等方面的错误标识。开发者可通过这些错误码快速定位和排查绘制相关的问题，提高开发调试效率。适用于使用ArkGraphics 2D进行图形绘制的场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 25900001 参数值异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -29,7 +29,7 @@ Parameter error. Possible causes: Incorrect parameter range.
 
 ## 25900002 文件未找到
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -51,7 +51,7 @@ File not found. The specified file does not exist or the path is incorrect.
 
 ## 25900003 打开文件失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -73,7 +73,7 @@ Failed to open file. The file cannot be opened due to permission or I/O issues.
 
 ## 25900004 文件定位失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -93,7 +93,7 @@ File seek failed. The system failed to reposition the file read pointer.
 
 ## 25900005 获取文件大小失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -113,7 +113,7 @@ Failed to get the file size. The system was unable to obtain the file size infor
 
 ## 25900006 读取文件失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -135,7 +135,7 @@ Failed to read file. The file could not be read completely or contains unreadabl
 
 ## 25900007 文件为空
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -155,7 +155,7 @@ Empty file. The specified file is empty.
 
 ## 25900008 文件损坏
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

@@ -1,6 +1,6 @@
 # 拖拽排序
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 拖拽排序用于实现列表条目或网格条目的手动排序，适用于待办列表排序、歌单管理等需要用户自定义条目顺序的场景。在List或Grid组件下使用ForEach/LazyForEach/Repeat，并设置onMove事件，每次迭代生成一个ListItem或GridItem时，可以使能拖拽排序。拖拽排序离手后，如果数据位置发生变化，将触发onMove事件，上报数据移动起始索引号和目标索引号。在onMove事件中，需要根据上报的起始索引号和目标索引号修改数据源。确保数据仅顺序发生变化，才能正常执行落位动画。
 > 说明
@@ -15,7 +15,7 @@
 
 ## onMove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onMove(handler: Optional<OnMoveHandler>): T
 
@@ -39,7 +39,7 @@ onMove(handler: Optional<OnMoveHandler>): T
 
 ## onMove^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onMove(handler: Optional<OnMoveHandler>, eventHandler: ItemDragEventHandler): T
 
@@ -64,7 +64,7 @@ onMove(handler: Optional<OnMoveHandler>, eventHandler: ItemDragEventHandler): T
 
 ## OnMoveHandler
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnMoveHandler = (from: number, to: number) => void
 
@@ -83,7 +83,7 @@ type OnMoveHandler = (from: number, to: number) => void
 
 ## ItemDragEventHandler^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 定义数据源拖拽事件回调。用于响应不同的拖拽操作。
 
@@ -100,11 +100,11 @@ type OnMoveHandler = (from: number, to: number) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（List使用OnMove进行拖拽）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了ForEach在List组件内使用时的拖拽效果。
 
@@ -148,7 +148,7 @@ struct ForEachSort {
 
 ### 示例2（List使用OnMove进行拖拽，并设置拖拽事件回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，以下示例展示了ForEach在List组件设置拖拽效果后触发的回调事件。
 
@@ -205,7 +205,7 @@ struct ListOnMoveExample {
 
 ### 示例3（Grid规则布局使用ForEach的onMove进行拖拽，并设置拖拽事件回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API版本26.0.0开始，以下示例展示了ForEach在Grid组件设置拖拽效果后触发的回调事件，Grid里全是规则的GridItem。
 
@@ -272,11 +272,11 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/KgIEzQR-SmytERwSwhGBwQ/zh-cn_image_0000002826633333.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F1896037B00FA8CBAA828E1F659B7C4742214650F6C7FAF25D8A2FF024D581)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/3sNsdoBzQYa4qyO8uMWkUg/zh-cn_image_0000002829708733.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0C11E56BFEE6C6475D3D7E0C750CA429D2B48FDED9C954E266883DBBD3E3A8C)
 
 ### 示例4（Grid不规则布局使用ForEach的onMove进行拖拽，并设置拖拽事件回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API版本26.0.0开始，以下示例展示了ForEach在Grid组件设置拖拽效果后触发的回调事件，Grid里存在不规则的GridItem。应用可通过[irregularIndexes](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#gridlayoutoptions10对象说明)设置哪些索引是不规则节点，通过修改对应索引的rectSize调整该GridItem所占的行列数。
 
@@ -418,11 +418,11 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/c8gK5HfXSdqnwfYRAMd0GQ/zh-cn_image_0000002826513393.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED31A5D36D366A8C24B5A1106FDF96A7EF25C68701B5D9DE2B67C14C9FC7657F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/T5Cmi9_KSl-045CEJbc3OA/zh-cn_image_0000002829748679.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ABC25E7D8F95494DE0A337C0F7D435A8FF541905B53631D0BB45EFA84E25FA6)
 
 ### 示例5（Grid不规则布局使用LazyForEach的onMove进行拖拽，并设置拖拽事件回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API版本26.0.0开始，以下示例展示了LazyForEach在Grid组件设置拖拽效果后触发的回调事件，Grid里存在不规则的GridItem。应用可通过irregularIndexes设置哪些索引是不规则节点，通过修改对应索引的rectSize调整该GridItem所占的行列数。
 
@@ -633,11 +633,11 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/jJteRWdPSVy1VSAEsN2QDg/zh-cn_image_0000002798153396.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=4401E6CBD61F6E626B5FFBC86CDB825F786AAA6D6DE1A21638DE2D77D12022FF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/-Eq32fisSdOa8wxtItEgTg/zh-cn_image_0000002801308824.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=81DE3F951F5F00BDD7C5D9C250A40D7AA0038D963B9DDE20BA722F3649D7D564)
 
 ### 示例6（Grid不规则布局使用Repeat的onMove进行拖拽，并设置拖拽事件回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API版本26.0.0开始，以下示例展示了Repeat在Grid组件设置拖拽效果后触发的回调事件，Grid里存在不规则的GridItem。应用可通过irregularIndexes设置哪些索引是不规则节点，通过修改对应索引的rectSize调整该GridItem所占的行列数。
 
@@ -796,5 +796,5 @@ struct GridOnMoveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/oM2RLyVKSjaf9ro2AOyGIA/zh-cn_image_0000002797993464.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC816C7AAB3C33FF61188CD35B13FE193E6F0C84DE92BF7F671A735F75D32D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/RkXJ0d3jQO2AiaSUvPERZg/zh-cn_image_0000002801148880.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDE22398381DD4B0CCAF9AEEB82DF81B6F5E2B8628FAC2257F48E904190208E7)
 

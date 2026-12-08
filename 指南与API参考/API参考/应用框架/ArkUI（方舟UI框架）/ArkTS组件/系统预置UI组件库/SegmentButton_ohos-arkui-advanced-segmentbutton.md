@@ -1,6 +1,6 @@
 # SegmentButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 分段按钮组件包含页签类分段按钮和胶囊类分段按钮。页签类分段按钮适用于页面或内容区域的切换场景；胶囊类分段按钮适用于单选或多选的选择场景，包含胶囊类单选分段按钮和胶囊类多选分段按钮。该组件支持自定义文本颜色、字体大小、字体粗细、背景色、图片尺寸、内边距、背景模糊材质等外观属性，支持仅文本、仅图标和图标+文本三种按钮样式，并提供无障碍朗读、布局方向镜像、自定义圆角、属性动画等能力，适用于需要快速构建符合设计规范的分段选择界面的场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { SegmentButton, SegmentButtonOptions, SegmentButtonItemOptionsArray } from '@kit.ArkUI';
@@ -19,25 +19,25 @@ import { SegmentButton, SegmentButtonOptions, SegmentButtonItemOptionsArray } fr
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## SegmentButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 SegmentButton({ options: SegmentButtonOptions, selectedIndexes: number[], onItemClicked?: Callback<number>, maxFontScale: number | Resource, enableStateAnimation: boolean })
 
@@ -62,7 +62,7 @@ SegmentButton({ options: SegmentButtonOptions, selectedIndexes: number[], onItem
 
 ## SegmentButtonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 > 说明
 >
 > 不支持设置字体类型。
@@ -73,7 +73,7 @@ SegmentButton({ options: SegmentButtonOptions, selectedIndexes: number[], onItem
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -110,7 +110,7 @@ SegmentButton({ options: SegmentButtonOptions, selectedIndexes: number[], onItem
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor(options: TabSegmentButtonOptions | CapsuleSegmentButtonOptions)
 
@@ -130,7 +130,7 @@ constructor(options: TabSegmentButtonOptions | CapsuleSegmentButtonOptions)
 
 ### tab
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static tab(options: TabSegmentButtonConstructionOptions): SegmentButtonOptions
 
@@ -156,7 +156,7 @@ static tab(options: TabSegmentButtonConstructionOptions): SegmentButtonOptions
 
 ### capsule
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static capsule(options: CapsuleSegmentButtonConstructionOptions): SegmentButtonOptions
 
@@ -182,7 +182,7 @@ static capsule(options: CapsuleSegmentButtonConstructionOptions): SegmentButtonO
 
 ## DimensionNoPercentage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type DimensionNoPercentage = PX | VP | FP | LPX | Resource
 
@@ -204,7 +204,7 @@ type DimensionNoPercentage = PX | VP | FP | LPX | Resource
 
 ## CommonSegmentButtonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 定义分段按钮组件的可自定义的属性。
 
@@ -236,7 +236,7 @@ type DimensionNoPercentage = PX | VP | FP | LPX | Resource
 
 ## BorderRadiusMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 边框圆角模式枚举，用于控制分段按钮的圆角计算方式。
 
@@ -253,7 +253,7 @@ type DimensionNoPercentage = PX | VP | FP | LPX | Resource
 
 ## TabSegmentButtonConstructionOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 构建页签类的SegmentButtonOptions对象。
 
@@ -271,7 +271,7 @@ type DimensionNoPercentage = PX | VP | FP | LPX | Resource
 
 ## CapsuleSegmentButtonConstructionOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 用于构建胶囊类的SegmentButtonOptions对象。
 
@@ -290,7 +290,7 @@ type DimensionNoPercentage = PX | VP | FP | LPX | Resource
 
 ## ItemRestriction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type ItemRestriction<T> = [T, T, T?, T?, T?]
 
@@ -312,7 +312,7 @@ type ItemRestriction<T> = [T, T, T?, T?, T?]
 
 ## SegmentButtonItemTuple
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type SegmentButtonItemTuple = ItemRestriction<SegmentButtonTextItem> | ItemRestriction<SegmentButtonIconItem> | ItemRestriction<SegmentButtonIconTextItem>
 
@@ -332,7 +332,7 @@ type SegmentButtonItemTuple = ItemRestriction<SegmentButtonTextItem> | ItemRestr
 
 ## SegmentButtonItemArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type SegmentButtonItemArray = Array<SegmentButtonTextItem> | Array<SegmentButtonIconItem> | Array<SegmentButtonIconTextItem>
 
@@ -352,7 +352,7 @@ type SegmentButtonItemArray = Array<SegmentButtonTextItem> | Array<SegmentButton
 
 ## SegmentButtonItemOptionsArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 用于保存按钮信息的数组。
 
@@ -363,7 +363,7 @@ type SegmentButtonItemArray = Array<SegmentButtonTextItem> | Array<SegmentButton
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor(elements: SegmentButtonItemTuple)
 
@@ -387,7 +387,7 @@ constructor(elements: SegmentButtonItemTuple)
 
 ### push
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 push(...items: SegmentButtonItemArray): number
 
@@ -417,7 +417,7 @@ push(...items: SegmentButtonItemArray): number
 
 ### pop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 pop(): SegmentButtonItemOptions | undefined
 
@@ -441,7 +441,7 @@ pop(): SegmentButtonItemOptions | undefined
 
 ### shift
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 shift(): SegmentButtonItemOptions | undefined
 
@@ -465,7 +465,7 @@ shift(): SegmentButtonItemOptions | undefined
 
 ### unshift
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 unshift(...items: SegmentButtonItemArray): number
 
@@ -495,7 +495,7 @@ unshift(...items: SegmentButtonItemArray): number
 
 ### splice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 splice(start: number, deleteCount: number, ...items: SegmentButtonItemOptions[]): SegmentButtonItemOptions[]
 
@@ -527,7 +527,7 @@ splice(start: number, deleteCount: number, ...items: SegmentButtonItemOptions[])
 
 ### create
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 
@@ -557,7 +557,7 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 
 ## TabSegmentButtonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 页签类分段按钮选项。继承自[TabSegmentButtonConstructionOptions](#tabsegmentbuttonconstructionoptions)。
 
@@ -573,7 +573,7 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 
 ## CapsuleSegmentButtonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 胶囊类分段按钮选项。继承自[CapsuleSegmentButtonConstructionOptions](#capsulesegmentbuttonconstructionoptions)。
 
@@ -589,7 +589,7 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 
 ## SegmentButtonTextItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文本按钮信息。
 
@@ -605,7 +605,7 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 
 ## SegmentButtonIconItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 图标按钮信息。
 
@@ -628,7 +628,7 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 
 ## SegmentButtonIconTextItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 图标与文本按钮信息。
 
@@ -652,7 +652,7 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 
 ## SegmentButtonItemOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 分段按钮中的按钮选项。
 
@@ -660,7 +660,7 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -682,7 +682,7 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor(options: SegmentButtonItemOptionsConstructorOptions)
 
@@ -702,7 +702,7 @@ constructor(options: SegmentButtonItemOptionsConstructorOptions)
 
 ## SegmentButtonItemOptionsConstructorOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 构造参数用于SegmentButtonItemOptions。
 
@@ -726,11 +726,11 @@ constructor(options: SegmentButtonItemOptionsConstructorOptions)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（设置分段按钮的类型）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过配置SegmentButtonOptions的tab和capsule，创建两种不同类型的分段按钮。
 
@@ -826,11 +826,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/z5CtUt-sT1uRqJNEiNhhJQ/zh-cn_image_0000002797994104.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=224FBAD6EAE070CD568F5BCA393A2579459DF15889FAD8ACCD5670F1A1F58486)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/JKTTbUMjSf-TsvCZ7kFGbA/zh-cn_image_0000002801149518.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=331BC5DED99DD1414FF89118C55F97530DB079202D6106909A13987ADEF79DCC)
 
 ### 示例2（设置分段按钮样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过配置CommonSegmentButtonOptions，实现自定义分段按钮的文本以及背景板样式。
 
@@ -936,11 +936,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/8plDy4GiTNCCovMwex89rg/zh-cn_image_0000002826633973.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AE45FDA73EA7914514DE9A26871E625B1FC0D43513F210E40D2E417D72F8A30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/VbIl34jBTWWprMdENGo_Rg/zh-cn_image_0000002829709373.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3AE910516674E2DE3B9A4994A2B5CFCA166AC1911052E1C5F52D4B37423AA81)
 
 ### 示例3（分段按钮数组处理）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过pop、shift、unshift等函数实现分段按钮数组的添加、移除等操作。
 
@@ -1015,11 +1015,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/t9bHOgl-SPuJJjXzpFYtjQ/zh-cn_image_0000002826514035.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B1D36C53C20431526B511B0F94CF4E44A81A93A413D56834934A0BE7CBCACCC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/iUHRBSb3QH-Q6cNPUrcsWg/zh-cn_image_0000002829749317.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=517BB54D684C45D90CBDAA3D05DCAE142E4ED61E14362BCEE93276B41828A7FC)
 
 ### 示例4（设置镜像效果）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置direction属性设置分段按钮的布局方向，实现镜像效果。
 
@@ -1127,11 +1127,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/fdcQ_XTkTNCKKnSf_JBvgA/zh-cn_image_0000002798154036.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=690420211FC8B5B2D4F7B76214127892E1DC111C94B97375F29FAAF4A18E824D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/7v5T7UYKSait5TPw_Z37EA/zh-cn_image_0000002801309464.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B16ADAAEE392F6784F2D76C44BC50BBA89BA2CC3CC9325784E4F9A1C906FFBD)
 
 ### 示例5（设置无障碍朗读）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过配置accessibilityLevel和selectedIconAccessibilityText等属性，实现了分段按钮的无障碍朗读功能。
 
@@ -1276,11 +1276,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/i8jFAGigShSB7X6QhhZ2rw/zh-cn_image_0000002797994106.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=2905FB680EFD0ABACA689C6A06A570212B957EDCBACA296CC8AA1AE1ADC2EDB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/yTupbCDERKuwF8CuCRWPSg/zh-cn_image_0000002801149520.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=5652A32371224DFBD25DBAD85BA33375A4B344BA64B66C7E306A2E2AE1B830B8)
 
 ### 示例6（设置自定义圆角）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例演示了如何为分段按钮组件设置自定义的边框圆角半径。
 
@@ -1323,11 +1323,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/zwSJIuArQZimgJvRJoGgCA/zh-cn_image_0000002826633975.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F2CD0FFF52FD5DBFDDA4871CEB8E0D6D844CF4D5E23E24C0ED896487E01768)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/lX0nZSpdTmSquK6-sHqfag/zh-cn_image_0000002829709375.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=73499EFC6E2A29FFB9C9A6F34B3F2627E96AFABD95BC6074A0F972F9F3E9883D)
 
 ### 示例7（开启SegmentButton的属性动画）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 本示例展示了SegmentButton开启属性动画，即enableStateAnimation设置为true后，修改选中项编号selectedIndexes值会触发按钮切换动画。并且选中项编号相同的两个SegmentButton组件，是否开启属性动画，也会呈现不同的切换动画。
 
@@ -1401,11 +1401,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/d6_uXkolQ-Cj-UyVxdK8XA/zh-cn_image_0000002826514037.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=20C9024EDCFC4FD123BC3BCEFCA96515EFF38226D00A83E7156397E6D57E1F2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ezJL3pHnRXy_DQFgjmyZ_w/zh-cn_image_0000002829749319.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=923C65BE3311E5A41CFC2700F50BAA145B9D349FE3D96DEBA7589A0D51D48B5B)
 
 ### 示例8（设置背景板材质）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 以下示例通过backgroundSystemMaterial属性，为分段按钮设置了透明的背景板材质、开启自动反色和交互形变效果，并自定义反馈光感的颜色。
 
@@ -1475,11 +1475,11 @@ struct Index {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/PuxUEiEPQZ6IsikEG4Y0_A/zh-cn_image_0000002798154038.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5C74832D7789D4A2007A88450E33C119BB249A8117D3FF13F6F2D5279CA0EA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/aNSwwqkkTIyYj5K_4paomQ/zh-cn_image_0000002801309466.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=238350F6D9D54B71E01B71FC0F926B42F20934EF6654D437737B0ACFF93ACB2E)
 
 ### 示例9（监听SegmentButtonOptions内属性的变化）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 [SegmentButtonOptions](#segmentbuttonoptions)使用了@Observed装饰器，SegmentButton组件通过@ObjectLink接收该对象。对于SegmentButtonOptions的一层基本类型属性（如fontColor、backgroundColor等），@Observed与@ObjectLink的联动机制已能观测到属性变化并触发UI刷新，无需额外处理。但对于SegmentButtonOptions中对象类型属性（如imageSize、buttonPadding等）的内部属性（如imageSize的width、height），属于更深层的嵌套属性，@State仅能观测到一层赋值变化，无法感知这类深层属性的修改，导致修改对象类型属性的内部属性时UI不会自动刷新。使用[makeObserved](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#makeobserved)接口对对象类型属性（如imageSize）进行包裹，可以为该对象的内部属性补充深度观察能力，使得修改内部属性（如width、height）时，框架能够监听到变化并触发UI刷新。makeObserved接口的详细说明请参考[makeObserved接口：将非观察数据变为可观察数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-makeobserved)。
 
@@ -1541,5 +1541,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/KwL_Zm2lSnqaay3yg_K8dA/zh-cn_image_0000002797994108.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2112D48C8FD0DE376CD9E8D80FFB1E80815586719E81B6650AF72900ABA8A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/4QgP1xmrQ36UIdhjNvk9jQ/zh-cn_image_0000002801149522.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=716D2F87E470B5CE868997C74390B20AE222C197122A0CD3B99F8C30612E9E22)
 

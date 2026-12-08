@@ -28,9 +28,9 @@
 本文案例提供本端播放和音频投播两种播放模式，体验路径和交互流程图如下。在投播模式下，可以通过本端的播放界面或播控中心对远端的音频进行播放控制，如播放、暂停、播放进度跳转、上一首/下一首切换和点击切换音频。应用接入音频投播时，可根据实际需求参考本文实现相关功能，并按照[应用接入播控自检表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/playback-control-access-checklist)完成基础功能验证，确保应用基础体验。
 
 |用户操作阶段|本端音频播放与控制|播控中心控制本端音频|接入音频投播|本端控制远端音频播放|
-|:-----|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:-----|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |预期行为|1. 本端音频正常播放 2. 通过播放页面控制本端音频播放|1. 播控中心与本端音频播放状态一致 2. 通过播控中心控制本端音频播放|1. 初次连接认证 2. 选择投播设备|1. 本端与远端播放状态一致 2. 通过播放页面控制远端音频播放 3. 通过播控中心控制远端音频播放|
-|操作示意图|**图2** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/8xTEJmPLRtKrJSXNsSYH4A/zh-cn_image_0000002422054644.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4E04EFE658B34533390ABA5D9C2CF3F55A5D8F7E7AA153A7A7FD5AA3EC55BE "点击放大")|**图3** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/DLZNqkezReOtBUcCATAKkg/zh-cn_image_0000002455573501.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBEA5AF9B7FB497D881E03651C78D706BCA63665CA6DB48E335CF070F272E1AF "点击放大")|**图4** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/avHYuDOjSaKPWUMLonwOUA/zh-cn_image_0000002455453629.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B790ED55D175C17C6EA45F8024230328EC8CE8FAA144AC437D2CADB56478292F "点击放大")|**图5** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/EMqhffk4Rcao6wK3qOm6hQ/zh-cn_image_0000002421894812.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=67F0DCEF38FD1669C952C3FF06525E89E714013432035225A0B761AC5EF72775 "点击放大")|
+|操作示意图|**图2** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/SMv4PWGTTvKxUqOm7y9QLg/zh-cn_image_0000002829085119.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=56BFD28EF8801261858D4264D90588EE8E5F11633EE867A9DC17AB4C20BB5B8D "单击放大")|**图3** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/ec2_E5qTTta0abLekBHb7w/zh-cn_image_0000002829085115.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AD0401A96AA9D5B23F0CC0EA18674440221DB02F4A54EFBC067EDD6A1F18465 "单击放大")|**图4** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Ro0RSrOhTxS6ReuMUzIzew/zh-cn_image_0000002829085125.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E9735B17F1E4BC63343174C17F7B4C1C5FA63CAAE1ED32AA967A774FC0C87C7 "单击放大")|**图5** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/cglPM0uWT-K1WWM_lFuqDg/zh-cn_image_0000002829205057.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=148E6E56D2404951725CD23F24C93C7B60E009D5408900F95986F13697605E13 "单击放大")|
 [**表1**音频投播体验路径和交互流程]
 
 ## 实现原理
@@ -47,7 +47,7 @@
 投播功能的实现基于AVSession媒体会话和AVCastController投播控制器的协同工作，系统通过AVSession建立设备连接，由AVCastController向Cast+服务发送控制指令。开发者需要聚焦两个核心环节------通过AVSession实现监听设备连接，以及使用AVCastController控制远端播放并同步状态，详见[运作机制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/distributed-playback-overview#运作机制)。
 
 **图6**音视频投播运作机制示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/JEfcW8oNQbqsrW1buamzEw/zh-cn_image_0000002422054660.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D9CECDA0BCC7300717F215BEFDF56832524E6352692D015B37EA2D7B0CB3AB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/7SiS95vgQjGMnTezplOACA/zh-cn_image_0000002800525254.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=051ADE3DF8AB9798D9772D783595BF1D817167B514A522797BD0526039E9E4AF "单击放大")
 
 ## 模块设计
 
@@ -60,14 +60,14 @@
 实现音频投播功能，建议参考如下流程接入，其中本端音频的播放和控制可参考[使用AVPlayer播放音频](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-avplayer-for-playback)、[使用AudioRenderer开发音频播放功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-audiorenderer-for-playback)等方案根据功能诉求自行实现，本文将从接入播控中心开始进行详细介绍。
 
 **图7**接入音频投播流程图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/6DfzEMhMREO8E4z4rfCi9g/zh-cn_image_0000002455573521.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8640414DD4ABC20B29B205893B886BE565007821032D74473A97DD8052261EAE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/hTASdjq6T56WmhBGvI4_2g/zh-cn_image_0000002829205071.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1D389C14CD7B311DE2C45704E460CBF5F6AFB6CD3737C7DB9FA0548D8740037 "单击放大")
 
 ## 接入播控中心
 
 [音视频播控服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avsession-overview)用于统一管理系统中所有音视频行为，开发者须接入播控中心才能实现投播功能。播控中心不仅能控制本端设备的播放，还能控制远端设备的播放。
 
 **图8**播控中心控制音频播放   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/bR2EERa5RJyNKN60f1kR2w/zh-cn_image_0000002455453641.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D694BCBF5DAD4C51690E4262623412070F5060AE284A46EF774616282E4CE9ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/I8565tibSOS50TKJWuMxRA/zh-cn_image_0000002800685200.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=8787EF87F3325D9F8B151A47397DC8C3A1E910505068950606EC9B23E2E150B4 "单击放大")
 
 本应用与系统播控中心通过媒体会话AVSession进行信息交互。创建并初始化媒体会话实例后，应用需要通过[setAVMetaData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavmetadata10)接口设置会话元数据，同时使用[setAVPlaybackState()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#setavplaybackstate10)接口主动向播控中心同步当前播放状态，并通过on('controlCommand')注册事件监听实时响应播控中心的音频操作事件，最终实现本应用与播控中心的双向状态同步，确保两端数据的一致性。下面为应用接入播控中心的简要开发流程。
 
@@ -181,7 +181,7 @@ this.AVSession?.on('pause', () => controller?.setPause());
 **时序图**
 
 **图10**创建投播时序图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/hMGXmJx8TK-EcO-_rJzNBw/zh-cn_image_0000002422054684.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=897319D5F3C97BDD542E9B703EEC75C028ED49D9ED62EF472F43867F4EFC72C4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/63DrdIRTSxOT3C7iigSVlg/zh-cn_image_0000002800685206.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7BF15E9D0564870AF1B16B0110031103BF6684EA10D6101F37871934FD8C783 "单击放大")
 
 **开发步骤**
 
@@ -196,7 +196,7 @@ this.AVSession?.on('pause', () => controller?.setPause());
 2. 在音频播放页绘制投播组件[AVCastPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avcastpicker#avcastpicker)，用于拉起半模态弹窗选择投播设备。
 
    **图11**发起投播界面   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/ZLZDm6ArQiSo09XXLsESRA/zh-cn_image_0000002455573541.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=310F88CA45CEB93AFF949504DA08FD4E9922BEE44482A711B605BBC31BC4B787 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/_DwOblMmTuKKOFQsUP3I8Q/zh-cn_image_0000002800685212.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0103565CB31C0DC3BC2EBE2A7D5D5CC048FEC86F0129A62502C0D4510594AC "单击放大")
 
    ```typescript
    AVCastPicker({
@@ -266,7 +266,7 @@ this.AVSession?.on('pause', () => controller?.setPause());
 **时序图**
 
 **图13**本端控制远端音频播放时序图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/qE2Q9y34TUug4dugPJIFbg/zh-cn_image_0000002421894848.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=999E1F443C0A2EF36096F42A15CE4E2AC69A84E5552A8D7F40DD5146AE282793 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/gmXR-EUASICZsqrXKtnmFg/zh-cn_image_0000002800525248.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADE5A02E7CD54D08C9BB946A703AB4B3F0927F4A0504BFA952521F2801E4BC5 "单击放大")
 
 **开发步骤**
 
@@ -317,7 +317,7 @@ public async setPlayMode(playMode: number) {
 **时序图**
 
 **图15**远端音频状态回传本端时序图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/3N3GOUIRSZqjxSjLV9MXpA/zh-cn_image_0000002455573553.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=91473C5FBF8ED722EBCE851AE859118BC9D9D837F7C740AC3C3556112B9D8335 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/NOkO1dPuSeubayGSxBC-gw/zh-cn_image_0000002829085131.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D4336A5386298B6AD73F873C04B67B642E0EFF587BECCD8A7776B02744080BD "单击放大")
 
 **开发步骤**
 
@@ -396,7 +396,7 @@ export class AudioCastController implements Controller {
 **时序图**
 
 **图16**切换投播音质时序图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/jsS4zt-pTByBSjZI4L65Bw/zh-cn_image_0000002455453673.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=031CFA0AEB9A1456003E025B384F9E7507441809EC4BE2D225C6E811735BDAE2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/cEOxJgLVQga152Nx8pzSFQ/zh-cn_image_0000002829205065.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5F64ACE1E10C31FEA2DAE9BCC364D77530B208C64CE5521831A01C16B117985 "单击放大")
 
 投播过程中，当用户触发音质切换功能时，开发者只需根据对应音质重新设置不同的投播资源即可实现音质的切换，无需断开投播连接。设置资源的具体方法可参考[创建投播](#section148446619451)。
 > 说明

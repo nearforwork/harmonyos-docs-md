@@ -1,6 +1,6 @@
 # Interface (FlashQuery)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 提供了查询设备的闪光灯状态和模式的能力。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -18,7 +18,7 @@ import { camera } from '@kit.CameraKit';
 
 ## hasFlash^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 hasFlash(): boolean
 
@@ -62,7 +62,7 @@ function hasFlash(photoSession: camera.PhotoSession): boolean {
 
 ## isFlashModeSupported^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isFlashModeSupported(flashMode: FlashMode): boolean
 

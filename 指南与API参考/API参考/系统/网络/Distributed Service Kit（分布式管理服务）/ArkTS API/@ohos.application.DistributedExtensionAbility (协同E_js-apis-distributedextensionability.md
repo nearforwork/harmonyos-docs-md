@@ -1,6 +1,6 @@
 # @ohos.application.DistributedExtensionAbility (协同Extension)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 DistributedExtensionAbility（分布式扩展能力）模块提供了面向多设备限定协同场景（如：面向穿戴和手机间的专有通讯服务）下的扩展能力基类。
 
@@ -14,7 +14,7 @@ DistributedExtensionAbility（分布式扩展能力）模块提供了面向多�
 
 协同Extension的核心类结构及其与上下文、自定义子类的关系如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/R1p5wGt7RNCZM04EkvqFew/zh-cn_image_0000002798154472.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DEFC13BB646414C1C27D4DACFDABF1E81D3540574F147AC6C7014C7E85AB167)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/WB7dHV4rTzGHJ75EOuez3A/zh-cn_image_0000002801309892.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DAD770DCBC576AC3220D8001611C79DAAC966BEB81D867CCF908096802948D7)
 
 如上图所示：
 
@@ -30,7 +30,7 @@ DistributedExtensionAbility（分布式扩展能力）模块提供了面向多�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { DistributedExtensionAbility } from '@kit.DistributedServiceKit';
@@ -38,11 +38,11 @@ import { DistributedExtensionAbility } from '@kit.DistributedServiceKit';
 
 ## DistributedExtensionAbility
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -56,7 +56,7 @@ import { DistributedExtensionAbility } from '@kit.DistributedServiceKit';
 
 ### onCreate
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onCreate(want: Want): void
 
@@ -91,7 +91,7 @@ export default class DistributedExtension extends DistributedExtensionAbility {
 
 ### onCollaborate
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onCollaborate(wantParam: Record<string, Object>): AbilityConstant.CollaborateResult
 
@@ -137,7 +137,7 @@ export default class DistributedExtension extends DistributedExtensionAbility {
 
 ### onDestroy
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onDestroy(): void
 
@@ -163,7 +163,7 @@ export default class DistributedExtension extends DistributedExtensionAbility {
 
 ## 附录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 DistributedExtensionAbility不支持以下模块的引用。
 

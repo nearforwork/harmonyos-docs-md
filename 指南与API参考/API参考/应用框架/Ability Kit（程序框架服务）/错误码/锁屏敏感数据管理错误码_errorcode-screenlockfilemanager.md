@@ -1,6 +1,6 @@
 # 锁屏敏感数据管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 29300002 系统服务工作异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -31,7 +31,7 @@ The system ability works abnormally.
 
 ## 29300003 应用未开启锁屏敏感数据保护功能
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -52,7 +52,7 @@ The application has not enabled the data protection function under lock screen.
 
 ## 29300004 锁屏敏感数据访问权限已释放
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -72,7 +72,7 @@ The file access is denied due to security strategy.
 
 ## 29300005 未申请锁屏敏感数据访问权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

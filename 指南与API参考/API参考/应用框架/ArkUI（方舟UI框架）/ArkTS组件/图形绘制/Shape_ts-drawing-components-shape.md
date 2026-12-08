@@ -1,6 +1,6 @@
 # Shape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 绘制组件的父组件，描述所有绘制组件均支持的通用属性。
 
@@ -20,17 +20,17 @@ Shape组件的两种使用方式：
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 包含[Rect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-rect)、[Path](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-path)、[Circle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-circle)、[Ellipse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-ellipse)、[Polyline](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-polyline)、[Polygon](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-polygon)、[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image)、[Text](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text)、[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)、[Row](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-row)和Shape子组件。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Shape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 new Shape(value?: PixelMap)
 
@@ -48,7 +48,7 @@ new Shape(value?: PixelMap)
 
 ### Shape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Shape(value: PixelMap)
 
@@ -66,7 +66,7 @@ Shape(value: PixelMap)
 
 ### Shape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Shape()
 
@@ -80,7 +80,7 @@ Shape()
 
 ## ViewportRect^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述Viewport的绘制属性。
 > 说明
@@ -104,13 +104,13 @@ Shape()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)以及[图形绘制通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common)外，还支持以下属性：
 
 ### viewPort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 viewPort(value: ViewportRect)
 
@@ -132,7 +132,7 @@ viewPort(value: ViewportRect)
 
 ### mesh^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mesh(value: Array<any>, column: number, row: number)
 
@@ -159,11 +159,11 @@ mesh(value: Array<any>, column: number, row: number)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（组件属性绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过Shape组件绘制矩形、椭圆和直线路径。
 
@@ -320,11 +320,11 @@ struct ShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MoDbaO3mRimgerUiixy0_w/zh-cn_image_0000002797993968.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=97618A169E72CBDB7FE6A4C96844808CAE715D8828F0A9291B30E0F7C2478F62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/JILlgCs2SICLu7eGSjYZhQ/zh-cn_image_0000002801149386.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=24EF01FE205057A5DBF4A14A79A3B59557847C449381BEB136DC3A582542B004)
 
 ### 示例2（使用不同参数类型绘制图形）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 各属性通过不同的长度类型绘制图形。
 
@@ -365,11 +365,11 @@ struct ShapeTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/S97qb6ivTBSpQg5PwzJPNw/zh-cn_image_0000002826633839.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=02A6602493C2CF560EF07FA69543F87B8A1AA7101D9ECCC903DDE1BDA9C77B0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/e-WADnggRCCNB6ATKK_vWA/zh-cn_image_0000002829709239.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=214B1D84F36857B436105BB9189A2F2C204798B387A4E659F1F36A6157822DDF)
 
 ### 示例3（使用attributeModifier动态设置Shape组件的属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何使用attributeModifier动态设置Shape组件的fill、fillOpacity、stroke、strokeDashArray、strokeDashOffset、strokeLineCap、strokeLineJoin、strokeMiterLimit、strokeOpacity、strokeWidth和antiAlias属性。
 
@@ -411,11 +411,11 @@ struct ShapeModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/jnyJoiBmTtWsJ98pDHR3lA/zh-cn_image_0000002826513903.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DC8105D6405CFDB9F3B486E6CB9FAB664B0A0466D0229F8EA9EE12B80176AC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/4lQgiHyHQpunAofj2ELUzg/zh-cn_image_0000002829749185.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F296D3B07560473DA1E9ABD70CE74A1021CBEA72E28A04922CBF9B43F10A2306)
 
 ### 示例4（使用mesh实现图像局部扭曲）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何使用mesh属性设置网格效果，实现图像局部扭曲。
 
@@ -457,5 +457,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/7fJMxOgoRsueVzLrHC1EWA/zh-cn_image_0000002798153904.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=9353C3A01DC7665AEFD4891DEE3F839A86E244D55D758BB7E92E2AE057458C6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/brLGlys5RU-KT7XFBh8Wqw/zh-cn_image_0000002801309332.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D20C20F30F589432616EC2F8CE7EB8E122CA38A8CCB5B2D3BC0071E035919E9)
 

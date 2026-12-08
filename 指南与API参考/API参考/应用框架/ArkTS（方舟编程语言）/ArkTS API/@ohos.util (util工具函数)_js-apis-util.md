@@ -1,6 +1,6 @@
 # @ohos.util (util工具函数)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块主要提供常用的工具函数，实现字符串编解码（[TextEncoder](#textencoder)，[TextDecoder](#textdecoder)）、有理数运算（[RationalNumber^8+^](#rationalnumber8)）、缓冲区管理（[LRUCache^9+^](#lrucache9)）、范围判断（[ScopeHelper^9+^](#scopehelper9)）、Base64编解码（[Base64Helper^9+^](#base64helper9)）、内置对象类型检查（[types^8+^](#types8)）、对方法进行插桩和替换（[Aspect^11+^](#aspect11)）、虚拟机维测能力（[ArkTSVM^23+^](#arktsvm23)）、二进制流解码（[StringDecoder^12+^](#stringdecoder12)）、堆内存阈值配置（[HeapMemoryThreshold^24+^](#heapmemorythreshold24)）等功能。此外还提供获取对象Hash值（[util.getHash^12+^](#utilgethash12)）、获取主线程栈追踪信息（[util.getMainThreadStackTrace^20+^](#utilgetmainthreadstacktrace20)）等工具函数。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { util } from '@kit.ArkTS';
@@ -17,7 +17,7 @@ import { util } from '@kit.ArkTS';
 
 ## util.format^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 format(format: string, ...args: Object[]): string
 
@@ -122,7 +122,7 @@ console.info(formattedString);
 
 ## util.errnoToString^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 errnoToString(errno: number): string
 
@@ -169,7 +169,7 @@ console.info("result = " + result);
 
 ## util.callbackWrapper
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 callbackWrapper(original: Function): (err: Object, value: Object)=>void
 
@@ -230,7 +230,7 @@ cb(args, (err : Object, ret : string) => {
 
 ## util.promisify^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 promisify(original: (err: Object, value: Object) => void): Function
 
@@ -272,7 +272,7 @@ const addCall = util.promisify(util.callbackWrapper(fn));
 
 ## util.generateRandomUUID^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateRandomUUID(entropyCache?: boolean): string
 
@@ -304,7 +304,7 @@ console.info("RFC 4122 Version 4 UUID:" + uuid);
 
 ## util.generateRandomBinaryUUID^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateRandomBinaryUUID(entropyCache?: boolean): Uint8Array
 
@@ -336,7 +336,7 @@ console.info(JSON.stringify(uuid));
 
 ## util.parseUUID^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 parseUUID(uuid: string): Uint8Array
 
@@ -376,7 +376,7 @@ console.info("uuid = " + uuid);
 
 ## util.printf^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 printf(format: string, ...args: Object[]): string
 
@@ -410,7 +410,7 @@ console.info(res);
 
 ## util.getErrorString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getErrorString(errno: number): string
 
@@ -444,7 +444,7 @@ console.info("result = " + result);
 
 ## util.promiseWrapper^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 promiseWrapper(original: (err: Object, value: Object) => void): Object
 
@@ -469,7 +469,7 @@ promiseWrapper(original: (err: Object, value: Object) => void): Object
 
 ## util.getHash^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHash(object: object): number
 
@@ -510,7 +510,7 @@ console.info('result2 is ' + result2);
 
 ## util.getMainThreadStackTrace^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getMainThreadStackTrace(): string
 
@@ -538,7 +538,7 @@ console.info(stack);
 
 ## MultithreadingDetectionOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 MultithreadingDetectionOptions是一个接口类，用于配置[ArkTSVM.setMultithreadingDetectionEnabled](#setmultithreadingdetectionenabled23)函数的行为参数。
 
@@ -558,13 +558,13 @@ MultithreadingDetectionOptions是一个接口类，用于配置[ArkTSVM.setMulti
 
 ## ArkTSVM^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ArkTSVM是一个类，用于给开发者提供虚拟机的诊断与维护能力，包括多线程安全检测、堆内存信息获取、内存泄漏防护、全局引用追踪和堆内存预警等功能。
 
 ### setMultithreadingDetectionEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 static setMultithreadingDetectionEnabled(enabled: boolean, options?: MultithreadingDetectionOptions): void
 
@@ -608,7 +608,7 @@ util.ArkTSVM.setMultithreadingDetectionEnabled(true, {
 
 ### getAllVMHeapMemoryInfo^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 static getAllVMHeapMemoryInfo(): Promise<HeapMemoryInfo[]>
 
@@ -648,7 +648,7 @@ util.ArkTSVM.getAllVMHeapMemoryInfo().then(
 
 ### enableLocalHandleDetection^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 static enableLocalHandleDetection(): void
 
@@ -733,7 +733,7 @@ try {
 
 ### setTrackGlobalRef
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static setTrackGlobalRef(enable: boolean): void
 
@@ -796,7 +796,7 @@ try {
 
 ### onVMHeapMemoryPressure^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 static onVMHeapMemoryPressure(callback: Callback<string>, heapMemoryThreshold: HeapMemoryThreshold): boolean
 
@@ -842,7 +842,7 @@ console.info('Registration result: ' + result);
 
 ### offVMHeapMemoryPressure^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 static offVMHeapMemoryPressure(): void
 
@@ -862,7 +862,7 @@ util.ArkTSVM.offVMHeapMemoryPressure();
 
 ## HeapMemoryThreshold^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 堆内存预警阈值配置，用于指定触发回调的堆内存预警阈值。
 
@@ -878,7 +878,7 @@ util.ArkTSVM.offVMHeapMemoryPressure();
 
 ## HeapMemoryInfo^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 描述local堆或shared堆的内存信息，包含线程标识和堆内存大小等详细数据。
 
@@ -895,7 +895,7 @@ util.ArkTSVM.offVMHeapMemoryPressure();
 
 ## TextDecoderOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 解码相关选项参数，包含两个属性fatal和ignoreBOM。
 
@@ -910,7 +910,7 @@ util.ArkTSVM.offVMHeapMemoryPressure();
 
 ## DecodeToStringOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于配置decodeToString方法在解码字节流时的行为参数。
 
@@ -924,7 +924,7 @@ util.ArkTSVM.offVMHeapMemoryPressure();
 
 ## DecodeWithStreamOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 解码是否跟随附加数据块相关选项参数。
 
@@ -938,13 +938,13 @@ util.ArkTSVM.offVMHeapMemoryPressure();
 
 ## Aspect^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Aspect类用于封装提供切面能力（Aspect Oriented Programming，简写AOP）的接口，这些接口可用于对类方法进行前后插桩或替换实现。
 
 ### addBefore^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static addBefore(targetClass: Object, methodName: string, isStatic: boolean, before: Function): void
 
@@ -1030,7 +1030,7 @@ console.info('MyClass.data is ' + MyClass.data);
 
 ### addAfter^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static addAfter(targetClass: Object, methodName: string, isStatic: boolean, after: Function): void
 
@@ -1107,7 +1107,7 @@ util.Aspect.addAfter(AroundTest, 'foo', false, () => {
 
 ### replace^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static replace(targetClass: Object, methodName: string, isStatic: boolean, instead: Function) : void
 
@@ -1165,13 +1165,13 @@ console.info('asp.msg is ' + asp.msg);
 
 ## TextDecoder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextDecoder用于将字节数组解码为字符串，支持utf-8、utf-16le/be、iso-8859和windows-1251等不同的编码格式。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -1185,7 +1185,7 @@ TextDecoder用于将字节数组解码为字符串，支持utf-8、utf-16le/be�
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1206,7 +1206,7 @@ console.info('retStr = ' + retStr);
 
 ### create^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create(encoding?: string, options?: TextDecoderOptions): TextDecoder
 
@@ -1244,7 +1244,7 @@ console.info('retStr = ' + retStr);
 
 ### decodeToString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decodeToString(input: Uint8Array, options?: DecodeToStringOptions): string
 
@@ -1309,7 +1309,7 @@ console.info("retJson = " + retJson);
 
 ### decodeWithStream^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decodeWithStream(input: Uint8Array, options?: DecodeWithStreamOptions): string
 
@@ -1361,7 +1361,7 @@ console.info("retStr = " + retStr);
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(encoding?: string, options?: { fatal?: boolean; ignoreBOM?: boolean })
 
@@ -1394,7 +1394,7 @@ let textDecoder = new util.TextDecoder("utf-8",{ignoreBOM: true});
 
 ### decode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decode(input: Uint8Array, options?: { stream?: false }): string
 
@@ -1443,13 +1443,13 @@ console.info("retStr = " + retStr);
 
 ## EncodeIntoUint8ArrayInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 编码后的信息，包含读取的字符数和写入的字节数。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -1462,7 +1462,7 @@ console.info("retStr = " + retStr);
 
 ## TextEncoder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextEncoder将字符串编码为字节数组，支持多种编码格式。
 
@@ -1470,7 +1470,7 @@ TextEncoder将字符串编码为字节数组，支持多种编码格式。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -1482,7 +1482,7 @@ TextEncoder将字符串编码为字节数组，支持多种编码格式。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1500,7 +1500,7 @@ let textEncoder = new util.TextEncoder();
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(encoding?: string)
 
@@ -1524,7 +1524,7 @@ let textEncoder = new util.TextEncoder("utf-8");
 
 ### create^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create(encoding?: string): TextEncoder
 
@@ -1554,7 +1554,7 @@ let textEncoder = util.TextEncoder.create("utf-8");
 
 ### encodeInto^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encodeInto(input?: string): Uint8Array
 
@@ -1587,7 +1587,7 @@ console.info("result = " + result);
 
 ### encodeIntoUint8Array^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encodeIntoUint8Array(input: string, dest: Uint8Array): EncodeIntoUint8ArrayInfo
 
@@ -1627,7 +1627,7 @@ console.info("result.written = " + result.written);
 
 ### encodeInto^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encodeInto(input: string, dest: Uint8Array): { read: number; written: number }
 
@@ -1664,7 +1664,7 @@ console.info("uint8 = " + uint8);
 
 ### encode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encode(input?: string): Uint8Array
 
@@ -1698,13 +1698,13 @@ console.info("result = " + result);
 
 ## RationalNumber^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RationalNumber主要用于有理数的比较，并提供获取分子和分母的方法。RationalNumber内部以分子和分母存储有理数，创建时会自动对分数进行简化。需要注意的是：当分母为0时，有理数表示为Infinity；当分子和分母均为0时，有理数表示为NaN（非数字）。使用[toString()](#tostring8)方法可以将有理数转换为字符串形式，使用该类可以方便地进行有理数的各种操作。
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1722,7 +1722,7 @@ let rationalNumber = new util.RationalNumber();
 
 ### parseRationalNumber^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static parseRationalNumber(numerator: number,denominator: number): RationalNumber
 
@@ -1756,7 +1756,7 @@ let rationalNumber = util.RationalNumber.parseRationalNumber(1,2);
 
 ### createRationalFromString^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createRationalFromString(rationalString: string): RationalNumber
 
@@ -1789,7 +1789,7 @@ let rational = util.RationalNumber.createRationalFromString("3/4");
 
 ### compare^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compare(another: RationalNumber): number​
 
@@ -1823,7 +1823,7 @@ console.info("result = " + result);
 
 ### valueOf^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 valueOf(): number
 
@@ -1859,7 +1859,7 @@ console.info("result = " + result);
 
 ### equals^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equals(obj: Object): boolean
 
@@ -1903,7 +1903,7 @@ console.info("result = " + result);
 
 ### getCommonFactor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getCommonFactor(number1: number, number2: number): number
 
@@ -1939,7 +1939,7 @@ console.info("result = " + result);
 
 ### getNumerator^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNumerator(): number
 
@@ -1975,7 +1975,7 @@ console.info("result = " + result);
 
 ### getDenominator^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDenominator(): number
 
@@ -2011,7 +2011,7 @@ console.info("result = " + result);
 
 ### isZero^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isZero(): boolean
 
@@ -2047,7 +2047,7 @@ console.info("result = " + result);
 
 ### isNaN^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNaN(): boolean
 
@@ -2083,7 +2083,7 @@ console.info("result = " + result);
 
 ### isFinite^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFinite(): boolean
 
@@ -2119,7 +2119,7 @@ console.info("result = " + result);
 
 ### toString^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -2155,7 +2155,7 @@ console.info("result = " + result);
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(numerator: number,denominator: number)
 
@@ -2181,7 +2181,7 @@ let rationalNumber = new util.RationalNumber(1,2);
 
 ### compareTo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compareTo(another: RationalNumber): number​
 
@@ -2216,7 +2216,7 @@ console.info("result = " + result);
 
 ### getCommonDivisor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getCommonDivisor(number1: number,number2: number): number
 
@@ -2242,13 +2242,13 @@ static getCommonDivisor(number1: number,number2: number): number
 
 ## LRUCache^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LRUCache用于在缓存空间不足时，将近期最少使用的数据替换为新数据。此设计基于资源访问的考虑：近期访问的数据，可能在不久的将来会再次访问。因此最少访问的数据被认为价值最低，应当优先从缓存中移除。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -2271,7 +2271,7 @@ console.info('result = ' + result);
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(capacity?: number)
 
@@ -2295,7 +2295,7 @@ let lruCache = new util.LRUCache<number, number>();
 
 ### updateCapacity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateCapacity(newCapacity: number): void
 
@@ -2320,7 +2320,7 @@ pro.updateCapacity(100);
 
 ### toString^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -2350,7 +2350,7 @@ console.info(pro.toString());
 
 ### getCapacity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapacity(): number
 
@@ -2377,7 +2377,7 @@ console.info('result = ' + result);
 
 ### clear^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -2403,7 +2403,7 @@ console.info('res = ' + res);
 
 ### getCreateCount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCreateCount(): number
 
@@ -2443,7 +2443,7 @@ console.info('res = ' + res);
 
 ### getMissCount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMissCount(): number
 
@@ -2472,7 +2472,7 @@ console.info('result = ' + result);
 
 ### getRemovalCount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemovalCount(): number
 
@@ -2502,7 +2502,7 @@ console.info('result = ' + result);
 
 ### getMatchCount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMatchCount(): number
 
@@ -2531,7 +2531,7 @@ console.info('result = ' + result);
 
 ### getPutCount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPutCount(): number
 
@@ -2559,7 +2559,7 @@ console.info('result = ' + result);
 
 ### isEmpty^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmpty(): boolean
 
@@ -2587,7 +2587,7 @@ console.info('result = ' + result);
 
 ### get^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: K): V | undefined
 
@@ -2621,7 +2621,7 @@ console.info('result = ' + result);
 
 ### put^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: K,value: V): V
 
@@ -2655,7 +2655,7 @@ console.info('result = ' + result);
 
 ### values^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): V[]
 
@@ -2693,7 +2693,7 @@ console.info('result = ' + result);
 
 ### keys^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): K[]
 
@@ -2731,7 +2731,7 @@ console.info('result = ' + result);
 
 ### remove^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(key: K): V | undefined
 
@@ -2765,7 +2765,7 @@ console.info('result = ' + result);
 
 ### afterRemoval^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 afterRemoval(isEvict: boolean, key: K, value: V, newValue: V): void
 
@@ -2869,7 +2869,7 @@ lru.clear();             // 清空整个缓冲区
 
 ### contains^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(key: K): boolean
 
@@ -2903,7 +2903,7 @@ console.info('result = ' + result);
 
 ### createDefault^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createDefault(key: K): V
 
@@ -2936,7 +2936,7 @@ console.info('result = ' + result);
 
 ### entries^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[K, V]>
 
@@ -2969,7 +2969,7 @@ for (let value of pair) {
 
 ### [Symbol.iterator]^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<[K, V]>
 
@@ -3002,7 +3002,7 @@ for (let value of pro) {
 
 ## ScopeComparable^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ScopeComparable类型的值需要实现compareTo方法，确保传入的数据具有可比性。
 
@@ -3010,7 +3010,7 @@ ScopeComparable类型的值需要实现compareTo方法，确保传入的数据�
 
 ### compareTo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compareTo(other: ScopeComparable): boolean
 
@@ -3060,7 +3060,7 @@ class Temperature implements util.ScopeComparable {
 
 ## ScopeType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ScopeType = ScopeComparable | number
 
@@ -3077,13 +3077,13 @@ type ScopeType = ScopeComparable | number
 
 ## ScopeHelper^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ScopeHelper接口用于描述一个字段的有效范围，常用于输入值范围校验、配置参数区间判断等场景。构造函数用于创建具有指定下限和上限的对象，并要求这些对象必须具有可比性。通过ScopeHelper，开发者可以方便地进行范围交集、并集计算以及值是否在范围内的判断，避免无效数据进入业务逻辑。
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(lowerObj: ScopeType, upperObj: ScopeType)
 
@@ -3131,7 +3131,7 @@ console.info("range = " + range);
 
 ### toString^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -3180,7 +3180,7 @@ console.info("result = " + result);
 
 ### intersect^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 intersect(range: ScopeHelper): ScopeHelper
 
@@ -3238,7 +3238,7 @@ console.info("result = " + result);
 
 ### intersect^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 intersect(lowerObj:ScopeType,upperObj:ScopeType):ScopeHelper
 
@@ -3296,7 +3296,7 @@ console.info("result = " + result);
 
 ### getUpper^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUpper(): ScopeType
 
@@ -3345,7 +3345,7 @@ console.info("result = " + result);
 
 ### getLower^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLower(): ScopeType
 
@@ -3394,7 +3394,7 @@ console.info("result = " + result);
 
 ### expand^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 expand(lowerObj: ScopeType,upperObj: ScopeType): ScopeHelper
 
@@ -3452,7 +3452,7 @@ console.info("result = " + result);
 
 ### expand^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 expand(range: ScopeHelper): ScopeHelper
 
@@ -3510,7 +3510,7 @@ console.info("result = " + result);
 
 ### expand^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 expand(value: ScopeType): ScopeHelper
 
@@ -3566,7 +3566,7 @@ console.info("result = " + result);
 
 ### contains^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(value: ScopeType): boolean
 
@@ -3622,7 +3622,7 @@ console.info("result = " + result);
 
 ### contains^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(range: ScopeHelper): boolean
 
@@ -3680,7 +3680,7 @@ console.info("result = " + result);
 
 ### clamp^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clamp(value: ScopeType): ScopeType
 
@@ -3736,13 +3736,13 @@ console.info("result = " + result);
 
 ## Base64Helper^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Base64Helper类提供Base64编解码和Base64URL编解码功能。Base64编码表包含A-Z、a-z、0-9这62个字符，以及"+"和"/"这两个特殊字符。在编码时，将原始数据按3个字节一组进行划分，得到若干个6位的数字，然后使用Base64编码表中对应的字符来表示这些数字。如果最后剩余1或2个字节，则需要使用"="字符进行补齐。Base64URL编码表包含A-Z、a-z、0-9以及"-"和"_"64个字符，Base64URL编码结果不含"="。
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -3760,7 +3760,7 @@ let base64 = new util.Base64Helper();
 
 ### encodeSync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encodeSync(src: Uint8Array, options?: Type): Uint8Array
 
@@ -3795,7 +3795,7 @@ console.info("result = " + result);
 
 ### encodeToStringSync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encodeToStringSync(src: Uint8Array, options?: Type): string
 
@@ -3902,7 +3902,7 @@ aGVtZW5jZW9mYW55Y2FybmFscGxlYXN1cmU
 
 ### decodeSync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decodeSync(src: Uint8Array | string, options?: Type): Uint8Array
 
@@ -3939,7 +3939,7 @@ console.info("result = " + result);
 
 ### encode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encode(src: Uint8Array, options?: Type): Promise<Uint8Array>
 
@@ -3975,7 +3975,7 @@ base64Helper.encode(array).then((val) => {
 
 ### encodeToString^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encodeToString(src: Uint8Array, options?: Type): Promise<string>
 
@@ -4016,7 +4016,7 @@ base64Helper.encodeToString(array, util.Type.MIME).then((val) => {
 
 ### decode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decode(src: Uint8Array | string, options?: Type): Promise<Uint8Array>
 
@@ -4054,13 +4054,13 @@ base64Helper.decode(array, util.Type.MIME).then((val) => {
 
 ## StringDecoder^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供将二进制流解码为字符串的能力。支持的编码类型包括：utf-8、iso-8859-2、koi8-r、macintosh、windows-1250、windows-1251、gbk、gb18030、big5、utf-16be、utf-16le等。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(encoding?: string)
 
@@ -4084,7 +4084,7 @@ let decoder = new util.StringDecoder();
 
 ### write^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(chunk: string | Uint8Array): string
 
@@ -4118,7 +4118,7 @@ console.info("decoded:", decoded);
 
 ### end^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 end(chunk?: string | Uint8Array): string
 
@@ -4155,7 +4155,7 @@ console.info("endString:", endString);
 
 ## Type^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Base64编码格式枚举。
 
@@ -4170,13 +4170,13 @@ Base64编码格式枚举。
 
 ## types^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 types为不同类型的内置对象提供类型检查，可以避免由于类型错误导致的异常。该模块包含了多个工具函数，用于判断JS对象是否属于各种类型，例如：ArrayBuffer、Map、Set等。
 
 ### constructor^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -4194,7 +4194,7 @@ let type = new util.types();
 
 ### isAnyArrayBuffer^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAnyArrayBuffer(value: Object): boolean
 
@@ -4227,7 +4227,7 @@ console.info("result = " + result);
 
 ### isArrayBufferView^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isArrayBufferView(value: Object): boolean
 
@@ -4262,7 +4262,7 @@ console.info("result = " + result);
 
 ### isArgumentsObject^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isArgumentsObject(value: Object): boolean
 
@@ -4298,7 +4298,7 @@ let f = foo();
 
 ### isArrayBuffer^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isArrayBuffer(value: Object): boolean
 
@@ -4331,7 +4331,7 @@ console.info("result = " + result);
 
 ### isAsyncFunction^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAsyncFunction(value: Object): boolean
 
@@ -4398,7 +4398,7 @@ console.info("result = " + result2);
 
 ### isBooleanObject^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBooleanObject(value: Object): boolean
 
@@ -4434,7 +4434,7 @@ console.info("result = " + result);
 
 ### isBoxedPrimitive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBoxedPrimitive(value: Object): boolean
 
@@ -4470,7 +4470,7 @@ console.info("result = " + result);
 
 ### isDataView^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDataView(value: Object): boolean
 
@@ -4504,7 +4504,7 @@ console.info("result = " + result);
 
 ### isDate^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDate(value: Object): boolean
 
@@ -4537,7 +4537,7 @@ console.info("result = " + result);
 
 ### isExternal^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isExternal(value: Object): boolean
 
@@ -4608,7 +4608,7 @@ console.info("result01 = " + result01);
 
 ### isFloat32Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFloat32Array(value: Object): boolean
 
@@ -4641,7 +4641,7 @@ console.info("result = " + result);
 
 ### isFloat64Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFloat64Array(value: Object): boolean
 
@@ -4674,7 +4674,7 @@ console.info("result = " + result);
 
 ### isGeneratorFunction^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isGeneratorFunction(value: Object): boolean
 
@@ -4736,7 +4736,7 @@ console.info("asyncGeneratorFunc.constructor.name === AsyncGeneratorFunction : "
 
 ### isGeneratorObject^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isGeneratorObject(value: Object): boolean
 
@@ -4777,7 +4777,7 @@ console.info("result = " + result);
 
 ### isInt8Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isInt8Array(value: Object): boolean
 
@@ -4810,7 +4810,7 @@ console.info("result = " + result);
 
 ### isInt16Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isInt16Array(value: Object): boolean
 
@@ -4843,7 +4843,7 @@ console.info("result = " + result);
 
 ### isInt32Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isInt32Array(value: Object): boolean
 
@@ -4876,7 +4876,7 @@ console.info("result = " + result);
 
 ### isMap^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMap(value: Object): boolean
 
@@ -4909,7 +4909,7 @@ console.info("result = " + result);
 
 ### isMapIterator^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMapIterator(value: Object): boolean
 
@@ -4943,7 +4943,7 @@ console.info("result = " + result);
 
 ### isNativeError^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNativeError(value: Object): boolean
 
@@ -4976,7 +4976,7 @@ console.info("result = " + result);
 
 ### isNumberObject^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNumberObject(value: Object): boolean
 
@@ -5012,7 +5012,7 @@ console.info("result = " + result);
 
 ### isPromise^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isPromise(value: Object): boolean
 
@@ -5045,7 +5045,7 @@ console.info("result = " + result);
 
 ### isProxy^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isProxy(value: Object): boolean
 
@@ -5082,7 +5082,7 @@ console.info("result = " + result);
 
 ### isRegExp^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRegExp(value: Object): boolean
 
@@ -5115,7 +5115,7 @@ console.info("result = " + result);
 
 ### isSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSet(value: Object): boolean
 
@@ -5149,7 +5149,7 @@ console.info("result = " + result);
 
 ### isSetIterator^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSetIterator(value: Object): boolean
 
@@ -5183,7 +5183,7 @@ console.info("result = " + result);
 
 ### isStringObject^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isStringObject(value: Object): boolean
 
@@ -5219,7 +5219,7 @@ console.info("result = " + result);
 
 ### isSymbolObject^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSymbolObject(value: Object): boolean
 
@@ -5262,7 +5262,7 @@ console.info("result = " + result);
 
 ### isTypedArray^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isTypedArray(value: Object): boolean
 
@@ -5297,7 +5297,7 @@ console.info("result = " + result);
 
 ### isUint8Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isUint8Array(value: Object): boolean
 
@@ -5330,7 +5330,7 @@ console.info("result = " + result);
 
 ### isUint8ClampedArray^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isUint8ClampedArray(value: Object): boolean
 
@@ -5363,7 +5363,7 @@ console.info("result = " + result);
 
 ### isUint16Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isUint16Array(value: Object): boolean
 
@@ -5396,7 +5396,7 @@ console.info("result = " + result);
 
 ### isUint32Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isUint32Array(value: Object): boolean
 
@@ -5429,7 +5429,7 @@ console.info("result = " + result);
 
 ### isWeakMap^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWeakMap(value: Object): boolean
 
@@ -5463,7 +5463,7 @@ console.info("result = " + result);
 
 ### isWeakSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWeakSet(value: Object): boolean
 
@@ -5496,7 +5496,7 @@ console.info("result = " + result);
 
 ### isBigInt64Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBigInt64Array(value: Object): boolean
 
@@ -5529,7 +5529,7 @@ console.info("result = " + result);
 
 ### isBigUint64Array^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBigUint64Array(value: Object): boolean
 
@@ -5562,7 +5562,7 @@ console.info("result = " + result);
 
 ### isModuleNamespaceObject^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isModuleNamespaceObject(value: Object): boolean
 
@@ -5604,7 +5604,7 @@ console.info("result = " + result);
 
 ### isSharedArrayBuffer^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSharedArrayBuffer(value: Object): boolean
 
@@ -5637,7 +5637,7 @@ console.info("result = " + result);
 
 ## AutoFinalizer<T>^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 AutoFinalizer是一个接口类，用于在ArkTS对象释放时提供回调。通过实现回调接口，开发者可自定义对象被回收时自动触发的资源清理逻辑。
 > 说明
@@ -5646,7 +5646,7 @@ AutoFinalizer是一个接口类，用于在ArkTS对象释放时提供回调。�
 
 ### onFinalization^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onFinalization(heldValue: T): void
 
@@ -5664,13 +5664,13 @@ onFinalization(heldValue: T): void
 
 ## AutoFinalizerCleaner<T>^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 AutoFinalizerCleaner是用于关联对象生命周期与资源清理逻辑的工具类，需要和AutoFinalizer<T>一起使用。主要的作用是将实现了AutoFinalizer<T>接口的对象与特定值绑定，当对象被回收时自动触发资源清理回调。只使用AutoFinalizerCleaner而不实现AutoFinalizer接口没有任何功能。
 
 ### register<T>^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static register<T>(obj: AutoFinalizer<T>, heldValue: T): void
 
@@ -5706,14 +5706,14 @@ const device = new DeviceManageViewModel("test");
 
 ## LruBuffer^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 8开始支持，从API version 9开始废弃，建议使用[LRUCache^9+^](#lrucache9)替代。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** 以下各项对应的系统能力均为SystemCapability.Utils.Lang。
 
@@ -5734,7 +5734,7 @@ console.info("result = " + result);
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(capacity?: number)
 
@@ -5759,7 +5759,7 @@ let pro : util.LruBuffer<number,number> = new util.LruBuffer();
 
 ### updateCapacity^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateCapacity(newCapacity: number): void
 
@@ -5785,7 +5785,7 @@ pro.updateCapacity(100);
 
 ### toString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -5816,7 +5816,7 @@ console.info("result = " + result);
 
 ### getCapacity^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapacity(): number
 
@@ -5844,7 +5844,7 @@ console.info("result = " + result);
 
 ### clear^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -5866,7 +5866,7 @@ pro.clear();
 
 ### getCreateCount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCreateCount(): number
 
@@ -5895,7 +5895,7 @@ console.info("result = " + result);
 
 ### getMissCount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMissCount(): number
 
@@ -5925,7 +5925,7 @@ console.info("result = " + result);
 
 ### getRemovalCount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemovalCount(): number
 
@@ -5956,7 +5956,7 @@ console.info("result = " + result);
 
 ### getMatchCount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMatchCount(): number
 
@@ -5986,7 +5986,7 @@ console.info("result = " + result);
 
 ### getPutCount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPutCount(): number
 
@@ -6015,7 +6015,7 @@ console.info("result = " + result);
 
 ### isEmpty^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmpty(): boolean
 
@@ -6044,7 +6044,7 @@ console.info("result = " + result);
 
 ### get^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: K): V | undefined
 
@@ -6079,7 +6079,7 @@ console.info("result = " + result);
 
 ### put^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: K,value: V): V
 
@@ -6114,7 +6114,7 @@ console.info("result = " + result);
 
 ### values^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): V[]
 
@@ -6145,7 +6145,7 @@ console.info("result = " + result);
 
 ### keys^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): K[]
 
@@ -6174,7 +6174,7 @@ console.info("result = " + result);
 
 ### remove^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(key: K): V | undefined
 
@@ -6209,7 +6209,7 @@ console.info("result = " + result);
 
 ### afterRemoval^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 afterRemoval(isEvict: boolean,key: K,value: V,newValue: V): void
 
@@ -6256,7 +6256,7 @@ lru.put(33, 3);
 
 ### contains^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(key: K): boolean
 
@@ -6291,7 +6291,7 @@ console.info('result = ' + result);
 
 ### createDefault^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createDefault(key: K): V
 
@@ -6323,7 +6323,7 @@ let result = pro.createDefault(50);
 
 ### entries^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[K, V]>
 
@@ -6350,7 +6350,7 @@ let result = pro.entries();
 
 ### [Symbol.iterator]^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<[K, V]>
 
@@ -6377,14 +6377,14 @@ let result = pro[Symbol.iterator]();
 
 ## Scope^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 8开始支持，从API version 9开始废弃，建议使用[ScopeHelper^9+^](#scopehelper9)替代。
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(lowerObj: ScopeType, upperObj: ScopeType)
 
@@ -6434,7 +6434,7 @@ console.info("range = " + range);
 
 ### toString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -6484,7 +6484,7 @@ console.info("result = " + result);
 
 ### intersect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 intersect(range: Scope): Scope
 
@@ -6543,7 +6543,7 @@ console.info("result = " + result);
 
 ### intersect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 intersect(lowerObj:ScopeType,upperObj:ScopeType):Scope
 
@@ -6602,7 +6602,7 @@ console.info("result = " + result);
 
 ### getUpper^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUpper(): ScopeType
 
@@ -6652,7 +6652,7 @@ console.info("result = " + result);
 
 ### getLower^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLower(): ScopeType
 
@@ -6702,7 +6702,7 @@ console.info("result = " + result);
 
 ### expand^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 expand(lowerObj: ScopeType,upperObj: ScopeType): Scope
 
@@ -6761,7 +6761,7 @@ console.info("result = " + result);
 
 ### expand^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 expand(range: Scope): Scope
 
@@ -6820,7 +6820,7 @@ console.info("result = " + result);
 
 ### expand^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 expand(value: ScopeType): Scope
 
@@ -6877,7 +6877,7 @@ console.info("result = " + result);
 
 ### contains^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(value: ScopeType): boolean
 
@@ -6934,7 +6934,7 @@ console.info("result = " + result);
 
 ### contains^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(range: Scope): boolean
 
@@ -6993,7 +6993,7 @@ console.info("result = " + result);
 
 ### clamp^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clamp(value: ScopeType): ScopeType
 
@@ -7050,14 +7050,14 @@ console.info("result = " + result);
 
 ## Base64^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 8开始支持，从API version 9开始废弃，建议使用[Base64Helper^9+^](#base64helper9)替代。
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -7076,7 +7076,7 @@ let base64 = new util.Base64();
 
 ### encodeSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encodeSync(src: Uint8Array): Uint8Array
 
@@ -7111,7 +7111,7 @@ console.info("result = " + result);
 
 ### encodeToStringSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encodeToStringSync(src: Uint8Array): string
 
@@ -7146,7 +7146,7 @@ console.info("result = " + result);
 
 ### decodeSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decodeSync(src: Uint8Array | string): Uint8Array
 
@@ -7181,7 +7181,7 @@ console.info("result = " + result);
 
 ### encode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encode(src: Uint8Array): Promise<Uint8Array>
 
@@ -7217,7 +7217,7 @@ base64.encode(array).then((val) => {
 
 ### encodeToString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 encodeToString(src: Uint8Array): Promise<string>
 
@@ -7253,7 +7253,7 @@ base64.encodeToString(array).then((val) => {
 
 ### decode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decode(src: Uint8Array | string): Promise<Uint8Array>
 

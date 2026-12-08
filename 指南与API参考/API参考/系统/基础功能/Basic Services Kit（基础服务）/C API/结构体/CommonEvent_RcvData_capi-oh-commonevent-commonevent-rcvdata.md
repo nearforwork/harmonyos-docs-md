@@ -1,6 +1,6 @@
 # CommonEvent_RcvData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct CommonEvent_RcvData CommonEvent_RcvData
@@ -8,7 +8,7 @@ typedef struct CommonEvent_RcvData CommonEvent_RcvData
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供公共事件回调数据结构体声明，当公共事件触发回调时，通过该结构体向开发者传递接收到的事件数据。
 

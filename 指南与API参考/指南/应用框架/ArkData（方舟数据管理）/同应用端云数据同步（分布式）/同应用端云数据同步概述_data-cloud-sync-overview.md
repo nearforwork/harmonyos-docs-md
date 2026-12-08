@@ -24,7 +24,7 @@
 
 ### 端云同步机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/kMDk4mUzSP-0ZXWiNStNlg/zh-cn_image_0000002798150778.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE781A8D1B583024E807FE5D397ED08937CB8D81F1BB0DB51E1649F739879F91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/wD3OU_RbRo-oWcxqRnwdSQ/zh-cn_image_0000002801306200.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3ED5F91F51BADF73987B8128C731A50A32156403C0AEC19C22B28CFC7709A4E)
 
 端云同步机制是以云为中心，采用中心化的数据同步模型，这意味着数据不是在端-端之间两两同步，而是端-云-端的方式进行数据同步。云端既是一个数据备份中心，也是一个数据中转中心。通过端-云-端的数据同步，来实现多端数据的一致性。
 

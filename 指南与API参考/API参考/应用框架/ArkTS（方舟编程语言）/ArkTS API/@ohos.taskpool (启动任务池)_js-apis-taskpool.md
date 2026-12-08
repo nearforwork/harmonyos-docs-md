@@ -1,6 +1,6 @@
 # @ohos.taskpool (启动任务池)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 任务池（taskpool）为应用程序提供多线程运行环境，降低资源消耗并提升系统性能，开发者无需关心线程的生命周期。使用任务池API可创建后台任务（Task），执行或取消任务等操作。理论上，任务池API允许创建的任务数量不受限制，但由于内存限制，不建议无限制地创建大量任务。此外，不建议在任务中执行阻塞操作，尤其是无限期阻塞操作，因为阻塞操作会占用工作线程，影响其他任务的调度和应用性能。
 
@@ -25,7 +25,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { taskpool } from '@kit.ArkTS';
@@ -33,7 +33,7 @@ import { taskpool } from '@kit.ArkTS';
 
 ## taskpool.execute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute(func: Function, ...args: Object[]): Promise<Object>
 
@@ -82,7 +82,7 @@ taskpool.execute(printArgs, 100).then((value: Object) => { // 100: test number
 
 ## taskpool.execute^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute<A extends Array<Object>, R>(func: (...args: A) => R | Promise<R>, ...args: A): Promise<R>
 
@@ -148,7 +148,7 @@ taskpool.execute<[[number, string]], string>(testWithArray, [100, "test"]).then(
 
 ## taskpool.execute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute(task: Task, priority?: Priority): Promise<Object>
 
@@ -212,7 +212,7 @@ taskpool.execute(task3, taskpool.Priority.HIGH).then((value: Object) => {
 
 ## taskpool.execute^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 execute(task: Task, configs: Configs): Promise<Object>
 
@@ -288,7 +288,7 @@ try {
 
 ## taskpool.execute^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute<A extends Array<Object>, R>(task: GenericsTask<A, R>, priority?: Priority): Promise<R>
 
@@ -349,7 +349,7 @@ taskpool.execute<[number], number>(task3, taskpool.Priority.HIGH).then((value: n
 
 ## taskpool.execute^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 execute<A extends Array<Object>, R>(task: GenericsTask<A, R>, configs: Configs): Promise<R>
 
@@ -427,7 +427,7 @@ try {
 
 ## taskpool.execute^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute(group: TaskGroup, priority?: Priority): Promise<Object[]>
 
@@ -490,7 +490,7 @@ taskpool.execute(taskGroup2).then((res: Array<Object>) => {
 
 ## taskpool.execute^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 execute(group: TaskGroup, configs: Configs): Promise<Object[]>
 
@@ -558,7 +558,7 @@ try {
 
 ## taskpool.executeDelayed^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeDelayed(delayTime: number, task: Task, priority?: Priority): Promise<Object>
 
@@ -622,7 +622,7 @@ taskpool.executeDelayed(1000, task).then(() => { // 1000: delayTime is 1000ms
 
 ## taskpool.executeDelayed^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeDelayed<A extends Array<Object>, R>(delayTime: number, task: GenericsTask<A, R>, priority?: Priority): Promise<R>
 
@@ -680,7 +680,7 @@ taskpool.executeDelayed<[number], string>(1000, task).then((res: string) => { //
 
 ## taskpool.executePeriodically^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executePeriodically(period: number, task: Task, priority?: Priority): void
 
@@ -758,7 +758,7 @@ taskpoolTest();
 
 ## taskpool.executePeriodically^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executePeriodically<A extends Array<Object>, R>(period: number, task: GenericsTask<A, R>, priority?: Priority): void
 
@@ -833,7 +833,7 @@ taskpoolTest();
 
 ## taskpool.cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(task: Task): void
 
@@ -922,7 +922,7 @@ concurrentFunc();
 
 ## taskpool.cancel^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(group: TaskGroup): void
 
@@ -990,7 +990,7 @@ concurrentFunc();
 
 ## taskpool.cancel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(taskId: number): void
 
@@ -1066,7 +1066,7 @@ concurrentFunc();
 
 ## taskpool.terminateTask^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateTask(longTask: LongTask): void
 
@@ -1108,7 +1108,7 @@ concurrentFunc();
 
 ## taskpool.isConcurrent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isConcurrent(func: Function): boolean
 
@@ -1142,7 +1142,7 @@ console.info("result is: " + result);
 
 ## taskpool.getTaskPoolInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTaskPoolInfo(): TaskPoolInfo
 
@@ -1166,7 +1166,7 @@ let taskpoolInfo: taskpool.TaskPoolInfo = taskpool.getTaskPoolInfo();
 
 ## taskpool.getTask^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getTask(taskId: number, taskName?: string): Task | undefined
 
@@ -1233,7 +1233,7 @@ function dealTask() {
 
 ## Priority
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示所创建任务（Task）执行时的优先级。工作线程优先级跟随任务优先级更新，对应关系参考[QoS等级定义](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/qos-guidelines#qos等级定义)。
 
@@ -1284,13 +1284,13 @@ for (let i: number = 0; i < taskArray.length; i+=4) { // 4: 每次执行4个任�
 
 ## Task
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 调用Task中的任何接口前必须先使用构造函数创建Task对象。任务可以多次执行，也可以放入任务组、串行队列或异步队列执行，还支持添加依赖关系。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1306,7 +1306,7 @@ for (let i: number = 0; i < taskArray.length; i+=4) { // 4: 每次执行4个任�
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(func: Function, ...args: Object[])
 
@@ -1345,7 +1345,7 @@ let task: taskpool.Task = new taskpool.Task(printArgs, "this is my first Task");
 
 ### constructor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(name: string, func: Function, ...args: Object[])
 
@@ -1387,7 +1387,7 @@ let name: string = task.name;
 
 ### isCanceled^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isCanceled(): boolean
 
@@ -1459,7 +1459,7 @@ taskpool.execute(task).then((res: Object) => {
 
 ### setTransferList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTransferList(transfer?: ArrayBuffer[]): void
 
@@ -1524,7 +1524,7 @@ console.info("testTransfer view3 byteLength: " + view1.byteLength);
 
 ### setCloneList^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCloneList(cloneList: Object[] | ArrayBuffer[]): void
 
@@ -1683,7 +1683,7 @@ struct Index {
 
 ### sendData^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static sendData(...args: Object[]): void
 
@@ -1775,7 +1775,7 @@ taskpoolTest();
 
 ### onReceiveData^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReceiveData(callback?: Function): void
 
@@ -1824,7 +1824,7 @@ testFunc();
 
 ### addDependency^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addDependency(...tasks: Task[]): void
 
@@ -1885,7 +1885,7 @@ taskpool.execute(task3).then(() => {
 
 ### removeDependency^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeDependency(...tasks: Task[]): void
 
@@ -1950,7 +1950,7 @@ taskpool.execute(task3).then(() => {
 
 ### onEnqueued^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onEnqueued(callback: CallbackFunction): void
 
@@ -1999,7 +1999,7 @@ taskpool.execute(task).then(() => {
 
 ### onStartExecution^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStartExecution(callback: CallbackFunction): void
 
@@ -2048,7 +2048,7 @@ taskpool.execute(task).then(() => {
 
 ### onExecutionFailed^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onExecutionFailed(callback: CallbackFunctionWithError): void
 
@@ -2100,7 +2100,7 @@ taskpool.execute(task2).then(() => {
 
 ### onExecutionSucceeded^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onExecutionSucceeded(callback: CallbackFunction): void
 
@@ -2149,7 +2149,7 @@ taskpool.execute(task).then(() => {
 
 ### isDone^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDone(): boolean
 
@@ -2200,7 +2200,7 @@ taskpoolCancel();
 
 ## CallbackFunction^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CallbackFunction = () => void
 
@@ -2212,7 +2212,7 @@ type CallbackFunction = () => void
 
 ## CallbackFunctionWithError^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CallbackFunctionWithError = (e: Error) => void
 
@@ -2230,7 +2230,7 @@ type CallbackFunctionWithError = (e: Error) => void
 
 ## LongTask^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示长时任务。LongTask继承自[Task](#task)。
 
@@ -2256,7 +2256,7 @@ let task: taskpool.LongTask = new taskpool.LongTask(printArgs, "this is my first
 
 ## GenericsTask^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示泛型任务。GenericsTask继承自[Task](#task)。
 
@@ -2266,7 +2266,7 @@ let task: taskpool.LongTask = new taskpool.LongTask(printArgs, "this is my first
 
 ### constructor^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(func: (...args: A) => R | Promise<R>, ...args: A)
 
@@ -2319,7 +2319,7 @@ let task3: taskpool.Task = new taskpool.GenericsTask<[[number, string]], string>
 
 ### constructor^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(name: string, func: (...args: A) => R | Promise<R>, ...args: A)
 
@@ -2361,7 +2361,7 @@ let name: string = task.name;
 
 ## TaskGroup^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示任务组，一次执行一组任务，适用于执行一组有关联的任务。
 
@@ -2372,7 +2372,7 @@ let name: string = task.name;
 
 ### constructor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -2390,7 +2390,7 @@ let taskGroup = new taskpool.TaskGroup();
 
 ### constructor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(name: string)
 
@@ -2416,7 +2416,7 @@ let name: string = taskGroup.name;
 
 ### addTask^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addTask(func: Function, ...args: Object[]): void
 
@@ -2456,7 +2456,7 @@ taskGroup.addTask(printArgs, 100); // 100: test number
 
 ### addTask^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addTask(task: Task): void
 
@@ -2498,7 +2498,7 @@ taskGroup.addTask(task);
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -2510,13 +2510,13 @@ taskGroup.addTask(task);
 
 ## SequenceRunner^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示串行队列的任务，用于执行一组需要串行执行的任务。
 
 ### constructor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(priority?: Priority)
 
@@ -2540,7 +2540,7 @@ let runner: taskpool.SequenceRunner = new taskpool.SequenceRunner();
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(name: string, priority?: Priority)
 
@@ -2569,7 +2569,7 @@ let runner:taskpool.SequenceRunner = new taskpool.SequenceRunner("runner1", task
 
 ### execute^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute(task: Task): Promise<Object>
 
@@ -2648,13 +2648,13 @@ async function seqRunner() {
 
 ## AsyncRunner^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示异步队列。可以指定任务执行的并发度和排队策略。
 
 ### constructor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(runningCapacity: number, waitingCapacity?: number)
 
@@ -2679,7 +2679,7 @@ let runner: taskpool.AsyncRunner = new taskpool.AsyncRunner(5);
 
 ### constructor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(name: string, runningCapacity: number, waitingCapacity?: number)
 
@@ -2709,7 +2709,7 @@ let runner:taskpool.AsyncRunner = new taskpool.AsyncRunner("runner1", 5, 5);
 
 ### execute^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute(task: Task, priority?: Priority): Promise<Object>
 
@@ -2791,7 +2791,7 @@ async function asyncRunner2() {
 
 ## State^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示任务（Task）状态的枚举。
 
@@ -2814,7 +2814,7 @@ async function asyncRunner2() {
 
 ## TaskInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 任务的内部信息。
 
@@ -2822,7 +2822,7 @@ async function asyncRunner2() {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -2835,7 +2835,7 @@ async function asyncRunner2() {
 
 ## ThreadInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 工作线程的内部信息。
 
@@ -2843,7 +2843,7 @@ async function asyncRunner2() {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -2857,7 +2857,7 @@ async function asyncRunner2() {
 
 ## TaskPoolInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 任务池的内部信息。
 
@@ -2865,7 +2865,7 @@ async function asyncRunner2() {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -2878,7 +2878,7 @@ async function asyncRunner2() {
 
 ## TaskResult^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 对处于等待或执行过程中的任务执行取消操作后，在catch分支里捕获到BusinessError里的补充信息。其他场景下该信息为undefined。
 
@@ -2886,7 +2886,7 @@ async function asyncRunner2() {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -2977,7 +2977,7 @@ function runningCancelError() {
 
 ## Configs^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 任务或任务组的配置项。
 
@@ -2992,17 +2992,17 @@ function runningCancelError() {
 
 ## 其他说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 序列化支持类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 序列化支持类型参考[线程间通信对象概述](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/serializable-overview)里的介绍。
 
 ### 简单使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **示例一**
 

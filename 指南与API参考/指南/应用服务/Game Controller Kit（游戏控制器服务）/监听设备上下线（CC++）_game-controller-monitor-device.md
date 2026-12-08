@@ -2,11 +2,11 @@
 
 ## 功能介绍
 
-Game Controller Kit提供设备上下线事件监听和查询在线设备信息的功能。注册监听事件后，设备拔插时可获取实时回调通知，同时支持查询当前所有在线设备的具体信息。
+从API版本6.0.1(21)开始，Game Controller Kit提供设备上下线事件监听和查询在线设备信息的功能。注册监听事件后，设备拔插时可获取实时回调通知，同时支持查询当前所有在线设备的具体信息。
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Zku5IDZFQ52XKzpAa2yM4w/zh-cn_image_0000002798152630.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=48627889F546605B240855E6FB25EDD0CC554903FDCBE975CB5D2F42C9150D97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/d12CP0OGQmWJ_j7t-hRf3Q/zh-cn_image_0000002801308060.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA3A5DEC23133D8699DC8C7E66178F90FC84DA854CED0B4EA41F9F536306FA35)
 
 1. 玩家启动游戏。
 

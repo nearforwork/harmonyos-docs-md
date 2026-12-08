@@ -1,6 +1,6 @@
 # Flex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Flex是以弹性方式布局子组件的容器组件，能够高效地排列、对齐子元素并分配剩余空间。
 
@@ -15,13 +15,13 @@ Flex是以弹性方式布局子组件的容器组件，能够高效地排列、�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Flex(value?: FlexOptions)
 
@@ -41,7 +41,7 @@ Flex(value?: FlexOptions)
 
 ## FlexOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置Flex子组件的排列对齐方式。
 
@@ -58,7 +58,7 @@ Flex(value?: FlexOptions)
 
 ## FlexSpaceOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置Flex容器的子组件在主轴或交叉轴的间距。
 
@@ -75,23 +75,23 @@ Flex(value?: FlexOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（子组件排列方向）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置direction实现不同的子组件排列方向效果。
 
@@ -156,11 +156,11 @@ struct FlexExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ovXhxY__T1yEj7OVOQU1Sg/zh-cn_image_0000002798153456.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F609F6FB3B66F57452722ADD0211C532E5DB3176ED25AF6B7CD7B4A83C1EFF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/BtB3w5gaQxWLrYOs6_--tw/zh-cn_image_0000002801308882.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=82807DD04847AA9243B0F2734AFCC5F425CE54614C07929D771B90E7692A1365)
 
 ### 示例2（子组件单/多行排列）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置wrap实现子组件单行或多行的排列效果。
 
@@ -208,11 +208,11 @@ struct FlexExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/GgtjM2rnRe-VMppZW1ugkw/zh-cn_image_0000002797993522.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C14E01E17FEE0F5C47972E37B54633B3758C4B111E5B9B5B6836747490399BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oRNPltWkS8G64uOhDHRFBw/zh-cn_image_0000002801148938.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4ED0092968DDC0A46FF8EAEA428762CD8F5A30715E43A40681FD96B4CDE769F)
 
 ### 示例3（子组件在主轴上的对齐格式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置justifyContent实现子组件在主轴上不同的对齐效果。
 
@@ -263,11 +263,11 @@ struct FlexExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/koxYRLOYSfGmajHYx5oEuw/zh-cn_image_0000002826633393.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E8B3C21D726E5925098675F3DC93BBCDF4BD545973A9922E2229BDADB3D167)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/R9TJwaEOS1GZT90fwzASTA/zh-cn_image_0000002829708793.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6EC4F72D066EA2A0684003DF1D627EC5B58ED0F2C1B8B42D64A9A19A90354B6)
 
 ### 示例4（子组件在交叉轴上的对齐方式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置alignItems实现子组件在交叉轴上的不同的对齐效果。
 
@@ -318,11 +318,11 @@ struct FlexExample4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/tXrmbAAnSF6jQC6XV1LKaA/zh-cn_image_0000002826513453.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=18652709E10356C1CDB32A796B47BDB90D5481AC093241C0E010C03360709AFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/n7wrS1oeQB-sCiRYraUMiQ/zh-cn_image_0000002829748739.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=78552AE73B273FF4B81666790B1DD2AC07ABC5AB962FCFE16FA7F7C09A8DC681)
 
 ### 示例5（多行内容的对齐方式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置alignContent实现多行内容的不同对齐效果。
 
@@ -385,11 +385,11 @@ struct FlexExample5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/umFdMsxGQ0C-FZ5Rq6UAOQ/zh-cn_image_0000002798153458.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=F614A9A49E803D0DCAAF47F2C156BCFC044DE8EB6208896281E1DEA4C93851BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Pijy2VtKQ3Sn7MNjyn819A/zh-cn_image_0000002801308884.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D672E10A5A00DF30DA1A6756D534A3E962B662E440649A42718FD7AE4E0C7B)
 
 ### 示例6（子组件单/多行排列时的主/交叉轴间距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置space属性，为单/多行排列的子组件设置主轴和交叉轴上的间距。
 
@@ -438,11 +438,11 @@ struct FlexExample6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/xNJ5XsxwS2--QPD8UEW6XA/zh-cn_image_0000002797993524.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B5F7F93FB0A9A2D6948BD7B948E545704CEB1C5BDBF3C24862DBEEE4AE3A5E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/hIcGCzbtTSWiQLF2HJw9mw/zh-cn_image_0000002801148940.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=11469AB703542570EEB508A2B303C314CDEA1EA96D72EFC1B4725C05727CF97C)
 
 ### 示例7（宽度自适应的Flex容器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了Flex在宽度设置auto后可以自适应子组件布局的能力。
 
@@ -496,5 +496,5 @@ struct FlexExample7 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/0Y5XiZZ5Qkm3RxeIyp2feA/zh-cn_image_0000002826633395.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=43942DE97BB1832AD71BF1B51EF56A34F207ED3B28B150CC2B31546C08C8B232)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/ZX2aA61PQk-Gkz5vunLxhA/zh-cn_image_0000002829708795.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=107A6ABB329608F211071F59074CF6FB8C9DD202B0F54D31A6DE29C6E407B810)
 

@@ -8,7 +8,7 @@ JS卡片实现原理如图1所示。
 
 **图1** JS卡片实现原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/XYOUuHrMQAua6jk3CgEYRg/zh-cn_image_0000002798151928.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DCD5B097D2F8D09BAEADD648956AAC0F84A1FF73CAB245A8F04DB06F24D205B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/2zzo4jHPRya3b9eL1aFQcw/zh-cn_image_0000002801307342.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=53F41B2A321A075F2578BE4861A140C5C1416E17DC12D671255859C5C5DBBFB9)
 
 卡片使用方包含以下模块：
 

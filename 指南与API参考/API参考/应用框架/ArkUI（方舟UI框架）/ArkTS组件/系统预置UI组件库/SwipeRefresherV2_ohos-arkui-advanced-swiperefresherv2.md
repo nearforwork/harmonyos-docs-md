@@ -1,6 +1,6 @@
 # SwipeRefresherV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 SwipeRefresherV2组件用于内容加载，内容加载指获取内容并加载出来，常用于衔接展示下拉加载的内容。
 
@@ -15,7 +15,7 @@ SwipeRefresherV2组件用于内容加载，内容加载指获取内容并加载�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { SwipeRefresherV2 } from '@kit.ArkUI';
@@ -23,13 +23,13 @@ import { SwipeRefresherV2 } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## SwipeRefresherV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 SwipeRefresherV2({content?: ResourceStr, isLoading: boolean})
 
@@ -54,7 +54,7 @@ SwipeRefresherV2({content?: ResourceStr, isLoading: boolean})
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，支持SwipeRefresherV2。如下示例展示SwipeRefresherV2设置属性content为空字符串或不为空、isLoading为true和false的不同加载效果。
 
@@ -83,5 +83,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/EKeT3rKSQG-GY7gBVQGpig/zh-cn_image_0000002798154054.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F43391D6FFF429D83D6CEA3D21397893E7DEAE56709CFF8687CEE66E45087E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/AHfsmVHnTMWiSdwV8zBPfg/zh-cn_image_0000002801309484.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EC689074F8DCEAC63C6CE75BAE8C148F176509AF13FFEC476A9912CB0FF0649)
 

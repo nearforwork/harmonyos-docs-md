@@ -138,7 +138,7 @@ com.example.lk	23632	        67	328330	        23632	        dev/ashmem/Create P
 5. 找到异常申请的内存及其调用栈，如下图5、6处框选的内容。这里建议将Bytes从大到小排序，按照申请大小顺序排查内存调用栈，分析可疑的内存泄漏点。
 6. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/pPWxfkjpT3mauAs3ZRfKcA/zh-cn_image_0000002699731892.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=993B599B61F65BD43A5349E6F08E23F4EAE3D2DF4B2D23701B77A9A9534B0C98)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/tfX8xpkPS5yiGfI4xrR69Q/zh-cn_image_0000002829205647.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B28019DAF60CBB53DA21C24A177DB24533DA84073D228F2F3D24FDCDACBF323)
 
 ## 开发态问题分析方法
 

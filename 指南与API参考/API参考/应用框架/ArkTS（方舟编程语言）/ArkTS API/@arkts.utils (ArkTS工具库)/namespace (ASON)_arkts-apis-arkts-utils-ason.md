@@ -1,6 +1,6 @@
 # namespace (ASON)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为支持将JSON字符串解析为共享数据，即[Sendable支持的数据类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable#sendable支持的数据类型)，ArkTS语言基础库新增了ASON工具。ASON工具支持解析JSON字符串并生成共享数据，用于跨并发实例引用传递，同时也支持将共享数据转换为JSON字符串。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ArkTSUtils } from '@kit.ArkTS';
@@ -19,7 +19,7 @@ import { ArkTSUtils } from '@kit.ArkTS';
 
 ## ISendable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ISendable = lang.ISendable
 
@@ -35,7 +35,7 @@ ISendable是所有Sendable类型（除null和undefined）的父类型。自身�
 
 ## Transformer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Transformer = (this: ISendable, key: string, value: ISendable | undefined | null) => ISendable | undefined | null
 
@@ -61,7 +61,7 @@ type Transformer = (this: ISendable, key: string, value: ISendable | undefined |
 
 ## BigIntMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义处理BigInt的模式。
 
@@ -77,7 +77,7 @@ type Transformer = (this: ISendable, key: string, value: ISendable | undefined |
 
 ## ParseReturnType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义解析结果的返回类型。
 
@@ -92,7 +92,7 @@ type Transformer = (this: ISendable, key: string, value: ISendable | undefined |
 
 ## ParseOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 解析的选项，可定义处理BigInt的模式和解析结果的返回类型。
 
@@ -107,7 +107,7 @@ type Transformer = (this: ISendable, key: string, value: ISendable | undefined |
 
 ## parse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 parse(text: string, reviver?: Transformer, options?: ParseOptions): ISendable | null
 
@@ -170,7 +170,7 @@ console.info(`largeNumber is ${(parsedMap as collections.Map<string,bigint>).get
 
 ## stringify
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stringify(value: Object | null | undefined): string
 

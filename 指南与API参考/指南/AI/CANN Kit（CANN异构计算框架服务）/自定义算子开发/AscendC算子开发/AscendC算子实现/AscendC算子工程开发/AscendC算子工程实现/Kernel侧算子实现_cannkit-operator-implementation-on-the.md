@@ -64,7 +64,7 @@ extern "C" __global__ __aicore__ void add_custom(GM_ADDR x, GM_ADDR y, GM_ADDR z
 
 在核函数所有输出的最后增加一个GM_ADDR类型的输出参数，并在核函数计算完成后，将输出shape信息写入到该出参中。shape信息的排布格式如下，大小为**n * (8 + 1)** ，每个元素的数据类型为**uint64_t**。其中n表示待刷新shape信息的输出个数，每个输出的shape信息都通过第1个元素来保存实际的shape维度(dim)，后续的8个元素来保存具体每个维度的shape信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8jia4e9AT-27y4WBF3c1mw/zh-cn_image_0000002797993124.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF6B20393993C84EEDA648820D7CCFD11205165CE178FA311C1EF9C6A08609C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/yMZeykzsQ3C2b8ACDpCnXg/zh-cn_image_0000002801148542.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=A852ECFF443538E6ED8FD8C01E0EF38157DDCFBAE8FF415A1A79777AEBDDC678)
 > 说明
 >
 > * 输出的顺序和原型定义中输出的顺序保持一致。

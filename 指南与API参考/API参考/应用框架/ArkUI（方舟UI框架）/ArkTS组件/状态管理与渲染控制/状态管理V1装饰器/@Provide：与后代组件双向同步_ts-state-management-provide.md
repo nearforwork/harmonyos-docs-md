@@ -1,6 +1,6 @@
 # @Provide：与后代组件双向同步
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @Provide和[@Consume](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-management-consume)配套使用，用于[状态管理V1](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-management-overview#状态管理v1)，实现跨组件层级的双向同步，适用于需要跨越多层组件传递状态、避免逐层传递的场景，能够解决组件层级较深时状态传递繁琐的问题。@Provide装饰的变量作为数据源，通过别名或变量名与@Consume装饰的变量建立双向绑定关系。当@Provide或@Consume装饰的变量发生变化时，变化会自动同步到对方。
 
@@ -11,7 +11,7 @@
 
 ## @Provide
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 const Provide: PropertyDecorator & ((value: string | ProvideOptions) => PropertyDecorator)
 
@@ -35,7 +35,7 @@ const Provide: PropertyDecorator & ((value: string | ProvideOptions) => Property
 
 ## ProvideOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ProvideOptions是@Provide的选项。允许在同一组件树上通过allowOverride重写同名的@Provide，适用于子组件需要覆盖父组件同名@Provide值的场景，提高了跨层级状态管理的灵活性。具体例子可见[@Provide支持allowOverride参数](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-provide-and-consume#provide支持allowoverride参数)。
 

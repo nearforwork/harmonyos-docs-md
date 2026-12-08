@@ -176,7 +176,7 @@ voip接口新增支持wearable设备。([指南](https://developer.huawei.com/co
 ### Media Kit
 
 * 新增支持设置录屏时屏幕自动跟随旋转。（[指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/avscreencapture-c-custom-scenarios#设置旋转适配)）
-* 使用AVTranscoder实现视频转码的能力新增支持C++语言。（[指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/using-ndk-avtranscoder-for-transcodering)）.
+* 使用AVTranscoder实现视频转码的能力新增支持C++语言。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/using-ndk-avtranscoder-for-transcoding)）.
 * 新增支持获取媒体资源的轨道（tracks）信息。（[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-i#avmetadata11)）
 
 ### Media Library Kit

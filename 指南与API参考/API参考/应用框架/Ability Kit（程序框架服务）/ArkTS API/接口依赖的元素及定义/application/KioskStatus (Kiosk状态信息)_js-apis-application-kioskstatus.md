@@ -1,6 +1,6 @@
 # KioskStatus (Kiosk状态信息)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示Kiosk状态信息，包括系统是否处于Kiosk模式以及该模式下的应用信息。
 > 说明
@@ -10,7 +10,7 @@
 
 ## KioskStatus
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 **系统能力：** SystemCapability.Ability.AbilityRuntime.Core
 

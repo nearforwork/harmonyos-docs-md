@@ -64,7 +64,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈获取详细代码位置。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Zi95sPv3TYGeJR1kLFYtwg/zh-cn_image_0000002699892014.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5390C0CEA88F4EE28DFD92E0D62B665831752FDBD268914B59620DECAD8C8A1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Wj4KenrgRcCoyIhyo7elpw/zh-cn_image_0000002829205877.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7DF16BFEDFA53434DEF6B73DAAD53E3BF6842098F9B13FA61BD17794DD53EF3)
 
    ubsanTest.cpp第75行代码触发异常，结合代码确认为执行*pointer=42时触发的异常。对异常代码逐行解析如下：
 
@@ -137,7 +137,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/DfGmA1FlTMe0C943peP-BA/zh-cn_image_0000002729611341.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EAEE767E886ACDE43E844F258E6E0FF285D9ED3AD78B638330310D4D44BA14D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/j1XIc7QYTiawGQipbl-6tg/zh-cn_image_0000002800686016.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=E14CA0F2F7C9E238A6CA237AD41AE3039C3AA9F4987CCA1326A5F7A28275AF83 "单击放大")
 
    ubsanTest.cpp第109行代码触发异常，结合代码确认为执行pointer->i32=7时触发的异常。对异常代码逐行解析如下：
 
@@ -213,7 +213,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/MzXALx3lQEKdtrHB_j7k5g/zh-cn_image_0000002699732132.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=57AA3073206B277B65C21C14D0D5C2709ABC9BB6B5ADA0F77A70F1F31CF7D790 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/6HV0ks1CRcmlwKGINAN-ig/zh-cn_image_0000002829085937.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E1513728C83005E96309F1BE3EB3ACE1B39FD5823B8A2FED415D758EE39DAFF "单击放大")
 
    ubsanTest.cpp第58行代码触发异常，结合代码确认为执行res+=2时触发的异常。对异常代码逐行解析如下：
 
@@ -289,7 +289,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/GnhIEhrvTb-oB0zf9O_BKQ/zh-cn_image_0000002729491389.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5591FE188F8CFD80E44A7263100F6C994A90C5D810F69AD80870EA94827B46D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/3oH5MLRTS4Oe8xFaobv2EA/zh-cn_image_0000002829205873.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=B65960F4A9CDD3CB76CDBA3EC983C8D7E50817D6C47A66B2F514E8512A02492A)
 
    ubsanTest.cpp第48行代码触发异常，结合代码确认为执行int32_t result=a+b时触发的异常。对异常代码逐行解析如下：
 
@@ -360,7 +360,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ydKKZsFiS_Km0n7Heqgetw/zh-cn_image_0000002699892016.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=412CA03B2669CFB1C3C1BDBBFB0ADEFE0254CD206E43D82C9D90DCE13FBCE214)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/INNqOdX6SoeTlbaXkY6Rbw/zh-cn_image_0000002800526064.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=63F0B79E3105F3FB3DC0F386D0288222C814E76A45FD4E6DE5457FEF4D88194F)
 
    ubsanTest.cpp第39行代码触发异常，结合代码确认为执行int m=static_cast<int>(n)时触发的异常。对异常代码逐行解析如下：
 
@@ -433,7 +433,7 @@
 
 2. 获取带符号的so，通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）解析栈得出，完成调用栈#0符号解析。如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/MNmpssUERiODa1Wz1FhZRg/zh-cn_image_0000002729611343.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=03EE22DBA21D0DD6D7A7AAEAD76C6F35398EC8E568FC9EDDED63879FE4699F80)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/kdzsicd2RRSOBp0nofkh2w/zh-cn_image_0000002829205879.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8F608DF1A189819A10CC8869A6A62B73802B12468D4C8BC09D760C546B0C364)
 
    ubsanTest.cpp第17行代码触发异常，结合代码确认为执行sum/=i时触发的异常。对异常代码逐行解析如下：
 

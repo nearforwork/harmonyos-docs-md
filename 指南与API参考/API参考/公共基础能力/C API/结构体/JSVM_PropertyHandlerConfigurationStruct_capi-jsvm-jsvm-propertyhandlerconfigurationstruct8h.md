@@ -1,6 +1,6 @@
 # JSVM_PropertyHandlerConfigurationStruct*
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef JSVM_PropertyHandlerConfigurationStruct* JSVM_PropertyHandlerCfg
@@ -8,7 +8,7 @@ typedef JSVM_PropertyHandlerConfigurationStruct* JSVM_PropertyHandlerCfg
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 包含属性监听回调的结构的指针类型。
 

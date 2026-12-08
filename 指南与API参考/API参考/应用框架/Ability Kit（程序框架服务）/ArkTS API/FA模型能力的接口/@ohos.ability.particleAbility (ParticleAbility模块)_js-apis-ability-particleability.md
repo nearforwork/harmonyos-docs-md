@@ -1,6 +1,6 @@
 # @ohos.ability.particleAbility (ParticleAbility模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 particleAbility模块提供了操作Data和Service类型的Ability的能力，包括启动、停止指定的particleAbility，获取dataAbilityHelper，连接、断连指定的ServiceAbility等。
 > 说明
@@ -11,13 +11,13 @@ particleAbility模块提供了操作Data和Service类型的Ability的能力，�
 
 ## 使用限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 particleAbility模块用来对Data和Service类型的Ability进行操作。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { particleAbility } from '@kit.AbilityKit';
@@ -25,7 +25,7 @@ import { particleAbility } from '@kit.AbilityKit';
 
 ## particleAbility.startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(parameter: StartAbilityParameter, callback: AsyncCallback<void>): void
 
@@ -74,7 +74,7 @@ particleAbility.startAbility(
 
 ## particleAbility.startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(parameter: StartAbilityParameter): Promise<void>
 
@@ -123,7 +123,7 @@ particleAbility.startAbility(
 
 ## particleAbility.terminateSelf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(callback: AsyncCallback<void>): void
 
@@ -153,7 +153,7 @@ particleAbility.terminateSelf(
 
 ## particleAbility.terminateSelf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(): Promise<void>
 
@@ -179,7 +179,7 @@ particleAbility.terminateSelf().then(() => {
 
 ## particleAbility.acquireDataAbilityHelper
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 acquireDataAbilityHelper(uri: string): DataAbilityHelper
 
@@ -215,7 +215,7 @@ particleAbility.acquireDataAbilityHelper(uri);
 
 ## particleAbility.startBackgroundRunning^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBackgroundRunning(id: number, request: NotificationRequest, callback: AsyncCallback<void>): void
 
@@ -282,7 +282,7 @@ wantAgent.getWantAgent(wantAgentInfo).then((wantAgentObj) => {
 
 ## particleAbility.startBackgroundRunning^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBackgroundRunning(id: number, request: NotificationRequest): Promise<void>
 
@@ -350,7 +350,7 @@ wantAgent.getWantAgent(wantAgentInfo).then((wantAgentObj) => {
 
 ## particleAbility.cancelBackgroundRunning^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelBackgroundRunning(callback: AsyncCallback<void>): void
 
@@ -386,7 +386,7 @@ particleAbility.cancelBackgroundRunning(callback);
 
 ## particleAbility.cancelBackgroundRunning^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelBackgroundRunning(): Promise<void>
 
@@ -418,7 +418,7 @@ particleAbility.cancelBackgroundRunning().then(() => {
 
 ## particleAbility.connectAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connectAbility(request: Want, options:ConnectOptions): number
 
@@ -478,7 +478,7 @@ particleAbility.disconnectAbility(connId).then((data) => {
 
 ## particleAbility.disconnectAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnectAbility(connection: number, callback:AsyncCallback<void>): void
 
@@ -524,7 +524,7 @@ particleAbility.disconnectAbility(connId, (err) => {
 
 ## particleAbility.disconnectAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnectAbility(connection: number): Promise<void>
 
@@ -578,7 +578,7 @@ particleAbility.disconnectAbility(connId).then(() => {
 
 ## ErrorCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义启动Ability时返回的错误码。
 

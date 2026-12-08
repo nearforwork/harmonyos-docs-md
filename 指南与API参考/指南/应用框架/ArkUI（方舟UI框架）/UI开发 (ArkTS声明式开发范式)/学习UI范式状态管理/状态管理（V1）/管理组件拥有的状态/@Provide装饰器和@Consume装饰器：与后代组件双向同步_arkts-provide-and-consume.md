@@ -60,7 +60,7 @@
 
 **图1** @Provide初始化规则图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/bvfcycOlRpGL-BHtTnm-dQ/zh-cn_image_0000002826630845.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DBA3C4E31A4CE8F5082A73A3AA62A8FBB9049222981AFBCF1D7992A48F025E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/AWdrE6gTS_69gkU3puFkWw/zh-cn_image_0000002829706237.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D6B35A5A4FD3C12D8C407448E0202EEF2DACC9D1C238B13E90D34A9FA0BDC47)
 
 |@Consume变量装饰器|说明|
 |:------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -72,7 +72,7 @@
 
 **图2** @Consume初始化规则图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/nTuR8MXXQIqUsJWxbV6HcQ/zh-cn_image_0000002826510903.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=34A8E7F28485A53A7473A344225F56A6F0078D4714C06A967CBEB048BA0E277E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/KsFTbixSSNW6ZN12kd9iQw/zh-cn_image_0000002829746181.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F1E104F6E57BFBDA68881983DBF5C9D2F942F012B7AB9C8AA4CA5979E774CD0)
 
 ## 观察变化和行为表现
 
@@ -106,7 +106,7 @@
 
    通过初始渲染的步骤可知，子组件@Consume持有@Provide的实例。在@Consume更新后调用@Provide的更新方法，将更新的数值同步回@Provide，以此实现@Consume向@Provide的同步更新。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/rcUABfBqTGC2ys0tRBpI_Q/zh-cn_image_0000002798150906.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BAC089BA9BD861FC132B0AC622F19FC0398DA0D80D94C72538D6CC6D97CE3D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/GTRbnJmqSOCVodeM3WFZUg/zh-cn_image_0000002801306326.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D029460F7CEDFC90E77BD3B6EF79152819024163DABD57F450550381A21C6C)
 
 ## 限制条件
 
@@ -181,7 +181,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/-MdY2nXEQiG5WmY-7sRxug/zh-cn_image_0000002797990976.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=F42D45018E42A1C51AD69D5573F206AB3884EDC9168A0441FF94549116A4C586)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/atHZkl0uTwaveQyYGeBZ6w/zh-cn_image_0000002801146384.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D6A503C4113F3A99543A2EB517A5EA9CB24775A622F8F14A5BEA8F6426BBE0E)
 3. @Provide的key重复定义时，框架会抛出运行时错误，从API version 23开始，将返回错误码[140114](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-statemanagement#section140114-声明重复key的provide)，提醒开发者重复定义key。如果开发者需要重复key，可以使用[allowOverride](#provide支持allowoverride参数)。
 
    ```ts
@@ -257,7 +257,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/xDth_4jQR02W3mRVzsn_dQ/zh-cn_image_0000002826630847.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=9612BA99FB7DF541617F5C647635A693E2CB03833B26E1468F3336A93046A4F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/08iqp_mKShG-K7UNkHUXtQ/zh-cn_image_0000002829706239.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2545B90CB77FB5A02F87C8AA79E9B17EB9AF070CA7ED32E6C1C1839993F27AD)
 5. @Provide与@Consume不支持装饰Function类型的变量，API version 23之前，应用在运行时会出现错误。
 
    从API version 23开始，在应用编译时添加了相关校验，@Provide与@Consume装饰Function类型变量会提示ERROR，应在代码中删除Function类型变量的@Provide或@Consume装饰器。
@@ -337,7 +337,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/QSQLzUOgTyqbUJ4Nzfy5VA/zh-cn_image_0000002826510905.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBA1A0BAFDD944409653B2B90CCB6A765A17031FDECD42EB2B2160475197F878)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/5NCjbWM0SOCe_PfY1zbjlQ/zh-cn_image_0000002829746183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D012B545B49AA2779A7CC34C5865456755BAEDDA2BC102ECBC952D7EB885BFEB)
 7. 父组件传入undefined时，@Provide装饰的变量仍使用本地默认值进行初始化。
 
    ```TypeScript
@@ -371,7 +371,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/CKxhipTLRH-lSHYUJ48IMQ/zh-cn_image_0000002798150908.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=528FA4F96A913A27980CD596848132B0B4A54D5004760FE9F127E0D8702B49FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/CnPzPZtvRMajlHygeJkvyg/zh-cn_image_0000002801306328.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=91DD42F05F2E292F397961B64091FD50D6A0AE038497D2C87ED04ADD6CEE2666)
 
 ## 使用场景
 
@@ -435,7 +435,7 @@ struct ToDo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/dhzwO3O0ShKfhphkJmxLkQ/zh-cn_image_0000002797990978.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E44E5DE865356D483A625E48567346F80B1E70BFBF2790F022D9A7CCBC146C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Z5kpyOGuQyuOD8s4Mb3KRg/zh-cn_image_0000002801146386.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A6B744E3EF08A216974CCAC7A17F43EC23A79077F181754F8FBD6ABD28CF8C)
 
 ### 装饰Array类型变量
 
@@ -507,7 +507,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/seu9IVYdTju4zdLQ3QVSIg/zh-cn_image_0000002826630849.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4449AEDC15CE42CF58753532539666985864F0BFCC19151EF79C736F75AA3CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/qL8JFeFtQ-S8dEOSl6nbDg/zh-cn_image_0000002829706241.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=833B94079A7318792E9CDCD065D4E4BC4569F57DEEEE3DB4BCB1ACA8CECADE86)
 
 ### 装饰Map类型变量
 
@@ -593,7 +593,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/HB_bCIhRSCKGP0QKZi8t-w/zh-cn_image_0000002826510907.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=0717ACAB412C885B00CA9E54F336464CC6F34D550BE1D9545A945363BC64BE7F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/IxG-dDL8RNGulcOX9FYBjg/zh-cn_image_0000002829746185.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BB9A9301FEA274409014557BBF4D7580E22A0DADBE6C0F96C43489E1691F8DB)
 
 ### 装饰Set类型变量
 
@@ -670,7 +670,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/3OuIkzOORlqVJFNcMpaNvQ/zh-cn_image_0000002798150910.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2D7B506EFE3266332753B092B0EBA04D7EB34001BB3067FC5DAB8DF62E29DC6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/g16on1HHTFSgdJ90ihBSOw/zh-cn_image_0000002801306330.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=614AFC99C4506B41FE63E7167B488B74868131D8807CB123BBB0C0F931EBDE41)
 
 ### 装饰Date类型变量
 
@@ -738,7 +738,7 @@ struct Parent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/KwD9OOCaSwu4f_t4Jpv4bA/zh-cn_image_0000002797990980.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC63F917870B7DCB4F63254EBF5692F2494B2BA38BB636A6E074E2068BCD617A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/mzVlQ7UiSiK4NAGir34xrg/zh-cn_image_0000002801146388.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=41BD0CFA7FD7ACBA34E417E0999A4AB68B3B1FCC041D989E80F60D1BF63B608C)
 
 ### @Provide和@Consume支持联合类型实例
 
@@ -792,7 +792,7 @@ struct Ancestors {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/azY3CshVRuy0W97Iw6TXVw/zh-cn_image_0000002826630851.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D368F674D80C87B78B7F5BB44C495F23ACAEEA7A758DB0F9D96C28724512B05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/byH5y0w6SVeld8vvB-C-HA/zh-cn_image_0000002829706243.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4DEB6CB17BAB2BA8DFA77DBAC6BBD9679E920515BEE6FC0818E520F75812825)
 
 ### @Provide支持allowOverride参数
 
@@ -877,7 +877,7 @@ struct GrandParent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/JyXYdMDkSEatWUxVqpNUyA/zh-cn_image_0000002826510909.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=3593E57AFD699B4F19782D400C33A53A006DE529CE3A752074DAF7EB30067F3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/BVdLx4iiQJOPFKs2RZktJQ/zh-cn_image_0000002829746187.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=12A552100BC24073221B55D9563CA685C51DE095D4CA61DB50884F7E955B216A)
 
 在上面的示例中：
 
@@ -997,7 +997,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/R9V-2T6KTvKitlH-wd8YkQ/zh-cn_image_0000002798150912.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=25DBD5F6A615E92DC067612EA5AE3BBFB661DBDBAAEE902E25212B09B9F41E4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/BXmrcQtPS2WmZf3KGPFCaQ/zh-cn_image_0000002801306332.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4DFE177A28D6FD02FFA530B8707C56C8DAC59D0FBBBFCACA5D93E9CFD1FD8A8)
 
 在上面的示例中：
 
@@ -1175,7 +1175,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pswqIlLLRUK71ruhx1f_hQ/zh-cn_image_0000002797990982.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=9563FF150173C8687D53F061E614B01CC5BB2065FB56493676F46DEBF87398E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/-4uVdYcpSQq7HJcZR2keTQ/zh-cn_image_0000002801146390.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1864C3C443517D022277FC9BA003E464C3DF0BE59705248833DFC80B10ECFAE)
 
 ## 常见问题
 
@@ -1314,5 +1314,5 @@ struct CustomWidgetChild {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/PU7l5iHvQ_WrgcEA_WjQTw/zh-cn_image_0000002826630853.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=9438343D9AAA25083984270E0B981AD5955AED73FB3024F1A04EE9F6C2D61B2E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/A-7jWiG-Ri6To-WBb9C2FA/zh-cn_image_0000002829706245.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFED276CAEEC0F260081E59C10F76EFE732E36FDAE01517C7BDA4F625C85151B)
 

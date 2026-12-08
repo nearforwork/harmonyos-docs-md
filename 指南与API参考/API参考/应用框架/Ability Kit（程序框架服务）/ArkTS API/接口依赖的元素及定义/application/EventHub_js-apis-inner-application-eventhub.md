@@ -1,6 +1,6 @@
 # EventHub
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 EventHub是系统提供的基于发布-订阅模式实现的事件通信机制。通过事件名，实现了发送方和订阅方之间的解耦，支持不同业务模块间的高效数据传递和状态同步。
 
@@ -16,7 +16,7 @@ EventHub是系统提供的基于发布-订阅模式实现的事件通信机制�
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 不支持在进程间通过Eventhub对象进行数据通信。
 * 不支持在Worker、TaskPool线程间通过EventHub对象进行数据通信。如需进行跨线程通信，参考[使用Emitter进行线程间通信](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/itc-with-emitter)。
@@ -25,7 +25,7 @@ EventHub是系统提供的基于发布-订阅模式实现的事件通信机制�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -33,7 +33,7 @@ import { common } from '@kit.AbilityKit';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 开发者需要通过Context对象获取EventHub。以下示例通过UIAbility实例的Context对象获取其EventHub对象。
 
@@ -58,7 +58,7 @@ export default class EntryAbility extends UIAbility {
 
 ## EventHub.on
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: string, callback: Function): void;
 
@@ -169,7 +169,7 @@ export default class EntryAbility extends UIAbility {
 
 ## EventHub.off
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: string, callback?: Function): void;
 
@@ -230,7 +230,7 @@ export default class EntryAbility extends UIAbility {
 
 ## EventHub.emit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 emit(event: string, ...args: Object[]): void;
 

@@ -1,6 +1,6 @@
 # CanvasRenderingContext2D
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CanvasRenderingContext2D是Canvas组件的2D绘图上下文对象，用于在Canvas组件上进行自定义绘图。支持绘制形状（矩形、圆形、椭圆、路径等）、文本、图片、渐变、阴影等多种绘制类型，适用于数据可视化、游戏开发、图像编辑、自定义UI绘制等场景。通过该对象，开发者可以灵活控制绘制过程，实现复杂的2D图形效果。
 > 说明
@@ -21,7 +21,7 @@ CanvasRenderingContext2D是Canvas组件的2D绘图上下文对象，用于在Can
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(settings?: RenderingContextSettings)
 
@@ -44,7 +44,7 @@ constructor(settings?: RenderingContextSettings)
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(settings?: RenderingContextSettings, unit?: LengthMetricsUnit)
 
@@ -110,11 +110,11 @@ struct LengthMetricsUnitDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/909y4zbFQS-wCLfZN80CJg/zh-cn_image_0000002826513835.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA00EEF446FA47E92BD99DFF27E52AA9C914F934B1CBFF70F853887C7BDAB45B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/RWopFaTaTeqVRRTzvNWqUg/zh-cn_image_0000002829749119.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=271DB6465E0F61F5911D9C89E130A46E18930B0E40B60C611EE73BBACBE6AC42)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -126,7 +126,7 @@ struct LengthMetricsUnitDemo {
 
 ## toDataURL
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 toDataURL(type?: string, quality?: any): string
 
@@ -182,11 +182,11 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/ccdGmCCwTUSU9-H0u44w3Q/zh-cn_image_0000002798153838.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF7D3801EB84D67EC92A623EC52B6C9899090C0C4860E86DBD5A1AF8054CA6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/Y0AyPzu3S9ixKs9SVaTReQ/zh-cn_image_0000002801309266.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=60E7B838CA9C3A1C746AF12657052D0FC8D3C9B1B5AF6904B7D385FC592A2690)
 
 ## on('onAttach')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'onAttach', callback: Callback<void>): void
 
@@ -229,7 +229,7 @@ on(type: 'onAttach', callback: Callback<void>): void
 
 ## on('onDetach')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'onDetach', callback: Callback<void>): void
 
@@ -268,7 +268,7 @@ on(type: 'onDetach', callback: Callback<void>): void
 
 ## off('onAttach')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'onAttach', callback?: Callback<void>): void
 
@@ -297,7 +297,7 @@ off(type: 'onAttach', callback?: Callback<void>): void
 
 ## off('onDetach')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'onDetach', callback?: Callback<void>): void
 
@@ -417,11 +417,11 @@ struct AttachDetachExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/_ObMULZnRZeeFB8pk9wnLw/zh-cn_image_0000002797993904.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=D04752D6E17489BE6F8F7EAC1793106451B9B01F36257C36405BB0B548BEEBD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/FlnWmJqbRUW-7XUw129Uow/zh-cn_image_0000002801149322.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3499ED1EE8DCBA64B6667732F422AA8A28869C5E47B5DE7A446B0D591947DC76)
 
 ## startImageAnalyzer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startImageAnalyzer(config: ImageAnalyzerConfig): Promise<void>
 
@@ -468,7 +468,7 @@ startImageAnalyzer(config: ImageAnalyzerConfig): Promise<void>
 
 ## stopImageAnalyzer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopImageAnalyzer(): void
 
@@ -551,11 +551,11 @@ struct ImageAnalyzerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/_CUFOm30SnOs_3VqFVhLGw/zh-cn_image_0000002826633775.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E163561AA26C7471483C420DA5338CEA32A9DD0A870D61B25108C57D99482E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/QSb-sukqQriFVpecmia4_Q/zh-cn_image_0000002829709175.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E67EBAD0F5FC6E53DAB7A6C4FCC84CA727E62C94F38693C6B142CC2147133E3B)
 
 ## getContext2DFromDrawingContext^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 static getContext2DFromDrawingContext(drawingContext: DrawingRenderingContext, options?: RenderingContextOptions): CanvasRenderingContext2D
 
@@ -621,11 +621,11 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/OodVkMjiQ4e-JcGCQK1VSQ/zh-cn_image_0000002826513837.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=633F951DCF03B317D754A478C12EA090F5601963BB7F707A416EDFD41E1A6AD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/a9POAQjrT_iyDBQDlaiXyw/zh-cn_image_0000002829749121.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E74772FB7520DB562C6FBA0F2FCCE1CECD71BEC6AFB7A4C2C22EB7227E8DCA7C)
 
 ## RenderingContextOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义渲染上下文的具体配置参数。
 
@@ -641,13 +641,13 @@ struct CanvasExample {
 
 ## RenderingContextSettings
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于配置CanvasRenderingContext2D对象的参数，包括是否开启抗锯齿。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(antialias?: boolean)
 
@@ -667,7 +667,7 @@ constructor(antialias?: boolean)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -681,7 +681,7 @@ constructor(antialias?: boolean)
 
 ## FrameNode^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type FrameNode = import('../api/arkui/FrameNode').FrameNode
 
@@ -699,11 +699,11 @@ type FrameNode = import('../api/arkui/FrameNode').FrameNode
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（width属性用法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -730,11 +730,11 @@ struct WidthExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/-L1fmosqSw2tIfUAIZ1bEA/zh-cn_image_0000002798153840.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=A17DA0D06D6532CE12A443DF748D46F299B73D7A24B40ECEF0E97A6A4495C348)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/AfXOvlv5SFep8Q8ROen4dw/zh-cn_image_0000002801309268.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4672903000B9D5C81B7A5D4E2EADEC0D2DD349982AF8058EC36C512434C892)
 
 ### 示例2（height属性用法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -761,11 +761,11 @@ struct HeightExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/HivkUgyNS9qfHiBN5pjaPg/zh-cn_image_0000002797993906.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DA82D780424F8DBCCA4BE4CCE840ECB04BFF741697C9BBD2FAC6623A667D7E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/Fa42mP8_THCwQ_1GQCE8Xw/zh-cn_image_0000002801149324.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=987A1E0E625981E2BC7B0AC54517CB160FB190FC6B655764FD3B74FDC5272BB5)
 
 ### 示例3（canvas属性用法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { FrameNode } from '@kit.ArkUI'
@@ -807,5 +807,5 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/Mky-LdJGRXqVA73O0eKKzw/zh-cn_image_0000002826633777.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=8496C1166ADB41A99A5F379EDD469E9FF0A313288809884A68AC4C90446CB91A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/rEVOHORHSk-bYFqUiR8-1Q/zh-cn_image_0000002829709177.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C879BD41CB8431EF2EC267B725466C7577F4582C1077B3527FF742520F01DA)
 

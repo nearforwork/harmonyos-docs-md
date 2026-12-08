@@ -8,7 +8,7 @@
 
 ## 示例
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { sensor } from '@kit.SensorServiceKit';
 import { BusinessError } from '@kit.BasicServicesKit';

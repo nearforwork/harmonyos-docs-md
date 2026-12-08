@@ -1,6 +1,6 @@
 # JSVM_TypeTag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} JSVM_TypeTag
@@ -8,7 +8,7 @@ typedef struct {...} JSVM_TypeTag
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 类型标记，存储为两个无符号64位整数的128位值。作为一个UUID，通过它，JavaScript对象可以是"tagged"，以确保它们的类型保持不变。
 
@@ -30,11 +30,11 @@ typedef struct {...} JSVM_TypeTag
 
 ## 汇总
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:-------------|:---|

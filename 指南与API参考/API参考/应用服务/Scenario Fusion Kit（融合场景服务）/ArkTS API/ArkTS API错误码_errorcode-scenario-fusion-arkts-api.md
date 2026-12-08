@@ -1,6 +1,6 @@
 # ArkTS API错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -18,7 +18,7 @@
 
 ## 1009601001 非法的服务号ID
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -42,7 +42,7 @@ Invalid service account id.
 
 ## 1009601002 用户未登录华为账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -62,7 +62,7 @@ The user has not logged in with HUAWEI ID.
 
 ## 1009601003 请求服务号云失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -86,7 +86,7 @@ Request server failed.
 
 ## 1009601004 网络连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -106,7 +106,7 @@ Network connection error.
 
 ## 1009601005 其他异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

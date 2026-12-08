@@ -1,6 +1,6 @@
 # GridItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网格容器中单项内容容器。
 > 说明
@@ -12,13 +12,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含单个子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GridItem(value?: GridItemOptions)
 
@@ -36,11 +36,11 @@ GridItem(value?: GridItemOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### rowStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rowStart(value: number)
 
@@ -58,7 +58,7 @@ rowStart(value: number)
 
 ### rowEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rowEnd(value: number)
 
@@ -76,7 +76,7 @@ rowEnd(value: number)
 
 ### columnStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 columnStart(value: number)
 
@@ -94,7 +94,7 @@ columnStart(value: number)
 
 ### columnEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 columnEnd(value: number)
 
@@ -141,7 +141,7 @@ columnEnd(value: number)
 
 ### forceRebuild^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forceRebuild(value: boolean)
 
@@ -160,7 +160,7 @@ forceRebuild(value: boolean)
 
 ### selectable^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectable(value: boolean)
 
@@ -180,7 +180,7 @@ selectable(value: boolean)
 
 ### selected^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selected(value: boolean)
 
@@ -202,7 +202,7 @@ selected(value: boolean)
 
 ## GridItemOptions^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GridItem样式对象，用于配置GridItem的样式选项。
 
@@ -218,7 +218,7 @@ GridItem样式对象，用于配置GridItem的样式选项。
 
 ## GridItemStyle^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GridItem样式枚举，用于定义GridItem的交互态样式。
 
@@ -239,11 +239,11 @@ GridItem样式枚举，用于定义GridItem的交互态样式。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onSelect^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelect(event: (isSelected: boolean) => void)
 
@@ -261,11 +261,11 @@ GridItem元素被鼠标框选的状态改变时触发回调。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（GridItem设置自身位置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 GridItem通过设置合理的rowStart、rowEnd、columnStart、columnEnd属性来设置自身位置。需要指定GridItem起始行列号和所占行列数的场景推荐使用Grid的[GridLayoutOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#gridlayoutoptions10对象说明)参数，详细可参考Grid的[示例1（固定行列Grid）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#示例1固定行列grid)和[示例3（可滚动Grid设置跨行跨列节点）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid#示例3可滚动grid设置跨行跨列节点)。
 
@@ -316,11 +316,11 @@ struct GridItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/H1JaUwj0QgKUxXslZ9ozBg/zh-cn_image_0000002826633439.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB4ABE3D6D33F78BDAEECFE7C68F4927254C38E7E7EA47408B064421F66F63B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/1uirUwsdRqCzv4KNCDQGXA/zh-cn_image_0000002829708839.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C3D4736F80F53763243DB73CCAB89419FB1755781AC1ED81447543B4C5936DE)
 
 ### 示例2（设置GridItem样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用GridItemOptions设置GridItem样式。
 
@@ -385,5 +385,5 @@ struct GridItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/csMFkXrnQ2KT_o7sDW2W2Q/zh-cn_image_0000002826513499.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B732CCBD25D91187E532DFB082753CFC14979D3BC7C825DF6DA6D854EB8CD773)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/0w_iyeMDTdeo1jPDtJ2tFQ/zh-cn_image_0000002829748785.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=586842C5A4DBFA02B4731C006F5E05F014934702C26EC77A5AA8C4960C23C65B)
 

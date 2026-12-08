@@ -5,3 +5,4 @@
 * **[数字版权保护(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-c-dev-guide)**   
 * **[基于AVPlayer播放DRM节目(ArkTS)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-avplayer-arkts-integration)**   
 * **[基于AVCodec播放DRM节目(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-avcodec-integration)**   
+* **[DRM Kit术语](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/drm-glossary)**   

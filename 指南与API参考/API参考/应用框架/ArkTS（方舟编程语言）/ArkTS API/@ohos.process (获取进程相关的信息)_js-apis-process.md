@@ -1,6 +1,6 @@
 # @ohos.process (获取进程相关的信息)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 获取进程相关的信息，提供进程管理的相关功能。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { process } from '@kit.ArkTS';
@@ -17,7 +17,7 @@ import { process } from '@kit.ArkTS';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -31,7 +31,7 @@ import { process } from '@kit.ArkTS';
 
 ## EventListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EventListener = (evt: Object) => void
 
@@ -49,7 +49,7 @@ type EventListener = (evt: Object) => void
 
 ## process.isIsolatedProcess^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isIsolatedProcess(): boolean
 
@@ -73,7 +73,7 @@ let result = process.isIsolatedProcess();
 
 ## process.is64Bit^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 is64Bit(): boolean
 
@@ -97,7 +97,7 @@ let result = process.is64Bit();
 
 ## process.getStartRealtime^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStartRealtime(): number
 
@@ -121,7 +121,7 @@ let realtime = process.getStartRealtime();
 
 ## process.getPastCpuTime^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPastCpuTime(): number
 
@@ -145,7 +145,7 @@ let result = process.getPastCpuTime();
 
 ## process.abort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abort(): void
 
@@ -163,7 +163,7 @@ process.abort();
 
 ## process.uptime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uptime(): number
 
@@ -187,7 +187,7 @@ let time = process.uptime();
 
 ## process.kill^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 kill(signal: number, pid: number): boolean
 
@@ -220,7 +220,7 @@ let result = process.kill(28, pid);
 
 ## process.exit^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 exit(code: number): void
 
@@ -247,7 +247,7 @@ process.exit(0);
 
 ## process.getUidForName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUidForName(v: string): number
 
@@ -278,7 +278,7 @@ let pres = process.getUidForName("tool");
 
 ## process.getThreadPriority^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getThreadPriority(v: number): number
 
@@ -310,7 +310,7 @@ let pres = process.getThreadPriority(tid);
 
 ## process.isAppUid^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAppUid(v: number): boolean
 
@@ -343,7 +343,7 @@ let result = process.isAppUid(pres);
 
 ## process.getSystemConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemConfig(name: number): number
 
@@ -375,7 +375,7 @@ let pres = process.getSystemConfig(_SC_ARG_MAX);
 
 ## process.getEnvironmentVar^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEnvironmentVar(name: string): string
 
@@ -406,7 +406,7 @@ let pres = process.getEnvironmentVar("PATH");
 
 ## ProcessManager^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供进程管理相关接口，包括进程uid判断、用户信息查询、线程优先级获取、环境变量获取、进程退出和信号发送等功能。
 
@@ -414,7 +414,7 @@ let pres = process.getEnvironmentVar("PATH");
 
 ### isAppUid^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAppUid(v: number): boolean
 
@@ -450,7 +450,7 @@ console.info("result:", result); // result: true
 
 ### getUidForName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUidForName(v: string): number
 
@@ -483,7 +483,7 @@ let pres = processManager.getUidForName("tool");
 
 ### getThreadPriority^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getThreadPriority(v: number): number
 
@@ -518,7 +518,7 @@ let pres = processManager.getThreadPriority(tid);
 
 ### getSystemConfig^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemConfig(name: number): number
 
@@ -553,7 +553,7 @@ let pres = processManager.getSystemConfig(_SC_ARG_MAX);
 
 ### getEnvironmentVar^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEnvironmentVar(name: string): string
 
@@ -586,7 +586,7 @@ let pres = processManager.getEnvironmentVar("PATH");
 
 ### exit^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 exit(code: number): void
 
@@ -613,7 +613,7 @@ processManager.exit(0);
 
 ### kill^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 kill(signal: number, pid: number): boolean
 

@@ -16,11 +16,11 @@ PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic
 
 2. 签名的开发步骤查看[CMS签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/create-cms-sign-object)。
 
-3. 调用[cert.createCmsParser](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecmsparser22)创建CmsParser对象。
+3. 调用[cert.createCmsParser()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecmsparser22)创建CmsParser对象。
 
-4. 调用[cmsParser.setRawData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#setrawdata22)设置CMS数据。
+4. 调用[cmsParser.setRawData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#setrawdata22)设置CMS数据。
 
-5. 调用[cmsParser.verifySignedData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#verifysigneddata22)进行验签。
+5. 调用[cmsParser.verifySignedData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#verifysigneddata22)进行验签。
 
 验签示例：
 

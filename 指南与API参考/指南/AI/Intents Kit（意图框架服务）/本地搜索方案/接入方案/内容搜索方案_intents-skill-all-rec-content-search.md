@@ -4,7 +4,7 @@
 
 当用户使用应用/元服务时，开发者可以按照标准意图Schema（具体意图详见[各垂域意图Schema](https://developer.huawei.com/consumer/cn/doc/service/intents-schema-0000001901962713)）向系统共享数据（数据包含用户行为和内容实体），并实现意图调用（空调用与传参调用）。已实现用户点击卡片后，可后台执行功能（例如播放指定歌曲）或跳转至指定内容页面（例如指定的歌曲播放页面）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/6h_H2RvrTU2pm1BsocBsJA/zh-cn_image_0000002826633053.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=C073A37E47B57015E0E7EDF1D90C0AC4AD80FEC33DB039F600D0C931A85C6334)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/SNg7XQH_QHeqzGz0vU7VJQ/zh-cn_image_0000002829708455.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF3DFE06A21C9460F668FC11FF0026A82193F303CE426CF531D35ED70B3714B)
 
 ## 意图声明
 

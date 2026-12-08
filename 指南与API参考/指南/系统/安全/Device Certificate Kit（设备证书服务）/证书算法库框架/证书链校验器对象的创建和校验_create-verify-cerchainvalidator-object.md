@@ -4,7 +4,7 @@
 
 样例中可以看到GlobalSign自签名了证书，GlobalSign也签发了GlobalSign RSA OV SSL CA 2018的证书，GlobalSign RSA OV SSL CA 2018又签发了第三级证书。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/0s8hj4p7Q_CJRAY7eCK7FA/zh-cn_image_0000002798152000.png?HW-CC-KV=V1&HW-CC-Date=20261202T085834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13914A9834BA0E4E753D8518A850D95ADDD66C676B1B4F0FA8F80060B72A940)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/4JWnlPkTRpe5HL73jrCm9w/zh-cn_image_0000002801307414.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DB0CED65BD24433D4FA800F4707F64A2FC50E1E0FEC7884A7E506AC82ADC5E2)
 
 开发者可以参考示例将已有的多个证书构建出证书链数据。
 
@@ -16,12 +16,12 @@
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 
-2. 调用[cert.createCertChainValidator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecertchainvalidator)创建证书链校验器对象。
+2. 调用[cert.createCertChainValidator()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecertchainvalidator)创建证书链校验器对象。
 
 3. 基于已有的证书数据，创建证书链数据对象[CertChainData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certchaindata)。
 
    证书算法库框架提供了证书链校验器对象可用于校验证书链，以验证信任链根源，但待校验的证书链数据对象应符合证书链数据对象的数据结构定义[CertChainData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certchaindata)。
-4. 调用[CertChainValidator.validate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#validate)校验证书链数据。
+4. 调用[CertChainValidator.validate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#validate)校验证书链数据。
 
 ```TypeScript
 import { cert } from '@kit.DeviceCertificateKit';

@@ -1,6 +1,6 @@
 # @ohos.InputMethodExtensionContext (InputMethodExtensionContext)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @ohos.InputMethodExtensionContext模块是InputMethodExtensionAbility的上下文环境，继承于ExtensionContext，为输入法扩展能力提供上下文级别的操作接口。
 
@@ -58,7 +58,7 @@ this.context.startAbility(targetWant);
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { InputMethodExtensionContext } from '@kit.IMEKit';
@@ -66,7 +66,7 @@ import { InputMethodExtensionContext } from '@kit.IMEKit';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在使用InputMethodExtensionContext的功能前，需要通过InputMethodExtensionAbility子类实例获取。
 
@@ -83,7 +83,7 @@ class InputMethodExtAbility extends InputMethodExtensionAbility {
 
 ## InputMethodExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 InputMethodExtensionContext是InputMethodExtensionAbility的上下文环境，继承自ExtensionContext，为输入法扩展能力提供上下文级别的操作接口。
 
@@ -93,7 +93,7 @@ InputMethodExtensionContext是InputMethodExtensionAbility的上下文环境，�
 
 ### destroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(callback: AsyncCallback<void>): void
 
@@ -139,7 +139,7 @@ class InputMethodExtAbility extends InputMethodExtensionAbility {
 
 ### destroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(): Promise<void>
 
@@ -183,7 +183,7 @@ class InputMethodExtAbility extends InputMethodExtensionAbility {
 
 ### startAbility^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(want: Want): Promise<void>
 

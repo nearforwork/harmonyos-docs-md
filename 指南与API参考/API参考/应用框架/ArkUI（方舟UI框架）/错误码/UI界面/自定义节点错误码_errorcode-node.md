@@ -1,6 +1,6 @@
 # 自定义节点错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 100021 FrameNode节点不可修改
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The FrameNode is not modifiable.
 
 ## 100022 FrameNode节点的组件类型不支持调整跨语言的通用属性设置权限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ The FrameNode cannot be set whether to support cross-language common attribute s
 
 ## 100023 参数错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -70,7 +70,7 @@ Parameter error. Possible causes: 1. The component type of the node is incorrect
 
 ## 100024 节点没有公共祖先节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -90,7 +90,7 @@ The current FrameNode and the target FrameNode do not have a common ancestor nod
 
 ## 100025 传入参数不符合要求
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -112,7 +112,7 @@ The parameter is invalid. Details about the invalid parameter and the reason are
 
 ## 100026 调用接口的实例对象已与后端实体节点解绑
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -133,7 +133,7 @@ The current FrameNode has been disposed.
 
 ## 100027 当前节点已被接纳为附属节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -153,7 +153,7 @@ The current node has been adopted.
 
 ## 100028 当前节点不在主节点树上
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -173,7 +173,7 @@ The current FrameNode is not on the main tree.
 
 ## 100029 BuilderNode中，状态管理V2尚未支持组件复用功能
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -193,7 +193,7 @@ BuilderNode中，状态管理V2暂不支持组件复用。
 
 ## 106103 对应的操作不支持ArkTS创建的节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -213,7 +213,7 @@ The corresponding operation does not support nodes created by ArkTS.
 
 ## 106203 传入的节点未挂载到组件树上
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -233,7 +233,7 @@ The node not mounted to component tree.
 
 ## 106204 不支持在非UI线程操作传入的节点
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

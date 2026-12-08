@@ -1,6 +1,6 @@
 # Class (Path)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Path是Drawing模块提供的复合几何路径类，由直线、圆弧、圆锥曲线、二阶贝塞尔、三阶贝塞尔等基本图元组成，支持路径的构造、变换、布尔运算、SVG路径解析与转换、测量与片段截取等能力。未设置填充类型时，默认填充类型为WINDING，可通过[setFillType](#setfilltype12)修改。
 > 说明
@@ -13,7 +13,7 @@ Path是Drawing模块提供的复合几何路径类，由直线、圆弧、圆锥
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -21,7 +21,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -41,7 +41,7 @@ let path: drawing.Path = new drawing.Path();
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(path: Path)
 
@@ -72,7 +72,7 @@ let path1: drawing.Path = new drawing.Path(path);
 
 ## set^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 set(src: Path): void
 
@@ -103,7 +103,7 @@ path1.set(path);
 
 ## moveTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveTo(x: number, y: number) : void
 
@@ -139,7 +139,7 @@ path.moveTo(10, 10);
 
 ## lineTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lineTo(x: number, y: number) : void
 
@@ -176,7 +176,7 @@ path.lineTo(10, 15);
 
 ## arcTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 arcTo(x1: number, y1: number, x2: number, y2: number, startDeg: number, sweepDeg: number): void
 
@@ -217,7 +217,7 @@ path.arcTo(10, 15, 10, 10, 10, 10);
 
 ## quadTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 quadTo(ctrlX: number, ctrlY: number, endX: number, endY: number): void
 
@@ -256,7 +256,7 @@ path.quadTo(10, 15, 10, 10);
 
 ## conicTo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 conicTo(ctrlX: number, ctrlY: number, endX: number, endY: number, weight: number): void
 
@@ -295,7 +295,7 @@ path.conicTo(200, 400, 100, 200, 0);
 
 ## cubicTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cubicTo(ctrlX1: number, ctrlY1: number, ctrlX2: number, ctrlY2: number, endX: number, endY: number): void
 
@@ -336,7 +336,7 @@ path.cubicTo(100, 100, 80, 150, 300, 150);
 
 ## rMoveTo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rMoveTo(dx: number, dy: number): void
 
@@ -372,7 +372,7 @@ path.rMoveTo(10, 10);
 
 ## rLineTo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rLineTo(dx: number, dy: number): void
 
@@ -408,7 +408,7 @@ path.rLineTo(400, 200);
 
 ## rQuadTo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rQuadTo(dx1: number, dy1: number, dx2: number, dy2: number): void
 
@@ -446,7 +446,7 @@ path.rQuadTo(100, 0, 0, 200);
 
 ## rConicTo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rConicTo(ctrlX: number, ctrlY: number, endX: number, endY: number, weight: number): void
 
@@ -485,7 +485,7 @@ path.rConicTo(200, 400, 100, 200, 0);
 
 ## rCubicTo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rCubicTo(ctrlX1: number, ctrlY1: number, ctrlX2: number, ctrlY2: number, endX: number, endY: number): void
 
@@ -525,7 +525,7 @@ path.rCubicTo(200, 0, 0, 200, -20, 0);
 
 ## addArc^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addArc(rect: common2D.Rect, startAngle: number, sweepAngle: number): void
 
@@ -561,7 +561,7 @@ path.addArc(rect, 90, 180);
 
 ## addCircle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addCircle(x: number, y: number, radius: number, pathDirection?: PathDirection): void
 
@@ -597,7 +597,7 @@ path.addCircle(100, 200, 50, drawing.PathDirection.CLOCKWISE);
 
 ## addOval^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addOval(rect: common2D.Rect, start: number, pathDirection?: PathDirection): void
 
@@ -633,7 +633,7 @@ path.addOval(rect, 5, drawing.PathDirection.CLOCKWISE);
 
 ## addRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addRect(rect: common2D.Rect, pathDirection?: PathDirection): void
 
@@ -668,7 +668,7 @@ path.addRect(rect, drawing.PathDirection.CLOCKWISE);
 
 ## addRoundRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addRoundRect(roundRect: RoundRect, pathDirection?: PathDirection): void
 
@@ -704,7 +704,7 @@ path.addRoundRect(roundRect, drawing.PathDirection.CLOCKWISE);
 
 ## addPath^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addPath(path: Path, matrix?: Matrix | null): void
 
@@ -743,7 +743,7 @@ dstPath.addPath(path, matrix);
 
 ## transform^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transform(matrix: Matrix): void
 
@@ -781,7 +781,7 @@ path.transform(matrix);
 
 ## contains^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(x: number, y: number): boolean
 
@@ -824,7 +824,7 @@ console.info('test contains: ' + path.contains(60, 60));
 
 ## setLastPoint^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setLastPoint(x: number, y: number): void
 
@@ -858,7 +858,7 @@ console.info('isEmpty:', isEmpty);
 
 ## getLastPoint
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getLastPoint(): common2D.Point
 
@@ -890,7 +890,7 @@ console.info('lastPoint.y:', lastPoint?.y);
 
 ## setFillType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFillType(pathFillType: PathFillType): void
 
@@ -923,7 +923,7 @@ path.setFillType(drawing.PathFillType.WINDING);
 
 ## getFillType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getFillType(): PathFillType
 
@@ -949,7 +949,7 @@ console.info('type :' + type);
 
 ## getBounds^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBounds(): common2D.Rect
 
@@ -980,7 +980,7 @@ console.info('test rect.bottom: ' + rect.bottom);
 
 ## addPolygon^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addPolygon(points: Array<common2D.Point>, close: boolean): void
 
@@ -1023,7 +1023,7 @@ path.addPolygon(pointsArray, false);
 
 ## offset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 offset(dx: number, dy: number): Path
 
@@ -1065,7 +1065,7 @@ const dstPath = path.offset(200, 200);
 
 ## op^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 op(path: Path, pathOp: PathOp): boolean
 
@@ -1107,7 +1107,7 @@ console.info('get pathOp: ', path2.op(path, drawing.PathOp.DIFFERENCE));
 
 ## close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 
@@ -1128,7 +1128,7 @@ path.close();
 
 ## reset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): void
 
@@ -1149,7 +1149,7 @@ path.reset();
 
 ## rewind^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 rewind(): void
 
@@ -1171,7 +1171,7 @@ console.info('empty : ', empty);
 
 ## isEmpty^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isEmpty(): boolean
 
@@ -1198,7 +1198,7 @@ console.info('isEmpty:', isEmpty);
 
 ## isRect^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isRect(rect: common2D.Rect | null): boolean
 
@@ -1238,7 +1238,7 @@ console.info('isRect: ', isRect);
 
 ## getLength^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLength(forceClosed: boolean): number
 
@@ -1271,7 +1271,7 @@ console.info('path length = ' + len);
 
 ## getPositionAndTangent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPositionAndTangent(forceClosed: boolean, distance: number, position: common2D.Point, tangent: common2D.Point): boolean
 
@@ -1323,7 +1323,7 @@ if (path.getPositionAndTangent(false, 0.1, position, tangent)) {
 
 ## getSegment^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSegment(forceClosed: boolean, start: number, stop: number, startWithMoveTo: boolean, dst: Path): boolean
 
@@ -1362,7 +1362,7 @@ console.info('getSegment-----result:  ' + path.getSegment(true, 10.0, 20.0, true
 
 ## isClosed^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isClosed(): boolean
 
@@ -1393,7 +1393,7 @@ if (path.isClosed()) {
 
 ## getMatrix^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMatrix(forceClosed: boolean, distance: number, matrix: Matrix, flags: PathMeasureMatrixFlags): boolean
 
@@ -1442,7 +1442,7 @@ if (path.getMatrix(false, 10, matrix, drawing.PathMeasureMatrixFlags.GET_TANGENT
 
 ## buildFromSvgString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 buildFromSvgString(str: string): boolean
 
@@ -1486,7 +1486,7 @@ if (path.buildFromSvgString(svgString)) {
 
 ## convertToSvgString
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 convertToSvgString(): string
 
@@ -1519,7 +1519,7 @@ console.info('svgString: ', svgString);
 
 ## getPointData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getPointData(): Array<common2D.Point>
 
@@ -1563,7 +1563,7 @@ console.info('pointData[0].y: ', pointData[0].y);
 
 ## getVerbData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getVerbData(): Array<PathIteratorVerb>
 
@@ -1608,7 +1608,7 @@ console.info('verbData[1]: ', verbData[1]);
 
 ## getConicWeightData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getConicWeightData(): Array<number>
 
@@ -1650,7 +1650,7 @@ console.info('conicWeightData[0]: ', conicWeightData[0]);
 
 ## getPathIterator^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPathIterator(): PathIterator
 
@@ -1675,7 +1675,7 @@ let iter = path.getPathIterator();
 
 ## approximate^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 approximate(acceptableError: number): Array<number>
 
@@ -1724,7 +1724,7 @@ for (let i = 0; i < points.length; i += 3) {
 
 ## interpolate^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 interpolate(other: Path, weight: number, interpolatedPath: Path): boolean
 
@@ -1776,7 +1776,7 @@ if (path.interpolate(other, 0.0, interpolatedPath)) {
 
 ## isInterpolate^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isInterpolate(other: Path): boolean
 
@@ -1816,7 +1816,7 @@ if (path.isInterpolate(other)) {
 
 ## isEqual
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isEqual(path: Path): boolean
 
@@ -1860,7 +1860,7 @@ if (path.isEqual(other)) {
 
 ## isInverseFillType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isInverseFillType(): boolean
 
@@ -1890,7 +1890,7 @@ if (path.isInverseFillType()) {
 
 ## toggleInverseFillType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 toggleInverseFillType(): void
 

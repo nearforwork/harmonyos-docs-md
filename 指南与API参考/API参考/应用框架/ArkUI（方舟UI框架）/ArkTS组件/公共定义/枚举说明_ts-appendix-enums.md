@@ -1,6 +1,6 @@
 # 枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本文档汇总ArkUI开发中的公共枚举，供开发者查询枚举值的含义和适用场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## AccessibilityHoverType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -26,7 +26,7 @@
 
 ## Alignment
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义容器元素绘制区域内的子元素的对齐方式。
 
@@ -50,7 +50,7 @@
 
 ## AnimationPropertyType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于动画的属性类型。
 
@@ -69,7 +69,7 @@
 
 ## AnimationStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于动画播放状态。
 
@@ -88,7 +88,7 @@
 
 ## AppRotation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义应用方向旋转角度。
 
@@ -107,7 +107,7 @@
 
 ## ArrowPointPosition^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 气泡箭头的位置。
 
@@ -125,7 +125,7 @@
 
 ## Axis
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义轴的方向。
 
@@ -142,7 +142,7 @@
 
 ## AxisAction^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义轴事件的轴动作类型。
 
@@ -162,7 +162,7 @@
 
 ## AxisModel^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义焦点轴事件的轴类型。
 
@@ -194,7 +194,7 @@
 
 ## AxisType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 定义轴事件的轴类型。
 
@@ -212,7 +212,7 @@
 
 ## RawInputEventType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 原始输入事件类型。
 
@@ -231,7 +231,7 @@
 
 ## BarState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置滚动条的状态。
 
@@ -249,7 +249,7 @@
 
 ## BorderStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义元素的边框线条样式。
 
@@ -267,7 +267,7 @@
 
 ## ClickEffectLevel^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义点击效果的级别及对应动效参数。
 
@@ -285,7 +285,7 @@
 
 ## Color
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 颜色类型。
 
@@ -297,22 +297,22 @@
 
 |名称|值|说明|
 |:--------------|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|Black|0x000000|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/SRdPQz6dTQqOhHEoFT1hGQ/zh-cn_image_0000002798154066.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=C58ACB4869976485F770E38A2D266F6CC3E37FF2221ECED20BC2AA3B749933CA)|
-|Blue|0x0000ff|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/IHNiN-oYT6-cNM8o5ubbgg/zh-cn_image_0000002797994136.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE24F8D588641EE7B3AA8F986040E47D60C24D7A722098AF37C921A64E2EBAD)|
-|Brown|0xa52a2a|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/QJRzffi6QjOKy62yrAde2A/zh-cn_image_0000002826634005.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B6ECA5ADA4DBAEA218AA34A035B1E8F34B02F44B5936434001FF56ADEB3CF05)|
-|Gray|0x808080|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/rkv0RcP_TP21WLa2Qj_xRg/zh-cn_image_0000002826514069.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF92019FAE269542C8DA06B7A144570EF26BE9AA3A34DABA979037BFB41A8498)|
-|Grey|0x808080|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/9RI2gcIJR8mJkOE3PegQVA/zh-cn_image_0000002826514069.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FCE032E1EA34DDAD206E228E71F1887A4769C0049B4C7820F4E1B64804721DD)|
-|Green|0x008000|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bFC0pUfmQsSXExT83eeoVg/zh-cn_image_0000002798154068.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=64D88EDE0955C4610AEFFA9C3E28D54EC194CB500355873B0BBA99888D7F81E4)|
-|Orange|0xffa500|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/SaE6_XzYQW2x47A0ArW67g/zh-cn_image_0000002797994138.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA9DE88D66D63F151182F8EF941A4C1AE78BA824D9A92A5192AB50EF7E9792D6)|
-|Pink|0xffc0cb|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/BXALZkoGSIyrGVdUNo9giA/zh-cn_image_0000002826634007.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=26283F6786DC6A32F746C2CF7B47231288B6D856347611AF2644C5BCBE6FC5A3)|
-|Red|0xff0000|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/qc2grlX_QGGucbor5zjzAA/zh-cn_image_0000002826514071.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F1C1F2340702DDD9CE62B3523255A4DBA65400170BCB172F0AE5CD2EF1E7B8A)|
-|White|0xffffff|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/kdGg1WHqRZaZ1oJ5BX8fxg/zh-cn_image_0000002798154070.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F63E6FDE012E84D206239DD629FC10D85F747AF572145204F73D7411A962FA1)|
-|Yellow|0xffff00|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/IEn4LYJTQxOKopbZDzhi9Q/zh-cn_image_0000002797994140.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABD770954B0B2F0C111B6B41C9BE5392BA293C3F3C31A37E7BE80D513240C14B)|
+|Black|0x000000|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/5MrNjJD_RWqQ-L1q3laq4w/zh-cn_image_0000002801309496.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A6FD242AACEEE861629AEF4B10AEAB7E0E37D934A258720B5778D34CD91E7B5)|
+|Blue|0x0000ff|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/wqb46XAgTAKiAHKw_g7CRA/zh-cn_image_0000002801149550.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=82903DD963F61C8A2FA593275CBC9F2BB983CA7ABA89BFCA48BBF9111CE5E90E)|
+|Brown|0xa52a2a|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/EqfgM-BTSY-G-jNTT2zecg/zh-cn_image_0000002829709405.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=73033A82D9FE7821263A6BC1F6F43281062A6AF9E89498C1C468F1EA80D90C46)|
+|Gray|0x808080|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/t6xoGowMQYqKWcsLVTXaow/zh-cn_image_0000002829749349.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=45DF3C3D18157553FF76EE994561A5E744BFFEA05BEB0215DA0446F0584860F5)|
+|Grey|0x808080|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/G_Jjf5j7SLOqtjIXqOi8pA/zh-cn_image_0000002829749349.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A4587C6DB62EA539C9B56E571A85C359F355C2007D319C004F74141AC26F828)|
+|Green|0x008000|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/gTfTmJtnQe2nxz5_zmke7g/zh-cn_image_0000002801309498.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4617AEB7E6DC1B713BC773E0704EAB9B46B0305A73D7AEB8112ACBCC745C50B5)|
+|Orange|0xffa500|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/YijHAbXISby5zbwn3FXx1A/zh-cn_image_0000002801149552.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB81F9A649F25CE7D9C078E5209CA959729652C777AAAF609CCFCCFA26637C38)|
+|Pink|0xffc0cb|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/4HT7RJpkQja39ZGNUGoKcg/zh-cn_image_0000002829709407.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A1A579F902DC15B138F0F0FA035994E8E94F9359F899027F00F9E7036B5D94A)|
+|Red|0xff0000|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/yxdEZEHQQ--yzXvWHiw0jA/zh-cn_image_0000002829749351.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=67BE0A38A24FB91B61734937A5141DAD099948DE88C895DCE984C4395C9824F0)|
+|White|0xffffff|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/hfD7amWEQwOI6epGk_HR4A/zh-cn_image_0000002801309500.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=A90FDF647C08B15E7C53D202E189DEF8E1732FC1259CA85709C47E7632BDB511)|
+|Yellow|0xffff00|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/7zCZ9ZQ8T0K_ekPRuoH8aw/zh-cn_image_0000002801149554.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=45E959CFCCD224FDFD675EA459908AD33D57C120FCB163E823DE8A6AEDDB3369)|
 |Transparent^9+^|rgba(0,0,0,0)|透明色|
 
 ## ColorSpace^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 定义了颜色空间的类型，用于指定颜色显示的模式。
 
@@ -329,7 +329,7 @@
 
 ## ColoringStrategy^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 智能取色枚举类型。
 
@@ -345,7 +345,7 @@
 
 ## CopyOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 剪贴板复制范围。
 
@@ -360,7 +360,7 @@
 
 ## CheckBoxShape^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 复选框Checkbox的形状。
 
@@ -379,7 +379,7 @@
 
 ## CrownAction^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 旋转表冠动作。
 
@@ -397,7 +397,7 @@
 
 ## CrownSensitivity^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 旋转表冠灵敏度。
 
@@ -415,7 +415,7 @@
 
 ## Curve
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 插值曲线，动效请参考[贝塞尔曲线](https://developer.huawei.com/consumer/cn/doc/design-guides/animation-attributes-0000001797117229)。
 
@@ -443,7 +443,7 @@
 
 ## DialogButtonStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗按钮的样式。
 
@@ -460,7 +460,7 @@
 
 ## DialogDisplayMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 弹窗在子窗口中的显示模式。
 
@@ -479,7 +479,7 @@
 
 ## Direction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义元素水平布局的方向。
 
@@ -497,7 +497,7 @@
 
 ## DividerMode^19+^枚举说明
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 分割线模式。
 
@@ -514,7 +514,7 @@
 
 ## Edge
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于控制滚动组件在布局中的对齐位置。
 
@@ -532,7 +532,7 @@
 
 ## EdgeEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义滚动容器的滑动效果。
 
@@ -550,7 +550,7 @@
 
 ## EllipsisMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 省略的位置。
 
@@ -568,7 +568,7 @@
 
 ## EmbeddedType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举类型，用于指定EmbeddedComponent可拉起的提供方类型。
 
@@ -584,7 +584,7 @@
 
 ## EventQueryType^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 要查询的交互事件类型。
 
@@ -600,7 +600,7 @@
 
 ## FunctionKey^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法功能键类型。
 
@@ -631,7 +631,7 @@
 
 ## FillMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置当前播放方向下，动画开始前和结束后的状态。动画结束后的状态由fillMode和reverse属性共同决定。例如，fillMode为Forwards表示停止时维持动画最后一个关键帧的状态，若reverse为false则维持正播的最后一帧，即最后一张图，若reverse为true则维持逆播的最后一帧，即第一张图。
 
@@ -650,7 +650,7 @@
 
 ## FlexAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义元素在容器主轴上的对齐格式。
 
@@ -671,7 +671,7 @@
 
 ## FlexDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义子组件在Flex容器上排列的方向，即主轴的方向。
 
@@ -690,7 +690,7 @@
 
 ## FlexWrap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义Flex容器是单行/列还是多行/列排列。
 
@@ -708,7 +708,7 @@
 
 ## FontStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体样式。
 
@@ -725,7 +725,7 @@
 
 ## FontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体粗细。
 
@@ -757,7 +757,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## FoldStatus^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义设备的折叠状态。
 
@@ -776,7 +776,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## FocusDrawLevel^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 定义节点获焦框的绘制层级。
 
@@ -795,7 +795,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## FocusWrapMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 交叉轴方向键走焦模式枚举。
 
@@ -812,7 +812,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## GradientDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 线性渐变的方向。
 
@@ -836,7 +836,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## GestureCollectIntervention
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义手势和事件收集的干预操作类型，适用于手势和事件收集过程中需要按优先级保留或丢弃部分手势的场景。
 
@@ -858,7 +858,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## GestureShortcut
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 组件的智慧手势响应优先级枚举。
 
@@ -876,7 +876,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## SmartGestureAction
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 智慧手势操作类型枚举。
 
@@ -899,7 +899,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## OperateIntention
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 智慧手势原始操作意图枚举。
 
@@ -919,7 +919,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## HorizontalAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义子组件在水平方向上的对齐方式。
 
@@ -937,7 +937,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## HoverEffect^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义组件悬浮效果的类型。
 
@@ -954,7 +954,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## HitTestMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义触摸测试的响应逻辑及节点阻塞规则。
 > 说明
@@ -974,7 +974,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## HeightBreakpoint^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示窗口不同高宽比阈值下对应的高度断点枚举值。通过[getWindowHeightBreakpoint](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#getwindowheightbreakpoint13)返回。
 
@@ -994,7 +994,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## ImageFit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置图片填充效果。
 
@@ -1002,26 +1002,26 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 |名称|值|说明|
 |:----------------|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|Fill|0|不保持宽高比进行放大缩小，使得图片或视频充满显示边界，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/05to2EE6QqaL9KAoLI86KQ/zh-cn_image_0000002826634009.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4D165D0389685472D371CDBFF73B66A23558D3186E03E0DE497C3013EF8C4E2)|
-|Contain|1|保持宽高比进行缩小或者放大，使得图片或视频完全显示在显示边界内，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/bP2sFISjSrmrWgaI5_VpMg/zh-cn_image_0000002826514073.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=490B16B639C77678C1808F7C6F4685522754394F0293CA8A1FAC2E6953654DF0)|
-|Cover|2|保持宽高比进行缩小或者放大，使得图片或视频两边都大于或等于显示边界，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/1tr4V5URSkSWkX7SrFmueA/zh-cn_image_0000002798154072.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=C541602E593CEB98739185A8A6B8E6C7F299C01E82F64C4663A459CAF42E02F9)|
-|Auto|3|图片或视频会根据其自身尺寸和组件的尺寸进行适当缩放，以在保持比例的同时填充视图，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/SkuzOUP8QcaDg8hnQqImdQ/zh-cn_image_0000002797994142.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=694C3B45F2F75E412108A058C21B8B674B60D39F3AD1FF284EC08264E49B9915)|
-|None|5|保持原有尺寸进行显示，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/x4ajqnTXTquBZa_bZhhtCA/zh-cn_image_0000002826634011.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF504870112784D98C70E6E14572B7B47AD8D5F619233B1419E6C582B4FBF2B)|
-|ScaleDown|6|保持宽高比进行显示，图片或视频缩小或者保持不变，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/FAiw3bCHR3mGhMRAi5L3lg/zh-cn_image_0000002826514075.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=54605BC82B29683A0E13C553B613277DB37D1072F32207C0D57ACCCF3D701371)|
-|TOP_START^12+^|7|图片或视频显示在组件的顶部起始端，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/9vMq7wWnSTKWlYaDpUlDFw/zh-cn_image_0000002798154076.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE74EA2B1FBAB1CA9A5CC713CAA516ACD5F3979DE89127250BBC817873929353)|
-|TOP^12+^|8|图片或视频显示在组件的顶部横向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/kt3eoClKRzWVOET_gUdIrg/zh-cn_image_0000002797994144.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA4F122F81CEE997CAD63C58E557F0E6C6A859134FE95885B889191B406A4A80)|
-|TOP_END^12+^|9|图片或视频显示在组件的顶部尾端，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/8AEQwGdqS0qYDSTmPkxA_w/zh-cn_image_0000002826634013.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9A8FCE43B8317AC0A5F39EDE3C4F5974A7568BA908ACF18BED58999875657D4)|
-|START^12+^|10|图片或视频显示在组件的起始端纵向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/-eEmXzA2TU6hZgG-_JwhWw/zh-cn_image_0000002826514077.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=30290D1B0D1AE9F8BE9F00395C18F266E50448AC228FA178EFADDA5684605F06)|
-|CENTER^12+^|11|图片或视频显示在组件的横向和纵向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/AOcW2OC1TU2NS4W1qo_8FQ/zh-cn_image_0000002798154078.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=478F4C9B97F46F4E3443058E434E8D45C83B99EC9D40E7BD8EB3D436C39852CC)|
-|END^12+^|12|图片或视频显示在组件的尾端纵向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/lfM_GbBnSzGjtGuKtwh0yw/zh-cn_image_0000002797994146.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=20110193CA8F07AD7EA3208204B7B3C8DDB6B4AE9B194607F5B274CEB459965C)|
-|BOTTOM_START^12+^|13|图片或视频显示在组件的底部起始端，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/t4fMDoEPS46-eiQ4_BgUug/zh-cn_image_0000002826634015.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD0892FED1FC0DECC8D0C3E9B2B2C8F343A46213C0EC5F5CF14957D57665D91E)|
-|BOTTOM^12+^|14|图片或视频显示在组件的底部横向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ITOKGprcRf6biIlWi-P1tA/zh-cn_image_0000002826514079.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B038E431948C748D6D0557A6ADBCAB07C5C3CC90B97F3D1E88F986C9CD0C4AF3)|
-|BOTTOM_END^12+^|15|图片或视频显示在组件的底部尾端，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/4v51WOL0Q_G11v8el1ee7A/zh-cn_image_0000002798154080.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=10708F23A991C7748CEE9A6EC28EE37E4ADD9D9CA6DC72B414F7CB16F577A613)|
+|Fill|0|不保持宽高比进行放大缩小，使得图片或视频充满显示边界，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/mheKHcgAR7CH2h0Z6RtR8w/zh-cn_image_0000002829709409.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A742589D06E1F7C19F41AE61D41074194541EF89F345A6C147C1DAD0177E0A)|
+|Contain|1|保持宽高比进行缩小或者放大，使得图片或视频完全显示在显示边界内，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/zPsINIdPT-uxuZiSeC5L_w/zh-cn_image_0000002829749353.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B5398ECF995F04AC6EE5451B9106852DAF6DC58DE2FADC460A3BF8B8EA24D4A)|
+|Cover|2|保持宽高比进行缩小或者放大，使得图片或视频两边都大于或等于显示边界，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/EtFxnqIBSfSBZJHBLY-QUw/zh-cn_image_0000002801309502.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=899997699D008A97678E3A4E44D2CB5A23F636221B7B73139202181AF0638D2C)|
+|Auto|3|图片或视频会根据其自身尺寸和组件的尺寸进行适当缩放，以在保持比例的同时填充视图，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/vD6jYXs2RpiHfoTrab9QKQ/zh-cn_image_0000002801149556.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCB291FC0E0445247EE5E0AA71B2AA01C42853C8D2260A9CAE416DA54D74B36A)|
+|None|5|保持原有尺寸进行显示，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/RzvG9Yn5Qry3ynUIuF3L4Q/zh-cn_image_0000002829709411.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=90B7DB5E15F2EBE6AFA371A8D67E2CA8F04C60184225CCF471BE20458FF82A65)|
+|ScaleDown|6|保持宽高比进行显示，图片或视频缩小或者保持不变，对齐方式为水平居中。 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/WtZmyVt8RuKCQAUxytceJw/zh-cn_image_0000002829749355.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=5830AB9EEB62A4D3B9210609D04D55C39CE1B1DF10E9DA43FCABE7683DFC5234)|
+|TOP_START^12+^|7|图片或视频显示在组件的顶部起始端，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/3CZa6c55QLyFyleyABgZYQ/zh-cn_image_0000002801309504.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6017C7DBFC94D6160A28E945DE985BB8F93485748507D2F5C1509CAA2A825CA)|
+|TOP^12+^|8|图片或视频显示在组件的顶部横向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/nWgh_C5hTGWXRWV8RAfqGg/zh-cn_image_0000002801149558.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=35A2E62599C54284C214A148AE625409D24FB2D9E519E4ADC9E677BD08530FC8)|
+|TOP_END^12+^|9|图片或视频显示在组件的顶部尾端，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/1GN9TPh_RQyJ87t9PO6VPQ/zh-cn_image_0000002829709413.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D03C1394A6D806332CA994A609B8CA2F4E1C20F2C6DE4ADCD0FA98D7E50B0FA)|
+|START^12+^|10|图片或视频显示在组件的起始端纵向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/R4G9n_fpROCPCjWmZACpFQ/zh-cn_image_0000002829749357.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0772F193394A990055E4E9D744EC2B10350FB5DC44AC9671CEE8544842F6025)|
+|CENTER^12+^|11|图片或视频显示在组件的横向和纵向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/hAgwIKMnR4KTPmiylFoiqQ/zh-cn_image_0000002801309506.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4BEF5D8F523725E6B9B2A0E2F83E07F3B81DCF635452BC42DFAF3D0C736039B)|
+|END^12+^|12|图片或视频显示在组件的尾端纵向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/-QSczDTwQh-PJ1tCEm4eNA/zh-cn_image_0000002801149560.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=78022D83A700C6FF968F4F9717D8F375F6C33F06E201B08FDADA154F982ADE59)|
+|BOTTOM_START^12+^|13|图片或视频显示在组件的底部起始端，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/gWlvLTnVSZaAyD6rdc9csQ/zh-cn_image_0000002829709415.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CC2FA38853AAEF5EC24B796A73F1BFAA48424DAC6F685B189B50DC219ABA074)|
+|BOTTOM^12+^|14|图片或视频显示在组件的底部横向居中，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/kt0upvOcQeS8xx8EW2pClA/zh-cn_image_0000002829749359.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A2DBF512C73F9F6DF6975AE64B7B8E55E58B5F8C63145944156226632B6C673)|
+|BOTTOM_END^12+^|15|图片或视频显示在组件的底部尾端，且保持原有尺寸。 **卡片能力：** 从API version 12开始，该接口支持在ArkTS卡片中使用。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/SvhYZAsAQoCn17rNcO4c9Q/zh-cn_image_0000002801309508.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=90A523D8F66933D841A4E0819CD6B897FE052175E85B149108B8DA0C127656F9)|
 |MATRIX^15+^|16|配合[imageMatrix](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image#imagematrix15)使用，使图像在Image组件自定义位置显示，且保持原有尺寸。不支持svg图源。 **元服务API：** 从API version 15开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
 
 ## ItemAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义元素在容器中交叉轴的对齐方式。
 
@@ -1042,7 +1042,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## ImageRepeat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置图片重复样式。
 
@@ -1061,7 +1061,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## ImageSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置图片宽高效果。
 
@@ -1076,7 +1076,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## ImageSpanAlignment^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片基于行高的对齐方式。
 
@@ -1094,7 +1094,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## InteractionHand^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义事件是由左手点击触发还是右手点击触发。
 
@@ -1112,7 +1112,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## KeySource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义触发按键事件的设备类型。
 
@@ -1128,7 +1128,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## KeyType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义按键操作的状态类型。
 
@@ -1142,7 +1142,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## LineJoinStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 线条连接样式。
 
@@ -1160,7 +1160,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## LocalizedAlignment^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于支持align、[layoutGravity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#layoutgravity20)属性镜像特性的枚举类型。
 
@@ -1186,7 +1186,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## LineCapStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 线条端点样式。
 
@@ -1204,7 +1204,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## LineBreakStrategy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 折行规则。
 
@@ -1222,7 +1222,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## MouseButton^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义鼠标按键的类型。
 
@@ -1241,7 +1241,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## MouseAction^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义鼠标操作的动作类型。
 
@@ -1259,7 +1259,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## ModifierKey^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法修饰键类型。
 
@@ -1277,7 +1277,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## MarqueeUpdateStrategy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 跑马灯组件属性更新后，跑马灯的滚动策略。
 
@@ -1294,7 +1294,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## NestedScrollMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义嵌套滚动组件中的嵌套模式。
 
@@ -1313,7 +1313,7 @@ FontWeight是字重[fontWeight](https://developer.huawei.com/consumer/cn/doc/har
 
 ## Nullable<T>^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Nullable<T> = T | undefined
 
@@ -1332,7 +1332,7 @@ type Nullable<T> = T | undefined
 
 ## ObscuredReasons^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件内容的遮罩类型。
 
@@ -1348,7 +1348,7 @@ type Nullable<T> = T | undefined
 
 ## OptionWidthMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下拉菜单的宽度模式。
 
@@ -1365,7 +1365,7 @@ type Nullable<T> = T | undefined
 
 ## PlayMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 动画播放模式。
 
@@ -1384,7 +1384,7 @@ type Nullable<T> = T | undefined
 
 ## Placement^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 气泡显示的位置。
 
@@ -1409,7 +1409,7 @@ type Nullable<T> = T | undefined
 
 ## PixelRoundCalcPolicy^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件边界像素取整计算策略。
 
@@ -1429,7 +1429,7 @@ type Nullable<T> = T | undefined
 
 ## PageFlipMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示鼠标滚轮翻页模式。
 
@@ -1448,7 +1448,7 @@ type Nullable<T> = T | undefined
 
 ## PixelRoundMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定像素取整模式。
 
@@ -1467,7 +1467,7 @@ type Nullable<T> = T | undefined
 
 ## PresetFillType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 为不同响应式[栅格容器断点](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-grid-layout#栅格容器断点)指定列数。
 
@@ -1485,7 +1485,7 @@ type Nullable<T> = T | undefined
 
 ## RelateType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义子组件的填充方式。
 
@@ -1500,7 +1500,7 @@ type Nullable<T> = T | undefined
 
 ## ResponseRegionSupportedTool^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 触摸热区适用的输入工具类型。
 
@@ -1519,7 +1519,7 @@ type Nullable<T> = T | undefined
 
 ## ResponseType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单显示的触发方式。
 
@@ -1534,7 +1534,7 @@ type Nullable<T> = T | undefined
 
 ## RenderFit^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示宽高动画过程中组件内容的填充方式。
 
@@ -1548,22 +1548,22 @@ type Nullable<T> = T | undefined
 
 |名称|值|说明|
 |:--------------------------|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|CENTER|0|保持动画终态的内容大小，并且内容始终与组件保持中心对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/ybffioPkScS1D591CVkyyA/zh-cn_image_0000002797994148.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=F254CA684ED5993FDC93BD141943AD8D731C3C74483D93B71EC2B0680702A19F)|
-|TOP|1|保持动画终态的内容大小，并且内容始终与组件保持顶部中心对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/EAHfZqkrS9C10pFKxGSurA/zh-cn_image_0000002826634017.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C60BDDDF26280449E8B1CFC9419ADA022C29607545D5F5322AA4B5E14A2D83C)|
-|BOTTOM|2|保持动画终态的内容大小，并且内容始终与组件保持底部中心对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/hep6ktKiTXCydCXjV9uEKA/zh-cn_image_0000002826514081.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B62936DA73340138D48C99B01366EFA10C4043D57720E890E11E2A3A7D395A8E)|
-|LEFT|3|保持动画终态的内容大小，并且内容始终与组件保持左侧对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/UP_pv0n6T0aidmJGkNDDjA/zh-cn_image_0000002798154082.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E394FD3BB614E48E06F29D4E448691AF15B160152274497AF022F9778922F49)|
-|RIGHT|4|保持动画终态的内容大小，并且内容始终与组件保持右侧对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/DeobSRgKRoOim0Ph1zWwuw/zh-cn_image_0000002797994150.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=08F10BE0D7D668FD1A1495BDA1C54473CB4933DE5784D2EFBD8EBFE2E6C4C502)|
-|TOP_LEFT|5|保持动画终态的内容大小，并且内容始终与组件保持左上角对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/7-aWgy4JQ9KGCd0PIOqQrg/zh-cn_image_0000002826634019.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDD31494A3974EB90EBA3549D92F2312E9E191779FB62376CCE4A2BC9F7DAD6F)|
-|TOP_RIGHT|6|保持动画终态的内容大小，并且内容始终与组件保持右上角对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/bM0Re5ETQTKoHxdBbWTXYg/zh-cn_image_0000002826514083.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8BDA58F126DDF593E8637AD1F2697B739584CB8C1BA33BAAF3FDA28FC99EDF6)|
-|BOTTOM_LEFT|7|保持动画终态的内容大小，并且内容始终与组件保持左下角对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/sL1MGSkpT5K4MwqhRw6odg/zh-cn_image_0000002798154084.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FEC2864C99720E36B5CE01B3DDE6B0D64694F1CC82A4A1601956461CE1E0BB3)|
-|BOTTOM_RIGHT|8|保持动画终态的内容大小，并且内容始终与组件保持右下角对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/M9lstONORVaykICEaWYelg/zh-cn_image_0000002797994152.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DCA05228CFFE6E43E36E0E93551448478C39609839451BDD42416D24C7FB2AC)|
-|RESIZE_FILL|9|不考虑动画终态内容的宽高比，并且内容始终缩放到组件的大小。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/o11puZ1sTQqN-ZUQuyV3GA/zh-cn_image_0000002826634021.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=588C1C31F1CC4C1F47CFF261709A80E617EC6B172D834702FFCC8697EF7FFC00)|
-|RESIZE_CONTAIN|10|保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内，且与组件保持中心对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/d9p8eCNcTzSMv99YAg5_6Q/zh-cn_image_0000002826514085.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=286CBE62F05F5F43DD9FE3DD48CF3F07BD6F67F3B497F30434170246165792E1)|
-|RESIZE_CONTAIN_TOP_LEFT|11|保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内。当组件宽方向有剩余时，内容与组件保持左侧对齐，当组件高方向有剩余时，内容与组件保持顶部对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/VzcwE7yMTjaVwbSfDTP1fw/zh-cn_image_0000002798154086.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C3511A9B52132F6D752A8E03390765626F759DF0344C6C6A73A47D18179E154)|
-|RESIZE_CONTAIN_BOTTOM_RIGHT|12|保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内。当组件宽方向有剩余时，内容与组件保持右侧对齐，当组件高方向有剩余时，内容与组件保持底部对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/D71BegAfRyejV1S3lPI3jw/zh-cn_image_0000002797994154.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=30DDC2AF1333E7B94124F15D2F4C92A009C0AF1BDE8E62AFA876A44ED507BA93)|
-|RESIZE_COVER|13|保持动画终态内容的宽高比进行缩小或放大，使内容两边都大于或等于组件两边，且与组件保持中心对齐，显示内容的中间部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/nPGgL8KtQ72oetwQPge4mg/zh-cn_image_0000002826634023.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=4888D5E221928CCD9C5F0C15E3AB2D74D51DD87EF8A5AC2E3804428639D82562)|
-|RESIZE_COVER_TOP_LEFT|14|保持动画终态内容的宽高比进行缩小或放大，使内容的两边都恰好大于或等于组件两边。当内容宽方向有剩余时，内容与组件保持左侧对齐，显示内容的左侧部分。当内容高方向有剩余时，内容与组件保持顶部对齐，显示内容的顶侧部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Oap3TK5ZRbOwB65dguCXlw/zh-cn_image_0000002826514087.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=118E47B0A8F50AA509370F0AC49117A85B0D16D074B82E692DBC79357A521B4E)|
-|RESIZE_COVER_BOTTOM_RIGHT|15|保持动画终态内容的宽高比进行缩小或放大，使内容的两边都恰好大于或等于组件两边。当内容宽方向有剩余时，内容与组件保持右侧对齐，显示内容的右侧部分。当内容高方向有剩余时，内容与组件保持底部对齐，显示内容的底侧部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/i0xfAM1xR3W7QqW360UCXg/zh-cn_image_0000002798154088.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF59C2DCAD14E54B64B6D9114CEEBA68A3B6D6D1B3DC2EE791F52A7E69EC1465)|
+|CENTER|0|保持动画终态的内容大小，并且内容始终与组件保持中心对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/SFqEvgd6RyOurj2Zn_hWpw/zh-cn_image_0000002801149562.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6241F347A1987FC6DFF2BD2B94E7FDB8E801F35849FD51C1221857E98867742)|
+|TOP|1|保持动画终态的内容大小，并且内容始终与组件保持顶部中心对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/yN2Ii-1bSTatYYt2J7NRwQ/zh-cn_image_0000002829709417.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0A02E6B24D26F6D8ED940C71CA849E1650F9C75AA1F453E29A3AD6A752EAC4)|
+|BOTTOM|2|保持动画终态的内容大小，并且内容始终与组件保持底部中心对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/BYFWF9VFTTGPehTs8oNahg/zh-cn_image_0000002829749361.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4AFB026A4050E0C6EA31CEB4A6B781C129FF2CE07D95B0BEB883DBD2A2BF28)|
+|LEFT|3|保持动画终态的内容大小，并且内容始终与组件保持左侧对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/U3O3K0hcTz2hw_X9_XehuA/zh-cn_image_0000002801309510.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=501E1428672C96A9D22EA387892D2737677A67A4141113EEBE8F066EBD94232D)|
+|RIGHT|4|保持动画终态的内容大小，并且内容始终与组件保持右侧对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/1lScaWzIRtyHLWtIFyfMKQ/zh-cn_image_0000002801149564.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=E61C8EA7A1614E9D20B8D6040F2CE9514ACF0B6D602C18903A6489A542828527)|
+|TOP_LEFT|5|保持动画终态的内容大小，并且内容始终与组件保持左上角对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/KlTKlIzSS0iNOlAp0e9JHA/zh-cn_image_0000002829709419.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=2875640C2D8646669E944448795796BA70EE9E783576DA7AE5E2535BA78D586C)|
+|TOP_RIGHT|6|保持动画终态的内容大小，并且内容始终与组件保持右上角对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/B57Uz5jsRvePG3DEVfcMww/zh-cn_image_0000002829749363.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=09A24D2E8324DF86ECE02DB7520874F0C0C6F119DD64198465BF1AFD23F4AED4)|
+|BOTTOM_LEFT|7|保持动画终态的内容大小，并且内容始终与组件保持左下角对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/ahGnuStvTia2mr4JLoLvzQ/zh-cn_image_0000002801309512.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C8BF548A1EC22973CE22752509FEA21F573CB7395B5E2325EBC85169D90D1C9)|
+|BOTTOM_RIGHT|8|保持动画终态的内容大小，并且内容始终与组件保持右下角对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/vBdL0tVXSS-r2AuNdAm2fA/zh-cn_image_0000002801149566.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=42DAA6346D471E0CCB678A6C8E644EB6BDE90FA28E785B59814D4B9C4EDC4F98)|
+|RESIZE_FILL|9|不考虑动画终态内容的宽高比，并且内容始终缩放到组件的大小。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/dg2XcZ-WQjKemHgdEjIPDA/zh-cn_image_0000002829709421.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCB8C03D60111A8BCEBDB22730D8CA706346700794425AA1E5B6652A53C3B099)|
+|RESIZE_CONTAIN|10|保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内，且与组件保持中心对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/ChnP_8DgTje8ZC0fUbvhJg/zh-cn_image_0000002829749365.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=16759AE545AADACBFBA61346438CE4A40C87D7BD719049951D409FF3472596F0)|
+|RESIZE_CONTAIN_TOP_LEFT|11|保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内。当组件宽方向有剩余时，内容与组件保持左侧对齐，当组件高方向有剩余时，内容与组件保持顶部对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/mi8GwudtRWSpO-4FkjF9Cw/zh-cn_image_0000002801309514.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=670C744E84046F55CD173B30EEA82AD98A67A02EE85DFD9215ABE59CD3837D80)|
+|RESIZE_CONTAIN_BOTTOM_RIGHT|12|保持动画终态内容的宽高比进行缩小或放大，使内容完整显示在组件内。当组件宽方向有剩余时，内容与组件保持右侧对齐，当组件高方向有剩余时，内容与组件保持底部对齐。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/etQi4x8cTG6oy2Y2CQowcw/zh-cn_image_0000002801149568.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=81927ABDE1AAE9757C46234C926B1059114A578DC944B73743AD77B4AA0AA00E)|
+|RESIZE_COVER|13|保持动画终态内容的宽高比进行缩小或放大，使内容两边都大于或等于组件两边，且与组件保持中心对齐，显示内容的中间部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/QJRYHe6VRNeqeHI_GQQi-w/zh-cn_image_0000002829709423.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBDF4AA6064F4FB20400C497DCBB0F52850A32E1866849D2B838317B7314A598)|
+|RESIZE_COVER_TOP_LEFT|14|保持动画终态内容的宽高比进行缩小或放大，使内容的两边都恰好大于或等于组件两边。当内容宽方向有剩余时，内容与组件保持左侧对齐，显示内容的左侧部分。当内容高方向有剩余时，内容与组件保持顶部对齐，显示内容的顶侧部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/GnwZWRXEQcuEkrDnw_lJxg/zh-cn_image_0000002829749367.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F289B97C7CE5C667ECF8B32BB05E1D69E66AE6EE70DD3AE47C1BA6E075D7076)|
+|RESIZE_COVER_BOTTOM_RIGHT|15|保持动画终态内容的宽高比进行缩小或放大，使内容的两边都恰好大于或等于组件两边。当内容宽方向有剩余时，内容与组件保持右侧对齐，显示内容的右侧部分。当内容高方向有剩余时，内容与组件保持底部对齐，显示内容的底侧部分。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/FBEEn5D9SFecWYjgxbrJlw/zh-cn_image_0000002801309516.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=31F213E72CF16E1311A9CD2076F6A6A5B1E9F30E48581B2CA2D05393A5FA69FA)|
 
 > 说明
 >
@@ -1572,7 +1572,7 @@ type Nullable<T> = T | undefined
 
 ## RenderStrategy^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 定义组件绘制圆角的模式。
 
@@ -1591,7 +1591,7 @@ type Nullable<T> = T | undefined
 
 ## ScrollSource^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动操作的来源。
 
@@ -1614,7 +1614,7 @@ type Nullable<T> = T | undefined
 
 ## SharedTransitionEffectType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 动画类型。
 
@@ -1629,7 +1629,7 @@ type Nullable<T> = T | undefined
 
 ## TouchType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义触摸操作的触发状态类型。
 
@@ -1648,7 +1648,7 @@ type Nullable<T> = T | undefined
 
 ## TitleHeight^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置标题栏的推荐高度。
 
@@ -1663,7 +1663,7 @@ type Nullable<T> = T | undefined
 
 ## TransitionType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定该转场样式生效的场景。
 
@@ -1681,7 +1681,7 @@ type Nullable<T> = T | undefined
 
 ## CompetitionStrategy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 定义分发的事件是否为竞争手势，竞争场景下手势原始节点和目标节点只有一个节点会响应手势，非竞争场景下手势原始节点和目标节点可以同时响应。
 
@@ -1698,7 +1698,7 @@ type Nullable<T> = T | undefined
 
 ## TextAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本段落在水平方向的对齐方式。
 
@@ -1715,7 +1715,7 @@ type Nullable<T> = T | undefined
 
 ## TextOverflow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本超长时的显示方式。
 
@@ -1732,7 +1732,7 @@ type Nullable<T> = T | undefined
 
 ## TextDecorationType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 装饰线类型。
 
@@ -1751,7 +1751,7 @@ type Nullable<T> = T | undefined
 
 ## TextCase
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本大小写的样式。
 
@@ -1769,7 +1769,7 @@ type Nullable<T> = T | undefined
 
 ## TextHeightAdaptivePolicy^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本自适应布局调整字号的方式。
 
@@ -1787,7 +1787,7 @@ type Nullable<T> = T | undefined
 
 ## TextContentStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本框多态样式。
 
@@ -1804,7 +1804,7 @@ type Nullable<T> = T | undefined
 
 ## TextSelectableMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本可选择、可获焦状态。
 
@@ -1822,7 +1822,7 @@ type Nullable<T> = T | undefined
 
 ## TextDecorationStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 装饰线样式。
 
@@ -1842,7 +1842,7 @@ type Nullable<T> = T | undefined
 
 ## TipsAnchorType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 指定Tips跟随类型。
 
@@ -1859,7 +1859,7 @@ type Nullable<T> = T | undefined
 
 ## VerticalAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义子组件在垂直方向上的对齐格式。
 
@@ -1877,7 +1877,7 @@ type Nullable<T> = T | undefined
 
 ## Visibility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义组件的可见性及布局占位状态。
 
@@ -1895,7 +1895,7 @@ type Nullable<T> = T | undefined
 
 ## Week
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义星期枚举值。
 
@@ -1915,7 +1915,7 @@ type Nullable<T> = T | undefined
 
 ## WidthBreakpoint^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示窗口不同宽度阈值下对应的宽度断点枚举值。通过[getWindowWidthBreakpoint](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#getwindowwidthbreakpoint13)返回。
 
@@ -1937,7 +1937,7 @@ type Nullable<T> = T | undefined
 
 ## WordBreak^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 断行规则。
 
@@ -1954,7 +1954,7 @@ type Nullable<T> = T | undefined
 
 ## XComponentType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1969,7 +1969,7 @@ type Nullable<T> = T | undefined
 
 ## InputEventSubTypeMask
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 输入事件子类型掩码枚举，用于标识不同类型的输入事件子类型。
 
@@ -1999,7 +1999,7 @@ type Nullable<T> = T | undefined
 
 ## InputEventInterceptAction
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 输入事件拦截动作枚举，用于控制输入事件是否继续传递到UI框架，适用于需要按业务规则允许或阻止输入事件继续传递的场景。
 

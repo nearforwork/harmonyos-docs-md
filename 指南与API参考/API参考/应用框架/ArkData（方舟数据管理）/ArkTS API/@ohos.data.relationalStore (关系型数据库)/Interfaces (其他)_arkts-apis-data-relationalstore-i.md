@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## StoreConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 管理关系数据库配置。
 
@@ -32,7 +32,7 @@
 
 ## CryptoParam^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据库加密参数配置。此配置只有在StoreConfig的encrypt选项设置为true或密钥非空时有效。
 
@@ -49,7 +49,7 @@
 
 ## Asset^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 记录资产附件（文件、图片、视频等类型文件）的相关信息。
 
@@ -67,7 +67,7 @@
 
 ## ChangeInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 记录端云同步过程详情。
 
@@ -83,7 +83,7 @@
 
 ## DistributedConfig^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 记录表的分布式配置信息。
 
@@ -102,7 +102,7 @@
 
 ## Statistic^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述数据库表的端云同步过程的统计信息。
 
@@ -117,7 +117,7 @@
 
 ## TableDetails^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述数据库表执行端云同步任务上传和下载的统计信息。
 
@@ -130,7 +130,7 @@
 
 ## ProgressDetails^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述数据库整体执行端云同步任务上传和下载的统计信息。
 
@@ -145,7 +145,7 @@
 
 ## CloudSyncConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 云同步配置信息。
 
@@ -163,7 +163,7 @@
 
 ## SqlExecutionInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述数据库执行的SQL语句的统计信息。
 
@@ -179,7 +179,7 @@
 
 ## SqlInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 描述数据库执行的SQL语句的详细信息。
 
@@ -192,7 +192,7 @@
 
 ## ExceptionMessage^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 描述数据库执行的SQL语句的错误信息。
 
@@ -206,7 +206,7 @@
 
 ## TransactionOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事务对象的配置信息。
 
@@ -218,7 +218,7 @@
 
 ## pluginLibs的使用约束和示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **使用约束：**
 
@@ -291,7 +291,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ReturningConfig^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 指定returning相关接口操作后需要返回的字段名列表和结果集中允许包含的最大记录数。
 
@@ -306,7 +306,7 @@ export default class EntryAbility extends UIAbility {
 
 ## Result^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 记录受影响的数据行数量和结果集。
 
@@ -321,7 +321,7 @@ export default class EntryAbility extends UIAbility {
 
 ## SyncResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示设备同步结果。
 

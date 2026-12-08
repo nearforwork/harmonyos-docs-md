@@ -1,6 +1,6 @@
 # 文件管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -10,11 +10,11 @@
 
 ## 基础文件IO错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 13900001 操作不允许
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -38,7 +38,7 @@ Operation not permitted
 
 ### 13900002 没有这个文件或目录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -74,7 +74,7 @@ No such file or directory
 
 ### 13900003 没有这样的进程
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -96,7 +96,7 @@ No such process
 
 ### 13900004 系统调用被中断
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -118,7 +118,7 @@ Interrupted system call
 
 ### 13900005 I/O错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -148,7 +148,7 @@ I/O错误。
 
 ### 13900006 没有这个设备或地址
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -168,7 +168,7 @@ No such device or address
 
 ### 13900007 参数列表太长
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Arg list too long
 
 ### 13900008 异常的文件描述符
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -212,7 +212,7 @@ Bad file descriptor
 
 ### 13900009 没有子进程
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -232,7 +232,7 @@ No child processes
 
 ### 13900010 资源暂时不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -252,7 +252,7 @@ Try again
 
 ### 13900011 内存溢出
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -274,7 +274,7 @@ Out of memory
 
 ### 13900012 拒绝许可
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -300,7 +300,7 @@ Permission denied
 
 ### 13900013 错误的地址
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -320,7 +320,7 @@ Bad address
 
 ### 13900014 设备或资源忙
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -340,7 +340,7 @@ Device or resource busy
 
 ### 13900015 文件存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -360,7 +360,7 @@ File exists
 
 ### 13900016 无效的交叉链接
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -380,7 +380,7 @@ Cross-device link
 
 ### 13900017 设备不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -400,7 +400,7 @@ No such device
 
 ### 13900018 不是一个目录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -420,7 +420,7 @@ Not a directory
 
 ### 13900019 是一个目录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -440,7 +440,7 @@ Is a directory
 
 ### 13900020 无效的参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -460,7 +460,7 @@ Invalid argument
 
 ### 13900021 打开太多的文件描述符
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -480,7 +480,7 @@ File table overflow
 
 ### 13900022 打开的文件过多
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -500,7 +500,7 @@ Too many open files
 
 ### 13900023 文本文件忙
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -520,7 +520,7 @@ Text file busy
 
 ### 13900024 文件太大
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -540,7 +540,7 @@ File too large
 
 ### 13900025 设备上没有空间
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -560,7 +560,7 @@ No space left on device
 
 ### 13900026 非法移位
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -580,7 +580,7 @@ Illegal seek
 
 ### 13900027 只读文件系统
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -600,7 +600,7 @@ Read-only file system
 
 ### 13900028 太多的链接
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -620,7 +620,7 @@ Too many links
 
 ### 13900029 资源死锁错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -640,7 +640,7 @@ Resource deadlock would occur
 
 ### 13900030 文件名太长
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -660,7 +660,7 @@ Filename too Long
 
 ### 13900031 功能没有实现
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -680,7 +680,7 @@ Function not implemented
 
 ### 13900032 目录非空
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -700,7 +700,7 @@ Directory not empty
 
 ### 13900033 符号链接层次太多
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -720,7 +720,7 @@ Too many symbolic links encountered
 
 ### 13900034 操作被阻塞
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -740,7 +740,7 @@ Operation would block
 
 ### 13900035 请求描述符无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -760,7 +760,7 @@ Invalid request descriptor
 
 ### 13900036 设备不是字符流
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -780,7 +780,7 @@ Device not a stream
 
 ### 13900037 无可用数据
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -800,7 +800,7 @@ No data available
 
 ### 13900038 对于定义的数据类型，值太大
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -820,7 +820,7 @@ Value too large for defined data type
 
 ### 13900039 文件描述符在异常状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -840,7 +840,7 @@ File descriptor in bad state
 
 ### 13900040 应该重新启动被中断的系统调用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -860,7 +860,7 @@ Interrupted system call should be restarted
 
 ### 13900041 超出磁盘配额
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -880,7 +880,7 @@ Quota exceeded
 
 ### 13900042 未知错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -902,7 +902,7 @@ Unknown error
 
 ### 13900043 没有可用的锁
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -922,7 +922,7 @@ No record is locks available
 
 ### 13900044 网络无法访问
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -942,7 +942,7 @@ Network is unreachable
 
 ### 13900045 连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -964,7 +964,7 @@ Connection failed
 
 ### 13900046 软件造成连接中断
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -986,7 +986,7 @@ Software caused connection abort
 
 ### 13900050 内部资源错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1006,7 +1006,7 @@ Internal resource error.
 
 ### 13900051 缓冲区读写越界
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1028,7 +1028,7 @@ mmap缓冲区读写越界。
 
 ### 13900052 mmap缓冲区已释放
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1052,7 +1052,7 @@ mmap缓冲区已释放。
 
 ### 13900053 mmap缓冲区只读
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1072,7 +1072,7 @@ mmap缓冲区只读。
 
 ### 13900054 mmap缓冲区不可访问
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1092,7 +1092,7 @@ mmap缓冲区不可访问。
 
 ### 13900055 mmap映射类型不支持该操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1112,7 +1112,7 @@ mmap映射类型不支持该操作。
 
 ### 13900056 mmap不支持映射此文件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1132,11 +1132,11 @@ mmap不支持映射此文件。
 
 ## 用户数据管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 14000001 文件名非法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1156,7 +1156,7 @@ Invalid file name
 
 ### 14000002 非法URI
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1176,7 +1176,7 @@ URI不合法。
 
 ### 14000003 文件后缀非法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1196,7 +1196,7 @@ Invalid file name extension
 
 ### 14000004 文件已进入回收站
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1216,7 +1216,7 @@ File already in the recycle bin
 
 ### 14000011 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1236,7 +1236,7 @@ System inner fail
 
 ### 14000014 成员名非法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1256,7 +1256,7 @@ Member is not a valid PhotoKey
 
 ### 14000016 操作类型不支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1298,11 +1298,11 @@ Operation Not Support
 
 ## 空间统计错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 13600001 IPC通信失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1322,7 +1322,7 @@ IPC通信失败。
 
 ### 13600002 文件系统类型不支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1342,7 +1342,7 @@ File system not supported
 
 ### 13600003 挂载失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1362,7 +1362,7 @@ Mount failed
 
 ### 13600004 卸载失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1382,7 +1382,7 @@ Unmount failed
 
 ### 13600005 卷状态错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1402,7 +1402,7 @@ Incorrect volume state
 
 ### 13600006 创建目录或者节点失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1422,7 +1422,7 @@ Failed to create the directory or node
 
 ### 13600007 删除目录或者节点失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1442,7 +1442,7 @@ Failed to delete the directory or node
 
 ### 13600008 操作对象不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1466,7 +1466,7 @@ No such object
 
 ### 13600009 用户id超出范围
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1486,7 +1486,7 @@ User ID out of range
 
 ### 13600010 输入参数非法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1506,7 +1506,7 @@ The input parameter is invalid.
 
 ### 13600011 上报指定业务空间占用失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1526,7 +1526,7 @@ Failed to report the specified business space usage.
 
 ### 13600012 查询指定业务空间占用失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1546,7 +1546,7 @@ Failed to query the specified business space usage.
 
 ### 13600013 查询所有业务空间占用情况失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1566,7 +1566,7 @@ Failed to query all business space usage.
 
 ### 13600015 获取磁盘空间占用信息失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1586,7 +1586,7 @@ Failed to traverse the query data partition directory.
 
 ### 13600016 获取文件系统inode数失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1606,7 +1606,7 @@ Failed to query the inode information of the data partition.
 
 ### 13600017 获取当前应用的inode占用量失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1626,7 +1626,7 @@ Failed to query the inode information of the application.
 
 ### 13600018 查询系统数据大小失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1646,7 +1646,7 @@ Failed to query the system data size.
 
 ### 13600021 获取分区表失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1670,7 +1670,7 @@ Get partition table failed.
 
 ### 13600022 创建分区失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1698,7 +1698,7 @@ Create partition failed.
 
 ### 13600023 删除分区失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1722,7 +1722,7 @@ Delete partition failed.
 
 ### 13600024 光盘为空
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1744,7 +1744,7 @@ Empty disc.
 
 ### 13600025 写入ISO文件失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1772,7 +1772,7 @@ Failed to write the ISO file.
 
 ### 13600026 擦除操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1792,7 +1792,7 @@ Erase operation failed.
 
 ### 13600027 源数据未找到
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1816,7 +1816,7 @@ Source data not found.
 
 ### 13600028 刻录操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1844,7 +1844,7 @@ Burn operation failed.
 
 ### 13600029 无正在进行的操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1864,7 +1864,7 @@ No ongoing operation.
 
 ### 13600030 校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1892,7 +1892,7 @@ Verification failed.
 
 ### 13600031 数据不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1916,7 +1916,7 @@ Data mismatch.
 
 ### 13600032 格式化分区失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1940,11 +1940,11 @@ Format partition failed.
 
 ## 公共文件访问错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 14300001 IPC通信失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1966,7 +1966,7 @@ IPC通信失败。
 
 ### 14300002 URI格式错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1986,7 +1986,7 @@ URI格式错误。
 
 ### 14300003 查询server端ability信息失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2006,7 +2006,7 @@ BMS接口异常。
 
 ### 14300004 js-server实际返回的结果异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2026,7 +2026,7 @@ server端返回值检查。
 
 ### 14300005 notify注册失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2048,7 +2048,7 @@ notify注册失败。
 
 ### 14300006 notify移除失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2070,7 +2070,7 @@ notify移除失败。
 
 ### 14300007 notify代理初始化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2090,7 +2090,7 @@ notify代理初始化失败。
 
 ### 14300008 js-server端通知代理失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2112,11 +2112,11 @@ js-server端通知代理失败。
 
 ## 端云同步错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 22400001 云端状态未ready
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2136,7 +2136,7 @@ Cloud status not ready
 
 ### 22400002 网络不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2152,7 +2152,7 @@ Network unavailable
 
 ### 22400003 告警电量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2168,7 +2168,7 @@ Low battery level
 
 ### 22400004 入参请求超过最大限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2184,7 +2184,7 @@ Exceeded the maximum limit
 
 ### 22400005 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2206,7 +2206,7 @@ Inner error
 
 ### 22400006 已经有同类型任务正在运行
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2222,7 +2222,7 @@ The same task is already in progress
 
 ### 22400007 指定用于替换原始文件的历史版本文件不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

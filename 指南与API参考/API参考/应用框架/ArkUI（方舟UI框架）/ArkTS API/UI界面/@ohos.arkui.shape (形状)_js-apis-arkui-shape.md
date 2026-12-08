@@ -1,6 +1,6 @@
 # @ohos.arkui.shape (形状)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @ohos.arkui.shape模块提供了CircleShape、EllipseShape、PathShape、RectShape等多种形状定义，用于在[clipShape](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sharp-clipping#clipshape12)和[maskShape](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sharp-clipping#maskshape12)接口中传入对应的形状，实现对组件的裁剪和遮罩效果。适用于需要将组件裁剪为圆形、椭圆、矩形等特定形状，或通过形状遮罩实现视觉效果的场景，如头像裁剪、图标遮罩等。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { CircleShape, EllipseShape, PathShape, RectShape } from '@kit.ArkUI';
@@ -19,7 +19,7 @@ import { CircleShape, EllipseShape, PathShape, RectShape } from '@kit.ArkUI';
 
 ## CircleShape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于clipShape和maskShape接口的圆形形状。
 
@@ -33,7 +33,7 @@ import { CircleShape, EllipseShape, PathShape, RectShape } from '@kit.ArkUI';
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: ShapeSize)
 
@@ -53,7 +53,7 @@ constructor(options?: ShapeSize)
 
 ## EllipseShape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于clipShape和maskShape接口的椭圆形状。
 
@@ -67,7 +67,7 @@ constructor(options?: ShapeSize)
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: ShapeSize)
 
@@ -87,7 +87,7 @@ constructor(options?: ShapeSize)
 
 ## PathShape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于clipShape和maskShape接口的路径形状，继承自[CommonShapeMethod](#commonshapemethod)。
 
@@ -99,7 +99,7 @@ constructor(options?: ShapeSize)
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: PathShapeOptions)
 
@@ -119,7 +119,7 @@ constructor(options?: PathShapeOptions)
 
 ### commands
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 commands(commands: string): PathShape
 
@@ -150,7 +150,7 @@ commands(commands: string): PathShape
 
 ## RectShape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于clipShape和maskShape接口的矩形形状。
 
@@ -164,7 +164,7 @@ commands(commands: string): PathShape
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: RectShapeOptions | RoundRectShapeOptions)
 
@@ -189,7 +189,7 @@ constructor(options?: RectShapeOptions | RoundRectShapeOptions)
 
 ### radiusWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radiusWidth(rWidth: number | string): RectShape
 
@@ -215,7 +215,7 @@ radiusWidth(rWidth: number | string): RectShape
 
 ### radiusHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radiusHeight(rHeight: number | string): RectShape
 
@@ -241,7 +241,7 @@ radiusHeight(rHeight: number | string): RectShape
 
 ### radius
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radius(radius: number | string | Array<number | string>): RectShape
 
@@ -267,7 +267,7 @@ radius(radius: number | string | Array<number | string>): RectShape
 
 ## ShapeSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 形状的大小参数。
 
@@ -284,7 +284,7 @@ radius(radius: number | string | Array<number | string>): RectShape
 
 ## PathShapeOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PathShape的构造函数参数。
 
@@ -300,7 +300,7 @@ PathShape的构造函数参数。
 
 ## RectShapeOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RectShape 的构造函数参数。
 
@@ -318,7 +318,7 @@ RectShape 的构造函数参数。
 
 ## RoundRectShapeOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RectShape 带有圆角半径的构造函数参数。
 
@@ -337,7 +337,7 @@ RectShape 带有圆角半径的构造函数参数。
 
 ## BaseShape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[CommonShapeMethod](#commonshapemethod)。
 
@@ -349,7 +349,7 @@ RectShape 带有圆角半径的构造函数参数。
 
 ### width
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 width(width: Length): T
 
@@ -375,7 +375,7 @@ width(width: Length): T
 
 ### height
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 height(height: Length): T
 
@@ -401,7 +401,7 @@ height(height: Length): T
 
 ### size
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 size(size: SizeOptions): T
 
@@ -431,7 +431,7 @@ size(size: SizeOptions): T
 
 ## CommonShapeMethod
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供形状的偏移、填充和位置设置等通用方法的基类。
 
@@ -443,7 +443,7 @@ size(size: SizeOptions): T
 
 ### offset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 offset(offset: Position): T
 
@@ -473,7 +473,7 @@ offset(offset: Position): T
 
 ### fill
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fill(color: ResourceColor): T
 
@@ -499,7 +499,7 @@ fill(color: ResourceColor): T
 
 ### position
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 position(position: Position): T
 
@@ -525,7 +525,7 @@ position(position: Position): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过[clipShape](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sharp-clipping#clipshape12)和[maskShape](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sharp-clipping#maskshape12)将图片裁剪和遮罩成不同形状。
 
@@ -568,5 +568,5 @@ struct ShapeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/hhE1hf3FTSKSgSxfTPO-UA/zh-cn_image_0000002826513223.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F23E66DC3D7A429AA7BEF1BD2C7D7B8666A66423FEE66888E8C0CC4D7B3A376)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/XkT6zyKDQdmFU-eHbDjmdw/zh-cn_image_0000002829748509.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=532296EC93636A3743369353FFD73CA54EA417AE2C5F410567CB4E8F2B1CE0EF)
 

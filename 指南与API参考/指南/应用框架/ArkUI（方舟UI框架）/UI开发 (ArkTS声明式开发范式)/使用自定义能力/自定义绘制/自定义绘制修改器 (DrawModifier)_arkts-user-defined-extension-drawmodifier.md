@@ -15,7 +15,7 @@ declare class DrawModifier {
 
   drawFront?(drawContext: DrawContext): void;
 
-  drawForeground?(drawContext: DrawContext): void;
+  drawForeground(drawContext: DrawContext): void;
 
   drawOverlay(drawContext: DrawContext): void;
 
@@ -25,7 +25,7 @@ declare class DrawModifier {
 
 DrawModifier可设置遮罩层前景（[drawOverlay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-draw-modifier#drawoverlay23)）、前景（[drawForeground](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-draw-modifier#drawforeground20)）、内容前景（[drawFront](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-draw-modifier#drawfront)）、内容（[drawContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-draw-modifier#drawcontent)）和内容背景（[drawBehind](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-draw-modifier#drawbehind)）的绘制方法，开发者需要重载这些方法，并通过[Canvas](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-drawing-customization-on-canvas)的接口进行自定义绘制。自定义绘制层级图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/mvc_jwcAQUOEzYh7ThXlMg/zh-cn_image_0000002826631501.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF1254364AE751656D21A962CF4FB5DF9F86683ABB26BE828B2C6D53528ECCDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/uZQ-lONcTOqtBsKi9hokBw/zh-cn_image_0000002829706891.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FD3223E3FFE3CFB480883757242568894130F466ADDF701BC82681EC2D88467)
 
 DrawModifier还提供主动触发重绘的方法[invalidate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-draw-modifier#invalidate)，该接口开发者无需也无法重载，调用会触发所绑定组件的重绘。
 > 说明
@@ -172,7 +172,7 @@ struct DrawModifierExample {
       end: 2
     });
     this.drawAnimator.onFrame = (value: number) => {
-      hilog.info(LOG_PRINT_DOMAIN, PREFIX, 'frame value = %{public}', value);
+      hilog.info(LOG_PRINT_DOMAIN, PREFIX, 'frame value = %{public}d', value);
       const tempModifier = self.modifier as MyFullDrawModifier | MyFrontDrawModifier;
       tempModifier.scaleX = Math.abs(value - 1);
       tempModifier.scaleY = Math.abs(value - 1);
@@ -245,7 +245,7 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/lpHUNY13Td2EfR4ovdP4ow/zh-cn_image_0000002826511561.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EE5846B14444761818BF2280A1BB5A1CF57C230C06D8773391DAFF8AA842B28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/7PcRvcmaTTaom-sAdKzGwQ/zh-cn_image_0000002829746835.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DC77118AF4F074C9E2BCAFDAE2B89A25C55B3C29AF73493EAE5CEDD416CCA09)
 
 ## 通过drawForeground进行自定义绘制
 
@@ -310,7 +310,7 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/feK17sYKSSSbtu8p-W87pw/zh-cn_image_0000002798151562.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=09C43BCAC7EFF76791650327B3F68AFB62693376669FE8900256E481F693535F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/AHEHGa59RCSyUAD8egVaxw/zh-cn_image_0000002801306982.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=854DE608806F966412E33CD15D82DE6DF465E7076B489B722430E67BF08F02C4)
 
 ## 调整自定义绘制Canvas的变换矩阵
 
@@ -409,7 +409,7 @@ class MyDrawModifier extends DrawModifier {
 @Component
 struct Index {
   myDrawModifier: MyDrawModifier = new MyDrawModifier();
-  myDrawModifier1: MyDrawModifier = new MyDrawModifier1();
+  myDrawModifier1: MyDrawModifier1 = new MyDrawModifier1();
 
   build() {
     Row() {
@@ -433,5 +433,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/cRqhmersSMaImsXGW721wg/zh-cn_image_0000002797991634.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FC253ACBC7BA1CCFE710C01E66317AE5F2C7071755170C2EB3FB75A9203A4A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/CEoRSxRoTZuTjxRmE3f5ug/zh-cn_image_0000002801147038.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3EAE04306DC393117C3E530D594749C73FA67767BCCA7E164B3A6799BE17D7)
 

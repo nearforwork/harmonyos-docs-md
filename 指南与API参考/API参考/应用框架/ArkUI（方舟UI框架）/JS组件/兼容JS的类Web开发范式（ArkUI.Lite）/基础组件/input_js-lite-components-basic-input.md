@@ -1,6 +1,6 @@
 # input
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 交互式组件，包括单选框，多选框，按钮。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:------|:------|:-----|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -30,7 +30,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 * 当input类型为checkbox、radio时，支持如下事件：
 
@@ -51,7 +51,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:------------------------------|:--------------------------|:----------------------|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -73,7 +73,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 1. type为button
 
@@ -98,7 +98,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/U9wvtztKRrKiBw4QiaAeSw/zh-cn_image_0000002826634277.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=E17156A4898508A5AA7F5A0EEC48F04DC7A3C47A01EA013C2826A14C79F8D50A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YAA3f5_VQXqMMlzpt2aFeQ/zh-cn_image_0000002829709669.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDEF791BA3872F966B79F332D8B4C2034F0B1D6500D5A787BA7DEBC2EF61FF40)
 2. type为checkbox
 
    ```html
@@ -139,7 +139,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/nf1eZeZLSGK-z4rICfKqIg/zh-cn_image_0000002826514339.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A3F54C3CECA013B24E0723A24A1EAD2B52748ED8114C18ACEFC67E6F935EC5F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/BvMXymzuRNiPUSuXkBwj6Q/zh-cn_image_0000002829749615.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=92DA7DF2E33F6F51DAF6270BFBBE1C9A30E081301D864432DE10AF1670A70B13)
 3. type为radio
 
    ```html
@@ -183,5 +183,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/1HEQ1bkoTIiXSAg7IXDEjQ/zh-cn_image_0000002798154340.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=C18094935BE560C7C4D3EF4CA7C55B0DF50E456C9FBD2C76C1355F0387466FFF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/3kGt6tX0QjiHaRrI9UbQYg/zh-cn_image_0000002801309762.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7A5C31905776A77CC9CD380706B3188F8BDC48D2ED4495871A7866DCD3C509E)
 

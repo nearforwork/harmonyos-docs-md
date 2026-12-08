@@ -1,6 +1,6 @@
 # OH_AuxiliaryPictureInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 struct OH_AuxiliaryPictureInfo
@@ -9,7 +9,7 @@ typedef struct OH_AuxiliaryPictureInfo OH_AuxiliaryPictureInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AuxiliaryPictureInfo结构体类型，用于执行AuxiliaryPictureInfo相关操作。
 

@@ -1,6 +1,6 @@
 # 系统定义的公共事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本文档提供了系统定义的公共事件清单。
 
@@ -11,11 +11,11 @@
 
 ## Ability Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_PACKAGE_RESTARTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用户重启应用包并终止其所有进程。
 
@@ -32,7 +32,7 @@
 
 ### COMMON_EVENT_PACKAGE_DATA_CLEARED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用户清除应用包数据。
 
@@ -49,7 +49,7 @@
 
 ### COMMON_EVENT_QUICK_FIX_APPLY_RESULT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示快速修复应用。
 
@@ -66,7 +66,7 @@
 
 ### COMMON_EVENT_QUICK_FIX_REVOKE_RESULT^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示撤销快速修复。
 
@@ -80,7 +80,7 @@
 
 ### COMMON_EVENT_PACKAGE_ADDED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备上已安装新应用包的公共事件的动作。
 
@@ -97,7 +97,7 @@
 
 ### COMMON_EVENT_PACKAGE_REMOVED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示已从设备卸载已安装的应用程序，但应用程序数据保留的公共事件的操作。
 
@@ -114,7 +114,7 @@
 
 ### COMMON_EVENT_BUNDLE_REMOVED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示现有的应用程序包从设备中移除的事件。
 
@@ -126,7 +126,7 @@
 
 ### COMMON_EVENT_PACKAGE_FULLY_REMOVED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示现有的应用程序包从设备上完全删除的事件。
 
@@ -138,7 +138,7 @@
 
 ### COMMON_EVENT_PACKAGE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示应用包已更改的公共事件的动作（例如，包中的组件已启用或禁用）。
 
@@ -155,7 +155,7 @@
 
 ### COMMON_EVENT_PACKAGE_CACHE_CLEARED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用户清除应用包缓存数据的公共事件的动作。
 
@@ -172,7 +172,7 @@
 
 ### COMMON_EVENT_PACKAGES_SUSPENDED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示包已经被挂起。
 
@@ -184,7 +184,7 @@
 
 ### COMMON_EVENT_MY_PACKAGE_SUSPENDED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）发送到已被系统挂起的包。
 
@@ -196,7 +196,7 @@
 
 ### COMMON_EVENT_MY_PACKAGE_UNSUSPENDED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）发送到已被系统解除挂起的包。
 
@@ -208,7 +208,7 @@
 
 ### COMMON_EVENT_MANAGE_PACKAGE_STORAGE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通知用户低内存状态并且应该启动包管理。
 
@@ -220,7 +220,7 @@
 
 ### COMMON_EVENT_SKILL_CHANGED
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示设备上应用的skill发生变化的公共事件。
 
@@ -241,11 +241,11 @@
 
 ## Account Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_MINORSMODE_ON^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用户开启未成年人模式。
 
@@ -261,7 +261,7 @@
 
 ### COMMON_EVENT_MINORSMODE_OFF^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用户关闭未成年人模式。
 
@@ -277,11 +277,11 @@
 
 ## ArkData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_DATA_SHARE_READY^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示datashare服务可用。
 
@@ -297,11 +297,11 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ## ArkUI
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_SPLIT_SCREEN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示分屏行为的公共事件。
 
@@ -317,11 +317,11 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ## Background Tasks Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_DEVICE_IDLE_MODE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备上待机状态变化，触发公共事件发布动作。
 
@@ -335,11 +335,11 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ## Basic Services Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_USB_STATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示USB设备状态发生变化。
 
@@ -353,7 +353,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_USB_PORT_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提示用户设备的USB端口状态发生改变。
 
@@ -367,7 +367,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_USB_DEVICE_ATTACHED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当用户设备作为USB主机时，提示USB设备已挂载。
 
@@ -381,7 +381,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_USB_DEVICE_DETACHED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当用户设备作为USB主机时，提示USB设备被卸载。
 
@@ -395,7 +395,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_TIME_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置系统时间的公共事件的动作。
 
@@ -409,7 +409,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_TIME_TICK
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示系统时间更改的公共事件的动作。
 
@@ -423,7 +423,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_TIMEZONE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示系统时区更改的公共事件的动作。
 
@@ -437,7 +437,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_USER_INFO_UPDATED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用户信息已更新。
 
@@ -453,7 +453,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_USER_UNLOCKED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备重启后解锁时，当前用户的凭据加密存储已解锁的公共事件的动作。
 
@@ -467,7 +467,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_DISTRIBUTED_ACCOUNT_LOGIN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示分布式账号登录成功的动作。
 
@@ -485,7 +485,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_DISTRIBUTED_ACCOUNT_LOGOUT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示分布式账号登出成功的动作。
 
@@ -503,7 +503,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_DISTRIBUTED_ACCOUNT_TOKEN_INVALID
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示分布式账号token令牌无效的动作。
 
@@ -521,7 +521,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_DISTRIBUTED_ACCOUNT_LOGOFF
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示分布式账号注销的动作。
 
@@ -539,7 +539,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_SCREEN_LOCKED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示屏幕锁定的公共事件。
 
@@ -555,7 +555,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_SCREEN_UNLOCKED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示屏幕解锁的公共事件。
 
@@ -571,7 +571,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_USER_PRESENT^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用户解锁设备的公共事件的动作。
 
@@ -587,7 +587,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BATTERY_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示电池充电状态、电平和其他信息发生变化的公共事件的动作。
 
@@ -601,7 +601,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BATTERY_LOW
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示电池电量低的公共事件的动作。
 
@@ -615,7 +615,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BATTERY_OKAY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示电池退出低电量状态的公共事件的动作。
 
@@ -629,7 +629,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_POWER_CONNECTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备连接到外部电源的公共事件的动作。
 
@@ -643,7 +643,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_POWER_DISCONNECTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备与外部电源断开的公共事件的动作。
 
@@ -657,7 +657,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_DISCHARGING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示系统停止为电池充电的公共事件的动作。
 
@@ -671,7 +671,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_CHARGING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示系统开始为电池充电的公共事件的动作。
 
@@ -685,7 +685,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_CHARGE_IDLE_MODE_CHANGED^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备进入充电空闲模式的公共事件的动作。
 
@@ -699,7 +699,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_SHUTDOWN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备正在关闭并将继续最终关闭的公共事件的操作。
 
@@ -713,7 +713,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_SCREEN_OFF
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示由电源服务发起的设备灭屏完成的普通事件的动作。
 
@@ -727,7 +727,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_SCREEN_ON
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示由电源服务发起的设备亮屏完成的普通事件的动作。
 
@@ -741,7 +741,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_POWER_SAVE_MODE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示系统节能模式更改的公共事件的动作。
 
@@ -755,7 +755,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_THERMAL_LEVEL_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备热状态的公共事件的动作。
 
@@ -769,7 +769,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_ENTER_FORCE_SLEEP^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备即将进入强制睡眠模式的公共事件的动作。
 
@@ -783,7 +783,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_EXIT_FORCE_SLEEP^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备退出强制睡眠模式的公共事件的动作。
 
@@ -797,7 +797,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_ENTER_HIBERNATE^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备即将进入休眠模式的公共事件的动作。
 
@@ -811,7 +811,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_EXIT_HIBERNATE^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备退出休眠模式的公共事件的动作。
 
@@ -825,7 +825,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_VOLUME_DECRYPTED
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示设备上的特定卷已被解密。
 
@@ -841,7 +841,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_VOLUME_ENCRYPTED
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示设备上的特定卷已被加密。
 
@@ -857,7 +857,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_VOLUME_ENCRYPTION_POLICY_SET
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示设备上的特定卷已设置其加密策略。
 
@@ -873,11 +873,11 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ## Connectivity Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_BLUETOOTH_HANDSFREE_AG_CONNECT_STATE_CHANGE^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示蓝牙HFP AG连接状态变化的公共事件的操作。
 
@@ -891,7 +891,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSOURCE_CONNECT_STATE_CHANGE^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示蓝牙A2DP Source连接状态变化的公共事件的操作。
 
@@ -905,7 +905,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSOURCE_AVRCP_CONNECT_STATE_CHANGE^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示蓝牙AVRCP连接状态变化的公共事件的操作。
 
@@ -919,7 +919,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSOURCE_CODEC_VALUE_CHANGE^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示蓝牙媒体编解码器变化的公共事件的操作。
 
@@ -933,7 +933,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSOURCE_PLAY_STATE_CHANGE^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 表示蓝牙媒体A2DP播放状态变化的公共事件的操作。
 
@@ -947,7 +947,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BLUETOOTH_SCO_CONNECT_STATE_CHANGE^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 表示蓝牙SCO状态变化的公共事件的操作。
 
@@ -961,7 +961,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_ACL_STATE_CHANGE^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示蓝牙远程设备ACL连接状态变化的公共事件的操作。
 
@@ -975,7 +975,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_PAIR_STATE_CHANGE^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示蓝牙配对状态变化的公共事件的操作。
 
@@ -989,7 +989,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_BLUETOOTH_HOST_SCAN_MODE_CHANGE^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示蓝牙扫描模式变化的公共事件的操作。
 
@@ -1003,7 +1003,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_NFC_ACTION_ADAPTER_STATE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备NFC状态已更改的公共事件的操作。
 
@@ -1017,7 +1017,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_NFC_ACTION_RF_FIELD_ON_DETECTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 检测到NFC场强进入的公共事件。
 
@@ -1031,7 +1031,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_NFC_ACTION_RF_FIELD_OFF_DETECTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 检测到NFC场强离开的公共事件。
 
@@ -1045,7 +1045,7 @@ datashare服务启动完成后，将会触发事件通知服务发布该[系统�
 
 ### COMMON_EVENT_WIFI_POWER_STATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Wi-Fi状态变化。
 
@@ -1061,7 +1061,7 @@ Wi-Fi状态变化。
 
 ### COMMON_EVENT_WIFI_SCAN_FINISHED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi接入点已被扫描并证明可用的动作。
 
@@ -1075,7 +1075,7 @@ Wi-Fi状态变化。
 
 ### COMMON_EVENT_WIFI_RSSI_VALUE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi信号强度（RSSI）改变。
 
@@ -1089,7 +1089,7 @@ Wi-Fi状态变化。
 
 ### COMMON_EVENT_WIFI_CONN_STATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Wi-Fi连接状态发生改变。
 
@@ -1103,7 +1103,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_HOTSPOT_STATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi热点状态变化。
 
@@ -1119,7 +1119,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_AP_STA_JOIN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示客户端加入当前设备Wi-Fi热点。
 
@@ -1133,7 +1133,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_AP_STA_LEAVE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示客户端已断开与当前设备Wi-Fi热点的连接。
 
@@ -1147,7 +1147,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_MPLINK_STATE_CHANGE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示MPLink（增强Wi-Fi功能）状态已更改。
 
@@ -1161,7 +1161,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_P2P_CONN_STATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi P2P连接状态改变。
 
@@ -1175,7 +1175,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_P2P_STATE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi P2P状态变化。
 
@@ -1191,7 +1191,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_P2P_PEERS_STATE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi P2P对等体状态变化。
 
@@ -1205,7 +1205,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_P2P_PEERS_DISCOVERY_STATE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi P2P发现状态变化。
 
@@ -1219,7 +1219,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_P2P_CURRENT_DEVICE_STATE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi P2P当前设备状态变化。
 
@@ -1233,7 +1233,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_WIFI_P2P_GROUP_STATE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi P2P群组信息已更改。
 
@@ -1247,11 +1247,11 @@ Wi-Fi连接状态发生改变。
 
 ## Core File Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_VOLUME_REMOVED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示外部存储设备正常移除的公共事件。
 
@@ -1265,7 +1265,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_VOLUME_UNMOUNTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示外部存储设备状态变更为卸载的公共事件。
 
@@ -1279,7 +1279,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_VOLUME_MOUNTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示外部存储设备状态变更为挂载的公共事件。
 
@@ -1293,7 +1293,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_VOLUME_BAD_REMOVAL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示外部存储设备异常移除的公共事件。
 
@@ -1307,7 +1307,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_VOLUME_EJECT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示外部存储设备即将被弹出的公共事件。
 
@@ -1321,11 +1321,11 @@ Wi-Fi连接状态发生改变。
 
 ## MDM Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_MANAGED_BROWSER_POLICY_CHANGED
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示浏览器托管策略已更改。
 
@@ -1339,11 +1339,11 @@ Wi-Fi连接状态发生改变。
 
 ## Localization Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_LOCALE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置系统语言的公共事件的动作。
 
@@ -1357,11 +1357,11 @@ Wi-Fi连接状态发生改变。
 
 ## Network Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### COMMON_EVENT_CONNECTIVITY_CHANGE^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示网络连接状态变化。
 
@@ -1386,7 +1386,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_AIRPLANE_MODE_CHANGED^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示飞行模式状态变化。
 
@@ -1400,7 +1400,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_HTTP_PROXY_CHANGE^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示网络Http代理配置信息更新。
 
@@ -1414,13 +1414,13 @@ Wi-Fi连接状态发生改变。
 
 ## Telephony Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 电话服务子系统面向应用发布如下[系统公共事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-glossary#system-common-event系统公共事件)。
 
 ### COMMON_EVENT_SIM_STATE_CHANGED^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提示SIM卡状态更新。
 
@@ -1434,7 +1434,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_CALL_STATE_CHANGED^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提示呼叫状态更新。
 
@@ -1448,7 +1448,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_NETWORK_STATE_CHANGED^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提示网络状态更新。
 
@@ -1462,7 +1462,7 @@ Wi-Fi连接状态发生改变。
 
 ### COMMON_EVENT_SIGNAL_INFO_CHANGED^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提示信号信息更新。
 
@@ -1476,13 +1476,13 @@ Wi-Fi连接状态发生改变。
 
 ## AppGallery Kit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AppGallery Kit面向应用发布如下[系统公共事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-glossary#system-common-event系统公共事件)。
 
 ### COMMON_EVENT_PRIVACY_STATE_CHANGED^11+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示隐私签署结果的公共事件。
 
@@ -1526,13 +1526,13 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ## 预留公共事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下事件为预留公共事件，暂未支持。
 
 ### COMMON_EVENT_LOCKED_BOOT_COMPLETED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）提示用户已完成引导，系统已加载，但屏幕仍锁定。
 
@@ -1544,7 +1544,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_PACKAGE_FIRST_LAUNCH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）应用程序在安装后首次启动。
 
@@ -1556,7 +1556,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_PACKAGE_NEEDS_VERIFICATION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）当一个包需要被验证时，由系统包验证者发送。
 
@@ -1568,7 +1568,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_PACKAGE_VERIFIED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）当一个包被验证时，由系统包验证者发送。
 
@@ -1580,7 +1580,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_PACKAGE_REPLACED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示设备上安装了新版本的应用程序包并替换了旧版本的动作。数据包含包的名称。
 
@@ -1592,7 +1592,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_MY_PACKAGE_REPLACED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示设备上安装了新版本的应用程序包并替换了旧版本的应用程序包的动作，不包含额外的数据，只发送给被替换的应用程序。
 
@@ -1604,7 +1604,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_PACKAGES_UNSUSPENDED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示包已经被解除挂起。
 
@@ -1616,7 +1616,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_CLOSE_SYSTEM_DIALOGS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示用户关闭临时系统对话框的公共事件的动作。
 
@@ -1628,7 +1628,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_UID_REMOVED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示用户ID已从系统中删除的公共事件的动作。
 
@@ -1640,7 +1640,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_EXTERNAL_APPLICATIONS_AVAILABLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示安装在外部存储上的应用程序对系统可用的公共事件的操作。
 
@@ -1652,7 +1652,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_EXTERNAL_APPLICATIONS_UNAVAILABLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示安装在外部存储上的应用程序对系统不可用的公共事件的操作。
 
@@ -1664,7 +1664,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_CONFIGURATION_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示设备状态（例如，方向和区域设置）已更改的公共事件的操作。
 
@@ -1676,7 +1676,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_DRIVE_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示系统处于驾驶模式的公共事件的动作。
 
@@ -1688,7 +1688,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_HOME_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示系统处于HOME模式的公共事件的动作。
 
@@ -1700,7 +1700,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_OFFICE_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示系统处于办公模式的公共事件的动作。
 
@@ -1712,7 +1712,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_USER_STARTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示用户已启动的公共事件的动作。
 
@@ -1724,7 +1724,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_USER_BACKGROUND
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示用户已被带到后台的公共事件的动作。
 
@@ -1736,7 +1736,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_USER_STARTING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示要启动用户的公共事件的动作。
 
@@ -1748,7 +1748,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_USER_STOPPING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示要停止用户的公共事件的动作。
 
@@ -1760,7 +1760,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_USER_STOPPED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示用户已停止的公共事件的动作。
 
@@ -1772,7 +1772,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_DISK_REMOVED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）外部存储设备状态变更为移除时发送此公共事件。
 
@@ -1784,7 +1784,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_DISK_UNMOUNTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）外部存储设备状态变更为卸载时发送此公共事件。
 
@@ -1796,7 +1796,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_DISK_MOUNTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）外部存储设备状态变更为挂载时发送此公共事件。
 
@@ -1808,7 +1808,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_DISK_BAD_REMOVAL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）外部存储设备状态变更为挂载状态下移除时发送此公共事件。
 
@@ -1820,7 +1820,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_DISK_UNMOUNTABLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）外部存储设备状态变更为插卡情况下无法挂载时发送此公共事件。
 
@@ -1832,7 +1832,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_DISK_EJECT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）用户已表示希望删除外部存储介质时发送此公共事件。
 
@@ -1844,7 +1844,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_DATE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示系统日期已更改的公共事件的动作。
 
@@ -1856,7 +1856,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_USB_ACCESSORY_ATTACHED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示已连接USB配件的公共事件的动作。
 
@@ -1868,7 +1868,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_USB_ACCESSORY_DETACHED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示USB配件被卸载的公共事件的动作。
 
@@ -1880,7 +1880,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HANDSFREE_AG_CONNECT_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）蓝牙免提通信连接状态公共事件的动作。
 > 说明
@@ -1895,7 +1895,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HANDSFREE_AG_CURRENT_DEVICE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示连接到蓝牙免提的设备处于活动状态的公共事件的动作。
 > 说明
@@ -1910,7 +1910,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HANDSFREE_AG_AUDIO_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示蓝牙A2DP连接状态已更改的公共事件的动作。
 > 说明
@@ -1925,7 +1925,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSOURCE_CONNECT_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）蓝牙A2DP连接状态公共事件的动作。
 > 说明
@@ -1940,7 +1940,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSOURCE_CURRENT_DEVICE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示使用蓝牙A2DP连接的设备处于活动状态的公共事件的动作。
 > 说明
@@ -1955,7 +1955,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSOURCE_AVRCP_CONNECT_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示蓝牙A2DP的AVRCP连接状态已更改的公共事件的动作。
 > 说明
@@ -1970,7 +1970,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSOURCE_PLAYING_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）蓝牙A2DP播放状态改变的普通事件的动作。
 > 说明
@@ -1985,7 +1985,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSOURCE_CODEC_VALUE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示蓝牙A2DP音频编解码状态更改的公共事件的动作。
 > 说明
@@ -2000,7 +2000,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_USER_FOREGROUND
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示用户已被带到前台的公共事件的动作。
 
@@ -2012,7 +2012,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_DISCOVERED^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示发现远程蓝牙设备的公共事件的动作。
 > 说明
@@ -2027,7 +2027,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_CLASS_VALUE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示远程蓝牙设备的蓝牙类别已更改的公共事件的动作。
 > 说明
@@ -2042,7 +2042,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_ACL_CONNECTED^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示已与远程蓝牙设备建立低级别（ACL）连接的公共事件的动作。
 > 说明
@@ -2057,7 +2057,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_ACL_DISCONNECTED^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示低电平（ACL）连接已从远程蓝牙设备断开的普通事件的动作。
 > 说明
@@ -2072,7 +2072,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_NAME_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示远程蓝牙设备的友好名称首次被检索或自上次检索以来被更改的公共事件的操作。
 > 说明
@@ -2087,7 +2087,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_PAIR_STATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）远程蓝牙设备连接状态更改的公共事件的动作。
 > 说明
@@ -2102,7 +2102,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_BATTERY_VALUE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示远程蓝牙设备的电池电量首次被检索或自上次检索以来被更改的公共事件的动作。
 > 说明
@@ -2117,7 +2117,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_SDP_RESULT^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）远程蓝牙设备SDP状态公共事件的动作。
 > 说明
@@ -2132,7 +2132,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_UUID_VALUE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 远程蓝牙设备UUID连接状态公共事件的动作。
 > 说明
@@ -2147,7 +2147,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_PAIRING_REQ^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示远程蓝牙设备配对请求的公共事件的动作。
 > 说明
@@ -2162,7 +2162,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_PAIRING_CANCEL^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）取消蓝牙配对的公共事件的动作。
 > 说明
@@ -2177,7 +2177,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_CONNECT_REQ^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示远程蓝牙设备连接请求的公共事件的动作。
 > 说明
@@ -2192,7 +2192,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_CONNECT_REPLY^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示远程蓝牙设备连接请求响应的公共事件的动作。
 > 说明
@@ -2207,7 +2207,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_REMOTEDEVICE_CONNECT_CANCEL^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示取消与远程蓝牙设备的连接的公共事件的动作。
 > 说明
@@ -2222,7 +2222,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HANDSFREEUNIT_CONNECT_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示蓝牙免提连接状态已更改的公共事件的动作。
 > 说明
@@ -2237,7 +2237,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HANDSFREEUNIT_AUDIO_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示蓝牙免提音频状态已更改的公共事件的动作。
 > 说明
@@ -2252,7 +2252,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HANDSFREEUNIT_AG_COMMON_EVENT^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示蓝牙免提音频网关状态已更改的公共事件的动作。
 > 说明
@@ -2267,7 +2267,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HANDSFREEUNIT_AG_CALL_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示蓝牙免提呼叫状态已更改的公共事件的动作。
 > 说明
@@ -2282,7 +2282,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HOST_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示蓝牙适配器状态已更改的公共事件的操作，例如蓝牙已打开或关闭。
 > 说明
@@ -2297,7 +2297,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HOST_REQ_DISCOVERABLE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 9开始支持，从API version 20开始废弃。
@@ -2312,7 +2312,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HOST_REQ_ENABLE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示用户打开蓝牙请求的公共事件的动作。
 > 说明
@@ -2327,7 +2327,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HOST_REQ_DISABLE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示用户关闭蓝牙请求的公共事件的动作。
 > 说明
@@ -2342,7 +2342,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HOST_SCAN_MODE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）设备蓝牙扫描模式更改的公共事件的动作。
 > 说明
@@ -2357,7 +2357,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HOST_DISCOVERY_STARTED^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备上已启动蓝牙扫描的公共事件的动作。
 > 说明
@@ -2372,7 +2372,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HOST_DISCOVERY_FINISHED^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备上蓝牙扫描完成的公共事件的动作。
 > 说明
@@ -2387,7 +2387,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_HOST_NAME_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备蓝牙适配器名称已更改的公共事件的操作。
 > 说明
@@ -2402,7 +2402,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSINK_CONNECT_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示蓝牙A2DP连接状态已更改的公共事件的动作。
 > 说明
@@ -2417,7 +2417,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSINK_PLAYING_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）蓝牙A2DP播放状态改变的普通事件的动作。
 > 说明
@@ -2432,7 +2432,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_BLUETOOTH_A2DPSINK_AUDIO_STATE_UPDATE^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示蓝牙A2DP宿的音频状态已更改的公共事件的动作。
 > 说明
@@ -2447,7 +2447,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_ABILITY_ADDED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示已添加能力的公共事件的动作。
 
@@ -2459,7 +2459,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_ABILITY_REMOVED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示已删除能力的公共事件的动作。
 
@@ -2471,7 +2471,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_ABILITY_UPDATED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示能力已更新的公共事件的动作。
 
@@ -2483,7 +2483,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_LOCATION_MODE_STATE_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示系统定位模式已更改的公共事件的动作。
 
@@ -2495,7 +2495,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_SLEEP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示车辆的车载信息娱乐（IVI）系统正在休眠的公共事件的动作。
 
@@ -2507,7 +2507,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_PAUSE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示IVI已休眠，并通知应用程序停止播放。
 
@@ -2519,7 +2519,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_STANDBY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示第三方应用暂停当前工作的公共事件的动作。
 
@@ -2531,7 +2531,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_LASTMODE_SAVE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示第三方应用保存其最后一个模式的公共事件的动作。
 
@@ -2543,7 +2543,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_VOLTAGE_ABNORMAL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示车辆电源系统电压异常的公共事件的动作。
 
@@ -2555,7 +2555,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_HIGH_TEMPERATURE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示IVI温度过高。
 
@@ -2567,7 +2567,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_EXTREME_TEMPERATURE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示IVI温度极高。
 
@@ -2579,7 +2579,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_TEMPERATURE_ABNORMAL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示车载系统具有极端温度的公共事件的动作。
 
@@ -2591,7 +2591,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_VOLTAGE_RECOVERY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示车辆电源系统电压恢复正常的公共事件的动作。
 
@@ -2603,7 +2603,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_TEMPERATURE_RECOVERY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示车载系统温度恢复正常的公共事件的动作。
 
@@ -2615,7 +2615,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_IVI_ACTIVE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示电池服务处于活动状态的公共事件的动作。
 
@@ -2627,7 +2627,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_VISIBLE_ACCOUNTS_UPDATED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示账户可见更改的公共事件的动作。
 
@@ -2639,7 +2639,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_ACCOUNT_DELETED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）删除账户的公共事件的动作。
 
@@ -2651,7 +2651,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_FOUNDATION_READY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 （预留事件，暂未支持）表示foundation已准备好的公共事件的动作。
 
@@ -2663,7 +2663,7 @@ Multimodalinput Kit面向应用发布如下[系统公共事件](https://develope
 
 ### COMMON_EVENT_SPN_INFO_CHANGED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示spn显示信息已更新的公共事件的动作。
 

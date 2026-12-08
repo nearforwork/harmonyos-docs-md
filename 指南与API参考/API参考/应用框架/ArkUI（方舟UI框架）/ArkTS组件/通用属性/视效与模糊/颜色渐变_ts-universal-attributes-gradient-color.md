@@ -1,6 +1,6 @@
 # 颜色渐变
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的颜色渐变效果。
 > 说明
@@ -15,7 +15,7 @@
 
 ## linearGradient
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 linearGradient(value: LinearGradientOptions): T
 
@@ -41,7 +41,7 @@ linearGradient(value: LinearGradientOptions): T
 
 ## linearGradient^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 linearGradient(options: Optional<LinearGradientOptions>): T
 
@@ -69,7 +69,7 @@ linearGradient(options: Optional<LinearGradientOptions>): T
 
 ## LinearGradientOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 线性渐变的参数。
 > 说明
@@ -93,7 +93,7 @@ linearGradient(options: Optional<LinearGradientOptions>): T
 
 ## sweepGradient
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sweepGradient(value: SweepGradientOptions): T
 
@@ -119,7 +119,7 @@ sweepGradient(value: SweepGradientOptions): T
 
 ## sweepGradient^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sweepGradient(options: Optional<SweepGradientOptions>): T
 
@@ -147,7 +147,7 @@ sweepGradient(options: Optional<SweepGradientOptions>): T
 
 ## SweepGradientOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 角度渐变参数。
 > 说明
@@ -180,7 +180,7 @@ sweepGradient(options: Optional<SweepGradientOptions>): T
 
 ## radialGradient
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radialGradient(value: RadialGradientOptions): T
 
@@ -206,7 +206,7 @@ radialGradient(value: RadialGradientOptions): T
 
 ## radialGradient^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radialGradient(options: Optional<RadialGradientOptions>): T
 
@@ -234,7 +234,7 @@ radialGradient(options: Optional<RadialGradientOptions>): T
 
 ## RadialGradientOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 径向渐变参数。
 > 说明
@@ -264,11 +264,11 @@ radialGradient(options: Optional<RadialGradientOptions>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（颜色线性渐变）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[linearGradient](#lineargradient)来实现组件的颜色线性渐变。
 
@@ -303,11 +303,11 @@ struct ColorGradientExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/H1uBGHCrQP6cI5K_VfsGSA/zh-cn_image_0000002798153370.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B2C44DB1EDEF1F10627DF010E1351894E77E983C016BB0934FB980E3E25A60E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/56DmTpiFRxmfzHGh3JqNTA/zh-cn_image_0000002801308798.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA0D5B226E3C5998FBB0DE7FB4025F1D3AB501ABE35401A366C38B4BE0D8166)
 
 ### 示例2（颜色按旋转角度渐变）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[sweepGradient](#sweepgradient)来实现组件颜色旋转角度渐变。
 
@@ -368,11 +368,11 @@ struct ColorGradientExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/FPr7ykujSNOMrd1tCTDjSQ/zh-cn_image_0000002797993438.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0F21CBD491A38A468723DCD43F5776DD96B5880B0CB0518E5F0FE8697EE4FCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/ZT5F12pRRg2VyaTrXYleBA/zh-cn_image_0000002801148854.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=A86074F1FBAB4FFB6400F696E7AA1CBB76A8A18751D4C659A28646364011DEED)
 
 ### 示例3（颜色按径向渐变）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[radialGradient](#radialgradient)来实现组件颜色径向渐变。
 
@@ -409,5 +409,5 @@ struct ColorGradientExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/a5bKxlFnSnKLgmD3TLBCQA/zh-cn_image_0000002826633309.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=99ED53CD4149870AD1167D16EE6F61D78A5FA93EC44280683A246AF7858443FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/fD-2bUaOS4urbiB3gRNoyA/zh-cn_image_0000002829708709.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1EE8F2FBC93DDBFD8AC68DE09BB511A3FDF51BC6E728B7F395ECC5419B9451A)
 

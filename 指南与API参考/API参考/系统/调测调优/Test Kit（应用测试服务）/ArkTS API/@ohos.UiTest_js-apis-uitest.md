@@ -1,6 +1,6 @@
 # @ohos.UiTest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UiTest提供UI自动化测试能力，供开发者在测试场景使用，主要支持控件查找与操作、坐标点击/滑动、按键注入、截图、窗口管理、多指操作、鼠标/手写笔/触摸板操作等能力。
 
@@ -22,7 +22,7 @@ UiTest提供UI自动化测试能力，供开发者在测试场景使用，主要
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeDirection, WindowMode, PointerMatrix, UiDirection, MouseButton, UIElementInfo, UIEventObserver, UiComponent, UiDriver, BY, KeyOptions, TouchOptions, PenKey, PenMode, PenKeyOperation, PenKeyOperationOptions } from '@kit.TestKit';
@@ -30,7 +30,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## MatchPattern
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 控件属性支持的匹配模式。
 
@@ -47,7 +47,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## ResizeDirection^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口调整大小的方向。
 
@@ -68,7 +68,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## Point^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 坐标点信息。
 
@@ -82,7 +82,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## Rect^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 控件的边框信息。
 
@@ -98,7 +98,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## WindowMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口模式。
 
@@ -115,7 +115,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## DisplayRotation^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备显示器的显示方向。
 
@@ -132,7 +132,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## WindowFilter^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口的标志属性信息。
 
@@ -149,7 +149,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## UiDirection^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进行抛滑等UI操作时的方向。
 
@@ -166,7 +166,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## MouseButton^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 模拟注入的鼠标按钮。
 
@@ -182,7 +182,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## WindowChangeType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 支持监听的窗口变化事件类型。
 
@@ -199,7 +199,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## ComponentEventType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 支持监听的控件操作事件类型。
 
@@ -218,7 +218,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## WindowChangeOptions^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 窗口变化事件监听的扩展配置，用于指定监听过程配置及事件筛选条件。
 
@@ -233,7 +233,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## ComponentEventOptions^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 控件操作事件监听的扩展配置，用于指定监听过程配置及事件筛选条件。
 
@@ -248,7 +248,7 @@ import { Component, Driver, UiWindow, ON, MatchPattern, DisplayRotation, ResizeD
 
 ## UIElementInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UI事件的相关信息。
 
@@ -267,7 +267,7 @@ UI事件的相关信息。
 
 ## TouchPadSwipeOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触摸板多指滑动手势选项相关信息。
 
@@ -282,7 +282,7 @@ UI事件的相关信息。
 
 ## InputTextMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 输入文本的方式。
 
@@ -297,7 +297,7 @@ UI事件的相关信息。
 
 ## KeyOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 按键操作选项。
 
@@ -314,7 +314,7 @@ UI事件的相关信息。
 
 ## TouchOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 触摸操作通用选项。
 
@@ -332,7 +332,7 @@ UI事件的相关信息。
 
 ## PenKey
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 手写笔按键类型枚举。
 
@@ -350,7 +350,7 @@ UI事件的相关信息。
 
 ## PenMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 手写笔模式枚举。
 
@@ -367,7 +367,7 @@ UI事件的相关信息。
 
 ## PenKeyOperation
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 手写笔按键操作类型枚举。
 
@@ -384,7 +384,7 @@ UI事件的相关信息。
 
 ## PenKeyOperationOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 手写笔按键操作选项。
 
@@ -400,7 +400,7 @@ UI事件的相关信息。
 
 ## On^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UiTest框架从API version 9开始，通过On类提供了丰富的控件特征描述API，用于进行控件筛选来匹配/查找出目标控件。
 
@@ -423,7 +423,7 @@ ON.text('123').type('Button');
 
 ### text^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 text(txt: string, pattern?: MatchPattern): On
 
@@ -468,7 +468,7 @@ let on: On = ON.text('123'); // 使用静态构造器ON创建On对象，指定�
 
 ### id^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 id(id: string): On
 
@@ -509,7 +509,7 @@ let on: On = ON.id('123'); // 使用静态构造器ON创建On对象，指定目�
 
 ### id^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 id(id: string, pattern: MatchPattern): On
 
@@ -551,7 +551,7 @@ let on: On = ON.id('id', MatchPattern.REG_EXP_ICASE); // 忽略大小写匹配�
 
 ### type^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type(tp: string): On
 
@@ -592,7 +592,7 @@ let on: On = ON.type('Button'); // 使用静态构造器ON创建On对象，指�
 
 ### type^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type(tp: string, pattern: MatchPattern): On
 
@@ -634,7 +634,7 @@ let on: On = ON.type('Button', MatchPattern.EQUALS); // 使用静态构造器ON�
 
 ### clickable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clickable(b?: boolean): On
 
@@ -675,7 +675,7 @@ let on: On = ON.clickable(true); // 使用静态构造器ON创建On对象，指�
 
 ### longClickable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 longClickable(b?: boolean): On
 
@@ -716,7 +716,7 @@ let on: On = ON.longClickable(true); // 使用静态构造器ON创建On对象，
 
 ### scrollable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollable(b?: boolean): On
 
@@ -757,7 +757,7 @@ let on: On = ON.scrollable(true); // 使用静态构造器ON创建On对象，指
 
 ### enabled^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enabled(b?: boolean): On
 
@@ -798,7 +798,7 @@ let on: On = ON.enabled(true); // 使用静态构造器ON创建On对象，指定
 
 ### focused^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 focused(b?: boolean): On
 
@@ -839,7 +839,7 @@ let on: On = ON.focused(true); // 使用静态构造器ON创建On对象，指定
 
 ### selected^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selected(b?: boolean): On
 
@@ -880,7 +880,7 @@ let on: On = ON.selected(true); // 使用静态构造器ON创建On对象，指�
 
 ### checked^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checked(b?: boolean): On
 
@@ -921,7 +921,7 @@ let on: On = ON.checked(true); // 使用静态构造器ON创建On对象，指定
 
 ### checkable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkable(b?: boolean): On
 
@@ -962,7 +962,7 @@ let on: On = ON.checkable(true); // 使用静态构造器ON创建On对象，指�
 
 ### isBefore^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBefore(on: On): On
 
@@ -1004,7 +1004,7 @@ let on: On = ON.type('Button').isBefore(ON.text('123')); // 查找text为123之�
 
 ### beforeComponent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 beforeComponent(com: Component): On
 
@@ -1051,7 +1051,7 @@ async function demo() {
 
 ### isAfter^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAfter(on: On): On
 
@@ -1093,7 +1093,7 @@ let on: On = ON.type('Text').isAfter(ON.text('123')); // 查找text为123之后�
 
 ### afterComponent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 afterComponent(com: Component): On
 
@@ -1140,7 +1140,7 @@ async function demo() {
 
 ### within^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 within(on: On): On
 
@@ -1182,7 +1182,7 @@ let on: On = ON.text('java').within(ON.type('Scroll')); // 查找Scroller里面�
 
 ### withinComponent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 withinComponent(com: Component): On
 
@@ -1229,7 +1229,7 @@ async function demo() {
 
 ### inWindow^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inWindow(bundleName: string): On
 
@@ -1270,7 +1270,7 @@ let on: On = ON.inWindow('com.uitestScene.acts'); // 使用静态构造器ON创�
 
 ### description^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 description(val: string, pattern?: MatchPattern): On
 
@@ -1312,7 +1312,7 @@ let on: On = ON.description('123'); // 使用静态构造器ON创建On对象，�
 
 ### hint^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hint(val: string, pattern?: MatchPattern): On
 
@@ -1354,7 +1354,7 @@ let on: On = ON.hint('welcome', MatchPattern.EQUALS); // 使用静态构造器ON
 
 ### belongingDisplay^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 belongingDisplay(displayId: number): On
 
@@ -1395,7 +1395,7 @@ let on: On = ON.belongingDisplay(0); // 使用静态构造器ON创建On对象，
 
 ### originalText^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 originalText(text: string, pattern?: MatchPattern): On
 
@@ -1440,7 +1440,7 @@ let on: On = ON.originalText('123'); // 使用静态构造器ON创建On对象，
 
 ## Component^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UiTest框架从API version 9开始，Component类代表UI界面上的一个控件，提供控件属性获取，控件点击，滑动查找，文本注入等API。该类对象可通过[Driver.findComponent](#findcomponent9)、[Driver.findComponents](#findcomponents9)、[Driver.waitForComponent](#waitforcomponent9)等接口获取。
 
@@ -1448,7 +1448,7 @@ UiTest框架从API version 9开始，Component类代表UI界面上的一个控�
 
 ### click^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 click(): Promise<void>
 
@@ -1491,7 +1491,7 @@ async function demo() {
 
 ### doubleClick^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doubleClick(): Promise<void>
 
@@ -1531,7 +1531,7 @@ async function demo() {
 
 ### longClick^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 longClick(): Promise<void>
 
@@ -1571,7 +1571,7 @@ async function demo() {
 
 ### getId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getId(): Promise<string>
 
@@ -1611,7 +1611,7 @@ async function demo() {
 
 ### getText^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getText(): Promise<string>
 
@@ -1654,7 +1654,7 @@ async function demo() {
 
 ### getType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getType(): Promise<string>
 
@@ -1694,7 +1694,7 @@ async function demo() {
 
 ### getBounds^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBounds(): Promise<Rect>
 
@@ -1734,7 +1734,7 @@ async function demo() {
 
 ### getBoundsCenter^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBoundsCenter(): Promise<Point>
 
@@ -1774,7 +1774,7 @@ async function demo() {
 
 ### isClickable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isClickable(): Promise<boolean>
 
@@ -1818,7 +1818,7 @@ async function demo() {
 
 ### isLongClickable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLongClickable(): Promise<boolean>
 
@@ -1862,7 +1862,7 @@ async function demo() {
 
 ### isChecked^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isChecked(): Promise<boolean>
 
@@ -1906,7 +1906,7 @@ async function demo() {
 
 ### isCheckable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isCheckable(): Promise<boolean>
 
@@ -1950,7 +1950,7 @@ async function demo() {
 
 ### isScrollable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isScrollable(): Promise<boolean>
 
@@ -1994,7 +1994,7 @@ async function demo() {
 
 ### isEnabled^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEnabled(): Promise<boolean>
 
@@ -2038,7 +2038,7 @@ async function demo() {
 
 ### isFocused^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFocused(): Promise<boolean>
 
@@ -2082,7 +2082,7 @@ async function demo() {
 
 ### isSelected^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSelected(): Promise<boolean>
 
@@ -2126,7 +2126,7 @@ async function demo() {
 
 ### inputText^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inputText(text: string): Promise<void>
 
@@ -2176,7 +2176,7 @@ async function demo() {
 
 ### inputText^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 inputText(text: string, mode: InputTextMode): Promise<void>
 
@@ -2225,7 +2225,7 @@ async function mode_demo() {
 
 ### clearText^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearText(): Promise<void>
 
@@ -2265,7 +2265,7 @@ async function demo() {
 
 ### scrollSearch^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollSearch(on: On): Promise<Component>
 
@@ -2315,7 +2315,7 @@ async function demo() {
 
 ### scrollSearch^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollSearch(on: On, vertical?: boolean, offset?: number): Promise<Component>
 
@@ -2364,7 +2364,7 @@ async function demo() {
 
 ### scrollToTop^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollToTop(speed?: number): Promise<void>
 
@@ -2411,7 +2411,7 @@ async function demo() {
 
 ### scrollToBottom^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollToBottom(speed?: number): Promise<void>
 
@@ -2458,7 +2458,7 @@ async function demo() {
 
 ### dragTo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 dragTo(target: Component): Promise<void>
 
@@ -2512,7 +2512,7 @@ async function demo() {
 
 ### pinchOut^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pinchOut(scale: number): Promise<void>
 
@@ -2559,7 +2559,7 @@ async function demo() {
 
 ### pinchIn^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pinchIn(scale: number): Promise<void>
 
@@ -2606,7 +2606,7 @@ async function demo() {
 
 ### getDescription^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDescription(): Promise<string>
 
@@ -2646,7 +2646,7 @@ async function demo() {
 
 ### getHint^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHint(): Promise<string>
 
@@ -2686,7 +2686,7 @@ async function demo() {
 
 ### getDisplayId^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDisplayId(): Promise<number>
 
@@ -2726,7 +2726,7 @@ async function demo() {
 
 ### getOriginalText^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getOriginalText(): Promise<string>
 
@@ -2766,7 +2766,7 @@ async function demo() {
 
 ## Driver^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Driver类为UiTest测试框架的总入口。提供控件匹配/查找、按键注入、坐标点击/滑动、截图等能力。通过[Driver.create()](#create9)创建实例。
 
@@ -2774,7 +2774,7 @@ Driver类为UiTest测试框架的总入口。提供控件匹配/查找、按键�
 
 ### create^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create(): Driver
 
@@ -2811,7 +2811,7 @@ async function demo() {
 
 ### delayMs^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delayMs(duration: number): Promise<void>
 
@@ -2856,7 +2856,7 @@ async function demo() {
 
 ### findComponent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findComponent(on: On): Promise<Component>
 
@@ -2903,7 +2903,7 @@ async function demo() {
 
 ### findComponents^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findComponents(on: On): Promise<Array<Component>>
 
@@ -2950,7 +2950,7 @@ async function demo() {
 
 ### findWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findWindow(filter: WindowFilter): Promise<UiWindow>
 
@@ -2995,7 +2995,7 @@ async function demo() {
 
 ### waitForComponent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 waitForComponent(on: On, time: number): Promise<Component>
 
@@ -3041,7 +3041,7 @@ async function demo() {
 
 ### assertComponentExist^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 assertComponentExist(on: On): Promise<void>
 
@@ -3087,7 +3087,7 @@ async function demo() {
 
 ### pressBack^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pressBack(): Promise<void>
 
@@ -3128,7 +3128,7 @@ async function demo() {
 
 ### pressBack^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 pressBack(displayId: number): Promise<void>
 
@@ -3173,7 +3173,7 @@ async function demo() {
 
 ### triggerKey^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 triggerKey(keyCode: number): Promise<void>
 
@@ -3219,7 +3219,7 @@ async function demo() {
 
 ### triggerKey^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 triggerKey(keyCode: number, displayId: number): Promise<void>
 
@@ -3266,7 +3266,7 @@ async function demo() {
 
 ### triggerCombineKeys^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 triggerCombineKeys(key0: number, key1: number, key2?: number): Promise<void>
 
@@ -3314,7 +3314,7 @@ async function demo() {
 
 ### triggerCombineKeys^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 triggerCombineKeys(key0: number, key1: number, key2?: number, displayId?: number): Promise<void>
 
@@ -3362,7 +3362,7 @@ async function demo() {
 
 ### click^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 click(x: number, y: number): Promise<void>
 
@@ -3410,7 +3410,7 @@ async function demo() {
 
 ### clickAt^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 clickAt(point: Point): Promise<void>
 
@@ -3455,7 +3455,7 @@ async function demo() {
 
 ### clickAtWithOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 clickAtWithOptions(point: Point, options?: TouchOptions): Promise<void>
 
@@ -3507,7 +3507,7 @@ async function demo() {
 
 ### doubleClick^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doubleClick(x: number, y: number): Promise<void>
 
@@ -3553,7 +3553,7 @@ async function demo() {
 
 ### doubleClickAt^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 doubleClickAt(point: Point): Promise<void>
 
@@ -3598,7 +3598,7 @@ async function demo() {
 
 ### longClick^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 longClick(x: number, y: number): Promise<void>
 
@@ -3644,7 +3644,7 @@ async function demo() {
 
 ### longClickAt^20+^
 
-> phone 26.0.0+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 26.0.0+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 longClickAt(point: Point, duration?: number): Promise<void>
 
@@ -3690,7 +3690,7 @@ async function demo() {
 
 ### longClickAtWithOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 longClickAtWithOptions(point: Point, options?: TouchOptions): Promise<void>
 
@@ -3743,7 +3743,7 @@ async function demo() {
 
 ### swipe^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 swipe(startx: number, starty: number, endx: number, endy: number, speed?: number): Promise<void>
 
@@ -3794,7 +3794,7 @@ async function demo() {
 
 ### swipeBetween^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 swipeBetween(from: Point, to: Point, speed?: number): Promise<void>
 
@@ -3841,7 +3841,7 @@ async function demo() {
 
 ### swipeBetweenWithOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 swipeBetweenWithOptions(from: Point, to: Point, options?: TouchOptions): Promise<void>
 
@@ -3895,7 +3895,7 @@ async function demo() {
 
 ### drag^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 drag(startx: number, starty: number, endx: number, endy: number, speed?: number): Promise<void>
 
@@ -3946,7 +3946,7 @@ async function demo() {
 
 ### dragBetween^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 dragBetween(from: Point, to: Point, speed?: number, duration?: number): Promise<void>
 
@@ -3996,7 +3996,7 @@ async function demo() {
 
 ### dragBetweenWithOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 dragBetweenWithOptions(from: Point, to: Point, options?: TouchOptions): Promise<void>
 
@@ -4053,7 +4053,7 @@ async function demo() {
 
 ### screenCap^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 screenCap(savePath: string): Promise<boolean>
 
@@ -4098,7 +4098,7 @@ async function demo() {
 
 ### screenCap^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 screenCap(savePath: string, displayId: number): Promise<boolean>
 
@@ -4144,7 +4144,7 @@ async function demo() {
 
 ### dumpLayout
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 dumpLayout(savePath: string, displayId?: number): Promise<boolean>
 
@@ -4193,7 +4193,7 @@ async function demo() {
 
 ### setDisplayRotation^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setDisplayRotation(rotation: DisplayRotation): Promise<void>
 
@@ -4240,7 +4240,7 @@ async function demo() {
 
 ### getDisplayRotation^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayRotation(): Promise<DisplayRotation>
 
@@ -4281,7 +4281,7 @@ async function demo() {
 
 ### getDisplayRotation^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDisplayRotation(displayId: number): Promise<DisplayRotation>
 
@@ -4326,7 +4326,7 @@ async function demo() {
 
 ### setDisplayRotationEnabled^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setDisplayRotationEnabled(enabled: boolean): Promise<void>
 
@@ -4373,7 +4373,7 @@ async function demo() {
 
 ### getDisplaySize^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplaySize(): Promise<Point>
 > 说明
@@ -4414,7 +4414,7 @@ async function demo() {
 
 ### getDisplaySize^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDisplaySize(displayId: number): Promise<Point>
 
@@ -4459,7 +4459,7 @@ async function demo() {
 
 ### getDisplayDensity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayDensity(): Promise<Point>
 
@@ -4500,7 +4500,7 @@ async function demo() {
 
 ### getDisplayDensity^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDisplayDensity(displayId: number): Promise<Point>
 
@@ -4545,7 +4545,7 @@ async function demo() {
 
 ### wakeUpDisplay^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 wakeUpDisplay(): Promise<void>
 
@@ -4583,7 +4583,7 @@ async function demo() {
 
 ### pressHome^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 pressHome(): Promise<void>
 
@@ -4623,7 +4623,7 @@ async function demo() {
 
 ### pressHome^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 pressHome(displayId: number): Promise<void>
 
@@ -4670,7 +4670,7 @@ async function demo() {
 
 ### waitForIdle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 waitForIdle(idleTime: number, timeout: number): Promise<boolean>
 
@@ -4716,7 +4716,7 @@ async function demo() {
 
 ### fling^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fling(from: Point, to: Point, stepLen: number, speed: number): Promise<void>
 
@@ -4764,7 +4764,7 @@ async function demo() {
 
 ### injectMultiPointerAction^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 injectMultiPointerAction(pointers: PointerMatrix, speed?: number): Promise<boolean>
 
@@ -4826,7 +4826,7 @@ async function demo() {
 
 ### fling^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fling(direction: UiDirection, speed: number): Promise<void>
 
@@ -4872,7 +4872,7 @@ async function demo() {
 
 ### fling^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 fling(direction: UiDirection, speed: number, displayId: number): Promise<void>
 
@@ -4919,7 +4919,7 @@ async function demo() {
 
 ### screenCapture^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 screenCapture(savePath: string, rect?: Rect): Promise<boolean>
 
@@ -4970,7 +4970,7 @@ async function demo() {
 
 ### mouseClick^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mouseClick(p: Point, btnId: MouseButton, key1?: number, key2?: number): Promise<void>
 
@@ -5018,7 +5018,7 @@ async function demo() {
 
 ### mouseScroll^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mouseScroll(p: Point, down: boolean, d: number, key1?: number, key2?: number): Promise<void>
 
@@ -5067,7 +5067,7 @@ async function demo() {
 
 ### mouseMoveTo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mouseMoveTo(p: Point): Promise<void>
 
@@ -5112,7 +5112,7 @@ async function demo() {
 
 ### createUIEventObserver^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createUIEventObserver(): UIEventObserver
 
@@ -5150,7 +5150,7 @@ async function demo() {
 
 ### mouseScroll^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mouseScroll(p: Point, down: boolean, d: number, key1?: number, key2?: number, speed?: number): Promise<void>
 
@@ -5200,7 +5200,7 @@ async function demo() {
 
 ### mouseDoubleClick^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mouseDoubleClick(p: Point, btnId: MouseButton, key1?: number, key2?: number): Promise<void>
 
@@ -5248,7 +5248,7 @@ async function demo() {
 
 ### mouseLongClick^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mouseLongClick(p: Point, btnId: MouseButton, key1?: number, key2?: number): Promise<void>
 
@@ -5297,7 +5297,7 @@ async function demo() {
 
 ### mouseLongClick^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 mouseLongClick(p: Point, btnId: MouseButton, key1?: number, key2?: number, duration?: number): Promise<void>
 
@@ -5347,7 +5347,7 @@ async function demo() {
 
 ### mouseMoveWithTrack^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mouseMoveWithTrack(from: Point, to: Point, speed?: number): Promise<void>
 
@@ -5394,7 +5394,7 @@ async function demo() {
 
 ### mouseDrag^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 mouseDrag(from: Point, to: Point, speed?: number): Promise<void>
 
@@ -5443,7 +5443,7 @@ async function demo() {
 
 ### mouseDrag^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 mouseDrag(from: Point, to: Point, speed?: number, duration?: number): Promise<void>
 
@@ -5493,7 +5493,7 @@ async function demo() {
 
 ### mouseDragWithOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 mouseDragWithOptions(from: Point, to: Point, touchOptions?: TouchOptions, keyOptions?: KeyOptions): Promise<void>
 
@@ -5554,7 +5554,7 @@ async function demo() {
 
 ### inputText^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inputText(p: Point, text: string): Promise<void>
 
@@ -5606,7 +5606,7 @@ async function demo() {
 
 ### inputText^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 inputText(p: Point, text: string, mode: InputTextMode): Promise<void>
 
@@ -5765,7 +5765,7 @@ async function demo() {
 
 ### penClick^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 penClick(point: Point): Promise<void>
 
@@ -5810,7 +5810,7 @@ async function demo() {
 
 ### penLongClick^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 penLongClick(point: Point, pressure?: number): Promise<void>
 
@@ -5856,7 +5856,7 @@ async function demo() {
 
 ### penDoubleClick^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 penDoubleClick(point: Point): Promise<void>
 
@@ -5901,7 +5901,7 @@ async function demo() {
 
 ### penSwipe^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 penSwipe(startPoint: Point, endPoint: Point, speed?: number, pressure?: number): Promise<void>
 
@@ -5949,7 +5949,7 @@ async function demo() {
 
 ### injectPenPointerAction^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 injectPenPointerAction(pointers: PointerMatrix, speed?: number, pressure?: number): Promise<void>
 
@@ -6231,7 +6231,7 @@ async function demo() {
 
 ### isComponentPresentWhenLongClick^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 isComponentPresentWhenLongClick(on: On, point: Point, duration?: number): Promise<boolean>
 
@@ -6278,7 +6278,7 @@ async function demo() {
 
 ### isComponentPresentWhenDrag^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+
 
 isComponentPresentWhenDrag(on: On, from: Point, to: Point, speed?: number, duration?: number): Promise<boolean>
 
@@ -6327,7 +6327,7 @@ async function demo() {
 
 ### isComponentPresentWhenSwipe^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 isComponentPresentWhenSwipe(on: On, from: Point, to: Point, speed?: number): Promise<boolean>
 
@@ -6375,13 +6375,13 @@ async function demo() {
 
 ## PointerMatrix^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 存储多指操作中每根手指每一步动作的坐标点及其行为的二维数组。通过[create](#create9)构造对象后，使用[setPoint](#setpoint9)设置每个手指每步操作的坐标值，再作为参数传给[injectMultiPointerAction](#injectmultipointeraction9)执行多指操作。
 
 ### create^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create(fingers: number, steps: number): PointerMatrix
 
@@ -6425,7 +6425,7 @@ async function demo() {
 
 ### setPoint^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPoint(finger: number, step: number, point: Point): void
 
@@ -6474,7 +6474,7 @@ async function demo() {
 
 ## UiWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UiWindow代表了UI界面上的一个窗口，提供窗口属性获取，窗口拖动、调整窗口大小等能力。该类对象可通过[Driver.findWindow](#findwindow9)接口获取。
 
@@ -6482,7 +6482,7 @@ UiWindow代表了UI界面上的一个窗口，提供窗口属性获取，窗口�
 
 ### getBundleName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleName(): Promise<string>
 
@@ -6525,7 +6525,7 @@ async function demo() {
 
 ### getBounds^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBounds(): Promise<Rect>
 
@@ -6568,7 +6568,7 @@ async function demo() {
 
 ### getTitle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTitle(): Promise<string>
 
@@ -6608,7 +6608,7 @@ async function demo() {
 
 ### getWindowMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowMode(): Promise<WindowMode>
 
@@ -6648,7 +6648,7 @@ async function demo() {
 
 ### isFocused^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFocused(): Promise<boolean>
 
@@ -6688,7 +6688,7 @@ async function demo() {
 
 ### isActived^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isActived(): Promise<boolean>
 
@@ -6729,7 +6729,7 @@ async function demo() {
 
 ### focus^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 focus(): Promise<void>
 
@@ -7085,7 +7085,7 @@ async function demo() {
 
 ### isActive^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isActive(): Promise<boolean>
 
@@ -7125,7 +7125,7 @@ async function demo() {
 
 ### getDisplayId^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDisplayId(): Promise<number>
 
@@ -7165,13 +7165,13 @@ async function demo() {
 
 ## UIEventObserver^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UI事件监听器，用于监听UI界面上的各类事件，包括toast控件出现事件、dialog控件出现事件、窗口变化事件以及控件操作事件。通过[Driver.createUIEventObserver()](#createuieventobserver10)创建实例。
 
 ### once('toastShow')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 once(type: 'toastShow', callback: Callback<UIElementInfo>): void
 
@@ -7220,7 +7220,7 @@ async function demo() {
 
 ### once('dialogShow')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 once(type: 'dialogShow', callback: Callback<UIElementInfo>): void
 
@@ -7265,7 +7265,7 @@ async function demo() {
 
 ### once('windowChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 once(type: 'windowChange', windowChangeType: WindowChangeType, options: WindowChangeOptions, callback: Callback<UIElementInfo>): void
 
@@ -7319,7 +7319,7 @@ async function demo() {
 
 ### once('componentEventOccur')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 once(type: 'componentEventOccur', componentEventType: ComponentEventType, options: ComponentEventOptions, callback: Callback<UIElementInfo>): void
 
@@ -7378,7 +7378,7 @@ async function demo() {
 
 ## By^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UiTest框架通过By类提供了丰富的控件特征描述API，用于进行控件筛选来匹配/查找出目标控件。
 
@@ -7404,7 +7404,7 @@ BY.text('123').type('Button');
 
 ### text^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 text(txt: string, pattern?: MatchPattern): By
 
@@ -7439,7 +7439,7 @@ let by: By = BY.text('123'); // 使用静态构造器BY创建By对象，指定�
 
 ### key^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 key(key: string): By
 
@@ -7473,7 +7473,7 @@ let by: By = BY.key('123'); // 使用静态构造器BY创建By对象，指定目
 
 ### id^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 id(id: number): By
 
@@ -7507,7 +7507,7 @@ let by: By = BY.id(123); // 使用静态构造器BY创建By对象，指定目标
 
 ### type^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type(tp: string): By
 
@@ -7541,7 +7541,7 @@ let by: By = BY.type('Button'); // 使用静态构造器BY创建By对象，指�
 
 ### clickable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clickable(b?: boolean): By
 
@@ -7575,7 +7575,7 @@ let by: By = BY.clickable(true); // 使用静态构造器BY创建By对象，指�
 
 ### scrollable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollable(b?: boolean): By
 
@@ -7609,7 +7609,7 @@ let by: By = BY.scrollable(true); // 使用静态构造器BY创建By对象，指
 
 ### enabled^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enabled(b?: boolean): By
 
@@ -7643,7 +7643,7 @@ let by: By = BY.enabled(true); // 使用静态构造器BY创建By对象，指定
 
 ### focused^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 focused(b?: boolean): By
 
@@ -7677,7 +7677,7 @@ let by: By = BY.focused(true); // 使用静态构造器BY创建By对象，指定
 
 ### selected^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selected(b?: boolean): By
 
@@ -7711,7 +7711,7 @@ let by: By = BY.selected(true); // 使用静态构造器BY创建By对象，指�
 
 ### isBefore^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBefore(by: By): By
 
@@ -7746,7 +7746,7 @@ let by: By = BY.type('Button').isBefore(BY.text('123')); // 查找text为123之�
 
 ### isAfter^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAfter(by: By): By
 
@@ -7781,7 +7781,7 @@ let by: By = BY.type('Text').isAfter(BY.text('123')); // 查找text为123之后�
 
 ## UiComponent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UiTest中，UiComponent类代表了UI界面上的一个控件，提供控件属性获取，控件点击，滑动查找，文本注入等API。
 
@@ -7792,7 +7792,7 @@ UiTest中，UiComponent类代表了UI界面上的一个控件，提供控件属�
 
 ### click^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 click(): Promise<void>
 
@@ -7824,7 +7824,7 @@ async function demo() {
 
 ### doubleClick^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doubleClick(): Promise<void>
 
@@ -7856,7 +7856,7 @@ async function demo() {
 
 ### longClick^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 longClick(): Promise<void>
 
@@ -7888,7 +7888,7 @@ async function demo() {
 
 ### getId^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getId(): Promise<number>
 
@@ -7920,7 +7920,7 @@ async function demo() {
 
 ### getKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKey(): Promise<string>
 
@@ -7952,7 +7952,7 @@ async function demo() {
 
 ### getText^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getText(): Promise<string>
 
@@ -7984,7 +7984,7 @@ async function demo() {
 
 ### getType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getType(): Promise<string>
 
@@ -8016,7 +8016,7 @@ async function demo() {
 
 ### isClickable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isClickable(): Promise<boolean>
 
@@ -8052,7 +8052,7 @@ async function demo() {
 
 ### isScrollable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isScrollable(): Promise<boolean>
 
@@ -8088,7 +8088,7 @@ async function demo() {
 
 ### isEnabled^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEnabled(): Promise<boolean>
 
@@ -8124,7 +8124,7 @@ async function demo() {
 
 ### isFocused^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFocused(): Promise<boolean>
 
@@ -8160,7 +8160,7 @@ async function demo() {
 
 ### isSelected^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSelected(): Promise<boolean>
 
@@ -8196,7 +8196,7 @@ async function demo() {
 
 ### inputText^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inputText(text: string): Promise<void>
 
@@ -8234,7 +8234,7 @@ async function demo() {
 
 ### scrollSearch^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollSearch(by: By): Promise<UiComponent>
 
@@ -8272,7 +8272,7 @@ async function demo() {
 
 ## UiDriver^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UiDriver类为UiTest测试框架的总入口，提供控件匹配/查找，按键注入，坐标点击/滑动，截图等API。
 
@@ -8283,7 +8283,7 @@ UiDriver类为UiTest测试框架的总入口，提供控件匹配/查找，按�
 
 ### create^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create(): UiDriver
 
@@ -8313,7 +8313,7 @@ async function demo() {
 
 ### delayMs^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delayMs(duration: number): Promise<void>
 
@@ -8350,7 +8350,7 @@ async function demo() {
 
 ### findComponent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findComponent(by: By): Promise<UiComponent>
 
@@ -8387,7 +8387,7 @@ async function demo() {
 
 ### findComponents^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findComponents(by: By): Promise<Array<UiComponent>>
 
@@ -8424,7 +8424,7 @@ async function demo() {
 
 ### assertComponentExist^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 assertComponentExist(by: By): Promise<void>
 
@@ -8471,7 +8471,7 @@ async function demo() {
 
 ### pressBack^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pressBack(): Promise<void>
 
@@ -8502,7 +8502,7 @@ async function demo() {
 
 ### triggerKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 triggerKey(keyCode: number): Promise<void>
 
@@ -8540,7 +8540,7 @@ async function demo() {
 
 ### click^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 click(x: number, y: number): Promise<void>
 
@@ -8578,7 +8578,7 @@ async function demo() {
 
 ### doubleClick^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doubleClick(x: number, y: number): Promise<void>
 
@@ -8616,7 +8616,7 @@ async function demo() {
 
 ### longClick^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 longClick(x: number, y: number): Promise<void>
 
@@ -8654,7 +8654,7 @@ async function demo() {
 
 ### swipe^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 swipe(startx: number, starty: number, endx: number, endy: number): Promise<void>
 
@@ -8694,7 +8694,7 @@ async function demo() {
 
 ### screenCap^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 screenCap(savePath: string): Promise<boolean>
 

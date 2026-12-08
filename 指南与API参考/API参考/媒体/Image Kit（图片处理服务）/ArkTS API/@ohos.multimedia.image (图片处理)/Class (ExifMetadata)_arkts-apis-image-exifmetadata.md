@@ -1,6 +1,6 @@
 # Class (ExifMetadata)
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ExifMetadata implements Metadata
 
@@ -13,7 +13,7 @@ Exif（Exchangeable image file format）元数据。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -21,7 +21,7 @@ import { image } from '@kit.ImageKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -174,7 +174,7 @@ import { image } from '@kit.ImageKit';
 
 ## createInstance
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 static createInstance(): ExifMetadata
 
@@ -203,7 +203,7 @@ async function exifMetadataCreateInstance(context: Context) {
 
 ## getProperties
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getProperties(key: Array<string>): Promise<Record<string, string | null>>
 
@@ -266,7 +266,7 @@ async function exifMetadataGetProperties(context: Context) {
 
 ## setProperties
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setProperties(records: Record<string, string | null>): Promise<void>
 
@@ -333,7 +333,7 @@ async function exifMetadataSetProperties(context: Context) {
 
 ## getAllProperties
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getAllProperties(): Promise<Record<string, string | null>>
 
@@ -381,7 +381,7 @@ async function exifMetadataGetAllProperties(context: Context) {
 
 ## clone
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 clone(): Promise<ExifMetadata>
 
@@ -429,7 +429,7 @@ async function exifMetadataClone(context: Context) {
 
 ## getBlob
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getBlob(): Promise<ArrayBuffer>
 
@@ -472,7 +472,7 @@ async function exifMetadataGetBlob(context: Context) {
 
 ## setBlob
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setBlob(blob: ArrayBuffer): Promise<void>
 

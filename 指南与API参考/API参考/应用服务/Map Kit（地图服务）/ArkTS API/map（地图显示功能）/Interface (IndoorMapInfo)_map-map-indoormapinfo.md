@@ -1,10 +1,10 @@
 # Interface (IndoorMapInfo)
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { map } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map } from '@kit.MapKit';
 
 ## IndoorMapInfo
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+
 
 室内图信息。当进入室内图时，会通过[on](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapeventmanager#onindoormapenter)方法触发回调，并返回[IndoorMapInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-indoormapinfo)类型的实例，从而实现室内导航、楼层切换等功能。
 

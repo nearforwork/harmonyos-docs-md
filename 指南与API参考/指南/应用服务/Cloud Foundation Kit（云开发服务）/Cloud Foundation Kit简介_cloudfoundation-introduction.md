@@ -25,7 +25,7 @@ DevEco Studio中还提供了[端云一体化开发](https://developer.huawei.com
 
 便捷操作云函数、云数据库、云存储、预加载服务，简化应用/元服务开发与运维相关的事务，快速构建应用/元服务的后端服务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/JLWBrz3EQAWAizAuihzOqg/zh-cn_image_0000002798152582.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EBB27BD0BA244EE47CB01ECEE4BF49B5B0CED8450842E332A6B2F014815C2F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/fIgv3wgzR2iVBc4kK3ACKQ/zh-cn_image_0000002801308012.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B30BA78A0EB2FA545EF394FC1F2E625E614DB8E634AA9C231DFDC7A4B8E20FD)
 
 ### 计算密集型任务
 
@@ -41,7 +41,7 @@ DevEco Studio中还提供了[端云一体化开发](https://developer.huawei.com
 
 * 对视频或者图像的处理，例如生成不同分辨率的视频或者图片。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/yigd2PhRToeeExWIEyGEfw/zh-cn_image_0000002797992652.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B8D29F8C9DE2E3C1F3E54B22BB910139D6B8C39BC06CD85405AC3D379A5BF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/H_HIu9ypSI2lRRoYhc_aaQ/zh-cn_image_0000002801148070.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C9407128CCC00E10491B7910A76B23D93DBE82FE494DF706B8BFC0B4F5C4303)
 
 ### 协议适配和转换场景
 
@@ -49,7 +49,7 @@ DevEco Studio中还提供了[端云一体化开发](https://developer.huawei.com
 
 例如：可以将数据存储、身份验证、消息队列、推送通知、定时任务等功能切片通过云服务实现胶水层的链接、转换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/ghWrmJz4RkuGGmI-I9dpSA/zh-cn_image_0000002826632519.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=85C79A80DB5DCE4E3D623E62218A92ED06C43014943AA2B1AF125EC7D6EC37B7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/ejbquJgDQ8W7cFisicrisA/zh-cn_image_0000002829707925.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E117BBBE6C7730B0E2FC7F37C983F9CA1A9411A169648EB847F84E95D3DB5F)
 
 ### 浪涌式访问场景
 
@@ -57,7 +57,7 @@ DevEco Studio中还提供了[端云一体化开发](https://developer.huawei.com
 
 Cloud Foundation Kit能根据业务访问量快速自动扩容，规避业务高峰时系统异常的风险，度过业务流量高峰期，使应用从容应对诸如秒杀、节日活动等业务场景；并发量骤降时，弹性伸缩的特性亦支持自动缩容，释放闲置资源，避免浪费。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/GLP9eHwxQ9Oq2-KGtFSf3Q/zh-cn_image_0000002826512579.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B028244929D517ACC5E1B871449CFC649E2A2F7A78391320A5C5607264A3912)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/wH6EYX14RgGabbKsZtJ-uw/zh-cn_image_0000002829747867.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F4A92DB7F46D2A22A9D96FD8B813B799D137AF5A71CAF65806D70FDB9922D82)
 
 ## 约束与限制
 

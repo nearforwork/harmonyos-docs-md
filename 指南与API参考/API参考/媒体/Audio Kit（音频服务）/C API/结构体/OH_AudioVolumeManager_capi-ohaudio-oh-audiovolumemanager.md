@@ -1,6 +1,6 @@
 # OH_AudioVolumeManager
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_AudioVolumeManager OH_AudioVolumeManager
@@ -8,7 +8,7 @@ typedef struct OH_AudioVolumeManager OH_AudioVolumeManager
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明音频音量管理器。该结构体提供相关接口，供开发者获取系统音量信息。
 

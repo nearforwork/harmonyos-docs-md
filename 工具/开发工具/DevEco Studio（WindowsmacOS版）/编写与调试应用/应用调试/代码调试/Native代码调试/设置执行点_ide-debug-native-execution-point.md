@@ -8,11 +8,11 @@
 
 1. 将当前执行指针（代表当前运行位置的橙色箭头）拖动到所需的代码行。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/nOjDeKG9QmCfv3ZxG3ClKg/zh-cn_image_0000002792862680.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=21FC234D96F2C4BA3D7F1D9F9C802F310170244F1E19D6C7C78C902DAFD45CD4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/R9HcqOuHSla5xE_TW0RPrw/zh-cn_image_0000002792862680.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=15AFC95CD14BBEB583AD9B4446D75839BC6D3C330538BA05868E023DE848664D)
 
 2. 在需要设置执行点的行，点击鼠标右键，在弹出菜单中选择"Set Execution Point to Cursor"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/k2BOwukAR26Af6dgIGFBDA/zh-cn_image_0000002821742589.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=AACAD9DC948CBCAE29190E84A1259CE45A5AA526B6689213FCE9ABA70A7FD1C9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/gPrw13fyQ5uONwWsK7ht6Q/zh-cn_image_0000002821742589.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=478C0331EE909620E846549924812D29ACF3C94F869CA862836284885F03143C)
 
 > 说明
 >

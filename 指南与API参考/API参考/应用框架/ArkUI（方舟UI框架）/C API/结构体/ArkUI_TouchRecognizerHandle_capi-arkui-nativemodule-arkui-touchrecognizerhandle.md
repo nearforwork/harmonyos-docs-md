@@ -1,6 +1,6 @@
 # ArkUI_TouchRecognizerHandle
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef ArkUI_TouchRecognizer* ArkUI_TouchRecognizerHandle
@@ -8,7 +8,7 @@ typedef ArkUI_TouchRecognizer* ArkUI_TouchRecognizerHandle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义触摸识别器句柄，用于表示触摸识别器对象，并在触摸识别或手势处理接口中传递和管理该对象。适用于自定义手势识别、多点触控事件处理，以及需要对触摸事件进行精细化拦截和分发控制的场景。
 

@@ -1,6 +1,6 @@
 # FolderStack
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 FolderStack继承自[Stack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-stack)（层叠布局）控件，新增了[折叠屏悬停](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-folded-hover)能力，通过在FolderStack的配置项[FolderStackOptions](#folderstackoptions18对象说明)的upperItems数组上设置子组件id，使相应子组件自动避让折叠屏折痕区后移到上半屏。FolderStack适用于双折叠设备的悬停态场景，如视频播放、视频会议等应用，实现视频画面自动移至上半屏、控制面板保留在下半屏的布局。该组件能解决双折叠设备适配问题，带来提升用户体验、简化开发者布局适配工作的收益。
 > 说明
@@ -15,13 +15,13 @@ FolderStack继承自[Stack](https://developer.huawei.com/consumer/cn/doc/harmony
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 可以包含多个子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 FolderStack(options?: FolderStackOptions)
 
@@ -43,7 +43,7 @@ FolderStack(options?: FolderStackOptions)
 
 ## FolderStackOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 FolderStack悬停态配置项对象，用于描述悬停态状态下需要移到上半屏的子组件相关信息。
 > 说明
@@ -62,7 +62,7 @@ FolderStack悬停态配置项对象，用于描述悬停态状态下需要移到
 
 ## 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 > 说明
 >
 > 设置offset和margin属性，可能会导致上下半屏遮挡折痕区，不建议使用。
@@ -71,7 +71,7 @@ FolderStack悬停态配置项对象，用于描述悬停态状态下需要移到
 
 ### alignContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 alignContent(value: Alignment)
 
@@ -94,7 +94,7 @@ alignContent(value: Alignment)
 
 ### enableAnimation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 enableAnimation(value: boolean)
 
@@ -117,7 +117,7 @@ enableAnimation(value: boolean)
 
 ### autoHalfFold
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 autoHalfFold(value: boolean)
 
@@ -142,13 +142,13 @@ autoHalfFold(value: boolean)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onFolderStateChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 onFolderStateChange(callback: OnFoldStatusChangeCallback)
 
@@ -173,7 +173,7 @@ onFolderStateChange(callback: OnFoldStatusChangeCallback)
 
 ### onHoverStatusChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 onHoverStatusChange(handler: OnHoverStatusChangeCallback)
 
@@ -198,7 +198,7 @@ onHoverStatusChange(handler: OnHoverStatusChangeCallback)
 
 ## OnHoverStatusChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type OnHoverStatusChangeCallback = (param: HoverEventParam) => void
 
@@ -218,7 +218,7 @@ type OnHoverStatusChangeCallback = (param: HoverEventParam) => void
 
 ## OnFoldStatusChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type OnFoldStatusChangeCallback = (event: OnFoldStatusChangeInfo) => void
 
@@ -238,7 +238,7 @@ type OnFoldStatusChangeCallback = (event: OnFoldStatusChangeInfo) => void
 
 ## OnFoldStatusChangeInfo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 折叠状态改变时的信息，仅在横屏状态下生效。
 > 说明
@@ -257,7 +257,7 @@ type OnFoldStatusChangeCallback = (event: OnFoldStatusChangeInfo) => void
 
 ## HoverEventParam^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -274,7 +274,7 @@ type OnFoldStatusChangeCallback = (event: OnFoldStatusChangeInfo) => void
 
 ## WindowStatusType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type WindowStatusType = import('../api/@ohos.window').default.WindowStatusType
 
@@ -292,11 +292,11 @@ type WindowStatusType = import('../api/@ohos.window').default.WindowStatusType
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（FolderStack折叠屏悬停能力）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了折叠屏悬停能力。
 
@@ -372,15 +372,15 @@ struct Index {
 
 **图1** 横屏展开
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ZY2yCmS2QKCRDFBqD45_cQ/zh-cn_image_0000002826514019.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0AE8D6B0B469CBCE5E6AD221DB36A9BCA218F90E78AB6A6F5AC5D83EDBF762)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/f06VqgKyT1OTyRg9nb82Og/zh-cn_image_0000002829749301.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D38429EA07E9C580E7A82E7FDE107A613998740E526CE9B3A0391B929D563DC)
 
 **图2** 横屏半折叠
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/kDl4cuLnRYedErhw5rtXzQ/zh-cn_image_0000002798154020.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4802F3E676B9DD65CE91A39240F420B2766ED3645EB9F352AF03704B5037596)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/YznzM4_pRymGeUwDkbPhJA/zh-cn_image_0000002801309448.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=03155283DA3BDBA6AB0715A2D60A594C84133FBD7504A9B2A7964D549F308252)
 
 ### 示例2（使用attributeModifier动态设置FolderStack组件的属性及方法）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例展示了如何使用attributeModifier动态设置FolderStack组件的onFolderStateChange和onHoverStatusChange方法。
 
@@ -478,7 +478,7 @@ this appRotation:3
 
 this windowStatusType:1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/2wKd7jZDS8-jhk48eBP9Nw/zh-cn_image_0000002797994090.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=12401B0A5A90A725819E353D1E1024C17ABC7B1C2708FC88FE451EE8F3F9C908)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/FIeXCUuHRceT7JpLpPXq8w/zh-cn_image_0000002801149504.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E55312C4346050A85F4F47A29714FA31568534700D3A7C3047F18CE6905948)
 
 **图2** 横屏半折叠
 
@@ -494,5 +494,5 @@ this appRotation:3
 
 this windowStatusType:1
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/xOEqsOqQQTOnjwMkD53Lpg/zh-cn_image_0000002826633957.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=43F127B362FF0F861327555C032092A6EDD2A238D76EC3C58DAEC600A5CCAF47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/epgUeMcUSkmOHJrXncIASA/zh-cn_image_0000002829709357.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5839468163327940C48CDCAF6792AF780AF76E1A973234203C5AC7E86D6E6CA)
 

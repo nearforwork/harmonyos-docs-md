@@ -6,15 +6,15 @@
 
 ### HAP基础任务流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/zDaR8QO_RXamQcz-2o2aFg/zh-cn_image_0000002792001002.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C08E34CC93A2FA9DD709C34E40AC4D937258D0FA21590856E9EAC50D2DF6791)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/IYt3REPbTduwJhZervCJQg/zh-cn_image_0000002827190991.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7786BEA057EE1F2A22624BD148BBB111101CF9ECB84DE6DDE23B23CE9CBC81)
 
 ### HSP基础任务流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/d4hdyhlKR1K7yJWFulLWHA/zh-cn_image_0000002820720971.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=264D8389B4CED5F7D7338985870C335D5BC8B70CE97CF7D4B0E642C47877F44D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/nJo7NG09Q5mjykZIy2xMMA/zh-cn_image_0000002827031037.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=F599F93C1ADE29D90FB40FCEAAEB3C6C504196CCAE0BF8C9F82A952008835B02)
 
 ### HAR基础任务流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/pgqsEFrCQiKndZ2C37LlRQ/zh-cn_image_0000002820720973.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F3A1550F044C85177664361B045E5E9A44EF4E938D681E36CCA74D61137380 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/W_7hMs8WRlCfPhjFumsTmQ/zh-cn_image_0000002798591148.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=205DE7D51DB4FAA74725940DDA50CB9FFB9E20D38E3FA93FEAF54B4C5B6BCA5E "单击放大")
 
 ## 使用命令查看任务
 
@@ -26,7 +26,7 @@ hvigorw taskTree
 
 获取任务树时会根据工程中的模块，将模块中注册的任务以下图形式输出：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/6VA8WC8BQcyX5zA8MuU14w/zh-cn_image_0000002792001006.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=D83065A806140C6B8C463CD114ECD98BEC7F36A8B75B717EA8977C7F5F33BEF9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ns9NjQRjRAihS9i4w_JePQ/zh-cn_image_0000002798591150.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=327CFB2C65439170F524523A9DA340063DB3D83FC83B461BE75B3818B8647FD8 "单击放大")
 
 执行顺序举例说明：如图所示，assembleHap依赖SignHap，SignHap依赖于PackageHap；则任务执行顺序则为PackageHap->SignHap->assembleHap。
 

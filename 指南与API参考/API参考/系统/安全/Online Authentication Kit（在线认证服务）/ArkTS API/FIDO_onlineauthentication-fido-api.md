@@ -1,6 +1,6 @@
 # FIDO
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 本模块提供FIDO UAF本地免密认证能力，通过生物特征代替密码，支持免密登录，免密支付等业务场景，包括：
 
@@ -14,7 +14,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -25,7 +25,7 @@ import { fido } from '@kit.OnlineAuthenticationKit';
 
 ## ChannelBinding
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 传输通道的绑定参数，用于验证通道的安全性。
 
@@ -47,7 +47,7 @@ import { fido } from '@kit.OnlineAuthenticationKit';
 
 ## UAFMessage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 UAF字典对象，包含原始的UAF协议消息和附加数据。
 
@@ -82,7 +82,7 @@ UAF字典对象，包含原始的UAF协议消息和附加数据。
 
 ## Version
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 UAF协议版本信息。
 
@@ -101,7 +101,7 @@ UAF协议版本信息。
 
 ## RgbPaletteEntry
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 RGB三元调色板。
 
@@ -121,7 +121,7 @@ RGB三元调色板。
 
 ## DisplayPNGCharacteristicsDescriptor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PNG图片特征对象。
 
@@ -146,7 +146,7 @@ PNG图片特征对象。
 
 ## Authenticator
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 认证器对象，描述了一个可用认证器的相关信息。
 
@@ -180,7 +180,7 @@ PNG图片特征对象。
 
 ## DiscoveryData
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 FIDO UAF客户端软件状态和可用的认证器数据。
 
@@ -201,7 +201,7 @@ FIDO UAF客户端软件状态和可用的认证器数据。
 
 ## fido.discover
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 discover(context: common.Context): Promise<DiscoveryData>
 
@@ -259,7 +259,7 @@ discover(context: common.Context): Promise<DiscoveryData>
 
 ## fido.checkPolicy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 checkPolicy(context: common.Context, uafRequest: UAFMessage): Promise<void>
 
@@ -325,7 +325,7 @@ checkPolicy(context: common.Context, uafRequest: UAFMessage): Promise<void>
 
 ## fido.processUAFOperation
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 processUAFOperation(context: common.Context, uafRequest: UAFMessage, channelBindings?: ChannelBinding): Promise<UAFMessage>
 
@@ -399,7 +399,7 @@ processUAFOperation(context: common.Context, uafRequest: UAFMessage, channelBind
 
 ## fido.notifyUAFResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 notifyUAFResult(context: common.Context, uafResponse: UAFMessage): Promise<void>
 

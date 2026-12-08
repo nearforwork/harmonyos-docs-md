@@ -1,6 +1,6 @@
 # PanGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当滑动距离达到设定的最小值时，触发滑动手势事件。
 
@@ -21,11 +21,11 @@
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### PanGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PanGesture(value?: { fingers?: number; direction?: PanDirection; distance?: number } | PanGestureOptions)
 
@@ -43,7 +43,7 @@ PanGesture(value?: { fingers?: number; direction?: PanDirection; distance?: numb
 
 ### PanGesture^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PanGesture(options?: PanGestureHandlerOptions)
 
@@ -63,7 +63,7 @@ PanGesture(options?: PanGestureHandlerOptions)
 
 ## PanDirection枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 与SwipeDirection不同，PanDirection没有角度限制。
 
@@ -84,11 +84,11 @@ PanGesture(options?: PanGestureHandlerOptions)
 
 ## PanGestureOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value?: { fingers?: number; direction?: PanDirection; distance?: number })
 
@@ -106,7 +106,7 @@ constructor(value?: { fingers?: number; direction?: PanDirection; distance?: num
 
 ### setDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDirection(value: PanDirection)
 
@@ -124,7 +124,7 @@ setDirection(value: PanDirection)
 
 ### setDistance
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDistance(value: number)
 
@@ -142,7 +142,7 @@ setDistance(value: number)
 
 ### setFingers
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFingers(value: number)
 
@@ -160,7 +160,7 @@ setFingers(value: number)
 
 ### getDirection^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDirection(): PanDirection
 
@@ -180,7 +180,7 @@ getDirection(): PanDirection
 
 ### getDistance^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDistance(): number
 
@@ -200,14 +200,14 @@ getDistance(): number
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 在[GestureEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gesture-common#gestureevent对象说明)的fingerList元素中，手指索引编号与位置相对应，即fingerList[index]的id为index。对于先按下但未参与当前手势触发的手指，fingerList中对应的位置为undefined。建议优先使用fingerInfos。
 
 ### onActionStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionStart(event: (event: GestureEvent) => void)
 
@@ -225,7 +225,7 @@ onActionStart(event: (event: GestureEvent) => void)
 
 ### onActionUpdate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionUpdate(event: (event: GestureEvent) => void)
 
@@ -243,7 +243,7 @@ onActionUpdate(event: (event: GestureEvent) => void)
 
 ### onActionEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionEnd(event: (event: GestureEvent) => void)
 
@@ -261,7 +261,7 @@ onActionEnd(event: (event: GestureEvent) => void)
 
 ### onActionCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: () => void)
 
@@ -279,7 +279,7 @@ onActionCancel(event: () => void)
 
 ### onActionCancel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<GestureEvent>)
 
@@ -299,7 +299,7 @@ onActionCancel(event: Callback<GestureEvent>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过PanGesture实现了单指/双指滑动手势的识别。
 
@@ -363,9 +363,9 @@ struct PanGestureExample {
 
 向左滑动：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/8eHpH-JpS5GNLS5QDwzJMg/zh-cn_image_0000002826633383.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0BDBC78383FEC7A8331BF173ADEF58F7FA01971AC7E40B4BC4A5E0EEA2711F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/OUQaaAJyRjGU5ZVSnJf-tA/zh-cn_image_0000002829708783.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E31E058C2AF2D2694CEC8302CDC967B7727F66FCCB0AA41583E5A1C8E1CD32)
 
 点击按钮时，修改PanGesture触发条件为双指向任意方向滑动：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/_v2LHuoQT9mZwkDSCzjb6A/zh-cn_image_0000002826513443.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFB2C4D21B20A3B113E7E09C6FB3E4235818541ECB9E1370266E80BEC65B5A2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/IsCcnUX3Ru2Lv7prUjrojQ/zh-cn_image_0000002829748729.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=A492EC7F26C204CF3F041AD4D1E10B679E542CF620B6BE0AFE5DE899E2AE4FDF)
 

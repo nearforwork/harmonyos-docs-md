@@ -7,8 +7,8 @@
 API接口的使用说明，包括参数使用限制和取值范围，请参考[hiappevent.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-hiappevent-h)。
 
 |接口名|描述|
-|:-----------------------------------------------------------------------------------------------------------------|:---------------------|
-|int OH_HiAppEvent_RegExternalLogCapacityReachedCallback(OH_HiAppEvent_ExternalLogCapacityReachedCallback callback)|注册external_log日志文件管理者。|
+|:-----------------------------------------------------------------------------------------------------------------|:-------------------|
+|int OH_HiAppEvent_RegExternalLogCapacityReachedCallback(OH_HiAppEvent_ExternalLogCapacityReachedCallback callback)|注册external_log日志管理者。|
 
 ## 注册external_log日志管理者开发指导
 
@@ -56,7 +56,6 @@ API接口的使用说明，包括参数使用限制和取值范围，请参考[h
        WORKING_DIRECTORY ${DEST_DIR})
 
    add_library(entry SHARED napi_init.cpp)
-   // ...
    # 新增动态库依赖libhiappevent_ndk.z.so和libhilog_ndk.z.so(日志输出)
    target_link_libraries(entry PUBLIC libace_napi.z.so libhilog_ndk.z.so libhiappevent_ndk.z.so)
    # 新增三方库依赖libjsoncpp.so(解析订阅事件中的json字符串)
@@ -86,8 +85,8 @@ API接口的使用说明，包括参数使用限制和取值范围，请参考[h
            OH_LOG_INFO(LogType::LOG_APP, "[ExternalLogMgr_c] onCapacityReached triggered, log count: %{public}u", arrLen);
            for (uint32_t i = 0; i < arrLen; i++) {
                OH_HiAppEvent_ExternalLog* log = &externalLogArr[i];
-               OH_LOG_INFO(LogType::LOG_APP, "[ExternalLogMgr_c] filePath: %{public}s, %{public}lld, %{public}ld,"
-                   "kb event: %{public}d", log->filePath, log->generationTs, log->fileSize, log->event);
+               OH_LOG_INFO(LogType::LOG_APP, "[ExternalLogMgr_c] filePath: %{public}s, %{public}lld, %{public}ld"
+                   "kb, event: %{public}d", log->filePath, log->generationTs, log->fileSize, log->event);
                // 应用自行决定删除故障文件 删除返回的前5个文件
                if (i < 5) {
                    remove(log->filePath);
@@ -158,12 +157,12 @@ API接口的使用说明，包括参数使用限制和取值范围，请参考[h
 
    ```text
    [ExternalLogMgr_c] onCapacityReached triggered, log count: 13
-   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788402790404_27596_0.log, 1788402790404, 183 kb event: 2
+   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788402790404_27596_0.log, 1788402790404, 183kb, event: 1
    [ExternalLogMgr_c] remove file /data/storage/el2/log/hiappevent/APP_CRASH_1788402790404_27596_0.log
    ...
-   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788399327280_26303_0.log, 1788399327280, 515 kb event: 1
+   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788399327280_26303_0.log, 1788399327280, 515kb, event: 1
    [ExternalLogMgr_c] remove file /data/storage/el2/log/hiappevent/APP_CRASH_1788399327280_26303_0.log
    ...
-   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788402913687_48668_0.log, 1788402913687, 518 kb event: 1
+   [ExternalLogMgr_c] filePath: /data/storage/el2/log/hiappevent/APP_CRASH_1788402913687_48668_0.log, 1788402913687, 518kb, event: 1
    ```
 

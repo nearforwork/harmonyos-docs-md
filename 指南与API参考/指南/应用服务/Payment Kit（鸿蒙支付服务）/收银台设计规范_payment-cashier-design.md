@@ -6,7 +6,7 @@
 
 实现效果如下（具体实现可参见[示例代码](https://gitcode.com/HarmonyOS_Samples/paymentkit-samplecode-uxcodeproject-arkts)）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/wTrpL8DLQM-JDTbuX1mSOQ/zh-cn_image_0000002826632773.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=42EBD6BBBE84FD8D6DAFB821F49D3A8EB3FE530820167EB015C250A0BA0442D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/OJsRzsFEQPWsdq9HTfO_dQ/zh-cn_image_0000002829708179.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=A31E60D2DFCE30DC30ECBD36E6B188F15636EF7E5E8022D6780B2763CCFFD768)
 
 ## 定义收银台页面容器
 
@@ -156,7 +156,7 @@ export struct CashierComponent {
 
 **运行结果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/14U2UMKBSK6cekKbCXplfg/zh-cn_image_0000002826632773.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=04CDACADC90EE91888B5F7BF2063BF1D10080E3CBEA35213BDCC8F8E8C7D76A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/5nznbfdwSRS9kZCI_WnsJA/zh-cn_image_0000002829708179.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC9F29320D16AE15F83CC1C8849A3076920DD7B51A888BA92C70EBB7008E664F)
 
 ### 展示商户信息
 
@@ -243,7 +243,7 @@ export struct Amount {
 
 **运行结果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/A5wtz7NJQiqnj2vmozLiPA/zh-cn_image_0000002826512831.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E70F98693D1708D2C34F4B769D6D1B6D4355D6BB0EFEC95C435FA6FFB70A622)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/fzAKrOG4QFSf2kL3B76nDg/zh-cn_image_0000002829748121.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2FA2CAD118F66CFAE89715D2ECF6354977C4C2A0B3D76486A7F2533A1FCE827)
 
 ### 构造支付方式列表
 
@@ -504,7 +504,7 @@ select(paymentType: PaymentType) {
 
 **运行结果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/DqYK-E6JTxec9afRzMc-Ig/zh-cn_image_0000002798152836.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2AD62ABE24A99106F2B7CD07E54E6D9A4D4DCDF9C8D0C3762E78EA88E0E478B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/HD7s42QNT6ORsteQUCXjGQ/zh-cn_image_0000002801308266.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC9ECFD91DA167AA0E687CA97111814A954508193CE9C492956EAF79E4148395)
 
 ### 添加支付按钮
 
@@ -581,7 +581,7 @@ export struct ConfirmButton {
 
 **运行结果：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/ZCHmebpcS4qPY0mvykzxAQ/zh-cn_image_0000002797992908.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B92F3F6C2E0D18B65FF5E504024C514823021CBDFEDA06B11F124444E90E41BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bD44RHH9Tlm68UImo-CpgQ/zh-cn_image_0000002801148326.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3D0F6D701263A779823B098F81FD9D6B1CDA3C91D002CDD482D416DE64FEA04)
 
 ## 页面数据定义
 

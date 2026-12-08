@@ -1,10 +1,10 @@
 # @hms.core.account.extendService (华为账号增强服务)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 ## 模块概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 @hms.core.account.extendService模块提供华为账号增强能力，在基础的登录、授权功能之上，为应用提供更丰富的账号管理与安全校验能力。包含两大核心功能：身份验证、打开账号中心。
 
@@ -21,7 +21,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { extendService } from '@kit.AccountKit';
@@ -29,7 +29,7 @@ import { extendService } from '@kit.AccountKit';
 
 ## IdType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 华为账号身份标识类型枚举。当前支持设置：IdType.UNION_ID或IdType.OPEN_ID。
 
@@ -49,7 +49,7 @@ import { extendService } from '@kit.AccountKit';
 
 ## RiskLevel
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 风险等级枚举。
 
@@ -68,7 +68,7 @@ import { extendService } from '@kit.AccountKit';
 
 ## VerifyRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 身份验证请求。[verifyAccount](#verifyaccount-1)方法入参，接口需包含用户的基础身份标识，与系统华为账号用户进行身份比对。开发者可通过设置身份验证的场景值、风险等级等属性，控制身份验证的次数和方式，华为账号服务会根据这些属性拉起对应的身份验证页面。
 
@@ -106,7 +106,7 @@ const request: extendService.VerifyRequest = {
 
 ## VerifyResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 身份验证请求响应。[verifyAccount](#verifyaccount-1)方法返回值，当用户验证身份成功时返回。
 
@@ -164,7 +164,7 @@ function dealAllError(error: BusinessError): void {
 
 ## ExtendErrorCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 华为账号增强服务接口错误码枚举。
 
@@ -188,7 +188,7 @@ function dealAllError(error: BusinessError): void {
 
 ## verifyAccount
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 verifyAccount(context: common.Context, request: VerifyRequest, callback: AsyncCallback<VerifyResult>): void
 
@@ -267,7 +267,7 @@ function dealAllError(error: BusinessError): void {
 
 ## verifyAccount
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.1.0(23)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 verifyAccount(context: common.Context, request: VerifyRequest): Promise<VerifyResult>
 

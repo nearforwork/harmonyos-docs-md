@@ -70,7 +70,7 @@ Preview Kit支持图片、视频、音频、文本、html进行查看，表中�
 
 ## 文件预览基本概念
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/NyKCIEhPTpKZ46pfKLvhqA/zh-cn_image_0000002797992940.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=B864F74EEEA1438B1A37F528D0406D1B1BD90ABC4F3B72D1159CE05B6F723D19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/xMewe2igQC2avi2afwMF5w/zh-cn_image_0000002801148358.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D6E452B67589E53F908A06BD1112DBEBBFEE1610280FBF70DEC178935CBC080)
 
 * 模态窗：和父窗口绑定，模态窗存在时父窗口不可移动，不可操作，模态窗永远置于父窗口前面。
 

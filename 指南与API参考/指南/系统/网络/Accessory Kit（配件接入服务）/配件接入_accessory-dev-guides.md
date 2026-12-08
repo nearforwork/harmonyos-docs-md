@@ -413,7 +413,7 @@ let result: number = connectManager.disconnect(attachId);
 
 下图梳理了正常流程和异常流程的情况，其中绿色实线为正常流程，红色虚线为异常流程；[accessEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/accessory-accessoryaccessmanager#accessevent)参考[accessoryAccessManager (配件接入管理)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/accessory-accessoryaccessmanager)中相关说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/770bORO2TnSsMXyt4d7vQA/zh-cn_image_0000002797992124.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E95CAD3AEE72687D42ED9AB9645A0D90C43BD9EC7942BB18D0CA57361AFD1C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/JqkmKlENRI6Iy70ZRFn9TQ/zh-cn_image_0000002801147518.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEB1884EDD0D2E80E94548B09E849CD35132761B15E9D6178A65B1686170B366)
 
 * [showAccessPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/accessory-accessoryaccessmanager#showaccesspicker)回调的[accessEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/accessory-accessoryaccessmanager#accessevent)为0时，代表弹窗弹出，数据结构如下：
 

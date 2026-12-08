@@ -1,6 +1,6 @@
 # 前景属性设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的前景属性，通过模糊半径参数对组件前景内容应用模糊效果。
 > 说明
@@ -11,7 +11,7 @@
 
 ## foregroundEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 foregroundEffect(options: ForegroundEffectOptions): T
 
@@ -35,7 +35,7 @@ foregroundEffect(options: ForegroundEffectOptions): T
 
 ## ForegroundEffectOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 前景效果参数，用于配置组件前景的模糊半径，控制前景内容的模糊程度。
 
@@ -49,7 +49,7 @@ foregroundEffect(options: ForegroundEffectOptions): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示通过foregroundEffect接口设置前景属性。
 
@@ -78,5 +78,5 @@ struct Index {
 
 radius表示模糊半径，数值越大，效果越模糊。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/ncTYE123Sl-IsNcblsJWkQ/zh-cn_image_0000002826633311.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD7B3885F995B2DF96BEF61317D731545A23D0D5BD21581DB034533DA010F140)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/_sI59OQFTWysCbjRdnIxmg/zh-cn_image_0000002829708711.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=E167A60D4534A340A49BFD1C6A4D2B6F2D2926A352F54FCD3BDAA6C50A5E76BB)
 

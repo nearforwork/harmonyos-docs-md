@@ -1,6 +1,6 @@
 # JsLeakWatcher错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 10801001 参数isEnabled无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ The parameter isEnabled is invalid.
 
 ## 10801002 参数config无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -54,7 +54,7 @@ The parameter config is invalid.
 
 ## 10801003 参数callback无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

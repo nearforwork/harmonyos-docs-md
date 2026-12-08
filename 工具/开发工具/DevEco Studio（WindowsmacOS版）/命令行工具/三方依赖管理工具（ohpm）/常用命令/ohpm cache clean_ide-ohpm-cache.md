@@ -52,7 +52,7 @@ ohpm cache clean
 
 结果示例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/3eGc-JX_Q0mX7fEyLrQ0iA/zh-cn_image_0000002821743325.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91BE36BD47D207DF53834019773F4A7D4D715B1D51CC7A38C132B61496D03AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/k2141R1oQwm0QJ-_cFa1_g/zh-cn_image_0000002821743325.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=17FACA5EB3BAD7EBA5837D591B46E14387DCDE4B1D66AA1AC9FC63B469470E5F)
 
 **示例2**
 

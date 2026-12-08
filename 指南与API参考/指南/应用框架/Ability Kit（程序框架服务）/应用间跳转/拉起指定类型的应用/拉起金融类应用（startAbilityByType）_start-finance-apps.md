@@ -67,7 +67,7 @@ startAbilityByType接口中type字段为finance，对应的wantParam参数：
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/lU5C4npsT5eJsz-HKUsy_Q/zh-cn_image_0000002826510745.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F48C8BAF4E47364F82F2194BC43ADBFC0A1FDB42485A070272F68D36A1C56C3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/I2uMknJ_SKm6YFAYI-aOCw/zh-cn_image_0000002829746025.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=602D147D508DA7306FB425E4CEF8A11365B719211E4BA5BBD423D880F853A073)
 
 ## 目标方开发步骤
 

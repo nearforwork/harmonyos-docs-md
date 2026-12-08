@@ -1,6 +1,6 @@
 # @ohos.account.osAccount.authorization (系统账号授权管理)
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 本模块提供操作系统本地账号授权管理能力。您可以使用该命名空间中的API请求对指定的[Privilege](#privilege)进行授权，这些特权是基于授权策略和用户同意来进行授予的。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { authorization } from '@kit.BasicServicesKit';
@@ -16,7 +16,7 @@ import { authorization } from '@kit.BasicServicesKit';
 
 ## authorization.getAuthorizationManager
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getAuthorizationManager(): AuthorizationManager
 
@@ -44,7 +44,7 @@ let authorizationManager: authorization.AuthorizationManager = authorization.get
 
 ## AuthorizationManager
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义授权管理器，用于请求和检查授权。
 
@@ -54,7 +54,7 @@ let authorizationManager: authorization.AuthorizationManager = authorization.get
 
 ### requestAuthorization
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 requestAuthorization(privilege: Privilege, context: UIAbilityContext): Promise<AuthorizationResult>
 
@@ -119,7 +119,7 @@ try {
 
 ### hasAuthorization
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 hasAuthorization(privilege: Privilege): Promise<boolean>
 
@@ -172,7 +172,7 @@ try {
 
 ## Privilege
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 枚举所有可授权的特权。
 
@@ -191,7 +191,7 @@ try {
 
 ## AuthorizationResultCode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 枚举授权结果码。
 
@@ -210,7 +210,7 @@ try {
 
 ## AuthorizationResult
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 定义授权结果。目前，所有[Privilege](#privilege)的授权有效期均与调用进程的生命周期相绑定（随进程销毁而失效）。
 

@@ -1,6 +1,6 @@
 # Interface (AVCastController)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 在投播建立后，调用[avSession.getAVCastController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-avsession#getavcastcontroller10)后，返回会话控制器实例。控制器可查看会话ID，并可完成对会话发送命令及事件，获取会话元数据，播放状态信息等操作。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { avSession } from '@kit.AVSessionKit';
@@ -19,7 +19,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 ## getAVPlaybackState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getAVPlaybackState(callback: AsyncCallback<AVPlaybackState>): void
 
@@ -55,7 +55,7 @@ avCastController.getAVPlaybackState((err: BusinessError, state: avSession.AVPlay
 
 ## getAVPlaybackState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getAVPlaybackState(): Promise<AVPlaybackState>
 
@@ -91,7 +91,7 @@ avCastController.getAVPlaybackState().then((state: avSession.AVPlaybackState) =>
 
 ## getSupportedDecoders^19+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 getSupportedDecoders(): Promise<Array<DecoderType>>
 
@@ -130,7 +130,7 @@ avCastController.getSupportedDecoders().then((decoderTypes: avSession.DecoderTyp
 
 ## getRecommendedResolutionLevel^19+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 getRecommendedResolutionLevel(decoderType: DecoderType): Promise<ResolutionLevel>
 
@@ -173,7 +173,7 @@ avCastController.getRecommendedResolutionLevel(decoderType).then((resolutionLeve
 
 ## getSupportedHdrCapabilities^19+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 getSupportedHdrCapabilities(): Promise<Array<hdrCapability.HDRFormat>>
 
@@ -214,7 +214,7 @@ avCastController.getSupportedHdrCapabilities().then((hdrFormats: hdrCapability.H
 
 ## getSupportedPlaySpeeds^19+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 getSupportedPlaySpeeds(): Promise<Array<number>>
 
@@ -253,7 +253,7 @@ avCastController.getSupportedPlaySpeeds().then((nums: number[]) => {
 
 ## sendControlCommand^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 sendControlCommand(command: AVCastControlCommand): Promise<void>
 
@@ -299,7 +299,7 @@ avCastController.sendControlCommand(avCommand).then(() => {
 
 ## sendControlCommand^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 sendControlCommand(command: AVCastControlCommand, callback: AsyncCallback<void>): void
 
@@ -340,7 +340,7 @@ avCastController.sendControlCommand(avCommand, (err: BusinessError) => {
 
 ## sendCustomData^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 sendCustomData(data: Record<string, Object>): Promise<void>
 
@@ -382,7 +382,7 @@ avCastController.sendCustomData({customData: 'This is custom data'}).then(() => 
 
 ## prepare^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 prepare(item: AVQueueItem, callback: AsyncCallback<void>): void
 
@@ -439,7 +439,7 @@ avCastController.prepare(playItem, (err: BusinessError) => {
 
 ## prepare^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 prepare(item: AVQueueItem): Promise<void>
 
@@ -501,7 +501,7 @@ avCastController.prepare(playItem).then(() => {
 
 ## start^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 start(item: AVQueueItem, callback: AsyncCallback<void>): void
 
@@ -562,7 +562,7 @@ avCastController.start(playItem, (err: BusinessError) => {
 
 ## start^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 start(item: AVQueueItem): Promise<void>
 
@@ -627,7 +627,7 @@ avCastController.start(playItem).then(() => {
 
 ## getCurrentItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getCurrentItem(callback: AsyncCallback<AVQueueItem>): void
 
@@ -663,7 +663,7 @@ avCastController.getCurrentItem((err: BusinessError, value: avSession.AVQueueIte
 
 ## getCurrentItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getCurrentItem(): Promise<AVQueueItem>
 
@@ -699,7 +699,7 @@ avCastController.getCurrentItem().then((value: avSession.AVQueueItem) => {
 
 ## getValidCommands^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getValidCommands(callback: AsyncCallback<Array<AVCastControlCommandType>>): void
 
@@ -735,7 +735,7 @@ avCastController.getValidCommands((err: BusinessError, state: avSession.AVCastCo
 
 ## getValidCommands^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getValidCommands(): Promise<Array<AVCastControlCommandType>>
 
@@ -769,7 +769,7 @@ avCastController.getValidCommands().then((state: avSession.AVCastControlCommandT
 
 ## processMediaKeyResponse^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 processMediaKeyResponse(assetId: string, response: Uint8Array): Promise<void>
 
@@ -820,7 +820,7 @@ let keyRequestCallback: avSession.KeyRequestCallback = async(assetId: string, re
 
 ## release^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 release(callback: AsyncCallback<void>): void
 
@@ -856,7 +856,7 @@ avCastController.release((err: BusinessError) => {
 
 ## release^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 release(): Promise<void>
 
@@ -892,7 +892,7 @@ avCastController.release().then(() => {
 
 ## on('playbackStateChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'playbackStateChange', filter: Array<keyof AVPlaybackState> | 'all', callback: (state: AVPlaybackState) => void): void
 
@@ -936,7 +936,7 @@ avCastController.on('playbackStateChange', playbackFilter, (playbackState: avSes
 
 ## off('playbackStateChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'playbackStateChange', callback?: (state: AVPlaybackState) => void): void
 
@@ -970,7 +970,7 @@ avCastController.off('playbackStateChange');
 
 ## on('mediaItemChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'mediaItemChange', callback: Callback<AVQueueItem>): void
 
@@ -1008,7 +1008,7 @@ avCastController.on('mediaItemChange', (item: avSession.AVQueueItem) => {
 
 ## off('mediaItemChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'mediaItemChange'): void
 
@@ -1041,7 +1041,7 @@ avCastController.off('mediaItemChange');
 
 ## on('playNext')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'playNext', callback: Callback<void>): void
 
@@ -1079,7 +1079,7 @@ avCastController.on('playNext', () => {
 
 ## off('playNext')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'playNext'): void
 
@@ -1112,7 +1112,7 @@ avCastController.off('playNext');
 
 ## on('playPrevious')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'playPrevious', callback: Callback<void>): void
 
@@ -1150,7 +1150,7 @@ avCastController.on('playPrevious', () => {
 
 ## off('playPrevious')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'playPrevious'): void
 
@@ -1183,7 +1183,7 @@ avCastController.off('playPrevious');
 
 ## on('requestPlay')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'requestPlay', callback: Callback<AVQueueItem>): void
 
@@ -1219,7 +1219,7 @@ avCastController.on('requestPlay', (item: avSession.AVQueueItem) => {
 
 ## off('requestPlay')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'requestPlay', callback?: Callback<AVQueueItem>): void
 
@@ -1251,7 +1251,7 @@ avCastController.off('requestPlay');
 
 ## on('endOfStream')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'endOfStream', callback: Callback<void>): void
 
@@ -1287,7 +1287,7 @@ avCastController.on('endOfStream', () => {
 
 ## off('endOfStream')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'endOfStream', callback?: Callback<void>): void
 
@@ -1319,7 +1319,7 @@ avCastController.off('endOfStream');
 
 ## on('seekDone')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'seekDone', callback: Callback<number>): void
 
@@ -1357,7 +1357,7 @@ avCastController.on('seekDone', (pos: number) => {
 
 ## off('seekDone')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'seekDone'): void
 
@@ -1390,7 +1390,7 @@ avCastController.off('seekDone');
 
 ## on('validCommandChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'validCommandChange', callback: Callback<Array<AVCastControlCommandType>>)
 
@@ -1428,7 +1428,7 @@ avCastController.on('validCommandChange', (validCommands: avSession.AVCastContro
 
 ## off('validCommandChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'validCommandChange', callback?: Callback<Array<AVCastControlCommandType>>)
 
@@ -1461,7 +1461,7 @@ avCastController.off('validCommandChange');
 
 ## on('videoSizeChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'videoSizeChange', callback: (width: number, height: number) => void): void
 
@@ -1497,7 +1497,7 @@ avCastController.on('videoSizeChange', (width: number, height: number) => {
 
 ## off('videoSizeChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'videoSizeChange'): void
 
@@ -1528,7 +1528,7 @@ avCastController.off('videoSizeChange');
 
 ## on('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -1574,7 +1574,7 @@ avCastController.on('error', (error: BusinessError) => {
 
 ## off('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'error'): void
 
@@ -1613,7 +1613,7 @@ avCastController.off('error')
 
 ## on('keyRequest')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'keyRequest', callback: KeyRequestCallback): void
 
@@ -1652,7 +1652,7 @@ avCastController.on('keyRequest', keyRequestCallback);
 
 ## off('keyRequest')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'keyRequest', callback?: KeyRequestCallback): void
 
@@ -1686,7 +1686,7 @@ avCastController.off('keyRequest');
 
 ## on('castControlGenericError')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 on(type: 'castControlGenericError', callback: ErrorCallback): void
 
@@ -1739,7 +1739,7 @@ avCastController.on('castControlGenericError', (error: BusinessError) => {
 
 ## off('castControlGenericError')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 off(type: 'castControlGenericError', callback?: ErrorCallback): void
 
@@ -1772,7 +1772,7 @@ avCastController.off('castControlGenericError');
 
 ## on('castControlIoError')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 on(type: 'castControlIoError', callback: ErrorCallback): void
 
@@ -1828,7 +1828,7 @@ avCastController.on('castControlIoError', (error: BusinessError) => {
 
 ## off('castControlIoError')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 off(type: 'castControlIoError', callback?: ErrorCallback): void
 
@@ -1861,7 +1861,7 @@ avCastController.off('castControlIoError');
 
 ## on('castControlParsingError')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 on(type: 'castControlParsingError', callback: ErrorCallback): void
 
@@ -1905,7 +1905,7 @@ avCastController.on('castControlParsingError', (error: BusinessError) => {
 
 ## off('castControlParsingError')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 off(type: 'castControlParsingError', callback?: ErrorCallback): void
 
@@ -1938,7 +1938,7 @@ avCastController.off('castControlParsingError');
 
 ## on('castControlDecodingError')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 on(type: 'castControlDecodingError', callback: ErrorCallback): void
 
@@ -1983,7 +1983,7 @@ avCastController.on('castControlDecodingError', (error: BusinessError) => {
 
 ## off('castControlDecodingError')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 off(type: 'castControlDecodingError', callback?: ErrorCallback): void
 
@@ -2016,7 +2016,7 @@ avCastController.off('castControlDecodingError');
 
 ## on('castControlAudioRendererError')^13+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+
 
 on(type: 'castControlAudioRendererError', callback: ErrorCallback): void
 
@@ -2058,7 +2058,7 @@ avCastController.on('castControlAudioRendererError', (error: BusinessError) => {
 
 ## off('castControlAudioRendererError')^13+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+
 
 off(type: 'castControlAudioRendererError', callback?: ErrorCallback): void
 
@@ -2091,7 +2091,7 @@ avCastController.off('castControlAudioRendererError');
 
 ## on('castControlDrmError')^13+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+
 
 on(type: 'castControlDrmError', callback: ErrorCallback): void
 
@@ -2140,7 +2140,7 @@ avCastController.on('castControlDrmError', (error: BusinessError) => {
 
 ## off('castControlDrmError')^13+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+
 
 off(type: 'castControlDrmError', callback?: ErrorCallback): void
 
@@ -2173,7 +2173,7 @@ avCastController.off('castControlDrmError');
 
 ## on('customDataChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 on(type: 'customDataChange', callback: Callback<Record<string, Object>>): void
 
@@ -2210,7 +2210,7 @@ avCastController.on('customDataChange', (data: Record<string, Object>) => {
 
 ## off('customDataChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 off(type: 'customDataChange', callback?: Callback<Record<string, Object>>): void
 

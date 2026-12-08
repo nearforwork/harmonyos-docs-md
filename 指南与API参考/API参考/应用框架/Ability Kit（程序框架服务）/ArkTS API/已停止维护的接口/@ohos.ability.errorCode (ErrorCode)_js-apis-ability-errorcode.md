@@ -1,6 +1,6 @@
 # @ohos.ability.errorCode (ErrorCode)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ErrorCode定义启动Ability时返回的错误码，包括无效的参数、权限拒绝等。
 > 说明
@@ -9,7 +9,7 @@ ErrorCode定义启动Ability时返回的错误码，包括无效的参数、权�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ErrorCode } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { ErrorCode } from '@kit.AbilityKit';
 
 ## ErrorCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义启动Ability时返回的错误码。
 

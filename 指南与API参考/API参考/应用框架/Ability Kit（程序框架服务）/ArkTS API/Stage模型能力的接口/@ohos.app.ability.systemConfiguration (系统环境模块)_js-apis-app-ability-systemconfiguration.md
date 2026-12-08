@@ -1,6 +1,6 @@
 # @ohos.app.ability.systemConfiguration (系统环境模块)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 systemConfiguration模块提供系统环境变化监听回调能力，包括系统深浅色模式、系统语言、系统字体大小缩放比例等变化的回调。
 
@@ -17,7 +17,7 @@ systemConfiguration模块提供系统环境变化监听回调能力，包括系�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { systemConfiguration } from '@kit.AbilityKit';
@@ -25,7 +25,7 @@ import { systemConfiguration } from '@kit.AbilityKit';
 
 ## UpdatedCallback
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 UpdatedCallback是监听系统环境变化的回调函数，开发者可通过[ApplicationContext.onSystemConfigurationUpdated](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-applicationcontext#applicationcontextonsystemconfigurationupdated24)方法注册自定义的UpdatedCallback，来监听系统环境变化。
 
@@ -99,7 +99,7 @@ export default class EntryAbility extends UIAbility {
 
 ## OnColorModeUpdatedFn
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type OnColorModeUpdatedFn = (colorMode: ConfigurationConstant.ColorMode) => void
 
@@ -119,7 +119,7 @@ type OnColorModeUpdatedFn = (colorMode: ConfigurationConstant.ColorMode) => void
 
 ## OnFontSizeScaleUpdatedFn
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type OnFontSizeScaleUpdatedFn = (fontSizeScale: number) => void
 
@@ -139,7 +139,7 @@ type OnFontSizeScaleUpdatedFn = (fontSizeScale: number) => void
 
 ## OnFontWeightScaleUpdatedFn
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type OnFontWeightScaleUpdatedFn = (fontWeightScale: number) => void
 
@@ -159,7 +159,7 @@ type OnFontWeightScaleUpdatedFn = (fontWeightScale: number) => void
 
 ## OnLanguageUpdatedFn
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type OnLanguageUpdatedFn = (language: string) => void
 
@@ -179,7 +179,7 @@ type OnLanguageUpdatedFn = (language: string) => void
 
 ## OnFontIdUpdatedFn
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type OnFontIdUpdatedFn = (fontId: string) => void
 
@@ -199,7 +199,7 @@ type OnFontIdUpdatedFn = (fontId: string) => void
 
 ## OnMCCUpdatedFn
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type OnMCCUpdatedFn = (mcc: string) => void
 
@@ -219,7 +219,7 @@ type OnMCCUpdatedFn = (mcc: string) => void
 
 ## OnMNCUpdatedFn
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type OnMNCUpdatedFn = (mnc: string) => void
 
@@ -239,7 +239,7 @@ type OnMNCUpdatedFn = (mnc: string) => void
 
 ## OnHasPointerDeviceUpdatedFn
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type OnHasPointerDeviceUpdatedFn = (hasPointerDevice: boolean) => void
 
@@ -259,7 +259,7 @@ type OnHasPointerDeviceUpdatedFn = (hasPointerDevice: boolean) => void
 
 ## OnLocaleUpdatedFn
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type OnLocaleUpdatedFn = (locale: string) => void
 

@@ -1,6 +1,6 @@
 # Interface (PixelMap)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像像素类，用于读取或写入图像数据以及获取图像信息，同时支持图像变换（缩放、平移、旋转、翻转、裁剪）、设置不透明度、提取Alpha通道、色彩空间设置等操作，适用于图像处理、图像编辑、图像显示等需要进行像素级数据操作的场景。在调用PixelMap的方法前，需要先通过[image.createPixelMapFromPixels](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-f#imagecreatepixelmapfrompixels)或[image.createPixelMapUsingAllocator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-f#imagecreatepixelmapusingallocator20)系列接口传入像素数据创建一个PixelMap对象，也可以通过[ImageSource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-imagesource)进行图片解码创建PixelMap对象。目前PixelMap序列化大小最大为128MiB，超过会渲染失败。PixelMap大小的计算方式为：宽 * 高 * 每像素占用字节数（详情请参考[PixelMapFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-e#pixelmapformat7)）。
 
@@ -16,7 +16,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -24,7 +24,7 @@ import { image } from '@kit.ImageKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -35,7 +35,7 @@ import { image } from '@kit.ImageKit';
 
 ## readAllPixelsToBuffer
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 readAllPixelsToBuffer(dst: ArrayBuffer): Promise<void>
 
@@ -95,7 +95,7 @@ function readAllPixelsToBuffer(pixelMap: image.PixelMap) {
 
 ## readAllPixelsToBufferSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 readAllPixelsToBufferSync(dst: ArrayBuffer): void
 
@@ -149,7 +149,7 @@ function readAllPixelsToBufferSync(pixelMap: image.PixelMap) {
 
 ## readPixelsToBuffer^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixelsToBuffer(dst: ArrayBuffer): Promise<void>
 
@@ -193,7 +193,7 @@ function readPixelsToBuffer(pixelMap: image.PixelMap) {
 
 ## readPixelsToBuffer^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixelsToBuffer(dst: ArrayBuffer, callback: AsyncCallback<void>): void
 
@@ -234,7 +234,7 @@ function readPixelsToBuffer(pixelMap: image.PixelMap) {
 
 ## readPixelsToBufferSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixelsToBufferSync(dst: ArrayBuffer): void
 
@@ -283,7 +283,7 @@ function readPixelsToBufferSync(pixelMap: image.PixelMap) {
 
 ## readPixelsToArea
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 readPixelsToArea(area: PositionArea): Promise<void>
 
@@ -381,7 +381,7 @@ function readPixelsToAreaYUV(pixelMap: image.PixelMap) {
 
 ## readPixelsToAreaSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 readPixelsToAreaSync(area: PositionArea): void
 
@@ -473,7 +473,7 @@ function readPixelsToAreaSyncYUV(pixelMap: image.PixelMap) {
 
 ## readPixels^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixels(area: PositionArea): Promise<void>
 
@@ -543,7 +543,7 @@ function readPixelsYUV(pixelMap: image.PixelMap) {
 
 ## readPixels^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixels(area: PositionArea, callback: AsyncCallback<void>): void
 
@@ -612,7 +612,7 @@ function readPixelsYUV(pixelMap: image.PixelMap) {
 
 ## readPixelsSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixelsSync(area: PositionArea): void
 
@@ -669,7 +669,7 @@ function readPixelsSync(pixelMap: image.PixelMap) {
 
 ## writePixelsFromArea
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 writePixelsFromArea(area: PositionArea): Promise<void>
 
@@ -782,7 +782,7 @@ function writePixelsFromAreaYUV(pixelMap: image.PixelMap) {
 
 ## writePixelsFromAreaSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 writePixelsFromAreaSync(area: PositionArea): void
 
@@ -889,7 +889,7 @@ function writePixelsFromAreaSyncYUV(pixelMap: image.PixelMap) {
 
 ## writePixels^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writePixels(area: PositionArea): Promise<void>
 
@@ -965,7 +965,7 @@ function writePixelsYUV(pixelMap: image.PixelMap) {
 
 ## writePixels^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writePixels(area: PositionArea, callback: AsyncCallback<void>): void
 
@@ -1040,7 +1040,7 @@ function writePixelsYUV(pixelMap: image.PixelMap) {
 
 ## writePixelsSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writePixelsSync(area: PositionArea): void
 
@@ -1103,7 +1103,7 @@ function writePixelsSync(pixelMap: image.PixelMap) {
 
 ## writeAllPixelsFromBuffer
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 writeAllPixelsFromBuffer(src: ArrayBuffer): Promise<void>
 
@@ -1172,7 +1172,7 @@ function writeAllPixelsFromBuffer(pixelMap: image.PixelMap) {
 
 ## writeAllPixelsFromBufferSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 writeAllPixelsFromBufferSync(src: ArrayBuffer): void
 
@@ -1235,7 +1235,7 @@ function writeAllPixelsFromBufferSync(pixelMap: image.PixelMap) {
 
 ## writeBufferToPixels^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBufferToPixels(src: ArrayBuffer): Promise<void>
 
@@ -1283,7 +1283,7 @@ function writeBufferToPixels(pixelMap: image.PixelMap) {
 
 ## writeBufferToPixels^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBufferToPixels(src: ArrayBuffer, callback: AsyncCallback<void>): void
 
@@ -1328,7 +1328,7 @@ function writeBufferToPixels(pixelMap: image.PixelMap) {
 
 ## writeBufferToPixelsSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBufferToPixelsSync(src: ArrayBuffer): void
 
@@ -1379,7 +1379,7 @@ function writeBufferToPixelsSync(pixelMap: image.PixelMap) {
 
 ## getImageInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageInfo(): Promise<ImageInfo>
 
@@ -1413,7 +1413,7 @@ function getImageInfo(pixelMap: image.PixelMap) {
 
 ## getImageInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageInfo(callback: AsyncCallback<ImageInfo>): void
 
@@ -1449,7 +1449,7 @@ function getImageInfo(pixelMap: image.PixelMap) {
 
 ## getImageInfoSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageInfoSync(): ImageInfo
 
@@ -1493,7 +1493,7 @@ function getImageInfoSync(pixelMap: image.PixelMap) {
 
 ## getBytesNumberPerRow^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBytesNumberPerRow(): number
 
@@ -1521,7 +1521,7 @@ function getBytesNumberPerRow(pixelMap: image.PixelMap) {
 
 ## getPixelBytesNumber^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPixelBytesNumber(): number
 
@@ -1549,7 +1549,7 @@ function getPixelBytesNumber(pixelMap: image.PixelMap) {
 
 ## getDensity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDensity(): number
 
@@ -1577,7 +1577,7 @@ function getDensity(pixelMap: image.PixelMap) {
 
 ## setOpacity
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setOpacity(value: number): Promise<void>
 
@@ -1640,7 +1640,7 @@ function setOpacity(pixelMap: image.PixelMap) {
 
 ## setOpacitySync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setOpacitySync(value: number): void
 
@@ -1697,7 +1697,7 @@ function setOpacitySync(pixelMap: image.PixelMap) {
 
 ## opacity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 opacity(rate: number, callback: AsyncCallback<void>): void
 
@@ -1739,7 +1739,7 @@ function opacity(pixelMap: image.PixelMap) {
 
 ## opacity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 opacity(rate: number): Promise<void>
 
@@ -1784,7 +1784,7 @@ function opacity(pixelMap: image.PixelMap) {
 
 ## opacitySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 opacitySync(rate: number): void
 
@@ -1832,7 +1832,7 @@ function opacitySync(pixelMap: image.PixelMap) {
 
 ## extractAlphaPixelMap
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 extractAlphaPixelMap(): Promise<PixelMap>
 
@@ -1888,7 +1888,7 @@ function extractAlphaPixelMap(pixelMap: image.PixelMap) {
 
 ## extractAlphaPixelMapSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 extractAlphaPixelMapSync(): PixelMap
 
@@ -1944,7 +1944,7 @@ function extractAlphaPixelMapSync(pixelMap: image.PixelMap) {
 
 ## createAlphaPixelmap^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAlphaPixelmap(): Promise<PixelMap>
 
@@ -1983,7 +1983,7 @@ function createAlphaPixelmap(pixelMap: image.PixelMap) {
 
 ## createAlphaPixelmap^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAlphaPixelmap(callback: AsyncCallback<PixelMap>): void
 
@@ -2024,7 +2024,7 @@ function createAlphaPixelmap(pixelMap: image.PixelMap) {
 
 ## createAlphaPixelmapSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAlphaPixelmapSync(): PixelMap
 
@@ -2076,7 +2076,7 @@ function createAlphaPixelmapSync(pixelMap: image.PixelMap) {
 
 ## applyScale
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyScale(x: number, y: number, level?: AntiAliasingLevel): Promise<void>
 
@@ -2142,7 +2142,7 @@ function applyScale(pixelMap: image.PixelMap) {
 
 ## applyScaleSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyScaleSync(x: number, y: number, level?: AntiAliasingLevel): void
 
@@ -2202,7 +2202,7 @@ function applyScaleSync(pixelMap: image.PixelMap) {
 
 ## scale^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(x: number, y: number, callback: AsyncCallback<void>): void
 
@@ -2246,7 +2246,7 @@ function scale(pixelMap: image.PixelMap) {
 
 ## scale^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(x: number, y: number): Promise<void>
 
@@ -2293,7 +2293,7 @@ function scale(pixelMap: image.PixelMap) {
 
 ## scaleSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scaleSync(x: number, y: number): void
 
@@ -2343,7 +2343,7 @@ function scaleSync(pixelMap: image.PixelMap) {
 
 ## scale^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(x: number, y: number, level: AntiAliasingLevel): Promise<void>
 
@@ -2400,7 +2400,7 @@ function scale(pixelMap: image.PixelMap) {
 
 ## scaleSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scaleSync(x: number, y: number, level: AntiAliasingLevel): void
 
@@ -2451,7 +2451,7 @@ function scaleSync(pixelMap: image.PixelMap) {
 
 ## createScaledPixelMap^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createScaledPixelMap(x: number, y: number, level?: AntiAliasingLevel): Promise<PixelMap>
 
@@ -2503,7 +2503,7 @@ function createScaledPixelMap(pixelMap: image.PixelMap) {
 
 ## createScaledPixelMapSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createScaledPixelMapSync(x: number, y: number, level?: AntiAliasingLevel): PixelMap
 
@@ -2557,7 +2557,7 @@ function createScaledPixelMapSync(pixelMap: image.PixelMap) {
 
 ## createCroppedAndScaledPixelMap^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 createCroppedAndScaledPixelMap(region: Region, x: number, y: number, level?: AntiAliasingLevel): Promise<PixelMap>
 
@@ -2620,7 +2620,7 @@ function createCroppedAndScaledPixelMap(pixelMap: image.PixelMap) {
 
 ## createCroppedAndScaledPixelMapSync^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 createCroppedAndScaledPixelMapSync(region: Region, x: number, y: number, level?: AntiAliasingLevel): PixelMap
 
@@ -2683,7 +2683,7 @@ function createCroppedAndScaledPixelMapSync(pixelMap: image.PixelMap) {
 
 ## clone^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clone(): Promise<PixelMap>
 
@@ -2728,7 +2728,7 @@ function clone(pixelMap: image.PixelMap) {
 
 ## cloneSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cloneSync(): PixelMap
 
@@ -2775,7 +2775,7 @@ function cloneSync(pixelMap: image.PixelMap) {
 
 ## applyTranslate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyTranslate(x: number, y: number): Promise<void>
 
@@ -2840,7 +2840,7 @@ function applyTranslate(pixelMap: image.PixelMap) {
 
 ## applyTranslateSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyTranslateSync(x: number, y: number): void
 
@@ -2899,7 +2899,7 @@ function applyTranslateSync(pixelMap: image.PixelMap) {
 
 ## translate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(x: number, y: number, callback: AsyncCallback<void>): void
 
@@ -2943,7 +2943,7 @@ function translate(pixelMap: image.PixelMap) {
 
 ## translate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(x: number, y: number): Promise<void>
 
@@ -2990,7 +2990,7 @@ function translate(pixelMap: image.PixelMap) {
 
 ## translateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translateSync(x: number, y: number): void
 
@@ -3040,7 +3040,7 @@ function translateSync(pixelMap: image.PixelMap) {
 
 ## applyRotate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyRotate(angle: number): Promise<void>
 
@@ -3105,7 +3105,7 @@ function applyRotate(pixelMap: image.PixelMap) {
 
 ## applyRotateSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyRotateSync(angle: number): void
 
@@ -3164,7 +3164,7 @@ function applyRotateSync(pixelMap: image.PixelMap) {
 
 ## rotate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(angle: number, callback: AsyncCallback<void>): void
 
@@ -3208,7 +3208,7 @@ function rotate(pixelMap: image.PixelMap) {
 
 ## rotate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(angle: number): Promise<void>
 
@@ -3255,7 +3255,7 @@ function rotate(pixelMap: image.PixelMap) {
 
 ## rotateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotateSync(angle: number): void
 
@@ -3305,7 +3305,7 @@ function rotateSync(pixelMap: image.PixelMap) {
 
 ## applyFlip
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyFlip(horizontal: boolean, vertical: boolean): Promise<void>
 
@@ -3367,7 +3367,7 @@ function applyFlip(pixelMap: image.PixelMap) {
 
 ## applyFlipSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyFlipSync(horizontal: boolean, vertical: boolean): void
 
@@ -3423,7 +3423,7 @@ function applyFlipSync(pixelMap: image.PixelMap) {
 
 ## flip^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flip(horizontal: boolean, vertical: boolean, callback: AsyncCallback<void>): void
 
@@ -3466,7 +3466,7 @@ function flip(pixelMap: image.PixelMap) {
 
 ## flip^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flip(horizontal: boolean, vertical: boolean): Promise<void>
 
@@ -3512,7 +3512,7 @@ function flip(pixelMap: image.PixelMap) {
 
 ## flipSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flipSync(horizontal: boolean, vertical: boolean): void
 
@@ -3561,7 +3561,7 @@ function flipSync(pixelMap: image.PixelMap) {
 
 ## applyCrop
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyCrop(region: Region): Promise<void>
 
@@ -3630,7 +3630,7 @@ function applyCrop(pixelMap: image.PixelMap) {
 
 ## applyCropSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyCropSync(region: Region): void
 
@@ -3693,7 +3693,7 @@ function applyCropSync(pixelMap: image.PixelMap) {
 
 ## crop^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 crop(region: Region, callback: AsyncCallback<void>): void
 
@@ -3734,7 +3734,7 @@ function crop(pixelMap: image.PixelMap) {
 
 ## crop^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 crop(region: Region): Promise<void>
 
@@ -3778,7 +3778,7 @@ function crop(pixelMap: image.PixelMap) {
 
 ## cropSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cropSync(region: Region): void
 
@@ -3825,7 +3825,7 @@ function cropSync(pixelMap: image.PixelMap) {
 
 ## getColorSpace^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorSpace(): colorSpaceManager.ColorSpaceManager
 
@@ -3867,7 +3867,7 @@ function getColorSpace(pixelMap: image.PixelMap) {
 
 ## setColorSpace^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorSpace(colorSpace: colorSpaceManager.ColorSpaceManager): void
 
@@ -3911,7 +3911,7 @@ function setColorSpace(pixelMap: image.PixelMap) {
 
 ## applyColorSpace^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyColorSpace(targetColorSpace: colorSpaceManager.ColorSpaceManager, callback: AsyncCallback<void>): void
 
@@ -3962,7 +3962,7 @@ function applyColorSpace(pixelMap: image.PixelMap) {
 
 ## applyColorSpace^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyColorSpace(targetColorSpace: colorSpaceManager.ColorSpaceManager): Promise<void>
 
@@ -4016,7 +4016,7 @@ function applyColorSpace(pixelMap: image.PixelMap) {
 
 ## toSdr^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toSdr(): Promise<void>
 
@@ -4067,7 +4067,7 @@ async function toSdr(context: Context) {
 
 ## getMetadata^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMetadata(key: HdrMetadataKey): HdrMetadataValue
 
@@ -4131,7 +4131,7 @@ function getMetadata(context: Context) {
 
 ## setMetadata^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMetadata(key: HdrMetadataKey, value: HdrMetadataValue): Promise<void>
 
@@ -4192,7 +4192,7 @@ function setMetadata(pixelMap: image.PixelMap) { // 入参pixelMap内存类型�
 
 ## setTransferDetached^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTransferDetached(detached: boolean): void
 
@@ -4266,7 +4266,7 @@ struct Demo {
 
 ## marshalling^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 marshalling(sequence: rpc.MessageSequence): void
 
@@ -4346,7 +4346,7 @@ async function marshal() {
 
 ## unmarshalling^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unmarshalling(sequence: rpc.MessageSequence): Promise<PixelMap>
 
@@ -4436,7 +4436,7 @@ async function unmarshal() {
 
 ## release^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -4477,7 +4477,7 @@ function release(pixelMap: image.PixelMap) {
 
 ## release^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -4520,7 +4520,7 @@ function release(pixelMap: image.PixelMap) {
 
 ## convertPixelFormat^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertPixelFormat(targetPixelFormat: PixelMapFormat): Promise<void>
 
@@ -4577,7 +4577,7 @@ function convertPixelFormat(pixelMap: image.PixelMap) {
 
 ## setMemoryNameSync^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMemoryNameSync(name: string): void
 
@@ -4622,7 +4622,7 @@ function setMemoryNameSync(pixelMap: image.PixelMap) {
 
 ## getUniqueId^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getUniqueId(): number
 
@@ -4662,7 +4662,7 @@ function getUniqueId(pixelMap: image.PixelMap) {
 
 ## isReleased^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 isReleased(): boolean
 

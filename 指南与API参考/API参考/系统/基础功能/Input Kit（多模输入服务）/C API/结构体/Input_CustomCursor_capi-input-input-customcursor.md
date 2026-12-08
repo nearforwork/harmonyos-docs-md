@@ -1,6 +1,6 @@
 # Input_CustomCursor
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 typedef struct Input_CustomCursor Input_CustomCursor
@@ -8,7 +8,7 @@ typedef struct Input_CustomCursor Input_CustomCursor
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 自定义鼠标光标像素图资源。
 

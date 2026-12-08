@@ -1,10 +1,10 @@
 # native_fence.h
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义获取和使用NativeFence的相关函数。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------|:---------------------------------------------|
@@ -35,11 +35,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_NativeFence_IsValid()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 bool OH_NativeFence_IsValid(int fenceFd)
@@ -65,7 +65,7 @@ bool OH_NativeFence_IsValid(int fenceFd)
 
 ### OH_NativeFence_Wait()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 bool OH_NativeFence_Wait(int fenceFd, uint32_t timeout)
@@ -92,7 +92,7 @@ bool OH_NativeFence_Wait(int fenceFd, uint32_t timeout)
 
 ### OH_NativeFence_WaitForever()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 bool OH_NativeFence_WaitForever(int fenceFd)
@@ -118,7 +118,7 @@ bool OH_NativeFence_WaitForever(int fenceFd)
 
 ### OH_NativeFence_Close()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 void OH_NativeFence_Close(int fenceFd)

@@ -1,6 +1,6 @@
 # @ohos.fileio (文件管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 该模块提供文件存储管理能力，包括文件基本管理、文件目录管理、文件信息统计、文件流式读写等常用功能。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import fileio from '@ohos.fileio';
@@ -18,13 +18,13 @@ import fileio from '@ohos.fileio';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用该功能模块对文件/目录进行操作前，需要先获取其应用沙箱路径pathDir，获取沙箱路径的方式及其接口用法可参考：[应用上下文Context-获取应用文件路径](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#获取应用文件路径)。
 
 ## fileio.stat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 stat(path: string): Promise<Stat>
 
@@ -61,7 +61,7 @@ fileio.stat(filePath).then((stat: fileio.Stat) => {
 
 ## fileio.stat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 stat(path: string, callback: AsyncCallback<Stat>): void
 
@@ -90,7 +90,7 @@ fileio.stat(pathDir, (err: BusinessError, stat: fileio.Stat) => {
 
 ## fileio.statSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 statSync(path: string): Stat
 
@@ -122,7 +122,7 @@ let stat = fileio.statSync(pathDir);
 
 ## fileio.opendir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 opendir(path: string): Promise<Dir>
 
@@ -159,7 +159,7 @@ fileio.opendir(dirPath).then((dir: fileio.Dir) => {
 
 ## fileio.opendir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 opendir(path: string, callback: AsyncCallback<Dir>): void
 
@@ -189,7 +189,7 @@ fileio.opendir(pathDir, (err: BusinessError, dir: fileio.Dir) => {
 
 ## fileio.opendirSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 opendirSync(path: string): Dir
 
@@ -222,7 +222,7 @@ let dir = fileio.opendirSync(pathDir);
 
 ## fileio.access
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 access(path: string, mode?: number): Promise<void>
 
@@ -260,7 +260,7 @@ fileio.access(filePath).then(() => {
 
 ## fileio.access
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 access(path: string, mode?: number, callback: AsyncCallback<void>): void
 
@@ -291,7 +291,7 @@ fileio.access(filePath, (err: BusinessError) => {
 
 ## fileio.accessSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 accessSync(path: string, mode?: number): void
 
@@ -324,7 +324,7 @@ try {
 
 ## fileio.close^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(fd: number): Promise<void>
 
@@ -362,7 +362,7 @@ fileio.close(fd).then(() => {
 
 ## fileio.close^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(fd: number, callback: AsyncCallback<void>): void
 
@@ -393,7 +393,7 @@ fileio.close(fd, (err: BusinessError) => {
 
 ## fileio.closeSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 closeSync(fd: number): void
 
@@ -420,7 +420,7 @@ fileio.closeSync(fd);
 
 ## fileio.copyFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyFile(src: string|number, dest: string|number, mode?: number): Promise<void>
 
@@ -460,7 +460,7 @@ fileio.copyFile(srcPath, dstPath).then(() => {
 
 ## fileio.copyFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyFile(src: string|number, dest: string|number, mode: number, callback: AsyncCallback<void>): void
 
@@ -493,7 +493,7 @@ fileio.copyFile(srcPath, dstPath, (err: BusinessError) => {
 
 ## fileio.copyFileSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyFileSync(src: string|number, dest: string|number, mode?: number): void
 
@@ -522,7 +522,7 @@ fileio.copyFileSync(srcPath, dstPath);
 
 ## fileio.mkdir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdir(path: string, mode?: number): Promise<void>
 
@@ -560,7 +560,7 @@ fileio.mkdir(dirPath).then(() => {
 
 ## fileio.mkdir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdir(path: string, mode: number, callback: AsyncCallback<void>): void
 
@@ -591,7 +591,7 @@ fileio.mkdir(dirPath, (err: BusinessError) => {
 
 ## fileio.mkdirSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdirSync(path: string, mode?: number): void
 
@@ -618,7 +618,7 @@ fileio.mkdirSync(dirPath);
 
 ## fileio.open^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 open(path: string, flags?: number, mode?: number): Promise<number>
 
@@ -657,7 +657,7 @@ fileio.open(filePath, 0o1, 0o0200).then((number: number) => {
 
 ## fileio.open^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 open(path: string, flags: number, mode: number, callback: AsyncCallback<number>): void
 
@@ -689,7 +689,7 @@ fileio.open(filePath, 0, (err: BusinessError, fd: number) => {
 
 ## fileio.openSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 openSync(path: string, flags?: number, mode?: number): number
 
@@ -716,7 +716,7 @@ openSync(path: string, flags?: number, mode?: number): number
 
 ## fileio.read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(fd: number, buffer: ArrayBuffer, options?: { offset?: number; length?: number; position?: number; }): Promise<ReadOut>
 
@@ -743,7 +743,7 @@ read(fd: number, buffer: ArrayBuffer, options?: { offset?: number; length?: numb
 
 ## fileio.read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(fd: number, buffer: ArrayBuffer, options: { offset?: number; length?: number; position?: number; }, callback: AsyncCallback<ReadOut>): void
 
@@ -765,7 +765,7 @@ read(fd: number, buffer: ArrayBuffer, options: { offset?: number; length?: numbe
 
 ## fileio.readSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readSync(fd: number, buffer: ArrayBuffer, options?: { offset?: number; length?: number; position?: number; }): number
 
@@ -801,7 +801,7 @@ let num = fileio.readSync(fd, buf);
 
 ## fileio.rmdir^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rmdir(path: string): Promise<void>
 
@@ -838,7 +838,7 @@ fileio.rmdir(dirPath).then(() => {
 
 ## fileio.rmdir^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rmdir(path: string, callback: AsyncCallback<void>): void
 
@@ -869,7 +869,7 @@ fileio.rmdir(dirPath, (err: BusinessError) => {
 
 ## fileio.rmdirSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rmdirSync(path: string): void
 
@@ -895,7 +895,7 @@ fileio.rmdirSync(dirPath);
 
 ## fileio.unlink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 unlink(path: string): Promise<void>
 
@@ -932,7 +932,7 @@ fileio.unlink(filePath).then(() => {
 
 ## fileio.unlink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 unlink(path: string, callback: AsyncCallback<void>): void
 
@@ -962,7 +962,7 @@ fileio.unlink(filePath, (err: BusinessError) => {
 
 ## fileio.unlinkSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 unlinkSync(path: string): void
 
@@ -988,7 +988,7 @@ fileio.unlinkSync(filePath);
 
 ## fileio.write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(fd: number, buffer: ArrayBuffer|string, options?: { offset?: number; length?: number; position?: number; encoding?: string; }): Promise<number>
 
@@ -1028,7 +1028,7 @@ fileio.write(fd, "hello, world").then((number: number) => {
 
 ## fileio.write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(fd: number, buffer: ArrayBuffer|string, options: { offset?: number; length?: number; position?: number; encoding?: string; }, callback: AsyncCallback<number>): void
 
@@ -1063,7 +1063,7 @@ fileio.write(fd, "hello, world", (err: BusinessError, bytesWritten: number) => {
 
 ## fileio.writeSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 writeSync(fd: number, buffer: ArrayBuffer|string, options?: { offset?: number; length?: number; position?: number; encoding?: string; }): number
 
@@ -1098,7 +1098,7 @@ let num = fileio.writeSync(fd, "hello, world");
 
 ## fileio.hash
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 hash(path: string, algorithm: string): Promise<string>
 
@@ -1136,7 +1136,7 @@ fileio.hash(filePath, "sha256").then((str: string) => {
 
 ## fileio.hash
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 hash(path: string, algorithm: string, callback: AsyncCallback<string>): void
 
@@ -1169,7 +1169,7 @@ fileio.hash(filePath, "sha256", (err: BusinessError, hashStr: string) => {
 
 ## fileio.chmod^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 chmod(path: string, mode: number): Promise<void>
 
@@ -1207,7 +1207,7 @@ fileio.chmod(filePath, 0o700).then(() => {
 
 ## fileio.chmod^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 chmod(path: string, mode: number, callback: AsyncCallback<void>): void
 
@@ -1238,7 +1238,7 @@ fileio.chmod(filePath, 0o700, (err: BusinessError) => {
 
 ## fileio.chmodSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 chmodSync(path: string, mode: number): void
 
@@ -1265,7 +1265,7 @@ fileio.chmodSync(filePath, 0o700);
 
 ## fileio.fstat^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fstat(fd: number): Promise<Stat>
 
@@ -1303,7 +1303,7 @@ fileio.fstat(fd).then((stat: fileio.Stat) => {
 
 ## fileio.fstat^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fstat(fd: number, callback: AsyncCallback<Stat>): void
 
@@ -1334,7 +1334,7 @@ fileio.fstat(fd, (err: BusinessError) => {
 
 ## fileio.fstatSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fstatSync(fd: number): Stat
 
@@ -1367,7 +1367,7 @@ let stat = fileio.fstatSync(fd);
 
 ## fileio.ftruncate^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 ftruncate(fd: number, len?: number): Promise<void>
 
@@ -1406,7 +1406,7 @@ fileio.ftruncate(fd, 5).then(() => {
 
 ## fileio.ftruncate^7+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ftruncate(fd: number, len?: number, callback: AsyncCallback<void>): void
 
@@ -1439,7 +1439,7 @@ fileio.ftruncate(fd, 5, (err: BusinessError) => {
 
 ## fileio.ftruncateSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 ftruncateSync(fd: number, len?: number): void
 
@@ -1468,7 +1468,7 @@ fileio.ftruncateSync(fd, len);
 
 ## fileio.truncate^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 truncate(path: string, len?: number): Promise<void>
 
@@ -1507,7 +1507,7 @@ fileio.truncate(filePath, len).then(() => {
 
 ## fileio.truncate^7+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 truncate(path: string, len?: number, callback: AsyncCallback<void>): void
 
@@ -1539,7 +1539,7 @@ fileio.truncate(filePath, len, (err: BusinessError) => {
 
 ## fileio.truncateSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 truncateSync(path: string, len?: number): void
 
@@ -1567,7 +1567,7 @@ fileio.truncateSync(filePath, len);
 
 ## fileio.readText^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readText(filePath: string, options?: { position?: number; length?: number; encoding?: string; }): Promise<string>
 
@@ -1605,7 +1605,7 @@ fileio.readText(filePath).then((str: string) => {
 
 ## fileio.readText^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readText(filePath: string, options: { position?: number; length?: number; encoding?: string; }, callback: AsyncCallback<string>): void
 
@@ -1644,7 +1644,7 @@ fileio.readText(filePath, option, (err: BusinessError, str: string) => {
 
 ## fileio.readTextSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readTextSync(filePath: string, options?: { position?: number; length?: number; encoding?: string; }): string
 
@@ -1685,7 +1685,7 @@ let str = fileio.readTextSync(filePath, option);
 
 ## fileio.lstat^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lstat(path: string): Promise<Stat>
 
@@ -1722,7 +1722,7 @@ fileio.lstat(filePath).then((stat: fileio.Stat) => {
 
 ## fileio.lstat^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lstat(path: string, callback: AsyncCallback<Stat>): void
 
@@ -1752,7 +1752,7 @@ fileio.lstat(filePath, (err: BusinessError, stat: fileio.Stat) => {
 
 ## fileio.lstatSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lstatSync(path: string): Stat
 
@@ -1784,7 +1784,7 @@ let stat = fileio.lstatSync(filePath);
 
 ## fileio.rename^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rename(oldPath: string, newPath: string): Promise<void>
 
@@ -1823,7 +1823,7 @@ fileio.rename(srcFile, dstFile).then(() => {
 
 ## fileio.rename^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rename(oldPath: string, newPath: string, callback: AsyncCallback<void>): void
 
@@ -1854,7 +1854,7 @@ fileio.rename(srcFile, dstFile, (err: BusinessError) => {
 
 ## fileio.renameSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 renameSync(oldPath: string, newPath: string): void
 
@@ -1882,7 +1882,7 @@ fileio.renameSync(srcFile, dstFile);
 
 ## fileio.fsync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fsync(fd: number): Promise<void>
 
@@ -1920,7 +1920,7 @@ fileio.fsync(fd).then(() => {
 
 ## fileio.fsync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fsync(fd: number, callback: AsyncCallback<void>): void
 
@@ -1951,7 +1951,7 @@ fileio.fsync(fd, (err: BusinessError) => {
 
 ## fileio.fsyncSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fsyncSync(fd: number): void
 
@@ -1978,7 +1978,7 @@ fileio.fsyncSync(fd);
 
 ## fileio.fdatasync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdatasync(fd: number): Promise<void>
 
@@ -2016,7 +2016,7 @@ fileio.fdatasync(fd).then(() => {
 
 ## fileio.fdatasync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdatasync(fd: number, callback: AsyncCallback<void>): void
 
@@ -2047,7 +2047,7 @@ fileio.fdatasync (fd, (err: BusinessError) => {
 
 ## fileio.fdatasyncSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdatasyncSync(fd: number): void
 
@@ -2074,7 +2074,7 @@ let stat = fileio.fdatasyncSync(fd);
 
 ## fileio.symlink^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 symlink(target: string, srcPath: string): Promise<void>
 
@@ -2113,7 +2113,7 @@ fileio.symlink(srcFile, dstFile).then(() => {
 
 ## fileio.symlink^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 symlink(target: string, srcPath: string, callback: AsyncCallback<void>): void
 
@@ -2145,7 +2145,7 @@ fileio.symlink(srcFile, dstFile, (err: BusinessError) => {
 
 ## fileio.symlinkSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 symlinkSync(target: string, srcPath: string): void
 
@@ -2173,7 +2173,7 @@ fileio.symlinkSync(srcFile, dstFile);
 
 ## fileio.chown^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 chown(path: string, uid: number, gid: number): Promise<void>
 
@@ -2213,7 +2213,7 @@ fileio.chown(filePath, stat.uid, stat.gid).then(() => {
 
 ## fileio.chown^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 chown(path: string, uid: number, gid: number, callback: AsyncCallback<void>): void
 
@@ -2246,7 +2246,7 @@ fileio.chown(filePath, stat.uid, stat.gid, (err: BusinessError) => {
 
 ## fileio.chownSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 chownSync(path: string, uid: number, gid: number): void
 
@@ -2275,7 +2275,7 @@ fileio.chownSync(filePath, stat.uid, stat.gid);
 
 ## fileio.mkdtemp^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdtemp(prefix: string): Promise<string>
 
@@ -2311,7 +2311,7 @@ fileio.mkdtemp(pathDir + "/XXXXXX").then((pathDir: string) => {
 
 ## fileio.mkdtemp^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdtemp(prefix: string, callback: AsyncCallback<string>): void
 
@@ -2340,7 +2340,7 @@ fileio.mkdtemp(pathDir + "/XXXXXX", (err: BusinessError, res: string) => {
 
 ## fileio.mkdtempSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdtempSync(prefix: string): string
 
@@ -2371,7 +2371,7 @@ let res = fileio.mkdtempSync(pathDir + "/XXXXXX");
 
 ## fileio.fchmod^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fchmod(fd: number, mode: number): Promise<void>
 
@@ -2411,7 +2411,7 @@ fileio.fchmod(fd, mode).then(() => {
 
 ## fileio.fchmod^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fchmod(fd: number, mode: number, callback: AsyncCallback<void>): void
 
@@ -2444,7 +2444,7 @@ fileio.fchmod(fd, mode, (err: BusinessError) => {
 
 ## fileio.fchmodSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fchmodSync(fd: number, mode: number): void
 
@@ -2473,7 +2473,7 @@ fileio.fchmodSync(fd, mode);
 
 ## fileio.createStream^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createStream(path: string, mode: string): Promise<Stream>
 
@@ -2511,7 +2511,7 @@ fileio.createStream(filePath, "r+").then((stream: fileio.Stream) => {
 
 ## fileio.createStream^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createStream(path: string, mode: string, callback: AsyncCallback<Stream>): void
 
@@ -2542,7 +2542,7 @@ fileio.createStream(filePath, "r+", (err: BusinessError, stream: fileio.Stream) 
 
 ## fileio.createStreamSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createStreamSync(path: string, mode: string): Stream
 
@@ -2575,7 +2575,7 @@ let ss = fileio.createStreamSync(filePath, "r+");
 
 ## fileio.fdopenStream^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdopenStream(fd: number, mode: string): Promise<Stream>
 
@@ -2614,7 +2614,7 @@ fileio.fdopenStream(fd, "r+").then((stream: fileio.Stream) => {
 
 ## fileio.fdopenStream^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdopenStream(fd: number, mode: string, callback: AsyncCallback<Stream>): void
 
@@ -2646,7 +2646,7 @@ fileio.fdopenStream(fd, "r+", (err: BusinessError, stream: fileio.Stream) => {
 
 ## fileio.fdopenStreamSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdopenStreamSync(fd: number, mode: string): Stream
 
@@ -2680,7 +2680,7 @@ let ss = fileio.fdopenStreamSync(fd, "r+");
 
 ## fileio.fchown^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fchown(fd: number, uid: number, gid: number): Promise<void>
 
@@ -2721,7 +2721,7 @@ fileio.fchown(fd, stat.uid, stat.gid).then(() => {
 
 ## fileio.fchown^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fchown(fd: number, uid: number, gid: number, callback: AsyncCallback<void>): void
 
@@ -2755,7 +2755,7 @@ fileio.fchown(fd, stat.uid, stat.gid, (err: BusinessError) => {
 
 ## fileio.fchownSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fchownSync(fd: number, uid: number, gid: number): void
 
@@ -2785,7 +2785,7 @@ fileio.fchownSync(fd, stat.uid, stat.gid);
 
 ## fileio.lchown^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lchown(path: string, uid: number, gid: number): Promise<void>
 
@@ -2825,7 +2825,7 @@ fileio.lchown(filePath, stat.uid, stat.gid).then(() => {
 
 ## fileio.lchown^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lchown(path: string, uid: number, gid: number, callback: AsyncCallback<void>): void
 
@@ -2858,7 +2858,7 @@ fileio.lchown(filePath, stat.uid, stat.gid, (err: BusinessError) => {
 
 ## fileio.lchownSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lchownSync(path: string, uid: number, gid: number): void
 
@@ -2887,7 +2887,7 @@ fileio.lchownSync(filePath, stat.uid, stat.gid);
 
 ## fileio.createWatcher^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createWatcher(filename: string, events: number, callback: AsyncCallback<number>): Watcher
 
@@ -2923,7 +2923,7 @@ fileio.createWatcher(filePath, 1, (err: BusinessError, event: number) => {
 
 ## Readout
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 仅用于read方法，获取文件的读取结果。
 > 说明
@@ -2940,7 +2940,7 @@ fileio.createWatcher(filePath, 1, (err: BusinessError, event: number) => {
 
 ## Stat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件具体信息，在调用Stat的方法前，需要先通过[stat()](#fileiostat)方法（同步或异步）来构建一个Stat实例。
 > 说明
@@ -2951,7 +2951,7 @@ fileio.createWatcher(filePath, 1, (err: BusinessError, event: number) => {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可写|说明|
 |:-----|:-----|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -2970,7 +2970,7 @@ fileio.createWatcher(filePath, 1, (err: BusinessError, event: number) => {
 
 ### isBlockDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isBlockDevice(): boolean
 
@@ -2996,7 +2996,7 @@ let isBLockDevice = fileio.statSync(filePath).isBlockDevice();
 
 ### isCharacterDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isCharacterDevice(): boolean
 
@@ -3022,7 +3022,7 @@ let isCharacterDevice = fileio.statSync(filePath).isCharacterDevice();
 
 ### isDirectory
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isDirectory(): boolean
 
@@ -3048,7 +3048,7 @@ let isDirectory = fileio.statSync(dirPath).isDirectory();
 
 ### isFIFO
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isFIFO(): boolean
 
@@ -3074,7 +3074,7 @@ let isFIFO = fileio.statSync(filePath).isFIFO();
 
 ### isFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isFile(): boolean
 
@@ -3100,7 +3100,7 @@ let isFile = fileio.statSync(filePath).isFile();
 
 ### isSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isSocket(): boolean
 
@@ -3126,7 +3126,7 @@ let isSocket = fileio.statSync(filePath).isSocket();
 
 ### isSymbolicLink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isSymbolicLink(): boolean
 
@@ -3152,7 +3152,7 @@ let isSymbolicLink = fileio.statSync(filePath).isSymbolicLink();
 
 ## Watcher^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 Watcher是文件变化监听的实例，调用Watcher.stop()方法（同步或异步）来停止文件监听。
 > 说明
@@ -3161,7 +3161,7 @@ Watcher是文件变化监听的实例，调用Watcher.stop()方法（同步或�
 
 ### stop^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 stop(): Promise<void>
 
@@ -3186,7 +3186,7 @@ watcher.stop().then(() => {
 
 ### stop^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -3217,7 +3217,7 @@ watcher.stop(() => {
 
 ## Stream
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件流，在调用Stream的方法前，需要先通过createStream()方法（同步或异步）来构建一个Stream实例。
 > 说明
@@ -3226,7 +3226,7 @@ watcher.stop(() => {
 
 ### close^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(): Promise<void>
 
@@ -3258,7 +3258,7 @@ ss.close().then(() => {
 
 ### close^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(callback: AsyncCallback<void>): void
 
@@ -3288,7 +3288,7 @@ ss.close((err: BusinessError) => {
 
 ### closeSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 closeSync(): void
 
@@ -3309,7 +3309,7 @@ ss.closeSync();
 
 ### flush^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 flush(): Promise<void>
 
@@ -3341,7 +3341,7 @@ ss.flush().then(() => {
 
 ### flush^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 flush(callback: AsyncCallback<void>): void
 
@@ -3371,7 +3371,7 @@ ss.flush((err: BusinessError) => {
 
 ### flushSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 flushSync(): void
 
@@ -3392,7 +3392,7 @@ ss.flushSync();
 
 ### write^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(buffer: ArrayBuffer|string, options?: { offset?: number; length?: number; position?: number; encoding?: string; }): Promise<number>
 
@@ -3441,7 +3441,7 @@ ss.write("hello, world", option).then((number: number) => {
 
 ### write^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(buffer: ArrayBuffer|string, options: { offset?: number; length?: number; position?: number; encoding?: string; }, callback: AsyncCallback<number>): void
 
@@ -3486,7 +3486,7 @@ ss.write("hello, world", option, (err: BusinessError, bytesWritten: number) => {
 
 ### writeSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 writeSync(buffer: ArrayBuffer|string, options?: { offset?: number; length?: number; position?: number; encoding?: string; }): number
 
@@ -3530,7 +3530,7 @@ let num = ss.writeSync("hello, world", option);
 
 ### read^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(buffer: ArrayBuffer, options?: { position?: number; offset?: number; length?: number; }): Promise<ReadOut>
 
@@ -3582,7 +3582,7 @@ ss.read(arrayBuffer, option).then((readResult: fileio.ReadOut) => {
 
 ### read^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(buffer: ArrayBuffer, options: { position?: number; offset?: number; length?: number; }, callback: AsyncCallback<ReadOut>): void
 
@@ -3629,7 +3629,7 @@ ss.read(arrayBuffer, option, (err: BusinessError, readResult: fileio.ReadOut) =>
 
 ### readSync^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readSync(buffer: ArrayBuffer, options?: { position?: number; offset?: number; length?: number; }): number
 
@@ -3673,7 +3673,7 @@ let num = ss.readSync(buf, option);
 
 ## Dir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 管理目录，在调用Dir的方法前，需要先通过opendir方法（同步或异步）来构建一个Dir实例。
 > 说明
@@ -3682,7 +3682,7 @@ let num = ss.readSync(buf, option);
 
 ### read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(): Promise<Dirent>
 
@@ -3712,7 +3712,7 @@ dir.read().then((dirent: fileio.Dirent) => {
 
 ### read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(callback: AsyncCallback<Dirent>): void
 
@@ -3743,7 +3743,7 @@ dir.read((err: BusinessError, dirent: fileio.Dirent) => {
 
 ### readSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readSync(): Dirent
 
@@ -3768,7 +3768,7 @@ let dirent = dir.readSync();
 
 ### close^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(): Promise<void>
 
@@ -3790,7 +3790,7 @@ dir.close().then(() => {
 
 ### close^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(callback: AsyncCallback<void>): void
 
@@ -3812,7 +3812,7 @@ dir.close((err: BusinessError) => {
 
 ### closeSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 closeSync(): void
 
@@ -3831,7 +3831,7 @@ dir.closeSync();
 
 ## Dirent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 在调用Dirent的方法前，需要先通过[dir.read()](#read)方法（同步或异步）来构建一个Dirent实例。
 > 说明
@@ -3842,7 +3842,7 @@ dir.closeSync();
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可写|说明|
 |:---|:-----|:-|:-|:------|
@@ -3850,7 +3850,7 @@ dir.closeSync();
 
 ### isBlockDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isBlockDevice(): boolean
 
@@ -3876,7 +3876,7 @@ let isBLockDevice = dir.readSync().isBlockDevice();
 
 ### isCharacterDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isCharacterDevice(): boolean
 
@@ -3902,7 +3902,7 @@ let isCharacterDevice = dir.readSync().isCharacterDevice();
 
 ### isDirectory
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isDirectory(): boolean
 
@@ -3928,7 +3928,7 @@ let isDirectory = dir.readSync().isDirectory();
 
 ### isFIFO
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isFIFO(): boolean
 
@@ -3954,7 +3954,7 @@ let isFIFO = dir.readSync().isFIFO();
 
 ### isFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isFile(): boolean
 
@@ -3980,7 +3980,7 @@ let isFile = dir.readSync().isFile();
 
 ### isSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isSocket(): boolean
 
@@ -4006,7 +4006,7 @@ let isSocket = dir.readSync().isSocket();
 
 ### isSymbolicLink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isSymbolicLink(): boolean
 

@@ -1,6 +1,6 @@
 # CheckboxGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 多选框群组，用于控制多选框全选或取消全选状态。适用于需要批量管理多个Checkbox选择状态的场景，如列表项批量选择、表单全选等，可简化用户操作，提升交互体验。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CheckboxGroup(options?: CheckboxGroupOptions)
 
@@ -37,7 +37,7 @@ CheckboxGroup(options?: CheckboxGroupOptions)
 
 ## CheckboxGroupOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 多选框群组的信息。
 
@@ -53,13 +53,13 @@ CheckboxGroup(options?: CheckboxGroupOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### selectAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectAll(value: boolean)
 
@@ -85,7 +85,7 @@ selectAll(value: boolean)
 
 ### selectAll^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectAll(isAllSelected: Optional<boolean>)
 
@@ -111,7 +111,7 @@ selectAll(isAllSelected: Optional<boolean>)
 
 ### selectedColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedColor(value: ResourceColor)
 
@@ -131,7 +131,7 @@ selectedColor(value: ResourceColor)
 
 ### selectedColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedColor(resColor: Optional<ResourceColor>)
 
@@ -153,7 +153,7 @@ selectedColor(resColor: Optional<ResourceColor>)
 
 ### unselectedColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unselectedColor(value: ResourceColor)
 
@@ -173,7 +173,7 @@ unselectedColor(value: ResourceColor)
 
 ### unselectedColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unselectedColor(resColor: Optional<ResourceColor>)
 
@@ -193,7 +193,7 @@ unselectedColor(resColor: Optional<ResourceColor>)
 
 ### mark^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mark(value: MarkStyle)
 
@@ -213,7 +213,7 @@ mark(value: MarkStyle)
 
 ### mark^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mark(style: Optional<MarkStyle>)
 
@@ -233,7 +233,7 @@ mark(style: Optional<MarkStyle>)
 
 ### checkboxShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkboxShape(value: CheckBoxShape)
 
@@ -255,7 +255,7 @@ checkboxShape(value: CheckBoxShape)
 
 ### checkboxShape^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkboxShape(shape: Optional<CheckBoxShape>)
 
@@ -277,7 +277,7 @@ checkboxShape(shape: Optional<CheckBoxShape>)
 
 ### contentModifier^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 contentModifier(modifier: Optional<ContentModifier<CheckBoxGroupConfiguration>>)
 
@@ -300,13 +300,13 @@ contentModifier(modifier: Optional<ContentModifier<CheckBoxGroupConfiguration>>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: OnCheckboxGroupChangeCallback)
 
@@ -326,7 +326,7 @@ CheckboxGroup的选中状态或群组内的Checkbox的选中状态发生变化�
 
 ### onChange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: Optional<OnCheckboxGroupChangeCallback>)
 
@@ -348,7 +348,7 @@ CheckboxGroup的选中状态或群组内的Checkbox的选中状态发生变化�
 
 ## OnCheckboxGroupChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnCheckboxGroupChangeCallback = (value: CheckboxGroupResult) => void
 
@@ -370,7 +370,7 @@ type OnCheckboxGroupChangeCallback = (value: CheckboxGroupResult) => void
 
 ## CheckboxGroupResult对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 多选框群组的名称和状态。
 
@@ -387,7 +387,7 @@ type OnCheckboxGroupChangeCallback = (value: CheckboxGroupResult) => void
 
 ## SelectStatus枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 多选框群组的选中状态。
 
@@ -405,7 +405,7 @@ type OnCheckboxGroupChangeCallback = (value: CheckboxGroupResult) => void
 
 ## CheckBoxGroupConfiguration^21+^对象说明
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 开发者必须自定义此类以实现ContentModifier接口，使用方法见[contentModifier](#contentmodifier21)。
 
@@ -423,11 +423,11 @@ type OnCheckboxGroupChangeCallback = (value: CheckboxGroupResult) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置多选框群组）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例用于控制多选框群组的全选或取消全选状态。
 
@@ -488,11 +488,11 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/2KWhBnifSOakKkcE9pnj2A/zh-cn_image_0000002826633519.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9558AF2E9EAD53A45673F28FCBC6D89B55459204BE6A420E559CC9D4A2EE53F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/VQpouquQQWyRjArcujgw4w/zh-cn_image_0000002829708919.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB16C6B81F962D6C4E411A0B6BCA5519C81A58C5147ABB66E75DDD4B3287A869)
 
 ### 示例2（自定义勾选样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置CheckboxGroup的mark属性，实现自定义多选框群组的勾选样式。
 
@@ -569,11 +569,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/eijkkolgSiqCd_fkp5VpBQ/zh-cn_image_0000002826513579.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E6DE07F390CE8B26F21DB756CB083E7D5719B95552ACAD174ABEA1EED10B6EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/ruuGEoceRDq4xIC2quTqwg/zh-cn_image_0000002829748865.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E9833F9CFEA892C11AB4BBFB97C108EE118716E4B73F9BC0133E57D8BB50392)
 
 ### 示例3（自定义多选框样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[contentModifier](#contentmodifier21)属性实现了自定义复选框群组样式的功能。自定义样式实现了一个五边形复选框群组，如果全部选中，内部会出现红色三角图案，标题会显示全选字样；如果部分选中，三角图案显示蓝色，标题会显示部分选中字样；如果未选中，三角图案消失，标题会显示未选中。
 
@@ -693,11 +693,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/VJBoJAnmTtWOEfzznXgQvg/zh-cn_image_0000002798153584.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=9410A135D2E915880AF4FA84DB171A64BD5DB8F9D1737FAE701F7C98687772F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/fXfpsj0pSi-f7eImsQ4_lw/zh-cn_image_0000002801309010.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=113B6F86205D05BDB79F89A12A18B67D4B0F7BD3A397D0FD2C065C403659FDA8)
 
 ### 示例4（设置全选）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了在结合带缓存功能的组件（如List）使用时，手动控制未被创建的Checkbox选中状态。
 
@@ -853,5 +853,5 @@ struct MyComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/RUPYrxp1T4CYAJOuKM_JDg/zh-cn_image_0000002797993650.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C5925AB9E56F441D30A4682A1278324426DB086C61B8EFD62DD963D5E8A504)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/8l7BSihJR7yAldb9TClerg/zh-cn_image_0000002801149066.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8526BC4CD2932F392581ECBA9F9F50AAE5A590B9F154E46B6533C5F9588AC34F)
 

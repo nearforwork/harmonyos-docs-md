@@ -1,6 +1,6 @@
 # 通知错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1600001 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Internal error.
 
 ## 1600002 序列化或反序列化错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Marshalling or unmarshalling error.
 
 ## 1600003 连接通知服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ Failed to connect to the service.
 
 ## 1600004 通知开关关闭
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ Notification disabled.
 
 ## 1600005 通知渠道关闭
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -110,7 +110,7 @@ Notification slot disabled.
 
 ## 1600007 通知不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -130,7 +130,7 @@ The notification does not exist.
 
 ## 1600008 用户不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -150,7 +150,7 @@ The user does not exist.
 
 ## 1600009 通知发布频度超过限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -170,7 +170,7 @@ The notification sending frequency reaches the upper limit.
 
 ## 1600010 分布式操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -190,7 +190,7 @@ Distributed operation failed.
 
 ## 1600012 内存空间不足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -212,7 +212,7 @@ No memory space.
 
 ## 1600013 通知弹窗已弹出
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -232,7 +232,7 @@ A notification dialog box is already displayed.
 
 ## 1600014 没有相关权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -260,7 +260,7 @@ A notification dialog box is already displayed.
 
 ## 1600015 当前通知状态不支持重复配置
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -280,7 +280,7 @@ The current notification status does not support duplicate configurations.
 
 ## 1600016 本次更新的通知版本太低
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -300,7 +300,7 @@ The notification version for this update is too low.
 
 ## 1600018 通知设置页面已经拉起
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -320,7 +320,7 @@ The notification settings window is already displayed.
 
 ## 1600020 不允许权限管控名单中的应用发布通知
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -340,7 +340,7 @@ The application is not allowed to send notifications due to permission settings.
 
 ## 1600023 应用未实现NotificationSubscriberExtensionAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -360,7 +360,7 @@ The application does not implement the NotificationSubscriberExtensionAbility.
 
 ## 1600029 系统无法找到实况窗卡片自定义扩展区的ExtensionAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

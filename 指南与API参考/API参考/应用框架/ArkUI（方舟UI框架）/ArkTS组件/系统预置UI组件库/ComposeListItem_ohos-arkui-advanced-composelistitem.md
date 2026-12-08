@@ -1,6 +1,6 @@
 # ComposeListItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 该组件用于展示一系列宽度相同的列表项，适用于展示连续、多行的同类数据组合（如图片与文本）。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ComposeListItem } from "@kit.ArkUI";
@@ -21,13 +21,13 @@ import { ComposeListItem } from "@kit.ArkUI";
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ComposeListItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ComposeListItem({contentItem?: ContentItem, operateItem?: OperateItem})
 
@@ -46,7 +46,7 @@ ComposeListItem({contentItem?: ContentItem, operateItem?: OperateItem})
 
 ## ContentItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 列表左侧显示的图标、图标大小以及中间元素文字内容。
 
@@ -65,7 +65,7 @@ ComposeListItem({contentItem?: ContentItem, operateItem?: OperateItem})
 
 ## IconType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 列表左侧图标类型。
 
@@ -88,7 +88,7 @@ ComposeListItem({contentItem?: ContentItem, operateItem?: OperateItem})
 
 ## OperateItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 列表右侧显示的元素类型。
 
@@ -113,7 +113,7 @@ ComposeListItem({contentItem?: ContentItem, operateItem?: OperateItem})
 
 ## OperateIcon
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 列表右侧图标元素的类型。
 
@@ -132,7 +132,7 @@ ComposeListItem({contentItem?: ContentItem, operateItem?: OperateItem})
 
 ## OperateButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 列表右侧按钮元素的类型。
 
@@ -149,7 +149,7 @@ ComposeListItem({contentItem?: ContentItem, operateItem?: OperateItem})
 
 ## OperateCheck
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 列表右侧元素为Switch、CheckBox、Radio的类型。
 
@@ -167,17 +167,17 @@ ComposeListItem({contentItem?: ContentItem, operateItem?: OperateItem})
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（设置简单列表项）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了带有主标题、副标题、描述、右侧图标及文本的简单列表项。
 
@@ -218,11 +218,11 @@ struct ComposeListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ZOHmhB02STivMlMzG9jh1g/zh-cn_image_0000002826514001.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CDD2ACA0EF9A9E9D61C95AE1B3BA9EEE01DE436E69EC8507EB588D4530DF2D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/s38De9lqSi2nZKk6JISvRw/zh-cn_image_0000002829749283.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=DECCB62D0FE8177048CAA3A9BE51C1E0F91BCBE1BCD7CC891A7CF95244F6A06E)
 
 ### 示例2（设置右侧不同元素自定义播报）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过设置属性accessibilityText、accessibilityDescription、accessibilityLevel，实现右侧图标、按钮、单选框自定义屏幕朗读播报文本。
 
@@ -303,11 +303,11 @@ struct ComposeListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/0NdRtt5OTCS_pAzVq-HDVw/zh-cn_image_0000002798154002.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=093E14BB900FB5150EC6E1C809091468A633E65B614335B943148C24762C63BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/gpFL3TXATHGN5Hy2CVWZjg/zh-cn_image_0000002801309430.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F07B866B1A5F13E6FDB5B2678867A9EA88ECE37C4FA6F014BE6CD76F5E98EF3)
 
 ### 示例3（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过设置ContentItem、OperateItem、OperateIcon的属性symbolStyle，展示了自定义Symbol类型图标。
 
@@ -380,5 +380,5 @@ struct ComposeListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/iKbi-lgSQeqFUdmPRYjJtg/zh-cn_image_0000002797994070.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FEF21E5E2471FFC623BB8238FACBE0C0E98CB05746282289662056988E4A6D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/9UGMmyoiRsWoA9J9mVtyvQ/zh-cn_image_0000002801149486.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F99B025B4A3F3EBC8D49891780BCE0AFF7BEDBFEF311E50F40F6DD396040C571)
 

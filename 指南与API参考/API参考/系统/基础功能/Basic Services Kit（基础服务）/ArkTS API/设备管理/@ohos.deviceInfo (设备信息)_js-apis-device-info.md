@@ -1,6 +1,6 @@
 # @ohos.deviceInfo (设备信息)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供终端设备信息查询能力，支持获取设备类型、品牌、型号、系统版本、安全补丁级别、设备唯一标识等多种设备信息，适用于设备适配、版本兼容性检查、设备识别、统计分析等场景，帮助开发者快速获取设备信息进行应用适配和优化。开发者不可配置这些信息。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { deviceInfo } from '@kit.BasicServicesKit';
@@ -21,7 +21,7 @@ import { deviceInfo } from '@kit.BasicServicesKit';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 未特殊说明的字段，数据长度最大值为96字节。
@@ -270,7 +270,7 @@ console.info('the value of the kernelVersion is :' + kernelVersion);
 
 ## PerformanceClassLevel^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 表示设备能力定级的枚举。
 
@@ -284,7 +284,7 @@ console.info('the value of the kernelVersion is :' + kernelVersion);
 
 ## DeviceTypes^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 设备类型枚举值，可用于校验deviceType的返回值。
 
@@ -336,7 +336,7 @@ console.info('the value of the DeviceTypes is :' + deviceTypesInfoCar);
 
 ## deviceInfo.apiAvailable
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 apiAvailable(version: string | number): boolean;
 

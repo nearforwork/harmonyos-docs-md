@@ -10,23 +10,23 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 开发步骤
 
-1. 调用[OH_CryptoKdfParams_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-kdf-h#oh_cryptokdfparams_create)，指定字符串参数'PBKDF2'，创建密钥派生参数对象。
+1. 调用[OH_CryptoKdfParams_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-kdf-h#oh_cryptokdfparams_create)，指定字符串参数'PBKDF2'，创建密钥派生参数对象。
 
-2. 调用[OH_CryptoKdfParams_SetParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-kdf-h#oh_cryptokdfparams_setparam)，设置PBKDF2所需的参数。示例如下：
+2. 调用[OH_CryptoKdfParams_SetParam()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-kdf-h#oh_cryptokdfparams_setparam)，设置PBKDF2所需的参数。示例如下：
 
    * CRYPTO_KDF_KEY_DATABLOB：用于生成派生密钥的原始密码。
    * CRYPTO_KDF_SALT_DATABLOB：盐值。
    * CRYPTO_KDF_ITER_COUNT_INT：重复运算的次数，需要为正整数。
-3. 调用[OH_CryptoKdf_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-kdf-h#oh_cryptokdf_create)，指定字符串参数'PBKDF2|SHA256'，创建密钥派生函数对象。
+3. 调用[OH_CryptoKdf_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-kdf-h#oh_cryptokdf_create)，指定字符串参数'PBKDF2|SHA256'，创建密钥派生函数对象。
 
-4. 调用[OH_CryptoKdf_Derive](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-kdf-h#oh_cryptokdf_derive)，指定目标密钥的字节长度，进行密钥派生。
+4. 调用[OH_CryptoKdf_Derive()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-kdf-h#oh_cryptokdf_derive)，指定目标密钥的字节长度，进行密钥派生。
 
     #include "CryptoArchitectureKit/crypto_architecture_kit.h"
     #include <cstdio>
     #include <cstring>
     #include "file.h"
 
-    static OH_Crypto_ErrCode setParams(OH_CryptoKdfParams **params)
+    static OH_Crypto_ErrCode SetParams(OH_CryptoKdfParams **params)
     {
         char password[] = "123456";
         const char *salt = "saltstring";
@@ -72,7 +72,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
         return CRYPTO_SUCCESS;
     }
 
-    OH_Crypto_ErrCode doTestPbkdf2()
+    OH_Crypto_ErrCode DoTestPbkdf2()
     {
         // 创建PBKDF2参数对象。
         OH_CryptoKdfParams *params = nullptr;
@@ -81,7 +81,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
             return ret;
         }
 
-        ret = setParams(&params);
+        ret = SetParams(&params);
         if (ret != CRYPTO_SUCCESS) {
             return ret;
         }

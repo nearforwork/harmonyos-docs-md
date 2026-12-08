@@ -41,7 +41,7 @@ ScsiPeripheralDDK支持SPC（SCSI Primary Commands）、SBC（SCSI Block Command
 
 **图1** ScsiPeripheralDDK调用原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/G0kR-VxGRXOMGemDT3oFow/zh-cn_image_0000002798152126.png?HW-CC-KV=V1&HW-CC-Date=20261202T085834Z&HW-CC-Expire=31536000000&HW-CC-Sign=644B879DE044DC0C540B938F040EA604A11014251657E96C1EEFC4917D8F955A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/hGgnAaXOQUimgRYB956Lhg/zh-cn_image_0000002829707461.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=52AA0D0B0AF66EFBB0EB9F051AB0C10CD98A00CF611D6429A8C8A0F8549C6AA4)
 
 ### 约束与限制
 

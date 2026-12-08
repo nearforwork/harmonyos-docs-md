@@ -1,6 +1,6 @@
 # 组件尺寸变化事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该事件指组件显示的尺寸发生变化时触发的事件，可用于监听组件因布局变化导致的尺寸更新，获取变化前后的宽高信息，适用于需要根据组件实际绘制尺寸处理后续逻辑的场景。
 > 说明
@@ -13,7 +13,7 @@
 
 ## onSizeChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSizeChange(event: SizeChangeCallback): T
 
@@ -44,7 +44,7 @@ onSizeChange(event: SizeChangeCallback): T
 
 ## SizeChangeCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SizeChangeCallback = (oldValue: SizeOptions, newValue: SizeOptions) => void
 
@@ -65,7 +65,7 @@ type SizeChangeCallback = (oldValue: SizeOptions, newValue: SizeOptions) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Text组件设置组件尺寸变化事件，当Text尺寸变化时可以触发onSizeChange事件，获取oldValue和newValue参数。
 
@@ -97,5 +97,5 @@ struct AreaExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/1dwk56NNT52qTUkNtUxy4g/zh-cn_image_0000002826513323.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=26939DCD1CD9A4B5D022DBC03838646E0E921928D52F05086BBA3B4B142769B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/tlIqy4qnS2CeiMGEHUqKAw/zh-cn_image_0000002829748607.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0B14C088AE09E57A8B714AE99F7302AB1499570ECD9FD1B2A0C73C5B09E8152)
 

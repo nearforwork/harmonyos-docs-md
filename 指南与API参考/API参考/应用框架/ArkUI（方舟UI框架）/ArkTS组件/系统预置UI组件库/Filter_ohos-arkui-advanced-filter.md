@@ -1,6 +1,6 @@
 # Filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 多条件筛选，帮助用户在大量信息中找到所需内容，应结合具体场景选择合适筛选方式。多条件筛选控件由筛选器与悬浮条构成，悬浮条可下拉展示悬浮筛选器。筛选器样式可分为多行可折叠类型与多行列表类型，并可以在筛选器最后一行附加快捷筛选器。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { Filter } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { Filter } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## Filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 Filter({ multiFilters: Array<FilterParams>, additionFilters?: FilterParams, filterType?: FilterType, onFilterChanged: (filterResults: Array<FilterResult>) => void, container: ()=> void })
 
@@ -51,7 +51,7 @@ Filter({ multiFilters: Array<FilterParams>, additionFilters?: FilterParams, filt
 
 ## FilterParams
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -66,7 +66,7 @@ Filter({ multiFilters: Array<FilterParams>, additionFilters?: FilterParams, filt
 
 ## FilterType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -81,7 +81,7 @@ Filter({ multiFilters: Array<FilterParams>, additionFilters?: FilterParams, filt
 
 ## FilterResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -97,13 +97,13 @@ Filter({ multiFilters: Array<FilterParams>, additionFilters?: FilterParams, filt
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例设置FilterType属性为MULTI_LINE_FILTER，实现多行可折叠类型筛选器。
 
@@ -168,5 +168,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/vR29IvWJRbeYZxF0yPYjjA/zh-cn_image_0000002826633955.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9D63C176B02C45C39F10DFFDC0A7CBF8FD462DFE236ABC119ED241CD2B06C06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/BX8adyRITgies7VbeAaNxQ/zh-cn_image_0000002829709355.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=5010B8D6E77851D44CC5AE2C3CEE6B1DF1F150252BD34723111ED81FF265B7AD)
 

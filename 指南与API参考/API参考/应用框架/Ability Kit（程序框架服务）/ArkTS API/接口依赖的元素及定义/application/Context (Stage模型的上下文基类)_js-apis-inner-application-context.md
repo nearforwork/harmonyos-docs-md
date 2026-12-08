@@ -1,6 +1,6 @@
 # Context (Stage模型的上下文基类)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Context是Stage模型的上下文基类，主要用于访问特定应用程序的资源，以及执行应用级操作的回调。
 > 说明
@@ -10,14 +10,14 @@ Context是Stage模型的上下文基类，主要用于访问特定应用程序�
 
 ## 不同类型Context的继承和持有关系
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 不同类型Context的继承关系如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/qqGPxicDRCiFE0vn9emriQ/zh-cn_image_0000002797993286.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB7BA5173D2CA01624A25D6E3438D4A0C8620E88FCC5A4081F794781CF8D4DD0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/m8Jj-XK-Spiq_fFx7wMbnA/zh-cn_image_0000002801148702.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE107606033B3941E153CFB3E275D20C5392A887D1703ED7819529E56C864808)
 * 不同类型Context的持有关系如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/iWPCIRbYTauZrX7C-qd3LQ/zh-cn_image_0000002826633157.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=A31175E496BC8C3B3D0027509870DABAD44C54998BAC5021F403D21064A8AB0E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/hY_HgxbnQam_N6kTiREO0w/zh-cn_image_0000002829708557.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C19AA088B2F838B72EA1FB474F6984BC0B3823DDAFC68B45FFA60795D6981D3)
 
 > 说明
 >
@@ -25,7 +25,7 @@ Context是Stage模型的上下文基类，主要用于访问特定应用程序�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -33,13 +33,13 @@ import { common } from '@kit.AbilityKit';
 
 ## Context
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Context提供了ability或application的上下文的能力，包括访问特定应用程序的资源等。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 
@@ -63,7 +63,7 @@ Context提供了ability或application的上下文的能力，包括访问特定�
 
 ### createModuleContext^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createModuleContext(moduleName: string): Context
 
@@ -122,7 +122,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getApplicationContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getApplicationContext(): ApplicationContext
 
@@ -168,7 +168,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getGroupDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGroupDir(dataGroupID: string): Promise<string>
 
@@ -224,7 +224,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getGroupDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGroupDir(dataGroupID: string, callback: AsyncCallback<string>): void
 
@@ -275,7 +275,7 @@ export default class EntryAbility extends UIAbility {
 
 ### createAreaModeContext^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAreaModeContext(areaMode: contextConstant.AreaMode): Context
 
@@ -321,7 +321,7 @@ export default class EntryAbility extends UIAbility {
 
 ### createDisplayContext^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createDisplayContext(displayId: number): Context
 
@@ -375,7 +375,7 @@ export default class EntryAbility extends UIAbility {
 
 ### isContextOf
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isContextOf(contextType: contextConstant.ContextType): boolean
 

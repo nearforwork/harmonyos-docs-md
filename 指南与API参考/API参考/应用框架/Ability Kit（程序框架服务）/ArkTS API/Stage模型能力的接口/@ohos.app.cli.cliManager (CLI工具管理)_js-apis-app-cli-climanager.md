@@ -1,6 +1,6 @@
 # @ohos.app.cli.cliManager (CLI工具管理)
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 本模块提供三方应用与系统命令行工具（CLI）的交互能力，可以执行Shell命令，以及管理会话。会话在调用execCmd接口时创建，用于跟踪命令的执行状态和结果。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { cliManager } from '@kit.AbilityKit';
@@ -16,7 +16,7 @@ import { cliManager } from '@kit.AbilityKit';
 
 ## ExecCmdOptions
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 执行Shell命令的可选参数。可用于指定工作目录、环境变量、是否后台运行、前台执行时长、超时时长、安全策略及事件回调。
 
@@ -38,7 +38,7 @@ import { cliManager } from '@kit.AbilityKit';
 
 ## ExecResult
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 CLI工具执行的结果。包含CLI工具的退出码、标准输出、标准错误输出、终止信号、是否超时及执行时长。
 
@@ -59,7 +59,7 @@ CLI工具执行的结果。包含CLI工具的退出码、标准输出、标准�
 
 ## SessionStatus
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 执行CLI工具时，系统会为调用方和CLI工具建立一个会话，此字段描述会话状态。
 
@@ -77,7 +77,7 @@ CLI工具执行的结果。包含CLI工具的退出码、标准输出、标准�
 
 ## CliSessionInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 执行CLI工具时，系统会为调用方和CLI工具建立一个会话，此字段描述会话信息的格式。
 
@@ -96,7 +96,7 @@ CLI工具执行的结果。包含CLI工具的退出码、标准输出、标准�
 
 ## cliManager.execCmd
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 execCmd(cmd: string, execCmdOptions?: ExecCmdOptions): Promise<CliSessionInfo>
 
@@ -168,7 +168,7 @@ try {
 
 ## cliManager.subscribeSession
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 subscribeSession(sessionId: string, callback: ToolEventCallback): Promise<void>
 
@@ -240,7 +240,7 @@ try {
 
 ## cliManager.clearSession
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 clearSession(sessionId: string): Promise<void>
 
@@ -302,7 +302,7 @@ try {
 
 ## cliManager.querySession
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 querySession(sessionId: string): Promise<CliSessionInfo>
 
@@ -364,7 +364,7 @@ try {
 
 ## cliManager.sendMessage
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 sendMessage(sessionId: string, message: string): Promise<void>
 

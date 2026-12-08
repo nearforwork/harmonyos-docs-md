@@ -22,7 +22,7 @@ AudioRenderer是音频渲染器，用于播放PCM（Pulse Code Modulation）音�
 
 **图1** AudioRenderer状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/mC2nZa8dTiy9fwJmyFUBjg/zh-cn_image_0000002826632131.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=A605210C14E4ED4E19F6036DDD721B499D5F677F48E80FDCEA0B4FF970B30A67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/uKapPCOATW6m4YPVFHvRAA/zh-cn_image_0000002829707529.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B3AA71F72ABEBE8B24D3E49421F37DFD9EAA6F15BC8BF12ED5D33BA636027C3)
 
 ### 开发步骤及注意事项
 
@@ -218,6 +218,20 @@ AudioRenderer支持枚举类型[AudioSamplingRate](https://developer.huawei.com/
 若通过AudioRenderer设置的输入音频采样率与设备输出采样率不一致，系统会将输入音频重采样为设备输出采样率。
 
 若为减少重采样功耗，可使用采样率与输出设备采样率一致的输入音频。推荐使用48k采样率。
+
+### 配置音频隐私类型
+
+音频隐私类型[AudioPrivacyType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#audioprivacytype10)用于控制其他应用直接录制本应用播放的音频（内录），以及音频随屏幕投射输出到远端设备。音频流[StreamUsage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#streamusage)的用途也会影响上述行为。下文以使用AudioRenderer播放音频为例说明。
+
+使用AudioRenderer时，可以通过[AudioRendererOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-i#audiorendereroptions8)中的privacyType字段设置隐私类型。该字段为可选字段，默认值为PRIVACY_TYPE_PUBLIC，需要在调用[audio.createAudioRenderer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiorenderer8)创建实例时通过options参数进行配置。媒体类音频无需关注privacyType字段，使用默认值即可。在屏幕投射的游戏直播场景中，如需投射VoIP类音频，将该音频流的隐私类型设置为PRIVACY_TYPE_SHARED。投射VoIP（Voice over IP，网络语音通话）类音频可能涉及通话内容等个人信息，开发者需要结合业务场景做好用户授权与隐私保护。PRIVACY_TYPE_PRIVATE适用于需要禁止音频被其他应用录制或屏幕投射的场景。
+
+各隐私类型的录制与投射行为如下。
+
+|隐私类型|是否可被其他应用录制|是否允许屏幕投射|说明|
+|:-------------------|:----------------|:-------|:-----------------------------------------------------------------------------------------------------------------------------------------------------|
+|PRIVACY_TYPE_PUBLIC|是|是|默认隐私类型。媒体类音频可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如STREAM_USAGE_VOICE_COMMUNICATION、STREAM_USAGE_VIDEO_COMMUNICATION），这些VoIP类音频流也不会被屏幕投射。|
+|PRIVACY_TYPE_PRIVATE|否|否|音频流不可以被其他应用录制或屏幕投射。|
+|PRIVACY_TYPE_SHARED|媒体类音频：是 VoIP类音频：否|是|仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频可以被屏幕投射，但不可以被其他应用录制。 从API版本21开始支持。|
 
 ### 完整示例
 

@@ -1,6 +1,6 @@
 # OH_AudioBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_AudioBuffer {...} OH_AudioBuffer
@@ -8,7 +8,7 @@ typedef struct OH_AudioBuffer {...} OH_AudioBuffer
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义了音频缓冲区数据及其大小、类型、时间戳等属性信息。
 
@@ -22,11 +22,11 @@ typedef struct OH_AudioBuffer {...} OH_AudioBuffer
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

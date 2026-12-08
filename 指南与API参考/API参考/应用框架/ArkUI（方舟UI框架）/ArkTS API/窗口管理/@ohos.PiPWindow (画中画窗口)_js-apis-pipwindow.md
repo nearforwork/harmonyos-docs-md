@@ -1,6 +1,6 @@
 # @ohos.PiPWindow (画中画窗口)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块提供画中画基础功能，包括判断当前设备是否支持画中画功能，以及创建画中画控制器用于启动或停止画中画等。支持用户在进行其他操作时以小窗形式继续观看视频内容，提升多任务处理效率。适用于视频播放、视频通话或视频会议场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { PiPWindow } from '@kit.ArkUI';
@@ -19,7 +19,7 @@ import { PiPWindow } from '@kit.ArkUI';
 
 ## PiPWindow.isPiPEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isPiPEnabled(): boolean
 
@@ -44,7 +44,7 @@ console.info('isPiPEnabled:' + enable);
 
 ## PiPWindow.create
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 create(config: PiPConfiguration): Promise<PiPController>
 
@@ -180,7 +180,7 @@ struct Index {
 
 ## PiPWindow.create^12+^
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 create(config: PiPConfiguration, contentNode: typeNode.XComponent): Promise<PiPController>
 
@@ -264,7 +264,7 @@ struct Index {
 
 ## PiPConfiguration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 创建画中画控制器时的参数。
 
@@ -287,7 +287,7 @@ struct Index {
 
 ## PiPWindowSize^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 画中画窗口大小。
 
@@ -303,7 +303,7 @@ struct Index {
 
 ## PiPWindowInfo^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 画中画窗口信息。
 
@@ -318,7 +318,7 @@ struct Index {
 
 ## PiPTemplateType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 画中画模板类型枚举。
 
@@ -335,7 +335,7 @@ struct Index {
 
 ## PiPState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 画中画生命周期状态枚举。
 
@@ -354,7 +354,7 @@ struct Index {
 
 ## PiPControlGroup^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PiPControlGroup = VideoPlayControlGroup | VideoCallControlGroup | VideoMeetingControlGroup | VideoLiveControlGroup
 
@@ -373,7 +373,7 @@ type PiPControlGroup = VideoPlayControlGroup | VideoCallControlGroup | VideoMeet
 
 ## VideoPlayControlGroup^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频播放控件组枚举。仅当[PiPTemplateType](#piptemplatetype)为VIDEO_PLAY时使用。
 
@@ -388,7 +388,7 @@ type PiPControlGroup = VideoPlayControlGroup | VideoCallControlGroup | VideoMeet
 
 ## VideoCallControlGroup^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频通话控件组枚举。仅当[PiPTemplateType](#piptemplatetype) 为VIDEO_CALL时使用。
 
@@ -405,7 +405,7 @@ type PiPControlGroup = VideoPlayControlGroup | VideoCallControlGroup | VideoMeet
 
 ## VideoMeetingControlGroup^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频会议控件组枚举。仅当[PiPTemplateType](#piptemplatetype) 为VIDEO_MEETING时使用。
 
@@ -422,7 +422,7 @@ type PiPControlGroup = VideoPlayControlGroup | VideoCallControlGroup | VideoMeet
 
 ## VideoLiveControlGroup^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频直播控件组枚举。仅当[PiPTemplateType](#piptemplatetype) 为VIDEO_LIVE时使用。
 
@@ -437,7 +437,7 @@ type PiPControlGroup = VideoPlayControlGroup | VideoCallControlGroup | VideoMeet
 
 ## PiPActionEventType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PiPActionEventType = PiPVideoActionEvent | PiPCallActionEvent | PiPMeetingActionEvent | PiPLiveActionEvent
 
@@ -456,7 +456,7 @@ type PiPActionEventType = PiPVideoActionEvent | PiPCallActionEvent | PiPMeetingA
 
 ## PiPVideoActionEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PiPVideoActionEvent = 'playbackStateChanged' | 'nextVideo' | 'previousVideo' | 'fastForward' | 'fastBackward'
 
@@ -476,7 +476,7 @@ type PiPVideoActionEvent = 'playbackStateChanged' | 'nextVideo' | 'previousVideo
 
 ## PiPCallActionEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PiPCallActionEvent = 'hangUp' | 'micStateChanged' | 'videoStateChanged' | 'voiceStateChanged'
 
@@ -495,7 +495,7 @@ type PiPCallActionEvent = 'hangUp' | 'micStateChanged' | 'videoStateChanged' | '
 
 ## PiPMeetingActionEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PiPMeetingActionEvent = 'hangUp' | 'voiceStateChanged' | 'videoStateChanged' | 'micStateChanged'
 
@@ -514,7 +514,7 @@ type PiPMeetingActionEvent = 'hangUp' | 'voiceStateChanged' | 'videoStateChanged
 
 ## PiPLiveActionEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PiPLiveActionEvent = 'playbackStateChanged' | 'voiceStateChanged'
 
@@ -531,7 +531,7 @@ type PiPLiveActionEvent = 'playbackStateChanged' | 'voiceStateChanged'
 
 ## PiPControlStatus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 控制面板控件状态枚举。
 
@@ -548,7 +548,7 @@ type PiPLiveActionEvent = 'playbackStateChanged' | 'voiceStateChanged'
 
 ## PiPControlType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 控制面板控件类型枚举。
 
@@ -570,7 +570,7 @@ type PiPLiveActionEvent = 'playbackStateChanged' | 'voiceStateChanged'
 
 ## ControlPanelActionEventCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ControlPanelActionEventCallback = (event: PiPActionEventType, status?: number) => void
 
@@ -589,7 +589,7 @@ type ControlPanelActionEventCallback = (event: PiPActionEventType, status?: numb
 
 ## ControlEventParam^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 画中画控制面板控件动作回调的参数。
 
@@ -604,7 +604,7 @@ type ControlPanelActionEventCallback = (event: PiPActionEventType, status?: numb
 
 ## PiPController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 画中画控制器实例。用于启动、停止画中画以及更新回调注册等。
 
@@ -614,7 +614,7 @@ type ControlPanelActionEventCallback = (event: PiPActionEventType, status?: numb
 
 ### startPiP
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 startPiP(): Promise<void>
 
@@ -656,7 +656,7 @@ promise.then(() => {
 
 ### stopPiP
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 stopPiP(): Promise<void>
 
@@ -695,7 +695,7 @@ promise.then(() => {
 
 ### setAutoStartEnabled
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setAutoStartEnabled(enable: boolean): void
 
@@ -727,7 +727,7 @@ this.pipController.setAutoStartEnabled(enable); // 设置应用主窗退后台�
 
 ### updateContentSize
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 updateContentSize(width: number, height: number): void
 
@@ -764,7 +764,7 @@ this.pipController.updateContentSize(width, height); // 更新画中画窗口内
 
 ### updatePiPControlStatus^12+^
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 updatePiPControlStatus(controlType: PiPControlType, status: PiPControlStatus): void
 
@@ -799,7 +799,7 @@ this.pipController.updatePiPControlStatus(controlType, status); // 更新控制�
 
 ### updateContentNode^18+^
 
-> phone 18+ | 2in1 20+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 20+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 updateContentNode(contentNode: typeNode.XComponent): Promise<void>
 
@@ -848,7 +848,7 @@ try {
 
 ### setPiPControlEnabled^12+^
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setPiPControlEnabled(controlType: PiPControlType, enabled: boolean): void
 
@@ -883,7 +883,7 @@ this.pipController.setPiPControlEnabled(controlType, enabled); // 设置控制�
 
 ### getPiPWindowInfo^15+^
 
-> phone 15+ | 2in1 20+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 20+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 getPiPWindowInfo(): Promise<PiPWindowInfo>
 
@@ -977,7 +977,7 @@ try {
 
 ### isPiPActive^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 isPiPActive(): Promise<boolean>
 
@@ -1022,7 +1022,7 @@ try {
 
 ### on('stateChange')
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'stateChange', callback: (state: PiPState, reason: string) => void): void
 
@@ -1073,7 +1073,7 @@ this.pipController.on('stateChange', (state: PiPWindow.PiPState, reason: string)
 
 ### off('stateChange')
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'stateChange'): void
 
@@ -1098,7 +1098,7 @@ this.pipController.off('stateChange');
 
 ### on('controlPanelActionEvent')
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'controlPanelActionEvent', callback: ControlPanelActionEventCallback): void
 
@@ -1149,7 +1149,7 @@ this.pipController.on('controlPanelActionEvent', (event: PiPWindow.PiPActionEven
 
 ### on('controlEvent')^12+^
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'controlEvent', callback: Callback<ControlEventParam>): void
 
@@ -1200,7 +1200,7 @@ this.pipController.on('controlEvent', (control) => {
 
 ### off('controlPanelActionEvent')
 
-> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 20+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'controlPanelActionEvent'): void
 
@@ -1225,7 +1225,7 @@ this.pipController.off('controlPanelActionEvent');
 
 ### off('controlEvent')^12+^
 
-> phone 12+ | 2in1 19+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 19+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'controlEvent', callback?: Callback<ControlEventParam>): void
 
@@ -1254,7 +1254,7 @@ this.pipController.off('controlEvent', callbackFunc);
 
 ### on('pipWindowSizeChange')^15+^
 
-> phone 15+ | 2in1 20+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 20+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 on(type: 'pipWindowSizeChange', callback: Callback<PiPWindowSize>): void
 
@@ -1296,7 +1296,7 @@ try {
 
 ### off('pipWindowSizeChange')^15+^
 
-> phone 15+ | 2in1 20+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 20+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 off(type: 'pipWindowSizeChange', callback?: Callback<PiPWindowSize>): void
 

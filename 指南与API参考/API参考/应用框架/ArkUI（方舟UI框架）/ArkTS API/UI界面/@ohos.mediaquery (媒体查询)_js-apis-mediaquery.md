@@ -1,6 +1,6 @@
 # @ohos.mediaquery (媒体查询)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供根据不同媒体类型定义不同的样式。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { mediaquery } from '@kit.ArkUI';
@@ -21,7 +21,7 @@ import { mediaquery } from '@kit.ArkUI';
 
 ## mediaquery.matchMediaSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 matchMediaSync(condition: string): MediaQueryListener
 
@@ -60,7 +60,7 @@ let listener: mediaquery.MediaQueryListener = mediaquery.matchMediaSync('(orient
 
 ## MediaQueryListener
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体查询的句柄，并包含了申请句柄时的首次查询结果。媒体查询根据设置的条件语句，比如'(width <= 600vp)'，比较系统信息，若首次查询时相关信息未初始化，matches返回false。
 
@@ -74,7 +74,7 @@ let listener: mediaquery.MediaQueryListener = mediaquery.matchMediaSync('(orient
 
 ### on('change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'change', callback: Callback<MediaQueryResult>): void
 
@@ -102,7 +102,7 @@ on(type: 'change', callback: Callback<MediaQueryResult>): void
 
 ### off('change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'change', callback?: Callback<MediaQueryResult>): void
 
@@ -140,7 +140,7 @@ listener.off('change', onPortrait) // 注销回调
 
 ## MediaQueryResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示媒体查询的结果。
 
@@ -152,7 +152,7 @@ listener.off('change', onPortrait) // 注销回调
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------|:------|:-|:-|:------------------------------------|
@@ -161,7 +161,7 @@ listener.off('change', onPortrait) // 注销回调
 
 ### 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)中的[getMediaQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#getmediaquery)方法获取当前UI上下文关联的[MediaQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-mediaquery)对象。
@@ -206,5 +206,5 @@ struct MediaQueryExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/pp3kZw4mSnCQ0TdYXlHHog/zh-cn_image_0000002826513263.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4550D49259196AD1DFFC627687EBFCDCBC6689757322B26D7AB84B10A971B543)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/OP9WcsD1QeyHiSkJPn9FvQ/zh-cn_image_0000002829748549.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=24B94BB0A6A2A01BC3740D96CC16AB8C4AD757BE165AEB81F7505617C7C9F199)
 

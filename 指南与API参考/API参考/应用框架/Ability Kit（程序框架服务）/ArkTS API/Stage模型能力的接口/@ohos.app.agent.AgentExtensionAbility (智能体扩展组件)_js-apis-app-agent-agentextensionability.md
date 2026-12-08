@@ -1,6 +1,6 @@
 # @ohos.app.agent.AgentExtensionAbility (智能体扩展组件)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 AgentExtensionAbility继承自[ExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-extensionability)，提供智能体扩展能力，包括智能体服务的创建、销毁、连接、断开的生命周期回调接口，以及接收客户端所发送数据和安全认证的回调接口。
 
@@ -15,7 +15,7 @@ AgentExtensionAbility继承自[ExtensionAbility](https://developer.huawei.com/co
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AgentExtensionAbility } from '@kit.AbilityKit';
@@ -23,11 +23,11 @@ import { AgentExtensionAbility } from '@kit.AbilityKit';
 
 ## 生命周期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **图1** AgentExtensionAbility生命周期
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/gIv3KyIYS5m9-oVF6CAo6g/zh-cn_image_0000002826513211.png?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=99E5538E0D5D195B31881420334FE5A47EBCD89ED2B133697205CC357497606E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/_dhZQbd3TOKnrfGS0PwTyw/zh-cn_image_0000002829748497.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=77CFCADECC1CA98EF85ED39AC623E2BA991435B2A11102A0BBEC158A94ED2768)
 
 * **onCreate**
 
@@ -44,11 +44,11 @@ import { AgentExtensionAbility } from '@kit.AbilityKit';
 
 ## AgentExtensionAbility
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 24开始，该属性支持在元服务中使用。
 
@@ -60,7 +60,7 @@ import { AgentExtensionAbility } from '@kit.AbilityKit';
 
 ### onCreate
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onCreate(want: Want): void
 
@@ -94,7 +94,7 @@ export default class AgentExt extends AgentExtensionAbility {
 
 ### onConnect
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onConnect(want: Want, proxy: AgentHostProxy): void
 
@@ -128,7 +128,7 @@ export default class AgentExt extends AgentExtensionAbility {
 
 ### onDisconnect
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onDisconnect(want: Want, proxy: AgentHostProxy): void
 
@@ -162,7 +162,7 @@ export default class AgentExt extends AgentExtensionAbility {
 
 ### onData
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onData(proxy: AgentHostProxy, data: string): void
 
@@ -196,7 +196,7 @@ export default class AgentExt extends AgentExtensionAbility {
 
 ### onAuth
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onAuth(proxy: AgentHostProxy, handshakeData: string): void
 
@@ -230,7 +230,7 @@ export default class AgentExt extends AgentExtensionAbility {
 
 ### onDestroy
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onDestroy(): void
 

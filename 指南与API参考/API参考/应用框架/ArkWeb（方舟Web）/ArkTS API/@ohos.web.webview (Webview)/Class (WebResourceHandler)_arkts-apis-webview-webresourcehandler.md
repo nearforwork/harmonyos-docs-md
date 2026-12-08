@@ -1,6 +1,6 @@
 # Class (WebResourceHandler)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebResourceHandler是自定义scheme拦截场景中用于向Web组件返回拦截请求结果的处理器。当WebSchemeHandler决定拦截一个请求后，开发者通过WebResourceHandler向Web组件提供自定义的响应头（didReceiveResponse）、响应体数据（didReceiveResponseBody），并通知请求完成（didFinish）或失败（didFail）。其中didFail支持重载方法（API version 20+）以简化错误处理流程。该接口实现了应用层对网络请求的完全自定义响应。
 
@@ -15,7 +15,7 @@ WebResourceHandler与[WebSchemeHandler](https://developer.huawei.com/consumer/cn
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -23,7 +23,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## didReceiveResponse^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 didReceiveResponse(response: WebSchemeHandlerResponse): void
 
@@ -52,7 +52,7 @@ didReceiveResponse(response: WebSchemeHandlerResponse): void
 
 ## didReceiveResponseBody^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 didReceiveResponseBody(data: ArrayBuffer): void
 
@@ -81,7 +81,7 @@ didReceiveResponseBody(data: ArrayBuffer): void
 
 ## didFinish^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 didFinish(): void
 
@@ -103,7 +103,7 @@ didFinish(): void
 
 ## didFail^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 didFail(code: WebNetErrorList): void
 
@@ -132,7 +132,7 @@ didFail(code: WebNetErrorList): void
 
 ## didFail^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 didFail(code: WebNetErrorList, completeIfNoResponse: boolean): void
 
@@ -232,7 +232,7 @@ struct WebComponent {
 
 ## didFail
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 didFail(code: WebNetErrorList, completeIfNoResponse: boolean, customErrorCode: number): void
 

@@ -1,6 +1,6 @@
 # IFAA
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1006100001 系统中断
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -32,7 +32,7 @@ System Interruption.
 
 ## 1006100002 服务异常
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

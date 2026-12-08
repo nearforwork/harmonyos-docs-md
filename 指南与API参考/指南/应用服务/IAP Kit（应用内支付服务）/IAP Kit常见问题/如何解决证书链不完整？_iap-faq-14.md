@@ -11,13 +11,13 @@
 
    访问[华为开发者网站](https://developer.huawei.com/consumer/cn/)，依次点击"查看网站信息 > 显示连接详情 > 显示证书 > 详细信息"，可查看证书状况，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/7vbfyq6GRNKKfwe7XHW53A/zh-cn_image_0000002797992768.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FD8FD6B214100EF2B8FCCE97292E5220C64AE4EDA7F33433926B74A57154AAF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/1WLO9fljTAaiBkwqE-OVhg/zh-cn_image_0000002801148186.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=35AE08708F095EFA0AF168FEB5C67FDE4F3C19EDB1D13EE9B78B8CF499E628B4)
 2. 导出服务器证书链至文件中。
 
    依次点击"服务器证书 > 导出 > Base64 编码 ASCII，证书链（*.pem;*.crt） > 保存"，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/1O5sT5NXSZuqg5wFYOxfsA/zh-cn_image_0000002826632635.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=E30E0D920D71D2826C1A865950EFA75983FB44590F71D00D5185B3A0365E805A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/VABS8OdCTwG5hzteBejtrA/zh-cn_image_0000002829708039.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB055EEA1CDE26AABAA9DD29A39ADCB0A4AE0A2619D83E09F8FF7087F9467ACA)
 3. 导出的证书链文件，使用文本编辑器打开.crt文件，可以看到与下图格式相似的PEM格式的证书内容，从上到下依次为"服务器证书 > 中间证书 > 根证书"，将已经拼接好的证书链返回给IAP服务器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/QRvybtbfQQK0BZkaYQsavg/zh-cn_image_0000002826512693.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F872197018DBCAFCCD8B21C7EE50870AEC02F99452A878C7F2796DA9E711AD7A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/bDkGV6n4SleZ7SgAiZOulw/zh-cn_image_0000002829747983.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D8D1D53DCD486E0C586650C2235399573DDB91D4FFBD9106542544A6F00997)
 

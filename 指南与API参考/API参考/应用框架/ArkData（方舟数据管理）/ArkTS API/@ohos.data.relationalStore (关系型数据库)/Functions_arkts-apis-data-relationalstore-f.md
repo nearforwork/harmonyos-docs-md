@@ -1,6 +1,6 @@
 # Functions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { relationalStore } from '@kit.ArkData';
@@ -16,7 +16,7 @@ import { relationalStore } from '@kit.ArkData';
 
 ## relationalStore.getRdbStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRdbStore(context: Context, config: StoreConfig, callback: AsyncCallback<RdbStore>): void
 
@@ -123,7 +123,7 @@ class EntryAbility extends UIAbility {
 
 ## relationalStore.getRdbStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRdbStore(context: Context, config: StoreConfig): Promise<RdbStore>
 
@@ -229,7 +229,7 @@ class EntryAbility extends UIAbility {
 
 ## relationalStore.getRdbStoreSync^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getRdbStoreSync(context: Context, config: StoreConfig): RdbStore
 
@@ -310,7 +310,7 @@ class EntryAbility extends UIAbility {
 
 ## relationalStore.deleteRdbStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteRdbStore(context: Context, name: string, callback: AsyncCallback<void>): void
 
@@ -385,7 +385,7 @@ class EntryAbility extends UIAbility {
 
 ## relationalStore.deleteRdbStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteRdbStore(context: Context, name: string): Promise<void>
 
@@ -461,7 +461,7 @@ class EntryAbility extends UIAbility {
 
 ## relationalStore.deleteRdbStore^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteRdbStore(context: Context, config: StoreConfig, callback: AsyncCallback<void>): void
 
@@ -547,7 +547,7 @@ class EntryAbility extends UIAbility {
 
 ## relationalStore.deleteRdbStore^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteRdbStore(context: Context, config: StoreConfig): Promise<void>
 
@@ -635,7 +635,7 @@ class EntryAbility extends UIAbility {
 
 ## relationalStore.isVectorSupported^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isVectorSupported(): boolean
 
@@ -688,7 +688,7 @@ export default class EntryAbility extends UIAbility {
 
 ## relationalStore.isTokenizerSupported^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isTokenizerSupported(tokenizer: Tokenizer): boolean
 
@@ -728,7 +728,7 @@ console.info("custom tokenizer supported on current platform: " + customTypeSupp
 
 ## relationalStore.getInsertSqlInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getInsertSqlInfo(table: string, values: ValuesBucket, conflict?: ConflictResolution): SqlInfo
 
@@ -776,7 +776,7 @@ const sqlInfo: relationalStore.SqlInfo = relationalStore.getInsertSqlInfo(
 
 ## relationalStore.getUpdateSqlInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getUpdateSqlInfo(predicates: RdbPredicates, values: ValuesBucket, conflict?: ConflictResolution): SqlInfo
 
@@ -825,7 +825,7 @@ const sqlInfo: relationalStore.SqlInfo = relationalStore.getUpdateSqlInfo(
 
 ## relationalStore.getDeleteSqlInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDeleteSqlInfo(predicates: RdbPredicates): SqlInfo
 
@@ -864,7 +864,7 @@ const sqlInfo: relationalStore.SqlInfo = relationalStore.getDeleteSqlInfo(predic
 
 ## relationalStore.getQuerySqlInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getQuerySqlInfo(predicates: RdbPredicates, columns?: Array<string>): SqlInfo
 

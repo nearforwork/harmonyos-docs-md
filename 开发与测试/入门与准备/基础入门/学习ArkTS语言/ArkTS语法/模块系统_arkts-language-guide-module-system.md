@@ -13,7 +13,7 @@ kits:
   - "ArkTS Kit / 方舟编程语言"
 doctype: "guide"
 status: "active"
-updateTime: "2026-11-30 18:35:54"
+updateTime: "2026-12-08 16:50:40"
 ---
 
 # 模块系统

@@ -1,6 +1,6 @@
 # Progress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进度条组件，用于显示内容加载或操作处理等进度。支持线性、环形、圆形、胶囊等多种样式，可自定义颜色、渐变效果和动效，适用于文件下载、数据加载、任务处理等需要展示进度状态的场景。通过丰富的样式与动效配置，可快速实现进度可视化，提升用户体验。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Progress(options: ProgressOptions)
 
@@ -35,7 +35,7 @@ Progress(options: ProgressOptions)
 
 ## ProgressOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进度条选项。
 
@@ -50,7 +50,7 @@ Progress(options: ProgressOptions)
 
 ## ProgressType^8+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进度条类型。
 
@@ -70,7 +70,7 @@ Progress(options: ProgressOptions)
 
 ## ProgressStyle枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进度条样式。
 
@@ -90,7 +90,7 @@ Progress(options: ProgressOptions)
 
 ## ProgressStyleMap^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进度条类型和样式的映射表。
 
@@ -110,7 +110,7 @@ Progress(options: ProgressOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 > 说明
@@ -119,7 +119,7 @@ Progress(options: ProgressOptions)
 
 ### value
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 value(value: number)
 
@@ -139,7 +139,7 @@ value(value: number)
 
 ### color
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 color(value: ResourceColor | LinearGradient)
 
@@ -163,7 +163,7 @@ color(value: ResourceColor | LinearGradient)
 
 ### style^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 style(value: Style)
 
@@ -183,7 +183,7 @@ style(value: Style)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier:ContentModifier<ProgressConfiguration>)
 
@@ -203,7 +203,7 @@ contentModifier(modifier:ContentModifier<ProgressConfiguration>)
 
 ### privacySensitive^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
@@ -228,7 +228,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## ProgressConfiguration^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进度条配置。继承自[CommonConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-content-modifier#commonconfigurationt)。
 
@@ -245,7 +245,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## CommonProgressStyleOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进度条通用样式选项。
 
@@ -261,7 +261,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## ScanEffectOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扫光效果选项。
 
@@ -277,7 +277,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## ProgressStyleOptions^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进度条样式选项。
 
@@ -297,7 +297,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## CapsuleStyleOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 胶囊样式选项。
 
@@ -319,7 +319,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## RingStyleOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 环形无刻度样式选项。
 
@@ -339,7 +339,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## LinearStyleOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 线性样式选项。
 
@@ -358,7 +358,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## ScaleRingStyleOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 环形有刻度样式选项。
 
@@ -378,7 +378,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## EclipseStyleOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 圆形样式选项。圆形样式的显示类似月圆月缺的进度展示效果，从月牙逐渐变化至满月。
 
@@ -392,7 +392,7 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## ProgressStatus^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进度条的当前状态。
 
@@ -409,17 +409,17 @@ privacySensitive(isPrivacySensitiveMode: Optional<boolean>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置进度条的类型）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[ProgressOptions](#progressoptions对象说明)的入参type，实现了设置进度条类型的功能。
 
@@ -481,11 +481,11 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/hZhHk2H5QROdGMI3OgFT9w/zh-cn_image_0000002797993886.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=84ED8E0B138C4542F474C4B368F765D2A223D8DFCC89122A7A5244FDA6B54165)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/R2pnoY2ERzaD26dUMQYCxg/zh-cn_image_0000002801149304.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA75A20D592428C4DE665B22749B1E8F8402879828A7475981D303D05152510F)
 
 ### 示例2（设置环形进度条属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[style](#style8)接口的strokeWidth和shadow属性，实现了环形进度条视觉属性设置功能。
 
@@ -513,11 +513,11 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/Z6axSfhwTiWYDWTtU-y3ew/zh-cn_image_0000002826633757.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A19DFD38C143655BC1B2CCF45678C539102C67C8B3D37F18BC55D106BF6C29E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/-VkEzcluQCSwzFM50oqajA/zh-cn_image_0000002829709157.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=80B05598AF37B48DEA4D344A8FF19AE0C39D04E79237E69F0517BDB2ACE9DCFF)
 
 ### 示例3（设置环形进度条动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[style](#style8)接口的status和enableScanEffect属性，实现了环形进度条动效的开关功能。
 
@@ -542,11 +542,11 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/DkOR1276Qg2GAtwLrQBYVg/zh-cn_image_0000002826513819.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F669AB9A0B266BEE53E6B786AD836F58363EFAF7195854CFE9A7FF53B104BFAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/JG8c6-40TgO3bZVca_dUxA/zh-cn_image_0000002829749103.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4859C503F4E25A5497CCA718DA781DD75EE0C3A57601C5DE38EAA3C5489A7822)
 
 ### 示例4（设置胶囊形进度条属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[style](#style8)接口的borderColor、borderWidth、content、font、fontColor、enableScanEffect、showDefaultPercentage属性，实现胶囊形进度条的视觉属性设置。
 
@@ -574,11 +574,11 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/1ZCT-hjPSpOtsf6faSk1JQ/zh-cn_image_0000002798153822.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9421887502B1D949DA1CB751FB2E28237C038EA3501D8C195E0608107BCCFF0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/C2eWvD07TmyVq4TD1bykFw/zh-cn_image_0000002801309250.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D8B56BA9A73FEC9A53AEFA8A31055AC0287F2F208A09364FACDC8B553644A9A)
 
 ### 示例5（设置进度平滑动效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[style](#style8)接口的enableSmoothEffect属性，实现了进度平滑动效开关的功能。
 
@@ -618,11 +618,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/g8-Z6zAVTOWbbvaZR-wjoQ/zh-cn_image_0000002797993888.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A99A19F88AF5983C34C6967FF68775344643FBDA8AD492A46C8B86A61E38085)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/DGWONBR8SAyk8surLvWDaQ/zh-cn_image_0000002801149306.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC88EFDE688086BB22C0C4C6488699557FBBB3B427DA2A475A5EB854480D5841)
 
 ### 示例6（设置定制内容区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[contentModifier](#contentmodifier12)接口，实现了自定义进度条的功能，自定义实现星形，其中总进度为3，且当前值可通过按钮进行增减，达到的进度使用自定义颜色填充。
 
@@ -700,11 +700,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/WVb60l_cRDaOAp79VK05uQ/zh-cn_image_0000002826633759.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2E95B3A8B5EF36E36682783CB61E79EB950A28DED07570D94B5C8AB2F61E461)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/5vsAiOyUQE2hbyJbYKNmsg/zh-cn_image_0000002829709159.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8987EA079AD2C635211B2DFE5FC1D22BF9670D10FDE476C86EBFDA2F1DAC7E3F)
 
 ### 示例7（设置隐私隐藏）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[privacySensitive](#privacysensitive12)属性，实现了隐私隐藏效果。效果展示需要卡片框架支持。
 
@@ -739,11 +739,11 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/NMlkVvJtSv6JB_33sLrtww/zh-cn_image_0000002826513821.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30761F32A3058E7F2FED33C951029C4D6FF41C24153A041BC5FC09B4819D85A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/4y3-lzgnQESWMKbvSajNtw/zh-cn_image_0000002829749105.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1AE11B1F746F70076F43D302FC9432BCFEAA55028620B182DFC2D3D5FED5AFB)
 
 ### 示例8（设置Capsule进度条圆角半径）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[CapsuleStyleOptions](#capsulestyleoptions10)的入参borderRadius，实现了Capsule类型进度条圆角半径设置。
 
@@ -778,11 +778,11 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/tYGk95A9TOiGCD96vOgpOg/zh-cn_image_0000002798153824.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2D7353BD5894094C286B0A0FEC34A358305387DBA5DD176BAB94A152DFBA997)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/xr603ghnQPytlwhEfMYsuw/zh-cn_image_0000002801309252.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0D15173C6F530D80D3850B276DA42670C7CA9DD40F1F5EE6343F58C3D720598)
 
 ### 示例9（设置线性进度条和胶囊进度条属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 23开始，该示例通过[color](#color)属性中的LinearGradient，实现线性进度条和胶囊进度条渐变色的功能。
 
@@ -812,5 +812,5 @@ struct ProgressExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-BK0Nm0WSginAFyVvBWuqA/zh-cn_image_0000002797993890.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE7C3AB99C519B5A95637BB3E3BA42ECB8332915B611FAF567494F75505E4453)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/sG1oQ8usQpOKHl1kMIehAQ/zh-cn_image_0000002801149308.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A96F8CBEF993E83F05FF3D2A5C2050B518A4F32463E1A779419F19F98FFD547)
 

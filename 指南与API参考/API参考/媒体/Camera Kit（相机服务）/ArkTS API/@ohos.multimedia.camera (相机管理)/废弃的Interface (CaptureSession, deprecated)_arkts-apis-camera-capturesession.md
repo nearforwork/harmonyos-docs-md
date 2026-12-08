@@ -1,6 +1,6 @@
 # 废弃的Interface (CaptureSession, deprecated)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 拍照会话类，保存一次相机运行所需要的所有资源[CameraInput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-camerainput)、[CameraOutput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-cameraoutput)，并向相机设备申请完成相机功能(录像，拍照)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -17,7 +17,7 @@ import { camera } from '@kit.CameraKit';
 
 ## beginConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 beginConfig(): void
 
@@ -54,7 +54,7 @@ function beginConfig(captureSession: camera.CaptureSession): void {
 
 ## commitConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 commitConfig(callback: AsyncCallback<void>): void
 
@@ -98,7 +98,7 @@ function commitConfig(captureSession: camera.CaptureSession): void {
 
 ## commitConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 commitConfig(): Promise<void>
 
@@ -141,7 +141,7 @@ function commitConfig(captureSession: camera.CaptureSession): void {
 
 ## addInput^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 addInput(cameraInput: CameraInput): void
 
@@ -185,7 +185,7 @@ function addInput(captureSession: camera.CaptureSession, cameraInput: camera.Cam
 
 ## removeInput^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 removeInput(cameraInput: CameraInput): void
 
@@ -229,7 +229,7 @@ function removeInput(captureSession: camera.CaptureSession, cameraInput: camera.
 
 ## addOutput^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 addOutput(cameraOutput: CameraOutput): void
 
@@ -273,7 +273,7 @@ function addOutput(captureSession: camera.CaptureSession, cameraOutput: camera.C
 
 ## removeOutput^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 removeOutput(cameraOutput: CameraOutput): void
 
@@ -317,7 +317,7 @@ function removeOutput(captureSession: camera.CaptureSession, previewOutput: came
 
 ## start^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(callback: AsyncCallback<void>): void
 
@@ -361,7 +361,7 @@ function startCaptureSession(captureSession: camera.CaptureSession): void {
 
 ## start^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(): Promise<void>
 
@@ -403,7 +403,7 @@ function startCaptureSession(captureSession: camera.CaptureSession): void {
 
 ## stop^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -446,7 +446,7 @@ function stopCaptureSession(captureSession: camera.CaptureSession): void {
 
 ## stop^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(): Promise<void>
 
@@ -487,7 +487,7 @@ function stopCaptureSession(captureSession: camera.CaptureSession): void {
 
 ## release^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 release(callback: AsyncCallback<void>): void
 
@@ -530,7 +530,7 @@ function releaseCaptureSession(captureSession: camera.CaptureSession): void {
 
 ## release^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 release(): Promise<void>
 
@@ -571,7 +571,7 @@ function releaseCaptureSession(captureSession: camera.CaptureSession): void {
 
 ## hasFlash^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 hasFlash(): boolean
 
@@ -616,7 +616,7 @@ function hasFlash(captureSession: camera.CaptureSession): boolean {
 
 ## isFlashModeSupported^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isFlashModeSupported(flashMode: FlashMode): boolean
 
@@ -667,7 +667,7 @@ function isFlashModeSupported(captureSession: camera.CaptureSession): boolean {
 
 ## setFlashMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setFlashMode(flashMode: FlashMode): void
 
@@ -716,7 +716,7 @@ function setFlashMode(captureSession: camera.CaptureSession): void {
 
 ## getFlashMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getFlashMode(): FlashMode
 
@@ -761,7 +761,7 @@ function getFlashMode(captureSession: camera.CaptureSession): camera.FlashMode |
 
 ## isExposureModeSupported^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isExposureModeSupported(aeMode: ExposureMode): boolean
 
@@ -812,7 +812,7 @@ function isExposureModeSupported(captureSession: camera.CaptureSession): boolean
 
 ## getExposureMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getExposureMode(): ExposureMode
 
@@ -857,7 +857,7 @@ function getExposureMode(captureSession: camera.CaptureSession): camera.Exposure
 
 ## setExposureMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setExposureMode(aeMode: ExposureMode): void
 
@@ -900,7 +900,7 @@ function setExposureMode(captureSession: camera.CaptureSession): void {
 
 ## getMeteringPoint^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getMeteringPoint(): Point
 
@@ -945,7 +945,7 @@ function getMeteringPoint(captureSession: camera.CaptureSession): camera.Point |
 
 ## setMeteringPoint^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setMeteringPoint(point: Point): void
 
@@ -991,7 +991,7 @@ function setMeteringPoint(captureSession: camera.CaptureSession): void {
 
 ## getExposureBiasRange^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getExposureBiasRange(): Array<number>
 
@@ -1036,7 +1036,7 @@ function getExposureBiasRange(captureSession: camera.CaptureSession): Array<numb
 
 ## setExposureBias^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setExposureBias(exposureBias: number): void
 
@@ -1084,7 +1084,7 @@ function setExposureBias(captureSession: camera.CaptureSession, biasRangeArray: 
 
 ## getExposureValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getExposureValue(): number
 
@@ -1130,7 +1130,7 @@ function getExposureValue(captureSession: camera.CaptureSession): number {
 
 ## isFocusModeSupported^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isFocusModeSupported(afMode: FocusMode): boolean
 
@@ -1181,7 +1181,7 @@ function isFocusModeSupported(captureSession: camera.CaptureSession): boolean {
 
 ## setFocusMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setFocusMode(afMode: FocusMode): void
 
@@ -1226,7 +1226,7 @@ function setFocusMode(captureSession: camera.CaptureSession): void {
 
 ## getFocusMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getFocusMode(): FocusMode
 
@@ -1271,7 +1271,7 @@ function getFocusMode(captureSession: camera.CaptureSession): camera.FocusMode |
 
 ## setFocusPoint^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setFocusPoint(point: Point): void
 
@@ -1317,7 +1317,7 @@ function setFocusPoint(captureSession: camera.CaptureSession): void {
 
 ## getFocusPoint^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getFocusPoint(): Point
 
@@ -1362,7 +1362,7 @@ function getFocusPoint(captureSession: camera.CaptureSession): camera.Point | un
 
 ## getFocalLength^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getFocalLength(): number
 
@@ -1408,7 +1408,7 @@ function getFocalLength(captureSession: camera.CaptureSession): number {
 
 ## getZoomRatioRange^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getZoomRatioRange(): Array<number>
 
@@ -1453,7 +1453,7 @@ function getZoomRatioRange(captureSession: camera.CaptureSession): Array<number>
 
 ## setZoomRatio^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setZoomRatio(zoomRatio: number): void
 
@@ -1500,7 +1500,7 @@ function setZoomRatio(captureSession: camera.CaptureSession, zoomRatioRange: Arr
 
 ## getZoomRatio^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getZoomRatio(): number
 
@@ -1546,7 +1546,7 @@ function getZoomRatio(captureSession: camera.CaptureSession): number {
 
 ## isVideoStabilizationModeSupported^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isVideoStabilizationModeSupported(vsMode: VideoStabilizationMode): boolean
 
@@ -1597,7 +1597,7 @@ function isVideoStabilizationModeSupported(captureSession: camera.CaptureSession
 
 ## getActiveVideoStabilizationMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getActiveVideoStabilizationMode(): VideoStabilizationMode
 
@@ -1642,7 +1642,7 @@ function getActiveVideoStabilizationMode(captureSession: camera.CaptureSession):
 
 ## setVideoStabilizationMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setVideoStabilizationMode(mode: VideoStabilizationMode): void
 
@@ -1685,7 +1685,7 @@ function setVideoStabilizationMode(captureSession: camera.CaptureSession): void 
 
 ## on('focusStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'focusStateChange', callback: AsyncCallback<FocusState>): void
 
@@ -1723,7 +1723,7 @@ function registerFocusStateChange(captureSession: camera.CaptureSession): void {
 
 ## off('focusStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'focusStateChange', callback?: AsyncCallback<FocusState>): void
 
@@ -1751,7 +1751,7 @@ function unregisterFocusStateChange(captureSession: camera.CaptureSession): void
 
 ## on('error')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -1785,7 +1785,7 @@ function registerCaptureSessionError(captureSession: camera.CaptureSession): voi
 
 ## off('error')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'error', callback?: ErrorCallback): void
 

@@ -1,6 +1,6 @@
 # remoteDevice（对端设备的连接能力）
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块提供了查询远端设备信息、发起配对等功能。
 
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { remoteDevice } from '@kit.NearLinkKit';
@@ -18,7 +18,7 @@ import { remoteDevice } from '@kit.NearLinkKit';
 
 ## PairingState
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type PairingState = constant.PairingState
 
@@ -36,7 +36,7 @@ type PairingState = constant.PairingState
 
 ## ConnectionState
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type ConnectionState = constant.ConnectionState
 
@@ -54,7 +54,7 @@ type ConnectionState = constant.ConnectionState
 
 ## DeviceClass
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type DeviceClass = constant.DeviceClass
 
@@ -72,7 +72,7 @@ type DeviceClass = constant.DeviceClass
 
 ## AcbState
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type AcbState = constant.AcbState
 
@@ -90,7 +90,7 @@ type AcbState = constant.AcbState
 
 ## createRemoteDevice
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 createRemoteDevice(address: string): RemoteDevice
 
@@ -140,7 +140,7 @@ try {
 
 ## RemoteDevice
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 > 说明
 >
 > 提供远端设备的操作方法，使用前需要使用[remoteDevice.createRemoteDevice](#createremotedevice)方法创建一个远端设备[RemoteDevice](#remotedevice)实例。一个设备只需要创建一次，无需多次创建。
@@ -153,7 +153,7 @@ try {
 
 ### startPairing
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 startPairing(): Promise<void>
 
@@ -206,7 +206,7 @@ try {
 
 ### getPairingState
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getPairingState(): PairingState
 
@@ -256,7 +256,7 @@ try {
 
 ### getDeviceName
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getDeviceName(): string
 
@@ -306,7 +306,7 @@ try {
 
 ### getDeviceClass
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getDeviceClass(): DeviceClass
 
@@ -356,7 +356,7 @@ try {
 
 ### getConnectionState
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getConnectionState(): ConnectionState
 
@@ -406,7 +406,7 @@ try {
 
 ### getAcbState
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getAcbState(): AcbState
 
@@ -456,7 +456,7 @@ try {
 
 ### getDeviceInformation
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 getDeviceInformation(): DeviceInformation
 
@@ -508,7 +508,7 @@ try {
 
 ## DeviceInformation
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 表示远端设备信息。
 

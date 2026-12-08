@@ -4,7 +4,7 @@
 
 开发者需要按照意图定义，进行意图注册并实现意图调用；用户通过对小艺对话进行自然语言输入，小艺理解语义转换成意图调用（含意图参数），执行意图调用实现对应交互体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/3EIMDIAxR1qlyVkLNXKmjg/zh-cn_image_0000002798153090.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=032AF1390C911891CE137EFDC8506358D90E8282C6D0A4E8D24C14F67CC3A163)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/iiqybnblSzmyN5GJxrHn7g/zh-cn_image_0000002801308522.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F03137A0BD7A601834CD6FAD04A6ABC2A810BB205D4DAB8977BAA50C96961FDB)
 
 ## 意图声明
 

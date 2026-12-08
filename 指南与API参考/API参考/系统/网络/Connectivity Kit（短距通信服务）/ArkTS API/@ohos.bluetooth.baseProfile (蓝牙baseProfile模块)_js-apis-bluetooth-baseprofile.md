@@ -1,6 +1,6 @@
 # @ohos.bluetooth.baseProfile (蓝牙baseProfile模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供不同的蓝牙技术协议的基础公共方法，为[A2DP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#a2dp)、[HFP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hfp)、[PAN](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#pan)等蓝牙[Profile](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#profile)提供连接状态查询、连接状态订阅与取消订阅等公共能力，适用于需要在应用中统一管理多种蓝牙Profile连接状态的场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { baseProfile } from '@kit.ConnectivityKit';
@@ -17,13 +17,13 @@ import { baseProfile } from '@kit.ConnectivityKit';
 
 ## BaseProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 基础Profile接口定义，提供订阅和获取连接状态等公共能力。如：[A2dpSourceProfile](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-a2dp#a2dpsourceprofile)、[HandsFreeAudioGatewayProfile](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-hfp#handsfreeaudiogatewayprofile)等Profile类型都继承于该类。
 
 ## ProfileConnectionState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProfileConnectionState = constant.ProfileConnectionState
 
@@ -39,7 +39,7 @@ type ProfileConnectionState = constant.ProfileConnectionState
 
 ## StateChangeParam
 
-> phone 12+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本端和对端蓝牙设备间Profile连接状态变化参数。
 
@@ -56,7 +56,7 @@ type ProfileConnectionState = constant.ProfileConnectionState
 
 ## DisconnectCause^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，Profile断开连接的原因。
 
@@ -75,7 +75,7 @@ type ProfileConnectionState = constant.ProfileConnectionState
 
 ## PanRole
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 枚举，PAN的不同角色。
 
@@ -92,7 +92,7 @@ type ProfileConnectionState = constant.ProfileConnectionState
 
 ## BaseProfile.getConnectedDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConnectedDevices(): Array<string>
 
@@ -139,7 +139,7 @@ try {
 
 ## BaseProfile.getConnectionState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConnectionState(deviceId: string): ProfileConnectionState
 
@@ -197,7 +197,7 @@ try {
 
 ## BaseProfile.on('connectionStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connectionStateChange', callback: Callback<StateChangeParam>): void
 
@@ -245,7 +245,7 @@ try {
 
 ## BaseProfile.off('connectionStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connectionStateChange', callback?: Callback<[StateChangeParam](#statechangeparam)>): void
 

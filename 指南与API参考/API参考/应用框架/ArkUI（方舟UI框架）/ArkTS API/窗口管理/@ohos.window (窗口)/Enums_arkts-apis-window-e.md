@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## WindowType^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口类型枚举。
 
@@ -26,7 +26,7 @@
 
 ## WindowPostureMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 窗口姿态模式枚举。
 
@@ -42,7 +42,7 @@
 
 ## AvoidAreaType^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口内容的避让区域的类型枚举。
 
@@ -59,7 +59,7 @@
 
 ## SplitRatioPreference
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 窗口分屏比例的类型枚举。
 
@@ -87,7 +87,7 @@
 
 ## Orientation^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口显示方向类型枚举。
 
@@ -114,7 +114,7 @@
 
 ## WindowPosition
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 主窗口可调整到的窗口层级（Z序，ZOrder）枚举。
 
@@ -133,7 +133,7 @@
 
 ## RectChangeReason^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口矩形（窗口位置及窗口大小）变化的原因。
 
@@ -153,7 +153,7 @@
 
 ## FocusChangeReason
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 窗口焦点状态变化原因的枚举。
 
@@ -170,7 +170,7 @@
 
 ## ColorSpace^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 色域模式。
 
@@ -185,7 +185,7 @@
 
 ## WindowEventType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口生命周期。
 
@@ -201,7 +201,7 @@
 
 ## WindowStatusType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口模式枚举。
 
@@ -220,7 +220,7 @@
 
 ## PixelUnit^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 像素单位枚举。
 
@@ -235,7 +235,7 @@
 
 ## MaximizePresentation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 窗口最大化时的布局枚举。
 
@@ -268,7 +268,7 @@
 
 ## WindowAnimationCurve^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 窗口动画曲线类型。
 
@@ -310,7 +310,7 @@
 
 ## WindowAnchor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 窗口锚点枚举。
 
@@ -330,7 +330,7 @@
 
 ## RotationChangeType^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 窗口旋转事件类型。
 
@@ -345,7 +345,7 @@
 
 ## RectType^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 窗口矩形区域坐标系类型。
 
@@ -360,7 +360,7 @@
 
 ## GlobalWindowMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 窗口模式。
 
@@ -377,7 +377,7 @@
 
 ## OcclusionState^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 窗口可见性状态枚举。
 
@@ -391,7 +391,7 @@
 
 ## WindowStageEventType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WindowStage生命周期状态枚举。
 
@@ -412,7 +412,7 @@ WindowStage生命周期状态枚举。
 
 ## WindowStageLifecycleEventType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 WindowStage生命周期的状态类型枚举。
 
@@ -429,7 +429,7 @@ WindowStage生命周期的状态类型枚举。
 
 ## ModalityType^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子窗口模态类型枚举。
 
@@ -444,7 +444,7 @@ WindowStage生命周期的状态类型枚举。
 
 ## ScreenshotEventType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 截屏事件类型枚举。
 
@@ -460,7 +460,7 @@ WindowStage生命周期的状态类型枚举。
 
 ## OrientationExecutionResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 窗口显示方向的执行结果枚举。
 
@@ -480,7 +480,7 @@ WindowStage生命周期的状态类型枚举。
 
 ## RotationInfoType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 旋转信息类型枚举。
 

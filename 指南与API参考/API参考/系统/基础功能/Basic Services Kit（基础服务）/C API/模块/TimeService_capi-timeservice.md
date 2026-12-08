@@ -1,10 +1,10 @@
 # TimeService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述TimeService向应用提供时间时区能力。典型使用场景包括：日历应用中获取系统时间进行日程管理，跨国应用中获取时区信息进行时间转换，定时任务应用中获取准确时间进行任务调度。
 
@@ -12,7 +12,7 @@
 
 ## 文件汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------|:--------------|

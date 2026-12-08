@@ -1,6 +1,6 @@
 # Camera_OcclusionDetectionResult
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct Camera_OcclusionDetectionResult {...} Camera_OcclusionDetectionResult
@@ -8,7 +8,7 @@ typedef struct Camera_OcclusionDetectionResult {...} Camera_OcclusionDetectionRe
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 相机镜头遮挡、脏污检测结果。
 
@@ -20,11 +20,11 @@ typedef struct Camera_OcclusionDetectionResult {...} Camera_OcclusionDetectionRe
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------|:---------------------------------|

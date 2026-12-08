@@ -1,10 +1,10 @@
 # AbilityBase
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 作为Ability Kit的基础定义模块，AbilityBase提供了组件启动参数[Want](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-want-h)的定义与接口，可以用于应用组件间的信息传递。
 
@@ -14,7 +14,7 @@
 
 ## 文件汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

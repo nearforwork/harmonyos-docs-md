@@ -1,6 +1,6 @@
 # JSVM_ScriptOrigin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} JSVM_ScriptOrigin
@@ -8,7 +8,7 @@ typedef struct {...} JSVM_ScriptOrigin
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 某段JavaScript代码的原始信息，如sourceMap路径、源文件名、源文件中的起始行/列号等。
 
@@ -22,11 +22,11 @@ typedef struct {...} JSVM_ScriptOrigin
 
 ## 汇总
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:--------------------------|:--------------|

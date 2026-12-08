@@ -1,6 +1,6 @@
 # 组件内转场 (transition)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件内转场主要通过transition属性配置转场参数，在容器组件的子组件插入和删除时显示过渡动效，以提升用户体验。组件内转场详细的使用方法请参考[转场动画开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-enter-exit-transition)。
 > 说明
@@ -14,7 +14,7 @@
 
 ## transition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transition(value: TransitionOptions | TransitionEffect): T
 
@@ -40,7 +40,7 @@ transition(value: TransitionOptions | TransitionEffect): T
 
 ## transition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transition(effect: TransitionEffect, onFinish: Optional<TransitionFinishCallback>): T
 
@@ -72,7 +72,7 @@ transition(effect: TransitionEffect, onFinish: Optional<TransitionFinishCallback
 
 ## TransitionEdge^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 转场边缘类型。
 
@@ -93,7 +93,7 @@ transition(effect: TransitionEffect, onFinish: Optional<TransitionFinishCallback
 
 ## TransitionEffect^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TransitionEffect以函数的形式指定转场效果。提供了以下接口：
 
@@ -107,7 +107,7 @@ TransitionEffect以函数的形式指定转场效果。提供了以下接口：
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-----------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -128,7 +128,7 @@ TransitionEffect以函数的形式指定转场效果。提供了以下接口：
 
 ### translate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(options: TranslateOptions): TransitionEffect<"translate">
 
@@ -156,7 +156,7 @@ translate(options: TranslateOptions): TransitionEffect<"translate">
 
 ### rotate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(options: RotateOptions): TransitionEffect<"rotate">
 
@@ -184,7 +184,7 @@ rotate(options: RotateOptions): TransitionEffect<"rotate">
 
 ### scale^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(options: ScaleOptions): TransitionEffect<"scale">
 
@@ -212,7 +212,7 @@ scale(options: ScaleOptions): TransitionEffect<"scale">
 
 ### opacity^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 opacity(alpha: number): TransitionEffect<"opacity">
 
@@ -240,7 +240,7 @@ opacity(alpha: number): TransitionEffect<"opacity">
 
 ### move^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 move(edge: TransitionEdge): TransitionEffect<"move">
 
@@ -268,7 +268,7 @@ move(edge: TransitionEdge): TransitionEffect<"move">
 
 ### asymmetric^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 asymmetric(appear: TransitionEffect, disappear: TransitionEffect): TransitionEffect<"asymmetric">
 
@@ -297,7 +297,7 @@ asymmetric(appear: TransitionEffect, disappear: TransitionEffect): TransitionEff
 
 ### constructor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(type: Type, effect: Effect)
 
@@ -320,7 +320,7 @@ constructor(type: Type, effect: Effect)
 
 ### combine^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 combine(transitionEffect: TransitionEffect): TransitionEffect
 
@@ -348,7 +348,7 @@ combine(transitionEffect: TransitionEffect): TransitionEffect
 
 ### animation^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 animation(value: AnimateParam): TransitionEffect
 
@@ -376,7 +376,7 @@ animation(value: AnimateParam): TransitionEffect
 
 ## TransitionFinishCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TransitionFinishCallback = (transitionIn: boolean) => void
 
@@ -403,7 +403,7 @@ type TransitionFinishCallback = (transitionIn: boolean) => void
 
 ## TransitionOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TransitionOptions通过指定结构体内的参数来指定转场效果。
 > 说明
@@ -427,11 +427,11 @@ TransitionOptions通过指定结构体内的参数来指定转场效果。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用同一接口实现图片出现消失）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示如何通过同一[TransitionEffect](#transitioneffect10对象说明)来实现图片的出现与消失，出现和消失互为逆过程。
 
@@ -472,11 +472,11 @@ struct TransitionEffectExample1 {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/sjOUfKLPS02_ijxDZtzA4g/zh-cn_image_0000002798153914.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABEA57BB1B3978A78BCEC294BD391712E262C6408132F2162B7FB0A94B3E486A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/x5eaxdqTThSKIn4EbGJIrQ/zh-cn_image_0000002801309342.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=235CA013CA2D2FD64C438BFADA3FA96FA22D869B0660505556D6163942563C02)
 
 ### 示例2（使用不同接口实现图片出现消失）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示使用不同[TransitionEffect](#transitioneffect10对象说明)来实现图片的出现和消失。
 
@@ -537,11 +537,11 @@ struct TransitionEffectExample2 {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/qT9Fw69jQ0qw5LQDFQUZqA/zh-cn_image_0000002797993980.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=48C47BA7E79DCBEFE37AC4B59EE0180D8A28A186400CB74D62569CD0552A858C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/UPLZOT5JSbOWLmHrFNVhsg/zh-cn_image_0000002801149398.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C778933CCEC6BAC328735DBC97A31C514DFB62444326BC66077B07C476C3A2C8)
 
 ### 示例3（设置父子组件为transition）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过父子组件都配置[transition](#transition)来实现图片的出现和消失。
 
@@ -600,11 +600,11 @@ struct TransitionEffectExample3 {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Qzr67o58RBWqFgsARdKsAQ/zh-cn_image_0000002826633851.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D1824F9E61245D6978C1E94C87D40C3DA2ADAB89DD575FBD18D76CA0F53A27)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/EztLspGRSkC2fdInDbuwPg/zh-cn_image_0000002829709251.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D72368C19B4BAD8D1EA0B8491FF952C77E38C236470AC647F7B32A35967209D)
 
 ### 示例4（visibility切换时的双动画复合效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示当[visibility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-visibility#visibility)在Visibility.Visible与Visibility.None之间切换时，[transition](#transition)动画与布局动画叠加形成双动画复合表现的效果。
 
@@ -641,5 +641,5 @@ struct TransitionVisibilityExample {
 
 示意图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/spnvBY3pTLK_7stTx_ypFQ/zh-cn_image_0000002826513915.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4F03FED0E5C35D08B8EB6B8110AFD5C329E33FBEF9F1B6F52D60C207D0C0C1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/Lbl6ldXmRr61dBrCuiCpVw/zh-cn_image_0000002829749197.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0AF16E5D7153C245E579BB2C36790647054B1A2964BFD325B5C9F9A6F920ABB)
 

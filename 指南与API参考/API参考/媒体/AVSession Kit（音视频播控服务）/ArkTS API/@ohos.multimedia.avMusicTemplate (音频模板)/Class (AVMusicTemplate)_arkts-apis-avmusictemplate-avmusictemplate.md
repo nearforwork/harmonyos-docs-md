@@ -1,6 +1,6 @@
 # Class (AVMusicTemplate)
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 开发者调用[avMusicTemplate.createAVMusicTemplate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avmusictemplate-f#avmusictemplatecreateavmusictemplate)获取实例后，可获取其ID，启动音频模板界面，并配置数据获取方法。随后，同步数据给模板控制方，以完成数据交互和界面更新等操作。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 ```ts
 import { avMusicTemplate } from '@kit.AVSessionKit';
@@ -18,7 +18,7 @@ import { avMusicTemplate } from '@kit.AVSessionKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -69,7 +69,7 @@ export class TemplateManager {
 
 ## startTemplate
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 startTemplate(): Promise<OperResult>
 
@@ -112,7 +112,7 @@ export class TemplateManager {
 
 ## onQueryMainTabs
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryMainTabs(callback: QueryMainTabsEvent): void
 
@@ -184,7 +184,7 @@ export class TemplateManager {
 
 ## offQueryMainTabs
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryMainTabs(callback?: QueryMainTabsEvent): void
 
@@ -229,7 +229,7 @@ export class TemplateManager {
 
 ## onQueryMediaTabContent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryMediaTabContent(callback: QueryMediaTabContentEvent): void
 
@@ -332,7 +332,7 @@ export class TemplateManager {
 
 ## offQueryMediaTabContent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryMediaTabContent(callback?: QueryMediaTabContentEvent): void
 
@@ -377,7 +377,7 @@ export class TemplateManager {
 
 ## onQueryMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryMediaEntity(callback: QueryMediaEntityEvent): void
 
@@ -466,7 +466,7 @@ export class TemplateManager {
 
 ## offQueryMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryMediaEntity(callback?: QueryMediaEntityEvent): void
 
@@ -511,7 +511,7 @@ export class TemplateManager {
 
 ## onQueryCompilation
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryCompilation(callback: QueryCompilationEvent): void
 
@@ -600,7 +600,7 @@ export class TemplateManager {
 
 ## offQueryCompilation
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryCompilation(callback?: QueryCompilationEvent): void
 
@@ -645,7 +645,7 @@ export class TemplateManager {
 
 ## onQueryPlaylist
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryPlaylist(callback: QueryPlaylistEvent): void
 
@@ -734,7 +734,7 @@ export class TemplateManager {
 
 ## offQueryPlaylist
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryPlaylist(callback?: QueryPlaylistEvent): void
 
@@ -779,7 +779,7 @@ export class TemplateManager {
 
 ## onQueryCurrentSingle
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryCurrentSingle(callback: QueryCurrentSingleEvent): void
 
@@ -879,7 +879,7 @@ export class TemplateManager {
 
 ## offQueryCurrentSingle
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryCurrentSingle(callback?: QueryCurrentSingleEvent): void
 
@@ -924,7 +924,7 @@ export class TemplateManager {
 
 ## onQueryCompilationByKeyword
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryCompilationByKeyword(callback: QueryCompilationByKeywordEvent): void
 
@@ -1013,7 +1013,7 @@ export class TemplateManager {
 
 ## offQueryCompilationByKeyword
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryCompilationByKeyword(callback?: QueryCompilationByKeywordEvent): void
 
@@ -1058,7 +1058,7 @@ export class TemplateManager {
 
 ## onQueryMediaEntityByKeyword
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryMediaEntityByKeyword(callback: QueryMediaEntityByKeywordEvent): void
 
@@ -1147,7 +1147,7 @@ export class TemplateManager {
 
 ## offQueryMediaEntityByKeyword
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryMediaEntityByKeyword(callback?: QueryMediaEntityByKeywordEvent): void
 
@@ -1192,7 +1192,7 @@ export class TemplateManager {
 
 ## onQueryRecommendMediaEntityList
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryRecommendMediaEntityList(callback: QueryRecommendMediaEntityListEvent): void
 
@@ -1262,7 +1262,7 @@ export class TemplateManager {
 
 ## offQueryRecommendMediaEntityList
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryRecommendMediaEntityList(callback?: QueryRecommendMediaEntityListEvent): void
 
@@ -1307,7 +1307,7 @@ export class TemplateManager {
 
 ## onQueryHotWords
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryHotWords(callback: QueryHotWordsEvent): void
 
@@ -1358,7 +1358,7 @@ export class TemplateManager {
 
 ## offQueryHotWords
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryHotWords(callback?: QueryHotWordsEvent): void
 
@@ -1403,7 +1403,7 @@ export class TemplateManager {
 
 ## onQuerySearchHistory
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQuerySearchHistory(callback: QuerySearchHistoryEvent): void
 
@@ -1454,7 +1454,7 @@ export class TemplateManager {
 
 ## offQuerySearchHistory
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQuerySearchHistory(callback?: QuerySearchHistoryEvent): void
 
@@ -1499,7 +1499,7 @@ export class TemplateManager {
 
 ## onClearSearchHistory
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onClearSearchHistory(callback: ClearSearchHistoryEvent): void
 
@@ -1562,7 +1562,7 @@ export class TemplateManager {
 
 ## offClearSearchHistory
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offClearSearchHistory(callback?: ClearSearchHistoryEvent): void
 
@@ -1607,7 +1607,7 @@ export class TemplateManager {
 
 ## onLogin
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onLogin(callback: LoginEvent): void
 
@@ -1677,7 +1677,7 @@ export class TemplateManager {
 
 ## offLogin
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offLogin(callback?: LoginEvent): void
 
@@ -1722,7 +1722,7 @@ export class TemplateManager {
 
 ## onRequestDialogInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onRequestDialogInfo(callback: RequestDialogInfoEvent): void
 
@@ -1798,7 +1798,7 @@ export class TemplateManager {
 
 ## offRequestDialogInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offRequestDialogInfo(callback?: RequestDialogInfoEvent): void
 
@@ -1843,7 +1843,7 @@ export class TemplateManager {
 
 ## onHandleMemberPurchase
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onHandleMemberPurchase(callback: HandleMemberPurchaseEvent): void
 
@@ -1919,7 +1919,7 @@ export class TemplateManager {
 
 ## offHandleMemberPurchase
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offHandleMemberPurchase(callback?: HandleMemberPurchaseEvent): void
 
@@ -1964,7 +1964,7 @@ export class TemplateManager {
 
 ## onQueryMemberPurchase
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryMemberPurchase(callback: QueryMemberPurchaseEvent): void
 
@@ -2032,7 +2032,7 @@ export class TemplateManager {
 
 ## offQueryMemberPurchase
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryMemberPurchase(callback?: QueryMemberPurchaseEvent): void
 
@@ -2077,7 +2077,7 @@ export class TemplateManager {
 
 ## onQueryCustomContent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onQueryCustomContent(callback: QueryCustomContentEvent): void
 
@@ -2161,7 +2161,7 @@ export class TemplateManager {
 
 ## offQueryCustomContent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offQueryCustomContent(callback?: QueryCustomContentEvent): void
 
@@ -2206,7 +2206,7 @@ export class TemplateManager {
 
 ## onDownloadMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onDownloadMediaEntity(callback: DownloadMediaEntityEvent): void
 
@@ -2288,7 +2288,7 @@ export class TemplateManager {
 
 ## offDownloadMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offDownloadMediaEntity(callback?: DownloadMediaEntityEvent): void
 
@@ -2333,7 +2333,7 @@ export class TemplateManager {
 
 ## onSettingsChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onSettingsChange(callback: SettingsChangeEvent): void
 
@@ -2402,7 +2402,7 @@ export class TemplateManager {
 
 ## offSettingsChange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offSettingsChange(callback?: SettingsChangeEvent): void
 
@@ -2447,7 +2447,7 @@ export class TemplateManager {
 
 ## onProblemAndAdvice
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onProblemAndAdvice(callback: ProblemAndAdviceEvent): void
 
@@ -2510,7 +2510,7 @@ export class TemplateManager {
 
 ## offProblemAndAdvice
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offProblemAndAdvice(callback?: ProblemAndAdviceEvent): void
 
@@ -2555,7 +2555,7 @@ export class TemplateManager {
 
 ## onPlayForSearch
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onPlayForSearch(callback: PlayForSearchEvent): void
 
@@ -2619,7 +2619,7 @@ export class TemplateManager {
 
 ## offPlayForSearch
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offPlayForSearch(callback?: PlayForSearchEvent): void
 
@@ -2664,7 +2664,7 @@ export class TemplateManager {
 
 ## onCustomCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onCustomCommand(callback: CustomCommandEvent): void
 
@@ -2729,7 +2729,7 @@ export class TemplateManager {
 
 ## offCustomCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offCustomCommand(callback?: CustomCommandEvent): void
 
@@ -2776,7 +2776,7 @@ export class TemplateManager {
 
 ## onExecuteAction
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onExecuteAction(callback: ExecuteActionEvent): void
 
@@ -2827,7 +2827,7 @@ export class TemplateManager {
 
 ## offExecuteAction
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offExecuteAction(callback?: ExecuteActionEvent): void
 
@@ -2872,7 +2872,7 @@ export class TemplateManager {
 
 ## onPlayMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onPlayMediaEntity(callback: PlayMediaEntityEvent): void
 
@@ -2921,7 +2921,7 @@ export class TemplateManager {
 
 ## offPlayMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offPlayMediaEntity(callback?: PlayMediaEntityEvent): void
 
@@ -2966,7 +2966,7 @@ export class TemplateManager {
 
 ## onFavoriteMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 onFavoriteMediaEntity(callback: FavoriteMediaEntityEvent): void
 
@@ -3030,7 +3030,7 @@ export class TemplateManager {
 
 ## offFavoriteMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 offFavoriteMediaEntity(callback?: FavoriteMediaEntityEvent): void
 
@@ -3075,7 +3075,7 @@ export class TemplateManager {
 
 ## setUserInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setUserInfo(userInfo: UserInfo): Promise<void>
 
@@ -3145,7 +3145,7 @@ export class TemplateManager {
 
 ## setDialogCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setDialogCommand(type: DialogControlType, dialogInfo: DialogInfo): Promise<void>
 
@@ -3212,7 +3212,7 @@ export class TemplateManager {
 
 ## setCurrentSingle
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setCurrentSingle(single: Single): Promise<void>
 
@@ -3310,7 +3310,7 @@ export class TemplateManager {
 
 ## setMediaEntities
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setMediaEntities(entities: MediaEntity[]): Promise<void>
 
@@ -3370,7 +3370,7 @@ export class TemplateManager {
 
 ## setTabContent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setTabContent(tabId: string, tabContent: MediaTabContent): Promise<void>
 
@@ -3447,7 +3447,7 @@ export class TemplateManager {
 
 ## setPlaylist
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setPlaylist(playlist: PageMediaEntity): Promise<void>
 
@@ -3517,7 +3517,7 @@ export class TemplateManager {
 
 ## setDownloadMediaEntityStatus
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setDownloadMediaEntityStatus(single: MediaEntity): Promise<void>
 
@@ -3578,7 +3578,7 @@ export class TemplateManager {
 
 ## setCustomElements
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setCustomElements(actionType: ActionType, customType: CustomType, customElement: CustomElement): Promise<void>
 
@@ -3655,7 +3655,7 @@ export class TemplateManager {
 
 ## setSettings
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setSettings(settingItems: SettingItem[]): Promise<void>
 
@@ -3714,7 +3714,7 @@ export class TemplateManager {
 
 ## reportExecuteAction
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 reportExecuteAction(actionType: string, params: string): Promise<void>
 
@@ -3768,7 +3768,7 @@ export class TemplateManager {
 
 ## setExtensionAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 setExtensionAbility(want: WantAgent): Promise<void>
 
@@ -3836,7 +3836,7 @@ export class TemplateManager {
 
 ## destroy
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 destroy(): Promise<void>
 

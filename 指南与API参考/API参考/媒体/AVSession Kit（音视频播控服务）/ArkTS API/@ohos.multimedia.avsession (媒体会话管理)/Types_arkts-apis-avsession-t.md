@@ -1,6 +1,6 @@
 # Types
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { avSession } from '@kit.AVSessionKit';
@@ -16,7 +16,7 @@ import { avSession } from '@kit.AVSessionKit';
 
 ## AVSessionType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AVSessionType = 'audio' | 'video' | 'voice_call' | 'video_call' | 'photo'
 
@@ -38,7 +38,7 @@ type AVSessionType = 'audio' | 'video' | 'voice_call' | 'video_call' | 'photo'
 
 ## AVCastControlCommandType^10+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 type AVCastControlCommandType = 'play' | 'pause' | 'stop' | 'playNext' | 'playPrevious' | 'fastForward' | 'rewind' |
 
@@ -68,7 +68,7 @@ type AVCastControlCommandType = 'play' | 'pause' | 'stop' | 'playNext' | 'playPr
 
 ## ExtraInfo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ExtraInfo = {[key: string]: Object;}
 
@@ -82,7 +82,7 @@ type ExtraInfo = {[key: string]: Object;}
 
 ## KeyRequestCallback^12+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type KeyRequestCallback = (assetId: string, requestData: Uint8Array) => void
 
@@ -109,7 +109,7 @@ let keyRequestCallback: avSession.KeyRequestCallback = async(assetId: string, re
 
 ## AVControlCommandType^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | wearable 23+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type AVControlCommandType = 'play' | 'pause' | 'stop' | 'playNext' | 'playPrevious' | 'fastForward' | 'rewind' |
 
@@ -143,7 +143,7 @@ type AVControlCommandType = 'play' | 'pause' | 'stop' | 'playNext' | 'playPrevio
 
 ## AVMediaCenterControlType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type AVMediaCenterControlType = 'playNext' | 'playPrevious' | 'fastForward' | 'rewind' | 'setSpeed' | 'setLoopMode' | 'toggleFavorite'
 
@@ -167,7 +167,7 @@ type AVMediaCenterControlType = 'playNext' | 'playPrevious' | 'fastForward' | 'r
 
 ## NoParamCallback^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type NoParamCallback = () => void
 
@@ -177,7 +177,7 @@ type NoParamCallback = () => void
 
 ## TwoParamCallback^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type TwoParamCallback<T, G> = (data1: T, data2: G) => void
 
@@ -194,7 +194,7 @@ type TwoParamCallback<T, G> = (data1: T, data2: G) => void
 
 ## EventProcess
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 type EventProcess = (event: string, args: Record<string, Object>) => void
 

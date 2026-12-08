@@ -1,6 +1,6 @@
 # Ethernet_NetAddr
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```c
 typedef struct Ethernet_NetAddr {...} Ethernet_NetAddr
@@ -8,7 +8,7 @@ typedef struct Ethernet_NetAddr {...} Ethernet_NetAddr
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 网络地址。
 
@@ -20,11 +20,11 @@ typedef struct Ethernet_NetAddr {...} Ethernet_NetAddr
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:---------------------------------|:-----------------------|

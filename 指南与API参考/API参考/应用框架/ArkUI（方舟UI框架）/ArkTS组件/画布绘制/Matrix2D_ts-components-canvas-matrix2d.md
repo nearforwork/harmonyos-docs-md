@@ -1,6 +1,6 @@
 # Matrix2D
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于[CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-canvasrenderingcontext2d)、[OffscreenCanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-offscreencanvasrenderingcontext2d)、[CanvasPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-canvaspattern)和[Path2D](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-path2d)图形变换的矩阵对象，可以对矩阵进行缩放、旋转和平移等变换。
 
@@ -18,7 +18,7 @@ Matrix2D的使用场景包括：
 
 ## constructor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -34,7 +34,7 @@ constructor()
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(unit: LengthMetricsUnit)
 
@@ -56,7 +56,7 @@ constructor(unit: LengthMetricsUnit)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -112,11 +112,11 @@ struct Parameter {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/ofb41wTwRTWYjQ9Q6lMJxw/zh-cn_image_0000002826633781.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EF72433B77CBC9E96A83B4EA24AC9965DCF41C4FEFE61CF14529E50CC762D71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/6sWXZ3qnSI-z-oPXKJYUoA/zh-cn_image_0000002829709181.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E36D6CEDD2571FC5C4E81432A03A559DF060B06F81A9D7131661058C40A995B0)
 
 ## identity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 identity(): Matrix2D
 
@@ -164,11 +164,11 @@ struct Identity {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/sUzXNPR9TZazXrKsb-4QAg/zh-cn_image_0000002826513843.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=51B567585A5E6FAD0B820796BDC31238511E40AAB3AD7F0F1528103990373117)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/a8DSfUHjTPGap2d6lSUWFg/zh-cn_image_0000002829749127.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=02AC8210C465BC7171E01CD631D2AEC0581CB1909388014CDDBA07EB4460B870)
 
 ## invert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invert(): Matrix2D
 
@@ -222,11 +222,11 @@ struct Invert {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/6iK7jpRkRYSMuqDXk0u4aw/zh-cn_image_0000002798153846.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC40AD12C3C821C7B9ED35011797953C650CD04747FD3820A719F0AA1FA312C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/LbX4V0hdSHO5aCV8iv_M8A/zh-cn_image_0000002801309274.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=94629A8732BE0CB8B3B41D137FCFFA9EA15C70FA008B444310CF690EEE3C8B7F)
 
 ## multiply^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 multiply(other?: Matrix2D): Matrix2D
 
@@ -250,7 +250,7 @@ multiply(other?: Matrix2D): Matrix2D
 
 ## rotate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(rx?: number, ry?: number): Matrix2D
 
@@ -310,11 +310,11 @@ struct Rotate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/Vm1XlJGFSY6qm8MCmPQskw/zh-cn_image_0000002797993912.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=2100F1EEA2BDE157DC3D3FE4509B6C5BE7CC1DD85D8F4D0C22155C7AD03D8383)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/Y-Zb_YQNTWK9L5psSyF6ew/zh-cn_image_0000002801149330.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD2BFC928A340B92A2E0290FF1003C0D04D1410ECA81E5D7C4058C656376CD9C)
 
 ## rotate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(degree: number, rx?: number, ry?: number): Matrix2D
 
@@ -378,11 +378,11 @@ struct Rotate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/VUE2Jm3dSiOoPE6eSlc7VA/zh-cn_image_0000002826633783.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4860E916243B093487CE99C966E9D9682B7E69B22C9D18A9A45375C76435F74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/lEQaGja3SByvVfknG3u3hA/zh-cn_image_0000002829709183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AB536638C5691522485C9E2EE1118193561A96B1D7F069D749280073C26B368)
 
 ## translate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(tx?: number, ty?: number): Matrix2D
 
@@ -443,11 +443,11 @@ struct Translate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/fOvNWmTwQM6S5QNLmmTTtQ/zh-cn_image_0000002826513845.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=27BC9810AC4445CBDC4414EC286194CCE44CDA7559C1723BC2322283A02863BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/jtNrA0lDROy0sJZvKG13vQ/zh-cn_image_0000002829749129.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=94F964339CB9F330AF1247A2055F46A50548F1DCC6BBD5F1552B6E7FD3DCC145)
 
 ## scale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(sx?: number, sy?: number): Matrix2D
 
@@ -508,5 +508,5 @@ struct Scale {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/Sx2X_N7qRsSbgshzs10kNg/zh-cn_image_0000002798153848.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2FFDCD71D2AB3B66495848A0394E4CCF2C7DD3F13BCE5B99DC03A3DBB66164)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/z56jQsgaSauUQeyzlaVzNQ/zh-cn_image_0000002801309276.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4EC3A7C03CBF2A25BF65B1C7E291DD1F1111CF7FA8E2FCD7AECB4FA8E5C6BAC)
 

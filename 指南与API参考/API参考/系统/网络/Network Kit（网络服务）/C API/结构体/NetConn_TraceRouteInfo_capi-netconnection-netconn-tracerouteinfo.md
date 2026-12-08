@@ -1,6 +1,6 @@
 # NetConn_TraceRouteInfo
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct NetConn_TraceRouteInfo {...} NetConn_TraceRouteInfo
@@ -8,7 +8,7 @@ typedef struct NetConn_TraceRouteInfo {...} NetConn_TraceRouteInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义跟踪路由信息。
 
@@ -20,11 +20,11 @@ typedef struct NetConn_TraceRouteInfo {...} NetConn_TraceRouteInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------|:--------------------------|

@@ -10,12 +10,12 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ## 开发步骤
 
-1. 调用[OH_CryptoAsymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)、[OH_CryptoAsymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)、[OH_CryptoAsymKeyGenerator_Convert](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)生成密钥算法为ECC、密钥长度为256位的非对称密钥（keyPair）。
+1. 调用[OH_CryptoAsymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_create)、[OH_CryptoAsymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_generate)、[OH_CryptoAsymKeyGenerator_Convert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-asym-key-h#oh_cryptoasymkeygenerator_convert)生成密钥算法为ECC、密钥长度为256位的非对称密钥（keyPair）。
 
    如何生成ECC非对称密钥，开发者可参考下文示例，并结合[非对称密钥生成和转换规格：ECC](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-key-generation-conversion#ecc)和[随机生成非对称密钥对](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/crypto-generate-asym-key-pair-randomly-ndk)理解。参考文档与当前示例可能存在入参差异，请在阅读时注意区分。
-2. 调用[OH_CryptoKeyAgreement_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-key-agreement-h#oh_cryptokeyagreement_create)，指定字符串参数'ECC256'，创建密钥算法为ECC、密钥长度为256位的密钥协商生成器。
+2. 调用[OH_CryptoKeyAgreement_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-key-agreement-h#oh_cryptokeyagreement_create)，指定字符串参数'ECC256'，创建密钥算法为ECC、密钥长度为256位的密钥协商生成器。
 
-3. 调用[OH_CryptoKeyAgreement_GenerateSecret](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-key-agreement-h#oh_cryptokeyagreement_generatesecret)，基于传入的私钥（keyPair.priKey）与公钥（keyPair.pubKey）进行密钥协商，返回共享密钥。
+3. 调用[OH_CryptoKeyAgreement_GenerateSecret()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-key-agreement-h#oh_cryptokeyagreement_generatesecret)，基于传入的私钥（keyPair.priKey）与公钥（keyPair.pubKey）进行密钥协商，返回共享密钥。
 
     #include "CryptoArchitectureKit/crypto_architecture_kit.h"
     #include "CryptoArchitectureKit/crypto_key_agreement.h"
@@ -31,7 +31,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
         return OH_CryptoKeyAgreement_GenerateSecret(eccKeyAgreement, privKey, pubKey, secret);
     }
 
-    static OH_Crypto_ErrCode compareSecrets(const Crypto_DataBlob *secret1, const Crypto_DataBlob *secret2)
+    static OH_Crypto_ErrCode CompareSecrets(const Crypto_DataBlob *secret1, const Crypto_DataBlob *secret2)
     {
         if ((secret1->len == secret2->len) &&
             (memcmp(secret1->data, secret2->data, secret1->len) == 0)) {
@@ -55,7 +55,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
         return OH_CryptoAsymKeyGenerator_Convert(eccGen, CRYPTO_DER, &pubKeyBlob, &priKeyBlob, keyPair);
     }
 
-    OH_Crypto_ErrCode doTestEcdhKeyAgreement()
+    OH_Crypto_ErrCode DoTestEcdhKeyAgreement()
     {
         OH_CryptoAsymKeyGenerator *eccGen = nullptr;
         OH_CryptoKeyPair *keyPairA = nullptr;
@@ -97,7 +97,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
         }
 
         // 比较两次协商的结果。
-        ret = compareSecrets(&secret1, &secret2);
+        ret = CompareSecrets(&secret1, &secret2);
         if (ret != CRYPTO_SUCCESS) {
             printf("ecdh result is not equal\n");
             goto goto_cleanup;

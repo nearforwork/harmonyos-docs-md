@@ -1,6 +1,6 @@
 # OH_AVDataSourceExt
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_AVDataSourceExt {...} OH_AVDataSourceExt
@@ -8,7 +8,7 @@ typedef struct OH_AVDataSourceExt {...} OH_AVDataSourceExt
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用户自定义数据源，回调支持通过userData传递用户自定义数据。
 
@@ -20,11 +20,11 @@ typedef struct OH_AVDataSourceExt {...} OH_AVDataSourceExt
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------|

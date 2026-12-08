@@ -14,7 +14,7 @@ Game Controller Kit支持的能力包括：
 
 ### 支持的设备
 
-支持Phone、PC/2in1、Tablet、TV
+Phone、PC/2in1、Tablet、TV
 
 ### 支持的国家/地区
 

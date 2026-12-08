@@ -1,6 +1,6 @@
 # CanvasGradient
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 渐变对象，可通过addColorStop方法设置多个颜色断点，实现平滑的颜色过渡，适用于Canvas填充和描边等场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## addColorStop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addColorStop(offset: number, color: string): void
 
@@ -61,11 +61,11 @@ struct AddColorStop {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/ABZoDjoQQ8ypla5u0FReFQ/zh-cn_image_0000002798153836.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E75E5A22A160E69D94772F5863934D518B3D78869D45679D7611229A0537113)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/UmAe6prMRG2KQeJRlHaRbg/zh-cn_image_0000002801309264.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=A638F1C0FAC756063380A72517CB678D78D9C1FADC74A3DD9DBF69323D4EB2AC)
 
 ## addColorStop^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 addColorStop(offset: number, color: string | ColorMetrics): void
 
@@ -154,5 +154,5 @@ struct AddColorStop {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/G9aFoGeCQbax4QpNBeNNaA/zh-cn_image_0000002797993902.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=702A6DD99A2A07C81739D18D02CAF9687905B0EC50D1579DC5A571DE0759BE9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Bd8FBX8DTLS-mbD4P4Dsbg/zh-cn_image_0000002801149320.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC7D9F9A52CFE6BD15398FB0F1F77DE7C71BA2A84E81577BDA561F2B0295CF22)
 

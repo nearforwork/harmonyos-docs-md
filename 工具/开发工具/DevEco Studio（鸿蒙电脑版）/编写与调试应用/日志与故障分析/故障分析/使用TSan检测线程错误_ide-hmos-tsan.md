@@ -13,13 +13,13 @@ TSan（ThreadSanitizer）是一个检测数据竞争的工具。它包含一个�
 
 ### 方式一
 
-1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/SF94AiEKSrCcav3LcpIViw/zh-cn_image_0000002820680899.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E3B90685E8E51C1CDF1E5AD7DDBDD8D18A8977304E0D1D12236338A219B73AC)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/HCB49WeORtWZgOkz6Nd-Lg/zh-cn_image_0000002820680895.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EB1725552ED7B86415F811896DE38182AD48DA45B3E284C4786FD7383D0103B "点击放大")按钮打开配置界面。
+1. 点击编辑器上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/rn-D6WkORg-a-DtRE3ouJg/zh-cn_image_0000002798591294.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B5BB87462EF3BD83010ABE2947BB5F007C0BCE2FD8591277F552B018C9ADB5D)按钮，在菜单中点击**Application** 并选择相应模块，点击右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/oqgZqUgIQ4--acdOd0VQRQ/zh-cn_image_0000002827191139.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCCDE93C77159982D3264365F967B5D6D1B1C9EB51FAFBE9291A87C6668048E2 "单击放大")按钮打开配置界面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/RG7PbbH_TVWZpFt52G0gaw/zh-cn_image_0000002820680897.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=564B36897F3558617046DE9F76BC8912E772BF623E4EABB92BFF84826186E741)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/I11UK8c4Q9OqTQmWlpllBg/zh-cn_image_0000002798751212.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=A80F2A35A656DC22CA725D3DD2B35EF88CD68522D376B8E1597187C324B5878A)
 2. 在配置界面点击**故障分析** ，勾选**数据竞争检测** 。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/bXSqp1U2RlWk5d0ofEt2IA/zh-cn_image_0000002791840964.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A04DF2AE345BD8C0488AE75EEF0DA7CE708AF16F6B3541F53FCA107E5149DD)
-3. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为"-DOHOS_ENABLE_TSAN=ON"，表示以TSan模式编译so文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/7uI4pjtsTnONoaFS8zbgxg/zh-cn_image_0000002791840968.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=2795018CFF107174A4A2FE4B4A5A46CE0D87E676816FB990FC0D3EBDA04CA611)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/xvyTqGmVSwqRxTbSgrF--w/zh-cn_image_0000002798591296.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5497EF488C678D0AEFBDC1DA884CB49EA9FCBF9ABF53D2418A61F5433F9AEDD)
+3. 如果有引用本地library，需在library模块的build-profile.json5文件中，配置arguments字段值为"-DOHOS_ENABLE_TSAN=ON"，表示以TSan模式编译so文件。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/dnXB_5bhSX6rxnqzX2GmaQ/zh-cn_image_0000002827031181.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=B13E434CE3909E54BCD43E81AA94950CCFC633DA7920C26C74E006C57B3AA56C)
 
 ### 方式二
 
@@ -29,19 +29,19 @@ TSan（ThreadSanitizer）是一个检测数据竞争的工具。它包含一个�
     "tsanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/BUSpksC4SumYT6fo4V-M4w/zh-cn_image_0000002791840962.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=6702E4CF7206DA163920D41381937AAA7E43D6BFBE414096C5DC709A7E4A8E8A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/Yq_Sk0UfSuyQv_R-vSy75w/zh-cn_image_0000002798751210.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D6F8049D83ADA7BD1866C2A1C73E056F7042A6796C0B1B316F7C283CEDDEECE)
 2. 设置模块级构建TSan插桩。 在需要开启TSan的模块中，通过添加构建参数开启TSan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数：
 
    ```screen
    "arguments": "-DOHOS_ENABLE_TSAN=ON"
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/Ws53oCY7RW6-XaiVkhp4IQ/zh-cn_image_0000002791840960.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A4F44E37FD5EC14A693F2D239BD1D30697FC3649906B799DC3B9E54F7071539)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/lVDNOBT_T7CcIyzGLffdFA/zh-cn_image_0000002827031183.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8164A8CB3C08CFD0838D4B7DB88F64FBA070C0FACBED80AE9D9D5B9461F937E)
 
 ## 使用TSan
 
 1. 运行或调试当前应用。
 2. 当程序出现线程错误时，弹出TSan log信息，点击信息中的链接即可跳转至引起线程错误的代码处。日志中的异常检测类型请参考[TSan异常检测类型](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-tsan-detection#section1180812915516)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/fbkNhVNuTLmN5vgY_rgydQ/zh-cn_image_0000002820680891.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=93C358E4BB2ED73486C5A5F3BFE5E63244D55CB83BD5D216A899520B1516A1E4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/gLwsZK5YQXif5cjG-zZS5A/zh-cn_image_0000002827031185.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6DE904B9D6979796A276DB8B4322F731A03A1FD86626BAAFF9C8FFFD8FB76D8)
 

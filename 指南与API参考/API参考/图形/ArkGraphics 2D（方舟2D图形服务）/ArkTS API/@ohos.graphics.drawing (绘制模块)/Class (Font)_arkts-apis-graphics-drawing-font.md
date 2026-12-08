@@ -1,6 +1,6 @@
 # Class (Font)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Font类用于描述字型绘制时所使用的属性（如大小、字体、粗细、倾斜、缩放等），并支持文本测量、字形转换、路径轮廓获取、主题字体跟随等能力。
 > 说明
@@ -13,7 +13,7 @@ Font类用于描述字型绘制时所使用的属性（如大小、字体、粗�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -21,7 +21,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## isSubpixel^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSubpixel(): boolean
 
@@ -49,7 +49,7 @@ console.info("values=" + font.isSubpixel());
 
 ## isLinearMetrics^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLinearMetrics(): boolean
 
@@ -77,7 +77,7 @@ console.info("values=" + font.isLinearMetrics());
 
 ## getSkewX^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSkewX(): number
 
@@ -105,7 +105,7 @@ console.info("values=" + font.getSkewX());
 
 ## isEmbolden^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmbolden(): boolean
 
@@ -133,7 +133,7 @@ console.info("values=" + font.isEmbolden());
 
 ## getScaleX^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getScaleX(): number
 
@@ -161,7 +161,7 @@ console.info("values=" + font.getScaleX());
 
 ## getHinting^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHinting(): FontHinting
 
@@ -188,7 +188,7 @@ console.info("values=" + font.getHinting());
 
 ## getEdging^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEdging(): FontEdging
 
@@ -215,7 +215,7 @@ console.info("values=" + font.getEdging());
 
 ## enableSubpixel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableSubpixel(isSubpixel: boolean): void
 
@@ -250,7 +250,7 @@ font.enableSubpixel(true);
 
 ## enableEmbolden
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableEmbolden(isEmbolden: boolean): void
 
@@ -285,7 +285,7 @@ font.enableEmbolden(true);
 
 ## enableLinearMetrics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableLinearMetrics(isLinearMetrics: boolean): void
 
@@ -320,7 +320,7 @@ font.enableLinearMetrics(true);
 
 ## setSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSize(textSize: number): void
 
@@ -355,7 +355,7 @@ font.setSize(5);
 
 ## getSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSize(): number
 
@@ -383,7 +383,7 @@ let fontSize = font.getSize();
 
 ## setTypeface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTypeface(typeface: Typeface): void
 
@@ -418,7 +418,7 @@ font.setTypeface(new drawing.Typeface());
 
 ## getTypeface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTypeface(): Typeface
 
@@ -445,7 +445,7 @@ let typeface = font.getTypeface();
 
 ## getMetrics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMetrics(): FontMetrics
 
@@ -472,7 +472,7 @@ let metrics = font.getMetrics();
 
 ## measureText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 measureText(text: string, encoding: TextEncoding): number
 
@@ -517,7 +517,7 @@ font.measureText("drawing", drawing.TextEncoding.TEXT_ENCODING_UTF8);
 
 ## measureTextWithFallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 measureTextWithFallback(text: string, encoding: TextEncoding): number
 
@@ -553,7 +553,7 @@ font.measureTextWithFallback("drawing", drawing.TextEncoding.TEXT_ENCODING_UTF8)
 
 ## measureSingleCharacter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 measureSingleCharacter(text: string): number
 
@@ -600,7 +600,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## measureSingleCharacterWithFeatures^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 measureSingleCharacterWithFeatures(text: string, features: Array<FontFeature>): number
 
@@ -650,7 +650,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setScaleX^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setScaleX(scaleX: number): void
 
@@ -698,7 +698,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setSkewX^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSkewX(skewX: number): void
 
@@ -746,7 +746,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setEdging^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setEdging(edging: FontEdging): void
 
@@ -781,7 +781,7 @@ font.setEdging(drawing.FontEdging.SUBPIXEL_ANTI_ALIAS);
 
 ## setHinting^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setHinting(hinting: FontHinting): void
 
@@ -816,7 +816,7 @@ font.setHinting(drawing.FontHinting.FULL);
 
 ## countText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 countText(text: string): number
 
@@ -858,7 +858,7 @@ console.info("count text number: " + resultNumber);
 
 ## setBaselineSnap^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBaselineSnap(isBaselineSnap: boolean): void
 
@@ -894,7 +894,7 @@ console.info("drawing font isBaselineSnap: " + font.isBaselineSnap());
 
 ## isBaselineSnap^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBaselineSnap(): boolean
 
@@ -923,7 +923,7 @@ console.info("drawing font isBaselineSnap: " + font.isBaselineSnap());
 
 ## setEmbeddedBitmaps^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setEmbeddedBitmaps(isEmbeddedBitmaps: boolean): void
 
@@ -960,7 +960,7 @@ console.info("draw isEmbeddedBitmaps: " + font.isEmbeddedBitmaps());
 
 ## isEmbeddedBitmaps^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmbeddedBitmaps(): boolean
 
@@ -989,7 +989,7 @@ console.info("draw isEmbeddedBitmaps: " + font.isEmbeddedBitmaps());
 
 ## setForceAutoHinting^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setForceAutoHinting(isForceAutoHinting: boolean): void
 
@@ -1026,7 +1026,7 @@ console.info("drawing isForceAutoHinting:  " + font.isForceAutoHinting());
 
 ## isForceAutoHinting^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isForceAutoHinting(): boolean
 
@@ -1055,7 +1055,7 @@ console.info("drawing isForceAutoHinting:  " + font.isForceAutoHinting());
 
 ## getWidths^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWidths(glyphs: Array<number>): Array<number>
 
@@ -1101,7 +1101,7 @@ fontWidths.forEach((fontWidth, index) => {
 
 ## textToGlyphs^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textToGlyphs(text: string, glyphCount?: number): Array<number>
 
@@ -1145,7 +1145,7 @@ console.info("drawing text toglyphs OnTestFunction num =  " + glyphs.length );
 
 ## textToGlyphsWithFallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 textToGlyphsWithFallback(text: string, glyphCount?: number): Array<TypefaceFallbackInfo>
 
@@ -1208,7 +1208,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getBounds^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBounds(glyphs: Array<number>): Array<common2D.Rect>
 
@@ -1247,7 +1247,7 @@ fontBounds.forEach((fontBound, index) => {
 
 ## getTextPath^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTextPath(text: string, byteLength: number, x: number, y: number): Path
 
@@ -1302,7 +1302,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getTextPathWithFallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getTextPathWithFallback(text: string, byteLength: number, x: number, y: number): Path
 
@@ -1354,7 +1354,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## createPathForGlyph^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPathForGlyph(index: number): Path
 
@@ -1399,7 +1399,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setThemeFontFollowed^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setThemeFontFollowed(followed: boolean): void
 
@@ -1435,7 +1435,7 @@ console.info("font is theme font followed: " + font.isThemeFontFollowed());
 
 ## isThemeFontFollowed^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isThemeFontFollowed(): boolean
 

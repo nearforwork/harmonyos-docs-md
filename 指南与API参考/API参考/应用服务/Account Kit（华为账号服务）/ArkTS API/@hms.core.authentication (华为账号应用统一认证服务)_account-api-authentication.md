@@ -1,10 +1,10 @@
 # @hms.core.authentication (华为账号应用统一认证服务)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 模块概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 @hms.core.authentication模块提供华为账号应用统一认证能力，其中[登录华为账号](#登录华为账号)与[获取华为账号用户信息](#获取华为账号用户信息)为核心功能。
 
@@ -26,7 +26,7 @@ AuthenticationController：华为账号服务控制器类，负责接收并执�
 
 ### 基本概念
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **OpenID**：应用维度用户标识符，是华为账号用户在应用/元服务的唯一标识。不同应用/元服务（不管是否在同一个开发者账号下）获取到用户的OpenID不同。OpenID严格区分大小写。
 
@@ -40,7 +40,7 @@ AuthenticationController：华为账号服务控制器类，负责接收并执�
 
 ### 登录华为账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 @hms.core.authentication模块提供安全、便捷的华为账号登录能力。
 
@@ -60,7 +60,7 @@ code = loginWithHuaweiIDCredential?.authorizationCode; // 由credential可解析
 
 ### 获取华为账号用户信息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 @hms.core.authentication模块提供了华为账号授权与取消授权能力，用于获取华为账号头像昵称、风险等级、华为账号绑定的匿名手机号等用户信息，以及管理用户与应用的授权关系。
 
@@ -87,7 +87,7 @@ cancelAuthorizationResponse = controller.executeRequest(cancelAuthorizationReque
 
 ### 获取华为账号登录状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 @hms.core.authentication模块提供获取华为账号登录状态能力，用于判断当前系统是否已登录华为账号。 开发者获取用户标识（UnionID/OpenID）后，可通过该能力查询华为账号登录状态，不依赖网络连接。
 
@@ -101,7 +101,7 @@ cancelAuthorizationResponse = controller.executeRequest(cancelAuthorizationReque
 
 ### 获取手机号一致性状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 @hms.core.authentication模块提供手机号一致性状态校验能力，可校验应用通过[华为账号一键登录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-phone-unionid-login)获取的手机号是否与华为账号绑定的手机号、本机SIM卡一致。当应用登录后需要进行高风险操作时，可通过该能力查询手机号一致性状态，从而进行相应的安全风控处理。
 
@@ -117,7 +117,7 @@ cancelAuthorizationResponse = controller.executeRequest(cancelAuthorizationReque
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { authentication } from '@kit.AccountKit';
@@ -125,7 +125,7 @@ import { authentication } from '@kit.AccountKit';
 
 ## HuaweiIDProvider
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 HuaweiIDProvider为华为账号服务认证工厂类，主要负责创建华为账号登录（[LoginWithHuaweiIDRequest](#loginwithhuaweiidrequest)）、授权（[AuthorizationWithHuaweiIDRequest](#authorizationwithhuaweiidrequest)）、取消授权（[CancelAuthorizationRequest](#cancelauthorizationrequest)）请求对象。开发者可根据业务场景修改对象属性，之后通过[AuthenticationController](#authenticationcontroller)执行请求。
 
@@ -143,7 +143,7 @@ HuaweiIDProvider为华为账号服务认证工厂类，主要负责创建华为�
 
 ### createLoginWithHuaweiIDRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 createLoginWithHuaweiIDRequest(): LoginWithHuaweiIDRequest
 
@@ -171,7 +171,7 @@ createLoginWithHuaweiIDRequest(): LoginWithHuaweiIDRequest
 
 ### createAuthorizationWithHuaweiIDRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 createAuthorizationWithHuaweiIDRequest(): AuthorizationWithHuaweiIDRequest
 
@@ -199,7 +199,7 @@ createAuthorizationWithHuaweiIDRequest(): AuthorizationWithHuaweiIDRequest
 
 ### createCancelAuthorizationRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 createCancelAuthorizationRequest(): CancelAuthorizationRequest
 
@@ -227,7 +227,7 @@ createCancelAuthorizationRequest(): CancelAuthorizationRequest
 
 ### getHuaweiIDState
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getHuaweiIDState(request: StateRequest): Promise<StateResult>
 
@@ -305,7 +305,7 @@ function dealAllError(error: BusinessError): void {
 
 ### getMobileNumberConsistency
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+ | car 26.0.1+
 
 getMobileNumberConsistency(request: ConsistencyRequest): Promise<ConsistencyResult>
 
@@ -397,7 +397,7 @@ function dealAllError(error: BusinessError): void {
 
 ## LoginWithHuaweiIDRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号登录请求类。
 
@@ -428,7 +428,7 @@ function dealAllError(error: BusinessError): void {
 
 ## IdTokenSignAlgorithm
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ID Token签名算法类型枚举。根据IdTokenSignAlgorithm的不同类型，对ID Token进行不同方式的加密。请应用根据实际安全要求、性能、系统环境兼容性进行选择。
 
@@ -451,7 +451,7 @@ ID Token签名算法类型枚举。根据IdTokenSignAlgorithm的不同类型，�
 
 ## LoginWithHuaweiIDResponse
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号登录响应类，包含了属性data和state。属性data为华为账号登录凭据对象，用于获取授权码、用户标识（UnionID/OpenID）等数据；属性state则用于防止跨站攻击。
 
@@ -553,7 +553,7 @@ export enum ErrorCode {
 
 ## LoginWithHuaweiIDCredential
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号登录凭据。登录成功后返回的凭据结构体，可用于获取授权码Authorization Code、用户标识（UnionID/OpenID）等数据。
 
@@ -580,7 +580,7 @@ export enum ErrorCode {
 
 ## AuthorizationWithHuaweiIDRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号授权请求类。
 
@@ -614,7 +614,7 @@ export enum ErrorCode {
 
 ## AuthorizationWithHuaweiIDResponse
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号授权响应类，包含了属性data和state。属性data为用户授权凭据对象，用于获取授权码、用户信息等数据；属性state则用于防止跨站攻击。
 
@@ -714,7 +714,7 @@ export enum ErrorCode {
 
 ## AuthorizationWithHuaweiIDCredential
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号授权凭据。授权成功后返回的结构体，可用于获取授权码、用户信息（例如头像昵称、邮箱、匿名手机号）等数据。
 
@@ -744,7 +744,7 @@ export enum ErrorCode {
 
 ## CancelAuthorizationRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 取消授权请求类。该类包含了属性state，用于防止跨站攻击。开发者可将请求类对象作为入参，通过调用[AuthenticationController.executeRequest](#executerequest-1)方法执行取消授权请求，主动解除用户授予应用的用户信息访问权限。
 
@@ -768,7 +768,7 @@ export enum ErrorCode {
 
 ## CancelAuthorizationResponse
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 取消授权响应类。该类包含了属性state，用于防止跨站攻击。
 
@@ -862,7 +862,7 @@ export enum ErrorCode {
 
 ## AuthenticationErrorCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号认证服务接口错误码枚举。应用可根据如下错误码进行不同的处理。
 
@@ -889,7 +889,7 @@ export enum ErrorCode {
 
 ## AuthenticationController
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号服务的控制器类，负责接收并执行华为账号登录（[LoginWithHuaweiIDRequest](#loginwithhuaweiidrequest)）、授权（[AuthorizationWithHuaweiIDRequest](#authorizationwithhuaweiidrequest)）、取消授权（[CancelAuthorizationRequest](#cancelauthorizationrequest)）请求。开发者可将[HuaweiIDProvider](#huaweiidprovider)工厂类创建的请求对象作为入参，调用[executeRequest](#executerequest-1)方法请求华为账号服务。
 
@@ -903,7 +903,7 @@ export enum ErrorCode {
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 constructor(context?: common.Context)
 
@@ -929,7 +929,7 @@ constructor(context?: common.Context)
 
 ### executeRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 executeRequest(request: AuthenticationRequest, callback: AsyncCallback<AuthenticationResponse, Record<string, Object>>): void
 
@@ -1056,7 +1056,7 @@ export enum ErrorCode {
 
 ### executeRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 executeRequest(request: AuthenticationRequest): Promise<AuthenticationResponse>
 
@@ -1186,7 +1186,7 @@ export enum ErrorCode {
 
 ## AuthenticationRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号认证请求抽象基类。该类不包含实际业务属性，具体认证请求请参考其派生类。派生类包含[LoginWithHuaweiIDRequest](#loginwithhuaweiidrequest)、[AuthorizationWithHuaweiIDRequest](#authorizationwithhuaweiidrequest)、[CancelAuthorizationRequest](#cancelauthorizationrequest)。
 
@@ -1200,7 +1200,7 @@ export enum ErrorCode {
 
 ## AuthenticationResponse
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号认证响应抽象基类。该类不包含实际业务属性，具体响应结果请参考其派生类。派生类包含[LoginWithHuaweiIDResponse](#loginwithhuaweiidresponse)、[AuthorizationWithHuaweiIDResponse](#authorizationwithhuaweiidresponse)、[CancelAuthorizationResponse](#cancelauthorizationresponse)。
 
@@ -1214,7 +1214,7 @@ export enum ErrorCode {
 
 ## AuthenticationProvider
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号认证工厂抽象基类。该类不包含实际业务属性，具体实现请参考其派生类。派生类包含[HuaweiIDProvider](#huaweiidprovider)。
 
@@ -1228,7 +1228,7 @@ export enum ErrorCode {
 
 ## IdType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号用户标识类型枚举。
 
@@ -1248,7 +1248,7 @@ export enum ErrorCode {
 
 ## State
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 华为账号登录状态类型枚举。标识系统是否已登录华为账号、已登录的华为账号是否与开发者传入的用户标识（UnionID/OpenID）相一致。
 
@@ -1268,7 +1268,7 @@ export enum ErrorCode {
 
 ## StateRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 获取华为账号登录状态请求。请求需包含idType、idValue属性，用于指定华为账号用户标识类型并传入实际的用户标识（UnionID/OpenID）。将该请求对象作为入参，通过调用[getHuaweiIDState](#gethuaweiidstate)方法，即可判断系统是否已登录华为账号、已登录的华为账号是否与开发者传入的用户标识相匹配。
 
@@ -1291,7 +1291,7 @@ export enum ErrorCode {
 
 ## StateResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 获取华为账号登录状态响应。[getHuaweiIDState](#gethuaweiidstate)方法返回值。标识系统是否已登录华为账号、已登录的华为账号是否与开发者传入的用户标识（UnionID/OpenID）相匹配。
 
@@ -1313,7 +1313,7 @@ export enum ErrorCode {
 
 ## ConsistencyState
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 手机号一致性状态枚举。标识开发者传入的手机号、华为账号绑定手机号、当前设备SIM卡之间的关系。应用可根据结果进行相应风控处理。
 
@@ -1331,7 +1331,7 @@ export enum ErrorCode {
 
 ## ConsistencyRequest
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 获取手机号一致性状态请求。请求需包含idType、idValue、mobileNumber属性。用于指定华为账号用户标识类型（UnionID/OpenID）、传入实际的用户标识UnionID/OpenID值以及手机号。将请求对象作为入参，通过调用[getMobileNumberConsistency](#getmobilenumberconsistency)方法，即可获取开发者传入的手机号、华为账号绑定手机号、当前设备SIM卡之间的关系。
 
@@ -1353,7 +1353,7 @@ export enum ErrorCode {
 
 ## ConsistencyResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 获取手机号一致性状态响应。[getMobileNumberConsistency](#getmobilenumberconsistency)方法返回值。标识开发者传入的手机号、华为账号绑定手机号、当前设备SIM卡之间的关系。应用可根据结果进行相应风控处理。
 

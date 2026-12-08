@@ -1,6 +1,6 @@
 # @system.router (页面路由)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 通过不同的uri访问不同的页面。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```ts
 import router from '@system.router';
@@ -19,7 +19,7 @@ import router from '@system.router';
 
 ## router.push
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 push(options: RouterOptions): void
 
@@ -73,7 +73,7 @@ export default new B()
 
 ## router.replace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 replace(options: RouterOptions): void
 
@@ -118,7 +118,7 @@ export default new Area()
 
 ## router.back
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 back(options?: BackRouterOptions): void
 
@@ -199,7 +199,7 @@ export default new H()
 
 ## router.getParams^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParams(): ParamsInterface
 
@@ -215,7 +215,7 @@ getParams(): ParamsInterface
 
 ## router.clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -237,7 +237,7 @@ export default new I()
 
 ## router.getLength
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLength(): string
 
@@ -266,7 +266,7 @@ export default new J()
 
 ## router.getState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): RouterState
 
@@ -297,7 +297,7 @@ export default new K()
 
 ## router.enableAlertBeforeBackPage^6+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAlertBeforeBackPage(options: EnableAlertBeforeBackPageOptions): void
 
@@ -333,7 +333,7 @@ export default new L()
 
 ## router.disableAlertBeforeBackPage^6+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableAlertBeforeBackPage(options?: DisableAlertBeforeBackPageOptions): void
 
@@ -368,7 +368,7 @@ export default new Z()
 
 ## RouterOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 定义路由器的选项。
 
@@ -381,7 +381,7 @@ export default new Z()
 
 ## BackRouterOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义路由器返回的选项。
 
@@ -394,7 +394,7 @@ export default new Z()
 
 ## RouterState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义路由器的状态。
 
@@ -408,7 +408,7 @@ export default new Z()
 
 ## EnableAlertBeforeBackPageOptions^6+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义EnableAlertBeforeBackPage选项。
 
@@ -423,7 +423,7 @@ export default new Z()
 
 ## DisableAlertBeforeBackPageOptions^6+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义DisableAlertBeforeBackPage参数选项。
 
@@ -437,7 +437,7 @@ export default new Z()
 
 ## ParamsInterface
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数类型|说明|
 |:------------|:-----|:------|
@@ -445,7 +445,7 @@ export default new Z()
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 该示例展示了类Web范式下router.[replace](#routerreplace)接口的跳转功能。
 
@@ -626,5 +626,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/reb-6McRQ7-5K-0LS0Eikw/zh-cn_image_0000002826513305.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD26AB4BE8B9D823674F30A1A102735E1183B265EB1DC9875B6F7328396BC56E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/zxtNsxVgRQKyDVlza0AqSQ/zh-cn_image_0000002829748591.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=966668C9A52FA7F713FC83C28F26453CA2B05A36A7C0D39D6A3856580AEDB832)
 

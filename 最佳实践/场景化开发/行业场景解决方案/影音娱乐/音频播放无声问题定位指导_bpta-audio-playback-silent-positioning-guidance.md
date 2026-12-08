@@ -6,7 +6,7 @@
 
 音频渲染流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/4onYkCVsTIm-yPTG2mlVPA/zh-cn_image_0000002703506142.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2A34A508B991141E9662CE1B715661FC81C740E63C8A8108AEDF9ECF5916C80 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/94XzqERuT6aYwpLeUX8T1w/zh-cn_image_0000002829085133.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA14135D84BD5684C19DDB1051D58DA7645990FB047D7280D026D570A4EE29F1 "单击放大")
 
 * 应用（Application）：用户或上层软件发起音频播放请求的起点。
 * AudioRenderer：应用层的音频渲染接口，负责将音频数据传递给下层模块。
@@ -218,7 +218,7 @@ pause
    08-26 09:34:56.568   797  1010 I C02B83/audio_server/RendererInServer: [StandByCheck]sessionId:100967 standByCounter_:0 standByEnable_:false
    ```
 
-3. 针对数据读取异常的情况，可通过可视化PCM dump数据来进行佐证，发现应用给过来的数据有问题。如下图所示PCM音频数据中确实有一段无声： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/yDGxDCGaTyiXB9Gz-ck4yw/zh-cn_image_0000002733345335.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F25F449269F6F56818654F57911836D59D768EFEC6259F4872BF1BD88F8EB22 "点击放大")
+3. 针对数据读取异常的情况，可通过可视化PCM dump数据来进行佐证，发现应用给过来的数据有问题。如下图所示PCM音频数据中确实有一段无声： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/bH53lM_QSmSGxbP_mKHmaQ/zh-cn_image_0000002800685216.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EBBD49B6D856D3596D62FAA93CC9D0F98B22EA55BF4053A289CAAD9E02D2943 "单击放大")
 
 ### AudioRenderer异常释放导致播放无声
 
@@ -243,7 +243,7 @@ pause
    09-23 16:23:51.043 51758 51758 I C02B83/appName/AudioRenderer: [Release]StreamClientState for Renderer::Release. id: 100191
    ```
 
-2. 同时，可以通过trace日志进一步佐证AudioRenderer实例异常释放（可选操作）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/6SsBCmyZT-mRxKcJ70iWDg/zh-cn_image_0000002703666060.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D6F8CF8D2C500FDB40AF0165237B22A223E8343D8C2C235EC61D9AA8ACF8EF1 "点击放大")
+2. 同时，可以通过trace日志进一步佐证AudioRenderer实例异常释放（可选操作）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/K6zlHS1SS5CG-Samy_6u5g/zh-cn_image_0000002829205077.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE9FC9F1B8065F683824223417EBD3E9424BF374CB780279215E5F94172BC84 "单击放大")
 
 ### 焦点冲突导致设备切换后无声
 

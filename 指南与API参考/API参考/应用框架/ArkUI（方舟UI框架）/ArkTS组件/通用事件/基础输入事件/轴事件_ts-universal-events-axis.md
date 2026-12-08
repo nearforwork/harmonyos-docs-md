@@ -1,6 +1,6 @@
 # 轴事件
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 轴事件是指当鼠标或触控板等带指针输入设备的指针位于组件区域内时，因操作滚轮、触控板双指沿特定方向（轴）滑动或触控板双指捏合时触发的事件。"轴"指二维坐标系中的方向，分为水平（X轴）和垂直（Y轴）。
 > 说明
@@ -11,7 +11,7 @@
 
 ## onAxisEvent
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAxisEvent(event: Callback<AxisEvent>): T
 
@@ -35,7 +35,7 @@ onAxisEvent(event: Callback<AxisEvent>): T
 
 ## AxisEvent
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 轴事件的对象说明，继承于[BaseEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#baseevent8)。
 
@@ -45,7 +45,7 @@ onAxisEvent(event: Callback<AxisEvent>): T
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -66,7 +66,7 @@ onAxisEvent(event: Callback<AxisEvent>): T
 
 ### getHorizontalAxisValue
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHorizontalAxisValue(): number
 
@@ -84,7 +84,7 @@ getHorizontalAxisValue(): number
 
 ### getVerticalAxisValue
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVerticalAxisValue(): number
 
@@ -102,7 +102,7 @@ getVerticalAxisValue(): number
 
 ### getPinchAxisScaleValue^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getPinchAxisScaleValue(): number
 
@@ -120,7 +120,7 @@ getPinchAxisScaleValue(): number
 
 ### hasAxis^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 hasAxis(axisType: AxisType): boolean
 
@@ -144,7 +144,7 @@ hasAxis(axisType: AxisType): boolean
 
 ### getCurrentLocalPosition
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getCurrentLocalPosition?(): Coordinate2D
 
@@ -166,11 +166,11 @@ getCurrentLocalPosition?(): Coordinate2D
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（获取轴事件相关参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例中，对按钮设置轴事件，通过滚动鼠标滚轮可获取轴事件的相关参数。从API version 21开始，该示例通过[BaseEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#baseevent8)的axisPinch属性和[getPinchAxisScaleValue](#getpinchaxisscalevalue21)获取双指缩放比例；从API version 22开始，该示例通过[hasAxis](#hasaxis22)判断轴事件是否包含指定的轴类型。
 
@@ -206,11 +206,11 @@ struct AxisEventExample {
 
 鼠标滚轮滚动时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/c3jm_46kSVmffMAD89i4rA/zh-cn_image_0000002797993380.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=0052AAAB7B4D67B39B23E5D9D32DA2CD53A1E3CFDEBFB1049604449F942DBE88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/nNJWjfwBQCi2UXvBIwid8Q/zh-cn_image_0000002801148796.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=147E947ED6E30EAEA18E3F72A75C5BA1BFF843E95305521474C477CD30B181D2)
 
 ### 示例2（获取组件实时位置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[getCurrentLocalPosition](#getcurrentlocalposition)方法获取鼠标光标位置相对于当前组件实时位置左上角的坐标。
 
@@ -244,5 +244,5 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/gvj5yY0OTiSs-SlB1bKvTQ/zh-cn_image_0000002798153308.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B742AAB6B89E26C5FA11CF8B1CC6C2A876D4B0063032539D7406E6CE5AB81B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/KrrEVkIRSkOCmXbLfuRUOQ/zh-cn_image_0000002801308738.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5A11C985CF5A8A3551296CF8C0AABBA67E4D57E44316B230B8FD2A891A8B31F)
 

@@ -1,6 +1,6 @@
 # @ohos.app.ability.CompletionHandler (拉起应用结果的操作类)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 CompletionHandler作为[StartOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-startoptions#startoptions)和[OpenLinkOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-openlinkoptions#openlinkoptions)的可选参数，用于处理拉起应用请求的结果。
 > 说明
@@ -11,7 +11,7 @@ CompletionHandler作为[StartOptions](https://developer.huawei.com/consumer/cn/d
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 当前支持使用该模块的接口包括：
 
@@ -23,7 +23,7 @@ CompletionHandler作为[StartOptions](https://developer.huawei.com/consumer/cn/d
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { CompletionHandler } from '@kit.AbilityKit';
@@ -31,13 +31,13 @@ import { CompletionHandler } from '@kit.AbilityKit';
 
 ## CompletionHandler
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 CompletionHandler提供了[onRequestSuccess](#onrequestsuccess)和[onRequestFailure](#onrequestfailure)两个回调函数，分别处理拉起应用成功和失败时的结果。
 
 ### onRequestSuccess
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onRequestSuccess(elementName: ElementName, message: string): void
 
@@ -60,7 +60,7 @@ onRequestSuccess(elementName: ElementName, message: string): void
 
 ### onRequestFailure
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onRequestFailure(elementName: ElementName, message: string): void
 
@@ -83,7 +83,7 @@ onRequestFailure(elementName: ElementName, message: string): void
 
 ### CompletionHandler使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { UIAbility, Want, StartOptions, CompletionHandler, bundleManager } from '@kit.AbilityKit';

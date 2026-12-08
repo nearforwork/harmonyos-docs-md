@@ -1,6 +1,6 @@
 # OH_ArkUI_ShadowOptions
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_ShadowOptions OH_ArkUI_ShadowOptions
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_ShadowOptions OH_ArkUI_ShadowOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义阴影选项，用于设置组件的阴影效果，包括阴影颜色、偏移量、模糊半径、阴影类型、是否填充等属性。
 

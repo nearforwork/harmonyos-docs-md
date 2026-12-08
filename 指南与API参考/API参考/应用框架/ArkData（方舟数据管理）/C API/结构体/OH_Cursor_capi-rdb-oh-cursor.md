@@ -1,6 +1,6 @@
 # OH_Cursor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Cursor {...} OH_Cursor
@@ -8,7 +8,7 @@ typedef struct OH_Cursor {...} OH_Cursor
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示结果集。提供通过查询数据库生成的数据库结果集的访问方法。
 
@@ -20,7 +20,7 @@ typedef struct OH_Cursor {...} OH_Cursor
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------|:------------------|
@@ -28,7 +28,7 @@ typedef struct OH_Cursor {...} OH_Cursor
 
 ### 成员函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------|:--------------------------------------|
@@ -50,11 +50,11 @@ typedef struct OH_Cursor {...} OH_Cursor
 
 ## 成员函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### getColumnCount()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getColumnCount)(OH_Cursor *cursor, int *count)
@@ -81,7 +81,7 @@ int (*getColumnCount)(OH_Cursor *cursor, int *count)
 
 ### getColumnType()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getColumnType)(OH_Cursor *cursor, int32_t columnIndex, OH_ColumnType *columnType)
@@ -109,7 +109,7 @@ int (*getColumnType)(OH_Cursor *cursor, int32_t columnIndex, OH_ColumnType *colu
 
 ### getColumnIndex()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getColumnIndex)(OH_Cursor *cursor, const char *name, int *columnIndex)
@@ -137,7 +137,7 @@ int (*getColumnIndex)(OH_Cursor *cursor, const char *name, int *columnIndex)
 
 ### getColumnName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
  int (*getColumnName)(OH_Cursor *cursor, int32_t columnIndex, char *name, int length)
@@ -166,7 +166,7 @@ int (*getColumnIndex)(OH_Cursor *cursor, const char *name, int *columnIndex)
 
 ### getRowCount()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getRowCount)(OH_Cursor *cursor, int *count)
@@ -193,7 +193,7 @@ int (*getRowCount)(OH_Cursor *cursor, int *count)
 
 ### goToNextRow()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
  int (*goToNextRow)(OH_Cursor *cursor)
@@ -219,7 +219,7 @@ int (*getRowCount)(OH_Cursor *cursor, int *count)
 
 ### getSize()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getSize)(OH_Cursor *cursor, int32_t columnIndex, size_t *size)
@@ -247,7 +247,7 @@ int (*getSize)(OH_Cursor *cursor, int32_t columnIndex, size_t *size)
 
 ### getText()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getText)(OH_Cursor *cursor, int32_t columnIndex, char *value, int length)
@@ -276,7 +276,7 @@ int (*getText)(OH_Cursor *cursor, int32_t columnIndex, char *value, int length)
 
 ### getInt64()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getInt64)(OH_Cursor *cursor, int32_t columnIndex, int64_t *value)
@@ -304,7 +304,7 @@ int (*getInt64)(OH_Cursor *cursor, int32_t columnIndex, int64_t *value)
 
 ### getReal()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getReal)(OH_Cursor *cursor, int32_t columnIndex, double *value)
@@ -332,7 +332,7 @@ int (*getReal)(OH_Cursor *cursor, int32_t columnIndex, double *value)
 
 ### getBlob()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getBlob)(OH_Cursor *cursor, int32_t columnIndex, unsigned char *value, int length)
@@ -361,7 +361,7 @@ int (*getBlob)(OH_Cursor *cursor, int32_t columnIndex, unsigned char *value, int
 
 ### isNull()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*isNull)(OH_Cursor *cursor, int32_t columnIndex, bool *isNull)
@@ -389,7 +389,7 @@ int (*isNull)(OH_Cursor *cursor, int32_t columnIndex, bool *isNull)
 
 ### destroy()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*destroy)(OH_Cursor *cursor)
@@ -415,7 +415,7 @@ int (*destroy)(OH_Cursor *cursor)
 
 ### getAsset()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getAsset)(OH_Cursor *cursor, int32_t columnIndex, Data_Asset *value)
@@ -443,7 +443,7 @@ int (*getAsset)(OH_Cursor *cursor, int32_t columnIndex, Data_Asset *value)
 
 ### getAssets()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*getAssets)(OH_Cursor *cursor, int32_t columnIndex, Data_Asset **value, uint32_t *length)

@@ -1,6 +1,6 @@
 # Class (OverlayManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供绘制浮层的能力。OverlayManager支持通过配置浮层层级、显示顺序、显示模式等方式管理浮层节点，适用于需要在Page页面之上但Dialog、Popup、Menu等之下的长时间显示的浮层场景，为开发者提供灵活的浮层管理能力。
 > 说明
@@ -21,7 +21,7 @@
 
 ## openOrderOverlay
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 openOrderOverlay(content: ComponentContent, options?: OrderOverlayOptions): Promise<void>
 
@@ -117,7 +117,7 @@ struct OverlayExample {
 
 ## OrderOverlayOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 浮层的层级配置选项。
 
@@ -137,7 +137,7 @@ struct OverlayExample {
 
 ## addComponentContent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addComponentContent(content: ComponentContent, index?: number): void
 
@@ -250,11 +250,11 @@ struct OverlayExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/F5-GBnsVTQ6i4pU7gKyI7w/zh-cn_image_0000002826513233.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A8D1AC28048CE9254B57719B480DE963EA57FEB9F2FCF198F33423D1EF1E65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Txf33FxgTKC7IbxR-FoCPw/zh-cn_image_0000002829748519.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC8977B31A34DC6514D43CB86FB806A5221F0A5C586BB5F848A36A5B53D018B3)
 
 ## addComponentContentWithOrder^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addComponentContentWithOrder(content: ComponentContent, levelOrder?: LevelOrder): void
 
@@ -354,11 +354,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/4B3bIFhxTjOiRGzyKLN1CQ/zh-cn_image_0000002798153234.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFA00874BC21E74E6EA3A859892627776C0051134FEBB39D8E74D00181266336)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/z0cQ0qyxRfC3zFMw7mSlaQ/zh-cn_image_0000002801308664.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B3D6BFE96915322EF39B4AA31B8CE0DC8EC83AF8046A1D62CEF9826AE3E1B34)
 
 ## removeComponentContent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeComponentContent(content: ComponentContent): void
 
@@ -382,7 +382,7 @@ removeComponentContent(content: ComponentContent): void
 
 ## showComponentContent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showComponentContent(content: ComponentContent): void
 
@@ -406,7 +406,7 @@ showComponentContent(content: ComponentContent): void
 
 ## hideComponentContent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideComponentContent(content: ComponentContent): void
 
@@ -430,7 +430,7 @@ hideComponentContent(content: ComponentContent): void
 
 ## showAllComponentContents^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showAllComponentContents(): void
 
@@ -448,7 +448,7 @@ showAllComponentContents(): void
 
 ## hideAllComponentContents^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideAllComponentContents(): void
 

@@ -1,6 +1,6 @@
 # @ohos.customization.customConfig (定制配置)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块接口为应用提供定制配置的获取能力，如渠道号等。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { customConfig } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { customConfig } from '@kit.BasicServicesKit';
 
 ## customConfig.getChannelId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getChannelId(): string
 

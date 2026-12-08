@@ -16,19 +16,19 @@ ML-KEM（Module-Lattice-Based Key-Encapsulation Mechanism）是一种基于格�
 
 **封装**
 
-1. 调用[cryptoFramework.createAsyKeyGenerator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#generatekeypair-1)，生成密钥算法为ML-KEM的非对称密钥（KeyPair）。
+1. 调用[cryptoFramework.createAsyKeyGenerator()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#cryptoframeworkcreateasykeygenerator)和[AsyKeyGenerator.generateKeyPair()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#generatekeypair-1)，生成密钥算法为ML-KEM的非对称密钥（KeyPair）。
 
-2. 调用[cryptoFramework.createKem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#cryptoframeworkcreatekem)，指定算法参数为KemAlgNameId.ML_KEM_768，创建Kem实例。
+2. 调用[cryptoFramework.createKem()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#cryptoframeworkcreatekem)，指定算法参数为KemAlgNameId.ML_KEM_768，创建Kem实例。
 
-3. 调用[Kem.encapsulate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#encapsulate)，基于传入的公钥（KeyPair.pubKey）进行密钥封装，返回封装结果（[KemEncapResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#kemencapresult)）。
+3. 调用[Kem.encapsulate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#encapsulate)，基于传入的公钥（KeyPair.pubKey）进行密钥封装，返回封装结果（[KemEncapResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#kemencapresult)）。
 
    [KemEncapResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#kemencapresult)包含sharedSecret（共享密钥）和wrappedKey（封装密钥）。封装方保留sharedSecret，将wrappedKey发送给解封装方。ikme参数传入null时，由算法库内部随机生成临时密钥。
 
 **解封装**
 
-1. 调用[cryptoFramework.createKem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#cryptoframeworkcreatekem)，指定算法参数为KemAlgNameId.ML_KEM_768，创建Kem实例。
+1. 调用[cryptoFramework.createKem()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#cryptoframeworkcreatekem)，指定算法参数为KemAlgNameId.ML_KEM_768，创建Kem实例。
 
-2. 调用[Kem.decapsulate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#decapsulate)，基于传入的私钥（KeyPair.priKey）和封装密钥（wrappedKey）进行密钥解封装，返回共享密钥。
+2. 调用[Kem.decapsulate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#decapsulate)，基于传入的私钥（KeyPair.priKey）和封装密钥（wrappedKey）进行密钥解封装，返回共享密钥。
 
    解封装得到的共享密钥应与封装时生成的sharedSecret一致。
 

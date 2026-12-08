@@ -1,6 +1,6 @@
 # Interface (NativeMediaPlayerBridge)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NativeMediaPlayerBridge是[CreateNativeMediaPlayerCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-t#createnativemediaplayercallback12)回调函数的返回值类型，是接管网页媒体的播放器和ArkWeb内核之间的一个接口类。ArkWeb内核通过该接口类的实例对象控制应用创建的用于接管网页媒体的播放器。该接口允许应用使用自定义的媒体播放器接管网页中的媒体内容播放，同时，该接口还支持播放器的挂起和恢复机制。
 > 说明
@@ -13,7 +13,7 @@ NativeMediaPlayerBridge是[CreateNativeMediaPlayerCallback](https://developer.hu
 
 ## updateRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateRect(x: number, y: number, width: number, height: number): void
 
@@ -36,7 +36,7 @@ updateRect(x: number, y: number, width: number, height: number): void
 
 ## play^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 play(): void
 
@@ -50,7 +50,7 @@ play(): void
 
 ## pause^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): void
 
@@ -64,7 +64,7 @@ pause(): void
 
 ## seek^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 seek(targetTime: number): void
 
@@ -84,7 +84,7 @@ seek(targetTime: number): void
 
 ## setVolume^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolume(volume: number): void
 
@@ -104,7 +104,7 @@ setVolume(volume: number): void
 
 ## setMuted^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMuted(muted: boolean): void
 
@@ -124,7 +124,7 @@ setMuted(muted: boolean): void
 
 ## setPlaybackRate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPlaybackRate(playbackRate: number): void
 
@@ -144,7 +144,7 @@ setPlaybackRate(playbackRate: number): void
 
 ## release^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): void
 
@@ -158,7 +158,7 @@ release(): void
 
 ## enterFullscreen^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enterFullscreen(): void
 
@@ -172,7 +172,7 @@ enterFullscreen(): void
 
 ## exitFullscreen^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 exitFullscreen(): void
 
@@ -186,7 +186,7 @@ exitFullscreen(): void
 
 ## resumePlayer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resumePlayer?(): void
 
@@ -200,7 +200,7 @@ resumePlayer?(): void
 
 ## suspendPlayer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 suspendPlayer?(type: SuspendType): void
 

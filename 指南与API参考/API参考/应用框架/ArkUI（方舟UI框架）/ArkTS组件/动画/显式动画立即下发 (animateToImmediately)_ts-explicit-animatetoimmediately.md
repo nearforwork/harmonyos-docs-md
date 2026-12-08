@@ -1,6 +1,6 @@
 # 显式动画立即下发 (animateToImmediately)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 animateToImmediately接口提供[显式动画](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-explicit-animation)立即下发功能。典型应用场景包括：页面切换时优先展示关键过渡效果、主线程耗时期间提前刷新可见区域UI等。同时加载多个属性动画的情况下，使用该接口可以立即执行闭包代码中状态变化导致的过渡动效。
 
@@ -17,11 +17,11 @@ animateToImmediately接口提供[显式动画](https://developer.huawei.com/cons
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## animateToImmediately
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 animateToImmediately(value: AnimateParam, event: () => void): void
 
@@ -40,7 +40,7 @@ animateToImmediately(value: AnimateParam, event: () => void): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示使用[animateToImmediately](#animatetoimmediately)接口实现显式动画立即下发。
 
@@ -102,5 +102,5 @@ struct AnimateToImmediatelyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/K5U35PGBS96EBd6PWm9hcg/zh-cn_image_0000002798153922.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06743E3A513E435AC3D747BD40F0DC7CBEAC8C0AF0BC1CA05E8EEBFA10A6FE0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/BaRIWZXRS0O1M7fz6VWNlA/zh-cn_image_0000002801309350.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=44509E14A96DFF226FD874CD00BC0CFB38122763783E675A0331290461B39CFF)
 

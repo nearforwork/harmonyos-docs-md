@@ -1,6 +1,6 @@
 # Interface (AudioLoopback)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 提供音频返听的相关接口。
 
@@ -16,7 +16,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -24,7 +24,7 @@ import { audio } from '@kit.AudioKit';
 
 ## getStatus^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getStatus(): Promise<AudioLoopbackStatus>
 
@@ -52,7 +52,7 @@ audioLoopback.getStatus().then((status: audio.AudioLoopbackStatus) => {
 
 ## setVolume^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setVolume(volume: number): Promise<void>
 
@@ -94,7 +94,7 @@ audioLoopback.setVolume(0.5).then(() => {
 
 ## getVolume
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getVolume(): number
 
@@ -121,7 +121,7 @@ console.info(`Current loopback volume is ${volume}.`);
 
 ## on('statusChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'statusChange', callback: Callback<AudioLoopbackStatus>): void
 
@@ -162,7 +162,7 @@ audioLoopback.on('statusChange', (status: audio.AudioLoopbackStatus) => {
 
 ## off('statusChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'statusChange', callback?: Callback<AudioLoopbackStatus>): void
 
@@ -211,7 +211,7 @@ audioLoopback.off('statusChange', statusChangeCallback);
 
 ## getSupportedDevicePairs
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getSupportedDevicePairs(): Array<AudioDevicePair>
 
@@ -240,7 +240,7 @@ if (supportedPairs.length === 0) {
 
 ## getPreferredDevicePair
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getPreferredDevicePair(): AudioDevicePair | null
 
@@ -269,7 +269,7 @@ if (preferredPair === null) {
 
 ## enable^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 enable(enable: boolean): Promise<boolean>
 
@@ -318,7 +318,7 @@ audioLoopback.enable(true).then((isSuccess) => {
 
 ## setReverbPreset^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 setReverbPreset(preset: AudioLoopbackReverbPreset): boolean
 
@@ -354,7 +354,7 @@ setReverbPreset(preset: AudioLoopbackReverbPreset): boolean
 
 ## getReverbPreset^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getReverbPreset(): AudioLoopbackReverbPreset
 
@@ -381,7 +381,7 @@ try {
 
 ## setEqualizerPreset^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 setEqualizerPreset(preset: AudioLoopbackEqualizerPreset): boolean
 
@@ -422,7 +422,7 @@ try {
 
 ## getEqualizerPreset^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getEqualizerPreset(): AudioLoopbackEqualizerPreset
 

@@ -1,10 +1,10 @@
 # native_avsession_base.h
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明AVSession基本信息。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------|:---------------------------------|:--------------------------|
@@ -44,11 +44,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### AVSession_Type
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum AVSession_Type
@@ -70,7 +70,7 @@ enum AVSession_Type
 
 ### AVSession_PlaybackState
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum AVSession_PlaybackState
@@ -100,7 +100,7 @@ enum AVSession_PlaybackState
 
 ### AVSession_LoopMode
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum AVSession_LoopMode
@@ -122,7 +122,7 @@ enum AVSession_LoopMode
 
 ### AVSession_ControlCommand
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum AVSession_ControlCommand
@@ -145,7 +145,7 @@ enum AVSession_ControlCommand
 
 ### AVMetadata_SkipIntervals
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum AVMetadata_SkipIntervals
@@ -165,7 +165,7 @@ enum AVMetadata_SkipIntervals
 
 ### AVMetadata_DisplayTag
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum AVMetadata_DisplayTag
@@ -183,7 +183,7 @@ enum AVMetadata_DisplayTag
 
 ### AVSession_ConnectionState
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum AVSession_ConnectionState
@@ -203,7 +203,7 @@ enum AVSession_ConnectionState
 
 ### AVSession_AVCastCategory
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum AVSession_AVCastCategory
@@ -222,7 +222,7 @@ enum AVSession_AVCastCategory
 
 ### AVSession_DeviceType
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum AVSession_DeviceType
@@ -243,7 +243,7 @@ enum AVSession_DeviceType
 
 ### AVSession_ProtocolType
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum AVSession_ProtocolType
@@ -264,7 +264,7 @@ enum AVSession_ProtocolType
 
 ### AVSession_AVCastControlCommandType
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum AVSession_AVCastControlCommandType
@@ -291,7 +291,7 @@ enum AVSession_AVCastControlCommandType
 
 ### AVSession_PlaybackSpeed
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum AVSession_PlaybackSpeed
@@ -315,7 +315,7 @@ enum AVSession_PlaybackSpeed
 
 ### AVSession_PlaybackFilter
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum AVSession_PlaybackFilter

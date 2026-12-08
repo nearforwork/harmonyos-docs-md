@@ -12,7 +12,7 @@ AOD（Always On Display，熄屏显示）界面实时显示当前导航状态和
 
 |应用内体验|熄屏导航体验|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/uHspbedPSrWVxw0lmSvfLQ/zh-cn_image_0000002826512143.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3928DF347CBD6AD2CD08B9E470E958387C69A9E7DD92DB8A6FBF19FAAF68A928)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/G6dtoDbcSfmlzFSGukUBoA/zh-cn_image_0000002798152144.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2050F8DC60892D332D8BE793A1712D15327849CB8C6E3E5D8E5C4331D0B8AF0F)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/zt7xbvvzSTaoFsQLdoT5OA/zh-cn_image_0000002829747421.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7B4A25422017718BB7D6F0E7A7D0943D39A59C4293AC62AB7353A02C2DB7A5D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/N4WOa9DdQoWssMCMBpUIDA/zh-cn_image_0000002801307570.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=1431477A5FB480D49AC12D331BDE630E01104196BD8A42C84E7F054AD98612C5)|
 
 ## 运行机制
 
@@ -24,7 +24,7 @@ AOD（Always On Display，熄屏显示）界面实时显示当前导航状态和
 
 2. 能力约束：熄屏导航时不支持联网功能、无法连接wearable设备数据、仅提供固定范围数据项代理能力。当前代理数据能力支持：里程、步数、步频、全程耗时、运动耗时、累计爬升、累计下降、当前速度、全程平均速度、运动平均速度、当前配速、平均配速。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/_Rv8bswAQtSkYJE3JvOc2A/zh-cn_image_0000002797992218.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=66BA30E9E3BAAEFA86E6C11019CAA57207DDD34F1BDEDEE57FD02A4F7CA758D8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/NgPYO8-UQPWlnza7L0tJMw/zh-cn_image_0000002801147622.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=927ED2B7CE6850D85E7DA0C5E0C3980E4A77013FD0B0353A6BCDCA7B598FE2E9)
 
 说明：
 
@@ -38,7 +38,7 @@ AOD（Always On Display，熄屏显示）界面实时显示当前导航状态和
 1. 此种接入方式下，熄屏导航时应用不进入休眠状态，熄屏导航场景功耗对比设备解锁亮屏下导航功耗预计收益20%。
 2. 无能力约束，熄屏导航数据依旧来源于应用，熄屏导航时开发者仍可支持联网功能、可支持连接wearable设备数据（如步数、心率等）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/gktWzA8eRiSMXkZWgu5M0Q/zh-cn_image_0000002826632085.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E3DE13DEDA2AE881C32A665C380DB1C8DDE5BFB9750F042250954C66A69D64C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/5LKwD_VvTIy2X60Dkhidcw/zh-cn_image_0000002829707483.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F5DD1C3AD690480C3C778678701B44B25C6E3B8CB6853559618BB2396A46682)
 
 说明：
 

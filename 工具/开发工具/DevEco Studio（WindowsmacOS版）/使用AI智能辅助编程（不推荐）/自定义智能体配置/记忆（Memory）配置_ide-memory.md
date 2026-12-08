@@ -19,12 +19,12 @@
 
 ## 操作步骤
 
-1. 点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/QJEn_pWpQ_eTPQgiYbeQug/zh-cn_image_0000002793022846.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=432EAE2D5604D6A4C79FE81A4CB458124491AE1016934176E769157F3E75FAEA)按钮，选择**Memory** ，进入配置页面。
+1. 点击界面右上方**Settings** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/JUve30zoQtus_8MjuRRcFw/zh-cn_image_0000002793022846.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=66AADCC82232BF89493D9050E4E961B75DEF29CAC8C2CCDC8BED491F1598BBAC)按钮，选择**Memory** ，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Ba3_mEVVT722tDVHd73ORg/zh-cn_image_0000002821822789.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1769067675F731220233455BDEF7CD02B3389D7A7BD696DACD46CE5A687ADE6)
-2. 点击Memory后开关，开启和关闭记忆。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/nlgNo7hFTXSMDLvPJAAooQ/zh-cn_image_0000002821822793.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=9965BE59439A74DACCF23A9FEDD322EC32F081AF463947359804E96C5A8C3125 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/kKDhs-tYSCGS54YUs7pP3Q/zh-cn_image_0000002821822789.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=C08EA7A6A236C91D8DCBA87629AEE4ABDEDA36FB4DB6F4CF5C17B37B9E0DC7CF)
+2. 点击Memory后开关，开启和关闭记忆。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/vr4_UVYmTA213-qqFe-yMg/zh-cn_image_0000002821822793.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=B05F89C965B2B6F290856F64B4EC74EA30F1B61D3C6F156CBCF3B8D42F13E593 "单击放大")
 
 3. 在**Memory List** （记忆列表）下展示所有记忆，包括**Global** （记录用户相关信息）、**Project** （记录项目相关信息）。将鼠标悬浮在记忆上会显示具体信息，以及出现编辑、删除按钮，方便开发者管理记忆。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/tlY1vJRnTNipOMyWL5F5BA/zh-cn_image_0000002821742783.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=261D762E54EF0F09283E100681F1B74AAEB9A66C312BC7F0F6776E180278C7E8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/C0tg9fBfRkCC-tqHuRSbBQ/zh-cn_image_0000002821742783.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D654376547FF55D2ADC4431597C21C0DF67F599E6C713C519F78D0CCDA733B "单击放大")
 

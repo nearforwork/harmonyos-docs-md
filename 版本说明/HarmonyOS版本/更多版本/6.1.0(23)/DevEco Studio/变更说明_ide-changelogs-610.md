@@ -25,11 +25,11 @@ void test()
 
 此时，老版本存在C API兼容性告警和使用APIAVAILABLE的Quick Fix能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/WGsCx3jxT1WJ6slIMyveyg/zh-cn_image_0000002603735633.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDE62E809863C7EA16CF0A3105898E069D5D550432629CE5950C39F908B7C275)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/ft8Xy2wNQVClChFVTUThgQ/zh-cn_image_0000002603735633.png?HW-CC-KV=V1&HW-CC-Date=20261203T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=A464C5F635B6E957C2254FDF248C343528BE86C002E1155F8C8E661369F73553)
 
 新版本保留C API告警，去掉自动修改代码的Quick Fix功能，并新增指导文档跳转链接。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/Kb0u3nq5SVyaU8ljbQI1OQ/zh-cn_image_0000002603737439.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DE4150E6D4D20875EA32BAEB0E7463C339BD74D9EA7CE091EC3E0445B81AE34)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/f1MY9c7oQXiWTZW9AR6mGw/zh-cn_image_0000002603737439.png?HW-CC-KV=V1&HW-CC-Date=20261203T083102Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CFB268942AC271DAF0A1D6060E32A40888361B82E0D113D9F48B2E6C9BB7762)
 
 **适配指导**
 

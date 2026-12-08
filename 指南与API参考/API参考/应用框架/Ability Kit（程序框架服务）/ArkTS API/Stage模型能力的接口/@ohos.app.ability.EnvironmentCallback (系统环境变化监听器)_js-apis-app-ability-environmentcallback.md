@@ -1,6 +1,6 @@
 # @ohos.app.ability.EnvironmentCallback (系统环境变化监听器)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 EnvironmentCallback模块提供对系统环境变化监听回调的能力。
 > 说明
@@ -11,7 +11,7 @@ EnvironmentCallback模块提供对系统环境变化监听回调的能力。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { EnvironmentCallback } from '@kit.AbilityKit';
@@ -19,11 +19,11 @@ import { EnvironmentCallback } from '@kit.AbilityKit';
 
 ## EnvironmentCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### onConfigurationUpdated
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onConfigurationUpdated(config: Configuration): void
 
@@ -48,7 +48,7 @@ onConfigurationUpdated(config: Configuration): void
 
 ### onMemoryLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onMemoryLevel(level: AbilityConstant.MemoryLevel): void
 
@@ -73,7 +73,7 @@ onMemoryLevel(level: AbilityConstant.MemoryLevel): void
 
 ## EnvironmentCallback使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **示例：**
 

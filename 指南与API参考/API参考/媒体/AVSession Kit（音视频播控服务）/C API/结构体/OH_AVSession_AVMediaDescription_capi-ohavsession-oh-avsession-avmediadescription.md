@@ -1,6 +1,6 @@
 # OH_AVSession_AVMediaDescription
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_AVSession_AVMediaDescription OH_AVSession_AVMediaDescription
@@ -8,7 +8,7 @@ typedef struct OH_AVSession_AVMediaDescription OH_AVSession_AVMediaDescription
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义OH_AVSession_AVMediaDescription类型别名，用于表示应用为当前资源设置的音视频媒体描述信息。
 

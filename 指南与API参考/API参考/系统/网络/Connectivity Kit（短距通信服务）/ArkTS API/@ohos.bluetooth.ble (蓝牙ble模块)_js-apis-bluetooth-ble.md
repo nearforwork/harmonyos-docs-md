@@ -1,6 +1,6 @@
 # @ohos.bluetooth.ble (蓝牙ble模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供了基于低功耗蓝牙（Bluetooth Low Energy，[BLE](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#ble)）技术的蓝牙能力，支持发起BLE扫描、发送BLE广播报文、以及基于通用属性协议（Generic Attribute Profile，[GATT](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#gatt)）的连接和传输数据。适用于智能穿戴设备、健康监测、物联网设备互联等低功耗短距离无线通信场景，有助于降低设备功耗、延长续航时间。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { ble } from '@kit.ConnectivityKit';
@@ -18,7 +18,7 @@ import { ble } from '@kit.ConnectivityKit';
 
 ## ProfileConnectionState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProfileConnectionState = constant.ProfileConnectionState
 
@@ -36,7 +36,7 @@ type ProfileConnectionState = constant.ProfileConnectionState
 
 ## BluetoothAddress^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type BluetoothAddress = common.BluetoothAddress
 
@@ -52,7 +52,7 @@ type BluetoothAddress = common.BluetoothAddress
 
 ## BluetoothTransport
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type BluetoothTransport = connection.BluetoothTransport
 
@@ -72,7 +72,7 @@ type BluetoothTransport = connection.BluetoothTransport
 
 ## ble.createGattServer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGattServer(): GattServer
 
@@ -101,7 +101,7 @@ console.info('gatt success');
 
 ## ble.createGattClientDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGattClientDevice(deviceId: string): GattClientDevice
 
@@ -150,7 +150,7 @@ try {
 
 ## ble.createGattClientDevice
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createGattClientDevice(deviceId: string, setting: GattSetting): GattClientDevice
 
@@ -207,7 +207,7 @@ try {
 
 ## ble.getConnectedBLEDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConnectedBLEDevices(): Array<string>
 
@@ -251,7 +251,7 @@ try {
 
 ## ble.getConnectedBLEDevices^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getConnectedBLEDevices(profile: BleProfile): Array<string>
 
@@ -303,7 +303,7 @@ try {
 
 ## ble.startBLEScan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBLEScan(filters: Array<ScanFilter>, options?: ScanOptions): void
 
@@ -374,7 +374,7 @@ try {
 
 ## ble.stopBLEScan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopBLEScan(): void
 
@@ -416,7 +416,7 @@ try {
 
 ## ble.startAdvertising
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAdvertising(setting: AdvertiseSetting, advData: AdvertiseData, advResponse?: AdvertiseData): void
 
@@ -513,7 +513,7 @@ try {
 
 ## ble.stopAdvertising
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopAdvertising(): void
 
@@ -555,7 +555,7 @@ try {
 
 ## ble.startAdvertising^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAdvertising(advertisingParams: AdvertisingParams, callback: AsyncCallback<number>): void
 
@@ -665,7 +665,7 @@ try {
 
 ## ble.startAdvertising^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAdvertising(advertisingParams: AdvertisingParams): Promise<number>
 
@@ -776,7 +776,7 @@ try {
 
 ## ble.enableAdvertising^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAdvertising(advertisingEnableParams: AdvertisingEnableParams, callback: AsyncCallback<void>): void
 
@@ -886,7 +886,7 @@ try {
 
 ## ble.enableAdvertising^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableAdvertising(advertisingEnableParams: AdvertisingEnableParams): Promise<void>
 
@@ -1000,7 +1000,7 @@ try {
 
 ## ble.disableAdvertising^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableAdvertising(advertisingDisableParams: AdvertisingDisableParams, callback: AsyncCallback<void>): void
 
@@ -1112,7 +1112,7 @@ try {
 
 ## ble.disableAdvertising^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableAdvertising(advertisingDisableParams: AdvertisingDisableParams): Promise<void>
 
@@ -1228,7 +1228,7 @@ try {
 
 ## ble.stopAdvertising^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopAdvertising(advertisingId: number, callback: AsyncCallback<void>): void
 
@@ -1335,7 +1335,7 @@ try {
 
 ## ble.stopAdvertising^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopAdvertising(advertisingId: number): Promise<void>
 
@@ -1446,7 +1446,7 @@ try {
 
 ## ble.on('advertisingStateChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'advertisingStateChange', callback: Callback<AdvertisingStateChangeInfo>): void
 
@@ -1492,7 +1492,7 @@ try {
 
 ## ble.off('advertisingStateChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'advertisingStateChange', callback?: Callback<AdvertisingStateChangeInfo>): void
 
@@ -1539,7 +1539,7 @@ try {
 
 ## ble.on('BLEDeviceFind')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void
 
@@ -1587,7 +1587,7 @@ try {
 
 ## ble.off('BLEDeviceFind')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'BLEDeviceFind', callback?: Callback<Array<ScanResult>>): void
 
@@ -1638,7 +1638,7 @@ try {
 
 ## GattServer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GATT通信中的服务端类。
 
@@ -1648,7 +1648,7 @@ GATT通信中的服务端类。
 
 ### addService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addService(service: GattService): void
 
@@ -1717,7 +1717,7 @@ try {
 
 ### removeService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeService(serviceUuid: string): void
 
@@ -1767,7 +1767,7 @@ try {
 
 ### removeAllServices
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 removeAllServices(): void
 
@@ -1808,7 +1808,7 @@ try {
 
 ### getService^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getService(serviceUuid: string): GattService
 
@@ -1867,7 +1867,7 @@ try {
 
 ### getServices^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getServices(): GattService[]
 
@@ -1917,7 +1917,7 @@ try {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 
@@ -1957,7 +1957,7 @@ try {
 
 ### connect
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 connect(deviceId: string, autoConnect?: boolean): void
 
@@ -2012,7 +2012,7 @@ try {
 
 ### disconnect
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 disconnect(deviceId: string): void
 
@@ -2062,7 +2062,7 @@ try {
 
 ### notifyCharacteristicChanged
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notifyCharacteristicChanged(deviceId: string, notifyCharacteristic: NotifyCharacteristic, callback: AsyncCallback<void>): void
 
@@ -2129,7 +2129,7 @@ try {
 
 ### notifyCharacteristicChanged
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notifyCharacteristicChanged(deviceId: string, notifyCharacteristic: NotifyCharacteristic): Promise<void>
 
@@ -2197,7 +2197,7 @@ try {
 
 ### sendResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendResponse(serverResponse: ServerResponse): void
 
@@ -2262,7 +2262,7 @@ try {
 
 ### on('characteristicRead')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'characteristicRead', callback: Callback<CharacteristicReadRequest>): void
 
@@ -2320,7 +2320,7 @@ gattServer.on('characteristicRead', ReadCharacteristicReq);
 
 ### off('characteristicRead')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'characteristicRead', callback?: Callback<CharacteristicReadRequest>): void
 
@@ -2365,7 +2365,7 @@ try {
 
 ### on('characteristicWrite')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'characteristicWrite', callback: Callback<CharacteristicWriteRequest>): void
 
@@ -2426,7 +2426,7 @@ gattServer.on('characteristicWrite', WriteCharacteristicReq);
 
 ### off('characteristicWrite')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'characteristicWrite', callback?: Callback<CharacteristicWriteRequest>): void
 
@@ -2471,7 +2471,7 @@ try {
 
 ### on('descriptorRead')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'descriptorRead', callback: Callback<DescriptorReadRequest>): void
 
@@ -2529,7 +2529,7 @@ gattServer.on('descriptorRead', ReadDescriptorReq);
 
 ### off('descriptorRead')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'descriptorRead', callback?: Callback<DescriptorReadRequest>): void
 
@@ -2574,7 +2574,7 @@ try {
 
 ### on('descriptorWrite')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'descriptorWrite', callback: Callback<DescriptorWriteRequest>): void
 
@@ -2635,7 +2635,7 @@ gattServer.on('descriptorWrite', WriteDescriptorReq);
 
 ### off('descriptorWrite')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'descriptorWrite', callback?: Callback<DescriptorWriteRequest>): void
 
@@ -2680,7 +2680,7 @@ gattServer.off('descriptorWrite');
 
 ### on('connectionStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connectionStateChange', callback: Callback<BLEConnectionChangeState>): void
 
@@ -2730,7 +2730,7 @@ try {
 
 ### off('connectionStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connectionStateChange', callback?: Callback<BLEConnectionChangeState>): void
 
@@ -2775,7 +2775,7 @@ try {
 
 ### on('BLEMtuChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'BLEMtuChange', callback: Callback<number>): void
 
@@ -2820,7 +2820,7 @@ try {
 
 ### off('BLEMtuChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'BLEMtuChange', callback?: Callback<number>): void
 
@@ -2863,7 +2863,7 @@ try {
 
 ### getConnectedState^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getConnectedState(deviceId: string): ProfileConnectionState
 
@@ -2914,7 +2914,7 @@ try {
 
 ### readPhy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 readPhy(deviceId: string): Promise<PhyValue>
 
@@ -2969,7 +2969,7 @@ try {
 
 ### setPhy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setPhy(deviceId: string, phyValue: PhyValue): Promise<void>
 
@@ -3028,7 +3028,7 @@ try {
 
 ### onBlePhyUpdate^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onBlePhyUpdate(callback: Callback<PhyValue>): void
 
@@ -3071,7 +3071,7 @@ try {
 
 ### offBlePhyUpdate^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offBlePhyUpdate(callback?: Callback<PhyValue>): void
 
@@ -3114,7 +3114,7 @@ try {
 
 ## GattClientDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GATT客户端类，提供了和服务端进行连接和数据传输等操作方法。
 
@@ -3123,7 +3123,7 @@ GATT客户端类，提供了和服务端进行连接和数据传输等操作方�
 
 ### connect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(): void
 
@@ -3171,7 +3171,7 @@ try {
 
 ### disconnect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnect(): void
 
@@ -3213,7 +3213,7 @@ try {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 
@@ -3253,7 +3253,7 @@ try {
 
 ### getDeviceName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceName(callback: AsyncCallback<string>): void
 
@@ -3314,7 +3314,7 @@ try {
 
 ### getDeviceName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceName(): Promise<string>
 
@@ -3374,7 +3374,7 @@ try {
 
 ### getServices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getServices(callback: AsyncCallback<Array<GattService>>): void
 
@@ -3458,7 +3458,7 @@ try {
 
 ### getServices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getServices(): Promise<Array<GattService>>
 
@@ -3518,7 +3518,7 @@ try {
 
 ### readCharacteristicValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readCharacteristicValue(characteristic: BLECharacteristic, callback: AsyncCallback<BLECharacteristic>): void
 
@@ -3603,7 +3603,7 @@ try {
 
 ### readCharacteristicValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readCharacteristicValue(characteristic: BLECharacteristic): Promise<BLECharacteristic>
 
@@ -3682,7 +3682,7 @@ try {
 
 ### readDescriptorValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<BLEDescriptor>): void
 
@@ -3757,7 +3757,7 @@ try {
 
 ### readDescriptorValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDescriptorValue(descriptor: BLEDescriptor): Promise<BLEDescriptor>
 
@@ -3829,7 +3829,7 @@ try {
 
 ### writeCharacteristicValue
 
-> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 writeCharacteristicValue(characteristic: BLECharacteristic, writeType: GattWriteType, callback: AsyncCallback<void>): void
 
@@ -3911,7 +3911,7 @@ try {
 
 ### writeCharacteristicValue
 
-> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 writeCharacteristicValue(characteristic: BLECharacteristic, writeType: GattWriteType): Promise<void>
 
@@ -3992,7 +3992,7 @@ try {
 
 ### writeDescriptorValue
 
-> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 writeDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<void>): void
 
@@ -4069,7 +4069,7 @@ try {
 
 ### writeDescriptorValue
 
-> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 writeDescriptorValue(descriptor: BLEDescriptor): Promise<void>
 
@@ -4147,7 +4147,7 @@ try {
 
 ### getRssiValue
 
-> phone 12+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 12+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getRssiValue(callback: AsyncCallback<number>): void
 
@@ -4201,7 +4201,7 @@ try {
 
 ### getRssiValue
 
-> phone 12+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 12+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getRssiValue(): Promise<number>
 
@@ -4253,7 +4253,7 @@ try {
 
 ### setBLEMtuSize
 
-> phone 12+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBLEMtuSize(mtu: number): void
 
@@ -4307,7 +4307,7 @@ try {
 
 ### setBLEMtu
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setBLEMtu(mtu: number): Promise<number>
 
@@ -4369,7 +4369,7 @@ try {
 
 ### setCharacteristicChangeNotification
 
-> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setCharacteristicChangeNotification(characteristic: BLECharacteristic, enable: boolean, callback: AsyncCallback<void>): void
 
@@ -4450,7 +4450,7 @@ try {
 
 ### setCharacteristicChangeNotification
 
-> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setCharacteristicChangeNotification(characteristic: BLECharacteristic, enable: boolean): Promise<void>
 
@@ -4530,7 +4530,7 @@ try {
 
 ### setCharacteristicChangeIndication
 
-> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setCharacteristicChangeIndication(characteristic: BLECharacteristic, enable: boolean, callback: AsyncCallback<void>): void
 
@@ -4611,7 +4611,7 @@ try {
 
 ### setCharacteristicChangeIndication
 
-> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setCharacteristicChangeIndication(characteristic: BLECharacteristic, enable: boolean): Promise<void>
 
@@ -4691,7 +4691,7 @@ try {
 
 ### on('BLECharacteristicChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'BLECharacteristicChange', callback: Callback<BLECharacteristic>): void
 
@@ -4743,7 +4743,7 @@ try {
 
 ### off('BLECharacteristicChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'BLECharacteristicChange', callback?: Callback<BLECharacteristic>): void
 
@@ -4788,7 +4788,7 @@ try {
 
 ### on('BLEConnectionStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'BLEConnectionStateChange', callback: Callback<BLEConnectionChangeState>): void
 
@@ -4837,7 +4837,7 @@ try {
 
 ### off('BLEConnectionStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'BLEConnectionStateChange', callback?: Callback<BLEConnectionChangeState>): void
 
@@ -4882,7 +4882,7 @@ try {
 
 ### on('BLEMtuChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'BLEMtuChange', callback: Callback<number>): void
 
@@ -4929,7 +4929,7 @@ try {
 
 ### off('BLEMtuChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'BLEMtuChange', callback?: Callback<number>): void
 
@@ -4974,7 +4974,7 @@ try {
 
 ### on('serviceChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'serviceChange', callback: Callback<void>): void
 
@@ -5025,7 +5025,7 @@ try {
 
 ### off('serviceChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'serviceChange', callback?: Callback<void>): void
 
@@ -5074,7 +5074,7 @@ try {
 
 ### getConnectedState^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getConnectedState(): ProfileConnectionState
 
@@ -5118,7 +5118,7 @@ try {
 
 ### updateConnectionParam^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 updateConnectionParam(param: ConnectionParam): Promise<void>
 
@@ -5172,7 +5172,7 @@ try {
 
 ### readPhy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 readPhy(): Promise<PhyValue>
 
@@ -5219,7 +5219,7 @@ try {
 
 ### setPhy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setPhy(phyValue: PhyValue): Promise<void>
 
@@ -5276,7 +5276,7 @@ try {
 
 ### onBlePhyUpdate^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onBlePhyUpdate(callback: Callback<PhyValue>): void
 
@@ -5319,7 +5319,7 @@ try {
 
 ### offBlePhyUpdate^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offBlePhyUpdate(callback?: Callback<PhyValue>): void
 
@@ -5362,7 +5362,7 @@ try {
 
 ## ble.createBleScanner^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createBleScanner(): BleScanner
 
@@ -5391,7 +5391,7 @@ console.info('create bleScanner success');
 
 ## BleScanner^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 BLE扫描类，提供了扫描相关的操作方法。
 
@@ -5401,7 +5401,7 @@ BLE扫描类，提供了扫描相关的操作方法。
 
 ### startScan^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startScan(filters: Array<ScanFilter>, options?: ScanOptions): Promise<void>
 
@@ -5480,7 +5480,7 @@ try {
 
 ### stopScan^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopScan(): Promise<void>
 
@@ -5532,7 +5532,7 @@ try {
 
 ### on('BLEDeviceFind')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'BLEDeviceFind', callback: Callback<ScanReport>): void
 
@@ -5582,7 +5582,7 @@ try {
 
 ### off('BLEDeviceFind')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'BLEDeviceFind', callback?: Callback<ScanReport>): void
 
@@ -5635,7 +5635,7 @@ try {
 
 ## GattService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GATT服务结构定义，可包含多个特征值[BLECharacteristic](#blecharacteristic)和依赖的其他服务。
 
@@ -5654,7 +5654,7 @@ GATT服务结构定义，可包含多个特征值[BLECharacteristic](#blecharact
 
 ## BLECharacteristic
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GATT特征值结构定义，是服务[GattService](#gattservice)的核心数据单元。
 
@@ -5674,7 +5674,7 @@ GATT特征值结构定义，是服务[GattService](#gattservice)的核心数据�
 
 ## BLEDescriptor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)的数据单元，用于描述特征值的附加信息和属性。
 
@@ -5693,7 +5693,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## NotifyCharacteristic
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端特征值发生变化时，server端发送特征值通知的参数结构。
 
@@ -5712,7 +5712,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## CharacteristicReadRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端订阅client端读特征值请求事件后，接收到的事件参数结构。
 
@@ -5732,7 +5732,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## CharacteristicWriteRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端订阅client端写特征值请求事件后，接收到的事件参数结构。
 
@@ -5755,7 +5755,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## DescriptorReadRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端订阅client端读描述符请求事件后，接收到的事件参数结构。
 
@@ -5776,7 +5776,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## DescriptorWriteRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端订阅client端写描述符请求事件后，接收到的事件参数结构。
 
@@ -5800,7 +5800,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## ServerResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端回复client端读或者写请求的响应参数结构。
 
@@ -5820,7 +5820,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## BLEConnectionChangeState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述GATT profile协议连接状态。
 
@@ -5837,7 +5837,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## ScanResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扫描到符合过滤条件的广播报文后，上报的扫描数据。
 
@@ -5862,7 +5862,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## AdvertiseSetting
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述BLE广播的发送参数。
 
@@ -5879,7 +5879,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## AdvertiseData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述BLE广播报文数据内容，也可以用作回复扫描请求的广播报文数据内容。支持传统广播和扩展广播，传统广播报文最大长度为31个字节，扩展广播报文最大长度由蓝牙芯片能力决定。若超出最大长度限制，会导致启动广播失败。
 
@@ -5900,7 +5900,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## AdvertisingParams^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 首次启动BLE广播时设置的参数。
 
@@ -5919,7 +5919,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## AdvertisingEnableParams^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 启动指定标识的BLE广播时设置的参数。
 
@@ -5934,7 +5934,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## AdvertisingDisableParams^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 停止指定标识的BLE广播时设置的参数。
 
@@ -5948,7 +5948,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## AdvertisingStateChangeInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述BLE广播启动、停止的状态信息。
 
@@ -5963,7 +5963,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## ManufactureData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述BLE广播报文中制造商数据内容。
 
@@ -5980,7 +5980,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## ServiceData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述BLE广播报文中的服务数据内容。
 
@@ -5997,7 +5997,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## ScanFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扫描BLE广播的过滤条件，只有符合该条件的广播报文才会上报。
 
@@ -6023,7 +6023,7 @@ GATT描述符结构定义，是特征值[BLECharacteristic](#blecharacteristic)�
 
 ## ScanOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 BLE扫描的配置参数。
 
@@ -6042,7 +6042,7 @@ BLE扫描的配置参数。
 
 ## GattProperties
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述GATT特征值支持的属性。决定了特征值内容和描述符如何被使用和访问。
 
@@ -6063,7 +6063,7 @@ BLE扫描的配置参数。
 
 ## GattPermissions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 描述读写GATT特征值或描述符需具备的权限。
 
@@ -6086,7 +6086,7 @@ BLE扫描的配置参数。
 
 ## PhyValue^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 连接链路的物理通道类型配置参数。
 
@@ -6102,7 +6102,7 @@ BLE扫描的配置参数。
 
 ## GattWriteType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，写入特征值的方式（不同的取值，对端蓝牙设备的表现不一样）。
 
@@ -6119,7 +6119,7 @@ BLE扫描的配置参数。
 
 ## ScanDuty
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，扫描模式，表示不同的扫描性能和功耗情况。
 
@@ -6137,7 +6137,7 @@ BLE扫描的配置参数。
 
 ## MatchMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，硬件过滤匹配模式。
 
@@ -6154,7 +6154,7 @@ BLE扫描的配置参数。
 
 ## AdvertisingState^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，不同操作对应的BLE广播状态。
 
@@ -6171,7 +6171,7 @@ BLE扫描的配置参数。
 
 ## PhyType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，指定扫描过程中接收BLE广播报文的物理通道。
 
@@ -6188,7 +6188,7 @@ BLE扫描的配置参数。
 
 ## ScanReport^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 上报的扫描数据。
 
@@ -6205,7 +6205,7 @@ BLE扫描的配置参数。
 
 ## ScanReportType^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，扫描结果上报类型。
 
@@ -6221,7 +6221,7 @@ BLE扫描的配置参数。
 
 ## GattDisconnectReason^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 枚举，指定GATT链路断开的原因。
 
@@ -6240,7 +6240,7 @@ BLE扫描的配置参数。
 
 ## BleProfile^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 枚举，指定当前设备的Profile协议类型。
 
@@ -6256,7 +6256,7 @@ BLE扫描的配置参数。
 
 ## ScanReportMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，扫描结果上报模式。
 
@@ -6273,7 +6273,7 @@ BLE扫描的配置参数。
 
 ## ConnectionParam^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 枚举，连接参数类型。
 
@@ -6289,7 +6289,7 @@ BLE扫描的配置参数。
 
 ## BlePhy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，连接与广播的物理通道类型。
 
@@ -6305,7 +6305,7 @@ BLE扫描的配置参数。
 
 ## CodedPhyMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，BLE_PHY_CODED类型下的编码方式。
 
@@ -6320,7 +6320,7 @@ BLE扫描的配置参数。
 
 ## GattSetting
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述GATT连接的参数。
 

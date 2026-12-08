@@ -187,27 +187,27 @@ hdc shell param set persist.ark.properties 0x000105c
 
    打开HiSmartPerf工具，进入游戏性能分析的CPU Trace页面。虽然标题是游戏性能分析，但分析场景并不仅限于游戏场景。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/jFzjPMDIQOuG0-y1m2zPag/zh-cn_image_0000002826510799.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A6B649A90C3FC6E2B1E5547255533A51088A1B757A9E285D2EB2A41763D8B3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/YKuppywbQnaLFp4hPeubZA/zh-cn_image_0000002829746077.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED0EF416C9A210B0C45E79D25045BC2DE7A109A4B65BA05976FBCA0F38AC8BA0)
 2. 配置采集时间并开始采集
 
    采集完成后将提示文件回传，当文件较大时请耐心等待。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/sCveTzgfSE22aBP6vev6uQ/zh-cn_image_0000002798150802.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C965580A6B7B218C6A411092494D9C5F7DCD11297B56A1C2D6FE91AF40CFA9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/v7DgYFM_R5ypgvojvl0OOA/zh-cn_image_0000002801306222.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=81780A666D24B83D88F7D0EF76360D4E389AF6F35E2EAEE22B834AC919D1E1BA)
 3. 打开trace文件并选择需要查看的应用
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/jZKhBB69RPWcAGxjWYPWzQ/zh-cn_image_0000002797990870.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=8591181A206C167899151DB43B97EFE8591876CB1C20A8CA27A982F9403A1C43)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/3St9ba17RIGWRI_TER6Dyw/zh-cn_image_0000002801146278.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=9517304BE72474730824CBAAF1C50CAE95BEB08A3DFF032CB71C9CB3B4720E80)
 
 ### trace文件分析
 
 实例化的文件以及so在SourceTextModule::Instantiate下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/z4Qms4ESR--z7FGUMX2eQg/zh-cn_image_0000002826630743.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE983A994369E95F4E4FC9CB9D29915BAF999389298D7380AD9EBB692DFE234)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/sWkYPUiVQu2NqutCkd8QJQ/zh-cn_image_0000002829706135.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AE0CC3B92DC7206CC8CC1C87656478596FA15B7CDA8FE7ECDD2AC01023F9C8D)
 
 执行的文件以及so在SourceTextModule::Evaluate下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/6uiq63SdQ_aelB3d-3tSlQ/zh-cn_image_0000002826510801.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=5578A7A30CC4F36645E17A746D40965D0CC336AFB04005A3B3B7308A565B7991)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/r8KhnqB0QQ2kZ6lQ7qFdgA/zh-cn_image_0000002829746079.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8689FC2FFB7657D5E814D861EC0C1C0EBE44131A76E57BB6428C8C951BADFCC)
 
 选中需要分析的区域，会在下方生成表格。可以根据表格数据对耗时长的文件进行性能优化。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/y0DkIyQST12jaXDTqEBWWA/zh-cn_image_0000002798150804.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=D917235FC6B3948878C24BBCCBBAAB3BCD7AB161A1152A61B4A3D1B3820B440E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/xR8qquq9T-G2TRUPIRwURg/zh-cn_image_0000002801306224.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DE3CDD5960ED8012496761D5F8A956622D818D0605A77AE5D0EED4EF706465B)
 

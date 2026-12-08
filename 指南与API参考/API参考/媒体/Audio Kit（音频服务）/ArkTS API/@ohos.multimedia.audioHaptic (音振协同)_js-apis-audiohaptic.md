@@ -1,6 +1,6 @@
 # @ohos.multimedia.audioHaptic (音振协同)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供音振协同能力，包括音频和振动资源的精确同步播放、普通时延和低时延两种播放模式、音频/振动静音控制和音量调节等。当开发者需要在来电通知、消息提醒、游戏音效等场景下增强用户感知体验时，使用本模块接口完成音振协同播放，可有效提升用户对通知和提醒的感知效果。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audioHaptic } from '@kit.AudioKit';
@@ -19,7 +19,7 @@ import { audioHaptic } from '@kit.AudioKit';
 
 ## audioHaptic.getAudioHapticManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioHapticManager(): AudioHapticManager
 
@@ -41,7 +41,7 @@ let audioHapticManagerInstance: audioHaptic.AudioHapticManager = audioHaptic.get
 
 ## AudioLatencyMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，音频时延模式。
 
@@ -54,7 +54,7 @@ let audioHapticManagerInstance: audioHaptic.AudioHapticManager = audioHaptic.get
 
 ## AudioHapticPlayerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音振播放器选项。
 
@@ -67,7 +67,7 @@ let audioHapticManagerInstance: audioHaptic.AudioHapticManager = audioHaptic.get
 
 ## AudioHapticFileDescriptor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 描述音振文件描述符。
 > 注意
@@ -84,13 +84,13 @@ let audioHapticManagerInstance: audioHaptic.AudioHapticManager = audioHaptic.get
 
 ## AudioHapticManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 管理音振协同功能。在调用AudioHapticManager的接口前，需要先通过[getAudioHapticManager](#audiohapticgetaudiohapticmanager)创建实例。
 
 ### registerSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerSource(audioUri: string, hapticUri: string): Promise<number>
 
@@ -143,7 +143,7 @@ audioHapticManagerInstance.registerSource(audioUri, hapticUri).then((value: numb
 
 ### registerSourceFromFd^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 registerSourceFromFd(audioFd: AudioHapticFileDescriptor, hapticFd: AudioHapticFileDescriptor): Promise<number>
 
@@ -201,7 +201,7 @@ audioHapticManagerInstance.registerSourceFromFd(audioFd, hapticFd).then((value: 
 
 ### unregisterSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unregisterSource(id: number): Promise<void>
 
@@ -246,7 +246,7 @@ audioHapticManagerInstance.unregisterSource(id).then(() => {
 
 ### setAudioLatencyMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAudioLatencyMode(id:number, latencyMode: AudioLatencyMode): void
 
@@ -282,7 +282,7 @@ audioHapticManagerInstance.setAudioLatencyMode(id, latencyMode);
 
 ### setStreamUsage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setStreamUsage(id: number, usage: audio.StreamUsage): void
 
@@ -321,7 +321,7 @@ audioHapticManagerInstance.setStreamUsage(id, usage);
 
 ### createPlayer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPlayer(id: number, options?: AudioHapticPlayerOptions): Promise<AudioHapticPlayer>
 
@@ -378,7 +378,7 @@ audioHapticManagerInstance.createPlayer(id, options).then((value: audioHaptic.Au
 
 ## AudioHapticType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，音振类型。
 
@@ -391,13 +391,13 @@ audioHapticManagerInstance.createPlayer(id, options).then((value: audioHaptic.Au
 
 ## AudioHapticPlayer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音振播放器，提供音振协同播放功能。在调用AudioHapticPlayer的接口前，需要先通过[createPlayer](#createplayer)创建实例。
 
 ### isMuted
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMuted(type: AudioHapticType): boolean
 
@@ -435,7 +435,7 @@ let result: boolean = audioHapticPlayerInstance.isMuted(audioHapticType);
 
 ### start
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(): Promise<void>
 
@@ -473,7 +473,7 @@ audioHapticPlayerInstance.start().then(() => {
 
 ### stop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): Promise<void>
 
@@ -510,7 +510,7 @@ audioHapticPlayerInstance.stop().then(() => {
 
 ### release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -550,7 +550,7 @@ audioHapticPlayerInstance.release().then(() => {
 
 ### setVolume^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setVolume(volume: number): Promise<void>
 
@@ -597,7 +597,7 @@ audioHapticPlayerInstance.setVolume(0.5).then(() => {
 
 ### setLoop^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setLoop(loop: boolean): Promise<void>
 
@@ -642,7 +642,7 @@ audioHapticPlayerInstance.setLoop(true).then(() => {
 
 ### on('endOfStream')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'endOfStream', callback: Callback<void>): void
 
@@ -667,7 +667,7 @@ audioHapticPlayerInstance.on('endOfStream', () => {
 
 ### off('endOfStream')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'endOfStream', callback?: Callback<void>): void
 
@@ -700,7 +700,7 @@ audioHapticPlayerInstance.off('endOfStream', endOfStreamCallback);
 
 ### on('audioInterrupt')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioInterrupt', callback: Callback<audio.InterruptEvent>): void
 
@@ -773,7 +773,7 @@ audioHapticPlayerInstance.on('audioInterrupt', (interruptEvent: audio.InterruptE
 
 ### off('audioInterrupt')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioInterrupt', callback?: Callback<audio.InterruptEvent>): void
 

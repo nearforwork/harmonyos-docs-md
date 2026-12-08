@@ -1,10 +1,10 @@
 # 请求体参数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## pushOptions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----------|:---|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -16,7 +16,7 @@
 
 ## target
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----|:---|:-------------|:-------------------------------------------------------------------|
@@ -24,7 +24,7 @@
 
 ## AlertPayload 通知消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请求体示例请参见[通知消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#通知消息)。
 
@@ -34,7 +34,7 @@
 
 ### Notification
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----------------|:---|:---------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -61,7 +61,7 @@
 
 ### inboxContent示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json5
 "inboxContent": [
@@ -73,7 +73,7 @@
 
 ### ClickAction
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:---------|:---|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -84,7 +84,7 @@
 
 ### 点击行为类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |push-type|字段|actionType枚举值|
 |:--------|:----------------------------------|:------------------------------------------------------------------------------|
@@ -95,7 +95,7 @@
 
 ### AlertBadge
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----|:---|:------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -104,7 +104,7 @@
 
 ### NotificationFlags
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------------|:---|:------|:----------------------------------------------------------------------------------------------|
@@ -113,7 +113,7 @@
 
 ## BadgePayload 角标刷新消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请求体示例请参见[角标刷新消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#角标刷新消息)。
 
@@ -123,7 +123,7 @@
 
 ### BadgeNotification
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----|:---|:---------------------|:--------------------------------|
@@ -131,7 +131,7 @@
 
 ### Badge
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----|:---|:------|:--------------------------------|
@@ -139,7 +139,7 @@
 
 ## ExtensionPayload 语音播报消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请求体示例请参见[语音播报消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#语音播报消息)。
 
@@ -150,7 +150,7 @@
 
 ## FormUpdatePayload 卡片刷新消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请求体示例请参见[卡片刷新消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#卡片刷新消息)。
 
@@ -166,7 +166,7 @@
 
 ### FormImage
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------|:---|:------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -176,7 +176,7 @@
 
 ### **示例代码**
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -190,7 +190,7 @@
 
 ## BackgroundPayload 后台消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请求体示例请见[后台消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#后台消息)。
 
@@ -201,7 +201,7 @@
 
 ## LiveViewPayload 实况窗消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 实况窗请求示例请见[创建实况窗消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#创建实况窗消息)和[更新实况窗消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#更新实况窗消息)。端云API参数关联关系参考[端云API关系说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/liveview-api-map)。
 > 说明
@@ -225,7 +225,7 @@
 
 ### 创建实况窗约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 创建实况窗的消息示例请参见[创建实况窗消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#创建实况窗消息)。
 
@@ -248,7 +248,7 @@
 
 ### 支持携带占位符的字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |布局类型|字段|
 |:-----------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -258,7 +258,7 @@
 
 ### Status取值范围
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |event|status取值|消息体中{{status}}占位符将替换的词|场景说明|
 |:---------|:---------------------|:---------------------|:------------------------------------------------------|
@@ -302,7 +302,7 @@
 
 ### ActivityData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:---------------|:---|:-------------------------------------------|:--------------------------------------------------------|
@@ -312,7 +312,7 @@
 
 ### Trigger
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----------|:---|:---------------------------|:---------------------------------------------|
@@ -322,7 +322,7 @@
 
 ### Geofence
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-------------------|:---|:------|:-------------------------------------------------------|
@@ -335,7 +335,7 @@
 
 ### NotificationData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------------|:---|:-----------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -367,7 +367,7 @@
 
 ### CustomLayout
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----------------|:---|:------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -376,9 +376,9 @@
 
 ### Extend
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/as3AHEgCTl69-yLZFB2Lag/zh-cn_image_0000002826514571.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=93A840C417F5BD08CCD6D1276B8A6F32666FA1D6861417E27119FBC081FA2B0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wIjkzpYmSRyK5gdSpHeYAg/zh-cn_image_0000002801150386.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=40D4D4465FF7D77B98E6ED58C89C7DC4F2F61A59D36C555BC3EE4F5689227B44)
 
 * 1 实况卡片辅助区类型，对应type字段：
   * 当辅助区类型为1时，辅助区显示普通文本，使用API字段text传入文本内容。
@@ -397,9 +397,9 @@
 
 ### Game
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/E9k7sSHgQ72AQWvAi8hmkQ/zh-cn_image_0000002798154574.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=60E542D2689F7571FC12FF657F554A11B5BE6A2D81BC7E676B23AB575C2635A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/DFUH20MIRGeHEB8UxcOxMw/zh-cn_image_0000002829710243.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD7F75551A664F802CD57B2F4CDADF243952D4995C1F34E0ECE6C80D8045D15A)
 
 * 1 左侧队伍名称，对应host中的[name](#team)字段。
 * 2 左侧队伍图标，对应host中的[icon](#team)和[iconUrl](#team)字段。
@@ -419,7 +419,7 @@
 
 ### Team
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------|:---|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -430,7 +430,7 @@
 
 ### Competition
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-------|:---|:-----------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -440,7 +440,7 @@
 
 ### LiveViewLockScreen
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------|:---|:-----|:------------------------------------------------------------------------------------------|
@@ -448,16 +448,16 @@
 
 ### CapsuleData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下展示胶囊的三种场景模板以及相对应的参数。
 
 |图示|说明|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZOpw9t_ZSJ-v90c5KG0AcQ/zh-cn_image_0000002797994642.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A9BEA4E452256D27B13E88E360BB6486D4F643F484FA63D19E5E75556B84055)|定义实况胶囊基本属性的基类： · 1 胶囊布局类型，对应type字段。 · 2 实况胶囊的图标，对应icon和iconUrl字段。 · 3 实况胶囊的尾部图标，对应tailIcon和tailIconUrl字段。 · 4 实况胶囊副文本是否展示，对应isContentDisplayed字段。 · 5 实况胶囊尾部图标是否展示，对应isTailIconDisplayed字段。|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/BQIyl9qaTGWAIXNkwsbx3Q/zh-cn_image_0000002826634511.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=52191EB8494A7AE7F20176BDB24F824F361297CF319CD1871B8A1793ED0B7A52)|type为1时展示该内容： · 1 胶囊状态主文本，对应title字段。 · 2 胶囊内容，对应content字段。|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/xhAugEXgQKexFsDgqtvTWQ/zh-cn_image_0000002826514573.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61E3525C5FAE6326D5E73B44591CE2CD07227F2B30F5BD9274755A42F5CBE2E)|type为2时展示该内容： · 1 胶囊内容，对应content字段。 · 2 胶囊计时器初始值，对应capsuleTimer中的[time](#capsuletimer)字段。 · 3 是否倒计时显示计时器，对应capsuleTimer中的[countDown](#capsuletimer)字段。 · 4 胶囊计时器是否暂停，对应capsuleTimer中的[pause](#capsuletimer)字段。|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/3lfwuagGRyuoV6dvcALm9Q/zh-cn_image_0000002798154576.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=51D14838AE6FF99D1AB0159A54B9F36F4D37E0F7B14BBA9ED4D09A672F79CD91)|type为3时展示该内容： · 1 进度最大值，对应progress中的[max](#progress)字段。 · 2 进度当前值，对应progress中的[progress](#progress)字段。 · 3 进度显示类型，对应progress中的[indeterminate](#progress)字段。 · 4 胶囊内容，对应content字段。|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/-qWXzuKzTzmcFBveWklN_A/zh-cn_image_0000002829750185.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4532D762616630DF8961B09753BF2152D5DF6EF7F67F308CBCA9B5D8339EA0B)|定义实况胶囊基本属性的基类： · 1 胶囊布局类型，对应type字段。 · 2 实况胶囊的图标，对应icon和iconUrl字段。 · 3 实况胶囊的尾部图标，对应tailIcon和tailIconUrl字段。 · 4 实况胶囊副文本是否展示，对应isContentDisplayed字段。 · 5 实况胶囊尾部图标是否展示，对应isTailIconDisplayed字段。|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/U5IU4uy5R2WnslKKSgn84w/zh-cn_image_0000002801310334.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E5A514B315302EE93B957ED0CDE42AA11B7A206DD49D394121592102D76D3D4)|type为1时展示该内容： · 1 胶囊状态主文本，对应title字段。 · 2 胶囊内容，对应content字段。|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/jTbgkyKkRAqbeh2o2gFPuQ/zh-cn_image_0000002801150388.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDB0022D21A2E487E1AA87BF5941EC92A9E1B0CE81A89F77B89CC37F83133CED)|type为2时展示该内容： · 1 胶囊内容，对应content字段。 · 2 胶囊计时器初始值，对应capsuleTimer中的[time](#capsuletimer)字段。 · 3 是否倒计时显示计时器，对应capsuleTimer中的[countDown](#capsuletimer)字段。 · 4 胶囊计时器是否暂停，对应capsuleTimer中的[pause](#capsuletimer)字段。|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/luUSzq_-SV2pTaY74tdz8A/zh-cn_image_0000002829710245.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=79A5A12CBDBCFD41AD1CC7019573FAD7E384F788E95065CC1B22726EE361D211)|type为3时展示该内容： · 1 进度最大值，对应progress中的[max](#progress)字段。 · 2 进度当前值，对应progress中的[progress](#progress)字段。 · 3 进度显示类型，对应progress中的[indeterminate](#progress)字段。 · 4 胶囊内容，对应content字段。|
 
 |参数|是否必选|参数类型|描述|
 |:------------------|:---|:-----------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -478,7 +478,7 @@
 
 ### Progress
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------------|:---|:------|:------------------------------------------|
@@ -488,9 +488,9 @@
 
 ### SingleTextBlock
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/GLdcH42CSLalrcs5NAOI-A/zh-cn_image_0000002797994644.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA1EDA4C467978DF89D7D1AFD501163AED9B7C3B98788550719981282BE84FE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/576l6NpiRUCzTspxXHQtew/zh-cn_image_0000002829750187.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA3535D678A7D90490301B14118D27F8D135CB508B4B8A84CE2E10FBBF666E8F)
 
 * 1 辅助标记文本，对应firstLine字段。
 * 2 强调文本内容，对应secondLine字段。
@@ -505,9 +505,9 @@
 
 ### FirstTextBlock
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/tUGrzh2qT5-T8YOu2EPn8A/zh-cn_image_0000002826634513.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD5A10105D1B7AF101034EAF995666965E6B6453A7E3BBCDF287D41051F8724)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/zg4V8YwNSH-oS5lpWp8GFA/zh-cn_image_0000002801310336.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C5013225BAB23BD47896F78F25370A08A42009ACE5D506D5A0C114F3DE32798)
 
 * 1 左侧首行文本，对应firstLine字段。
 * 2 左侧次行文本内容，对应secondLine字段。
@@ -522,9 +522,9 @@
 
 ### LastTextBlock
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/NlxaZY1tRguVRj2EfKJf7g/zh-cn_image_0000002826514575.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD613C6E1E1EA12F567D7A90E2212C33C963A2CE92764E8604BDE6256EC3CE63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/ezaQjCP8TPGCtj2mPryaGg/zh-cn_image_0000002801150390.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=A033DF6866165A14EBC2D3D6BE92F132A7AAB95535BC0A6D27DDAA66BBC8DC1E)
 
 * 3 右侧首行文本，对应firstLine字段。
 * 4 右侧次行文本内容，对应secondLine字段。
@@ -544,9 +544,9 @@
 
 ### RichProgress
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/VwX88v10S1CGm4_I3IT2Zg/zh-cn_image_0000002798154578.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BFA85CD9D962D537A1332A41903B5A28FFFA1CB9F619CBDB421899746E43E62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/J6TLNvj4QKi9pCZ95hFGaQ/zh-cn_image_0000002829710249.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=94DA980057F762D6C28F0F19623A533A6858E914C8E81FD24B093AB418712A5C)
 
 * 1 进度百分比，对应progress字段。
 * 2 进度指示器左侧的进度点及节点图标的颜色，对应color字段。
@@ -566,7 +566,7 @@
 
 ### CapsuleTimer
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------|:---|:------|:----------------------------------------------------------|
@@ -576,9 +576,9 @@
 
 ### ExternalData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/ORGwGbq0T1qE5AG7QZkDFw/zh-cn_image_0000002797994646.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=358A38B144D55CC6F01821E043F1EFA20DC31BDAE25594B2D167F446BD32D4F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/FG36Xi6CQ06KaYCgoTqgzA/zh-cn_image_0000002829750189.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=13A7F2606C114A187D45B2B5333EE751AF6286107513FD855B89ED5BB35515D7)
 
 * 1 自定义的外屏通知标题，对应title字段。
 * 2 自定义的外屏通知内容，对应body字段。
@@ -595,7 +595,7 @@
 
 ### RichText
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------|:---|:-----|:---------------------------------------------------------------------------------------------------------------------------|
@@ -604,7 +604,7 @@
 
 ### Weather
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------|:---|:------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -615,7 +615,7 @@
 
 ## VoIPCallPayload 应用内通话消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请求体示例请见[应用内通话消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#应用内通话消息)。
 
@@ -625,7 +625,7 @@
 
 ## MdmPayload MDM消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请求体示例请见[MDM消息](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-example#mdm消息)。
 

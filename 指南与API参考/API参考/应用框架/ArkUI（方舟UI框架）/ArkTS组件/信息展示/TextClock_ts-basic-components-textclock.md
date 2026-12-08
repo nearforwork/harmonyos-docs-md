@@ -1,6 +1,6 @@
 # TextClock
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextClock组件通过文本将当前系统时间显示在设备上，支持不同时区的时间显示和时间格式自定义，最高精度到秒级。适用于需要在应用界面上实时展示系统时间、支持多时区显示的场景，可帮助开发者快速实现时间文本展示功能，无需手动计算和更新时间。
 
@@ -11,13 +11,13 @@ TextClock组件通过文本将当前系统时间显示在设备上，支持不�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextClock(options?: TextClockOptions)
 
@@ -35,7 +35,7 @@ TextClock(options?: TextClockOptions)
 
 ## TextClockOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于构建TextClock组件的选项。
 > 说明
@@ -57,13 +57,13 @@ TextClock(options?: TextClockOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### format
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 format(value: ResourceStr)
 
@@ -153,7 +153,7 @@ a：上午/下午（当设置小时制式为H时，该参数不生效）
 
 ### fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: ResourceColor)
 
@@ -173,7 +173,7 @@ fontColor(value: ResourceColor)
 
 ### fontSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontSize(value: Length)
 
@@ -193,7 +193,7 @@ fontSize(value: Length)
 
 ### fontStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontStyle(value: FontStyle)
 
@@ -213,7 +213,7 @@ fontStyle(value: FontStyle)
 
 ### fontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontWeight(value: number | FontWeight | string)
 
@@ -233,7 +233,7 @@ fontWeight(value: number | FontWeight | string)
 
 ### fontFamily
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontFamily(value: ResourceStr)
 
@@ -253,7 +253,7 @@ fontFamily(value: ResourceStr)
 
 ### textShadow^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textShadow(value: ShadowOptions | Array<ShadowOptions>)
 
@@ -275,7 +275,7 @@ textShadow(value: ShadowOptions | Array<ShadowOptions>)
 
 ### fontFeature^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontFeature(value: string)
 
@@ -305,7 +305,7 @@ fontFeature(value: string)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: ContentModifier<TextClockConfiguration>)
 
@@ -325,7 +325,7 @@ contentModifier(modifier: ContentModifier<TextClockConfiguration>)
 
 ### dateTimeOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dateTimeOptions(dateTimeOptions: Optional<DateTimeOptions>)
 
@@ -347,13 +347,13 @@ dateTimeOptions(dateTimeOptions: Optional<DateTimeOptions>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onDateChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDateChange(event: (value: number) => void)
 
@@ -379,7 +379,7 @@ onDateChange(event: (value: number) => void)
 
 ## TextClockController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextClock容器组件的控制器，可以将该控制器绑定到TextClock组件，通过它控制文本时钟的启动与停止。一个TextClock组件仅支持绑定一个控制器。
 
@@ -391,7 +391,7 @@ TextClock容器组件的控制器，可以将该控制器绑定到TextClock组�
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 controller: TextClockController = new TextClockController();
@@ -399,7 +399,7 @@ controller: TextClockController = new TextClockController();
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -413,7 +413,7 @@ TextClockController的构造函数。
 
 ### start
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start()
 
@@ -427,7 +427,7 @@ start()
 
 ### stop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop()
 
@@ -441,7 +441,7 @@ stop()
 
 ## TextClockConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。
 
@@ -459,11 +459,11 @@ stop()
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（支持启停的文本样式时钟）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了TextClock组件的基本使用方法，通过[format](#format)属性设置时钟文本的格式。
 
@@ -509,11 +509,11 @@ struct Second {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/k1TMFK3BRy-SGg-CpP9BSw/zh-cn_image_0000002798153826.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=69DD668544FB487B729C2292DDCA4F00A117CEC95CDBE8C57634401FD9FE979C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/fQJ7VmeWQK-kBl8bAU_UXQ/zh-cn_image_0000002801309254.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7486115845EE367838B33B8D2A13BE3215EE62B1BFA3392F281B5B7E4E62D8DC)
 
 ### 示例2（设定文本阴影样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[textShadow](#textshadow11)属性设置时钟文本的阴影样式。
 
@@ -556,11 +556,11 @@ struct TextClockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/N4nSlkzySEmEzsiQtbqqXA/zh-cn_image_0000002797993892.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BD0BDC8A70A3EB6C0F5FCC57952E153C9FCED950FBB96D658664A70AD363A40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/uTqlG0fsQoKdJooRKkpC8g/zh-cn_image_0000002801149310.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F917854E3F882B896F1B29E690EF41DECC751A46310CC50BA4EFFFBB6AA029)
 
 ### 示例3（设定自定义内容区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了自定义文本时钟样式的功能，自定义样式实现了一个时间选择器组件：通过文本时钟的时区偏移量与UTC秒数，来动态改变时间选择器的选中值，实现时钟效果。同时，根据文本时钟的启动状态，实现时间选择器的12小时制与24小时制的切换。
 
@@ -645,11 +645,11 @@ struct TextClockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/yotFLN8ETRa3c-4aD9XQJA/zh-cn_image_0000002826633763.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD7CC3E63A02DFF1A12ED8D48F7D0041FF0EAE322D79C3B29EB24C2CFD9E8241)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/tg4tRTGxQk-RTroJht_Ckg/zh-cn_image_0000002829709163.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D38BBF3B995FD343E70781D694AD359A0F0C5061285EB1AC778FA815C24DD209)
 
 ### 示例4（设置前导零）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了[dateTimeOptions](#datetimeoptions12)属性为小时字段增加或去除前导0的功能。24小时制的小时字段默认带有前导0，可通过[dateTimeOptions](#datetimeoptions12)属性去除前导0，12小时制的小时字段默认不带有前导0，可通过[dateTimeOptions](#datetimeoptions12)属性增加前导0。
 
@@ -682,11 +682,11 @@ struct TextClockExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ANtryj17SwWtrW_JgHWQbA/zh-cn_image_0000002826513825.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B61D7D2DE2B5E26858CEDEA8119CA77833BC917E681257E20B17AAE238F5DFE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/dhBfnSu8Su63zu-V_MAa_A/zh-cn_image_0000002829749109.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB12026CE595C2395ECC5A7D954F568B5B261143E1AA3B8FCB0C69F0CBEF3F1D)
 
 ### 示例5（设置文字显示样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了使用[fontFeature](#fontfeature11)、[fontColor](#fontcolor)、[fontStyle](#fontstyle)、[fontWeight](#fontweight)、[fontFamily](#fontfamily)属性设置时钟文字显示样式的功能。
 
@@ -739,5 +739,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/V7GOwIGkQGiwzKNYbXBFIQ/zh-cn_image_0000002798153828.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F464BECD3B02DD363380B397F6B8AA771741E224CB0CCE071BA3CF9FC05C012)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ts0GfAKnRPqLml9GqbCkrg/zh-cn_image_0000002801309256.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DA6167DD804FB0C593413B01E34E460D7299F372AC2D07533C334FC9C966A84)
 

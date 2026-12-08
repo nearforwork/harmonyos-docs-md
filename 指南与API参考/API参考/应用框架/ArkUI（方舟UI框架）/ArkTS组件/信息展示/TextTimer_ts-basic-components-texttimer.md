@@ -1,6 +1,6 @@
 # TextTimer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextTimer是通过文本显示计时信息并控制其计时器状态的组件，支持正向计时与倒计时两种模式，可自定义显示格式，适用于秒表、活动倒计时等需要展示时间流逝的场景。常用于倒计时场景，如考试倒计时、限时活动、运动计时等。
 
@@ -11,13 +11,13 @@ TextTimer是通过文本显示计时信息并控制其计时器状态的组件�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextTimer(options?: TextTimerOptions)
 
@@ -35,7 +35,7 @@ TextTimer(options?: TextTimerOptions)
 
 ## TextTimerOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于构建TextTimer组件的选项。
 
@@ -50,13 +50,13 @@ TextTimer(options?: TextTimerOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### format
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 format(value: string)
 
@@ -78,7 +78,7 @@ format(value: string)
 
 ### fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: ResourceColor)
 
@@ -98,7 +98,7 @@ fontColor(value: ResourceColor)
 
 ### fontSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontSize(value: Length)
 
@@ -118,7 +118,7 @@ fontSize(value: Length)
 
 ### fontStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontStyle(value: FontStyle)
 
@@ -138,7 +138,7 @@ fontStyle(value: FontStyle)
 
 ### fontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontWeight(value: number | FontWeight | ResourceStr)
 
@@ -158,7 +158,7 @@ fontWeight(value: number | FontWeight | ResourceStr)
 
 ### fontFamily
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontFamily(value: ResourceStr)
 
@@ -178,7 +178,7 @@ fontFamily(value: ResourceStr)
 
 ### textShadow^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textShadow(value: ShadowOptions | Array<ShadowOptions>)
 
@@ -201,7 +201,7 @@ textShadow(value: ShadowOptions | Array<ShadowOptions>)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: ContentModifier<TextTimerConfiguration>)
 
@@ -221,11 +221,11 @@ contentModifier(modifier: ContentModifier<TextTimerConfiguration>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onTimer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onTimer(event: (utc: number, elapsedTime: number) => void)
 
@@ -246,7 +246,7 @@ onTimer(event: (utc: number, elapsedTime: number) => void)
 
 ## TextTimerController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextTimer组件的控制器，用于控制文本计时器。一个TextTimer组件仅支持绑定一个控制器，组件创建完成后相关指令才能被调用。一个TextTimerController只能控制最后一个绑定此TextTimerController的TextTimer组件。
 
@@ -258,7 +258,7 @@ TextTimer组件的控制器，用于控制文本计时器。一个TextTimer组�
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 textTimerController: TextTimerController = new TextTimerController();
@@ -266,7 +266,7 @@ textTimerController: TextTimerController = new TextTimerController();
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -280,7 +280,7 @@ TextTimerController的构造函数。
 
 ### start
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start()
 
@@ -294,7 +294,7 @@ start()
 
 ### pause
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause()
 
@@ -308,7 +308,7 @@ pause()
 
 ### reset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset()
 
@@ -322,7 +322,7 @@ reset()
 
 ## TextTimerConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ContentModifier接口使用的TextTimer配置。
 
@@ -342,11 +342,11 @@ ContentModifier接口使用的TextTimer配置。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（支持手动启停的文本计时器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了TextTimer组件的基本使用方法，通过[format](#format)属性设置计时器的文本显示格式。
 
@@ -385,11 +385,11 @@ struct TextTimerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/qDinhmXOQiOvhM2Jbu9drw/zh-cn_image_0000002797993894.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC30D4BC2DD5A8C290D711AD3CC7E09E9B98EE28F629031E98F1AB077D100780)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/i2_J452uTHKDAB_LZZxSeA/zh-cn_image_0000002801149312.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=71034B10A53B1F963FC7595FBA29BA1AB5AC47E4612FCB74F5923B03C4839B42)
 
 ### 示例2（设定文本阴影样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[textShadow](#textshadow11)属性设置计时器的文本阴影样式。
 
@@ -433,11 +433,11 @@ struct TextTimerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/zCccQntJRwy-TFL-C45t-g/zh-cn_image_0000002826633765.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F5A0C3DB73FFDE630DAC4F6837653412759CD3192439B05FCF927029492C2B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/g30KFjNERnq0O6EcaYh94A/zh-cn_image_0000002829709165.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=08542A0B3B492A210F007E98A406EEFEE51162CF3DD23D0A9EB9E84F8031CA52)
 
 ### 示例3（设定自定义内容区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了两个简易秒表，使用浅灰色背景。计时器开始后，会实时显示时间变化。倒计时器开始后，背景会变成黑色，正计时器开始后，背景会变成灰色。
 
@@ -514,11 +514,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/vsfB5-K1TPeVvDJGBTRHCA/zh-cn_image_0000002826513827.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=955D253B42867EFC20AD69430EAFA7C721B224E9AD463024D7690761C2376D92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/KVmA1bRIQWyOqdOK9uJfLQ/zh-cn_image_0000002829749111.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C0F0E2D053C14E03AA2FDC52F2892878510692130CCFCC3F715920A16B908A)
 
 ### 示例4（创建之后立即执行计时）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了TextTimer计时器如何在创建完成之后立即开始计时。
 
@@ -550,11 +550,11 @@ struct TextTimerStart {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/Tdjkf3g5QjinFes__gr8kQ/zh-cn_image_0000002798153830.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=89443996A4B2ABA1FB01DA8566748541B28A84EFFD7DD6FD62584D41B0D72825)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/CrKWCJeMTiivf_nNR7b7Nw/zh-cn_image_0000002801309258.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD2F479781DAC86B7A037636E5BD290EA4E4798B842F02C5F1E6364FAC7531A1)
 
 ### 示例5（设置文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[fontColor](#fontcolor)、[fontSize](#fontsize)、[fontStyle](#fontstyle)、[fontWeight](#fontweight)、[fontFamily](#fontfamily)属性展示了不同样式的文本效果。
 
@@ -606,11 +606,11 @@ struct TextTimerDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/8XQZ5l8pTp2k7-P9NRExjg/zh-cn_image_0000002797993896.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F6A68F12B764B99B003C140C41F6EEF24850B68A4E235A9E5A88563896B9AB0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/_droOQpYQ72go0VssYEicQ/zh-cn_image_0000002801149314.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8FD0C60BC462294F3DF48A76EE578C6CEB4D901DB867D0A6C3331B3C1D10AB9)
 
 ### 示例6（设置初始计时时间）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[TextTimerOptions](#texttimeroptions对象说明)的startTime属性设置计时器初始计时时间。
 
@@ -649,5 +649,5 @@ struct TextTimerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/2TnMGQfhQUKqiSNUFR-c1Q/zh-cn_image_0000002826633767.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C36A76DFA657F382ADA8936902956D31854AEB16081261791A8EA4BF5FDF2C84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/tOn8R-LzQ0akHXQ15tig0Q/zh-cn_image_0000002829709167.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=13B1A82492F95C724DABB61AD7D8129FE16192BC49C3ED2506ECD7F9E6D45994)
 

@@ -1,12 +1,12 @@
 # 故障日志关键字段说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本文档详细介绍了Remote Communication Kit RCP模块故障日志中的关键字段，对每个字段的数据类型和含义进行了详细说明。
 
 ## 故障日志示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 当通过RCP发起的网络请求发生异常时，异常信息中会包含extendInfo字段，其中记录了排查故障所需的关键日志信息。为了进一步提升故障排查能力，未来可能会在日志中继续扩展字段。以下是一个异常信息的示例：
 
@@ -19,11 +19,11 @@
 
 ## 基础信息字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### NetworkError
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -31,7 +31,7 @@
 
 ### httpPhase
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -71,11 +71,11 @@
 
 ## 耗时字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### dnsDur
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 浮点数。
 
@@ -83,7 +83,7 @@
 
 ### tcpDur
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 浮点数。
 
@@ -91,7 +91,7 @@
 
 ### tlsDur
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 浮点数。
 
@@ -99,7 +99,7 @@
 
 ### sndDur
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 浮点数。
 
@@ -107,7 +107,7 @@
 
 ### rcvDur
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 浮点数。
 
@@ -115,7 +115,7 @@
 
 ### totDur
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 浮点数。
 
@@ -123,7 +123,7 @@
 
 ### redDur
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 浮点数。
 
@@ -131,11 +131,11 @@
 
 ## 系统错误字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### osErr
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -143,11 +143,11 @@
 
 ## 网络配置字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### sptIP6
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -155,7 +155,7 @@
 
 ### proxyType
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -163,7 +163,7 @@
 
 ### uptProxyMs
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -171,7 +171,7 @@
 
 ### proxyCode
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -179,7 +179,7 @@
 
 ### proxyErr
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -187,11 +187,11 @@
 
 ## DNS相关字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### tryDns
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串列表。
 
@@ -199,7 +199,7 @@
 
 ### connDns
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串列表。
 
@@ -207,7 +207,7 @@
 
 ### recvDns
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串列表。
 
@@ -215,7 +215,7 @@
 
 ### dnsStatus
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -223,7 +223,7 @@
 
 ### dnsFromNetsys
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -231,7 +231,7 @@
 
 ### dnsSockE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -239,7 +239,7 @@
 
 ### dnsCloseE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -247,7 +247,7 @@
 
 ### dnsConnE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -255,7 +255,7 @@
 
 ### dnsRecvE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -263,7 +263,7 @@
 
 ### dnsSendE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -271,7 +271,7 @@
 
 ### dnsRuleValidate
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串列表。
 
@@ -279,11 +279,11 @@
 
 ## 连接信息字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### srcAddr
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -291,7 +291,7 @@
 
 ### srcPort
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -299,7 +299,7 @@
 
 ### dstAddr
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -307,7 +307,7 @@
 
 ### dstPort
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -315,7 +315,7 @@
 
 ### peer
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -323,7 +323,7 @@
 
 ### sock
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -331,7 +331,7 @@
 
 ### reused
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -339,7 +339,7 @@
 
 ### sockType
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -347,7 +347,7 @@
 
 ### tryConnV4
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -355,7 +355,7 @@
 
 ### tryConnV6
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -363,7 +363,7 @@
 
 ### tryConnIp
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串列表。
 
@@ -371,7 +371,7 @@
 
 ### tryConnPort
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串列表。
 
@@ -379,7 +379,7 @@
 
 ### tcpConnE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -387,11 +387,11 @@
 
 ## 传输统计字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### dlSpeed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 长整型。
 
@@ -399,7 +399,7 @@
 
 ### ulSpeed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 长整型。
 
@@ -407,7 +407,7 @@
 
 ### dlSz
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 长整型。
 
@@ -415,7 +415,7 @@
 
 ### ulSz
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 长整型。
 
@@ -423,11 +423,11 @@
 
 ## SSL/TLS字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### sslConnE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -435,7 +435,7 @@
 
 ### sslErr
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -443,7 +443,7 @@
 
 ### lstSendE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -451,7 +451,7 @@
 
 ### lastRecvE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -459,7 +459,7 @@
 
 ### lastSslRecvE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -467,7 +467,7 @@
 
 ### lastSslRendE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -475,7 +475,7 @@
 
 ### minTlsVersion
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -483,7 +483,7 @@
 
 ### maxTlsVersion
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -491,7 +491,7 @@
 
 ### tstGlbUsr
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -499,7 +499,7 @@
 
 ### tstCurUsr
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -507,7 +507,7 @@
 
 ### selfCaPath
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -515,7 +515,7 @@
 
 ### selfCaFile
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -523,7 +523,7 @@
 
 ### selfCaBlob
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -531,7 +531,7 @@
 
 ### caFun
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -539,7 +539,7 @@
 
 ### issuers
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串列表。
 
@@ -547,7 +547,7 @@
 
 ### lastSslRecvSz
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 长整型。
 
@@ -555,7 +555,7 @@
 
 ### lastSslSendSz
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 长整型。
 
@@ -563,7 +563,7 @@
 
 ### totalSslRecvSz
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 长整型。
 
@@ -571,7 +571,7 @@
 
 ### totalSslSendSz
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 长整型。
 
@@ -579,11 +579,11 @@
 
 ## 超时配置字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### cfgConnectMs
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -591,7 +591,7 @@
 
 ### cfgTransferMs
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -599,11 +599,11 @@
 
 ## HTTP内容字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### reqLen
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -611,7 +611,7 @@
 
 ### respLen
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -619,11 +619,11 @@
 
 ## 弱网检测字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### lastOsIn
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -631,7 +631,7 @@
 
 ### lastOsOut
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 字符串。
 
@@ -639,7 +639,7 @@
 
 ### headerOutSz
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -647,7 +647,7 @@
 
 ### headerInSz
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -655,11 +655,11 @@
 
 ## VPN和应用字段
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### vpnEnabled
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 
@@ -667,7 +667,7 @@
 
 ### appNetId
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **数据类型：** 整数。
 

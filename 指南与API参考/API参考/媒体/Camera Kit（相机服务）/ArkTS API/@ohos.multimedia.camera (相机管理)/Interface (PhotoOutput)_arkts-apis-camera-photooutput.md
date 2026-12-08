@@ -1,6 +1,6 @@
 # Interface (PhotoOutput)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 拍照会话中使用的输出信息，继承[CameraOutput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-cameraoutput)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -17,7 +17,7 @@ import { camera } from '@kit.CameraKit';
 
 ## capture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 capture(callback: AsyncCallback<void>): void
 
@@ -60,7 +60,7 @@ function capture(photoOutput: camera.PhotoOutput): void {
 
 ## capture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 capture(): Promise<void>
 
@@ -101,7 +101,7 @@ function capture(photoOutput: camera.PhotoOutput): void {
 
 ## capture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 capture(setting: PhotoCaptureSetting, callback: AsyncCallback<void>): void
 
@@ -157,7 +157,7 @@ function capture(photoOutput: camera.PhotoOutput): void {
 
 ## capture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 capture(setting: PhotoCaptureSetting): Promise<void>
 
@@ -216,7 +216,7 @@ function capture(photoOutput: camera.PhotoOutput): void {
 
 ## on('photoAvailable')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'photoAvailable', callback: AsyncCallback<Photo>): void
 
@@ -258,7 +258,7 @@ function registerPhotoOutputPhotoAvailable(photoOutput: camera.PhotoOutput): voi
 
 ## off('photoAvailable')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'photoAvailable', callback?: AsyncCallback<Photo>): void
 
@@ -296,7 +296,7 @@ function unRegisterPhotoOutputPhotoAvailable(photoOutput: camera.PhotoOutput): v
 
 ## onCapturePhotoAvailable^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onCapturePhotoAvailable(callback: Callback<CapturePhoto>): void
 
@@ -336,7 +336,7 @@ function registerCapturePhotoOutputPhotoAvailable(photoOutput: camera.PhotoOutpu
 
 ## offCapturePhotoAvailable^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offCapturePhotoAvailable(callback?: Callback<CapturePhoto>): void
 
@@ -371,7 +371,7 @@ function unRegisterCapturePhotoOutputPhotoAvailable(photoOutput: camera.PhotoOut
 
 ## on('captureStartWithInfo')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'captureStartWithInfo', callback: AsyncCallback<CaptureStartInfo>): void
 
@@ -411,7 +411,7 @@ function registerCaptureStartWithInfo(photoOutput: camera.PhotoOutput): void {
 
 ## off('captureStartWithInfo')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'captureStartWithInfo', callback?: AsyncCallback<CaptureStartInfo>): void
 
@@ -440,7 +440,7 @@ function unRegisterCaptureStartWithInfo(photoOutput: camera.PhotoOutput): void {
 
 ## isMovingPhotoSupported^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isMovingPhotoSupported(): boolean
 
@@ -484,7 +484,7 @@ function isMovingPhotoSupported(photoOutput: camera.PhotoOutput): boolean {
 
 ## enableMovingPhoto^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 enableMovingPhoto(enabled: boolean): void
 
@@ -530,7 +530,7 @@ function enableMovingPhoto(photoOutput: camera.PhotoOutput): void {
 
 ## on('photoAssetAvailable')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'photoAssetAvailable', callback: AsyncCallback<photoAccessHelper.PhotoAsset>): void
 
@@ -572,7 +572,7 @@ function onPhotoOutputPhotoAssetAvailable(photoOutput: camera.PhotoOutput): void
 
 ## off('photoAssetAvailable')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'photoAssetAvailable', callback?: AsyncCallback<photoAccessHelper.PhotoAsset>): void
 
@@ -599,7 +599,7 @@ function offPhotoOutputPhotoAssetAvailable(photoOutput: camera.PhotoOutput): voi
 
 ## isMirrorSupported
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isMirrorSupported(): boolean
 
@@ -626,7 +626,7 @@ function isMirrorSupported(photoOutput: camera.PhotoOutput): boolean {
 
 ## enableMirror^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 enableMirror(enabled: boolean): void
 
@@ -672,7 +672,7 @@ function enableMirror(photoOutput: camera.PhotoOutput): void {
 
 ## getSupportedMovingPhotoVideoCodecTypes^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getSupportedMovingPhotoVideoCodecTypes(): Array<VideoCodecType>
 
@@ -707,7 +707,7 @@ function getSupportedMovingPhotoVideoCodecType(photoOutput: camera.PhotoOutput):
 
 ## setMovingPhotoVideoCodecType^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setMovingPhotoVideoCodecType(codecType: VideoCodecType): void
 
@@ -743,7 +743,7 @@ function setMovingPhotoVideoCodecTypes(photoOutput: camera.PhotoOutput, videoCod
 
 ## on('frameShutter')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'frameShutter', callback: AsyncCallback<FrameShutterInfo>): void
 
@@ -781,7 +781,7 @@ function registerPhotoOutputFrameShutter(photoOutput: camera.PhotoOutput): void 
 
 ## off('frameShutter')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'frameShutter', callback?: AsyncCallback<FrameShutterInfo>): void
 
@@ -808,7 +808,7 @@ function unregisterPhotoOutputFrameShutter(photoOutput: camera.PhotoOutput): voi
 
 ## on('captureEnd')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'captureEnd', callback: AsyncCallback<CaptureEndInfo>): void
 
@@ -849,7 +849,7 @@ function registerPhotoOutputCaptureEnd(photoOutput: camera.PhotoOutput): void {
 
 ## off('captureEnd')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'captureEnd', callback?: AsyncCallback<CaptureEndInfo>): void
 
@@ -876,7 +876,7 @@ function unregisterPhotoOutputCaptureEnd(photoOutput: camera.PhotoOutput): void 
 
 ## on('frameShutterEnd')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'frameShutterEnd', callback: AsyncCallback<FrameShutterEndInfo>): void
 
@@ -916,7 +916,7 @@ function registerPhotoOutputFrameShutterEnd(photoOutput: camera.PhotoOutput): vo
 
 ## off('frameShutterEnd')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'frameShutterEnd', callback?: AsyncCallback<FrameShutterEndInfo>): void
 
@@ -943,7 +943,7 @@ function unregisterPhotoOutputFrameShutterEnd(photoOutput: camera.PhotoOutput): 
 
 ## on('captureReady')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'captureReady', callback: AsyncCallback<void>): void
 
@@ -983,7 +983,7 @@ function registerPhotoOutputCaptureReady(photoOutput: camera.PhotoOutput): void 
 
 ## off('captureReady')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'captureReady', callback?: AsyncCallback<void>): void
 
@@ -1010,7 +1010,7 @@ function unregisterPhotoOutputCaptureReady(photoOutput: camera.PhotoOutput): voi
 
 ## on('estimatedCaptureDuration')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'estimatedCaptureDuration', callback: AsyncCallback<number>): void
 
@@ -1050,7 +1050,7 @@ function registerPhotoOutputEstimatedCaptureDuration(photoOutput: camera.PhotoOu
 
 ## off('estimatedCaptureDuration')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'estimatedCaptureDuration', callback?: AsyncCallback<number>): void
 
@@ -1077,7 +1077,7 @@ function unregisterPhotoOutputEstimatedCaptureDuration(photoOutput: camera.Photo
 
 ## on('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -1113,7 +1113,7 @@ function registerPhotoOutputError(photoOutput: camera.PhotoOutput): void {
 
 ## off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -1140,7 +1140,7 @@ function unregisterPhotoOutputError(photoOutput: camera.PhotoOutput): void {
 
 ## getActiveProfile^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getActiveProfile(): Profile
 
@@ -1184,7 +1184,7 @@ function testGetActiveProfile(photoOutput: camera.PhotoOutput): camera.Profile |
 
 ## getPhotoRotation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getPhotoRotation(deviceDegree?: number): ImageRotation
 
@@ -1254,7 +1254,7 @@ function testGetPhotoRotationWithOutParam(photoOutput: camera.PhotoOutput): came
 
 ## on('captureStart')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'captureStart', callback: AsyncCallback<number>): void
 
@@ -1294,7 +1294,7 @@ function registerPhotoOutputCaptureStart(photoOutput: camera.PhotoOutput): void 
 
 ## off('captureStart')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'captureStart', callback?: AsyncCallback<number>): void
 
@@ -1324,7 +1324,7 @@ function unregisterPhotoOutputCaptureStart(photoOutput: camera.PhotoOutput): voi
 
 ## isPhotoQualityPrioritizationSupported^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 23+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 23+
 
 isPhotoQualityPrioritizationSupported(qualityPrioritization: PhotoQualityPrioritization): boolean
 
@@ -1376,7 +1376,7 @@ function isPhotoQualityPrioritizationSupported(qualityPrioritization: camera.Pho
 
 ## setPhotoQualityPrioritization^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 23+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 23+
 
 setPhotoQualityPrioritization(qualityPrioritization: PhotoQualityPrioritization): void
 
@@ -1423,7 +1423,7 @@ function setPhotoQualityPrioritization(qualityPrioritization: camera.PhotoQualit
 
 ## isAutoExtendedGainmapDeliverySupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isAutoExtendedGainmapDeliverySupported(): boolean
 
@@ -1464,7 +1464,7 @@ function isAutoExtendedGainmapDeliverySupported(photoOutput: camera.PhotoOutput)
 
 ## enableAutoExtendedGainmapDelivery
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableAutoExtendedGainmapDelivery(enabled: boolean): void
 
@@ -1513,7 +1513,7 @@ function enableAutoExtendedGainmapDelivery(photoOutput: camera.PhotoOutput): voi
 
 ## isAutoAuxiliaryPhotoDeliverySupported
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 isAutoAuxiliaryPhotoDeliverySupported(auxPhotoType: CameraAuxiliaryPhotoType): boolean
 

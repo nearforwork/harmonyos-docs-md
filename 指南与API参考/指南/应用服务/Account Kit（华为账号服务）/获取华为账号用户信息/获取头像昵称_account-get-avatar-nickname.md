@@ -6,11 +6,11 @@
 
 **图1** 手机端获取头像昵称（请以实际效果为准）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/eCpbDo0LR5CNJRPPK1XGjA/zh-cn_image_0000002798152494.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=158A84CB478936587EDDF8FBF04731997E703D166ED6B2CB12B17ADBEF81896E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/ioIipmNPR8G9ngdnP0RWUg/zh-cn_image_0000002801307924.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A0821A5F2ADCAFCE87305AD440209B180995043136966BCEB3A31E82D0542F "单击放大")
 
 **图2** Wearable设备获取头像昵称（请以实际效果为准）
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/ZAOQqodqSZmgh9oLEp07Ng/zh-cn_image_0000002797992564.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=596A39C3AF96714F74E546F42CF8DBE761D0ECFFA662A009A6622A8E6C1BA8CA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/EZ4zoF_uRs64l9vmPJU3jQ/zh-cn_image_0000002801147982.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=7650E23C6310A0CD8CB09E36E95045C1AE3DE582193B2DB481EF733185FE7264 "单击放大")
 
 ## 约束与限制
 
@@ -18,7 +18,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/h0PbjNUBTnCcXUD-B_4TdA/zh-cn_image_0000002826632431.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=898CFCE16F1D327EE81FE1270DC364D8471B3120DEA8722C6AB480AB29FBCF28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/MDXzUKvEQtCWsaHv3WCNAg/zh-cn_image_0000002829707837.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=311CAB0012A82B0956E674EDBB309A6E105DD3E4F22D3BC68EA5D0FE1E72D3A7)
 
 流程说明：
 

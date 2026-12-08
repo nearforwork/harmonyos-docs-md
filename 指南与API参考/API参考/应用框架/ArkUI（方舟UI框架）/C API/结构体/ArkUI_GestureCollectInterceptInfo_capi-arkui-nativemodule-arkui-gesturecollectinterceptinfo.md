@@ -1,6 +1,6 @@
 # ArkUI_GestureCollectInterceptInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct ArkUI_GestureCollectInterceptInfo ArkUI_GestureCollectInterceptInfo
@@ -8,7 +8,7 @@ typedef struct ArkUI_GestureCollectInterceptInfo ArkUI_GestureCollectInterceptIn
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义手势收集拦截信息，用于描述手势收集拦截场景中的拦截相关信息，实现对手势事件的拦截决策与流程控制，适用于需要精细化管理手势收集与拦截的场景。关于手势收集拦截的相关接口，请参见[native_gesture.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-gesture-h)。
 

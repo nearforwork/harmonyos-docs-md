@@ -585,7 +585,7 @@ LazyDynamicLayout(this.lazyAlgorithm) {
 
 上述示例中，点击底部按钮可以切换行间距。由于布局算法中实现了[setAdjustedOffset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-lazylayoutalgorithm#setadjustedoffset)调整逻辑，切换间距后锚点子组件（正向布局时为可视区域第一个子组件，反向布局时为可视区域最后一个子组件）的位置保持不变，避免了滚动跳动。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/MlsLwILbRLKntsGmKiv4SA/zh-cn_image_0000002826511233.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8E993330F850F1FC1F076C492975E720BA1EF4CA0149BC350EAFDA4364F6726)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/XaUsOr8CQMuzNTW-_9wITw/zh-cn_image_0000002829746513.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=23F3E18C3D0D4C81E71964767D0AFE23972CBA27D4305238DB361A3A8B31455D)
 
 针对自定义懒加载布局的开发，有以下相关实例可供参考。
 

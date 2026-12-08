@@ -1,6 +1,6 @@
 # Class (Array)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 一种线性数据结构，底层基于数组实现，可以在ArkTS上并发实例间传递。
 
@@ -19,7 +19,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { collections } from '@kit.ArkTS';
@@ -27,7 +27,7 @@ import { collections } from '@kit.ArkTS';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 12 开始，该接口支持在元服务中使用。
 
@@ -39,7 +39,7 @@ import { collections } from '@kit.ArkTS';
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -65,7 +65,7 @@ let array = new collections.Array<number>();
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(first: T, ...left: T[])
 
@@ -98,7 +98,7 @@ let array = new collections.Array<number>(1, 2, 3, 4);
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(...items: T[])
 
@@ -131,7 +131,7 @@ let array = new collections.Array<number>(...arrayPara);
 
 ## create
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create<T>(arrayLength: number, initialValue: T): Array<T>
 
@@ -170,7 +170,7 @@ let array = collections.Array.create<number>(3, 10); // [10, 10, 10]
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from<T>(arrayLike: ArrayLike<T>): Array<T>
 
@@ -216,7 +216,7 @@ let sendableArray = collections.Array.from<Array<string>>(array); // 打印异�
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from<T>(iterable: Iterable<T>): Array<T>
 
@@ -259,7 +259,7 @@ console.info(newArray.toString()); // 预期输出： a, b
 
 ## from^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from<T>(arrayLike: ArrayLike<T> | Iterable<T>, mapFn: ArrayFromMapFn<T, T>): Array<T>
 
@@ -292,7 +292,7 @@ console.info(newArray.toString()); // 预期输出： 1, 3, 5
 
 ## from^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from<U, T>(arrayLike: ArrayLike<U> | Iterable<U>, mapFn: ArrayFromMapFn<U, T>): Array<T>
 
@@ -325,7 +325,7 @@ console.info(newArray.toString()); // 预期输出： 1.0, 2.1, 3.2
 
 ## isArray^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isArray(value: Object | undefined | null): boolean
 
@@ -357,7 +357,7 @@ console.info(String(result)); // 预期输出： true
 
 ## of^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static of<T>(...items: T[]): Array<T>
 
@@ -388,7 +388,7 @@ console.info(arr.toString()); // 预期输出： a, b, c, d
 
 ## copyWithin^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copyWithin(target: number, start: number, end?: number): Array<T>
 
@@ -431,7 +431,7 @@ console.info(copied.toString()); // 预期输出： 1, 2, 3, 2, 3, 6, 7, 8
 
 ## lastIndexOf^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lastIndexOf(searchElement: T, fromIndex?: number): number
 
@@ -475,7 +475,7 @@ console.info(String(array.lastIndexOf(9, -2))); // 预期输出： -1
 
 ## some^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 some(predicate: ArrayPredicateFn<T, Array<T>>): boolean
 
@@ -515,7 +515,7 @@ console.info(String(newArray.some((element: number) => element < 0))); // 预期
 
 ## reduceRight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduceRight(callbackFn: ArrayReduceCallback<T, T, Array<T>>): T
 
@@ -556,7 +556,7 @@ console.info(String(reducedValue)); // 预期输出： 15
 
 ## reduceRight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduceRight<U = T>(callbackFn: ArrayReduceCallback<U, T, Array<T>>, initialValue: U): U
 
@@ -599,7 +599,7 @@ console.info(String(reducedValue)); // 预期输出： 15
 
 ## pop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pop(): T | undefined
 
@@ -633,7 +633,7 @@ let lastElement = array.pop(); // 返回3，Array变为[1, 2]
 
 ## push
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 push(...items: T[]): number
 
@@ -673,7 +673,7 @@ let length = array.push(4, 5); // 返回5，Array变为[1, 2, 3, 4, 5]
 
 ## join
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 join(separator?: string): string
 
@@ -713,7 +713,7 @@ let joinedString = array.join('-'); // 返回 "a-b-c"
 
 ## shift
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shift(): T | undefined
 
@@ -747,7 +747,7 @@ let firstElement = array.shift(); // 返回1，Array变为[2, 3]
 
 ## reverse^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reverse(): Array<T>
 
@@ -782,7 +782,7 @@ console.info(array.toString()); // 预期输出： 5, 4, 3, 2, 1
 
 ## unshift
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unshift(...items: T[]): number
 
@@ -822,7 +822,7 @@ let newLength = array.unshift(0); // 返回4，Array变为[0, 1, 2, 3]
 
 ## toString^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -857,7 +857,7 @@ console.info(stringArray); // 预期输出： 1, 2, 3, 4, 5
 
 ## slice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 slice(start?: number, end?: number): Array<T>
 
@@ -898,7 +898,7 @@ let slicedArray = array.slice(1, 3); // 返回[2, 3]，Array保持不变
 
 ## sort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sort(compareFn?: (a: T, b: T) => number): Array<T>
 
@@ -939,7 +939,7 @@ array.sort((a: number, b: number) => b - a); // [5, 4, 3, 2, 1]
 
 ## indexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indexOf(searchElement: T, fromIndex?: number): number
 
@@ -980,7 +980,7 @@ let index = array.indexOf('b'); // 返回1，因为'b'在索引1的位置
 
 ## forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: (value: T, index: number, array: Array<T>) => void): void
 
@@ -1016,7 +1016,7 @@ array.forEach((value, index, array) => {
 
 ## map
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 map<U>(callbackFn: (value: T, index: number, array: Array<T>) => U): Array<U>
 
@@ -1060,7 +1060,7 @@ console.info(String(mappedArray)); // 输出: A, B, C
 
 ## filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 filter(predicate: (value: T, index: number, array: Array<T>) => boolean): Array<T>
 
@@ -1100,7 +1100,7 @@ let filteredArray = array.filter((value : number) => value % 2 === 0); // 返回
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce(callbackFn: (previousValue: T, currentValue: T, currentIndex: number, array: Array<T>) => T): T
 
@@ -1140,7 +1140,7 @@ let reducedValue = array.reduce((accumulator, value) => accumulator + value); //
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce<U>(callbackFn: (previousValue: U, currentValue: T, currentIndex: number, array: Array<T>) => U, initialValue: U): U
 
@@ -1182,7 +1182,7 @@ let reducedValue = array.reduce<number>((accumulator: number, value: number) => 
 
 ## at
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 at(index: number): T | undefined
 
@@ -1222,7 +1222,7 @@ let elementAtIndex = array.at(2); // 返回3，因为索引是从0开始的
 
 ## entries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[number, T]>
 
@@ -1257,7 +1257,7 @@ console.info(iterator.next().value); // 输出：[0, 1]，第一个元素的键�
 
 ## keys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<number>
 
@@ -1294,7 +1294,7 @@ for (const key of iterator) {
 
 ## values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<T>
 
@@ -1331,7 +1331,7 @@ for(const value of iterator) {
 
 ## find
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 find(predicate: (value: T, index: number, obj: Array<T>) => boolean): T | undefined
 
@@ -1371,7 +1371,7 @@ let foundValue = array.find((value: number) => value % 2 === 0); // 返回2，�
 
 ## includes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 includes(searchElement: T, fromIndex?: number): boolean
 
@@ -1412,7 +1412,7 @@ let includesResult = array.includes(3); // 返回true，因为Array中包含3
 
 ## findIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findIndex(predicate: (value: T, index: number, obj: Array<T>) => boolean): number
 
@@ -1452,7 +1452,7 @@ let foundIndex = array.findIndex((value: number) => value % 2 === 0); // 返回1
 
 ## fill
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fill(value: T, start?: number, end?: number): Array<T>
 
@@ -1494,7 +1494,7 @@ array.fill(0, 1, 3); // 返回[1, 0, 0, 4, 5]，因为1到3的索引范围内的
 
 ## shrinkTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shrinkTo(arrayLength: number): void
 
@@ -1531,7 +1531,7 @@ array2.shrinkTo(10); // array内容不变
 
 ## extendTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 extendTo(arrayLength: number, initialValue: T): void
 
@@ -1569,7 +1569,7 @@ array2.extendTo(1, 10); // array内容不变
 
 ## concat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 concat(...items: ConcatArray<T>[]): Array<T>
 
@@ -1612,7 +1612,7 @@ let concatArray = array.concat(array1, array2); // concatArray的内容为：[1,
 
 ## splice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 splice(start: number): Array<T>
 
@@ -1652,7 +1652,7 @@ let removeArray = array.splice(2); // array内容变为[1, 2]，返回[3, 4, 5]
 
 ## every^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 every(predicate: ArrayPredicateFn<T, Array<T>>): boolean
 
@@ -1692,7 +1692,7 @@ console.info(newArray.every((element: number) => element > 0) + ''); // 预期�
 
 ## toLocaleString^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toLocaleString(): string
 
@@ -1728,7 +1728,7 @@ console.info(stringArray); // 预期输出：1,000,Test,53,621
 
 ## splice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 splice(start: number, deleteCount: number, ...items: T[]): Array<T>
 
@@ -1777,7 +1777,7 @@ let removeArray = array.splice(2, 2, 6, 7, 8); // array内容变为[1, 2, 6, 7, 
 
 ## containsAll
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 containsAll(elements: Array<T>): boolean
 
@@ -1825,7 +1825,7 @@ console.info("arr.containsAll(sElements) = " + arr.containsAll(sElements)); // t
 
 ## containsAll
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 containsAll(elements: readonly T[]): boolean
 
@@ -1873,7 +1873,7 @@ console.info("arr.containsAll(nElements) = " + arr.containsAll(nElements)); // t
 
 ## retainAll
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 retainAll(elements: Array<T>): boolean
 
@@ -1924,7 +1924,7 @@ console.info("arr = " + arr.toString()); // a
 
 ## retainAll
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 retainAll(elements: readonly T[]): boolean
 
@@ -1971,7 +1971,7 @@ console.info("arr = " + arr.toString()); // a
 
 ## retainAll
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 retainAll(predicate: [ArrayElementPredicateFn](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-arkts-collections-types#arrayelementpredicatefn)<T>): boolean
 
@@ -2017,7 +2017,7 @@ console.info("predicateArr = " + predicateArr.toString()); // bar,bar
 
 ## [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<T>
 
@@ -2056,7 +2056,7 @@ for (let item of array) {
 
 ## [index: number]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [index: number]: T
 

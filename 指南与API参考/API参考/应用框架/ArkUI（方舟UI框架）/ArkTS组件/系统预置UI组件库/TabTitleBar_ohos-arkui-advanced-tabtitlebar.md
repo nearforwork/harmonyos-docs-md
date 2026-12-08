@@ -1,6 +1,6 @@
 # TabTitleBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 页签型标题栏，用于页面之间的切换。仅一级页面适用。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { TabTitleBar } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { TabTitleBar } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## TabTitleBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 TabTitleBar({tabItems: Array<TabTitleBarTabItem>, menuItems?: Array<TabTitleBarMenuItem>, swiperContent: () => void})
 
@@ -51,7 +51,7 @@ TabTitleBar({tabItems: Array<TabTitleBarTabItem>, menuItems?: Array<TabTitleBarM
 
 ## TabTitleBarMenuItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -70,7 +70,7 @@ TabTitleBar({tabItems: Array<TabTitleBarTabItem>, menuItems?: Array<TabTitleBarM
 
 ## TabTitleBarTabItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -84,17 +84,17 @@ TabTitleBar({tabItems: Array<TabTitleBarTabItem>, menuItems?: Array<TabTitleBarM
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（简单的页签型标题栏）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了带有左侧页签和右侧菜单列表的页签型标题栏。
 
@@ -187,11 +187,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/N3CmP3kvT7OsxPFcimk4tg/zh-cn_image_0000002797994124.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F039712E3454CC9076E2E5C7BEE89425F266B8736B1FD135F592F9B6D49C8BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/OoeNQYghSAKVx4f-1NXKIA/zh-cn_image_0000002801149538.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=49EB61F5209F5DA299A1E479F359EC87C260B715619F75441878BB2B7EB018D8)
 
 ### 示例2（右侧自定义按钮播报）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过设置标题栏右侧自定义按钮属性accessibilityText、accessibilityDescription、accessibilityLevel自定义屏幕朗读播报文本。
 
@@ -297,11 +297,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/ty_DNpzCRGe9Ol_MQi4K4g/zh-cn_image_0000002826633993.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF16930D094670FF04DB81228A4157F595E9002B389EFBFF94DA2188D8103E58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/NzrhYCJ7T6WtX2xnYbf0Ow/zh-cn_image_0000002829709393.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=F73072DF4AD72A2B8A6332599869D95EA4FB06182C798D70D28D5050BF2BB292)
 
 ### 示例3（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过设置TabTitleBarTabItem、TabTitleBarMenuItem的属性symbolStyle，展示了自定义Symbol类型图标。
 
@@ -414,5 +414,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/IJ1alAViQImxenV7B9ZvGw/zh-cn_image_0000002826514057.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=E95DE76E0636A7C005BC996B452441AD706DE81B9F3E9E9C089ECA3FD69D6C07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/tWYVp0D9S_-_m8LNiQZj_Q/zh-cn_image_0000002829749337.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAA9CE94031E3035579FB0C38D2E8B9C8C5800B9E45EE5E13250B8A3BA4E2AA5)
 

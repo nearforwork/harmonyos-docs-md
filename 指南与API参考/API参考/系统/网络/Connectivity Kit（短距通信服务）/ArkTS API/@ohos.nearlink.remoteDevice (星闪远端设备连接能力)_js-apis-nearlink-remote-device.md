@@ -1,6 +1,6 @@
 # @ohos.nearlink.remoteDevice (星闪远端设备连接能力)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 本模块提供了星闪远端设备的管理能力，包括创建远端设备实例、发起配对、查询远端设备信息、订阅设备状态变化事件等。
 
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { remoteDevice } from '@kit.ConnectivityKit';
@@ -18,7 +18,7 @@ import { remoteDevice } from '@kit.ConnectivityKit';
 
 ## PairingState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type PairingState = nearlinkConstant.PairingState
 
@@ -36,7 +36,7 @@ type PairingState = nearlinkConstant.PairingState
 
 ## ConnectionState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type ConnectionState = nearlinkConstant.ConnectionState
 
@@ -54,7 +54,7 @@ type ConnectionState = nearlinkConstant.ConnectionState
 
 ## DeviceClass
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type DeviceClass = nearlinkConstant.DeviceClass
 
@@ -72,7 +72,7 @@ type DeviceClass = nearlinkConstant.DeviceClass
 
 ## AcbState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type AcbState = nearlinkConstant.AcbState
 
@@ -90,7 +90,7 @@ type AcbState = nearlinkConstant.AcbState
 
 ## remoteDevice.createRemoteDevice
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createRemoteDevice(address: string): RemoteDevice
 
@@ -143,7 +143,7 @@ try {
 
 ## remoteDevice.onPairingStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onPairingStateChange(callback: Callback<PairingStateParam>): void
 
@@ -192,7 +192,7 @@ try {
 
 ## remoteDevice.offPairingStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offPairingStateChange(callback?: Callback<PairingStateParam>): void
 
@@ -236,7 +236,7 @@ try {
 
 ## remoteDevice.onConnectionStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onConnectionStateChange(callback: Callback<ConnectionStateParam>): void
 
@@ -285,7 +285,7 @@ try {
 
 ## remoteDevice.offConnectionStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offConnectionStateChange(callback?: Callback<ConnectionStateParam>): void
 
@@ -329,7 +329,7 @@ try {
 
 ## remoteDevice.onAcbStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onAcbStateChange(callback: Callback<AcbStateParam>): void
 
@@ -378,7 +378,7 @@ try {
 
 ## remoteDevice.offAcbStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offAcbStateChange(callback?: Callback<AcbStateParam>): void
 
@@ -422,7 +422,7 @@ try {
 
 ## RemoteDevice
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 提供远端设备的操作方法，使用前需要使用[remoteDevice.createRemoteDevice](#remotedevicecreateremotedevice)方法创建一个远端设备[RemoteDevice](#remotedevice)实例。
 
@@ -436,7 +436,7 @@ try {
 
 ### startPairing
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 startPairing(): Promise<void>
 
@@ -488,7 +488,7 @@ try {
 
 ### getPairingState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getPairingState(): PairingState
 
@@ -537,7 +537,7 @@ try {
 
 ### getDeviceName
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getDeviceName(): string
 
@@ -586,7 +586,7 @@ try {
 
 ### getDeviceClass
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getDeviceClass(): DeviceClass
 
@@ -635,7 +635,7 @@ try {
 
 ### getConnectionState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getConnectionState(): ConnectionState
 
@@ -684,7 +684,7 @@ try {
 
 ### getAcbState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getAcbState(): AcbState
 
@@ -733,7 +733,7 @@ try {
 
 ### getDeviceInformation
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getDeviceInformation(): DeviceInformation
 
@@ -784,7 +784,7 @@ try {
 
 ## DeviceInformation
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示远端设备信息。
 
@@ -801,7 +801,7 @@ try {
 
 ## ConnectionStateParam
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 订阅的连接状态变化事件上报结果。
 
@@ -821,7 +821,7 @@ try {
 
 ## ConnectionReason
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 星闪连接状态变化结果的原因值。
 
@@ -844,7 +844,7 @@ try {
 
 ## PairingStateParam
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 订阅的配对状态变化结果。
 
@@ -864,7 +864,7 @@ try {
 
 ## PairingRequestParam
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示订阅的配对请求事件上报结果。
 
@@ -882,7 +882,7 @@ try {
 
 ## PairingReason
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示星闪配对状态变化结果的原因值，为枚举值。
 
@@ -904,7 +904,7 @@ try {
 
 ## PairingType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 星闪配对类型，为枚举值。
 
@@ -922,7 +922,7 @@ try {
 
 ## AcbStateParam
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 订阅的逻辑链路连接状态变化事件上报结果。
 

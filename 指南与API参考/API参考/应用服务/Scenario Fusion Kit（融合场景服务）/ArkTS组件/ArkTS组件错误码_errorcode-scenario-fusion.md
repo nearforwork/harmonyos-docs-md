@@ -1,6 +1,6 @@
 # ArkTS组件错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ArkTS组件错误码由通用错误码、语言基础类库错误码、依赖kit错误码和特有错误码组成。
 
@@ -25,7 +25,7 @@ ArkTS组件错误码由通用错误码、语言基础类库错误码、依赖kit
 
 ## 10004 系统内部异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -45,7 +45,7 @@ Internal error.
 
 ## 10006 获取分享数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -65,7 +65,7 @@ Failed to get data.
 
 ## 10008 调用方非元服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -85,7 +85,7 @@ Not atomic service.
 
 ## 1007601001 无效的分享参数值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -109,7 +109,7 @@ Invalid share parameter value. Possible causes: 1. The uniformDataType parameter
 
 ## 1003500012 实况窗订阅次数超出限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -129,7 +129,7 @@ The number of subscription times exceeds the upper limit of 2000.
 
 ## 1003500013 无效的实况窗订阅场景
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -149,7 +149,7 @@ event传值不正确。
 
 ## 1003500014 实况窗提醒时间距当前时间过长
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -169,7 +169,7 @@ Time exceeds valid period.
 
 ## 1003500015 实况窗订阅失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -189,7 +189,7 @@ Push云内部异常。
 
 ## 1003500016 实况窗订阅请求频次超限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

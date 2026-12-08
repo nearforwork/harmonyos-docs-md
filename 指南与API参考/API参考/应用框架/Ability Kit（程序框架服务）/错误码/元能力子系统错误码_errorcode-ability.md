@@ -1,6 +1,6 @@
 # 元能力子系统错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 16000001 指定的Ability名称不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -39,7 +39,7 @@ The specified ability does not exist.
 
 ## 16000002 接口调用Ability类型错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -62,7 +62,7 @@ Incorrect ability type.
 
 ## 16000003 指定的ID不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -82,7 +82,7 @@ The specified ID does not exist.
 
 ## 16000004 可见性校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -103,7 +103,7 @@ Cannot start an invisible component.
 
 ## 16000005 指定的进程权限校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -123,7 +123,7 @@ The specified process does not have the permission.
 
 ## 16000006 不允许跨用户操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -143,7 +143,7 @@ Cross-user operations are not allowed.
 
 ## 16000007 服务未响应
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -163,7 +163,7 @@ Service busy. There are concurrent tasks. Try again later.
 
 ## 16000008 众测应用到期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -183,7 +183,7 @@ The crowdtesting application expires.
 
 ## 16000009 wukong模式，不允许启动/停止ability
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -203,7 +203,7 @@ wukong模式，不允许启动/停止ability。
 
 ## 16000010 不允许带迁移flag
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -223,7 +223,7 @@ The call with the continuation and prepare continuation flag is forbidden.
 
 ## 16000011 上下文对象不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -243,7 +243,7 @@ The context does not exist.
 
 ## 16000012 应用被管控
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -263,7 +263,7 @@ The application is controlled.
 
 ## 16000013 应用被EDM管控
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -283,7 +283,7 @@ The application is controlled by EDM.
 
 ## 16000015 服务超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -303,7 +303,7 @@ Service timeout.
 
 ## 16000018 限制API 11以上版本三方应用跳转
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -323,7 +323,7 @@ Redirection to a third-party application is not allowed in API version greater t
 
 ## 16000019 隐式启动未查找到匹配Ability
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -345,7 +345,7 @@ No matching ability is found.
 
 ## 16000020 传入的Context对象不是Ability级别Context
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -365,7 +365,7 @@ The context is not ability context.
 
 ## 16000021 模块名不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -387,7 +387,7 @@ The module name does not exist.
 
 ## 16000050 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -415,7 +415,7 @@ Internal error.
 
 ## 16000053 非顶层Ability
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -437,7 +437,7 @@ The ability is not on the top of the UI.
 
 ## 16000055 免安装超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -457,7 +457,7 @@ Installation-free timed out.
 
 ## 16000061 不支持的操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -477,7 +477,7 @@ Operation not supported.
 
 ## 16000062 子进程数量超出上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -497,7 +497,7 @@ The number of child processes exceeds the upper limit.
 
 ## 16000063 重启应用指定组件无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -517,7 +517,7 @@ The target to restart does not belong to the current application or is not a UIA
 
 ## 16000064 重启应用频繁
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -537,7 +537,7 @@ Restart too frequently. Try again at least 3s later.
 
 ## 16000065 接口只支持Ability在前台时调用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -557,7 +557,7 @@ The API can be called only when the ability is running in the foreground.
 
 ## 16000066 wukong模式，不允许移动Ability到前台/后台
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -577,7 +577,7 @@ wukong模式，不允许移动Ability到前台/后台。
 
 ## 16000067 Ability启动参数校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -598,7 +598,7 @@ The StartOptions check failed.
 
 ## 16000068 Ability已经在运行中
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -618,7 +618,7 @@ The ability is already running.
 
 ## 16000069 严格模式下不允许该类型Extension启动三方应用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -639,7 +639,7 @@ The extension cannot start the third party application.
 
 ## 16000070 严格模式下不允许该类型Extension启动指定ServiceExtensionAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -660,7 +660,7 @@ The extension cannot start the service.
 
 ## 16000071 不支持应用分身模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -680,7 +680,7 @@ App clone is not supported.
 
 ## 16000072 不支持应用多开
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -700,7 +700,7 @@ App clone or multi-instance is not supported.
 
 ## 16000073 传入的appCloneIndex是一个无效值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -724,7 +724,7 @@ The app clone index is invalid.
 
 ## 16000074 返回结果时requestCode对应的调用方不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -748,7 +748,7 @@ The caller does not exist.
 
 ## 16000075 不支持返回结果时拉起调用方
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -769,7 +769,7 @@ BackToCaller is not supported.
 
 ## 16000076 指定的APP_INSTANCE_KEY不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -789,7 +789,7 @@ The app instance key does not exist.
 
 ## 16000077 应用的实例数量已达到上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -809,7 +809,7 @@ The number of app instances reaches the limit.
 
 ## 16000078 不支持应用多实例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -831,7 +831,7 @@ The multi-instance is not supported.
 
 ## 16000079 不支持指定APP_INSTANCE_KEY
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -851,7 +851,7 @@ The APP_INSTANCE_KEY cannot be specified.
 
 ## 16000080 不支持创建新实例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -871,7 +871,7 @@ Creating a new instance is not supported.
 
 ## 16000082 UIAbility正在启动中
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -891,7 +891,7 @@ UIAbility仍处于启动阶段，onCreate或onWindowStageCreate回调尚未执�
 
 ## 16000083 不允许该类型ExtensionAbility启动指定Ability
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -911,7 +911,7 @@ The ExtensionAbility cannot start the ability due to system control.
 
 ## 16000084 只允许DelegatorAbility单次调用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -933,7 +933,7 @@ Only DelegatorAbility is allowed to call this API, and only once.
 
 ## 16000085 元能力与窗口的交互流程发生错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -953,7 +953,7 @@ An error occurred during the interaction between the ability and window.
 
 ## 16000086 传入的context不是UIAbilityContext
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -973,7 +973,7 @@ The context is not UIAbilityContext.
 
 ## 16000090 调用方不是元服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -993,7 +993,7 @@ The caller is not an atomic service.
 
 ## 16000100 监听Ability生命周期变化的AbilityMonitor方法执行失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1039,7 +1039,7 @@ The caller is not an atomic service.
 
 ## 16000110 当前应用不在Kiosk模式的列表内
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1059,7 +1059,7 @@ The current application is not in Kiosk app list and cannot enter Kiosk mode.
 
 ## 16000111 已经有应用进入了Kiosk模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1079,7 +1079,7 @@ The system is already in Kiosk mode and cannot enter Kiosk mode again.
 
 ## 16000112 当前系统没有应用进入Kiosk模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1099,7 +1099,7 @@ The current application is not in Kiosk mode and cannot exit Kiosk mode.
 
 ## 16000113 当前Ability不在前台
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1119,7 +1119,7 @@ Current ability is not in foreground.
 
 ## 16000122 待启动的目标组件被系统管控模块拦截
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1139,7 +1139,7 @@ The target component is blocked by the system module and does not support startu
 
 ## 16000123 不支持隐式启动
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1159,7 +1159,7 @@ wantList参数中存在隐式Want。
 
 ## 16000124 不支持启动分布式UIAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1179,7 +1179,7 @@ Want中的deviceId不为空且非本机的设备ID。
 
 ## 16000125 不支持启动插件UIAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1199,7 +1199,7 @@ Want中的parameters指定了启动插件UIAbility。
 
 ## 16000130 UIAbility不属于调用方
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1219,7 +1219,7 @@ The UIAbility not belong to caller.
 
 ## 16000131 UIAbility已启动
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1239,7 +1239,7 @@ startSelfUIAbilityInCurrentProcess用于冷启动一个新的UIAbility实例，�
 
 ## 16000135 UIAbility的主窗不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1259,7 +1259,7 @@ Window还未创建或已销毁的时候调用该接口。
 
 ## 16000136 不允许通过App Linking方式拉起应用自身UIAbility
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1280,7 +1280,7 @@ The UIAbility is prohibited from launching itself via App Linking.
 
 ## 16000150 发送请求失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1300,7 +1300,7 @@ Failed to send request to system service.
 
 ## 16000151 无效wantAgent对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1323,7 +1323,7 @@ Invalid wantAgent object.
 
 ## 16000200 不允许该调用方启动应用后台服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1343,7 +1343,7 @@ The caller is not in the appIdentifierAllowList of the target application.
 
 ## 16000201 目标服务还未启动
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1364,7 +1364,7 @@ The target service has not been started yet.
 
 ## 16200001 通用组件客户端(Caller)已回收
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1386,7 +1386,7 @@ The caller has been released.
 
 ## 16200002 通用组件服务端(Callee)无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1406,7 +1406,7 @@ The callee does not exist.
 
 ## 16200004 方法已注册
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1426,7 +1426,7 @@ The method has been registered.
 
 ## 16200005 方法未注册
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1446,7 +1446,7 @@ The method has not been registered.
 
 ## 16300003 目标应用程序不是自身应用程序
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1466,7 +1466,7 @@ The target application is not the current application.
 
 ## 16300004 指定的observer不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1486,7 +1486,7 @@ The observer does not exist.
 
 ## 29600001 图片编辑内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1507,7 +1507,7 @@ Internal error.
 
 ## 29600002 图片输入错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1527,7 +1527,7 @@ uri不存在或uri非图片类型文件。
 
 ## 29600003 图片大小过大
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1548,7 +1548,7 @@ Image too big.
 
 ## 28800001 启动任务或其依赖项不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1568,7 +1568,7 @@ Startup task or its dependency not found.
 
 ## 28800002 启动任务之间存在循环依赖关系
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1588,7 +1588,7 @@ The startup tasks have circular dependencies.
 
 ## 28800003 运行启动任务时发生错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1608,7 +1608,7 @@ An error occurred while running the startup tasks.
 
 ## 28800004 执行启动任务超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1628,7 +1628,7 @@ Running startup tasks timeout.
 
 ## 16000115 当前进程不支持设置为备选主控进程
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1651,7 +1651,7 @@ The current process cannot be set as a candidate master process.
 
 ## 16000116 当前进程已经是主控进程
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1671,7 +1671,7 @@ The current process is already a master process and does not support cancellatio
 
 ## 16000117 当前进程非备选主控进程
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1691,7 +1691,7 @@ The current process is not a candidate master process and does not support cance
 
 ## 16000118 当前进程非主控进程
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1711,7 +1711,7 @@ Not a master process.
 
 ## 16000119 存在未完成的请求
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1734,7 +1734,7 @@ Cannot exit because there is an unfinished request.
 
 ## 16000205 当前接口未在主线程中调用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1754,7 +1754,7 @@ The API is not called in the main thread.
 
 ## 10110000 装饰器参数声明错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1774,7 +1774,7 @@ Decorator parameters must be compile-time constants.
 
 ## 10110001 装饰器使用位置错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1794,7 +1794,7 @@ The intent decorator can only be used in .ets files.
 
 ## 10110002 装饰器调用形式错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1814,7 +1814,7 @@ Decorators must be called as functions.
 
 ## 10110003 装饰器未提供必选参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1834,7 +1834,7 @@ Required parameters are missing for the decorator.
 
 ## 10110004 参数类型不符合装饰器参数要求
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1854,7 +1854,7 @@ The parameter type does not match the decorator's requirement.
 
 ## 10110005 解析装饰器参数错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1874,7 +1874,7 @@ Unsupported parameters found in the decorator.
 
 ## 10110006 存在循环依赖错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1894,7 +1894,7 @@ Circular dependencies detected in decorator parameters.
 
 ## 10110007 参数定义根类型非object类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1914,7 +1914,7 @@ Parameters参数定义的JSON Schema的第一层type非object。
 
 ## 10110008 类属性缺少必填项
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1934,7 +1934,7 @@ A required field in the class property is missing.
 
 ## 10110009 类属性字段类型不符合JSON Schema要求
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1954,7 +1954,7 @@ The field type of the class property does not match the JSON Schema.
 
 ## 10110010 类属性参数不符合oneOf/anyOf校验规则
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1974,7 +1974,7 @@ The class property parameter violates the oneOf/anyOf validation rules in the JS
 
 ## 10110011 类属性中定义可选参数外的参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1994,7 +1994,7 @@ The class property includes parameters not defined in the JSON Schema.
 
 ## 10110012 存在重复的intentName定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2014,7 +2014,7 @@ Duplicate intentName definitions found.
 
 ## 10110013 @InsightIntentFunctionMethod装饰的方法位置错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2034,7 +2034,7 @@ Methods decorated with @InsightIntentFunctionMethod must be in a class decorated
 
 ## 10110014 未导出@InsightIntentFunction装饰的类
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2054,7 +2054,7 @@ The class decorated with @InsightIntentFunction must be exported.
 
 ## 10110015 @InsightIntentFunctionMethod装饰的方法错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2074,7 +2074,7 @@ Methods decorated with @InsightIntentFunctionMethod must be static.
 
 ## 10110016 @InsightIntentPage装饰器修饰位置错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2094,7 +2094,7 @@ Methods decorated with @InsightIntentFunctionMethod must be static.
 
 ## 10110017 @InsightIntentPage的pagePath匹配页面错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2114,7 +2114,7 @@ pagePath in @InsightIntentPage does not match the actual page path.
 
 ## 10110018 @InsightIntentEntry装饰的类继承错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2134,7 +2134,7 @@ Classes decorated with @InsightIntentEntry must inherit from InsightIntentEntryE
 
 ## 10110019 未导出@InsightIntentEntry装饰的类
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2154,7 +2154,7 @@ The class decorated with @InsightIntentEntry must be exported as default.
 
 ## 10110020 类被多个@InsightIntentEntity装饰器重复标记
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2174,7 +2174,7 @@ Multiple @InsightIntentEntity decorators applied to the same class.
 
 ## 10110021 @InsightIntentEntity装饰的类未实现InsightIntent.IntentEntity接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2194,7 +2194,7 @@ Classes decorated with @InsightIntentEntity must implement InsightIntent.IntentE
 
 ## 10110022 @InsightIntentForm装饰器修饰位置错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2214,7 +2214,7 @@ Classes decorated with @InsightIntentEntity must implement InsightIntent.IntentE
 
 ## 10110023 @InsightIntentForm装饰器的参数formName匹配错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2234,7 +2234,7 @@ formName in @InsightIntentForm must match the widget name registered in formExte
 
 ## 10110024 module.json5配置文件不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2254,7 +2254,7 @@ module.json5配置文件被删除或者移动。
 
 ## 10110025 无法写入意图配置文件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2274,7 +2274,7 @@ Failed to write to the intent configuration file.
 
 ## 10110027 生成OHMUrl失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2294,7 +2294,7 @@ useNormalizedOHMUrl未设置或者设置为false。
 
 ## 35600001 指定的agentId不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2314,7 +2314,7 @@ The specified agentId does not exist.
 
 ## 35600002 IPC消息发送失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2336,7 +2336,7 @@ IPC消息发送失败。
 
 ## 35600003 调用方已达到最大连接数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2356,7 +2356,7 @@ Maximum connections from the same caller have been reached.
 
 ## 16000161 当前进程延迟退出未处于等待状态，无法调用此API
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2376,7 +2376,7 @@ Delayed process exit is not pending in the current process, and this API cannot 
 
 ## 16000162 当前的进程中仍有其他UIAbility，无法调用此API
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2396,7 +2396,7 @@ The current process still has another UIAbility, and this API cannot be called.
 
 ## 16000163 文件类型错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2418,7 +2418,7 @@ The file type is incorrect.
 
 ## 16000164 解析配置文件失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2438,7 +2438,7 @@ Failed to parse the configuration file.
 
 ## 35600004 指定的AgentCard版本低于当前版本
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2458,7 +2458,7 @@ The specified AgentCard version is older than the current version.
 
 ## 35600005 指定的AgentCard版本无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2478,7 +2478,7 @@ AgentCard中的version字段没有遵循SemVer的版本规则。
 
 ## 35600006 指定的AgentCard已被注册
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2498,7 +2498,7 @@ The specified AgentCard has already been registered. Use updateAgentCard instead
 
 ## 35600007 指定的LOW_CODE类型智能体已触发且尚未完成工作流
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -2518,7 +2518,7 @@ The specified LOW_CODE agent has already been triggered and is not yet completed
 
 ## 35600008 同一应用下AgentCard数量达到了上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

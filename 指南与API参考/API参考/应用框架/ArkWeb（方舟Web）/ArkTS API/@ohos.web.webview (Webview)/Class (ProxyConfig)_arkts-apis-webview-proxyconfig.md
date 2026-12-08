@@ -1,6 +1,6 @@
 # Class (ProxyConfig)
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ProxyConfig是ArkWeb框架中用于配置网络代理规则的类，配合[ProxyController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-proxycontroller)实现对应用中所有Web组件网络请求的代理控制。通过ProxyConfig，开发者可以灵活定义多种代理规则：指定特定URL使用特定代理服务器、指定某些URL直连服务器、定义绕过代理的规则等。
 > 说明
@@ -13,7 +13,7 @@ ProxyConfig是ArkWeb框架中用于配置网络代理规则的类，配合[Proxy
 
 ## insertProxyRule^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertProxyRule(proxyRule: string, schemeFilter?: ProxySchemeFilter): void
 
@@ -60,7 +60,7 @@ host是带括号的IPv6字面量、IPv4字面量或由点分隔的一个或多�
 
 ## insertDirectRule^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertDirectRule(schemeFilter?: ProxySchemeFilter): void
 
@@ -91,7 +91,7 @@ insertDirectRule(schemeFilter?: ProxySchemeFilter): void
 
 ## insertBypassRule^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertBypassRule(bypassRule: string): void
 
@@ -119,7 +119,7 @@ insertBypassRule(bypassRule: string): void
 
 ## bypassHostnamesWithoutPeriod^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bypassHostnamesWithoutPeriod(): void
 
@@ -133,7 +133,7 @@ bypassHostnamesWithoutPeriod(): void
 
 ## clearImplicitRules^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearImplicitRules(): void
 
@@ -147,7 +147,7 @@ clearImplicitRules(): void
 
 ## enableReverseBypass^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableReverseBypass(reverse: boolean): void
 
@@ -175,7 +175,7 @@ enableReverseBypass(reverse: boolean): void
 
 ## getBypassRules^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBypassRules(): Array<string>
 
@@ -195,7 +195,7 @@ getBypassRules(): Array<string>
 
 ## getProxyRules^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProxyRules(): Array<ProxyRule>
 
@@ -215,7 +215,7 @@ getProxyRules(): Array<ProxyRule>
 
 ## isReverseBypassEnabled^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isReverseBypassEnabled(): boolean
 

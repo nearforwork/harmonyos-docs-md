@@ -62,7 +62,7 @@ napi_env释放后仍被使用。
 
 核心崩溃栈如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/UN_VwxEGQ_ilHouFAJorZw/zh-cn_image_0000002404125269.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=44B62E273BDFECCD802B3B453DD523AA268D6B91A4B9CFC73EF2ED2BD5063411)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/_A-ZlP0WRtSvReKPwT4vig/zh-cn_image_0000002800526608.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=EEFF283E9C892C49D423CE5E50EEE7C79F455710CABE0606718189A52103E947)
 
 ### 分析步骤
 
@@ -106,7 +106,7 @@ ipc在线程2中使用先前保存的env,出现崩溃
 
 崩溃调用栈如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/vzT2F2bkTx-OBIi_jsMazQ/zh-cn_image_0000002370405724.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8205CAC729B45EE49DA3B8B59B3B39D1FB2CEDEAEEE76B2C4ACED69739726E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/rs6Zpas6RdO6Wv4IJQuA0A/zh-cn_image_0000002829206427.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA17F86713DDB70112F95B2C39DBB4C43F477AAD52B7E3419FABF45D2783E81)
 
 ### 分析步骤
 
@@ -165,15 +165,15 @@ previously allocated by thread T0 (thread name) here: <- 内存申请的现场
 
 根据调用栈继续分析，JsiWeak析构或重置的时候会触发其成员（类型为JsiObject/JsiValue/JsiFunction）父类JsiType中CopyableGlobal被释放，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/sjpRxJqWRmafwZYKvWpV8A/zh-cn_image_0000002404045461.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB5A74FC29C3182EFCFB3D765BCCD97117056985E969221933C9F0934C47AC97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/h0jpY-CuT56r7ggfULwBsQ/zh-cn_image_0000002829206423.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=12BAAC9D74CA8D259451FE93421907B698764E4CFE5B83C1CA501E64D0A051A1)
 
 运行时在GC过程中IterateWeakEcmaGlobalStorage，会对无callback的WeakNode调用DisposeGlobalHandle操作，也对其进行释放，如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/19_0BcBvRTme_41EkMjAjg/zh-cn_image_0000002370565636.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=713E3AF26200920B0C606D4C8DB75D8FF213A3559622CB01D0FBDCC013FA20A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/iEE8gj_yQ-2ENg3zhFJjGA/zh-cn_image_0000002829206421.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1962ADF179D20635845D56CD6C2782CF2F82F59C2631D4C79B070588EA7114F2)
 
 对于同一个WeakNode，可能会存在两个入口释放。如果是GC过程中IterateWeakEcmaGlobalStorage先释放，因为无callback回调通知到JsiWeak进行清理，JsiWeak那边仍保存一个对已释放的WeakNode引用，即CopyableGlobal；当前面讲的WeakNode所在的NodeList被整体释放，JsiWeak处保留的CopyableGlobal再释放，就会存在重复释放内存问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/JKHxt0iYR02hX5eF8QVdjw/zh-cn_image_0000002404125273.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7718CAC19486A0B96559D786973B290429888A3C127DFEE68C21603B880AF87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/3ZuRAn_sQHeRLJcFPyJ8wg/zh-cn_image_0000002800526610.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4129A1FFA214317C24AF9A6E9F31EB9897C24378718317C52D996BD99042550C)
 
 ### 修复方法
 
@@ -260,7 +260,7 @@ static napi_value TriggerCrash(napi_env env, napi_callback_info info)
 
 ### 分析步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/F6HAQSapT1qK6tmOiULcHg/zh-cn_image_0000002370405728.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=850652BB2A21B72091459C60B616DD8C1A7BB62B03D36308CF44C01D09B66E62)构造主动调用abort函数场景举例说明SIGABRT类崩溃问题如何分析。上图所示，LastFatalMessage是进程退出前的最后一条fatal级别日志，对于SIGABRT类崩溃问题其一般能提供程序主动异常终止的原因，对定位该类问题有很大帮助。从上往下跳过C库的调用栈，找到调用abort函数的调用栈（图中#02层调用栈），从这里结合LastFatalMessage进行分析。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/gdGPwyxBSkeDpVhsQDDM7Q/zh-cn_image_0000002829206425.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=0432009C36B0D436315E6788A0F1587DEBD90A692D946732887DE64F63772057)构造主动调用abort函数场景举例说明SIGABRT类崩溃问题如何分析。上图所示，LastFatalMessage是进程退出前的最后一条fatal级别日志，对于SIGABRT类崩溃问题其一般能提供程序主动异常终止的原因，对定位该类问题有很大帮助。从上往下跳过C库的调用栈，找到调用abort函数的调用栈（图中#02层调用栈），从这里结合LastFatalMessage进行分析。
 
 除了调用abort函数外，C++中的另一个异常处理机制还包括assert函数，assert用于校验当前函数执行流程中的一些数据，校验失败进程会主动终止，分析问题的方法都是一样的。
 
@@ -277,7 +277,7 @@ static napi_value TriggerCrash(napi_env env, napi_callback_info info)
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/GJ2LdFUyQo6dY8LjrCW8dQ/zh-cn_image_0000002404045465.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=81BF97E310359955499A06440B2C110FD8D0881AE6D0A3A9B86AF6FF26307C12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/21nPILokThKG458dv9Uhqg/zh-cn_image_0000002800526612.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77CA641C1EE378A74274471BE103FD59AB001EDF29C6EE8C910374C8A22E85A)
 
 ## 案例6：通过反汇编分析CppCrash问题
 

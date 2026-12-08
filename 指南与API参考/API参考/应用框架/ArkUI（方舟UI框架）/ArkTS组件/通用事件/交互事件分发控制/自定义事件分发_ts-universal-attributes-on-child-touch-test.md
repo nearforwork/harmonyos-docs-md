@@ -1,6 +1,6 @@
 # 自定义事件分发
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 在处理触屏事件时，ArkUI会在触屏事件触发前进行按压点和组件区域的[触摸测试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interaction-basic-principles#触摸测试)，收集需要响应触屏事件的组件，再基于触摸测试结果分发相应的触屏事件。在父节点，可以通过onChildTouchTest决定子节点的触摸测试方式，影响子组件的触摸测试，从而影响后续的触屏事件分发。具体影响参考[TouchTestStrategy](#touchteststrategy11枚举说明)枚举说明。
 > 说明
@@ -13,7 +13,7 @@
 
 ## onChildTouchTest^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChildTouchTest(event: (value: Array<TouchTestInfo>) => TouchResult): T
 
@@ -42,7 +42,7 @@ onChildTouchTest(event: (value: Array<TouchTestInfo>) => TouchResult): T
 
 ## TouchTestInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前屏幕触点所在组件的坐标系、id和尺寸相关信息。
 
@@ -63,7 +63,7 @@ onChildTouchTest(event: (value: Array<TouchTestInfo>) => TouchResult): T
 
 ## RectResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置和尺寸类型，用于描述组件的位置和宽高。
 
@@ -80,7 +80,7 @@ onChildTouchTest(event: (value: Array<TouchTestInfo>) => TouchResult): T
 
 ## TouchResult^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义事件分发结果，开发者通过返回结果来影响事件分发。
 
@@ -95,7 +95,7 @@ onChildTouchTest(event: (value: Array<TouchTestInfo>) => TouchResult): T
 
 ## TouchTestStrategy^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事件派发策略。
 
@@ -113,11 +113,11 @@ onChildTouchTest(event: (value: Array<TouchTestInfo>) => TouchResult): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置事件派发策略为FORWARD_COMPETITION）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在该示例中，点击List下方空白区域后拖动，可使List滑动。点击Button按钮时，Button会响应onClick事件。
 
@@ -190,11 +190,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/TrrRPAbATsOglK3qfat1Ug/zh-cn_image_0000002797993390.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B145C6A46F26F4F8E87191E9B4726B6314C806E4282FDD56703792FDF7D7E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/SLxjgKleQHuoXj_jNPHZTw/zh-cn_image_0000002801148806.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1A6DEF96D87678B195014717096815F958D17D47C03E1AFAF6CF91681651C98)
 
 ### 示例2（设置事件派发策略为FORWARD）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 点击List下方空白区域后拖动，可以滑动List。点击Button按钮时，Button不会响应onClick事件。
 
@@ -267,11 +267,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/amBSydfGQlSRkd6ZafCK9A/zh-cn_image_0000002826633261.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA16610F283FB3ED10F04F44BB5F25BC65E0FC74AE05C2B8904D84A206159275)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/OoqSPuroSJeudJVVfCrT1A/zh-cn_image_0000002829708661.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=57643D8F3197E0C03DBDDA392F959FAAB5A3D41BA5D54C0126F44324FB887939)
 
 ### 示例3（设置事件派发策略为DEFAULT）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 点击List下方空白区域后拖动，List不会滑动。点击Button按钮时，Button会响应onClick事件。
 
@@ -339,5 +339,5 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/ueBoxOsXTpKcMhByf55b2g/zh-cn_image_0000002826513321.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD45E61F4D78DB263916FEF1D8AD08A0608A31B6EB5779E416AC37D740F4A5D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/dXstEY77RWexthOV0i5Brg/zh-cn_image_0000002829748605.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C9655242E977F4F7B91C5FCA5BFF8267A0FB7C31A413B46D877AE03DBA423E2)
 

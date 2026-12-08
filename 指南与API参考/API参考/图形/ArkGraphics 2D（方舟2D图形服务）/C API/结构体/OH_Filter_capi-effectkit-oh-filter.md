@@ -1,6 +1,6 @@
 # OH_Filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Filter OH_Filter
@@ -8,7 +8,7 @@ typedef struct OH_Filter OH_Filter
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 滤镜结构体，用来生成滤镜位图。
 

@@ -10,7 +10,7 @@
 
 **图1**效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/x2W6moMPR4ChHV8U4tbn4Q/zh-cn_image_0000002229337549.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=395083B9273AB06E16D85B9F906029053184D9D9E29F0DF0085EB29AA5A5A74A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/KV3UUyT2Ta23gdyBj5aVPg/zh-cn_image_0000002800686554.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F20D0482FCB8A16E665E0AD9BDC8A977E74C92756173533F503A71E9E6DDA30 "单击放大")
 
 为方便阅读，下面表格对本文常出现的模块名称进行说明：
 
@@ -48,7 +48,7 @@
 
   [openCustomDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction#opencustomdialog12)与自定义弹窗呈现效果相同，不再赘述。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/SoHysgqYTzm39Y95xUeaSA/zh-cn_image_0000002193852164.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=64A0B2F67AE742940AE43AA13D5C3DADD377769845FD447976B73225FA6529AE "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/OFCTJGJ9Spetr0tO3tDS6Q/zh-cn_image_0000002800686560.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA4AB4D9896E38B47AF8A1ACCECB25C10E7785A59FB8C552439E499CB97244EA "单击放大")
 * [bindSheet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition#bindsheet)半模态弹窗
 
   方案优势：
@@ -59,7 +59,7 @@
   1. 设置高度自适应后，bindSheet内部的Scroll依然生效，在bindSheet内部可滚动。
   2. 设置dragBar为false时，bindSheet依然可以上下拖动，松手后回到原位，但此过程会暴露软键盘下方的表情面板区域。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/9tSeECJsT56CqpBo_FB8ig/zh-cn_image_0000002194011744.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=89A319E4FFFDC193AC4BF268698EFEE42892CFF16913853754540C14BFB148A1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/OM5jrQbpTJ2wE5KWnTFDxg/zh-cn_image_0000002829206413.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD6C32E5D8C8E52F062248643343F8205E6C734AB9EE5568D4728772D897E9B8 "单击放大")
 * Navigation Dialog 方案优势：
 
   1. 可解决上述两种方案中存在的问题。
@@ -94,7 +94,7 @@
 
 在视频页面点击消息按钮，弹出评论列表页面弹窗。在评论列表页点击写评论按钮，弹出评论模块弹窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/mIY4lEDcQu2j4NMepKPesw/zh-cn_image_0000002229337541.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAFADA901F2C0F1C1F389B37CCD809DEF393A963B70DA72F4ED7E2C8BE97AB09 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/2hqdYZ98Sy6Mq3VHp_GMkA/zh-cn_image_0000002829206415.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C44E30905397CA712BD097AC567E00FEE15CC9D6482FF3EFAB15D971C6384D1 "单击放大")
 
 基于Navigation的弹窗方案，Navigation的mode属性需要设置为NavigationMode.Stack。弹窗需要全屏显示，Navigation则需要添加在最外层组件上。
 
@@ -156,7 +156,7 @@ export struct NavigationDialog {
 
 点击编辑区域表情按钮，软键盘切换为表情面板，表情按钮图标变成键盘图标。再次点击，表情面板切换回软键盘，按钮图标由键盘变回表情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Gf3_nNRhQfWgP78uSBsLyw/zh-cn_image_0000002193852160.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A842F1C3FAF2BA0B19D780295297657B55B01659A9BBF5217D6421C4C5382E5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/AWg94X2mQy2OCjBK2P8HQw/zh-cn_image_0000002800686556.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=98C5DE3D7A667BEC939716A895D7225BE0CD6D6A46C37C70CDD03F18D1E440C6 "单击放大")
 
 本文选择自定义键盘来控制软键盘和表情面板的切换。通过设置[customKeyboard()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#customkeyboard)为表情面板组件的构建函数EmojiKeyboard，来展示表情面板，设置该属性为undefined，则展示默认软键盘。通过这种方式在软键盘与表情面板切换时也无需手动进行richEditor焦点的处理。
 
@@ -270,7 +270,7 @@ EmojiKeyboard() {
 
 * 添加表情 在软键盘上方常用表情列表点击表情图片，或者切换到表情面板点击表情图片，会在编辑区域光标后方添加对应的表情内容。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/xRa63J44QIGsH8kNSPc0wA/zh-cn_image_0000002194011748.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D066959A7A35BA39B99F81542D1C9113F47F8B9B648B35B9A00A492F014742E "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/QUuiVfwwTpOIZgquauTUnA/zh-cn_image_0000002829086471.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=135D6733778A94F4BB6A98A25810EC4CA69D741F17941569F44F34A6E0336B31 "单击放大")
 
   在表情面板或常用表情列表中点击表情时可通过[addImageSpan()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#addimagespan)在编辑区域进行添加图片表情，注意需要设置offset属性为当前光标位置，当前光标的位置可通过[getCaretOffset()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#getcaretoffset10)获取。这样使得表情在当前光标后添加，否则默认在内容的最后方添加，后文类似的添加操作都遵循此规则。
 
@@ -287,7 +287,7 @@ EmojiKeyboard() {
 
 * @好友 点击编辑区域@按钮，或在软键盘输入@符号，会展示好友列表。点击好友列表中好友头像，会在编辑区域添加@好友内容。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/lLlPW8sAQcSxPTmaDi88lQ/zh-cn_image_0000002229452041.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4795B799D163B22230AABC49A74B332CC63A8760433625FE98F05ECB900D04 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/5sjZ3CctRPqpVamO9aK4pw/zh-cn_image_0000002800526602.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=A50274B6E4354FFCF0EA8B6D024B77C194D826AB93BFB4F5750713BC64A40FE0 "单击放大")
 
   点击@按钮时，通过[addTextSpan()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#addtextspan)添加@符号，并显示好友列表。同时需要监听[aboutToIMEInput()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#abouttoimeinput)事件 ，该事件在输入内容前触发回调，在回调中获取要输入的内容，如果输入的内容为@，则相当于点击了@按钮的效果，这样统一了点击@按钮和键盘输入@的逻辑，方便后续一些细节的处理。
 
@@ -331,7 +331,7 @@ EmojiKeyboard() {
 
 * 删除内容 点击软键盘删除按钮，如果要编辑区域光标前删除的内容是builderSpan（@好友）且没有被选中，则进行选中，否则直接删除光标前的内容。选中内容会作为整体删除。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/mCa7zRcDT226BZH1XpeMyw/zh-cn_image_0000002229452037.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D135BFA38D36ACA07C10B4FD6EF155965E38BD601C9B1E11FA6655DAA84C4D2D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/EXoPu20sQ1OhInz89GM30Q/zh-cn_image_0000002800526600.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAAAA1BC479270B3301C195A20BFF0FDC25B644BC9D917E3D848CF162160D574 "单击放大")
 
   监听[aboutToDelete()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#abouttodelete)事件，可通过回调中返回false阻止编辑区域默认的删除行为。在第一次删除builderSpan（@好友）的时候，先使用[setSelection()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#setselection11)对整体进行选中，再次点击删除键时选中内容在RichEditor中会默认被整体删除。
 
@@ -355,7 +355,7 @@ EmojiKeyboard() {
 
 * 内容获取与展示 在编辑区域输入文字、表情、@好友内容，点击发送按钮，获取编辑区域内容，并弹窗展示内容以及@好友中好友的相关信息。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2dIEME0DTqWxIiDbdWS-qQ/zh-cn_image_0000002229337545.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C04DA3A96C7A5ADFCAB18C4A37C252045DB3813649B8205B92425F34ED60FFF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/iaglKbiSRIm8l_bO9DtV_A/zh-cn_image_0000002829086473.png?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F491BFCDE620E8254EFB26D2BBEC467DA309A274C84B9430646EC0FFF2BF160 "单击放大")
 
   可以通过[getSpans()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#getspans)来获取编辑区域所有的内容，获取到的内容在getSpans方法的返回值中表现为[RichEditorTextSpanResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditortextspanresult)和[RichEditorImageSpanResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#richeditorimagespanresult)两种类型。上文中提到过文字、图片表情、@好友三种内容与这两种类型的对应关系如下表：
 

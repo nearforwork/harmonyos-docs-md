@@ -1,6 +1,6 @@
 # @ohos.worker (启动一个Worker)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Worker是与宿主线程并行的独立线程。创建Worker的线程称为宿主线程，Worker自身的线程称为Worker线程。创建Worker时传入的URL文件在Worker线程中执行，可以处理耗时操作，但不能直接操作UI。
 
@@ -15,7 +15,7 @@ Worker的上下文环境和UI线程的上下文环境是独立的，Worker线程
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { worker } from '@kit.ArkTS';
@@ -23,7 +23,7 @@ import { worker } from '@kit.ArkTS';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -34,7 +34,7 @@ import { worker } from '@kit.ArkTS';
 
 ## WorkerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Worker构造函数的选项，用于为Worker添加其他信息。
 
@@ -49,7 +49,7 @@ Worker构造函数的选项，用于为Worker添加其他信息。
 
 ## ThreadWorkerPriority^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Worker线程的优先级枚举，各优先级对应关系请参考[QoS等级定义](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/qos-guidelines#qos等级定义)。
 
@@ -66,13 +66,13 @@ Worker线程的优先级枚举，各优先级对应关系请参考[QoS等级定�
 
 ## ThreadWorker^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用以下方法前，需先构造ThreadWorker实例。ThreadWorker类继承自[WorkerEventTarget](#workereventtarget9)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -108,7 +108,7 @@ onAllErrors接口与onerror接口之间的行为差异如下：
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(scriptURL: string, options?: WorkerOptions)
 
@@ -148,7 +148,7 @@ const workerInstance = new worker.ThreadWorker('entry/ets/workers/worker.ets', {
 
 ### postMessage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(message: Object, transfer: ArrayBuffer[]): void
 
@@ -251,7 +251,7 @@ struct Index {
 
 ### postMessage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(message: Object, options?: PostMessageOptions): void
 
@@ -294,7 +294,7 @@ workerInstance.postMessage(buffer, {transfer: [buffer]});
 
 ### postMessageWithSharedSendable^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessageWithSharedSendable(message: Object, transfer?: ArrayBuffer[]): void
 
@@ -365,7 +365,7 @@ workerPort.onmessage = (e: MessageEvents) => {
 
 ### on^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: string, listener: WorkerEventListener): void
 
@@ -410,7 +410,7 @@ workerInstance.dispatchEvent({type: "alert", timeStamp: 0}); // timeStamp暂未�
 
 ### once^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 once(type: string, listener: WorkerEventListener): void
 
@@ -453,7 +453,7 @@ workerInstance.dispatchEvent({type: "alert", timeStamp: 0}); // timeStamp暂未�
 
 ### off^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: string, listener?: WorkerEventListener): void
 
@@ -509,7 +509,7 @@ workerInstance.off("alert");
 
 ### registerGlobalCallObject^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerGlobalCallObject(instanceName: string, globalCallObject: Object): void
 
@@ -583,7 +583,7 @@ workerPort.onmessage = (e: MessageEvents): void => {
 
 ### unregisterGlobalCallObject^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unregisterGlobalCallObject(instanceName?: string): void
 
@@ -633,7 +633,7 @@ workerInstance.postMessage("start worker");
 
 ### terminate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminate(): void
 
@@ -663,7 +663,7 @@ workerInstance.terminate();
 
 ### addEventListener^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addEventListener(type: string, listener: WorkerEventListener): void
 
@@ -707,7 +707,7 @@ workerInstance.dispatchEvent({type: "alert", timeStamp: 0}); // timeStamp暂未�
 
 ### removeEventListener^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeEventListener(type: string, callback?: WorkerEventListener): void
 
@@ -751,7 +751,7 @@ workerInstance.removeEventListener("alert");
 
 ### dispatchEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dispatchEvent(event: Event): boolean
 
@@ -802,7 +802,7 @@ console.info("dispatchEvent result is: ", result);
 
 ### removeAllListener^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAllListener(): void
 
@@ -835,13 +835,13 @@ workerInstance.removeAllListener();
 
 ## WorkerEventTarget^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于管理Worker的监听事件。
 
 ### addEventListener^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addEventListener(type: string, listener: WorkerEventListener): void
 
@@ -884,7 +884,7 @@ workerPort.onmessage = (event: MessageEvents) => {
 
 ### removeEventListener^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeEventListener(type: string, callback?: WorkerEventListener): void
 
@@ -928,7 +928,7 @@ workerPort.onmessage = (event: MessageEvents) => {
 
 ### dispatchEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dispatchEvent(event: Event): boolean
 
@@ -979,7 +979,7 @@ workerPort.onmessage = (event: MessageEvents) => {
 
 ### removeAllListener^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAllListener(): void
 
@@ -1016,13 +1016,13 @@ workerPort.onmessage = (event: MessageEvents) => {
 
 ## ThreadWorkerGlobalScope^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Worker线程用于与宿主线程通信的类。ThreadWorkerGlobalScope类继承[GlobalScope](#globalscope9)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1033,7 +1033,7 @@ Worker线程用于与宿主线程通信的类。ThreadWorkerGlobalScope类继承
 
 ### postMessage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(messageObject: Object, transfer: ArrayBuffer[]): void
 
@@ -1085,7 +1085,7 @@ workerPort.onmessage = (e: MessageEvents): void => {
 
 ### postMessage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(messageObject: Object, options?: PostMessageOptions): void
 
@@ -1136,7 +1136,7 @@ workerPort.onmessage = (e: MessageEvents): void => {
 
 ### postMessageWithSharedSendable^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessageWithSharedSendable(message: Object, transfer?: ArrayBuffer[]): void
 
@@ -1206,7 +1206,7 @@ workerInstance.onmessage = (e: MessageEvents) => {
 
 ### callGlobalCallObjectMethod^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 callGlobalCallObjectMethod(instanceName: string, methodName: string, timeout: number, ...args: Object[]): Object
 
@@ -1292,7 +1292,7 @@ workerPort.onmessage = (e: MessageEvents): void => {
 
 ### close^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 
@@ -1332,7 +1332,7 @@ workerPort.onmessage = (e: MessageEvents): void => {
 
 ### postMessageAtFront
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 postMessageAtFront?(message: Object, priority: Priority, transfer?: ArrayBuffer[]): void
 
@@ -1452,13 +1452,13 @@ workerPort.onmessage = (e: MessageEvents) => {
 
 ## WorkerEventListener^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事件监听类。
 
 ### (event: Event)^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 (event: Event): void | Promise<void>
 
@@ -1507,7 +1507,7 @@ workerInstance.dispatchEvent(eventToDispatch);
 
 ## GlobalScope^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Worker线程自身的运行环境，GlobalScope类继承[WorkerEventTarget](#workereventtarget9)。
 
@@ -1523,7 +1523,7 @@ Worker线程自身的运行环境，GlobalScope类继承[WorkerEventTarget](#wor
 
 ## MessageEvents^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 消息类，持有Worker线程间传递的数据，MessageEvents类继承[Event](#event)。
 
@@ -1537,7 +1537,7 @@ Worker线程自身的运行环境，GlobalScope类继承[WorkerEventTarget](#wor
 
 ## MessageType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type MessageType = 'message' | 'messageerror'
 
@@ -1554,7 +1554,7 @@ type MessageType = 'message' | 'messageerror'
 
 ## ErrorCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ErrorCallback = (err: ErrorEvent) => void
 
@@ -1572,7 +1572,7 @@ type ErrorCallback = (err: ErrorEvent) => void
 
 ## Worker^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用以下方法前，均需先构造Worker实例，Worker类继承[EventTarget](#eventtargetdeprecated)。
 > 说明
@@ -1581,7 +1581,7 @@ type ErrorCallback = (err: ErrorEvent) => void
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -1594,7 +1594,7 @@ type ErrorCallback = (err: ErrorEvent) => void
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(scriptURL: string, options?: WorkerOptions)
 
@@ -1626,7 +1626,7 @@ const workerInstance = new worker.Worker('entry/ets/workers/worker.ets', {name: 
 
 ### postMessage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(message: Object, transfer: ArrayBuffer[]): void
 
@@ -1658,7 +1658,7 @@ workerInstance.postMessage(buffer, [buffer]);
 
 ### postMessage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(message: Object, options?: PostMessageOptions): void
 
@@ -1692,7 +1692,7 @@ workerInstance.postMessage(buffer, [buffer]);
 
 ### on^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: string, listener: EventListener): void
 
@@ -1724,7 +1724,7 @@ workerInstance.on("alert", () => {
 
 ### once^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 once(type: string, listener: EventListener): void
 
@@ -1756,7 +1756,7 @@ workerInstance.once("alert", () => {
 
 ### off^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: string, listener?: EventListener): void
 
@@ -1787,7 +1787,7 @@ workerInstance.off("alert");
 
 ### terminate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminate(): void
 
@@ -1810,14 +1810,14 @@ workerInstance.terminate();
 
 ## EventTarget^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 7开始支持，从API version 9开始废弃，建议使用[WorkerEventTarget^9+^](#workereventtarget9)替代。
 
 ### addEventListener^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addEventListener(type: string, listener: EventListener): void
 
@@ -1850,7 +1850,7 @@ workerPort.addEventListener("alert", () => {
 
 ### removeEventListener^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeEventListener(type: string, callback?: EventListener): void
 
@@ -1885,7 +1885,7 @@ workerPort.removeEventListener('alert');
 
 ### dispatchEvent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dispatchEvent(event: Event): boolean
 
@@ -1953,7 +1953,7 @@ workerPort.onmessage = (event: MessageEvents) => {
 
 ### removeAllListener^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAllListener(): void
 
@@ -1981,7 +1981,7 @@ workerPort.removeAllListener();
 
 ## DedicatedWorkerGlobalScope^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Worker线程用于与宿主线程通信的类。DedicatedWorkerGlobalScope类继承[WorkerGlobalScope](#workerglobalscopedeprecated)。
 > 说明
@@ -1990,7 +1990,7 @@ Worker线程用于与宿主线程通信的类。DedicatedWorkerGlobalScope类继
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -2001,7 +2001,7 @@ Worker线程用于与宿主线程通信的类。DedicatedWorkerGlobalScope类继
 
 ### postMessage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(messageObject: Object, transfer: Transferable[]): void
 
@@ -2021,7 +2021,7 @@ Worker线程通过转移对象所有权的方式向宿主线程发送消息。
 
 ### postMessage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(messageObject: Object, transfer: ArrayBuffer[]): void
 
@@ -2068,7 +2068,7 @@ workerPort.onmessage = (): void => {
 
 ### postMessage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postMessage(messageObject: Object, options?: PostMessageOptions): void
 
@@ -2111,7 +2111,7 @@ parentPort.onmessage = (e: MessageEvents) => {
 
 ### close^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 
@@ -2144,7 +2144,7 @@ parentPort.onmessage = (): void => {
 
 ## PostMessageOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 明确数据传递过程中需要转移所有权的对象，这些对象必须是ArrayBuffer，在发送方的上下文中将变为不可用，仅在接收方可用。
 
@@ -2158,7 +2158,7 @@ parentPort.onmessage = (): void => {
 
 ## Event
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事件类。
 
@@ -2173,7 +2173,7 @@ parentPort.onmessage = (): void => {
 
 ## EventListener^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事件监听类用于处理事件。
 > 说明
@@ -2182,7 +2182,7 @@ parentPort.onmessage = (): void => {
 
 ### (evt: Event)^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 (evt: Event): void | Promise<void>
 > 说明
@@ -2217,7 +2217,7 @@ workerInstance.addEventListener("alert", ()=>{
 
 ## ErrorEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 错误事件类用于表示Worker执行过程中出现异常的详细信息，该类继承[Event](#event)。
 
@@ -2235,7 +2235,7 @@ workerInstance.addEventListener("alert", ()=>{
 
 ## MessageEvent<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 消息类，持有Worker线程间传递的数据，MessageEvent类继承[Event](#event)。
 
@@ -2249,7 +2249,7 @@ workerInstance.addEventListener("alert", ()=>{
 
 ## WorkerGlobalScope^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Worker线程自身的运行环境，WorkerGlobalScope类继承[EventTarget](#eventtargetdeprecated)。
 > 说明
@@ -2266,7 +2266,7 @@ Worker线程自身的运行环境，WorkerGlobalScope类继承[EventTarget](#eve
 
 ## Priority
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示发送消息时的优先级。
 
@@ -2287,11 +2287,11 @@ Worker线程自身的运行环境，WorkerGlobalScope类继承[EventTarget](#eve
 
 ## 其他说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 序列化支持类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 序列化支持类型包括：除Symbol之外的基础类型、Date、String、RegExp、Array、Map、Set、Object（仅限简单对象，比如通过"{}"或者"new Object"创建，普通对象仅支持传递属性，不支持传递其原型及方法）、ArrayBuffer、TypedArray。
 
@@ -2345,7 +2345,7 @@ workerPort.onerror = (err: ErrorEvent) => {
 
 ### 内存模型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Worker基于Actor并发模型实现。在Worker的交互流程中，宿主线程可以创建多个Worker子线程，各个Worker线程间运行环境相互隔离，并通过序列化、引用传递或转移所有权的方式传递对象，等到Worker线程完成计算任务，再把结果返回给宿主线程。
 
@@ -2353,14 +2353,14 @@ Actor并发模型的交互原理：各个Actor并发地处理宿主线程任务�
 
 ## 完整示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > API version 8及之前的版本仅支持FA模型，如需使用，注意更换构造Worker的接口和创建Worker线程中与宿主线程通信的对象的两个方法。
 
 ### FA模型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 此处以API version 9的工程为例。
 
@@ -2433,7 +2433,7 @@ workerPort.onerror = (err: ErrorEvent) => {
 
 ### Stage模型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 此处以API version 18的工程为例。
 
@@ -2519,7 +2519,7 @@ workerPort.onerror = (err: ErrorEvent) => {
 
 ### 分发事件与监听接口搭配使用示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // Index.ets

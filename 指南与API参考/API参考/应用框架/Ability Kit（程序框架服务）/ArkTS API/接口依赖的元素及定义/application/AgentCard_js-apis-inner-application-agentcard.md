@@ -1,6 +1,6 @@
 # AgentCard
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 AgentCard相当于Agent(智能体)的"名片"，用于描述Agent的能力和技能，由开发者在Agent的配置文件agent_config.json中配置。
 
@@ -11,7 +11,7 @@ AgentCard相当于Agent(智能体)的"名片"，用于描述Agent的能力和技
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { common } from '@kit.AbilityKit';
 
 ## AgentCard
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 描述Agent的基本信息和能力。
 
@@ -49,7 +49,7 @@ import { common } from '@kit.AbilityKit';
 
 ## AgentProvider
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 表示Agent的服务提供商。
 
@@ -66,7 +66,7 @@ import { common } from '@kit.AbilityKit';
 
 ## AgentCapabilities
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 定义Agent支持的可选能力。
 
@@ -86,7 +86,7 @@ import { common } from '@kit.AbilityKit';
 
 ## AgentSkill
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 表示Agent可以执行的不同能力或功能。
 
@@ -109,7 +109,7 @@ import { common } from '@kit.AbilityKit';
 
 ## AgentAppInfo
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 Agent的应用信息。
 

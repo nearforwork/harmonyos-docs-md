@@ -1,6 +1,6 @@
 # @ohos.app.ability.ActionExtensionAbility (支持业务操作自定义的ExtensionAbility组件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ActionExtensionAbility是为开发者提供的自定义操作业务模板，继承自[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)。
 
@@ -15,7 +15,7 @@ ActionExtensionAbility是为开发者提供的自定义操作业务模板，继�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ActionExtensionAbility } from '@kit.AbilityKit';
@@ -23,7 +23,7 @@ import { ActionExtensionAbility } from '@kit.AbilityKit';
 
 ## ActionExtensionAbility^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ActionExtensionAbility是为开发者提供的自定义操作业务模板，继承自[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)。
 

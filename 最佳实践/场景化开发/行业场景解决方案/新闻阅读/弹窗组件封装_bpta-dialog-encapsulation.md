@@ -12,7 +12,7 @@
 
 以使用方点击按钮后展示自定义弹窗场景为例，若需实现下图效果，基于promptAction封装弹窗工具类和使用步骤如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/9pRr1JHXToSmMS7cYgxeYw/zh-cn_image_0000002396265913.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=78E74F8E49A81BD4DCD0A611AE25E8612841766F574BE433FF55AA61E3D86095 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/8bjq0UV4TvO8KRV6EPprtQ/zh-cn_image_0000002829205577.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=24D3570AF3F1ACCC057EAE8272BEF870FCAFDFA8859A65D96FD6C5754D51FC37 "单击放大")
 
 1. 使用方通过全局@Builder封装弹窗结构。
 

@@ -1,6 +1,6 @@
 # API错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -14,7 +14,7 @@
 
 ## 1007900001 不支持的协议
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -34,7 +34,7 @@ Unsupported protocol.
 
 ## 1007900002 初始化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -54,7 +54,7 @@ Failed initialization
 
 ## 1007900003 URL格式错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -74,7 +74,7 @@ URL格式错误。
 
 ## 1007900005 代理服务器域名解析失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -94,7 +94,7 @@ Couldn't resolve proxy name.
 
 ## 1007900006 域名解析失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -136,7 +136,7 @@ Couldn't resolve host name.
 
 ## 1007900007 无法连接到服务器
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -156,7 +156,7 @@ Couldn't connect to server.
 
 ## 1007900008 服务器返回非法数据
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -176,7 +176,7 @@ Weird server reply.
 
 ## 1007900009 拒绝对远程资源的访问
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -196,7 +196,7 @@ Access denied to remote resource.
 
 ## 1007900016 HTTP2帧层错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -216,7 +216,7 @@ HTTP2层级的错误。
 
 ## 1007900018 服务器返回数据不完整
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -236,7 +236,7 @@ Transferred a partial file.
 
 ## 1007900023 写入接收到的数据到磁盘/应用程序失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -256,7 +256,7 @@ Failed writing received data to disk/application.
 
 ## 1007900025 上传失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -276,7 +276,7 @@ Upload failed (at start/before it took off).
 
 ## 1007900026 从文件/应用程序中打开/读取本地数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -296,7 +296,7 @@ Failed to open/read local data from file/application.
 
 ## 1007900027 内存不足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -316,7 +316,7 @@ Out of memory.
 
 ## 1007900028 操作超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -352,7 +352,7 @@ Timeout was reached.
 
 ## 1007900035 SSL连接错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -376,7 +376,7 @@ SSL连接错误。
 
 ## 1007900037 无法读取文件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -404,7 +404,7 @@ Couldn't read a file:// file.
 
 ## 1007900042 操作被应用程序回调中止
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -424,7 +424,7 @@ Operation was aborted by an application callback.
 
 ## 1007900045 本地连接端绑定失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -444,7 +444,7 @@ Failed binding local connection end.
 
 ## 1007900047 重定向次数达到最大值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -464,7 +464,7 @@ Number of redirects hit maximum amount.
 
 ## 1007900049 提供了格式不正确的选项
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -484,7 +484,7 @@ Malformed option provided in a setopt.
 
 ## 1007900052 服务器没有返回内容
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -504,7 +504,7 @@ Server returned nothing (no headers, no data).
 
 ## 1007900055 发送网络数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -524,7 +524,7 @@ Failed sending data to the peer.
 
 ## 1007900056 接收网络数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -544,7 +544,7 @@ Failure when receiving data from the peer.
 
 ## 1007900058 本地SSL证书错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -564,7 +564,7 @@ SSL证书格式有错误。
 
 ## 1007900059 无法使用指定的密码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -584,7 +584,7 @@ client和server协商的加密算法系统不支持。
 
 ## 1007900060 远程服务器SSL证书或SSH秘钥不正确
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -626,7 +626,7 @@ SSL peer certificate or SSH remote key was not OK.
 
 ## 1007900061 无法识别或错误的HTTP编码格式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -646,7 +646,7 @@ HTTP编码格式不正确。
 
 ## 1007900063 超出最大文件大小
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -666,7 +666,7 @@ content-length的值与文件的实际大小不一致。
 
 ## 1007900065 发送失败，因为数据流回退操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -686,7 +686,7 @@ Send failed since rewinding of the data stream failed.
 
 ## 1007900070 服务器磁盘空间不足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -706,7 +706,7 @@ Disk full or allocation exceeded.
 
 ## 1007900073 服务器返回文件已存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -726,7 +726,7 @@ Remote file already exists.
 
 ## 1007900077 SSL CA证书不存在或没有访问权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -746,7 +746,7 @@ SSL CA证书不存在或没有访问权限。
 
 ## 1007900078 URL请求的文件不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -766,7 +766,7 @@ URL请求的文件不存在。
 
 ## 1007900089 已达到最大连接数限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -786,7 +786,7 @@ session连接数量已达到最大值，当前没有可用的连接。
 
 ## 1007900090 SSL公钥与固定的公钥不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -810,7 +810,7 @@ SSL公钥与固定的公钥不匹配。
 
 ## 1007900092 HTTP/2 框架层中的流错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -834,7 +834,7 @@ HTTP/2 框架层中的流错误。
 
 ## 1007900094 身份校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -854,7 +854,7 @@ An authentication function returned an error.
 
 ## 1007900095 HTTP/3错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -876,7 +876,7 @@ HTTP/3错误。
 
 ## 1007900097 代理握手错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -904,7 +904,7 @@ proxy handshake error.
 
 ## 1007900100 数据长度超过允许的范围
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -926,7 +926,7 @@ A value or data field grew larger than allowed.
 
 ## 1007900999 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -946,7 +946,7 @@ Internal Error.
 
 ## 1007900998 所请求的方法不被支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -966,7 +966,7 @@ Method not supported.
 
 ## 1007900997 无效的内容类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -986,7 +986,7 @@ Invalid content type.
 
 ## 1007900996 代理类型不支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1006,7 +1006,7 @@ Proxy type not supported.
 
 ## 1007900995 获取系统代理失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1026,7 +1026,7 @@ Get system proxy failed.
 
 ## 1007900994 会话数达到限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1046,7 +1046,7 @@ session创建数量过多导致，自5.1.0(18)版本开始最多可创建1024个
 
 ## 1007900993 会话已关闭
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1066,7 +1066,7 @@ Session is closed.
 
 ## 1007900992 请求已被取消
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1086,7 +1086,7 @@ Request is canceled.
 
 ## 1007900991 服务器返回的响应内容不符合预期的格式或规范
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1106,7 +1106,7 @@ The response is invalid.
 
 ## 1007900990 内存不足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1126,7 +1126,7 @@ Out of memory.
 
 ## 1007900988 文件打开错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1146,7 +1146,7 @@ Cannot open file.
 
 ## 1007900987 创建目录时发生错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1166,7 +1166,7 @@ Cannot create directory.
 
 ## 1007900986 建立蜂窝链接超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1186,7 +1186,7 @@ Cannot establish cellular link.
 
 ## 1007900985 文件系统IO错误。
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1206,7 +1206,7 @@ File system IO error.
 
 ## 1007900401 接口参数错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1226,7 +1226,7 @@ Parameter error.
 
 ## 1007900201 禁止明文传输
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1246,7 +1246,7 @@ Plaintext transmission is forbidden.
 
 ## 1007910001 请求数据传输错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1266,7 +1266,7 @@ URPC数据传输过程发生错误。
 
 ## 1007910002 请求超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1290,7 +1290,7 @@ URPC请求超出开发者配置的[UrpcConnectConfiguration](https://developer.h
 
 ## 1007910003 请求被取消
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1310,7 +1310,7 @@ URPC请求被取消。
 
 ## 1007910004 连接断开
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1330,7 +1330,7 @@ URPC连接断开。
 
 ## 1007910005 请求数量达到上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1350,7 +1350,7 @@ URPC请求数目达到服务端请求处理上限。
 
 ## 1007910006 请求大小达到上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1370,7 +1370,7 @@ URPC请求大小达到系统内存上限。
 
 ## 1007910008 恢复发送失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1390,7 +1390,7 @@ Resume transmit error.
 
 ## 1007910099 取消时Stub查询失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1410,7 +1410,7 @@ Stub提前触发销毁了。
 
 ## 10079100997 数据反序列化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1430,7 +1430,7 @@ Deserialize failed.
 
 ## 10079100998 远程调用方法错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1450,7 +1450,7 @@ Function name error.
 
 ## 10079100999 URPC Stub查询失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

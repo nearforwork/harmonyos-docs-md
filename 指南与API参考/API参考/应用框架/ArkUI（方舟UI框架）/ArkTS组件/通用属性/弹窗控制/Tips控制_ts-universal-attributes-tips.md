@@ -1,6 +1,6 @@
 # Tips控制
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 为组件绑定Tips悬浮气泡，当鼠标悬浮在组件上时，自动显示提示信息；鼠标离开组件时，悬浮气泡自动隐藏。
 > 说明
@@ -13,7 +13,7 @@
 
 ## bindTips
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 bindTips(message: TipsMessageType, options?: TipsOptions): T
 
@@ -41,7 +41,7 @@ bindTips(message: TipsMessageType, options?: TipsOptions): T
 
 ## TipsOptions类型说明
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 悬浮气泡自定义参数。
 
@@ -62,7 +62,7 @@ bindTips(message: TipsMessageType, options?: TipsOptions): T
 
 ## TipsMessageType
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 type TipsMessageType = ResourceStr | StyledString
 
@@ -79,13 +79,13 @@ type TipsMessageType = ResourceStr | StyledString
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例效果请以真机运行为准，当前DevEco Studio预览器不支持。
 
 ### 示例1（悬浮气泡的显示和消失）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 此示例为bindTips通过绑定Button产生悬浮气泡。
 
@@ -110,11 +110,11 @@ struct TipsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/j6baEb_FQkOsv34Jm_Qhsg/zh-cn_image_0000002798153408.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB797C157FCEE70DE67E36E27933432D5EA349BDE5E8ECD98545E5FB00398C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/vZpjkfN-QDqrIbqPfqdbMg/zh-cn_image_0000002801308836.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE2D213CBA554B533A2A239818C861D0932BCE83779271E6449EABAEBDBEF498)
 
 ### 示例2（多个悬浮气泡的显示和消失）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 此示例展示了如何使用bindTips配置多个悬浮气泡依次显示和消失。
 
@@ -152,11 +152,11 @@ struct TipsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/lrA-pfPPSFeBOSeIlpoYxA/zh-cn_image_0000002797993476.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=B436EAE7B3893C1EF59D1BD702DEC9782A6D12D26E2768ED07D8FF468A8D46E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/ZfW3lpHGRuumCrg9b1PpNA/zh-cn_image_0000002801148892.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ADD42CDE7A5BCCD5C8BB968FEDCC0658D6BE079A6B6159505AF1C99B7819C23)
 
 ### 示例3（设置悬浮气泡的沉浸光感视效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[TipsOptions](#tipsoptions类型说明)中的systemMaterial属性设置组件的系统材质，实现了bindTips的沉浸光感视效。
 
@@ -191,9 +191,9 @@ struct TipsExample {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/SAKXOrLdTIKiJfGF_HTtmQ/zh-cn_image_0000002826633347.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5B96B85156F546B911FA92F03345A21AEC59199D8B2A4252A64B6A76FE9309D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/dwAgOptRQi-PCcJDhXX1Mw/zh-cn_image_0000002829708747.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A042E9BB74224BEA0977012557FCCAFC1D393485CDEE4869F5052861926774F8)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/0SXXrgWqQbO8RAiybcrzJA/zh-cn_image_0000002826513407.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=F702B075B086AC0E72E5DE2835417ECEDA2663762E1285CA4BC5C65FBA31BA2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/ziXv5nhLSemiHBDO3HRYHw/zh-cn_image_0000002829748693.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B43CA3EF55A6524BC67BD3393BBAD7B65564D243E70A62A610F453714DE6767)
 

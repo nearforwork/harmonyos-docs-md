@@ -1,6 +1,6 @@
 # 通用事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 相对于私有事件，大部分组件都可以绑定如下事件。（如果需要响应键盘的回车和空格发生Key Up事件，需要在最外层的控件上添加click事件）
 > 说明

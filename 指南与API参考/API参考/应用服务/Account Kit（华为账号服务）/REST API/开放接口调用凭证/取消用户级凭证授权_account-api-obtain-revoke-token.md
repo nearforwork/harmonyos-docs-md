@@ -1,6 +1,6 @@
 # 取消用户级凭证授权
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 注意
 >
@@ -10,25 +10,25 @@
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用服务端可以调用此接口，对已获取的用户级凭证Access Token或Refresh Token进行取消授权。其中，Access Token与Refresh Token为成对关系，取消授权其中一个，另一个也同样失效。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用不需要继续使用已获取的用户级凭证Access Token或Refresh Token时，通过该接口取消授权。
 
 ## 使用约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 需确保调用端网络正常。
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -44,11 +44,11 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Request Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:-----------------------------------------------------------------------------------------------------------|
@@ -56,7 +56,7 @@
 
 ### Request Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----|:---|:-----|:-----------------------------------|
@@ -64,7 +64,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```http
 POST /oauth2/v3/revoke HTTP/1.1
@@ -76,11 +76,11 @@ token=<token>
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Response Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-----------|:---|:-----|:--------------------|
@@ -88,7 +88,7 @@ token=<token>
 
 ### Response Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 调用成功时，响应消息体返回空JSON对象。
 
@@ -102,11 +102,11 @@ token=<token>
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 请求成功时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 HTTP/1.1 200 OK
@@ -117,7 +117,7 @@ Content-Type: application/json
 
 ### 请求失败时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 HTTP/1.1 400 Bad Request
@@ -132,7 +132,7 @@ Content-Type: application/json
 
 ## 示例代码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Java示例代码如下，运行前需要进行[示例代码环境配置](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-common#示例代码环境配置)（请将此示例代码与工具类CallUtils放于同一路径下，如不在同一路径，请手动添加import）
 
@@ -172,7 +172,7 @@ public class RevokeTokenAPIDemo {
 
 ## 错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |HTTP响应码|描述|解决方法|
 |:------|:-----------------|:--------------------------------------------------------------------------------------------------------------|

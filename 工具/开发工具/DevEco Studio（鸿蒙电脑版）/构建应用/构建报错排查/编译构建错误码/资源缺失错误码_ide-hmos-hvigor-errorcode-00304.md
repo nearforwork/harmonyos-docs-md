@@ -309,7 +309,7 @@ pkgName没有在项目中定义，或者定义的位置不正确。
 
 **处理步骤**
 
-确保module.json5文件中routerMap下的PageSourceFile字段以"src/"开头，并指向正确的相对路径。
+确保module.json5文件中routerMap下的pageSourceFile字段以src/开头，并指向正确的相对路径。
 
 ## 00304020 找不到源路径
 
@@ -611,7 +611,7 @@ XXX is not exist, Failed to pack the tgz package.
 
 **错误描述**
 
-找不到名为XXX的文件或目录，无法成功打包.tgz 文件。
+找不到名为XXX的文件或目录，无法成功打包.tgz文件。
 
 **可能原因**
 

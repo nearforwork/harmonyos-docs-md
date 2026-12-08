@@ -11,5 +11,5 @@ CodeGenie提供智能AI能力对框选的代码片段进行逐条解释，总结
 
 选中.ets文件或者.cpp文件中需要被解释的代码行或代码片段，右键选择**CodeGenie > Explain Code**，开始解读当前代码内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/clev2q_TTmaNUpcQzpZ7ow/zh-cn_image_0000002792862536.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=2895403A250FDCB7EC3C8CE57CFA758DD520D6A659CBAAB1A0B523914989C2E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/CRR1BqyGSPqEIQd0_qOA-w/zh-cn_image_0000002792862536.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DCEAE347E06565F08E68988C36CD8B1CBE7D9C062717E36BBDCAD52BD8CF2C0)
 

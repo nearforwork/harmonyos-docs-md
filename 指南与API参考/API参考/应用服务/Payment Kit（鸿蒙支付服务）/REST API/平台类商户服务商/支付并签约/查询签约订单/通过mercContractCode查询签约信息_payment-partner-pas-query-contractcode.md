@@ -1,16 +1,16 @@
 # 通过mercContractCode查询签约信息
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 开发者可以调用此接口来查询所有通过华为支付签约成功的详细信息。
 
 ## 场景描述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 存在签约关系前提下，开发者可以通过该接口查看某笔签约信息，也可以通过主动查询签约状态用以完成下一步的业务逻辑，常见的使用场景：
 
@@ -20,7 +20,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS GET
 
@@ -36,7 +36,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -53,7 +53,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 GET /api/v1/partner/contract/sign/merc-contracts/{mercContractCode} HTTP/1.1
@@ -63,7 +63,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -94,7 +94,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151026422776499","time":
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK
@@ -113,7 +113,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)。
 

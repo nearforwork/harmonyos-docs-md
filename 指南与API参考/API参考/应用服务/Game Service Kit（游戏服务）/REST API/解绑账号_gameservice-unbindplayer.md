@@ -1,16 +1,16 @@
 # 解绑账号
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 调用此接口可以解绑游戏官方账号与华为teamPlayerId的绑定关系。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 玩家选择华为账号登录游戏后，游戏会绑定游戏官方账号与华为teamPlayerId。
 
@@ -18,7 +18,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 * **承载协议**：HTTPS POST
 
@@ -33,7 +33,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **body参数**
 
@@ -48,7 +48,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 POST /gameservice/api/gbClientApi HTTP/1.1
@@ -60,7 +60,7 @@ method=external.hms.gs.player.unbindPlayer&appId=135***568&cpId=123***21f&teamPl
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |参数|是否必选|类型|描述|
 |:------|:---|:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -69,7 +69,7 @@ method=external.hms.gs.player.unbindPlayer&appId=135***568&cpId=123***21f&teamPl
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 HTTP/1.1 200 OK
@@ -81,7 +81,7 @@ Content-Type: application/json;charset=UTF-8
 
 ## 签名机制
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 为了确保HTTPS传输的安全性，防止请求参数被篡改，应用需要在调用接口时携带请求参数的签名字符串，用于华为服务器对请求参数进行校验。签名字符串的生成规则如下所示：
 

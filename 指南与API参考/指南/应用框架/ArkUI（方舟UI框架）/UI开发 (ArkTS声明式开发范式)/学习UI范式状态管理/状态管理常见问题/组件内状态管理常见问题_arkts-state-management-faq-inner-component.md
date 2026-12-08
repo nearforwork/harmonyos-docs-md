@@ -799,7 +799,7 @@ struct Index {
 
 直接操作状态变量，三次触发计算函数，运行[耗时](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-inspector-profiler#trace调试能力)结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Z2ThYeGlSb-qNOinPGxTyg/zh-cn_image_0000002798151032.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9F7D847F323056D53D326BD60FC4EC544CE2C4ACD463D6A7A9138CD1DD79D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/S-WmY_m-SyWtV0AvyoHt7w/zh-cn_image_0000002801306452.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A711AEBF6868538B1A4B704E587298E55380E763CDBD4819010AAE3B67BC444)
 
 【正例】
 
@@ -846,7 +846,7 @@ struct Index {
 
 使用临时变量取代状态变量的计算，三次触发计算函数，运行耗时结果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/gjpXWOHNRPqwNudDr9K5Kg/zh-cn_image_0000002797991102.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B8AA6FEE75729FCE3A33033D6D1BC20C8DBB6B59812069163E2EB4132BD4BC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/61h0aEZlREqYNHsZR-2Gxw/zh-cn_image_0000002801146510.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=3444C64E3FD47E02CD287742D3B488A01792BDCF58D55C4149A90FA5D3EC24AD)
 
 【总结】
 
@@ -1000,7 +1000,7 @@ struct MyComponent {
 
 上述代码运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/nTPOgk9IT1O7OKouu0y_-g/zh-cn_image_0000002826630973.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=47BC9E600F528A42182F31F2044D1644F7CA37668B94693BB5A5F0CEEDB2BA84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/at5f5wk4TjG27kpr1uRYuQ/zh-cn_image_0000002829706367.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=68958F39EE8D75137E2185F7AAEAB402B35A3BCD520AE85E45AC0886C8A0DAE5)
 
 可以观察到在点击更改message之后，图片"闪烁"了一下，同时输出了组件的onAppear日志，这说明组件进行了重建。这是因为在更改message之后，导致LazyForEach中这一项的key值发生了变化，使得LazyForEach在reloadData的时候将这一项ListItem进行了重建。Text组件仅仅更改显示的内容却发生了重建，而不是更新。而尽管Image组件没有需要重新绘制的内容，但是因为触发LazyForEach的重建，会使得同样位于ListItem下的Image组件重新创建。
 
@@ -1149,7 +1149,7 @@ struct ChildComponent {
 
 上述代码运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/VeqGYqbQQmaSIoveYxx8IQ/zh-cn_image_0000002826511031.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=45BA900575FBFC500A9D85E4E8A24D2830D297AF8F8D5193BC89E10900C5265C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/nVnbteu-TDuoRO7j8r9EGg/zh-cn_image_0000002829746311.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BF89F8FB3E8856C249E8A0C70375A98CCFEC9B1BDFAFDDEFE41494567A8ABF2)
 
 可以观察到UI能够正常刷新，图片没有"闪烁"，且没有输出日志信息，说明没有对Text组件和Image组件进行重建。
 
@@ -1215,7 +1215,7 @@ struct Page {
 
 上述代码运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/-zNZNTTDTJ-A3kdyJdJQ6w/zh-cn_image_0000002798151034.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=A19166A3E4CDC0D5F62906F051F3945F694BD677BFC5C2AA181806F41EC57743)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/6P79kX0JQuqxBlNV4acTnw/zh-cn_image_0000002801306454.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C42129889CC47D19AE845E9835BCB80FACA27A6D4FDB44633099AD48E7C1DE)
 
 由于ForEach中生成的item是一个常量，因此当点击改变item中的内容时，没有办法观测到UI刷新，尽管日志表明item的值已改变（这体现在打印了"change font size"的日志）。因此，需要使用自定义组件，配合@ObjectLink来实现观测的能力。
 
@@ -1284,7 +1284,7 @@ struct Page {
 
 上述代码的运行效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/T84O1XRtTb2_ZR9ktFzLTw/zh-cn_image_0000002797991104.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=895DE931B2F548348783DA3A14DCCEC8102FB9563FA9CDEDDF0753891CF7E800)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/H2MOWy_fQ9GfFO0MU1eICA/zh-cn_image_0000002801146512.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B9B108036515D8234258647F94AB027B2E36229CD7A50FE7219F9B4F5125AAF)
 
 使用@ObjectLink接受传入的item后，使得TextComponent组件内的textStyle变量具有了被观测的能力。在父组件更改styleList中的值时，由于@ObjectLink是引用传递，所以会观测到styleList每一个数据项的地址指向的对应item的fontSize的值被改变，因此触发UI的刷新。
 

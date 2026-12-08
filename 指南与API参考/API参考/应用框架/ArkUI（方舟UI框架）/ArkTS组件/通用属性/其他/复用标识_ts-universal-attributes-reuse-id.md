@@ -1,6 +1,6 @@
 # 复用标识
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reuseId用于标记自定义组件的复用组，当组件回收复用时，复用框架将根据组件的reuseId划分组件的复用组。通过为不同布局或类型的组件设置不同的reuseId，可避免组件被错误复用，实现更精准的复用匹配，提升复用效率，适用于同一自定义组件存在多种布局形态的场景。
 > 说明
@@ -11,7 +11,7 @@ reuseId用于标记自定义组件的复用组，当组件回收复用时，复�
 
 ## reuseId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reuseId(id: string): T
 
@@ -40,7 +40,7 @@ reuseId(id: string): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过reuseId标识自定义组件的复用组。
 

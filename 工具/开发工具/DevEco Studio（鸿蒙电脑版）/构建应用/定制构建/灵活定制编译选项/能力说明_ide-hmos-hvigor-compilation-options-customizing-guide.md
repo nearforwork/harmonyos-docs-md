@@ -1,14 +1,14 @@
 # 能力说明
 
-Hvigor支持灵活定制构建模式，当您创建新工程时，鸿蒙电脑DevEco Studio会自动创建"debug" 、"release"和"test" 构建模式。"test"模式虽然没有出现在工程级build-profile.json5配置文件中，但是用测试框架开启测试时，会自动使用"test"构建模式。
+Hvigor支持灵活定制构建模式，当您创建新工程时，鸿蒙电脑DevEco Studio会自动创建debug、release和test构建模式。test模式虽然没有出现在工程级build-profile.json5配置文件中，但是用测试框架开启测试时，会自动使用test构建模式。
 
 ## 指定构建模式
 
 ### 界面设置
 
-DevEco Studio支持界面配置构建模式，点击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/mxpTE1SXSUGQ8DvGtolscA/zh-cn_image_0000002792001300.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=69E143A49651301A0A5652AED4468FDFD8DA66596F15008803CFBD89692D59F5)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/oEJ_H5lgRna-xPZ1IATLCA/zh-cn_image_0000002820681261.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF60E02CF2897F9D4F6390F6C6C9AD91A54AB0B97E999C38764986D1A45F434)，选择**Product配置**：
+DevEco Studio支持界面配置构建模式，点击界面上方![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/HhzaDnJkSWW6UTxQQo4h4A/zh-cn_image_0000002827191031.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=90045D2A7D3C1F8A4206D2444C8158AE0813D3BF1C0C4DBFC69A1EB662737A10)右侧的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/cU7fpxtSQH-W0OOCbQh3iQ/zh-cn_image_0000002827031077.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A0E4FCA92FBC21E5CFF7BA26A80F8DEBDB573A472E2EDB10895185259274546)，选择**Product配置**：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/aOxuC7p5R_2tHekYkYKbCQ/zh-cn_image_0000002791841324.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C90C65BF840FE48A3F97563EC6365C704FDAADF585E75A886876B3391EABF4D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/RvDeiCKbQ3y4gAnIoxjtKg/zh-cn_image_0000002798591188.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A037B2B93B6F9EEB1243510829B9E36B12184865E7E138BCD463C5B71ED2A76)
 
 内置两个选项：debug和release。
 
@@ -23,13 +23,13 @@ DevEco Studio支持界面配置构建模式，点击界面上方![](https://cont
 
 ### 命令行设置
 
-* 使用命令行参数-p buildMode指定构建模式，比如指定"release"模式，构建entry模块的HAP包：
+* 使用命令行参数-p buildMode指定构建模式，比如指定release模式，构建entry模块的HAP包：
 
   ```bash
   hvigorw --mode module -p product=default -p module=entry@default -p buildMode=release assembleHap
   ```
 
-* 使用命令行参数-p debuggable=true指定"debug"构建模式，-p debuggable=false指定"release"构建模式，比如指定"release"模式，构建entry模块的HAP包：
+* 使用命令行参数-p debuggable=true指定debug构建模式，-p debuggable=false指定release构建模式，比如指定release模式，构建entry模块的HAP包：
 
   ```bash
   hvigorw --mode module -p product=default -p module=entry@default -p debuggable=false assembleHap
@@ -86,5 +86,5 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/f9Ij7YDsTC-qk9TO3IBbRQ/zh-cn_image_0000002820721267.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=7947F7C18B3C334BE87F9947EC68F790076F89397B6E48B089C3232809856433)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/yd6AgP58QBOZ0qCoXJDr_w/zh-cn_image_0000002798751104.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCC20B8B9DB2472BCA861613792990FB0C6D39DA2A546646F69D74718C00A54A)
 

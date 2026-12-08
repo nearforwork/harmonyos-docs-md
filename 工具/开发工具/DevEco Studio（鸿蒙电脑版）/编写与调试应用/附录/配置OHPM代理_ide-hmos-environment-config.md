@@ -13,7 +13,7 @@
      ```
 
 
-   * **HTTP代理** ：代理服务器信息。其中，**主机名** 为代理服务器主机名或IP地址如下，**端口号** 为代理服务器对应的端口号。如果需要配置账号密码，请使用如下格式进行配置：
+   * **HTTP代理** ：代理服务器信息。其中，**主机名** 为代理服务器主机名或IP地址，**端口号** 为代理服务器对应的端口号。如果需要配置账号密码，请使用如下格式进行配置：
 
      ```screen
      http://user:password@proxy.proxyserver.com
@@ -23,14 +23,14 @@
 
    填写并勾选以上信息后，点击确认。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/-3RVVGhvRLaQbFs4aeEelA/zh-cn_image_0000002792001076.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=478241402D4D867696A5554A18F65A84EF8B000D6749745EB949C9126308C4A0 "点击放大")
-3. 代理配置完成后，点击底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/lJpQqotZTf-WZ-TNbpEh8w/zh-cn_image_0000002791841102.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=E49FACE4563C0C3E610D7974C62D278A31C0955082B391C0FEFB11DC4A558E82)终端图标，可执行如下命令验证代理是否配置成功。执行结果如下图所示，则说明代理设置成功。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/woBmNy6SSB-BVKl4oj-t6g/zh-cn_image_0000002827190903.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C904AC152DF90501124B27603A087A59E2DA49939F2E1DCE79FB70174E0461 "单击放大")
+3. 代理配置完成后，点击底部![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/amF0Rk6KQrGkOwWdZUcQ2A/zh-cn_image_0000002798750978.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=41CF03744724B8DEEAD9ECBF909AC85061AEE66BBD7A2FEE908FE48390B97BFA)终端图标，可执行如下命令验证代理是否配置成功。执行结果如下图所示，则说明代理设置成功。
 
    ```screen
    ohpm info @ohos/lottie
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/oSzb4jpYQ3mnioJbx2-yXQ/zh-cn_image_0000002820721045.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=165F51A66F58C671370917C5B115FA75AFDBBE56290C96154EECCBF8978EF8F1 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/dWcfzcmbRbuNQle5ZhQ8-g/zh-cn_image_0000002798591060.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=B60CB1595BCFD3026192B226E7184B2960346403A03BD61648EA04D3EE39DE00 "单击放大")
 
 > 说明
 >
@@ -79,5 +79,5 @@
 
    执行结果如下图所示，则说明代理设置成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/T6EH0A9cQFWuhGe3PUXDHg/zh-cn_image_0000002820721043.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC0DA503F9FE5CFE51583C5FD755465F55E218101D21CB36B56C8B00AA0EBAA8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/bu8PlQOSSpSeS9ReanTHVQ/zh-cn_image_0000002827030949.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=4065B72FAE3F72818B600D514174FFD4420460C4677577C1B1AA18F71F4F3740)
 

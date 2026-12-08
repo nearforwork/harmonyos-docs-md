@@ -16,12 +16,12 @@
    >
    > 对于ArkTS工程，需勾选ARKTS下的扫描规则；对于C++工程，需勾选CPP下的扫描规则。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/KgNPxLQ4RymJ2_YTPC0xGw/zh-cn_image_0000002792862674.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A54BD770B2CA126DF62AF78C36657C221494E6BFBFC5429D2264E5BDCF745885 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/h4A9-yXvS9irwcYhH-6Buw/zh-cn_image_0000002792862674.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=232EF732A7CE83DCD8C1E693EB0352AE73362C122C4FBBB6E946E82D364B2895 "单击放大")
 
 2. 在菜单栏点击**Code > Code Scanner >** **Scan**，开始全量代码扫描。
 3. 扫描完成后，在底部工具面板查看检查结果。
 
    Severity统计了所有告警数量，点击**All** 、**Fatal** 、**Error** 、**Warn** 可分别查看对应告警级别的具体信息。点击**Filter by scene**下拉菜单，可以筛选不同规则的检查结果。单击告警文件可以查看告警信息和对应配置的规则。双击某条告警结果，可以跳转到对应代码缺陷位置；选中告警结果时，可以在右侧Execution Trace窗口查看告警原因和问题的来源到问题的发生点的可能的执行流。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/MmNuyUbNQged-Hy3OLySyw/zh-cn_image_0000002821742583.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A006D5221065F7775C97109B9FB0258E75FE8E97254B0742270B181E736878F4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/SJbN5zqJQpiKj28cUHrjsw/zh-cn_image_0000002821742583.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3AB7FC0316FCAF0BE3FFAF50677926A5EE5E2765E35C27A8F7AA44E91AFE08C)
 

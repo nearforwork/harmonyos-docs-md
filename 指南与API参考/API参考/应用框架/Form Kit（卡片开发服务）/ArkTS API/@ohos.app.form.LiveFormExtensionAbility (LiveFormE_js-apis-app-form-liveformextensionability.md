@@ -1,6 +1,6 @@
 # @ohos.app.form.LiveFormExtensionAbility (LiveFormExtensionAbility)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 LiveFormExtensionAbility（互动卡片扩展能力）模块提供互动卡片功能，包括接收创建和销毁互动卡片的通知等，继承自[ExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-extensionability)。
 > 说明
@@ -11,13 +11,13 @@ LiveFormExtensionAbility（互动卡片扩展能力）模块提供互动卡片�
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为保障系统安全性和稳定性，防止LiveFormExtensionAbility滥用系统资源，系统对其能力进行管控，不支持部分模块的引用，详情请参考[附录](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-liveformextensionability#附录)。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { LiveFormExtensionAbility } from '@kit.FormKit';
@@ -25,13 +25,13 @@ import { LiveFormExtensionAbility } from '@kit.FormKit';
 
 ## LiveFormExtensionAbility
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 互动卡片扩展类，用于实现互动卡片的提供方功能。包含互动卡片提供方接收创建和销毁互动卡片的通知接口，开发者可在这些回调中实现卡片的初始化、数据绑定、资源清理等逻辑。[onLiveFormCreate](#onliveformcreate)在用户切换互动卡片状态为激活态时触发，用于初始化和数据绑定；[onLiveFormDestroy](#onliveformdestroy)在用户切换互动卡片状态为非激活态时触发，用于资源清理。两者形成完整的生命周期管理，应确保在create中分配的资源在destroy中正确释放。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -45,7 +45,7 @@ import { LiveFormExtensionAbility } from '@kit.FormKit';
 
 ### onLiveFormCreate
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onLiveFormCreate(liveFormInfo: LiveFormInfo, session: UIExtensionContentSession): void
 
@@ -87,7 +87,7 @@ export default class LiveFormExtAbility extends LiveFormExtensionAbility {
 
 ### onLiveFormDestroy
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onLiveFormDestroy(liveFormInfo: LiveFormInfo): void
 
@@ -121,7 +121,7 @@ export default class LiveFormExtAbility extends LiveFormExtensionAbility {
 
 ## LiveFormInfo
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 互动卡片信息。
 
@@ -139,7 +139,7 @@ export default class LiveFormExtAbility extends LiveFormExtensionAbility {
 
 ## 附录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 LiveFormExtensionAbility不支持以下模块的引用。
 

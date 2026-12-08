@@ -1,6 +1,6 @@
 # OH_AVMediaSourceLoadingRequest
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_AVMediaSourceLoadingRequest OH_AVMediaSourceLoadingRequest
@@ -8,7 +8,7 @@ typedef struct OH_AVMediaSourceLoadingRequest OH_AVMediaSourceLoadingRequest
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 加载请求对象，用于表示媒体资源的加载请求，应用通过该对象获取所请求资源的位置。
 

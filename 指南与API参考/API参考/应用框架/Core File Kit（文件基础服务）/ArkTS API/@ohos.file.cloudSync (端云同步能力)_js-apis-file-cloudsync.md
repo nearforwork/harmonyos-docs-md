@@ -1,6 +1,6 @@
 # @ohos.file.cloudSync (端云同步能力)
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 该模块向应用提供端云同步能力，包括启动/停止端云同步以及启动/停止原图下载功能。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```ts
 import { cloudSync } from '@kit.CoreFileKit';
@@ -17,7 +17,7 @@ import { cloudSync } from '@kit.CoreFileKit';
 
 ## SyncState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 端云同步状态，为枚举类型。
 > 说明
@@ -37,7 +37,7 @@ import { cloudSync } from '@kit.CoreFileKit';
 
 ## ErrorType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 端云同步失败类型，为枚举类型。
 
@@ -62,13 +62,13 @@ import { cloudSync } from '@kit.CoreFileKit';
 
 ## SyncProgress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 端云同步过程。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **系统能力**：SystemCapability.FileManagement.DistributedFileService.CloudSync.Core
 
@@ -79,7 +79,7 @@ import { cloudSync } from '@kit.CoreFileKit';
 
 ## State^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 云文件下载状态，为枚举类型。
 
@@ -94,13 +94,13 @@ import { cloudSync } from '@kit.CoreFileKit';
 
 ## DownloadProgress^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 云文件下载过程。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **系统能力**：SystemCapability.FileManagement.DistributedFileService.CloudSync.Core
 
@@ -114,7 +114,7 @@ import { cloudSync } from '@kit.CoreFileKit';
 
 ## FileSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 云盘同步对象，用于支撑文件管理器应用完成云盘文件的端云同步流程。在使用前，需要先创建FileSync实例。
 
@@ -122,7 +122,7 @@ import { cloudSync } from '@kit.CoreFileKit';
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 constructor()
 
@@ -146,7 +146,7 @@ let fileSync = new cloudSync.FileSync()
 
 ### on('progress')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 on(event: 'progress', callback: Callback<SyncProgress>): void
 
@@ -185,7 +185,7 @@ fileSync.on('progress', callback);
 
 ### off('progress')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 off(event: 'progress', callback?: Callback<SyncProgress>): void
 
@@ -225,7 +225,7 @@ fileSync.off('progress', callback);
 
 ### start^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 start(): Promise<void>
 
@@ -273,7 +273,7 @@ fileSync.start().then(() => {
 
 ### start^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 start(callback: AsyncCallback<void>): void
 
@@ -317,7 +317,7 @@ fileSync.start((err: BusinessError) => {
 
 ### stop^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 stop(): Promise<void>
 
@@ -358,7 +358,7 @@ fileSync.stop().then(() => {
 
 ### stop^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -401,7 +401,7 @@ fileSync.stop((err: BusinessError) => {
 
 ### getLastSyncTime^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 getLastSyncTime(): Promise<number>
 
@@ -441,7 +441,7 @@ fileSync.getLastSyncTime().then((timeStamp: number) => {
 
 ### getLastSyncTime^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 getLastSyncTime(callback: AsyncCallback<number>): void
 
@@ -483,7 +483,7 @@ fileSync.getLastSyncTime((err: BusinessError, timeStamp: number) => {
 
 ## CloudFileCache^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 云盘文件缓存对象，用来支撑文件管理应用原文件下载流程。
 
@@ -491,7 +491,7 @@ fileSync.getLastSyncTime((err: BusinessError, timeStamp: number) => {
 
 ### constructor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 constructor()
 
@@ -515,7 +515,7 @@ let fileCache = new cloudSync.CloudFileCache();
 
 ### on('progress')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 on(event: 'progress', callback: Callback<DownloadProgress>): void
 
@@ -559,7 +559,7 @@ try {
 
 ### on('batchDownload')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 on(event: 'batchDownload', callback: Callback<MultiDownloadProgress>): void
 
@@ -608,7 +608,7 @@ try {
 
 ### off('progress')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 off(event: 'progress', callback?: Callback<DownloadProgress>): void
 
@@ -654,7 +654,7 @@ try {
 
 ### off('batchDownload')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 off(event: 'batchDownload', callback?: Callback<MultiDownloadProgress>): void
 
@@ -699,7 +699,7 @@ try {
 
 ### start^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 start(uri: string): Promise<void>
 
@@ -759,7 +759,7 @@ fileCache.start(uri).then(() => {
 
 ### start^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 start(uri: string, callback: AsyncCallback<void>): void
 
@@ -807,7 +807,7 @@ fileCache.start(uri, (err: BusinessError) => {
 
 ### startBatch^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 startBatch(uris: Array<string>, fileType?: DownloadFileType): Promise<number>
 
@@ -867,7 +867,7 @@ fileCache.startBatch(uriList, cloudSync.DownloadFileType.CONTENT).then((download
 
 ### stop^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 stop(uri: string, needClean?: boolean): Promise<void>
 
@@ -920,7 +920,7 @@ fileCache.stop(uri, true).then(() => {
 
 ### stop^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 stop(uri: string, callback: AsyncCallback<void>): void
 
@@ -969,7 +969,7 @@ fileCache.stop(uri, (err: BusinessError) => {
 
 ### stopBatch^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 stopBatch(downloadId: number, needClean?: boolean): Promise<void>
 
@@ -1029,7 +1029,7 @@ if (needStop && taskId > 0) {
 
 ### cleanFileCache^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 cleanFileCache(uri: string): void
 
@@ -1077,7 +1077,7 @@ try {
 
 ### cleanAllFileCache
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 cleanAllFileCache(): Promise<void>
 
@@ -1119,7 +1119,7 @@ fileCache.cleanAllFileCache().then(() => {
 
 ### getCachedTotalSize
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 getCachedTotalSize(): Promise<number>
 
@@ -1162,7 +1162,7 @@ fileCache.getCachedTotalSize().then((totalDownloadSize: number) => {
 
 ## DownloadErrorType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 端云下载错误类型，为枚举类型。
 
@@ -1179,7 +1179,7 @@ fileCache.getCachedTotalSize().then((totalDownloadSize: number) => {
 
 ## DownloadFileType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 云盘缓存文件类型的枚举。
 
@@ -1193,7 +1193,7 @@ fileCache.getCachedTotalSize().then((totalDownloadSize: number) => {
 
 ## FailedFileInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 云文件批量缓存失败列表及失败原因。
 
@@ -1206,13 +1206,13 @@ fileCache.getCachedTotalSize().then((totalDownloadSize: number) => {
 
 ## MultiDownloadProgress^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 云文件批量缓存的进度信息。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **系统能力**：SystemCapability.FileManagement.DistributedFileService.CloudSync.Core
 
@@ -1229,7 +1229,7 @@ fileCache.getCachedTotalSize().then((totalDownloadSize: number) => {
 
 ### getFailedFiles^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 getFailedFiles(): Array<FailedFileInfo>
 
@@ -1285,7 +1285,7 @@ fileCache.startBatch(uriList, cloudSync.DownloadFileType.CONTENT).then((download
 
 ### getSuccessfulFiles^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 getSuccessfulFiles(): Array<string>
 
@@ -1339,7 +1339,7 @@ fileCache.startBatch(uriList, cloudSync.DownloadFileType.CONTENT).then((download
 
 ## cloudSync.registerChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 registerChange(uri: string, recursion: boolean, callback: Callback<ChangeData>): void
 
@@ -1388,7 +1388,7 @@ cloudSync.unregisterChange(uri);
 
 ## cloudSync.unregisterChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 unregisterChange(uri: string): void
 
@@ -1435,7 +1435,7 @@ cloudSync.unregisterChange(uri);
 
 ## NotifyType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 数据变更通知类型。
 
@@ -1450,7 +1450,7 @@ cloudSync.unregisterChange(uri);
 
 ## ChangeData^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 定义变更数据。
 
@@ -1464,13 +1464,13 @@ cloudSync.unregisterChange(uri);
 
 ## HistoryVersion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 端云文件历史版本信息，调用端云文件版本管理类[FileVersion](#fileversion20)的[gethistoryversionlist](#gethistoryversionlist20)方法时，历史版本列表中的属性。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **系统能力**：SystemCapability.FileManagement.DistributedFileService.CloudSync.Core
 
@@ -1499,13 +1499,13 @@ cloudSync.unregisterChange(uri);
 
 ## VersionDownloadProgress^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 历史版本文件下载状态和进度信息，调用端云文件版本管理类[FileVersion](#fileversion20)的[downloadHistoryVersion](#downloadhistoryversion20)方法时，回调函数的入参类型。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **系统能力**：SystemCapability.FileManagement.DistributedFileService.CloudSync.Core
 
@@ -1517,13 +1517,13 @@ cloudSync.unregisterChange(uri);
 
 ## FileVersion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 端云文件版本管理类。支持对端云文件的历史版本进行管理，提供获取文件历史版本信息列表的能力，通过历史版本信息，可将历史版本下载到本地；并提供历史版本文件替换当前本地文件的能力，针对版本冲突，提供查询冲突标志，解除冲突标志的能力。
 
 ### constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 constructor()
 
@@ -1547,7 +1547,7 @@ let fileVersion = new cloudSync.FileVersion();
 
 ### getHistoryVersionList^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 getHistoryVersionList(uri: string, versionNumLimit: number): Promise<Array<HistoryVersion>>
 
@@ -1610,7 +1610,7 @@ fileVersion.getHistoryVersionList(uri, limit).then((versionList: Array<cloudSync
 
 ### downloadHistoryVersion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 downloadHistoryVersion(uri: string, versionId: string, callback: Callback<[VersionDownloadProgress](#versiondownloadprogress20)>): Promise<string>
 
@@ -1678,7 +1678,7 @@ fileVersion.downloadHistoryVersion(uri, versionId, callback).then((fileUri: stri
 
 ### replaceFileWithHistoryVersion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 replaceFileWithHistoryVersion(originalUri: string, versionUri: string): Promise<void>
 
@@ -1754,7 +1754,7 @@ fileVersion.replaceFileWithHistoryVersion(uri, versionUri).then(() => {
 
 ### isFileConflict^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 isFileConflict(uri: string): Promise<boolean>
 
@@ -1810,7 +1810,7 @@ fileVersion.isFileConflict(uri).then((isConflict: boolean) => {
 
 ### clearFileConflict^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 clearFileConflict(uri: string): Promise<void>
 
@@ -1871,7 +1871,7 @@ fileVersion.clearFileConflict(uri).then(() => {
 
 ## cloudSync.getCoreFileSyncState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 getCoreFileSyncState(uri: string): FileState
 
@@ -1925,7 +1925,7 @@ try {
 
 ## FileState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+
 
 端云文件同步状态，为枚举类型。
 

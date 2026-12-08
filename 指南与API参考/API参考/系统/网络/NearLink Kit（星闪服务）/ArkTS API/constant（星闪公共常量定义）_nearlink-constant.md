@@ -1,6 +1,6 @@
 # constant（星闪公共常量定义）
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块提供了共用的一些常量定义。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { constant } from '@kit.NearLinkKit';
@@ -16,7 +16,7 @@ import { constant } from '@kit.NearLinkKit';
 
 ## PairingState
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 表示和远端设备的配对状态，为枚举值。
 
@@ -34,7 +34,7 @@ import { constant } from '@kit.NearLinkKit';
 
 ## ConnectionState
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 表示和远端设备的连接状态，为枚举值。
 
@@ -53,7 +53,7 @@ import { constant } from '@kit.NearLinkKit';
 
 ## DeviceClass
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 表示设备类型，为枚举值。
 
@@ -121,7 +121,7 @@ import { constant } from '@kit.NearLinkKit';
 
 ## AcbState
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 表示和远端设备的逻辑链路连接状态，为枚举值。
 

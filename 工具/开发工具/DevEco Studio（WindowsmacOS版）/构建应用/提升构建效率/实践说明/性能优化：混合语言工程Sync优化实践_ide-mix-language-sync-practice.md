@@ -15,7 +15,7 @@
 
    **开启方式：** 点击**File >** **Settings** （macOS为**DevEco Studio > Preferences/Settings** ）**> Build, Execution, Deployment > Build Tools > Hvigor** ，勾选**Enable ohpm execution by hvigor**。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/5ngpRmplR3qKWT65GPzxBA/zh-cn_image_0000002821743845.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E8C4170A442B7F446E2CA4F0527B8BBB318EDC352846954655CDFD7DF1464B3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/frpWybZxTLOfqXhsKHma3w/zh-cn_image_0000002821743845.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=57C337858068646BD2675EA88E3195134658A1BAD4A17F4C00AA2D508F20DDAA)
 
 ## 优化措施二：启用C++并行同步编译
 
@@ -27,9 +27,9 @@
 
 开启后，根据模块之间是否有依赖关系，分为以下两种场景。
 
-* 场景一：多个C++模块之间无依赖关系，则是并行编译，构建窗口中只有一个syncNative的Tab页，对应了多个模块的编译日志，如下所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/0dqbi_n2RJ-3gPoY-z9ftA/zh-cn_image_0000002793023902.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=D35B1D643943E1663992DC9A0B78AB9147D15A613A61E1F2BE2E8C7FB6D9B54C)
+* 场景一：多个C++模块之间无依赖关系，则是并行编译，构建窗口中只有一个syncNative的Tab页，对应了多个模块的编译日志，如下所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/rAEp8_pWQI-F4in5LatOZQ/zh-cn_image_0000002793023902.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCD8A34C2ADEFED89BEC7A84A25B9364723767009E250652E332BD6A0B03F869)
 
-* 场景二：多个C++模块之间有依赖关系，比如entry依赖hsp1，hsp1依赖hsp，hsp依赖har和har1模块，则会先执行被依赖的模块，如下所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/4wxd6rj6QxGkjsXRC1l2nw/zh-cn_image_0000002793023900.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B99A65D7A0067D7C3D48AB8EE7C629D39B80C69E69475673A8B7CA22F40924B3)
+* 场景二：多个C++模块之间有依赖关系，比如entry依赖hsp1，hsp1依赖hsp，hsp依赖har和har1模块，则会先执行被依赖的模块，如下所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NDtrurwKT761p1fUBpKIUw/zh-cn_image_0000002793023900.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CE1A06146EB44EDC8AC99EC9EAF4447A707DB816C11AE439C7BBD5E17826048)
 
 **可能影响**：如果在hvigorfile.ts脚本的compileNative任务阶段有自定义插件或任务，开启开关后，由于compileNative任务不会被执行，会导致自定义插件或任务未执行。
 
@@ -54,7 +54,7 @@ add_library(MyProject SHARED ${PROJECT_SOURCE})
 
 从26.0.0版本开始，新增Refresh C++ Project功能，允许开发者主动触发CMake重新配置项目，确保动态生成的源码列表与当前文件系统状态同步。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/mdp0PajlSsCHto85ArK8mA/zh-cn_image_0000002821823849.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=791C0CDCF2EF0B05411919D2A3E1FE1E6A5527C1AE2826DC64BBFEF9F19CE1A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/D5GPE_EnQ0yndVA65xW6ow/zh-cn_image_0000002821823849.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A0CB1CE70C890FD4E9B19166EA34337E9543B930E9D8A3238481FD26C0A6B0)
 
 ## 优化措施四：修改代码索引模式
 

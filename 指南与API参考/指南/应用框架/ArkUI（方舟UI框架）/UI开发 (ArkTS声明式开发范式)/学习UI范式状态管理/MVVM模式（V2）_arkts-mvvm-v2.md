@@ -990,7 +990,7 @@ struct TodoList {
 
 ### 效果图展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/7gKC_F3vSHag7xAYO974vA/zh-cn_image_0000002798150894.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=6261E6E8A3A11EDC9FCEA3D8DC2AAFC687CCCB063F09D41783E82A3F55748E25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/g7GZ-Xp7ThSn2HI8xnZc0g/zh-cn_image_0000002801306314.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=D735B2518FE3964D8E045C2873CBA03C0657E1C5927894CEE40B4A7C13F63C01)
 
 ## 重构代码以符合MVVM架构
 

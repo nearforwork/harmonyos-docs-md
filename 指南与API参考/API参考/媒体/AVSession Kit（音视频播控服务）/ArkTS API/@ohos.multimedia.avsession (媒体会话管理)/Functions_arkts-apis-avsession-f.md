@@ -1,6 +1,6 @@
 # Functions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { avSession } from '@kit.AVSessionKit';
@@ -16,7 +16,7 @@ import { avSession } from '@kit.AVSessionKit';
 
 ## avSession.createAVSession^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVSession(context: Context, tag: string, type: AVSessionType): Promise<AVSession>
 
@@ -86,7 +86,7 @@ struct Index {
 
 ## avSession.createAVSession^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVSession(context: Context, tag: string, type: AVSessionType, callback: AsyncCallback<AVSession>): void
 
@@ -154,7 +154,7 @@ struct Index {
 
 ## avSession.getAVSession^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getAVSession(context: Context): Promise<AVSession>
 
@@ -222,7 +222,7 @@ struct Index {
 
 ## avSession.getAllSessionDescriptors^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getAllSessionDescriptors(): Promise<Array<Readonly<AVSessionDescriptor>>>
 
@@ -280,7 +280,7 @@ struct Index {
 
 ## avSession.createController^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 createController(sessionId: string): Promise<AVSessionController>
 
@@ -346,7 +346,7 @@ struct Index {
 
 ## avSession.onSessionCreate^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onSessionCreate(callback: Callback<AVSessionDescriptor>): void
 
@@ -400,7 +400,7 @@ struct Index {
 
 ## avSession.onSessionDestroy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onSessionDestroy(callback: Callback<AVSessionDescriptor>): void
 
@@ -451,7 +451,7 @@ struct Index {
 
 ## avSession.onTopSessionChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onTopSessionChange(callback: Callback<AVSessionDescriptor>): void
 
@@ -504,7 +504,7 @@ struct Index {
 
 ## avSession.offSessionCreate^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offSessionCreate(callback?: Callback<AVSessionDescriptor>): void
 
@@ -555,7 +555,7 @@ struct Index {
 
 ## avSession.offSessionDestroy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offSessionDestroy(callback?: Callback<AVSessionDescriptor>): void
 
@@ -606,7 +606,7 @@ struct Index {
 
 ## avSession.offTopSessionChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offTopSessionChange(callback?: Callback<AVSessionDescriptor>): void
 
@@ -657,7 +657,7 @@ struct Index {
 
 ## avSession.isDesktopLyricSupported^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isDesktopLyricSupported(): Promise<boolean>
 

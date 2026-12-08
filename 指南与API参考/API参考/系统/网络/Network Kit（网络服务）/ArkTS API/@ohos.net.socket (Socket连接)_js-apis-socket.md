@@ -1,6 +1,6 @@
 # @ohos.net.socket (Socket连接)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供利用Socket进行数据传输的能力，支持TCPSocket、UDPSocket、WebSocket和TLSSocket。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { socket } from '@kit.NetworkKit';
@@ -19,7 +19,7 @@ import { socket } from '@kit.NetworkKit';
 
 ## socket.constructUDPSocketInstance
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructUDPSocketInstance(): UDPSocket
 
@@ -42,13 +42,13 @@ let udp: socket.UDPSocket = socket.constructUDPSocketInstance();
 
 ## UDPSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UDPSocket连接。在调用UDPSocket的方法前，需要先通过[socket.constructUDPSocketInstance](#socketconstructudpsocketinstance)创建UDPSocket对象。
 
 ### bind
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bind(address: NetAddress, callback: AsyncCallback<void>): void
 
@@ -96,7 +96,7 @@ udp.bind(bindAddr, (err: BusinessError) => {
 
 ### bind
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bind(address: NetAddress): Promise<void>
 
@@ -147,7 +147,7 @@ udp.bind(bindAddr).then(() => {
 
 ### send
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(options: UDPSendOptions, callback: AsyncCallback<void>): void
 
@@ -266,7 +266,7 @@ udp.send(sendOptions, (err: BusinessError) => {
 
 ### send
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(options: UDPSendOptions): Promise<void>
 
@@ -384,7 +384,7 @@ udp.send(sendOptions).then(() => {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(callback: AsyncCallback<void>): void
 
@@ -426,7 +426,7 @@ udp.close((err: BusinessError) => {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): Promise<void>
 
@@ -466,7 +466,7 @@ udp.close().then(() => {
 
 ### getState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(callback: AsyncCallback<SocketStateBase>): void
 
@@ -522,7 +522,7 @@ udp.bind(bindAddr, (err: BusinessError) => {
 
 ### getState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): Promise<SocketStateBase>
 
@@ -576,7 +576,7 @@ udp.bind(bindAddr, (err: BusinessError) => {
 
 ### getSocketFd^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSocketFd(): Promise<number>
 
@@ -631,7 +631,7 @@ udp.bind(bindAddr)
 
 ### setExtraOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: UDPExtraOptions, callback: AsyncCallback<void>): void
 
@@ -697,7 +697,7 @@ udp.bind(bindAddr, (err: BusinessError) => {
 
 ### setExtraOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: UDPExtraOptions): Promise<void>
 
@@ -766,7 +766,7 @@ udp.bind(bindAddr, (err: BusinessError) => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<NetAddress>
 
@@ -819,7 +819,7 @@ udp.bind(bindAddr).then(() => {
 
 ### on('message')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'message', callback: Callback<SocketMessageInfo>): void
 
@@ -857,7 +857,7 @@ udp.on('message', (value: socket.SocketMessageInfo) => {
 
 ### off('message')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'message', callback?: Callback<SocketMessageInfo>): void
 
@@ -898,7 +898,7 @@ udp.off('message');
 
 ### on('listening' | 'close')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'listening' | 'close', callback: Callback<void>): void
 
@@ -930,7 +930,7 @@ udp.on('close', () => {
 
 ### off('listening' | 'close')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'listening' | 'close', callback?: Callback<void>): void
 
@@ -970,7 +970,7 @@ udp.off('close');
 
 ### on('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -999,7 +999,7 @@ udp.on('error', (err: BusinessError) => {
 
 ### off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -1032,7 +1032,7 @@ udp.off('error');
 
 ## NetAddress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 目标地址信息。
 
@@ -1046,7 +1046,7 @@ udp.off('error');
 
 ## ProxyOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Socket代理信息。
 
@@ -1061,7 +1061,7 @@ Socket代理信息。
 
 ## ProxyTypes^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Socket代理类型。
 
@@ -1074,7 +1074,7 @@ Socket代理类型。
 
 ## UDPSendOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UDPSocket发送参数。
 
@@ -1088,7 +1088,7 @@ UDPSocket发送参数。
 
 ## UDPExtraOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UDPSocket连接的其他属性。继承自[ExtraOptionsBase](#extraoptionsbase)。
 
@@ -1100,7 +1100,7 @@ UDPSocket连接的其他属性。继承自[ExtraOptionsBase](#extraoptionsbase)�
 
 ## SocketMessageInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 socket连接信息
 
@@ -1113,7 +1113,7 @@ socket连接信息
 
 ## SocketStateBase
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Socket的状态信息。
 
@@ -1127,7 +1127,7 @@ Socket的状态信息。
 
 ## SocketRemoteInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Socket的连接信息。
 
@@ -1142,7 +1142,7 @@ Socket的连接信息。
 
 ## UDP 错误码说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 UDP 其余错误码映射形式为：2301000 + Linux内核错误码。
 
@@ -1150,7 +1150,7 @@ UDP 其余错误码映射形式为：2301000 + Linux内核错误码。
 
 ## socket.constructMulticastSocketInstance^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructMulticastSocketInstance(): MulticastSocket
 
@@ -1173,13 +1173,13 @@ let multicast: socket.MulticastSocket = socket.constructMulticastSocketInstance(
 
 ## MulticastSocket^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 MulticastSocket连接。在调用MulticastSocket的方法前，需要先通过[socket.constructMulticastSocketInstance](#socketconstructmulticastsocketinstance11)创建MulticastSocket对象。
 
 ### setReuseAddress
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setReuseAddress(reuse: boolean): void
 
@@ -1230,7 +1230,7 @@ try {
 
 ### addMembership^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addMembership(multicastAddress: NetAddress, callback: AsyncCallback<void>): void
 
@@ -1285,7 +1285,7 @@ multicast.addMembership(addr, (err: Object) => {
 
 ### addMembership^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addMembership(multicastAddress: NetAddress): Promise<void>
 
@@ -1342,7 +1342,7 @@ multicast.addMembership(addr).then(() => {
 
 ### dropMembership^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dropMembership(multicastAddress: NetAddress, callback: AsyncCallback<void>): void
 
@@ -1396,7 +1396,7 @@ multicast.dropMembership(addr, (err: Object) => {
 
 ### dropMembership^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dropMembership(multicastAddress: NetAddress): Promise<void>
 
@@ -1453,7 +1453,7 @@ multicast.dropMembership(addr).then(() => {
 
 ### setMulticastTTL^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMulticastTTL(ttl: number, callback: AsyncCallback<void>): void
 
@@ -1505,7 +1505,7 @@ multicast.setMulticastTTL(ttl, (err: Object) => {
 
 ### setMulticastTTL^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMulticastTTL(ttl: number): Promise<void>
 
@@ -1559,7 +1559,7 @@ multicast.setMulticastTTL(8).then(() => {
 
 ### getMulticastTTL^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMulticastTTL(callback: AsyncCallback<number>): void
 
@@ -1608,7 +1608,7 @@ multicast.getMulticastTTL((err: Object, value: Number) => {
 
 ### getMulticastTTL^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMulticastTTL(): Promise<number>
 
@@ -1655,7 +1655,7 @@ multicast.getMulticastTTL().then((value: Number) => {
 
 ### setLoopbackMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setLoopbackMode(flag: boolean, callback: AsyncCallback<void>): void
 
@@ -1703,7 +1703,7 @@ multicast.setLoopbackMode(false, (err: Object) => {
 
 ### setLoopbackMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setLoopbackMode(flag: boolean): Promise<void>
 
@@ -1754,7 +1754,7 @@ multicast.setLoopbackMode(false).then(() => {
 
 ### getLoopbackMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLoopbackMode(callback: AsyncCallback<boolean>): void
 
@@ -1801,7 +1801,7 @@ multicast.getLoopbackMode((err: Object, value: Boolean) => {
 
 ### getLoopbackMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLoopbackMode(): Promise<boolean>
 
@@ -1846,7 +1846,7 @@ multicast.getLoopbackMode().then((value: Boolean) => {
 
 ### getSocketFd^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSocketFd(): Promise<number>
 
@@ -1903,7 +1903,7 @@ multicast.bind(bindAddr)
 
 ## socket.constructTCPSocketInstance
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructTCPSocketInstance(): TCPSocket
 
@@ -1926,13 +1926,13 @@ let tcp: socket.TCPSocket = socket.constructTCPSocketInstance();
 
 ## TCPSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TCPSocket连接。在调用TCPSocket的方法前，需要先通过[socket.constructTCPSocketInstance](#socketconstructtcpsocketinstance)创建TCPSocket对象。
 
 ### bind
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bind(address: NetAddress, callback: AsyncCallback<void>): void
 
@@ -1987,7 +1987,7 @@ tcp.bind(bindAddr, (err: BusinessError) => {
 
 ### bind
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bind(address: NetAddress): Promise<void>
 
@@ -2045,7 +2045,7 @@ tcp.bind(bindAddr).then(() => {
 
 ### connect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(options: TCPConnectOptions, callback: AsyncCallback<void>): void
 
@@ -2143,7 +2143,7 @@ tcp.connect(tcpconnectoptions, (err: BusinessError) => {
 
 ### connect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(options: TCPConnectOptions): Promise<void>
 
@@ -2242,7 +2242,7 @@ tcp.connect(tcpconnectoptions).then(() => {
 
 ### send
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(options: TCPSendOptions, callback: AsyncCallback<void>): void
 
@@ -2303,7 +2303,7 @@ tcp.connect(tcpconnectoptions, () => {
 
 ### send
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(options: TCPSendOptions): Promise<void>
 
@@ -2367,7 +2367,7 @@ tcp.connect(tcpconnectoptions, () => {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(callback: AsyncCallback<void>): void
 
@@ -2410,7 +2410,7 @@ tcp.close((err: BusinessError) => {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): Promise<void>
 
@@ -2451,7 +2451,7 @@ tcp.close().then(() => {
 
 ### getRemoteAddress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteAddress(callback: AsyncCallback<NetAddress>): void
 
@@ -2507,7 +2507,7 @@ tcp.connect(tcpconnectoptions, () => {
 
 ### getRemoteAddress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteAddress(): Promise<NetAddress>
 
@@ -2563,7 +2563,7 @@ tcp.connect(tcpconnectoptions).then(() => {
 
 ### getState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(callback: AsyncCallback<SocketStateBase>): void
 
@@ -2619,7 +2619,7 @@ tcp.connect(tcpconnectoptions, () => {
 
 ### getState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): Promise<SocketStateBase>
 
@@ -2675,7 +2675,7 @@ tcp.connect(tcpconnectoptions).then(() => {
 
 ### getSocketFd^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSocketFd(callback: AsyncCallback<number>): void
 
@@ -2722,7 +2722,7 @@ tcp.getSocketFd((err: BusinessError, data: number) => {
 
 ### getSocketFd^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSocketFd(): Promise<number>
 
@@ -2768,7 +2768,7 @@ tcp.getSocketFd().then((data: number) => {
 
 ### setExtraOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: TCPExtraOptions, callback: AsyncCallback<void>): void
 
@@ -2843,7 +2843,7 @@ tcp.connect(tcpconnectoptions, () => {
 
 ### setExtraOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: TCPExtraOptions): Promise<void>
 
@@ -2921,7 +2921,7 @@ tcp.connect(tcpconnectoptions, () => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<NetAddress>
 
@@ -2973,7 +2973,7 @@ tcp.bind(bindAddr).then(() => {
 
 ### on('message')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'message', callback: Callback<SocketMessageInfo>): void
 
@@ -3010,7 +3010,7 @@ tcp.on('message', (value: socket.SocketMessageInfo) => {
 
 ### off('message')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'message', callback?: Callback<SocketMessageInfo>): void
 
@@ -3051,7 +3051,7 @@ tcp.off('message');
 
 ### on('connect' | 'close')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connect' | 'close', callback: Callback<void>): void
 
@@ -3083,7 +3083,7 @@ tcp.on('close', () => {
 
 ### off('connect' | 'close')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connect' | 'close', callback?: Callback<void>): void
 
@@ -3123,7 +3123,7 @@ tcp.off('close');
 
 ### on('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -3152,7 +3152,7 @@ tcp.on('error', (err: BusinessError) => {
 
 ### off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -3185,7 +3185,7 @@ tcp.off('error');
 
 ## TCPConnectOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TCPSocket连接的参数。
 
@@ -3199,7 +3199,7 @@ TCPSocket连接的参数。
 
 ## TCPSendOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TCPSocket发送请求的参数。
 
@@ -3212,7 +3212,7 @@ TCPSocket发送请求的参数。
 
 ## TCPExtraOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TCPSocket连接的其他属性。继承自[ExtraOptionsBase](#extraoptionsbase)。
 
@@ -3228,7 +3228,7 @@ TCPSocket连接的其他属性。继承自[ExtraOptionsBase](#extraoptionsbase)�
 
 ## socket.constructTCPSocketServerInstance^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructTCPSocketServerInstance(): TCPSocketServer
 
@@ -3251,13 +3251,13 @@ let tcpServer: socket.TCPSocketServer = socket.constructTCPSocketServerInstance(
 
 ## TCPSocketServer^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TCPSocketServer连接。在调用TCPSocketServer的方法前，需要先通过[socket.constructTCPSocketServerInstance](#socketconstructtcpsocketserverinstance10)创建TCPSocketServer对象。
 
 ### listen^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listen(address: NetAddress, callback: AsyncCallback<void>): void
 
@@ -3314,7 +3314,7 @@ tcpServer.listen(listenAddr, (err: BusinessError) => {
 
 ### listen^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listen(address: NetAddress): Promise<void>
 
@@ -3374,7 +3374,7 @@ tcpServer.listen(listenAddr).then(() => {
 
 ### getState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(callback: AsyncCallback<SocketStateBase>): void
 
@@ -3434,7 +3434,7 @@ tcpServer.getState((err: BusinessError, data: socket.SocketStateBase) => {
 
 ### getState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): Promise<SocketStateBase>
 
@@ -3491,7 +3491,7 @@ tcpServer.getState().then((data: socket.SocketStateBase) => {
 
 ### getSocketFd^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSocketFd(): Promise<number>
 
@@ -3546,7 +3546,7 @@ tcpServer.listen(listenAddr).then(() => {
 
 ### setExtraOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: TCPExtraOptions, callback: AsyncCallback<void>): void
 
@@ -3623,7 +3623,7 @@ tcpServer.setExtraOptions(tcpExtraOptions, (err: BusinessError) => {
 
 ### setExtraOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: TCPExtraOptions): Promise<void>
 
@@ -3704,7 +3704,7 @@ tcpServer.setExtraOptions(tcpExtraOptions).then(() => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<NetAddress>
 
@@ -3756,7 +3756,7 @@ tcpServer.listen(listenAddr).then(() => {
 
 ### on('connect')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connect', callback: Callback<TCPSocketConnection>): void
 
@@ -3809,7 +3809,7 @@ tcpServer.listen(listenAddr, (err: BusinessError) => {
 
 ### off('connect')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connect', callback?: Callback<TCPSocketConnection>): void
 
@@ -3863,7 +3863,7 @@ tcpServer.listen(listenAddr, (err: BusinessError) => {
 
 ### on('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -3916,7 +3916,7 @@ tcpServer.listen(listenAddr, (err: BusinessError) => {
 
 ### off('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -3970,7 +3970,7 @@ tcpServer.listen(listenAddr, (err: BusinessError) => {
 
 ### close^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 close(): Promise<void>
 
@@ -4025,7 +4025,7 @@ tcpServer.listen(listenAddr).then(() => {
 
 ## TCPSocketConnection^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TCPSocketConnection连接，即TCPSocket客户端与服务端的连接。在调用TCPSocketConnection的方法前，需要先获取TCPSocketConnection对象。
 > 说明
@@ -4036,7 +4036,7 @@ TCPSocketConnection连接，即TCPSocket客户端与服务端的连接。在调�
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------|:-----|:-|:-|:--------------------------|
@@ -4044,7 +4044,7 @@ TCPSocketConnection连接，即TCPSocket客户端与服务端的连接。在调�
 
 ### send^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(options: TCPSendOptions, callback: AsyncCallback<void>): void
 
@@ -4093,7 +4093,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### send^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(options: TCPSendOptions): Promise<void>
 
@@ -4150,7 +4150,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### close^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(callback: AsyncCallback<void>): void
 
@@ -4197,7 +4197,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### close^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): Promise<void>
 
@@ -4240,7 +4240,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### getRemoteAddress^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteAddress(callback: AsyncCallback<NetAddress>): void
 
@@ -4290,7 +4290,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### getRemoteAddress^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteAddress(): Promise<NetAddress>
 
@@ -4337,7 +4337,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<NetAddress>
 
@@ -4402,7 +4402,7 @@ tcpServer.listen(listenAddr, (err: BusinessError) => {
 
 ### getSocketFd^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSocketFd(): Promise<number>
 
@@ -4458,7 +4458,7 @@ tcpServer.listen(listenAddr, (err: BusinessError) => {
 
 ### on('message')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'message', callback: Callback<SocketMessageInfo>): void
 
@@ -4506,7 +4506,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### off('message')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'message', callback?: Callback<SocketMessageInfo>): void
 
@@ -4557,7 +4557,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### on('close')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'close', callback: Callback<void>): void
 
@@ -4596,7 +4596,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### off('close')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'close', callback?: Callback<void>): void
 
@@ -4638,7 +4638,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### on('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -4677,7 +4677,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ### off('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -4720,7 +4720,7 @@ tcpServer.on('connect', (client: socket.TCPSocketConnection) => {
 
 ## TCP 错误码说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 TCP 其余错误码映射形式为：2301000 + Linux内核错误码。
 
@@ -4728,7 +4728,7 @@ TCP 其余错误码映射形式为：2301000 + Linux内核错误码。
 
 ## socket.constructLocalSocketInstance^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructLocalSocketInstance(): LocalSocket
 
@@ -4751,13 +4751,13 @@ let client: socket.LocalSocket = socket.constructLocalSocketInstance();
 
 ## LocalSocket^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LocalSocket连接。在调用LocalSocket的方法前，需要先通过[socket.constructLocalSocketInstance](#socketconstructlocalsocketinstance11)创建LocalSocket对象。
 
 ### bind^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bind(address: LocalAddress): Promise<void>;
 
@@ -4817,7 +4817,7 @@ client.bind(address).then(() => {
 
 ### connect^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(options: LocalConnectOptions): Promise<void>
 
@@ -4880,7 +4880,7 @@ client.connect(connectOpt).then(() => {
 
 ### send^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(options: LocalSendOptions): Promise<void>
 
@@ -4948,7 +4948,7 @@ client.send(sendOpt).then(() => {
 
 ### close^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): Promise<void>
 
@@ -4986,7 +4986,7 @@ client.close().then(() => {
 
 ### getState^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): Promise<SocketStateBase>
 
@@ -5036,7 +5036,7 @@ client.connect(connectOpt).then(() => {
 
 ### getSocketFd^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSocketFd(): Promise<number>
 
@@ -5088,7 +5088,7 @@ client.getSocketFd().then((data: number) => {
 
 ### setExtraOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: ExtraOptionsBase): Promise<void>
 
@@ -5158,7 +5158,7 @@ client.connect(connectOpt).then(() => {
 
 ### getExtraOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtraOptions(): Promise<ExtraOptionsBase>;
 
@@ -5216,7 +5216,7 @@ client.connect(connectOpt).then(() => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<string>
 
@@ -5273,7 +5273,7 @@ client.bind(address).then(() => {
 
 ### on('message')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'message', callback: Callback<LocalSocketMessageInfo>): void
 
@@ -5315,7 +5315,7 @@ client.on('message', (value: socket.LocalSocketMessageInfo) => {
 
 ### off('message')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'message', callback?: Callback<LocalSocketMessageInfo>): void
 
@@ -5360,7 +5360,7 @@ client.off('message');
 
 ### on('connect')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connect', callback: Callback<void>): void
 
@@ -5396,7 +5396,7 @@ client.on('connect', () => {
 
 ### off('connect')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connect', callback?: Callback<void>): void
 
@@ -5436,7 +5436,7 @@ client.off('connect');
 
 ### on('close')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'close', callback: Callback<void>): void
 
@@ -5473,7 +5473,7 @@ client.on('close', callback);
 
 ### off('close')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'close', callback?: Callback<void>): void
 
@@ -5513,7 +5513,7 @@ client.off('close');
 
 ### on('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -5549,7 +5549,7 @@ client.on('error', (err: Object) => {
 
 ### off('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -5589,7 +5589,7 @@ client.off('error');
 
 ## LocalSocketMessageInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LocalSocket客户端与服务端通信时接收的数据。
 
@@ -5603,7 +5603,7 @@ LocalSocket客户端与服务端通信时接收的数据。
 
 ## LocalAddress^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LocalSocket本地套接字文件路径信息，在传入套接字路径进行绑定时，会在此路径下创建套接字文件。
 
@@ -5615,7 +5615,7 @@ LocalSocket本地套接字文件路径信息，在传入套接字路径进行绑
 
 ## LocalConnectOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LocalSocket客户端在连接服务端时传入的参数信息。
 
@@ -5628,7 +5628,7 @@ LocalSocket客户端在连接服务端时传入的参数信息。
 
 ## LocalSendOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LocalSocket发送请求的参数。
 
@@ -5641,7 +5641,7 @@ LocalSocket发送请求的参数。
 
 ## ExtraOptionsBase
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Socket套接字的基础属性。
 
@@ -5656,7 +5656,7 @@ Socket套接字的基础属性。
 
 ## socket.constructLocalSocketServerInstance^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructLocalSocketServerInstance(): LocalSocketServer
 
@@ -5679,13 +5679,13 @@ let server: socket.LocalSocketServer = socket.constructLocalSocketServerInstance
 
 ## LocalSocketServer^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LocalSocketServer类。在调用LocalSocketServer的方法前，需要先通过[socket.constructLocalSocketServerInstance](#socketconstructlocalsocketserverinstance11)创建LocalSocketServer对象。
 
 ### listen^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listen(address: LocalAddress): Promise<void>
 
@@ -5744,7 +5744,7 @@ server.listen(addr).then(() => {
 
 ### getState^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): Promise<SocketStateBase>
 
@@ -5791,7 +5791,7 @@ server.getState().then((data: socket.SocketStateBase) => {
 
 ### setExtraOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: ExtraOptionsBase): Promise<void>
 
@@ -5858,7 +5858,7 @@ server.setExtraOptions(options).then(() => {
 
 ### getExtraOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtraOptions(): Promise<ExtraOptionsBase>;
 
@@ -5912,7 +5912,7 @@ server.getExtraOptions().then((options: socket.ExtraOptionsBase) => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<string>
 
@@ -5969,7 +5969,7 @@ server.listen(listenAddr).then(() => {
 
 ### getSocketFd^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSocketFd(): Promise<number>
 
@@ -6018,7 +6018,7 @@ server.listen(listenAddr).then(() => {
 
 ### on('connect')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connect', callback: Callback<LocalSocketConnection>): void
 
@@ -6059,7 +6059,7 @@ server.on('connect', (connection: socket.LocalSocketConnection) => {
 
 ### off('connect')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connect', callback?: Callback<LocalSocketConnection>): void
 
@@ -6101,7 +6101,7 @@ server.off('connect');
 
 ### on('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -6140,7 +6140,7 @@ server.on('error', (err: Object) => {
 
 ### off('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -6180,7 +6180,7 @@ server.off('error');
 
 ### close^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 close(): Promise<void>
 
@@ -6236,7 +6236,7 @@ localserver.listen(addr).then(() => {
 
 ## LocalSocketConnection^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LocalSocketConnection连接，即LocalSocket客户端与服务端的会话连接。在调用LocalSocketConnection的方法前，需要先获取LocalSocketConnection对象。
 > 说明
@@ -6247,7 +6247,7 @@ LocalSocketConnection连接，即LocalSocket客户端与服务端的会话连接
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------|:-----|:-|:-|:-----------------|
@@ -6255,7 +6255,7 @@ LocalSocketConnection连接，即LocalSocket客户端与服务端的会话连接
 
 ### send^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(options: LocalSendOptions): Promise<void>
 
@@ -6308,7 +6308,7 @@ server.on('connect', (connection: socket.LocalSocketConnection) => {
 
 ### close^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): Promise<void>
 
@@ -6347,7 +6347,7 @@ server.on('connect', (connection: socket.LocalSocketConnection) => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<string>
 
@@ -6408,7 +6408,7 @@ server.listen(localAddr).then(() => {
 
 ### getSocketFd^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSocketFd(): Promise<number>
 
@@ -6458,7 +6458,7 @@ server.listen(listenAddr).then(() => {
 
 ### on('message')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'message', callback: Callback<LocalSocketMessageInfo>): void
 
@@ -6528,7 +6528,7 @@ struct Index {
 
 ### off('message')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'message', callback?: Callback<LocalSocketMessageInfo>): void
 
@@ -6576,7 +6576,7 @@ server.on('connect', (connection: socket.LocalSocketConnection) => {
 
 ### on('close')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'close', callback: Callback<void>): void
 
@@ -6614,7 +6614,7 @@ server.on('connect', (connection: socket.LocalSocketConnection) => {
 
 ### off('close')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'close', callback?: Callback<void>): void
 
@@ -6656,7 +6656,7 @@ server.on('connect', (connection: socket.LocalSocketConnection) => {
 
 ### on('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -6694,7 +6694,7 @@ server.on('connect', (connection: socket.LocalSocketConnection) => {
 
 ### off('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -6736,7 +6736,7 @@ server.on('connect', (connection: socket.LocalSocketConnection) => {
 
 ## LocalSocket 错误码说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 LocalSocket 错误码映射形式为：2301000 + Linux内核错误码。
 
@@ -6744,7 +6744,7 @@ LocalSocket 错误码映射形式为：2301000 + Linux内核错误码。
 
 ## socket.constructTLSSocketInstance^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructTLSSocketInstance(): TLSSocket
 
@@ -6768,7 +6768,7 @@ let tls: socket.TLSSocket = socket.constructTLSSocketInstance();
 
 ## socket.constructTLSSocketInstance^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructTLSSocketInstance(tcpSocket: TCPSocket): TLSSocket
 
@@ -6832,13 +6832,13 @@ tcp.connect(tcpconnectoptions, (err: BusinessError) => {
 
 ## TLSSocket^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TLSSocket连接。在调用TLSSocket的方法前，需要先通过[socket.constructTLSSocketInstance](#socketconstructtlssocketinstance9)创建TLSSocket对象。
 
 ### bind^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bind(address: NetAddress, callback: AsyncCallback<void>): void
 
@@ -6891,7 +6891,7 @@ tls.bind(bindAddr, (err: BusinessError) => {
 
 ### bind^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bind(address: NetAddress): Promise<void>
 
@@ -6947,7 +6947,7 @@ tls.bind(bindAddr).then(() => {
 
 ### getState^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(callback: AsyncCallback<SocketStateBase>): void
 
@@ -6999,7 +6999,7 @@ tls.getState((err: BusinessError, data: socket.SocketStateBase) => {
 
 ### getState^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): Promise<SocketStateBase>
 
@@ -7049,7 +7049,7 @@ tls.getState().then(() => {
 
 ### setExtraOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: TCPExtraOptions, callback: AsyncCallback<void>): void
 
@@ -7120,7 +7120,7 @@ tls.setExtraOptions(tcpExtraOptions, (err: BusinessError) => {
 
 ### setExtraOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: TCPExtraOptions): Promise<void>
 
@@ -7194,7 +7194,7 @@ tls.setExtraOptions(tcpExtraOptions).then(() => {
 
 ### on('message')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'message', callback: Callback<SocketMessageInfo>): void
 
@@ -7253,7 +7253,7 @@ tls.bind(bindAddr, (err: BusinessError) => {
 
 ### off('message')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'message', callback?: Callback<SocketMessageInfo>): void
 
@@ -7299,7 +7299,7 @@ tls.off('message', callback);
 
 ### on('connect' | 'close')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connect' | 'close', callback: Callback<void>): void
 
@@ -7351,7 +7351,7 @@ tls.bind(bindAddr, (err: BusinessError) => {
 
 ### off('connect' | 'close')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connect' | 'close', callback?: Callback<void>): void
 
@@ -7396,7 +7396,7 @@ tls.off('close', callback2);
 
 ### on('error')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -7445,7 +7445,7 @@ tls.bind(bindAddr, (err: BusinessError) => {
 
 ### off('error')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -7483,7 +7483,7 @@ tls.off('error', callback);
 
 ### connect^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(options: TLSConnectOptions, callback: AsyncCallback<void>): void
 
@@ -7680,7 +7680,7 @@ tlsOneWay.connect(tlsOneWayConnectOptions, (err: BusinessError) => {
 
 ### connect^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(options: TLSConnectOptions): Promise<void>
 
@@ -7890,7 +7890,7 @@ tlsOneWay.connect(tlsOneWayConnectOptions).then(() => {
 
 ### getRemoteAddress^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteAddress(callback: AsyncCallback<NetAddress>): void
 
@@ -7929,7 +7929,7 @@ tls.getRemoteAddress((err: BusinessError, data: socket.NetAddress) => {
 
 ### getRemoteAddress^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteAddress(): Promise<NetAddress>
 
@@ -7966,7 +7966,7 @@ tls.getRemoteAddress().then(() => {
 
 ### getCertificate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertificate(callback: AsyncCallback<[X509CertRawData](#x509certrawdata9)>): void
 
@@ -8006,7 +8006,7 @@ tls.getCertificate((err: BusinessError, data: socket.X509CertRawData) => {
 
 ### getCertificate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertificate():Promise<[X509CertRawData](#x509certrawdata9)>
 
@@ -8047,7 +8047,7 @@ tls.getCertificate().then((data: socket.X509CertRawData) => {
 
 ### getRemoteCertificate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteCertificate(callback: AsyncCallback<[X509CertRawData](#x509certrawdata9)>): void
 
@@ -8089,7 +8089,7 @@ tls.getRemoteCertificate((err: BusinessError, data: socket.X509CertRawData) => {
 
 ### getRemoteCertificate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteCertificate():Promise<[X509CertRawData](#x509certrawdata9)>
 
@@ -8129,7 +8129,7 @@ tls.getRemoteCertificate().then((data: socket.X509CertRawData) => {
 
 ### getProtocol^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProtocol(callback: AsyncCallback<string>): void
 
@@ -8169,7 +8169,7 @@ tls.getProtocol((err: BusinessError, data: string) => {
 
 ### getProtocol^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProtocol():Promise<string>
 
@@ -8207,7 +8207,7 @@ tls.getProtocol().then((data: string) => {
 
 ### getCipherSuite^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCipherSuite(callback: AsyncCallback<Array<string>>): void
 
@@ -8248,7 +8248,7 @@ tls.getCipherSuite((err: BusinessError, data: Array<string>) => {
 
 ### getCipherSuite^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCipherSuite(): Promise<Array<string>>
 
@@ -8287,7 +8287,7 @@ tls.getCipherSuite().then((data: Array<string>) => {
 
 ### getSignatureAlgorithms^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgorithms(callback: AsyncCallback<Array<string>>): void
 
@@ -8326,7 +8326,7 @@ tls.getSignatureAlgorithms((err: BusinessError, data: Array<string>) => {
 
 ### getSignatureAlgorithms^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgorithms(): Promise<Array<string>>
 
@@ -8363,7 +8363,7 @@ tls.getSignatureAlgorithms().then((data: Array<string>) => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<NetAddress>
 
@@ -8404,7 +8404,7 @@ tls.getLocalAddress().then((localAddress: socket.NetAddress) => {
 
 ### getSocketFd^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSocketFd(): Promise<number>
 
@@ -8446,7 +8446,7 @@ tls.getSocketFd().then((data: number) => {
 
 ### send^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(data: string | ArrayBuffer, callback: AsyncCallback<void>): void
 
@@ -8490,7 +8490,7 @@ tls.send("xxxx", (err: BusinessError) => {
 
 ### send^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(data: string | ArrayBuffer): Promise<void>
 
@@ -8537,7 +8537,7 @@ tls.send("xxxx").then(() => {
 
 ### close^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(callback: AsyncCallback<void>): void
 
@@ -8579,7 +8579,7 @@ tls.close((err: BusinessError) => {
 
 ### close^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): Promise<void>
 
@@ -8619,7 +8619,7 @@ tls.close().then(() => {
 
 ## TLSConnectOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TLS连接的操作。
 
@@ -8636,7 +8636,7 @@ TLS连接的操作。
 
 ## TLSSecureOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TLS安全相关操作。当本地证书cert和私钥key不为空时，开启双向验证模式。cert和key其中一项为空时，开启单向验证模式。
 
@@ -8656,7 +8656,7 @@ TLS安全相关操作。当本地证书cert和私钥key不为空时，开启双�
 
 ## Protocol^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TLS通信的协议版本。
 
@@ -8669,7 +8669,7 @@ TLS通信的协议版本。
 
 ## X509CertRawData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type X509CertRawData = cert.EncodingBlob
 
@@ -8683,7 +8683,7 @@ type X509CertRawData = cert.EncodingBlob
 
 ## socket.constructTLSSocketServerInstance^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructTLSSocketServerInstance(): TLSSocketServer
 
@@ -8708,13 +8708,13 @@ let tlsServer: socket.TLSSocketServer = socket.constructTLSSocketServerInstance(
 
 ## TLSSocketServer^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TLSSocketServer连接。在调用TLSSocketServer的方法前，需要先通过[socket.constructTLSSocketServerInstance](#socketconstructtlssocketserverinstance10)创建TLSSocketServer对象。
 
 ### listen^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listen(options: TLSConnectOptions, callback: AsyncCallback<void>): void
 
@@ -8785,7 +8785,7 @@ tlsServer.listen(tlsConnectOptions, (err: BusinessError) => {
 
 ### listen^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listen(options: TLSConnectOptions): Promise<void>
 
@@ -8860,7 +8860,7 @@ tlsServer.listen(tlsConnectOptions).then(() => {
 
 ### getState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(callback: AsyncCallback<SocketStateBase>): void
 
@@ -8927,7 +8927,7 @@ tlsServer.getState((err: BusinessError, data: socket.SocketStateBase) => {
 
 ### getState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): Promise<SocketStateBase>
 
@@ -8991,7 +8991,7 @@ tlsServer.getState().then(() => {
 
 ### getSocketFd^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSocketFd(): Promise<number>
 
@@ -9060,7 +9060,7 @@ tlsServer.listen(tlsConnectOptions).then(() => {
 
 ### setExtraOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: TCPExtraOptions, callback: AsyncCallback<void>): void
 
@@ -9144,7 +9144,7 @@ tlsServer.setExtraOptions(tcpExtraOptions, (err: BusinessError) => {
 
 ### setExtraOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExtraOptions(options: TCPExtraOptions): Promise<void>
 
@@ -9231,7 +9231,7 @@ tlsServer.setExtraOptions(tcpExtraOptions).then(() => {
 
 ### getCertificate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertificate(callback: AsyncCallback<[X509CertRawData](#x509certrawdata9)>): void
 
@@ -9302,7 +9302,7 @@ tlsServer.getCertificate((err: BusinessError, data: socket.X509CertRawData) => {
 
 ### getCertificate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertificate():Promise<[X509CertRawData](#x509certrawdata9)>
 
@@ -9370,7 +9370,7 @@ tlsServer.getCertificate().then((data: socket.X509CertRawData) => {
 
 ### getProtocol^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProtocol(callback: AsyncCallback<string>): void
 
@@ -9438,7 +9438,7 @@ tlsServer.getProtocol((err: BusinessError, data: string) => {
 
 ### getProtocol^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProtocol():Promise<string>
 
@@ -9503,7 +9503,7 @@ tlsServer.getProtocol().then((data: string) => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<NetAddress>
 
@@ -9544,7 +9544,7 @@ tlsServer.getLocalAddress().then((localAddress: socket.NetAddress) => {
 
 ### on('connect')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connect', callback: Callback<TLSSocketConnection>): void
 
@@ -9606,7 +9606,7 @@ tlsServer.listen(tlsConnectOptions).then(() => {
 
 ### off('connect')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connect', callback?: Callback<TLSSocketConnection>): void
 
@@ -9675,7 +9675,7 @@ tlsServer.off('connect');
 
 ### on('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -9737,7 +9737,7 @@ tlsServer.on('error', (err: BusinessError) => {
 
 ### off('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -9806,7 +9806,7 @@ tlsServer.off('error');
 
 ### close^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 close(): Promise<void>
 
@@ -9875,7 +9875,7 @@ tlsServer.listen(tlsConnectOptions).then(() => {
 
 ## TLSSocketConnection^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TLSSocketConnection连接，即TLSSocket客户端与服务端的连接。在调用TLSSocketConnection的方法前，需要先获取TLSSocketConnection对象。
 > 说明
@@ -9886,7 +9886,7 @@ TLSSocketConnection连接，即TLSSocket客户端与服务端的连接。在调�
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------|:-----|:-|:-|:--------------------------|
@@ -9894,7 +9894,7 @@ TLSSocketConnection连接，即TLSSocket客户端与服务端的连接。在调�
 
 ### send^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(data: string | ArrayBuffer, callback: AsyncCallback<void>): void
 
@@ -9965,7 +9965,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### send^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(data: string | ArrayBuffer): Promise<void>
 
@@ -10039,7 +10039,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### close^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(callback: AsyncCallback<void>): void
 
@@ -10108,7 +10108,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### close^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): Promise<void>
 
@@ -10173,7 +10173,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getRemoteAddress^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteAddress(callback: AsyncCallback<NetAddress>): void
 
@@ -10239,7 +10239,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getRemoteAddress^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteAddress(): Promise<NetAddress>
 
@@ -10302,7 +10302,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getRemoteCertificate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteCertificate(callback: AsyncCallback<[X509CertRawData](#x509certrawdata9)>): void
 
@@ -10371,7 +10371,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getRemoteCertificate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteCertificate():Promise<[X509CertRawData](#x509certrawdata9)>
 
@@ -10437,7 +10437,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getCipherSuite^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCipherSuite(callback: AsyncCallback<Array<string>>): void
 
@@ -10505,7 +10505,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getCipherSuite^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCipherSuite(): Promise<Array<string>>
 
@@ -10570,7 +10570,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getSignatureAlgorithms^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgorithms(callback: AsyncCallback<Array<string>>): void
 
@@ -10636,7 +10636,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getSignatureAlgorithms^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgorithms(): Promise<Array<string>>
 
@@ -10699,7 +10699,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getLocalAddress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalAddress(): Promise<NetAddress>
 
@@ -10767,7 +10767,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### getSocketFd^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSocketFd(): Promise<number>
 
@@ -10838,7 +10838,7 @@ tlsServer.listen(tlsConnectOptions).then(() => {
 
 ### on('message')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'message', callback: Callback<SocketMessageInfo>): void
 
@@ -10908,7 +10908,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### off('message')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'message', callback?: Callback<SocketMessageInfo>): void
 
@@ -10982,7 +10982,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### on('close')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'close', callback: Callback<void>): void
 
@@ -11043,7 +11043,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### off('close')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'close', callback?: Callback<void>): void
 
@@ -11109,7 +11109,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### on('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -11171,7 +11171,7 @@ tlsServer.on('connect', (client: socket.TLSSocketConnection) => {
 
 ### off('error')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 

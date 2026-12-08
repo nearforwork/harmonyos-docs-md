@@ -6,7 +6,7 @@ Transferable对象，也称为NativeBinding对象，是指绑定C++对象的JS�
 
 如果C++实现能够确保线程安全性，则NativeBinding对象的C++部分支持跨线程共享。NativeBinding对象跨线程传输后，只需重新创建JS壳即可桥接到同一个C++对象上，实现C++对象的共享。通信过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/JGqxZkanQyWjTKL-AtFg8w/zh-cn_image_0000002826630729.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD572071E759CF09A28FAFA014A5668F8541083953496953B58DFE3B289548DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/GWXRTthLTh-_laOyIud1fQ/zh-cn_image_0000002829706123.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB45DCEAFC470D8BC7C987E397BC4A47C7897CD52E1E84B212C2008571456F5)
 
 常见的共享模式NativeBinding对象包括：应用上下文（[ApplicationContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-applicationcontext)）等Context类型对象。这些上下文对象封装了应用程序组件的上下文信息，提供了访问系统服务和资源的能力，使得应用程序组件可以与系统进行交互。获取Context信息的方法可以参考[获取上下文信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage)。跨线程共享使用上下文的示例可参考[使用TaskPool进行频繁数据库操作](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/batch-database-operations-guide#使用taskpool进行频繁数据库操作)。
 
@@ -14,7 +14,7 @@ Transferable对象，也称为NativeBinding对象，是指绑定C++对象的JS�
 
 如果C++实现包含数据且无法保证线程安全性，则NativeBinding对象的C++部分需要采用转移方式传输。NativeBinding对象跨线程传输后，重新创建JS壳可桥接到C++对象上，但需移除原JS壳与C++对象的绑定关系。通信过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/uyzHLdcRRDK0GTZcz11WmQ/zh-cn_image_0000002826510789.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5AC1804B5A2A6D465B13866FEEF385D9F2F786874729DC5AEA48D9F39A22A65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/kX8l4jD7Q3ySKGN6-aXzDQ/zh-cn_image_0000002829746067.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=903E037C7A16954AD32D4849C8103B4AAB2D4B461F4E6559FE5FB7DC47008987)
 
 常见的转移模式NativeBinding对象包括[PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)对象，它可以读取或写入图像数据，获取图像信息，常用于显示图片。
 

@@ -1,6 +1,6 @@
 # @ohos.util.List (线性容器List)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 List底层通过单向链表实现，每个节点有一个指向后一个元素的引用。查询元素必须从头遍历，因此查询效率低，但插入和删除效率高。List允许元素为null。
 
@@ -23,7 +23,7 @@ List和[LinkedList](https://developer.huawei.com/consumer/cn/doc/harmonyos-refer
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { List } from '@kit.ArkTS';
@@ -31,11 +31,11 @@ import { List } from '@kit.ArkTS';
 
 ## List
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -47,7 +47,7 @@ import { List } from '@kit.ArkTS';
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -73,7 +73,7 @@ let list = new List<string | number | boolean | object>();
 
 ### add
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 add(element: T): boolean
 
@@ -128,7 +128,7 @@ console.info("result = ", result5); // result =  true
 
 ### insert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(element: T, index: number): void
 
@@ -166,7 +166,7 @@ console.info("result:", list.get(1));  // result: 0
 
 ### has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(element: T): boolean
 
@@ -207,7 +207,7 @@ console.info("result:", result);  // result: true
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(index: number): T
 
@@ -254,7 +254,7 @@ console.info("result:", result);  // result: 5
 
 ### getLastIndexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastIndexOf(element: T): number
 
@@ -301,7 +301,7 @@ console.info("result:", result); // result: 5
 
 ### getIndexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndexOf(element: T): number
 
@@ -348,7 +348,7 @@ console.info("result:", result); // result: 0
 
 ### equal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equal(obj: Object): boolean
 
@@ -395,7 +395,7 @@ console.info("result:", result);  // result: true
 
 ### removeByIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeByIndex(index: number): T
 
@@ -441,7 +441,7 @@ console.info("result:", result);  // result: 5
 
 ### remove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(element: T): boolean
 
@@ -485,7 +485,7 @@ console.info("result:", result);  // result: true
 
 ### replaceAllElements
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceAllElements(callbackFn: (value: T, index?: number, list?: List<T>) => T, thisArg?: Object): void
 
@@ -539,7 +539,7 @@ console.info("result:", list.get(2));  // result: 10
 
 ### forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: (value: T, index?: number, List?: List<T>) => void, thisArg?: Object): void
 
@@ -592,7 +592,7 @@ list.forEach((value: number, index: number) => {
 
 ### sort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sort(comparator: ListComparatorFn<T>): void
 
@@ -633,7 +633,7 @@ console.info("result:", list.convertToArray());  // result: 4,3,2,1
 
 ### getSubList
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSubList(fromIndex: number, toIndex: number): List<T>
 
@@ -679,7 +679,7 @@ console.info("result:", result.convertToArray());  // result: 4,6
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -712,7 +712,7 @@ console.info("result:", result);  // result: true
 
 ### set
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set(index: number, element: T): T
 
@@ -758,7 +758,7 @@ console.info("result:", JSON.stringify(list));  // result: {"0":2,"1":4,"2":"b",
 
 ### convertToArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToArray(): Array<T>
 
@@ -796,7 +796,7 @@ console.info("result:", result);  // result: 2,4,5,4
 
 ### isEmpty
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmpty(): boolean
 
@@ -834,7 +834,7 @@ console.info("result:", result);  // result: false
 
 ### getFirst
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFirst(): T
 
@@ -872,7 +872,7 @@ console.info("result:", result);  // result: 2
 
 ### getLast
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLast(): T
 
@@ -910,7 +910,7 @@ console.info("result:", result);  // result: 4
 
 ### [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<T>
 
@@ -967,7 +967,7 @@ while(!temp.done) {
 
 ### ListComparatorFn<T>^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type ListComparatorFn<T> = (firstValue: T, secondValue: T) => number
 

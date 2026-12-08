@@ -1,4 +1,4 @@
-# 术语
+# Mechanic Kit术语
 
 ## C
 

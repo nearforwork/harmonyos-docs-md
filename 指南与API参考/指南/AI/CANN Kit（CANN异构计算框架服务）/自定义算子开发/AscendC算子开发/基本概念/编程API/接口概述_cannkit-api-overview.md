@@ -8,7 +8,7 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
 
 **图1** AscendC编程类库API示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/qhoRKLsbSc2I_GOjLTa_Pg/zh-cn_image_0000002826632983.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA9FF0A8DBE160358040928ECD6F8174EFE07E652584D1C899DF89FCA99D303A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/iCsLCTD6TLSCScg3dAvrBA/zh-cn_image_0000002829708387.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B93A964D355DB77181F2AE55017357690EA78602A03E2F3A3F24D627309A57B1)
 
 对于基础API，主要分为以下几类：
 
@@ -20,7 +20,7 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
 
 * **同步控制API** ，完成任务间的通信和同步，比如EnQue、DeQue接口。不同的API指令间有可能存在依赖关系，从[硬件架构抽象](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/cannkit-hardware-architecture-abstraction)可知，不同的指令异步并行执行，为了保证不同指令队列间的指令按照正确的逻辑关系执行，需要向不同的组件发送同步指令。同步控制API内部即完成这个发送同步指令的过程，开发者无需关注内部实现逻辑，使用简单的API接口即可完成。
 
-* **ISASI(Instruction Set Architecture Special API)，** 硬件体系结构相关的API，该类接口不能保证跨硬件版本兼容。
+* **ISASI(Instruction Set Architecture Special API)**，硬件体系结构相关的API，该类接口不能保证跨硬件版本兼容。
 
 对于基础API中的**计算API** ，根据对数据操作方法的不同，分为以下**两种计算方式：**
 
@@ -35,5 +35,5 @@ AscendC算子采用标准C++语法和一组类库API进行编程，开发者可�
 
 **图2** 计算API几种计算方式的特点
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/lBkDuzZnRs2TnsiFqsgYPg/zh-cn_image_0000002826513043.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=332F0C8B1E86A0B8B80DF35D8952153FCFFE287AECB534CEA4BB65822ACE09F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/iraiuPFrThyNzP03LTVIDw/zh-cn_image_0000002829748331.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B63CDCA13AFDB3A22BC53FF38D667D2209A933665F2C224FE4A2C1FEF97B74)
 

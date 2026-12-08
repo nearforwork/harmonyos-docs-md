@@ -1,6 +1,6 @@
 # ArkUI_NodeContent*
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_NodeContent* ArkUI_NodeContentHandle
@@ -8,7 +8,7 @@ typedef struct ArkUI_NodeContent* ArkUI_NodeContentHandle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI_NodeContent在Native侧的实例对象指针，用于在Native接口中引用和传递NodeContent实例。
 

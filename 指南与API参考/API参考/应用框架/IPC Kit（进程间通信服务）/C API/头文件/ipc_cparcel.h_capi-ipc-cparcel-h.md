@@ -1,10 +1,10 @@
 # ipc_cparcel.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供IPC数据序列化与反序列化C接口，用于通信过程中的数据编解码操作。
 
@@ -22,11 +22,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------------------------------------------------------|:---------------|:---------|
@@ -36,7 +36,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------|:----------------------------------------------------------------------------------------------|
@@ -86,11 +86,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_IPC_MemAllocator()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 typedef void* (*OH_IPC_MemAllocator)(int32_t len)
@@ -118,7 +118,7 @@ typedef void* (*OH_IPC_MemAllocator)(int32_t len)
 
 ### OH_IPCParcel_Create()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 OHIPCParcel* OH_IPCParcel_Create(void)
@@ -147,7 +147,7 @@ OHIPCParcel* OH_IPCParcel_Create(void)
 
 ### OH_IPCParcel_Destroy()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 void OH_IPCParcel_Destroy(OHIPCParcel *parcel)
@@ -177,7 +177,7 @@ void OH_IPCParcel_Destroy(OHIPCParcel *parcel)
 
 ### OH_IPCParcel_GetDataSize()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_GetDataSize(const OHIPCParcel *parcel)
@@ -208,7 +208,7 @@ int OH_IPCParcel_GetDataSize(const OHIPCParcel *parcel)
 
 ### OH_IPCParcel_GetWritableBytes()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_GetWritableBytes(const OHIPCParcel *parcel)
@@ -239,7 +239,7 @@ int OH_IPCParcel_GetWritableBytes(const OHIPCParcel *parcel)
 
 ### OH_IPCParcel_GetReadableBytes()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_GetReadableBytes(const OHIPCParcel *parcel)
@@ -270,7 +270,7 @@ int OH_IPCParcel_GetReadableBytes(const OHIPCParcel *parcel)
 
 ### OH_IPCParcel_GetReadPosition()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_GetReadPosition(const OHIPCParcel *parcel)
@@ -301,7 +301,7 @@ int OH_IPCParcel_GetReadPosition(const OHIPCParcel *parcel)
 
 ### OH_IPCParcel_GetWritePosition()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_GetWritePosition(const OHIPCParcel *parcel)
@@ -332,7 +332,7 @@ int OH_IPCParcel_GetWritePosition(const OHIPCParcel *parcel)
 
 ### OH_IPCParcel_RewindReadPosition()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_RewindReadPosition(OHIPCParcel *parcel, uint32_t newReadPos)
@@ -365,7 +365,7 @@ int OH_IPCParcel_RewindReadPosition(OHIPCParcel *parcel, uint32_t newReadPos)
 
 ### OH_IPCParcel_RewindWritePosition()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_RewindWritePosition(OHIPCParcel *parcel, uint32_t newWritePos)
@@ -399,7 +399,7 @@ int OH_IPCParcel_RewindWritePosition(OHIPCParcel *parcel, uint32_t newWritePos)
 
 ### OH_IPCParcel_WriteInt8()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteInt8(OHIPCParcel *parcel, int8_t value)
@@ -432,7 +432,7 @@ int OH_IPCParcel_WriteInt8(OHIPCParcel *parcel, int8_t value)
 
 ### OH_IPCParcel_ReadInt8()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_ReadInt8(const OHIPCParcel *parcel, int8_t *value)
@@ -464,7 +464,7 @@ int OH_IPCParcel_ReadInt8(const OHIPCParcel *parcel, int8_t *value)
 
 ### OH_IPCParcel_WriteInt16()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteInt16(OHIPCParcel *parcel, int16_t value)
@@ -497,7 +497,7 @@ int OH_IPCParcel_WriteInt16(OHIPCParcel *parcel, int16_t value)
 
 ### OH_IPCParcel_ReadInt16()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_ReadInt16(const OHIPCParcel *parcel, int16_t *value)
@@ -529,7 +529,7 @@ int OH_IPCParcel_ReadInt16(const OHIPCParcel *parcel, int16_t *value)
 
 ### OH_IPCParcel_WriteInt32()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteInt32(OHIPCParcel *parcel, int32_t value)
@@ -562,7 +562,7 @@ int OH_IPCParcel_WriteInt32(OHIPCParcel *parcel, int32_t value)
 
 ### OH_IPCParcel_ReadInt32()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_ReadInt32(const OHIPCParcel *parcel, int32_t *value)
@@ -594,7 +594,7 @@ int OH_IPCParcel_ReadInt32(const OHIPCParcel *parcel, int32_t *value)
 
 ### OH_IPCParcel_WriteInt64()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteInt64(OHIPCParcel *parcel, int64_t value)
@@ -627,7 +627,7 @@ int OH_IPCParcel_WriteInt64(OHIPCParcel *parcel, int64_t value)
 
 ### OH_IPCParcel_ReadInt64()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_ReadInt64(const OHIPCParcel *parcel, int64_t *value)
@@ -659,7 +659,7 @@ int OH_IPCParcel_ReadInt64(const OHIPCParcel *parcel, int64_t *value)
 
 ### OH_IPCParcel_WriteUint8()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```C
 int OH_IPCParcel_WriteUint8(OHIPCParcel *parcel, uint8_t value)
@@ -692,7 +692,7 @@ int OH_IPCParcel_WriteUint8(OHIPCParcel *parcel, uint8_t value)
 
 ### OH_IPCParcel_ReadUint8()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```C
 int OH_IPCParcel_ReadUint8(const OHIPCParcel *parcel, uint8_t *value)
@@ -724,7 +724,7 @@ int OH_IPCParcel_ReadUint8(const OHIPCParcel *parcel, uint8_t *value)
 
 ### OH_IPCParcel_WriteUint16()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```C
 int OH_IPCParcel_WriteUint16(OHIPCParcel *parcel, uint16_t value)
@@ -757,7 +757,7 @@ int OH_IPCParcel_WriteUint16(OHIPCParcel *parcel, uint16_t value)
 
 ### OH_IPCParcel_ReadUint16()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```C
 int OH_IPCParcel_ReadUint16(const OHIPCParcel *parcel, uint16_t *value)
@@ -789,7 +789,7 @@ int OH_IPCParcel_ReadUint16(const OHIPCParcel *parcel, uint16_t *value)
 
 ### OH_IPCParcel_WriteUint32()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```C
 int OH_IPCParcel_WriteUint32(OHIPCParcel *parcel, uint32_t value)
@@ -822,7 +822,7 @@ int OH_IPCParcel_WriteUint32(OHIPCParcel *parcel, uint32_t value)
 
 ### OH_IPCParcel_ReadUint32()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```C
 int OH_IPCParcel_ReadUint32(const OHIPCParcel *parcel, uint32_t *value)
@@ -854,7 +854,7 @@ int OH_IPCParcel_ReadUint32(const OHIPCParcel *parcel, uint32_t *value)
 
 ### OH_IPCParcel_WriteUint64()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```C
 int OH_IPCParcel_WriteUint64(OHIPCParcel *parcel, uint64_t value)
@@ -887,7 +887,7 @@ int OH_IPCParcel_WriteUint64(OHIPCParcel *parcel, uint64_t value)
 
 ### OH_IPCParcel_ReadUint64()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```C
 int OH_IPCParcel_ReadUint64(const OHIPCParcel *parcel, uint64_t *value)
@@ -919,7 +919,7 @@ int OH_IPCParcel_ReadUint64(const OHIPCParcel *parcel, uint64_t *value)
 
 ### OH_IPCParcel_WriteFloat()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteFloat(OHIPCParcel *parcel, float value)
@@ -952,7 +952,7 @@ int OH_IPCParcel_WriteFloat(OHIPCParcel *parcel, float value)
 
 ### OH_IPCParcel_ReadFloat()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_ReadFloat(const OHIPCParcel *parcel, float *value)
@@ -984,7 +984,7 @@ int OH_IPCParcel_ReadFloat(const OHIPCParcel *parcel, float *value)
 
 ### OH_IPCParcel_WriteDouble()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteDouble(OHIPCParcel *parcel, double value)
@@ -1017,7 +1017,7 @@ int OH_IPCParcel_WriteDouble(OHIPCParcel *parcel, double value)
 
 ### OH_IPCParcel_ReadDouble()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_ReadDouble(const OHIPCParcel *parcel, double *value)
@@ -1049,7 +1049,7 @@ int OH_IPCParcel_ReadDouble(const OHIPCParcel *parcel, double *value)
 
 ### OH_IPCParcel_WriteString()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteString(OHIPCParcel *parcel, const char *str)
@@ -1084,7 +1084,7 @@ int OH_IPCParcel_WriteString(OHIPCParcel *parcel, const char *str)
 
 ### OH_IPCParcel_ReadString()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 const char* OH_IPCParcel_ReadString(const OHIPCParcel *parcel)
@@ -1117,7 +1117,7 @@ const char* OH_IPCParcel_ReadString(const OHIPCParcel *parcel)
 
 ### OH_IPCParcel_WriteBuffer()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteBuffer(OHIPCParcel *parcel, const uint8_t *buffer, int32_t len)
@@ -1154,7 +1154,7 @@ int OH_IPCParcel_WriteBuffer(OHIPCParcel *parcel, const uint8_t *buffer, int32_t
 
 ### OH_IPCParcel_ReadBuffer()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 const uint8_t* OH_IPCParcel_ReadBuffer(const OHIPCParcel *parcel, int32_t len)
@@ -1189,7 +1189,7 @@ const uint8_t* OH_IPCParcel_ReadBuffer(const OHIPCParcel *parcel, int32_t len)
 
 ### OH_IPCParcel_WriteRemoteStub()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteRemoteStub(OHIPCParcel *parcel, const OHIPCRemoteStub *stub)
@@ -1226,7 +1226,7 @@ int OH_IPCParcel_WriteRemoteStub(OHIPCParcel *parcel, const OHIPCRemoteStub *stu
 
 ### OH_IPCParcel_ReadRemoteStub()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 OHIPCRemoteStub* OH_IPCParcel_ReadRemoteStub(const OHIPCParcel *parcel)
@@ -1261,7 +1261,7 @@ OHIPCRemoteStub* OH_IPCParcel_ReadRemoteStub(const OHIPCParcel *parcel)
 
 ### OH_IPCParcel_WriteRemoteProxy()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteRemoteProxy(OHIPCParcel *parcel, const OHIPCRemoteProxy *proxy)
@@ -1298,7 +1298,7 @@ int OH_IPCParcel_WriteRemoteProxy(OHIPCParcel *parcel, const OHIPCRemoteProxy *p
 
 ### OH_IPCParcel_ReadRemoteProxy()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 OHIPCRemoteProxy* OH_IPCParcel_ReadRemoteProxy(const OHIPCParcel *parcel)
@@ -1332,7 +1332,7 @@ OHIPCRemoteProxy* OH_IPCParcel_ReadRemoteProxy(const OHIPCParcel *parcel)
 
 ### OH_IPCParcel_WriteFileDescriptor()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteFileDescriptor(OHIPCParcel *parcel, int32_t fd)
@@ -1371,7 +1371,7 @@ int OH_IPCParcel_WriteFileDescriptor(OHIPCParcel *parcel, int32_t fd)
 
 ### OH_IPCParcel_ReadFileDescriptor()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_ReadFileDescriptor(const OHIPCParcel *parcel, int32_t *fd)
@@ -1408,7 +1408,7 @@ int OH_IPCParcel_ReadFileDescriptor(const OHIPCParcel *parcel, int32_t *fd)
 
 ### OH_IPCParcel_Append()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_Append(OHIPCParcel *parcel, const OHIPCParcel *data)
@@ -1444,7 +1444,7 @@ int OH_IPCParcel_Append(OHIPCParcel *parcel, const OHIPCParcel *data)
 
 ### OH_IPCParcel_WriteInterfaceToken()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_WriteInterfaceToken(OHIPCParcel *parcel, const char *token)
@@ -1479,7 +1479,7 @@ int OH_IPCParcel_WriteInterfaceToken(OHIPCParcel *parcel, const char *token)
 
 ### OH_IPCParcel_ReadInterfaceToken()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCParcel_ReadInterfaceToken(const OHIPCParcel *parcel, char **token, int32_t *len, OH_IPC_MemAllocator allocator)

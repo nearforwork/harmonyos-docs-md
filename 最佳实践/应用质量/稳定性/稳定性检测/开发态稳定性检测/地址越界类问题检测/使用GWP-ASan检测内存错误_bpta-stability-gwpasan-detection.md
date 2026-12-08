@@ -14,7 +14,7 @@ ASan、TSan、UBSan、HWASan、GWP-ASan不能同时开启，五个只能开启�
 
 在app.json5中添加"GWPAsanEnabled": true配置，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/h7Z0-dZVTfqAnLF207Sasw/zh-cn_image_0000002623557959.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=D08322D7E8FAC37DA464D910E89BBA56841FB45BCCE1B2BF771578929EE2225A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/zOlamI1OThKlA8YKFinAjg/zh-cn_image_0000002829205105.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5052BBBA0A6EF05AEF2A66131FB4D42339DC8DF9AF0E481E6A5A7489B9C78B2)
 
 开启GWP-ASan检测后，如果应用发生地址越界问题，且该问题正好被GWP-ASan采样监控，GWP-ASan会记录地址越界事件并且使进程崩溃，开发者可以通过订阅地址越界事件来获取相关信息，请参考：[地址越界事件介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hiappevent-watcher-address-sanitizer-events)。
 

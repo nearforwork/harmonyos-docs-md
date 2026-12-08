@@ -32,9 +32,9 @@
 
 1. 将第一部分生成的so库文件置于entry/libs对应的架构目录下，将其对应的头文件置于src/main/cpp目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/MHFckwpiRmOmAOvX94lO-w/zh-cn_image_0000002826513149.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=E83B7377163B78F46C49E2FC6ED6B543E67CF5FD57075A9DDE79C137CB186811)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/h0mJ0t6xTNasYCaCZPBRqQ/zh-cn_image_0000002829748435.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2A29688E5BAC7542FB4194DE0C66851F786E6CEE3A9AD6088B5AF3830BFBE67)
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/vBipEfZeRz-z61Qo1pWvOA/zh-cn_image_0000002798153148.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4F3CF5A2F7247183FC6FD184EB28FCE1902FFD7C29C9652A355B907FD0978A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/-JgXa-g2RL-Nm_pElWJbuA/zh-cn_image_0000002801308580.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=C39C1BA110B3C8A875194A50BD219D0D2A17B713CF37AAD4A9C8FBB0A9A3D941)
 2. 修改src/main/cpp目录下CMakeLists.txt文件配置，使用target_link_libraries命令将需要预加载的加法so库链接到项目中。
 
    ```txt
@@ -96,7 +96,7 @@
 
 **图 1** 在Native侧通过编译动态链接库的方式引用so库完成加法运算效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/lmEwC6RxS0iNiXuz3XjTSw/zh-cn_image_0000002797993220.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=B68154B03CAA47233FE1BA78CBFFF0D626240D152BF8C3169ABB06401E485682)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/UmWX8AO1SD6ouKjQyn2btw/zh-cn_image_0000002801148638.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=532F2AFC46380E4B83D1E09948E0DED34BC2497BBEA2AD7CBA2F42C8CB665C62)
 
 ### 通过调用dlopen的方式引用
 
@@ -110,7 +110,7 @@
 
 1. 将第一部分生成的so库文件置于entry/libs对应的架构目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ws12r7apSVGpPcgT6qYzdg/zh-cn_image_0000002826633091.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=6250C0A03EBD6A13FF6E82043F7C550BD2FBFF5938B87302DE77C926B05035E3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/WuQmQmDgTEaKJwSn2GhVHg/zh-cn_image_0000002829708493.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=66BD9B9E7204D48D594AE527CE7E495472C36AC3C8DAA2567FF179A92B44849C)
 2. 在ArkTS侧将so库的[应用沙箱目录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-directory)传递至Native侧。
 
    > 说明
@@ -182,7 +182,7 @@
 
 **图 2** 在Native侧通过调用dlopen引用三方so库完成减法运算效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/aG_I1n4eQTWHv02iwOBJvA/zh-cn_image_0000002826513151.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AF3813D97C0CA8F418638B6B2A56E45656878DE6AC0488AD0674B1516737847)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/dtWccemeSJCE-GSeh2sj9w/zh-cn_image_0000002829748437.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=B575E0B769D4A202D372D208C44E1F51DDB966CCECFAA607A0B920F58616CFC6)
 
 ## 在ArkTS侧引用三方so库
 
@@ -204,10 +204,10 @@
 
 1. 将第一部分生成的so库文件置于entry/libs对应的架构目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/SAKZaJYFStW_NxBRl1flTQ/zh-cn_image_0000002798153150.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7F3D666B95FC7E3E3CAE1AF026F0B863258598FC747C1D57F391636EDED74CA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/zh3ov5JxQwmar-ZIkLEClw/zh-cn_image_0000002801308582.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2169767C8E058537616A9B5399D419951D9412CFFAF3076A99AC564B7EC42FC)
 2. 在src/main/cpp/types下新建目录并将so库模块src/main/cpp/types目录下的index.d.ts、oh-package.json5移动到该目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/Z74q8zbhRzi2uHkcQu-ukQ/zh-cn_image_0000002797993222.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=89441B240FE4C01E72D0E53627F436D9AB61E376CB80E4D48D94693C519DD876)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/uG8y_tIBS8iFXB_YmTGeuA/zh-cn_image_0000002801148640.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAB41387A262D31EABE11A5D097E3F05B7C834876FE058AD84E39E8DEDEB0BF8)
 3. 在模块级oh-package.json5中声明乘法so库根目录路径。
 
    ```json5
@@ -230,7 +230,7 @@
 
 **图 3** 在ArkTS侧引用已经适配Native的三方so库完成乘法运算效果展示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/6pEABa_bSaScWzgpfKDQeA/zh-cn_image_0000002826633093.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=50E289CA13C544D5B416B20BD9A8A3F5CBA1BA0347356609916464A0AB85D320)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/L05Fz5lOQ6u6BclDDUYDZw/zh-cn_image_0000002829708495.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=42BFE0A8EF55E375F13A88D454EBB0F721B8A99828DC11A22058787BBDCB45D7)
 
 ## 常见问题
 
@@ -261,7 +261,7 @@ target_link_libraries(entry PUBLIC ${NATIVERENDER_ROOT_PATH}/../../../libnativeA
 
 **示例如下**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/R0f6Km8XSEmuBO9Gr2O2Bg/zh-cn_image_0000002826513153.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=541102C2C66A9C20A7A7E9D5EC07F57FA8D321A94B3DB7B61C7DABC03D92052E)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/IpR0dO6VSx-TVK2KsJ3_6g/zh-cn_image_0000002798153152.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=044038B224054F8051F2D3A5859E88B813704DB2D107710870FAAA380445343E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/L1Lqo8WdR4qK4gscZ-oF3A/zh-cn_image_0000002829748439.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAC15BA9815837925ED17E684E0C543E85282B201EB3F2B8196E6547692746AE)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/hpkZ6RxcRTmQjENvqd4KPw/zh-cn_image_0000002801308584.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=453C469F3A31DAB14363D96F0F088293A5157E4B044AF8045913E0A5ADFC28AB)
 
 ## 示例代码
 

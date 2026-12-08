@@ -1,6 +1,6 @@
 # @ohos.wifiManager (WLAN)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块主要提供Wi-Fi基础功能（无线接入、无线加密、无线漫游等）、P2P（peer-to-peer）服务的基础功能和Wi-Fi消息通知的相应服务，让应用可以通过Wi-Fi和其他设备互联互通。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { wifiManager } from '@kit.ConnectivityKit';
@@ -17,7 +17,7 @@ import { wifiManager } from '@kit.ConnectivityKit';
 
 ## wifiManager.isWifiActive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWifiActive(): boolean
 
@@ -59,7 +59,7 @@ isWifiActive(): boolean
 
 ## wifiManager.enableWifi^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableWifi(): void
 
@@ -96,7 +96,7 @@ enableWifi(): void
 
 ## wifiManager.disableWifi^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 disableWifi(): void
 
@@ -133,7 +133,7 @@ disableWifi(): void
 
 ## wifiManager.scan^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scan(): void
 
@@ -172,7 +172,7 @@ scan(): void
 
 ## wifiManager.startScan^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 startScan(): void
 
@@ -212,7 +212,7 @@ startScan(): void
 
 ## wifiManager.getScanResults^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getScanResults(): Promise<Array<WifiScanInfo>>
 
@@ -247,7 +247,7 @@ getScanResults(): Promise<Array<WifiScanInfo>>
 
 ## wifiManager.getScanResults^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getScanResults(callback: AsyncCallback<Array<WifiScanInfo>>): void
 
@@ -327,7 +327,7 @@ getScanResults(callback: AsyncCallback<Array<WifiScanInfo>>): void
 
 ## wifiManager.getScanResultsSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getScanResultsSync(): Array<[WifiScanInfo](#wifiscaninfo)>
 
@@ -389,7 +389,7 @@ getScanResultsSync(): Array<[WifiScanInfo](#wifiscaninfo)>
 
 ## wifiManager.getScanInfoList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getScanInfoList(): Array<WifiScanInfo>
 
@@ -452,7 +452,7 @@ getScanInfoList(): Array<WifiScanInfo>
 
 ## WifiScanInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Wi-Fi热点信息。
 
@@ -478,7 +478,7 @@ Wi-Fi热点信息。
 
 ## DeviceAddressType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Wi-Fi设备地址（MAC/BSSID）类型。是标识Wi-Fi设备或接入点的唯一地址。
 
@@ -495,7 +495,7 @@ Wi-Fi设备地址（MAC/BSSID）类型。是标识Wi-Fi设备或接入点的唯�
 
 ## WifiSecurityType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示加密类型的枚举。
 
@@ -516,7 +516,7 @@ Wi-Fi设备地址（MAC/BSSID）类型。是标识Wi-Fi设备或接入点的唯�
 
 ## WifiBandType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示WIFI频段类型的枚举。
 
@@ -532,7 +532,7 @@ Wi-Fi设备地址（MAC/BSSID）类型。是标识Wi-Fi设备或接入点的唯�
 
 ## WifiStandard^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示WIFI标准的枚举。
 
@@ -551,7 +551,7 @@ Wi-Fi设备地址（MAC/BSSID）类型。是标识Wi-Fi设备或接入点的唯�
 
 ## WifiInfoElem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Wi-Fi热点信息。
 
@@ -564,7 +564,7 @@ Wi-Fi热点信息。
 
 ## WifiChannelWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示带宽类型的枚举。
 
@@ -581,7 +581,7 @@ Wi-Fi热点信息。
 
 ## WifiDeviceConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Wi-Fi配置信息。
 
@@ -602,7 +602,7 @@ Wi-Fi配置信息。
 
 ## WifiEapConfig^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 可扩展身份验证协议配置信息。
 
@@ -631,7 +631,7 @@ Wi-Fi配置信息。
 
 ## WifiWapiConfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WAPI(Wireless LAN Authentication and Privacy Infrastructure) 身份验证协议配置。
 
@@ -657,7 +657,7 @@ WAPI(Wireless LAN Authentication and Privacy Infrastructure) 身份验证协议�
 
 ## WifiCapability
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 Wi-Fi支持的能力。
 
@@ -673,7 +673,7 @@ Wi-Fi支持的能力。
 
 ## WapiPskType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WAPI认证方式的枚举。
 
@@ -686,7 +686,7 @@ WAPI认证方式的枚举。
 
 ## EapMethod^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示EAP认证方式的枚举。
 
@@ -706,7 +706,7 @@ WAPI认证方式的枚举。
 
 ## Phase2Method^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示第二阶段认证方式的枚举。
 
@@ -725,7 +725,7 @@ WAPI认证方式的枚举。
 
 ## WifiCategory^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示热点支持的最高Wi-Fi类别。可以用于识别和区分不同Wi-Fi技术标准的热点。
 
@@ -741,7 +741,7 @@ WAPI认证方式的枚举。
 
 ## ConnectSettings
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 连接Wi-Fi设置信息。
 
@@ -762,7 +762,7 @@ WAPI认证方式的枚举。
 
 ## wifiManager.addCandidateConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addCandidateConfig(config: WifiDeviceConfig): Promise<number>
 
@@ -825,7 +825,7 @@ addCandidateConfig(config: WifiDeviceConfig): Promise<number>
 
 ## wifiManager.addCandidateConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addCandidateConfig(config: WifiDeviceConfig, callback: AsyncCallback<number>): void
 
@@ -881,7 +881,7 @@ addCandidateConfig(config: WifiDeviceConfig, callback: AsyncCallback<number>): v
 
 ## wifiManager.removeCandidateConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeCandidateConfig(networkId: number): Promise<void>
 
@@ -941,7 +941,7 @@ removeCandidateConfig(networkId: number): Promise<void>
 
 ## wifiManager.removeCandidateConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeCandidateConfig(networkId: number, callback: AsyncCallback<void>): void
 
@@ -994,7 +994,7 @@ removeCandidateConfig(networkId: number, callback: AsyncCallback<void>): void
 
 ## wifiManager.removeDevice^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeDevice(id: number): void
 
@@ -1042,7 +1042,7 @@ removeDevice(id: number): void
 
 ## wifiManager.getCandidateConfigs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCandidateConfigs(): Array<WifiDeviceConfig>
 
@@ -1102,7 +1102,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.connectToCandidateConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connectToCandidateConfig(networkId: number): void
 
@@ -1150,7 +1150,7 @@ connectToCandidateConfig(networkId: number): void
 
 ## wifiManager.connectToCandidateConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 connectToCandidateConfig(settings: ConnectSettings): Promise<void>
 
@@ -1215,7 +1215,7 @@ connectToCandidateConfig(settings: ConnectSettings): Promise<void>
 
 ## wifiManager.connectToCandidateConfigWithUserAction^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 connectToCandidateConfigWithUserAction(networkId: number): Promise<void>
 
@@ -1281,7 +1281,7 @@ connectToCandidateConfigWithUserAction(networkId: number): Promise<void>
 
 ## wifiManager.addDeviceConfig^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addDeviceConfig(config: WifiDeviceConfig): Promise<number>
 
@@ -1342,7 +1342,7 @@ addDeviceConfig(config: WifiDeviceConfig): Promise<number>
 
 ## wifiManager.addDeviceConfig^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addDeviceConfig(config: WifiDeviceConfig, callback: AsyncCallback<number>): void
 
@@ -1396,7 +1396,7 @@ addDeviceConfig(config: WifiDeviceConfig, callback: AsyncCallback<number>): void
 
 ## wifiManager.getDeviceConfigs^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceConfigs(): Array<WifiDeviceConfig>
 
@@ -1440,7 +1440,7 @@ getDeviceConfigs(): Array<WifiDeviceConfig>
 
 ## wifiManager.connectToNetwork^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connectToNetwork(networkId: number): void
 
@@ -1486,7 +1486,7 @@ connectToNetwork(networkId: number): void
 
 ## wifiManager.getSignalLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignalLevel(rssi: number, band: number): number
 
@@ -1539,7 +1539,7 @@ getSignalLevel(rssi: number, band: number): number
 
 ## wifiManager.getLinkedInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLinkedInfo(): Promise<WifiLinkedInfo>
 
@@ -1576,7 +1576,7 @@ getLinkedInfo(): Promise<WifiLinkedInfo>
 
 ## wifiManager.getLinkedInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLinkedInfo(callback: AsyncCallback<WifiLinkedInfo>): void
 
@@ -1624,7 +1624,7 @@ wifiManager.getLinkedInfo().then((data: wifiManager.WifiLinkedInfo) => {
 
 ## wifiManager.getLinkedInfoSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLinkedInfoSync(): WifiLinkedInfo
 
@@ -1671,7 +1671,7 @@ getLinkedInfoSync(): WifiLinkedInfo
 
 ## WifiLinkedInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供Wi-Fi连接的相关信息。
 
@@ -1702,7 +1702,7 @@ getLinkedInfoSync(): WifiLinkedInfo
 
 ## WifiLinkType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，Wi-Fi7连接类型。
 
@@ -1718,7 +1718,7 @@ getLinkedInfoSync(): WifiLinkedInfo
 
 ## ConnState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi连接状态的枚举。
 
@@ -1737,7 +1737,7 @@ getLinkedInfoSync(): WifiLinkedInfo
 
 ## wifiManager.isConnected
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isConnected(): boolean
 
@@ -1782,7 +1782,7 @@ isConnected(): boolean
 
 ## wifiManager.disconnect^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnect(): void
 
@@ -1821,7 +1821,7 @@ ohos.permission.MANAGE_ENTERPRISE_WIFI_CONNECTION 仅企业应用可用)
 
 ## wifiManager.isFeatureSupported
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFeatureSupported(featureId: number): boolean
 
@@ -1887,7 +1887,7 @@ isFeatureSupported(featureId: number): boolean
 
 ## wifiManager.getDeviceMacAddress^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceMacAddress(): string[]
 
@@ -1935,7 +1935,7 @@ API8-15 ohos.permission.GET_WIFI_LOCAL_MAC权限仅向系统应用开放，从AP
 
 ## wifiManager.getIpInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIpInfo(): IpInfo
 
@@ -1978,7 +1978,7 @@ getIpInfo(): IpInfo
 
 ## IpInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 IPV4信息。
 
@@ -1998,7 +1998,7 @@ IPV4信息。
 
 ## wifiManager.getIpv6Info^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIpv6Info(): Ipv6Info
 
@@ -2041,7 +2041,7 @@ getIpv6Info(): Ipv6Info
 
 ## Ipv6Info^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Ipv6信息。
 
@@ -2061,7 +2061,7 @@ Ipv6信息。
 
 ## wifiManager.getCountryCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCountryCode(): string
 
@@ -2104,7 +2104,7 @@ getCountryCode(): string
 
 ## wifiManager.isBandTypeSupported^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBandTypeSupported(bandType: WifiBandType): boolean
 
@@ -2154,7 +2154,7 @@ isBandTypeSupported(bandType: WifiBandType): boolean
 
 ## wifiManager.isMeteredHotspot^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMeteredHotspot(): boolean
 
@@ -2198,7 +2198,7 @@ isMeteredHotspot(): boolean
 
 ## wifiManager.isHotspotActive^15+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isHotspotActive(): boolean
 
@@ -2241,7 +2241,7 @@ isHotspotActive(): boolean
 
 ## wifiManager.getP2pLinkedInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pLinkedInfo(): Promise<WifiP2pLinkedInfo>
 
@@ -2271,7 +2271,7 @@ getP2pLinkedInfo(): Promise<WifiP2pLinkedInfo>
 
 ## wifiManager.getP2pLinkedInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pLinkedInfo(callback: AsyncCallback<WifiP2pLinkedInfo>): void
 
@@ -2322,7 +2322,7 @@ getP2pLinkedInfo(callback: AsyncCallback<WifiP2pLinkedInfo>): void
 
 ## WifiP2pLinkedInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供Wi-Fi连接的相关信息。
 
@@ -2336,7 +2336,7 @@ getP2pLinkedInfo(callback: AsyncCallback<WifiP2pLinkedInfo>): void
 
 ## P2pConnectState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示P2P连接状态的枚举。
 
@@ -2349,7 +2349,7 @@ getP2pLinkedInfo(callback: AsyncCallback<WifiP2pLinkedInfo>): void
 
 ## wifiManager.getCurrentGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentGroup(): Promise<WifiP2pGroupInfo>
 
@@ -2381,7 +2381,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.getCurrentGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentGroup(callback: AsyncCallback<WifiP2pGroupInfo>): void
 
@@ -2431,7 +2431,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.getP2pPeerDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pPeerDevices(): Promise<WifiP2pDevice[]>
 
@@ -2463,7 +2463,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.getP2pPeerDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pPeerDevices(callback: AsyncCallback<WifiP2pDevice[]>): void
 
@@ -2514,7 +2514,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## WifiP2pDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示P2P设备信息。
 
@@ -2531,7 +2531,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## P2pDeviceStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备状态的枚举。
 
@@ -2547,7 +2547,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.getP2pLocalDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pLocalDevice(): Promise<WifiP2pDevice>
 
@@ -2579,7 +2579,7 @@ API 11起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.getP2pLocalDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pLocalDevice(callback: AsyncCallback<WifiP2pDevice>): void
 
@@ -2628,7 +2628,7 @@ API 11起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.createGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGroup(config: WifiP2PConfig): void
 
@@ -2680,7 +2680,7 @@ createGroup(config: WifiP2PConfig): void
 
 ## WifiP2PConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示P2P配置信息。
 
@@ -2698,7 +2698,7 @@ createGroup(config: WifiP2PConfig): void
 
 ## GroupOwnerBand
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示群组带宽的枚举。
 
@@ -2712,7 +2712,7 @@ createGroup(config: WifiP2PConfig): void
 
 ## wifiManager.removeGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeGroup(): void
 
@@ -2749,7 +2749,7 @@ removeGroup(): void
 
 ## wifiManager.p2pConnect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 p2pConnect(config: WifiP2PConfig): void
 
@@ -2855,7 +2855,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.p2pCancelConnect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 p2pCancelConnect(): void
 
@@ -2892,7 +2892,7 @@ p2pCancelConnect(): void
 
 ## wifiManager.startDiscoverDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startDiscoverDevices(): void
 
@@ -2931,7 +2931,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.stopDiscoverDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopDiscoverDevices(): void
 
@@ -2968,7 +2968,7 @@ stopDiscoverDevices(): void
 
 ## wifiManager.getMultiLinkedInfo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMultiLinkedInfo(): Array<WifiLinkedInfo>
 
@@ -3016,7 +3016,7 @@ import { wifiManager } from '@kit.ConnectivityKit';
 
 ## WifiP2pGroupInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示P2P群组相关信息。
 
@@ -3036,7 +3036,7 @@ import { wifiManager } from '@kit.ConnectivityKit';
 
 ## wifiManager.on('wifiStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'wifiStateChange', callback: Callback<number>): void
 
@@ -3079,7 +3079,7 @@ on(type: 'wifiStateChange', callback: Callback<number>): void
 
 ## wifiManager.off('wifiStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'wifiStateChange', callback?: Callback<number>): void
 
@@ -3129,7 +3129,7 @@ off(type: 'wifiStateChange', callback?: Callback<number>): void
 
 ## wifiManager.on('wifiConnectionChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'wifiConnectionChange', callback: Callback<number>): void
 
@@ -3170,7 +3170,7 @@ on(type: 'wifiConnectionChange', callback: Callback<number>): void
 
 ## wifiManager.off('wifiConnectionChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'wifiConnectionChange', callback?: Callback<number>): void
 
@@ -3220,7 +3220,7 @@ off(type: 'wifiConnectionChange', callback?: Callback<number>): void
 
 ## wifiManager.on('wifiScanStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'wifiScanStateChange', callback: Callback<number>): void
 
@@ -3261,7 +3261,7 @@ on(type: 'wifiScanStateChange', callback: Callback<number>): void
 
 ## wifiManager.off('wifiScanStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'wifiScanStateChange', callback?: Callback<number>): void
 
@@ -3311,7 +3311,7 @@ off(type: 'wifiScanStateChange', callback?: Callback<number>): void
 
 ## wifiManager.on('wifiRssiChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'wifiRssiChange', callback: Callback<number>): void
 
@@ -3343,7 +3343,7 @@ on(type: 'wifiRssiChange', callback: Callback<number>): void
 
 ## wifiManager.off('wifiRssiChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'wifiRssiChange', callback?: Callback<number>): void
 
@@ -3391,7 +3391,7 @@ off(type: 'wifiRssiChange', callback?: Callback<number>): void
 
 ## wifiManager.on('hotspotStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'hotspotStateChange', callback: Callback<number>): void
 
@@ -3432,7 +3432,7 @@ on(type: 'hotspotStateChange', callback: Callback<number>): void
 
 ## wifiManager.off('hotspotStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'hotspotStateChange', callback?: Callback<number>): void
 
@@ -3480,7 +3480,7 @@ off(type: 'hotspotStateChange', callback?: Callback<number>): void
 
 ## wifiManager.on('p2pStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pStateChange', callback: Callback<number>): void
 
@@ -3522,7 +3522,7 @@ on(type: 'p2pStateChange', callback: Callback<number>): void
 
 ## wifiManager.off('p2pStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pStateChange', callback?: Callback<number>): void
 
@@ -3570,7 +3570,7 @@ off(type: 'p2pStateChange', callback?: Callback<number>): void
 
 ## wifiManager.on('p2pConnectionChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pConnectionChange', callback: Callback<WifiP2pLinkedInfo>): void
 
@@ -3602,7 +3602,7 @@ on(type: 'p2pConnectionChange', callback: Callback<WifiP2pLinkedInfo>): void
 
 ## wifiManager.off('p2pConnectionChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pConnectionChange', callback?: Callback<WifiP2pLinkedInfo>): void
 
@@ -3650,7 +3650,7 @@ off(type: 'p2pConnectionChange', callback?: Callback<WifiP2pLinkedInfo>): void
 
 ## wifiManager.on('p2pDeviceChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pDeviceChange', callback: Callback<WifiP2pDevice>): void
 
@@ -3684,7 +3684,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.off('p2pDeviceChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pDeviceChange', callback?: Callback<WifiP2pDevice>): void
 
@@ -3730,7 +3730,7 @@ off(type: 'p2pDeviceChange', callback?: Callback<WifiP2pDevice>): void
 
 ## wifiManager.on('p2pPeerDeviceChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pPeerDeviceChange', callback: Callback<WifiP2pDevice[]>): void
 
@@ -3764,7 +3764,7 @@ API 10起：ohos.permission.GET_WIFI_INFO
 
 ## wifiManager.off('p2pPeerDeviceChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pPeerDeviceChange', callback?: Callback<WifiP2pDevice[]>): void
 
@@ -3810,7 +3810,7 @@ off(type: 'p2pPeerDeviceChange', callback?: Callback<WifiP2pDevice[]>): void
 
 ## wifiManager.on('p2pPersistentGroupChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pPersistentGroupChange', callback: Callback<void>): void
 
@@ -3842,7 +3842,7 @@ on(type: 'p2pPersistentGroupChange', callback: Callback<void>): void
 
 ## wifiManager.off('p2pPersistentGroupChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pPersistentGroupChange', callback?: Callback<void>): void
 
@@ -3890,7 +3890,7 @@ off(type: 'p2pPersistentGroupChange', callback?: Callback<void>): void
 
 ## wifiManager.on('p2pDiscoveryChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pDiscoveryChange', callback: Callback<number>): void
 
@@ -3929,7 +3929,7 @@ on(type: 'p2pDiscoveryChange', callback: Callback<number>): void
 
 ## wifiManager.off('p2pDiscoveryChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pDiscoveryChange', callback?: Callback<number>): void
 
@@ -3977,7 +3977,7 @@ off(type: 'p2pDiscoveryChange', callback?: Callback<number>): void
 
 ## wifiManager.isWlanSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isWlanSupported(): boolean
 

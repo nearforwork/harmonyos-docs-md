@@ -1,6 +1,6 @@
 # sceneManager （生态查询服务）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 对场景值进行管理，提供查询自身场景值，获取广告验签版本功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { sceneManager } from '@kit.AppGalleryKit';
@@ -19,7 +19,7 @@ import { sceneManager } from '@kit.AppGalleryKit';
 
 ## sceneManager.getSelfSceneCode
 
-> phone 5.0.0(12)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getSelfSceneCode(): string
 
@@ -55,7 +55,7 @@ try {
 
 ## sceneManager.getAdsVerificationVersion
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getAdsVerificationVersion(): number
 

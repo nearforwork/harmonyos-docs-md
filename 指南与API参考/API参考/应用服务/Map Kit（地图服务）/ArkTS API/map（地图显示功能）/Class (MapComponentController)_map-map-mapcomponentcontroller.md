@@ -1,10 +1,10 @@
 # Class (MapComponentController)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## MapComponentController
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 地图的主要功能入口类，与地图有关的所有方法从此处接入，并提供事件监听管理功能。
 
@@ -91,7 +91,7 @@ struct HuaweiMapDemo {
 
 ### animateCamera
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 animateCamera(update: CameraUpdate, duration?: number): void
 
@@ -131,7 +131,7 @@ this.mapController.animateCamera(cameraUpdate, 1000);
 
 ### animateCameraStatus
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 animateCameraStatus(update: CameraUpdate, duration?: number): Promise<AnimateResult>
 
@@ -185,7 +185,7 @@ let animateResult = await this.mapController.animateCameraStatus(cameraUpdate, 1
 
 ### animateCameraWithMarker
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 animateCameraWithMarker(update: CameraUpdate, marker: Marker, duration: number): Promise<AnimateResult>
 
@@ -245,7 +245,7 @@ await this.mapController.animateCameraWithMarker(cameraUpdate, marker, 1000);
 
 ### animateCameraWithMarkers
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 animateCameraWithMarkers(update: CameraUpdate, markers: Array<Marker>, duration: number): Promise<AnimateResult>
 
@@ -326,7 +326,7 @@ await this.mapController.animateCameraWithMarkers(cameraUpdate, [marker1, marker
 
 ### stopAnimation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 stopAnimation(): void
 
@@ -348,7 +348,7 @@ this.mapController.stopAnimation();
 
 ### clear
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 clear(): void
 
@@ -370,7 +370,7 @@ this.mapController.clear();
 
 ### moveCamera
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 moveCamera(update: CameraUpdate): void
 
@@ -409,7 +409,7 @@ this.mapController.moveCamera(cameraUpdate);
 
 ### getCameraPosition
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getCameraPosition(): mapCommon.CameraPosition
 
@@ -437,7 +437,7 @@ let cameraPosition: mapCommon.CameraPosition = this.mapController.getCameraPosit
 
 ### setLatLngBounds
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setLatLngBounds(bounds: mapCommon.LatLngBounds): void
 
@@ -475,7 +475,7 @@ this.mapController.setLatLngBounds(bounds);
 
 ### setPointToCenter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setPointToCenter(point: mapCommon.MapPoint): void
 
@@ -507,7 +507,7 @@ this.mapController.setPointToCenter(point);
 
 ### setMaxZoom
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setMaxZoom(maxZoom: number): void
 
@@ -535,7 +535,7 @@ this.mapController.setMaxZoom(10);
 
 ### setMinZoom
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setMinZoom(minZoom: number): void
 
@@ -563,7 +563,7 @@ this.mapController.setMinZoom(3);
 
 ### getMaxZoom
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getMaxZoom(): number
 
@@ -591,7 +591,7 @@ let maxZoom: number = this.mapController.getMaxZoom();
 
 ### getMinZoom
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getMinZoom(): number
 
@@ -619,7 +619,7 @@ let minZoom: number = this.mapController.getMinZoom();
 
 ### setTrafficEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setTrafficEnabled(enabled: boolean): void
 
@@ -647,7 +647,7 @@ this.mapController.setTrafficEnabled(true);
 
 ### isTrafficEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isTrafficEnabled(): boolean
 
@@ -675,7 +675,7 @@ let isTrafficEnabled: boolean = this.mapController.isTrafficEnabled();
 
 ### setBuildingEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setBuildingEnabled(enabled: boolean): void
 
@@ -703,7 +703,7 @@ this.mapController.setBuildingEnabled(true);
 
 ### isBuildingEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isBuildingEnabled(): boolean
 
@@ -731,7 +731,7 @@ let isBuildingEnabled: boolean = this.mapController.isBuildingEnabled();
 
 ### setMyLocationEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setMyLocationEnabled(myLocationEnabled: boolean): void
 
@@ -759,7 +759,7 @@ this.mapController.setMyLocationEnabled(true);
 
 ### setMyLocation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setMyLocation(location: geoLocationManager.Location): void
 
@@ -791,7 +791,7 @@ this.mapController.setMyLocation(location);
 
 ### setMyLocationStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setMyLocationStyle(style: mapCommon.MyLocationStyle): Promise<void>
 
@@ -832,7 +832,7 @@ await this.mapController.setMyLocationStyle(style);
 
 ### isMyLocationEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isMyLocationEnabled(): boolean
 
@@ -860,7 +860,7 @@ let isMyLocationEnabled: boolean = this.mapController.isMyLocationEnabled();
 
 ### setZoomGesturesEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setZoomGesturesEnabled(enabled: boolean): void
 
@@ -895,7 +895,7 @@ this.mapController.setZoomGesturesEnabled(true);
 
 ### isZoomGesturesEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isZoomGesturesEnabled(): boolean
 
@@ -923,7 +923,7 @@ let isZoomGesturesEnabled: boolean = this.mapController.isZoomGesturesEnabled();
 
 ### setScrollGesturesEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setScrollGesturesEnabled(enabled: boolean): void
 
@@ -955,7 +955,7 @@ this.mapController.setScrollGesturesEnabled(true);
 
 ### isScrollGesturesEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isScrollGesturesEnabled(): boolean
 
@@ -983,7 +983,7 @@ let isScrollGesturesEnabled: boolean = this.mapController.isScrollGesturesEnable
 
 ### setRotateGesturesEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setRotateGesturesEnabled(enabled: boolean): void
 
@@ -1015,7 +1015,7 @@ this.mapController.setRotateGesturesEnabled(true);
 
 ### isRotateGesturesEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isRotateGesturesEnabled(): boolean
 
@@ -1043,7 +1043,7 @@ let isRotateGesturesEnabled: boolean = this.mapController.isRotateGesturesEnable
 
 ### setTiltGesturesEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setTiltGesturesEnabled(enabled: boolean): void
 
@@ -1075,7 +1075,7 @@ this.mapController.setTiltGesturesEnabled(true);
 
 ### isTiltGesturesEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isTiltGesturesEnabled(): boolean
 
@@ -1103,7 +1103,7 @@ let isTiltGesturesEnabled: boolean = this.mapController.isTiltGesturesEnabled();
 
 ### setZoomControlsEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setZoomControlsEnabled(enabled: boolean): void
 
@@ -1135,7 +1135,7 @@ this.mapController.setZoomControlsEnabled(true);
 
 ### isZoomControlsEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isZoomControlsEnabled(): boolean
 
@@ -1163,7 +1163,7 @@ let isZoomControlsEnabled: boolean = this.mapController.isZoomControlsEnabled();
 
 ### setMyLocationControlsEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setMyLocationControlsEnabled(enabled: boolean): void
 
@@ -1191,7 +1191,7 @@ this.mapController.setMyLocationControlsEnabled(true);
 
 ### isMyLocationControlsEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isMyLocationControlsEnabled(): boolean
 
@@ -1219,7 +1219,7 @@ let isMyLocationControlsEnabled: boolean = this.mapController.isMyLocationContro
 
 ### setScaleControlsEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setScaleControlsEnabled(enabled: boolean): void
 
@@ -1247,7 +1247,7 @@ this.mapController.setScaleControlsEnabled(true);
 
 ### isScaleControlsEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isScaleControlsEnabled(): boolean
 
@@ -1275,7 +1275,7 @@ let isScaleControlsEnabled: boolean = this.mapController.isScaleControlsEnabled(
 
 ### setCompassControlsEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setCompassControlsEnabled(enabled: boolean): void
 
@@ -1303,7 +1303,7 @@ this.mapController.setCompassControlsEnabled(true);
 
 ### isCompassControlsEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isCompassControlsEnabled(): boolean
 
@@ -1331,7 +1331,7 @@ let isCompassControlsEnabled: boolean = this.mapController.isCompassControlsEnab
 
 ### setGestureScaleByMapCenter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setGestureScaleByMapCenter(enabled: boolean): void
 
@@ -1363,7 +1363,7 @@ this.mapController.setGestureScaleByMapCenter(true);
 
 ### isGestureScaleByMapCenter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isGestureScaleByMapCenter(): boolean
 
@@ -1391,7 +1391,7 @@ let isGestureScaleByMapCenter: boolean = this.mapController.isGestureScaleByMapC
 
 ### setLogoAlignment
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setLogoAlignment(alignment: mapCommon.LogoAlignment): void
 
@@ -1419,7 +1419,7 @@ this.mapController.setLogoAlignment(mapCommon.LogoAlignment.BOTTOM_START);
 
 ### setLogoPadding
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setLogoPadding(padding: mapCommon.Padding): void
 
@@ -1461,7 +1461,7 @@ this.mapController.setLogoPadding(padding);
 
 ### getScalePerPixel
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getScalePerPixel(): number
 
@@ -1489,7 +1489,7 @@ let scalePerPixel: number = this.mapController.getScalePerPixel();
 
 ### addMarker
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addMarker(options: mapCommon.MarkerOptions): Promise<Marker>
 
@@ -1552,7 +1552,7 @@ let marker: map.Marker = await this.mapController.addMarker(markerOptions);
 
 ### addCircle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addCircle(options: mapCommon.MapCircleOptions): Promise<MapCircle>
 
@@ -1618,7 +1618,7 @@ let mapCircle: map.MapCircle = await this.mapController.addCircle(mapCircleOptio
 
 ### addPolyline
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addPolyline(options: mapCommon.MapPolylineOptions): Promise<MapPolyline>
 
@@ -1683,7 +1683,7 @@ let mapPolyline: map.MapPolyline = await this.mapController.addPolyline(polyline
 
 ### addPolygon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addPolygon(options: mapCommon.MapPolygonOptions): Promise<MapPolygon>
 
@@ -1752,7 +1752,7 @@ let mapPolygon: map.MapPolygon = await this.mapController.addPolygon(polygonOpti
 
 ### addPointAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addPointAnnotation(params: mapCommon.PointAnnotationParams): Promise<PointAnnotation>
 
@@ -1841,7 +1841,7 @@ let pointAnnotation: map.PointAnnotation = await this.mapController.addPointAnno
 
 ### addBubble
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addBubble(params: mapCommon.BubbleParams): Promise<Bubble>
 
@@ -1907,7 +1907,7 @@ let bubble: map.Bubble = await this.mapController.addBubble(bubbleOptions);
 
 ### setPadding
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setPadding(padding?: mapCommon.Padding): void
 
@@ -1940,7 +1940,7 @@ this.mapController.setPadding(padding);
 
 ### getProjection
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getProjection(): Projection
 
@@ -1968,7 +1968,7 @@ let projection: map.Projection = this.mapController.getProjection();
 
 ### setCustomMapStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setCustomMapStyle(customMapStyleOptions: mapCommon.CustomMapStyleOptions): Promise<void>
 
@@ -2015,7 +2015,7 @@ await this.mapController.setCustomMapStyle(param);
 
 ### getDayNightMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getDayNightMode(): mapCommon.DayNightMode
 
@@ -2043,7 +2043,7 @@ let mode = this.mapController.getDayNightMode();
 
 ### setDayNightMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setDayNightMode(mode: mapCommon.DayNightMode): void
 
@@ -2071,7 +2071,7 @@ this.mapController.setDayNightMode(mapCommon.DayNightMode.AUTO);
 
 ### getMapType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getMapType(): mapCommon.MapType
 
@@ -2099,7 +2099,7 @@ let mapType = this.mapController.getMapType();
 
 ### setMapType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setMapType(mapType: mapCommon.MapType): void
 
@@ -2127,7 +2127,7 @@ this.mapController.setMapType(mapCommon.MapType.TERRAIN);
 
 ### setScalePosition
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setScalePosition(point: mapCommon.MapPoint): void
 
@@ -2161,7 +2161,7 @@ this.mapController.setScalePosition(point);
 
 ### getScaleLevel
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getScaleLevel(): number
 
@@ -2189,7 +2189,7 @@ let level = this.mapController.getScaleLevel();
 
 ### setCompassPosition
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setCompassPosition(point: mapCommon.MapPoint): void
 
@@ -2221,7 +2221,7 @@ this.mapController.setCompassPosition(point);
 
 ### setAllGesturesEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setAllGesturesEnabled(enabled: boolean): void
 
@@ -2249,7 +2249,7 @@ this.mapController.setAllGesturesEnabled(true);
 
 ### getScaleControlsHeight
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getScaleControlsHeight(): number
 
@@ -2277,7 +2277,7 @@ let height = this.mapController.getScaleControlsHeight();
 
 ### getScaleControlsWidth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getScaleControlsWidth(): number
 
@@ -2305,7 +2305,7 @@ let width = this.mapController.getScaleControlsWidth();
 
 ### setAlwaysShowScaleEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setAlwaysShowScaleEnabled(enabled: boolean): void
 
@@ -2333,7 +2333,7 @@ this.mapController.setAlwaysShowScaleEnabled(true);
 
 ### isAlwaysShowScaleEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isAlwaysShowScaleEnabled(): boolean
 
@@ -2361,7 +2361,7 @@ let scaleEnabled: boolean = this.mapController.isAlwaysShowScaleEnabled();
 
 ### addClusterOverlay
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addClusterOverlay(params: mapCommon.ClusterOverlayParams): Promise<ClusterOverlay>
 
@@ -2421,7 +2421,7 @@ let clusterOverlay: map.ClusterOverlay = await this.mapController.addClusterOver
 
 ### addImageOverlay
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addImageOverlay(params: mapCommon.ImageOverlayParams): Promise<ImageOverlay>
 
@@ -2479,7 +2479,7 @@ let imageOverlay = await this.mapController?.addImageOverlay(imageOverlayParams)
 
 ### snapshot
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 snapshot(): Promise<image.PixelMap>
 
@@ -2509,7 +2509,7 @@ let image: image.PixelMap = await this.mapController.snapshot();
 
 ### addBuildingOverlay
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addBuildingOverlay(params: mapCommon.BuildingOverlayParams): Promise<BuildingOverlay>
 
@@ -2714,7 +2714,7 @@ let buildingOverlay: map.BuildingOverlay = await this.mapController?.addBuilding
 
 ### addTraceOverlay
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addTraceOverlay(params: mapCommon.TraceOverlayParams, markers?: Array<Marker>): Promise<TraceOverlay>
 
@@ -2896,7 +2896,7 @@ let traceOverlay: map.TraceOverlay = await this.mapController.addTraceOverlay(tr
 
 ### addArc
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addArc(params: mapCommon.MapArcParams): MapArc
 
@@ -2962,7 +2962,7 @@ this.mapController.addArc(mapArcParams);
 
 ### show
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 show(): void
 
@@ -2990,7 +2990,7 @@ onPageShow(): void {
 
 ### hide
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 hide(): void
 
@@ -3018,7 +3018,7 @@ onPageHide(): void {
 
 ### getEventManager
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getEventManager(): MapEventManager
 
@@ -3046,7 +3046,7 @@ let mapEventManager: map.MapEventManager = this.mapController.getEventManager();
 
 ### setDisplayOrder
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setDisplayOrder(types: Array<mapCommon.MapElementType>): void
 
@@ -3087,7 +3087,7 @@ this.mapController.setDisplayOrder(mapElementTypeArr);
 
 ### setLogoScale
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setLogoScale(logoScale: number): void
 
@@ -3123,7 +3123,7 @@ this.mapController.setLogoScale(0.9);
 
 ### getLogoScale
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getLogoScale(): number
 
@@ -3151,7 +3151,7 @@ let logoScale: number = this.mapController.getLogoScale();
 
 ### isSphereEnabled
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isSphereEnabled(): boolean
 
@@ -3179,7 +3179,7 @@ let result: boolean = this.mapController.isSphereEnabled();
 
 ### setSphereEnabled
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setSphereEnabled(enabled: boolean): void
 
@@ -3207,7 +3207,7 @@ this.mapController.setSphereEnabled(true);
 
 ### setSphereEnabled
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setSphereEnabled(enabled: boolean, animateDuration: number): void
 
@@ -3236,7 +3236,7 @@ this.mapController.setSphereEnabled(true, 1000);
 
 ### setSphereEnabled
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 setSphereEnabled(enabled: boolean, animateDuration: number, cityLight: boolean): void
 
@@ -3266,7 +3266,7 @@ this.mapController.setSphereEnabled(true, 1000, true);
 
 ### setSphereMapEnabled
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setSphereMapEnabled(enabled: boolean, params?: mapCommon.SphereParams): Promise<void>
 
@@ -3314,7 +3314,7 @@ await this.mapController.setSphereMapEnabled(true, mSphereOptions);
 
 ### addHeatmap
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 addHeatmap(params: mapCommon.HeatmapParams): Promise<Heatmap>
 
@@ -3442,7 +3442,7 @@ let mvtOverlay = this.mapController?.addMvtOverlay(params);
 
 ### setFramePerSecond
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setFramePerSecond(fps: number): void
 
@@ -3516,7 +3516,7 @@ let fieldOverlay = await this.mapController.addFlowFieldOverlay(params);
 
 ### addMassPointOverlay
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 addMassPointOverlay(params: mapCommon.MassPointOverlayParams): Promise<MassPointOverlay>
 
@@ -3577,7 +3577,7 @@ let massPointOverlay = await this.mapController?.addMassPointOverlay(params);
 
 ### setLanguage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 setLanguage(language: string): void
 
@@ -3605,7 +3605,7 @@ this.mapController?.setLanguage('ja');
 
 ### getLanguage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 getLanguage(): string
 
@@ -3633,7 +3633,7 @@ let language = this.mapController?.getLanguage();
 
 ### changeMyLocationLayerOrder
 
-> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | wearable 6.0.1(21)+
+> phone 6.0.1(21)+ | 2in1 6.0.1(21)+ | tablet 6.0.1(21)+ | car 26.0.1+ | wearable 6.0.1(21)+
 
 changeMyLocationLayerOrder(isBelow: boolean): void
 
@@ -3661,7 +3661,7 @@ this.mapController?.changeMyLocationLayerOrder(true);
 
 ### addTileOverlay
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 addTileOverlay(params: mapCommon.TileOverlayParams | mapCommon.TileOverlayOptions): TileOverlay
 
@@ -3718,7 +3718,7 @@ let tileOverlay: map.TileOverlay = this.mapController?.addTileOverlay(params);
 
 ### on('cameraChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraChange', callback: Callback<mapCommon.LatLng>): void
 
@@ -3751,7 +3751,7 @@ this.mapController.on("cameraChange", (position) => {
 
 ### off('cameraChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraChange', callback: Callback<void>): void
 
@@ -3784,7 +3784,7 @@ this.mapController.off("cameraChange", (position) => {
 
 ### on('cameraIdle')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraIdle', callback: Callback<void>): void
 
@@ -3817,7 +3817,7 @@ this.mapController.on("cameraIdle", () => {
 
 ### off('cameraIdle')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraIdle', callback: Callback<void>): void
 
@@ -3850,7 +3850,7 @@ this.mapController.off("cameraIdle", () => {
 
 ### on('cameraMoveCancel')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraMoveCancel', callback: Callback<void>): void
 
@@ -3883,7 +3883,7 @@ this.mapController.on("cameraMoveCancel", () => {
 
 ### off('cameraMoveCancel')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraMoveCancel', callback: Callback<void>): void
 
@@ -3916,7 +3916,7 @@ this.mapController.off("cameraMoveCancel", () => {
 
 ### on('cameraMove')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraMove', callback: Callback<void>): void
 
@@ -3949,7 +3949,7 @@ this.mapController.on("cameraMove", () => {
 
 ### off('cameraMove')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraMove', callback: Callback<void>): void
 
@@ -3982,7 +3982,7 @@ this.mapController.off("cameraMove", () => {
 
 ### on('cameraMoveStart')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraMoveStart', callback: Callback<number>): void
 
@@ -4015,7 +4015,7 @@ this.mapController.on("cameraMoveStart", (reason) => {
 
 ### off('cameraMoveStart')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraMoveStart', callback: Callback<void>): void
 
@@ -4048,7 +4048,7 @@ this.mapController.off("cameraMoveStart", () => {
 
 ### on('mapClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'mapClick', callback: Callback<mapCommon.LatLng>): void
 
@@ -4081,7 +4081,7 @@ this.mapController.on("mapClick", (position) => {
 
 ### off('mapClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'mapClick', callback: Callback<void>): void
 
@@ -4114,7 +4114,7 @@ this.mapController.off("mapClick", () => {
 
 ### on('mapLoad')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'mapLoad', callback: Callback<void>): void
 
@@ -4147,7 +4147,7 @@ this.mapController.on("mapLoad", () => {
 
 ### off('mapLoad')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'mapLoad', callback: Callback<void>): void
 
@@ -4180,7 +4180,7 @@ this.mapController.off("mapLoad", () => {
 
 ### on('mapLongClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'mapLongClick', callback: Callback<mapCommon.LatLng>): void
 
@@ -4213,7 +4213,7 @@ this.mapController.on("mapLongClick", () => {
 
 ### off('mapLongClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'mapLongClick', callback: Callback<void>): void
 
@@ -4246,7 +4246,7 @@ this.mapController.off("mapLongClick", () => {
 
 ### on('myLocationButtonClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'myLocationButtonClick', callback: Callback<void>): void
 
@@ -4279,7 +4279,7 @@ this.mapController.on("myLocationButtonClick", () => {
 
 ### off('myLocationButtonClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'myLocationButtonClick', callback: Callback<void>): void
 
@@ -4312,7 +4312,7 @@ this.mapController.off("myLocationButtonClick", () => {
 
 ### on('myLocationClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'myLocationClick', callback: Callback<mapCommon.LatLng>): void
 
@@ -4345,7 +4345,7 @@ this.mapController.on("myLocationClick", (position) => {
 
 ### off('myLocationClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'myLocationClick', callback: Callback<void>): void
 
@@ -4378,7 +4378,7 @@ this.mapController.off("myLocationClick", () => {
 
 ### on('poiClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'poiClick', callback: Callback<mapCommon.Poi>): void
 
@@ -4411,7 +4411,7 @@ this.mapController.on("poiClick", (poi) => {
 
 ### off('poiClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'poiClick', callback: Callback<void>): void
 
@@ -4444,7 +4444,7 @@ this.mapController.off("poiClick", () => {
 
 ### on('markerClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'markerClick', callback: Callback<Marker>): void
 
@@ -4477,7 +4477,7 @@ this.mapController.on("markerClick", (marker) => {
 
 ### off('markerClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'markerClick', callback: Callback<void>): void
 
@@ -4510,7 +4510,7 @@ this.mapController.off("markerClick", () => {
 
 ### on('markerDragStart')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'markerDragStart', callback: Callback<Marker>): void
 
@@ -4543,7 +4543,7 @@ this.mapController.on("markerDragStart", (marker) => {
 
 ### off('markerDragStart')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'markerDragStart', callback: Callback<void>): void
 
@@ -4576,7 +4576,7 @@ this.mapController.off("markerDragStart", () => {
 
 ### on('markerDrag')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'markerDrag', callback: Callback<Marker>): void
 
@@ -4609,7 +4609,7 @@ this.mapController.on("markerDrag", (marker) => {
 
 ### off('markerDrag')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'markerDrag', callback: Callback<void>): void
 
@@ -4642,7 +4642,7 @@ this.mapController.off("markerDrag", () => {
 
 ### on('markerDragEnd')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'markerDragEnd', callback: Callback<Marker>): void
 
@@ -4675,7 +4675,7 @@ this.mapController.on("markerDragEnd", (marker) => {
 
 ### off('markerDragEnd')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'markerDragEnd', callback: Callback<void>): void
 
@@ -4708,7 +4708,7 @@ this.mapController.off("markerDragEnd", () => {
 
 ### on('circleClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'circleClick', callback: Callback<MapCircle>): void
 
@@ -4741,7 +4741,7 @@ this.mapController.on("circleClick", (position) => {
 
 ### off('circleClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'circleClick', callback: Callback<void>): void
 
@@ -4774,7 +4774,7 @@ this.mapController.off("circleClick", () => {
 
 ### on('polylineClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'polylineClick', callback: Callback<MapPolyline>): void
 
@@ -4807,7 +4807,7 @@ this.mapController.on("polylineClick", (polyline) => {
 
 ### off('polylineClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'polylineClick', callback: Callback<void>): void
 
@@ -4840,7 +4840,7 @@ this.mapController.off("polylineClick", () => {
 
 ### on('polygonClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'polygonClick', callback: Callback<MapPolygon>): void
 
@@ -4873,7 +4873,7 @@ this.mapController.on("polygonClick", (polygon) => {
 
 ### off('polygonClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'polygonClick', callback: Callback<void>): void
 
@@ -4906,7 +4906,7 @@ this.mapController.off("polygonClick", () => {
 
 ### on('infoWindowClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'infoWindowClick', callback: Callback<Marker>): void
 
@@ -4939,7 +4939,7 @@ this.mapController.on("infoWindowClick", (infoWindow) => {
 
 ### off('infoWindowClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'infoWindowClick', callback: Callback<void>): void
 
@@ -4972,7 +4972,7 @@ this.mapController.off("infoWindowClick", () => {
 
 ### on('infoWindowClose')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'infoWindowClose', callback: Callback<Marker>): void
 
@@ -5005,7 +5005,7 @@ this.mapController.on("infoWindowClose", (infoWindowClose) => {
 
 ### off('infoWindowClose')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'infoWindowClose', callback: Callback<void>): void
 
@@ -5038,7 +5038,7 @@ this.mapController.off("infoWindowClose", () => {
 
 ### on('pointAnnotationClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'pointAnnotationClick', callback: Callback<PointAnnotation>): void
 
@@ -5071,7 +5071,7 @@ this.mapController.on("pointAnnotationClick", (pointAnnotation) => {
 
 ### off('pointAnnotationClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'pointAnnotationClick', callback: Callback<void>): void
 
@@ -5104,7 +5104,7 @@ this.mapController.off("pointAnnotationClick", () => {
 
 ### on('bubbleClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'bubbleClick', callback: Callback<Bubble>): void
 
@@ -5137,7 +5137,7 @@ this.mapController.on("bubbleClick", (bubble) => {
 
 ### off('bubbleClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'bubbleClick', callback: Callback<void>): void
 
@@ -5170,7 +5170,7 @@ this.mapController.off("bubbleClick", () => {
 
 ### on('imageOverlayClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'imageOverlayClick', callback: Callback<ImageOverlay>): void
 
@@ -5205,7 +5205,7 @@ this.mapController.on("imageOverlayClick", imageOverlayCallback)
 
 ### off('imageOverlayClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'imageOverlayClick', callback?: Callback<ImageOverlay>): void
 
@@ -5239,7 +5239,7 @@ this.mapController.off("imageOverlayClick", imageOverlayCallback);
 
 ### on('error')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -5272,7 +5272,7 @@ this.mapController.on("error", (error) => {
 
 ### off('error')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'error', callback: Callback<void>): void
 
@@ -5305,7 +5305,7 @@ this.mapController.off("error", () => {
 
 ### setIndoorMapEnabled
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+
 
 setIndoorMapEnabled(enabled: boolean): void
 
@@ -5344,7 +5344,7 @@ this.mapController.setIndoorMapEnabled(true);
 
 ### isIndoorMapEnabled
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+
 
 isIndoorMapEnabled(): boolean
 
@@ -5382,7 +5382,7 @@ let isIndoorMapEnabled = this.mapController.isIndoorMapEnabled();
 
 ### switchIndoorMapFloor
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+
 
 switchIndoorMapFloor(buildingId: string, floorName: string): void
 
@@ -5421,7 +5421,7 @@ this.mapController?.switchIndoorMapFloor('822588304363886720', '3F');
 
 ### setFloorControlsPosition
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 setFloorControlsPosition(point: mapCommon.MapPoint): void
 
@@ -5462,7 +5462,7 @@ this.mapController?.setFloorControlsPosition({
 
 ### isApproveNumberEnabled
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 isApproveNumberEnabled(): boolean
 
@@ -5490,7 +5490,7 @@ let isApproveNumberEnabled = this.mapController?.isApproveNumberEnabled();
 
 ### setApproveNumberEnabled
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | wearable 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+ | wearable 6.1.0(23)+
 
 setApproveNumberEnabled(enabled: boolean): void
 
@@ -5518,7 +5518,7 @@ this.mapController?.setApproveNumberEnabled(true);
 
 ### addSignalLine
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 addSignalLine(signalParams: mapCommon.MapSignalParams): Promise<MapSignalLine>
 
@@ -5576,7 +5576,7 @@ let mapSignalLine1 = await mapController.addSignalLine(mapSignalParams);
 
 ### removeSignalLineCache
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 removeSignalLineCache(signalLineId?: string): void
 

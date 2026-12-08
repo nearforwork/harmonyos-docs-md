@@ -69,7 +69,7 @@ startAbilityByType接口中type字段为express，支持查询快递意图，对
 
    效果示例图：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/rN5E1m-qS-SfjC6u_VNO9A/zh-cn_image_0000002797990818.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7053B7BD9DBC1671AA7891EA05F578671990EF57B5B210EB3CDC6D08FE151A6C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/gQaUjS7mSJeTiy3gBAUKow/zh-cn_image_0000002801146226.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D13C6255AC7453E631E71500A9E4BA769F2231C51623FC1860CFAAA1C0CAD3)
 
 ## 目标方开发步骤
 

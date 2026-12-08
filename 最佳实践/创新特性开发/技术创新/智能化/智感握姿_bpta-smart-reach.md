@@ -2,7 +2,7 @@
 
 随着大屏和折叠屏设备的普及，用户单手握持设备时，拇指难以覆盖整个屏幕区域，尤其是位于屏幕顶部与侧边的交互元素往往难以触及。为有效解决这一痛点，HarmonyOS系统提供了[智感握姿](https://developer.huawei.com/consumer/cn/doc/design-guides/smart-reachability-0000002556657823)能力。该能力能够实时识别用户与设备的交互姿态，应用可据此将核心高频组件动态调整至拇指的可达范围内，从而显著提升单手操作的便捷性。智感握姿示例图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/uh38ta8_TRmERnlwj-1gKA/zh-cn_image_0000002594053134.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B82C974811D4BB2E2878EF158EF9E4F51633D438A496AB47FC44B60F43AF60EE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/FcRHsC0iQ72tnlyYWSN8Wg/zh-cn_image_0000002829085203.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E654F28CB2149CF0E63682D2A443A5786ADDD4537507AE1AEDDEC1AD43255C25 "单击放大")
 
 本文将从智感握姿的概念与适用场景出发，结合新闻阅读应用示例，详细讲解如何在HarmonyOS应用中接入智感握姿能力，具体包括组件原生适配与自定义交互感知两种方案。
 
@@ -64,7 +64,7 @@
 
 本示例通过配置HdsTabs的[barOverlap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#baroverlap)属性开启底部悬浮模式，同时启用[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性中的adaptToHandedness参数实现智感握姿自动跟随功能。效果图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/eOgvhK1STJCZmMWxhMn9Xw/zh-cn_image_0000002624492661.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A05DE56E3BA8AF0972C61D85322EFEC22587B83654C03AFB084818E9E58FDE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/G0N-4RAmR-GtsLyrh_S2fg/zh-cn_image_0000002800685286.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB76E8979165E5AFE09662DB387040836AD6B1F7FB50C4D0BB0145F0ECCCFF8C)
 
 具体适配方式如下：
 
@@ -110,7 +110,7 @@ HdsTabs({ controller: this.controller }) {
 
 本示例中侧边按钮通过自定义感知握持状态实现智感握姿。效果图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/3OdH42HRT2WauhuMUCs7kw/zh-cn_image_0000002690301446.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA09BEF1C05C934017BB4841B6111FEC46E679C7C83F2E8537F3B82548BC2026 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/F1wDLPUlSCGOBIL1VdU3mA/zh-cn_image_0000002800525336.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=30F90B4256BA057F68E78A19DEF23B428B03D59D0B8FC136162FAE89CB3B51C3 "单击放大")
 
 具体适配步骤如下：
 

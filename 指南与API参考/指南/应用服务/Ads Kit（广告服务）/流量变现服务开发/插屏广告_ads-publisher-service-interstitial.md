@@ -4,7 +4,7 @@
 
 插屏广告是一种在应用开启、暂停或退出时以全屏或半屏的形式弹出的广告形式，展示时机巧妙避开用户对应用的正常体验，尺寸大，曝光效果好。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/mfsWB3vZSjCS98928RWcCw/zh-cn_image_0000002797992580.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=64058992C6B0C69452C25B2287E64D2D974862B3E5DD0CEE41DF6F6E0EB8BD4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/3vzVz0d-RfGl49IXxKepbg/zh-cn_image_0000002801147998.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC30D027C97109E2400AC8EB3658ACFD43F087B4BE60D800CFA6611654A7B85F)
 
 ## 约束与限制
 

@@ -1,6 +1,6 @@
 # @ohos.app.ability.abilityManager (Ability信息管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AbilityManager模块提供获取Ability相关信息和运行状态信息的能力。
 > 说明
@@ -9,7 +9,7 @@ AbilityManager模块提供获取Ability相关信息和运行状态信息的能�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { abilityManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { abilityManager } from '@kit.AbilityKit';
 
 ## AbilityState^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Ability的状态，该类型为枚举，可配合[AbilityRunningInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilityrunninginfo)返回Ability的状态。
 
@@ -34,7 +34,7 @@ Ability的状态，该类型为枚举，可配合[AbilityRunningInfo](https://de
 
 ## abilityManager.getAbilityRunningInfos^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAbilityRunningInfos(): Promise<Array<AbilityRunningInfo>>
 
@@ -84,7 +84,7 @@ try {
 
 ## abilityManager.restartSelfAtomicService^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 restartSelfAtomicService(context: Context): void
 
@@ -138,7 +138,7 @@ export default class EntryAbility extends EmbeddableUIAbility {
 
 ## abilityManager.isEmbeddedUIExtensionSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isEmbeddedUIExtensionSupported(): boolean
 
@@ -171,7 +171,7 @@ export default class EntryAbility extends UIAbility {
 
 ## AbilityRunningInfo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityRunningInfo = _AbilityRunningInfo
 
@@ -185,7 +185,7 @@ AbilityRunningInfo二级模块。
 
 ## AbilityStateData^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityStateData = _AbilityStateData.default
 

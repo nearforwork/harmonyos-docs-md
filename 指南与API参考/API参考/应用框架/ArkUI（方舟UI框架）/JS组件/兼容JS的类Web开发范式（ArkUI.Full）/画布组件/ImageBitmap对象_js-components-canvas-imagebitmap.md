@@ -1,6 +1,6 @@
 # ImageBitmap对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@ ImageBitmap对象由[OffscreenCanvas对象](https://developer.huawei.com/consume
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |属性|类型|描述|
 |:-----|:-----|:----------------|

@@ -1,6 +1,6 @@
 # 废弃的Interface (VideoPlayer, deprecated)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频播放管理类，用于管理和播放视频媒体。在调用VideoPlayer的方法前，需要先通过[createVideoPlayer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-f#mediacreatevideoplayerdeprecated)构建一个VideoPlayer实例。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -17,13 +17,13 @@ import { media } from '@kit.MediaKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Media.VideoPlayer
 
 |名称|类型|只读|可选|说明|
 |:---------------------|:------------------------------------------------------------------------------------------------------------------------------|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|url^8+^|string|否|否|视频媒体URL，支持当前主流的视频格式(mp4、mpeg-ts、mkv)。 **支持路径示例**： 1. fd类型播放：fd://xx ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/edu98tX5QhujHxBNmeuBNA/zh-cn_image_0000002798154514.png?HW-CC-KV=V1&HW-CC-Date=20261130T072752Z&HW-CC-Expire=31536000000&HW-CC-Sign=E489B735EAA8B19D2A9B5F7866B04EB28FBAE03381C669D89D0E8F9E53B15F85) 2. http网络播放: http://xx 3. https网络播放: https://xx 4. hls网络播放路径：http://xx或者https://xx 5. file类型: file://xx **说明：** 从API version 11开始不支持webm。|
+|url^8+^|string|否|否|视频媒体URL，支持当前主流的视频格式(mp4、mpeg-ts、mkv)。 **支持路径示例**： 1. fd类型播放：fd://xx ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/cTa4fh4tTJO5NpmL2TJhMA/zh-cn_image_0000002829710183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060817Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBAA6EDFBA7C8E53867415AD9D69B789A9CE47FD170398D20FCF3BC2C50DBE8A) 2. http网络播放: http://xx 3. https网络播放: https://xx 4. hls网络播放路径：http://xx或者https://xx 5. file类型: file://xx **说明：** 从API version 11开始不支持webm。|
 |fdSrc^9+^|[AVFileDescriptor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-i#avfiledescriptor9)|否|否|视频媒体文件描述，使用场景：应用中的视频资源被连续存储在同一个文件中。 **使用示例**： 假设一个连续存储的音乐文件: 视频1(地址偏移:0，字节长度:100) 视频2(地址偏移:101，字节长度:50) 视频3(地址偏移:151，字节长度:150) 1. 播放视频1：AVFileDescriptor { fd = 资源句柄; offset = 0; length = 100; } 2. 播放视频2：AVFileDescriptor { fd = 资源句柄; offset = 101; length = 50; } 3. 播放视频3：AVFileDescriptor { fd = 资源句柄; offset = 151; length = 150; } 假设是一个独立的视频文件: 请使用src=fd://xx|
 |loop^8+^|boolean|否|否|视频循环播放属性，设置为'true'表示循环播放。|
 |videoScaleType^9+^|[VideoScaleType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-e#videoscaletype9)|否|是|视频缩放模式。默认值为VIDEO_SCALE_TYPE_FIT。|
@@ -36,7 +36,7 @@ import { media } from '@kit.MediaKit';
 
 ## setDisplaySurface^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDisplaySurface(surfaceId: string, callback: AsyncCallback<void>): void
 
@@ -73,7 +73,7 @@ videoPlayer.setDisplaySurface(surfaceId, (err: BusinessError) => {
 
 ## setDisplaySurface^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDisplaySurface(surfaceId: string): Promise<void>
 
@@ -113,7 +113,7 @@ videoPlayer.setDisplaySurface(surfaceId).then(() => {
 
 ## prepare^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prepare(callback: AsyncCallback<void>): void
 
@@ -146,7 +146,7 @@ videoPlayer.prepare((err: BusinessError) => {
 
 ## prepare^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prepare(): Promise<void>
 
@@ -177,7 +177,7 @@ videoPlayer.prepare().then(() => {
 
 ## play^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 play(callback: AsyncCallback<void>): void
 
@@ -210,7 +210,7 @@ videoPlayer.play((err: BusinessError) => {
 
 ## play^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 play(): Promise<void>
 
@@ -241,7 +241,7 @@ videoPlayer.play().then(() => {
 
 ## pause^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(callback: AsyncCallback<void>): void
 
@@ -274,7 +274,7 @@ videoPlayer.pause((err: BusinessError) => {
 
 ## pause^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): Promise<void>
 
@@ -305,7 +305,7 @@ videoPlayer.pause().then(() => {
 
 ## stop^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -338,7 +338,7 @@ videoPlayer.stop((err: BusinessError) => {
 
 ## stop^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): Promise<void>
 
@@ -369,7 +369,7 @@ videoPlayer.stop().then(() => {
 
 ## reset^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(callback: AsyncCallback<void>): void
 
@@ -402,7 +402,7 @@ videoPlayer.reset((err: BusinessError) => {
 
 ## reset^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): Promise<void>
 
@@ -433,7 +433,7 @@ videoPlayer.reset().then(() => {
 
 ## seek^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 seek(timeMs: number, callback: AsyncCallback<number>): void
 
@@ -478,7 +478,7 @@ videoPlayer.seek(seekTime, (err: BusinessError, result: number) => {
 
 ## seek^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 seek(timeMs: number, mode:SeekMode, callback: AsyncCallback<number>): void
 
@@ -525,7 +525,7 @@ if (videoPlayer) {
 
 ## seek^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 seek(timeMs: number, mode?:SeekMode): Promise<number>
 
@@ -581,7 +581,7 @@ if (videoPlayer) {
 
 ## setVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolume(vol: number, callback: AsyncCallback<void>): void
 
@@ -616,7 +616,7 @@ videoPlayer.setVolume(vol, (err: BusinessError) => {
 
 ## setVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolume(vol: number): Promise<void>
 
@@ -654,7 +654,7 @@ videoPlayer.setVolume(vol).then(() => {
 
 ## release^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -687,7 +687,7 @@ videoPlayer.release((err: BusinessError) => {
 
 ## release^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -718,7 +718,7 @@ videoPlayer.release().then(() => {
 
 ## getTrackDescription^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTrackDescription(callback: AsyncCallback<Array<MediaDescription>>): void
 
@@ -751,7 +751,7 @@ videoPlayer.getTrackDescription((error: BusinessError, arrList: Array<media.Medi
 
 ## getTrackDescription^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTrackDescription(): Promise<Array<MediaDescription>>
 
@@ -786,7 +786,7 @@ videoPlayer.getTrackDescription().then((arrList: Array<media.MediaDescription>) 
 
 ## setSpeed^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSpeed(speed: number, callback: AsyncCallback<number>): void
 
@@ -832,7 +832,7 @@ if (videoPlayer) {
 
 ## setSpeed^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSpeed(speed: number): Promise<number>
 
@@ -881,7 +881,7 @@ if (videoPlayer) {
 
 ## on('playbackCompleted')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'playbackCompleted', callback: Callback<void>): void
 
@@ -909,7 +909,7 @@ videoPlayer.on('playbackCompleted', () => {
 
 ## on('bufferingUpdate')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'bufferingUpdate', callback: (infoType: BufferingInfoType, value: number) => void): void
 
@@ -938,7 +938,7 @@ videoPlayer.on('bufferingUpdate', (infoType: media.BufferingInfoType, value: num
 
 ## on('startRenderFrame')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'startRenderFrame', callback: Callback<void>): void
 
@@ -966,7 +966,7 @@ videoPlayer.on('startRenderFrame', () => {
 
 ## on('videoSizeChanged')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'videoSizeChanged', callback: (width: number, height: number) => void): void
 
@@ -995,7 +995,7 @@ videoPlayer.on('videoSizeChanged', (width: number, height: number) => {
 
 ## on('audioInterrupt')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioInterrupt', callback: (info: audio.InterruptEvent) => void): void
 
@@ -1025,7 +1025,7 @@ videoPlayer.on('audioInterrupt', (info: audio.InterruptEvent) => {
 
 ## on('error')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 

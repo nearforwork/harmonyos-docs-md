@@ -1,6 +1,6 @@
 # Class (MediaQuery)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供根据不同媒体类型定义不同的样式。
 > 说明
@@ -13,7 +13,7 @@
 
 ## matchMediaSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 matchMediaSync(condition: string): mediaQuery.MediaQueryListener
 

@@ -1,6 +1,6 @@
 # FIDO
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1005900003 用户取消操作
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -28,7 +28,7 @@ User cancels.
 
 ## 1005900005 没有可用认证器
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -60,7 +60,7 @@ No authenticator matching the authenticator policy specified is available.
 
 ## 1005900006 协议错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -80,7 +80,7 @@ UAF协议发生错误时，系统会产生此错误码。
 
 ## 1005900007 facet id不匹配
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -114,7 +114,7 @@ facet id不匹配，系统会产生此错误码。
 
 ## 1005900009 拒绝本次请求
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -134,7 +134,7 @@ The authenticator denies access to the generated request.
 
 ## 1005900014 用户未录入生物特征信息
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -156,7 +156,7 @@ The user does not record biometric features or the authentication module is abno
 
 ## 1005900015 系统中断
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -178,7 +178,7 @@ System Interruption.
 
 ## 1005900016 未知错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -202,7 +202,7 @@ FIDO服务未知异常。
 
 ## 1005900017 切换到自定义认证方式
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -222,7 +222,7 @@ Switched to the custom authentication process.
 
 ## 1005900018 认证被锁定
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

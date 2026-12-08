@@ -1,6 +1,6 @@
 # 悬浮事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 光标滑动或手写笔在屏幕上悬浮移动扫过组件时触发，用于监听鼠标或手写笔进入、退出组件以及在组件上方悬浮移动等交互状态，适用于根据悬浮状态更新组件样式、展示位置信息等交互反馈场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## onHover
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onHover(event: (isHover: boolean, event: HoverEvent) => void): T
 
@@ -35,7 +35,7 @@ onHover(event: (isHover: boolean, event: HoverEvent) => void): T
 
 ## onHoverMove^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onHoverMove(event: Callback<HoverEvent>): T
 
@@ -61,7 +61,7 @@ onHoverMove(event: Callback<HoverEvent>): T
 
 ## HoverEvent^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承于[BaseEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#baseevent8)。
 
@@ -83,11 +83,11 @@ onHoverMove(event: Callback<HoverEvent>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用onHover）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过按钮设置了悬浮事件[onHover](#onhover)，鼠标悬浮可触发该事件修改按钮颜色。
 
@@ -129,15 +129,15 @@ struct HoverEventExample {
 
 未悬浮时的文本内容与背景颜色：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/xnOUFkq0R2aQC7R6fR9IAg/zh-cn_image_0000002826513317.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BA2D36907557A2C0F400CD92A866F83D6A61E38F15BAB9717522CFEF27045B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/fxwmYHBmRs6ZwoKvx0tkBw/zh-cn_image_0000002829748601.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=8665F4C7A33AA5B2D38D29DCD8798C48A1103CF1199CC6D02CBBCE4DC350B3CA)
 
 手写笔悬浮时改变文本内容与背景颜色：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/DmEtc-EdRnicxxeEExWz_A/zh-cn_image_0000002798153316.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0614920E7AA536FB2F94EEEF9A47065DDB6A5E6754351058466B0DB6981AEE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/rP6YAASHSzadwDcDGhnY2w/zh-cn_image_0000002801308746.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA805383CC86611553807FDB0CA08702656D4921CF90825735A161D86F00A3CA)
 
 ### 示例2（使用onHoverMove）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 15开始，该示例设置了按钮的[onHoverMove](#onhovermove15)事件。当手写笔悬浮在按钮上时，UI会显示手写笔当前悬浮的位置。
 
@@ -168,5 +168,5 @@ struct OnHoverMoveEventExample {
 
 手写笔悬浮在Button组件上时，UI不断刷新笔尖的位置信息：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/FIKGJbivQ967tiQ3fYR0Ew/zh-cn_image_0000002797993388.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7512DE07C7468D2B573F28CE4EEAE12F18249078D854D83B75BE36EB14322FD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Qt1Acj-RRRWpoVKieBdywA/zh-cn_image_0000002801148804.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CC658818E0E520999581D1A51817C7848E432CF489F0FDAA134533D55AF7693)
 

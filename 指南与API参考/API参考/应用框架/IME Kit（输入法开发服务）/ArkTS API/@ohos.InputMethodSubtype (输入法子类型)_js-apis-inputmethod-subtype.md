@@ -1,6 +1,6 @@
 # @ohos.InputMethodSubtype (输入法子类型)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @ohos.InputMethodSubtype模块提供输入法子类型的属性数据定义，支持描述输入法在不同语言或模式下的子类型信息。
 
@@ -43,7 +43,7 @@ inputMethod.switchCurrentInputMethodSubtype(targetSubtype);
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { InputMethodSubtype } from '@kit.IMEKit';
@@ -51,7 +51,7 @@ import { InputMethodSubtype } from '@kit.IMEKit';
 
 ## InputMethodSubtype
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法子类型属性。用于描述输入法的一种具体语言或模式形态，每个子类型代表输入法在特定语言或模式下的形态（如中文键盘、英文键盘、大写模式键盘等）。InputMethodSubtype对象由系统框架创建和返回，开发者不可自行构造。
 
@@ -76,7 +76,7 @@ import { InputMethodSubtype } from '@kit.IMEKit';
 
 ### 参数使用建议
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 name参数：
 

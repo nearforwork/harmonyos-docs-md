@@ -1,6 +1,6 @@
 # 组件内隐式共享元素转场 (geometryTransition)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 在视图切换过程中提供丝滑的上下文衔接过渡。通用transition机制提供了opacity、scale等转场效果。geometryTransition通过安排绑定的in/out组件（in指新视图、out指旧视图）的frame、position，使得原本独立的transition动画在空间位置上发生联系，将视觉焦点由旧视图位置引导到新视图位置。in/out组件需要配合transition使用，以保证组件离场不被立即析构并提供转场效果；若不配合transition使用，out组件离场时将被立即析构，共享元素转场动画可能无法正常呈现。
 > 说明
@@ -11,7 +11,7 @@
 
 ## geometryTransition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 geometryTransition(id: string): T
 
@@ -35,7 +35,7 @@ geometryTransition(id: string): T
 
 ## geometryTransition^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 geometryTransition(id: string, options?: GeometryTransitionOptions): T
 
@@ -62,7 +62,7 @@ geometryTransition(id: string, options?: GeometryTransitionOptions): T
 
 ## GeometryTransitionOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -76,11 +76,11 @@ geometryTransition(id: string, options?: GeometryTransitionOptions): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（if else范式下的共享元素实现）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示if else范式下的共享元素效果集成。
 
@@ -142,11 +142,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/pGilpLuCQ1Gx9uCTB-UOtw/zh-cn_image_0000002797993984.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADAEA5650E63BCB274D6B35F7E85416C3B71729514F96B6EDB2487EF1E9C7A6F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/qEKu6hz6SbGkMH3P72t40Q/zh-cn_image_0000002801149400.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CC7DE42AA31E9D41DA261D22BB01ACC5FD4B2766449E2962B51FCD51A4B5A7C)
 
 ### 示例2（if范式下使用follow实现跟随效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示if范式下使用follow参数实现不下树的组件的跟随效果。
 
@@ -230,5 +230,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/js0ynSvjTCedwlVMjQgEXQ/zh-cn_image_0000002826633853.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=15EED5FC08B4C48E254542FAFC050D737A1367E5DE30ED7689C877DD183BAA97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/a2bQII7dRwKJQywfPHwF5g/zh-cn_image_0000002829709253.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=72B89B4BF370BD09AB57F00F5D9F62ED16E1C1960D8A0925D89F5F4CE668944B)
 

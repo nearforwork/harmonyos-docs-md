@@ -1,6 +1,6 @@
 # Class (Typeface)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Typeface类用于表示和管理字体对象。支持的字体操作包括：获取字体族名、从字体文件或rawfile资源构造字体、结合字体属性构造新字体，以及检查字体的加粗、斜体状态等。
 > 说明
@@ -13,7 +13,7 @@ Typeface类用于表示和管理字体对象。支持的字体操作包括：获
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -21,7 +21,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## getFamilyName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFamilyName(): string
 
@@ -47,7 +47,7 @@ let familyName = typeface.getFamilyName();
 
 ## makeFromCurrent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 makeFromCurrent(typefaceArguments: TypefaceArguments): Typeface
 
@@ -90,7 +90,7 @@ class TextRenderNode extends RenderNode {
 
 ## makeFromFile^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static makeFromFile(filePath: string): Typeface
 
@@ -141,7 +141,7 @@ class TextRenderNode extends RenderNode {
 
 ## makeFromRawFile^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static makeFromRawFile(rawfile: Resource): Typeface
 
@@ -183,7 +183,7 @@ class TextRenderNode extends RenderNode {
 
 ## makeFromFileWithArguments^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static makeFromFileWithArguments(filePath: string, typefaceArguments: TypefaceArguments): Typeface
 
@@ -228,7 +228,7 @@ class TextRenderNode extends RenderNode {
 
 ## makeFromRawFileWithArguments^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static makeFromRawFileWithArguments(rawfile: Resource, typefaceArguments: TypefaceArguments): Typeface
 
@@ -272,7 +272,7 @@ class TextRenderNode extends RenderNode {
 
 ## isBold^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isBold(): boolean
 
@@ -298,7 +298,7 @@ let result = typeface.isBold();
 
 ## isItalic^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isItalic(): boolean
 

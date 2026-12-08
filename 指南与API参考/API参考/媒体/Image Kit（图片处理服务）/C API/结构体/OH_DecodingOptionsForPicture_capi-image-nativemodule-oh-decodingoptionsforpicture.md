@@ -1,6 +1,6 @@
 # OH_DecodingOptionsForPicture
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 struct OH_DecodingOptionsForPicture
@@ -8,7 +8,7 @@ struct OH_DecodingOptionsForPicture
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Picture解码参数结构体。
 

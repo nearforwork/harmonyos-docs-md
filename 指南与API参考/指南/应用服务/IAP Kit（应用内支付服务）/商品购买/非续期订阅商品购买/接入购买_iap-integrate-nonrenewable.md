@@ -6,7 +6,7 @@
 
 在接入非续期订阅商品购买能力前，需要提前[配置商品信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-config-product)。用户在应用内购买时，应用拉起IAP Kit的收银台，收银台处会展示商品名称、商品价格等信息，用户根据需求完成商品购买。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/URgQ5W2wQISXvBsonezRww/zh-cn_image_0000002798152680.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=951B935DE3E9B46D8B6F89E6A2474F34ADA8F2882AD9D9CE0C9CA467345369CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/sOtvyhcURH29ZVHt2L-qFw/zh-cn_image_0000002801308110.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D46530400FD2414E5F3D8E36148EF5A5FBBD085CD516A175AF0FA97D61517BF)
 
 ## 提供优惠
 
@@ -29,7 +29,7 @@
 >
 > 如下业务流程对于单机应用同样适用。在单机应用中，应用服务器和应用客户端的交互放在应用客户端完成，应用服务器和IAP服务器交互的部分可不处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/IE6T_aUfSL-_2mXgenBUrA/zh-cn_image_0000002797992752.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AAFFD849419A786F1677A7EB766C705CC50A2D1E4B805EF5E48F480003686CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/8H1u8dTpSl-2q90deQS61w/zh-cn_image_0000002801148168.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D65BB680C4B3ED7F994D550011271DAF685BB74A06941D9BEF791222AE204309)
 
 **展示商品**
 

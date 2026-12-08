@@ -4,7 +4,7 @@ AscendC基于硬件抽象架构进行编程，屏蔽不同硬件之间的差异�
 
 **图1** 硬件架构抽象
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/zkJuk24NRqqLb1wYBjQWpA/zh-cn_image_0000002826632975.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA6EFBD66C0B27B8FCB03B8AED203E24FE3BA247A6E6A330EC013A3B490A0732)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/fql8ZMxCT3SVk0VILTxO-w/zh-cn_image_0000002829708379.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEE8A018FB037854AA2A83F9A379305909E77E1D4ADC7B1DE93FBFE5D288871B)
 
 AI Core中包含**计算单元、存储单元、搬运单元**等核心组件。
 

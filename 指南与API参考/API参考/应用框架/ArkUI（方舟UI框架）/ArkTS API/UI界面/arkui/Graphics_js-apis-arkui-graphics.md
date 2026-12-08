@@ -1,6 +1,6 @@
 # Graphics
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义节点（RenderNode）相关的图形属性定义，提供几何变换（缩放、旋转、平移）、颜色与长度的统一表示、形状定义、图形遮罩与裁剪、模糊效果等能力，适用于需要在自定义节点上进行精细化图形绘制与视觉效果处理的场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { DrawContext, Size, Offset, Position, Pivot, Scale, Translation, Matrix4, Rotation, Frame, LengthMetricsUnit } from '@kit.ArkUI';
@@ -19,7 +19,7 @@ import { DrawContext, Size, Offset, Position, Pivot, Scale, Translation, Matrix4
 
 ## Size
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于返回组件布局大小的宽和高。默认单位为vp，不同的接口使用Size类型时会再定义单位，以接口定义的单位为准。
 
@@ -34,7 +34,7 @@ import { DrawContext, Size, Offset, Position, Pivot, Scale, Translation, Matrix4
 
 ## Position
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Position = Vector2
 
@@ -50,7 +50,7 @@ type Position = Vector2
 
 ## PositionT<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PositionT<T> = Vector2T<T>
 
@@ -66,7 +66,7 @@ type PositionT<T> = Vector2T<T>
 
 ## Frame
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置或返回组件的布局大小和位置。
 
@@ -83,7 +83,7 @@ type PositionT<T> = Vector2T<T>
 
 ## Pivot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Pivot = Vector2
 
@@ -99,7 +99,7 @@ type Pivot = Vector2
 
 ## Scale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Scale = Vector2
 
@@ -115,7 +115,7 @@ type Scale = Vector2
 
 ## Translation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Translation = Vector2
 
@@ -131,7 +131,7 @@ type Translation = Vector2
 
 ## Rotation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Rotation = Vector3
 
@@ -147,7 +147,7 @@ type Rotation = Vector3
 
 ## Offset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Offset = Vector2
 
@@ -163,7 +163,7 @@ type Offset = Vector2
 
 ## Matrix4
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Matrix4 = [number,number,number,number,number,number,number,number,number,number,number,number,number,number,number,number]
 
@@ -190,7 +190,7 @@ const transform: Matrix4 = [
 
 ## Vector2
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示包含x和y两个值的向量。
 
@@ -205,7 +205,7 @@ const transform: Matrix4 = [
 
 ## Vector3
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示包含x、y、z三个值的向量。
 
@@ -221,7 +221,7 @@ const transform: Matrix4 = [
 
 ## Vector4
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 用于表示包含x、y、z、w四个值的向量。
 
@@ -242,7 +242,7 @@ const transform: Matrix4 = [
 
 ## Vector2T<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示T类型的包含x和y两个值的向量。
 
@@ -257,13 +257,13 @@ const transform: Matrix4 = [
 
 ## DrawContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图形绘制上下文，提供绘制所需的画布及其宽度和高度。
 
 ### size
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get size(): Size
 
@@ -281,7 +281,7 @@ get size(): Size
 
 ### sizeInPixel^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get sizeInPixel(): Size
 
@@ -299,7 +299,7 @@ get sizeInPixel(): Size
 
 ### canvas
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get canvas(): drawing.Canvas
 
@@ -361,11 +361,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/UV5ou-PCRVS_0LqRhTy5sg/zh-cn_image_0000002797993362.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=4737CD4208F2C08DD74B39549716C66F3236C19B1914F1312BC67ED12A72D8BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/_M5RlXXmR26AsS4u9at3Eg/zh-cn_image_0000002801148778.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=04A564EE495A90BEC45A6D8252D01C8D33D6990221DE3A386023C3EB9894B667)
 
 ## Edges<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置边框的属性。
 
@@ -382,7 +382,7 @@ struct Index {
 
 ## LengthUnit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长度属性单位枚举。
 
@@ -400,7 +400,7 @@ struct Index {
 
 ## SizeT<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置宽高的属性。
 
@@ -415,7 +415,7 @@ struct Index {
 
 ## LengthMetricsUnit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长度属性单位枚举。
 
@@ -430,13 +430,13 @@ struct Index {
 
 ## LengthMetrics^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置长度属性，当长度单位为PERCENT时，值为1表示100%。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -449,7 +449,7 @@ struct Index {
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: number, unit?: LengthUnit)
 
@@ -468,7 +468,7 @@ LengthMetrics的构造函数。若参数unit不传入值或传入undefined，返
 
 ### px^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static px(value: number): LengthMetrics
 
@@ -492,7 +492,7 @@ static px(value: number): LengthMetrics
 
 ### vp^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static vp(value: number): LengthMetrics
 
@@ -516,7 +516,7 @@ static vp(value: number): LengthMetrics
 
 ### fp^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static fp(value: number): LengthMetrics
 
@@ -540,7 +540,7 @@ static fp(value: number): LengthMetrics
 
 ### percent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static percent(value: number): LengthMetrics
 
@@ -564,7 +564,7 @@ static percent(value: number): LengthMetrics
 
 ### lpx^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static lpx(value: number): LengthMetrics
 
@@ -588,7 +588,7 @@ static lpx(value: number): LengthMetrics
 
 ### resource^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static resource(value: Resource): LengthMetrics
 
@@ -656,11 +656,11 @@ struct SizeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/kYyDXyRFSyiwPC7rlce6xw/zh-cn_image_0000002826633233.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B17A996BFD8B327B9A2BD3BB6AE9E762486D4B2AA349EF834799DC92B39C4E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/K_f_9ProRFSdqELkddecTg/zh-cn_image_0000002829708633.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEF506CEDCEA969CE1A3E556EB91594C9C43D238CE2D873A6B20978D88AAF7CC)
 
 ### autoRefresh
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 autoRefresh?(value: boolean): LengthMetrics
 
@@ -707,7 +707,7 @@ struct MyStateSample {
 
 ## ColorMetrics^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供颜色的统一表示与封装，支持颜色混合以及 RGB、Alpha 分量的获取。
 
@@ -715,7 +715,7 @@ struct MyStateSample {
 
 ### numeric^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static numeric(value: number): ColorMetrics
 
@@ -739,7 +739,7 @@ static numeric(value: number): ColorMetrics
 
 ### rgba^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static rgba(red: number, green: number, blue: number, alpha?: number): ColorMetrics
 
@@ -766,7 +766,7 @@ static rgba(red: number, green: number, blue: number, alpha?: number): ColorMetr
 
 ### colorWithSpace^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static colorWithSpace(colorSpace: ColorSpace, red: number, green: number, blue: number, alpha?: number): ColorMetrics
 
@@ -794,7 +794,7 @@ static colorWithSpace(colorSpace: ColorSpace, red: number, green: number, blue: 
 
 ### resourceColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static resourceColor(color: ResourceColor): ColorMetrics
 
@@ -827,7 +827,7 @@ static resourceColor(color: ResourceColor): ColorMetrics
 
 ### blendColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blendColor(overlayColor: ColorMetrics): ColorMetrics
 
@@ -865,7 +865,7 @@ result_rgb = overlay_rgb*(overlay_alpha) + (1 - overlay_alpha) * base_rgb
 
 ### color^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get color(): string
 
@@ -883,7 +883,7 @@ get color(): string
 
 ### red^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get red(): number
 
@@ -901,7 +901,7 @@ get red(): number
 
 ### green^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get green(): number
 
@@ -919,7 +919,7 @@ get green(): number
 
 ### blue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get blue(): number
 
@@ -937,7 +937,7 @@ get blue(): number
 
 ### alpha^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get alpha(): number
 
@@ -1010,11 +1010,11 @@ struct ColorMetricsSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/wwMC0j1nT4meGBf9SOqosw/zh-cn_image_0000002826513291.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B73322FA849D840E4F1D0CD72050FAEBCB6146BD8EAF66E3961BD1C234F8E3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ZCIntCvnSpO3FVx01FR3pg/zh-cn_image_0000002829748577.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E5A02433C69E7FEB07D371B34F5AECE101945B6A20DE39AC8704169FC0FE374)
 
 ### autoRefresh
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 autoRefresh?(value: boolean): ColorMetrics
 
@@ -1063,7 +1063,7 @@ struct MyStateSample {
 
 ## Corners<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置四个角的圆角属性。
 
@@ -1080,7 +1080,7 @@ struct MyStateSample {
 
 ## CornerRadius^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CornerRadius = Corners<Vector2>
 
@@ -1096,7 +1096,7 @@ type CornerRadius = Corners<Vector2>
 
 ## BorderRadiuses^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BorderRadiuses = Corners<number>
 
@@ -1112,7 +1112,7 @@ type BorderRadiuses = Corners<number>
 
 ## Rect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Rect = common2D.Rect
 
@@ -1128,7 +1128,7 @@ type Rect = common2D.Rect
 
 ## RoundRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置带有圆角的矩形。
 
@@ -1143,7 +1143,7 @@ type Rect = common2D.Rect
 
 ## Circle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置圆形的属性。
 
@@ -1159,7 +1159,7 @@ type Rect = common2D.Rect
 
 ## CommandPath^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置路径绘制的指令。
 
@@ -1173,13 +1173,13 @@ type Rect = common2D.Rect
 
 ## ShapeMask^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置图形遮罩，支持矩形、圆角矩形、圆形、椭圆及自定义路径等多种形状，可作用于RenderNode实现形状遮罩效果。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -1193,7 +1193,7 @@ type Rect = common2D.Rect
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1205,7 +1205,7 @@ ShapeMask的构造函数。
 
 ### setRectShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRectShape(rect: Rect): void
 
@@ -1273,11 +1273,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Pn_drvnGT6iYCYxNJoAFKw/zh-cn_image_0000002798153292.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=289F2E6B764F8B3B55213C5EC4BBFC98CD6453A90691D59554078589A090FFBD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/QKBSR70bS3W0cA_ftmOmvQ/zh-cn_image_0000002801308722.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A628F57DB77C3B669B8AC6C9EAF8AA1D4742FD3DEDAFC1F2789C2353C7A0A42)
 
 ### setRoundRectShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRoundRectShape(roundRect: RoundRect): void
 
@@ -1344,11 +1344,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/1plwlDbJRfeDpkkEaIB3WQ/zh-cn_image_0000002797993364.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=10A2BC05B5E29969FA93FAC799AFF8F3FB6B92F1609F8D77409BC9883E226FDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/Z_zCOV6EQuqF34po3huTjA/zh-cn_image_0000002801148780.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAB8452262C20BFB4F7E0A0EE5C9B5BED894D5244EB1A02643533E9B6D38DEB2)
 
 ### setCircleShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCircleShape(circle: Circle): void
 
@@ -1411,11 +1411,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Jg5fb4k9SZyivZG2q3lbOg/zh-cn_image_0000002826633235.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B019A5CEECEF1F1F824FDE85558EE02928EBE1CE559F6B8C648EF92F3512BA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/fvgcybuzTUS0uLJYNiAGCg/zh-cn_image_0000002829708635.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=C76069C9BC22F956B3F4C5E4149C42AB3BCA971977D882E331251188355D4DC4)
 
 ### setOvalShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOvalShape(oval: Rect): void
 
@@ -1473,11 +1473,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/uYdtJNCdSmi4Mr4PEW853w/zh-cn_image_0000002826513293.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACF21D0E237FB6BEDE606B14F634A461FC8C65B93BE7C90AB2D95047D66E8F5D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/clr2HFShQpa23HRtkY8evw/zh-cn_image_0000002829748579.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B3107750F699369B60A91E9995BAC0080D5D7255EBED2A36A6CE6890D379D92)
 
 ### setCommandPath^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCommandPath(path: CommandPath): void
 
@@ -1541,17 +1541,17 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/iPoRPlxfQrWGAi43-KSUPQ/zh-cn_image_0000002798153294.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FDF91C84C520A9FEE819223060603210EFF57EC20B80A209A013977BF8D0DD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/hprAIW-uRMWX_vGjt4YUvg/zh-cn_image_0000002801308724.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E455E9AA2C22D25881BE0D0F585D7AD01DB4F401747CEAE74AE2C2898D7F8CC)
 
 ## ShapeClip^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置图形裁剪，支持矩形、圆角矩形、圆形、椭圆及自定义路径等多种形状，可对RenderNode进行形状裁剪，仅显示裁剪区域内的内容。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1563,7 +1563,7 @@ ShapeClip的构造函数。
 
 ### setRectShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRectShape(rect: Rect): void
 
@@ -1638,11 +1638,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/-ee6Rn57QlC15yTU_jTaIg/zh-cn_image_0000002797993366.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=32C61E22BFADC16BF2CFB1A3DD2F216989D09DA39FCC004FAD24C0DDB3C50E33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/NxV1UYaIRaOYuVJGDePUKw/zh-cn_image_0000002801148782.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CF2F03567AC48FFBD72D4973F6A909EC8C9FC47F2DBBAA837913A805A91CABE)
 
 ### setRoundRectShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRoundRectShape(roundRect: RoundRect): void
 
@@ -1724,7 +1724,7 @@ struct Index {
 
 ### setCircleShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCircleShape(circle: Circle): void
 
@@ -1794,7 +1794,7 @@ struct Index {
 
 ### setOvalShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOvalShape(oval: Rect): void
 
@@ -1868,7 +1868,7 @@ struct Index {
 
 ### setCommandPath^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCommandPath(path: CommandPath): void
 
@@ -1937,7 +1937,7 @@ struct Index {
 
 ## edgeColors^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 edgeColors(all: number): Edges<number>
 
@@ -1999,11 +1999,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/EdZvNbc4QCG6vvFbuQbFVg/zh-cn_image_0000002826633237.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=49607EAB4834B95CDB2752756FDF374E88D3C719F262E9F37473F1F0DDFE4D63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/eKXhAsi2QX-Vf-f4hjFmvg/zh-cn_image_0000002829708637.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D80F078A56DAA2A571358719EA1F7F85ACF39C6BEC74E9592312C3F6BB22E23)
 
 ## edgeWidths^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 edgeWidths(all: number): Edges<number>
 
@@ -2075,11 +2075,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/prJvNBevRpqzDDQAdOHMZA/zh-cn_image_0000002826513295.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAE6379F2106A1B0B2F5381DEFF1C6347AA7A6E004127CD072BB984B14CDC39C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/cGmyjlTsR_OPC1NAlbM79g/zh-cn_image_0000002829748581.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=E276B19CA1E392A113AB263F14836379D11DB2BA7819C371BF909E3AAAD50EB0)
 
 ## borderStyles^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderStyles(all: BorderStyle): Edges<BorderStyle>
 
@@ -2157,11 +2157,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/xoJH9gefQY6KfNFDCzMZCw/zh-cn_image_0000002798153296.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A1989C6DCEDAC5844C5078535BB4ACF6AA688EF3B391AF3B9CB38B2F3E0092B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/rCpV0JJhTT-d8Rd4OJjGDw/zh-cn_image_0000002801308726.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EFB8AD1F8B8245E89DC4EA5D8E7A2C3918B8DC0C1B392DEFA4D195C07A43189)
 
 ## borderRadiuses^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderRadiuses(all: number): BorderRadiuses
 
@@ -2227,11 +2227,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/XbiKm3YATtKE4hHcp8UssQ/zh-cn_image_0000002797993368.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=0958ACD0900D72D5F60D0F0807FB5AE5A7C02F9FDF8D86757C4454FC98A63FF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/FdhDex6OQAqQz8OKndmRJw/zh-cn_image_0000002801148784.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=69444683C4A185237FE4F57A0AD6FAEA8B3DC1CDD359CF086E952F767D801F61)
 
 ## BackgroundBlur
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 设置背景模糊效果，支持通过模糊半径控制模糊程度，并可通过灰阶参数对图像黑白像素进行色阶调整。
 
@@ -2250,7 +2250,7 @@ struct Index {
 
 ## ContentBlur
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 设置内容模糊效果，支持通过模糊半径控制模糊程度，并可通过灰阶参数对图像黑白像素进行色阶调整。
 
@@ -2269,7 +2269,7 @@ struct Index {
 
 ## ForegroundBlur
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 设置前景模糊效果，支持通过模糊半径控制模糊程度。
 

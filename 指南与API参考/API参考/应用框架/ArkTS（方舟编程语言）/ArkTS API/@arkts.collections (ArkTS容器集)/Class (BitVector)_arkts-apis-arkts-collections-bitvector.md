@@ -1,6 +1,6 @@
 # Class (BitVector)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 BitVector是一种线性数据结构，底层基于数组实现。BitVector中存储元素为bit值，能存储和处理bit级别的操作。
 > 说明
@@ -13,7 +13,7 @@ BitVector是一种线性数据结构，底层基于数组实现。BitVector中�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { collections } from '@kit.ArkTS';
@@ -21,7 +21,7 @@ import { collections } from '@kit.ArkTS';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 12 开始，该接口支持在元服务中使用。
 
@@ -33,7 +33,7 @@ import { collections } from '@kit.ArkTS';
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(length: number)
 
@@ -57,7 +57,7 @@ let bitVector: collections.BitVector = new collections.BitVector(0); // 初始�
 
 ## push
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 push(element: number): boolean
 
@@ -101,7 +101,7 @@ bitVector.push(0); // bitVector: [0, 1, 0, 1, 0]
 
 ## pop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pop(): number
 
@@ -141,7 +141,7 @@ console.info(`bitVector pop: ${res}`); // 0
 
 ## has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(element: number, fromIndex: number, toIndex: number): boolean
 
@@ -157,7 +157,7 @@ has(element: number, fromIndex: number, toIndex: number): boolean
 |:--------|:-----|:-|:---------------------------------------------------------|
 |element|number|是|待判断的bit值，0表示0，其余值表示1。|
 |fromIndex|number|是|范围起始索引，包含本索引值。fromIndex < 0或者fromIndex >= toIndex时，则会抛出错误。|
-|toIndex|number|是|范围终止索引，不包含本索引值。toIndex < 0或者toIndex >= length时，则会抛出错误。|
+|toIndex|number|是|范围终止索引，包含本索引值。toIndex < 0或者toIndex > length时，则会抛出错误。|
 
 **返回值：**
 
@@ -190,7 +190,7 @@ console.info(`bitVector has 0: ${res0}`); // true
 
 ## setBitsByRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBitsByRange(element: number, fromIndex: number, toIndex: number): void
 
@@ -232,7 +232,7 @@ bitVector.setBitsByRange(1, 1, 3); // bitVector: [0, 1, 1, 1, 0]
 
 ## setAllBits
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAllBits(element: number): void
 
@@ -271,7 +271,7 @@ bitVector.setAllBits(1); // bitVector: [1, 1, 1, 1, 1]
 
 ## getBitsByRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBitsByRange(fromIndex: number, toIndex: number): BitVector
 
@@ -319,7 +319,7 @@ console.info(`bitVector2 length: ${bitVector2.length}`); // 2
 
 ## resize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resize(size: number): void
 
@@ -365,7 +365,7 @@ console.info(`bitVector get bit vector's length: ${bitVector.length}`); // 3
 
 ## getBitCountByRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBitCountByRange(element: number, fromIndex: number, toIndex: number): number
 
@@ -414,7 +414,7 @@ console.info(`bitVector getBitCountByRange: ${res}`); // 2
 
 ## getIndexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndexOf(element: number, fromIndex: number, toIndex: number): number
 
@@ -463,7 +463,7 @@ console.info(`bitVector getIndexOf: ${res}`); // 2
 
 ## getLastIndexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastIndexOf(element: number, fromIndex: number, toIndex: number): number
 
@@ -512,7 +512,7 @@ console.info(`bitVector getLastIndexOf: ${res}`); // 2
 
 ## flipBitByIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flipBitByIndex(index: number): void
 
@@ -552,7 +552,7 @@ bitVector.flipBitByIndex(3); // bitVector: [0, 1, 0, 0, 0]
 
 ## flipBitsByRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flipBitsByRange(fromIndex: number, toIndex: number): void
 
@@ -593,7 +593,7 @@ bitVector.flipBitsByRange(1, 4); // bitVector: [0, 0, 1, 0, 0]
 
 ## values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<number>
 
@@ -637,7 +637,7 @@ while (!temp.done) {
 
 ## [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<number>
 
@@ -681,7 +681,7 @@ for (let item of bitVector) {
 
 ## [index: number]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [index: number]: number
 

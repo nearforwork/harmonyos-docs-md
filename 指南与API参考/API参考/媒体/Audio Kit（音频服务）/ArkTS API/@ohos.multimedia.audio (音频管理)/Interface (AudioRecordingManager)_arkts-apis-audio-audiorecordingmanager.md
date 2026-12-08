@@ -1,6 +1,6 @@
 # Interface (AudioRecordingManager)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 AudioRecordingManager是音频系统中的录音策略管理模块。本模块提供录音策略管理能力，包括协同录音和录音控制能力。当需要配置录音策略或管理系统录音控制面板时，使用本模块接口完成相关操作。
 
@@ -13,7 +13,7 @@ AudioRecordingManager是音频系统中的录音策略管理模块。本模块�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -21,7 +21,7 @@ import { audio } from '@kit.AudioKit';
 
 ## enableSystemRecordController
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableSystemRecordController(show: boolean, config: SystemRecordControllerConfig): Promise<void>
 

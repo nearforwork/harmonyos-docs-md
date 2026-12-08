@@ -3,7 +3,7 @@
 在前文的示例中，可以使用[@Styles](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-style)复用样式，在@Styles的基础上，我们提供了[@Extend](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-decorator-extend#extend)，用于扩展组件样式。
 > 说明
 >
-> 从API version 9开始支持。
+> 从API version 7开始支持。
 >
 > 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
 >
@@ -52,7 +52,7 @@
   }
   ```
 
-* 和@Styles不同，@Extend装饰的方法支持传入参数，调用遵循TS方法传值调用。
+* 和@Styles不同，@Extend装饰的方法支持传入参数，调用遵循TS方法传值调用规则。
 
   ```TypeScript
   // xxx.ets
@@ -134,7 +134,7 @@
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/L4NC1JJdReSf96Zi1SZefA/zh-cn_image_0000002826630823.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=EABE79828E5538B407F212B4180CDF9DC57D8B04662586EE4786DE521662C2BF)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/ZXLiVycaQaKmyuhXefonow/zh-cn_image_0000002829706215.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BF67239E547B912B1E66E83CEA2DDAD41157425DC3F859A59D65C6AF80FD7FA)
 
 ## 限制条件
 
@@ -303,7 +303,7 @@ struct FancyUse {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/2rKJ0HC5SK6JjuCx_CYQTw/zh-cn_image_0000002826510881.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=B96C3E47477E32C55E2B55C6C18E1385DD1C6AD6B60BD5BA8E4690CAA0EC98ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/Iq8nF1ERSPmot6Uec5xZrw/zh-cn_image_0000002829746159.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AAA7D5182780EE8DD9EB2AC61315E67DDBECCA5975E49EC14573CACC11E38B0)
 
 使用@Extend将样式组合复用，示例如下。
 

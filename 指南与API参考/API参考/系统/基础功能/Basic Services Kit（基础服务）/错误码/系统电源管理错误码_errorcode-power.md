@@ -1,6 +1,6 @@
 # 系统电源管理错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 4900101 连接服务失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -38,7 +38,7 @@ Failed to connect to the service.
 
 ## 4900102 正在关机中
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -58,7 +58,7 @@ Operation failed. The system is shutting down.
 
 ## 4900201 接口调用间隔过短
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -78,7 +78,7 @@ The device activity is being refreshed too frequently; the minimum timeinterval 
 
 ## 4900301 电源模式设置失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -98,7 +98,7 @@ Setting the power mode failed.
 
 ## 4900400 接口入参错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -118,7 +118,7 @@ The input parameter is invalid.
 
 ## 4900501 读电源配置节点失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -138,7 +138,7 @@ Failed to read the power configuration value.
 
 ## 4900601 写电源配置节点失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

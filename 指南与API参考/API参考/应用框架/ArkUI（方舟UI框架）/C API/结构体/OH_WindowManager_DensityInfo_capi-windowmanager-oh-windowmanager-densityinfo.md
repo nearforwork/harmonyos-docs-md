@@ -1,6 +1,6 @@
 # OH_WindowManager_DensityInfo
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_WindowManager_DensityInfo OH_WindowManager_DensityInfo
@@ -8,7 +8,7 @@ typedef struct OH_WindowManager_DensityInfo OH_WindowManager_DensityInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 窗口缩放系数相关信息，包括系统显示大小缩放系数、系统默认显示大小缩放系数、自定义显示大小缩放系数。
 

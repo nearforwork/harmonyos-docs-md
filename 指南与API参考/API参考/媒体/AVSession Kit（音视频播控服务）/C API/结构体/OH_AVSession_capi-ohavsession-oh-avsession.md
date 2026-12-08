@@ -1,6 +1,6 @@
 # OH_AVSession
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_AVSession OH_AVSession
@@ -8,7 +8,7 @@ typedef struct OH_AVSession OH_AVSession
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 播控会话结构体定义。可通过OH_AVSession_Create创建一个会话对象。
 

@@ -1,5 +1,6 @@
 # 硬件
 
+* **[Car Kit（车服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/car-api)**   
 * **[Driver Development Kit（驱动开发服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/driver-development-api)**   
 * **[Multimodal Awareness Kit（多模态融合感知服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/multimodal-awareness-api)**   
 * **[Pen Kit（手写笔服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-api)**   

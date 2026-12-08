@@ -1,6 +1,6 @@
 # ToolBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 工具栏组件，用于展示针对当前界面内容的操作选项，在界面底部显示。底部最多显示5个入口，超过则收纳入"更多"子项中，在最右侧显示。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { SymbolGlyphModifier, DividerModifier, ToolBar, ToolBarOptions, ToolBarModifier, ItemState, LengthMetrics } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { SymbolGlyphModifier, DividerModifier, ToolBar, ToolBarOptions, ToolBarM
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ToolBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ToolBar({toolBarList: ToolBarOptions, activateIndex?: number, controller: TabsController, dividerModifier?: DividerModifier, toolBarModifier?: ToolBarModifier})
 
@@ -49,7 +49,7 @@ ToolBar({toolBarList: ToolBarOptions, activateIndex?: number, controller: TabsCo
 
 ## ToolBarOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 继承于 Array<[ToolBarOption](#toolbaroption)>。
 
@@ -63,7 +63,7 @@ ToolBar({toolBarList: ToolBarOptions, activateIndex?: number, controller: TabsCo
 
 ## ToolBarOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 定义工具栏的列表内容和属性。
 
@@ -90,7 +90,7 @@ ToolBar({toolBarList: ToolBarOptions, activateIndex?: number, controller: TabsCo
 
 ## ToolBarModifier^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 ToolBarModifier提供设置工具栏高度(height)、背景色(backgroundColor)、左右内边距（padding，仅在item小于5个时生效）、是否显示按压态（stateEffect）的方法。
 
@@ -98,7 +98,7 @@ ToolBarModifier提供设置工具栏高度(height)、背景色(backgroundColor)�
 
 ### backgroundColor^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 backgroundColor(backgroundColor: ResourceColor): ToolBarModifier
 
@@ -124,7 +124,7 @@ backgroundColor(backgroundColor: ResourceColor): ToolBarModifier
 
 ### padding^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 padding(padding: LengthMetrics): ToolBarModifier
 
@@ -150,7 +150,7 @@ padding(padding: LengthMetrics): ToolBarModifier
 
 ### height^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 height(height: LengthMetrics): ToolBarModifier
 
@@ -176,7 +176,7 @@ height(height: LengthMetrics): ToolBarModifier
 
 ### stateEffect^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 stateEffect(stateEffect: boolean): ToolBarModifier
 
@@ -202,7 +202,7 @@ stateEffect(stateEffect: boolean): ToolBarModifier
 
 ## ItemState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 定义工具栏子项的当前状态。
 
@@ -220,7 +220,7 @@ stateEffect(stateEffect: boolean): ToolBarModifier
 
 ## ToolBarSymbolGlyphOptions^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 ToolBarSymbolGlyphOptions定义图标的属性。
 
@@ -237,17 +237,17 @@ ToolBarSymbolGlyphOptions定义图标的属性。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（工具栏不同状态的默认效果）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例展示了工具栏子项state属性分别设置ENABLE、DISABLE、ACTIVATE状态的不同显示效果。
 
@@ -318,11 +318,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/zhh2xN9aSwysHqQNJy3oQw/zh-cn_image_0000002798154056.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=2113012C70766B14E0369AA585631B494186E8A6EC677C1FDB284506CA7BCA39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/bHU4uyl4RkmKoxOdSArUBw/zh-cn_image_0000002801309486.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F05A81012D7765FA6E420A9678A62E49FB2383CDF3584817E95281E5D914D7)
 
 ### 示例2（设置工具栏自定义样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 13开始，该示例通过设置属性ToolBarModifier自定义工具栏高度、背景色、按压效果等样式。
 
@@ -420,11 +420,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/qKNL9qb_R9uQ2OIkiZCa8g/zh-cn_image_0000002797994126.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=E03BD86B5D1D3491B727B1E098715B903C200BA7E029FD624A03093AEB8E6AFB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/f7slfUsOSUuyxYJnDwvCaQ/zh-cn_image_0000002801149540.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=25EE7A08A9D56C9DBCE73A6299E842C4B8E9AA3DDC3868FD49FB1284FBE873C4)
 
 ### 示例3（设置工具栏自定义播报）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过设置工具栏子项属性accessibilityText、accessibilityDescription、accessibilityLevel自定义屏幕朗读播报文本。
 
@@ -500,5 +500,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/vd0S6wePSMiP59o6_UT0eQ/zh-cn_image_0000002798154056.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=07957E36A7F3F6B5A9BDBD81DDA452EDB6769AD593B3B04082839375AF40B964)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/QQeXt8rZSgKszY3hzQnyaQ/zh-cn_image_0000002801309486.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A1F5FB225AF5472EC3824D08AA3369BF8426E2F00E17E03A9EA52EF8E3E9BF7)
 

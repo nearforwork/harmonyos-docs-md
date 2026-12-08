@@ -1,6 +1,6 @@
 # HdsListItem (列表项)
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 该组件可设置ListItem的横滑动效，可以承载HdsListItemCard组件。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { HdsListItem } from '@kit.UIDesignKit';
@@ -16,25 +16,25 @@ import { HdsListItem } from '@kit.UIDesignKit';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## HdsListItem
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsListItem({customItemBuilder?: CustomBuilder, hdsListItemCard?: HdsListItemCardOptions, swipeActionOptions?: HdsSwipeActionOptions | SwipeActionOptions, listItemModifier?: ListItemModifier, menuStyle?: MenuStyle, menuBuilder?: CustomBuilder, isSelected?: boolean, listItemStateStyles?: HdsListItemStateStylesOptions})
 
@@ -69,7 +69,7 @@ HdsListItem({customItemBuilder?: CustomBuilder, hdsListItemCard?: HdsListItemCar
 
 ## HdsSwipeActionOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 设置横滑按钮的样式。
 
@@ -89,7 +89,7 @@ HdsListItem({customItemBuilder?: CustomBuilder, hdsListItemCard?: HdsListItemCar
 
 ## IconOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 设置图标的可用性和无障碍等属性。
 
@@ -109,7 +109,7 @@ HdsListItem({customItemBuilder?: CustomBuilder, hdsListItemCard?: HdsListItemCar
 
 ## SwipeIconConfigurations
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 设置除删除图标外的横滑图标样式和功能。
 
@@ -128,7 +128,7 @@ HdsListItem({customItemBuilder?: CustomBuilder, hdsListItemCard?: HdsListItemCar
 
 ## DeleteIconOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 设置删除图标属性。
 
@@ -147,7 +147,7 @@ HdsListItem({customItemBuilder?: CustomBuilder, hdsListItemCard?: HdsListItemCar
 
 ## FullDeleteOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 设置整个列表项的横滑删除属性。
 
@@ -167,7 +167,7 @@ HdsListItem({customItemBuilder?: CustomBuilder, hdsListItemCard?: HdsListItemCar
 
 ## HdsListItemStateStylesOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 设置ListItem的多态样式。
 
@@ -184,7 +184,7 @@ HdsListItem({customItemBuilder?: CustomBuilder, hdsListItemCard?: HdsListItemCar
 
 ## SwipeIconType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 type SwipeIconType = SymbolGlyphModifier | ImageOptions
 
@@ -205,7 +205,7 @@ type SwipeIconType = SymbolGlyphModifier | ImageOptions
 
 ## MenuStyle
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 设置列表项的预览菜单样式。
 
@@ -222,7 +222,7 @@ type SwipeIconType = SymbolGlyphModifier | ImageOptions
 
 ## SwipeActionCallback
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 type SwipeActionCallback = () => void
 
@@ -236,7 +236,7 @@ type SwipeActionCallback = () => void
 
 ## OnStateChangeCallback
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 type OnStateChangeCallback = (state: SwipeActionState) => void
 
@@ -256,7 +256,7 @@ type OnStateChangeCallback = (state: SwipeActionState) => void
 
 ## SwipeDeleteTriggerType
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 列表横滑删除触发类型枚举。
 
@@ -274,7 +274,7 @@ type OnStateChangeCallback = (state: SwipeActionState) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 设置一个带横滑效果的列表：
 
@@ -437,9 +437,9 @@ export class LazyDataSource<T> implements IDataSource {
 
 ## 效果展示
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 执行上述示例中的代码效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/YgjT51p8Q2WFndZVPRRXZA/zh-cn_image_0000002798154466.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=22FDE1F07D72D7D4FDEF5F84815E4A84367CFBBF17BC6BF264C3B8E7DC6F72B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/taNsDehpTiGcWD7vJp1ReQ/zh-cn_image_0000002801309884.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2A21BB499F81C3B3E75D0D0B0800C966D81F679A6C02B10BD6223EA5720FE7)
 

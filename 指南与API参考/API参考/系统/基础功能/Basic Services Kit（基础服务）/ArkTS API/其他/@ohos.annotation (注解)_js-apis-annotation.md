@@ -1,6 +1,6 @@
 # @ohos.annotation (注解)
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+ | lite_wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+ | lite_wearable 22+
 
 本模块定义了HarmonyOS ArkTS API的注解类型，如生命周期最小可用版本、API告警屏蔽等，用于帮助开发者标识和管理API的兼容性、告警抑制等特性。该模块解决了开发者在跨版本开发、第三方SDK集成等场景中遇到的版本兼容性告警、权限告警、多设备适配告警等问题，通过注解方式抑制不必要的告警干扰，提高代码的可维护性和开发效率。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```typescript
 import { Available, SuppressWarnings, SuppressWarningsType } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { Available, SuppressWarnings, SuppressWarningsType } from '@kit.BasicSer
 
 ## Available
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+ | lite_wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+ | lite_wearable 22+
 
 @interface Available { minApiVersion: string = '' }
 
@@ -65,7 +65,7 @@ function myNewFunc() {
 
 ## SuppressWarnings^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+ | lite_wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+ | lite_wearable 23+
 
 @interface SuppressWarnings {
 
@@ -189,7 +189,7 @@ async function savePhotoToGallerySuppress(context: common.UIAbilityContext) {
 
 ## SuppressWarningsType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+ | lite_wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+ | lite_wearable 23+
 
 支持消除告警的规则。帮助开发者根据实际需求选择性地屏蔽兼容性告警、多设备告警、权限告警等，在确保代码质量的同时减少不必要的告警干扰，提升开发体验。
 

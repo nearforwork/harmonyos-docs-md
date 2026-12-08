@@ -36,11 +36,11 @@
 
 **图 1** DevEco Studio选择release编译模式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/siOnOJZoR3Ote9SkU9iJdA/zh-cn_image_0000002797990878.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E8CB993FBF87ED7322FAD3443E5ABC63DF3B1D003BDCB666558F7483BD2CA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/w3bWmuLZQBC2lbRRPEgjAA/zh-cn_image_0000002801146286.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E21813E4284E44AF5A1DE2FE05D60FC9BB410E9959F8263D4801CAF67B3053C)
 
 **图 2** DevEco Studio指定模块编译
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/xx_d5l1XS0aiw-CZbBcRdg/zh-cn_image_0000002826630751.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A56B1E8B1E70CCD562B55BCF59CABF0D9ABADCDDD3E3B675D8395D0F1BAFD97)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/AfdBKj9XT4KY_k7gQNCqEQ/zh-cn_image_0000002829706143.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE4777FD8178CAEA236B780AB98B7F0ECD82553D1A5D697EC9DBDF41BAC360B1)
 
 ## 混淆配置能力
 
@@ -56,13 +56,13 @@
 
 **图 3** 编译配置文件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/Scu0-X2lSam9dY6A_8ESmw/zh-cn_image_0000002826510809.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=087B008FFFFFC502C3A7C9820DCD43445083AC15956160323ED793A4549071BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/5MucpfUqScGlsjJbhYIE4A/zh-cn_image_0000002829746087.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=283A9D64D58FE7EFFC80AEF49A03B68D78B06CFBC0FF346623EAAAC7FA120309)
 
 新建工程时，每个模块下都有obfuscation-rules.txt文件，用于配置混淆。
 
 **图 4** 混淆配置文件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/S1sAdU5QSya_8CT7n8GivA/zh-cn_image_0000002798150812.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=601A1FBD59C963B67B88CD1FB1E1F904F06031DD411313ADB9E93A521B3CB78C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/usbgGBZ1QaCX7mgxIAEapQ/zh-cn_image_0000002801306232.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA0222F5B236272500A8C86E7CEE8718B5A0F3A7029E965981003A1F9900FCB)
 
 在上图中，obfuscation-rules.txt文件中添加了-enable-property-obfuscation和-enable-toplevel-obfuscation开关，表示已启用属性混淆和顶层作用域名称混淆。
 
@@ -136,7 +136,7 @@ DevEco Studio混淆选项及功能描述如下：
 
     **图 5** DevEco Studio编译产物与缓存文件
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/4QtLJ_aMTt6TIELGXvq6tQ/zh-cn_image_0000002797990880.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BCB2059B6973D41A8A86C14A69CAAAE63FC9531B1E9DBC6A416AF94E9468B3D)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/-7EtALzCTSyxjukEf1LNTA/zh-cn_image_0000002801146288.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA5176D55715C95A88A374591E8B9BF8A5B8F289F31D9B895BDA696828390490)
 
 ## 调试
 

@@ -52,5 +52,5 @@
 
 |名称|函数|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------|
-|int32_t [HMS_HandWrite_SetRefreshDelayOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-handwrite-c#hms_handwrite_setrefreshdelayoff)(const char* xcomponentId, const bool enable)|此接口用于笔记类应用提升手写笔书写时延。|
+|int32_t [HMS_HandWrite_SetRefreshDelayOff](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pen-handwrite-c#hms_handwrite_setrefreshdelayoff)(const char* xcomponentId, const bool enable)|此接口用于笔记类应用降低手写笔书写时延。|
 

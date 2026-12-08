@@ -1,6 +1,6 @@
 # NotificationCommonDef
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NotificationCommonDef中定义了通知相关接口中使用的通用数据结构。
 > 说明
@@ -9,7 +9,7 @@ NotificationCommonDef中定义了通知相关接口中使用的通用数据结�
 
 ## BundleOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述BundleOption信息，即应用的包信息。
 
@@ -22,7 +22,7 @@ NotificationCommonDef中定义了通知相关接口中使用的通用数据结�
 
 ## GrantedBundleInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 描述已授权的包信息。
 
@@ -36,7 +36,7 @@ NotificationCommonDef中定义了通知相关接口中使用的通用数据结�
 
 ## UserGrantSetting
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述用户授权的设置信息。
 

@@ -1,6 +1,6 @@
 # ArkUI_DragPreviewOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct ArkUI_DragPreviewOption ArkUI_DragPreviewOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_DragPreviewOption ArkUI_DragPreviewOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 设置拖拽跟手图的自定义参数（如投影、圆角效果等），用于在拖拽场景中自定义预览图显示效果，帮助应用提供更符合业务需求的拖拽交互体验。
 

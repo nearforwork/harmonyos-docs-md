@@ -1,6 +1,6 @@
 # Slider
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动条组件，通常用于快速调节设置值，如音量调节、亮度调节等应用场景。支持样式定制、方向配置、交互方式和无障碍功能，能解决UI一致性问题，提升开发效率，从而改善用户体验并降低开发成本。
 > 说明
@@ -11,13 +11,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Slider(options?: SliderOptions)
 
@@ -35,7 +35,7 @@ Slider(options?: SliderOptions)
 
 ## SliderOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动条的信息。
 
@@ -57,7 +57,7 @@ Slider(options?: SliderOptions)
 
 ## SliderStyle枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动条滑块在滑轨上显示的样式，样式说明请参考[Slider组件滑块与滑轨是如何对齐的](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-select-component-faq#slider组件滑块与滑轨是如何对齐的)。
 
@@ -77,13 +77,13 @@ Slider(options?: SliderOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持除触摸热区以外的[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ### blockColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blockColor(value: ResourceColor)
 
@@ -109,7 +109,7 @@ blockColor(value: ResourceColor)
 
 ### blockColor^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 blockColor(value: ResourceColor | LinearGradient)
 
@@ -137,7 +137,7 @@ blockColor(value: ResourceColor | LinearGradient)
 
 ### trackColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trackColor(value: ResourceColor | LinearGradient)
 
@@ -159,7 +159,7 @@ trackColor(value: ResourceColor | LinearGradient)
 
 ### trackColorMetrics^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 trackColorMetrics(color: ColorMetricsLinearGradient)
 
@@ -181,7 +181,7 @@ trackColorMetrics(color: ColorMetricsLinearGradient)
 
 ### selectedColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedColor(value: ResourceColor)
 
@@ -201,7 +201,7 @@ selectedColor(value: ResourceColor)
 
 ### selectedColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedColor(selectedColor: ResourceColor | LinearGradient)
 
@@ -223,7 +223,7 @@ selectedColor(selectedColor: ResourceColor | LinearGradient)
 
 ### showSteps
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showSteps(value: boolean)
 
@@ -243,7 +243,7 @@ showSteps(value: boolean)
 
 ### showTips
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showTips(value: boolean, content?: ResourceStr)
 
@@ -268,7 +268,7 @@ showTips(value: boolean, content?: ResourceStr)
 
 ### trackThickness^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trackThickness(value: Length)
 
@@ -296,7 +296,7 @@ trackThickness或[blockSize](#blocksize10)的大小超过Slider组件的宽度�
 
 ### blockBorderColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blockBorderColor(value: ResourceColor)
 
@@ -322,7 +322,7 @@ blockBorderColor(value: ResourceColor)
 
 ### blockBorderWidth^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blockBorderWidth(value: Length)
 
@@ -348,7 +348,7 @@ blockBorderWidth(value: Length)
 
 ### stepColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stepColor(value: ResourceColor)
 
@@ -368,7 +368,7 @@ stepColor(value: ResourceColor)
 
 ### trackBorderRadius^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trackBorderRadius(value: Length)
 
@@ -388,7 +388,7 @@ trackBorderRadius(value: Length)
 
 ### selectedBorderRadius^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedBorderRadius(value: Dimension)
 
@@ -408,7 +408,7 @@ selectedBorderRadius(value: Dimension)
 
 ### blockSize^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blockSize(value: SizeOptions)
 
@@ -434,7 +434,7 @@ blockSize(value: SizeOptions)
 
 ### blockStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blockStyle(value: SliderBlockStyle)
 
@@ -454,7 +454,7 @@ blockStyle(value: SliderBlockStyle)
 
 ### stepSize^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stepSize(value: Length)
 
@@ -474,7 +474,7 @@ stepSize(value: Length)
 
 ### sliderInteractionMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sliderInteractionMode(value: SliderInteraction)
 
@@ -494,7 +494,7 @@ sliderInteractionMode(value: SliderInteraction)
 
 ### minResponsiveDistance^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minResponsiveDistance(value: number)
 
@@ -514,7 +514,7 @@ minResponsiveDistance(value: number)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: ContentModifier<SliderConfiguration>)
 
@@ -539,7 +539,7 @@ contentModifier(modifier: ContentModifier<SliderConfiguration>)
 
 ### slideRange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 slideRange(value: SlideRange)
 
@@ -559,7 +559,7 @@ slideRange(value: SlideRange)
 
 ### enableHapticFeedback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableHapticFeedback(enabled: boolean)
 
@@ -589,7 +589,7 @@ enableHapticFeedback(enabled: boolean)
 
 ### digitalCrownSensitivity^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
@@ -612,7 +612,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
 ### prefix^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 prefix(content: ComponentContent, options?: SliderPrefixOptions)
 
@@ -633,7 +633,7 @@ prefix(content: ComponentContent, options?: SliderPrefixOptions)
 
 ### suffix^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 suffix(content: ComponentContent, options?: SliderSuffixOptions)
 
@@ -654,7 +654,7 @@ suffix(content: ComponentContent, options?: SliderSuffixOptions)
 
 ### showSteps^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 showSteps(value: boolean, options?: SliderShowStepOptions)
 
@@ -681,7 +681,7 @@ showSteps(value: boolean, options?: SliderShowStepOptions)
 
 ### minLabel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minLabel(value: string)
 
@@ -700,7 +700,7 @@ minLabel(value: string)
 
 ### maxLabel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxLabel(value: string)
 
@@ -719,13 +719,13 @@ maxLabel(value: string)
 
 ## ColorMetricsLinearGradient^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 滑轨的线性渐变背景颜色。
 
 ### constructor^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 constructor(colorStops: ColorMetricsStop[])
 
@@ -745,7 +745,7 @@ ColorMetricsLinearGradient的构造函数。
 
 ## ColorMetricsStop^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 线性渐变颜色断点类型，用于描述渐变色颜色断点。
 
@@ -762,7 +762,7 @@ ColorMetricsLinearGradient的构造函数。
 
 ## SliderCustomContentOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 Slider前后缀组件无障碍信息参数。
 
@@ -781,7 +781,7 @@ Slider前后缀组件无障碍信息参数。
 
 ## SliderPrefixOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 Slider前缀组件无障碍信息参数。
 
@@ -795,7 +795,7 @@ Slider前缀组件无障碍信息参数。
 
 ## SliderSuffixOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 Slider后缀组件无障碍信息参数。
 
@@ -809,7 +809,7 @@ Slider后缀组件无障碍信息参数。
 
 ## SliderStepItemAccessibility^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 Slider刻度点的无障碍文本信息。
 
@@ -825,7 +825,7 @@ Slider刻度点的无障碍文本信息。
 
 ## SliderShowStepOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 Slider刻度点的无障碍文本信息映射集。
 
@@ -841,7 +841,7 @@ Slider刻度点的无障碍文本信息映射集。
 
 ## SliderBlockStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Slider组件滑块形状参数。
 
@@ -859,7 +859,7 @@ Slider组件滑块形状参数。
 
 ## SliderBlockType^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Slider组件滑块形状枚举。
 
@@ -877,7 +877,7 @@ Slider组件滑块形状枚举。
 
 ## SliderInteraction^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用户与滑动条组件交互方式。
 
@@ -895,7 +895,7 @@ Slider组件滑块形状枚举。
 
 ## SlideRange^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义有效滑动区间。
 
@@ -920,13 +920,13 @@ Slider组件滑块形状枚举。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: (value: number, mode: SliderChangeMode) => void)
 
@@ -951,7 +951,7 @@ Begin和End状态在点击时触发，Moving和Click状态在value值变化时�
 
 ## SliderChangeMode枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑块状态值，包括按下、拖动、离开、点击滑动条使滑块移动时。
 
@@ -970,7 +970,7 @@ Begin和End状态在点击时触发，Moving和Click状态在value值变化时�
 
 ## SliderConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。继承自[CommonConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-content-modifier#commonconfigurationt)。
 
@@ -990,7 +990,7 @@ Begin和End状态在点击时触发，Moving和Click状态在value值变化时�
 
 ## SliderTriggerChangeCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SliderTriggerChangeCallback = (value: number, mode: SliderChangeMode) => void
 
@@ -1011,11 +1011,11 @@ type SliderTriggerChangeCallback = (value: number, mode: SliderChangeMode) => vo
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（滑动条基础样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置style、showTips、showSteps控制气泡、刻度值、滑块和滑轨的显示。
 
@@ -1194,11 +1194,11 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/qjfEpU13QA6GmARLygJ-5Q/zh-cn_image_0000002826513607.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A8824174E7E959A735A1955CC905967FFFFB0DCC7994C177542FD621C1E699F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/IprJtUX-R62WMu02X4u7Qw/zh-cn_image_0000002829748893.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=099264122EC4B8118D6DD88D51E0CFF9F1AC685F6DB6A48A45CF43189BAF7516)
 
 ### 示例2（设置滑动条样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过blockBorderColor、blockSize、blockBorderWidth、blockStyle设置滑块的样式，通过stepSize、stepColor设置刻度值的样式，通过trackBorderRadius设置底板的圆角，通过selectedBorderRadius设置已滑动部分的圆角。
 
@@ -1251,11 +1251,11 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/l6c-gaB9QHGA1INCDrGJqw/zh-cn_image_0000002798153612.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=7152254C8FCF3EB0FB15124341CAAB179B577896A9CB54D5551EC020D6F363BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/TPxfqlaxSSCHVorJWLSvag/zh-cn_image_0000002801309038.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8DA5AE36B6FD1D17C0079BEC1562C6782627EDE12A9A8318B81462A45DE4C76)
 
 ### 示例3（自定义滑动条）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过样式Builder定制Slider组件内容区。点击增加按钮，进度条会按照原Slider设置的步长增加，反之点击减少按钮进度条会减少，并触发原组件的onChange事件。
 
@@ -1372,11 +1372,11 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/CJGXOWUrR4ukM37XGl0ozg/zh-cn_image_0000002797993678.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8B3DA387ADCB02CC885A3BD416080DC384A921A48B57528587D29933EBA83BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/fufLSa7WSgW0wLjy2LCiAw/zh-cn_image_0000002801149094.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4F44F4EFD60DB4DCCF9C5471A9B18C4A37D34EB437BDDA5FAE1F8A3DFBA0F63)
 
 ### 示例4（设置滑动条渐变色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过selectedColor设置滑动条渐变色，通过focusable、defaultFocus和focusOnTouch设置滑动条支持表冠操作。
 
@@ -1457,11 +1457,11 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/ojANpk6hTEKyJrhMufDf0Q/zh-cn_image_0000002826633549.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=67302DC4EEEC92FF068D40986B7481E50E92FC231F94F1FB456A6EE4A543EDA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/_ySn44b4RGKD7EMQVNzBBQ/zh-cn_image_0000002829708949.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A60D3BCD8875AFABF7C82DB84DA6ADE1EDD8B9134E0D3A9837D72DB770FCFC28)
 
 ### 示例5（滑动条设置前后缀内容）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过prefix、suffix属性设置滑动条的前后缀内容，定制其内容区以及无障碍属性。设置无障碍属性后，屏幕阅读器将以设置的无障碍内容进行朗读。
 
@@ -1676,11 +1676,11 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/gphB37qXQa-agTk0TYIUiQ/zh-cn_image_0000002826513609.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B349F991D90F8C273834E5326B16090ECD4C015C9D6B982F5E730ED5E7961D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/YTMrpC-gSUGxixSQtmMTnA/zh-cn_image_0000002829748895.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7BC1DF436F7A47F6A6A29C5A62C78449E25D49728549A9917FC88F76889542E)
 
 ### 示例6（滑动条设置刻度点无障碍文本）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[showSteps](#showsteps20)属性设置刻度点的无障碍文本信息。设置后，屏幕阅读器将以设置的无障碍内容进行朗读。从API version 20开始，[showSteps](#showsteps20)方法新增可选参数options。
 
@@ -1746,11 +1746,11 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/GgIczrlqT-uEbwi_n-YJ5g/zh-cn_image_0000002798153614.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C052B33E1BA3F240008F004B4243FC1D42A7480887CB6A4C366CE89F3C1EE270)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/_BmUcmLuT0meQYKQ6YmTGw/zh-cn_image_0000002801309040.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE70CAEAFEC97F9521FBF133DC1C0D7500D5D495A26C212CED5E4774708F1D17)
 
 ### 示例7（设置滑动条的双向绑定）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 11开始，将[SliderOptions](#slideroptions对象说明)的value属性设置为[$$](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-two-way-sync)绑定的变量，实现数据同步。
 
@@ -1781,11 +1781,11 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/6bVe47hySzSmvcTNjaOT_w/zh-cn_image_0000002797993680.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=66415D63164D86A4B790CE5300C1E7CD9E6A0F14552A3AFA03B4CFE73D622A95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/IDn_Ll3iSFiHf6FfQeNnHg/zh-cn_image_0000002801149096.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9274B5B2F2D93863E4C7CEB75B52C07314307DE545D88D5B8F8EBCCC6A15DF1A)
 
 ### 示例8（滑块设置渐变色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过blockColor属性设置滑块渐变色。
 
@@ -1902,11 +1902,11 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/Lr54ZPZ-Qf6_KDnMVlyN1g/zh-cn_image_0000002826633551.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=353ABBA1EC6E40FE0092013908BF92CCC28E0F015C9FB48301C764A3B3365BAB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/GiqYUkIrT_GIRWzKjyarjg/zh-cn_image_0000002829708951.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=962BB3C0013DFD85474FAE802F5B1BE9EEAC469B1CC8DB03825715DD5A7483CC)
 
 ### 示例9（设置滑轨的背景颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[trackColorMetrics](#trackcolormetrics23)设置指定色域的渐变断点值。示例中的colorSpace使用了ColorSpace.DISPLAY_P3类型，需要对应窗口调用setWindowColorSpace接口，将当前窗口设置为广色域模式，设置窗口色域模式为广色域参照方法[setWindowColorSpace](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowcolorspace9)。
 
@@ -1948,11 +1948,11 @@ struct SliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/F6F2dG0NRBSIpawQp-JdRA/zh-cn_image_0000002826513611.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BBB01D472BF0C2FD13016A66A3E079CD1AD65D6E2474887A66CB5A714CBE682)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/s8LQqAr4Tk-w3W8mdZX2Wg/zh-cn_image_0000002829748897.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2D31441BACAF109A6D26C665547BC15E54394FDAE748161236FF74A8F59D4F6)
 
 ### 示例10（设置滑动条的沉浸光感效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过通用属性[systemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#systemmaterial)设置滑动条的系统材质，实现沉浸光感效果。设置系统材质后，Slider滑动过程中会产生粒子动画效果。
 
@@ -1990,9 +1990,9 @@ struct SliderSystemMaterial {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/NVOVSO-iRlqBnTrm2o8-dw/zh-cn_image_0000002798153616.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF716F89711DB01FE11C5AC5FAD2528CE1555101A593251E7ADD1EC35423446C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/vqAa2XRJR0WPP1t0cZN9Xg/zh-cn_image_0000002801309042.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAC4F988DE8321035595CBBEC2484555806043BBAE067F6A57069E381C0DB922)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/CthCBu-oREmgKOg_SkEj6Q/zh-cn_image_0000002797993682.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=71DC7DBA9F0A931121C03C1597C98FE54BC096BC5B9028EEC1A3B35C6839B90A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/7kbdGByeQECyRnIBfST2wg/zh-cn_image_0000002801149098.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=787B397626B50782F5AEB6D46F37440338786A5C968B1F5C699A3C36816B9ACE)
 

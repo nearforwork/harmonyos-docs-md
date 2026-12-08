@@ -1,6 +1,6 @@
 # OH_NativeBundle_AbilityResourceInfo
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 struct OH_NativeBundle_AbilityResourceInfo
@@ -8,7 +8,7 @@ struct OH_NativeBundle_AbilityResourceInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示Ability资源信息，用于存储和传递Ability的基本配置信息，包括名称、类型等属性，适用于Native层查询和管理Ability资源的场景。
 

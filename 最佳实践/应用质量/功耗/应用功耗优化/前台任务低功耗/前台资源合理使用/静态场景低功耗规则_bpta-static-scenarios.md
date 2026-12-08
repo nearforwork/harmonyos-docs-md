@@ -10,41 +10,48 @@
 
 在静置场景下，未使用的资源应及时释放。以sensor为例：
 
-1. 按需使用sensor资源，并按需注册SensorId。 注册监听，通过on()接口实现对传感器的持续监听。设置传感器上报周期interval为200000000纳秒（最小采样周期为5000000纳秒，最大采样周期为200000000纳秒）。
+1. 按需使用sensor资源，并按需注册SensorId。
 
-   ```typescript
+   注册监听，通过on()接口实现对传感器的持续监听。设置传感器上报周期interval为200000000纳秒（最小采样周期为5000000纳秒，最大采样周期为200000000纳秒）。
+
+   ```TypeScript
    import { sensor } from '@kit.SensorServiceKit';
    import { hilog } from '@kit.PerformanceAnalysisKit';
 
    sensor.on(sensor.SensorId.ACCELEROMETER, (data: sensor.AccelerometerResponse) => {
-     hilog.info(0x0000, 'Sample', 'Succeeded in obtaining data. x: ' + data.x + ' y: ' + data.y + ' z: ' + data.z);
+    hilog.info(0x0000, 'Sample', 'Succeeded in obtaining data. x: ' + data.x + ' y: ' + data.y + ' z: ' + data.z);
    }, { interval: 200000000 });
    ```
 
-
 2. 在sensor频次需求较低的场景中，根据需要调整sensor.on()的interval属性，以改变上报频次。
 
-   ```typescript
+   ```TypeScript
    sensor.on(sensor.SensorId.ACCELEROMETER, (data: sensor.AccelerometerResponse) => {
-     hilog.info(0x0000, 'Sample', 'Succeeded in obtaining data. x: ' + data.x + ' y: ' + data.y + ' z: ' + data.z);
+    hilog.info(0x0000, 'Sample', 'Succeeded in obtaining data. x: ' + data.x + ' y: ' + data.y + ' z: ' + data.z);
    }, { interval: 200000000 });
    ```
 
 3. 不使用sensor资源时，使用以下接口进行解注册。
 
-   ```typescript
+   ```TypeScript
    sensor.off(sensor.SensorId.ACCELEROMETER);
    ```
 
 ## 案例分析
 
-* 开机后，桌面静置。连接Wi-Fi后，lottie动效异常，导致UI和RS空跑。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/6X5IkIPNTP2CEBMPoZd9-w/zh-cn_image_0000002194011528.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=19968AB32A08D3957696757A298EA49023D5AC336B68CE5178B3A4D5EBAEBDA3 "点击放大")
+* 开机后，桌面静置。连接Wi-Fi后，lottie动效异常，导致UI和RS空跑。
 
-* 应用静置界面时，应用以120 fps响应vsync事件但无实际显示，导致应用进程和RS负载较高。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/Jidvvpi2RYCwjO2WQoLs9Q/zh-cn_image_0000002229451821.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=62430F2F130BDFEFD6EED04FA5D6540E83CCD868226A5F3AC7244D2C12BF12A7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/9dPwIl6HTgG11EmWf5lWRg/zh-cn_image_0000002800782374.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=41097F0C7B93A693A3FEE5389B64A537657386F43424730147C6FBA0B092DAB0)
+* 应用静置界面时，应用以120 fps响应vsync事件但无实际显示，导致应用进程和RS负载较高。
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/N7gk0bBjS4ShFLoTMJppng/zh-cn_image_0000002829342233.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4C4F42D1CFCE22B40E94660D34B62C4417C09301E7DEE4582DD1A3F530CFD30)
 
 ## 调测验证
 
-* 查看日志：在控制台输入top指令，可直接获取进程负载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/6RI8LR6TS6m0WqjLVIEWog/zh-cn_image_0000002193851952.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=3189873628EBE18D0B5BDBA29DB4624DA6028C73A335597E167F6AF419655533 "点击放大")
+* 查看日志：在控制台输入top指令，可直接获取进程负载。
 
-* 抓取trace：通过trace中的进程耗时和绝对耗时，计算进程负载。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/2BWmIxNdR4SFmnf8naFA2A/zh-cn_image_0000002229337329.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDE6F97DFA2AFCD0FB89F5F7C9349946AED1EC03D3B0C19CB23F5E1564A77C4D "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/VBss2wE_SiKTXrLok98ojw/zh-cn_image_0000002829302177.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=17FCAA27855A60781294A8AD2439989FFB0E41DC1C60E157CBE08FA1D4E4FFFB)
+* 抓取trace：通过trace中的进程耗时和绝对耗时，计算进程负载。
+
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/6bHJo77bQD6gzHm_cuoY3Q/zh-cn_image_0000002800942304.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=B79243AD3C65A209396845ABA108064EC3E3A71EA090312A9772CD7646AAC0C8)
 

@@ -1,6 +1,6 @@
 # @ohos.app.ability.scriptManager (脚本管理)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 本模块提供管理和组织脚本信息的能力，支持应用的ArkTS脚本执行结果上报。
 
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { scriptManager } from '@kit.AbilityKit';
@@ -21,7 +21,7 @@ import { scriptManager } from '@kit.AbilityKit';
 
 ## ExecuteResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ArkTS脚本执行结果。
 
@@ -42,7 +42,7 @@ ArkTS脚本执行结果。
 
 ## ArkTSScriptInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 应用的ArkTS脚本入口函数的第一个参数，用于接收系统传递的脚本上下文信息。
 
@@ -61,7 +61,7 @@ ArkTS脚本执行结果。
 
 ## scriptManager.completeArkTSScriptInApp
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 completeArkTSScriptInApp(context: Context, requestCode: string, result: ExecuteResult): Promise<void>
 

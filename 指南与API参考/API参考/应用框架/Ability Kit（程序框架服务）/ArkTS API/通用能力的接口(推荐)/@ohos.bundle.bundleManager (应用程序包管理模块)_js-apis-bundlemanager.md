@@ -1,6 +1,6 @@
 # @ohos.bundle.bundleManager (应用程序包管理模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供应用信息的查询能力，支持应用包信息[BundleInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager-bundleinfo)、应用程序信息[ApplicationInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager-applicationinfo)、UIAbility组件信息[AbilityInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager-abilityinfo)、ExtensionAbility组件信息[ExtensionAbilityInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager-extensionabilityinfo)等信息的查询。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { bundleManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## BundleFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 包信息标志，指示需要获取的包信息的内容。
 
@@ -41,7 +41,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## ExtensionAbilityType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扩展组件的类型。
 
@@ -82,7 +82,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## PermissionGrantState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 权限授予状态。
 
@@ -97,7 +97,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## SupportWindowMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标识该组件所支持的窗口模式。
 
@@ -113,7 +113,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## LaunchType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标识组件的[启动模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-launch-type)。
 
@@ -129,7 +129,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## AbilityType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标识Ability组件的类型。
 
@@ -145,7 +145,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## DisplayOrientation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标识该Ability的显示模式。仅适用于FA模型的[PageAbility](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/pageability-overview)。
 
@@ -171,7 +171,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## CompatiblePolicy^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标识动态共享库的版本兼容类型。
 
@@ -185,7 +185,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## ModuleType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标识模块类型。
 
@@ -201,7 +201,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## BundleType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标识应用的类型。
 
@@ -216,7 +216,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## MultiAppModeType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标识应用多开的模式类型。
 
@@ -230,7 +230,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## AbilityFlag^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 Ability组件信息标志，指示需要获取的Ability组件信息的内容。
 
@@ -251,7 +251,7 @@ Ability组件信息标志，指示需要获取的Ability组件信息的内容。
 
 ## BundleInstallStatus
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 应用安装状态枚举。
 
@@ -267,7 +267,7 @@ Ability组件信息标志，指示需要获取的Ability组件信息的内容。
 
 ## bundleManager.getBundleInfoForSelf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleInfoForSelf(bundleFlags: number): Promise<BundleInfo>
 
@@ -322,7 +322,7 @@ try {
 
 ## bundleManager.getBundleInfoForSelf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleInfoForSelf(bundleFlags: number, callback: AsyncCallback<BundleInfo>): void
 
@@ -375,7 +375,7 @@ try {
 
 ## bundleManager.getProfileByAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProfileByAbility(moduleName: string, abilityName: string, metadataName: string, callback: AsyncCallback<Array<string>>): void
 
@@ -436,7 +436,7 @@ try {
 
 ## bundleManager.getProfileByAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProfileByAbility(moduleName: string, abilityName: string, metadataName?: string): Promise<Array<string>>
 
@@ -522,7 +522,7 @@ try {
 
 ## bundleManager.getProfileByAbilitySync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProfileByAbilitySync(moduleName: string, abilityName: string, metadataName?: string): Array<string>
 
@@ -601,7 +601,7 @@ try {
 
 ## bundleManager.getProfileByExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProfileByExtensionAbility(moduleName: string, extensionAbilityName: string, metadataName: string, callback: AsyncCallback<Array<string>>): void
 
@@ -660,7 +660,7 @@ try {
 
 ## bundleManager.getProfileByExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProfileByExtensionAbility(moduleName: string, extensionAbilityName: string, metadataName?: string): Promise<Array<string>>
 
@@ -733,7 +733,7 @@ try {
 
 ## bundleManager.getProfileByExtensionAbilitySync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProfileByExtensionAbilitySync(moduleName: string, extensionAbilityName: string, metadataName?: string): Array<string>
 
@@ -802,7 +802,7 @@ try {
 
 ## bundleManager.getBundleInfoForSelfSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleInfoForSelfSync(bundleFlags: number): BundleInfo
 
@@ -852,7 +852,7 @@ try {
 
 ## bundleManager.canOpenLink^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 canOpenLink(link: string): boolean
 
@@ -903,7 +903,7 @@ try {
 
 ## bundleManager.getLaunchWant^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLaunchWant(): Want
 
@@ -946,7 +946,7 @@ try {
 
 ## bundleManager.getBundleInfo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleInfo(bundleName: string, bundleFlags: number, userId: number, callback: AsyncCallback<BundleInfo>): void
 
@@ -1036,7 +1036,7 @@ try {
 
 ## bundleManager.getBundleInfo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleInfo(bundleName: string, bundleFlags: number, callback: AsyncCallback<BundleInfo>): void
 
@@ -1098,7 +1098,7 @@ try {
 
 ## bundleManager.getBundleInfo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleInfo(bundleName: string, bundleFlags: number, userId?: number): Promise<BundleInfo>
 
@@ -1186,7 +1186,7 @@ try {
 
 ## bundleManager.getBundleInfoSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleInfoSync(bundleName: string, bundleFlags: number, userId: number): BundleInfo
 
@@ -1249,7 +1249,7 @@ try {
 
 ## bundleManager.getBundleInfoSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleInfoSync(bundleName: string, bundleFlags: number): BundleInfo
 
@@ -1308,7 +1308,7 @@ try {
 
 ## bundleManager.getBundleNameByUid^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleNameByUid(uid: number, callback: AsyncCallback<string>): void
 
@@ -1362,7 +1362,7 @@ try {
 
 ## bundleManager.getBundleNameByUid^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleNameByUid(uid: number): Promise<string>
 
@@ -1419,7 +1419,7 @@ try {
 
 ## bundleManager.getBundleNameByUidSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleNameByUidSync(uid: number): string
 
@@ -1473,7 +1473,7 @@ try {
 
 ## bundleManager.getAppCloneIdentity^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppCloneIdentity(uid: number): Promise<AppCloneIdentity>;
 
@@ -1531,7 +1531,7 @@ try {
 
 ## bundleManager.getSignatureInfo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureInfo(uid: number): SignatureInfo
 
@@ -1642,7 +1642,7 @@ try {
 
 ## bundleManager.cleanBundleCacheFilesForSelf^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 cleanBundleCacheFilesForSelf(): Promise<void>
 
@@ -1671,7 +1671,7 @@ bundleManager.cleanBundleCacheFilesForSelf().then(() => {
 
 ## bundleManager.getPluginBundlePathForSelf^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getPluginBundlePathForSelf(pluginBundleName: string): string
 
@@ -1719,7 +1719,7 @@ try {
 
 ## bundleManager.getLaunchWantForBundleSync^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getLaunchWantForBundleSync(bundleName: string, userId?: number): Want
 
@@ -1799,7 +1799,7 @@ try {
 
 ## bundleManager.getApplicationLabel
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getApplicationLabel(bundleName: string, appIndex: number): Promise<string>
 
@@ -1856,7 +1856,7 @@ try {
 
 ## bundleManager.getInstalledBundleList
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getInstalledBundleList(bundleFlags: number): Promise<Array<BundleInfo>>
 
@@ -1915,7 +1915,7 @@ try {
 
 ## bundleManager.setAlternateIcon
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setAlternateIcon(alternateIconName: string): Promise<void>;
 
@@ -1973,7 +1973,7 @@ try {
 
 ## bundleManager.getAlternateIcons
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getAlternateIcons(): Promise<Array<AlternateIconInfo>>
 
@@ -2020,7 +2020,7 @@ try {
 
 ## bundleManager.getBundleInstallStatus
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getBundleInstallStatus(bundleName: string): BundleInstallStatus
 
@@ -2073,7 +2073,7 @@ try {
 
 ## ApplicationInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ApplicationInfo = _ApplicationInfo
 
@@ -2089,7 +2089,7 @@ type ApplicationInfo = _ApplicationInfo
 
 ## ModuleMetadata^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ModuleMetadata = _ModuleMetadata
 
@@ -2105,7 +2105,7 @@ type ModuleMetadata = _ModuleMetadata
 
 ## Metadata
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Metadata = _Metadata
 
@@ -2121,7 +2121,7 @@ type Metadata = _Metadata
 
 ## BundleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BundleInfo = _BundleInfo.BundleInfo
 
@@ -2137,7 +2137,7 @@ type BundleInfo = _BundleInfo.BundleInfo
 
 ## UsedScene
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UsedScene = _BundleInfo.UsedScene
 
@@ -2153,7 +2153,7 @@ type UsedScene = _BundleInfo.UsedScene
 
 ## ReqPermissionDetail
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ReqPermissionDetail = _BundleInfo.ReqPermissionDetail
 
@@ -2169,7 +2169,7 @@ type ReqPermissionDetail = _BundleInfo.ReqPermissionDetail
 
 ## SignatureInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SignatureInfo = _BundleInfo.SignatureInfo
 
@@ -2185,7 +2185,7 @@ type SignatureInfo = _BundleInfo.SignatureInfo
 
 ## HapModuleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type HapModuleInfo = _HapModuleInfo.HapModuleInfo
 
@@ -2201,7 +2201,7 @@ type HapModuleInfo = _HapModuleInfo.HapModuleInfo
 
 ## PreloadItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PreloadItem = _HapModuleInfo.PreloadItem
 
@@ -2217,7 +2217,7 @@ type PreloadItem = _HapModuleInfo.PreloadItem
 
 ## Dependency
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Dependency = _HapModuleInfo.Dependency
 
@@ -2233,7 +2233,7 @@ type Dependency = _HapModuleInfo.Dependency
 
 ## RouterItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RouterItem = _HapModuleInfo.RouterItem
 
@@ -2249,7 +2249,7 @@ type RouterItem = _HapModuleInfo.RouterItem
 
 ## DataItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DataItem = _HapModuleInfo.DataItem
 
@@ -2265,7 +2265,7 @@ type DataItem = _HapModuleInfo.DataItem
 
 ## AbilityInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityInfo = _AbilityInfo.AbilityInfo
 
@@ -2281,7 +2281,7 @@ Ability信息。
 
 ## WindowSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type WindowSize = _AbilityInfo.WindowSize
 
@@ -2297,7 +2297,7 @@ type WindowSize = _AbilityInfo.WindowSize
 
 ## ExtensionAbilityInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ExtensionAbilityInfo = _ExtensionAbilityInfo.ExtensionAbilityInfo
 
@@ -2313,7 +2313,7 @@ ExtensionAbility信息。
 
 ## ElementName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ElementName = _ElementName
 
@@ -2329,7 +2329,7 @@ ElementName信息。
 
 ## Skill^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Skill = _Skill.Skill
 
@@ -2345,7 +2345,7 @@ Skill信息。
 
 ## SkillUrl^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SkillUrl = _Skill.SkillUri
 
@@ -2361,7 +2361,7 @@ SkillUri信息。
 
 ## AppCloneIdentity^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AppCloneIdentity = _BundleInfo.AppCloneIdentity
 
@@ -2375,7 +2375,7 @@ type AppCloneIdentity = _BundleInfo.AppCloneIdentity
 
 ## AlternateIconInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type AlternateIconInfo = _BundleInfo.AlternateIconInfo
 

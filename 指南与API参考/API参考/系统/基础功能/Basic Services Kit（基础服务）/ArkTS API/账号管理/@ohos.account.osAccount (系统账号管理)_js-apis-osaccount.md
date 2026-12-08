@@ -1,6 +1,6 @@
 # @ohos.account.osAccount (系统账号管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供管理系统账号的基础能力，包括系统账号的添加、删除、查询、设置、订阅、启动等功能。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { osAccount } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { osAccount } from '@kit.BasicServicesKit';
 
 ## osAccount.getAccountManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAccountManager(): AccountManager
 
@@ -39,7 +39,7 @@ let accountManager: osAccount.AccountManager = osAccount.getAccountManager();
 
 ## osAccount.isDomainAccountSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isDomainAccountSupported(): Promise<boolean>
 
@@ -84,7 +84,7 @@ try {
 
 ## OsAccountType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示系统账号类型的枚举。
 
@@ -98,13 +98,13 @@ try {
 
 ## AccountManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 系统账号管理类。
 
 ### checkMultiOsAccountEnabled^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkMultiOsAccountEnabled(callback: AsyncCallback<boolean>): void
 
@@ -149,7 +149,7 @@ try {
 
 ### checkMultiOsAccountEnabled^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkMultiOsAccountEnabled(): Promise<boolean>
 
@@ -191,7 +191,7 @@ try {
 
 ### checkOsAccountActivated^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountActivated(localId: number, callback: AsyncCallback<boolean>): void
 
@@ -249,7 +249,7 @@ try {
 
 ### checkOsAccountActivated^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountActivated(localId: number): Promise<boolean>
 
@@ -310,7 +310,7 @@ try {
 
 ### isOsAccountConstraintEnabled^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOsAccountConstraintEnabled(constraint: string): Promise<boolean>
 
@@ -362,7 +362,7 @@ try {
 
 ### checkOsAccountConstraintEnabled^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountConstraintEnabled(localId: number, constraint: string, callback: AsyncCallback<boolean>): void
 
@@ -422,7 +422,7 @@ try {
 
 ### checkOsAccountConstraintEnabled^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountConstraintEnabled(localId: number, constraint: string): Promise<boolean>
 
@@ -485,7 +485,7 @@ try {
 
 ### checkOsAccountTestable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountTestable(callback: AsyncCallback<boolean>): void
 
@@ -530,7 +530,7 @@ try {
 
 ### checkOsAccountTestable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountTestable(): Promise<boolean>
 
@@ -572,7 +572,7 @@ try {
 
 ### isOsAccountUnlocked^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOsAccountUnlocked(): Promise<boolean>
 
@@ -614,7 +614,7 @@ try {
 
 ### checkOsAccountVerified^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountVerified(callback: AsyncCallback<boolean>): void
 
@@ -661,7 +661,7 @@ try {
 
 ### checkOsAccountVerified^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountVerified(): Promise<boolean>
 
@@ -706,7 +706,7 @@ try {
 
 ### checkOsAccountVerified^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountVerified(localId: number, callback: AsyncCallback<boolean>): void
 
@@ -762,7 +762,7 @@ try {
 
 ### checkOsAccountVerified^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOsAccountVerified(localId: number): Promise<boolean>
 
@@ -821,7 +821,7 @@ try {
 
 ### getOsAccountCount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountCount(callback: AsyncCallback<number>): void
 
@@ -869,7 +869,7 @@ try {
 
 ### getOsAccountCount^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountCount(): Promise<number>
 
@@ -914,7 +914,7 @@ try {
 
 ### getOsAccountLocalId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalId(callback: AsyncCallback<number>): void
 
@@ -959,7 +959,7 @@ try {
 
 ### getOsAccountLocalId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalId(): Promise<number>
 
@@ -1001,7 +1001,7 @@ try {
 
 ### getOsAccountLocalIdForUid^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdForUid(uid: number, callback: AsyncCallback<number>): void
 
@@ -1052,7 +1052,7 @@ try {
 
 ### getOsAccountLocalIdForUid^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdForUid(uid: number): Promise<number>
 
@@ -1106,7 +1106,7 @@ try {
 
 ### getOsAccountLocalIdForUidSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdForUidSync(uid: number): number
 
@@ -1156,7 +1156,7 @@ try {
 
 ### getOsAccountLocalIds
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getOsAccountLocalIds(): Promise<number[]>
 
@@ -1205,7 +1205,7 @@ try {
 
 ### getOsAccountLocalIdForDomain^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdForDomain(domainInfo: DomainAccountInfo, callback: AsyncCallback<number>): void
 
@@ -1257,7 +1257,7 @@ try {
 
 ### getOsAccountLocalIdForDomain^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdForDomain(domainInfo: DomainAccountInfo): Promise<number>
 
@@ -1312,7 +1312,7 @@ try {
 
 ### getOsAccountConstraints^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountConstraints(localId: number, callback: AsyncCallback<Array<string>>): void
 
@@ -1370,7 +1370,7 @@ try {
 
 ### getOsAccountConstraints^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountConstraints(localId: number): Promise<Array<string>>
 
@@ -1431,7 +1431,7 @@ try {
 
 ### getActivatedOsAccountLocalIds^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getActivatedOsAccountLocalIds(callback: AsyncCallback<Array<number>>): void
 
@@ -1479,7 +1479,7 @@ try {
 
 ### getActivatedOsAccountLocalIds^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getActivatedOsAccountLocalIds(): Promise<Array<number>>
 
@@ -1521,7 +1521,7 @@ try {
 
 ### getCurrentOsAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentOsAccount(callback: AsyncCallback<OsAccountInfo>): void
 
@@ -1571,7 +1571,7 @@ try {
 
 ### getCurrentOsAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentOsAccount(): Promise<OsAccountInfo>
 
@@ -1619,7 +1619,7 @@ try {
 
 ### getOsAccountType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountType(callback: AsyncCallback<OsAccountType>): void
 
@@ -1664,7 +1664,7 @@ try {
 
 ### getOsAccountType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountType(): Promise<OsAccountType>
 
@@ -1706,7 +1706,7 @@ try {
 
 ### queryDistributedVirtualDeviceId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryDistributedVirtualDeviceId(callback: AsyncCallback<string>): void
 
@@ -1754,7 +1754,7 @@ try {
 
 ### queryDistributedVirtualDeviceId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryDistributedVirtualDeviceId(): Promise<string>
 
@@ -1799,7 +1799,7 @@ try {
 
 ### getOsAccountLocalIdForSerialNumber^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdForSerialNumber(serialNumber: number, callback: AsyncCallback<number>): void
 
@@ -1851,7 +1851,7 @@ try {
 
 ### getOsAccountLocalIdForSerialNumber^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdForSerialNumber(serialNumber: number): Promise<number>
 
@@ -1906,7 +1906,7 @@ try {
 
 ### getSerialNumberForOsAccountLocalId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSerialNumberForOsAccountLocalId(localId: number, callback: AsyncCallback<number>): void
 
@@ -1958,7 +1958,7 @@ try {
 
 ### getSerialNumberForOsAccountLocalId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSerialNumberForOsAccountLocalId(localId: number): Promise<number>
 
@@ -2013,7 +2013,7 @@ try {
 
 ### isMultiOsAccountEnable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMultiOsAccountEnable(callback: AsyncCallback<boolean>): void
 
@@ -2047,7 +2047,7 @@ accountManager.isMultiOsAccountEnable((err: BusinessError, isEnabled: boolean) =
 
 ### isMultiOsAccountEnable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMultiOsAccountEnable(): Promise<boolean>
 
@@ -2079,7 +2079,7 @@ accountManager.isMultiOsAccountEnable().then((isEnabled: boolean) => {
 
 ### isOsAccountActived^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOsAccountActived(localId: number, callback: AsyncCallback<boolean>): void
 
@@ -2120,7 +2120,7 @@ accountManager.isOsAccountActived(localId, (err: BusinessError, isActived: boole
 
 ### isOsAccountActived^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOsAccountActived(localId: number): Promise<boolean>
 
@@ -2164,7 +2164,7 @@ accountManager.isOsAccountActived(localId).then((isActived: boolean) => {
 
 ### isOsAccountConstraintEnable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOsAccountConstraintEnable(localId: number, constraint: string, callback: AsyncCallback<boolean>): void
 
@@ -2207,7 +2207,7 @@ accountManager.isOsAccountConstraintEnable(localId, constraint, (err: BusinessEr
 
 ### isOsAccountConstraintEnable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOsAccountConstraintEnable(localId: number, constraint: string): Promise<boolean>
 
@@ -2253,7 +2253,7 @@ accountManager.isOsAccountConstraintEnable(localId, constraint).then((isEnabled:
 
 ### isTestOsAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isTestOsAccount(callback: AsyncCallback<boolean>): void
 
@@ -2287,7 +2287,7 @@ accountManager.isTestOsAccount((err: BusinessError, isTestable: boolean) => {
 
 ### isTestOsAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isTestOsAccount(): Promise<boolean>
 
@@ -2319,7 +2319,7 @@ let accountManager: osAccount.AccountManager = osAccount.getAccountManager();
 
 ### isOsAccountVerified^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOsAccountVerified(callback: AsyncCallback<boolean>): void
 
@@ -2355,7 +2355,7 @@ accountManager.isOsAccountVerified((err: BusinessError, isVerified: boolean) => 
 
 ### isOsAccountVerified^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOsAccountVerified(localId: number, callback: AsyncCallback<boolean>): void
 
@@ -2394,7 +2394,7 @@ accountManager.isOsAccountVerified(localId, (err: BusinessError, isVerified: boo
 
 ### isOsAccountVerified^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOsAccountVerified(localId?: number): Promise<boolean>
 
@@ -2434,7 +2434,7 @@ accountManager.isOsAccountVerified().then((isVerified: boolean) => {
 
 ### getCreatedOsAccountsCount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCreatedOsAccountsCount(callback: AsyncCallback<number>): void
 
@@ -2470,7 +2470,7 @@ accountManager.getCreatedOsAccountsCount((err: BusinessError, count: number)=>{
 
 ### getCreatedOsAccountsCount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCreatedOsAccountsCount(): Promise<number>
 
@@ -2504,7 +2504,7 @@ accountManager.getCreatedOsAccountsCount().then((count: number) => {
 
 ### getOsAccountLocalIdFromProcess^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdFromProcess(callback: AsyncCallback<number>): void
 
@@ -2538,7 +2538,7 @@ accountManager.getOsAccountLocalIdFromProcess((err: BusinessError, localId: numb
 
 ### getOsAccountLocalIdFromProcess^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdFromProcess(): Promise<number>
 
@@ -2570,7 +2570,7 @@ accountManager.getOsAccountLocalIdFromProcess().then((localId: number) => {
 
 ### getOsAccountLocalIdFromUid^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdFromUid(uid: number, callback: AsyncCallback<number>): void
 
@@ -2608,7 +2608,7 @@ accountManager.getOsAccountLocalIdFromUid(uid, (err: BusinessError, localId: num
 
 ### getOsAccountLocalIdFromUid^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdFromUid(uid: number): Promise<number>
 
@@ -2649,7 +2649,7 @@ accountManager.getOsAccountLocalIdFromUid(uid).then((localId: number) => {
 
 ### getOsAccountLocalIdFromDomain^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdFromDomain(domainInfo: DomainAccountInfo, callback: AsyncCallback<number>): void
 
@@ -2687,7 +2687,7 @@ accountManager.getOsAccountLocalIdFromDomain(domainInfo, (err: BusinessError, lo
 
 ### getOsAccountLocalIdFromDomain^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdFromDomain(domainInfo: DomainAccountInfo): Promise<number>
 
@@ -2728,7 +2728,7 @@ accountManager.getOsAccountLocalIdFromDomain(domainInfo).then((localId: number) 
 
 ### getOsAccountAllConstraints^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountAllConstraints(localId: number, callback: AsyncCallback<Array<string>>): void
 
@@ -2769,7 +2769,7 @@ accountManager.getOsAccountAllConstraints(localId, (err: BusinessError, constrai
 
 ### getOsAccountAllConstraints^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountAllConstraints(localId: number): Promise<Array<string>>
 
@@ -2813,7 +2813,7 @@ accountManager.getOsAccountAllConstraints(localId).then((constraints: string[]) 
 
 ### queryActivatedOsAccountIds^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryActivatedOsAccountIds(callback: AsyncCallback<Array<number>>): void
 
@@ -2850,7 +2850,7 @@ accountManager.queryActivatedOsAccountIds((err: BusinessError, idArray: number[]
 
 ### queryActivatedOsAccountIds^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryActivatedOsAccountIds(): Promise<Array<number>>
 > 说明
@@ -2882,7 +2882,7 @@ accountManager.queryActivatedOsAccountIds().then((idArray: number[]) => {
 
 ### queryCurrentOsAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryCurrentOsAccount(callback: AsyncCallback<OsAccountInfo>): void
 
@@ -2918,7 +2918,7 @@ accountManager.queryCurrentOsAccount((err: BusinessError, curAccountInfo: osAcco
 
 ### queryCurrentOsAccount^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryCurrentOsAccount(): Promise<OsAccountInfo>
 
@@ -2952,7 +2952,7 @@ accountManager.queryCurrentOsAccount().then((accountInfo: osAccount.OsAccountInf
 
 ### getOsAccountTypeFromProcess^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountTypeFromProcess(callback: AsyncCallback<OsAccountType>): void
 
@@ -2986,7 +2986,7 @@ accountManager.getOsAccountTypeFromProcess((err: BusinessError, accountType: osA
 
 ### getOsAccountTypeFromProcess^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountTypeFromProcess(): Promise<OsAccountType>
 
@@ -3018,7 +3018,7 @@ accountManager.getOsAccountTypeFromProcess().then((accountType: osAccount.OsAcco
 
 ### getDistributedVirtualDeviceId^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDistributedVirtualDeviceId(callback: AsyncCallback<string>): void
 
@@ -3054,7 +3054,7 @@ accountManager.getDistributedVirtualDeviceId((err: BusinessError, virtualID: str
 
 ### getDistributedVirtualDeviceId^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDistributedVirtualDeviceId(): Promise<string>
 
@@ -3088,7 +3088,7 @@ accountManager.getDistributedVirtualDeviceId().then((virtualID: string) => {
 
 ### getOsAccountLocalIdBySerialNumber^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdBySerialNumber(serialNumber: number, callback: AsyncCallback<number>): void
 
@@ -3126,7 +3126,7 @@ accountManager.getOsAccountLocalIdBySerialNumber(serialNumber, (err: BusinessErr
 
 ### getOsAccountLocalIdBySerialNumber^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountLocalIdBySerialNumber(serialNumber: number): Promise<number>
 
@@ -3167,7 +3167,7 @@ accountManager.getOsAccountLocalIdBySerialNumber(serialNumber).then((localId: nu
 
 ### getSerialNumberByOsAccountLocalId^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSerialNumberByOsAccountLocalId(localId: number, callback: AsyncCallback<number>): void
 
@@ -3206,7 +3206,7 @@ accountManager.getSerialNumberByOsAccountLocalId(localId, (err: BusinessError, s
 
 ### getSerialNumberByOsAccountLocalId^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSerialNumberByOsAccountLocalId(localId: number): Promise<number>
 
@@ -3248,7 +3248,7 @@ accountManager.getSerialNumberByOsAccountLocalId(localId).then((serialNumber: nu
 
 ### getOsAccountName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountName(): Promise<string>
 
@@ -3290,7 +3290,7 @@ try {
 
 ### getOsAccountNameByLocalId
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getOsAccountNameByLocalId(localId: number): Promise<string>
 
@@ -3347,7 +3347,7 @@ try {
 
 ### getForegroundOsAccountLocalId^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getForegroundOsAccountLocalId(): Promise<number>
 
@@ -3389,7 +3389,7 @@ try {
 
 ### getOsAccountDomainInfo^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountDomainInfo(localId: number): Promise<DomainAccountInfo>
 
@@ -3444,13 +3444,13 @@ accountManager.getOsAccountDomainInfo(localId).then((domainAccountInfo: osAccoun
 
 ## DomainAccountManager^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 域账号管理类。
 
 ### updateAccountInfo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 static updateAccountInfo(oldAccountInfo: DomainAccountInfo, newAccountInfo: DomainAccountInfo): Promise<void>
 
@@ -3509,7 +3509,7 @@ try {
 
 ## OsAccountInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示系统账号信息。
 
@@ -3535,7 +3535,7 @@ try {
 
 ## DomainAccountInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示域账号信息。
 
@@ -3550,7 +3550,7 @@ try {
 
 ## DomainServerConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 域服务器配置。
 
@@ -3564,13 +3564,13 @@ try {
 
 ## DomainServerConfigManager^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 域服务器配置管理类。
 
 ### addServerConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 static addServerConfig(parameters: Record<string, Object>): Promise<DomainServerConfig>
 
@@ -3625,7 +3625,7 @@ osAccount.DomainServerConfigManager.addServerConfig(configParams).then((
 
 ### removeServerConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 static removeServerConfig(configId: string): Promise<void>
 
@@ -3680,7 +3680,7 @@ osAccount.DomainServerConfigManager.addServerConfig(configParams).then((
 
 ### updateServerConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 static updateServerConfig(configId: string, parameters: Record<string, Object>): Promise<DomainServerConfig>
 
@@ -3742,7 +3742,7 @@ osAccount.DomainServerConfigManager.addServerConfig(configParams).then((
 
 ### getServerConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 static getServerConfig(configId: string): Promise<DomainServerConfig>
 
@@ -3799,7 +3799,7 @@ osAccount.DomainServerConfigManager.addServerConfig(configParams).then((
 
 ### getAllServerConfigs^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 static getAllServerConfigs(): Promise<Array<DomainServerConfig>>
 
@@ -3849,7 +3849,7 @@ osAccount.DomainServerConfigManager.addServerConfig(configParams).then((
 
 ### getAccountServerConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 static getAccountServerConfig(domainAccountInfo: DomainAccountInfo): Promise<DomainServerConfig>
 
@@ -3901,7 +3901,7 @@ osAccount.DomainServerConfigManager.getAccountServerConfig(accountInfo).then((
 
 ## 系统账号约束列表
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |约束|说明|
 |:------------------------------------|:----------------------------|

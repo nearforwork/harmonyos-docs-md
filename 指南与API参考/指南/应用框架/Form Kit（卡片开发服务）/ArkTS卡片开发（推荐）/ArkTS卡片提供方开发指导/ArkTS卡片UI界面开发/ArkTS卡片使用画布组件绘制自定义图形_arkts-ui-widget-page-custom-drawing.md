@@ -87,5 +87,5 @@ struct CustomCanvasDrawingCard {
 
 运行效果如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/gvg8zhjHTCu1sHa-dt-Faw/zh-cn_image_0000002826511871.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=48A431F876C67FFC376D10B644F62C06756F500ED4EAAA3CF0615D035E894055)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/UU6kr6ClQDONLTG2U9AeTA/zh-cn_image_0000002829747137.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2D4B027B445A3E719173DC96D18DD0D9311AEC4724EC653EEA1B9EF3FF381F6)
 

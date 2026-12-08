@@ -1,6 +1,6 @@
 # OH_Drawing_TypographyStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_TypographyStyle OH_Drawing_TypographyStyle
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_TypographyStyle OH_Drawing_TypographyStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用于管理排版风格，如文字方向等。
 

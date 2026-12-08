@@ -1,6 +1,6 @@
 # WithEnv：环境变量容器
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 WithEnv组件用于为子组件树设置局部环境变量作用域。开发者可以通过该组件为后代组件提供自定义环境变量，或设置系统环境变量。
 
@@ -14,13 +14,13 @@ WithEnv组件用于为子组件树设置局部环境变量作用域。开发者�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持单个子组件。
 
 ## 接口
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 WithEnv()
 
@@ -36,13 +36,13 @@ WithEnv()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持以下WithEnv专有属性。
 
 ### env
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 env<T>(key: WritableSystemEnvKey<T>, value: T)
 
@@ -69,7 +69,7 @@ env<T>(key: WritableSystemEnvKey<T>, value: T)
 
 ### customEnv
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 customEnv<T>(key: CustomEnvKey<T>, value: T)
 
@@ -92,17 +92,17 @@ customEnv<T>(key: CustomEnvKey<T>, value: T)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置局部字体缩放）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过env(WritableEnvKey.FONT_SCALE, value)为作用域内组件设置局部字体缩放比例。
 
@@ -152,11 +152,11 @@ struct WithEnvExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/DYnDXMUpRuuzXZHOhCUZJw/zh-cn_image_0000002826514065.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=15A406CE64E37FF98D3517AE425CE940799DF55A42AD2A3CC2642B49C28A8DF3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/L1WNQNg7TreFXXIVhEySIw/zh-cn_image_0000002829749345.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=3126B694D42D8D0BA9B372B927F7480D32DA19B103A519938D8EB721B940D66F)
 
 ### 示例2（设置局部布局方向）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过env(WritableEnvKey.DIRECTION, value)为作用域内组件设置局部布局方向。
 
@@ -204,5 +204,5 @@ struct WithEnvExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/YPDMsExWQgqDwSeSPYQkmQ/zh-cn_image_0000002798154064.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3BD8188FC2E63F3B6431CD922CBA12AA3E32473B8BC87363D614F0ABEE4254)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/LPn0fY72SRWbXaFykyOc8w/zh-cn_image_0000002801309494.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7A9919FA56A604508910F242EB35641AE3DEB639972229FEAC307B5203CECA)
 

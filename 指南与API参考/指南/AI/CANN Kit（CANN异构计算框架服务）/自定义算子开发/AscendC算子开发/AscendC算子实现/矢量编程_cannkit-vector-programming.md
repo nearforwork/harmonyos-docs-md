@@ -6,7 +6,7 @@
 
 **图1** 矢量算子实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/m9sdrLmJS06RZVm_89b2bg/zh-cn_image_0000002797993116.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=C06467C8E6BC9E8353A3E45BD0E4DA5C44CC3B4BA999F23105B028CB04F89B63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/pgBctrQETwOXgVk5ZpR2ug/zh-cn_image_0000002801148534.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=55C66800CAA1433277C25DA67B03E2363129A60C04140B33CFA54A15FC7411AF)
 
 * 算子分析：分析算子的数学表达式、输入、输出以及计算逻辑的实现，明确需要调用的AscendC接口。
 
@@ -32,7 +32,7 @@
 
    **图2** 算子计算逻辑
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/nav7pI_7To64qoiLszkzlw/zh-cn_image_0000002826632985.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=621A2ECF1DCD432D4430A38679BF2DBC64FCAB49CB66A7133FEF840AFF0E3C82)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/0Bfe-XlBTZaHhL_JLniZeg/zh-cn_image_0000002829708389.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DBC4ED1B077E119F14F47FE0899F15C5187024BC8199A8DE08FF25FA3CA2E0C)
 2. 明确输入和输出。
 
    * Add算子有两个输入：x与y，输出为z。
@@ -50,15 +50,15 @@
    * 计算中使用到的Tensor数据结构，使用Queue队列进行管理，会使用到[EnQue](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/SIMD-API/basic_api/resource_management/TQue/EnQue.md)、[DeQue](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/API/ascendcopapi/docs/zh/api/SIMD-API/basic_api/resource_management/TQue/DeQue.md)等接口。
 
    通过以上分析，得到AscendC Add算子的设计规格如下。
-   * **算子类型(OpType)：** Add
-   * **算子输入输出：**
-     * **name:** x（输入）、y（输入）、z（输出）
-     * **shape:** (8, 2048)
-     * **data type:** half
-     * **format:** ND
-   * **核函数名称：** add_custom
-   * **使用的主要接口：** DataCopy：数据搬移接口；Add：矢量双目指令接口；EnQue、DeQue等接口：Queue队列管理接口。
-   * **算子实现文件名称：** add_custom.cpp
+   * **算子类型(OpType)**：Add
+   * **算子输入输出** ：
+     * **name**：x（输入）、y（输入）、z（输出）
+     * **shape**：(8, 2048)
+     * **data type**：half
+     * **format**：ND
+   * **核函数名称**：add_custom
+   * **使用的主要接口**：DataCopy：数据搬移接口；Add：矢量双目指令接口；EnQue、DeQue等接口：Queue队列管理接口。
+   * **算子实现文件名称**：add_custom.cpp
 
 ### 核函数定义
 
@@ -101,7 +101,7 @@
 
 **图3** Add算子实现流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/5dDDffn-QI-2RrKQmx0i9w/zh-cn_image_0000002826513045.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=1617853955B7D1EB879396C23DC17F1A7F5C9CD6A862236B1FEF4B77416A9D0A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/XITWWHRATiCdAF-gLz6jEg/zh-cn_image_0000002829748333.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=25F7A0A0DC64AE8B1ADB9D19CA5B5BF8EA963C20EF85BE8ABAEB182EFD591B31)
 
 算子类中主要实现上述流程，包含对外开放的初始化Init函数和核心处理函数Process，Process函数中会对上图中的三个基本任务进行调用；同时包括一些算子实现中会用到的私有成员，比如上图中的Global Tensor和VECIN、VECOUT队列等。KernelAdd算子类具体成员如下。
 
@@ -148,7 +148,7 @@ private:
 
   **图4** 多核并行处理示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/WfP52rYQQEyobH0AFuBJKg/zh-cn_image_0000002798153046.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=57AFF634EFE2C51F9DD6E013040BE1094310AA2627F058FDB0DF3092189671B3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/rgspmuh9SLmJzcBmYJcu1g/zh-cn_image_0000002801308476.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D897DC641B814FC1C14D74BC5C0BEFDDB6085F331C995F33F387402F54952BEF)
 * 通过Pipe内存管理对象为输入输出Queue分配内存。
 
   比如，为输入x的Queue分配内存，可以通过如下代码段实现：
@@ -163,7 +163,7 @@ private:
 
   **图5** 单核数据切分示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/WCJPKcvzTCiGJ970SxVhyQ/zh-cn_image_0000002797993118.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AC0A1A815517D0E857BD1E2C6797A6CBC056392F09CF6095938B63D2EEFA5A0)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/SvGMjfc0QOqPDoONz_y1PQ/zh-cn_image_0000002801148536.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FA484A5FD33F6CE2425F246ADD760C7083CDA10A8FBE4AABAA841209864FD0A)
 
 Kirin9020/Kirin9030/KirinX90系列处理器支持的核数为1（Kirin9050系列支持的核数为4），具体的初始化函数代码如下。
 

@@ -1,6 +1,6 @@
 # @ohos.util.ArrayList (线性容器ArrayList)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ArrayList是一种线性数据结构，底层基于数组实现，解决了固定大小数组无法动态扩容的限制。ArrayList会根据实际需要动态调整容量，每次扩容增加50%。
 
@@ -20,7 +20,7 @@ ArrayList和[LinkedList](https://developer.huawei.com/consumer/cn/doc/harmonyos-
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ArrayList } from '@kit.ArkTS';
@@ -28,11 +28,11 @@ import { ArrayList } from '@kit.ArkTS';
 
 ## ArrayList
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -44,7 +44,7 @@ import { ArrayList } from '@kit.ArkTS';
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -70,7 +70,7 @@ let arrayList = new ArrayList<string | number>();
 
 ### add
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 add(element: T): boolean
 
@@ -127,7 +127,7 @@ console.info('length:', arrayList.length);  // length: 5
 
 ### insert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(element: T, index: number): void
 
@@ -168,7 +168,7 @@ console.info('length:', arrayList.length);  // length: 3
 
 ### has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(element: T): boolean
 
@@ -209,7 +209,7 @@ console.info('result:', result);  // result: true
 
 ### getIndexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndexOf(element: T): number
 
@@ -256,7 +256,7 @@ console.info("result = ", result); // result = 0
 
 ### getLastIndexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastIndexOf(element: T): number
 
@@ -303,7 +303,7 @@ console.info('result = ', result); // result = 5
 
 ### removeByIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeByIndex(index: number): T
 
@@ -349,7 +349,7 @@ console.info('result = ', result); // result = 5
 
 ### remove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(element: T): boolean
 
@@ -393,7 +393,7 @@ console.info('result = ', result); // result =  true
 
 ### removeByRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeByRange(fromIndex: number, toIndex: number): void
 
@@ -433,7 +433,7 @@ arrayList.removeByRange(2, 4);
 
 ### replaceAllElements
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceAllElements(callbackFn: (value: T, index?: number, arrlist?: ArrayList<T>) => T, thisArg?: Object): void
 
@@ -482,7 +482,7 @@ arrayList.replaceAllElements((value: number): number => {
 
 ### forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: (value: T, index?: number, arrlist?: ArrayList<T>) => void, thisArg?: Object): void
 
@@ -535,7 +535,7 @@ arrayList.forEach((value: number, index?: number) => {
 
 ### sort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sort(comparator?: ArrayListComparatorFn<T>): void
 
@@ -577,7 +577,7 @@ arrayList.sort();
 
 ### subArrayList
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subArrayList(fromIndex: number, toIndex: number): ArrayList<T>
 
@@ -623,7 +623,7 @@ console.info('result = ', result.length); // result = 2
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -654,7 +654,7 @@ arrayList.clear();
 
 ### clone
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clone(): ArrayList<T>
 
@@ -692,7 +692,7 @@ console.info('result = ', result.length); // result = 4
 
 ### getCapacity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapacity(): number
 
@@ -730,7 +730,7 @@ console.info('result = ', result); // result = 10
 
 ### convertToArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToArray(): Array<T>
 
@@ -768,7 +768,7 @@ console.info('result = ', result); // result =  2,4,5,4
 
 ### isEmpty
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmpty(): boolean
 
@@ -806,7 +806,7 @@ console.info('result = ', result); // result =  false
 
 ### [index: number]^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [index: number]: T
 
@@ -850,7 +850,7 @@ console.info('result = ', result); // result =  5
 
 ### increaseCapacityTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 increaseCapacityTo(newCapacity: number): void
 
@@ -889,7 +889,7 @@ console.info('result = ', arrayList.length); // result = 4
 
 ### trimToCurrentLength
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 trimToCurrentLength(): void
 
@@ -921,7 +921,7 @@ console.info('result = ', arrayList.length); // result = 4
 
 ### [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<T>
 
@@ -978,7 +978,7 @@ while (!iteratorResult.done) {
 
 ## ArrayListComparatorFn<T>^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type ArrayListComparatorFn<T> = (firstValue: T, secondValue: T) => number
 

@@ -96,7 +96,7 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 
   点击**Run > Edit Configurations >** **Diagnostics** ，勾选**Multi Thread Check**。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/dfuGHp26SZ2vdcUzTuWPBQ/zh-cn_image_0000002404045317.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D61120A121F8D34193BD683A0EA1ACB48F346C9A82FEFFEBC20C685F39610B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/gAx-FcWGQsKLHuPOkfZ8sA/zh-cn_image_0000002800526456.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=43FCE5E484C54CBFD267DB590543B37E43550E0E330CFBDD82357B5F1EBC7B35)
 
 
 * **方式二**
@@ -118,5 +118,5 @@ Fatal: ecma_vm cannot run in multi-thread! thread:3096 currentThread:3550
 
 若fatal信息为Fatal: ecma_vm cannot run in multi-thread! thread:20296 currentThread:19953，则发生了多线程安全问题，意为：当前线程号为19953，而使用的JavaScript线程是20296创建出来的，跨线程使用VM。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/MWP0QLwWThatsnZNkllgXQ/zh-cn_image_0000002504986012.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C762630C58232E571A4BCE6D32483C7DFA6D49DDCA95B5E7DF06496B59983B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/0V4aCsLhSPyEC7zb6ggxnQ/zh-cn_image_0000002829086323.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAA9DFA7C87866961B194BB691C800C4B97A409AFDDB385BCEB4F8C26E8541BD)
 

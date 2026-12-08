@@ -1,6 +1,6 @@
 # 安全区域
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 安全区域是指页面的显示区域，默认情况下开发者开发的界面都布局在安全区域内，不与系统设置的避让区（如状态栏、导航栏）重叠。提供属性方法允许开发者设置组件绘制内容突破安全区域限制：
 
@@ -33,7 +33,7 @@
 
 ## expandSafeArea
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 expandSafeArea(types?: Array<SafeAreaType>, edges?: Array<SafeAreaEdge>): T
 
@@ -82,7 +82,7 @@ expandSafeArea(types?: Array<SafeAreaType>, edges?: Array<SafeAreaEdge>): T
 
 ## SafeAreaType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扩展安全区域的枚举类型。
 
@@ -98,7 +98,7 @@ expandSafeArea(types?: Array<SafeAreaType>, edges?: Array<SafeAreaEdge>): T
 
 ## SafeAreaEdge
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扩展安全区域的边缘。
 
@@ -115,7 +115,7 @@ expandSafeArea(types?: Array<SafeAreaType>, edges?: Array<SafeAreaEdge>): T
 
 ## setKeyboardAvoidMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setKeyboardAvoidMode(value: KeyboardAvoidMode): void
 
@@ -143,7 +143,7 @@ setKeyboardAvoidMode(value: KeyboardAvoidMode): void
 
 ## getKeyboardAvoidMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyboardAvoidMode(): KeyboardAvoidMode
 
@@ -161,7 +161,7 @@ getKeyboardAvoidMode(): KeyboardAvoidMode
 
 ## ignoreLayoutSafeArea^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafeAreaEdge>): T
 
@@ -196,7 +196,7 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
 
 ## LayoutSafeAreaType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扩展布局安全区域的枚举类型。
 
@@ -210,7 +210,7 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
 
 ## LayoutSafeAreaEdge^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扩展布局安全区域的边缘。
 
@@ -228,11 +228,11 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（实现沉浸式效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置expandSafeArea属性向顶部和底部扩展安全区实现沉浸式效果。
 
@@ -255,11 +255,11 @@ struct SafeAreaExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/0zF5QPv8QFWYdBgl_L_HOQ/zh-cn_image_0000002798153346.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=26F44C6ED27C3436E6C68889532DA23058C80627C25433BE2D66A4A975F8BAFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Mrcs5QtJR6eo5ZHyyV8l8g/zh-cn_image_0000002801308776.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=07463EADD883B14F4ABD1C1645DBA834F1B34E5BB95BB58C3F6A1178C48816A5)
 
 ### 示例2（同时设置固定宽高和expandSafeArea属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了同时设置固定宽高和expandSafeArea属性的效果。
 
@@ -289,11 +289,11 @@ struct SafeAreaExample2 {
 
 如下图：Column组件扩展至了顶部状态栏[SafeAreaEdge.TOP]，未扩展至底部导航条[SafeAreaEdge.BOTTOM]，扩展后的组件高度维持设置值不变。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/CukN8wryT6C98mY3ScgT-w/zh-cn_image_0000002797993416.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E51D5C115F2E2B02345B0FA9D8E88076D0DAF92B3496511E7543BFCEFA5CBE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/qkxLT7ekRDKMj1opMUDdVw/zh-cn_image_0000002801148832.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFD7D3D0ACACD8AC8DEF9E0B7EA8BC92D4F094DC3CF1767DAD0C2BFC757C2CA3)
 
 ### 示例3（键盘避让时固定背景图位置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过为背景图组件设置expandSafeArea属性，来实现拉起键盘进行避让时，背景图保持不动的效果。
 
@@ -335,11 +335,11 @@ struct SafeAreaExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/ruE2Hf23SgC4BA1qxa_mfw/zh-cn_image_0000002826633287.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=12469D2F626ADB65861927BF8AFFD1CDAF32D8899720CDCA8BAF4239EEDC1856)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/wI-bfZD9TySgagGcEP6S_A/zh-cn_image_0000002829708687.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=978F211F14BB1B66BAF5A568BB4876233AFAA73C645DE3397385294F349DEB18)
 
 ### 示例4（设置键盘避让模式为压缩）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过调用setKeyboardAvoidMode设置键盘避让模式为RESIZE模式，实现键盘抬起时page的压缩效果。
 
@@ -387,11 +387,11 @@ struct KeyboardAvoidExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/N3uXDg9-RZKS7OLBkTRo-A/zh-cn_image_0000002826513347.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD39C638D2D7625FDDEC39D87AF226FF309BD977DADBD32AA5AB8EB73D003F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/ZiwZ-f79RBuR6LoHRH2Vdw/zh-cn_image_0000002829748631.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=B75522C7853C4522246B587ACCAD93E333CD6A27354DE69CC4A406AC759BF527)
 
 ### 示例5（设置键盘避让模式为上抬）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过调用setKeyboardAvoidMode设置键盘避让模式为OFFSET模式，实现键盘抬起时page的上抬效果。但当输入光标距离屏幕底部的高度大于键盘高度时，page不会抬起，如本例中所示。
 
@@ -439,11 +439,11 @@ struct KeyboardAvoidExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/txAInwLEQwy_b_WXUY827w/zh-cn_image_0000002798153348.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F41137FF440EDE0E6A6B4F5AED77485D7C902FD2EF153C7DEBD483C1A1292D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/TlHHAPTLRpOA05ojNp3FrA/zh-cn_image_0000002801308778.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=76014AC20685068A72BC5B056E5C210577E2A3512BB28F40E5465C9663EBFBD6)
 
 ### 示例6（切换避让模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过调用setKeyboardAvoidMode来实现OFFSET、RESIZE和NONE模式之间的切换，实现三种不同的键盘避让效果。
 
@@ -460,19 +460,19 @@ struct KeyboardAvoidExample3 {
         Button('OFFSET')
           .onClick(() => {
             this.getUIContext().setKeyboardAvoidMode(KeyboardAvoidMode.OFFSET);
-            hilog.info(0x0000, 'keyboardAvoidMode: %{public}s', JSON.stringify(this.getUIContext().getKeyboardAvoidMode()));
+            hilog.info(0x0000, 'testTag', 'keyboardAvoidMode: %{public}s', JSON.stringify(this.getUIContext().getKeyboardAvoidMode()));
           })
           .layoutWeight(1)
         Button('RESIZE')
           .onClick(() => {
             this.getUIContext().setKeyboardAvoidMode(KeyboardAvoidMode.RESIZE);
-            hilog.info(0x0000, 'keyboardAvoidMode: %{public}s', JSON.stringify(this.getUIContext().getKeyboardAvoidMode()));
+            hilog.info(0x0000, 'testTag', 'keyboardAvoidMode: %{public}s', JSON.stringify(this.getUIContext().getKeyboardAvoidMode()));
           })
           .layoutWeight(1)
         Button('NONE')
           .onClick(() => {
             this.getUIContext().setKeyboardAvoidMode(KeyboardAvoidMode.NONE);
-            hilog.info(0x0000, 'keyboardAvoidMode: %{public}s', JSON.stringify(this.getUIContext().getKeyboardAvoidMode()));
+            hilog.info(0x0000, 'testTag', 'keyboardAvoidMode: %{public}s', JSON.stringify(this.getUIContext().getKeyboardAvoidMode()));
           })
           .layoutWeight(1)
       }
@@ -500,11 +500,11 @@ struct KeyboardAvoidExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/RlwRr6KKRVqmCQageNNdhw/zh-cn_image_0000002797993418.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ED464C0A9B49302B942183CE9A084892DE842DCC3934FD79DBEBD994C1C3628)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/9LLOIX3LS3ipQIZrnPp9uA/zh-cn_image_0000002801148834.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=F730C32E3CCA1ED52F545E9197B6A0A6F84024EC4EB75F885B0417F69D53D0EE)
 
 ### 示例7（滚动类容器扩展安全区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过在滚动类容器内调用expandSafeArea属性实现沉浸式效果，Scroll内的Swiper可以延伸到状态栏上。
 
@@ -568,11 +568,11 @@ struct ExpandSafeAreaTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/YJHmKHH7RJ-faMKHNOOoiw/zh-cn_image_0000002826633289.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A1FFA82FC0E288DDA812DAC15C86E9445ADF4CDF7C275FCDB69484E04482659)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/K6y7_1r7QiGbs0eDePqmlw/zh-cn_image_0000002829708689.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF66B41616D9A755FDDA03D1B170CCDD64166D19F2DC203EB5C1C347DF616729)
 
 ### 示例8（ignoreLayoutSafeArea延伸组件布局范围）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例利用[ignoreLayoutSafeArea](#ignorelayoutsafearea20)改变组件位置。相比未使用该属性，配置ignoreLayoutSafeArea后，Row组件基于Stack内容区、Stack组件级安全区、系统状态栏共同组成的范围，取其左上部分，作左上对齐。
 
@@ -611,11 +611,11 @@ struct IgnoreLayoutSafeAreaTest1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Qoveh_adRNun0tPc6BR6pQ/zh-cn_image_0000002826513349.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EB174F09C40F958DB64D8BA51B4B27EF01444C47FDCE99382FC651004F13462)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/L_P9SM75TyOPvvZv46a2aA/zh-cn_image_0000002829748633.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CE74B5EC63EBBFD5E999985AFFD55EBC7FA9E448007C45A3711F1789ABF9965)
 
 ### 示例9（ignoreLayoutSafeArea配合LayoutPolicy.matchParent延伸组件布局范围）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例利用[ignoreLayoutSafeArea](#ignorelayoutsafearea20)和[LayoutPolicy.matchParent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutpolicy15)同时改变组件大小和位置。相比未使用该属性，配置ignoreLayoutSafeArea后，Row组件基于Stack内容区、Stack组件级安全区，取其右下部分并撑满可用空间。
 
@@ -652,11 +652,11 @@ struct IgnoreLayoutSafeAreaTest2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/meeyrr7uTpSPRJ5CovDSbA/zh-cn_image_0000002798153350.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE7B1077611CC95F53B6BED71BF5FDBB9F85F8DA2D2246F6B1B2030627BAFB6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/-gJ7AHUNTICdazbj2Nl68w/zh-cn_image_0000002801308780.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=013762B351CC425E43D5A7D2B9D5D6072955081EA2F2AC7A47C0A2138686334B)
 
 ### 示例10（expandSafeArea与ignoreLayoutSafeArea的区别）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了容器分别设置了expandSafeArea和ignoreLayoutSafeArea的布局效果和各自对子组件布局效果的影响。两种设置下，容器都可见地进行了延伸，但前者的子组件不受延伸影响，后者的子组件因父容器的延伸改变了位置。
 
@@ -726,5 +726,5 @@ struct IgnoreLayoutSafeAreaTest3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/AwTp-8RaSJm4irF1bHV8Yw/zh-cn_image_0000002797993420.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D264DF52C7FD83BA2E912FB10254DEE3C7B846A4582E07C161348C00D19BCF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/TOVKJABtSTSiOPh_0mxqQQ/zh-cn_image_0000002801148836.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB69A52320FAB5DA1B06C87E2800A52EC4EE0F740A7121999204A89C02BBA27C)
 

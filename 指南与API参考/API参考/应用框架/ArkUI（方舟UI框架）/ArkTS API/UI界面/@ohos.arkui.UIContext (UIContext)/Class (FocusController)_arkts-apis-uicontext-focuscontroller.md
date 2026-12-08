@@ -1,6 +1,6 @@
 # Class (FocusController)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供控制焦点的能力，如清除、移动和激活焦点等功能，适用于需要管理页面或组件焦点状态、控制焦点流转的场景，可帮助开发者优化键盘等输入方式下的焦点交互体验。
 > 说明
@@ -15,7 +15,7 @@
 
 ## clearFocus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearFocus(): void
 
@@ -77,7 +77,7 @@ struct ClearFocusExample {
 
 ## requestFocus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestFocus(key: string): void
 
@@ -161,7 +161,7 @@ struct RequestExample {
 
 ## activate^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 activate(isActive: boolean, autoInactive?: boolean): void
 
@@ -217,7 +217,7 @@ struct ActivateExample {
 
 ## isActive^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isActive(): boolean
 
@@ -287,7 +287,7 @@ struct ClearFocusExample {
 
 ## setAutoFocusTransfer^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAutoFocusTransfer(isAutoFocusTransfer: boolean): void
 
@@ -357,7 +357,7 @@ struct CustomDialogUser {
 
 ## setKeyProcessingMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setKeyProcessingMode(mode: KeyProcessingMode): void
 

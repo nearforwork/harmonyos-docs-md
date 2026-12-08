@@ -1,6 +1,6 @@
 # OH_AuxiliaryPictureNative
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 struct OH_AuxiliaryPictureNative
@@ -9,7 +9,7 @@ typedef struct OH_AuxiliaryPictureNative OH_AuxiliaryPictureNative
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AuxiliaryPicture结构体类型，用于执行AuxiliaryPicture相关操作。
 

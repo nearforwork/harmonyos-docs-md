@@ -1,6 +1,6 @@
 # Class (Pen)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 画笔对象，用于描述所绘制图形形状的轮廓信息，支持设置颜色、线宽、抗锯齿、透明度、混合模式、转角样式、线帽样式，以及颜色滤波器、蒙版滤波器、路径效果、着色器、阴影层等绘制效果。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -21,7 +21,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -39,7 +39,7 @@ const pen = new drawing.Pen();
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(pen: Pen)
 
@@ -75,7 +75,7 @@ const newPen = new drawing.Pen(pen);
 
 ## setMiterLimit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMiterLimit(miter: number): void
 
@@ -108,7 +108,7 @@ pen.setMiterLimit(5);
 
 ## getMiterLimit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMiterLimit(): number
 
@@ -133,7 +133,7 @@ let miter = pen.getMiterLimit();
 
 ## setImageFilter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setImageFilter(filter: ImageFilter | null): void
 
@@ -169,7 +169,7 @@ pen.setImageFilter(null);
 
 ## getColorFilter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorFilter(): ColorFilter
 
@@ -196,7 +196,7 @@ let filter = pen.getColorFilter();
 
 ## setColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColor(color: common2D.Color) : void
 
@@ -230,7 +230,7 @@ pen.setColor(color);
 
 ## setColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColor(alpha: number, red: number, green: number, blue: number): void
 
@@ -266,7 +266,7 @@ pen.setColor(255, 255, 0, 0);
 
 ## setColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColor(color: number) : void
 
@@ -291,7 +291,7 @@ pen.setColor(0xffff0000);
 
 ## setColor4f^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setColor4f(color4f: common2D.Color4f, colorSpace: colorSpaceManager.ColorSpaceManager | null): void
 
@@ -319,7 +319,7 @@ pen.setColor4f(color4f, colorSpace);
 
 ## getColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColor(): common2D.Color
 
@@ -346,7 +346,7 @@ let colorGet = pen.getColor();
 
 ## getColor4f^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getColor4f(): common2D.Color4f
 
@@ -374,7 +374,7 @@ let color = pen.getColor4f();
 
 ## getHexColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHexColor(): number
 
@@ -402,7 +402,7 @@ console.info('getHexColor: ', hexColor.toString(16));
 
 ## setStrokeWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setStrokeWidth(width: number) : void
 
@@ -435,7 +435,7 @@ pen.setStrokeWidth(5);
 
 ## getWidth^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWidth(): number
 
@@ -460,7 +460,7 @@ let width = pen.getWidth();
 
 ## setAntiAlias
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAntiAlias(aa: boolean) : void
 
@@ -493,7 +493,7 @@ pen.setAntiAlias(true);
 
 ## isAntiAlias^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAntiAlias(): boolean
 
@@ -518,7 +518,7 @@ let isAntiAlias = pen.isAntiAlias();
 
 ## setAlpha
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAlpha(alpha: number) : void
 
@@ -551,7 +551,7 @@ pen.setAlpha(128);
 
 ## getAlpha^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAlpha(): number
 
@@ -576,7 +576,7 @@ let alpha = pen.getAlpha();
 
 ## setColorFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorFilter(filter: ColorFilter | null) : void
 
@@ -610,7 +610,7 @@ pen.setColorFilter(colorFilter);
 
 ## setMaskFilter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMaskFilter(filter: MaskFilter | null): void
 
@@ -651,7 +651,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setPathEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPathEffect(effect: PathEffect | null): void
 
@@ -693,7 +693,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setShaderEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setShaderEffect(shaderEffect: ShaderEffect | null): void
 
@@ -727,7 +727,7 @@ pen.setShaderEffect(shaderEffect);
 
 ## setShadowLayer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setShadowLayer(shadowLayer: ShadowLayer | null): void
 
@@ -780,7 +780,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setBlendMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBlendMode(mode: BlendMode) : void
 
@@ -813,7 +813,7 @@ pen.setBlendMode(drawing.BlendMode.SRC);
 
 ## setJoinStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setJoinStyle(style: JoinStyle): void
 
@@ -854,7 +854,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getJoinStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getJoinStyle(): JoinStyle
 
@@ -888,7 +888,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setCapStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCapStyle(style: CapStyle): void
 
@@ -929,7 +929,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getCapStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapStyle(): CapStyle
 
@@ -963,7 +963,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setDither
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDither(dither: boolean) : void
 
@@ -996,7 +996,7 @@ pen.setDither(true);
 
 ## getFillPath^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFillPath(src: Path, dst: Path): boolean
 
@@ -1040,7 +1040,7 @@ let value = pen.getFillPath(pathSrc, pathDst);
 
 ## reset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): void
 

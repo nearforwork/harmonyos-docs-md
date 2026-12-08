@@ -29,11 +29,11 @@
    > * 当前处于"已上架"、"正在审核"或"下架处理中"状态的应用不支持删除，因此不会显示"删除应用"按钮。
    > * 当"应用测试 > 版本列表"中存在"正在测试"状态的版本时，不支持删除，停止测试后才可执行删除操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ydDLGF1QRQSRcZcI28j7tQ/zh-cn_image_0000002763975578.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E116E729B5558D6A1D027E878839BBDF771A536F92583A9F5E8319965223833 "点击放大")
-4. 系统弹出提示框，请仔细阅读提示信息，根据实际需求进行下一步操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/iDqTF-ugQgy5kA16FwHh1A/zh-cn_image_0000002764135496.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D15D9FDB53FC05591694E2B900FD1175E9231B99516DD46152DB351DDE3E5A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/ydDLGF1QRQSRcZcI28j7tQ/zh-cn_image_0000002763975578.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC59E0E9209EC3932C00F8DCFBD4D15035312372BD84EFBD96A9B2AE0444D1E "点击放大")
+4. 系统弹出提示框，请仔细阅读提示信息，根据实际需求进行下一步操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/iDqTF-ugQgy5kA16FwHh1A/zh-cn_image_0000002764135496.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C808C9539944BE82591BE5CD2FD5F556E3F4511BBBC8EF0B2998B27D77F93FF "点击放大")
 
    * 如果确认要删除应用，请点击"确认"，继续执行后续步骤。
-   * 如果您需要进行应用转移，请先点击提示框中的"应用转移流程"，然后在"应用（含游戏）转移申请"窗口中填写转入者ID、名称、转移原因等信息并点击"提交"，无需再执行后续步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/GtNBO9cBR0apnvBAiPCupg/zh-cn_image_0000002793374125.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=68D74A77EAC64ACCA2FDE4FCA94BF8F765BB4EAABAF7367FD837B1D861E2B996)
+   * 如果您需要进行应用转移，请先点击提示框中的"应用转移流程"，然后在"应用（含游戏）转移申请"窗口中填写转入者ID、名称、转移原因等信息并点击"提交"，无需再执行后续步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/GtNBO9cBR0apnvBAiPCupg/zh-cn_image_0000002793374125.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=66AC398043A1FA9C4ADDA930FB5A896072F1F31714AE9E79C44FD41E27B56F27)
 
 5. 基于应用的上架状态，删除应用的后续步骤分为两种情况。
    * 删除应用前，应用正式上架过
@@ -43,13 +43,13 @@
         * 标题：一句话简要描述下删除应用的场景。
         * 内容：按照样例格式，详细说明下删除应用的原因。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/pAZCCgzSSGu8dQt_MtCXeg/zh-cn_image_0000002793374117.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A9C4C431B0D42F4D364A4AC82D40E94D5B3B297695465F2D298D08C44F36EE)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/pAZCCgzSSGu8dQt_MtCXeg/zh-cn_image_0000002793374117.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E2EC9CCD4185EE9374D13674694A21BC744ACE3866247FE58145ACF21C78601)
      2. 申诉工单提交后，您可进入[互动中心](https://developer.huawei.com/consumer/cn/message-center/myMessage)查看工单处理进展，华为运营人员审核后会进行答复。
         * 如果审核未通过，请根据工单回复结论进行相应处理。
         * 如果审核通过，您便可重新执行步骤[3](#ZH-CN_TOPIC_0000002763974836__li81021134163014)删除应用。
    * 删除应用前，应用尚未全网上架，也不存在正在发布的测试版本 确认后弹框提示您"应用已删除"，表示应用已被成功删除。点击"确认"，系统自动跳转至应用列表页面，可发现该应用已不再展示。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/IG0i1fQZS7Ommr-9XCMq9A/zh-cn_image_0000002793454319.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FE3B33536D6C0B4AE63E02B9BDDC77107B6F19EFE064397227539E653D2D131 "点击放大")
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/IG0i1fQZS7Ommr-9XCMq9A/zh-cn_image_0000002793454319.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=134BFC43B277AE3225EBB61F11F0BB36DB2F85752971C613A3C8C62E79F61C8D "点击放大")
 
 ### 元服务
 
@@ -59,11 +59,11 @@
    > * 当前处于"已上架"、"正在审核"或"下架处理中"状态的元服务不支持删除，因此不会显示"删除应用"按钮。
    > * 当"元服务上架 > 元服务测试 > 版本列表"中存在"正在测试"状态的版本时，不支持删除，停止测试后才可执行删除操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/K-j3u4iBTKOJHLRgBzLyrg/zh-cn_image_0000002763975582.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C97EC1FEFB68F16B6D29568EB50C40208B0664A226073972EF484912C7067581 "点击放大")
-4. 系统弹出提示框，请仔细阅读提示信息，根据实际需求进行下一步操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/GonZSwoQTo-nUv5VZooUmQ/zh-cn_image_0000002763975586.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E548B309C5E56542F6DDB133C79D0A4208A75E8762ED95CDB36E97C9D939561)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/K-j3u4iBTKOJHLRgBzLyrg/zh-cn_image_0000002763975582.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=94F463FBF609E7152AC1527666E4F7B6B2E16BC28F577F67EA579DB009ADB604 "点击放大")
+4. 系统弹出提示框，请仔细阅读提示信息，根据实际需求进行下一步操作。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/GonZSwoQTo-nUv5VZooUmQ/zh-cn_image_0000002763975586.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=932CD9FA973940F674D4DDC57ED4C389289792BBE8911B7FADAC80AD85310280)
 
    * 如果确认要删除应用，请点击"确认"。
-   * 如果您需要进行应用转移，请先点击提示框中的"应用转移流程"，然后在"应用（含游戏）转移申请"窗口中填写转入者ID、名称、转移原因等信息并点击"提交"，无需再关注后续步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/2xlsZDi9TiKA91ZLsVGbwg/zh-cn_image_0000002793454317.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=871BE7C9CA7DDC21CD1D0C4D684D3F24FAB823BD1CF37173AB3A773509B381E4)
+   * 如果您需要进行应用转移，请先点击提示框中的"应用转移流程"，然后在"应用（含游戏）转移申请"窗口中填写转入者ID、名称、转移原因等信息并点击"提交"，无需再关注后续步骤。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/2xlsZDi9TiKA91ZLsVGbwg/zh-cn_image_0000002793454317.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=8185D7D17A8A19D86854BCA921C24EE557D58795A8508E60BCB2529D939F8796)
 
-5. 确认后弹框提示您"应用已删除"，表示应用已被成功删除。点击"确认"，系统自动跳转至应用列表页面，可发现该元服务已不再展示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/E3yNbyk9TSSZg6F_-WZVLg/zh-cn_image_0000002763975584.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=830F4C6A476E76EEB2361582EB5928245F9955D9BD2C7C832AEF9DE8843BB250)
+5. 确认后弹框提示您"应用已删除"，表示应用已被成功删除。点击"确认"，系统自动跳转至应用列表页面，可发现该元服务已不再展示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/E3yNbyk9TSSZg6F_-WZVLg/zh-cn_image_0000002763975584.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5249B5F14F81252B0FF0F579F116A2087BE37627A914C4373A8568320C944DAD)
 

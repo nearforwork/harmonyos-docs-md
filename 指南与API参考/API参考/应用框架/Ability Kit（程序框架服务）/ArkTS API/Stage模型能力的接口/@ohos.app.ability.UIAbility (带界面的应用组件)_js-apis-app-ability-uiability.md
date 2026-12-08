@@ -1,6 +1,6 @@
 # @ohos.app.ability.UIAbility (带界面的应用组件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIAbility是包含UI界面的应用组件，继承自[Ability](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-ability)，提供UIAbility组件创建、销毁、前后台切换等[生命周期](#uiability生命周期状态)回调，同时也具备[后台通信能力](#后台通信能力)。
 > 说明
@@ -13,11 +13,11 @@ UIAbility是包含UI界面的应用组件，继承自[Ability](https://developer
 
 ## UIAbility生命周期状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **图1** UIAbility生命周期状态
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/BBsfd912Rg2xoskn6_9K4Q/zh-cn_image_0000002826633153.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=835580243E61CBF7A4CFBC3AEA99FBC769BB65F491DE135F0779DDEB1C357A0D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/OxCk6avRRVKEKjpFkrUWmg/zh-cn_image_0000002829708553.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9351799361DC1B17B81A7AB354C5BD0F689C8C0B4DE759ADA893DA065934E0)
 
 * Create：表示UIAbility实例已创建。系统会在该状态下触发其[onCreate](#oncreate)回调函数，开发者可以在[onCreate](#oncreate)中执行初始化操作。
 * Foreground：表示UIAbility被拉到前台。系统会在该状态下触发其[onForeground](#onforeground)回调函数，开发者可以在[onForeground](#onforeground)中申请应用所需的资源。
@@ -26,13 +26,13 @@ UIAbility是包含UI界面的应用组件，继承自[Ability](https://developer
 
 ## 后台通信能力
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过Call调用可以与目标UIAbility进行后台通信。Call调用示意图如下所示。
 
 **图2** Call调用示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/V3byA2SDR9CqtGan5Y19Fg/zh-cn_image_0000002826510721.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD4C0BBC9D8CBCF7C6B21311141FDEA7FBCAF8A812411E2EE40323C376A424E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/oiqmOuWeRu-dMtuR7P2e1w/zh-cn_image_0000002829746001.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BDCEF02801C746F58B7838B5347BEABEA6192E4FB9F9A6587FA6155EB80E891)
 
 * Caller UIAbility调用[startAbilityByCall()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#startabilitybycall)接口获取[Caller](#caller)对象，并使用Caller对象的[call](#call)方法向Callee UIAbility发送数据。
 
@@ -40,7 +40,7 @@ UIAbility是包含UI界面的应用组件，继承自[Ability](https://developer
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { UIAbility } from '@kit.AbilityKit';
@@ -48,13 +48,13 @@ import { UIAbility } from '@kit.AbilityKit';
 
 ## UIAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示包含UI界面的应用组件，提供组件创建、销毁、前后台切换等生命周期回调，同时也具备后台通信能力。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.AbilityCore
 
@@ -69,7 +69,7 @@ import { UIAbility } from '@kit.AbilityKit';
 
 ### onCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCreate(want: Want, launchParam: AbilityConstant.LaunchParam): void
 
@@ -105,7 +105,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onWindowStageCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageCreate(windowStage: window.WindowStage): void
 
@@ -144,7 +144,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onWindowStageWillDestroy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageWillDestroy(windowStage: window.WindowStage): void
 
@@ -176,7 +176,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onWindowStageDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageDestroy(): void
 
@@ -204,7 +204,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onWindowStageRestore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowStageRestore(windowStage: window.WindowStage): void
 
@@ -239,7 +239,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDestroy(): void | Promise<void>
 
@@ -293,7 +293,7 @@ onDestroy(): void | Promise<void>
 
 ### onWillForeground^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onWillForeground(): void
 
@@ -361,7 +361,7 @@ export default class EntryAbility extends UIAbility {
 
 ### onForeground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onForeground(): void
 
@@ -388,7 +388,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onDidForeground^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onDidForeground(): void
 
@@ -406,7 +406,7 @@ UIAbility生命周期回调，应用转到前台后触发，在[onForeground](#o
 
 ### onWillBackground^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onWillBackground(): void
 
@@ -450,7 +450,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onBackground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBackground(): void
 
@@ -478,7 +478,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onDidBackground^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onDidBackground(): void
 
@@ -544,7 +544,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onContinue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onContinue(wantParam: Record<string, Object>): AbilityConstant.OnContinueResult | Promise<AbilityConstant.OnContinueResult>
 
@@ -610,7 +610,7 @@ onContinue(wantParam: Record<string, Object>): AbilityConstant.OnContinueResult 
 
 ### onNewWant
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onNewWant(want: Want, launchParam: AbilityConstant.LaunchParam): void
 
@@ -644,7 +644,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onDump
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDump(params: Array<string>): Array<string>
 
@@ -681,7 +681,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onSaveState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSaveState(reason: AbilityConstant.StateType, wantParam: Record<string, Object>): AbilityConstant.OnSaveResult
 
@@ -723,7 +723,7 @@ export default class MyUIAbility extends UIAbility {
 
 ### onSaveStateAsync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onSaveStateAsync(stateType: AbilityConstant.StateType, wantParam: Record<string, Object>): Promise<AbilityConstant.OnSaveResult>
 
@@ -764,7 +764,7 @@ class MyUIAbility extends UIAbility {
 
 ### onShare^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onShare(wantParam: Record<string, Object>): void
 
@@ -903,7 +903,7 @@ export default class EntryAbility extends UIAbility {
 
 ### onBackPressed^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBackPressed(): boolean
 
@@ -936,7 +936,7 @@ export default class EntryAbility extends UIAbility {
 
 ### onCollaborate^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCollaborate(wantParam: Record<string, Object>): AbilityConstant.CollaborateResult
 
@@ -975,13 +975,13 @@ export default class MyAbility extends UIAbility {
 
 ## Caller
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 调用方Caller UIAbility通过[startAbilityByCall](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#startabilitybycall)接口拉起目标Callee UIAbility，目标UIAbility启动成功后，返回一个Caller对象给调用方进行通信。
 
 ### call
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 call(method: string, data: rpc.Parcelable): Promise<void>
 
@@ -1073,7 +1073,7 @@ export default class MainUIAbility extends UIAbility {
 
 ### callWithResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 callWithResult(method: string, data: rpc.Parcelable): Promise<rpc.MessageSequence>
 
@@ -1168,7 +1168,7 @@ export default class MainUIAbility extends UIAbility {
 
 ### release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): void
 
@@ -1216,7 +1216,7 @@ export default class MainUIAbility extends UIAbility {
 
 ### onRelease
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRelease(callback: OnReleaseCallback): void
 
@@ -1270,7 +1270,7 @@ export default class MainUIAbility extends UIAbility {
 
 ### onRemoteStateChange^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRemoteStateChange(callback: OnRemoteStateChangeCallback): void
 
@@ -1325,7 +1325,7 @@ export default class MainAbility extends UIAbility {
 
 ### on('release')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'release', callback: OnReleaseCallback): void
 
@@ -1381,7 +1381,7 @@ export default class MainUIAbility extends UIAbility {
 
 ### off('release')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'release', callback: OnReleaseCallback): void
 
@@ -1437,7 +1437,7 @@ export default class MainUIAbility extends UIAbility {
 
 ### off('release')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'release'): void
 
@@ -1494,13 +1494,13 @@ export default class MainUIAbility extends UIAbility {
 
 ## Callee
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 系统为UIAbility创建的后台通信对象，Callee UIAbility（被调用方）可以通过Callee对象接收Caller对象发送的数据。
 
 ### on
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(method: string, callback: CalleeCallback): void
 
@@ -1578,7 +1578,7 @@ export default class MainUIAbility extends UIAbility {
 
 ### off
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(method: string): void
 
@@ -1623,11 +1623,11 @@ export default class MainUIAbility extends UIAbility {
 
 ## OnReleaseCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### (msg: string)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 (msg: string): void
 
@@ -1643,11 +1643,11 @@ export default class MainUIAbility extends UIAbility {
 
 ## OnRemoteStateChangeCallback^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### (msg: string)^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 (msg: string): void
 
@@ -1663,11 +1663,11 @@ export default class MainUIAbility extends UIAbility {
 
 ## CalleeCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### (indata: rpc.MessageSequence)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 (indata: rpc.MessageSequence): rpc.Parcelable
 

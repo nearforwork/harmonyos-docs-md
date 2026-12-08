@@ -1,6 +1,6 @@
 # OH_AVRecorder
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_AVRecorder OH_AVRecorder;
@@ -8,7 +8,7 @@ typedef struct OH_AVRecorder OH_AVRecorder;
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 音视频录制的结构体类型，用于表示AVRecorder实例，支持音视频数据的采集与录制，提供录制流程控制及回调事件监听等能力。适用于需要将音视频内容录制保存为文件的场景，如视频会议录制、屏幕录制应用、安防监控录像等。
 

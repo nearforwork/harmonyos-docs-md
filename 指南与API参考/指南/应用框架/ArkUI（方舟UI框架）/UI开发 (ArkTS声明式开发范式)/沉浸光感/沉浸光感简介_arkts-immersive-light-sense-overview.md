@@ -4,7 +4,7 @@
 
 沉浸光感是ArkUI提供的一套从"视觉层"到"感知层"的体验，将光影材质与交互动效表现相结合，帮助应用建立清晰的视觉层次，并在不同设备上保持和谐一致的观感。例如：用户展开菜单时，伴随着形变弹出打破生硬的规整边界，边缘流光勾勒着面板轮廓，将菜单的弹出操作转化为富有沉浸感的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/GHBAx4jiSp-VyDjiWSnVTQ/zh-cn_image_0000002826631361.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=54A7498078E1FA82AFD141027F5718DDC9BB487D3821030AB490073E615F1E7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/xcON3RXZRwuDSB3SqTWLJw/zh-cn_image_0000002829706753.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A34958BE8D2B4CB1A3BA0F90EFD28DF001B7A1916E8D34EFB9A0504A7B2961F)
 
 沉浸光感包含[沉浸式系统材质](#沉浸式系统材质)与[沉浸式空间动效](#沉浸式空间动效)两部分能力，前者为组件赋予轻盈通透的质感、在内容之上建立清晰的视觉层次，后者为弹窗和菜单的弹出过程增添灵动自然的动态表现。
 

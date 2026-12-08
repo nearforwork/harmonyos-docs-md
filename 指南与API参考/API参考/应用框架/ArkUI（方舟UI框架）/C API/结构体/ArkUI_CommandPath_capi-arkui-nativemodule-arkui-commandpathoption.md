@@ -1,6 +1,6 @@
 # ArkUI_CommandPath
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_CommandPath ArkUI_CommandPathOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_CommandPath ArkUI_CommandPathOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义自定义绘制路径配置项，用于为渲染节点创建基于路径的遮罩或裁剪效果。
 

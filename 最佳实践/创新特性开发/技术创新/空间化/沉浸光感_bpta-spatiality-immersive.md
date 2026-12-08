@@ -6,7 +6,7 @@
 
 [沉浸光感](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-immersive-light-sense)是空间化视觉的基石，为组件（标题栏、导航栏、工具栏等）提供三种视觉效果：内容相关的毛玻璃模糊、按压状态的弹性光效反馈、以及滑动过程的透明度渐变。悬浮组件则是空间化的交互载体，底部导航栏从传统的贴底色块变为悬浮圆角胶囊，配合MiniBar折叠展开、智感握姿左右跟随等能力，让交互更加自然流畅。空间化的效果如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/e8JgoXglSGiSr9BUaR075g/zh-cn_image_0000002594475428.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=116CB374F938EA249018B0A8A7151B28EF85DCCFF0BF2B465403FE595D275392 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/h1t98cE7Qg-HRpZ3w5X9Fg/zh-cn_image_0000002800685012.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=41003B1E74A7A001FAD673C833314C736EA17DB1FE725AEF9F71CD4EC1368224 "单击放大")
 
 本文将从沉浸光感的基础概念切入，重点围绕首眼沉浸光感、自适应悬浮导航与智感握姿智能交互三大应用场景，系统介绍如何在HarmonyOS应用中快速接入沉浸光感能力。
 
@@ -27,7 +27,7 @@
 
 沉浸光感视觉示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CsoLfiWCT1eWwcQeTTRVYg/zh-cn_image_0000002594053198.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=F293A0482CD670C6340BA7F1BD560E3D3CD9C2D236C6897E22C5F15222CC022C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/2osfsYDXS7WvcKN6-sawXA/zh-cn_image_0000002800685006.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=B88EE833606E5443F3FE7ADE3D2E83D74B100B52648A8C397830334641C827EC "单击放大")
 
 ### 沉浸光感的档位
 
@@ -87,7 +87,7 @@
 
 标题栏是沉浸光感最直观的体现。沉浸光感标题栏示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/aQNOxCRSS7iU-foWqm43Cg/zh-cn_image_0000002624492723.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7EE4D3604FAF8CC700316DE5C8E6720CDC70344857C9F11A9D362169DDF0C35 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/DvcIy7zzSJeZOP49b4hA6A/zh-cn_image_0000002829204849.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D59461717F60D43B169257A6777926D5BC40CA7EDBDF8918423193F282FF802B "单击放大")
 
 * 标题栏使用材质 通过HdsNavigation或HdsNavDestination的[titleBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#titlebar)属性，可以配置标题栏的滚动效果与材质效果。
 
@@ -118,12 +118,12 @@
 
   悬浮导航示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/LfTRQAVjTl-vOOC53msPig/zh-cn_image_0000002594213114.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C093D1B49DFB7BBBACAB9C20B47C13917A3316FD3B572B88ED821E48612D63B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/EkD2QUUeQeeQUvnpN4QlHg/zh-cn_image_0000002800684992.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=04DE3AE1F9A4ED11D8A6E6B5B07519632460770B1E05E0DE95299A2A3F25B0F9 "单击放大")
 * 设置沉浸光感效果 悬浮导航栏的沉浸光感效果可通过barFloatingStyle中的systemMaterialEffect属性进行配置，其中materialType用于定义材质风格，materialLevel则控制材质强度。
 
   沉浸光感示意图如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/A_HdwylaS5KmYf24VMnibg/zh-cn_image_0000002624612573.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEBA6966EB69259B7BE66F5D6AF706C52D9F30D271942900EC249FA7357834E7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/-kVhZ4WeTiWK5r4kO3cHkg/zh-cn_image_0000002829204851.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADA719A71A4D3591DF6843251CA15EE36109E66EE54F25FE2E6E583FF8CD102A "单击放大")
 * 沉浸式MiniBar 针对悬浮导航的多功能场景，例如音乐播放等需同时展示底部导航和播放控制的场景，HdsTabs提供了MiniBar能力，即在底部导航栏中嵌入一个可折叠展开的[迷你栏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds-tabs-bar-floating#迷你栏)。
 
   1. 设置HdsTabs布局位置[barPosition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barposition)和层级叠加[barOverlap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#baroverlap)之后，通过[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)方法的miniBar属性允许开发者自定义一个悬浮于屏幕底部的迷你控制中心。
@@ -131,7 +131,7 @@
 
   MiniBar示意图如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/4IujLH-yRkqbKSM5Ei8qQw/zh-cn_image_0000002594053200.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D41C2560736ED0F31934D52EE82D73D326B5F496BF2744D8EF04394EF59593C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/hdaB7g4bQHWAdApXnVwPdA/zh-cn_image_0000002829084899.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5F3BAC6730B4697C50896A880AA66DA67571FC9B518F1C6BA39D98C5EAC7F2C)
 
 ### 内容区域组件适配
 
@@ -147,15 +147,15 @@
 
 效果示意图如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/Q3KZx3u0TOCbQPA8gR7mTQ/zh-cn_image_0000002624492725.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=36AB821A488C0D5F6ACA09D6364CB69D48BAAFA4AEE4F29007448E4F5371BF30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/N9jAY8L2Srep8u6HziB7Ig/zh-cn_image_0000002829204855.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=4719BB840E22D304612881729A2459A20133F91B6BF075EBE63F5495AFA8B775)
 
 ## 场景一：应用首眼沉浸光感
 
 应用首眼是用户打开应用的第一印象，沉浸光感能让首眼效果焕然一新。基于HDS提供的HdsNavigation与HdsTabs组件，通过配置沉浸光感材质，即可打造精致的首眼视觉效果。
 
 |**首眼沉浸效果-强**|**首眼沉浸效果-均衡**|**首眼沉浸效果-弱**|
-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/9MttNMwmQjycZySCB2CHxg/zh-cn_image_0000002594213116.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=A390CC58550A4B849D6D507F8EBA7BC4371693AB9E8F98479B1F618397A473C7 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/FuanbkoZTImIL0j9rxFnlg/zh-cn_image_0000002624612575.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=076CDBA381D5D42F20D7D795DDC19D35246560352478A45BD9D9F2E8FAAB402C "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/Aq4YHYH5SRG6pQWM5L4Msw/zh-cn_image_0000002594053202.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FCAA7EEBA99D4F473B84AD9764904D84648BB425BD689C378C1B5472E611542 "点击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/P1lPZ4mUREa57DqddN5m5Q/zh-cn_image_0000002829204863.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=6390841C648224CB29B2B35992F33FD83365DA2D47706BA3965F1ADEA849748F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/CZ-BONjgQI2VnCJgzPgwYg/zh-cn_image_0000002800525044.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9101D0B6E3506EBFB5482D8294A653A816846D2158B2D68737C38466E1FCB5C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/KBURT5rcT2y-3ENYB_Os0Q/zh-cn_image_0000002829084901.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=FADE975FC1283FB36A455929F485A71D3A481120B8BD532C428D1752015CDFE0 "单击放大")|
 
 ### 列表标题栏适配光感
 
@@ -273,7 +273,7 @@
 
 菜单栏沉浸光感适配的核心是通过封装版本兼容的材质工具类，实现API级别的平滑过渡。菜单栏沉浸光感效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/DCIAwN8PQ7yL_4GdHjhCsw/zh-cn_image_0000002624951609.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F00354B59B63A1EEBF5FDE2DFE43F7ABE52620604E42D154509959A4B9BB6DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/jZu_jm4yT02wCHK6ES4JXg/zh-cn_image_0000002800685014.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4F9B13FA3234F96E0E1CB42757F26A4AA7DA85B73727348094BA63872F96E15 "单击放大")
 
 * 材质工具类封装
 
@@ -343,7 +343,7 @@
 
 |**自适应悬浮-展开**|**自适应悬浮-折叠1**|**自适应悬浮-折叠2**|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/7Z1-H5aPR_W8uRvZC0fwTg/zh-cn_image_0000002594213118.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C74C9B31574AC60CE69297286642AA767E0EA548B35309CEE01E243507593D7 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/rDa0vLUPTPGZKEs6-Eao4g/zh-cn_image_0000002624612577.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8128F092F5BBDEF1EF1FC9FEF509C203D6D1047E52ADB566AE27A5C01771DC92 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/wr_6GNfvSWq6QmPht6SYSw/zh-cn_image_0000002594053206.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B1B0460C8173897A2D231DB6AB1961D116B6B13364F05B7B4D6F91E27D10BD5 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/25SJVVO5SYyNx2sqDAL4_A/zh-cn_image_0000002800525056.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6B87866C92A7FEB8A19FD8D4EED759391268787E631341D2F8F81AECA4E0EE3 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/L2iG5WyBScmyZTl6tLZAGw/zh-cn_image_0000002800685004.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=517FB234E974DAD89A96036F4B90075C01D561BC3EF8E4ACA9534AAD08AC1733 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/8HxBm-_8TAmtBlPX7wAQZw/zh-cn_image_0000002829084915.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=45CAD147F89FC77EC5738BFDFE42875B2D006482E2FC14E263AE9E3161180E53 "单击放大")|
 
 ### 沉浸式迷你栏
 

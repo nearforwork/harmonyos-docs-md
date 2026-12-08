@@ -1,6 +1,6 @@
 # JSVM_CallbackInfo__*
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct JSVM_CallbackInfo__* JSVM_CallbackInfo
@@ -8,7 +8,7 @@ typedef struct JSVM_CallbackInfo__* JSVM_CallbackInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 表示传递给回调函数的不透明数据类型。可用于获取调用该函数的上下文的附加信息。
 

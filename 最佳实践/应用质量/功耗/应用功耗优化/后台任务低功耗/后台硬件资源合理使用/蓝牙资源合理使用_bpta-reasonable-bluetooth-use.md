@@ -8,7 +8,7 @@
 
 ## 示例
 
-```screen
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { ble } from '@kit.ConnectivityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';

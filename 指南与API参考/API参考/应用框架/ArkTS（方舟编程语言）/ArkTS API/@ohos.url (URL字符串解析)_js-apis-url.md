@@ -1,6 +1,6 @@
 # @ohos.url (URL字符串解析)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 URL是统一资源定位符，本模块提供了常用的工具函数，实现了解析URL字符串、构造URL对象以及对URL查询参数的解析和操作等功能。
 
@@ -18,7 +18,7 @@ URL是统一资源定位符，本模块提供了常用的工具函数，实现�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { url } from '@kit.ArkTS';
@@ -26,13 +26,13 @@ import { url } from '@kit.ArkTS';
 
 ## URLParams^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 URLParams是一个用于解析、构造和操作URL参数的实用类。该类提供了统一的接口来处理URL查询参数。
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(init?: string[][] | Record<string, string> | string | URLParams)
 
@@ -67,7 +67,7 @@ let objectParams4 = secondUrlObj.params;
 
 ### append^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 append(name: string, value: string): void
 
@@ -97,7 +97,7 @@ paramsObject.append('fod', '3');
 
 ### delete^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(name: string): void
 
@@ -126,7 +126,7 @@ paramsObject.delete('fod');
 
 ### getAll^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAll(name: string): string[]
 
@@ -161,7 +161,7 @@ console.info(params.getAll('fod').toString()); // Output ["1","3"]
 
 ### entries^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[string, string]>
 
@@ -194,7 +194,7 @@ for (let item of pair) {
 
 ### forEach^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: (value: string, key: string, searchParams: URLParams) => void, thisArg?: Object): void
 
@@ -232,7 +232,7 @@ myURLObject.params.forEach((value, name, searchParams) => {
 
 ### get^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(name: string): string | null
 
@@ -268,7 +268,7 @@ let absentValue = paramsObject.get('abc'); // undefined
 
 ### has^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(name: string): boolean
 
@@ -303,7 +303,7 @@ let result = paramsObject.has('bard');
 
 ### set^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set(name: string, value: string): void
 
@@ -332,7 +332,7 @@ paramsObject.set('baz', '3'); // Add a third parameter.
 
 ### sort^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sort(): void
 
@@ -352,7 +352,7 @@ console.info(paramsObject.toString()); // Display the sorted query string // Out
 
 ### keys^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<string>
 
@@ -385,7 +385,7 @@ for (let key of keys) {
 
 ### values^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<string>
 
@@ -418,7 +418,7 @@ for (let value of values) {
 
 ### [Symbol.iterator]^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<[string, string]>
 
@@ -451,7 +451,7 @@ for (let pair of iter) {
 
 ### toString^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -482,13 +482,13 @@ console.info(params.toString()); // Output 'fod=1&bard=2&fod=3'
 
 ## URL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于解析、构造、规范化、编码对应的URL字符串。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -544,7 +544,7 @@ console.info("toString " + urlObj.toString()); // toString http://testhost/direc
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(url: string, base?: string | URL)
 
@@ -581,7 +581,7 @@ new url.URL('https://www.example.com', absoluteUrl); // Output https://www.examp
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -593,7 +593,7 @@ URL的无参构造函数，不建议直接调用。请使用[parseURL](#parseurl
 
 ### parseURL^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static parseURL(url: string, base?: string | URL): URL
 
@@ -647,7 +647,7 @@ url.URL.parseURL('https://www.example.com', urlObject); // Output 'https://www.e
 
 ### toString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -672,7 +672,7 @@ let result = urlObject.toString(); // Output 'https://username:password@host:808
 
 ### toJSON
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toJSON(): string
 
@@ -699,7 +699,7 @@ let result = urlObject.toJSON();
 
 ## URLSearchParams^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 URLSearchParams接口定义了一些处理URL查询字符串的实用方法。
 > 说明
@@ -708,7 +708,7 @@ URLSearchParams接口定义了一些处理URL查询字符串的实用方法。
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(init?: string[][] | Record<string, string> | string | URLSearchParams)
 
@@ -737,7 +737,7 @@ let params = new url.URLSearchParams(urlObject.search);
 
 ### append^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 append(name: string, value: string): void
 
@@ -765,7 +765,7 @@ paramsObject.append('fod', '3');
 
 ### delete^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(name: string): void
 
@@ -792,7 +792,7 @@ paramsObject.delete('fod');
 
 ### getAll^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAll(name: string): string[]
 
@@ -826,7 +826,7 @@ console.info(params.getAll('fod').toString()) // Output ["1","3"].
 
 ### entries^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[string, string]>
 
@@ -857,7 +857,7 @@ for (let pair of iter) {
 
 ### forEach^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: (value: string, key: string, searchParams: URLSearchParams) => void, thisArg?: Object): void
 
@@ -894,7 +894,7 @@ myURLObject.searchParams.forEach((value, name, searchParams) => {
 
 ### get^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(name: string): string | null
 
@@ -928,7 +928,7 @@ let getObj = paramsObject.get("abc"); // undefined
 
 ### has^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(name: string): boolean
 
@@ -961,7 +961,7 @@ paramsObject.has('bard') === true;
 
 ### set^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set(name: string, value: string): void
 
@@ -989,7 +989,7 @@ paramsObject.set('baz', '3'); // Add a third parameter.
 
 ### sort^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sort(): void
 
@@ -1010,7 +1010,7 @@ console.info(searchParamsObject.toString()); // Display the sorted query string 
 
 ### keys^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<string>
 
@@ -1041,7 +1041,7 @@ for (let key of keys) {
 
 ### values^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<string>
 
@@ -1072,7 +1072,7 @@ for (let value of values) {
 
 ### [Symbol.iterator]^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<[string, string]>
 
@@ -1103,7 +1103,7 @@ for (let pair of pairs) {
 
 ### toString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 

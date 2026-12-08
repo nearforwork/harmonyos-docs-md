@@ -46,7 +46,7 @@ Main handler dump end time: 2026-02-04 11:29:31.124
 
 trace分析如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/FAk-GV30Tnu7nBtGTLIw5g/zh-cn_image_0000002666120049.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=303CD96178F5202B30D34E77E96F0251D46AB79A15B04AFC48BA3F607C36E892 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/EOJq_lWsSmqwxl0wJ8ORVg/zh-cn_image_0000002829204839.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B81ECF8646BB33D47346018B5806461DB81805A73B6E591B08D91498764140 "单击放大")
 
 在业务代码中搜索任务名称，可确定抛出任务过多的位置，从而减少抛出此类任务的数量。
 
@@ -68,7 +68,7 @@ trace分析如下图所示：
 
 本案例通过构造一个可以触发耗时JS操作的应用来进行问题说明。案例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/BRVGa5g8RwuuUuFkhdyTMA/zh-cn_image_0000002635680956.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A9E2A4659ACE7258EFB2760FD2027AB8FBA94EDDA675E3BBCED42D927E77C4B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/9mwbkcFNR76oSWgmUUvEiA/zh-cn_image_0000002800525024.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B7E9860626FC06922BE577F6C5213DDE884C9DDEFD7BCBBDEBBFD4965ECAEBB "单击放大")
 
 **问题现象**
 
@@ -86,7 +86,7 @@ trace分析如下图所示：
 
 查看对应的JS代码可知耗时代码如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/oFKtbfwoSHCjLp3SfdADAQ/zh-cn_image_0000002635840876.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A2009356BF13E533B58E7D4151C24EBCFB591C2925BB60970127F58B7EDD69E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/Jrp6SmBxT2yG6CVRDv1T4w/zh-cn_image_0000002829204837.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA0E1721A890B1C83849D24616DF0443E2F7ED6A1D7E500DA5BDB2BCA7FB805C)
 
 **排查建议**
 

@@ -1,16 +1,16 @@
 # 查询券批次详情
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 商户可通过该接口查询已创建的商家券批次详情信息。
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS GET
 
@@ -26,7 +26,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -43,7 +43,7 @@
 
 ## **请求示例**
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 GET /api/merchantgrow/v1/merchantcoupon/couponbatch/querydetail/PV1202602041321081878538742919089024 HTTP/1.1
@@ -53,7 +53,7 @@ Content-Type: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -75,7 +75,7 @@ Content-Type: application/json
 
 ## **响应示例**
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK
@@ -156,7 +156,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)。
 

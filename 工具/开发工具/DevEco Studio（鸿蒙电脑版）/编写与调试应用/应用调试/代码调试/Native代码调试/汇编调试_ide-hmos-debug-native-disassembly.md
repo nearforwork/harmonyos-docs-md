@@ -6,15 +6,15 @@
 
 在某一个堆栈处右键，在弹出菜单中选择**打开反汇编视图**，可以查看该栈帧对应的汇编码。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/ZjlTtIFrSaiL1j-Tt11Elg/zh-cn_image_0000002820681167.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F401DAD8C9EE5A84B81419D9972CFEA5C1200881A84E7194547A9772AF7FCFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/a1zmR9EcSxuYzN1RdXy9Vw/zh-cn_image_0000002798591090.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEB2563A42FCCEE8F2343D460A0D7074F67D630EAD7D70FB4F135B1FFEC98023)
 
 汇编视图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/5gamwBd3Rf6QcaSAYPYldw/zh-cn_image_0000002792001204.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA7DD697B295322EEF02944DEC9786C76B8F4B94A0C6D79D7C662BFE8C05A2E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/S7K87QJbQ8OboeDKeLozMA/zh-cn_image_0000002827190933.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=549919CF8A8BEC2DF9DAA329265800E89E30EB009DD2995A047D39A40D561425)
 
 ## 单步调试
 
 汇编视图下，单步按钮默认以汇编指令级别进行单步调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/PCNJXE37QLyT3HPcpELVPg/zh-cn_image_0000002791841230.png?HW-CC-KV=V1&HW-CC-Date=20261128T013712Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5A5E6EDECB2F7879045C132C907891897518C5511F897F098698669A5FF3A42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/u2JsjImISTaaY2dAsyM4yw/zh-cn_image_0000002827030981.png?HW-CC-KV=V1&HW-CC-Date=20261208T063341Z&HW-CC-Expire=31536000000&HW-CC-Sign=25C84BD8D3E280066E5E7D570D7B53BF37B1629E6D7EBEFEF41B7CD0B7A18FDC)
 

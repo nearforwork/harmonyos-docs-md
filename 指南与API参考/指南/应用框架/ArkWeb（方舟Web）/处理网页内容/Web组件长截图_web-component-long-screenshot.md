@@ -8,7 +8,7 @@ Web组件的长截图功能可以对网页内容进行截图，旨在为用户�
 
 点击"一键截图"按钮即可完成整个网页的长截图，并可将截图保存至相册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/Qxy_7WwyTxOdXgbqofYh_Q/zh-cn_image_0000002826511805.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=3420E92FB4FBC019AF0560FD4376D97C94CBF33CB530E8F2319F284626BC85AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/aTzMkDKfSlKmTUO02Fua_g/zh-cn_image_0000002829747073.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=804E30BC430DA77A546C2E2D5C73D91A62AA353DC18F67B783705ABA74B9ADCF)
 
 ## 功能实现
 

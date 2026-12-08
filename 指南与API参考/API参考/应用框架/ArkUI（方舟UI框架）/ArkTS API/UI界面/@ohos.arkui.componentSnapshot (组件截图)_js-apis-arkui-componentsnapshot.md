@@ -1,6 +1,6 @@
 # @ohos.arkui.componentSnapshot (组件截图)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供获取组件截图的能力，包括已加载的组件的截图和没有加载的组件的截图。组件截图只能够截取组件大小的区域，如果组件的绘制超出了它的区域，或子组件的绘制超出了父组件的区域，这些在组件区域外绘制的内容不会在截图中呈现。兄弟节点堆叠在组件区域内，截图不会显示兄弟组件。
 
@@ -21,7 +21,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { componentSnapshot } from '@kit.ArkUI';
@@ -29,7 +29,7 @@ import { componentSnapshot } from '@kit.ArkUI';
 
 ## componentSnapshot.get^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(id: string, callback: AsyncCallback<image.PixelMap>, options?: SnapshotOptions): void
 
@@ -110,11 +110,11 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Xwkbfat8SPuaJPJqw5lnmw/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=19578B70E7490077A130D62B3E06B80E71065648834B5E7CD4EADBCEDA4F3136)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/QdbXIkLJRR6BfGDcF5MFnQ/zh-cn_image_0000002801308648.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=A33CCD87451B83776BE3475B84017489FE72E1F1B5B4A94E702CA2E3138E796B)
 
 ## componentSnapshot.get^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(id: string, options?: SnapshotOptions): Promise<image.PixelMap>
 
@@ -199,11 +199,11 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/jr_hRkopQ5GElL1FdSoD-Q/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=8406C034DA060492099CF95DA7DDC371FE508B9A932EA605DBED297D1D6320DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/szKYNsEQTF-XOsKTST4d5Q/zh-cn_image_0000002801308648.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E0BDF7CD88C188844DAAC046F98BE964BB8E6A4651D32A9AB2B07425AD0C3F6)
 
 ## componentSnapshot.createFromBuilder^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createFromBuilder(builder: CustomBuilder, callback: AsyncCallback<image.PixelMap>, delay?: number, checkImageStatus?: boolean, options?: SnapshotOptions): void
 
@@ -310,11 +310,11 @@ struct OffscreenSnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/fz8KN1NeQ5WTm06LHiVckg/zh-cn_image_0000002797993290.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCAF5110E4C639C342B3D912185AB017B656134B3FD11D822855275CEC908862)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/BF7NsoyiQRK70hTB2qKofA/zh-cn_image_0000002801148706.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=61827B8B7369882F1DDC41E28CE08B8F5C84DED05B4D064E2B5E2AFE0E989285)
 
 ## componentSnapshot.createFromBuilder^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createFromBuilder(builder: CustomBuilder, delay?: number, checkImageStatus?: boolean, options?: SnapshotOptions): Promise<image.PixelMap>
 
@@ -424,11 +424,11 @@ struct OffscreenSnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/8SBAcc2qRlKNQGwqAeogUA/zh-cn_image_0000002797993290.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E8E07538B1E3BC559F28CD333A2C902A163E5F443AB2B51532AEFC51A78CFEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Lxy_-1MvS7WHrEaGxt-aFQ/zh-cn_image_0000002801148706.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEF31C40D613BF3A4E813E959E825AEA2B86DAD568965D4110124C3D30C1A590)
 
 ## componentSnapshot.getSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSync(id: string, options?: SnapshotOptions): image.PixelMap
 
@@ -511,11 +511,11 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/6V2xwtYgSaelKs7bzjRB7Q/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=88E737244CA4CF3953D7E53DBDD26EE3A4D2E657C8BC05A71CE351BCF8DDC789)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/KP_TWiMaRIukkCModT9aDA/zh-cn_image_0000002801308648.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8D795EB898ECB32F802C8A63D53841312646BE1B6D115701A3FC2841F434925)
 
 ## SnapshotSizeLimitation
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义组件截图的尺寸限制。
 
@@ -534,7 +534,7 @@ struct SnapshotExample {
 
 ## SnapshotOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -550,7 +550,7 @@ struct SnapshotExample {
 
 ## ColorModeOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义截图时所使用的色彩空间。
 
@@ -612,11 +612,11 @@ struct SnapshotColorModeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/zSFiYg3YQ0-8Ptm34Padyg/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=37C7433D3B5D990A341AE06595EAE3EAA59F21DAB7E02826BE30C4D035D07954)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/alT8YPKGQ5enh-PyLZclAQ/zh-cn_image_0000002801308648.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9C092FD6B1BC7A07E7A8C2F1802B50009180479B4757C6A6A82446AD2CB594)
 
 ## DynamicRangeModeOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义截图所使用的动态范围模式。
 
@@ -677,11 +677,11 @@ struct SnapshotDynamicRangeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/EwEsPpRfSzW-RvqW6pE3fg/zh-cn_image_0000002798153218.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=558D2D9A34B2C523D0765BD3F2873FE86B2AEFB4243A5DB9E58615855C840E4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/A9jhEIp-QXWXqCTDLyek-g/zh-cn_image_0000002801308648.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A25FCCEA6974710346D58260FEF3525FCFF38EBF7993D76D3FD4B23A822374E)
 
 ## SnapshotRegionType^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SnapshotRegionType = SnapshotRegion | LocalizedSnapshotRegion
 
@@ -700,7 +700,7 @@ type SnapshotRegionType = SnapshotRegion | LocalizedSnapshotRegion
 
 ## SnapshotRegion^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义组件截图的矩形区域。
 
@@ -719,7 +719,7 @@ type SnapshotRegionType = SnapshotRegion | LocalizedSnapshotRegion
 
 ## LocalizedSnapshotRegion^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义组件截图的矩形区域，start和end的值在布局方向为LTR时指定为left和right，在布局方向为RTL时指定为right和left。
 
@@ -801,5 +801,5 @@ struct SnapshotExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/9fmhiZw8R0mR1AeE6-3HrQ/zh-cn_image_0000002826633161.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=16EAF6B801DFCFE571778C365EB5AC185A98E202A584D5342B1C4FF6FAEF668A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/WRLay_clR0-Rc4upk6N6gg/zh-cn_image_0000002829708561.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=A33EEA36812CB2D8E62FF676409921CFC03921C7D4D0B3DBCE77B3BDCA9BAFE6)
 

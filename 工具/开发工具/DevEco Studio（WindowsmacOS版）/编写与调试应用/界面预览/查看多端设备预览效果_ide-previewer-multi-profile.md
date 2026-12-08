@@ -20,9 +20,9 @@ DevEco Studio支持HarmonyOS分布式应用/元服务开发，同一个应用/�
    >
    > 多端设备预览不支持动画的预览，如果需要查看动画在设备上的预览效果，请关闭Multi-profile preview功能后在单设备预览界面进行查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/KVs2qv8fQZi1zXrfsevezw/zh-cn_image_0000002793023114.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA005664F239F4ACB24CC3B546F04BE13ACA5C751BF52FCFC801D7DDEDF2055E "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/G61ujbcbT9OBq3_WdqDCag/zh-cn_image_0000002793023114.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A34BA47EB5C713DDE3DCCB374CA80095EB8B14D2E0193FC4F3B30B5137C4A49 "单击放大")
 
    多设备预览效果如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/2wMfVbKwSGaWC9x3PDnhrw/zh-cn_image_0000002793023116.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=E741A07687F7AEB4283CFEA1C23EDE2E624B56D70E25A81B42B3AC8C48F04F9A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/SxP3x-f0Q0y7NpmW-rmRRw/zh-cn_image_0000002793023116.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=673FB8DAAD18134678B6300ED82DDC80B7DB7327661FCF3981E70A5B740C89A5 "单击放大")
 

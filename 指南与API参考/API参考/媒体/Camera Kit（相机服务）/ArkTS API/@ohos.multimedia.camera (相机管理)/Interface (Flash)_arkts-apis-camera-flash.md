@@ -1,6 +1,6 @@
 # Interface (Flash)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 Flash继承自[FlashQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-flashquery)。
 
@@ -12,7 +12,7 @@ Flash继承自[FlashQuery](https://developer.huawei.com/consumer/cn/doc/harmonyo
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## setFlashMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setFlashMode(flashMode: FlashMode): void
 
@@ -67,7 +67,7 @@ function setFlashMode(photoSession: camera.PhotoSession): void {
 
 ## getFlashMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getFlashMode(): FlashMode
 
@@ -115,7 +115,7 @@ function getFlashMode(photoSession: camera.PhotoSession): camera.FlashMode | und
 
 ## onFlashStateChange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onFlashStateChange(callback: Callback<FlashState>): void
 
@@ -145,7 +145,7 @@ function onFlashStateChange(photoSession: camera.PhotoSession): void {
 
 ## offFlashStateChange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 offFlashStateChange(callback?: Callback<FlashState>): void
 

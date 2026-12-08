@@ -1,6 +1,6 @@
 # div
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,25 +10,25 @@
 
 ## 权限列表
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 无
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-attributes)。
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持组件[通用样式](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-styles)外，还支持如下样式：
 
@@ -52,7 +52,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-events)外，还支持如下事件：
 
@@ -65,7 +65,7 @@
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持[通用方法](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-common-methods)外，还支持如下方法：
 
@@ -91,7 +91,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 1. Flex样式
 
@@ -138,7 +138,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/2zfVli4lTVippgjc207z_g/zh-cn_image_0000002826634039.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=3292E7264D52079F75C19CA0B3AC8AE5259BC1F6D6F9AE5810690E83BCDACCAF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/j7AYQoTSQNOdmYL4miyIzw/zh-cn_image_0000002829709439.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E33E63572BA2DE99A98BC210F3AD33B04344B08BE9461CC79590360632B0A34B)
 2. Flex Wrap样式
 
    ```html
@@ -185,7 +185,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/VtdM-1-YTNmN7knejQ3_1Q/zh-cn_image_0000002826514103.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D776379AAC911FC96967AD601AB398098AB4B925F8EB3E71CC40A0D4670FAA1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/FHkaV4oERmKIgI_dyJrz6Q/zh-cn_image_0000002829749383.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=078316293947E7127F6E26F75CE2D381DD07424157337D2E5FD805512856C7F1)
 3. Grid样式
 
    ```html
@@ -250,7 +250,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/JIY30fXxROeYGUPEh_M2uQ/zh-cn_image_0000002798154104.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=D66B0987DEDC01F0D260DF789030C619A039CE7047F267E1A1127AEDF3D6D193)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/h5yEPp8LT1aHrUig25iXWg/zh-cn_image_0000002801309532.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0E68FC53B2DEEEB2ECF8DAAA4611E85F27D949BF39153FDFBC2555E712DC07A)
 4. 拖拽^7+^
 
    ```html
@@ -300,7 +300,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/Vk3Y7bNoQjalKC9IO6k0xw/zh-cn_image_0000002797994174.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=27DEDEFF7D702D3AFD87F776690F59C2D21A42A27FF0114EA6FE657D5F06C7BC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Beg7dGJfQ_OgwDetVqG-ow/zh-cn_image_0000002801149586.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=6783B9E077E6ADCA7428BCCF4659B6A4326695073547AFFDD76DEC583D7C13BB)
 
    ```html
    <!-- xxx.hml -->
@@ -363,7 +363,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/Jul_nr8wTImdbGNMfrm8yA/zh-cn_image_0000002826634041.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B7E30F03CC3EE96B73A9244C076DC02685D1E4E33AD5607BC7EF1C0FB47AECD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/diDFOEUnRyG6bEOlQS7XrA/zh-cn_image_0000002829709441.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=59E4552A87CD1D16D2BDEEC566E32C312EEC27E8E69C7F744290F855BEE542FD)
 5. 手指捏合^7+^
 
    ```html
@@ -419,5 +419,5 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/8elgEv5ER0ydUHNpUCnigg/zh-cn_image_0000002826514105.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=06052C92A713FF84D1CDF8A36518037B06E8987E200F8CC1336772672031B1E5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/YkGI8RVJTH-4cLXDS-Hg1g/zh-cn_image_0000002829749385.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED40AAC52D6789BC9B8DA10A9D3954BDF7C1CEAD7FD82CC786858D0093FDBBA8)
 

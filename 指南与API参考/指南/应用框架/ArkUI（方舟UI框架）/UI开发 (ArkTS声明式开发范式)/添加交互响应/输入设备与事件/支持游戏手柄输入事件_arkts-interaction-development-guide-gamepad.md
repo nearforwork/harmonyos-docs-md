@@ -6,7 +6,7 @@
 
 下面以常见的游戏手柄为例，说明其按键及操纵杆的常见映射关系：按键通常被映射为离散的键值（方向键有时也可映射为轴值），操纵杆则映射为连续的轴值。[KeyCode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-keycode#keycode)针对游戏手柄提供了可支持的键值，[AxisModel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#axismodel15)则提供了可支持的轴值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/TvfeszhsSK6aRaGJwKyWyA/zh-cn_image_0000002826631395.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=0575EAF3D5748AA94DFDC260040AE389C32B52B8003589AAAFC9C6955D4E55A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/-5cdmALSR0qEnpyujNfh6Q/zh-cn_image_0000002829706787.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=104399FE3E079EF4977A7C108E745AFD7E5DD4385DE012105FDD2AF4FF83B04F)
 
 ## 处理按键输入
 
@@ -54,7 +54,7 @@ struct CommonKey {
 
 手柄的方向键输入在触发按键事件时也会带来默认的走焦效果。当开发者仅需利用方向键进行游戏内操作（如控制角色移动、旋转视角等）时，这种默认的走焦行为可能会干扰正常操作。使用焦点组可以解决这一问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/xFGsmSzKQFyLY7ThI4iAiA/zh-cn_image_0000002826511451.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B73BCFE9BF706163707F045E85CE2F0257EC13D0E6CD324FAE0BBC765ACE38B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/EHEmiOdfSyyhJaWYb--aUQ/zh-cn_image_0000002829746731.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=908FD16CC726A8889EB9AA5028DF85C2457E748DEA7A7371291CBF72FC98268E)
 
 如图所示，在没有焦点组的情况下，方向键操作会使焦点在组件A、B、C之间自由移动。当使用焦点组容器将特定组件包裹起来时，就可以在该容器内部独立控制焦点行为。通过[focusScopeId](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#focusscopeid14)可以设置焦点组，并通过设置arrowStepOut参数为false来限制方向键走焦行为，以下示例展示了如何实现这一逻辑：
 
@@ -189,7 +189,7 @@ struct GamepadSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/JAfwpyT0Ta2a01YQLvN8wA/zh-cn_image_0000002798151456.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=06F0E8F62B49A22381A6609B1C22493E5B0D57FDFDE679D5ADD359B6924277B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/HiiL4rT2RmGAHKLXmjGSXA/zh-cn_image_0000002801306878.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2D88C11E4E7D246BCB81AB4206B28832970FBC2148545D651CBA6E51B97E3DF)
 
 运行示例，分别使用游戏手柄进行以下操作：
 

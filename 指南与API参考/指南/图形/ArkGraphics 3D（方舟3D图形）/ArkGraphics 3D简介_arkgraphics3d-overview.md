@@ -18,7 +18,7 @@ ArkGraphics 3D以自定义场景模式为核心能力，支持开发者自行构
 
 ## 框架原理
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/0LQINWh3TW2CRYMqJGejNQ/zh-cn_image_0000002797992508.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE5F0A6178DDB2FEAA4F8013A895DDE83C25A6F3347039650F689EFAFC0EF952)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/drJoQXnoTHimCv8Ih6pJxg/zh-cn_image_0000002801147924.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C973DC64C2D4C442858EA4CA22637E893C1C5A6362CE1309612B4B909A79356F)
 
 如上图 ArkGraphics 3D接口能力由图形后端、引擎层以及接口层三个关键部分共同组成。
 

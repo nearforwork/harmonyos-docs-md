@@ -1,6 +1,6 @@
 # HdsTabs (底部页签)
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 本模块提供Tabs容器组件的分割线样式，模糊样式和页签侧边栏半屏居中对齐样式的效果。
 
@@ -10,7 +10,7 @@ HdsTabs组件是根视图容器，一般作为Page页面的根容器使用。Hds
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 > 说明
 >
 > * HdsTabsAttribute是用于配置HdsTabs组件属性的关键接口。6.0.1(21)及之前版本，导入HdsTabs组件后需要开发者手动导入HdsTabsAttribute，否则会编译报错。从6.0.2(22)版本开始，编译工具链识别到导入HdsTabs组件后，会自动导入HdsTabsAttribute，无需开发者手动导入。
@@ -30,7 +30,7 @@ import { HdsTabs, HdsTabsController, bleedIconStyle, CustomTabBuilder } from '@k
 
 ## 子组件
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 子组件为[TabContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabcontent)。
 
@@ -138,7 +138,7 @@ HdsTabs的控制器解除绑定内容区的滚动组件。
 
 ### applyMiniBarStyle
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 applyMiniBarStyle(style: HdsBarStyle): void
 
@@ -160,7 +160,7 @@ HdsTabs的控制器更新[迷你栏](https://developer.huawei.com/consumer/cn/do
 
 ### applyHideAnimation
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 applyHideAnimation(mode: HdsAnimationMode): void
 
@@ -182,7 +182,7 @@ HdsTabs的控制器调用页签栏和[迷你栏](https://developer.huawei.com/co
 
 ### applyShowAnimation
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 applyShowAnimation(mode: HdsAnimationMode): void
 
@@ -204,7 +204,7 @@ HdsTabs的控制器调用页签栏和[迷你栏](https://developer.huawei.com/co
 
 ## 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
@@ -538,7 +538,7 @@ blurStrategy(value: BlurStrategy)
 
 ### cachedMaxCount
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 cachedMaxCount(count: number, mode: TabsCacheMode)
 
@@ -561,7 +561,7 @@ cachedMaxCount(count: number, mode: TabsCacheMode)
 
 ### barFloatingStyle
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 
@@ -583,7 +583,7 @@ barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 
 ## HdsTabsFloatingStyle
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 设置页签栏的悬浮样式属性。
 
@@ -611,7 +611,7 @@ barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 
 ## HdsBarWidthRangeOptions
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 设置页签栏或[迷你栏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds-tabs-bar-floating#迷你栏)的分档宽度。
 
@@ -631,7 +631,7 @@ barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 
 ## HdsTabsMiniBar
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 设置迷你栏的属性。
 
@@ -685,7 +685,7 @@ barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 
 ## HdsAnimationMode
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 显示隐藏动效模式。
 
@@ -704,7 +704,7 @@ barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 
 ## HdsBarStyle
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 页签栏和[迷你栏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds-tabs-bar-floating#迷你栏)样式类型枚举。
 
@@ -723,7 +723,7 @@ barFloatingStyle(barFloatingStyle?: Optional<HdsTabsFloatingStyle>)
 
 ## HdsBarLayoutMode
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | car 26.0.1+
 
 minibar和tabbar的布局模式枚举。
 
@@ -742,7 +742,7 @@ minibar和tabbar的布局模式枚举。
 
 ## HdsTabsBarChangeMode
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 页签栏和[迷你栏](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ui-design-hds-tabs-bar-floating#迷你栏)更新模式。
 
@@ -762,7 +762,7 @@ minibar和tabbar的布局模式枚举。
 
 ## BarStyleChangeCallback
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 type BarStyleChangeCallback = (miniBarStyle: HdsBarStyle, tabBarStyle: HdsBarStyle, miniBarWidth: number, tabBarWidth: number, mode: HdsTabsBarChangeMode) => void
 
@@ -788,7 +788,7 @@ type BarStyleChangeCallback = (miniBarStyle: HdsBarStyle, tabBarStyle: HdsBarSty
 
 ## MiniBarAnimationStartCallback
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 type MiniBarAnimationStartCallback = (style: HdsBarStyle, width: number) => void
 
@@ -811,7 +811,7 @@ type MiniBarAnimationStartCallback = (style: HdsBarStyle, width: number) => void
 
 ## MiniBarAnimationEndCallback
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 type MiniBarAnimationEndCallback = (style: HdsBarStyle) => void
 
@@ -833,7 +833,7 @@ type MiniBarAnimationEndCallback = (style: HdsBarStyle) => void
 
 ## TabBarAnimationStartCallback
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 type TabBarAnimationStartCallback = (style: HdsBarStyle, width: number) => void
 
@@ -894,7 +894,7 @@ type TabBarAnimationStartCallback = (style: HdsBarStyle, width: number) => void
 
 ## 事件
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### onChange
 
@@ -998,7 +998,7 @@ Tab页签点击后触发的事件回调。
 
 ### onSelected
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 onSelected(event: Callback<number>)
 
@@ -1027,7 +1027,7 @@ onSelected(event: Callback<number>)
 
 ### onUnselected
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 onUnselected(event: Callback<number>)
 
@@ -1115,7 +1115,7 @@ HdsBarMode页签栏的布局模式和扩展模式设置。
 
 ## bleedIconStyle
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 bleedIconStyle(builder: CustomTabBuilder): void
 
@@ -1139,7 +1139,7 @@ bleedIconStyle(builder: CustomTabBuilder): void
 
 ## CustomTabBuilder
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 type CustomTabBuilder= () => void
 
@@ -1155,7 +1155,7 @@ type CustomTabBuilder= () => void
 
 ## HdsTabsModifier
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 动态设置HdsTabs组件的属性和样式，继承自[HdsTabsAttribute](#属性)。
 
@@ -1169,7 +1169,7 @@ type CustomTabBuilder= () => void
 
 ### applyNormalAttribute
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 applyNormalAttribute?(instance: HdsTabsAttribute): void
 
@@ -1191,11 +1191,11 @@ applyNormalAttribute?(instance: HdsTabsAttribute): void
 
 ## 示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 支持分割线出现和消失
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 通过设置分割线属性中的类型 ，控制分割线的常显、常隐、跟手效果。
 
@@ -1301,11 +1301,11 @@ struct Index {
 
 |常显|常隐|跟手|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/AcAgiqiSTNGPtlDDwgvpcQ/zh-cn_image_0000002797994530.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B369D850401E434B83A429093AE14B2920D0E6338605608930DFB642576131A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/PmP_bLnoTiCHHMLjKSeu3A/zh-cn_image_0000002826634401.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=D22363ECA2687CC810B7858F8D1D21091DFFE3A8BDA76DF066E551B303442586)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/ZR5gMJrGQDy2Ol8JEpPjmA/zh-cn_image_0000002826514461.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6B9800B5A54E38499156BC3C6FA73534F5994B3A2A1D5ABC1C969E3B698AFF0)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/jD4exr9ZQsShnT8pGzhGfQ/zh-cn_image_0000002801149936.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BB65361E85F490BDE3769C4CF242C66C85CFC0E951F4EB6E16315916EC68678)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/_RitsxXUTIavwxgFAglddw/zh-cn_image_0000002829709791.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=8446227D6238311D4DED7C8B0621C7DDC58558E3D823035B1832293CDC4EEE8F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/UYeXuYSuSMKoNR1ZIpz1Mw/zh-cn_image_0000002829749735.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=687858C4878E4150EC3597BD83228312DFD9C465F156A1BEE4A7A96B731C7B64)|
 
 ### 支持渐变模糊
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 通过设置HdsTabs组件的barBackgroundStyle样式，可以自定义模糊的颜色和高度，实现渐变模糊。
 
@@ -1347,11 +1347,11 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/7bwfsgW9R4aAaP-Z9gcVIA/zh-cn_image_0000002798154464.png?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=D74D1BC295BFFBC4623B5AE95F2FBD8F11C0ACD7B74A2D555C8F25438A6964D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/tdbZwg2dT56Uj-hAKvGW7w/zh-cn_image_0000002801309882.png?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BCA8E471B78A057F86CF58888ED721C770150B6550EF7BA2D57FA5C64E5FF23)
 
 ### 支持出血效果
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 通过设置HdsTabs组件TabContent的tabBar样式，可以实现出血效果。
 
@@ -1398,11 +1398,11 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/vTNuQFIsQgKaWrz7MFMXzQ/zh-cn_image_0000002797994532.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=576E4F0160D4FD73283342460B92630A1FBE032A5D0271AEEDF0F7FF57BAECDE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/B-zxzUuWR6ugQzJKhQWGdg/zh-cn_image_0000002801149938.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EC33FCD89155A8D81DE3B03F465101254E5DBA55F7F922E1464EF755C31CF12)
 
 ### 页签半屏居中对齐布局
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 通过设置HdsTabs组件的barMode样式为ExtendBarMode.HALF_SCREEN_FIXED，页签高度是Tabs高度的四分之一均分，并且半屏居中对齐。
 
@@ -1446,11 +1446,11 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/eCsV8aVsRc2l2bv_A6yRvw/zh-cn_image_0000002826634403.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=32F1A3F22A1E1BC76FB97B655C5F9111ED40160942CBC8FCF5A30BC3F00453DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/zADJMejxTxaqGzbCj3zrag/zh-cn_image_0000002829709793.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C8FEA91E7277E2872212248066725DBF20907DA010D7866247F1710DABAB4E)
 
 ### 页签栏悬浮样式
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 通过设置HdsTabs组件的barFloatingStyle样式，并设置barOverlap为true，vertical为false，barPosition为BarPosition.End，可实现页签栏的悬浮样式。若在barFloatingStyle中设置miniBar，则可实现迷你栏。
 
@@ -1534,5 +1534,5 @@ struct Index {
 
 效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/hn4247j9S7qd7ydzl8SH3g/zh-cn_image_0000002826514463.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A51B8BED0ADEA227C62CBF91160B7D175C525B88B2FB19BDE7D4E811B3F8C24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/IzT1YkaCQIu6stqfOit1mg/zh-cn_image_0000002829749737.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBECC957302BDAAB167178A35E96142B8F7F2BF5C8C8203A166F545ECE6FBAC8)
 

@@ -1,6 +1,6 @@
 # mutableBuilder: 实现全局@Builder动态更新
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 使用mutableBuilder封装全局[@Builder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-builder-dynamic)，实现全局@Builder的动态切换。该功能适用于需要在运行时根据不同条件替换全局@Builder内容的场景（如根据状态切换不同的UI构建逻辑），提升了UI构建的灵活性。开发指南见[mutableBuilder：实现全局@Builder动态更新](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-mutablebuilder)。
 > 说明
@@ -13,7 +13,7 @@
 
 ## mutableBuilder
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 mutableBuilder<Args extends Object[]>(builder: BuilderCallback): MutableBuilder<Args>
 
@@ -84,7 +84,7 @@ struct MyApp {
 
 ## MutableBuilder
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 class MutableBuilder<Args extends Object[]> extends WrappedBuilder<Args> { }
 
@@ -96,7 +96,7 @@ class MutableBuilder<Args extends Object[]> extends WrappedBuilder<Args> { }
 
 ## BuilderCallback
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type BuilderCallback<Args extends Object[] = any[]> = (...args: Args) => void
 

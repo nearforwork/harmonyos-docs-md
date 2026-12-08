@@ -1,6 +1,6 @@
 # @ohos.app.ability.dialogRequest (dialogRequest模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dialogRequest模块用于处理模态弹框的能力，包括获取RequestInfo（用于绑定模态弹框）、获取RequestCallback（用于设置结果）。
 
@@ -12,7 +12,7 @@ dialogRequest模块用于处理模态弹框的能力，包括获取RequestInfo�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { dialogRequest } from '@kit.AbilityKit';
@@ -20,7 +20,7 @@ import { dialogRequest } from '@kit.AbilityKit';
 
 ## dialogRequest.getRequestInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRequestInfo(want: Want): RequestInfo
 
@@ -69,7 +69,7 @@ export default class EntryAbility extends UIAbility {
 
 ## dialogRequest.getRequestCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRequestCallback(want: Want): RequestCallback
 
@@ -118,7 +118,7 @@ export default class EntryAbility extends UIAbility {
 
 ## WindowRect^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示模态弹框的属性。
 
@@ -135,7 +135,7 @@ export default class EntryAbility extends UIAbility {
 
 ## RequestInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示发起方请求信息，作为窗口绑定模态弹框的入参。
 
@@ -166,7 +166,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ResultCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 模态弹框请求结果码。
 
@@ -179,13 +179,13 @@ export default class EntryAbility extends UIAbility {
 
 ## RequestResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 模态弹框请求结果，包含结果码ResultCode和请求结果ResultWant。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **模型约束**：此接口仅可在Stage模型下使用。
 
@@ -198,7 +198,7 @@ export default class EntryAbility extends UIAbility {
 
 ## RequestCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置模态弹框请求结果的callback接口。
 
@@ -206,7 +206,7 @@ export default class EntryAbility extends UIAbility {
 
 ### RequestCallback.setRequestResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRequestResult(result: RequestResult): void
 

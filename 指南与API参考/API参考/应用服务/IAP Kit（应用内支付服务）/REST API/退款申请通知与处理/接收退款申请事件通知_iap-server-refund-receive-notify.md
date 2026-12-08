@@ -1,16 +1,16 @@
 # 接收退款申请事件通知
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用户申请退款时，IAP服务器调用此接口向开发者服务器发送退款审核事件通知。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 如果开发者在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)申请支付服务时提前[配置通知接收地址](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-set-necessary-parameters#配置订单订阅通知接收地址)，并且通知版本设置为v3，用户申请对已支付订单进行退款时，IAP服务器会调用此接口通知已配置的服务器。
 
@@ -20,7 +20,7 @@
 
 关键事件通知处理流程建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/xuC0MQwuTKq6Xbxrr0853w/zh-cn_image_0000002826634495.png?HW-CC-KV=V1&HW-CC-Date=20261130T072758Z&HW-CC-Expire=31536000000&HW-CC-Sign=4007265E102BD22A5419F317C82CCD25CE3C2111DF5C28CDF018F232D99D1C8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/cjSz02I8QU69x3DIxt7AtQ/zh-cn_image_0000002801310318.png?HW-CC-KV=V1&HW-CC-Date=20261208T060822Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D41DC9F2822D5595B04837D3E314DCAF740759DC4B689E54E970572EF1F928E)
 
 1. IAP服务器发送退款请求关键事件通知。
 
@@ -34,7 +34,7 @@
 
 ## 接口约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不建议开发者服务器设置IP允许清单用于限制华为侧的出口IP地址。IP允许清单本身并不能提高安全性且会给业务发展带来约束，IAP服务在消息层面已有更安全的JWS签名机制条件下，没有存在价值。不遵守该约定而导致的后果将由开发者自行承担。
 
@@ -45,7 +45,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -61,11 +61,11 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Request Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------|:---|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -73,7 +73,7 @@
 
 ### NotificationPayload
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------------|:---|:-----|:-----------------------------------------------------------|
@@ -85,7 +85,7 @@
 
 ### NotificationMetaData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:----------------|:---|:--------------------------------------|:----------------|
@@ -96,7 +96,7 @@
 
 ### RefundRequestData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:------------|:---|:--------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -109,7 +109,7 @@
 
 ### RefundOrder
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------|:---|:-----|:-----------------------|
@@ -119,7 +119,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```javascript
 POST /notify/address
@@ -162,7 +162,7 @@ NotificationPayload样例（消耗型/非消耗型）
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过HTTP状态码来标识IAP服务器通知开发者服务器是否发送成功：
 
@@ -172,7 +172,7 @@ NotificationPayload样例（消耗型/非消耗型）
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```javascript
 HTTP/1.2 200 OK

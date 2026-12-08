@@ -1,6 +1,6 @@
 # OH_ArkUI_BackgroundColorStyle
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_BackgroundColorStyle OH_ArkUI_BackgroundColorStyle
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_BackgroundColorStyle OH_ArkUI_BackgroundColorStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义背景颜色样式，支持自定义背景颜色和圆角半径，适用于为属性字符串设置背景高亮效果，例如搜索结果高亮、重点文本标记、标签式文本展示等场景，可提升文本的视觉层次和可辨识度。
 

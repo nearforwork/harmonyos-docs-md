@@ -1,6 +1,6 @@
 # 形状裁剪
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于对组件进行裁剪、遮罩处理。
 > 说明
@@ -9,7 +9,7 @@
 
 ## clip^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clip(value: boolean): T
 
@@ -37,7 +37,7 @@ clip(value: boolean): T
 
 ## clip^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clip(clip: Optional<boolean>): T
 
@@ -65,7 +65,7 @@ clip(clip: Optional<boolean>): T
 
 ## clip^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clip(value: boolean | CircleAttribute | EllipseAttribute | PathAttribute | RectAttribute): T
 
@@ -94,7 +94,7 @@ clip(value: boolean | CircleAttribute | EllipseAttribute | PathAttribute | RectA
 
 ## clipShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clipShape(value: CircleShape | EllipseShape | PathShape | RectShape): T
 
@@ -129,7 +129,7 @@ clipShape(value: CircleShape | EllipseShape | PathShape | RectShape): T
 
 ## clipShape^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clipShape(shape: Optional<CircleShape | EllipseShape | PathShape | RectShape>): T
 
@@ -164,7 +164,7 @@ clipShape(shape: Optional<CircleShape | EllipseShape | PathShape | RectShape>): 
 
 ## CircleShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CircleShape = import('../api/@ohos.arkui.shape').CircleShape
 
@@ -184,7 +184,7 @@ type CircleShape = import('../api/@ohos.arkui.shape').CircleShape
 
 ## EllipseShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EllipseShape = import('../api/@ohos.arkui.shape').EllipseShape
 
@@ -204,7 +204,7 @@ type EllipseShape = import('../api/@ohos.arkui.shape').EllipseShape
 
 ## PathShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PathShape = import('../api/@ohos.arkui.shape').PathShape
 
@@ -224,7 +224,7 @@ type PathShape = import('../api/@ohos.arkui.shape').PathShape
 
 ## RectShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RectShape = import('../api/@ohos.arkui.shape').RectShape
 
@@ -244,7 +244,7 @@ type RectShape = import('../api/@ohos.arkui.shape').RectShape
 
 ## mask^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mask(value: ProgressMask): T
 
@@ -270,7 +270,7 @@ mask(value: ProgressMask): T
 
 ## mask^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mask(mask: Optional<ProgressMask>): T
 
@@ -296,7 +296,7 @@ mask(mask: Optional<ProgressMask>): T
 
 ## mask^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mask(value: CircleAttribute | EllipseAttribute | PathAttribute | RectAttribute | ProgressMask): T
 
@@ -325,7 +325,7 @@ mask(value: CircleAttribute | EllipseAttribute | PathAttribute | RectAttribute |
 
 ## maskShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maskShape(value: CircleShape | EllipseShape | PathShape | RectShape): T
 
@@ -360,7 +360,7 @@ maskShape(value: CircleShape | EllipseShape | PathShape | RectShape): T
 
 ## maskShape^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maskShape(shape: Optional<CircleShape | EllipseShape | PathShape | RectShape>): T
 
@@ -395,7 +395,7 @@ maskShape(shape: Optional<CircleShape | EllipseShape | PathShape | RectShape>): 
 
 ## ProgressMask^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ProgressMask用于设置遮罩的进度、最大值和颜色。
 
@@ -407,7 +407,7 @@ ProgressMask用于设置遮罩的进度、最大值和颜色。
 
 ### constructor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: number, total: number, color: ResourceColor)
 
@@ -429,7 +429,7 @@ constructor(value: number, total: number, color: ResourceColor)
 
 ### updateProgress^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateProgress(value: number): void
 
@@ -454,7 +454,7 @@ updateProgress(value: number): void
 
 ### updateColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateColor(value: ResourceColor): void
 
@@ -479,7 +479,7 @@ updateColor(value: ResourceColor): void
 
 ### enableBreathingAnimation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableBreathingAnimation(value: boolean): void
 
@@ -499,11 +499,11 @@ enableBreathingAnimation(value: boolean): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用不同裁剪属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[clipShape](#clipshape12)、[clip](#clip12)、[maskShape](#maskshape12)实现图片的裁剪和遮罩。
 
@@ -549,11 +549,11 @@ struct ClipAndMaskExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/HXjZWdq6QHK78NdH_bKKnw/zh-cn_image_0000002826633307.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA2D33C3690131EFD2AD2852F4FFF12DAB7583C340FD4D9A0722E47F279DFFD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/tVxhbJvRQ762ZrSqGcpbIA/zh-cn_image_0000002829708707.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E5BBFD49F5EEF6EBD7878F41C5B087A2C3B94F7E1F11316A6998A334CA12E1)
 
 ### 示例2（实现组件遮罩）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[mask](#mask12)实现图片的遮罩。
 
@@ -620,5 +620,5 @@ struct ProgressMaskExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/jLyyjIV9TKOvdu0EmHj35w/zh-cn_image_0000002826513367.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE21CA4B18156F6C38E346627A73DFDDCF76004ADAE87628C24D95D216C5A253)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/iooFaFm8TnCZqL1-kJbMTQ/zh-cn_image_0000002829748651.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC74AE967F4BBC348A17BEDA1F1CF9AE6521C3215AB7E1EFCB5F347B6B6FED71)
 

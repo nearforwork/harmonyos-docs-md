@@ -1,6 +1,6 @@
 # OHIPCRemoteStub
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OHIPCRemoteStub OHIPCRemoteStub
@@ -8,7 +8,7 @@ typedef struct OHIPCRemoteStub OHIPCRemoteStub
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 IPC远端服务对象。该结构体用于在服务端表示一个远端服务，作为IPC通信中的服务端实体，处理客户端的请求并实现跨进程通信。OHIPCRemoteStub是IPC Kit提供的核心结构体，使用OHIPCRemoteStub可以简化IPC服务开发流程，提供统一的请求处理机制，帮助开发者快速实现跨进程通信能力。
 

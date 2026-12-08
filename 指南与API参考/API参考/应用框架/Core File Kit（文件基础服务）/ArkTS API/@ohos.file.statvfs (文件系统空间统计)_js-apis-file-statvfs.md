@@ -1,6 +1,6 @@
 # @ohos.file.statvfs (文件系统空间统计)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 该模块向应用程序提供获取文件系统总字节数、空闲字节数的ArkTS接口。通过该模块，开发者可以实时掌握文件系统存储状况，避免因存储空间不足导致的应用崩溃，提升用户体验和系统稳定性。
 
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { statfs } from '@kit.CoreFileKit';
@@ -19,7 +19,7 @@ import { statfs } from '@kit.CoreFileKit';
 
 ## statfs.getFreeSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getFreeSize(path: string): Promise<number>
 
@@ -77,7 +77,7 @@ statfs.getFreeSize(path).then((freeSize: number) => {
 
 ## statfs.getFreeSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getFreeSize(path: string, callback:AsyncCallback<number>): void
 
@@ -132,7 +132,7 @@ statfs.getFreeSize(path, (err: BusinessError, freeSize: number) => {
 
 ## statfs.getFreeSizeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getFreeSizeSync(path: string): number
 
@@ -186,7 +186,7 @@ console.info("Succeeded in getting free size: " + freeSize);
 
 ## statfs.getTotalSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getTotalSize(path: string): Promise<number>
 
@@ -244,7 +244,7 @@ statfs.getTotalSize(path).then((totalSize: number) => {
 
 ## statfs.getTotalSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getTotalSize(path: string, callback: AsyncCallback<number>): void
 
@@ -299,7 +299,7 @@ statfs.getTotalSize(path, (err: BusinessError, totalSize: number) => {
 
 ## statfs.getTotalSizeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getTotalSizeSync(path: string): number
 

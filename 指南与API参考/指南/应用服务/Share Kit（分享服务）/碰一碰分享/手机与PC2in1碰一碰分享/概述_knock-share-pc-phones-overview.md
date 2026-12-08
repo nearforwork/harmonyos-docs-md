@@ -6,16 +6,16 @@ Share Kit支持Phone和PC/2in1之间的碰一碰分享。利用PC/2in1设备的�
 
 **从6.1.0(23)版本开始，支持Phone与Tablet设备之间的碰一碰分享。支持机型的产品型号也可以参考[社区问答贴](https://developer.huawei.com/consumer/cn/forum/topic/0204230812498813456?fid=0104164651529951067)。**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/5UqBGfoYQ4qmkh9DKHlHzQ/zh-cn_image_0000002798152946.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=0146808DD2B96D9E05DB08C69412C407258560D3E67E3047E35E022F258B122C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/HALb94UBSBmLIOHaZk2pkQ/zh-cn_image_0000002801308376.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA68A9614B4084744184A0CA1466ACF6545623DC89B1D4AFDA5235C889C77FC6)
 
 ## 业务流程
 
 * PC/2in1设备作为数据接收端
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Mna51LYdS2yJxDBv_KMCjw/zh-cn_image_0000002797993030.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=F92E5C3CD9B29213435D576EB3A3C7E9D850A04CC1750ED16C165A9BFD3171B7)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/8X-XFgxaRPOOB3WXNipinQ/zh-cn_image_0000002801148448.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=330B129724558B03FB50BDD2CAFFAAC5C4E1E1C9132F8B1BF147EAEEBDA654E6)
 * PC/2in1设备作为数据发送端
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/Y4Ut5wm_RouqLu_GC9nHPg/zh-cn_image_0000002826632897.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=1488C3C86EE7253CF7BA232B9BE808723FB650CB6D4B1A72ED1BBBF6EBFFD3B4)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/LVreayR2RGq-Ob6h4Mk9OQ/zh-cn_image_0000002829708303.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=87E2F4CC0E30CA7F3FAE8FA7B156F23CC4683E9088DE041732DDE5CCC3B49472)
 
 ## 双向分享限制
 
@@ -35,21 +35,21 @@ Share Kit支持Phone和PC/2in1之间的碰一碰分享。利用PC/2in1设备的�
 
 * 仅支持直板手机或折叠手机直板态与PC/2in1屏幕碰一碰分享。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/GN433sWTQ4O4C7pbh1XM7g/zh-cn_image_0000002826512955.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=59EE91557632FC06482D2EC7CC87815C9F701CAE24B3C746E84C634237F7FC48)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/x8TnPMRMQda6amZ0Gc50xA/zh-cn_image_0000002829748245.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D04035EF92C561FAB87D7A6629E8821BF52A5458E165850CDA637979347952B)
 * 轻碰屏幕交互约束：
 
   * 手机与PC/2in1屏幕俯视夹角应≤5°。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/mfSHkJmfTwCRmDepA_CgyA/zh-cn_image_0000002798152960.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=667035880882855EF46C9271F2C9F4DC3998DBAE27E25243B516E609DC9588E9)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/0l0wSnqOQeGGjr-0uy85dA/zh-cn_image_0000002801308390.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=D423A61C7ECE50B02747F3E289B46026C7C24FF35E850567E30C34BAEE7E15B2)
   * 手机与PC/2in1屏幕侧视夹角应＞35°。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/CrSqQSmbRtelxZJUT_vmrQ/zh-cn_image_0000002797993032.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=0642ABC5151834BD6F609484236F3A128D240B82239CE929AFA4019C90720490)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/BqZUJDeMQx6xmdP_S7AIOA/zh-cn_image_0000002801148450.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB2B67C40353A2A64B2EBC3A1E085450CF0FFEEC6C41A47DAD3EE4856E08B85)
   * 手机与PC/2in1屏幕正视夹角应≤25°。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GHMbr63bSiSgjf42j4pzxQ/zh-cn_image_0000002826632899.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FB35E9F44746D6154E70C4671AF9DA8FB33A5B3F2FC2CCD009E3C3B6ABEF6F7)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/tLu21JzmSvKPEtGeA4I41Q/zh-cn_image_0000002829708305.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B60244F81AEC32968A1A20884A1A6C0BC1BC34EDE3C96803D424843DBC20E6C)
   * 手机不能超出PC/2in1设备屏幕。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/QFUehxhUT0mkGxzNmQwB2A/zh-cn_image_0000002826512957.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=8008164EF0ACFE685A1AE1793C137A660FA2659FAB246C609AC73D13EBD53B66)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/azzP7XrNRu6znM9fC95M2w/zh-cn_image_0000002829748247.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4675F0BF450380D00A89770EEFA74C5AB89A00366A5A876909BD76C53A74C86)
 * 支持官方手机保护壳，不支持过厚的手机外壳。
 
 ## 环境要求

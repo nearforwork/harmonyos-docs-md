@@ -1,6 +1,6 @@
 # OH_MediaAsset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_MediaAsset OH_MediaAsset
@@ -8,7 +8,7 @@ typedef struct OH_MediaAsset OH_MediaAsset
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义媒体资源对象。此结构体用于表示和操作多媒体文件资源，提供了对媒体文件基本属性和元数据的访问能力，以及封装文件资源属性的能力。
 

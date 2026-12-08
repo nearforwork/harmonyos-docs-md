@@ -1,6 +1,6 @@
 # ArkTS API错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 1001860000 用户取消当前操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,13 +30,13 @@ The operation was canceled by the user.
 
 ## 1001860001 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 根据实际错误原因的不同，系统会上报不同的错误信息，具体如下。
 
 ### IAP is not activated.
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -56,7 +56,7 @@ IAP Kit开关未开启。
 
 ### Device certifcate exception.
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -76,7 +76,7 @@ System internal error. Failure reason: Device certifcate exception.
 
 ## 1001860002 应用未被授权访问接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -102,13 +102,13 @@ The application is not authorized.
 
 ## 1001860003 无效的商品信息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 根据实际错误原因的不同，系统会上报不同的错误信息，具体如下。
 
 ### Product status is not online.
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -128,7 +128,7 @@ Invalid product information. Failure reason: Product status is not online.
 
 ### The product type or product id does not match.
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -148,7 +148,7 @@ Invalid product information. Failure reason: The product type or product id does
 
 ### The In-App Purchases Service is not activated.
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -168,7 +168,7 @@ IAP Kit开关未开启。
 
 ## 1001860004 接口访问过频
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Too frequent API calls.
 
 ## 1001860005 网络连接异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -208,7 +208,7 @@ Network connection error.
 
 ## 1001860007 商品所属的应用未在指定国家/地区上架
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -228,7 +228,7 @@ The app to which the product belongs is not released in a specified location.
 
 ## 1001860050 未登录华为账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -248,7 +248,7 @@ The HUAWEI ID is not signed in.
 
 ## 1001860051 由于已经拥有该商品，购买失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -272,7 +272,7 @@ Failed to purchase a product because the user already owns the product.
 
 ## 1001860052 由于未支付该商品，发货失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -296,7 +296,7 @@ The purchase cannot be finished because the user has not paid for it.
 
 ## 1001860053 此次购买已经完成发货，无需重复发货
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -316,7 +316,7 @@ The purchase has been finished and cannot be finished again.
 
 ## 1001860054 用户账号所在服务地不在IAP Kit支持结算的国家/地区中
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -336,7 +336,7 @@ The country or region of the signed-in HUAWEI ID does not support IAP.
 
 ## 1001860056 用户交易被拒绝
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -356,7 +356,7 @@ The user is not allowed to make purchase.
 
 ## 1001860057 当前应用不是debug签名的应用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -380,7 +380,7 @@ The app provision type is not debug.
 
 ## 1001860058 登录的华为账号不是配置的测试账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -400,7 +400,7 @@ The HUAWEI ID is not test account.
 
 ## 1001860059 无效的优惠ID
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -420,7 +420,7 @@ Invalid promotional offer id.
 
 ## 1001860060 无效的签名信息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -440,7 +440,7 @@ Invalid purchase signature.
 
 ## 1001860061 商品已退款或退款中
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -460,7 +460,7 @@ The purchase has been refunded or in refund.
 
 ## 1001860062 不允许退款
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -480,7 +480,7 @@ Refund is not allowed.
 
 ## 1001860064 登录的华为账号上找不到该笔订单
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -500,7 +500,7 @@ The purchase order is not found for the signed-in HUAWEI ID.
 
 ## 1001860065 不支持该操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

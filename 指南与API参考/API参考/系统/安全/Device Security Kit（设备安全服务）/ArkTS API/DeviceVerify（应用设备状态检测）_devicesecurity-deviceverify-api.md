@@ -1,6 +1,6 @@
 # DeviceVerify（应用设备状态检测）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.0(20)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块提供应用设备状态检测能力，对应用在某台设备上的使用状态进行管理和检测，用于判断应用是否在该设备上首次安装，或在该设备上用户是否已获取了优惠券等的状态检测，以支撑业务进行新用户营销活动。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { deviceCertificate } from '@kit.DeviceSecurityKit';
@@ -16,7 +16,7 @@ import { deviceCertificate } from '@kit.DeviceSecurityKit';
 
 ## deviceCertificate.getDeviceToken
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.0(20)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getDeviceToken(): Promise<string>
 

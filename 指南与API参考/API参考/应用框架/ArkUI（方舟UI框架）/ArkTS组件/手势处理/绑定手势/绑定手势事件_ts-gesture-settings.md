@@ -1,6 +1,6 @@
 # 绑定手势事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为组件绑定不同类型的手势事件，并设置事件的响应方法；支持普通手势绑定、父组件优先识别手势和父子组件同时触发手势，适用于组件交互响应、父子组件手势优先级控制以及多组件手势协同触发等场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## gesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gesture(gesture: GestureType, mask?: GestureMask): T
 
@@ -39,7 +39,7 @@ gesture(gesture: GestureType, mask?: GestureMask): T
 
 ## priorityGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 priorityGesture(gesture: GestureType, mask?: GestureMask): T
 
@@ -72,7 +72,7 @@ priorityGesture(gesture: GestureType, mask?: GestureMask): T
 
 ## parallelGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 parallelGesture(gesture: GestureType, mask?: GestureMask): T
 
@@ -100,7 +100,7 @@ parallelGesture(gesture: GestureType, mask?: GestureMask): T
 
 ## SourceType枚举说明^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义输入源对应的设备类型。
 
@@ -116,7 +116,7 @@ parallelGesture(gesture: GestureType, mask?: GestureMask): T
 
 ## SourceTool枚举说明^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义输入源对应的工具类型。
 
@@ -133,11 +133,11 @@ parallelGesture(gesture: GestureType, mask?: GestureMask): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（父组件优先识别手势和父子组件同时触发手势）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置priorityGesture和parallelGesture分别实现了父组件优先识别手势和父子组件同时触发手势。
 
@@ -195,11 +195,11 @@ struct GestureSettingsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/a9aQfo4fQuyWxCD-UZe7tQ/zh-cn_image_0000002797993510.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=5601C6CA12E05CFA1E773D95620513296A5232C91A051CF9B7EE4C433C301DF1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/o6KExOZ6RCODyjjKjC6irA/zh-cn_image_0000002801148926.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=419AD9488B0ABF178BA4329419B7B872FA8E0D730A8B63EA2E7CD8428B834E3B)
 
 ### 示例2（实时监测参与滑动手势的有效触点数量）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过读取fingerInfos实时监测参与滑动手势的有效触点数量。
 
@@ -268,5 +268,5 @@ struct PanGestureWithFingerCount {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/MxWkiQpWQeis910JlMgOUA/zh-cn_image_0000002826633381.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE83441B68B18497C38BC7B5A902DDB1DD54AF3D5DCCFB883B4EEC66D2A5713A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/zDDaWN3NSom11QEosOAI6Q/zh-cn_image_0000002829708781.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFB1D02505426886FF8ED6D8F09E1ABED50CC3E087BAAB496B0DBCF29157DF50)
 

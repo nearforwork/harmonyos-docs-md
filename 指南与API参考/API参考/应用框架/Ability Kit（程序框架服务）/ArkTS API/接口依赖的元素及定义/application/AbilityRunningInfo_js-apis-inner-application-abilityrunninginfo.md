@@ -1,6 +1,6 @@
 # AbilityRunningInfo
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AbilityRunningInfo是记录Ability运行信息和状态的数据结构，通过[getAbilityRunningInfos](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-abilitymanager#abilitymanagergetabilityrunninginfos14)方法获取。
 > 说明
@@ -9,7 +9,7 @@ AbilityRunningInfo是记录Ability运行信息和状态的数据结构，通过[
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { abilityManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { abilityManager } from '@kit.AbilityKit';
 
 ## AbilityRunningInfo
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 

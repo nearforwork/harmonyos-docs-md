@@ -1,6 +1,6 @@
 # @ohos.uri (URI字符串解析)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供URI字符串解析功能，支持URI各组成部分（协议、主机、端口、路径、查询参数和片段等）的提取与设置，以及URI编码/解码、比较判断、路径规范化和查询参数操作等能力。
 
@@ -13,7 +13,7 @@ URI遵循RFC3986规范标准，不支持非标准场景解析。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { uri } from '@kit.ArkTS';
@@ -21,13 +21,13 @@ import { uri } from '@kit.ArkTS';
 
 ## URI
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 构造一个URI对象，并提供URI比较、路径规范化、查询参数操作、路径段追加和URI类型判断等方法。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Utils.Lang
 
@@ -51,7 +51,7 @@ import { uri } from '@kit.ArkTS';
 
 ### 命名规则
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **命名形式：**
 
@@ -141,7 +141,7 @@ console.info('result:', uriObj7.checkIsAbsolute()); // result: true
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(uri: string)
 
@@ -178,7 +178,7 @@ new uri.URI('https://username:password@host:8080');
 
 ### toString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -203,7 +203,7 @@ let result1 = result.toString(); // https://username:password@host:8080/director
 
 ### equalsTo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equalsTo(other: URI): boolean
 
@@ -235,7 +235,7 @@ let result = uriInstance.equalsTo(uriInstance1); // true
 
 ### checkIsAbsolute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkIsAbsolute(): boolean
 
@@ -262,7 +262,7 @@ console.info(`${uriInstance1.checkIsAbsolute()}`); // false
 
 ### normalize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 normalize(): URI
 
@@ -304,7 +304,7 @@ console.info(uri2.path); // /../../patch/path2/path3
 
 ### checkRelative^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkRelative(): boolean
 
@@ -331,7 +331,7 @@ console.info(`${uriInstance1.checkRelative()}`); // true
 
 ### checkOpaque^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkOpaque(): boolean
 
@@ -358,7 +358,7 @@ console.info(`${uriInstance1.checkOpaque()}`); // true
 
 ### checkHierarchical^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkHierarchical(): boolean
 
@@ -385,7 +385,7 @@ console.info(`${uriInstance1.checkHierarchical()}`); // false
 
 ### getQueryValue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getQueryValue(key: string): string
 
@@ -421,7 +421,7 @@ console.info(uriInstance1.getQueryValue('abc')) // null
 
 ### addQueryValue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addQueryValue(key: string, value: string): URI
 
@@ -454,7 +454,7 @@ console.info(newRoute.toString()); // https://www.test.com?param1=hello%20world
 
 ### addSegment^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addSegment(pathSegment: string): URI
 
@@ -486,7 +486,7 @@ console.info(uriWithSegment.toString()); // http://www.test.com/my%20image.jpg
 
 ### addEncodedSegment^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addEncodedSegment(pathSegment: string): URI
 
@@ -518,7 +518,7 @@ console.info(uriWithEncodedSegment.toString()); // http://www.test.com/my%20imag
 
 ### getQueryNames^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getQueryNames(): string[]
 
@@ -544,7 +544,7 @@ console.info(paramNames.toString()); // param1,param2
 
 ### getQueryValues^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getQueryValues(key: string): string[]
 
@@ -578,7 +578,7 @@ console.info(JSON.stringify(uriInstance.getQueryValues('abc'))); // []
 
 ### getBooleanQueryValue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBooleanQueryValue(key: string, defaultValue: boolean): boolean
 
@@ -618,7 +618,7 @@ console.info(`${uriInstance4.getBooleanQueryValue('active', true)}`); // true
 
 ### clearQuery^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearQuery(): URI
 
@@ -643,7 +643,7 @@ console.info(uriInstance.clearQuery().toString()); // https://www.test.com
 
 ### getLastSegment^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastSegment(): string
 
@@ -668,7 +668,7 @@ console.info(uriInstance.getLastSegment()); // image.jpg
 
 ### getSegment^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSegment(): string[]
 
@@ -693,7 +693,7 @@ console.info(uriInstance.getSegment().toString()); // path,to,image.jpg
 
 ### createFromParts^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createFromParts(scheme: string, ssp: string, fragment: string): URI
 
@@ -726,7 +726,7 @@ console.info(uriInstance.toString()); // mailto:no%20body#top
 
 ### equals^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equals(other: URI): boolean
 

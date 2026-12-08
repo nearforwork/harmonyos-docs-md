@@ -99,7 +99,7 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对报错栈中的业务栈帧进行符号化，定位到具体源码位置。相关代码如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/avdwDQmyQL-LTpxf1X9G3g/zh-cn_image_0000002693765532.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=24886B0A5593E061CDAC8DBFDE8D7E59E987B0D8A243E8653E2F7C04FBF2BEF2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/7b9GcRH2Q8qqrH3Ln796hQ/zh-cn_image_0000002800526590.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF9B849CEEBA261C39B34991545524F814C7AE71662D562C7302AD0B130C3FA)
 
    报错栈定位到XsanTest.cpp:131行。结合源码确认，程序调用free(ptr)时触发invalid-free异常。
 
@@ -127,13 +127,13 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对分配栈和首次释放栈中的业务栈帧进行符号化，定位到对应的源码位置。相关代码如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ZwvqV_pdTsu-paf71gdSGw/zh-cn_image_0000002723405003.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=19C8F24757EACBE0CF6EDDAF0E8640ED94F2744764C86B6C28A03A45F9317FB6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/Vn7g5mrqQXedVxexb3rJMg/zh-cn_image_0000002829086463.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A0FD23067A98F64220C993A3DB1751DF718DD9BCD88A3B7666CB32410B07705)
 
    日志显示，重复释放的内存地址0x000400822a80，在相同线程23641中DoubleFree（XsanTest.cpp:128）申请，在相同线程23641中DoubleFree（XsanTest.cpp:130）第一次释放。日志中的异常地址0x000400822a80正好等于100字节内存区域[0x000400822a80, 0x000400822ae4)的起始地址，located 0 bytes inside表示释放操作使用的是该内存对象的首地址，与源码中申请和释放的内存对象一致。
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/wsOd617sTAeQHUesHMRGTA/zh-cn_image_0000002693605648.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=88034DE655C027545DF935B25C4D14541AD46CAF42FCF06CEE5DDDECCC7FA8F5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/fnDadFlCRpKE1HjwhGSIMw/zh-cn_image_0000002800686552.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF0657C29946F46DB812D849331EF29CECE7A11CB4AECEF9C7E5AA76748D6CD7)
    1. 定义函数内局部指针对象ptr，并申请100字节内存，地址赋值给ptr。
    2. 第一次释放ptr，释放后ptr指针未置为nullptr。
    3. 第二次释放ptr，此时ptr所指向的内存块已释放，触发异常。
@@ -214,7 +214,7 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对报错栈进行符号化，定位到对应的源码位置。相关代码如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/AflcKRU0TAKkgZb7BBGrGw/zh-cn_image_0000002723285081.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=46327316A9C03A041FB3CA439C17606048289E4288E92B081393F59F6119A8A7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/vo-N9GOTTjWpSFSPdVbGpg/zh-cn_image_0000002800526598.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED82BCF263F1DA1899299C57E2A36207944845FCA4962F55080F553EB5776C99)
 
    结合源码分析，程序在执行free(g_sharedPtr)时触发异常。此时g_sharedPtr虽然不为nullptr，但其指向的堆内存已经在此前流程中被释放。
 
@@ -244,13 +244,13 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对分配栈和首次释放栈进行符号化，定位到对应的源码位置。相关代码如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/59OHmjJ6QnK0OQmbnbQDkA/zh-cn_image_0000002693765534.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CD59762968695C3D2F61A2A2057F02C1A1BE3D04D5D88107E3B9150B59F44AF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/EL8iBGq7SZaqv8-gUmcTfQ/zh-cn_image_0000002800686546.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD736602F6F859C803FFA3C5F73D76BD1D3735E6A7C00518545E8E28464A0326)
 
    日志显示，线程12312在sanitizer.cpp:210的DoubleFreeShared函数中申请了100字节内存，并将地址同时保存到局部指针ptr和全局指针g_sharedPtr。代码在215行通过ptr首次释放内存，但未同步更新g_sharedPtr，后续流程再次通过g_sharedPtr释放同一块内存，最终触发重复释放异常。日志中的异常地址0x0004007e0b80正好等于100字节内存区域[0x0004007e0b80,0x0004007e0be4)的起始地址，located 0 bytes inside表示释放操作使用的是该内存对象的首地址，与源码中申请和释放的内存对象一致。
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/nqdJgNojSn2uVH53yFRbgw/zh-cn_image_0000002723405037.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE1704FA180CB9552CBD7800518FFAAB8FEF6E9E616F801F11B55F1DAE23072)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/TDwuAvnJQripvAjEAQVV1g/zh-cn_image_0000002800686550.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=263F6D3B8445E826B52DC92CD720B69659EC8D0C77E395196BB437D2630E351C)
    1. 申请100字节堆内存，并将地址赋值给局部指针ptr。
    2. 将ptr保存的地址赋值给全局指针g_sharedPtr，此时两个指针指向同一块内存。
    3. 通过free(ptr)首次释放该内存，g_sharedPtr仍保存原地址。
@@ -351,7 +351,7 @@
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析工具或其他类似工具，对报错栈中的业务栈帧进行符号化，定位到具体源码位置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Q4V6_ydwSUWGom-BrMQaUw/zh-cn_image_0000002693605716.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=59280292E3AB87F2CA11E22217748996F394158B8B652345E6BEEB12E4998C0D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/zduCnfSHRrmDC1j4RmdHfg/zh-cn_image_0000002829206405.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=C20FEDDB2F000FC02571573A6B302C6FE76BD23F4EB71CE8C8EECD5A9C1F3BA1)
 
    报错栈定位到sanitizer.cpp:185。结合源码确认，程序在该行第二次调用free(ptr)时触发ASan double-free异常。
 
@@ -380,13 +380,13 @@
 
    通过llvm-addr2line（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）等工具对分配栈和首次释放栈中的业务栈帧进行符号化，定位到对应的源码位置。相关代码如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/GxEGWsYHRhaXVp3_LVgZbA/zh-cn_image_0000002723285185.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1F918490D6DC6AA0DBDC7B24814DFD3A7BE4BF5372576A27463C9FAAD084B3A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/5Z2Dmz6FSMibmpj0ucavyg/zh-cn_image_0000002829086467.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=C227305957D35DE2DBF90FE496F26E6343CD797ABADF4CE0CF8D5EF0CBD73180)
 
    日志显示，地址为0x0060dbf47d00、大小为100字节的堆内存在sanitizer.cpp:182申请，并在sanitizer.cpp:184首次释放。随后代码在sanitizer.cpp:185 再次通过同一指针释放该内存，最终触发重复释放异常。
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/hj4z1gTvRZij9EN2mVjqOQ/zh-cn_image_0000002693765672.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA75C5FF722BEF25DF5906B938104AD9DA1D0935753CE4864E13A200E444B6F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/RLGNts-1Sky3zeFPZjg9KA/zh-cn_image_0000002829086465.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CE3A97F61B60F551A8001FF7F6027EA817697FFD40C67564BFAC6723B5C201D)
    1. 定义函数内局部指针对象ptr，并申请100字节内存，地址赋值给ptr。
    2. 第一次释放ptr，释放后ptr指针未置为nullptr。
    3. 第二次释放ptr，此时ptr所指向的内存块已释放，触发异常。
@@ -470,7 +470,7 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对报错栈进行符号化，定位到对应的源码位置。相关代码如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/LhlVKHh_T4KynmlMX2Z-1Q/zh-cn_image_0000002723405179.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F7A1E01DBEDA81FCA13A2E13BD49DC9BFA68C2C902E6659FF870EA5061B91BB)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/yu4QuztLQeaQ39iyeBcCLg/zh-cn_image_0000002800686548.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D4D2C27B12A5B457F6B321CA4A70A2B9D00EE17C98080DFDF3033C521395AF0)
 
    结合源码确认，程序在该行第二次调用free(p)时触发GWP-ASan的Double Free错误。
 
@@ -495,13 +495,13 @@
 
    通过llvm-addr2line工具（参考：[C++堆栈解析流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-exception-stack-parsing-principle#section1735713501344)中对于llvm-addr2line的使用）、DevEco Studio自带的堆栈跟踪分析等类似工具，对分配栈和首次释放栈进行符号化，定位到对应的源码位置。相关代码如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/0YceSD_8TOabyeaB_cnwBw/zh-cn_image_0000002693605852.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB09D999B209ED1C93260745D1FA4EC72949EFC4CC0B64C5A4A6ADB2036A205A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/GesDW5BtTI2lOrAjBQexxg/zh-cn_image_0000002829206411.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4955479245DB34D3317FF8F48C243AB122051056FCE0AE981994206EC65827E)
 
    日志显示，线程28195在sanitizer.cpp:233申请了64字节堆内存，地址为0x5bfb35f000。该内存命中GWP-ASan采样后，在sanitizer.cpp:237首次释放，随后在sanitizer.cpp:238再次释放，最终触发重复释放错误。
 
 4. 分析控制流路径，如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/mq3XdDInSXisEpIbk3BmiA/zh-cn_image_0000002723285319.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF10D6C60770B513B61E4C9C8A4B47C3FBF192E94CFCB7D8F7B2F1A2C2226C07)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/hTXH9zsjRMuxbMMtyF2GoA/zh-cn_image_0000002829086469.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CE0F38C34FFAEE1D7D562E104CD2530BD98B285F04B37CB87F0994EBB3AF5EF)
    1. 定义函数内局部指针对象ptr，并申请64字节内存，地址赋值给ptr。
    2. 第一次释放ptr，释放后ptr指针未置为nullptr。
    3. 第二次释放ptr，此时ptr所指向的内存块已释放，触发异常。

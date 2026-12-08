@@ -1,6 +1,6 @@
 # FoldSplitContainer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FoldSplitContainer分栏布局，实现折叠屏二分栏、三分栏在展开态（设备完全展开状态）、悬停态（设备半折叠状态）以及折叠态（设备完全折叠状态）的区域控制。适用于折叠屏应用的响应式布局适配场景，可帮助开发者实现多屏状态下的智能分栏布局，提升用户体验。折叠状态详情可参考[display.FoldStatus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#foldstatus10)。
 > 说明
@@ -15,7 +15,7 @@ FoldSplitContainer分栏布局，实现折叠屏二分栏、三分栏在展开�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { FoldSplitContainer } from '@kit.ArkUI';
@@ -23,13 +23,13 @@ import { FoldSplitContainer } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## FoldSplitContainer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FoldSplitContainer({primary: Callback<void>, secondary: Callback<void>, extra?: Callback<void>, expandedLayoutOptions: ExpandedRegionLayoutOptions, hoverModeLayoutOptions: HoverModeRegionLayoutOptions, foldedLayoutOptions: FoldedRegionLayoutOptions, animationOptions?: AnimateParam | null, onHoverStatusChange?: OnHoverStatusChangeHandler})
 
@@ -54,7 +54,7 @@ FoldSplitContainer({primary: Callback<void>, secondary: Callback<void>, extra?: 
 
 ## ExpandedRegionLayoutOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 展开态布局信息。
 
@@ -71,7 +71,7 @@ FoldSplitContainer({primary: Callback<void>, secondary: Callback<void>, extra?: 
 
 ## HoverModeRegionLayoutOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 悬停态布局信息。
 
@@ -92,7 +92,7 @@ FoldSplitContainer({primary: Callback<void>, secondary: Callback<void>, extra?: 
 
 ## FoldedRegionLayoutOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 折叠态布局信息。
 
@@ -106,7 +106,7 @@ FoldSplitContainer({primary: Callback<void>, secondary: Callback<void>, extra?: 
 
 ## OnHoverStatusChangeHandler
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnHoverStatusChangeHandler = (status: HoverModeStatus) => void
 
@@ -124,7 +124,7 @@ type OnHoverStatusChangeHandler = (status: HoverModeStatus) => void
 
 ## HoverModeStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备或应用的折叠、悬停、旋转、窗口状态信息。
 
@@ -141,7 +141,7 @@ type OnHoverStatusChangeHandler = (status: HoverModeStatus) => void
 
 ## ExtraRegionPosition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扩展区域位置信息。
 
@@ -156,7 +156,7 @@ type OnHoverStatusChangeHandler = (status: HoverModeStatus) => void
 
 ## PresetSplitRatio
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 区域比例。
 
@@ -172,11 +172,11 @@ type OnHoverStatusChangeHandler = (status: HoverModeStatus) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置二分栏）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了折叠屏二分栏在展开态、悬停态以及折叠态的区域控制。
 
@@ -227,11 +227,11 @@ struct TwoColumns {
 
 |折叠态|展开态|悬停态|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/LvpAZdzdQXaSNGh0uHGXvw/zh-cn_image_0000002826514021.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=022A31867367E7824526604FB2CFC02972BD63087625EB53819E57D2C06A3FFC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vZ8xaOeoRuC7sgaxoieGaQ/zh-cn_image_0000002798154022.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB7776E3BF7DE38A9E0379353C5E42CABAA07E9DAB3460642B3AB008E56CC3A8)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/t0BTzd83T_i2uGlht6g4UA/zh-cn_image_0000002797994092.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=96F025576432335AB260588B8DB81A680B88056672C1248B57A470D19C69E15C)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/cgR4CjBKR0-T7dYyN62nJA/zh-cn_image_0000002829749303.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=72CA4FD6E387214B2AC3492EFBBC704B6CEC689F054E39F4163F17FD514B1E41)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/qGuD_fwFRp6R1zmlqNLrRQ/zh-cn_image_0000002801309450.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A098EBB54866252D22891D681B1E2C3521B5498A215EB2664DF97E90D6378D)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Y06_9_0BT3eQ_CKvxjPNAQ/zh-cn_image_0000002801149506.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF3AD611972F8457EA77E477648C5DBCDFD4E03008B9EB9C058CB5A481BDFC3F)|
 
 ### 示例2（设置三分栏）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了折叠屏三分栏在展开态、悬停态以及折叠态的区域控制。
 
@@ -296,11 +296,11 @@ struct ThreeColumns {
 
 |折叠态|展开态|悬停态|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ADbEdeYlSgCDEw0zHQI4LA/zh-cn_image_0000002826633959.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAC2B9BB074939D0CA47462EBA0E63DF29146B6AC6BECA0CB7A5681F897A8BC1)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/XF7j_wTpTCem0Hd3dLwjnA/zh-cn_image_0000002826514023.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=86AA854429D0B968A6F6C4BD8F1D9F2D069383D543BD01728FC5087DD35553D3)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/VYnl80rNReyw_Ydb3XrhPA/zh-cn_image_0000002798154024.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=2049F4A8775AC694CB552086BF016F8C20D86058674A7CF6A2C8330DC09C215D)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Vhe2g9qTRrKrQ65VP7IeVw/zh-cn_image_0000002829709361.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0210031D5622EB22A94B9386F63D63C6A4CC36B4F8FC7E9ACC71C255C5985E3C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/QA_P81owQj23hZzlchxpKg/zh-cn_image_0000002829749305.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B74DB596253A722A2DA841F7B81CA9DE70DDE78DE71F0DF76ED0DC9B8F766C0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/9IhNx_PuRTSZ1z_Zspu5EA/zh-cn_image_0000002801309452.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C1FD0F97A4515861FCEE74CB13A3537AEC52898F4E57B405316723FB66E3149)|
 
 ### 示例3（展示FoldSplitContainer折叠态、悬停态、展开态下的配置行为）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[ExpandedRegionLayoutOptions](#expandedregionlayoutoptions)、[HoverModeRegionLayoutOptions](#hovermoderegionlayoutoptions)和[FoldedRegionLayoutOptions](#foldedregionlayoutoptions)分别配置折叠屏的展开态、悬停态和折叠态布局信息。示例提供交互式配置界面，用户可在各区域实时调整布局参数：主要区域（MajorRegion）用于配置折叠态参数，次要区域（MinorRegion）用于配置悬停态参数，扩展区域（ExtraRegion）用于配置展开态参数。这些区域使用封装的区域组件Region实现，其中RadioOptions为封装的切换单选框组件，SwitchOption为封装的切换开关组件。示意图展示了不同参数配置下的多种布局效果。
 
@@ -701,7 +701,7 @@ struct Index {
 
 |折叠态|展开态|悬停态|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/SeLB3kCNRZ6aEkZk-LnEFw/zh-cn_image_0000002797994094.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=099374145E7734447DD177E864C0BE15C75F0E44252A438A7CC57D95C3BA1BAC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/nAFWAMsMRx-YtkdgWsJrew/zh-cn_image_0000002826633961.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D97C539C341419ACB40165101C8D674573238DBCE13139D2802989F84A676A0)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/A-6HYFIaQJqlygCqo_T9EQ/zh-cn_image_0000002826514025.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=955E1E8CDCC2BDED39459C933B759E1B86A60AF429DEC2CBF28179CCC8DF3F5E)|
-|-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/k5fAZayLR3Se7nxzNFfX3g/zh-cn_image_0000002798154026.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=4260BE09E5A2E74DD202C4C94E87780018F902AF803FD1F97B0B2CEC79D7D549)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/1_oM5NfoRjmJ3trVq27iMQ/zh-cn_image_0000002797994096.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=632ABA6B9207CAE31250BB69B53FFA458A07E1BA214535C2430CF09574E91F78)|
-|-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/DNpFOTm9Sl2db47xPTQP9w/zh-cn_image_0000002826633963.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=65260B9A4B674094602F448B84E5DF51477AFB03564776A15D946746D062666A)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/pv37Yl6iSeG6RuFEqgFuYA/zh-cn_image_0000002826514027.png?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F2AC08B06E6997234AEEADD8EF0210B555D99862351E265DC08E2E0E6F311FC)|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/MnJh9ldGQIqNXz485-YYLg/zh-cn_image_0000002801149508.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=56D42ADEAAE2AB2A2163E30F56F93DA65805959E1DE2D3859C7147A35515DC32)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/wvgQ3-AFSiKs7xjxbVxUvQ/zh-cn_image_0000002829709363.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3175E63DB184DDE42DC6B04E3A7C5E20B00123095B642E787D37B058E548FF5F)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/hzF-nCr5Sc6p8al7pWa2dA/zh-cn_image_0000002829749307.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=547A0624314994CCF6CB6455699DB0541BB58DC00F5BB1C9AC66D1934DB473A0)|
+|-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/-wtQjq0tTSi07E85mBk6HA/zh-cn_image_0000002801309454.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=40CBA6A385B59C1F25950ACFEF66260AA868585C4BCC6113DD347801F615773C)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/NY7iHp7KQxKWcSaQtuw0Ng/zh-cn_image_0000002801149510.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5719332BE9C5C4EE1F7F55B55614BBD85CBB5FCC92528298511FB79B992F0A9)|
+|-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/yNnVKeyfTiquaMiu2sQoOw/zh-cn_image_0000002829709365.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=903AC4E2D6C06A27A6EADD77A0EF65222CB5E84D9B77B29A17FE3E0576904788)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/XJBpP7dHSLWo6h0QaWCqfw/zh-cn_image_0000002829749309.png?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=962947DF82A4BB83E924EBAB065C2C8A8BD588F2A320A84F411900CB51B7869E)|
 

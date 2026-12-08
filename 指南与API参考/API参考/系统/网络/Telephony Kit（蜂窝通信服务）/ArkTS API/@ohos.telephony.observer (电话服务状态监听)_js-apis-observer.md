@@ -1,6 +1,6 @@
 # @ohos.telephony.observer (电话服务状态监听)
 
-> phone 23+ | 2in1 26.0.0+ | tablet 23+ | tv 26.0.0+ | wearable 23+ | lite_wearable 26.0.0+
+> phone 23+ | 2in1 26.0.0+ | tablet 23+ | tv 26.0.0+ | car 26.0.1+ | wearable 23+ | lite_wearable 26.0.0+
 
 本模块提供订阅管理功能，可以订阅/取消订阅的事件包括：网络状态变化、信号状态变化、通话状态变化、蜂窝数据链路连接状态、蜂窝数据业务的上下行数据流状态、SIM状态变化。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```ts
 import { observer } from '@kit.TelephonyKit';
@@ -1281,7 +1281,7 @@ observer.offCCallStateChange();
 
 ## observer.onCommunicationStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+ | lite_wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+ | lite_wearable 26.0.0+
 
 onCommunicationStateChange(callback: Callback<boolean>, options?:ObserverOptions): void
 
@@ -1331,7 +1331,7 @@ try {
 
 ## observer.offCommunicationStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+ | lite_wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+ | lite_wearable 26.0.0+
 
 offCommunicationStateChange(callback: Callback<boolean>, options?:ObserverOptions): void
 
@@ -1464,7 +1464,7 @@ SIM卡类型和状态。
 
 ## observer.onVoIPStateChange
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
 
 onVoIPStateChange(callback: Callback<VoIPCallStateInfo>): void
 
@@ -1513,7 +1513,7 @@ try {
 
 ## observer.offVoIPStateChange
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
 
 offVoIPStateChange(callback?: Callback<VoIPCallStateInfo>): void
 
@@ -1569,7 +1569,7 @@ try {
 
 ## VoIPCallStateInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
 
 VoIP呼叫状态信息。
 
@@ -1587,7 +1587,7 @@ VoIP呼叫状态信息。
 
 ## VoIPCallType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
 
 VoIP呼叫类型的枚举。
 
@@ -1602,7 +1602,7 @@ VoIP呼叫类型的枚举。
 
 ## VoIPCallState
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
 
 VoIP通话状态。
 

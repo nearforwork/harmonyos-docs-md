@@ -1,6 +1,6 @@
 # AtomicServiceSearch
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AtomicServiceSearch为开发者提供满足定制化需求的功能，内容包括默认显示的搜索区、可自定义的选择区和功能区（最多两个）。
 > 说明
@@ -9,7 +9,7 @@ AtomicServiceSearch为开发者提供满足定制化需求的功能，内容包�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AtomicServiceSearch } from '@kit.ArkUI';
@@ -17,7 +17,7 @@ import { AtomicServiceSearch } from '@kit.ArkUI';
 
 ## AtomicServiceSearch
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```ts
 AtomicServiceSearch({
@@ -49,7 +49,7 @@ AtomicServiceSearch({
 
 ## SelectParams
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AtomicServiceSearch中"选择区"的可选属性。
 
@@ -83,7 +83,7 @@ AtomicServiceSearch中"选择区"的可选属性。
 
 ## SearchParams
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AtomicServiceSearch中"搜索区"的可选属性。
 
@@ -137,7 +137,7 @@ AtomicServiceSearch中"搜索区"的可选属性。
 
 ## OperationParams
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AtomicServiceSearch中"功能区"的初始化参数。
 
@@ -152,7 +152,7 @@ AtomicServiceSearch中"功能区"的初始化参数。
 
 ## InputFilterParams
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 搜索框过滤设置项。
 
@@ -167,7 +167,7 @@ AtomicServiceSearch中"功能区"的初始化参数。
 
 ## SearchButtonParams
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 搜索框末尾搜索按钮设置项。
 
@@ -182,7 +182,7 @@ AtomicServiceSearch中"功能区"的初始化参数。
 
 ## MenuAlignParams
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下拉按钮与下拉菜单间的对齐方式设置项。
 
@@ -197,7 +197,7 @@ AtomicServiceSearch中"功能区"的初始化参数。
 
 ## OnSelectCallback
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnSelectCallback = (index: number, selectValue: string) => void
 
@@ -216,7 +216,7 @@ type OnSelectCallback = (index: number, selectValue: string) => void
 
 ## OnPasteCallback
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnPasteCallback = (pasteValue: string, event: PasteEvent) => void
 
@@ -235,7 +235,7 @@ type OnPasteCallback = (pasteValue: string, event: PasteEvent) => void
 
 ## OnTextSelectionChangeCallback
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnTextSelectionChangeCallback = (selectionStart: number, selectionEnd: number) => void
 
@@ -254,7 +254,7 @@ type OnTextSelectionChangeCallback = (selectionStart: number, selectionEnd: numb
 
 ## OnContentScrollCallback
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnContentScrollCallback = (totalOffsetX: number, totalOffsetY: number) => void
 
@@ -273,11 +273,11 @@ type OnContentScrollCallback = (totalOffsetX: number, totalOffsetY: number) => v
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（AtomicServiceSearch添加选择区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过select参数为AtomicServiceSearch组件添加左侧选择区。
 
@@ -327,11 +327,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bxQwchy1StKU44HI2w8k1Q/zh-cn_image_0000002798153974.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=E45E0C5FFED0B7C6C1C630C3D15AC4C3BF6E6DB01A7DC440B81B27379D134F82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/duUGF2FuTxGaW7NLS9DZKw/zh-cn_image_0000002801309402.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BB45B3A0C23A7DC3FEE156B01D50965659C239523C3865A5E37A5F18890427B)
 
 ### 示例2（AtomicServiceSearch添加功能位）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过operation参数为AtomicServiceSearch组件添加右侧功能位。
 
@@ -376,11 +376,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/sGmGc35AReCgfKg7FHRCUA/zh-cn_image_0000002797994042.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=590C900961BA4DF4D198EE3A61ED707E70799D83D4C471334EB2D07E17D0A72E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/oTbrWzdIReuOnMvRJBsSNg/zh-cn_image_0000002801149458.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=832DB9B5E977003A60E5EC9FE1895BED74C4D76AB8DD1D221FBD788265AA192E)
 
 ### 示例3（AtomicServiceSearch添加选择区及功能位）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例中为AtomicServiceSearch组件同时添加左侧选择区和右侧功能位。
 
@@ -444,11 +444,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/tH3QQiZlRGe1uqmgLp46Lg/zh-cn_image_0000002826633911.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=09D553B89B3DA8A4FEDA61F94A9A5F1BF60374C434F4A703C24773A87CA15FFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/Fc-M5wDSR1Kq-WfZpdBauw/zh-cn_image_0000002829709311.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=7FFBF2CE75E57B511A74BD9C9139A0C3ADDCFE8433D13AA79C33CB3F43053C1B)
 
 ### 示例4（search回调事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过onWillInsert、onDidInsert、onWillDelete、onDidDelete接口实现了插入和删除的功能。
 
@@ -577,11 +577,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/j3bkbRH4SmK0JwtxRQy5Og/zh-cn_image_0000002826513975.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E06B32FC6F39E4ED76C23E0AA2244FDD5B03319748E916717D59B52B267C11D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/RKi5eFWDTomj9QSINNzVVA/zh-cn_image_0000002829749257.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFEC96DCD48C378264E183F0FC99FB5B36D8620A3AB6F701767B6636C8621892)
 
 ### 示例5（AtomicServiceSearch修改样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过search、select、value、placeholder参数实现了AtomicServiceSearch组件样式的自定义。
 
@@ -700,11 +700,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/sVA07AlGQuK14NH5LrGDQA/zh-cn_image_0000002798153976.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=78E8CE2DF222E39651C6FF39C680DAF0A04C84E5D10840F4A0E231EA570AA037)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/K2NIl5uRRIK5jezFgxcwuQ/zh-cn_image_0000002801309404.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4058EBFF2D9C27C8899FDB4A459C594F61B1B263C96574E085D940AC20802CFC)
 
 ### 示例6（通过controller实现光标位置的设置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过controller参数实现了光标位置的设置、选择指定区域中的内容及关闭编辑状态的功能。
 
@@ -750,11 +750,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Z-UpIqe4R_uaC4yG1lhb-A/zh-cn_image_0000002797994044.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9A9CC51E3891E148AC09ABD00EFFA89B8F01137F49F306A463C19C882B250BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/AfaHeAexQ-KphNgJRf-tJw/zh-cn_image_0000002801149460.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B8172AE95D62CA2E77A6B794FA55A669F705E9E060ACC77EC01A205FBC6C68B)
 
 ### 示例7（设置输入法回车键类型）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过enterKeyType属性实现了动态切换输入法回车键的效果。
 
@@ -791,11 +791,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/ZBRdozFETGi6e7H0G74DJw/zh-cn_image_0000002826633913.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEF9614A4E6D43F55D84A599EC173F49C6E1FE1E7D80F87357A1844713CB64C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/GCboYyunSIu0Hoay0GIc_Q/zh-cn_image_0000002829709313.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4708BEBEEDD062FF716060E6855F37219BAE87518C30F09C1165F80B757D65C8)
 
 ### 示例8（设置文字特性效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过fontFeature属性实现了文本在不同文字特性下的展示效果。
 
@@ -845,11 +845,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/oVfXzcx9Tv6g00_aWmHUwQ/zh-cn_image_0000002826513977.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3EF0E094E4A2D588DF1D547B918937885E245479FB6B623889D4C4B6BAA257B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/3GtMKIEUSrmH1kfn-UB07g/zh-cn_image_0000002829749259.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA70310B4377D66F530FBF4F56F90A272755132E66D29563419517D14B1B42E2)
 
 ### 示例9（设置文本自适应）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过minFontSize、maxFontSize属性展示了文本自适应字号的效果。
 
@@ -883,11 +883,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/s70hm39MRvC7AI-mKCIkgQ/zh-cn_image_0000002798153978.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC42713457B8ED45177593829B0482D3445E13691706E670EBB6E1496BD1680B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/GqW6iMEbTpu_nNQAaRbhoA/zh-cn_image_0000002801309406.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=795BBCE9A9075865E4F195EA31C599652570E07C0D3DDBF1C7951D0C941DC1D6)
 
 ### 示例10（文本扩展自定义菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过editMenuOptions接口实现了文本设置自定义菜单扩展项的文本内容、图标以及回调的功能。
 
@@ -954,11 +954,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/0DQON5ZtR5-JBDIFlGQGhA/zh-cn_image_0000002797994046.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=967476E4952920BD5B65AB4E9797C670DEECF58CCEBDCFB0471552F339F1FF41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/-KezKX9HTNSlmN8dYpsMAw/zh-cn_image_0000002801149462.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=564423E16549E04729C2FD69F3B1A4959C859EB53E7D00BFB86580BABC487012)
 
 ### 示例11（设置文本水平对齐/光标样式/选中背景色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过textAlign、caretStyle、selectedBackgroundColor属性展示如何设置文本的水平对齐、光标样式和选中背景色。
 
@@ -993,11 +993,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/JbWHgYdPSCWbMr8OEeSD2A/zh-cn_image_0000002826633915.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=53C9574FC43CE30EC45703CA84E377CF6C17D4B386353FC8788159C1917D83BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/oSMa3-NBQmCP_zaU9ptD9w/zh-cn_image_0000002829709315.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2CEEA053E477510CD0D3D66856A43C9733E4DA7ED63188FED0F86EFC5EB1D17)
 
 ### 示例12（对输入的文本进行过滤）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过inputFilter属性展示如何对输入的文本进行内容的过滤，以限制输入内容。
 
@@ -1034,5 +1034,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/v6RWpz3rQlS7k0qtmNzo7g/zh-cn_image_0000002826513979.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EA4260D963A9F93F5E03739FDC96DFF8DC626B749E47753DAE7DA45C044A6D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/g1-qQe0wS-2MQtjrIz8EWg/zh-cn_image_0000002829749261.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADCF5FB5C4D5C0D9A1ECE383B6751B05C63924CC872D7DA250ED1BAE08E31AFF)
 

@@ -1,6 +1,6 @@
 # @ohos.hiviewdfx.FaultLogExtensionAbility (故障延迟通知)
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 本模块实现故障的延迟通知功能。
 
@@ -16,13 +16,13 @@
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为保障系统安全性和稳定性，防止FaultLogExtensionAbility滥用系统资源，系统对其能力进行管控，不支持部分模块的引用，详情请参考[附录](#附录)。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { FaultLogExtensionAbility } from '@kit.PerformanceAnalysisKit';
@@ -30,7 +30,7 @@ import { FaultLogExtensionAbility } from '@kit.PerformanceAnalysisKit';
 
 ## FaultLogExtensionAbility
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 应用接入故障延迟通知需要通过FaultLogExtensionAbility实现，开发者可以在[onFaultReportReady](#onfaultreportready)中订阅并处理故障事件。
 > 注意
@@ -41,7 +41,7 @@ import { FaultLogExtensionAbility } from '@kit.PerformanceAnalysisKit';
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.HiviewDFX.Hiview.FaultLogger
 
@@ -51,7 +51,7 @@ import { FaultLogExtensionAbility } from '@kit.PerformanceAnalysisKit';
 
 ### onConnect
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 onConnect(): void
 
@@ -73,7 +73,7 @@ export default class MyFaultLogExtension extends FaultLogExtensionAbility {
 
 ### onDisconnect
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 onDisconnect(): void
 
@@ -95,7 +95,7 @@ export default class MyFaultLogExtension extends FaultLogExtensionAbility {
 
 ### onFaultReportReady
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 onFaultReportReady(): void
 
@@ -130,7 +130,7 @@ export default class MyFaultLogExtension extends FaultLogExtensionAbility {
 
 ## 附录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 FaultLogExtensionAbility不支持以下模块的引用。
 

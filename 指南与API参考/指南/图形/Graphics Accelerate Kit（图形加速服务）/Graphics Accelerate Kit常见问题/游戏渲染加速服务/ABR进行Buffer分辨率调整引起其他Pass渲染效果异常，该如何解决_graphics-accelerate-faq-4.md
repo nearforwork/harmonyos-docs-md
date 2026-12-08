@@ -4,7 +4,7 @@
 
 以团结引擎URP管线为例，ABR对DrawOpaqueObjects绑定的Buffer进行分辨率调整时会引起SSAO shadow效果异常。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/R0zC_CW0Qve5f3pn3FmJXA/zh-cn_image_0000002798152470.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E70566C306B7E12A762378E40B3DD1767CEF1AEBDD79CA25DD702C0F0C183D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/8HJBLCMLQji2PXJRNT2GgQ/zh-cn_image_0000002801307900.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F893C9EC282469D4188CA04879B8C2DE8F169AD277C2D55095F12058F210504)
 
 **原因分析**
 
@@ -18,7 +18,7 @@
 
     在URP资产中勾选"After Opaque"：
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/Z7uY94MLQDO0Gqva6nBMeA/zh-cn_image_0000002797992540.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCEDD1041537E63B37FDF08B74EBC956300C812274A72366B09B0491F9516281)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/do7whEdwTPKBsGTbJgqimA/zh-cn_image_0000002801147958.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF415EFD09133FB082328E9D6DA77E0F7E899742A115DAF924F8BCD9E9A663E)
   * **方案2**：获取实时的ABR Buffer分辨率因子，并根据Buffer分辨率因子对相关渲染数据进行同步调整。
 
     SSAO的shader会根据scaledScreenParams参数进行计算，该变量与渲染分辨率相关，在集成ABR后，scaledScreenParams需要根据实时的ABR Buffer分辨率因子调整。

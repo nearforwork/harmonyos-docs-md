@@ -1,10 +1,10 @@
 # NetworkBoost
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 提供网络质量与网络连接迁移相关接口。
 
@@ -18,11 +18,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 文件
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------|:--------------------------------|
@@ -32,7 +32,7 @@
 
 ### 结构体
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------|
@@ -54,7 +54,7 @@
 
 ### 宏定义
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:------------------------------------------------|:------------------------|
@@ -67,7 +67,7 @@
 
 ### 类型定义
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------|
@@ -99,7 +99,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------|
@@ -121,7 +121,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------|
@@ -144,11 +144,11 @@
 
 ## 宏定义说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### NB_BPS
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```C
 #define NB_BPS 1
@@ -162,7 +162,7 @@
 
 ### NB_GBPS
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```c
 #define NB_GBPS 1000000000
@@ -176,7 +176,7 @@
 
 ### NB_KBPS
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```c
 #define NB_KBPS 1000
@@ -190,7 +190,7 @@
 
 ### NB_MBPS
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```c
 #define NB_MBPS   1000000
@@ -204,7 +204,7 @@
 
 ### NB_TBPS
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```c
 #define NB_TBPS 1000000000000
@@ -218,7 +218,7 @@
 
 ### NETBOOST_MAX_PATH_NUM
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```c
 #define NETBOOST_MAX_PATH_NUM 4
@@ -232,11 +232,11 @@
 
 ## 类型定义说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### HMS_NetworkBoost_HandoverCallback
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef struct HMS_NetworkBoost_HandoverCallback HMS_NetworkBoost_HandoverCallback
@@ -250,7 +250,7 @@ typedef struct HMS_NetworkBoost_HandoverCallback HMS_NetworkBoost_HandoverCallba
 
 ### HMS_NetworkBoost_NetQosChange
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef void(* HMS_NetworkBoost_NetQosChange) (NetworkBoost_NetworkQosArray *networkQosArray)
@@ -270,7 +270,7 @@ typedef void(* HMS_NetworkBoost_NetQosChange) (NetworkBoost_NetworkQosArray *net
 
 ### HMS_NetworkBoost_NetSceneChange
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef void(* HMS_NetworkBoost_NetSceneChange) (NetworkBoost_NetworkScene *networkScene)
@@ -290,7 +290,7 @@ typedef void(* HMS_NetworkBoost_NetSceneChange) (NetworkBoost_NetworkScene *netw
 
 ### HMS_NetworkBoost_OnHandoverComplete
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef void(* HMS_NetworkBoost_OnHandoverComplete) (NetworkBoost_HandoverComplete *handoverComplete)
@@ -310,7 +310,7 @@ typedef void(* HMS_NetworkBoost_OnHandoverComplete) (NetworkBoost_HandoverComple
 
 ### HMS_NetworkBoost_OnHandoverStart
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef void(* HMS_NetworkBoost_OnHandoverStart) (NetworkBoost_HandoverStart *handoverStart)
@@ -330,7 +330,7 @@ typedef void(* HMS_NetworkBoost_OnHandoverStart) (NetworkBoost_HandoverStart *ha
 
 ### HMS_NetworkBoost_OnMultiPathRequestResult
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 typedef void (*HMS_NetworkBoost_OnMultiPathRequestResult)(NetworkBoost_MultiPathRequestResult* result)
@@ -350,7 +350,7 @@ typedef void (*HMS_NetworkBoost_OnMultiPathRequestResult)(NetworkBoost_MultiPath
 
 ### HMS_NetworkBoost_OnMultiPathStateChange
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 typedef void (*HMS_NetworkBoost_OnMultiPathStateChange)(NetworkBoost_MultiPathStateChange* multiPathState)
@@ -370,7 +370,7 @@ typedef void (*HMS_NetworkBoost_OnMultiPathStateChange)(NetworkBoost_MultiPathSt
 
 ### HMS_NetworkBoost_OnMultiPathRecommendation
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 typedef void (*HMS_NetworkBoost_OnMultiPathRecommendation)(NetworkBoost_MultiPathRecommendation* recommendation)
@@ -390,7 +390,7 @@ typedef void (*HMS_NetworkBoost_OnMultiPathRecommendation)(NetworkBoost_MultiPat
 
 ### NetworkBoost_DataSpeedAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef struct NetworkBoost_DataSpeedAction NetworkBoost_DataSpeedAction
@@ -404,7 +404,7 @@ typedef struct NetworkBoost_DataSpeedAction NetworkBoost_DataSpeedAction
 
 ### NetworkBoost_DataSpeedSimpleAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef enum NetworkBoost_DataSpeedSimpleAction NetworkBoost_DataSpeedSimpleAction
@@ -418,7 +418,7 @@ typedef enum NetworkBoost_DataSpeedSimpleAction NetworkBoost_DataSpeedSimpleActi
 
 ### NetworkBoost_ErrorResult
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef enum NetworkBoost_ErrorResult NetworkBoost_ErrorResult
@@ -432,7 +432,7 @@ typedef enum NetworkBoost_ErrorResult NetworkBoost_ErrorResult
 
 ### NetworkBoost_HandoverComplete
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef struct NetworkBoost_HandoverComplete NetworkBoost_HandoverComplete
@@ -446,7 +446,7 @@ typedef struct NetworkBoost_HandoverComplete NetworkBoost_HandoverComplete
 
 ### NetworkBoost_HandoverMode
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef enum NetworkBoost_HandoverMode NetworkBoost_HandoverMode
@@ -460,7 +460,7 @@ typedef enum NetworkBoost_HandoverMode NetworkBoost_HandoverMode
 
 ### NetworkBoost_HandoverStart
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef struct NetworkBoost_HandoverStart NetworkBoost_HandoverStart
@@ -474,7 +474,7 @@ typedef struct NetworkBoost_HandoverStart NetworkBoost_HandoverStart
 
 ### NetworkBoost_NetHandle
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef struct NetworkBoost_NetHandle NetworkBoost_NetHandle
@@ -488,7 +488,7 @@ typedef struct NetworkBoost_NetHandle NetworkBoost_NetHandle
 
 ### NetworkBoost_NetworkQos
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef struct NetworkBoost_NetworkQos NetworkBoost_NetworkQos
@@ -502,7 +502,7 @@ typedef struct NetworkBoost_NetworkQos NetworkBoost_NetworkQos
 
 ### NetworkBoost_NetworkQosArray
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef struct NetworkBoost_NetworkQosArray NetworkBoost_NetworkQosArray
@@ -516,7 +516,7 @@ typedef struct NetworkBoost_NetworkQosArray NetworkBoost_NetworkQosArray
 
 ### NetworkBoost_NetworkScene
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef struct NetworkBoost_NetworkScene NetworkBoost_NetworkScene
@@ -530,7 +530,7 @@ typedef struct NetworkBoost_NetworkScene NetworkBoost_NetworkScene
 
 ### NetworkBoost_PathType
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef enum NetworkBoost_PathType NetworkBoost_PathType
@@ -544,7 +544,7 @@ typedef enum NetworkBoost_PathType NetworkBoost_PathType
 
 ### NetworkBoost_QoeType
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef enum NetworkBoost_QoeType NetworkBoost_QoeType
@@ -558,7 +558,7 @@ typedef enum NetworkBoost_QoeType NetworkBoost_QoeType
 
 ### NetworkBoost_RecommendedAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef enum NetworkBoost_RecommendedAction NetworkBoost_RecommendedAction
@@ -572,7 +572,7 @@ typedef enum NetworkBoost_RecommendedAction NetworkBoost_RecommendedAction
 
 ### NetworkBoost_ReEstAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef enum NetworkBoost_ReEstAction NetworkBoost_ReEstAction
@@ -586,7 +586,7 @@ typedef enum NetworkBoost_ReEstAction NetworkBoost_ReEstAction
 
 ### NetworkBoost_Scene
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef enum NetworkBoost_Scene NetworkBoost_Scene
@@ -600,7 +600,7 @@ typedef enum NetworkBoost_Scene NetworkBoost_Scene
 
 ### NetworkBoost_ServiceType
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef enum NetworkBoost_ServiceType NetworkBoost_ServiceType
@@ -614,7 +614,7 @@ typedef enum NetworkBoost_ServiceType NetworkBoost_ServiceType
 
 ### NetworkBoost_WeakSignalPrediction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 typedef struct NetworkBoost_WeakSignalPrediction NetworkBoost_WeakSignalPrediction
@@ -628,11 +628,11 @@ typedef struct NetworkBoost_WeakSignalPrediction NetworkBoost_WeakSignalPredicti
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### NetworkBoost_DataSpeedSimpleAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_DataSpeedSimpleAction
@@ -653,7 +653,7 @@ enum NetworkBoost_DataSpeedSimpleAction
 
 ### NetworkBoost_ErrorResult
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_ErrorResult
@@ -674,7 +674,7 @@ enum NetworkBoost_ErrorResult
 
 ### NetworkBoost_HandoverMode
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_HandoverMode
@@ -693,7 +693,7 @@ enum NetworkBoost_HandoverMode
 
 ### NetworkBoost_PathType
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_PathType
@@ -714,7 +714,7 @@ enum NetworkBoost_PathType
 
 ### NetworkBoost_QoeType
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_QoeType
@@ -739,7 +739,7 @@ enum NetworkBoost_QoeType
 
 ### NetworkBoost_RecommendedAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_RecommendedAction
@@ -761,7 +761,7 @@ enum NetworkBoost_RecommendedAction
 
 ### NetworkBoost_ReEstAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_ReEstAction
@@ -783,7 +783,7 @@ enum NetworkBoost_ReEstAction
 
 ### NetworkBoost_Scene
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_Scene
@@ -804,7 +804,7 @@ enum NetworkBoost_Scene
 
 ### NetworkBoost_ServiceType
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_ServiceType
@@ -845,7 +845,7 @@ enum NetworkBoost_ServiceType
 
 ### NetworkBoost_PathState
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_PathState
@@ -865,7 +865,7 @@ enum NetworkBoost_PathState
 
 ### NetworkBoost_MultiPathChangeCause
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_MultiPathChangeCause
@@ -895,7 +895,7 @@ enum NetworkBoost_MultiPathChangeCause
 
 ### NetworkBoost_MultiPathErrorResult
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_MultiPathErrorResult
@@ -916,7 +916,7 @@ enum NetworkBoost_MultiPathErrorResult
 
 ### NetworkBoost_MultiPathState
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_MultiPathState
@@ -937,7 +937,7 @@ enum NetworkBoost_MultiPathState
 
 ### NetworkBoost_MultiPathAction
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_MultiPathAction
@@ -956,7 +956,7 @@ enum NetworkBoost_MultiPathAction
 
 ### NetworkBoost_SceneEvent
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 enum NetworkBoost_SceneEvent
@@ -976,11 +976,11 @@ enum NetworkBoost_SceneEvent
 
 ## 函数说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### HMS_NetworkBoost_RegisterHandoverChangeCallback()
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_RegisterHandoverChangeCallback (HMS_NetworkBoost_HandoverCallback * callback, uint32_t * callbackId )
@@ -1021,7 +1021,7 @@ ohos.permission.GET_NETWORK_INFO
 
 ### HMS_NetworkBoost_RegisterNetQosCallback()
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_RegisterNetQosCallback (HMS_NetworkBoost_NetQosChange callback, uint32_t * callbackId )
@@ -1062,7 +1062,7 @@ ohos.permission.GET_NETWORK_INFO
 
 ### HMS_NetworkBoost_RegisterNetSceneCallback()
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_RegisterNetSceneCallback (HMS_NetworkBoost_NetSceneChange callback, uint32_t * callbackId )
@@ -1103,7 +1103,7 @@ ohos.permission.GET_NETWORK_INFO
 
 ### HMS_NetworkBoost_ReportQoe()
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_ReportQoe (NetworkBoost_ServiceType serviceType, NetworkBoost_QoeType qoeType )
@@ -1142,7 +1142,7 @@ ohos.permission.GET_NETWORK_INFO
 
 ### HMS_NetworkBoost_SetHandoverMode()
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_SetHandoverMode (NetworkBoost_HandoverMode mode)
@@ -1180,7 +1180,7 @@ ohos.permission.GET_NETWORK_INFO
 
 ### HMS_NetworkBoost_UnregisterHandoverChangeCallback()
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_UnregisterHandoverChangeCallback (uint32_t callbackId)
@@ -1218,7 +1218,7 @@ ohos.permission.GET_NETWORK_INFO
 
 ### HMS_NetworkBoost_UnregisterNetQosCallback()
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_UnregisterNetQosCallback (uint32_t callbackId)
@@ -1256,7 +1256,7 @@ ohos.permission.GET_NETWORK_INFO
 
 ### HMS_NetworkBoost_UnregisterNetSceneCallback()
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_UnregisterNetSceneCallback (uint32_t callbackId)
@@ -1294,7 +1294,7 @@ ohos.permission.GET_NETWORK_INFO
 
 ### HMS_NetworkBoost_GetMultiPathQuotaStats()
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_GetMultiPathQuotaStats(NetworkBoost_MultiPathQuota* quota)
@@ -1330,7 +1330,7 @@ ohos.permission.LINKTURBO
 
 ### HMS_NetworkBoost_RequestMultiPath()
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_RequestMultiPath(HMS_NetworkBoost_OnMultiPathRequestResult result)
@@ -1386,7 +1386,7 @@ ohos.permission.LINKTURBO
 
 ### HMS_NetworkBoost_ReleaseMultiPath()
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_ReleaseMultiPath()
@@ -1418,7 +1418,7 @@ ohos.permission.LINKTURBO
 
 ### HMS_NetworkBoost_RegisterMultiPathStateChangeCallback()
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_RegisterMultiPathStateChangeCallback(HMS_NetworkBoost_OnMultiPathStateChange callback, uint32_t* callbackId)
@@ -1455,7 +1455,7 @@ ohos.permission.LINKTURBO
 
 ### HMS_NetworkBoost_UnregisterMultiPathStateChangeCallback()
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_UnregisterMultiPathStateChangeCallback(uint32_t callbackId)
@@ -1489,7 +1489,7 @@ ohos.permission.LINKTURBO
 
 ### HMS_NetworkBoost_RegisterMultiPathRecommendationCallback()
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_RegisterMultiPathRecommendationCallback(HMS_NetworkBoost_OnMultiPathRecommendation callback, uint32_t* callbackId)
@@ -1526,7 +1526,7 @@ ohos.permission.LINKTURBO
 
 ### HMS_NetworkBoost_UnregisterMultiPathRecommendationCallback()
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_UnregisterMultiPathRecommendationCallback(uint32_t callbackId)
@@ -1560,7 +1560,7 @@ ohos.permission.LINKTURBO
 
 ### HMS_NetworkBoost_SetSceneDesc()
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 int32_t HMS_NetworkBoost_SetSceneDesc(NetworkBoost_SceneDesc sceneDesc)

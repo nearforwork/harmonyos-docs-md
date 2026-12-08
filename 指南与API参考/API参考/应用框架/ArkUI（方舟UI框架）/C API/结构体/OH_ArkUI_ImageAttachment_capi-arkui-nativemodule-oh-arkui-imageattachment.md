@@ -1,6 +1,6 @@
 # OH_ArkUI_ImageAttachment
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_ImageAttachment OH_ArkUI_ImageAttachment
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_ImageAttachment OH_ArkUI_ImageAttachment
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义图片对象，用于在属性字符串中嵌入图片内容。图片作为属性字符串的组成部分，通过设置图片源及样式属性后，可附加到属性字符串中实现图文混排。
 

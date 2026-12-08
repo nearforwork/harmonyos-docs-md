@@ -1,6 +1,6 @@
 # @ohos.data.UdmfComponents (内容卡片)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 针对[ContentForm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-uniformdatastruct#contentform14)标准数据结构的内容卡片，支持设置标题（必选）、描述、应用图标、应用名称、跳转链接、内容图片。用户点击卡片时，执行传入的回调事件函数，若设置的跳转链接不为空，则跳转到指定的页面。
 
@@ -18,7 +18,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```js
 import { ContentFormCard, FormType } from '@kit.ArkData';
@@ -26,13 +26,13 @@ import { ContentFormCard, FormType } from '@kit.ArkData';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ContentFormCard
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 ContentFormCard({contentFormData: uniformDataStruct.ContentForm, formType: FormType, formWidth?: number, formHeight?: number, handleOnClick?: Function})
 
@@ -52,7 +52,7 @@ ContentFormCard({contentFormData: uniformDataStruct.ContentForm, formType: FormT
 
 ## FormType
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 内容卡片类型枚举，提供了大、中、小三种尺寸。
 
@@ -66,7 +66,7 @@ ContentFormCard({contentFormData: uniformDataStruct.ContentForm, formType: FormT
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 // 导入所需模块
@@ -141,9 +141,9 @@ struct Index {
 
 ## 效果呈现
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 本例效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/qoapsFhsTYGIXlT5Il_GpQ/zh-cn_image_0000002798153216.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F4D701FFE96517749992AA4CB4BD2A83250F76265B1D6052184CC6D9D701170)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/7uA_oaVDR56VV3oI0Vtc-A/zh-cn_image_0000002801308646.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AC2C40399B9010E5E0B9CF47B0C726E3181DE546FF43543080267E80FBDE7CC)
 

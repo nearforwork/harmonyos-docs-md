@@ -1,6 +1,6 @@
 # OH_Drawing_Bitmap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_Bitmap OH_Drawing_Bitmap
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_Bitmap OH_Drawing_Bitmap
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义为位图，位图是一块内存，内存中包含了描述一张图片的像素数据。
 

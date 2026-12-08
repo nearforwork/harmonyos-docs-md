@@ -1,10 +1,10 @@
 # 查询对账单
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 开发者可以通过该接口完成对账单离线表单文件的下载。
 > 说明
@@ -17,13 +17,13 @@
 
 ## 使用场景
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 为方便开发者快速完成交易对账，可通过该接口获取华为支付商户对账单离线文件下载链接。
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS GET
 
@@ -39,7 +39,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -56,7 +56,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 GET /v1/bill/trade-bill/downloadInfo?billDate=20221010 HTTP/1.1
@@ -66,7 +66,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151520201971407","time":
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -87,7 +87,7 @@ PayMercAuth: {"callerId":"10132120***","traceId":"202305151520201971407","time":
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK
@@ -115,7 +115,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请查看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)。
 
@@ -127,7 +127,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 下载文件示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```java
 RestTemplate restTemplate = new RestTemplate(new HttpComponentsClientHttpRequestFactory(HttpClients.createSystem()));
@@ -144,7 +144,7 @@ if (responseEntity.getStatusCode() == HttpStatus.OK) {
 
 ## 对账单文件说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |字段名|是否必选|描述|示例值|
 |:-------|:---|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------|

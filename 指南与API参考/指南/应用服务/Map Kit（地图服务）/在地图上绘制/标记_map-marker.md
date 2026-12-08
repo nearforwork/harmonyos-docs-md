@@ -14,7 +14,7 @@ Marker有默认风格，同时也支持自定义。由于内容丰富，以下�
 
 6.1.1(24)开始，支持监听Marker长按事件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/Entl2dSKSJia_-0fEmp0kQ/zh-cn_image_0000002826512777.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A41ED9F684A28AD9E073DCCA379A56396B65248F67DA7DCF56FC0C9B05E19D64 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/h3V6mmgpRbe_uln2m_N_BQ/zh-cn_image_0000002829748067.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=512EF0FCF0A9F1AE6F6B657EF7CDFC052C8479355758F596DCA75DD12AE40A68 "单击放大")
 
 ## 接口说明
 
@@ -106,7 +106,7 @@ Marker有默认风格，同时也支持自定义。由于内容丰富，以下�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/eYM8tRX3RPuwhk8e6pKvaQ/zh-cn_image_0000002798152782.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEDA5EE07478CA3CC52835099D431BB8581368FEBC5293879B941B8A0E954538 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/GuTujKcZQWyy61eXX27MJw/zh-cn_image_0000002801308212.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=25BE2FF502DF2CAD51BA2D4B159873E7C26C6072E21300D76E5119572C518ED7 "单击放大")
 3. 在添加标记之后，修改已经设置的标记属性。
 
    ```typescript
@@ -141,7 +141,7 @@ let markerOptions: mapCommon.MarkerOptions = {
 this.marker = await this.mapController.addMarker(markerOptions);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/T4YCEFf4RUSicTdlzv2p5A/zh-cn_image_0000002797992854.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7258B1FBC9CE2536E4FD6E119A0BE7683C6E753387AE3913114A9E89B02F552C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/wVmLkYyDSde9VCHoj3xDkQ/zh-cn_image_0000002801148272.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9D820EF5E0546FC9400B157DD24BEB726671AF994EBF593711EE0C611B74444 "单击放大")
 
 ### 控制Marker文字显隐
 
@@ -182,11 +182,11 @@ console.info(`isAnnotationVisible is: ` + isAnnotationVisible);
 
 **图1** 隐藏Marker文字之前
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/UjMIoKWmRjKf6wUuUL6HOg/zh-cn_image_0000002826632721.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=05EA2024160B3002696A750748779F22F043EE1DBBC3249E8A821FB9A55E949F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/2bhdeVtHTQGenAKWmLdR8g/zh-cn_image_0000002829708127.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2D9116FE483D59D59CEE82EE6FFD737B335108209F9330290018BFDDB4DCE45 "单击放大")
 
 **图2** 隐藏Marker文字之后
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/eIFQoidHR3GJGSwLybVLxQ/zh-cn_image_0000002826512779.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7873C13FB320FAB3EA3DC3D2B008B12EF0B1A46FDB179E3E7FDDA10D0E58D5E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/b9KtbMUuSAODAmmd3flTvQ/zh-cn_image_0000002829748069.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7F471F356FBDBD0859B0E5585AF5B71F1CDBF9875B06D36778B5D6DD88E88DF "单击放大")
 
 ### 碰撞检测
 
@@ -223,7 +223,7 @@ let markerOptions: mapCommon.MarkerOptions = {
 this.marker = await this.mapController.addMarker(markerOptions);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/gaIujEodQrWwmG4dNqnTkw/zh-cn_image_0000002798152784.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9BA1798E2DBDAC0C160159DA04B9EA028C50D2CFDB200B10B136BA1EB548A0A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/PWGrIZDKSuKNQHylJ50EVg/zh-cn_image_0000002801308214.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=A586845FF5C7B459F972D30665A678D1F0BFF403A33DCC265214252DCE87085B "单击放大")
 
 ### 设置监听标记点击事件
 
@@ -301,7 +301,7 @@ this.marker.setInfoWindowAnchor(1, 1);
 this.marker.setInfoWindowVisible(true);
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/gpxQODY8RxG2cFWIa85_Pg/zh-cn_image_0000002797992856.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7856272D82408D36EE040967CAF625DFC79EECC1BDBA08FFA3DDD9D572431322 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/P9vudLKuTdKBeuxaFHEqkQ/zh-cn_image_0000002801148274.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=885FFA98686E3F423B2AE9C6940E341EA98143664E6AFB8C7BF839B460CBC198 "单击放大")
 
 ### 自定义信息窗
 
@@ -388,7 +388,7 @@ struct MapMarkerDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/jQJ7CSlUT46_tMbLceL2Tw/zh-cn_image_0000002826632723.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C23819EAE92EF14A998DA17674454D7E23BF5646D9D84EF62EF8E82BD57F3C2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/KfulxklSRRunSulySlEA4g/zh-cn_image_0000002829708129.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2C8449C00273E73FA86154445EBAB3A0DCEEEA85185FAF00D7F24C3B944A1D6 "单击放大")
 
 ### 标记动画
 
@@ -490,7 +490,7 @@ struct MapMarkerDemo {
 
 展示效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/hju5okJtSqGed-zFcvS89A/zh-cn_image_0000002826512781.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E272AFF9C03F58E10DBE3CC929088AF3564111145C124E7408E8BAA737C501E1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/sr7sV_LcRuegPvl1NkjXJw/zh-cn_image_0000002829748071.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B963D8F9E73209C50464253E09B1C712C76B15621106C50395A16F036C9F13 "单击放大")
 
 ### 图片动画播放
 
@@ -597,7 +597,7 @@ struct MapMarkerDemo {
 
 展示效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/NXX55VYJRHyCQBqmVGC-vA/zh-cn_image_0000002798152786.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=D082EF3AB820092DBD3B315BD96921C0EA7E08E5B16C763D5E7F62E912CE1970 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/r5lSsyRtRFuNfnfs6di4hA/zh-cn_image_0000002801308216.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB7141B6AA9778D0E1DF665EA822639B5265D8F491888B11A924182D16BCF543 "单击放大")
 
 ### 自定义组件实现marker图标
 
@@ -673,5 +673,5 @@ struct MapMarkerDemo {
 
 展示效果如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/7JiXpcvhRSiJgrbirjLPsg/zh-cn_image_0000002797992858.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=86B97E97F69A474D77892145213E39BC2639DF241A9F23A675E5D9997877EEAB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/f8PYFnARRLK3RABNaVHCWA/zh-cn_image_0000002801148276.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=D723EBA3C986BFF345BC8FCFBFEEE1ECCC98C2A5AC498F68A232B30C43066482 "单击放大")
 

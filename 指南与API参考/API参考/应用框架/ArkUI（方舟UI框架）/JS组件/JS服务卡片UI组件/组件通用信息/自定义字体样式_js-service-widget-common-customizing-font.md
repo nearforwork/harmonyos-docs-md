@@ -1,6 +1,6 @@
 # 自定义字体样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 @font-face用于定义字体样式。应用可以在style中定义@font-face来指定相应的字体名和字体资源，然后在font-family样式中引用该字体。
 
@@ -13,7 +13,7 @@
 
 ## 定义font-face
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```css
 @font-face {
@@ -34,7 +34,7 @@
 
 ## 使用@font-face
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 可以在style中定义@font-face，然后在font-family样式中指定该@font-face的名称，从而应用@font-face定义的字体。示例如下：
 

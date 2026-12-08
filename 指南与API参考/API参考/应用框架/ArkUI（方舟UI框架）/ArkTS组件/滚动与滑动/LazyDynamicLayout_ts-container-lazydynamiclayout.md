@@ -1,6 +1,6 @@
 # LazyDynamicLayout
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 该组件用于实现支持懒加载的动态布局容器，支持开发者自定义布局算法。适用于在可滚动组件中展示大量子组件的场景，通过按需加载和布局可视区域内的子组件，减少首帧渲染时间和内存开销。
 
@@ -21,13 +21,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 LazyDynamicLayout(algorithm: LazyLayoutAlgorithm)
 
@@ -49,7 +49,7 @@ LazyDynamicLayout(algorithm: LazyLayoutAlgorithm)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 > 说明
@@ -58,13 +58,13 @@ LazyDynamicLayout(algorithm: LazyLayoutAlgorithm)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ### onVisibleIndexesChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onVisibleIndexesChange(callback: [Callback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#callback12)<number[]> | undefined)
 
@@ -86,11 +86,11 @@ onVisibleIndexesChange(callback: [Callback](https://developer.huawei.com/consume
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（实现懒加载自定义布局）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)和LazyDynamicLayout组件实现自定义的懒加载列表布局，并通过[onVisibleIndexesChange](#onvisibleindexeschange)在可视区域发生变化时回调索引。
 
@@ -450,5 +450,5 @@ export class MyDataSource<T> extends BasicDataSource<T> {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/v3fWELwBSMeoZIDWhGrBAA/zh-cn_image_0000002826633463.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=A433614F220D9AC5A87F09C38D8D597A5AB54D9BC887AC45E5E6455810989BCF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/I91enVl4RV2B7_nm_sePFg/zh-cn_image_0000002829708863.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=019DC12320CC075C87FFB9E6B2034A823A94347F06BA6E7CFC2D90A098E6C5A4)
 

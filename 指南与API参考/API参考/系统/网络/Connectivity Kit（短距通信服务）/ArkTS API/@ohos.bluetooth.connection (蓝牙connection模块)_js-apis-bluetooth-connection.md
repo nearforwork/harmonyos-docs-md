@@ -1,6 +1,6 @@
 # @ohos.bluetooth.connection (蓝牙connection模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connection模块提供了蓝牙设备的配对、连接、状态查询、设备扫描发现、扫描模式设置、电量信息获取及事件订阅等能力，适用于需要在应用中实现蓝牙设备发现、配对、连接和信息查询的场景。
 > 说明
@@ -9,7 +9,7 @@ connection模块提供了蓝牙设备的配对、连接、状态查询、设备�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { connection } from '@kit.ConnectivityKit';
@@ -17,7 +17,7 @@ import { connection } from '@kit.ConnectivityKit';
 
 ## ProfileConnectionState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProfileConnectionState = constant.ProfileConnectionState
 
@@ -33,7 +33,7 @@ type ProfileConnectionState = constant.ProfileConnectionState
 
 ## ProfileId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProfileId = constant.ProfileId
 
@@ -49,7 +49,7 @@ type ProfileId = constant.ProfileId
 
 ## ProfileUuids^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProfileUuids = constant.ProfileUuids
 
@@ -65,7 +65,7 @@ type ProfileUuids = constant.ProfileUuids
 
 ## MajorClass
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type MajorClass = constant.MajorClass
 
@@ -81,7 +81,7 @@ type MajorClass = constant.MajorClass
 
 ## MajorMinorClass
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type MajorMinorClass = constant.MajorMinorClass
 
@@ -97,7 +97,7 @@ type MajorMinorClass = constant.MajorMinorClass
 
 ## BluetoothAddress^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 type BluetoothAddress = common.BluetoothAddress
 
@@ -113,7 +113,7 @@ type BluetoothAddress = common.BluetoothAddress
 
 ## connection.pairDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pairDevice(deviceId: string, callback: AsyncCallback<void>): void
 
@@ -166,7 +166,7 @@ try {
 
 ## connection.pairDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pairDevice(deviceId: string): Promise<void>
 
@@ -227,7 +227,7 @@ try {
 
 ## connection.pairDevice^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 pairDevice(deviceId: BluetoothAddress): Promise<void>
 
@@ -289,7 +289,7 @@ try {
 
 ## connection.getRemoteDeviceName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteDeviceName(deviceId: string): string
 
@@ -343,7 +343,7 @@ try {
 
 ## connection.getRemoteDeviceName^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteDeviceName(deviceId: string, alias?: boolean): string
 
@@ -398,7 +398,7 @@ try {
 
 ## connection.getRemoteDeviceClass
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteDeviceClass(deviceId: string): DeviceClass
 
@@ -453,7 +453,7 @@ try {
 
 ## connection.getRemoteDeviceTransport^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getRemoteDeviceTransport(deviceId: string): BluetoothTransport
 
@@ -501,7 +501,7 @@ try {
 
 ## connection.getRemoteProfileUuids^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteProfileUuids(deviceId: string, callback: AsyncCallback<Array<ProfileUuids>>): void
 
@@ -551,7 +551,7 @@ try {
 
 ## connection.getRemoteProfileUuids^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteProfileUuids(deviceId: string): Promise<Array<ProfileUuids>>
 
@@ -608,7 +608,7 @@ try {
 
 ## connection.getLocalName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalName(): string
 
@@ -650,7 +650,7 @@ try {
 
 ## connection.getPairedDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPairedDevices(): Array<string>
 
@@ -695,7 +695,7 @@ try {
 
 ## connection.getPairState^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPairState(deviceId: string): BondState
 
@@ -750,7 +750,7 @@ try {
 
 ## connection.getProfileConnectionState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProfileConnectionState(profileId?: ProfileId): ProfileConnectionState
 
@@ -802,7 +802,7 @@ try {
 
 ## connection.setDevicePairingConfirmation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDevicePairingConfirmation(deviceId: string, accept: boolean): void
 
@@ -854,7 +854,7 @@ try {
 
 ## connection.setDevicePinCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDevicePinCode(deviceId: string, code: string, callback: AsyncCallback<void>): void
 
@@ -903,7 +903,7 @@ try {
 
 ## connection.setDevicePinCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDevicePinCode(deviceId: string, code: string): Promise<void>
 
@@ -960,7 +960,7 @@ try {
 
 ## connection.setLocalName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setLocalName(name: string): void
 
@@ -1007,7 +1007,7 @@ try {
 
 ## connection.setBluetoothScanMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBluetoothScanMode(mode: ScanMode, duration: number): void
 
@@ -1053,7 +1053,7 @@ try {
 
 ## connection.getBluetoothScanMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBluetoothScanMode(): ScanMode
 
@@ -1096,7 +1096,7 @@ try {
 
 ## connection.startBluetoothDiscovery
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBluetoothDiscovery(): void
 
@@ -1147,7 +1147,7 @@ try {
 
 ## connection.stopBluetoothDiscovery
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopBluetoothDiscovery(): void
 
@@ -1192,7 +1192,7 @@ try {
 
 ## connection.isBluetoothDiscovering^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBluetoothDiscovering(): boolean
 
@@ -1236,7 +1236,7 @@ try {
 
 ## connection.setRemoteDeviceName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRemoteDeviceName(deviceId: string, name: string): Promise<void>
 
@@ -1295,7 +1295,7 @@ try {
 
 ## connection.getRemoteDeviceBatteryInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteDeviceBatteryInfo(deviceId: string): Promise<BatteryInfo>
 
@@ -1349,7 +1349,7 @@ try {
 
 ## connection.on('batteryChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'batteryChange', callback: Callback<BatteryInfo>): void
 
@@ -1393,7 +1393,7 @@ try {
 
 ## connection.off('batteryChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'batteryChange', callback?: Callback<BatteryInfo>): void
 
@@ -1438,7 +1438,7 @@ try {
 
 ## connection.on('bluetoothDeviceFind')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): void
 
@@ -1492,7 +1492,7 @@ try {
 
 ## connection.off('bluetoothDeviceFind')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'bluetoothDeviceFind', callback?: Callback<Array<string>>): void
 
@@ -1540,7 +1540,7 @@ try {
 
 ## connection.on('bondStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'bondStateChange', callback: Callback<BondStateParam>): void
 
@@ -1586,7 +1586,7 @@ try {
 
 ## connection.off('bondStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'bondStateChange', callback?: Callback<BondStateParam>): void
 
@@ -1633,7 +1633,7 @@ try {
 
 ## connection.on('pinRequired')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void
 
@@ -1679,7 +1679,7 @@ try {
 
 ## connection.off('pinRequired')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'pinRequired', callback?: Callback<PinRequiredParam>): void
 
@@ -1726,7 +1726,7 @@ try {
 
 ## connection.on('discoveryResult')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'discoveryResult', callback: Callback<Array<DiscoveryResult>>): void
 
@@ -1776,7 +1776,7 @@ try {
 
 ## connection.off('discoveryResult')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'discoveryResult', callback?: Callback<Array<DiscoveryResult>>): void
 
@@ -1822,7 +1822,7 @@ try {
 
 ## connection.onScanModeChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onScanModeChange(callback: Callback<ScanMode>): void
 
@@ -1865,7 +1865,7 @@ try {
 
 ## connection.offScanModeChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offScanModeChange(callback?: Callback<ScanMode>): void
 
@@ -1908,7 +1908,7 @@ try {
 
 ## connection.getLastConnectionTime^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastConnectionTime(deviceId: string): Promise<number>
 
@@ -1960,7 +1960,7 @@ try {
 
 ## connection.connectAllowedProfiles^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connectAllowedProfiles(deviceId: string, callback: AsyncCallback<void>): void
 
@@ -2017,7 +2017,7 @@ try {
 
 ## connection.connectAllowedProfiles^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connectAllowedProfiles(deviceId: string): Promise<void>
 
@@ -2077,7 +2077,7 @@ try {
 
 ## connection.disconnectAllowedProfiles
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 disconnectAllowedProfiles(deviceId: string): Promise<void>
 
@@ -2137,7 +2137,7 @@ try {
 
 ## connection.getVirtualAddressByHash^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getVirtualAddressByHash(algorithmType: HashAlgorithmType, hashValue: string): string
 
@@ -2193,7 +2193,7 @@ try {
 
 ## connection.onAclStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onAclStateChange(callback: Callback<AclStateResult>): void
 
@@ -2238,7 +2238,7 @@ try {
 
 ## connection.offAclStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offAclStateChange(callback?: Callback<AclStateResult>): void
 
@@ -2283,7 +2283,7 @@ try {
 
 ## BondStateParam
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述配对状态结果的参数结构。
 
@@ -2300,7 +2300,7 @@ try {
 
 ## PinRequiredParam
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述配对请求的参数结构。
 
@@ -2315,7 +2315,7 @@ try {
 
 ## DeviceClass
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述蓝牙设备的类型。
 
@@ -2331,7 +2331,7 @@ try {
 
 ## BatteryInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述设备的电量信息。
 
@@ -2353,7 +2353,7 @@ try {
 
 ## BluetoothTransport
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，表示设备传输类型。
 
@@ -2370,7 +2370,7 @@ try {
 
 ## ScanMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，表示扫描模式。该模式决定设备是否可被发现或可被连接。
 
@@ -2389,7 +2389,7 @@ try {
 
 ## BondState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，配对状态。
 
@@ -2407,7 +2407,7 @@ try {
 
 ## UnbondCause^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，配对失败原因。
 
@@ -2425,7 +2425,7 @@ try {
 
 ## DeviceChargeState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，表示设备当前的充电状态。
 
@@ -2442,7 +2442,7 @@ try {
 
 ## DiscoveryResult^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扫描到设备后，上报的扫描结果。
 
@@ -2459,7 +2459,7 @@ try {
 
 ## HashAlgorithmType^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 枚举，表示哈希算法类型。
 
@@ -2475,7 +2475,7 @@ try {
 
 ## AclStateResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述ACL连接状态的参数结构。
 
@@ -2492,7 +2492,7 @@ try {
 
 ## AclState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 枚举，表示ACL连接状态。
 

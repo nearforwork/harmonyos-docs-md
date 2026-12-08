@@ -1,6 +1,6 @@
 # Interface (MetadataOutput)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 metadata流。继承[CameraOutput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-cameraoutput)。
 > 说明
@@ -9,7 +9,7 @@ metadata流。继承[CameraOutput](https://developer.huawei.com/consumer/cn/doc/
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -17,7 +17,7 @@ import { camera } from '@kit.CameraKit';
 
 ## start
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(callback: AsyncCallback<void>): void
 
@@ -60,7 +60,7 @@ function startMetadataOutput(metadataOutput: camera.MetadataOutput): void {
 
 ## start
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(): Promise<void>
 
@@ -101,7 +101,7 @@ function startMetadataOutput(metadataOutput: camera.MetadataOutput): void {
 
 ## stop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -135,7 +135,7 @@ function stopMetadataOutput(metadataOutput: camera.MetadataOutput): void {
 
 ## stop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(): Promise<void>
 
@@ -167,7 +167,7 @@ function stopMetadataOutput(metadataOutput: camera.MetadataOutput): void {
 
 ## on('metadataObjectsAvailable')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'metadataObjectsAvailable', callback: AsyncCallback<Array<MetadataObject>>): void
 
@@ -207,7 +207,7 @@ function registerMetadataObjectsAvailable(metadataOutput: camera.MetadataOutput)
 
 ## off('metadataObjectsAvailable')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'metadataObjectsAvailable', callback?: AsyncCallback<Array<MetadataObject>>): void
 
@@ -234,7 +234,7 @@ function unregisterMetadataObjectsAvailable(metadataOutput: camera.MetadataOutpu
 
 ## on('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -270,7 +270,7 @@ function registerMetadataOutputError(metadataOutput: camera.MetadataOutput): voi
 
 ## off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -297,7 +297,7 @@ function unregisterMetadataOutputError(metadataOutput: camera.MetadataOutput): v
 
 ## addMetadataObjectTypes^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 addMetadataObjectTypes(types: Array<MetadataObjectType>): void
 
@@ -348,7 +348,7 @@ function addMetadataObjectTypes(metadataOutput: camera.MetadataOutput, cameraMan
 
 ## removeMetadataObjectTypes^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 removeMetadataObjectTypes(types: Array<MetadataObjectType>): void
 
@@ -399,7 +399,7 @@ function removeMetadataObjectTypes(metadataOutput: camera.MetadataOutput, camera
 
 ## isLockMetadataObjectTrackingSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isLockMetadataObjectTrackingSupported(): boolean
 
@@ -430,7 +430,7 @@ function checkLockMetadataSupport(metadataOutput: camera.MetadataOutput): void {
 
 ## lockMetadataObjectTracking
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 lockMetadataObjectTracking(point: Point): void
 
@@ -480,7 +480,7 @@ function lockMetadata(metadataOutput: camera.MetadataOutput, point: camera.Point
 
 ## unlockMetadataObjectTracking
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 unlockMetadataObjectTracking(): void
 

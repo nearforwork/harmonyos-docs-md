@@ -1,6 +1,6 @@
 # @ohos.file.storageStatistics (应用空间统计)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 该模块提供空间查询相关的常用功能：包括对内置存储和外置存储卡的空间查询、对应用分类数据统计的查询、对应用数据的查询、对文件系统inode资源（总量、剩余量及当前应用占用量）的查询等。适用于存储空间管理、系统监控、应用存储优化等场景，帮助开发者实时掌握设备存储和inode资源使用情况，合理规划存储策略，避免因存储空间或inode资源不足导致应用异常。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { storageStatistics } from '@kit.CoreFileKit';
@@ -17,7 +17,7 @@ import { storageStatistics } from '@kit.CoreFileKit';
 
 ## storageStatistics.getCurrentBundleStats^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 getCurrentBundleStats(): Promise<BundleStats>
 
@@ -56,7 +56,7 @@ storageStatistics.getCurrentBundleStats().then((bundleStats: storageStatistics.B
 
 ## storageStatistics.getCurrentBundleStats^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 getCurrentBundleStats(callback: AsyncCallback<BundleStats>): void
 
@@ -98,7 +98,7 @@ storageStatistics.getCurrentBundleStats((error: BusinessError, bundleStats: stor
 
 ## storageStatistics.getTotalSize^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 26.0.0+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 getTotalSize(): Promise<number>
 
@@ -136,7 +136,7 @@ storageStatistics.getTotalSize().then((totalSize: number) => {
 
 ## storageStatistics.getTotalSize^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 26.0.0+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 getTotalSize(callback: AsyncCallback<number>): void
 
@@ -178,7 +178,7 @@ storageStatistics.getTotalSize((error: BusinessError, totalSize: number) => {
 
 ## storageStatistics.getTotalSizeSync^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 26.0.0+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 getTotalSizeSync(): number
 
@@ -218,7 +218,7 @@ try {
 
 ## storageStatistics.getFreeSize^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 26.0.0+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 getFreeSize(): Promise<number>
 
@@ -256,7 +256,7 @@ storageStatistics.getFreeSize().then((freeSize: number) => {
 
 ## storageStatistics.getFreeSize^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 26.0.0+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 getFreeSize(callback: AsyncCallback<number>): void
 
@@ -298,7 +298,7 @@ storageStatistics.getFreeSize((error: BusinessError, freeSize: number) => {
 
 ## storageStatistics.getFreeSizeSync^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 26.0.0+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 getFreeSizeSync(): number
 
@@ -338,7 +338,7 @@ try {
 
 ## BundleStats^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 26.0.0+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 26.0.0+
 
 **系统能力**：SystemCapability.FileManagement.StorageService.SpatialStatistics
 
@@ -350,7 +350,7 @@ try {
 
 ## storageStatistics.getTotalInodes^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 26.0.0+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 26.0.0+
 
 getTotalInodes(): Promise<number>
 
@@ -393,7 +393,7 @@ storageStatistics.getTotalInodes().then((totalInodes: number) => {
 
 ## storageStatistics.getFreeInodes^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 26.0.0+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 26.0.0+
 
 getFreeInodes(): Promise<number>
 
@@ -436,7 +436,7 @@ storageStatistics.getFreeInodes().then((freeInodes: number) => {
 
 ## storageStatistics.getCurrentBundleInodes^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 26.0.0+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 26.0.0+
 
 getCurrentBundleInodes(): Promise<number>
 

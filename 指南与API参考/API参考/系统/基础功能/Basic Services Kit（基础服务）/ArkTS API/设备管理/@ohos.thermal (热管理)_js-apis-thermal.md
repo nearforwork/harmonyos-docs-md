@@ -1,6 +1,6 @@
 # @ohos.thermal (热管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块提供热管理相关的接口，包括热档位查询及注册回调等功能。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import {thermal} from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import {thermal} from '@kit.BasicServicesKit';
 
 ## thermal.registerThermalLevelCallback^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerThermalLevelCallback(callback: Callback<ThermalLevel>): void
 
@@ -59,7 +59,7 @@ try {
 
 ## thermal.unregisterThermalLevelCallback^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unregisterThermalLevelCallback(callback?: Callback<void>): void
 
@@ -96,7 +96,7 @@ try {
 
 ## thermal.getLevel^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLevel(): ThermalLevel
 
@@ -119,7 +119,7 @@ console.info('thermal level is: ' + level);
 
 ## thermal.subscribeThermalLevel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subscribeThermalLevel(callback: AsyncCallback<ThermalLevel>): void
 
@@ -146,7 +146,7 @@ thermal.subscribeThermalLevel((err: Error, level: thermal.ThermalLevel) => {
 
 ## thermal.unsubscribeThermalLevel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unsubscribeThermalLevel(callback?: AsyncCallback<void>): void
 
@@ -173,7 +173,7 @@ thermal.unsubscribeThermalLevel(() => {
 
 ## thermal.getThermalLevel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getThermalLevel(): ThermalLevel
 
@@ -199,7 +199,7 @@ console.info('thermal level is: ' + level);
 
 ## ThermalLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 热档位信息。
 

@@ -2,7 +2,7 @@
 
 Mechanic Kit 是机械体设备控制器提供的API集合。从API version 20起，应用可使用Mechanic Kit控制机械体设备。Mechanic Kit 提供了完整的三方机械体设备配件集成方案，满足手机与云台等设备间的交互需求。
 
-Mechanic Kit 通过 mechanicManager 模块，实现设备连接管理、目标追踪和状态监控，支持精准控制，帮助开发者构建高质量的设备交互应用。
+Mechanic Kit 通过 mechanicManager 模块，实现设备连接管理、目标追踪，帮助开发者构建高质量的设备交互应用。
 
 Mechanic Kit 通过 mechanicManager 模块支持对连接的机械体设备进行控制和交互，包括连接管理、控制和监控。
 
@@ -40,7 +40,7 @@ Mechanic Kit为开发者提供全面的机械体设备操控能力，核心功�
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/x-p3npmUT5qfv2HfyBUNxQ/zh-cn_image_0000002826512135.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=32212D544E77FC16B5ACD85D5504B711484577EFFCAADB4D81FEBC1C643528CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/zgQ0lXUJRK6Y7DtLWdZIqQ/zh-cn_image_0000002801147612.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=B85448BC251FC3C13B6E8EBC039CDE8F6007C851DF4CB4C819D386E8DEFCD5AA)
 
 图注：灰色代表暂未支持。
 

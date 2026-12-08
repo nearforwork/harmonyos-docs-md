@@ -6,7 +6,7 @@
 
 6.0.0(20)开始，支持热力图功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/LsjtCzLdQkW3Bb5JRr0Ivw/zh-cn_image_0000002797992874.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB72F388FB2F6E719896B500AC49DA5B5581892266A7662C0170BD003969B8A2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/CuraIqOVQLy0zEo865TAag/zh-cn_image_0000002801148292.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD3D839A39BDE1BCA290C40FA21F8F699F12D5A6DE7C18F8F3951A5EB0807BB4 "单击放大")
 
 ## 接口说明
 

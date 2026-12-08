@@ -10,7 +10,7 @@ Emitter用于同一进程内相同线程或不同线程间的事件处理，事�
 
 Emitter通过维护一个内部事件队列，来进行任务分发。应用需要先订阅某个事件并设置好该事件的回调方法，当应用程序发布事件后，就会往队列里面插入一个事件。任务队列会串行执行队列里面的任务，执行任务时会调用该任务订阅者的回调方法进行事件处理。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/qYVe71nVSwyq43xifj79Kw/zh-cn_image_0000002797992172.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A113BD58F582AE7FB7258BDD781F4AAA8A5ED5BEDF162439B9842B344A462B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/YDpJSp76QGOVcuqffxJRVw/zh-cn_image_0000002801147566.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F859A73C78B6CF3BA75707BF20EA47867A4D7C5AF63C99A1A47EAA2A5E662BA)
 
 ## 接口说明
 

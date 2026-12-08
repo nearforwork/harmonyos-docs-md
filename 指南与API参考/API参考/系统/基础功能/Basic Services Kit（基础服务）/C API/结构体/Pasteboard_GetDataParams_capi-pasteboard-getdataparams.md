@@ -1,6 +1,6 @@
 # Pasteboard_GetDataParams
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct Pasteboard_GetDataParams Pasteboard_GetDataParams
@@ -8,7 +8,7 @@ typedef struct Pasteboard_GetDataParams Pasteboard_GetDataParams
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示从剪贴板获取粘贴数据和进度时需要提供的参数。
 

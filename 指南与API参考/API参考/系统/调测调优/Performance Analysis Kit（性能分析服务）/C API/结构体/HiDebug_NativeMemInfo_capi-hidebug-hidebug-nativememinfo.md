@@ -1,6 +1,6 @@
 # HiDebug_NativeMemInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct HiDebug_NativeMemInfo {...} HiDebug_NativeMemInfo
@@ -8,7 +8,7 @@ typedef struct HiDebug_NativeMemInfo {...} HiDebug_NativeMemInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用程序进程本机内存信息结构类型定义。
 
@@ -20,11 +20,11 @@ typedef struct HiDebug_NativeMemInfo {...} HiDebug_NativeMemInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------|:----------------|

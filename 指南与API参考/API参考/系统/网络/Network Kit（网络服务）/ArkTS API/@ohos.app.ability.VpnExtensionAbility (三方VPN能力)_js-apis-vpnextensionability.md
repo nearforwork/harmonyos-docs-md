@@ -1,6 +1,6 @@
 # @ohos.app.ability.VpnExtensionAbility (三方VPN能力)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 VpnExtensionAbility模块提供三方VPN相关能力，提供三方VPN创建、销毁等生命周期回调。
 > 说明
@@ -11,7 +11,7 @@ VpnExtensionAbility模块提供三方VPN相关能力，提供三方VPN创建、�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { VpnExtensionAbility } from '@kit.NetworkKit';
@@ -19,7 +19,7 @@ import { VpnExtensionAbility } from '@kit.NetworkKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 
@@ -29,7 +29,7 @@ import { VpnExtensionAbility } from '@kit.NetworkKit';
 
 ## VpnExtensionAbility.onCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCreate(want: Want): void
 
@@ -61,7 +61,7 @@ class MyVpnExtAbility extends VpnExtensionAbility {
 
 ## VpnExtensionAbility.onDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDestroy(): void
 

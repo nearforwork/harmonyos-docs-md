@@ -8,7 +8,7 @@
 
 扫码授权登录的整体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/kE5WYVwBR5Cse139oe1GVw/zh-cn_image_0000002826512489.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2F8F0F056EAF96788EB03088F0D2D37C573B745D3BABE2BF8A9B824A24AAC40)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/eVRQ2_cpRfGMv96YOCdaXw/zh-cn_image_0000002829747777.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B358D2C217A235BCDED45D7FFCFD4165D59DD078E0F8010CFD7A5FE7B154F4D)
 
 ### 步骤说明
 

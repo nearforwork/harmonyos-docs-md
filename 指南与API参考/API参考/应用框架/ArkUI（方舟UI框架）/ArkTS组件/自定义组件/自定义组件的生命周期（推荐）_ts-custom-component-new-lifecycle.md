@@ -1,6 +1,6 @@
 # 自定义组件的生命周期（推荐）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义组件的生命周期回调函数用于通知开发者该自定义组件的生命周期，这些回调函数是私有的，在运行时由开发框架在特定的时间进行调用，不能从应用程序中手动调用这些回调函数。该生命周期机制涵盖了自定义组件的初始化、出现、构建、回收与复用、激活与非激活、销毁等阶段，开发者可在相应阶段的回调中执行状态修改、数据埋点上报、监听注册等操作。此外，开发者还可借助CustomComponentLifecycle对生命周期状态进行监控与观察，适用于需要对组件生命周期进行精细化管理（如组件复用回收、状态埋点、激活控制等）的场景。
 
@@ -13,7 +13,7 @@
 
 ## @ComponentInit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ComponentInit: MethodDecorator
 
@@ -31,7 +31,7 @@ ComponentInit: MethodDecorator
 
 ## @ComponentAppear
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ComponentAppear: MethodDecorator
 
@@ -49,7 +49,7 @@ ComponentAppear: MethodDecorator
 
 ## @ComponentBuilt
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ComponentBuilt: MethodDecorator
 
@@ -67,7 +67,7 @@ ComponentBuilt: MethodDecorator
 
 ## @ComponentDisappear
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ComponentDisappear: MethodDecorator
 
@@ -85,7 +85,7 @@ ComponentDisappear: MethodDecorator
 
 ## @ComponentReuse
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ComponentReuse: MethodDecorator
 
@@ -114,7 +114,7 @@ ComponentReuse: MethodDecorator
 
 ## @ComponentRecycle
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ComponentRecycle: MethodDecorator
 
@@ -132,7 +132,7 @@ ComponentRecycle: MethodDecorator
 
 ## @ComponentActive
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ComponentActive: MethodDecorator
 
@@ -152,7 +152,7 @@ ComponentActive: MethodDecorator
 
 ## @ComponentInactive
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ComponentInactive: MethodDecorator
 
@@ -172,13 +172,13 @@ ComponentInactive: MethodDecorator
 
 ## CustomComponentLifecycle
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 CustomComponentLifecycle用于监控自定义组件生命周期的变化，开发者可以通过[UIUtils.getLifecycle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#getlifecycle23)获取CustomComponentLifecycle实例。
 
 ### getCurrentState
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getCurrentState(): CustomComponentLifecycleState
 
@@ -221,7 +221,7 @@ struct Index {
 
 ### addObserver
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 addObserver(observer: CustomComponentLifecycleObserver): void
 
@@ -243,7 +243,7 @@ addObserver函数用于注册自定义组件生命周期监听器。调用此方
 
 ### removeObserver
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 removeObserver(observer: CustomComponentLifecycleObserver): void
 
@@ -263,13 +263,13 @@ removeObserver函数用于移除自定义组件生命周期监听器。调用此
 
 ## CustomComponentLifecycleObserver
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 开发者注册自定义组件生命周期回调后，当该自定义组件的生命周期发生变化时，将触发监听器中相应的生命周期回调。与生命周期装饰器的区别在于：生命周期装饰器由组件自身响应生命周期事件，CustomComponentLifecycleObserver从外部观察组件生命周期事件；若仅需组件自身响应生命周期变化，使用生命周期装饰器即可，若需集中监控多个组件的生命周期，则使用CustomComponentLifecycleObserver。
 
 ### aboutToAppear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToAppear?(): void
 
@@ -283,7 +283,7 @@ aboutToAppear函数在创建自定义组件的新实例后、其build()函数执
 
 ### onDidBuild
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDidBuild?(): void
 
@@ -297,7 +297,7 @@ onDidBuild函数在自定义组件的build()函数执行后被调用，受自定
 
 ### aboutToDisappear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToDisappear?(): void
 
@@ -311,7 +311,7 @@ aboutToDisappear函数在自定义组件被销毁之前执行。不建议在abou
 
 ### aboutToReuse
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 aboutToReuse?(params?: Record<string, Object | undefined | null>): void
 
@@ -336,7 +336,7 @@ aboutToReuse?(params?: Record<string, Object | undefined | null>): void
 
 ### aboutToRecycle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToRecycle?(): void
 
@@ -441,7 +441,7 @@ export function unRegisterObserver(lifeCycle: CustomComponentLifecycle) {
 
 ## CustomComponentLifecycleState
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 自定义组件当前的生命周期状态。
 
@@ -485,11 +485,11 @@ struct Index {
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（生命周期使用）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了生命周期回调函数的部分使用场景：
 
@@ -580,7 +580,7 @@ struct Child {
 
 ### 示例2（激活和非激活生命周期使用）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了组件回收复用场景下，自定义组件激活和非激活生命周期回调函数触发情况，建议按以下步骤执行：
 

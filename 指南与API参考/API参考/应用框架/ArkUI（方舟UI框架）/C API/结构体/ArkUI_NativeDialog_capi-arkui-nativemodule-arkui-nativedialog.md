@@ -1,6 +1,6 @@
 # ArkUI_NativeDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 struct ArkUI_NativeDialog
@@ -8,7 +8,7 @@ struct ArkUI_NativeDialog
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供ArkUI在Native侧的自定义弹窗控制器对象定义，用于在Native层创建和管理自定义弹窗，支持弹窗的显示、关闭、属性配置等功能，适用于需要通过C/C++代码控制ArkUI弹窗生命周期的场景。具体控制接口请参见[ArkUI_NativeDialogAPI_1](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-nativedialogapi-1)、[ArkUI_NativeDialogAPI_2](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-nativedialogapi-2)和[ArkUI_NativeDialogAPI_3](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-arkui-nativemodule-arkui-nativedialogapi-3)。
 

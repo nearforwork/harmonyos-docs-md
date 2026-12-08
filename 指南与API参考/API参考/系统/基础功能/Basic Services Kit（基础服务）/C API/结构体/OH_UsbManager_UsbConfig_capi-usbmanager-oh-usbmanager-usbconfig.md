@@ -1,6 +1,6 @@
 # OH_UsbManager_UsbConfig
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef struct OH_UsbManager_UsbConfig {...} OH_UsbManager_UsbConfig
@@ -8,7 +8,7 @@ typedef struct OH_UsbManager_UsbConfig {...} OH_UsbManager_UsbConfig
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义USB配置。一个[OH_UsbManager_UsbDevice](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-usbmanager-oh-usbmanager-usbdevice)可以包含多个
 
@@ -22,11 +22,11 @@ typedef struct OH_UsbManager_UsbConfig {...} OH_UsbManager_UsbConfig
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------|

@@ -1,6 +1,6 @@
 # Types
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## SoundPool^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SoundPool = _SoundPool
 
@@ -22,7 +22,7 @@ type SoundPool = _SoundPool
 
 ## PlayParameters^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PlayParameters = _PlayParameters
 
@@ -36,7 +36,7 @@ type PlayParameters = _PlayParameters
 
 ## AVPlayerState^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AVPlayerState = 'idle' | 'initialized' | 'prepared' | 'playing' | 'paused' | 'completed' | 'stopped' | 'released' | 'error'
 
@@ -60,7 +60,7 @@ type AVPlayerState = 'idle' | 'initialized' | 'prepared' | 'playing' | 'paused' 
 
 ## OnTrackChangeHandler^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnTrackChangeHandler = (index: number, isSelected: boolean) => void
 
@@ -79,7 +79,7 @@ track变更事件回调方法。
 
 ## OnAVPlayerStateChangeHandle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnAVPlayerStateChangeHandle = (state: AVPlayerState, reason: StateChangeReason) => void
 
@@ -98,7 +98,7 @@ type OnAVPlayerStateChangeHandle = (state: AVPlayerState, reason: StateChangeRea
 
 ## OnBufferingUpdateHandler^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnBufferingUpdateHandler = (infoType: BufferingInfoType, value: number) => void
 
@@ -117,7 +117,7 @@ type OnBufferingUpdateHandler = (infoType: BufferingInfoType, value: number) => 
 
 ## OnVideoSizeChangeHandler^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnVideoSizeChangeHandler = (width: number, height: number) => void
 
@@ -136,7 +136,7 @@ type OnVideoSizeChangeHandler = (width: number, height: number) => void
 
 ## OnSuperResolutionChanged ^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnSuperResolutionChanged = (enabled: boolean) => void
 
@@ -159,7 +159,7 @@ type OnSuperResolutionChanged = (enabled: boolean) => void
 
 ## OnSeiMessageHandle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnSeiMessageHandle = (messages: Array<SeiMessage>, playbackPosition?: number) => void
 
@@ -178,7 +178,7 @@ type OnSeiMessageHandle = (messages: Array<SeiMessage>, playbackPosition?: numbe
 
 ## OnPlaybackRateDone^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type OnPlaybackRateDone = (rate: number) => void
 
@@ -196,7 +196,7 @@ type OnPlaybackRateDone = (rate: number) => void
 
 ## OnFrameFetched^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type OnFrameFetched = (frameInfo: FrameInfo, err?: BusinessError<void>) => void
 
@@ -215,7 +215,7 @@ type OnFrameFetched = (frameInfo: FrameInfo, err?: BusinessError<void>) => void
 
 ## AVRecorderState^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AVRecorderState = 'idle' | 'prepared' | 'started' | 'paused' | 'stopped' | 'released' | 'error'
 
@@ -237,7 +237,7 @@ type AVRecorderState = 'idle' | 'prepared' | 'started' | 'paused' | 'stopped' | 
 
 ## OnAVRecorderStateChangeHandler^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnAVRecorderStateChangeHandler = (state: AVRecorderState, reason: StateChangeReason) => void
 
@@ -256,7 +256,7 @@ type OnAVRecorderStateChangeHandler = (state: AVRecorderState, reason: StateChan
 
 ## SourceOpenCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SourceOpenCallback = (request: MediaSourceLoadingRequest) => number
 
@@ -301,7 +301,7 @@ let sourceOpenCallback: media.SourceOpenCallback = (request: media.MediaSourceLo
 
 ## SourceReadCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SourceReadCallback = (uuid: number, requestedOffset: number, requestedLength: number) => void
 
@@ -333,7 +333,7 @@ let sourceReadCallback: media.SourceReadCallback = (uuid: number, requestedOffse
 
 ## SourceCloseCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SourceCloseCallback = (uuid: number) => void
 
@@ -368,7 +368,7 @@ let sourceCloseCallback: media.SourceCloseCallback = (uuid: number) => {
 
 ## PlaybackMetrics^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type PlaybackMetrics = Record<PlaybackMetricsKey, Object>
 
@@ -382,7 +382,7 @@ type PlaybackMetrics = Record<PlaybackMetricsKey, Object>
 
 ## AudioState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AudioState = 'idle' | 'playing' | 'paused' | 'stopped' | 'error'
 
@@ -403,7 +403,7 @@ type AudioState = 'idle' | 'playing' | 'paused' | 'stopped' | 'error'
 
 ## VideoPlayState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type VideoPlayState = 'idle' | 'prepared' | 'playing' | 'paused' | 'stopped' | 'error'
 
@@ -425,7 +425,7 @@ type VideoPlayState = 'idle' | 'prepared' | 'playing' | 'paused' | 'stopped' | '
 
 ## AVDownloadTaskState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type AVDownloadTaskState = 'init' | 'queued' | 'running' | 'completed' | 'paused' | 'removing' | 'error'
 
@@ -449,7 +449,7 @@ type AVDownloadTaskState = 'init' | 'queued' | 'running' | 'completed' | 'paused
 
 ## OnAVDownloadTaskStateHandle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnAVDownloadTaskStateHandle = (taskId: string, state: AVDownloadTaskState) => void
 
@@ -470,7 +470,7 @@ type OnAVDownloadTaskStateHandle = (taskId: string, state: AVDownloadTaskState) 
 
 ## OnAVDownloadProgressChangeHandle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnAVDownloadProgressChangeHandle = (taskId: string, progress: number) => void
 
@@ -491,7 +491,7 @@ type OnAVDownloadProgressChangeHandle = (taskId: string, progress: number) => vo
 
 ## OnAdsEventLoadingErrorHandle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnAdsEventLoadingErrorHandle = (adsId: string, reason: BusinessError) => void
 
@@ -512,7 +512,7 @@ type OnAdsEventLoadingErrorHandle = (adsId: string, reason: BusinessError) => vo
 
 ## OnAdsEventAdsStartedHandle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnAdsEventAdsStartedHandle = (adsId: string, duration: number) => void
 

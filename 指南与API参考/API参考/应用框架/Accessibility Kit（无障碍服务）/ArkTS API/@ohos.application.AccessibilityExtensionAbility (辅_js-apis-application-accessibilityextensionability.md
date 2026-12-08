@@ -1,6 +1,6 @@
 # @ohos.application.AccessibilityExtensionAbility (辅助功能扩展能力)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 AccessibilityExtensionAbility基于ExtensionAbility框架，提供辅助功能扩展业务的能力。
 > 说明
@@ -9,7 +9,7 @@ AccessibilityExtensionAbility基于ExtensionAbility框架，提供辅助功能�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```ts
 import { AccessibilityExtensionAbility } from '@kit.AccessibilityKit';
@@ -17,13 +17,13 @@ import { AccessibilityExtensionAbility } from '@kit.AccessibilityKit';
 
 ## AccessibilityEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 无障碍事件信息。无障碍事件由系统无障碍服务在用户操作或界面变化时生成，通过eventType标识事件类别（包括无障碍事件类型、窗口变化类型、触摸浏览事件类型、手势事件类型、页面更新类型），辅助功能扩展可通过onAccessibilityEvent回调接收并处理这些事件。
 
 ### 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **系统能力：** SystemCapability.BarrierFree.Accessibility.Core
 
@@ -38,7 +38,7 @@ import { AccessibilityExtensionAbility } from '@kit.AccessibilityKit';
 
 ## AccessibilityElement^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type AccessibilityElement = _AccessibilityElement
 
@@ -60,7 +60,7 @@ let accessibilityElement: AccessibilityElement;
 
 ## ElementAttributeValues^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type ElementAttributeValues = _ElementAttributeValues
 
@@ -82,7 +82,7 @@ let elementAttributeValues: ElementAttributeValues;
 
 ## FocusDirection^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type FocusDirection = _FocusDirection
 
@@ -104,7 +104,7 @@ let focusDirection: FocusDirection;
 
 ## ElementAttributeKeys^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type ElementAttributeKeys = keyof ElementAttributeValues
 
@@ -126,7 +126,7 @@ let elementAttributeKeys: ElementAttributeKeys;
 
 ## FocusType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type FocusType = _FocusType
 
@@ -148,7 +148,7 @@ let focusType: FocusType;
 
 ## WindowType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type WindowType = _WindowType
 
@@ -170,7 +170,7 @@ let windowType: WindowType;
 
 ## Rect^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type Rect = _Rect
 
@@ -192,7 +192,7 @@ let rect: Rect;
 
 ## AccessibilityExtensionContext^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type AccessibilityExtensionContext = _AccessibilityExtensionContext.default
 
@@ -218,7 +218,7 @@ class EntryAbility extends AccessibilityExtensionAbility {
 
 ## GestureType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type GestureType = 'left' | 'leftThenRight' | 'leftThenUp' | 'leftThenDown' | 'right' | 'rightThenLeft' | 'rightThenUp' | 'rightThenDown' | 'up' | 'upThenLeft' | 'upThenRight' | 'upThenDown' | 'down' | 'downThenLeft' | 'downThenRight' | 'downThenUp' | 'twoFingerSingleTap' | 'twoFingerDoubleTap' | 'twoFingerDoubleTapAndHold' | 'twoFingerTripleTap' | 'twoFingerTripleTapAndHold' | 'threeFingerSingleTap' | 'threeFingerDoubleTap' | 'threeFingerDoubleTapAndHold' | 'threeFingerTripleTap' | 'threeFingerTripleTapAndHold' | 'fourFingerSingleTap' | 'fourFingerDoubleTap' | 'fourFingerDoubleTapAndHold' | 'fourFingerTripleTap' | 'fourFingerTripleTapAndHold' | 'threeFingerSwipeUp' | 'threeFingerSwipeDown' | 'threeFingerSwipeLeft' | 'threeFingerSwipeRight' | 'fourFingerSwipeUp' | 'fourFingerSwipeDown' | 'fourFingerSwipeLeft' | 'fourFingerSwipeRight' | 'oneFingerDoubleTap'
 
@@ -271,7 +271,7 @@ type GestureType = 'left' | 'leftThenRight' | 'leftThenUp' | 'leftThenDown' | 'r
 
 ## PageUpdateType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type PageUpdateType = 'pageContentUpdate' | 'pageStateUpdate'
 
@@ -286,7 +286,7 @@ type PageUpdateType = 'pageContentUpdate' | 'pageStateUpdate'
 
 ## TouchGuideType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type TouchGuideType = 'touchBegin' | 'touchEnd' | 'touchGuideGesture'
 
@@ -302,7 +302,7 @@ type TouchGuideType = 'touchBegin' | 'touchEnd' | 'touchGuideGesture'
 
 ## AccessibilityExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 AccessibilityExtensionAbility基于ExtensionAbility框架，提供辅助功能扩展业务的能力。
 > 说明
@@ -311,7 +311,7 @@ AccessibilityExtensionAbility基于ExtensionAbility框架，提供辅助功能�
 
 ### 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **系统能力：** SystemCapability.BarrierFree.Accessibility.Core
 
@@ -321,7 +321,7 @@ AccessibilityExtensionAbility基于ExtensionAbility框架，提供辅助功能�
 
 ### onConnect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 onConnect(): void
 
@@ -346,7 +346,7 @@ class MyAccessibilityExtensionAbility extends AccessibilityExtensionAbility {
 
 ### onDisconnect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 onDisconnect(): void
 
@@ -371,7 +371,7 @@ class MyAccessibilityExtensionAbility extends AccessibilityExtensionAbility {
 
 ### onAccessibilityEvent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 onAccessibilityEvent(event: AccessibilityEvent): void
 
@@ -405,7 +405,7 @@ class MyAccessibilityExtensionAbility extends AccessibilityExtensionAbility {
 
 ### onKeyEvent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 onKeyEvent(keyEvent: KeyEvent): boolean
 

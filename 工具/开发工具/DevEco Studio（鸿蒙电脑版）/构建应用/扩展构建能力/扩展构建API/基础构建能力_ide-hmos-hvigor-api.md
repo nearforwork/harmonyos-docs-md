@@ -2,7 +2,7 @@
 
 ## Hvigor预置对象
 
-"hvigor"对象是一个预定义的Hvigor对象，表示当前正在执行的Hvigor构建引擎的实例，通过"hvigor"对象可以获得有关构建的一些信息和操作。
+hvigor是一个预定义的Hvigor对象，表示当前正在执行的Hvigor构建引擎的实例，通过hvigor对象可以获得有关构建的一些信息和操作。
 
 ### 导入模块
 
@@ -21,8 +21,8 @@ getRootNode(): HvigorNode
 **返回值：**
 
 |类型|说明|
-|:-----------------------------------|:----------|
-|[HvigorNode](#section14832104719474)|hvigor根节点对象|
+|:-----------------------------------|:-----------|
+|[HvigorNode](#section14832104719474)|hvigor根节点对象。|
 
 **示例：**
 
@@ -42,8 +42,8 @@ getAllNodes(): HvigorNode[]
 **返回值：**
 
 |类型|说明|
-|:-------------------------------------|:--------------|
-|[HvigorNode](#section14832104719474)[]|hvigor所有节点对象的数组|
+|:-------------------------------------|:---------------|
+|[HvigorNode](#section14832104719474)[]|hvigor所有节点对象的数组。|
 
 **示例：**
 
@@ -70,8 +70,8 @@ getNodeByName(nodeName: string, classKind?: string): HvigorNode | undefined
 **返回值：**
 
 |类型|说明|
-|:-----------------------------------------------|:----------------------------|
-|[HvigorNode](#section14832104719474) | undefined|根据名称找到的节点对象，如果不存在则返回undefined|
+|:-----------------------------------------------|:-----------------------------|
+|[HvigorNode](#section14832104719474) | undefined|根据名称找到的节点对象，如果不存在则返回undefined。|
 
 **示例：**
 
@@ -91,8 +91,8 @@ getHvigorConfig(): HvigorConfig
 **返回值：**
 
 |类型|说明|
-|:------------------------------------|:-------------|
-|[HvigorConfig](#section7253174081515)|HvigorConfig对象|
+|:------------------------------------|:--------------|
+|[HvigorConfig](#section7253174081515)|HvigorConfig对象。|
 
 **示例：**
 
@@ -112,8 +112,8 @@ getParameter(): Parameter
 **返回值：**
 
 |类型|说明|
-|:----------------------------------|:----------|
-|[Parameter](#section18886457152915)|Parameter对象|
+|:----------------------------------|:-----------|
+|[Parameter](#section18886457152915)|Parameter对象。|
 
 **示例：**
 
@@ -133,8 +133,8 @@ getHvigorVersion(): string
 **返回值：**
 
 |类型|说明|
-|:-----|:---------|
-|string|Hvigor的版本号|
+|:-----|:----------|
+|string|Hvigor的版本号。|
 
 **示例：**
 
@@ -154,8 +154,8 @@ configEvaluated(fn: (HvigorConfig) => {}): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:--------------------------------------------|:-|:-----------------------|
-|fn|([HvigorConfig](#section7253174081515)) => {}|是|一个入参为空或者为hvigorConfig的方法|
+|:--|:--------------------------------------------|:-|:------------------------|
+|fn|([HvigorConfig](#section7253174081515)) => {}|是|一个入参为空或者为hvigorConfig的方法。|
 
 > 说明
 >
@@ -182,8 +182,8 @@ beforeNodeEvaluate(fn: (HvigorNode) => {}): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-------------------------------------------|:-|:---------------------|
-|fn|([HvigorNode](#section14832104719474)) => {}|是|一个入参为空或者为HvigorNode的方法|
+|:--|:-------------------------------------------|:-|:----------------------|
+|fn|([HvigorNode](#section14832104719474)) => {}|是|一个入参为空或者为HvigorNode的方法。|
 
 > 说明
 >
@@ -210,8 +210,8 @@ afterNodeEvaluate(fn: (HvigorNode) => {}): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-------------------------------------------|:-|:---------------------|
-|fn|([HvigorNode](#section14832104719474)) => {}|是|一个入参为空或者为HvigorNode的方法|
+|:--|:-------------------------------------------|:-|:----------------------|
+|fn|([HvigorNode](#section14832104719474)) => {}|是|一个入参为空或者为HvigorNode的方法。|
 
 **示例：**注册afterNodeEvaluate hook。
 
@@ -233,8 +233,8 @@ nodesInitialized(fn: (Hvigor) => {}): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:------------------------------------|:-|:-------------------|
-|fn|([Hvigor](#section64891890155)) => {}|是|一个入参为空或者为Hvigor对象的方法|
+|:--|:------------------------------------|:-|:--------------------|
+|fn|([Hvigor](#section64891890155)) => {}|是|一个入参为空或者为Hvigor对象的方法。|
 
 > 说明
 >
@@ -261,8 +261,8 @@ nodesEvaluated(fn: (Hvigor) => {}): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:------------------------------------|:-|:-------------------|
-|fn|([Hvigor](#section64891890155)) => {}|是|一个入参为空或者为Hvigor对象的方法|
+|:--|:------------------------------------|:-|:--------------------|
+|fn|([Hvigor](#section64891890155)) => {}|是|一个入参为空或者为Hvigor对象的方法。|
 
 **示例：**工程节点获取子节点插件上下文信息。
 
@@ -290,8 +290,8 @@ taskGraphResolved(fn: (Hvigor) => {}): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:------------------------------------|:-|:-------------------|
-|fn|([Hvigor](#section64891890155)) => {}|是|一个入参为空或者为Hvigor对象的方法|
+|:--|:------------------------------------|:-|:--------------------|
+|fn|([Hvigor](#section64891890155)) => {}|是|一个入参为空或者为Hvigor对象的方法。|
 
 **示例：** 添加一个任务图解析完毕的回调函数。
 
@@ -313,8 +313,8 @@ buildFinished(fn: (BuildResult) => {}): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-------------------------------------------|:-|:------------------------|
-|fn|([BuildResult](#section1476618469121)) => {}|是|一个入参为空或者为BuildResult对象的方法|
+|:--|:-------------------------------------------|:-|:-------------------------|
+|fn|([BuildResult](#section1476618469121)) => {}|是|一个入参为空或者为BuildResult对象的方法。|
 
 **示例：** 获取构建结束的信息，如果是异常结束则打印出信息。
 
@@ -338,8 +338,8 @@ getCommandEntryTask(): string[] | undefined
 **返回值：**
 
 |类型|说明|
-|:-------------------|:-----------------------------|
-|string[] | undefined|构建的入口任务名字符串数组，如果不存在返回undefined|
+|:-------------------|:------------------------------|
+|string[] | undefined|构建的入口任务名字符串数组，如果不存在返回undefined。|
 
 **示例：** 获取入口任务并打印出来。
 
@@ -359,14 +359,14 @@ isCommandEntryTask(taskName: string): boolean
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:-----|:-|:--|
-|taskName|string|是|任务名|
+|:-------|:-----|:-|:---|
+|taskName|string|是|任务名。|
 
 **返回值：**
 
 |类型|说明|
-|:------|:------|
-|boolean|是否是入口任务|
+|:------|:-------|
+|boolean|是否是入口任务。|
 
 **示例：** 判断是否是assembleHap任务并打印出来。
 
@@ -386,14 +386,14 @@ getNode(scriptPath: string): HvigorNode | undefined
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---------|:-----|:-|:-----------------|
-|scriptPath|string|是|hvigorfile.ts脚本全路径|
+|:---------|:-----|:-|:------------------|
+|scriptPath|string|是|hvigorfile.ts脚本全路径。|
 
 **返回值：**
 
 |类型|说明|
-|:-----------------------------------------------|:---------------------------------------------------------|
-|[HvigorNode](#section14832104719474) | undefined|hvigor节点对象，如果入参scriptPath未指向本工程内的hvigorfile.ts则返回undefined|
+|:-----------------------------------------------|:----------------------------------------------------------|
+|[HvigorNode](#section14832104719474) | undefined|hvigor节点对象，如果入参scriptPath未指向本工程内的hvigorfile.ts则返回undefined。|
 
 **示例：**获取当前节点对象。
 
@@ -513,8 +513,8 @@ getRootNodeDescriptor(): HvigorNodeDescriptor
 **返回值：**
 
 |类型|说明|
-|:--------------------------------------------|:---------|
-|[HvigorNodeDescriptor](#section1914012226435)|根节点的节点描述对象|
+|:--------------------------------------------|:----------|
+|[HvigorNodeDescriptor](#section1914012226435)|根节点的节点描述对象。|
 
 **示例：** 获取构建的所有节点描述对象。
 
@@ -534,8 +534,8 @@ getAllNodeDescriptor(): HvigorNodeDescriptor[]
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------|:----------|
-|[HvigorNodeDescriptor](#section1914012226435)[]|所有节点的节点描述对象|
+|:----------------------------------------------|:-----------|
+|[HvigorNodeDescriptor](#section1914012226435)[]|所有节点的节点描述对象。|
 
 **示例：**
 
@@ -555,14 +555,14 @@ getNodeDescriptorByName(name: string): HvigorNodeDescriptor
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:-----|:-|:----------------------|
-|name|string|是|根据此name查找NodeDescriptor|
+|:---|:-----|:-|:-----------------------|
+|name|string|是|根据此name查找NodeDescriptor。|
 
 **返回值：**
 
 |类型|说明|
-|:--------------------------------------------|:------------|
-|[HvigorNodeDescriptor](#section1914012226435)|根据名称获取的节点描述对象|
+|:--------------------------------------------|:-------------|
+|[HvigorNodeDescriptor](#section1914012226435)|根据名称获取的节点描述对象。|
 
 **示例：**
 
@@ -582,10 +582,10 @@ includeNode(name: string, srcPath: string, extraOptions?: Record<string, any>): 
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----------|:------------------|:-|:-----------------------------------|
-|name|string|是|要添加的node的name|
-|srcPath|string|是|要添加的node的srcPath|
-|extraOptions|Record<string, any>|否|可以通过此参数传入额外的配置信息，会被解析成为此node的targets|
+|:-----------|:------------------|:-|:------------------------------------|
+|name|string|是|要添加的node的name。|
+|srcPath|string|是|要添加的node的srcPath。|
+|extraOptions|Record<string, any>|否|可以通过此参数传入额外的配置信息，会被解析成为此node的targets。|
 
 > 说明
 >
@@ -637,8 +637,8 @@ excludeNodeByName(name: string): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:-----|:-|:------------|
-|name|string|是|要排除的node的name|
+|:---|:-----|:-|:-------------|
+|name|string|是|要排除的node的name。|
 
 > 说明
 >
@@ -661,10 +661,10 @@ hvigorConfig.excludeNodeByName('exampleNodeName');
 ### 属性
 
 |成员|类型|只读|说明|开始支持的版本|
-|:-----------|:---------------|:-|:-------------|:-----------|
-|name|string|否|节点的名称|Hvigor 4.3.0|
-|srcPath|string|否|节点的src路径|Hvigor 4.3.0|
-|extraOptions|Map<string, any>|否|自定义属性，用来保存传递数据|Hvigor 4.3.0|
+|:-----------|:---------------|:-|:--------------|:-----------|
+|name|string|否|节点的名称。|Hvigor 4.3.0|
+|srcPath|string|否|节点的src路径。|Hvigor 4.3.0|
+|extraOptions|Map<string, any>|否|自定义属性，用来保存传递数据。|Hvigor 4.3.0|
 
 ### getChildNode
 
@@ -677,8 +677,8 @@ getChildNode(): HvigorNodeDescriptor[] | undefined
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------|:----------------------------|
-|[HvigorNodeDescriptor](#section1914012226435)[] | undefined|所有的子节点描述对象，不存在子节点则返回undefined|
+|:----------------------------------------------------------|:-----------------------------|
+|[HvigorNodeDescriptor](#section1914012226435)[] | undefined|所有的子节点描述对象，不存在子节点则返回undefined。|
 
 **示例：**
 
@@ -704,8 +704,8 @@ getRootNode(): HvigorNodeDescriptor
 **返回值：**
 
 |类型|说明|
-|:--------------------------------------------|:---------|
-|[HvigorNodeDescriptor](#section1914012226435)|根节点的节点描述对象|
+|:--------------------------------------------|:----------|
+|[HvigorNodeDescriptor](#section1914012226435)|根节点的节点描述对象。|
 
 **示例：**
 
@@ -720,7 +720,7 @@ console.log(`rootNode name: ${entryNodeDescriptor.getRootNode().name}`);
 
 ## Product
 
-HarmonyOS应用工程级配置中的Product信息接口。在调用Product的接口前，可以先通过OhosAppContext的[getCurrentProduct](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-build-expanding-context#section962214395515)方法来获取本对象。
+HarmonyOS应用工程级配置中的Product信息接口。在调用Product的接口前，可以先通过OhosAppContext的[getCurrentProduct()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-build-expanding-context#section962214395515)方法来获取本对象。
 
 ### 导入模块
 
@@ -737,8 +737,8 @@ getProductName: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:--------|
-|string|product名称|
+|:-----|:---------|
+|string|product名称。|
 
 **示例：**
 
@@ -774,8 +774,8 @@ getBundleType: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:----------|
-|string|bundleType值|
+|:-----|:-----------|
+|string|bundleType值。|
 
 **示例：**
 
@@ -812,8 +812,8 @@ getBundleName: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:----------|
-|string|bundleName值|
+|:-----|:-----------|
+|string|bundleName值。|
 
 **示例：**
 
@@ -851,8 +851,8 @@ getOutputArtifactName: () => string | undefined
 **返回值：**
 
 |类型|说明|
-|:-----------------|:------------------------|
-|string | undefined|自定义的应用包名称，不存在则返回undefined|
+|:-----------------|:-------------------------|
+|string | undefined|自定义的应用包名称，不存在则返回undefined。|
 
 **示例：**
 
@@ -900,8 +900,8 @@ getCurrentProduct: () => Product
 **返回值：**
 
 |类型|说明|
-|:-------------------------------|:---------------------|
-|[Product](#section1553414254713)|当前构建target应用的Product对象|
+|:-------------------------------|:----------------------|
+|[Product](#section1553414254713)|当前构建target应用的Product对象。|
 
 **示例：**
 
@@ -940,8 +940,8 @@ getBuildTargetOutputPath: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---------------|
-|string|当前target构建产物输出路径|
+|:-----|:----------------|
+|string|当前target构建产物输出路径。|
 
 **示例：**
 
@@ -980,8 +980,8 @@ getTargetName: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:-------|
-|string|target名称|
+|:-----|:--------|
+|string|target名称。|
 
 **示例：**
 
@@ -1022,8 +1022,8 @@ getBuildOption: () => BuildOption
 **返回值：**
 
 |类型|说明|
-|:------------------------------------------------------------------------------------------------------------------------------|:-------------------------------|
-|[BuildOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile#section1010733210421)|模块target在本次构建过程中使用的buildOption信息|
+|:------------------------------------------------------------------------------------------------------------------------------|:--------------------------------|
+|[BuildOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile#section1010733210421)|模块target在本次构建过程中使用的buildOption信息。|
 
 **示例：**
 
@@ -1064,8 +1064,8 @@ getModulePathDetails: () => PathDetails
 **返回值：**
 
 |类型|说明|
-|:-----------------------------------|:------|
-|[PathDetails](#section1182334313507)|模块级路径信息|
+|:-----------------------------------|:-------|
+|[PathDetails](#section1182334313507)|模块级路径信息。|
 
 **示例：**
 
@@ -1097,7 +1097,7 @@ export default {
 
 ## PathDetails
 
-模块级路径信息。在调用PathDetails的接口前，可以先通过[getModulePathDetails](#section5902751035)方法来获取本对象。
+模块级路径信息。在调用PathDetails的接口前，可以先通过[getModulePathDetails()](#section5902751035)方法来获取本对象。
 
 ### getModuleBuildPath(): string
 
@@ -1245,14 +1245,14 @@ getProperty(key: string): any | undefined
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-----|:-|:----------------|
-|key|string|是|properties配置中的key|
+|:--|:-----|:-|:-----------------|
+|key|string|是|properties配置中的key。|
 
 **返回值：**
 
 |类型|说明|
 |:--------------|:-----------------------------------------------------------------------|
-|any | undefined|properties配置中指定key对应的value值（string，number, boolean类型），若不存在配置时返回undefined|
+|any | undefined|properties配置中指定key对应的value值（string，number，boolean类型），若不存在配置时返回undefined。|
 
 **示例：**
 
@@ -1281,8 +1281,8 @@ getProperties(): Properties
 **返回值：**
 
 |类型|说明|
-|:---------|:-------------|
-|Properties|Properties配置对象|
+|:---------|:--------------|
+|Properties|Properties配置对象。|
 
 **示例：**
 
@@ -1311,9 +1311,9 @@ setProperty(key: string, value: any): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----|:-----|:-|:-------------------------------------------------|
-|key|string|是|hvigor-config.json5配置文件中properties字段的key值|
-|value|any|是|hvigor-config.json5配置文件中properties字段的key值对应的value值|
+|:----|:-----|:-|:--------------------------------------------------|
+|key|string|是|hvigor-config.json5配置文件中properties字段的key值。|
+|value|any|是|hvigor-config.json5配置文件中properties字段的key值对应的value值。|
 
 > 说明
 >
@@ -1354,14 +1354,14 @@ getExtParam(key: string): string | undefined
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-----|:-|:-------------|
-|key|string|是|命令行参数-p配置中的key|
+|:--|:-----|:-|:--------------|
+|key|string|是|命令行参数-p配置中的key。|
 
 **返回值：**
 
 |类型|说明|
-|:-----------------|:------------------------------------|
-|string | undefined|指定key值对应的-p参数对应的value，配置不存在时undefined|
+|:-----------------|:-------------------------------------|
+|string | undefined|指定key值对应的-p参数对应的value，配置不存在时undefined。|
 
 **示例：**
 
@@ -1388,8 +1388,8 @@ getExtParams(): Record<string, string>
 **返回值：**
 
 |类型|说明|
-|:---------------------|:----------------|
-|Record<string, string>|命令行中所有配置的-p参数集合对象|
+|:---------------------|:-----------------|
+|Record<string, string>|命令行中所有配置的-p参数集合对象。|
 
 **示例：**
 
@@ -1416,12 +1416,12 @@ getStartParams(): StartParams
 **返回值：**
 
 |类型|属性|说明|
-|:----------|:-------------------|:--------------------------------------|
-|StartParams|daemon: boolean|守护进程启用状态，true开启（默认开启）、false关闭|
-|StartParams|parallel: boolean|并行编译能力启用状态，true开启（默认开启）、false关闭|
-|StartParams|incremental: boolean|增量编译能力启用状态，true开启（默认开启）、false关闭|
-|StartParams|logLevel: string|当前日志级别，info、debug、warn、error等|
-|StartParams|typeCheck: boolean|hvigorfile.ts的类型检查，true开启、false关闭（默认关闭）|
+|:----------|:-------------------|:---------------------------------------|
+|StartParams|daemon: boolean|守护进程启用状态，true开启（默认开启）、false关闭。|
+|StartParams|parallel: boolean|并行编译能力启用状态，true开启（默认开启）、false关闭。|
+|StartParams|incremental: boolean|增量编译能力启用状态，true开启（默认开启）、false关闭。|
+|StartParams|logLevel: string|当前日志级别，info、debug、warn、error等。|
+|StartParams|typeCheck: boolean|hvigorfile.ts的类型检查，true开启、false关闭（默认关闭）。|
 
 **示例：**
 
@@ -1443,8 +1443,8 @@ getWorkspaceDir(): string
 **返回值：**
 
 |类型|说明|
-|:-----|:-----------|
-|string|Hvigor工作空间路径|
+|:-----|:------------|
+|string|Hvigor工作空间路径。|
 
 **示例：**
 
@@ -1456,7 +1456,7 @@ console.log(workspaceDir);
 
 ## HvigorNode
 
-"HvigorNode"是hvigor中的节点模型接口，Hvigor工程中都有一个根模块对应的节点对象和每个子模块对应的节点对象，节点对象均为HvigorNode接口的实现。节点对象包含了该模块的配置，属性和任务等。
+HvigorNode是hvigor中的节点模型接口，Hvigor工程中都有一个根模块对应的节点对象和每个子模块对应的节点对象，节点对象均为HvigorNode接口的实现。节点对象包含了该模块的配置，属性和任务等。
 
 ### 导入模块
 
@@ -1466,7 +1466,7 @@ import { HvigorNode } from '@ohos/hvigor';
 
 ### 获取实例
 
-获取hvigorNode实例有多种方法，包括hvigor对象的[getRootNode](#section10705432367)和[getAllNodes](#section16393827185)方法、[getNode](#section208181154171019)方法、HvigorPlugin的[apply](#section2027815313120)方法都可以获取到hvigorNode实例。
+获取hvigorNode实例有多种方法，包括hvigor对象的[getRootNode()](#section10705432367)和[getAllNodes()](#section16393827185)方法、[getNode()](#section208181154171019)方法、HvigorPlugin的[apply()](#section2027815313120)方法都可以获取到hvigorNode实例。
 
 以HvigorPlugin的apply方法为例，示例如下：
 
@@ -1495,8 +1495,8 @@ registerTask: (task: HvigorTask) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:----------------------------------|:-|:------------|
-|task|[HvigorTask](#section2386634104512)|是|HvigorTask的实现|
+|:---|:----------------------------------|:-|:-------------|
+|task|[HvigorTask](#section2386634104512)|是|HvigorTask的实现。|
 
 **示例：**
 
@@ -1521,8 +1521,8 @@ getTaskByName: (taskName: string) => Task | undefined
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:-----|:-|:---|
-|taskName|string|是|任务名称|
+|:-------|:-----|:-|:----|
+|taskName|string|是|任务名称。|
 
 **返回值：**
 
@@ -1548,8 +1548,8 @@ getNodeName: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---|
-|string|节点名称|
+|:-----|:----|
+|string|节点名称。|
 
 **示例：**
 
@@ -1569,8 +1569,8 @@ getNodePath: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---|
-|string|节点路径|
+|:-----|:----|
+|string|节点路径。|
 
 **示例：**
 
@@ -1590,8 +1590,8 @@ getParentNode: () => HvigorNode | undefined
 **返回值：**
 
 |类型|说明|
-|:-----------------------------------------------|:-------------|
-|[HvigorNode](#section14832104719474) | undefined|节点对象或undefined|
+|:-----------------------------------------------|:--------------|
+|[HvigorNode](#section14832104719474) | undefined|节点对象或undefined。|
 
 **示例：**
 
@@ -1606,15 +1606,15 @@ subNodes: (callbackfn: (node: HvigorNode) => void) => void
 
 遍历当前节点下的子节点执行回调函数。可通过此接口在工程节点操作节点对象。
 
-补充：工程节点比模块节点优先加载，若需操作子节点，需使用hvigor.nodesEvaluated接口等待全部节点加载完成，才能操作子节点对象。
+补充：工程节点比模块节点优先加载，若需操作子节点，需使用hvigor.nodesEvaluated()接口等待全部节点加载完成，才能操作子节点对象。
 
 **起始版本：**Hvigor 4.0.2
 
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---------|:---------------------------------------------------|:-|:---------------------------|
-|callbackfn|(node: [HvigorNode](#section14832104719474)) => void|是|入参类型为HvigorNode，返回类型为void的函数|
+|:---------|:---------------------------------------------------|:-|:----------------------------|
+|callbackfn|(node: [HvigorNode](#section14832104719474)) => void|是|入参类型为HvigorNode，返回类型为void的函数。|
 
 **示例：**
 
@@ -1653,14 +1653,14 @@ getSubNodeByName: (nodeName: string) => HvigorNode | undefined
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:-----|:-|:---|
-|nodeName|string|是|节点名称|
+|:-------|:-----|:-|:----|
+|nodeName|string|是|节点名称。|
 
 **返回值：**
 
 |类型|说明|
-|:-----------------------------------------------|:-------------|
-|[HvigorNode](#section14832104719474) | undefined|节点对象或undefined|
+|:-----------------------------------------------|:--------------|
+|[HvigorNode](#section14832104719474) | undefined|节点对象或undefined。|
 
 **示例：**
 
@@ -1697,14 +1697,14 @@ getContext: (pluginId: string) => any
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:-----|:-|:---|
-|pluginId|string|是|插件ID|
+|:-------|:-----|:-|:----|
+|pluginId|string|是|插件ID。|
 
 **返回值：**
 
 |类型|说明|
-|:--|:---------|
-|any|支持自定义返回值类型|
+|:--|:----------|
+|any|支持自定义返回值类型。|
 
 **示例：**
 
@@ -1749,8 +1749,8 @@ getAllPluginIds: () => string[]
 **返回值：**
 
 |类型|说明|
-|:-------|:-----------|
-|string[]|当前已加载的插件ID集合|
+|:-------|:------------|
+|string[]|当前已加载的插件ID集合。|
 
 **示例：**
 
@@ -1796,8 +1796,8 @@ getNodeDir: () => NormalizedFile
 **返回值：**
 
 |类型|说明|
-|:-------------------------------------|:------------------------|
-|[NormalizedFile](#section281448112713)|当前节点的根目录的NormalizedFile对象|
+|:-------------------------------------|:-------------------------|
+|[NormalizedFile](#section281448112713)|当前节点的根目录的NormalizedFile对象。|
 
 **示例：**
 
@@ -1832,9 +1832,9 @@ addExtraOption: (key: string, value: any) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----|:-----|:-|:--------------|
-|key|string|是|要添加的自定义属性的key|
-|value|any|是|要添加的自定义属性的value|
+|:----|:-----|:-|:---------------|
+|key|string|是|要添加的自定义属性的key。|
+|value|any|是|要添加的自定义属性的value。|
 
 **示例：**
 
@@ -1869,14 +1869,14 @@ getExtraOption: (key: string) => any
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-----|:-|:--------|
-|key|string|是|自定义属性的key|
+|:--|:-----|:-|:---------|
+|key|string|是|自定义属性的key。|
 
 **返回值：**
 
 |类型|说明|
-|:--|:----------|
-|any|自定义属性的value|
+|:--|:-----------|
+|any|自定义属性的value。|
 
 **示例：**
 
@@ -1912,8 +1912,8 @@ beforeNodeEvaluate(fn: (HvigorNode) => {}): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-------------------------------------------|:-|:---------------------|
-|fn|([HvigorNode](#section14832104719474)) => {}|是|一个入参为空或者为HvigorNode的方法|
+|:--|:-------------------------------------------|:-|:----------------------|
+|fn|([HvigorNode](#section14832104719474)) => {}|是|一个入参为空或者为HvigorNode的方法。|
 
 **示例：**为名称为entry的node注册一个beforeNodeEvaluate hook并打印出node的信息。
 
@@ -1941,8 +1941,8 @@ afterNodeEvaluate(fn: (HvigorNode) => {}): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-------------------------------------------|:-|:---------------------|
-|fn|([HvigorNode](#section14832104719474)) => {}|是|一个入参为空或者为HvigorNode的方法|
+|:--|:-------------------------------------------|:-|:----------------------|
+|fn|([HvigorNode](#section14832104719474)) => {}|是|一个入参为空或者为HvigorNode的方法。|
 
 **示例：**为名称为entry的node注册一个afterNodeEvaluate hook并打印出node的信息。
 
@@ -2006,13 +2006,13 @@ export default {
 
 context?: (() => any) | any
 
-插件上下文实现接口，可选实现；实现此函数后，其他插件可通过node.getContext('插件ID'）获取插件中定义的上下文接口。
+插件上下文实现接口，可选实现；实现此函数后，其他插件可通过node.getContext('插件ID')获取插件中定义的上下文接口。
 
 **返回值：**
 
 |类型|说明|
-|:----------------|:-------------------------|
-|(() => any) | any|自定义返回类型的Function或自定义任一返回类型|
+|:----------------|:--------------------------|
+|(() => any) | any|自定义返回类型的Function或自定义任一返回类型。|
 
 **示例：**
 
@@ -2045,19 +2045,19 @@ export default {
 
 apply: (node: HvigorNode) => void | Promise<void>
 
-插件主体函数，用于定义插件实现逻辑（例如任务注册等）; 在Hvigor的生命周期配置阶段调用。
+插件主体函数，用于定义插件实现逻辑（例如任务注册等），在Hvigor的生命周期配置阶段调用。
 
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:-----------------------------------|:-|:---------|
-|node|[HvigorNode](#section14832104719474)|是|hvigor节点对象|
+|:---|:-----------------------------------|:-|:----------|
+|node|[HvigorNode](#section14832104719474)|是|hvigor节点对象。|
 
 **返回值：**
 
 |类型|说明|
-|:-------------------|:----------------------|
-|void | Promise<void>|无返回值，或返回Promise<void>类型|
+|:-------------------|:-----------------------|
+|void | Promise<void>|无返回值，或返回Promise<void>类型。|
 
 **示例：**
 
@@ -2132,13 +2132,13 @@ export default {
 
 context?: (() => any) | any
 
-任务中的局部内数据共享的对象定义。实现此函数中定义的对象将在任务注册时被注入到this.context属性上，在input、output、run函数中可使用直接this.context调用context函数中定义的对象和属性。
+任务中的局部内数据共享的对象定义。实现此函数中定义的对象将在任务注册时被注入到this.context属性上，在input()、output()、run()函数中可使用直接this.context调用context()函数中定义的对象和属性。
 
 **返回值：**
 
 |类型|说明|
-|:----------------|:-------------------------|
-|(() => any) | any|自定义返回类型的Function或自定义任一返回类型|
+|:----------------|:--------------------------|
+|(() => any) | any|自定义返回类型的Function或自定义任一返回类型。|
 
 **示例：**
 
@@ -2177,8 +2177,8 @@ input?: (input: TaskInput) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----|:--------------------------------|:-|:--------------|
-|input|[TaskInput](#section425723621113)|是|控制任务增量的输入条件实现对象|
+|:----|:--------------------------------|:-|:---------------|
+|input|[TaskInput](#section425723621113)|是|控制任务增量的输入条件实现对象。|
 
 **示例：**
 
@@ -2244,8 +2244,8 @@ output?: (output: TaskOutput) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:---------------------------------|:-|:--------------|
-|output|[TaskOutput](#section135442202125)|是|控制任务增量的输出条件实现对象|
+|:-----|:---------------------------------|:-|:---------------|
+|output|[TaskOutput](#section135442202125)|是|控制任务增量的输出条件实现对象。|
 
 **示例：**
 
@@ -2311,14 +2311,14 @@ run: (taskContext: HvigorTaskContext) => void | Promise<void>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----------|:------------------------------------------|:-|:-------------|
-|taskContext|[HvigorTaskContext](#section17880854104213)|否|接口中默认注入的公共信息类型|
+|:----------|:------------------------------------------|:-|:--------------|
+|taskContext|[HvigorTaskContext](#section17880854104213)|否|接口中默认注入的公共信息类型。|
 
 **返回值：**
 
 |类型|说明|
-|:-------------------|:----------------------|
-|void | Promise<void>|无返回值，或返回Promise<void>类型|
+|:-------------------|:-----------------------|
+|void | Promise<void>|无返回值，或返回Promise<void>类型。|
 
 **示例：**
 
@@ -2352,14 +2352,14 @@ run函数的前置处理函数。在任务执行阶段，任务中的run函数�
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----------|:------------------------------------------|:-|:-----------|
-|taskContext|[HvigorTaskContext](#section17880854104213)|否|接口中默认注入的公共信息|
+|:----------|:------------------------------------------|:-|:------------|
+|taskContext|[HvigorTaskContext](#section17880854104213)|否|接口中默认注入的公共信息。|
 
 **返回值：**
 
 |类型|说明|
-|:-------------------|:----------------------|
-|void | Promise<void>|无返回值，或返回Promise<void>类型|
+|:-------------------|:-----------------------|
+|void | Promise<void>|无返回值，或返回Promise<void>类型。|
 
 **示例：**
 
@@ -2396,14 +2396,14 @@ run函数的后置处理函数。在任务执行阶段，任务中的run函数�
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----------|:------------------------------------------|:-|:-------------|
-|taskContext|[HvigorTaskContext](#section17880854104213)|否|接口中默认注入的公共信息类型|
+|:----------|:------------------------------------------|:-|:--------------|
+|taskContext|[HvigorTaskContext](#section17880854104213)|否|接口中默认注入的公共信息类型。|
 
 **返回值：**
 
 |类型|说明|
-|:-------------------|:----------------------|
-|void | Promise<void>|无返回值，或返回Promise<void>类型|
+|:-------------------|:-----------------------|
+|void | Promise<void>|无返回值，或返回Promise<void>类型。|
 
 **示例：**
 
@@ -2442,8 +2442,8 @@ dependencies?: (() => string[]) | string[]
 **返回值：**
 
 |类型|说明|
-|:--------------------------|:--------------------------|
-|(() => string[]) | string[]|返回类型为string[]的函数或string[]类型|
+|:--------------------------|:---------------------------|
+|(() => string[]) | string[]|返回类型为string[]的函数或string[]类型。|
 
 > 说明
 >
@@ -2523,8 +2523,8 @@ postDependencies?: (() => string[]) | string[]
 **返回值：**
 
 |类型|说明|
-|:--------------------------|:--------------------------|
-|(() => string[]) | string[]|返回类型为string[]的函数或string[]类型|
+|:--------------------------|:---------------------------|
+|(() => string[]) | string[]|返回类型为string[]的函数或string[]类型。|
 
 > 说明
 >
@@ -2600,9 +2600,9 @@ Hvigor任务上下文对象类型，该类型的对象默认注册了当前任�
 ### 属性
 
 |成员|类型|只读|说明|
-|:---------|:-----|:-|:----------|
-|moduleName|string|是|当前任务绑定的模块名称|
-|modulePath|string|是|当前任务绑定的模块路径|
+|:---------|:-----|:-|:-----------|
+|moduleName|string|是|当前任务绑定的模块名称。|
+|modulePath|string|是|当前任务绑定的模块路径。|
 
 ## TaskInput
 
@@ -2623,15 +2623,15 @@ property(key: string, value: TaskInputValue): TaskInput
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----|:-------------|:-|:---------------------------------------|
-|key|string|是|条件名称|
-|value|TaskInputValue|是|支持基本数组类型number、string、boolean及对应的数组类型的参数|
+|:----|:-------------|:-|:----------------------------------------|
+|key|string|是|条件名称。|
+|value|TaskInputValue|是|支持基本数组类型number、string、boolean及对应的数组类型的参数。|
 
 **返回值：**
 
 |类型|说明|
-|:--------------------------------|:---------------------|
-|[TaskInput](#section425723621113)|当前控制任务增量的输入条件对象，用于链式调用|
+|:--------------------------------|:----------------------|
+|[TaskInput](#section425723621113)|当前控制任务增量的输入条件对象，用于链式调用。|
 
 **示例：**
 
@@ -2696,14 +2696,14 @@ file(path: string): TaskInput
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:-----|:-|:------|
-|path|string|是|目录或文件路径|
+|:---|:-----|:-|:-------|
+|path|string|是|目录或文件路径。|
 
 **返回值：**
 
 |类型|说明|
-|:--------------------------------|:---------------------|
-|[TaskInput](#section425723621113)|当前控制任务增量的输入条件对象，用于链式调用|
+|:--------------------------------|:----------------------|
+|[TaskInput](#section425723621113)|当前控制任务增量的输入条件对象，用于链式调用。|
 
 **示例：**
 
@@ -2768,14 +2768,14 @@ files(paths: string[]): TaskInput
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----|:-------|:-|:--------|
-|paths|string[]|是|目录或文件路径列表|
+|:----|:-------|:-|:---------|
+|paths|string[]|是|目录或文件路径列表。|
 
 **返回值：**
 
 |类型|说明|
-|:--------------------------------|:---------------------|
-|[TaskInput](#section425723621113)|当前控制任务增量的输入条件对象，用于链式调用|
+|:--------------------------------|:----------------------|
+|[TaskInput](#section425723621113)|当前控制任务增量的输入条件对象，用于链式调用。|
 
 **示例：**
 
@@ -2850,14 +2850,14 @@ file(path: string): TaskOutput
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:-----|:-|:------|
-|path|string|是|目录或文件路径|
+|:---|:-----|:-|:-------|
+|path|string|是|目录或文件路径。|
 
 **返回值：**
 
 |类型|说明|
-|:---------------------------------|:-----------------------|
-|[TaskOutput](#section135442202125)|当前控制任务增量的输出条件对象，用于支持链式调用|
+|:---------------------------------|:------------------------|
+|[TaskOutput](#section135442202125)|当前控制任务增量的输出条件对象，用于支持链式调用。|
 
 **示例：**
 
@@ -2922,14 +2922,14 @@ files(paths: string[]): TaskOutput
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----|:-------|:-|:--------|
-|paths|string[]|是|目录或文件路径列表|
+|:----|:-------|:-|:---------|
+|paths|string[]|是|目录或文件路径列表。|
 
 **返回值：**
 
 |类型|说明|
-|:---------------------------------|:---------------------|
-|[TaskOutput](#section135442202125)|控制任务增量的输出条件对象，用于支持链式调用|
+|:---------------------------------|:----------------------|
+|[TaskOutput](#section135442202125)|控制任务增量的输出条件对象，用于支持链式调用。|
 
 **示例：**
 
@@ -2987,7 +2987,7 @@ export default {
 
 ## Task
 
-HvigorTask的外置对象。您可以使用此对象访问任务的属性、 操作任务提供的接口函数。
+HvigorTask的外置对象。您可以使用此对象访问任务的属性、操作任务提供的接口函数。
 
 ### 导入模块
 
@@ -3004,8 +3004,8 @@ getName: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---|
-|string|任务名称|
+|:-----|:----|
+|string|任务名称。|
 
 **示例：**
 
@@ -3038,8 +3038,8 @@ getDependencies: () => string[]
 **返回值：**
 
 |类型|说明|
-|:-------|:--------------|
-|string[]|当前任务依赖的前置任务名称列表|
+|:-------|:---------------|
+|string[]|当前任务依赖的前置任务名称列表。|
 
 **示例：**
 
@@ -3072,8 +3072,8 @@ setEnable: (enable: boolean) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:------|:-|:---------------------|
-|enable|boolean|是|true：启用任务， false: 禁用任务|
+|:-----|:------|:-|:--------------------|
+|enable|boolean|是|true：启用任务，false：禁用任务。|
 
 **示例：**
 
@@ -3108,8 +3108,8 @@ beforeRun: (fn: Function) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-------|:-|:---|
-|fn|Function|是|回调函数|
+|:--|:-------|:-|:----|
+|fn|Function|是|回调函数。|
 
 **示例：**
 
@@ -3144,8 +3144,8 @@ afterRun: (fn: Function) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--|:-------|:-|:---|
-|fn|Function|是|回调函数|
+|:--|:-------|:-|:----|
+|fn|Function|是|回调函数。|
 
 **示例：**
 
@@ -3173,7 +3173,7 @@ export default {
 
 ## SdkDetails
 
-应用工程使用的SDK相关的信息。在调用SdkDetails的接口前，可以先通过OhosAppContext的[getSdkDetails](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-build-expanding-context#section085712212299)方法来获取本对象。
+应用工程使用的SDK相关的信息。在调用SdkDetails的接口前，可以先通过OhosAppContext的[getSdkDetails()](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-build-expanding-context#section085712212299)方法来获取本对象。
 
 ### 导入模块
 
@@ -3192,8 +3192,8 @@ getSdkDir: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:------|
-|string|SDK所在目录|
+|:-----|:-------|
+|string|SDK所在目录。|
 
 在工程级hvigorfile.ts中编写示例代码：
 
@@ -3239,8 +3239,8 @@ isOhos: () => boolean
 **返回值：**
 
 |类型|说明|
-|:------|:-----------------|
-|boolean|是否为OpenHarmony SDK|
+|:------|:------------------|
+|boolean|是否为OpenHarmony SDK。|
 
 在工程级hvigorfile.ts中编写示例代码：
 
@@ -3287,8 +3287,8 @@ getSdkVersion: () => number
 **返回值：**
 
 |类型|说明|
-|:-----|:-----|
-|number|SDK版本号|
+|:-----|:------|
+|number|SDK版本号。|
 
 在工程级hvigorfile.ts中编写示例代码：
 
@@ -3335,8 +3335,8 @@ getEtsComponentVersion: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:--------------|
-|string|获取SDK中ets组件的版本号|
+|:-----|:---------------|
+|string|获取SDK中ets组件的版本号。|
 
 在工程级hvigorfile.ts中编写示例代码：
 
@@ -3383,8 +3383,8 @@ getEtsComponentReleaseType: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---------------|
-|string|获取SDK中ets组件发布类型值|
+|:-----|:----------------|
+|string|获取SDK中ets组件发布类型值。|
 
 在工程级hvigorfile.ts中编写示例代码：
 
@@ -3462,8 +3462,8 @@ getPath: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:--------|
-|string|当前对象的路径信息|
+|:-----|:---------|
+|string|当前对象的路径信息。|
 
 **示例：**
 
@@ -3495,14 +3495,14 @@ file: (_path: string) => NormalizedFile
 **参数：**
 
 |参数名|类型|必填|说明|
-|:----|:-----|:-|:--------|
-|_path|string|是|需要拼接路径字符串|
+|:----|:-----|:-|:---------|
+|_path|string|是|需要拼接路径字符串。|
 
 **返回值：**
 
 |类型|说明|
-|:-------------------------------------|:---------------------------------------------|
-|[NormalizedFile](#section281448112713)|在原有的NormalizedFile对象的路径链式拼接所得到NormalizedFile对象|
+|:-------------------------------------|:----------------------------------------------|
+|[NormalizedFile](#section281448112713)|在原有的NormalizedFile对象的路径链式拼接所得到NormalizedFile对象。|
 
 **示例：**
 
@@ -3535,10 +3535,10 @@ asFileList: () => NormalizedFile[]
 **返回值：**
 
 |类型|说明|
-|:---------------------------------------|:------------------------------------------------|
-|[NormalizedFile](#section281448112713)[]|NormalizedFile对象下深层递归的目录与文件NormalizedFile[]，包含它本身|
+|:---------------------------------------|:-------------------------------------------------|
+|[NormalizedFile](#section281448112713)[]|NormalizedFile对象下深层递归的目录与文件NormalizedFile[]，包含它本身。|
 
-当前只能通过node节点的node.nodeDir或者node.getNodeDir() 获取该node节点的根路径的NormalizedFile对象，再通过NormalizedFile.file(_path: string)方法拼接后续路径来获取到新的NormalizedFile对象，工程级hvigorfile.ts示例：
+当前只能通过node节点的node.nodeDir或者node.getNodeDir()获取该node节点的根路径的NormalizedFile对象，再通过NormalizedFile.file(_path: string)方法拼接后续路径来获取到新的NormalizedFile对象，工程级hvigorfile.ts示例：
 
 ```ts
 import { appTasks } from '@ohos/hvigor-ohos-plugin';
@@ -3593,14 +3593,14 @@ exist: (filePath: string) => boolean
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:-----|:-|:------|
-|filePath|string|是|文件路径字符串|
+|:-------|:-----|:-|:-------|
+|filePath|string|是|文件路径字符串。|
 
 **返回值：**
 
 |类型|说明|
-|:------|:--------------------------|
-|boolean|true: 文件路径存在，false: 文件路径不存在|
+|:------|:-------------------------|
+|boolean|true：文件路径存在，false：文件路径不存在。|
 
 **示例：**
 
@@ -3638,14 +3638,14 @@ isDictionary: (file: string | NormalizedFile) => boolean
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:----------------------------------------------|:-|:-------------------------|
-|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象|
+|:---|:----------------------------------------------|:-|:--------------------------|
+|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象。|
 
 **返回值：**
 
 |类型|说明|
-|:------|:--------------------|
-|boolean|true: 是目录，false: 不是目录|
+|:------|:-------------------|
+|boolean|true：是目录，false：不是目录。|
 
 **示例：**
 
@@ -3684,14 +3684,14 @@ isFile: (file: string | NormalizedFile) => boolean
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:----------------------------------------------|:-|:-------------------------|
-|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象|
+|:---|:----------------------------------------------|:-|:--------------------------|
+|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象。|
 
 **返回值：**
 
 |类型|说明|
-|:------|:--------------------|
-|boolean|true: 是文件，false: 不是文件|
+|:------|:-------------------|
+|boolean|true：是文件，false：不是文件。|
 
 **示例：**
 
@@ -3730,8 +3730,8 @@ ensureDirSync: (dirPath: string) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:------|:-----|:-|:-----|
-|dirPath|string|是|目标目录地址|
+|:------|:-----|:-|:------|
+|dirPath|string|是|目标目录地址。|
 
 **示例：**
 
@@ -3763,8 +3763,8 @@ ensureFileSync: (filePath: string) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:-----|:-|:-----|
-|filePath|string|是|目标文件地址|
+|:-------|:-----|:-|:------|
+|filePath|string|是|目标文件地址。|
 
 **示例：**
 
@@ -3798,14 +3798,14 @@ readJson5: (file: string | NormalizedFile) => JSON
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:----------------------------------------------|:-|:--------------------------|
-|file|string | [NormalizedFile](#section281448112713)|是|json5文件路径或者NormalizedFile对象|
+|:---|:----------------------------------------------|:-|:---------------------------|
+|file|string | [NormalizedFile](#section281448112713)|是|json5文件路径或者NormalizedFile对象。|
 
 **返回值：**
 
 |类型|说明|
-|:---|:-----------|
-|JSON|读取出的JSON格式数据|
+|:---|:------------|
+|JSON|读取出的JSON格式数据。|
 
 **示例：**
 
@@ -3842,14 +3842,14 @@ readFileSync: (file: string | NormalizedFile) => Buffer
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:----------------------------------------------|:-|:-------------------------|
-|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象|
+|:---|:----------------------------------------------|:-|:--------------------------|
+|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象。|
 
 **返回值：**
 
 |类型|说明|
-|:-----|:----------|
-|Buffer|读取的Buffer数据|
+|:-----|:-----------|
+|Buffer|读取的Buffer数据。|
 
 **示例：**
 
@@ -3886,8 +3886,8 @@ readFile: (file: string | NormalizedFile) => Promise<Buffer>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:----------------------------------------------|:-|:-------------------------|
-|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象|
+|:---|:----------------------------------------------|:-|:--------------------------|
+|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象。|
 
 **返回值：**
 
@@ -3930,9 +3930,9 @@ writeFileSync: (file: string | NormalizedFile, content: any) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:------|:----------------------------------------------|:-|:-------------------------|
-|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象|
-|content|any|是|需要写入文件的内容|
+|:------|:----------------------------------------------|:-|:--------------------------|
+|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象。|
+|content|any|是|需要写入文件的内容。|
 
 **示例：**
 
@@ -3969,9 +3969,9 @@ writeFile: (file: string | NormalizedFile, content: any) => Promise<void>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:------|:----------------------------------------------|:-|:-------------------------|
-|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象|
-|content|any|是|需要写入文件的内容|
+|:------|:----------------------------------------------|:-|:--------------------------|
+|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象。|
+|content|any|是|需要写入文件的内容。|
 
 **返回值：**
 
@@ -4012,9 +4012,9 @@ copyFileSync: (file: string | NormalizedFile, dest: string) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:----------------------------------------------|:-|:-------------------------|
-|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象|
-|dest|string|是|目标文件路径|
+|:---|:----------------------------------------------|:-|:--------------------------|
+|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象。|
+|dest|string|是|目标文件路径。|
 
 **示例：**
 
@@ -4050,9 +4050,9 @@ copyFile: (file: string | NormalizedFile, dest: string) => Promise<void>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:----------------------------------------------|:-|:-------------------------|
-|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象|
-|dest|string|是|目标文件路径|
+|:---|:----------------------------------------------|:-|:--------------------------|
+|file|string | [NormalizedFile](#section281448112713)|是|文件路径字符串或者是NormalizedFile对象。|
+|dest|string|是|目标文件路径。|
 
 **返回值：**
 
@@ -4094,14 +4094,14 @@ pathResolve: (...paths: string[]) => string
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:-------|:-|:-------|
-|...paths|string[]|是|文件路径信息数组|
+|:-------|:-------|:-|:--------|
+|...paths|string[]|是|文件路径信息数组。|
 
 **返回值：**
 
 |类型|说明|
-|:-----|:---------|
-|string|拼接后得到的路径信息|
+|:-----|:----------|
+|string|拼接后得到的路径信息。|
 
 **示例：**
 

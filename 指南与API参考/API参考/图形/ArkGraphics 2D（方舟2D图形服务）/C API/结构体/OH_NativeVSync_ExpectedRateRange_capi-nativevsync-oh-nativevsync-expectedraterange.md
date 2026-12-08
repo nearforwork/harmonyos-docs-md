@@ -1,6 +1,6 @@
 # OH_NativeVSync_ExpectedRateRange
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct {...} OH_NativeVSync_ExpectedRateRange
@@ -8,7 +8,7 @@ typedef struct {...} OH_NativeVSync_ExpectedRateRange
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 期望帧率范围结构体。
 
@@ -20,11 +20,11 @@ typedef struct {...} OH_NativeVSync_ExpectedRateRange
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------|:---------|

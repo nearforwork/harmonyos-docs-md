@@ -1,6 +1,6 @@
 # @ohos.arkui.uiExtension (uiExtension)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于[EmbeddedUIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/embeddeduiextensionability)（或[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability#uiextensionability)）中获取宿主应用的窗口信息或对应的[EmbeddedComponent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-embedded-component)组件的信息。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { uiExtension } from '@kit.ArkUI';
@@ -17,13 +17,13 @@ import { uiExtension } from '@kit.ArkUI';
 
 ## WindowProxy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIExtension宿主窗代理。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -37,7 +37,7 @@ UIExtension宿主窗代理。
 
 ### getWindowAvoidArea
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowAvoidArea(type: window.AvoidAreaType): window.AvoidArea
 
@@ -88,7 +88,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ### on('avoidAreaChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'avoidAreaChange', callback: Callback<AvoidAreaInfo>): void
 
@@ -136,7 +136,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ### off('avoidAreaChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'avoidAreaChange', callback?: Callback<AvoidAreaInfo>): void
 
@@ -181,7 +181,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ### on('windowSizeChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'windowSizeChange', callback: Callback<window.Size>): void
 
@@ -229,7 +229,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ### off('windowSizeChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'windowSizeChange', callback?: Callback<window.Size>): void
 
@@ -546,7 +546,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ### occupyEvents^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 occupyEvents(eventFlags: number): Promise<void>
 
@@ -611,7 +611,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ## EventFlag^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事件类型枚举。
 
@@ -633,7 +633,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ## AvoidAreaInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示窗口避让区的信息。
 
@@ -650,7 +650,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ## WindowProxyProperties^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示组件（EmbeddedComponent或UIExtensionComponent）的位置和尺寸信息。
 
@@ -666,7 +666,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ## RectChangeReason^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件（EmbeddedComponent或UIExtensionComponent）矩形（位置及尺寸）变化的原因。
 
@@ -682,7 +682,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ## RectChangeOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件（EmbeddedComponent或UIExtensionComponent）矩形（位置及尺寸）变化返回的值及变化原因。
 
@@ -699,7 +699,7 @@ export default class EntryAbility extends EmbeddedUIExtensionAbility {
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示文档中所有API在[EmbeddedUIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/embeddeduiextensionability)中的基础使用方式，示例应用的bundleName为"com.example.embeddeddemo"，被拉起的EmbeddedUIExtensionAbility为"ExampleEmbeddedAbility"。
 

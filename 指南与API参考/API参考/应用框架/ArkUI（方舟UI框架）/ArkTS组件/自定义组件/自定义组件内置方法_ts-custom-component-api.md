@@ -1,6 +1,6 @@
 # 自定义组件内置方法
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义组件内置方法由ArkUI开发框架提供，定义在自定义组件基类上。开发者可以在自定义组件的实例上调用对应的API，以获取当前自定义组件实例的相关信息，包括组件所属的UIContext、组件唯一标识、组件关联的NavDestination、Navigation和路由页面信息，以及自定义弹窗控制器。
 > 说明
@@ -11,7 +11,7 @@
 
 ## getUIContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUIContext(): UIContext
 
@@ -31,7 +31,7 @@ getUIContext(): UIContext
 
 ## UIContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UIContext = import('../api/@ohos.arkui.UIContext').UIContext
 
@@ -63,7 +63,7 @@ struct MyComponent {
 
 ## getUniqueId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUniqueId(): number
 
@@ -99,7 +99,7 @@ struct MyComponent {
 
 ## queryNavDestinationInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryNavDestinationInfo(): NavDestinationInfo | undefined;
 
@@ -147,7 +147,7 @@ struct MyComponent {
 
 ## queryNavDestinationInfo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryNavDestinationInfo(isInner: Optional<boolean>): NavDestinationInfo | undefined
 
@@ -275,7 +275,7 @@ struct MyComponent {
 
 ## NavDestinationInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NavDestinationInfo = import('../api/@ohos.arkui.observer').default.NavDestinationInfo
 
@@ -291,7 +291,7 @@ NavDestinationInfo实例对象。
 
 ## queryNavigationInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryNavigationInfo(): NavigationInfo | undefined
 
@@ -349,7 +349,7 @@ export struct PageOne {
 
 ## NavigationInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NavigationInfo = import('../api/@ohos.arkui.observer').default.NavigationInfo
 
@@ -365,7 +365,7 @@ NavigationInfo实例对象。
 
 ## queryRouterPageInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryRouterPageInfo(): RouterPageInfo | undefined;
 
@@ -401,7 +401,7 @@ struct MyComponent {
 
 ## RouterPageInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RouterPageInfo = import('../api/@ohos.arkui.observer').default.RouterPageInfo
 
@@ -417,7 +417,7 @@ RouterPageInfo实例对象。
 
 ## getDialogController^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDialogController(): PromptActionDialogController | undefined
 
@@ -501,7 +501,7 @@ struct Index {
 
 ## PromptActionDialogController^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PromptActionDialogController = import('../api/@ohos.promptAction').promptAction.DialogController
 

@@ -1,6 +1,6 @@
 # Class (Brush)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 画刷对象，用于设置图形的填充样式，包括颜色、抗锯齿、混合模式、颜色滤波器、蒙版滤波器、着色器效果、阴影层效果及图像滤波器等，并支持获取颜色、透明度、抗锯齿等属性及重置画刷为初始状态。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -23,7 +23,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -41,7 +41,7 @@ const brush = new drawing.Brush();
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(brush: Brush)
 
@@ -76,7 +76,7 @@ const newBrush = new drawing.Brush(brush);
 
 ## setColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColor(color: common2D.Color) : void
 
@@ -110,7 +110,7 @@ brush.setColor(color);
 
 ## setColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColor(alpha: number, red: number, green: number, blue: number): void
 
@@ -146,7 +146,7 @@ brush.setColor(255, 255, 0, 0);
 
 ## setColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColor(color: number) : void
 
@@ -179,7 +179,7 @@ brush.setColor(0xffff0000);
 
 ## setColor4f^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setColor4f(color4f: common2D.Color4f, colorSpace: colorSpaceManager.ColorSpaceManager | null): void
 
@@ -207,7 +207,7 @@ brush.setColor4f(color4f, colorSpace);
 
 ## getColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColor(): common2D.Color
 
@@ -234,7 +234,7 @@ let currentColor = brush.getColor();
 
 ## getColor4f^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getColor4f(): common2D.Color4f
 
@@ -262,7 +262,7 @@ let color = brush.getColor4f();
 
 ## getHexColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHexColor(): number
 
@@ -290,7 +290,7 @@ console.info('getHexColor: ', hexColor.toString(16));
 
 ## setAntiAlias
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAntiAlias(aa: boolean) : void
 
@@ -323,7 +323,7 @@ brush.setAntiAlias(true);
 
 ## isAntiAlias^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAntiAlias(): boolean
 
@@ -348,7 +348,7 @@ let isAntiAlias = brush.isAntiAlias();
 
 ## setAlpha
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAlpha(alpha: number) : void
 
@@ -381,7 +381,7 @@ brush.setAlpha(128);
 
 ## getAlpha^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAlpha(): number
 
@@ -406,7 +406,7 @@ let alpha = brush.getAlpha();
 
 ## setColorFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorFilter(filter: ColorFilter | null) : void
 
@@ -440,7 +440,7 @@ brush.setColorFilter(colorFilter);
 
 ## setMaskFilter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMaskFilter(filter: MaskFilter | null): void
 
@@ -479,7 +479,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setShaderEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setShaderEffect(shaderEffect: ShaderEffect | null): void
 
@@ -513,7 +513,7 @@ brush.setShaderEffect(shaderEffect);
 
 ## setShadowLayer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setShadowLayer(shadowLayer: ShadowLayer | null): void
 
@@ -581,7 +581,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setBlendMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBlendMode(mode: BlendMode) : void
 
@@ -614,7 +614,7 @@ brush.setBlendMode(drawing.BlendMode.SRC);
 
 ## setImageFilter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setImageFilter(filter: ImageFilter | null): void
 
@@ -649,7 +649,7 @@ brush.setImageFilter(null);
 
 ## getColorFilter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorFilter(): ColorFilter
 
@@ -676,7 +676,7 @@ let currentFilter = brush.getColorFilter();
 
 ## reset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): void
 

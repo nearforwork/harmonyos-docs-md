@@ -1,6 +1,6 @@
 # SelectionContainer
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 SelectionContainer组件用于为多个文本节点提供跨节点文本选中、复制及菜单扩展能力，支持统一配置选中文本的手柄颜色和高亮颜色，支持灵活的文本拼接策略，支持自定义选择菜单和扩展菜单选项。适用于需要跨多个Text组件实现文本连续选中、统一复制、样式自定义及菜单扩展的场景，解决了多Text组件场景下文本选择体验割裂的问题，提升了用户在复杂文本布局中的交互体验。
 > 说明
@@ -17,13 +17,13 @@ SelectionContainer组件用于为多个文本节点提供跨节点文本选中�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
 ## 接口
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 SelectionContainer(value?: SelectionContainerOptions)
 
@@ -43,7 +43,7 @@ SelectionContainer(value?: SelectionContainerOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 > 说明
@@ -53,7 +53,7 @@ SelectionContainer(value?: SelectionContainerOptions)
 
 ### copyOption
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 copyOption(value: Optional<CopyOptions>)
 
@@ -76,7 +76,7 @@ copyOption(value: Optional<CopyOptions>)
 
 ### caretColor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 caretColor(color: Optional<ResourceColor>)
 
@@ -100,7 +100,7 @@ caretColor(color: Optional<ResourceColor>)
 
 ### selectedBackgroundColor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 selectedBackgroundColor(color: Optional<ResourceColor>)
 
@@ -124,7 +124,7 @@ selectedBackgroundColor(color: Optional<ResourceColor>)
 
 ### enableHapticFeedback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableHapticFeedback(isEnabled: Optional<boolean>)
 
@@ -154,7 +154,7 @@ enableHapticFeedback(isEnabled: Optional<boolean>)
 
 ### textJoinStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 textJoinStyle(style: Optional<SelectionContainerTextJoinStyle>)
 
@@ -178,7 +178,7 @@ textJoinStyle(style: Optional<SelectionContainerTextJoinStyle>)
 
 ### bindSelectionMenu
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 bindSelectionMenu(spanType: Optional<TextSpanType>, content: Optional<CustomBuilder>, responseType: Optional<TextResponseType>, options?: Optional<SelectionContainerMenuOptions>)
 
@@ -207,7 +207,7 @@ bindSelectionMenu(spanType: Optional<TextSpanType>, content: Optional<CustomBuil
 
 ### editMenuOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 editMenuOptions(editMenu: Optional<SelectionContainerEditMenuOptions>)
 
@@ -231,7 +231,7 @@ editMenuOptions(editMenu: Optional<SelectionContainerEditMenuOptions>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 > 说明
@@ -240,7 +240,7 @@ editMenuOptions(editMenu: Optional<SelectionContainerEditMenuOptions>)
 
 ### onTextSelectionChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onTextSelectionChange(callback: Optional<Callback<Array<string>>>)
 
@@ -265,7 +265,7 @@ SelectionContainer中选中文本发生变化时触发该回调。使用callback
 
 ### onWillCopy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onWillCopy(callback: Optional<Callback<string, boolean>>)
 
@@ -289,7 +289,7 @@ onWillCopy(callback: Optional<Callback<string, boolean>>)
 
 ### onCopy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onCopy(callback: Optional<Callback<string>>)
 
@@ -313,7 +313,7 @@ onCopy(callback: Optional<Callback<string>>)
 
 ## SelectionContainerTextJoinStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 文本聚合拼接方式。
 
@@ -330,7 +330,7 @@ onCopy(callback: Optional<Callback<string>>)
 
 ## SelectionContainerMenuOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 配置选择菜单中的选项。
 
@@ -349,7 +349,7 @@ onCopy(callback: Optional<Callback<string>>)
 
 ## OnMenuItemClickWithTextCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnMenuItemClickWithTextCallback = (menuItem: TextMenuItem, value: string) => boolean
 
@@ -376,7 +376,7 @@ type OnMenuItemClickWithTextCallback = (menuItem: TextMenuItem, value: string) =
 
 ## SelectionContainerEditMenuOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 SelectionContainer自定义编辑菜单选项。
 
@@ -394,7 +394,7 @@ SelectionContainer自定义编辑菜单选项。
 
 ## SelectionContainerController
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 SelectionContainer组件的控制器。
 
@@ -402,7 +402,7 @@ SelectionContainer组件的控制器。
 
 ### closeSelectionMenu
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 closeSelectionMenu(): void
 
@@ -416,7 +416,7 @@ closeSelectionMenu(): void
 
 ### clearTextSelection
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 clearTextSelection(): void
 
@@ -430,7 +430,7 @@ clearTextSelection(): void
 
 ## SelectionContainerOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 组件初始化配置项。
 
@@ -446,11 +446,11 @@ clearTextSelection(): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（跨节点选中文本并复制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[SelectionContainer](#接口)、[copyOption](#copyoption)、[textJoinStyle](#textjoinstyle)、[onTextSelectionChange](#ontextselectionchange)、[onWillCopy](#onwillcopy)、[onCopy](#oncopy)接口展示跨多个Text组件选中文本、拼接选中文本并处理复制回调的能力。
 
@@ -522,11 +522,11 @@ struct SelectionContainerExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/ZsliTNbZRHilQse3FR8vHg/zh-cn_image_0000002826513711.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB8E7873C375336329D301577AF4F09DD320E90F33DFD93C8871D55EFE2AC5A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/MyFoUmpOS1Gmkm759hbYqA/zh-cn_image_0000002829748997.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=654357AAD11B233F361A498AC9662E7D7A205D62FC0FAEC47F00E35A1C30F552)
 
 ### 示例2（绑定自定义选择菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[bindSelectionMenu](#bindselectionmenu)接口实现了跨节点选中文本时绑定自定义菜单的功能。
 
@@ -623,11 +623,11 @@ struct SelectionContainerExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/LN4E0km9RWONjakYHpObsw/zh-cn_image_0000002798153716.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=727CB37C5FA88A7D089C6A49B85B94AE82F6D7FC9ECE8060CA0E3034C7B5F4B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/-vg7-9wAR5yS76tE0I3VQw/zh-cn_image_0000002801309142.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=996B9F0BF882059E84897C35EF96F37417BD1EE3760F1BFF256A6DA0A52D966A)
 
 ### 示例3（扩展菜单选项）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[editMenuOptions](#editmenuoptions)接口实现了去除系统菜单中的翻译和搜索菜单项，并添加5个自定义菜单项的功能。同时在[onMenuItemClick](#onmenuitemclickwithtextcallback)回调中展示拦截系统复制操作（return true）和不拦截全选操作（return false）的差异。
 
@@ -768,11 +768,11 @@ struct SelectionContainerExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/nqqbbImZSSaDtGRGOmXs3A/zh-cn_image_0000002797993782.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=F43BD2107F5BFCAAC33A2220CD08FE3728F7C21CD4A4111E05051958AD169753)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/TMISHgPUSOGS_RTJINhH7g/zh-cn_image_0000002801149198.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=835502951CA0FF823BF538AB3B3E3047293C67834B1E50CF78532FE487CB2671)
 
 ### 示例4（通过控制器关闭选择菜单与清除文本选中）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[SelectionContainer](#接口)传入[SelectionContainerController](#selectioncontainercontroller)，调用[closeSelectionMenu](#closeselectionmenu)和[clearTextSelection](#cleartextselection)接口展示关闭选择菜单和清除选中文本的能力。
 
@@ -827,5 +827,5 @@ struct SelectionContainerControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/678gfvUuTF2mg7_F_lIlAA/zh-cn_image_0000002826633653.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED79E1E4E8A182EC0CF151E8ED29A0CA8BAFF2053CF844A866ED7548ABA5F122)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/bnEtvlOBS-OmDzWI2jBdIw/zh-cn_image_0000002829709053.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7B3FB36C3334FF22708A867BEF62F3517010C46F20CF233753DC4F16CF600EF)
 

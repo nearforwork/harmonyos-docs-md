@@ -1,6 +1,6 @@
 # Interface (OISQuery)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 光学防抖（OIS）查询对象。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -18,7 +18,7 @@ import { camera } from '@kit.CameraKit';
 
 ## isOISModeSupported^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 isOISModeSupported(mode: OISMode): boolean
 
@@ -70,7 +70,7 @@ function isOISModeSupported(photoSession: camera.PhotoSession, mode: camera.OISM
 
 ## getSupportedOISBiasRange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getSupportedOISBiasRange(oisAxis: OISAxes): Array<number>
 
@@ -122,7 +122,7 @@ function getSupportedOISBiasRange(photoSession: camera.PhotoSession, oisAxis: ca
 
 ## getSupportedOISBiasStep^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getSupportedOISBiasStep(oisAxis: OISAxes): number
 
@@ -174,7 +174,7 @@ function getSupportedOISBiasStep(photoSession: camera.PhotoSession, oisAxis: cam
 
 ## getCurrentOISMode^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getCurrentOISMode(): OISMode
 
@@ -220,7 +220,7 @@ function getCurrentOISMode(photoSession: camera.PhotoSession): camera.OISMode {
 
 ## getCurrentCustomOISBias^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getCurrentCustomOISBias(oisAxis: OISAxes): number
 

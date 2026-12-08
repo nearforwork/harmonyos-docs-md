@@ -26,7 +26,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/OhfieckUTU2HMyTRPKzoYQ/zh-cn_image_0000002797991756.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=02E452672BD371B4648616B7C7E3AD15FAAC73D12E96647D8CB3B07A7CDA7A87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/ZVnVHRPGSHy2UHKgIU6AzA/zh-cn_image_0000002801147158.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CB1EC7507D12AE288BB596EC60B633EC0CDC93339FEC5737386867C678F7DCF)
 > 说明
 >
 > * M/m = moveto 参数x和y表示需要移动到点的x轴和y轴的坐标。在使用M命令移动画笔后，只会移动画笔，但不会在两点之间画线。所以M命令经常出现在路径的开始处，用来指明从何处开始画。

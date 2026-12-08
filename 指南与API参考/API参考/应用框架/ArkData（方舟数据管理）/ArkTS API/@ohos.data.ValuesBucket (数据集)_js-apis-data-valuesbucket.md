@@ -1,6 +1,6 @@
 # @ohos.data.ValuesBucket (数据集)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **数据集（ValuesBucket）** 是开发者向数据库插入的数据集合，数据集以键值对的形式进行传输。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ValueType, ValuesBucket } from '@kit.ArkData';
@@ -19,7 +19,7 @@ import { ValueType, ValuesBucket } from '@kit.ArkData';
 
 ## ValueType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValueType = number | string | boolean
 
@@ -37,7 +37,7 @@ type ValueType = number | string | boolean
 
 ## ValuesBucket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValuesBucket = Record<string, ValueType | Uint8Array | null>
 

@@ -1,6 +1,6 @@
 # WebSocket_ErrorResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 struct WebSocket_ErrorResult {...}
@@ -8,7 +8,7 @@ struct WebSocket_ErrorResult {...}
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 WebSocket客户端来自服务端连接错误的参数。
 
@@ -20,11 +20,11 @@ WebSocket客户端来自服务端连接错误的参数。
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------|:-----|

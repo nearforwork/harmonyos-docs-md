@@ -1,6 +1,6 @@
 # ArkTS API错误码
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1007200001 参数无效
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -38,7 +38,7 @@ Invalid parameter value.
 
 ## 1007200002 服务未启动
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -58,7 +58,7 @@ Call Service Kit未启动。
 
 ## 1007200003 内部错误
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -80,7 +80,7 @@ Call Service Kit内部错误。
 
 ## 1007200004 无可控制的VoIP通话
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -102,7 +102,7 @@ No VoIP call is available for control.
 
 ## 1007200999 未知错误
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 

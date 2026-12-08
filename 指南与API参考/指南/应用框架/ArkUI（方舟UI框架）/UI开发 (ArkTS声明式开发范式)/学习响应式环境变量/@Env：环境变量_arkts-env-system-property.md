@@ -216,11 +216,11 @@
 
 流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/bJYF_GtaTG6PJmHWuWuFgg/zh-cn_image_0000002798151074.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=407687476AB74E553348E1CFA0339348F7B5A10B784D09A0A5C6A69E01040EA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/qQv9sK8eQY6Xe1rJ4MRtZA/zh-cn_image_0000002801306494.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F72FB1583D6329630B503B0EA77E33B7218EC52B01AF02037F559A1F2D7517A)
 
 基于上面流程，下面的示例中以@Env使用SystemProperties.BREAK_POINT为例，各个组件中的初始化如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/2T4bcVqHQX2NvAqzG0zE1A/zh-cn_image_0000002797991144.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8CC7E04C715DDF6000C8FA22F9313DE1B2755902AC07780F1731C5D2818F517)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/ivhYfJO3Ti6FmGHOjfLeUA/zh-cn_image_0000002801146552.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DBAC64D9A51C14A2DB2E2CDFA0F6C05D0AD164BE1A6BBF765B7CC97F2877EDF)
 
 1. Child1初始化@Env(SystemProperties.BREAK_POINT)：
    * 递归查找直到父组件为空：向上查找父组件Index，没有@Env对应的SystemProperties.BREAK_POINT实例。
@@ -730,7 +730,7 @@ struct SubWindow {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ioRYDvDnRkmO5owMvJrvKw/zh-cn_image_0000002826631015.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=0207047BFDA03EB211AB51A6C795B628CCB10321E95DC6549C6F0D332DCD49BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/thniYyVnRkygLETutKkdHA/zh-cn_image_0000002829706409.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EBA37323F87103C3C25428B7DE203A8F1DAAF96F5C49D4B1F0CE69CD187138A)
 
 可以使用lambda闭包函数将ComponentUnderBuilderNode中的@Env向下传递。通过这种方式ComponentUnderBuilderNode中的@Env可以收集到子组件Comp内组件的依赖，在切换窗口实例的时候触发Comp内组件的刷新。
 
@@ -770,7 +770,7 @@ struct Comp {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/EYyVnxUNTCazud3EH0tEIg/zh-cn_image_0000002826511073.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=5646173029ED8833E74019E72EE178E8CCA0AF39B565336779FEBB72DCA3FA8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/qbsEQpujSEi8LtXWhLYgWQ/zh-cn_image_0000002829746353.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A8FBA28D6377328E6C5B91C61A216D6EAD2A6D73641D72A70EC31A95984AE6D)
 
 ### @Watch与@Monitor监听@Env装饰的变量
 
@@ -821,7 +821,7 @@ struct ChildV1 {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/-MmAN4RURtmXxeYGqKn28A/zh-cn_image_0000002798151076.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=45D1731F6EA3F8FAC88A0D5FBC47C689CBCA2E5456FAA36F02A2D98369E6A759)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/I1lYxrBmRByd_mttbmMHqQ/zh-cn_image_0000002801306496.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=54D9270265893D68036E770235C009520B2993521400DE51651CDE38971BC94A)
 
 在@ComponentV2中，可通过@Monitor监听@Env装饰变量的变化。需要注意的是，仅当@Env装饰的变量被整体赋值时才会触发@Monitor监听回调，其内部属性的变化不会触发回调。
 
@@ -875,5 +875,5 @@ struct Child {
 
 运行效果图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/vBAZ01s7TruHBRsH1gIfZw/zh-cn_image_0000002797991146.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=A59E7DBBFD76F96404A9036B48655D6B5F29285B0D44C50FC8ACEC333532F40D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/-VqNI6SkTvuVxjClfoWcCA/zh-cn_image_0000002801146554.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=602735EFBF01CDE2FC5660DFE1F8C274D4FA8EB3BA30E3832C98B20F8E542E7C)
 

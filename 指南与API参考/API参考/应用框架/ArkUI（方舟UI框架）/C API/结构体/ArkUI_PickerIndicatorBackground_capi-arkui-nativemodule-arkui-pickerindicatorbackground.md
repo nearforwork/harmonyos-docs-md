@@ -1,6 +1,6 @@
 # ArkUI_PickerIndicatorBackground
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct {...} ArkUI_PickerIndicatorBackground
@@ -8,7 +8,7 @@ typedef struct {...} ArkUI_PickerIndicatorBackground
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 选择器指示器背景的样式参数。用于设置选择器指示器背景样式的参数结构体；指示器背景样式以背景色和圆角高亮显示选择器的选中项，包括选中项背景颜色和圆角半径。
 
@@ -28,11 +28,11 @@ typedef struct {...} ArkUI_PickerIndicatorBackground
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------|:-------------------------------------------------------------------------------------------------------------------------------|

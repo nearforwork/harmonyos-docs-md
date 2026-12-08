@@ -1,6 +1,6 @@
 # ArkTS API错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1017220001 内部失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Internal failure.
 
 ## 1017220002 服务不可用
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -48,7 +48,7 @@ IPC服务处理异常。
 
 ## 1017220003 添加的文件个数超过上限
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

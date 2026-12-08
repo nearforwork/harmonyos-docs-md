@@ -18,7 +18,7 @@ App Linking支持三种典型跳转场景，根据用户设备状态智能路由
 
 用户点击分享链接后，系统直接拉起目标应用并定位到内容详情页，无需经过浏览器中转，实现一键直达，极大提高便捷度和转化率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/UaEm5M4DQQKvcUY0s2eLIQ/zh-cn_image_0000002798150752.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E543B78E71E1DB8A91E9F44D96F54ADC1C4BF7D509A06C08A31C6D84155B97A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Ym5sYrkXTSuGE-uk8PZv7Q/zh-cn_image_0000002801306174.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=C789F5306E5A7F5AE62113553751A849B86B80DD1410D1AA9F5D5575B9086C00)
 
 ### 场景二：目标应用未安装，已配置直达应用市场
 
@@ -26,7 +26,7 @@ App Linking支持三种典型跳转场景，根据用户设备状态智能路由
 
 安装完成后，首次打开应用将通过延迟链接功能（实现参考[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)）自动导航至原始分享内容，无需用户重新搜索或操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/mfNk26iDTuixorWlbxMKOw/zh-cn_image_0000002797990822.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F5081C5ADA8A723F31080E8B945B6CD122D4EEC94F794433176E5BDDB1D8AB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/OJXpK_GxTw-541kuSHPYGg/zh-cn_image_0000002801146230.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC9C7E5C4DE2BA846BA82D50D36D1F2D67A78320B4188472219F3F8A29F0DA34)
 
 ### 场景三：目标应用未安装，未配置直达应用市场（有Web页面）
 
@@ -34,7 +34,7 @@ App Linking支持三种典型跳转场景，根据用户设备状态智能路由
 
 在Web页面可提供"下载"按钮，引导用户安装应用获取更佳体验，安装后仍可通过延迟链接（实现参考[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)）直达原内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/4fByH3u7RDCNQxHWH5sOUw/zh-cn_image_0000002826630693.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCA0CAFED11D38C257F6D60B25CC6191A54A828F8549148DBE7F790E2AA65FC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/xoKlwbmkQlikKUsc1fTGXg/zh-cn_image_0000002829706087.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF3E484A9083587DB93B1ABDDE07BA9E4B163829CBF28C9327603A8A07B44610)
 > 说明
 >
 > 对于不提供Web页面的应用，建议开启直达应用市场（实现参考[通过直达应用市场能力跳转至应用市场下载详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-direct-to-ag)）功能，避免因无法访问内容而造成体验断裂。
@@ -49,7 +49,7 @@ App Linking基于HTTPS域名校验和云端配置，自动判断目标应用是�
 
 社交分享应用跳转的流程图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xLuaIXq0RLm22W1KMOzX_w/zh-cn_image_0000002826510751.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=C46B830E78C8C36A52D3809DDD3041CFC80C6304DCFF5C61EBA6EAA6E3BFC938)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/fx9KjTLuTea0jiBhW5N6WQ/zh-cn_image_0000002829746031.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=31627C307A589F839E42F3B5E70433E9B2F38EE7B5C85A3268884EE69A7AEF87)
 
 上图展示了从用户分享内容到好友接收并跳转的完整流程。系统根据接收方设备状态，自动选择最佳路径，确保无论哪种情况，用户都能获得连贯流畅的体验。
 
@@ -142,7 +142,7 @@ App Linking基于HTTPS域名校验和云端配置，自动判断目标应用是�
 
 社交应用可通过集成[Share Kit（分享服务）](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/share-kit-guide)拉起分享面板，用于分享文章详情的App Linking链接。接收方点击链接后可直接跳转至目标应用。详细请参见[分享App Linking直达应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/share-utd-link#分享app-linking直达应用)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/Bs3aaIiYTH-p80rjwLRQHA/zh-cn_image_0000002798150754.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCD4647455F58A2E4A8A3CB9F1BD5887E958A10270DE86FEFE913F9F54F23A71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/lFOOuP8aTr2AfbmJse8gNA/zh-cn_image_0000002801306176.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=E92C87B45947D40E954B07ACE0D06E6EB1DEE95F31B5C575BFCC0E3C34029D8B)
 
 分享内容类型设为utd.UniformDataType.HYPERLINK，content字段传递生成的App Linking链接（带内容唯一标识）。
 
@@ -348,17 +348,17 @@ struct Detail {
 
 在AGC控制台的App Linking服务中，开启"直达应用市场"功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Qhhp8hXkSW-86bLz55R4Xg/zh-cn_image_0000002797990824.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=E34BC7D1166E47D741B8BE3AD6439686A32878F2350350A00B3B6F380B54A8B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/C2IKztJfQJ6rJki8mQj3Xg/zh-cn_image_0000002801146232.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=F916429271381A6333719CF8696351E4F63041BA53646802A58E55CB4930E22D)
 
 配置完成后，当用户点击畅连中分享的App Linking链接时，若设备未安装目标应用，系统将直接跳转至应用市场的应用详情页，支持一键下载安装。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/j4Zzp8B2TTGwNOjjoMOLww/zh-cn_image_0000002826630695.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=9722516D0F138EDD4A2416860445F8B20AF059CCBD7BB0E9EE5F14660209D43B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/Yo6iNQNNQWOt1t1YJIa_Lg/zh-cn_image_0000002829706089.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=89683397B6367601A444787540BC39737C41A2F689CDE32EAD6C4EFC35989874)
 
 同时，需要实现延迟链接（实现参考[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)）功能，确保安装后首次启动可直达内容。
 
 安装完应用之后，开发者可以在用户首次打开应用时，使用延迟链接，可以直接跳转到文章详情，这一流程不仅优化了用户体验，还有助于提升链接的转化率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/fIaoR5uXQTym1l3nSUvESA/zh-cn_image_0000002826510753.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=B28E10811F7E786D2CC3D01489469263C19A384723623B1AA194175D3C3B4357)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/frQD-WJ9SDiaJtKMztm5Ww/zh-cn_image_0000002829746033.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=B18CB314F05B5686A83B6167A78060BB903858C708CBEDE876F9F2CAD6FA3105)
 
 通过deferredLink.[popDeferredLink()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/applinking-deferredlink-api#popdeferredlink)接口获取原始App Linking链接，并根据解析该链接直接跳转至对应的内容详情页。
 
@@ -441,7 +441,7 @@ Web页面需提供两个关键功能：
 1. "打开"按钮 - 尝试拉起已安装的应用。
 2. "下载"按钮 - 引导未安装用户前往应用市场。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/IecREtg3S621bxIJMcMFEQ/zh-cn_image_0000002798150756.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B6CEEB4C440BB8B5D5405DD330C3E96FCAE349DA11A619A4443EA9A995BF31E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/mypSJ4qLTa2GGRs-rirCzA/zh-cn_image_0000002801306178.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D58CC6BEEBF6EDB36AFC2FFD18419EDEB8E4BFB4F6D322D6BCB33E6A98A0684F)
 
 当应用已安装时，点击"打开"按钮，可以直接跳转社交应用，直达文章详情页。跳转链接使用前面[配置App Linking服务](#配置app-linking服务)中配置的链接，例如"https://www.example.com/"，通过设置window.location.href属性进行页面跳转。
 
@@ -487,7 +487,7 @@ Web页面与延迟链接的结合是创建完整用户体验的关键。当用�
 2. 在项目列表中点击HarmonyOS应用所在的项目。
 3. 在左侧导航栏中选择"增长 > App Linking"菜单栏查看App Linking链接地址的配置状态，若为成功则表明AGC上App Linking配置成功。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/iu8O3bu2TKC7tRSGpGC5YQ/zh-cn_image_0000002797990826.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC6BCA123ECA86F0D40982AE0BEE9EE29FB64D099A585028D9B91461CB5F32C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/sFMC2qA7StyDh0B3E4oI1Q/zh-cn_image_0000002801146234.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=B160E9B3D4AC8AE073710D9F5024E84A9B86C5F2FC9D9AC8A6ACA8B956A45108)
 
 ### AGC中App Linking显示配置失败如何解决
 
@@ -495,7 +495,7 @@ Web页面与延迟链接的结合是创建完整用户体验的关键。当用�
 
 App Linking菜单栏查看App Linking链接地址的配置状态如下图，显示红色圆点并文本提示失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/laLHy70dQvCrgc4AsPws7g/zh-cn_image_0000002826630697.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE7A92ED417B82974EAE562914990BE61A1037DE1D7F7418999E1F928B6F570D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/d-d_05B0SWedQJ1TWNaTWA/zh-cn_image_0000002829706091.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=60F33144D92E5088BE164ED75B3A2FF7852CF408BE47FFC5B6C335723435740D)
 
 **解决措施**
 

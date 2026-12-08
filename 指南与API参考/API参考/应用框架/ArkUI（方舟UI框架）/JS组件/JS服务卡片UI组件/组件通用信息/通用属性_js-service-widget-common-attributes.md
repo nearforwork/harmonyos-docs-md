@@ -1,6 +1,6 @@
 # 通用属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 常规属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 常规属性指的是组件普遍支持的用来设置组件基本标识和外观显示特征的属性。
 
@@ -23,7 +23,7 @@
 
 ## 渲染属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 组件普遍支持的用来设置组件是否渲染的属性。
 

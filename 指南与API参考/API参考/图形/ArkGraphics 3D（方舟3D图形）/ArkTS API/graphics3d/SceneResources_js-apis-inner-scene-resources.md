@@ -1,6 +1,6 @@
 # SceneResources
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供ArkGraphics 3D中常用的基本资源类型，包括着色器、材质、网格、动画、环境或图片等用于构建3D场景的各类资源。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { SceneResourceType, SceneResource, Shader, MaterialType, CullMode, Blend, RenderSort, PolygonMode, Material, MaterialProperty,
@@ -19,7 +19,7 @@ import { SceneResourceType, SceneResource, Shader, MaterialType, CullMode, Blend
 
 ## SceneResourceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 场景资源类型枚举，对场景中的资源进行分类。
 
@@ -40,13 +40,13 @@ import { SceneResourceType, SceneResource, Shader, MaterialType, CullMode, Blend
 
 ## SceneResource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示场景中的资源。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
@@ -58,7 +58,7 @@ import { SceneResourceType, SceneResource, Shader, MaterialType, CullMode, Blend
 
 ### destroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(): void
 
@@ -92,13 +92,13 @@ function destroy(): void {
 
 ## Shader
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 着色器，继承自[SceneResource](#sceneresource)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
@@ -108,7 +108,7 @@ function destroy(): void {
 
 ### setShaderInputs^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setShaderInputs(inputs: Record<string, number | Vec2 | Vec3 | Vec4 | Image>): void
 
@@ -165,7 +165,7 @@ function setinputs(): void {
 
 ## MaterialType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 场景中物体材质类型枚举，定义材质的渲染方式。
 
@@ -180,7 +180,7 @@ function setinputs(): void {
 
 ## CullMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于设置基于物理渲染（PBR）材质的剔除模式枚举。通过控制剔除物体的正面或背面几何面片，提升渲染性能和视觉效果。
 
@@ -194,7 +194,7 @@ function setinputs(): void {
 
 ## Blend^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于控制材质的透明效果。
 
@@ -206,20 +206,20 @@ function setinputs(): void {
 
 ## RenderSort^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 定义材质物体的渲染顺序，控制不同物体在渲染管线中的绘制先后。
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
 |名称|类型|只读|可选|说明|
-|:-------------------|:-----|:-|:-|:----------------------------------------------|
+|:-------------------|:-----|:-|:-|:------------------------------------------------------------------|
 |renderSortLayer|number|否|是|渲染图层id，数值越小，渲染顺序越靠前。取值范围[0, 63]，默认图层id为32。|
-|renderSortLayerOrder|number|否|是|同一渲染图层内，不同物体的渲染顺序，数值越小，越先渲染。取值范围[0, 255]，默认值为0。|
+|renderSortLayerOrder|number|否|是|同一渲染图层内，不同物体的渲染顺序，数值越小，越先渲染。取值范围[0, 255]，默认值为0。超出取值范围的值在存储时会按256取模。|
 
 ## PolygonMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 控制多边形绘制模式的枚举。
 
@@ -233,7 +233,7 @@ function setinputs(): void {
 
 ## Material
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 材质类型，继承自[SceneResource](#sceneresource)。
 
@@ -251,7 +251,7 @@ function setinputs(): void {
 
 ## MaterialProperty^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 材质属性接口，用于定义材质所使用的纹理、属性因子及纹理采样器信息。
 
@@ -265,7 +265,7 @@ function setinputs(): void {
 
 ## MetallicRoughnessMaterial^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于实现真实感外观的材质资源。采用基于物理渲染（PBR）的金属-粗糙度模型，通过调节金属度和粗糙度参数，可模拟金属、塑料等不同材质的表面光照与反射效果，继承自[Material](#material)。
 
@@ -286,7 +286,7 @@ function setinputs(): void {
 
 ## ShaderMaterial
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 着色器材质，继承自[Material](#material)。
 
@@ -298,7 +298,7 @@ function setinputs(): void {
 
 ## UnlitMaterial^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 不受光照影响的材质，其着色值只与设置的基础颜色有关，与光照条件无关，继承自[Material](#material)。
 
@@ -310,7 +310,7 @@ function setinputs(): void {
 
 ## OcclusionMaterial^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 遮挡材质，能够遮挡场景中的其他物体但不会遮挡环境，继承自[Material](#material)。
 
@@ -318,7 +318,7 @@ function setinputs(): void {
 
 ## SamplerFilter^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 采样器过滤模式枚举，定义纹理采样时的插值方法，用于控制纹理在缩放或变形时如何计算最终像素的颜色值。
 
@@ -331,7 +331,7 @@ function setinputs(): void {
 
 ## SamplerAddressMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 采样器寻址模式枚举，用于控制纹理坐标超出[0, 1]范围时的处理方式。
 
@@ -345,7 +345,7 @@ function setinputs(): void {
 
 ## Sampler^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 采样器接口，用于定义纹理贴图采样时的过滤方式。
 
@@ -361,7 +361,7 @@ function setinputs(): void {
 
 ## SubMesh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子网格类型。
 
@@ -375,7 +375,7 @@ function setinputs(): void {
 
 ## Morpher^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于控制3D模型的形变，通过调整不同形变目标的权重，实现模型的动态变形效果。
 
@@ -387,7 +387,7 @@ function setinputs(): void {
 
 ## Mesh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网格类型，继承自[SceneResource](#sceneresource)。
 
@@ -401,7 +401,7 @@ function setinputs(): void {
 
 ## MeshResource^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网格资源，继承自[SceneResource](#sceneresource)。
 
@@ -409,13 +409,13 @@ function setinputs(): void {
 
 ## Animation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 动画类型，继承自[SceneResource](#sceneresource)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
@@ -429,7 +429,7 @@ function setinputs(): void {
 
 ### onFinished
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFinished(callback: Callback<void>): void
 
@@ -465,7 +465,7 @@ function onFinished(): void {
 
 ### onStarted
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStarted(callback: Callback<void>): void
 
@@ -501,7 +501,7 @@ function onStarted(): void {
 
 ### pause
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): void
 
@@ -529,7 +529,7 @@ function pause(): void {
 
 ### restart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restart(): void
 
@@ -557,7 +557,7 @@ function restart(): void {
 
 ### seek
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 seek(position: number): void
 
@@ -591,7 +591,7 @@ function seek(): void {
 
 ### start
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(): void
 
@@ -619,7 +619,7 @@ function start(): void {
 
 ### stop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): void
 
@@ -647,7 +647,7 @@ function stop(): void {
 
 ### finish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finish(): void
 
@@ -675,7 +675,7 @@ function finish(): void {
 
 ## EnvironmentBackgroundType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 环境背景类型枚举，用于定义场景的背景呈现方式。
 
@@ -690,7 +690,7 @@ function finish(): void {
 
 ## Environment
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 环境类型，继承自[SceneResource](#sceneresource)。
 
@@ -709,7 +709,7 @@ function finish(): void {
 
 ## Image
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片类型，继承自[SceneResource](#sceneresource)。
 
@@ -722,7 +722,7 @@ function finish(): void {
 
 ## ImageStream
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 流图片类型，继承自[Image](#image)。
 
@@ -738,13 +738,13 @@ function finish(): void {
 
 ## Effect^21+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 特效类型，继承自[SceneResource](#sceneresource)。由[createEffect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene#createeffect21)接口获得。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
@@ -755,7 +755,7 @@ function finish(): void {
 
 ### getPropertyValue^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getPropertyValue(propertyName: string): Object | null | undefined
 
@@ -799,7 +799,7 @@ function getEffectProperty() {
 
 ### setPropertyValue^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setPropertyValue(propertyName: string, value: Object | undefined): boolean
 

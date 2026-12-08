@@ -1,6 +1,6 @@
 # @ohos.multimedia.avCastPickerParam (投播组件参数)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 26.0.1+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 26.0.1+
 
 avCastPickerParam提供了[@ohos.multimedia.avCastPicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ohos-multimedia-avcastpicker)组件相关的枚举参数。
 > 说明
@@ -9,7 +9,7 @@ avCastPickerParam提供了[@ohos.multimedia.avCastPicker](https://developer.huaw
 
 ## AVCastPickerState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 投播组件设备列表状态参数选项。
 
@@ -24,7 +24,7 @@ avCastPickerParam提供了[@ohos.multimedia.avCastPicker](https://developer.huaw
 
 ## AVCastPickerStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 投播组件样式参数选项。
 
@@ -39,7 +39,7 @@ avCastPickerParam提供了[@ohos.multimedia.avCastPicker](https://developer.huaw
 
 ## AVCastPickerColorMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 投播组件显示模式参数选项。
 

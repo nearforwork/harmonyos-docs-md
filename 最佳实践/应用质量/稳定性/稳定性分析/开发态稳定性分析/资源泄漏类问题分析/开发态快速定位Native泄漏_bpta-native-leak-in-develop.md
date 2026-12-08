@@ -36,7 +36,7 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
    * Native Leaks泳道未检测到泄漏点：参考使用Native Heap分析。
 3. 分析调用栈：根据泄漏对象的调用栈，跳转至对应代码调用函数，锁定异常调用点。
 4. 代码审查：结合调用栈，梳理相关代码中的内存持有逻辑，定位泄漏根因。
-   * 业务逻辑无异常：则为ArkTS引用导致Native泄漏，参考[ArkTS内存泄漏分析案例](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-leak-in-develop#section1596252143114)。
+   * 业务逻辑无异常：则为ArkTS引用导致Native泄漏，参考[ArkTS内存泄漏分析案例](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-leak-in-develop#arkts内存泄漏分析案例)。
    * 业务逻辑存在异常：修改相关代码。
 5. 修复与验证：修改代码后，重复步骤1～2，确认原异常对象不再存活，内存恢复正常且无新增泄漏。
 
@@ -46,13 +46,13 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
 2. 识别泄漏点：点击Native Heap泳道，在下方详情Call Tree标签页中选择Created & Existing，查看内存占比较高的调用栈。
 3. 分析调用栈：优先在调用栈信息中寻找占比较高且与业务代码强相关的Symbol Name，即Category中为亮色。根据调用栈分析相关代码（双击跳转源码），排查内存未释放原因。
 4. 代码审查：结合调用栈，梳理相关代码中的内存持有逻辑，定位泄漏根因。
-   * 业务逻辑无异常：则为ArkTS引用导致Native泄漏，参考[ArkTS内存泄漏分析案例](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-arkts-leak-in-develop#section1596252143114)。
+   * 业务逻辑无异常：则为ArkTS引用导致Native泄漏，参考[ArkTS内存泄漏分析案例](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-arkts-leak-in-develop#arkts内存泄漏分析案例)。
    * 业务逻辑存在异常：修改相关代码。
 5. 修复与验证：修改代码后，重复步骤1～2，确认内存曲线回归平稳。
 
 分析整体流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/KxWfaB-mRl6bbDVrTMaX5Q/zh-cn_image_0000002747227797.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=1ED3A9111143F7148907E1986944CC7FD7DCD2109F169F7901B53D95426D0C41 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/ro0TfGSqRy2AtHis9p12EA/zh-cn_image_0000002829085419.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2BB4080407D903D38472EF3FE0F5DD403377C2B25125C4862C28EC0B2F1254B "单击放大")
 
 ## Native内存泄漏分析案例
 
@@ -64,9 +64,9 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
 
 初步判断：使用Allocation统计模式录制内存上涨过程，观察Memory泳道中的Native Heap曲线，呈现出典型的"阶梯式增长"，确认存在Native内存泄漏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/kjdCC_vwSU2yrKYIcayyfA/zh-cn_image_0000002717617758.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C935599AD8CBCD04714636C4270A94A089D7D7E536B9A4D15F1F2B2125F5C5B6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Z2cC0hS4QG6lERjhpkBO1g/zh-cn_image_0000002800685528.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4565E6191A1D694E68DF04AF1BAC384E394DDC13D86AA2EF4157D009E19049EC "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/WU6FRb1ASwK6EKq29-eMOA/zh-cn_image_0000002747297713.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=950803CA936C5F5BFE8D2D542988467EA741340097B9072DDCD471CDDB4E094F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/DtCPmTGsT9ivEUaGmeboPQ/zh-cn_image_0000002800525568.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=08B0BA6E7A218682D79881AF61E874C70D2EC619A682C6434A6AA49482E452AC "单击放大")
 
 ### 分析流程
 
@@ -74,27 +74,27 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
 
    1. 基于DevEco Studio Profiler插件的Allocation模板分析堆内存分配、释放的信息，memory mapping信息，调用栈信息。这些信息中包括已释放内存和未释放内存。操作步骤如下：启动应用进程，选择Profiler工具 → 选择设备与应用进程 → 选择Allocation模板 → 创建Session → 配置录制选项。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/VJ90ruWhRLWsCW0StCM5jA/zh-cn_image_0000002747217627.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B6367B5C417409AF1E0290368637B71B467FDC8D78D27642D668583418516C7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/vuBZIPDRQ7euVb28kG75OA/zh-cn_image_0000002800685512.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97A0037E34CF5ADAFCD348B97FEAF69571542E9264E6D360351262AAD951DB8 "单击放大")
 
    2. 录制Native Leaks需要关闭统计模式，同时开启录制异步栈（便于追溯到业务代码）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/-WpVvltWSKOSFDN3RMKpzg/zh-cn_image_0000002717777682.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF3834BFD9DDC1C4B3600153F6253599877DE063F134C8098D1C8B585D2AD86C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/o8s5iXCUTMW1GniooZnQsQ/zh-cn_image_0000002800525574.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4761574B91A2E17D905AD4F61C99AA1AD4E2DBED233D7EA3F0E644E76643E9 "单击放大")
 
    3. 点击按钮启动录制并复现问题场景。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/6BLdM7SyTY2AqS0FOkl-cA/zh-cn_image_0000002717617762.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=74D93DA9BCE7E60FEEB4C20827A224193CDC461F02E25CF158E88DCF33E66F24 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/CoEJfS-AQSmJ68YLpCWkYQ/zh-cn_image_0000002829205367.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1BF8F6033C90B06858804CB9079EC0F4C32575AB4B33A5AF7B7D5656194457 "单击放大")
 
 2. 查看泄漏对象
 
-   1. 查看Native Leaks泳道，泳道中"X"表示检测点存在泄漏对象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/l7Zqn4VYS_iRqtGDi_jc-Q/zh-cn_image_0000002747297715.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3AD0720D978253403958D520F846A1B9E76BE95E9FEC42B59E99559BB10B73A "点击放大")
+   1. 查看Native Leaks泳道，泳道中"X"表示检测点存在泄漏对象。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/NCpno1WxRlC0kOBSZu51CA/zh-cn_image_0000002829085435.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B5BDEA20DB3BF4FF2D0E3591925F2BE80B968BB547DB787F28D5AF15433D4C "单击放大")
 
-   2. 点击"X"，底部详情区域点击任意一行调用栈帧，查看泄漏对象详情。Symbol Name显示格式：线程名（内存地址）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/WONKqch-S6CjHFExVu_ctA/zh-cn_image_0000002747217629.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9F1B62E5D6F91955B34BDA3630E9B5594CA0DD0BD89D05D68C3D7FBF366C0C "点击放大")
+   2. 点击"X"，底部详情区域点击任意一行调用栈帧，查看泄漏对象详情。Symbol Name显示格式：线程名（内存地址）。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/0W3IN_5kTpW4dvmPSwDWww/zh-cn_image_0000002829205375.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=388D36FBC0B3DF14D359CF77D61A22740E9A285CCD6C0417242C34B6287A574E "单击放大")
 
 3. 分析泄漏对象调用栈
 
    根据调用栈分析相关代码（双击跳转源码），排查内存未释放原因。可以看到业务代码malloc中进行了缓存操作，但未添加free方法释放内存。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/UwD5Lk1WR9WpcL3Ud5tbDw/zh-cn_image_0000002717777684.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FFA6B17E6B0561392A2C9B507B3DF91407C5FDE16FADECB8296A4AA9F6B8291 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/QudCrrWeTVKKXfUSFzVlbQ/zh-cn_image_0000002829085441.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2F059723FEA51D5BF1FD8CB07E3A1A0EE08B81B152322C599046D99D294A61F "单击放大")
 
 ### 优化修复
 
@@ -105,7 +105,7 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
    * 内存曲线无明显上涨，每次退出后回落至基线。
    * Native Leaks未检测到异常泄漏对象，泄露问题已修复。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ErLFqcZLS5aISEhJXOCwsw/zh-cn_image_0000002717617764.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7E053B3E279667CE63EB88990655B48D20BDBD6DB17691BE43B429E79323CD4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/ShJM635LR0mYdSx1VtQ_OA/zh-cn_image_0000002829205361.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=F908D4E6062FE61DBF0E41ACA5DBB57DB4E2C642186B2EA7EB479C244C00EFC7 "单击放大")
 
 ### 使用Native Heap分析
 
@@ -115,9 +115,9 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
 
 **初步判断**：使用Allocation统计模式录制内存上涨过程，观察Memory泳道中的Native Heap曲线，呈现出典型的"阶梯式增长"，确认存在Native内存泄漏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/AOGTv1vGT0iy8h0X6OLtuA/zh-cn_image_0000002645100770.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C980F96EB2D0A1F774494819C382EE447FFF54A8374E83059096F0F2DE003FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/T9sweamQQlumfJTPcBwv7A/zh-cn_image_0000002829085433.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFFAC3C438537E456ABB4340FD2D1171259C2AC057A20A47ADEFCEFB189E5B89 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/DyjElJJgQAyC6rgZvL9tug/zh-cn_image_0000002644940868.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=34918471D9E3FC11BD22A63C2CC79C2A04991027DB4867F547912D075A22D7F0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qMEsT6UbR8KK7MT3OPiY4w/zh-cn_image_0000002800685518.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BF654AB1E0A062E3804C0C0DA7FC57394A47562D6AFFBC60D4C5A837A5C0D83 "单击放大")
 
 **分析流程**
 
@@ -125,15 +125,15 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
 
 1. 基于DevEco Studio Profiler插件的Allocation模板分析堆内存分配、释放的信息，memory mapping信息，调用栈信息。这些信息中包括已释放内存和未释放内存。操作步骤如下：启动应用进程，选择Profiler工具 → 选择设备与应用进程 → 选择Allocation模板 → 创建Session → 配置录制选项。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/OTQ2iN0jRICu7-UTITNGgA/zh-cn_image_0000002675100575.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A2C99957E8D02B222DF7B6D59964B31A5F7F93E8D0EB564BDC3B61F797768E8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/dh8yGQz6RLGFhd7HjzygxA/zh-cn_image_0000002800525558.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C45C6721078450141574757D9B0C8C7341105B19461F5AF334DE102590F40AD "单击放大")
 
 2. 开启统计模式，同时开启录制异步栈（方便追溯到业务代码）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/QiwO2D_2RPO-_fQtAvQgWA/zh-cn_image_0000002675020723.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=940889E4B6CCD69502D90ABFF8DBC1D75399B15B292F5DCE9E0569EB75C5C997 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/WSIT87gAREeaLkgwk-aOag/zh-cn_image_0000002800685504.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB9C56DC525A1B32DD3EAF59D08C1B0EB16B9F0866AC88F87628A0945E3CB5E5 "单击放大")
 
 3. 点击按钮启动录制并复现问题场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/-G0nwgeIQLe5zHbh-GirEg/zh-cn_image_0000002645100772.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=369AAEDC5B1644C469785C41708C4E7467C6A19C5D74A68E826BF6795B586C48 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/RRnOnLHOTQCYoJOg5AkWQw/zh-cn_image_0000002829205373.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B60B59ED2A41236B3F6D0981DF255504ED4F2B5D457A890BBDF42CD5E44C392 "单击放大")
 
 **步骤2：查看内存分配栈**
 
@@ -143,11 +143,11 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
    * Created & Existing：默认选中，在框选范围的起点之后分配的，且在框选范围的终点之前没有释放的内存数据。
    * Created & Released：在框选范围的起点之后分配的，且在框选范围的终点之前已经释放的内存数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ef_qXiQeT_iaNE_w9BTN_g/zh-cn_image_0000002644940870.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=3191B2DDF60A4BA1EA809DC46FA5FD38543A9A5FAC89ED1FD1789C775A943C8C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/8XBV5lCuTja0F_K2pc7LnQ/zh-cn_image_0000002800685522.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED4BB594CD7525DF79C938021ACF07CB0B36B929073606679E57D015B812305F "单击放大")
 
 3. 切换到"Call Trees"页签，该部分数据展示了详细的内存分配栈信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/tZ5PXESETI6THH9y6udQdQ/zh-cn_image_0000002675100577.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAE5DD99D879B5815D2D402FFB39F94C7C27036D3AFFE6470143C4E08B6D3582 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/IRYhUKrbR4mrrE1lzdDmEA/zh-cn_image_0000002829085421.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3EEC64C9B92F002A501C235FAA7893B50230B8C5D3E73CAFC12CB7959A8F2C9 "单击放大")
 
 **步骤3：分析内存分配栈**
 
@@ -155,7 +155,7 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
 
 * Category中亮色代表开发者调用栈，其中绿色代表ArkTS栈帧，橙色代表Native栈帧；灰色代表系统调用栈。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/VJpZ4jNTQuy-LQPusuERsw/zh-cn_image_0000002675020725.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2CB86D2527B70FFD5686CD87ADFD7F09FC475F2A72901B5EBAB06595A3E9FEA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/9EF4GQrSSH-V4E8KS3NcWw/zh-cn_image_0000002829085425.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DAEC10E8C0EC280417237FAB6BAADD609AE4AA5081CF865847B0A8F419AFAEB "单击放大")
 
 ### 优化修复
 
@@ -166,5 +166,5 @@ Native内存泄漏是指在C/C++层（通过NDK或系统底层）分配的内存
    * 内存曲线无明显上涨。
    * 泄漏问题已修复。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/qjGNJG9lTvWF-kG9pmBz9w/zh-cn_image_0000002645100774.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8FA6EF7B709C6D5829005EA98ACFD3B8B369F81931A0F5C4CE223E7E2DA544C "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/P7zs6j6wQgie1cujAP7X0g/zh-cn_image_0000002829205383.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D755FF4A4813577545E66B2F824A0CF7B944A043382FD4A16E1B93A378B3B16 "单击放大")
 

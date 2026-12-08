@@ -1,12 +1,12 @@
 # SVG标签说明
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 SVG（Scalable Vector Graphics）是可缩放矢量图形，它是一种基于XML（可扩展标记语言）的图形格式，用于描述二维图形和图像。[Image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-image)组件支持的SVG范围，为SVG1.1规范的部分功能。支持的标签以及属性如下：
 
 ## 基础形状
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 基础形状标签包括：<rect>、<circle>、<ellipse>、<line>、<polyline>、<polygon>和<path>。
 > 说明
@@ -118,15 +118,15 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/HUFw6jCpTVadpIoLm4bDhA/zh-cn_image_0000002798153754.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6550A387F08C0B6893273480BBEBC633B6EF24297EA83FB40193D73E9345F91)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/dUQW8dMMSZyL3sKtB9zAzg/zh-cn_image_0000002801309180.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EA44A5947DE4059FBB955A3AB53B036762A7E859BD28A7A478C9595A3A83BE5)
 
 ## 图形效果
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 滤镜
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 滤镜标签包括：<filter>、<feOffset>、<feGaussianBlur>、<feBlend>、<feComposite>、<feColorMatrix>、<feFlood>。其中，<filter>定义滤镜范围，其它标签定义滤镜效果。
 
@@ -142,7 +142,7 @@ struct Index {
 
 ### 遮罩
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 遮罩标签：<mask>
 
@@ -152,7 +152,7 @@ struct Index {
 
 ### 裁剪
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 裁剪标签：<clippath>
 
@@ -162,7 +162,7 @@ struct Index {
 
 ### 图案
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 图案标签：<pattern>
 
@@ -172,7 +172,7 @@ struct Index {
 
 ### 渐变色
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 渐变色相关的标签包括：<linearGradient>、<radialGradient>、<stop>
 
@@ -184,7 +184,7 @@ struct Index {
 
 ## 静态图片
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 图片标签：<image>
 
@@ -194,7 +194,7 @@ struct Index {
 
 ## 动画
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 动画标签：<animate>、<animateTransform>
 > 说明
@@ -208,7 +208,7 @@ struct Index {
 
 ## 其它
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除了标识图形图像效果的标签，还支持分组等标签，分别有<svg>、<g>、<use>和<defs>。
 > 说明

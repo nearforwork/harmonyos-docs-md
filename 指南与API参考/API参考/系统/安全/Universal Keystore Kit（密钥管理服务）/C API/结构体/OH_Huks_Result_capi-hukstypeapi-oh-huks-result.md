@@ -1,6 +1,6 @@
 # OH_Huks_Result
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```c
 struct OH_Huks_Result {...}
@@ -8,7 +8,7 @@ struct OH_Huks_Result {...}
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 表示状态返回数据，包括返回码和消息。
 
@@ -20,11 +20,11 @@ struct OH_Huks_Result {...}
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|描述|
 |:-------------------|:------------------------------------------------------------------------------------------------------------------------------------|

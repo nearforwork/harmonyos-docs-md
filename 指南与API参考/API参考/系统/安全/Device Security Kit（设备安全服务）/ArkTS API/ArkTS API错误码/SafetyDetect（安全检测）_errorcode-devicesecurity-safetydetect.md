@@ -1,6 +1,6 @@
 # SafetyDetect（安全检测）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1010800001 内部异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Internal error.
 
 ## 1010800002 设备网络异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ The network is unreachable.
 
 ## 1010800003 访问云端服务器异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ Access cloud server fail.
 
 ## 1010800004 校验capability失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -94,7 +94,7 @@ Verify capability fail.
 
 ## 1010800005 调用数量超过并行阈值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -116,7 +116,7 @@ The number of calls exceeds the parallel threshold.
 
 ## 1010800006 调用频率超过阈值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -138,7 +138,7 @@ The invoking frequency exceeds the threshold.
 
 ## 1010800007 操作超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -158,7 +158,7 @@ Operation timeout.
 
 ## 1010800008 云服务流量超过阈值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -178,7 +178,7 @@ The cloud service traffic exceeds the threshold.
 
 ## 1010800011 风险因子查询失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

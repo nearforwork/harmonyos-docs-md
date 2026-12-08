@@ -1,6 +1,6 @@
 # Camera_ConcurrentInfo
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 23+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct Camera_ConcurrentInfo {...} Camera_ConcurrentInfo
@@ -8,7 +8,7 @@ typedef struct Camera_ConcurrentInfo {...} Camera_ConcurrentInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 相机并发能力信息。
 
@@ -20,11 +20,11 @@ typedef struct Camera_ConcurrentInfo {...} Camera_ConcurrentInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|

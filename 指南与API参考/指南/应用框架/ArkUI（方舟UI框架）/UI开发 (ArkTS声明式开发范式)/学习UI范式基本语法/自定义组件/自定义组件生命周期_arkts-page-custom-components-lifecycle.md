@@ -14,7 +14,7 @@
 
 自定义组件生命周期流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/atbZE3adRxGYywm4zCVI5w/zh-cn_image_0000002798150822.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06D551EA5EECCE519E01A14407744E8789463A31788F38244ADF68281986C69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/t_iQPDOOSXCmqxWk2Ddr-Q/zh-cn_image_0000002801306242.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CCB8547EE5C66C5D96550DC00F3F20B7DFC1090F02654CF0F3E618D30244356)
 
 根据上面的流程图，接下来从自定义组件的初始创建、重新渲染和删除来详细说明。
 
@@ -126,7 +126,7 @@ struct Child {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/6J373CI5QPSleGn4PGixyg/zh-cn_image_0000002797990890.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=21DBBB4B82ACA8786998F37DCC9613081A10234FF51B3270A7DEFD557E3CD0CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/BkNk6qmMT0-j3sR3odbi_A/zh-cn_image_0000002801146298.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEDBFC8DDDDE5C04E1F1CCF8E0E971656E18A4CB2F8B51CC3101D326BDFEB5BA)
 
 以上示例中，Index页面包含两个自定义组件，一个是Parent，一个是Child，Parent及其子组件Child分别声明了各自的自定义组件生命周期函数（aboutToAppear / onDidBuild / aboutToDisappear）。
 
@@ -168,5 +168,5 @@ Child onDidBuild
 
 当showChild为默认值true时，该示例的生命周期流程图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Z85BGLi5S0ubXmLZC-DrIQ/zh-cn_image_0000002826630763.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1C9CB39593250B8B79B2CEA48BB1A7A475031A7EE2EA1F00654A58F9FA927FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/7K0bfbK6Qv6TWUEqf7FJnQ/zh-cn_image_0000002829706155.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1B5FF64D1A2E74C6027FEE2AB082B907B138A40C7C4749E17E9C6D1A9C9CE62)
 

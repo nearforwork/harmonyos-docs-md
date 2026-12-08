@@ -1,6 +1,6 @@
 # @ohos.prompt (弹窗)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 创建并显示文本提示框、对话框和操作菜单。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import prompt from '@ohos.prompt'
@@ -19,7 +19,7 @@ import prompt from '@ohos.prompt'
 
 ## prompt.showToast
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showToast(options: ShowToastOptions): void
 
@@ -43,11 +43,11 @@ prompt.showToast({
 });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Fls9kAJuTZGicMP9rLbs0g/zh-cn_image_0000002826633247.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=F87028D99C4FF611D693C32D834ACD49598861336C282525A09667425E93177A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/YMOsZeomQRO5NkkMx9ZgeA/zh-cn_image_0000002829708647.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CD9EA8F6188AFDBA2642BCA121BF8BB61E0478CBF96A8DDDBEF68C1011D8228)
 
 ## ShowToastOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本提示框的选项。
 
@@ -61,7 +61,7 @@ prompt.showToast({
 
 ## prompt.showDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showDialog(options: ShowDialogOptions): Promise<ShowDialogSuccessResponse>
 
@@ -107,11 +107,11 @@ prompt.showDialog({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/gboSeoG5RD6dODmIJbsjqQ/zh-cn_image_0000002798153266.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=49EB96FC048A61B786116BA792DDC8AF0CF26E629A00A4F1B0B80B9D1EF71A73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ucVNi4V2QY-1TlNpt-BhSg/zh-cn_image_0000002801308696.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFF59A270803F33DF3C4198132348FEDFBBDB6DD9B3955C53F6533C02E250828)
 
 ## prompt.showDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showDialog(options: ShowDialogOptions, callback: AsyncCallback<ShowDialogSuccessResponse>):void
 
@@ -152,11 +152,11 @@ prompt.showDialog({
 });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/uB3LUtxbSXWBTtMTPMmjbg/zh-cn_image_0000002797993338.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC1CB01A641217478D34175F0F11199BC267F50B736E83011E212ADBAAE69B28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/-domx5tMQhKovKPc4OL_8w/zh-cn_image_0000002801148754.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=93366F7B2B4FED371099ED95C54DF00C2A7FF28740BE8A1FD3730338181014B3)
 
 ## ShowDialogOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 对话框的选项。
 
@@ -170,7 +170,7 @@ prompt.showDialog({
 
 ## ShowDialogSuccessResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 对话框的响应结果。
 
@@ -182,7 +182,7 @@ prompt.showDialog({
 
 ## prompt.showActionMenu
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showActionMenu(options: ActionMenuOptions, callback: AsyncCallback<ActionMenuSuccessResponse>):void
 
@@ -222,11 +222,11 @@ prompt.showActionMenu({
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/CFVwmFxzQI2dP8OThUTCvw/zh-cn_image_0000002798153268.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B31C085B013E745EADCB6B05482A28EAB44A368C4FC80E56BA9FB17D896A175)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/ZHJRnqKDSZWIOZMkvIEVjw/zh-cn_image_0000002801308698.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B098670E60D4FD84DA08963EA8233168A199B3E190239F996B894D2B0B1C34D)
 
 ## prompt.showActionMenu
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showActionMenu(options: ActionMenuOptions): Promise<ActionMenuSuccessResponse>
 
@@ -271,11 +271,11 @@ prompt.showActionMenu({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Utwx1lAVR-S6cbMngh19dg/zh-cn_image_0000002826633211.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE51718F9542886308EBC59C81755C789A77280A2FC7B5C752C3EBA4A8B93A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/zc5egj-hQDWjh1cSGVHjaw/zh-cn_image_0000002829708611.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ADC3691F4B18B724015DAAF7AF17D32C2214A80D0B9E670B1E2A3DF95DFFCF5)
 
 ## ActionMenuOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 操作菜单的选项。
 
@@ -288,7 +288,7 @@ prompt.showActionMenu({
 
 ## ActionMenuSuccessResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 操作菜单的响应结果。
 
@@ -300,7 +300,7 @@ prompt.showActionMenu({
 
 ## Button
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单中的菜单项按钮。
 

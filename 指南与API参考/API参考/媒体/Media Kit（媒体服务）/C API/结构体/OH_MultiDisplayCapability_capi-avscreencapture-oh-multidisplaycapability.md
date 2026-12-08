@@ -1,6 +1,6 @@
 # OH_MultiDisplayCapability
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+
 
 ```c
 typedef struct OH_MultiDisplayCapability {...} OH_MultiDisplayCapability
@@ -8,7 +8,7 @@ typedef struct OH_MultiDisplayCapability {...} OH_MultiDisplayCapability
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 多屏幕录制能力信息。多屏场景下，用户选择的多屏幕是否支持联合录制，以及联合录制的屏幕宽度和高度。联合录制指将多个屏幕的内容同时录制到一个视频文件中。该结构体支持查询多屏设备的联合录制能力，帮助开发者判断当前设备是否支持同时对多个屏幕进行录制，适用于会议演示、游戏录制、教学场景等需要跨屏录制的应用场景。通过联合录制能力，用户可以一次性捕获多个屏幕的内容，提升录制效率和内容完整性。
 
@@ -20,11 +20,11 @@ typedef struct OH_MultiDisplayCapability {...} OH_MultiDisplayCapability
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-------------------------|:--------------------------------------------------------------------------------------------------------|

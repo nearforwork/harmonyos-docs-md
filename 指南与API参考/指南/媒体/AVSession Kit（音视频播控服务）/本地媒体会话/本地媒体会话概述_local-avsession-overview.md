@@ -4,7 +4,7 @@
 
 本地媒体会话的数据源均在设备本地，交互过程如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/mA8r93BBRteOi9poDYNuqQ/zh-cn_image_0000002826512237.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E7F9780E7E834A2286C71CAF03286DEB07A93136CA8284236942EBDF6D23338)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Tj1xmck2QSyFpc7fp6eRsw/zh-cn_image_0000002829747517.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=F93CC54EFEB324DBD853BDF19C8D4DF74F81A3426E517BB012C4CCFD9032F17F)
 
 此过程中涉及两大角色，媒体会话提供方和媒体会话控制方。
 > 说明

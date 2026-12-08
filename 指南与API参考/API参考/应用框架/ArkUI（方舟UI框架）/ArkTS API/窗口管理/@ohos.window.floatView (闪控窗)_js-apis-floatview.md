@@ -1,6 +1,6 @@
 # @ohos.window.floatView (闪控窗)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控窗是悬浮在桌面/应用界面上的小型窗口，提供灵活的窗口管理能力。
 
@@ -24,7 +24,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { floatView } from '@kit.ArkUI';
@@ -32,7 +32,7 @@ import { floatView } from '@kit.ArkUI';
 
 ## floatView.isFloatViewEnabled
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isFloatViewEnabled(): boolean
 
@@ -337,7 +337,7 @@ console.info('Float view limits: ' + JSON.stringify(limits));
 
 ## FloatViewConfiguration
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 创建闪控窗控制器时需要提供的参数配置。
 
@@ -355,7 +355,7 @@ console.info('Float view limits: ' + JSON.stringify(limits));
 
 ## TemplateProperty
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 切换闪控窗模板并修改窗口尺寸时需要提供的参数配置。
 
@@ -372,7 +372,7 @@ console.info('Float view limits: ' + JSON.stringify(limits));
 
 ## FloatViewController
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控窗控制器实例。用于启动、停止闪控窗以及注册回调等操作。
 
@@ -1174,7 +1174,7 @@ try {
 
 ## FloatViewTemplateType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控窗模板类型的枚举。
 
@@ -1191,7 +1191,7 @@ try {
 
 ## FloatViewProperties
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控窗窗口的属性。
 
@@ -1213,7 +1213,7 @@ try {
 
 ## RatioLimit
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控窗的宽高比限制范围。宽高比比值由窗口矩形区域的宽除以高获得。
 
@@ -1230,7 +1230,7 @@ try {
 
 ## FloatViewLimits
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控窗窗口的限制。
 
@@ -1248,7 +1248,7 @@ try {
 
 ## FloatViewStateChangeInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控窗状态变化信息。
 
@@ -1265,7 +1265,7 @@ try {
 
 ## FloatViewState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控窗状态的枚举。
 
@@ -1286,7 +1286,7 @@ try {
 
 ## FloatViewRectChangeInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控窗矩形区域变化信息。
 

@@ -81,14 +81,14 @@
 
 2. 选择目标应用后，左侧导航栏选择"推广运营 > 增长运营 > App Linking > 应用链接"，点击"创建"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/xa9CPP-kQGqBzlEQCl7xFQ/zh-cn_image_0000002797992614.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=B621438540C661FAF399EB93394AA7A6E03AB040C123FD5E18EACE241E272682)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/iBFBiqdOQiSpYkdV_iR-NA/zh-cn_image_0000002801148032.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=63C71EF854E90DAFF050C41B9C38691391739866C3862C32FB609F7B57DBFF19)
 3. 填写[建立域名与应用关联关系](#建立域名与应用关联关系)的网址域名，例如：https://www.example.com。必须输入精确的域名，不可输入包含特殊字符的模糊网址。
 
    > 说明
    >
    > 不可以在域名末尾添加/，即不支持https://www.example.com/形式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/-k0swMG_Qm2bdrSqqCA5ag/zh-cn_image_0000002826632481.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D1C32A15724515BFD96184686276D458D93966173378C1CE42E5F1C0DED6590)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/0966MjopQ9-uZ6i5aJgULA/zh-cn_image_0000002829707887.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD4253C107C0E2C78E6866E53B8EB686C8A29C4B287B0C8CBDA63C4CE728539E)
 4. 设置完成后点击"发布"，HarmonyOS 开发者中心会对该网站域名的配置文件所包含的应用与本项目内的应用列表进行交集校验。
 
    > 说明
@@ -97,15 +97,15 @@
 
    例如：开发者在4月7日17:21创建了应用链接，系统会在4月8日17:30去域名服务器上重新获取配置文件，然后进行交集校验，更新发布状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/hc-dDBHAQRas35Xt71SHsA/zh-cn_image_0000002826512541.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BEDBF1527E849F9338D24E657133D1C39EE7672A72470698C11F19DBCE469D3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/KZyVZ_BvQi2mrt1xgNYj1Q/zh-cn_image_0000002829747829.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC0E1B6E607F96056CA97C2CAD84007C290430246E32F92779030D6701AEC4DA)
    * 如果域名的配置文件中存在本项目中的应用，则发布成功，点击"查看"可显示该域名关联的应用信息。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/mvxiZKY8RZG54t5xzZ_09Q/zh-cn_image_0000002798152546.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F40AF35E35730D70B75793FA4F23C0C690363EC1868134F90DF2ADDC66238A18)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/XDgze5z6RhOkHdFQ6X_FpA/zh-cn_image_0000002801307976.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF36D76E426ADE050BF7EE768108C21F8588EA0A4E175B6B1267DE009A315F14)
    * 如果还在校验中，则状态为"发布中"。
 
    * 如果配置文件中没有包含任何本项目中的应用，则发布失败，点击"查看"可显示发布失败原因。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/UYsykgzGQ5-5Zzqswp-zow/zh-cn_image_0000002797992616.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=BEF7F655FCD1576CE42539C86B380C35E75B9581CFDC02D9633A5322A27371F1)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Jx94KCH9RFWeUmDJDSrd5w/zh-cn_image_0000002801148034.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B6EC029BFB94FAFF812C34B76A7F8C8629CF125C900B22F0573BDD805CD187)
 
 ### 在module.json5中配置关联的网址域名
 
@@ -327,7 +327,7 @@ ArkWeb深度集成了App Linking的能力，当用户在系统浏览器或者集
 
 通过系统级扫码入口扫描App Linking应用链接对应的二维码，然后查看跳转效果。以"扫码直达"服务的美团单车场景为例。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/1Be3PsKtRDiTDfd8ZHiCAg/zh-cn_image_0000002826632483.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFC69BEDB4D2FF2CF05DAF3EC6FFD6FA46ED6BA9896EDFE960A07B627E442030)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8ynowrqXTjK7SVcbyXEGMg/zh-cn_image_0000002829707889.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=4898AB5EB30109A09078135DB5B0293246D9847C52F1AFA57B0B7CF7F5039D47)
 
 ## FAQ
 

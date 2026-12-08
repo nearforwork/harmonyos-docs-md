@@ -1,6 +1,6 @@
 # OH_ArkUI_GestureStyle
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_GestureStyle OH_ArkUI_GestureStyle
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_GestureStyle OH_ArkUI_GestureStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义手势样式，适用于需要配置手势样式并接收相关事件回调的场景，便于应用统一管理手势样式及事件回调。
 

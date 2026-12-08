@@ -1,10 +1,10 @@
 # XEG_AdaptiveVRSCreateInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述创建[XEG_AdaptiveVRS](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_adaptivevrs)对象的参数信息，当结构体中的信息变化时，需要创建新的[XEG_AdaptiveVRS](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_adaptivevrs)对象。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:--------------------------------------------|:-----------------------------------------------------------------------------------------------------------|
@@ -32,11 +32,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### adaptiveTileSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 int32_t XEG_AdaptiveVRSCreateInfo::adaptiveTileSize
@@ -48,7 +48,7 @@ int32_t XEG_AdaptiveVRSCreateInfo::adaptiveTileSize
 
 ### errorSensitivity
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 float XEG_AdaptiveVRSCreateInfo::errorSensitivity
@@ -60,7 +60,7 @@ float XEG_AdaptiveVRSCreateInfo::errorSensitivity
 
 ### flip
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 bool XEG_AdaptiveVRSCreateInfo::flip
@@ -72,7 +72,7 @@ bool XEG_AdaptiveVRSCreateInfo::flip
 
 ### inputRegion
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkRect2D XEG_AdaptiveVRSCreateInfo::inputRegion
@@ -84,7 +84,7 @@ VkRect2D XEG_AdaptiveVRSCreateInfo::inputRegion
 
 ### inputSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkExtent2D XEG_AdaptiveVRSCreateInfo::inputSize

@@ -1,16 +1,16 @@
 # 查询用户可用平台券
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 商户通过自定义使用券的匹配条件（如订单金额、AppID等），查询用户满足使用条件的平台券信息。
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS POST
 
@@ -26,7 +26,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -45,7 +45,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 以下请求示例中，匹配券的场景有2个，场景id（sceneId）分别为uuid1和uuid2。对于响应，如果场景id对应传递的sceneParams参数能匹配上券，券号信息（matchedCoupon）则会返回对应券号，否则不返回。
 
@@ -83,7 +83,7 @@ Content-Type: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -107,7 +107,7 @@ Content-Type: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 以下响应示例中，只有场景id（sceneId）为uuid1对应传递的sceneParams参数能匹配上券，sceneId为uuid2的场景没有匹配上任何券，所以券号信息（matchedCoupon）只返回sceneId为uuid1所匹配的券号。
 
@@ -145,7 +145,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)
 

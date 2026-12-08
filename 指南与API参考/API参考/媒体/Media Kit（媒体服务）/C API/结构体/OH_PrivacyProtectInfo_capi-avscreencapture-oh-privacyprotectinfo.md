@@ -1,6 +1,6 @@
 # OH_PrivacyProtectInfo
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+
 
 ```c
 typedef struct OH_PrivacyProtectInfo {...} OH_PrivacyProtectInfo
@@ -8,7 +8,7 @@ typedef struct OH_PrivacyProtectInfo {...} OH_PrivacyProtectInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 隐私保护信息结构体。
 
@@ -22,11 +22,11 @@ typedef struct OH_PrivacyProtectInfo {...} OH_PrivacyProtectInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:--------------------------|:----------------------------------------------------------------------------------------|

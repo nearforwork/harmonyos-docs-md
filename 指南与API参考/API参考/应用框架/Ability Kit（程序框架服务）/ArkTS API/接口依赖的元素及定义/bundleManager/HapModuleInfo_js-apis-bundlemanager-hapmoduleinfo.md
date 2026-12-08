@@ -1,6 +1,6 @@
 # HapModuleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HAP信息，可以通过[getBundleInfoForSelf](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager#bundlemanagergetbundleinfoforself)获取自身的HAP信息，其中参数[bundleFlags](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager#bundleflag)至少包含GET_BUNDLE_INFO_WITH_HAP_MODULE。
 > 说明
@@ -9,7 +9,7 @@ HAP信息，可以通过[getBundleInfoForSelf](https://developer.huawei.com/cons
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { bundleManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## HapModuleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.BundleManager.BundleFramework.Core
 
@@ -47,7 +47,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## PreloadItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述元服务中模块的预加载模块信息。
 
@@ -61,7 +61,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## Dependency
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述模块所依赖的动态共享库信息。
 
@@ -77,7 +77,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## RouterItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述模块配置的路由表信息。
 
@@ -95,7 +95,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## DataItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述模块配置的路由表中的自定义数据。
 

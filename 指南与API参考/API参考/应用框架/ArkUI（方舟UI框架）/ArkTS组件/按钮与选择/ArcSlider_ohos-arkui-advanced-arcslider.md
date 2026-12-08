@@ -1,6 +1,6 @@
 # ArcSlider
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 弧形滑动条组件，通常用于在圆形屏幕的穿戴设备中快速调节设置值，如音量调节、亮度调节等应用场景。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import {
@@ -29,25 +29,25 @@ import {
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## ArcSlider
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcSlider({ options: ArcSliderOptions })
 
@@ -67,7 +67,7 @@ ArcSlider({ options: ArcSliderOptions })
 
 ## ArcSliderOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 配置弧形Slider的信息。
 
@@ -79,7 +79,7 @@ ArcSlider({ options: ArcSliderOptions })
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:----------------------|:-------------------------------------------------------------------------------------------------------------------------|:-|:-|:----------------------------------------------------------------------------------------------------|
@@ -93,7 +93,7 @@ ArcSlider({ options: ArcSliderOptions })
 
 ### constructor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: ArcSliderOptionsConstructorOptions)
 
@@ -111,7 +111,7 @@ ArcSliderOptions的构造函数。
 
 ## ArcSliderValueOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 配置弧形Slider的数值信息。
 
@@ -123,7 +123,7 @@ ArcSliderOptions的构造函数。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------|:-----|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -133,7 +133,7 @@ ArcSliderOptions的构造函数。
 
 ### constructor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: ArcSliderValueOptionsConstructorOptions)
 
@@ -151,7 +151,7 @@ ArcSliderValueOptions的构造函数。
 
 ## ArcSliderLayoutOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 配置弧形Slider的布局信息。
 
@@ -163,7 +163,7 @@ ArcSliderValueOptions的构造函数。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------|:--------------------------------------|:-|:-|:--------------------------------------------------------------------|
@@ -172,7 +172,7 @@ ArcSliderValueOptions的构造函数。
 
 ### constructor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: ArcSliderLayoutOptionsConstructorOptions)
 
@@ -190,7 +190,7 @@ ArcSliderLayoutOptions的构造函数。
 
 ## ArcSliderStyleOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 配置弧形Slider的样式信息。
 
@@ -202,7 +202,7 @@ ArcSliderLayoutOptions的构造函数。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------------------|:-----|:-|:-|:--------------------------------------------------------------------------|
@@ -214,7 +214,7 @@ ArcSliderLayoutOptions的构造函数。
 
 ### constructor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 constructor(options?: ArcSliderStyleOptionsConstructorOptions)
 
@@ -232,7 +232,7 @@ ArcSliderStyleOptions的构造函数。
 
 ## ArcSliderPosition
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 配置弧形Slider的屏幕显示位置。
 
@@ -247,7 +247,7 @@ ArcSliderStyleOptions的构造函数。
 
 ## ArcSliderTouchHandler
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type ArcSliderTouchHandler = (event: TouchEvent) => void
 
@@ -265,7 +265,7 @@ type ArcSliderTouchHandler = (event: TouchEvent) => void
 
 ## ArcSliderChangeHandler
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type ArcSliderChangeHandler = (progress: number) => void
 
@@ -283,7 +283,7 @@ type ArcSliderChangeHandler = (progress: number) => void
 
 ## ArcSliderEnlargeHandler
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type ArcSliderEnlargeHandler = (isEnlarged: boolean) => void
 
@@ -301,7 +301,7 @@ type ArcSliderEnlargeHandler = (isEnlarged: boolean) => void
 
 ## ArcSliderOptionsConstructorOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcSliderOptions的构造信息。
 
@@ -321,7 +321,7 @@ ArcSliderOptions的构造信息。
 
 ## ArcSliderValueOptionsConstructorOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcSliderValueOptions的构造信息。
 
@@ -337,7 +337,7 @@ ArcSliderValueOptions的构造信息。
 
 ## ArcSliderLayoutOptionsConstructorOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcSliderLayoutOptions的构造信息。
 
@@ -352,7 +352,7 @@ ArcSliderLayoutOptions的构造信息。
 
 ## ArcSliderStyleOptionsConstructorOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcSliderStyleOptions的构造信息。
 
@@ -370,7 +370,7 @@ ArcSliderStyleOptions的构造信息。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，该示例展示了ArcSlider组件的基本用法。
 
@@ -440,5 +440,5 @@ struct ArcSliderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/cgKzGu2aTkCrH-5-l-zVBQ/zh-cn_image_0000002798153618.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E82A7475C7519AC401F53018C6F439ED546F9AF2E8D83A4D94585A64814065D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/L-QDHDl5QEC9oQQz_9CBDw/zh-cn_image_0000002801309044.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AB178137E1D715E40C2CA365F1A0535B5212F33BDDAF6FD1BCEF7E3C0809F61)
 

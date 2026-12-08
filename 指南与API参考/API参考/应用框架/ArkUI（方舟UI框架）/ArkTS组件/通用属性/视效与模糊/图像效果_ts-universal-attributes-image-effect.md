@@ -1,6 +1,6 @@
 # 图像效果
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的模糊、阴影、球面效果以及设置图像效果。
 > 说明
@@ -9,7 +9,7 @@
 
 ## blur
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blur(value: number, options?: BlurOptions): T
 
@@ -36,7 +36,7 @@ blur(value: number, options?: BlurOptions): T
 
 ## blur^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blur(blurRadius: Optional<number>, options?: BlurOptions): T
 
@@ -65,7 +65,7 @@ blur(blurRadius: Optional<number>, options?: BlurOptions): T
 
 ## blur^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 blur(blurRadius: Optional<number>, options?: BlurOptions, sysOptions?: SystemAdaptiveOptions): T
 
@@ -95,7 +95,7 @@ blur(blurRadius: Optional<number>, options?: BlurOptions, sysOptions?: SystemAda
 
 ## shadow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shadow(value: ShadowOptions | ShadowStyle): T
 
@@ -121,7 +121,7 @@ shadow(value: ShadowOptions | ShadowStyle): T
 
 ## shadow^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shadow(options: Optional<ShadowOptions | ShadowStyle>): T
 
@@ -149,7 +149,7 @@ shadow(options: Optional<ShadowOptions | ShadowStyle>): T
 
 ## grayscale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 grayscale(value: number): T
 
@@ -175,7 +175,7 @@ grayscale(value: number): T
 
 ## grayscale^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 grayscale(grayscale: Optional<number>): T
 
@@ -203,7 +203,7 @@ grayscale(grayscale: Optional<number>): T
 
 ## brightness
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 brightness(value: number): T
 
@@ -229,7 +229,7 @@ brightness(value: number): T
 
 ## brightness^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 brightness(brightness: Optional<number>): T
 
@@ -257,7 +257,7 @@ brightness(brightness: Optional<number>): T
 
 ## saturate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 saturate(value: number): T
 
@@ -283,7 +283,7 @@ saturate(value: number): T
 
 ## saturate^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 saturate(saturate: Optional<number>): T
 
@@ -311,7 +311,7 @@ saturate(saturate: Optional<number>): T
 
 ## contrast
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contrast(value: number): T
 
@@ -337,7 +337,7 @@ contrast(value: number): T
 
 ## contrast^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contrast(contrast: Optional<number>): T
 
@@ -365,7 +365,7 @@ contrast(contrast: Optional<number>): T
 
 ## invert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invert(value: number | InvertOptions): T
 
@@ -391,7 +391,7 @@ invert(value: number | InvertOptions): T
 
 ## invert^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invert(options: Optional<number | InvertOptions>): T
 
@@ -419,7 +419,7 @@ invert(options: Optional<number | InvertOptions>): T
 
 ## sepia
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sepia(value: number): T
 
@@ -445,7 +445,7 @@ sepia(value: number): T
 
 ## sepia^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sepia(sepia: Optional<number>): T
 
@@ -473,7 +473,7 @@ sepia(sepia: Optional<number>): T
 
 ## hueRotate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hueRotate(value: number | string): T
 
@@ -499,7 +499,7 @@ hueRotate(value: number | string): T
 
 ## hueRotate^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hueRotate(rotation: Optional<number | string>): T
 
@@ -527,7 +527,7 @@ hueRotate(rotation: Optional<number | string>): T
 
 ## colorBlend
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 colorBlend(value: Color | string | Resource): T
 
@@ -553,7 +553,7 @@ colorBlend(value: Color | string | Resource): T
 
 ## colorBlend^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 colorBlend(color: Optional<Color | string | Resource>): T
 
@@ -581,7 +581,7 @@ colorBlend(color: Optional<Color | string | Resource>): T
 
 ## linearGradientBlur^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 linearGradientBlur(value: number, options: LinearGradientBlurOptions): T
 
@@ -608,7 +608,7 @@ linearGradientBlur(value: number, options: LinearGradientBlurOptions): T
 
 ## linearGradientBlur^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 linearGradientBlur(blurRadius: Optional<number>, options: Optional<LinearGradientBlurOptions>): T
 
@@ -635,7 +635,7 @@ linearGradientBlur(blurRadius: Optional<number>, options: Optional<LinearGradien
 
 ## renderGroup^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderGroup(value: boolean): T
 
@@ -665,7 +665,7 @@ renderGroup(value: boolean): T
 
 ## renderGroup^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderGroup(isGroup: Optional<boolean>): T
 
@@ -700,7 +700,7 @@ renderGroup(isGroup: Optional<boolean>): T
 
 ## blendMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blendMode(value: BlendMode, type?: BlendApplyType): T
 
@@ -729,7 +729,7 @@ blendMode(value: BlendMode, type?: BlendApplyType): T
 
 ## blendMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blendMode(mode: Optional<BlendMode>, type?: BlendApplyType): T
 
@@ -758,7 +758,7 @@ blendMode(mode: Optional<BlendMode>, type?: BlendApplyType): T
 
 ## BlendApplyType^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指示如何将指定的混合模式应用于视图的内容。
 
@@ -777,7 +777,7 @@ blendMode(mode: Optional<BlendMode>, type?: BlendApplyType): T
 
 ## useShadowBatching^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 useShadowBatching(value: boolean): T
 
@@ -805,7 +805,7 @@ useShadowBatching(value: boolean): T
 
 ## useShadowBatching^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 useShadowBatching(use: Optional<boolean>): T
 
@@ -833,7 +833,7 @@ useShadowBatching(use: Optional<boolean>): T
 
 ## sphericalEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sphericalEffect(value: number): T
 
@@ -859,7 +859,7 @@ sphericalEffect(value: number): T
 
 ## sphericalEffect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sphericalEffect(effect: Optional<number>): T
 
@@ -885,7 +885,7 @@ sphericalEffect(effect: Optional<number>): T
 
 ## lightUpEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lightUpEffect(value: number): T
 
@@ -911,7 +911,7 @@ lightUpEffect(value: number): T
 
 ## lightUpEffect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lightUpEffect(degree: Optional<number>): T
 
@@ -937,7 +937,7 @@ lightUpEffect(degree: Optional<number>): T
 
 ## pixelStretchEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pixelStretchEffect(options: PixelStretchEffectOptions): T
 
@@ -963,7 +963,7 @@ pixelStretchEffect(options: PixelStretchEffectOptions): T
 
 ## pixelStretchEffect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pixelStretchEffect(options: Optional<PixelStretchEffectOptions>): T
 
@@ -989,7 +989,7 @@ pixelStretchEffect(options: Optional<PixelStretchEffectOptions>): T
 
 ## PixelStretchEffectOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 像素扩展属性集合，用于描述像素扩展的信息。
 
@@ -1008,7 +1008,7 @@ pixelStretchEffect(options: Optional<PixelStretchEffectOptions>): T
 
 ## systemBarEffect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 systemBarEffect(): T
 
@@ -1028,7 +1028,7 @@ systemBarEffect(): T
 
 ## ShadowType^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 阴影类型。
 
@@ -1045,7 +1045,7 @@ systemBarEffect(): T
 
 ## ShadowOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 阴影属性集合，用于设置阴影的模糊半径、阴影的颜色、X轴和Y轴的偏移量。
 
@@ -1062,7 +1062,7 @@ systemBarEffect(): T
 
 ## ShadowStyle^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件阴影效果。
 
@@ -1083,7 +1083,7 @@ systemBarEffect(): T
 
 ## BlendMode^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 混合模式。
 > 说明
@@ -1133,7 +1133,7 @@ systemBarEffect(): T
 
 ## LinearGradientBlurOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -1148,7 +1148,7 @@ systemBarEffect(): T
 
 ## FractionStop^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type FractionStop = [ number, number ]
 
@@ -1166,7 +1166,7 @@ type FractionStop = [ number, number ]
 
 ## InvertOptions^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 前景智能取反色。基于灰度阈值区间决定反色取值，参见[invert](#invert)中的详细机制说明。
 
@@ -1185,7 +1185,7 @@ type FractionStop = [ number, number ]
 
 ## BackgroundImageOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义背景图选项。
 > 说明
@@ -1207,7 +1207,7 @@ type FractionStop = [ number, number ]
 
 ## freeze^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 freeze(value: boolean): T
 
@@ -1236,7 +1236,7 @@ freeze(value: boolean): T
 
 ## freeze^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 freeze(freeze: Optional<boolean>): T
 
@@ -1265,7 +1265,7 @@ freeze(freeze: Optional<boolean>): T
 
 ## systemMaterial
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 systemMaterial(material: SystemUiMaterial | undefined): T
 
@@ -1308,7 +1308,7 @@ systemMaterial(material: SystemUiMaterial | undefined): T
 
 ## SystemUiMaterial
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type SystemUiMaterial = import('../api/@ohos.arkui.uiMaterial').default.Material
 
@@ -1330,7 +1330,7 @@ type SystemUiMaterial = import('../api/@ohos.arkui.uiMaterial').default.Material
 
 ## doubleSided
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 doubleSided(value: Optional<boolean>): T
 
@@ -1360,11 +1360,11 @@ doubleSided(value: Optional<boolean>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置图片不同属性效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置图片的效果，包括阴影、灰度、高光、饱和度、对比度、图像反转、叠色、色相旋转等。
 
@@ -1456,11 +1456,11 @@ struct ImageEffectsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/vOdSKNssQj68b-kKIIbI8g/zh-cn_image_0000002826513359.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FF7B2E1FF19B5532849501720F680AE31571B3036A6EFD72720075725109242)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/nCHhKt9bTMm7D1kL1lWOfA/zh-cn_image_0000002829748643.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2DAD48DC3288660F0C7635FC324231EC0A682023729871637FF9623A9D637FA)
 
 ### 示例2（设置组件线性渐变模糊效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过[linearGradientBlur](#lineargradientblur12)设置组件的内容线性渐变模糊效果。
 
@@ -1488,11 +1488,11 @@ struct LinearGradientBlurExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/PuLUTAxIQn2GkDCiL2I-fQ/zh-cn_image_0000002798153360.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=9621103708C1B1D035F029521E4CF62F5DFDF286AB0CC1F300A1109A764D0266)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/PBkfLjtlRUqinotDxBT27A/zh-cn_image_0000002801308790.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC0F7CFC04901FAC99DA98C288667B1BDDCB619834B9ED7B8AB6FE127A90A8C9)
 
 ### 示例3（设置离屏渲染效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过[renderGroup](#rendergroup10)来设置组件是否先整体离屏渲染绘制后，再与父组件融合绘制。
 
@@ -1543,11 +1543,11 @@ struct RenderGroupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/T9J48rZ8RYabnVQlv4D1qQ/zh-cn_image_0000002797993430.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF84EEC56DC68F07DBB7D03FCF5D52D023931C844FC58582827EA4730B94EEE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/AS9f3JiKTBC_XrZD9yBHOw/zh-cn_image_0000002801148846.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=150F1BAF2C1EE51EC3EDB547352A72C34BD9CBFDBB74F6267881E6FE52737486)
 
 ### 示例4（当前组件内容与下方画布内容混合）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过[blendMode](#blendmode11)将当前组件内容与下方画布内容混合。
 
@@ -1588,11 +1588,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/WZD-jIrWRlCXc2qipq0lbg/zh-cn_image_0000002826633301.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=5028717A8CC8D4155220BB4EF237D0B429557CFC4D55E83C6355D6F7F16CFFA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/wakdgIJnQM--4IwEb9LH1A/zh-cn_image_0000002829708701.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E9CD0A70E0D8C671DC140D9250BB92CEA2993EA29716ABA8A0573D786B4BA55)
 
 ### 示例5（前景智能取反色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要通过[InvertOptions](#invertoptions11对象说明)来实现前景智能取反色。
 
@@ -1630,11 +1630,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/rxZjOh2RT2uKtu2icu0HsA/zh-cn_image_0000002826513361.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DE124CC9022610B09447ABD1B331525C22ABD15DD76FAA914362441B4AE47E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/2KKeAupQRXe-x1WL5DlNFw/zh-cn_image_0000002829748645.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=6875A54BC7F9ED01F048923144F3DB1F66ED099F449B8C5310CF4AAE79009C0D)
 
 ### 示例6（设置同层阴影不重叠效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要通过[useShadowBatching](#useshadowbatching11)搭配[shadow](#shadow)实现同层阴影不重叠效果。
 
@@ -1728,11 +1728,11 @@ struct UseShadowBatchingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/6oH0tnw0RIuUZ4kPLfn5Rg/zh-cn_image_0000002798153362.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=7394CACA1A2FABE75E7A2D68ADC2D49773FC9518C16737F8A225E71AB72ABCFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/7v8y84_fS9mNB7z9NvS0GA/zh-cn_image_0000002801308792.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=354CB294AF6AB4E72F231F572C3B2351C82851D5E0B56B49E40F2BE29377B3FC)
 
 ### 示例7（设置组件图像球面效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过[sphericalEffect](#sphericaleffect12)设置组件的图像球面效果。
 
@@ -1763,15 +1763,15 @@ struct SphericalEffectExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/-2y0B_nMR4qvY6nAB5P5RQ/zh-cn_image_0000002797993432.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=B27DAE08C5E33253F03E5C86931C6FFB8701AA2739D865CBA3AF07109AF7CFD5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/jlda8AF8SRyNpNaVKwm0Ew/zh-cn_image_0000002801148848.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A49AFB0E08EAFAFD1BF5C0086CDB7468C25A15C821BF7F169604ECF2027F868)
 
 去掉sphericalEffect的设置，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/S62UhXtLR2GZ3oUz8tgUiw/zh-cn_image_0000002826633303.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D537212F09B94FCC4D5ABE0BC0DC4F0B23BEC9D0DA5B88C16A0BA35498AB36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/iQOgQpxhS-GqUhTJguIVcg/zh-cn_image_0000002829708703.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EF04FF7AC8E870DFCFD9EB52E4DEDC6697A080D836B965EC9EB32412D43DCE4)
 
 ### 示例8（设置组件图像渐亮效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过[lightUpEffect](#lightupeffect12)设置组件的图像渐亮效果。
 
@@ -1796,19 +1796,19 @@ struct LightUpExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/Da9CXCXfTtCGVUVa249utQ/zh-cn_image_0000002826513363.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=98A564C9AB9F7CADA76AB1AB9B722014C096EE84BD011A7C46298C6F7EE9C070)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/fRp9e8tjTBKzINdxVCEzNg/zh-cn_image_0000002829748647.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFEFBE86E3DE17534D6BD9A45E1A8C14E0396EA6BD124D0B13A4FDE8B925A01B)
 
 修改lightUpEffect参数值为0.2：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/KBR5Q_eGTjiQDqVHWupXWg/zh-cn_image_0000002798153366.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=39F544DC07213F18E18099146753B8473FE9C31A9044451FB3B169ECCA9B1048)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/_MFMbYRhQf60DSi0nEFgnw/zh-cn_image_0000002801308794.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD8003C161BB67DA82FAF15363B0BC7C9DDF5BA521417B42DCC69A2D63CA18F0)
 
 去掉lightUpEffect的设置，效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/KhY4Pta7T-q6szGegokkHQ/zh-cn_image_0000002797993434.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=611177D98EF2893845AB9819AB2B4F2BF3D1872EC3F1AABBDC06CB0C2663BDB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/lGWJcmY4SV68Rd06UHfAWQ/zh-cn_image_0000002801148850.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=F154C14592749B6E7819B4F3578C057BB819FA22B9D5A30CE16D452F1074C664)
 
 ### 示例9（设置组件图像边缘像素扩展效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过[pixelStretchEffect](#pixelstretcheffect12)设置组件的图像边缘像素扩展效果。
 
@@ -1839,15 +1839,15 @@ struct PixelStretchExample {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/n3Ih2UE7SMyM_5K3g3oCUA/zh-cn_image_0000002826633305.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B704DB0880F20DFA4E380EBC1EAE0B69657C610705708C9F729791160092C71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/WJvRyxD1Q9KxsOj2lnnnAQ/zh-cn_image_0000002829708705.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED5A30C06FA3DA49D85E22EF45A6E9BD7F07E887355361F98E5F893FFC86B440)
 
 去掉pixelStretchEffect的设置，原图效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/iG91TsGxRymh-T6XYIC56g/zh-cn_image_0000002826513365.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C5BF7F33648371A3F1BA06465FDCBF4B5079895D131C384F0B815816CBA9F1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/ryvHWuHCRpy9uiTgdo2sOw/zh-cn_image_0000002829748649.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D82CAC19144213D696A1E3AA7B6E15D2BB8A20B1FA1D23C01AC4B7CEEC707D)
 
 ### 示例10（系统导航条智能反色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过[systemBarEffect](#systembareffect12)来实现系统导航条智能反色。
 
@@ -1875,11 +1875,11 @@ struct Index {
 
 效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/c2PG8lHfSwWX70yIM5lujQ/zh-cn_image_0000002798153368.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=D12C0914E2900FDABB79EFB9B4EE5DED7A03233B023D5C539C0C167DBE10ED44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/Vo4DGo4jQTOBvIa9Ib-6Jg/zh-cn_image_0000002801308796.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=B71B6B05FBBF5153A10ADD4134D06749A4286A732EFD2B14697871C135E612B0)
 
 ### 示例11（设置组件是否双面绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过[doubleSided](#doublesided)来设置组件是否双面绘制。
 
@@ -1941,5 +1941,5 @@ struct DoubleSided {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/q4G6tZ3yTdCqI6fbDqvYfA/zh-cn_image_0000002797993436.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=870EBAC078D2FC84DA513B7DC2756C048B3DBDEFB5BE3D4E65AA7F1B08013205)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/iu_KqfrBQAiYYbKHO3mYrw/zh-cn_image_0000002801148852.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF0ADECC017FB582C911FEDAE3ADF24BCA8B363C2B6CD2575CB21C3AB151BC9C)
 

@@ -1,18 +1,18 @@
 # Class (Matrix)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 矩阵对象，用于图形的坐标变换，支持平移、旋转、缩放和倾斜等变换操作。通过矩阵变换可实现不同坐标系之间的映射。
 
 表示为3×3的矩阵，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/CFnfx8J8SyOYI_IDSDDMzQ/zh-cn_image_0000002826634457.png?HW-CC-KV=V1&HW-CC-Date=20261130T072748Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BCA7DCD843F93D5788CDB3C2F409E8999F5BC4E3F3B0167EDF57CB9A178D5F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/XMH0zLlFRimqiQEUMZanPQ/zh-cn_image_0000002801310282.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5A382EC73A21FBADDBFEB682702D1997DAB38306E0EC6D9758D122305A834F6)
 
 矩阵中的元素从左到右，从上到下分别表示水平缩放因子、水平倾斜系数、水平位移系数、垂直倾斜系数、垂直缩放因子、垂直位移系数、x轴透视系数、y轴透视系数、透视缩放因子。
 
 设(x~1~, y~1~)为源坐标点，(x~2~, y~2~)为源坐标点通过矩阵变换后的坐标点，则两个坐标点的关系如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/ytUlQq9JSUSFYWVwsZOqvA/zh-cn_image_0000002826514519.png?HW-CC-KV=V1&HW-CC-Date=20261130T072748Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC034F38A076076ACB653B90A00EA87B2F6B9F0F77FC5097CD2119CD6971F4F5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/j_dNqF5GT6in8STTphadyw/zh-cn_image_0000002801150334.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=37ECD04C98A5A4330399317E28A4D4A2449DF772DBAE41F0927D444DDFF4D11F)
 > 说明
 >
 > * 本模块首批接口从API version 11开始支持。后续版本的新增接口，采用上角标单独标记接口的起始版本。
@@ -25,7 +25,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -33,7 +33,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -51,7 +51,7 @@ let matrix = new drawing.Matrix();
 
 ## constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(matrix: Matrix)
 
@@ -76,7 +76,7 @@ let matrix2 = new drawing.Matrix(matrix);
 
 ## isAffine^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isAffine(): boolean
 
@@ -103,7 +103,7 @@ console.info('isAffine :', isAffine);
 
 ## rectStaysRect^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 rectStaysRect(): boolean
 
@@ -131,7 +131,7 @@ console.info('isRect :', isRect);
 
 ## setSkew^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setSkew(kx: number, ky: number, px: number, py: number): void
 
@@ -160,7 +160,7 @@ matrix.setSkew(2, 0.5, 0.5, 2);
 
 ## setSinCos^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setSinCos(sinValue: number, cosValue: number, px: number, py: number): void
 
@@ -189,7 +189,7 @@ matrix.setSinCos(0, 1, 1, 0);
 
 ## setRotation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRotation(degree: number, px: number, py: number): void
 
@@ -224,7 +224,7 @@ matrix.setRotation(90, 100, 100);
 
 ## setScale^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setScale(sx: number, sy: number, px: number, py: number): void
 
@@ -260,7 +260,7 @@ matrix.setScale(100, 100, 150, 150);
 
 ## setTranslation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTranslation(dx: number, dy: number): void
 
@@ -294,7 +294,7 @@ matrix.setTranslation(100, 100);
 
 ## setMatrix^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMatrix(values: Array<number>): void
 
@@ -328,7 +328,7 @@ matrix.setMatrix(value);
 
 ## preConcat^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 preConcat(matrix: Matrix): void
 
@@ -364,7 +364,7 @@ matrix1.preConcat(matrix2);
 
 ## setMatrix^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setMatrix(matrix: Array<number> | Matrix): void
 
@@ -391,7 +391,7 @@ matrix1.setMatrix(matrix2);
 
 ## setConcat^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setConcat(matrixA: Matrix, matrixB: Matrix): void
 
@@ -420,7 +420,7 @@ matrix1.setConcat(matrix2, matrix1);
 
 ## postConcat^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 postConcat(matrix: Matrix): void
 
@@ -455,7 +455,7 @@ matrix1.postConcat(matrix2);
 
 ## isEqual^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEqual(matrix: Matrix): boolean
 
@@ -501,7 +501,7 @@ if (matrix1.isEqual(matrix2)) {
 
 ## invert^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invert(matrix: Matrix): boolean
 
@@ -547,7 +547,7 @@ if (matrix1.invert(matrix2)) {
 
 ## isIdentity^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isIdentity(): boolean
 
@@ -576,7 +576,7 @@ if (matrix.isIdentity()) {
 
 ## getValue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValue(index: number): number
 
@@ -617,7 +617,7 @@ for (let i = 0; i < 9; i++) {
 
 ## postRotate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postRotate(degree: number, px: number, py: number): void
 
@@ -656,7 +656,7 @@ console.info("matrix= "+matrix.getAll().toString());
 
 ## postScale^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postScale(sx: number, sy: number, px: number, py: number): void
 
@@ -697,7 +697,7 @@ console.info("matrix= "+matrix.getAll().toString());
 
 ## postTranslate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postTranslate(dx: number, dy: number): void
 
@@ -734,7 +734,7 @@ console.info("matrix= "+matrix.getAll().toString());
 
 ## preRotate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 preRotate(degree: number, px: number, py: number): void
 
@@ -773,7 +773,7 @@ console.info("matrix= "+matrix.getAll().toString());
 
 ## postSkew^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 postSkew(kx: number, ky: number, px: number, py: number): void
 
@@ -801,7 +801,7 @@ matrix.postSkew(2.0, 1.0, 2.0, 1.0);
 
 ## preSkew^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 preSkew(kx: number, ky: number, px: number, py: number): void
 
@@ -829,7 +829,7 @@ matrix.preSkew(2.0, 1.0, 2.0, 1.0);
 
 ## mapRadius^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 mapRadius(radius: number): number
 
@@ -862,7 +862,7 @@ console.info('radius', radius);
 
 ## preScale^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 preScale(sx: number, sy: number, px: number, py: number): void
 
@@ -903,7 +903,7 @@ console.info("matrix"+matrix.getAll().toString());
 
 ## preTranslate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 preTranslate(dx: number, dy: number): void
 
@@ -940,7 +940,7 @@ console.info("matrix"+matrix.getAll().toString());
 
 ## reset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): void
 
@@ -961,7 +961,7 @@ console.info("matrix= "+matrix.getAll().toString());
 
 ## mapPoints^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mapPoints(src: Array<common2D.Point>): Array<common2D.Point>
 
@@ -1006,7 +1006,7 @@ console.info("matrix= dst: "+JSON.stringify(dst));
 
 ## getAll^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAll(): Array<number>
 
@@ -1031,13 +1031,13 @@ console.info("matrix "+ matrix.getAll());
 
 ## mapRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mapRect(dst: common2D.Rect, src: common2D.Rect): boolean
 
 将目标矩形设置为源矩形通过矩阵变换后的图形的外接矩形。如下图所示，蓝色矩形为源矩形，假设黄色矩形为源矩形通过矩阵变换形成的图形，此时黄色矩形的边不与坐标轴平行，无法使用矩形对象表示，因此，将目标矩形设置为黄色矩形的外接矩形，即黑色矩形。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/rOtD13UxQoe1LsphAx-iGQ/zh-cn_image_0000002798154524.png?HW-CC-KV=V1&HW-CC-Date=20261130T072748Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BCDC0930179683A0887BD2690BBD811DE09FF27A8ACE85C7C018D6D28C6D7C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/F4TofwicQjSpw9oR8IiMZQ/zh-cn_image_0000002829710193.png?HW-CC-KV=V1&HW-CC-Date=20261208T060812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D874547C1DE34AF25D8168BA4E3C3B643C64AD83277B4C09FCD9E7C00442577F)
 
 **系统能力：** SystemCapability.Graphics.Drawing
 
@@ -1077,7 +1077,7 @@ if (matrix.mapRect(dst, src)) {
 
 ## setRectToRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRectToRect(src: common2D.Rect, dst: common2D.Rect, scaleToFit: ScaleToFit): boolean
 
@@ -1123,7 +1123,7 @@ if (matrix.setRectToRect(src, dst, scaleToFit)) {
 
 ## setPolyToPoly^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPolyToPoly(src: Array<common2D.Point>, dst: Array<common2D.Point>, count: number): boolean
 

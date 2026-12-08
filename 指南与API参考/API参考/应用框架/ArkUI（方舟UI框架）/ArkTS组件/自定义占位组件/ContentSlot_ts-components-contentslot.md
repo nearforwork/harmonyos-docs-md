@@ -1,6 +1,6 @@
 # ContentSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于渲染Native侧使用C-API创建的组件，并通过Content管理器管理这些组件。
 
@@ -13,7 +13,7 @@
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ContentSlot(content: Content)
 
@@ -31,7 +31,7 @@ ContentSlot(content: Content)
 
 ## Content
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Content = import('../api/@ohos.arkui.node').Content
 
@@ -47,7 +47,7 @@ type Content = import('../api/@ohos.arkui.node').Content
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 下面的示例展示了ContentSlot的基本用法。
 

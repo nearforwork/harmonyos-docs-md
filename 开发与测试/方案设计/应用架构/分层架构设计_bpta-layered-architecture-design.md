@@ -4,12 +4,13 @@ HarmonyOS 应用的分层架构设计基于一套代码工程，支持华为手�
 
 HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能力层，构建了清晰、高效、可扩展的设计架构。
 
-本文将从[逻辑模型](#section2075132511213)、[开发模型](#section1191910571522)和[部署模型](#section1117721715317)分别介绍应用分层架构设计规则。
+本文将从[逻辑模型](#逻辑模型)、[开发模型](#开发模型)和[部署模型](#部署模型)分别介绍应用分层架构设计规则。
 
 ## 逻辑模型
 
-**图1**分层架构逻辑模型   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/1-Q5EvD5SNOX9uLa4YwkkQ/zh-cn_image_0000002229336237.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=A78663B87C1FA1F5729465722299CA67B012D29D49B7901F993BC952BB3815AC "点击放大")
+**图1** 分层架构逻辑模型
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/ssgKqBP6Q8eiu87k76aCew/zh-cn_image_0000002829343913.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC13335A43C881F5068BDB87554024FE3A81C58C6714351F50012D251228F268)
 
 * **产品定制层**
 
@@ -39,15 +40,18 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 ## 开发模型
 
-**图2**分层架构开发模型   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/0X46IOSsTMqh4PtChv2aQg/zh-cn_image_0000002194010440.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3AB2C1293B1F931CC9BA202038762FDE3E1676F151D933DE68CC39D0187FF9B "点击放大")
+**图2** 分层架构开发模型
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/7KoBQmKKQ9S_TYbWn_Z5og/zh-cn_image_0000002800944000.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=C12DBBE97EF1CB4B40F43DB0B90CDE3387C4ACBFE25F3A4E1880BFE2717A321D)
 
 * **产品定制层**
 
   产品定制层的各个子目录会被编译成一个Entry类型的[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)，作为应用的主入口。该层面向多种设备，集成相应功能和特性。产品定制层划分为多个功能模块，每个模块针对特定设备或使用场景设计，并根据产品需求进行功能和交互的定制开发。
   > 说明
   > * 在产品定制层，开发者可以从不同设备对应的应用UX设计和功能两个维度，结合具体的业务场景，选择一次编译生成相同或者不同的HAP（或其组合）。
+  >
   > * 通过使用[多目标产物构建](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-target)的定制功能，可以将应用所对应的HAP编译成各自的.app文件，用于上架到应用市场。
+
 * **基础特性层**
 
   在基础特性层中，功能模块根据部署需求被分为两类。对于需要通过Ability承载的功能，可以设计为Feature类型的[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)，而对于不需要通过Ability承载的功能，根据是否需要实现按需加载，可以选择设计为[HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/har-package)模块或者[HSP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/in-app-hsp)模块，编译后对应HAR包或者HSP包。
@@ -57,8 +61,9 @@ HarmonyOS应用分层架构包括产品定制层、基础特性层和公共能�
 
 ## 部署模型
 
-**图3**分层架构部署模型（不同设备的定制）   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/PWjmj6naTDivJem8dVMIDw/zh-cn_image_0000002229450717.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0F22E96197A8BA89FE06786C0E232889510A54CD8BA354C07545F814CD052B3 "点击放大")
+**图3** 分层架构部署模型（不同设备的定制）
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/a5IBqkdVQmeCGG_xoVL6TA/zh-cn_image_0000002800784054.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=86800CD0ECB27087E697A15375ADBA223DB759CE90EEB3828BC95C789C832001)
 
 应用程序（.app文件）在流水线或应用市场上被解包为N个Entry类型的HAP和N个Feature类型的HAP，根据设备类型和使用场景部署到不同设备，实现多端统一用户体验。
 > 说明

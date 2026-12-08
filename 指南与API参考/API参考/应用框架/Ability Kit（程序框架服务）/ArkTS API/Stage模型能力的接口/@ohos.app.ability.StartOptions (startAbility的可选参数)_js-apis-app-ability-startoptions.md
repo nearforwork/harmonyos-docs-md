@@ -1,6 +1,6 @@
 # @ohos.app.ability.StartOptions (startAbility的可选参数)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 StartOptions可以作为启动UIAbility接口（例如[startAbility()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#startability-1)）的入参，用于指定目标UIAbility启动时的选项，包括但不限于窗口模式、目标UIAbility启动时所在的屏幕等。
 > 说明
@@ -11,7 +11,7 @@ StartOptions可以作为启动UIAbility接口（例如[startAbility()](https://d
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { StartOptions } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { StartOptions } from '@kit.AbilityKit';
 
 ## StartOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 StartOptions用于指定启动目标UIAbility时的选项。
 

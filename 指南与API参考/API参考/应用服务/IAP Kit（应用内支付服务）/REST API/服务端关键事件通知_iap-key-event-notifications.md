@@ -1,6 +1,6 @@
 # 服务端关键事件通知
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 如果接入了IAP Kit订单/订阅功能，建议在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)网站[配置通知接收地址](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-set-necessary-parameters#配置订单订阅通知接收地址)，用于接收IAP服务器发送的关键事件通知。IAP关键事件通知版本只支持v3。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用户[购买消耗型/非消耗型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-integrate-purchase)/[自动续期订阅](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-subscription-functions)/[非续期订阅](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-integrate-nonrenewable)商品后，IAP服务器调用此接口向开发者服务器发送关键事件通知。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 如果在[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console)申请支付服务时提前[配置通知接收地址](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/iap-set-necessary-parameters#配置订单订阅通知接收地址)，并且通知版本设置为v3，用户购买消耗型/非消耗型/自动续期订阅/非续期订阅商品后，IAP服务器会在某些关键事件发生时调用此接口通知已配置的服务器。
 
@@ -58,7 +58,7 @@
 
 ## 关键事件通知处理建议
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 1. 开发者服务器收到IAP服务器的关键事件通知（下文简称事件通知）时，建议根据通知内容中的购买Token，请求IAP服务器校验购买Token获取当前购买Token关联订单/订阅的最新状态，并根据订单/订阅最新状态决定是否需要提供商品服务。
 
@@ -68,7 +68,7 @@
 
 关键事件通知处理流程建议如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/TqTvhu-zRS6PXrTAcvVhAg/zh-cn_image_0000002797994626.png?HW-CC-KV=V1&HW-CC-Date=20261130T072758Z&HW-CC-Expire=31536000000&HW-CC-Sign=337B7ED8FE30DF278C7FBFC5157DE144D157EED8B09459254456E915B581220A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/wPofb34rSPS1fH7ex1Uv-Q/zh-cn_image_0000002829750167.png?HW-CC-KV=V1&HW-CC-Date=20261208T060822Z&HW-CC-Expire=31536000000&HW-CC-Sign=C19D3640FE8E43B41ACD090CD65355E46413181D0BECA8F620429FA47052935A)
 
 1. IAP服务器发送订单/订阅关键事件通知。
 
@@ -84,7 +84,7 @@
 
 ## 接口约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不允许开发者服务器设置IP允许清单用于限制华为侧的出口IP地址。IP允许清单本身并不能提高安全性且会给业务发展带来约束，在消息层面已有更安全的JWS签名机制条件下，没有存在价值。不遵守该约定而导致的后果将由开发者自行承担。
 
@@ -94,7 +94,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -110,11 +110,11 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Request Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------|:---|:-----|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -122,7 +122,7 @@
 
 ### NotificationPayload
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------------------|:---|:-----|:---------------------------------------------------------------------------------|
@@ -139,7 +139,7 @@
 
 ### NotificationType
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |取值|取值说明|
 |:------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -152,7 +152,7 @@
 
 ### NotificationSubtype
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |取值|取值说明|
 |:--------------------------------------|:-----------------------------------------------------------------------------|
@@ -171,11 +171,11 @@
 |PRODUCT_NOT_FOR_SALE|商品不存在。 使用主类型：EXPIRE|
 |APPLICATION_DELETE_SUBSCRIPTION_HOSTING|撤销订阅成功，订阅权益会立即取消。 使用主类型：REVOKE|
 |RENEWAL_EXTENDED|延迟订阅续订日期成功，订阅的下一个续订日期将推迟。 使用主类型：RENEWAL_TIME_MODIFIED|
-|RBILLING_RETRY_STOPPED|订阅扣费重试期结束。 使用主类型：EXPIRE|
+|BILLING_RETRY_STOPPED|订阅扣费重试期结束。 使用主类型：EXPIRE|
 
 ### NotificationMetaData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:-------------------|:---|:------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -192,7 +192,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```javascript
 POST /notify/address
@@ -269,7 +269,7 @@ NotificationPayload样例（自动续期订阅商品）
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过HTTP状态码来标识IAP服务器通知开发者服务器是否发送成功：
 
@@ -279,7 +279,7 @@ NotificationPayload样例（自动续期订阅商品）
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 HTTP/1.2 200 OK

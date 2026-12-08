@@ -1,6 +1,6 @@
 # @ohos.resourceschedule.workScheduler (延迟任务调度)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供延迟任务注册、取消、查询的能力。在开发过程中，对于实时性要求不高的任务，可以调用本模块接口注册延迟任务，在系统空闲时根据性能、功耗、热等情况进行调度执行。开发指导请参考[延迟任务开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/work-scheduler)。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { workScheduler } from '@kit.BackgroundTasksKit';
@@ -19,7 +19,7 @@ import { workScheduler } from '@kit.BackgroundTasksKit';
 
 ## workScheduler.startWork
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startWork(work: WorkInfo): void
 
@@ -76,7 +76,7 @@ startWork(work: WorkInfo): void
 
 ## workScheduler.stopWork
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopWork(work: WorkInfo, needCancel?: boolean): void
 
@@ -133,7 +133,7 @@ stopWork(work: WorkInfo, needCancel?: boolean): void
 
 ## workScheduler.getWorkStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWorkStatus(workId: number, callback : AsyncCallback<WorkInfo>): void
 
@@ -177,7 +177,7 @@ getWorkStatus(workId: number, callback : AsyncCallback<WorkInfo>): void
 
 ## workScheduler.getWorkStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWorkStatus(workId: number): Promise<WorkInfo>
 
@@ -224,7 +224,7 @@ getWorkStatus(workId: number): Promise<WorkInfo>
 
 ## workScheduler.obtainAllWorks^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 obtainAllWorks(callback: AsyncCallback<void>) : Array<WorkInfo>
 
@@ -260,7 +260,7 @@ obtainAllWorks(callback: AsyncCallback<void>) : Array<WorkInfo>
 
 ## workScheduler.obtainAllWorks^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 obtainAllWorks(callback: AsyncCallback<Array<WorkInfo>>): void
 
@@ -302,7 +302,7 @@ obtainAllWorks(callback: AsyncCallback<Array<WorkInfo>>): void
 
 ## workScheduler.obtainAllWorks
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 obtainAllWorks(): Promise<Array<WorkInfo>>
 
@@ -342,7 +342,7 @@ obtainAllWorks(): Promise<Array<WorkInfo>>
 
 ## workScheduler.stopAndClearWorks
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopAndClearWorks(): void
 
@@ -377,7 +377,7 @@ stopAndClearWorks(): void
 
 ## workScheduler.isLastWorkTimeOut^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLastWorkTimeOut(workId: number, callback : AsyncCallback<void>): boolean
 
@@ -414,7 +414,7 @@ isLastWorkTimeOut(workId: number, callback : AsyncCallback<void>): boolean
 
 ## workScheduler.isLastWorkTimeOut^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLastWorkTimeOut(workId: number, callback: AsyncCallback<boolean>): void
 
@@ -458,7 +458,7 @@ isLastWorkTimeOut(workId: number, callback: AsyncCallback<boolean>): void
 
 ## workScheduler.isLastWorkTimeOut
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLastWorkTimeOut(workId: number): Promise<boolean>
 
@@ -507,7 +507,7 @@ isLastWorkTimeOut(workId: number): Promise<boolean>
 
 ## WorkInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 延迟任务的具体信息，用于设置延迟任务的触发条件等。
 > 说明
@@ -544,7 +544,7 @@ isLastWorkTimeOut(workId: number): Promise<boolean>
 
 ## NetworkType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触发延迟任务回调的网络类型。
 
@@ -561,7 +561,7 @@ isLastWorkTimeOut(workId: number): Promise<boolean>
 
 ## ChargingType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触发延迟任务回调的充电类型。
 
@@ -576,7 +576,7 @@ isLastWorkTimeOut(workId: number): Promise<boolean>
 
 ## BatteryStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触发延迟任务回调的电池状态。
 
@@ -590,7 +590,7 @@ isLastWorkTimeOut(workId: number): Promise<boolean>
 
 ## StorageRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触发延迟任务回调的存储状态。
 

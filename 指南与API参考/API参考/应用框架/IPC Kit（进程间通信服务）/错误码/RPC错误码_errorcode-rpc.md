@@ -1,6 +1,6 @@
 # RPC错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,13 +8,13 @@
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 RPC（Remote Procedure Call）错误码用于标识IPC/RPC通信过程中发生的各类异常情况。本模块提供了IPC/RPC通信相关的标准错误码定义，帮助开发者快速定位和解决通信问题。
 
 ## 1900001 系统调用mmap失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -36,7 +36,7 @@ Failed to call mmap.
 
 ## 1900002 系统调用ioctl失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -58,7 +58,7 @@ Failed to call ioctl.
 
 ## 1900003 共享内存写数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -80,7 +80,7 @@ Failed to write data to the shared memory.
 
 ## 1900004 共享内存读数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -102,7 +102,7 @@ Failed to read data from the shared memory.
 
 ## 1900005 IPC对象权限错误（仅RemoteProxy对象允许）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -122,7 +122,7 @@ Operation allowed only for the proxy object.
 
 ## 1900006 IPC对象权限错误（仅RemoteObject对象允许）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -142,7 +142,7 @@ Operation allowed only for the remote object.
 
 ## 1900007 远端对象通信失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -164,7 +164,7 @@ Communication failed.
 
 ## 1900008 非法的IPC对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -186,7 +186,7 @@ The proxy or remote object is invalid.
 
 ## 1900009 向MessageSequence写入数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -206,7 +206,7 @@ MessageSequence默认空间已满。
 
 ## 1900010 读取MessageSequence数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -226,7 +226,7 @@ Failed to read data from the message sequence.
 
 ## 1900011 内存分配失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -246,7 +246,7 @@ Memory allocation failed.
 
 ## 1900012 JS回调方法执行失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -266,7 +266,7 @@ Failed to call the JS callback function.
 
 ## 1900013 系统调用dup失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

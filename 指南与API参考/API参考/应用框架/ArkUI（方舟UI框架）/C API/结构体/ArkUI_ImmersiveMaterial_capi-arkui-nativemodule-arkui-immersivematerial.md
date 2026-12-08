@@ -1,6 +1,6 @@
 # ArkUI_ImmersiveMaterial
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct ArkUI_ImmersiveMaterial ArkUI_ImmersiveMaterial
@@ -8,7 +8,7 @@ typedef struct ArkUI_ImmersiveMaterial ArkUI_ImmersiveMaterial
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义Native侧的沉浸式材质对象，根据设备算力等级提供适配的视觉效果。
 

@@ -1,6 +1,6 @@
 # Interface (AutoExposure)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 AutoExposure继承自[AutoExposureQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-autoexposurequery)。
 
@@ -12,7 +12,7 @@ AutoExposure继承自[AutoExposureQuery](https://developer.huawei.com/consumer/c
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## getExposureMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getExposureMode(): ExposureMode
 
@@ -67,7 +67,7 @@ function getExposureMode(photoSession: camera.PhotoSession): camera.ExposureMode
 
 ## setExposureMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setExposureMode(aeMode: ExposureMode): void
 
@@ -112,7 +112,7 @@ function setExposureMode(photoSession: camera.PhotoSession, mode: camera.Exposur
 
 ## getMeteringPoint^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getMeteringPoint(): Point
 
@@ -156,7 +156,7 @@ function getMeteringPoint(photoSession: camera.PhotoSession): camera.Point | und
 
 ## setMeteringPoint^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setMeteringPoint(point: Point): void
 
@@ -201,7 +201,7 @@ function setMeteringPoint(photoSession: camera.PhotoSession): void {
 
 ## setExposureBias^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setExposureBias(exposureBias: number): void
 
@@ -249,7 +249,7 @@ function setExposureBias(photoSession: camera.PhotoSession, biasRangeArray: Arra
 
 ## getExposureValue^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getExposureValue(): number
 
@@ -294,7 +294,7 @@ function getExposureValue(photoSession: camera.PhotoSession): number {
 
 ## getExposureMeteringMode^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getExposureMeteringMode(): ExposureMeteringMode
 
@@ -339,7 +339,7 @@ function getExposureMeteringMode(photoSession: camera.PhotoSession): camera.Expo
 
 ## setExposureMeteringMode^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setExposureMeteringMode(aeMeteringMode: ExposureMeteringMode): void
 
@@ -382,7 +382,7 @@ function setExposureMeteringMode(photoSession: camera.PhotoSession, aeMeteringMo
 
 ## onExposureStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onExposureStateChange(callback: Callback<ExposureState>): void
 
@@ -418,7 +418,7 @@ function registerPhotoOutputCaptureStart(captureSession: camera.PhotoSession): v
 
 ## offExposureStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offExposureStateChange(callback?: Callback<ExposureState>): void
 

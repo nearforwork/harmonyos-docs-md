@@ -18,7 +18,7 @@
 
 **通过Live View Kit创建实况窗，Push Kit更新与结束实况窗**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/A44WAxHVTwybGQcunb24eA/zh-cn_image_0000002797992962.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=7495DAE7CD56EF3A5699853A9944240D28A7E15E5B78EFA3E18E1C61CB60D2E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Ewd6DW8dSDKna3qqOcOHeQ/zh-cn_image_0000002801148380.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC6654D0186B65316EDFE33D2813B2F3C2383D2E7F2BE31A3F033388FC6481A8)
 
 1. 使用Push Kit，获取Push Token。
 
@@ -28,7 +28,7 @@
 
 **通过Push Kit创建、更新、结束实况窗**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/NBKV27XaQlS6zoutKfxVmA/zh-cn_image_0000002826632829.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB2ECBBE6FB98B13067CD0F23CE25937F49D6DCB5DFC0A941F80744D0ABCCFEE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/2644RuSGQGauVV1Hn9bzyw/zh-cn_image_0000002829708235.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9A8542CEB62AB3FA3772DBDEE4F321AFAC572C65509AAA5371C9275269A59D)
 
 1. 使用Push Kit，获取Push Token。
 
@@ -38,7 +38,7 @@
 
 **实况窗更新效果示例图：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Vx2A2X7ZQxWpNV_L2eK4CQ/zh-cn_image_0000002826512887.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1DD5EE2AA703EF29332253848B10A935E9F87C79060120C618E2FEB274F42B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/0nQmET0EQb2NVFVbwr1oCw/zh-cn_image_0000002829748177.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=D894D2AB983FF194A86F0A77B021542F676D4F8B11B77EB9901B81CB70648C7B)
 > 说明
 >
 > * 单个实况窗的生命周期最长不超过8小时，超过8小时后，系统会认为通知结束。

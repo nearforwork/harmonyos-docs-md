@@ -8,7 +8,7 @@
 
 浏览器扩展通过[WebExtensions runtime API](https://developer.mozilla.org/zh-CN/docs/Mozilla/Add-ons/WebExtensions/API/runtime)连接WebNativeMessagingExtensionAbility。连接建立后，扩展通过 runtime.Port 收发消息；应用则基于浏览器传递的文件描述符，调用文件 I/O接口完成消息收发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/DGJT_Mh8TQeANj1skglf_w/zh-cn_image_0000002797991884.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=50E5DBC64587DF7CFC67D9CE93CAB7DF1B5B10311B8DE0C8D85FED47E261F17A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/T02nChUiRL2M2T_kxFQpJA/zh-cn_image_0000002801147284.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=53877F730D84A38364A69C2B8AA3569E0D484B750E5ADB41437DE705A022903B)
 > 说明
 >
 > 本文将浏览器扩展调用WebExtension接口runtime.connectNative建立的连接称为NativeMessaging连接。
@@ -39,7 +39,7 @@
 
 ### 整体流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/SbAzHKyJSx-6tBB4L9S46g/zh-cn_image_0000002826631757.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD4379CC24F5D9B4D47FB8DABC92A53CA144A0C609649B0600F8112DF7ECD7F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/yoRkovrNSbmnzZhTAU9cVw/zh-cn_image_0000002829707143.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=60B78AC7B3746C7F57F8B143A8A6B3359AD05E78E611FB5320D061C5366AF3E0)
 
 * **流程：**
 

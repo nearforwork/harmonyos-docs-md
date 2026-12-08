@@ -19,7 +19,7 @@
 
 ## 测试事项
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/gwHkK-MZRBaRVCWaPKaTew/zh-cn_image_0000002798151940.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0B93A4CC904EDE10672C40E4400FBC024C5A4FEC13B996EF5F64DDF674639FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/kSCPNtfQRPGYDiIJKp5D2A/zh-cn_image_0000002801307354.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=D79A8AC65AD152D43645F6FF305655B6E52CD9451D2B9E16650E8166DF6FECAA)
 
 1. 检查界面截断、变形或布局异常等问题。其中，界面截断可通过观察界面字符串是否以"]"正确结尾，看不到"]"说明界面字符串未完整显示。
 

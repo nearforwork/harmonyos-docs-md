@@ -1,6 +1,6 @@
 # voipCallControl (VoIP通话控制)
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 本模块提供面向第三方穿戴等外设设备的VoIP通话控制功能，包括接听来电、拒接来电以及挂断通话等。由系统选择待控制的VoIP通话，因此无需指定callId。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { voipCallControl } from '@kit.CallServiceKit';
@@ -16,7 +16,7 @@ import { voipCallControl } from '@kit.CallServiceKit';
 
 ## VideoStateType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 表示接听VoIP通话时视频状态的枚举。
 
@@ -33,7 +33,7 @@ import { voipCallControl } from '@kit.CallServiceKit';
 
 ## voipCallControl.answerCall
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 answerCall(videoState?: VideoStateType): Promise<void>
 
@@ -95,7 +95,7 @@ voipCallControl.answerCall(voipCallControl.VideoStateType.TYPE_VIDEO).then(() =>
 
 ## voipCallControl.rejectCall
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 rejectCall(): Promise<void>
 
@@ -144,7 +144,7 @@ voipCallControl.rejectCall().then(() => {
 
 ## voipCallControl.hangUpCall
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 hangUpCall(): Promise<void>
 

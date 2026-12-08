@@ -1,6 +1,6 @@
 # Pasteboard_ProgressInfo
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct Pasteboard_ProgressInfo Pasteboard_ProgressInfo
@@ -8,7 +8,7 @@ typedef struct Pasteboard_ProgressInfo Pasteboard_ProgressInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义进度上报的数据结构。
 

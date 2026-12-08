@@ -1,6 +1,6 @@
 # ComponentContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 有两种创建实体封装组件的方式。ComponentContent需要通过update接口手动更新内容，主要适用于弹窗等解耦封装场景；ReactiveComponentContent支持响应式数据自动更新、完整生命周期管理和组件复用，适用于长列表等高性能渲染场景。开发者可根据实际需求从以下方式中选择。
 
@@ -19,7 +19,7 @@ ReactiveComponentContent表示组件内容的实体封装，其对象支持在�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ComponentContent, ReactiveComponentContent } from '@kit.ArkUI';
@@ -27,7 +27,7 @@ import { ComponentContent, ReactiveComponentContent } from '@kit.ArkUI';
 
 ## ComponentContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[Content](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-content#content-1)。
 
@@ -37,7 +37,7 @@ import { ComponentContent, ReactiveComponentContent } from '@kit.ArkUI';
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(uiContext: UIContext, builder: WrappedBuilder<[]>)
 
@@ -56,7 +56,7 @@ ComponentContent的构造函数。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(uiContext: UIContext, builder: WrappedBuilder<[T]>, args: T)
 
@@ -76,7 +76,7 @@ ComponentContent的构造函数。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(uiContext: UIContext, builder: WrappedBuilder<[T]>, args: T, options: BuildOptions)
 
@@ -156,11 +156,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/QYMyXXEWR6K_TCeOpKtwKA/zh-cn_image_0000002826513281.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E4B8EBB0A111E934001B7C8E1624C130366F46A2CC4A4373551A53785E2CFB2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/lwNx50IcTNCErux3KjSSZw/zh-cn_image_0000002829748567.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=642D33073A8F9FDD4704FADFF1ED3BD72B29BA856416479689BC64A3CA79BCA9)
 
 ### update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(args: T): void
 
@@ -228,11 +228,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/stMcNzHARbKFvNeEdgXxTA/zh-cn_image_0000002798153282.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=990D6AC647B3AA0C6FF3D30DFD33D7D06D37198299D6667157E57EE322319CD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/DzPZwq0YT9a7jaeyv-7hgA/zh-cn_image_0000002801308712.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9B1E9C162882E6157C8BCB3B941A5AD931B09D295674DD1888BBD9A2FEC1C80)
 
 ### reuse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reuse(param?: Object): void
 
@@ -250,7 +250,7 @@ reuse(param?: Object): void
 
 ### recycle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 recycle(): void
 
@@ -433,7 +433,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/NUB5BQasTSKcVh3CkAotNg/zh-cn_image_0000002797993354.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D157D47851B4C230C301971F7280DEE92F99B9FD2ECD313C17842D0D2D4D48D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0NuKYpm8Q-eJqoOi4biPPg/zh-cn_image_0000002801148770.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=8413EF9F996B334D9E30F4314C86945576CC827BFAB6E162333E86383F382BAA)
 
 从API版本26.0.0开始，ComponentContent中的自定义组件支持V2组件复用。
 
@@ -611,7 +611,7 @@ struct Index {
 
 ### dispose
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dispose(): void
 
@@ -686,11 +686,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/-jxc2EEFTdi54BV1tkXUKg/zh-cn_image_0000002826633225.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E06E7EA52AB823A7E496F8ADEBD515786F89937FFE6F2121082911C86A0C227)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/FHfvOSYYQ4-BndkHRrDn5g/zh-cn_image_0000002829708625.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD60C013229FB39D253B70C2C4B67CAAE4ACABF868BA8CFCF3D4289455D5BF3)
 
 ### updateConfiguration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateConfiguration(): void
 
@@ -803,11 +803,11 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/rdf1Sr7kQg6-_DYBRxFR6w/zh-cn_image_0000002826513283.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7FCC7108F5F33A35FDC00E9E6ACEE01AC232913D35A569E12F6451376D01566)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/1cOmQBaqR6K9JLOdazuEtQ/zh-cn_image_0000002829748569.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A452C248924366E0402932CD33DF3C80C02D832D09BAABC2CD62A0CA58D8A12)
 
 ### isDisposed^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isDisposed(): boolean
 
@@ -897,11 +897,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/pZe_loIgSVGKL2rSWdzKVw/zh-cn_image_0000002798153284.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=5221AF4D9D2C4037727B3AF1EFFEF321D882D7190F22E08F42CA556829A8AC95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/SkuC22HKR3uGMWbD8fgsNA/zh-cn_image_0000002801308714.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECEC7AFB40B0B4E3B38888113B91213013A3558C78CA56340955CBC632A93F86)
 
 ### inheritFreezeOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 inheritFreezeOptions(enabled: boolean): void
 
@@ -1108,11 +1108,11 @@ struct TextBuilder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/vuc_kAaHRc6XJkSMssfmyA/zh-cn_image_0000002797993356.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC338C5D74D24CB0ACFC49683794FB3997C2CE2F2351078AEAA379A332E20F3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/YbP4ndNAT4OU19Py7jyV5A/zh-cn_image_0000002801148772.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=67E0A06BD25D8FEC2D05803C15A2F2E1E12F158DD89F209658430708DD4F781D)
 
 ## ReactiveComponentContent^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ReactiveComponentContent继承自[Content](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-content#content-1)，是一个用于动态承载和复用UI内容的容器组件。它通过@Builder函数构建UI，并利用[ReactiveBuilderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-buildernode#reactivebuildernode22)生成和管理组件树。该组件的核心价值在于为动态内容提供完整的生命周期管理，使其能够融入ArkUI的组件复用体系，特别适用于长列表等需要高性能渲染的场景。
 
@@ -1122,7 +1122,7 @@ ReactiveComponentContent继承自[Content](https://developer.huawei.com/consumer
 
 ### constructor^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 constructor(uiContext: UIContext, builder: WrappedBuilder<T>, config: BuildOptions, ...args: T)
 
@@ -1203,11 +1203,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/z3bwEktPQAqSTFnkom3sVA/zh-cn_image_0000002826513281.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=CEFEBD8DE28602732A190C2C0F807B27938BCF6508DEDDD583374FF27A28FEC4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/XU9WgnZuRwKgmCVOKr45Ng/zh-cn_image_0000002829748567.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=626245DFDDBD056258DC0A25854D467D23F4B413B5F2D2A33BE3367E21FAFE66)
 
 ### reuse^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 reuse(param?: Object): void
 
@@ -1231,7 +1231,7 @@ ReactiveComponentContent通过reuse和[recycle](#recycle22)接口完成其内外
 
 ### recycle^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 recycle(): void
 
@@ -1415,7 +1415,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/qN2qG1GUQmCg1GwlPaRSWQ/zh-cn_image_0000002797993354.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=35777C4C3F6A7A19321420598D7824AD17C25560D29528654A96856240698235)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/cp2kGlvYR_ShM-LOqns_zA/zh-cn_image_0000002801148770.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=74187A22D3356CE06154E14F2EB80F5E8D0223D1529FB4685DCC8BDF9C06DA73)
 
 从API版本26.0.0开始，ReactiveComponentContent中的自定义组件支持V2组件复用。
 
@@ -1593,7 +1593,7 @@ struct Index {
 
 ### dispose^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 dispose(): void
 
@@ -1710,11 +1710,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/10zsF0LkTb2EtwGIx-owUg/zh-cn_image_0000002826633227.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A9BD4F45B9F3803BE09A01C97AF7DDC46FD78150853CF4A90ADE022DFAD07B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/uL4TaRgaSIioRf62eByMtw/zh-cn_image_0000002829708627.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA47AF375ABD6BB4E201859E0F50CF1EE76F9D6C7B6A47E667523B6546799377)
 
 ### updateConfiguration^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 updateConfiguration(): void
 
@@ -1830,11 +1830,11 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/gMgY47CnQ3mb-a1wL0F7GQ/zh-cn_image_0000002826513283.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=91488858697CFDD0BA88B8F23032F5C0BB64BE82B57C2C5ACEB742821152F0FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/x0zLRqHtQiC5K-1jI6WFzA/zh-cn_image_0000002829748569.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=284A133947AAB834A54B6A08EC7D06697108D6DA0B8E4083C1F6FF16CBA52687)
 
 ### flushState^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 flushState(): void
 
@@ -1956,11 +1956,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/MT3KyS1ASJqzrtGlCZLX_g/zh-cn_image_0000002826513285.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=E83BA77A64A06E8930705ADCDE315395F4DC5DFECC68525A68CEA6F1253CB335)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/FuW8ymoMQYu0uxtXRQqTXQ/zh-cn_image_0000002829748571.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=4779196266CCE8D8A248FF0C3EFBDB0289F884E800647AD27E6BBC519755AAB6)
 
 ### inheritFreezeOptions^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 inheritFreezeOptions(enabled: boolean): void
 
@@ -2163,11 +2163,11 @@ struct TextBuilder {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/kHHDvviYT6mAwxN0dcjQWQ/zh-cn_image_0000002798153286.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8507E516F635D89BD104ECF07B55114FF782608EF484436FCFEBEF9D5897630)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/nD3Y6K0GRtS9oOREjog2Bg/zh-cn_image_0000002801308716.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECAF0AE6C014B1EF333FC6E8C54AEF26CCDA2FECED5D058D4C4C5688AD5CA3DD)
 
 ### isDisposed^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 isDisposed(): boolean
 
@@ -2307,5 +2307,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/VJ3rw3ctSi-R_-pWhTDXXQ/zh-cn_image_0000002797993358.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB0B2DDD5992D9F556A41D2B75C37378BDBA797E5C66141B1FDB32F3BA3AAE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/MwvQ7ZZVTXa9-DzHaTxBwg/zh-cn_image_0000002801148774.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63911241E4BB97ADE445ABA503839FD22E7F5F08942230BC3962D28B226DB60)
 

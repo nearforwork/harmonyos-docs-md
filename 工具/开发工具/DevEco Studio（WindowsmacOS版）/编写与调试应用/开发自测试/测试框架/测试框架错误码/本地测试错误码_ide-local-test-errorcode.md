@@ -147,7 +147,7 @@ The function where the method XXX is located is not registered in the 'List.test
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/P54yn7FZQQOa-8IKq_MSHg/zh-cn_image_0000002821823163.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FB88A77CD043D9576CEBA749175B5C5F8A980D579F3FA4552808B13995021A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/9bi-ddioRE6xT-i8I_YgTA/zh-cn_image_0000002821823163.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C92CFD071883B1CC0DF58817C452C422605BCEC999ADFFD74F9C95378243BD1)
 
 ## 00522002 函数未在List.test.ets文件中注册
 
@@ -167,7 +167,7 @@ The function where the suite XXX is located is not registered in the ''List.test
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/CorbM91NRSqsMOmA_L060Q/zh-cn_image_0000002793023216.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=92C71ADC6DE1C1A54A78607276573DA9FAC2F7667181778B649028C254CDE725)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/21r8aAeKSbK16wlNT-b0mw/zh-cn_image_0000002793023216.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4E41DDF474D107DBE41BC5382382B79C66043F616B55AAC31ED1759E13B753)
 
 ## 00522005 文件中所有函数都没有在List.test.ets文件中注册
 
@@ -187,7 +187,7 @@ None of the functions in the file XXX have been registered in the 'List.test.ets
 
 在List.test.ets文件中注册函数，示例如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/6fcidXGwSZSAgyZn3iDwhA/zh-cn_image_0000002821743161.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCD8A907765A6000DEEC3E7E2A1DD5A38558069D401CEC4BCBDB352DC59CD0A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/lRlUQlBWSv-GO2bAq_EKmA/zh-cn_image_0000002821743161.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=A51E0FDD15E1E8AF61C8DE3190CAE6BCA4332E29B6CF1EC539BD669D8B741E5D)
 
 ## 00522006 测试文件中找不到测试用例
 
@@ -206,7 +206,7 @@ Current test case XXX not found in the test file.
 **处理步骤**
 
 * 选择要运行的测试用例，重新运行。
-* 在运行配置窗口修改Method name。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/nrT01ZNGQL2gJXfA2PHe-Q/zh-cn_image_0000002821823165.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CEC8682602A2E4E2BD7925597FFA8C1A93287F2F88B29A8A7400B014D0AE866)
+* 在运行配置窗口修改Method name。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/kNkD_G_2QsWRDg2d2KcP0Q/zh-cn_image_0000002821823165.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6DCEFE55631D13E83149D5605684D8B04F41EB417D4D4E8F58A93DD3F617603)
 
 ## 00522007 找不到任何测试用例
 
@@ -280,7 +280,7 @@ Failed to start local test, please check the XXX path!
 **处理步骤**
 
 1. 点击菜单栏**Build > Clean Project**清理缓存，再重新执行测试。
-2. 检查运行配置是否取消了构建任务，如果取消就重新添加构建任务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/dYxdn55gShGn4xpWyzesyQ/zh-cn_image_0000002792863250.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DFB32588CF3EE959F2EF461FC273D6E90C146A0AFA789BAA82EF6856DA223CF)
+2. 检查运行配置是否取消了构建任务，如果取消就重新添加构建任务。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/T2NWBaZvTW6dmDBVsPAFQA/zh-cn_image_0000002792863250.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=99561620546C30A3949ACB1D1C63D621F3D04E6E6D547697BE684202D1054519)
 
 ## 00523004 内存不足
 

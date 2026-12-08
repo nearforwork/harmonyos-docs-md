@@ -1,6 +1,6 @@
 # OH_Drawing_TypefaceFallbackInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 typedef struct {...} OH_Drawing_TypefaceFallbackInfo
@@ -8,7 +8,7 @@ typedef struct {...} OH_Drawing_TypefaceFallbackInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义字体回退信息的结构体，包含一组使用相同回退字体的字形数组。
 
@@ -22,11 +22,11 @@ typedef struct {...} OH_Drawing_TypefaceFallbackInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------|:----------------------------------|

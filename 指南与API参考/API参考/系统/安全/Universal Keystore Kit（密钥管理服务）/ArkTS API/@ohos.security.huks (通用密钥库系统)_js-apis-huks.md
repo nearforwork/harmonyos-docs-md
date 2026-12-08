@@ -1,6 +1,6 @@
 # @ohos.security.huks (通用密钥库系统)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 向应用提供密钥库能力，包括密钥管理及密钥的密码学操作等功能。
 
@@ -11,7 +11,7 @@ HUKS所管理的密钥可以由应用导入或者由应用调用HUKS接口生成
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```ts
 import { huks } from '@kit.UniversalKeystoreKit';
@@ -19,7 +19,7 @@ import { huks } from '@kit.UniversalKeystoreKit';
 
 ## HuksParam
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 调用接口使用的options中的properties数组中的param。
 
@@ -34,7 +34,7 @@ import { huks } from '@kit.UniversalKeystoreKit';
 
 ## HuksOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 调用接口使用的options。
 
@@ -49,7 +49,7 @@ import { huks } from '@kit.UniversalKeystoreKit';
 
 ## HuksSessionHandle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 HUKS handle结构体。
 
@@ -64,7 +64,7 @@ HUKS handle结构体。
 
 ## HuksReturnResult^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 调用接口返回的result。
 
@@ -79,7 +79,7 @@ HUKS handle结构体。
 
 ## HuksListAliasesReturnResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 返回的密钥别名数组。
 
@@ -93,7 +93,7 @@ HUKS handle结构体。
 
 ## huks.generateKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 generateKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCallback<void>) : void
 
@@ -272,7 +272,7 @@ export default {
 
 ## huks.generateKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKeyItem(keyAlias: string, options: HuksOptions) : Promise<void>
 
@@ -365,7 +365,7 @@ huks.generateKeyItem(keyAlias, options)
 
 ## huks.deleteKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 deleteKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCallback<void>) : void
 
@@ -501,7 +501,7 @@ export default {
 
 ## huks.deleteKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteKeyItem(keyAlias: string, options: HuksOptions) : Promise<void>
 
@@ -562,7 +562,7 @@ huks.deleteKeyItem(keyAlias, emptyOptions)
 
 ## huks.importKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 importKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCallback<void>) : void
 
@@ -661,7 +661,7 @@ huks.importKeyItem(keyAlias, options, (error) => {
 
 ## huks.importKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 importKeyItem(keyAlias: string, options: HuksOptions) : Promise<void>
 
@@ -757,7 +757,7 @@ huks.importKeyItem(keyAlias, huksOptions)
 
 ## huks.attestKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attestKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksReturnResult>) : void
 
@@ -895,7 +895,7 @@ async function generateKeyThenAttestKey() {
 
 ## huks.attestKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attestKeyItem(keyAlias: string, options: HuksOptions) : Promise<HuksReturnResult>
 
@@ -1036,7 +1036,7 @@ async function attestKey() {
 
 ## huks.anonAttestKeyItem^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 anonAttestKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksReturnResult>) : void
 
@@ -1179,7 +1179,7 @@ async function generateKeyThenAttestKey(): Promise<void> {
 
 ## huks.anonAttestKeyItem^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 anonAttestKeyItem(keyAlias: string, options: HuksOptions) : Promise<HuksReturnResult>
 
@@ -1323,7 +1323,7 @@ async function anonAttestKey(): Promise<void> {
 
 ## huks.anonAttestKeyItemOffline
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 anonAttestKeyItemOffline(keyAlias: string, params: HuksParam[]) : Promise<HuksReturnResult>
 
@@ -1443,7 +1443,7 @@ async function anonAttestKeyOffline() {
 
 ## huks.importWrappedKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 importWrappedKeyItem(keyAlias: string, wrappingKeyAlias: string, options: HuksOptions, callback: AsyncCallback<void>) : void
 
@@ -1671,7 +1671,7 @@ function huksImportWrappedKey() {
 
 ## huks.importWrappedKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 importWrappedKeyItem(keyAlias: string, wrappingKeyAlias: string, options: HuksOptions) : Promise<void>
 
@@ -1743,7 +1743,7 @@ async function testImportWrappedFunc(alias: string, wrappingAlias: string, optio
 
 ## huks.exportKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 exportKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksReturnResult>) : void
 
@@ -1814,7 +1814,7 @@ huks.exportKeyItem(keyAlias, emptyOptions, (error, data) => {
 
 ## huks.exportKeyItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 exportKeyItem(keyAlias: string, options: HuksOptions) : Promise<HuksReturnResult>
 
@@ -1883,7 +1883,7 @@ huks.exportKeyItem(keyAlias, emptyOptions)
 
 ## huks.wrapKeyItem^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 wrapKeyItem(keyAlias: string, params: HuksOptions): Promise<HuksReturnResult>
 
@@ -2002,7 +2002,7 @@ async function testWrapKey(){
 
 ## huks.unwrapKeyItem^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 unwrapKeyItem(keyAlias: string, params: HuksOptions, wrappedKey: Uint8Array): Promise<HuksReturnResult>
 
@@ -2077,7 +2077,7 @@ async function testUnwrapKey(){
 
 ## huks.encapsulate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 encapsulate(keyAlias: string, params: HuksParam[], sharedKeyAlias?: string, sharedKeyParams?: HuksParam[]): Promise<HuksReturnResult>
 
@@ -2158,7 +2158,7 @@ try {
 
 ## huks.decapsulate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 decapsulate(keyAlias: string, params: HuksParam[], encapData: Uint8Array, sharedKeyAlias?: string, sharedKeyParams?: HuksParam[]): Promise<HuksReturnResult>
 
@@ -2239,7 +2239,7 @@ try {
 
 ## huks.getKeyItemProperties^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyItemProperties(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksReturnResult>) : void
 
@@ -2308,7 +2308,7 @@ huks.getKeyItemProperties(keyAlias, emptyOptions, (error, data) => {
 
 ## huks.getKeyItemProperties^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyItemProperties(keyAlias: string, options: HuksOptions) : Promise<HuksReturnResult>
 
@@ -2375,7 +2375,7 @@ huks.getKeyItemProperties(keyAlias, emptyOptions)
 
 ## huks.isKeyItemExist^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 isKeyItemExist(keyAlias: string, options: HuksOptions, callback: AsyncCallback<boolean>) : void
 
@@ -2518,7 +2518,7 @@ export default {
 
 ## huks.isKeyItemExist^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isKeyItemExist(keyAlias: string, options: HuksOptions) : Promise<boolean>
 
@@ -2576,7 +2576,7 @@ huks.isKeyItemExist(keyAlias, emptyOptions).then(() => {
 
 ## huks.hasKeyItem^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasKeyItem(keyAlias: string, options: HuksOptions, callback: AsyncCallback<boolean>) : void
 
@@ -2638,7 +2638,7 @@ huks.hasKeyItem(keyAlias, emptyOptions, (error, data) => {
 
 ## huks.hasKeyItem^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasKeyItem(keyAlias: string, options: HuksOptions) : Promise<boolean>
 
@@ -2701,7 +2701,7 @@ huks.hasKeyItem(keyAlias, emptyOptions).then((data) => {
 
 ## huks.initSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 initSession(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksSessionHandle>) : void
 
@@ -2752,7 +2752,7 @@ huks.initSession、huks.updateSession、huks.finishSession为三段式接口，�
 
 ## huks.initSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 initSession(keyAlias: string, options: HuksOptions) : Promise<HuksSessionHandle>
 
@@ -2808,7 +2808,7 @@ huks.initSession、huks.updateSession、huks.finishSession为三段式接口，�
 
 ## huks.updateSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 updateSession(handle: number, options: HuksOptions, callback: AsyncCallback<HuksReturnResult>) : void
 
@@ -2857,7 +2857,7 @@ huks.initSession、huks.updateSession、huks.finishSession为三段式接口，�
 
 ## huks.updateSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSession(handle: number, options: HuksOptions, token: Uint8Array, callback: AsyncCallback<HuksReturnResult>) : void
 
@@ -2903,7 +2903,7 @@ huks.initSession、huks.updateSession、huks.finishSession为三段式接口，�
 
 ## huks.updateSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSession(handle: number, options: HuksOptions, token?: Uint8Array) : Promise<HuksReturnResult>
 
@@ -2958,7 +2958,7 @@ huks.initSession、huks.updateSession、huks.finishSession为三段式接口，�
 
 ## huks.finishSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 finishSession(handle: number, options: HuksOptions, callback: AsyncCallback<HuksReturnResult>) : void
 
@@ -3008,7 +3008,7 @@ huks.initSession、huks.updateSession、huks.finishSession为三段式接口，�
 
 ## huks.finishSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishSession(handle: number, options: HuksOptions, token: Uint8Array, callback: AsyncCallback<HuksReturnResult>) : void
 
@@ -3055,7 +3055,7 @@ huks.initSession、huks.updateSession、huks.finishSession为三段式接口，�
 
 ## huks.finishSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishSession(handle: number, options: HuksOptions, token?: Uint8Array) : Promise<HuksReturnResult>
 
@@ -3111,7 +3111,7 @@ huks.initSession、huks.updateSession、huks.finishSession为三段式接口，�
 
 ## huks.abortSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 abortSession(handle: number, options: HuksOptions, callback: AsyncCallback<void>) : void
 
@@ -3528,7 +3528,7 @@ export default {
 
 ## huks.abortSession^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abortSession(handle: number, options: HuksOptions) : Promise<void>
 
@@ -3641,7 +3641,7 @@ async function testAbort() {
 
 ## huks.listAliases^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listAliases(options: HuksOptions): Promise<HuksListAliasesReturnResult>
 
@@ -3706,7 +3706,7 @@ async function testListAliases() {
 
 ## HuksExceptionErrCode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示错误码的枚举以及对应的错误信息，错误码表示错误类型，错误信息展示错误详情。
 
@@ -3748,7 +3748,7 @@ async function testListAliases() {
 
 ## HuksKeyPurpose
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示密钥用途。
 
@@ -3768,7 +3768,7 @@ async function testListAliases() {
 
 ## HuksKeyDigest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示摘要算法。
 
@@ -3787,7 +3787,7 @@ async function testListAliases() {
 
 ## HuksKeyPadding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示填充算法。
 
@@ -3804,7 +3804,7 @@ async function testListAliases() {
 
 ## HuksCipherMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示加密模式。
 
@@ -3820,7 +3820,7 @@ async function testListAliases() {
 
 ## HuksKeySize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示密钥长度。
 
@@ -3857,7 +3857,7 @@ async function testListAliases() {
 
 ## HuksKeyAlg
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示密钥使用的算法。
 
@@ -3885,7 +3885,7 @@ async function testListAliases() {
 
 ## HuksKeyGenerateType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示生成密钥的类型。
 
@@ -3905,7 +3905,7 @@ async function testListAliases() {
 
 ## HuksKeyFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示密钥的产生方式。
 
@@ -3922,7 +3922,7 @@ async function testListAliases() {
 
 ## HuksKeyStorageType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示密钥存储方式。
 
@@ -3935,7 +3935,7 @@ async function testListAliases() {
 
 ## HuksSendType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示发送tag的方式。
 
@@ -3954,7 +3954,7 @@ async function testListAliases() {
 
 ## HuksKeyClassType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 表示密钥的来源。
 
@@ -3967,7 +3967,7 @@ async function testListAliases() {
 
 ## HuksUnwrapSuite^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示安全导入密钥的算法套件。
 
@@ -3979,7 +3979,7 @@ async function testListAliases() {
 
 ## HuksImportKeyType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示导入密钥的密钥类型，默认为导入公钥，导入对称密钥时不需要该字段。
 
@@ -3999,7 +3999,7 @@ async function testListAliases() {
 
 ## HuksRsaPssSaltLenType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示RSA在签名验签、padding为PSS时需指定的salt_len类型。
 
@@ -4018,7 +4018,7 @@ async function testListAliases() {
 
 ## HuksUserAuthType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用户认证类型。
 
@@ -4033,7 +4033,7 @@ async function testListAliases() {
 
 ## HuksUserAuthMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用户认证模式。
 
@@ -4048,7 +4048,7 @@ async function testListAliases() {
 
 ## HuksAuthAccessType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示安全访问控制类型。
 
@@ -4064,7 +4064,7 @@ async function testListAliases() {
 
 ## HuksChallengeType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示密钥使用时生成challenge的类型。
 
@@ -4080,7 +4080,7 @@ async function testListAliases() {
 
 ## HuksChallengePosition^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示challenge类型为用户自定义类型时，生成的challenge有效长度仅为8字节连续的数据，且仅支持4种位置。
 
@@ -4097,7 +4097,7 @@ async function testListAliases() {
 
 ## HuksSecureSignType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示生成或导入密钥时，指定该密钥的签名类型。
 
@@ -4111,7 +4111,7 @@ async function testListAliases() {
 
 ## HuksAuthStorageLevel^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示生成或导入密钥时，指定该密钥的存储安全等级。
 
@@ -4135,7 +4135,7 @@ async function testListAliases() {
 
 ## HuksKeyWrapType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示密钥加密类型（加密导出或导入密钥）的枚举。
 
@@ -4149,7 +4149,7 @@ async function testListAliases() {
 
 ## HuksKeySecurityLevel
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示密钥安全级别的枚举。
 
@@ -4166,7 +4166,7 @@ async function testListAliases() {
 
 ## HuksTagType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示tag的数据类型。
 
@@ -4185,7 +4185,7 @@ async function testListAliases() {
 
 ## HuksTag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+ | lite_wearable 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+ | lite_wearable 12+
 
 表示调用参数的tag。
 
@@ -4290,7 +4290,7 @@ async function testListAliases() {
 
 ## huks.getSdkVersion^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSdkVersion(options: HuksOptions) : string
 
@@ -4327,7 +4327,7 @@ let result = huks.getSdkVersion(emptyOptions);
 
 ## huks.generateKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKey(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksResult>) : void
 
@@ -4385,7 +4385,7 @@ huks.generateKey(keyAlias, options, (err, data) => {
 
 ## huks.generateKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateKey(keyAlias: string, options: HuksOptions) : Promise<HuksResult>
 
@@ -4443,7 +4443,7 @@ let result = huks.generateKey(keyAlias, options);
 
 ## huks.deleteKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteKey(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksResult>) : void
 
@@ -4478,7 +4478,7 @@ huks.deleteKey(keyAlias, emptyOptions, (err, data) => {
 
 ## huks.deleteKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteKey(keyAlias: string, options: HuksOptions) : Promise<HuksResult>
 
@@ -4522,7 +4522,7 @@ let result = huks.deleteKey(keyAlias, emptyOptions).then((data) => {
 
 ## huks.importKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 importKey(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksResult>) : void
 
@@ -4591,7 +4591,7 @@ huks.importKey(keyAlias, options, (err, data) => {
 
 ## huks.importKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 importKey(keyAlias: string, options: HuksOptions) : Promise<HuksResult>
 
@@ -4665,7 +4665,7 @@ let result = huks.importKey(keyAlias, huksOptions);
 
 ## huks.exportKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 exportKey(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksResult>) : void
 
@@ -4700,7 +4700,7 @@ huks.exportKey(keyAlias, emptyOptions, (err, data) => {
 
 ## huks.exportKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 exportKey(keyAlias: string, options: HuksOptions) : Promise<HuksResult>
 
@@ -4739,7 +4739,7 @@ let result = huks.exportKey(keyAlias, emptyOptions);
 
 ## huks.getKeyProperties^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyProperties(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksResult>) : void
 
@@ -4774,7 +4774,7 @@ huks.getKeyProperties(keyAlias, emptyOptions, (err, data) => {
 
 ## huks.getKeyProperties^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyProperties(keyAlias: string, options: HuksOptions) : Promise<HuksResult>
 
@@ -4813,7 +4813,7 @@ let result = huks.getKeyProperties(keyAlias, emptyOptions);
 
 ## huks.isKeyExist^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isKeyExist(keyAlias: string, options: HuksOptions, callback: AsyncCallback<boolean>) : void
 
@@ -4848,7 +4848,7 @@ huks.isKeyExist(keyAlias, emptyOptions, (err, data) => {
 
 ## huks.isKeyExist^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isKeyExist(keyAlias: string, options: HuksOptions) : Promise<boolean>
 
@@ -4887,7 +4887,7 @@ let result = huks.isKeyExist(keyAlias, emptyOptions);
 
 ## huks.init^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(keyAlias: string, options: HuksOptions, callback: AsyncCallback<HuksHandle>) : void
 
@@ -4910,7 +4910,7 @@ huks.init、huks.update、huks.finish为三段式接口，需要一起使用。
 
 ## huks.init^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(keyAlias: string, options: HuksOptions) : Promise<HuksHandle>
 
@@ -4938,7 +4938,7 @@ huks.init、huks.update、huks.finish为三段式接口，需要一起使用。
 
 ## huks.update^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(handle: number, token?: Uint8Array, options: HuksOptions, callback: AsyncCallback<HuksResult>) : void
 
@@ -4962,7 +4962,7 @@ huks.init、huks.update、huks.finish为三段式接口，需要一起使用。
 
 ## huks.update^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(handle: number, token?: Uint8Array, options: HuksOptions) : Promise<HuksResult>
 
@@ -4991,7 +4991,7 @@ huks.init、huks.update、huks.finish为三段式接口，需要一起使用。
 
 ## huks.finish^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finish(handle: number, options: HuksOptions, callback: AsyncCallback<HuksResult>) : void
 
@@ -5014,7 +5014,7 @@ huks.init、huks.update、huks.finish为三段式接口，需要一起使用。
 
 ## huks.finish^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finish(handle: number, options: HuksOptions) : Promise<HuksResult>
 
@@ -5042,7 +5042,7 @@ huks.init、huks.update、huks.finish为三段式接口，需要一起使用。
 
 ## huks.abort^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abort(handle: number, options: HuksOptions, callback: AsyncCallback<HuksResult>) : void
 
@@ -5157,7 +5157,7 @@ async function huksAbort() {
 
 ## huks.abort^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abort(handle: number, options: HuksOptions) : Promise<HuksResult>
 
@@ -5292,7 +5292,7 @@ function huksAbort() {
 
 ## HuksHandle^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HUKS handle结构体。
 
@@ -5309,7 +5309,7 @@ HUKS handle结构体。
 
 ## HuksResult^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 调用接口返回的result。
 
@@ -5328,7 +5328,7 @@ HUKS handle结构体。
 
 ## HuksErrorCode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示错误码的枚举。
 

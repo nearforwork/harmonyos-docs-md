@@ -1,6 +1,6 @@
 # AIPageInteraction
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API版本26.0.0开始，AIPageInteraction定义[executeAIPageCommand](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#executeaipagecommand)支持的页面交互类JSON命令协议，包括点击、聚焦、输入文本、发送键盘事件等元素级输入操作，以及页面滚动、下拉选项选中、文件上传、缩放控制等会改变页面状态的操作。调用该接口前，应用需要将命令对象序列化为JSON字符串。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 命令总览
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |method|功能|入参格式|返回格式|说明|
 |:----------------------------------|:----------|:------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------|
@@ -29,7 +29,7 @@
 
 ## 通用目标元素定位
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 click、focus、type命令需要通过目标元素定位参数指定操作对象，支持以下两种方式：
 
@@ -44,11 +44,11 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ## 返回格式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成功
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 操作类命令（click、focus、type、send_keys）成功时返回：
 
@@ -63,7 +63,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 任意命令失败时返回：
 
@@ -78,13 +78,13 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ## click
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 点击目标元素，使其响应点击事件(click event)，不关注是否产生真实的鼠标事件(mouse event)。
 
 ### ClickCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过XPath定位目标元素：
 
@@ -110,7 +110,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:-----|:-----|:-|:---------------------------------------|
@@ -125,13 +125,13 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 命令执行成功时返回空字符串。
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -144,19 +144,19 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 空字符串。
 
 ## focus
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使目标元素获取焦点。
 
 ### FocusCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过XPath定位目标元素：
 
@@ -182,7 +182,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:-----|:-----|:-|:---------------------------------------|
@@ -197,13 +197,13 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 命令执行成功时返回空字符串。
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -216,25 +216,25 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 空字符串。
 
 ## cursor_position
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 获取当前页面中文本插入符（caret）的位置，返回的坐标为相对于Web组件左上角的偏移量。
 
 ### 请求说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该命令不需要params参数。
 
 ### CursorPositionResult
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -247,7 +247,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |字段|子字段|类型|说明|
 |:-----|:--|:-----|:------------------|
@@ -261,7 +261,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -271,7 +271,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -284,13 +284,13 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ## type
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 向目标元素输入文本。支持在目标元素的指定位置插入文本，支持先清空后输入。若目标元素未获取焦点，会先使其获取焦点再输入。
 
 ### TypeCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -306,7 +306,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:-----|:------|:-|:-------------------------------------------|
@@ -327,13 +327,13 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 命令执行成功时返回空字符串。
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -349,19 +349,19 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 空字符串。
 
 ## send_keys
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 向前端发送键盘事件。
 
 ### SendKeysCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -375,7 +375,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:--------|:-----|:-|:----------------------------------------------------------------------------------|
@@ -391,7 +391,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### send_keys的params.key字段取值说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |分类|支持的按键|
 |:--|:--------------------------------------------------------------------|
@@ -405,13 +405,13 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 命令执行成功时返回空字符串。
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -425,19 +425,19 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 空字符串。
 
 ## scroll
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 滚动当前网页。通过坐标和距离控制页面滚动位置，触发wheel事件。
 
 ### ScrollCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -454,7 +454,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:-----|:-----|:-|:--------------------------------------------------------------------------------------------------------|
@@ -474,7 +474,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 命令执行成功时返回{"code":10,"message":"success"}；失败时返回错误码JSON，常见错误码见下表：
 
@@ -488,7 +488,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -503,7 +503,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 成功：
 
@@ -536,13 +536,13 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ## select
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 选中select元素的下拉选项。通过XPath定位select元素，按索引或值选中option。
 
 ### SelectCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -556,7 +556,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:------|:------------|:-|:---------------------------------------------------------------------------------------------------------------------------------|
@@ -573,7 +573,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 命令执行成功时返回{"code":10,"message":"success"}；失败时返回错误码JSON，常见错误码见下表：
 
@@ -593,7 +593,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -607,7 +607,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 成功：
 
@@ -676,13 +676,13 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ## uploadFile
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为input[type=file]元素设置文件路径。通过XPath定位元素，支持设置单个或多个文件路径。
 
 ### UploadFileCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -696,7 +696,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:----|:------------|:-|:------------------------------------------------------------------------|
@@ -713,7 +713,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 命令执行成功时返回{"code":10,"message":"success"}（存在非阻塞警告时message字段追加警告信息）；失败时返回错误码JSON，常见错误码见下表：
 
@@ -733,7 +733,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -747,7 +747,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 成功时：
 
@@ -825,13 +825,13 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ## setZoomLevel
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置当前网页的缩放比例。命令等价于用户手动CTRL+Wheel缩放，整体缩放网页（CSS page zoom）。缩放比例会持久化到Chromium HostZoomMap，与手动缩放共享存储。
 
 ### SetZoomLevelCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -844,7 +844,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:--------|:-----|:-|:---------------------------------------------------------|
@@ -860,7 +860,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 命令执行成功时返回{"code":10,"message":"success"}；失败时返回错误码JSON，常见错误码见下表：
 
@@ -875,7 +875,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 测试页面
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```html
 <!-- index.html -->
@@ -890,7 +890,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -903,7 +903,7 @@ click、focus、type命令需要通过目标元素定位参数指定操作对象
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 成功时（页面放大至150%）：
 

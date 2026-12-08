@@ -8,7 +8,7 @@
 
 可以看出在Community版本与Ultimate版本之间，部分功能存在重合，同时也存在某些特定功能，因此期望通过一次开发实现差异化，根据不同配置完成多种特定运行环境的开发、预览、打包、调试等功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/AY5ng3kgRXWvAlpMfvW7oA/zh-cn_image_0000002820681165.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=3895A6EB483DE31F0F7B7E3944C611D66C8453B2B30481919BD75D8953C117A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/0uFVJrtRReqX3Oy-89BOkA/zh-cn_image_0000002827030965.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB835FA193FCF74C74474D2D958D9F87CC1509B0488C670287D398A65985A326)
 
 1. 两个不同版本的软件，可能存在差异：如不同的应用标题、应用图标、版本声明。我们可以在工程级build-profile.json5->app{}->products[]中，可以对两种不同的外发版本进行差异化定制，新增两个product：Community和Ultimate。根据已支持的字段进行定制修改。
 
@@ -36,7 +36,7 @@
        "artifactName": "ultimate_version"
      },
      "bundleType": "app",
-     "compatibleSdkVersion": "26.0.0",
+     "compatibleSdkVersion": "26.0.1",
      "runtimeOS": "HarmonyOS"
    },
    {
@@ -62,7 +62,7 @@
        "artifactName": "community_version"
      },
      "bundleType": "app",
-     "compatibleSdkVersion": "26.0.0",
+     "compatibleSdkVersion": "26.0.1",
      "runtimeOS": "HarmonyOS",
    }
    ```
@@ -160,5 +160,5 @@
    * target：free被应用至product：default、Community中。
 4. 在实际构建中，可通过可视化窗口灵活选择product-target的关联关系以构建出需要的APP/HAP包。 例：用户需要构建Ultimate版本的且具有vip特性的应用，可以选择product：Ultimate，target：vip，构建后查看产物。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/wqc90nBmSPG8DyXH-iC5Vw/zh-cn_image_0000002820721171.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=E33A070860739D41FAB004DD649ECAA3515A4962B94F22D223DDB2FDAA8748BC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/eBe23DfpRiKgQGuSzAIoiQ/zh-cn_image_0000002798750994.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=38B026AFDCF8C04E9713309CF9F093FCFCC2C5F0543511A84E21CB3E4315E085)
 

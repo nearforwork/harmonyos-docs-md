@@ -10,11 +10,11 @@
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 
-2. 基于已有的证书数据，调用[cert.createX509CertChain](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509certchain11)创建X.509证书链对象，并返回结果。
+2. 基于已有的证书数据，调用[cert.createX509CertChain()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509certchain11)创建X.509证书链对象，并返回结果。
 
-3. 调用[x509CertChain.getCertList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#getcertlist11)获取证书链中的X.509证书列表。
+3. 调用[x509CertChain.getCertList()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#getcertlist11)获取证书链中的X.509证书列表。
 
-4. 调用[x509CertChain.validate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#validate11)使用校验参数校验证书链并返回结果。
+4. 调用[x509CertChain.validate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#validate11)使用校验参数校验证书链并返回结果。
 
 ```TypeScript
 import { cert } from '@kit.DeviceCertificateKit';

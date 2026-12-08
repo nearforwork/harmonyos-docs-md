@@ -1,6 +1,6 @@
 # Interface (ControlCenterQuery)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 控制中心类，用于查询是否支持相机控制器。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -18,7 +18,7 @@ import { camera } from '@kit.CameraKit';
 
 ## isControlCenterSupported^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 isControlCenterSupported(): boolean
 
@@ -45,7 +45,7 @@ function isControlCenterSupported(videoSession: camera.VideoSession): boolean {
 
 ## getSupportedEffectTypes^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 getSupportedEffectTypes(): Array<ControlCenterEffectType>
 

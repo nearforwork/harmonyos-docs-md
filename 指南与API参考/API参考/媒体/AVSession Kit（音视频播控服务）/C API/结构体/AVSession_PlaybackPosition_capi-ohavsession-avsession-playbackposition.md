@@ -1,6 +1,6 @@
 # AVSession_PlaybackPosition
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct AVSession_PlaybackPosition {...} AVSession_PlaybackPosition
@@ -8,7 +8,7 @@ typedef struct AVSession_PlaybackPosition {...} AVSession_PlaybackPosition
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 媒体播放位置的相关属性。
 
@@ -20,11 +20,11 @@ typedef struct AVSession_PlaybackPosition {...} AVSession_PlaybackPosition
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------|:--------------|

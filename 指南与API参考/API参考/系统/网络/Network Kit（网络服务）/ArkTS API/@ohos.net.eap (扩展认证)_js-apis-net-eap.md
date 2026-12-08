@@ -1,6 +1,6 @@
 # @ohos.net.eap (扩展认证)
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 该模块提供了第三方客户端接入802.1X认证（一种基于端口的网络接入控制协议）流程的机制，支撑客户端的定制认证等功能，同时提供以太网802.1X EAP配置管理、认证控制和认证状态监听功能。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```js
 import {eap} from '@kit.NetworkKit';
@@ -17,7 +17,7 @@ import {eap} from '@kit.NetworkKit';
 
 ## eap.regCustomEapHandler
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 regCustomEapHandler(netType: number, eapCode: number, eapType: number, callback: Callback<EapData>): void
 
@@ -68,7 +68,7 @@ console.info('regCustomEapHandler success');
 
 ## eap.unregCustomEapHandler
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 unregCustomEapHandler(netType:number, eapCode: number, eapType: number, callback: Callback<EapData>): void
 
@@ -117,7 +117,7 @@ console.info('unregCustomEapHandler success');
 
 ## eap.replyCustomEapData
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 replyCustomEapData(result: CustomResult, data: EapData): void
 
@@ -169,7 +169,7 @@ try {
 
 ## eap.startEthEap
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 startEthEap(netId: number, profile: EthEapProfile): void
 
@@ -232,7 +232,7 @@ try {
 
 ## eap.logOffEthEap
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 logOffEthEap(netId: number): void
 
@@ -276,7 +276,7 @@ try{
 
 ## eap.setEthEapConfig
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 setEthEapConfig(config: EthEapConfig): void
 
@@ -348,7 +348,7 @@ try {
 
 ## eap.getEthEapConfig
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 getEthEapConfig(): Promise<EthEapConfig>
 
@@ -398,7 +398,7 @@ try {
 
 ## eap.deleteEthEapConfig
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 deleteEthEapConfig(): Promise<void>
 
@@ -446,7 +446,7 @@ try {
 
 ## eap.getEthEapStateInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 getEthEapStateInfo(): EthEapStateInfo
 
@@ -491,7 +491,7 @@ try {
 
 ## eap.onStateChange
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 onStateChange(callback: Callback<EthEapStateInfo>): void
 
@@ -540,7 +540,7 @@ try {
 
 ## eap.offStateChange
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 offStateChange(callback?: Callback<EthEapStateInfo>): void
 
@@ -593,7 +593,7 @@ try {
 
 ## eap.connect
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 connect(action: EthEapConnectAction): Promise<void>
 
@@ -653,7 +653,7 @@ try {
 
 ## EapData
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 EAP信息。
 
@@ -667,7 +667,7 @@ EAP信息。
 
 ## CustomResult
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 表示EAP认证处理结果的枚举。
 
@@ -681,7 +681,7 @@ EAP信息。
 
 ## EapMethod
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 表示EAP认证方式的枚举。
 
@@ -701,7 +701,7 @@ EAP信息。
 
 ## Phase2Method
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 表示第二阶段认证方式的枚举。
 
@@ -720,7 +720,7 @@ EAP信息。
 
 ## EthEapProfile
 
-> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 20+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 可扩展身份验证协议配置信息。
 
@@ -746,7 +746,7 @@ EAP信息。
 
 ## EthEapConfig
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 以太网802.1X认证配置，包括EAP配置信息和功能开关。
 
@@ -765,7 +765,7 @@ EAP信息。
 
 ## EthEapState
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 以太网802.1X认证状态枚举。
 
@@ -785,7 +785,7 @@ EAP信息。
 
 ## EthEapStateInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 以太网802.1X认证状态信息，可通过[eap.getEthEapStateInfo](#eapgetetheapstateinfo)获取，也可通过[eap.onStateChange](#eaponstatechange)注册的回调返回。
 
@@ -803,7 +803,7 @@ EAP信息。
 
 ## EthEapConnectAction
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 以太网802.1X认证操作枚举，用于[eap.connect](#eapconnect)。
 

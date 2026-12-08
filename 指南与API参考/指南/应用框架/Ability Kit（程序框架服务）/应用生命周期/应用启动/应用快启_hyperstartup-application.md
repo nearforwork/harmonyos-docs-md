@@ -31,17 +31,13 @@
 
 * 当前仅支持手机设备。
 * 在开发者模式下，使用debug签名的应用不受系统侧管控限制，开发者可自主进行快启特性的接入、调试与本地测试。
-* 系统对"快启启动"功能进行了权限管控。线上使能特性需要开发者先提交"快启启动"申请。该权限仅面向企业开发者开放。
-  1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)，选择"开发与服务"。
-  2. 在项目列表选择项目，并在应用列表下选择需要申请"应用快启"功能的应用。
-  3. 进入"项目设置 > 开放能力管理"页面，点击"应用快启"对应的"申请"。
 * 从API版本24开始，应用配置快启并调用[setHyperSnapEnabled()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-hypersnapmanager#hypersnapmanagersethypersnapenabled)接口，仅表示应用声明并开启了快启能力。系统最终会结合用户使用习惯、资源可用性及系统策略，自主决定是否触发快启以及具体的快启时机，开发者无法对此进行人工干预。
 
 ## 实现原理
 
 快启技术会提前完成启动流程中可复用部分的初始化工作。应用启动时，可复用相关初始化结果，从而跳过这部分启动流程，达到启动加速的目标。如下图所示，快启相较于普通启动可跳过启动过程中的部分阶段，从而减少启动时延：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/mS-AGe82RBiZxuGit9zPeQ/zh-cn_image_0000002826510737.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=27EDEDA62447AD7C59D34CB09A7BA3C4B44200E95909C6ED3D612EE915C99D8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/o923Q8KZR6-7yEizjRowpg/zh-cn_image_0000002829746017.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AE96C6097B07E93C2F25ED0F78DF4116A615FB978FC496C80E4F26EE1BF21EC)
 
 **包含在快启点内的流程有** ：AbilityStage模块加载、[AbilityStage.onCreate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-abilitystage#oncreate)和UIAbility模块加载。其中，在[模块加载](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-module-side-effects)过程中将执行部分代码，包括顶层代码（top level）、so的constructor和类静态变量初始化等。
 

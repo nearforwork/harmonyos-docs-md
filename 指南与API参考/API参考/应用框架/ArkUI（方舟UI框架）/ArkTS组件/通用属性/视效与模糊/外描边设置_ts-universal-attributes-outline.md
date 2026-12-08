@@ -1,10 +1,10 @@
 # 外描边设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件外描边（outline）样式。外描边绘制在组件的外侧，不影响布局，不会占用组件本身大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/YbS7PbYeTlSwGkk5eX06Pw/zh-cn_image_0000002826513371.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=023AF3ADE507BFCF8E2A83D095E0ACD6EEF8413B98457BF500F9395110BFD6D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/cZaFEUPeSq-F-IK6nI5ecQ/zh-cn_image_0000002829748655.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=E863C3FB5C109681499808F7A82C04516140D560B532566B466F0AB7187DFA22)
 > 说明
 >
 > * 从API version 11开始支持。后续版本如有新增内容，则采用上角标单独标记该内容的起始版本。
@@ -13,7 +13,7 @@
 
 ## outline
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outline(value: OutlineOptions): T
 
@@ -39,7 +39,7 @@ outline(value: OutlineOptions): T
 
 ## outline^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outline(options: Optional<OutlineOptions>): T
 
@@ -65,7 +65,7 @@ outline(options: Optional<OutlineOptions>): T
 
 ## OutlineStyle枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 外描边样式。
 
@@ -83,7 +83,7 @@ outline(options: Optional<OutlineOptions>): T
 
 ## outlineStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outlineStyle(value: OutlineStyle | EdgeOutlineStyles): T
 
@@ -109,7 +109,7 @@ outlineStyle(value: OutlineStyle | EdgeOutlineStyles): T
 
 ## outlineStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outlineStyle(style: Optional<OutlineStyle | EdgeOutlineStyles>): T
 
@@ -135,7 +135,7 @@ outlineStyle(style: Optional<OutlineStyle | EdgeOutlineStyles>): T
 
 ## outlineWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outlineWidth(value: Dimension | EdgeOutlineWidths): T
 
@@ -161,7 +161,7 @@ outlineWidth(value: Dimension | EdgeOutlineWidths): T
 
 ## outlineWidth^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outlineWidth(width: Optional<Dimension | EdgeOutlineWidths>): T
 
@@ -187,7 +187,7 @@ outlineWidth(width: Optional<Dimension | EdgeOutlineWidths>): T
 
 ## outlineColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outlineColor(value: ResourceColor | EdgeColors | LocalizedEdgeColors): T
 
@@ -213,7 +213,7 @@ outlineColor(value: ResourceColor | EdgeColors | LocalizedEdgeColors): T
 
 ## outlineColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outlineColor(color: Optional<ResourceColor | EdgeColors | LocalizedEdgeColors>): T
 
@@ -239,7 +239,7 @@ outlineColor(color: Optional<ResourceColor | EdgeColors | LocalizedEdgeColors>):
 
 ## outlineRadius
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outlineRadius(value: Dimension | OutlineRadiuses): T
 
@@ -265,7 +265,7 @@ outlineRadius(value: Dimension | OutlineRadiuses): T
 
 ## outlineRadius^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 outlineRadius(radius: Optional<Dimension | OutlineRadiuses>): T
 
@@ -291,11 +291,11 @@ outlineRadius(radius: Optional<Dimension | OutlineRadiuses>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用外描边属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示如何通过[outline](#outline)来实现组件外描边。
 
@@ -340,11 +340,11 @@ struct OutlineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/NCXX6DWQSpKDi7pDM5ybYw/zh-cn_image_0000002798153374.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=6408F85BD14DC48BFF704377D97A11AB01AB74569B72EB7C7FA1450AFB934494)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/ie5mvLckQOyW4dRurqC9Cg/zh-cn_image_0000002801308802.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=32A393B5FF45411EDCA95562A6441589B7048B6F105DF15418F4502EE5E22E6B)
 
 ### 示例2（使用LocalizedEdgeColors类型）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例将[outline](#outline)属性中的color属性值设置为[LocalizedEdgeColors](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#localizededgecolors12)类型。
 
@@ -393,9 +393,9 @@ struct OutlineExample {
 
 从左至右显示语言示例图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/yaq_QY4SSNWcCKgRzci5UA/zh-cn_image_0000002797993442.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=274C01D2AAC5E4F5EE53A20CDEF73630988E07090D26E026647736ADB539B15F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/pnNTXZrmQIm9z90Lgx2z4w/zh-cn_image_0000002801148858.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC26A1D7A2EA238AA83EE5E5C615B93A584E604EF7FCBC3E1003963E5C3AA9E)
 
 从右至左显示语言示例图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/s0QCL-YGRoGwAR5PLwme-Q/zh-cn_image_0000002826633313.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=14765149FB0D3AE68D6586E2AE7FCE47054948A6AFA43859D58AEFC165E9FF31)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/IfJOP-iLRrm7CdNZ2FGQ9g/zh-cn_image_0000002829708713.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=17D96952C3FDEA3ECCE1A77C1017BEAFE9E1C433585CD50700B13DAD0857F4B4)
 

@@ -60,5 +60,5 @@ Finished
 
 4. 查看任务执行结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/tITxT3PaRNauF-kvKJwfbw/zh-cn_image_0000002820680977.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=9768329FF5FF83EBE452EBA11B7F4B8F309AB9C1DC166BE043B899A71FBD7674)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/K4ZX3SM1ToCVt8R35YsUpw/zh-cn_image_0000002827190997.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=78ABF713135AE440ED2C59E72DD0FEDEBC69C38DB07D2487DC4221B2BD49C2CC)
 

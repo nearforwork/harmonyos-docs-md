@@ -11,11 +11,11 @@
 
 开发者可以根据实际需求，实现组件的拖入或拖出，即可接入跨设备拖拽。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/J4HWkKH5Q4CNl6K7UpagKw/zh-cn_image_0000002593676861.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=49B7CAD058E37A6F517EB7F211BF2B573475AFDFCF39E46848980F235861F086 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/vW6CFSiVSnyic60V5UImWQ/zh-cn_image_0000002829205919.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=54627F780D55038F6E9D919A7451B972404EC4CCEA239E6DBB693E84F99E4EE2 "单击放大")
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/CcrBL7RERruRQy3bSGWeXQ/zh-cn_image_0000002563037188.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BC713FC592C49B40514EC2CA3428454D71B1EA8354E8BF239842DD13E293F9D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/ZCVv15YgQSSQjx3pMApxhA/zh-cn_image_0000002800686058.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2D7B9D6525A4A5DF41D36E8DD3E17F80F63424E7626311EA55F4192A9AFB7F "单击放大")
 
 1. 用户使用鼠标点击组件，触发拖拽事件。
 2. 应用设置拖拽数据。

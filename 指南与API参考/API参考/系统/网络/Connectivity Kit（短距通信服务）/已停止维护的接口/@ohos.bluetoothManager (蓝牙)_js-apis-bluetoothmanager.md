@@ -1,6 +1,6 @@
 # @ohos.bluetoothManager (蓝牙)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 蓝牙模块提供了基础的传统蓝牙能力以及[BLE](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#ble)的扫描、广播等功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { bluetoothManager } from '@kit.ConnectivityKit';
@@ -19,7 +19,7 @@ import { bluetoothManager } from '@kit.ConnectivityKit';
 
 ## bluetoothManager.enableBluetooth^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableBluetooth(): void
 
@@ -56,7 +56,7 @@ try {
 
 ## bluetoothManager.disableBluetooth^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableBluetooth(): void
 
@@ -93,7 +93,7 @@ try {
 
 ## bluetoothManager.getLocalName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalName(): string
 
@@ -136,7 +136,7 @@ try {
 
 ## bluetoothManager.getState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): BluetoothState
 
@@ -179,7 +179,7 @@ try {
 
 ## bluetoothManager.getBtConnectionState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBtConnectionState(): ProfileConnectionState
 
@@ -223,7 +223,7 @@ try {
 
 ## bluetoothManager.setLocalName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setLocalName(name: string): void
 
@@ -268,7 +268,7 @@ try {
 
 ## bluetoothManager.pairDevice^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pairDevice(deviceId: string): void
 
@@ -314,7 +314,7 @@ try {
 
 ## bluetoothManager.getProfileConnectionState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProfileConnectionState(profileId: ProfileId): ProfileConnectionState
 
@@ -366,7 +366,7 @@ try {
 
 ## bluetoothManager.getRemoteDeviceName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteDeviceName(deviceId: string): string
 
@@ -417,7 +417,7 @@ try {
 
 ## bluetoothManager.getRemoteDeviceClass^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoteDeviceClass(deviceId: string): DeviceClass
 
@@ -468,7 +468,7 @@ try {
 
 ## bluetoothManager.getPairedDevices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPairedDevices(): Array<string>
 
@@ -512,7 +512,7 @@ try {
 
 ## bluetoothManager.setBluetoothScanMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBluetoothScanMode(mode: ScanMode, duration: number): void
 
@@ -559,7 +559,7 @@ try {
 
 ## bluetoothManager.getBluetoothScanMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBluetoothScanMode(): ScanMode
 
@@ -603,7 +603,7 @@ try {
 
 ## bluetoothManager.startBluetoothDiscovery^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBluetoothDiscovery(): void
 
@@ -646,7 +646,7 @@ try {
 
 ## bluetoothManager.stopBluetoothDiscovery^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopBluetoothDiscovery(): void
 
@@ -684,7 +684,7 @@ try {
 
 ## bluetoothManager.setDevicePairingConfirmation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDevicePairingConfirmation(device: string, accept: boolean): void
 
@@ -735,7 +735,7 @@ try {
 
 ## bluetoothManager.on('bluetoothDeviceFind')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'bluetoothDeviceFind', callback: Callback<Array<string>>): void
 
@@ -782,7 +782,7 @@ try {
 
 ## bluetoothManager.off('bluetoothDeviceFind')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'bluetoothDeviceFind', callback?: Callback<Array<string>>): void
 
@@ -829,7 +829,7 @@ try {
 
 ## bluetoothManager.on('pinRequired')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'pinRequired', callback: Callback<PinRequiredParam>): void
 
@@ -876,7 +876,7 @@ try {
 
 ## bluetoothManager.off('pinRequired')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'pinRequired', callback?: Callback<PinRequiredParam>): void
 
@@ -924,7 +924,7 @@ try {
 
 ## bluetoothManager.on('bondStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'bondStateChange', callback: Callback<BondStateParam>): void
 
@@ -971,7 +971,7 @@ try {
 
 ## bluetoothManager.off('bondStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'bondStateChange', callback?: Callback<BondStateParam>): void
 
@@ -1019,7 +1019,7 @@ try {
 
 ## bluetoothManager.on('stateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'stateChange', callback: Callback<BluetoothState>): void
 
@@ -1066,7 +1066,7 @@ try {
 
 ## bluetoothManager.off('stateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'stateChange', callback?: Callback<BluetoothState>): void
 
@@ -1114,7 +1114,7 @@ try {
 
 ## bluetoothManager.sppListen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppListen(name: string, option: SppOption, callback: AsyncCallback<number>): void
 
@@ -1172,7 +1172,7 @@ try {
 
 ## bluetoothManager.sppAccept^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppAccept(serverSocket: number, callback: AsyncCallback<number>): void
 
@@ -1233,7 +1233,7 @@ try {
 
 ## bluetoothManager.sppConnect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppConnect(device: string, option: SppOption, callback: AsyncCallback<number>): void
 
@@ -1292,7 +1292,7 @@ try {
 
 ## bluetoothManager.sppCloseServerSocket^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppCloseServerSocket(socket: number): void
 
@@ -1341,7 +1341,7 @@ try {
 
 ## bluetoothManager.sppCloseClientSocket^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppCloseClientSocket(socket: number): void
 
@@ -1391,7 +1391,7 @@ try {
 
 ## bluetoothManager.sppWrite^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppWrite(clientSocket: number, data: ArrayBuffer): void
 
@@ -1445,7 +1445,7 @@ try {
 
 ## bluetoothManager.on('sppRead')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'sppRead', clientSocket: number, callback: Callback<ArrayBuffer>): void
 
@@ -1501,7 +1501,7 @@ try {
 
 ## bluetoothManager.off('sppRead')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'sppRead', clientSocket: number, callback?: Callback<ArrayBuffer>): void
 
@@ -1551,7 +1551,7 @@ try {
 
 ## bluetoothManager.getProfileInstance^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProfileInstance(profileId: ProfileId): A2dpSourceProfile | HandsFreeAudioGatewayProfile | HidHostProfile | PanProfile
 
@@ -1596,13 +1596,13 @@ try {
 
 ## BLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 BLE模块提供了对蓝牙操作和管理的方法。
 
 ### createGattServer^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGattServer(): GattServer
 
@@ -1627,7 +1627,7 @@ let gattServer: bluetoothManager.GattServer  = bluetoothManager.BLE.createGattSe
 
 ### createGattClientDevice^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGattClientDevice(deviceId: string): GattClientDevice
 
@@ -1672,7 +1672,7 @@ try {
 
 ### getConnectedBLEDevices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConnectedBLEDevices(): Array<string>
 
@@ -1716,7 +1716,7 @@ try {
 
 ### startBLEScan^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBLEScan(filters: Array<ScanFilter>, options?: ScanOptions): void
 
@@ -1776,7 +1776,7 @@ try {
 
 ### stopBLEScan^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopBLEScan(): void
 
@@ -1814,7 +1814,7 @@ try {
 
 ### on('BLEDeviceFind')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'BLEDeviceFind', callback: Callback<Array<ScanResult>>): void
 
@@ -1861,7 +1861,7 @@ try {
 
 ### off('BLEDeviceFind')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'BLEDeviceFind', callback?: Callback<Array<ScanResult>>): void
 
@@ -1909,13 +1909,13 @@ try {
 
 ## BaseProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 profile基类。
 
 ### getConnectionDevices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConnectionDevices(): Array<string>
 
@@ -1961,7 +1961,7 @@ try {
 
 ### getDeviceState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceState(device: string): ProfileConnectionState
 
@@ -2014,7 +2014,7 @@ try {
 
 ## A2dpSourceProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用A2dpSourceProfile方法之前需要创建该类的实例进行操作，通过getProfile()方法构造此实例。
 > 说明
@@ -2023,7 +2023,7 @@ try {
 
 ### connect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(device: string): void
 
@@ -2070,7 +2070,7 @@ try {
 
 ### disconnect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnect(device: string): void
 
@@ -2117,7 +2117,7 @@ try {
 
 ### on('connectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connectionStateChange', callback: Callback<[StateChangeParam](#statechangeparamdeprecated)>): void
 
@@ -2163,7 +2163,7 @@ a2dpSrc.on('connectionStateChange', onReceiveEvent);
 
 ### off('connectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connectionStateChange', callback?: Callback<[StateChangeParam](#statechangeparamdeprecated)>): void
 
@@ -2210,7 +2210,7 @@ a2dpSrc.off('connectionStateChange', onReceiveEvent);
 
 ### getPlayingState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPlayingState(device: string): PlayingState
 
@@ -2262,7 +2262,7 @@ try {
 
 ## HandsFreeAudioGatewayProfile^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用HandsFreeAudioGatewayProfile方法之前需要创建该类的实例进行操作，通过getProfile()方法构造此实例。
 > 说明
@@ -2271,7 +2271,7 @@ try {
 
 ### connect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(device: string): void
 
@@ -2318,7 +2318,7 @@ try {
 
 ### disconnect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnect(device: string): void
 
@@ -2365,7 +2365,7 @@ try {
 
 ### on('connectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connectionStateChange', callback: Callback<[StateChangeParam](#statechangeparamdeprecated)>): void
 
@@ -2412,7 +2412,7 @@ hfpAg.on('connectionStateChange', onReceiveEvent);
 
 ### off('connectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connectionStateChange', callback?: Callback<[StateChangeParam](#statechangeparamdeprecated)>): void
 
@@ -2459,13 +2459,13 @@ hfpAg.off('connectionStateChange', onReceiveEvent);
 
 ## HidHostProfile^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用HidHostProfile方法之前需要创建该类的实例进行操作，通过getProfile()方法构造此实例。
 
 ### on('connectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connectionStateChange', callback: Callback<[StateChangeParam](#statechangeparamdeprecated)>): void
 
@@ -2511,7 +2511,7 @@ hidHost.on('connectionStateChange', onReceiveEvent);
 
 ### off('connectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connectionStateChange', callback?: Callback<[StateChangeParam](#statechangeparamdeprecated)>): void
 
@@ -2558,7 +2558,7 @@ hidHost.off('connectionStateChange', onReceiveEvent);
 
 ## PanProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用PanProfile方法之前需要创建该类的实例进行操作，通过getProfile()方法构造此实例。
 > 说明
@@ -2567,7 +2567,7 @@ hidHost.off('connectionStateChange', onReceiveEvent);
 
 ### on('connectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connectionStateChange', callback: Callback<[StateChangeParam](#statechangeparamdeprecated)>): void
 
@@ -2613,7 +2613,7 @@ panProfile.on('connectionStateChange', onReceiveEvent);
 
 ### off('connectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connectionStateChange', callback?: Callback<[StateChangeParam](#statechangeparamdeprecated)>): void
 
@@ -2660,7 +2660,7 @@ panProfile.off('connectionStateChange', onReceiveEvent);
 
 ## GattServer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 server端类，使用server端方法之前需要创建该类的实例进行操作，通过createGattServer()方法构造此实例。
 > 说明
@@ -2669,7 +2669,7 @@ server端类，使用server端方法之前需要创建该类的实例进行操�
 
 ### startAdvertising^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAdvertising(setting: AdvertiseSetting, advData: AdvertiseData, advResponse?: AdvertiseData): void
 
@@ -2753,7 +2753,7 @@ try {
 
 ### stopAdvertising^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopAdvertising(): void
 
@@ -2792,7 +2792,7 @@ try {
 
 ### addService^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addService(service: GattService): void
 
@@ -2862,7 +2862,7 @@ try {
 
 ### removeService^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeService(serviceUuid: string): void
 
@@ -2909,7 +2909,7 @@ try {
 
 ### close^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 
@@ -2948,7 +2948,7 @@ try {
 
 ### notifyCharacteristicChanged^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notifyCharacteristicChanged(deviceId: string, notifyCharacteristic: NotifyCharacteristic): void
 
@@ -3009,7 +3009,7 @@ try {
 
 ### sendResponse^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendResponse(serverResponse: ServerResponse): void
 
@@ -3067,7 +3067,7 @@ try {
 
 ### on('characteristicRead')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'characteristicRead', callback: Callback<CharacteristicReadRequest>): void
 
@@ -3125,7 +3125,7 @@ gattServer.on("characteristicRead", ReadCharacteristicReq);
 
 ### off('characteristicRead')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'characteristicRead', callback?: Callback<CharacteristicReadRequest>): void
 
@@ -3169,7 +3169,7 @@ gattServer.off("characteristicRead");
 
 ### on('characteristicWrite')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'characteristicWrite', callback: Callback<CharacteristicWriteRequest>): void
 
@@ -3230,7 +3230,7 @@ gattServer.on("characteristicWrite", WriteCharacteristicReq);
 
 ### off('characteristicWrite')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'characteristicWrite', callback?: Callback<CharacteristicWriteRequest>): void
 
@@ -3274,7 +3274,7 @@ gattServer.off("characteristicWrite");
 
 ### on('descriptorRead')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'descriptorRead', callback: Callback<DescriptorReadRequest>): void
 
@@ -3332,7 +3332,7 @@ gattServer.on("descriptorRead", ReadDescriptorReq);
 
 ### off('descriptorRead')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'descriptorRead', callback?: Callback<DescriptorReadRequest>): void
 
@@ -3376,7 +3376,7 @@ gattServer.off("descriptorRead");
 
 ### on('descriptorWrite')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'descriptorWrite', callback: Callback<DescriptorWriteRequest>): void
 
@@ -3437,7 +3437,7 @@ gattServer.on("descriptorWrite", WriteDescriptorReq);
 
 ### off('descriptorWrite')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'descriptorWrite', callback?: Callback<DescriptorWriteRequest>): void
 
@@ -3481,7 +3481,7 @@ gattServer.off("descriptorWrite");
 
 ### on('connectStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'connectStateChange', callback: Callback<BLEConnectChangedState>): void
 
@@ -3529,7 +3529,7 @@ gattServer.on("connectStateChange", Connected);
 
 ### off('connectStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'connectStateChange', callback?: Callback<BLEConnectChangedState>): void
 
@@ -3573,7 +3573,7 @@ gattServer.off("connectStateChange");
 
 ## GattClientDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 client端类，使用client端方法之前需要创建该类的实例进行操作，通过createGattClientDevice(deviceId: string)方法构造此实例。
 > 说明
@@ -3582,7 +3582,7 @@ client端类，使用client端方法之前需要创建该类的实例进行操�
 
 ### connect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(): void
 
@@ -3621,7 +3621,7 @@ try {
 
 ### disconnect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnect(): void
 
@@ -3660,7 +3660,7 @@ try {
 
 ### close^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 
@@ -3699,7 +3699,7 @@ try {
 
 ### getServices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getServices(callback: AsyncCallback<Array<GattService>>): void
 
@@ -3758,7 +3758,7 @@ try {
 
 ### getServices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getServices(): Promise<Array<GattService>>
 
@@ -3807,7 +3807,7 @@ try {
 
 ### readCharacteristicValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readCharacteristicValue(characteristic: BLECharacteristic, callback: AsyncCallback<BLECharacteristic>): void
 
@@ -3879,7 +3879,7 @@ try {
 
 ### readCharacteristicValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readCharacteristicValue(characteristic: BLECharacteristic): Promise<BLECharacteristic>
 
@@ -3947,7 +3947,7 @@ try {
 
 ### readDescriptorValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDescriptorValue(descriptor: BLEDescriptor, callback: AsyncCallback<BLEDescriptor>): void
 
@@ -4011,7 +4011,7 @@ try {
 
 ### readDescriptorValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDescriptorValue(descriptor: BLEDescriptor): Promise<BLEDescriptor>
 
@@ -4072,7 +4072,7 @@ try {
 
 ### writeCharacteristicValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeCharacteristicValue(characteristic: BLECharacteristic): void
 
@@ -4133,7 +4133,7 @@ try {
 
 ### writeDescriptorValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeDescriptorValue(descriptor: BLEDescriptor): void
 
@@ -4188,7 +4188,7 @@ try {
 
 ### setBLEMtuSize^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBLEMtuSize(mtu: number): void
 
@@ -4233,7 +4233,7 @@ try {
 
 ### setNotifyCharacteristicChanged^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setNotifyCharacteristicChanged(characteristic: BLECharacteristic, enable: boolean): void
 
@@ -4295,7 +4295,7 @@ try {
 
 ### on('BLECharacteristicChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'BLECharacteristicChange', callback: Callback<BLECharacteristic>): void
 
@@ -4343,7 +4343,7 @@ try {
 
 ### off('BLECharacteristicChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'BLECharacteristicChange', callback?: Callback<BLECharacteristic>): void
 
@@ -4386,7 +4386,7 @@ try {
 
 ### on('BLEConnectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'BLEConnectionStateChange', callback: Callback<BLEConnectChangedState>): void
 
@@ -4433,7 +4433,7 @@ try {
 
 ### off('BLEConnectionStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'BLEConnectionStateChange', callback?: Callback<BLEConnectChangedState>): void
 
@@ -4476,7 +4476,7 @@ try {
 
 ### getDeviceName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceName(callback: AsyncCallback<string>): void
 
@@ -4526,7 +4526,7 @@ try {
 
 ### getDeviceName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceName(): Promise<string>
 
@@ -4575,7 +4575,7 @@ try {
 
 ### getRssiValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRssiValue(callback: AsyncCallback<number>): void
 
@@ -4624,7 +4624,7 @@ try {
 
 ### getRssiValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRssiValue(): Promise<number>
 
@@ -4671,7 +4671,7 @@ try {
 
 ## ScanMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，扫描模式。
 > 说明
@@ -4691,7 +4691,7 @@ try {
 
 ## BondState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，配对状态。
 > 说明
@@ -4708,7 +4708,7 @@ try {
 
 ## SppOption^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述spp的配置参数。
 > 说明
@@ -4725,7 +4725,7 @@ try {
 
 ## SppType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，Spp链路类型。
 > 说明
@@ -4740,7 +4740,7 @@ try {
 
 ## GattService^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述service的接口参数定义。
 > 说明
@@ -4758,7 +4758,7 @@ try {
 
 ## BLECharacteristic^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述characteristic的接口参数定义。
 > 说明
@@ -4776,7 +4776,7 @@ try {
 
 ## BLEDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述descriptor的接口参数定义。
 > 说明
@@ -4794,7 +4794,7 @@ try {
 
 ## NotifyCharacteristic^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端特征值变化时发送的特征通知参数定义。
 > 说明
@@ -4812,7 +4812,7 @@ try {
 
 ## CharacteristicReadRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端订阅后收到的特征值读请求事件参数结构。
 > 说明
@@ -4831,7 +4831,7 @@ try {
 
 ## CharacteristicWriteRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端订阅后收到的特征值写请求事件参数结构。
 > 说明
@@ -4853,7 +4853,7 @@ try {
 
 ## DescriptorReadRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端订阅后收到的描述符读请求事件参数结构。
 > 说明
@@ -4873,7 +4873,7 @@ try {
 
 ## DescriptorWriteRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端订阅后收到的描述符写请求事件参数结构。
 > 说明
@@ -4896,7 +4896,7 @@ try {
 
 ## ServerResponse^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述server端回复client端读/写请求的响应参数结构。
 > 说明
@@ -4915,7 +4915,7 @@ try {
 
 ## BLEConnectChangedState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述Gatt profile连接状态。
 > 说明
@@ -4931,7 +4931,7 @@ try {
 
 ## ProfileConnectionState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙设备的profile连接状态。
 > 说明
@@ -4949,7 +4949,7 @@ try {
 
 ## ScanFilter^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扫描过滤参数。
 > 说明
@@ -4974,7 +4974,7 @@ try {
 
 ## ScanOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扫描的配置参数。
 > 说明
@@ -4991,7 +4991,7 @@ try {
 
 ## ScanDuty^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，扫描模式。
 > 说明
@@ -5008,7 +5008,7 @@ try {
 
 ## MatchMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，硬件过滤匹配模式。
 > 说明
@@ -5024,7 +5024,7 @@ try {
 
 ## ScanResult^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扫描结果上报数据。
 > 说明
@@ -5041,7 +5041,7 @@ try {
 
 ## BluetoothState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙开关状态。
 > 说明
@@ -5062,7 +5062,7 @@ try {
 
 ## AdvertiseSetting^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述蓝牙低功耗设备发送广播的参数。
 > 说明
@@ -5079,7 +5079,7 @@ try {
 
 ## AdvertiseData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述BLE广播数据包的内容。
 > 说明
@@ -5096,7 +5096,7 @@ try {
 
 ## ManufactureData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述BLE广播数据包的内容。
 > 说明
@@ -5112,7 +5112,7 @@ try {
 
 ## ServiceData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述广播包中服务数据内容。
 > 说明
@@ -5128,7 +5128,7 @@ try {
 
 ## PinRequiredParam^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述配对请求参数。
 > 说明
@@ -5144,7 +5144,7 @@ try {
 
 ## BondStateParam^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述配对状态参数。
 > 说明
@@ -5160,7 +5160,7 @@ try {
 
 ## StateChangeParam^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述profile状态改变参数。
 > 说明
@@ -5176,7 +5176,7 @@ try {
 
 ## DeviceClass^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述蓝牙设备的类别。
 > 说明
@@ -5193,7 +5193,7 @@ try {
 
 ## MajorClass^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙设备主要类别。
 > 说明
@@ -5218,7 +5218,7 @@ try {
 
 ## MajorMinorClass^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，主要次要蓝牙设备类别。
 > 说明
@@ -5318,7 +5318,7 @@ try {
 
 ## PlayingState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙A2DP 播放状态。
 > 说明
@@ -5334,7 +5334,7 @@ try {
 
 ## ProfileId^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 蓝牙profile枚举，API9新增PROFILE_HID_HOST，PROFILE_PAN_NETWORK。
 > 说明

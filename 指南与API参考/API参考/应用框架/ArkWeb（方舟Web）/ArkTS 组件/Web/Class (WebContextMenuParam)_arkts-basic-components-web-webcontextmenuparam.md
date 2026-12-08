@@ -1,6 +1,6 @@
 # Class (WebContextMenuParam)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebContextMenuParam是ArkWeb组件中用于承载长按页面元素或鼠标右键弹出的上下文菜单信息的参数类，作为onContextMenuShow事件回调的数据载体，封装了菜单弹出位置、链接地址、媒体类型、选中文本、编辑状态等关键信息。
 
@@ -19,7 +19,7 @@ WebContextMenuParam是ArkWeb组件中用于承载长按页面元素或鼠标右�
 
 ## constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -29,7 +29,7 @@ WebContextMenuParam的构造函数。
 
 ## x^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 x(): number
 
@@ -45,7 +45,7 @@ x(): number
 
 ## y^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 y(): number
 
@@ -61,7 +61,7 @@ y(): number
 
 ## getLinkUrl^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLinkUrl(): string
 
@@ -80,7 +80,7 @@ getLinkUrl(): string
 
 ## getUnfilteredLinkUrl^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUnfilteredLinkUrl(): string
 
@@ -96,7 +96,7 @@ getUnfilteredLinkUrl(): string
 
 ## getSourceUrl^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSourceUrl(): string
 
@@ -112,7 +112,7 @@ getSourceUrl(): string
 
 ## existsImageContents^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 existsImageContents(): boolean
 
@@ -128,7 +128,7 @@ existsImageContents(): boolean
 
 ## getMediaType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaType(): ContextMenuMediaType
 
@@ -147,7 +147,7 @@ getMediaType(): ContextMenuMediaType
 
 ## getSelectionText^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSelectionText(): string
 
@@ -163,7 +163,7 @@ getSelectionText(): string
 
 ## getSourceType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSourceType(): ContextMenuSourceType
 
@@ -179,7 +179,7 @@ getSourceType(): ContextMenuSourceType
 
 ## getInputFieldType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInputFieldType(): ContextMenuInputFieldType
 
@@ -195,7 +195,7 @@ getInputFieldType(): ContextMenuInputFieldType
 
 ## isEditable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEditable(): boolean
 
@@ -211,7 +211,7 @@ isEditable(): boolean
 
 ## getEditStateFlags^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEditStateFlags(): number
 
@@ -227,7 +227,7 @@ getEditStateFlags(): number
 
 ## getPreviewWidth^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreviewWidth(): number
 
@@ -243,7 +243,7 @@ getPreviewWidth(): number
 
 ## getPreviewHeight^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreviewHeight(): number
 
@@ -259,7 +259,7 @@ getPreviewHeight(): number
 
 ## getContextMenuMediaType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getContextMenuMediaType(): ContextMenuDataMediaType
 

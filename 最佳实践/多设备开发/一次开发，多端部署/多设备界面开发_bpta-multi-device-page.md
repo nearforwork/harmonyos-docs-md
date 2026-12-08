@@ -9,3 +9,4 @@
 * **[多设备交互](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-interaction)**   
 * **[多设备资源文件](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-resource)**   
 * **[多设备界面开发案例](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-ui-development)**   
+* **[弹窗的响应式变化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-half-modal-responsive)**   

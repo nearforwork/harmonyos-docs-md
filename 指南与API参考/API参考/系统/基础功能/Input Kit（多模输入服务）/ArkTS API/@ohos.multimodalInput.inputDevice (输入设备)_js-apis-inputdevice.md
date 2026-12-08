@@ -1,6 +1,6 @@
 # @ohos.multimodalInput.inputDevice (输入设备)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供输入设备管理能力，包括监听输入设备的连接和断开状态，查询设备名称等输入设备信息。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { inputDevice } from '@kit.InputKit';
@@ -18,7 +18,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 ## inputDevice.getDeviceList^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceList(callback: AsyncCallback<Array<number>>): void
 
@@ -73,7 +73,7 @@ struct Index {
 
 ## inputDevice.getDeviceList^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceList(): Promise<Array<number>>
 
@@ -118,7 +118,7 @@ struct Index {
 
 ## inputDevice.getDeviceInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceInfo(deviceId: number, callback: AsyncCallback<InputDeviceData>): void
 
@@ -175,7 +175,7 @@ struct Index {
 
 ## inputDevice.getDeviceInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceInfo(deviceId: number): Promise<InputDeviceData>
 
@@ -235,7 +235,7 @@ struct Index {
 
 ## inputDevice.getDeviceInfoSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceInfoSync(deviceId: number): InputDeviceData
 
@@ -291,7 +291,7 @@ struct Index {
 
 ## inputDevice.on('change')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'change', listener: Callback<DeviceListener>): void
 
@@ -393,7 +393,7 @@ struct Index {
 
 ## inputDevice.off('change')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'change', listener?: Callback<DeviceListener>): void
 
@@ -463,7 +463,7 @@ struct Index {
 
 ## inputDevice.getDeviceIds^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceIds(callback: AsyncCallback<Array<number>>): void
 
@@ -509,7 +509,7 @@ struct Index {
 
 ## inputDevice.getDeviceIds^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceIds(): Promise<Array<number>>
 
@@ -553,7 +553,7 @@ struct Index {
 
 ## inputDevice.getDevice^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDevice(deviceId: number, callback: AsyncCallback<InputDeviceData>): void
 
@@ -600,7 +600,7 @@ struct Index {
 
 ## inputDevice.getDevice^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDevice(deviceId: number): Promise<InputDeviceData>
 
@@ -650,7 +650,7 @@ struct Index {
 
 ## inputDevice.supportKeys^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 supportKeys(deviceId: number, keys: Array<KeyCode>, callback: AsyncCallback<Array<boolean>>): void
 
@@ -708,7 +708,7 @@ struct Index {
 
 ## inputDevice.supportKeys^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 supportKeys(deviceId: number, keys: Array<KeyCode>): Promise<Array<boolean>>
 
@@ -769,7 +769,7 @@ struct Index {
 
 ## inputDevice.supportKeysSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 supportKeysSync(deviceId: number, keys: Array<KeyCode>): Array<boolean>
 
@@ -826,7 +826,7 @@ struct Index {
 
 ## inputDevice.getKeyboardType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyboardType(deviceId: number, callback: AsyncCallback<KeyboardType>): void
 
@@ -883,7 +883,7 @@ struct Index {
 
 ## inputDevice.getKeyboardType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyboardType(deviceId: number): Promise<KeyboardType>
 
@@ -943,7 +943,7 @@ struct Index {
 
 ## inputDevice.getKeyboardTypeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyboardTypeSync(deviceId: number): KeyboardType
 
@@ -999,7 +999,7 @@ struct Index {
 
 ## inputDevice.isFunctionKeyEnabled^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFunctionKeyEnabled(functionKey: FunctionKey): Promise<boolean>
 
@@ -1059,7 +1059,7 @@ struct Index {
 
 ## inputDevice.setFunctionKeyEnabled^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFunctionKeyEnabled(functionKey: FunctionKey, enabled: boolean): Promise<void>
 
@@ -1124,7 +1124,7 @@ struct Index {
 
 ## inputDevice.getIntervalSinceLastInput^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIntervalSinceLastInput(): Promise<number>
 
@@ -1169,7 +1169,7 @@ struct Index {
 
 ## DeviceListener^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述输入设备热插拔的信息。
 
@@ -1182,7 +1182,7 @@ struct Index {
 
 ## InputDeviceData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述输入设备的信息。
 
@@ -1206,7 +1206,7 @@ struct Index {
 
 ## AxisType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AxisType = 'touchmajor' | 'touchminor' | 'orientation' | 'x' | 'y' | 'pressure' | 'toolminor' | 'toolmajor' | 'null'
 
@@ -1228,7 +1228,7 @@ type AxisType = 'touchmajor' | 'touchminor' | 'orientation' | 'x' | 'y' | 'press
 
 ## AxisRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入设备的轴信息。
 
@@ -1246,7 +1246,7 @@ type AxisType = 'touchmajor' | 'touchminor' | 'orientation' | 'x' | 'y' | 'press
 
 ## SourceType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SourceType = 'keyboard' | 'mouse' | 'touchpad' | 'touchscreen' | 'joystick' | 'trackball'
 
@@ -1265,7 +1265,7 @@ type SourceType = 'keyboard' | 'mouse' | 'touchpad' | 'touchscreen' | 'joystick'
 
 ## ChangedType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ChangedType = 'add' | 'remove'
 
@@ -1280,7 +1280,7 @@ type ChangedType = 'add' | 'remove'
 
 ## KeyboardType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 键盘输入设备的类型。
 
@@ -1297,7 +1297,7 @@ type ChangedType = 'add' | 'remove'
 
 ## FunctionKey^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 功能键的类型。
 

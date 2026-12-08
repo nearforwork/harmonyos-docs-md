@@ -198,7 +198,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/hsh_L6e1SGe2CrF4aVebhQ/zh-cn_image_0000002798151676.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7459A06B4A71FEBA721C0F401BF803900F373E9D5A37252833D21581C033006D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/f2nuM00TQ22dnOTLZalfAQ/zh-cn_image_0000002801307096.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=04633BC0AB695E7878A32B454279A402F391AFD45AB1DE22D86F10753386D56E)
 
 ## 画边框
 
@@ -293,7 +293,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/na5gSP98Twu4rl46ydep9A/zh-cn_image_0000002797991748.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CE6DB23B42424BFC12D0BF7ADF7D1761276F2C8042842FACE4F812A97027D76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/UyXvob7SS-GL8ua3bdfPUQ/zh-cn_image_0000002801147150.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=4493C2A567AB91D88832CCAA11DC7792791B13548B272C464A90E728FEEEDC98)
 
 ## 填充渐变色
 
@@ -417,7 +417,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/5m0Dqzl0QDerjGhdXcxX1A/zh-cn_image_0000002826631617.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFCCD795DB95843B8C46791ADDB1413A3525991796F3E95ED567C17EA37F8DA8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ItVe0OLvQNGCP2m0hVssmA/zh-cn_image_0000002829707009.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=43E09059C459A005C21BA1FF49601711D0A58CD4CC6603271AD58F2197F6E995)
 
 ## 填充文字
 
@@ -547,7 +547,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/rFklRFb9Rfat0sqdVBkq4A/zh-cn_image_0000002826511677.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=44F40F72FAB0D69E2EADC39CA60F70CBE0F4D153ADC6B344AD984FA4886BBF7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/ZG_RJiPzQn-97nRBiIbBqw/zh-cn_image_0000002829746949.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=15DA3BDA1DA1F3B25BDBE8C3FBAB082B05BA50E04FAB7AD6637E70C2C0D594B8)
 > 说明
 >
 > ltr布局模式下start和left一致，rtl布局模式下start和right一致。
@@ -722,7 +722,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/YW2w5d8_SqWaaLRuKD3v4A/zh-cn_image_0000002798151678.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2858F5F81ABDD968DEDA0B045C7465AA60FF0E530FE170AAE5CB34C4219C48F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Au-kPVzjRqWZ2HIljVFlkw/zh-cn_image_0000002801307098.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDBE21EDD32503D750D40F32C41E2BDB2998736E57CC5D09B2C4D0DFF21F94D3)
 > 说明
 >
 > * setTransform方法使用的参数和transform()方法相同，但setTransform()方法会重置现有的变换矩阵并创建新的变换矩阵。
@@ -821,5 +821,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/fDNsPCpeQR-RZMQgILQVLw/zh-cn_image_0000002797991750.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=2471CDEF78BF79AC527D15871230AB17C24C81F5D123FF4312DE171EC19C95C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Y6NVHtqXRn6gOddutNIHcQ/zh-cn_image_0000002801147152.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9D6BC815E6FD77CF198B51EAAA0A681D167AC943290625BDE2835AB922D7AB8)
 

@@ -1,6 +1,6 @@
 # @ohos.backgroundTaskManager (后台任务管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供后台任务管理能力。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import backgroundTaskManager from '@ohos.backgroundTaskManager';
@@ -25,7 +25,7 @@ import backgroundTaskManager from '@ohos.backgroundTaskManager';
 
 ## backgroundTaskManager.requestSuspendDelay^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestSuspendDelay(reason: string, callback: Callback<void>): DelaySuspendInfo
 
@@ -72,7 +72,7 @@ console.info("The actualDelayTime is: " + time);
 
 ## backgroundTaskManager.getRemainingDelayTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemainingDelayTime(requestId: number, callback: AsyncCallback<number>): void
 
@@ -108,7 +108,7 @@ backgroundTaskManager.getRemainingDelayTime(delayInfo.requestId, (err: BusinessE
 
 ## backgroundTaskManager.getRemainingDelayTime^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemainingDelayTime(requestId: number): Promise<number>
 
@@ -147,7 +147,7 @@ let delayInfo = backgroundTaskManager.requestSuspendDelay("test", () => {});
 
 ## backgroundTaskManager.cancelSuspendDelay^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelSuspendDelay(requestId: number): void
 
@@ -173,7 +173,7 @@ backgroundTaskManager.cancelSuspendDelay(delayInfo.requestId);
 
 ## backgroundTaskManager.startBackgroundRunning^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBackgroundRunning(context: Context, bgMode: BackgroundMode, wantAgent: WantAgent, callback: AsyncCallback<void>): void
 
@@ -273,7 +273,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.startBackgroundRunning^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBackgroundRunning(context: Context, bgMode: BackgroundMode, wantAgent: WantAgent): Promise<void>
 
@@ -372,7 +372,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.stopBackgroundRunning^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopBackgroundRunning(context: Context, callback: AsyncCallback<void>): void
 
@@ -436,7 +436,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.stopBackgroundRunning^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopBackgroundRunning(context: Context): Promise<void>
 
@@ -499,7 +499,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DelaySuspendInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 延迟挂起信息。
 > 说明
@@ -515,7 +515,7 @@ export default class EntryAbility extends UIAbility {
 
 ## BackgroundMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长时任务类型。
 > 说明

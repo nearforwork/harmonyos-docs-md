@@ -1,6 +1,6 @@
 # @ohos.app.ability.InsightIntentContext (意图执行上下文)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供意图执行上下文，是[意图执行基类](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-insightintentexecutor)和[@InsightIntentEntry的意图执行基类](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-insightintententryexecutor)的属性，为意图执行提供基础能力，例如启动本应用内的[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#uiability)组件。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { InsightIntentContext } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { InsightIntentContext } from '@kit.AbilityKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 23开始，该接口支持在元服务中使用。
 
@@ -69,7 +69,7 @@ export default class InsightIntentExecutorUI extends InsightIntentExecutor {
 
 ## InsightIntentContext.startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(want: Want, callback: AsyncCallback<void>): void
 
@@ -152,7 +152,7 @@ export default class IntentExecutorImpl extends InsightIntentExecutor {
 
 ## InsightIntentContext.startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(want: Want): Promise<void>
 
@@ -235,7 +235,7 @@ export default class IntentExecutorImpl extends InsightIntentExecutor {
 
 ## InsightIntentContext.setReturnModeForUIAbilityForeground^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setReturnModeForUIAbilityForeground(returnMode: insightIntent.ReturnMode): void
 
@@ -306,7 +306,7 @@ export default class InsightIntentExecutorUI extends InsightIntentExecutor {
 
 ## InsightIntentContext.setReturnModeForUIExtensionAbility^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setReturnModeForUIExtensionAbility(returnMode: insightIntent.ReturnMode): void
 

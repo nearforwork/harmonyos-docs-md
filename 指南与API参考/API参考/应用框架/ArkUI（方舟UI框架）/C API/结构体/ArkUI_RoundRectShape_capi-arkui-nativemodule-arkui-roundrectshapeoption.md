@@ -1,6 +1,6 @@
 # ArkUI_RoundRectShape
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_RoundRectShape ArkUI_RoundRectShapeOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_RoundRectShape ArkUI_RoundRectShapeOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义圆角矩形形状配置项，用于配置圆角矩形形状，并可用于创建渲染节点遮罩或裁剪。
 

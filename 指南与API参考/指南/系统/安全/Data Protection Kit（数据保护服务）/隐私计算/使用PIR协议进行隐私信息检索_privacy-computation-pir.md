@@ -4,7 +4,7 @@
 
 PIR协议（隐私信息检索，Private Information Retrieval）适用于在不暴露查询条件的前提下从对方数据集中获取匹配项附加值的场景，例如根据标识查询配置信息、根据凭证查询权益信息等。
 
-通过PIR协议进行隐私信息检索，包含生成隐私目标[genPrivacyTarget](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationgenprivacytarget)、隐私搜索[privacySearch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationprivacysearch)、获取搜索结果[getSearchResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationgetsearchresult)三个步骤。PIR协议在命中时返回匹配元素的附加值。
+通过PIR协议进行隐私信息检索，包含生成隐私目标[genPrivacyTarget()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationgenprivacytarget)、隐私搜索[privacySearch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationprivacysearch)、获取搜索结果[getSearchResult()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationgetsearchresult)三个步骤。PIR协议在命中时返回匹配元素的附加值。
 
 ## 开发步骤
 
@@ -16,7 +16,7 @@ PIR协议（隐私信息检索，Private Information Retrieval）适用于在不
 
 2. 发起端生成隐私目标。
 
-   构造[TargetElement](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#targetelement)（目标元素原始数据与哈希算法）和[PrivacyProtocol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacyprotocol)（协议类型设为PIR_PROTOCOL），调用[genPrivacyTarget](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationgenprivacytarget)生成隐私目标。
+   构造[TargetElement](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#targetelement)（目标元素原始数据与哈希算法）和[PrivacyProtocol](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacyprotocol)（协议类型设为PIR_PROTOCOL），调用[genPrivacyTarget()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationgenprivacytarget)生成隐私目标。
 
    ```TypeScript
    const targetElement: privacyComputation.TargetElement = {
@@ -32,7 +32,7 @@ PIR协议（隐私信息检索，Private Information Retrieval）适用于在不
 
 3. 响应端执行隐私搜索。
 
-   构造[Element](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#element)数组（数据集元素，包含键、哈希算法与附加值elemValue），连同隐私目标和协议配置，调用[privacySearch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationprivacysearch)执行隐私搜索。elemValue为命中时返回的附加值，仅在PIR协议中使用。
+   构造[Element](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#element)数组（数据集元素，包含键、哈希算法与附加值elemValue），连同隐私目标和协议配置，调用[privacySearch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationprivacysearch)执行隐私搜索。elemValue为命中时返回的附加值，仅在PIR协议中使用。
 
    ```TypeScript
    const elements: privacyComputation.Element[] = [
@@ -53,7 +53,7 @@ PIR协议（隐私信息检索，Private Information Retrieval）适用于在不
 
 4. 发起端获取最终结果。
 
-   将[privacySearch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationprivacysearch)返回的结果传入[getSearchResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationgetsearchresult)，解密得到[SearchResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#searchresult)。matchedResult指示是否命中；命中时attachedValues返回匹配元素的附加值。
+   将[privacySearch()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationprivacysearch)返回的结果传入[getSearchResult()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#privacycomputationgetsearchresult)，解密得到[SearchResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-privacycomputation#searchresult)。matchedResult指示是否命中；命中时attachedValues返回匹配元素的附加值。
 
    ```TypeScript
    const result: privacyComputation.SearchResult =

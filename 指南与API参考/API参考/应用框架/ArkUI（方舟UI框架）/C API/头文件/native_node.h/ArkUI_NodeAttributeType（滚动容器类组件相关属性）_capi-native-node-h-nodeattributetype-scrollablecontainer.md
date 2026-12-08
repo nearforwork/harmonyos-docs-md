@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（滚动容器类组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的滚动容器类组件相关属性样式集合，包含Scroll、List、ListItem、ListItemGroup、Refresh、WaterFlow、Grid、GridItem、ArcList、ArcListItem、ArcScrollBar等组件属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_SCROLL_BAR_DISPLAY_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_BAR_DISPLAY_MODE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_SCROLL = 1002000
@@ -46,7 +46,7 @@ NODE_SCROLL_BAR_DISPLAY_MODE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_SCROLL = 1002000
 
 ## NODE_SCROLL_BAR_WIDTH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_BAR_WIDTH = 1002001
@@ -72,7 +72,7 @@ NODE_SCROLL_BAR_WIDTH = 1002001
 
 ## NODE_SCROLL_BAR_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_BAR_COLOR = 1002002
@@ -98,7 +98,7 @@ NODE_SCROLL_BAR_COLOR = 1002002
 
 ## NODE_SCROLL_SCROLL_DIRECTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_SCROLL_DIRECTION = 1002003
@@ -124,7 +124,7 @@ NODE_SCROLL_SCROLL_DIRECTION = 1002003
 
 ## NODE_SCROLL_EDGE_EFFECT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_EDGE_EFFECT = 1002004
@@ -154,7 +154,7 @@ NODE_SCROLL_EDGE_EFFECT = 1002004
 
 ## NODE_SCROLL_ENABLE_SCROLL_INTERACTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_ENABLE_SCROLL_INTERACTION = 1002005
@@ -182,7 +182,7 @@ List/Scroll/WaterFlow从API version 12开始支持，Grid从API version 22开始
 
 ## NODE_SCROLL_FRICTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_FRICTION = 1002006
@@ -210,7 +210,7 @@ List/Scroll/WaterFlow从API version 12开始支持，Grid从API version 22开始
 
 ## NODE_SCROLL_SNAP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_SNAP = 1002007
@@ -242,7 +242,7 @@ NODE_SCROLL_SNAP = 1002007
 
 ## NODE_SCROLL_NESTED_SCROLL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_NESTED_SCROLL = 1002008
@@ -270,7 +270,7 @@ NODE_SCROLL_NESTED_SCROLL = 1002008
 
 ## NODE_SCROLL_OFFSET
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_OFFSET = 1002009
@@ -303,7 +303,7 @@ NODE_SCROLL_OFFSET = 1002009
 
 ## NODE_SCROLL_EDGE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_EDGE = 1002010
@@ -329,7 +329,7 @@ NODE_SCROLL_EDGE = 1002010
 
 ## NODE_SCROLL_ENABLE_PAGING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_ENABLE_PAGING = 1002011
@@ -355,7 +355,7 @@ NODE_SCROLL_ENABLE_PAGING = 1002011
 
 ## NODE_SCROLL_PAGE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_PAGE = 1002012
@@ -376,7 +376,7 @@ NODE_SCROLL_PAGE = 1002012
 
 ## NODE_SCROLL_BY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_BY = 1002013
@@ -397,7 +397,7 @@ NODE_SCROLL_BY = 1002013
 
 ## NODE_SCROLL_FLING
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_FLING = 1002014
@@ -417,7 +417,7 @@ NODE_SCROLL_FLING = 1002014
 
 ## NODE_SCROLL_FADING_EDGE
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_FADING_EDGE = 1002015
@@ -445,7 +445,7 @@ NODE_SCROLL_FADING_EDGE = 1002015
 
 ## NODE_SCROLL_SIZE
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_SIZE = 1002016
@@ -466,7 +466,7 @@ NODE_SCROLL_SIZE = 1002016
 
 ## NODE_SCROLL_CONTENT_START_OFFSET
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_CONTENT_START_OFFSET = 1002017
@@ -492,7 +492,7 @@ NODE_SCROLL_CONTENT_START_OFFSET = 1002017
 
 ## NODE_SCROLL_CONTENT_END_OFFSET
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_CONTENT_END_OFFSET = 1002018
@@ -518,7 +518,7 @@ NODE_SCROLL_CONTENT_END_OFFSET = 1002018
 
 ## NODE_SCROLL_FLING_SPEED_LIMIT
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_FLING_SPEED_LIMIT = 1002019
@@ -544,7 +544,7 @@ NODE_SCROLL_FLING_SPEED_LIMIT = 1002019
 
 ## NODE_SCROLL_CLIP_CONTENT
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_CLIP_CONTENT = 1002020
@@ -570,7 +570,7 @@ NODE_SCROLL_CLIP_CONTENT = 1002020
 
 ## NODE_SCROLL_BACK_TO_TOP
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCROLL_BACK_TO_TOP = 1002021
@@ -596,7 +596,7 @@ NODE_SCROLL_BACK_TO_TOP = 1002021
 
 ## NODE_SCROLL_BAR_MARGIN
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_SCROLL_BAR_MARGIN = 1002022
@@ -624,7 +624,7 @@ NODE_SCROLL_BAR_MARGIN = 1002022
 
 ## NODE_SCROLL_MAX_ZOOM_SCALE
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_SCROLL_MAX_ZOOM_SCALE = 1002023
@@ -650,7 +650,7 @@ NODE_SCROLL_MAX_ZOOM_SCALE = 1002023
 
 ## NODE_SCROLL_MIN_ZOOM_SCALE
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_SCROLL_MIN_ZOOM_SCALE = 1002024
@@ -676,7 +676,7 @@ NODE_SCROLL_MIN_ZOOM_SCALE = 1002024
 
 ## NODE_SCROLL_ZOOM_SCALE
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_SCROLL_ZOOM_SCALE = 1002025
@@ -702,7 +702,7 @@ NODE_SCROLL_ZOOM_SCALE = 1002025
 
 ## NODE_SCROLL_ENABLE_BOUNCES_ZOOM
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_SCROLL_ENABLE_BOUNCES_ZOOM = 1002026
@@ -728,7 +728,7 @@ NODE_SCROLL_ENABLE_BOUNCES_ZOOM = 1002026
 
 ## NODE_SCROLL_ENABLE_SCROLL_WITH_MOUSE
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_SCROLL_ENABLE_SCROLL_WITH_MOUSE = 1002027
@@ -754,7 +754,7 @@ NODE_SCROLL_ENABLE_SCROLL_WITH_MOUSE = 1002027
 
 ## NODE_SCROLL_AUTO_ADJUST_MARGIN
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_SCROLL_AUTO_ADJUST_MARGIN = 1002028
@@ -780,7 +780,7 @@ NODE_SCROLL_AUTO_ADJUST_MARGIN = 1002028
 
 ## NODE_SCROLL_BAR_HEIGHT
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_SCROLL_BAR_HEIGHT = 1002029
@@ -806,7 +806,7 @@ NODE_SCROLL_BAR_HEIGHT = 1002029
 
 ## NODE_LIST_DIRECTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_DIRECTION = MAX_NODE_SCOPE_NUM * ARKUI_NODE_LIST = 1003000
@@ -832,7 +832,7 @@ NODE_LIST_DIRECTION = MAX_NODE_SCOPE_NUM * ARKUI_NODE_LIST = 1003000
 
 ## NODE_LIST_STICKY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_STICKY = 1003001
@@ -858,7 +858,7 @@ NODE_LIST_STICKY = 1003001
 
 ## NODE_LIST_SPACE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_SPACE = 1003002
@@ -884,7 +884,7 @@ NODE_LIST_SPACE = 1003002
 
 ## NODE_LIST_NODE_ADAPTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_NODE_ADAPTER = 1003003
@@ -910,7 +910,7 @@ List组件适配器，支持属性设置，属性重置和属性获取接口。
 
 ## NODE_LIST_CACHED_COUNT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_CACHED_COUNT = 1003004
@@ -940,7 +940,7 @@ List组件Adapter缓存数量，支持属性设置，属性重置和属性获取
 
 ## NODE_LIST_SCROLL_TO_INDEX
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_SCROLL_TO_INDEX = 1003005
@@ -963,7 +963,7 @@ NODE_LIST_SCROLL_TO_INDEX = 1003005
 
 ## NODE_LIST_ALIGN_LIST_ITEM
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_ALIGN_LIST_ITEM = 1003006
@@ -989,7 +989,7 @@ NODE_LIST_ALIGN_LIST_ITEM = 1003006
 
 ## NODE_LIST_CHILDREN_MAIN_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_CHILDREN_MAIN_SIZE = 1003007
@@ -1015,7 +1015,7 @@ NODE_LIST_CHILDREN_MAIN_SIZE = 1003007
 
 ## NODE_LIST_INITIAL_INDEX
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_INITIAL_INDEX = 1003008
@@ -1041,7 +1041,7 @@ NODE_LIST_INITIAL_INDEX = 1003008
 
 ## NODE_LIST_DIVIDER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_DIVIDER = 1003009
@@ -1073,7 +1073,7 @@ NODE_LIST_DIVIDER = 1003009
 
 ## NODE_LIST_SCROLL_TO_INDEX_IN_GROUP
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_SCROLL_TO_INDEX_IN_GROUP = 1003010
@@ -1096,7 +1096,7 @@ NODE_LIST_SCROLL_TO_INDEX_IN_GROUP = 1003010
 
 ## NODE_LIST_LANES
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_LANES = 1003011
@@ -1128,7 +1128,7 @@ NODE_LIST_LANES = 1003011
 
 ## NODE_LIST_SCROLL_SNAP_ALIGN
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_SCROLL_SNAP_ALIGN = 1003012
@@ -1154,7 +1154,7 @@ NODE_LIST_SCROLL_SNAP_ALIGN = 1003012
 
 ## NODE_LIST_MAINTAIN_VISIBLE_CONTENT_POSITION
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_MAINTAIN_VISIBLE_CONTENT_POSITION = 1003013
@@ -1180,7 +1180,7 @@ NODE_LIST_MAINTAIN_VISIBLE_CONTENT_POSITION = 1003013
 
 ## NODE_LIST_STACK_FROM_END
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 NODE_LIST_STACK_FROM_END = 1003014
@@ -1206,7 +1206,7 @@ NODE_LIST_STACK_FROM_END = 1003014
 
 ## NODE_LIST_FOCUS_WRAP_MODE
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_LIST_FOCUS_WRAP_MODE = 1003015
@@ -1232,7 +1232,7 @@ List组件走焦换行模式，支持属性设置，属性重置和属性获取�
 
 ## NODE_LIST_SYNC_LOAD
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_LIST_SYNC_LOAD = 1003016
@@ -1258,7 +1258,7 @@ List组件是否同步加载子节点，支持属性设置，属性重置和属�
 
 ## NODE_LIST_SCROLL_SNAP_ANIMATION_SPEED
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_LIST_SCROLL_SNAP_ANIMATION_SPEED = 1003017
@@ -1284,7 +1284,7 @@ List组件限位滚动动画速度，支持属性设置，属性重置和属性�
 
 ## NODE_LIST_LANES_ITEMFILLPOLICY
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_LIST_LANES_ITEMFILLPOLICY = 1003018
@@ -1312,7 +1312,7 @@ List组件的响应式列数布局策略，支持属性设置，属性重置和�
 
 ## NODE_LIST_SUPPORT_EMPTY_BRANCH_IN_LAZY_LOADING
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_LIST_SUPPORT_EMPTY_BRANCH_IN_LAZY_LOADING = 1003019
@@ -1338,7 +1338,7 @@ NODE_LIST_SUPPORT_EMPTY_BRANCH_IN_LAZY_LOADING = 1003019
 
 ## NODE_LIST_BACK_PRESS_BEHAVIOR
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_LIST_BACK_PRESS_BEHAVIOR = 1003020
@@ -1364,7 +1364,7 @@ NODE_LIST_BACK_PRESS_BEHAVIOR = 1003020
 
 ## NODE_LIST_ENABLE_EDIT_MODE
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_LIST_ENABLE_EDIT_MODE = 1003021
@@ -1390,7 +1390,7 @@ NODE_LIST_ENABLE_EDIT_MODE = 1003021
 
 ## NODE_LIST_EDIT_MODE_OPTIONS
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_LIST_EDIT_MODE_OPTIONS = 1003022
@@ -1418,7 +1418,7 @@ NODE_LIST_EDIT_MODE_OPTIONS = 1003022
 
 ## NODE_LIST_ITEM_SWIPE_ACTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_ITEM_SWIPE_ACTION = MAX_NODE_SCOPE_NUM * ARKUI_NODE_LIST_ITEM = 1004000
@@ -1444,7 +1444,7 @@ NODE_LIST_ITEM_SWIPE_ACTION = MAX_NODE_SCOPE_NUM * ARKUI_NODE_LIST_ITEM = 100400
 
 ## NODE_LIST_ITEM_GROUP_SET_HEADER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_ITEM_GROUP_SET_HEADER = MAX_NODE_SCOPE_NUM * ARKUI_NODE_LIST_ITEM_GROUP = 1005000
@@ -1470,7 +1470,7 @@ NODE_LIST_ITEM_GROUP_SET_HEADER = MAX_NODE_SCOPE_NUM * ARKUI_NODE_LIST_ITEM_GROU
 
 ## NODE_LIST_ITEM_GROUP_SET_FOOTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_ITEM_GROUP_SET_FOOTER = 1005001
@@ -1496,7 +1496,7 @@ NODE_LIST_ITEM_GROUP_SET_FOOTER = 1005001
 
 ## NODE_LIST_ITEM_GROUP_SET_DIVIDER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_ITEM_GROUP_SET_DIVIDER = 1005002
@@ -1528,7 +1528,7 @@ NODE_LIST_ITEM_GROUP_SET_DIVIDER = 1005002
 
 ## NODE_LIST_ITEM_GROUP_CHILDREN_MAIN_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_ITEM_GROUP_CHILDREN_MAIN_SIZE = 1005003
@@ -1554,7 +1554,7 @@ NODE_LIST_ITEM_GROUP_CHILDREN_MAIN_SIZE = 1005003
 
 ## NODE_LIST_ITEM_GROUP_NODE_ADAPTER
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LIST_ITEM_GROUP_NODE_ADAPTER = 1005004
@@ -1580,7 +1580,7 @@ NODE_LIST_ITEM_GROUP_NODE_ADAPTER = 1005004
 
 ## NODE_REFRESH_REFRESHING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_REFRESH_REFRESHING = MAX_NODE_SCOPE_NUM * ARKUI_NODE_REFRESH = 1009000
@@ -1606,7 +1606,7 @@ NODE_REFRESH_REFRESHING = MAX_NODE_SCOPE_NUM * ARKUI_NODE_REFRESH = 1009000
 
 ## NODE_REFRESH_CONTENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_REFRESH_CONTENT = 1009001
@@ -1626,7 +1626,7 @@ NODE_REFRESH_CONTENT = 1009001
 
 ## NODE_REFRESH_PULL_DOWN_RATIO
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_REFRESH_PULL_DOWN_RATIO = 1009002
@@ -1652,7 +1652,7 @@ NODE_REFRESH_PULL_DOWN_RATIO = 1009002
 
 ## NODE_REFRESH_OFFSET
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_REFRESH_OFFSET = 1009003
@@ -1678,7 +1678,7 @@ NODE_REFRESH_OFFSET = 1009003
 
 ## NODE_REFRESH_PULL_TO_REFRESH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_REFRESH_PULL_TO_REFRESH = 1009004
@@ -1704,7 +1704,7 @@ NODE_REFRESH_PULL_TO_REFRESH = 1009004
 
 ## NODE_REFRESH_MAX_PULL_DOWN_DISTANCE
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_REFRESH_MAX_PULL_DOWN_DISTANCE = 1009005
@@ -1730,7 +1730,7 @@ NODE_REFRESH_MAX_PULL_DOWN_DISTANCE = 1009005
 
 ## NODE_REFRESH_PULL_UP_TO_CANCEL_REFRESH
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_REFRESH_PULL_UP_TO_CANCEL_REFRESH = 1009006
@@ -1756,7 +1756,7 @@ NODE_REFRESH_PULL_UP_TO_CANCEL_REFRESH = 1009006
 
 ## NODE_WATER_FLOW_LAYOUT_DIRECTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_LAYOUT_DIRECTION = MAX_NODE_SCOPE_NUM * ARKUI_NODE_WATER_FLOW = 1010000
@@ -1782,7 +1782,7 @@ NODE_WATER_FLOW_LAYOUT_DIRECTION = MAX_NODE_SCOPE_NUM * ARKUI_NODE_WATER_FLOW = 
 
 ## NODE_WATER_FLOW_COLUMN_TEMPLATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_COLUMN_TEMPLATE = 1010001
@@ -1814,7 +1814,7 @@ track-size的单位说明仅适用于repeat(auto-fill,track-size)形式。
 
 ## NODE_WATER_FLOW_ROW_TEMPLATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_ROW_TEMPLATE = 1010002
@@ -1846,7 +1846,7 @@ track-size的单位说明仅适用于repeat(auto-fill,track-size)形式。
 
 ## NODE_WATER_FLOW_COLUMN_GAP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_COLUMN_GAP = 1010003
@@ -1872,7 +1872,7 @@ NODE_WATER_FLOW_COLUMN_GAP = 1010003
 
 ## NODE_WATER_FLOW_ROW_GAP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_ROW_GAP = 1010004
@@ -1898,7 +1898,7 @@ NODE_WATER_FLOW_ROW_GAP = 1010004
 
 ## NODE_WATER_FLOW_SECTION_OPTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_SECTION_OPTION = 1010005
@@ -1925,7 +1925,7 @@ NODE_WATER_FLOW_SECTION_OPTION = 1010005
 
 ## NODE_WATER_FLOW_NODE_ADAPTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_NODE_ADAPTER = 1010006
@@ -1951,7 +1951,7 @@ NODE_WATER_FLOW_NODE_ADAPTER = 1010006
 
 ## NODE_WATER_FLOW_CACHED_COUNT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_CACHED_COUNT = 1010007
@@ -1979,7 +1979,7 @@ NODE_WATER_FLOW_CACHED_COUNT = 1010007
 
 ## NODE_WATER_FLOW_FOOTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_FOOTER = 1010008
@@ -1999,7 +1999,7 @@ NODE_WATER_FLOW_FOOTER = 1010008
 
 ## NODE_WATER_FLOW_SCROLL_TO_INDEX
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_SCROLL_TO_INDEX = 1010009
@@ -2022,7 +2022,7 @@ NODE_WATER_FLOW_SCROLL_TO_INDEX = 1010009
 
 ## NODE_WATER_FLOW_ITEM_CONSTRAINT_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_ITEM_CONSTRAINT_SIZE = 1010010
@@ -2054,7 +2054,7 @@ NODE_WATER_FLOW_ITEM_CONSTRAINT_SIZE = 1010010
 
 ## NODE_WATER_FLOW_LAYOUT_MODE
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_WATER_FLOW_LAYOUT_MODE = 1010011
@@ -2080,7 +2080,7 @@ NODE_WATER_FLOW_LAYOUT_MODE = 1010011
 
 ## NODE_WATER_FLOW_SYNC_LOAD
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_WATER_FLOW_SYNC_LOAD = 1010012
@@ -2106,7 +2106,7 @@ WaterFlow组件是否同步加载子节点，支持属性设置，属性重置�
 
 ## NODE_WATER_FLOW_COLUMN_TEMPLATE_ITEMFILLPOLICY
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_WATER_FLOW_COLUMN_TEMPLATE_ITEMFILLPOLICY  = 1010013
@@ -2132,7 +2132,7 @@ WaterFlow组件的响应式列数布局策略，支持属性设置，属性重�
 
 ## NODE_WATER_FLOW_SUPPORT_EMPTY_BRANCH_IN_LAZY_LOADING
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_WATER_FLOW_SUPPORT_EMPTY_BRANCH_IN_LAZY_LOADING = 1010014
@@ -2161,7 +2161,7 @@ NODE_WATER_FLOW_SUPPORT_EMPTY_BRANCH_IN_LAZY_LOADING = 1010014
 
 ## NODE_GRID_COLUMN_TEMPLATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_GRID_COLUMN_TEMPLATE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_GRID = 1013000
@@ -2193,7 +2193,7 @@ track-size的单位说明仅适用于repeat(auto-fill,track-size)形式。
 
 ## NODE_GRID_ROW_TEMPLATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_GRID_ROW_TEMPLATE = 1013001
@@ -2225,7 +2225,7 @@ track-size的单位说明仅适用于repeat(auto-fill,track-size)形式。
 
 ## NODE_GRID_COLUMN_GAP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_GRID_COLUMN_GAP = 1013002
@@ -2251,7 +2251,7 @@ NODE_GRID_COLUMN_GAP = 1013002
 
 ## NODE_GRID_ROW_GAP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_GRID_ROW_GAP = 1013003
@@ -2277,7 +2277,7 @@ NODE_GRID_ROW_GAP = 1013003
 
 ## NODE_GRID_NODE_ADAPTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_GRID_NODE_ADAPTER = 1013004
@@ -2303,7 +2303,7 @@ NODE_GRID_NODE_ADAPTER = 1013004
 
 ## NODE_GRID_CACHED_COUNT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_GRID_CACHED_COUNT = 1013005
@@ -2331,7 +2331,7 @@ NODE_GRID_CACHED_COUNT = 1013005
 
 ## NODE_GRID_FOCUS_WRAP_MODE
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_GRID_FOCUS_WRAP_MODE = 1013006
@@ -2357,7 +2357,7 @@ NODE_GRID_FOCUS_WRAP_MODE = 1013006
 
 ## NODE_GRID_SYNC_LOAD
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_GRID_SYNC_LOAD = 1013007
@@ -2383,7 +2383,7 @@ NODE_GRID_SYNC_LOAD = 1013007
 
 ## NODE_GRID_ALIGN_ITEMS
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_GRID_ALIGN_ITEMS = 1013008
@@ -2409,7 +2409,7 @@ NODE_GRID_ALIGN_ITEMS = 1013008
 
 ## NODE_GRID_LAYOUT_OPTIONS
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_GRID_LAYOUT_OPTIONS = 1013009
@@ -2435,7 +2435,7 @@ NODE_GRID_LAYOUT_OPTIONS = 1013009
 
 ## NODE_GRID_COLUMN_TEMPLATE_ITEMFILLPOLICY
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_GRID_COLUMN_TEMPLATE_ITEMFILLPOLICY = 1013010
@@ -2461,7 +2461,7 @@ Grid组件的响应式列数布局策略，支持属性设置，属性重置和�
 
 ## NODE_GRID_EDIT_MODE
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_GRID_EDIT_MODE = 1013011
@@ -2487,7 +2487,7 @@ Grid组件是否进入编辑模式。进入编辑模式后，可以通过NODE_GR
 
 ## NODE_GRID_DRAG_ANIMATION
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_GRID_DRAG_ANIMATION = 1013012
@@ -2517,7 +2517,7 @@ Grid组件是否启用GridItem拖拽动画。支持属性设置，属性重置�
 
 ## NODE_GRID_MULTI_SELECTABLE
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_GRID_MULTI_SELECTABLE = 1013013
@@ -2545,7 +2545,7 @@ Grid组件是否启用鼠标框选。支持属性设置，属性重置和属性�
 
 ## NODE_GRID_SCROLL_TO_INDEX
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_GRID_SCROLL_TO_INDEX = 1013014
@@ -2570,7 +2570,7 @@ NODE_GRID_SCROLL_TO_INDEX = 1013014
 
 ## NODE_GRID_SUPPORT_EMPTY_BRANCH_IN_LAZY_LOADING
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_GRID_SUPPORT_EMPTY_BRANCH_IN_LAZY_LOADING = 1013015
@@ -2596,7 +2596,7 @@ NODE_GRID_SUPPORT_EMPTY_BRANCH_IN_LAZY_LOADING = 1013015
 
 ## NODE_GRID_ENABLE_EDIT_MODE
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_GRID_ENABLE_EDIT_MODE = 1013016
@@ -2622,7 +2622,7 @@ NODE_GRID_ENABLE_EDIT_MODE = 1013016
 
 ## NODE_GRID_EDIT_MODE_OPTIONS
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_GRID_EDIT_MODE_OPTIONS = 1013017
@@ -2650,7 +2650,7 @@ NODE_GRID_EDIT_MODE_OPTIONS = 1013017
 
 ## NODE_GRID_ITEM_STYLE
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_GRID_ITEM_STYLE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_GRID_ITEM = 1014000
@@ -2676,7 +2676,7 @@ NODE_GRID_ITEM_STYLE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_GRID_ITEM = 1014000
 
 ## NODE_GRID_ITEM_SELECTABLE
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_GRID_ITEM_SELECTABLE = 1014001
@@ -2702,7 +2702,7 @@ NODE_GRID_ITEM_SELECTABLE = 1014001
 
 ## NODE_GRID_ITEM_SELECTED
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_GRID_ITEM_SELECTED = 1014002
@@ -2728,7 +2728,7 @@ NODE_GRID_ITEM_SELECTED = 1014002
 
 ## NODE_ARC_LIST_DIGITAL_CROWN_SENSITIVITY
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_DIGITAL_CROWN_SENSITIVITY = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_LIST = 1019000
@@ -2754,7 +2754,7 @@ NODE_ARC_LIST_DIGITAL_CROWN_SENSITIVITY = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_LI
 
 ## NODE_ARC_LIST_SPACE
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_SPACE = 1019001
@@ -2780,7 +2780,7 @@ NODE_ARC_LIST_SPACE = 1019001
 
 ## NODE_ARC_LIST_CACHED_COUNT
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_CACHED_COUNT = 1019002
@@ -2806,7 +2806,7 @@ NODE_ARC_LIST_CACHED_COUNT = 1019002
 
 ## NODE_ARC_LIST_SCROLL_TO_INDEX
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_SCROLL_TO_INDEX = 1019003
@@ -2829,7 +2829,7 @@ NODE_ARC_LIST_SCROLL_TO_INDEX = 1019003
 
 ## NODE_ARC_LIST_CHAIN_ANIMATION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_CHAIN_ANIMATION = 1019004
@@ -2855,7 +2855,7 @@ NODE_ARC_LIST_CHAIN_ANIMATION = 1019004
 
 ## NODE_ARC_LIST_CHILDREN_MAIN_SIZE
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_CHILDREN_MAIN_SIZE = 1019005
@@ -2875,7 +2875,7 @@ NODE_ARC_LIST_CHILDREN_MAIN_SIZE = 1019005
 
 ## NODE_ARC_LIST_SET_HEADER
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_SET_HEADER = 1019006
@@ -2901,7 +2901,7 @@ NODE_ARC_LIST_SET_HEADER = 1019006
 
 ## NODE_ARC_LIST_SCROLL_BAR
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_SCROLL_BAR = 1019007
@@ -2927,7 +2927,7 @@ NODE_ARC_LIST_SCROLL_BAR = 1019007
 
 ## NODE_ARC_LIST_SCROLL_BAR_COLOR
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_SCROLL_BAR_COLOR = 1019008
@@ -2953,7 +2953,7 @@ NODE_ARC_LIST_SCROLL_BAR_COLOR = 1019008
 
 ## NODE_ARC_LIST_SCROLL_BAR_WIDTH
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_SCROLL_BAR_WIDTH = 1019009
@@ -2979,7 +2979,7 @@ NODE_ARC_LIST_SCROLL_BAR_WIDTH = 1019009
 
 ## NODE_ARC_LIST_ENABLE_SCROLL_INTERACTION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_ENABLE_SCROLL_INTERACTION = 1019010
@@ -3005,7 +3005,7 @@ NODE_ARC_LIST_ENABLE_SCROLL_INTERACTION = 1019010
 
 ## NODE_ARC_LIST_FADING_EDGE
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_FADING_EDGE = 1019011
@@ -3033,7 +3033,7 @@ NODE_ARC_LIST_FADING_EDGE = 1019011
 
 ## NODE_ARC_LIST_FRICTION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_FRICTION = 1019012
@@ -3059,7 +3059,7 @@ NODE_ARC_LIST_FRICTION = 1019012
 
 ## NODE_ARC_LIST_FLING_SPEED_LIMIT
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_FLING_SPEED_LIMIT = 1019013
@@ -3085,7 +3085,7 @@ NODE_ARC_LIST_FLING_SPEED_LIMIT = 1019013
 
 ## NODE_ARC_LIST_ITEM_AUTO_SCALE
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_ITEM_AUTO_SCALE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_LIST_ITEM = 1020000
@@ -3111,7 +3111,7 @@ NODE_ARC_LIST_ITEM_AUTO_SCALE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_LIST_ITEM = 
 
 ## NODE_ARC_LIST_ITEM_SWIPE_ACTION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_LIST_ITEM_SWIPE_ACTION = 1020001
@@ -3131,7 +3131,7 @@ NODE_ARC_LIST_ITEM_SWIPE_ACTION = 1020001
 
 ## NODE_ARC_SCROLL_BAR_BIND_SCROLLABLE
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_SCROLL_BAR_BIND_SCROLLABLE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_SCROLL_BAR = 1021000
@@ -3157,7 +3157,7 @@ NODE_ARC_SCROLL_BAR_BIND_SCROLLABLE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_SCROLL
 
 ## NODE_ARC_SCROLL_BAR_DISPLAY_MODE
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_ARC_SCROLL_BAR_DISPLAY_MODE = 1021001

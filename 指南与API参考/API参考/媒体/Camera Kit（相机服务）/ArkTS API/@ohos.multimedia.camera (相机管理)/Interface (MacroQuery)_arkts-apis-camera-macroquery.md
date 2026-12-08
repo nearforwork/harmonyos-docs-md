@@ -1,6 +1,6 @@
 # Interface (MacroQuery)
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 23+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 提供查询设备是否支持相机微距拍摄的方法。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -18,7 +18,7 @@ import { camera } from '@kit.CameraKit';
 
 ## isMacroSupported^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 23+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isMacroSupported(): boolean
 

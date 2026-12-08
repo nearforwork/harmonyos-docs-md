@@ -1,6 +1,6 @@
 # Class (ResolvedUIContext)
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ResolvedUIContext用于表示通过[resolveUIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#resolveuicontext22)获取到的UIContext实例及其解析策略，适用于需要获取并识别UIContext来源策略的场景。
 > 说明
@@ -15,7 +15,7 @@ ResolvedUIContext用于表示通过[resolveUIContext](https://developer.huawei.c
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。
 

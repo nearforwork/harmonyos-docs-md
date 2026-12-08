@@ -1,6 +1,6 @@
 # Ellipse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 椭圆绘制组件。该组件通过设置宽度和高度属性绘制椭圆形状，在给定的矩形区域内渲染椭圆轮廓和填充区域。
 > 说明
@@ -9,17 +9,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Ellipse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 new Ellipse(options?: EllipseOptions)
 
@@ -39,7 +39,7 @@ new Ellipse(options?: EllipseOptions)
 
 ### Ellipse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Ellipse(options?: EllipseOptions)
 
@@ -59,7 +59,7 @@ Ellipse(options?: EllipseOptions)
 
 ## EllipseOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述Ellipse组件绘制属性。
 > 说明
@@ -81,17 +81,17 @@ Ellipse(options?: EllipseOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)以及[图形绘制通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（组件属性绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过fillOpacity、stroke属性分别绘制椭圆的透明度、边框颜色。
 
@@ -116,11 +116,11 @@ struct EllipseExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/lUDrs9IYSouOnW7T1cjo7A/zh-cn_image_0000002798153856.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB847AA8773F732650A62F4FF30D5148E36C586953981F6B66B8BA678DF94C61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Sei2sFYkShSCcC0hY2LxMg/zh-cn_image_0000002801309284.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB47D879C95CD69C83A460D1FB2644B29F56E460870721480FF753C8B18D7E31)
 
 ### 示例2（宽和高使用不同参数类型绘制椭圆）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 width、height属性分别使用不同的长度类型绘制椭圆。
 
@@ -142,11 +142,11 @@ struct EllipseTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/YxAziGYhQdi94X0T-oq7LA/zh-cn_image_0000002826513893.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B4A33229DDCB62BCAEFBAD25AE4685560F999794B99246B5923FB53E2D63301)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/TFxT0fMKSciPZXSMifm8qQ/zh-cn_image_0000002829749175.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BE0ADBA644092B7F8FD5E98488683E68CCB5F0F37A8FFF0A650C599FA2E71DA)
 
 ### 示例3（使用attributeModifier动态设置Ellipse组件的属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何使用attributeModifier动态设置Ellipse组件的fill、fillOpacity、stroke、strokeDashArray、strokeDashOffset、strokeLineCap、strokeOpacity、strokeWidth和antiAlias属性。
 
@@ -182,5 +182,5 @@ struct EllipseModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/mXgle3_TQJWIREzbTQ7izA/zh-cn_image_0000002798153894.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=F65F5DFD100286A32A858E027EDF549DD6A74D8D014363928FBF43C7649B6313)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/SFzOZ0dXQFKVzw_YRmgj0A/zh-cn_image_0000002801309322.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=670FB46131316B3FECD3E5909216DA4CE8A16633E5B9B0556ABDF5EC5AE9063D)
 

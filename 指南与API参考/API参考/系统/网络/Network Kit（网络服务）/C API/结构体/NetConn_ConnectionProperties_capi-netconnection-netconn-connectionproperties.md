@@ -1,6 +1,6 @@
 # NetConn_ConnectionProperties
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct NetConn_ConnectionProperties {...} NetConn_ConnectionProperties
@@ -8,7 +8,7 @@ typedef struct NetConn_ConnectionProperties {...} NetConn_ConnectionProperties
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 网络连接信息。
 
@@ -20,11 +20,11 @@ typedef struct NetConn_ConnectionProperties {...} NetConn_ConnectionProperties
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|

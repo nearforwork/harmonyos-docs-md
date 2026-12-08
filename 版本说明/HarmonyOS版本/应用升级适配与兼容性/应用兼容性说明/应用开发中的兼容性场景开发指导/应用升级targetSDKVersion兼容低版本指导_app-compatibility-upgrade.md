@@ -16,7 +16,7 @@
 
 例如：接口A在SDK版本5.0.2(14)产生行为变更并进行了版本隔离，应用升级targetSDKVersion≥5.0.2(14)并适配了新版本行为， compatibleSdkVersion还保持设置为5.0.1(13)， 则若应用分发到低版本设备5.0.1(13)上，需保证该应用在低版本设备能够兼容运行正常（如下图所示）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/hilsKvwiSYuv86y6WShVMA/zh-cn_image_0000002448697365.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A07787656E11C5B770FA1B564A4F6B2BD773B9142DDAFE6BAA27EDA2125D34 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/SOTsZF-QRbuYIpbiCuCtNg/zh-cn_image_0000002448697365.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D004E4110AFA1B5437311C90C637E03EEFE2B5FB2B507BD6DD13E4E484E59F3 "点击放大")
 
 这种场景开发者可以使用如下方式进行兼容处理：
 

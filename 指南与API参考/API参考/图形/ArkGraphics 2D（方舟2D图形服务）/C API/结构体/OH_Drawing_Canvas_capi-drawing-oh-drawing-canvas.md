@@ -1,6 +1,6 @@
 # OH_Drawing_Canvas
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_Canvas OH_Drawing_Canvas
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_Canvas OH_Drawing_Canvas
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义为一块矩形的画布，可以结合画笔和画刷在上面绘制各种形状、图片和文字。
 

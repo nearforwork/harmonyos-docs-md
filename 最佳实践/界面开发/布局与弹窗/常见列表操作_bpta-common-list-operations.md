@@ -97,7 +97,7 @@ Button('scroll 200')
 
 嵌套滚动是指多个滚动容器相互嵌套，并能协同工作的滚动机制。例如：在移动端应用中，一个页面整体可以垂直滚动，而其中某个子组件（如Tab内容、评论区、图片列表）也支持独立滚动。根据滚动对象的不同，嵌套滚动主要分为Scroll组件嵌套List组件、Web组件嵌套List组件、List组件嵌套List组件等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/teiyYjQDTMixzgmVFmR_SQ/zh-cn_image_0000002361711474.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6D39D4277F7ABC6EADC4A840283DA7B71591B9E9BCE7931554AB1A8767F2B8D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/p-0IBLWyT0OhOxSgReSyZw/zh-cn_image_0000002829085197.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D2651ABB1AB3214AF763E08E4365C39B7DDE4335D2CB6C2C5F0FE02C7B181F5 "单击放大")
 
 * List组件与Scroll组件的嵌套滚动：[示例2（嵌套滚动实现方式一）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll#示例2嵌套滚动实现方式一)
 * Web组件与List组件嵌套：[Web组件嵌套滚动](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/web-nested-scrolling)
@@ -142,7 +142,7 @@ Button('scroll 200')
 
 当List组件内容大小小于组件自身时，默认不开启滚动效果，可以设置[edgeEffect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#edgeeffect11)(EdgeEffect.Spring, { alwaysEnabled: true })开启滚动效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/06ytWsTHT1KMpv5Iv2MMaQ/zh-cn_image_0000002395231413.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=95209A530302EDB8CC95E5E01716DB935A2AFAC142A5731E5A92AD82F62DB14F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/d-aZAEqsQUm7sl-tvphcew/zh-cn_image_0000002829205143.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE9C0DD56F436D17183BBAAA54ED7F11CB0A5CF6551EFB29992BE891E93CC6F3 "单击放大")
 
 **滚动过程中禁用滚动：**可以通过enabled(false)关闭滚动使能，但是如果是惯性滚动触发的，List仍然能依靠惯性滚动一段距离。如果想要实现禁用滚动及惯性滚动，可使用以下2种方式：
 
@@ -173,7 +173,7 @@ Button('scroll 200')
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/5QOfDK_6SvmIIyAxtLvNFw/zh-cn_image_0000002361871362.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC8E9B526B7162AFD88DC755A05CD8BDFEF915E1016FAA1A4D30ACA182D1C89C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Hk8Iz6PRQ3aOWAvfAF2Dnw/zh-cn_image_0000002800525332.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=739ADF3ACC36F07B5385D6B651D05AB61274E6976FA972C432EB08C59208F64E "单击放大")
 
 ## 列表排版
 
@@ -222,7 +222,7 @@ build() {
     .overlay(this.overlayBuilder())
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/mpzxkZC4SiKZddOtTIJJvA/zh-cn_image_0000002395391277.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CF463CD96F206B170AF32A908F8D212851E2872F5D97DF642CCC6EED0E187D6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/wq6YxdoNQ_akNzEoJsgY7g/zh-cn_image_0000002829085189.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=07E519346A3BA06DB4008A6763DDDFE608CF370CE16D7D9869823146F4052019 "单击放大")
 
 **折叠展开：** 列表项的折叠与展开用途广泛，常用于信息清单的展示、填写等应用场景。通过改变ListItem的状态，来控制每个列表项是否展开，并通过animation和animateTo来实现展开与折叠过程中的动效效果。具体请参见：**[折叠与展开](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-create-list#折叠与展开)**
 
@@ -328,7 +328,7 @@ Column() {
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/GSLD5ijTQ8y5oFPz3FqhWA/zh-cn_image_0000002361711486.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=44FF06F7AD8B334955A2D306EB698B4D4331CE88EBCB48DD9B8F25295050CA7B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/TCeX1vgVQcyd6TcCfSKKmw/zh-cn_image_0000002829085193.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=48A84F09746A305B7316D2B391020D7AE7AEBC943DA75CF4AE1AE2CD7D04CB8A "单击放大")
 
 **局部数据刷新：**通过直接修改单一ListItem的数据源即可实现。
 
@@ -381,7 +381,7 @@ List({ space: 3 }) {
 .maintainVisibleContentPosition(true)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/_BQ4gRcKRCyOZHhXAd-1xQ/zh-cn_image_0000002395231433.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=47BD12D82102E03DE81E808CA9AA3C2142BC82FBC36757CA3042FCB7D8164B77 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/n0FQNnhIQzSm-QugQv6giA/zh-cn_image_0000002800685284.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A868C08D368221DBF9C41D3EB942C5013C216218495095CB69BFFFB07CAF11C9 "单击放大")
 
 **方案二：**可以给List添加scroller控制器，将列表跳回至原先所在位置this.scroller.scrollToIndex，示例代码如下：
 
@@ -451,13 +451,13 @@ build() {
 * 支持下拉加载历史聊天记录
 * 实时新增并展示最新聊天内容
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/AuqQt04bRG2Dy0B_T6unsw/zh-cn_image_0000002361871382.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=E16419B20D35A8C2F7E135A47D2EDDD7FB802A4922BF99361206CFA2BA401570 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/rz9ckyBaSSiGoAATxZpYIQ/zh-cn_image_0000002829205145.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5322AB285A4AC7CB8D90B890497A2D0D19868AD1198FC26DDF0D44B6272CD7C "单击放大")
 
 **消息气泡**
 
 在ListItem中使用[Badge](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-badge)组件可实现给列表项添加标记功能。Badge是可以附加在单个组件上用于信息标记的容器组件。例如，在消息列表中，若希望在联系人头像右上角添加标记，可在实现消息列表项ListItem的联系人头像时，将头像Image组件作为Badge的子组件。在Badge组件中，count和position参数用于设置需要展示的消息数量和提示点显示位置，还可以通过style参数灵活设置标记的样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/Pv0zaluOSRaocdJSE5_cQA/zh-cn_image_0000002395391281.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=96AA40DE769EE15333C5D3E6A7A279A7DC21BE87B6409641081318832D018CC6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/KhWU6YDEQ6SOxSF9Pc-Nfg/zh-cn_image_0000002800525326.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C1877B4552C17F1BDC79F29B5B4EBB080054E0C224BA2C3D624838EA670CCE "单击放大")
 
 **实现方案**
 
@@ -486,7 +486,7 @@ if (item.isNewMessage) {
 
 **左滑删除/置顶**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ZzHvnVHeQymAZvVVZcZfOA/zh-cn_image_0000002361711502.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B26CD2372DEDF840974B62713B8C3783FA1287F62CC3FF41C2672EBEC7EDD53 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/keUa6kAfQX2Yfjzn3RNJYw/zh-cn_image_0000002800685276.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=64F902F00C74B3DEDEC99F308B82B03FDF80DA704D838F4F77F1CA832C3A4DD3 "单击放大")
 
 **实现方案**
 
@@ -541,7 +541,7 @@ itemEnd(item: Item, index: number) {
 
 **滚动后跳转到指定位置**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/GPBPE9zQQMKmJTIDXs-Qkg/zh-cn_image_0000002395231445.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=007753F1E3DFD750338BEAF062BA93D19C21245CDA9045A039D63494772B595D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/RaCLYSYBTbucRby4i62WLA/zh-cn_image_0000002829085201.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=73BCFA8FA467F8B5ECDBBF756E05FCB6938D967EC7A313FF9B20113A319BBDFE "单击放大")
 
 **实现方案**
 
@@ -574,7 +574,7 @@ if (this.isFlag) {
 
 **消息列表拖拽排序**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/WjxaOGgoRCGRstTay2e9UA/zh-cn_image_0000002361871390.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2C2E5208680BDC3B1F407812B52D3806D1AAC6C321C6CE113B76C102F37A3C7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/HHWn_5-GQfCrhXzLZO4aZg/zh-cn_image_0000002829085191.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13C4B570BB6E311D0CADDEC5F51C29448EB16D92485F8500BE13679301ADE58 "单击放大")
 
 **实现方案**
 
@@ -665,7 +665,7 @@ if (this.isFlag) {
 
 **初始化显示到底部**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/DPsDVuGKQfGmA7vYn7rWtQ/zh-cn_image_0000002395391293.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADE5375A1F9C80F656BAB58C903A9A55305F393A21CCA2824FA435B4D4D83DD6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/B1WUSDQSTeuiTaEjBnNx7Q/zh-cn_image_0000002829205139.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=041CDB66F007ACE0D4361B27F9E4B11A949A378BD19D0A1457E7AACD49ACFBCC "单击放大")
 
 **实现方案**
 
@@ -731,7 +731,7 @@ List({ space: 10, scroller: this.scroller, initialIndex: this.itemInfo.message.l
 
 **下拉加载更多聊天记录**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/qy_X_e6DRAa4yOIKli4GhA/zh-cn_image_0000002361711514.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E18FF9D509EB46034AC7A88E921302794EB3FB51B066B5E8B803EA55496A937 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/uYZgAEqNS2SNBeHfUU5leQ/zh-cn_image_0000002800685274.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=92427BC6C02597E1A7175DEC378FA712BD15A255772DE3B0A1ED04B91813F488 "单击放大")
 
 **实现方案**
 
@@ -813,7 +813,7 @@ Refresh({ refreshing: $$this.isRefreshing }) {
 
 **新增聊天记录**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/TW7HgD2YR4ezCTgoYRE1Bw/zh-cn_image_0000002395231449.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8E5321DF97EF75B5DA4391009241B6F6FD58A3C8F6CEC7E2F662732DA4E55FA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/qZPOw275Svejh732T-kcvw/zh-cn_image_0000002800685282.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=3139B67BE9D4EACFBF0B175056125A2C44E577376499834726F2F8397084AB33 "单击放大")
 
 **实现方案**
 

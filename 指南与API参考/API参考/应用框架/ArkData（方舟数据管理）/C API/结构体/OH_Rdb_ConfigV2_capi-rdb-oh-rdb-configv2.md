@@ -1,6 +1,6 @@
 # OH_Rdb_ConfigV2
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Rdb_ConfigV2 OH_Rdb_ConfigV2
@@ -8,7 +8,7 @@ typedef struct OH_Rdb_ConfigV2 OH_Rdb_ConfigV2
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 管理关系数据库配置，与[OH_Rdb_Config](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-rdb-oh-rdb-config)的区别是该结构体成员变量不对外暴露，使用一系列方法配置该结构体的属性，支持向量数据库。
 

@@ -1,6 +1,6 @@
 # @ohos.bluetooth.a2dp (蓝牙a2dp模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供基于增强音频分发协议（Advanced Audio Distribution Profile，[A2DP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#a2dp)）的蓝牙媒体音频能力，支持获取媒体播放状态和连接状态等方法。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { a2dp } from '@kit.ConnectivityKit';
@@ -17,7 +17,7 @@ import { a2dp } from '@kit.ConnectivityKit';
 
 ## BaseProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BaseProfile = baseProfile.BaseProfile
 
@@ -31,7 +31,7 @@ type BaseProfile = baseProfile.BaseProfile
 
 ## a2dp.createA2dpSrcProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createA2dpSrcProfile(): A2dpSourceProfile
 
@@ -68,7 +68,7 @@ try {
 
 ## a2dp.createA2dpSnkProfile
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 createA2dpSnkProfile(): A2dpSinkProfile
 
@@ -108,7 +108,7 @@ try {
 
 ## A2dpSourceProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该实例表示蓝牙媒体音频中的[A2DP Source](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#a2dp-source)角色。
 
@@ -118,7 +118,7 @@ try {
 
 ### getPlayingState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPlayingState(deviceId: string): PlayingState
 
@@ -170,7 +170,7 @@ try {
 
 ## A2dpSinkProfile
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 该实例表示蓝牙媒体音频中的[A2DP Sink](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#a2dp-sink)角色。
 
@@ -186,7 +186,7 @@ try {
 
 ## PlayingState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙媒体音频播放状态。
 
@@ -199,7 +199,7 @@ try {
 
 ## CodecInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 蓝牙媒体音频使用的编解码器。
 
@@ -216,7 +216,7 @@ try {
 
 ## CodecInfoList^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 蓝牙媒体音频编解码器支持的能力集合。不同编解码器支持的位深、声道模式、采样率、码率和帧长类型与音频接收器设备端能力有关。
 
@@ -233,7 +233,7 @@ try {
 
 ## CodecType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙媒体音频编解码器类型。
 
@@ -250,7 +250,7 @@ try {
 
 ## CodecChannelMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙媒体音频编解码器的声道模式，表示音频播放时独立的空间信号路径数量。声道模式影响声音的立体感和空间定位‌。
 
@@ -264,7 +264,7 @@ try {
 
 ## CodecBitsPerSample^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙媒体音频编解码器的位深，表示蓝牙音频信号在数字表示中使用的位数，单位为bit。位深决定每个采样点可以表示的动态范围和精度。
 
@@ -279,7 +279,7 @@ try {
 
 ## CodecSampleRate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙媒体音频编解码器的采样率，表示每秒对蓝牙音频采样的次数，单位为Hz。采样率的选择会影响音质和传输效率。
 
@@ -297,7 +297,7 @@ try {
 
 ## CodecBitRate^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 枚举，蓝牙媒体音频编解码器的码率，表示单位时间内音频数据的传输量，单位为kbps。码率影响音频音质和传输带宽。
 
@@ -319,7 +319,7 @@ try {
 
 ## CodecFrameLength^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 枚举，蓝牙媒体音频编解码器的帧长，表示一帧音频数据播放的时长，单位为ms。帧长影响音频传输的延迟和效率。
 

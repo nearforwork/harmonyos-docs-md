@@ -1,6 +1,6 @@
 # 通用方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## animate
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 animate( keyframes: Keyframes, options: Options)：void
 
@@ -185,11 +185,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/J6J8ot7rTeqCdmNooyXsqQ/zh-cn_image_0000002826634031.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=524440242F24C6E872028F81DB24C3F5F9CB5B72E06661B2920EE2740FC51BA2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/B-X-ovS6RcSZqHuGsmMH9A/zh-cn_image_0000002829709431.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=F45B41989BCDCFBFCF4E940C899ABB404F3B088C9A097E1B706D46DE511636E7)
 
 ## getBoundingClientRect
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 getBoundingClientRect(): <Rect>
 
@@ -216,7 +216,7 @@ console.info(`current element position is ${rect.left}, ${rect.top}`);
 
 ## createIntersectionObserver
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 createIntersectionObserver(param?: ObserverParam): Observer
 

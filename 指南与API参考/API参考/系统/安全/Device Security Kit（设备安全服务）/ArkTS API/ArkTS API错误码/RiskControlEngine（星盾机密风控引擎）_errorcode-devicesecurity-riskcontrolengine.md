@@ -1,6 +1,6 @@
 # RiskControlEngine（星盾机密风控引擎）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1010800004 校验capability失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Verify capability fail.
 
 ## 1010800005 调用次数超过并行阈值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -52,7 +52,7 @@ The number of calls exceeds the parallel threshold.
 
 ## 1010800006 API调用频率超过阈值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -72,7 +72,7 @@ The invoking frequency exceeds the threshold.
 
 ## 1010800007 操作超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -92,7 +92,7 @@ Operation timeout.
 
 ## 1010800009 导入风险因子数据失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -112,7 +112,7 @@ Failed to import risk factor data.
 
 ## 1010800010 风控评分计算失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

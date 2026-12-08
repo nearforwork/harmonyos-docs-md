@@ -1,6 +1,6 @@
 # OH_VideoInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_VideoInfo {...} OH_VideoInfo
@@ -8,7 +8,7 @@ typedef struct OH_VideoInfo {...} OH_VideoInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 视频信息。
 
@@ -22,11 +22,11 @@ typedef struct OH_VideoInfo {...} OH_VideoInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------|

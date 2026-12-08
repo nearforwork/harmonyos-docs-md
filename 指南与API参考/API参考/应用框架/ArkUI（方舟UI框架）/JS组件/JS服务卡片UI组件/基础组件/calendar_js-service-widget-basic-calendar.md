@@ -1,6 +1,6 @@
 # calendar
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 日历组件，用于呈现日历界面。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-service-widget-common-attributes)外，还支持如下属性：
 
@@ -94,7 +94,7 @@ calendardata示例：
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|必填|描述|
 |:---------------|:------|:--|:-|:------|
@@ -102,7 +102,7 @@ calendardata示例：
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|参数|描述|
 |:-------------|:-----------|:--------------|
@@ -128,7 +128,7 @@ calendardata示例：
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 当前数据仅为示例数据，实际使用时请补充完整的日期数据。
 
@@ -199,5 +199,5 @@ calendardata示例：
 
 **4*4卡片**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/BxJ11OuXQ_KbKBVtNCZMUQ/zh-cn_image_0000002826514357.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E07B7B21C500EAD3CC55D77A7B438176BF6CE26AADDE0C4F48D4A9A1D90259A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/1pn29SBnRp2zJJcoIYMtkg/zh-cn_image_0000002829749633.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=B52450AD6FCCB994718F0DF23E177EBDE9E5A7A9445638719BF8A4B0198184EE)
 

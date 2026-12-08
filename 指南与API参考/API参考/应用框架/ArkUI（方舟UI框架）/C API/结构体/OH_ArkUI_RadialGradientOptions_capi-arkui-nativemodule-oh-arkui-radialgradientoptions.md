@@ -1,6 +1,6 @@
 # OH_ArkUI_RadialGradientOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct OH_ArkUI_RadialGradientOptions OH_ArkUI_RadialGradientOptions
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_RadialGradientOptions OH_ArkUI_RadialGradientOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义径向渐变选项，适用于UI组件中实现径向渐变效果的场景，可帮助开发者丰富界面的视觉层次。
 

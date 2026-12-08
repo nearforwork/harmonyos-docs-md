@@ -2,7 +2,7 @@
 
 PDF Kit支持对指定页面添加、删除页眉页脚。页眉页脚信息包含文字、日期和页码等相关内容，并可设置字体大小、颜色和间距等相关样式，具体属性参考[HeaderFooterInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/pdf-arkts-pdfservice#headerfooterinfo)。如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/z2E0QPCKTLmwJNj7zpDemg/zh-cn_image_0000002826512861.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC09A4832A3709D59BE84136BA10F909E50DBE672485A3A90E9AB8EF8BB50443)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/kfFvaXoXQXO6ECXay0aXzA/zh-cn_image_0000002829748151.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=84C61D3C8E1FA8306D0019A0423ABDF0E5F6503C9551DC26ABB4048B8FCBED8F)
 
 ## 接口说明
 

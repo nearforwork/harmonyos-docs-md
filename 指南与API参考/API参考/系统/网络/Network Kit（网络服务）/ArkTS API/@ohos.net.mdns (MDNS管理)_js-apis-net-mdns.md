@@ -1,6 +1,6 @@
 # @ohos.net.mdns (MDNS管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 MDNS即多播DNS（Multicast DNS），提供局域网内的本地服务添加、移除、发现、解析等能力。
 > 说明
@@ -9,7 +9,7 @@ MDNS即多播DNS（Multicast DNS），提供局域网内的本地服务添加、
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { mdns } from '@kit.NetworkKit';
@@ -17,7 +17,7 @@ import { mdns } from '@kit.NetworkKit';
 
 ## mdns.addLocalService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addLocalService(context: Context, serviceInfo: LocalServiceInfo, callback: AsyncCallback<LocalServiceInfo>): void
 
@@ -81,7 +81,7 @@ mdns.addLocalService(context, localServiceInfo, (error:BusinessError, data:mdns.
 
 ## mdns.addLocalService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addLocalService(context: Context, serviceInfo: LocalServiceInfo): Promise<LocalServiceInfo>
 
@@ -149,7 +149,7 @@ mdns.addLocalService(context, localServiceInfo).then((data: mdns.LocalServiceInf
 
 ## mdns.removeLocalService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeLocalService(context: Context, serviceInfo: LocalServiceInfo, callback: AsyncCallback<LocalServiceInfo>): void
 
@@ -213,7 +213,7 @@ mdns.removeLocalService(context, localServiceInfo, (error: BusinessError, data: 
 
 ## mdns.removeLocalService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeLocalService(context: Context, serviceInfo: LocalServiceInfo): Promise<LocalServiceInfo>
 
@@ -280,7 +280,7 @@ mdns.removeLocalService(context, localServiceInfo).then((data: mdns.LocalService
 
 ## mdns.createDiscoveryService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createDiscoveryService(context: Context, serviceType: string): DiscoveryService
 
@@ -332,7 +332,7 @@ let discoveryService : Object = mdns.createDiscoveryService(context, serviceType
 
 ## mdns.resolveLocalService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resolveLocalService(context: Context, serviceInfo: LocalServiceInfo, callback: AsyncCallback<LocalServiceInfo>): void
 
@@ -396,7 +396,7 @@ mdns.resolveLocalService(context, localServiceInfo, (error: BusinessError, data:
 
 ## mdns.resolveLocalService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resolveLocalService(context: Context, serviceInfo: LocalServiceInfo): Promise<LocalServiceInfo>
 
@@ -464,13 +464,13 @@ mdns.resolveLocalService(context, localServiceInfo).then((data: mdns.LocalServic
 
 ## DiscoveryService
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定服务类型的发现服务对象。
 
 ### startSearchingMDNS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startSearchingMDNS(): void
 
@@ -501,7 +501,7 @@ discoveryService.startSearchingMDNS();
 
 ### stopSearchingMDNS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopSearchingMDNS(): void
 
@@ -532,7 +532,7 @@ discoveryService.stopSearchingMDNS();
 
 ### on('discoveryStart')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'discoveryStart', callback: Callback<DiscoveryEventInfo>): void
 
@@ -574,7 +574,7 @@ discoveryService.stopSearchingMDNS();
 
 ### off('discoveryStart')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'discoveryStart', callback?: Callback<DiscoveryEventInfo>): void
 
@@ -620,7 +620,7 @@ discoveryService.off('discoveryStart', (data: mdns.DiscoveryEventInfo) => {
 
 ### on('discoveryStop')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'discoveryStop', callback: Callback<DiscoveryEventInfo>): void
 
@@ -662,7 +662,7 @@ discoveryService.stopSearchingMDNS();
 
 ### off('discoveryStop')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'discoveryStop', callback?: Callback<DiscoveryEventInfo>): void
 
@@ -708,7 +708,7 @@ discoveryService.off('discoveryStop', (data: mdns.DiscoveryEventInfo) => {
 
 ### on('serviceFound')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'serviceFound', callback: Callback<LocalServiceInfo>): void
 
@@ -753,7 +753,7 @@ discoveryService.stopSearchingMDNS();
 
 ### off('serviceFound')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'serviceFound', callback?: Callback<LocalServiceInfo>): void
 
@@ -802,7 +802,7 @@ discoveryService.off('serviceFound', (data: mdns.LocalServiceInfo) => {
 
 ### on('serviceLost')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'serviceLost', callback: Callback<LocalServiceInfo>): void
 
@@ -844,7 +844,7 @@ discoveryService.stopSearchingMDNS();
 
 ### off('serviceLost')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'serviceLost', callback?: Callback<LocalServiceInfo>): void
 
@@ -890,7 +890,7 @@ discoveryService.off('serviceLost', (data: mdns.LocalServiceInfo) => {
 
 ## LocalServiceInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 MDNS服务信息。
 
@@ -908,7 +908,7 @@ MDNS服务信息。
 
 ## ServiceAttribute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 MDNS服务属性信息。
 
@@ -923,7 +923,7 @@ MDNS服务属性信息。
 
 ## DiscoveryEventInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 监听到的MDNS服务事件信息。
 
@@ -938,7 +938,7 @@ MDNS服务属性信息。
 
 ## MdnsError
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 MDNS错误信息。
 
@@ -954,7 +954,7 @@ MDNS错误信息。
 
 ## NetAddress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NetAddress = connection.NetAddress
 

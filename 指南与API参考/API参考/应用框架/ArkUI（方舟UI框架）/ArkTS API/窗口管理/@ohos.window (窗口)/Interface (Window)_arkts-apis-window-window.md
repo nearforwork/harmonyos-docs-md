@@ -1,6 +1,6 @@
 # Interface (Window)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前窗口实例，窗口管理器管理的基本单元。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { window } from '@kit.ArkUI';
@@ -23,7 +23,7 @@ import { window } from '@kit.ArkUI';
 
 ## showWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showWindow(callback: AsyncCallback<void>): void
 
@@ -104,7 +104,7 @@ export default class EntryAbility extends UIAbility {
 
 ## showWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showWindow(): Promise<void>
 
@@ -184,7 +184,7 @@ export default class EntryAbility extends UIAbility {
 
 ## showWindow^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 showWindow(options: ShowWindowOptions): Promise<void>
 
@@ -276,7 +276,7 @@ export default class EntryAbility extends UIAbility {
 
 ## destroyWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroyWindow(callback: AsyncCallback<void>): void
 
@@ -319,7 +319,7 @@ windowClass.destroyWindow((err) => {
 
 ## destroyWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroyWindow(): Promise<void>
 
@@ -360,7 +360,7 @@ promise.then(() => {
 
 ## moveWindowTo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveWindowTo(x: number, y: number, callback: AsyncCallback<void>): void
 
@@ -421,7 +421,7 @@ try {
 
 ## moveWindowTo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveWindowTo(x: number, y: number): Promise<void>
 
@@ -485,7 +485,7 @@ try {
 
 ## moveWindowToAsync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveWindowToAsync(x: number, y: number): Promise<void>
 
@@ -555,7 +555,7 @@ try {
 
 ## moveWindowToAsync^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveWindowToAsync(x: number, y: number, moveConfiguration?: MoveConfiguration): Promise<void>
 
@@ -630,7 +630,7 @@ try {
 
 ## moveWindowToGlobal^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveWindowToGlobal(x: number, y: number): Promise<void>
 
@@ -693,7 +693,7 @@ try {
 
 ## moveWindowToGlobal^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveWindowToGlobal(x: number, y: number, moveConfiguration?: MoveConfiguration): Promise<void>
 
@@ -761,7 +761,7 @@ try {
 
 ## moveWindowToGlobalDisplay^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 moveWindowToGlobalDisplay(x: number, y: number): Promise<void>
 
@@ -823,7 +823,7 @@ try {
 
 ## clientToGlobalDisplay^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 clientToGlobalDisplay(winX: number, winY: number): Position
 
@@ -871,7 +871,7 @@ try {
 
 ## globalDisplayToClient^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 globalDisplayToClient(globalDisplayX: number, globalDisplayY: number): Position
 
@@ -919,7 +919,7 @@ try {
 
 ## resize^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resize(width: number, height: number, callback: AsyncCallback<void>): void
 
@@ -984,7 +984,7 @@ try {
 
 ## resize^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resize(width: number, height: number): Promise<void>
 
@@ -1052,7 +1052,7 @@ try {
 
 ## resizeAsync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resizeAsync(width: number, height: number): Promise<void>
 
@@ -1124,7 +1124,7 @@ try {
 
 ## getWindowProperties^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowProperties(): WindowProperties
 
@@ -1161,7 +1161,7 @@ try {
 
 ## getWindowDensityInfo^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowDensityInfo(): WindowDensityInfo
 
@@ -1349,7 +1349,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getGlobalRect^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGlobalRect(): Rect
 
@@ -1391,7 +1391,7 @@ try {
 
 ## getWindowAvoidArea^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowAvoidArea(type: AvoidAreaType): AvoidArea
 
@@ -1449,7 +1449,7 @@ try {
 
 ## getWindowAvoidAreaIgnoringVisibility^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getWindowAvoidAreaIgnoringVisibility(type: AvoidAreaType): AvoidArea
 
@@ -1502,7 +1502,7 @@ try {
 
 ## setSystemAvoidAreaEnabled^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSystemAvoidAreaEnabled(enabled: boolean): Promise<void>
 
@@ -1588,7 +1588,7 @@ export default class EntryAbility extends UIAbility {
 
 ## isSystemAvoidAreaEnabled^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSystemAvoidAreaEnabled(): boolean
 
@@ -1741,7 +1741,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWindowLayoutFullScreen^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setWindowLayoutFullScreen(isLayoutFullScreen: boolean): Promise<void>
 
@@ -1823,7 +1823,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setImmersiveModeEnabledState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setImmersiveModeEnabledState(enabled: boolean): void
 
@@ -1872,7 +1872,7 @@ try {
 
 ## getImmersiveModeEnabledState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImmersiveModeEnabledState(): boolean
 
@@ -1914,7 +1914,7 @@ try {
 
 ## setFloatNavigationAvoidAreaEnabled
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setFloatNavigationAvoidAreaEnabled(enabled: boolean): Promise<void>
 
@@ -1966,7 +1966,7 @@ try {
 
 ## isFloatNavigationAvoidAreaEnabled
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isFloatNavigationAvoidAreaEnabled(): boolean
 
@@ -2007,7 +2007,7 @@ try {
 
 ## isImmersiveLayout^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isImmersiveLayout(): boolean
 
@@ -2165,7 +2165,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWindowSystemBarEnable^9+^
 
-> phone 12+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowSystemBarEnable(names: Array<'status' | 'navigation'>): Promise<void>
 
@@ -2244,7 +2244,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setSpecificSystemBarEnabled^11+^
 
-> phone 12+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSpecificSystemBarEnabled(name: SpecificSystemBar, enable: boolean, enableAnimation?: boolean): Promise<void>
 
@@ -2325,7 +2325,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWindowSystemBarProperties^9+^
 
-> phone 12+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowSystemBarProperties(systemBarProperties: SystemBarProperties): Promise<void>
 
@@ -2405,7 +2405,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getWindowSystemBarProperties^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowSystemBarProperties(): SystemBarProperties
 
@@ -2464,7 +2464,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setStatusBarColor^18+^
 
-> phone 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setStatusBarColor(color: ColorMetrics): Promise<void>
 
@@ -2537,7 +2537,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getStatusBarProperty^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStatusBarProperty(): StatusBarProperty
 
@@ -2596,7 +2596,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getWindowStateSnapshot^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getWindowStateSnapshot(): Promise<string>
 
@@ -2870,7 +2870,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getPreferredOrientation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreferredOrientation(): Orientation
 
@@ -2927,7 +2927,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getUIContext^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUIContext(): UIContext
 
@@ -2992,7 +2992,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setUIContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setUIContent(path: string, callback: AsyncCallback<void>): void
 
@@ -3041,7 +3041,7 @@ try {
 
 ## setUIContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setUIContent(path: string): Promise<void>
 
@@ -3093,7 +3093,7 @@ try {
 
 ## loadContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContent(path: string, storage: LocalStorage, callback: AsyncCallback<void>): void
 
@@ -3147,7 +3147,7 @@ windowClass.loadContent('pages/page2', storage, (err: BusinessError) => {
 
 ## loadContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContent(path: string, storage: LocalStorage): Promise<void>
 
@@ -3204,7 +3204,7 @@ promise.then(() => {
 
 ## loadContentByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContentByName(name: string, storage: LocalStorage, callback: AsyncCallback<void>): void
 
@@ -3299,7 +3299,7 @@ export struct Index {
 
 ## loadContentByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContentByName(name: string, callback: AsyncCallback<void>): void
 
@@ -3376,7 +3376,7 @@ export struct Index {
 
 ## loadContentByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContentByName(name: string, storage?: LocalStorage): Promise<void>
 
@@ -3460,7 +3460,7 @@ export struct Index {
 
 ## isWindowShowing^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWindowShowing(): boolean
 
@@ -3498,7 +3498,7 @@ try {
 
 ## on('windowSizeChange')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'windowSizeChange', callback: Callback<Size>): void
 
@@ -3541,7 +3541,7 @@ try {
 
 ## off('windowSizeChange')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'windowSizeChange', callback?: Callback<Size>): void
 
@@ -3587,7 +3587,7 @@ try {
 
 ## on('avoidAreaChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'avoidAreaChange', callback: Callback<AvoidAreaOptions>): void
 
@@ -3637,7 +3637,7 @@ try {
 
 ## off('avoidAreaChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'avoidAreaChange', callback?: Callback<AvoidAreaOptions>): void
 
@@ -3686,7 +3686,7 @@ try {
 
 ## on('keyboardHeightChange')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'keyboardHeightChange', callback: Callback<number>): void
 
@@ -3728,7 +3728,7 @@ try {
 
 ## off('keyboardHeightChange')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'keyboardHeightChange', callback?: Callback<number>): void
 
@@ -4165,7 +4165,7 @@ try {
 
 ## on('touchOutside')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'touchOutside', callback: Callback<void>): void
 
@@ -4205,7 +4205,7 @@ try {
 
 ## off('touchOutside')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'touchOutside', callback?: Callback<void>): void
 
@@ -4249,7 +4249,7 @@ try {
 
 ## on('screenshot')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'screenshot', callback: Callback<void>): void
 
@@ -4289,7 +4289,7 @@ try {
 
 ## off('screenshot')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'screenshot', callback?: Callback<void>): void
 
@@ -4333,7 +4333,7 @@ try {
 
 ## on('screenshotAppEvent')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'screenshotAppEvent', callback: Callback<ScreenshotEventType>): void
 
@@ -4373,7 +4373,7 @@ try {
 
 ## off('screenshotAppEvent')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'screenshotAppEvent', callback?: Callback<ScreenshotEventType>): void
 
@@ -4418,7 +4418,7 @@ try {
 
 ## on('dialogTargetTouch')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'dialogTargetTouch', callback: Callback<void>): void
 
@@ -4458,7 +4458,7 @@ try {
 
 ## off('dialogTargetTouch')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'dialogTargetTouch', callback?: Callback<void>): void
 
@@ -4502,7 +4502,7 @@ try {
 
 ## on('windowEvent')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'windowEvent', callback: Callback<WindowEventType>): void
 
@@ -4542,7 +4542,7 @@ try {
 
 ## off('windowEvent')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'windowEvent', callback?: Callback<WindowEventType>): void
 
@@ -4588,7 +4588,7 @@ try {
 
 ## on('displayIdChange')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'displayIdChange', callback: Callback<number>): void
 
@@ -4630,7 +4630,7 @@ try {
 
 ## off('displayIdChange')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'displayIdChange', callback?: Callback<number>): void
 
@@ -4678,7 +4678,7 @@ try {
 
 ## on('windowVisibilityChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'windowVisibilityChange', callback: Callback<boolean>): void
 
@@ -4726,7 +4726,7 @@ try {
 
 ## off('windowVisibilityChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'windowVisibilityChange', callback?: Callback<boolean>): void
 
@@ -4775,7 +4775,7 @@ try {
 
 ## on('occlusionStateChanged')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'occlusionStateChanged', callback: Callback<OcclusionState>): void
 
@@ -4821,7 +4821,7 @@ try {
 
 ## off('occlusionStateChanged')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'occlusionStateChanged', callback?: Callback<OcclusionState>): void
 
@@ -4867,7 +4867,7 @@ try {
 
 ## on('frameMetricsMeasured')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'frameMetricsMeasured', callback: Callback<FrameMetrics>): void
 
@@ -4909,7 +4909,7 @@ try {
 
 ## off('frameMetricsMeasured')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'frameMetricsMeasured', callback?: Callback<FrameMetrics>): void
 
@@ -4954,7 +4954,7 @@ try {
 
 ## on('systemDensityChange')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'systemDensityChange', callback: Callback<number>): void
 
@@ -5002,7 +5002,7 @@ try {
 
 ## off('systemDensityChange')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'systemDensityChange', callback?: Callback<number>): void
 
@@ -5052,7 +5052,7 @@ try {
 
 ## on('noInteractionDetected')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'noInteractionDetected', timeout: number, callback: Callback<void>): void
 
@@ -5096,7 +5096,7 @@ try {
 
 ## off('noInteractionDetected')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'noInteractionDetected', callback?: Callback<void>): void
 
@@ -5143,7 +5143,7 @@ try {
 
 ## on('windowStatusChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'windowStatusChange', callback: Callback<WindowStatusType>): void
 
@@ -5189,7 +5189,7 @@ try {
 
 ## off('windowStatusChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'windowStatusChange', callback?: Callback<WindowStatusType>): void
 
@@ -5234,7 +5234,7 @@ try {
 
 ## on('windowStatusDidChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'windowStatusDidChange', callback: Callback<WindowStatusType>): void
 
@@ -5273,7 +5273,7 @@ try {
 
 ## off('windowStatusDidChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'windowStatusDidChange', callback?: Callback<WindowStatusType>): void
 
@@ -5316,7 +5316,7 @@ try {
 
 ## setWindowGrayScale^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowGrayScale(grayScale: number): Promise<void>
 
@@ -5473,7 +5473,7 @@ windowClass.setUIContent('pages/WindowPage').then(() => {
 
 ## on('windowRectChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'windowRectChange', callback: Callback<RectChangeOptions>): void
 
@@ -5516,7 +5516,7 @@ try {
 
 ## off('windowRectChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'windowRectChange', callback?: Callback<RectChangeOptions>): void
 
@@ -5564,7 +5564,7 @@ try {
 
 ## on('rectChangeInGlobalDisplay')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'rectChangeInGlobalDisplay', callback: Callback<RectChangeOptions>): void
 
@@ -5606,7 +5606,7 @@ try {
 
 ## off('rectChangeInGlobalDisplay')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'rectChangeInGlobalDisplay', callback?: Callback<RectChangeOptions>): void
 
@@ -5889,7 +5889,7 @@ export default class EntryAbility extends UIAbility {
 
 ## on('windowHighlightChange')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'windowHighlightChange', callback: Callback<boolean>): void
 
@@ -5932,7 +5932,7 @@ try {
 
 ## off('windowHighlightChange')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'windowHighlightChange', callback?: Callback<boolean>): void
 
@@ -5981,7 +5981,7 @@ try {
 
 ## onWindowFocusStateChange
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 onWindowFocusStateChange(callback: Callback<WindowFocusState>): void
 
@@ -6025,7 +6025,7 @@ try {
 
 ## offWindowFocusStateChange
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 offWindowFocusStateChange(callback?: Callback<WindowFocusState>): void
 
@@ -6242,7 +6242,7 @@ try {
 
 ## on('uiExtensionSecureLimitChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(eventType: 'uiExtensionSecureLimitChange', callback: Callback<boolean>): void
 
@@ -6284,7 +6284,7 @@ try {
 
 ## off('uiExtensionSecureLimitChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(eventType: 'uiExtensionSecureLimitChange', callback?: Callback<boolean>): void
 
@@ -6332,7 +6332,7 @@ try {
 
 ## isWindowSupportWideGamut^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWindowSupportWideGamut(callback: AsyncCallback<boolean>): void
 
@@ -6374,7 +6374,7 @@ windowClass.isWindowSupportWideGamut((err: BusinessError, data) => {
 
 ## isWindowSupportWideGamut^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWindowSupportWideGamut(): Promise<boolean>
 
@@ -6414,7 +6414,7 @@ promise.then((data) => {
 
 ## setWindowColorSpace^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowColorSpace(colorSpace:ColorSpace, callback: AsyncCallback<void>): void
 
@@ -6462,7 +6462,7 @@ try {
 
 ## setWindowColorSpace^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowColorSpace(colorSpace:ColorSpace): Promise<void>
 
@@ -6513,7 +6513,7 @@ try {
 
 ## getWindowColorSpace^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowColorSpace(): ColorSpace
 
@@ -6553,7 +6553,7 @@ try {
 
 ## setWindowBackgroundColor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowBackgroundColor(color: string | ColorMetrics): void
 
@@ -6690,7 +6690,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWindowBrightness^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 setWindowBrightness(brightness: number, callback: AsyncCallback<void>): void
 
@@ -6779,7 +6779,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWindowBrightness^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 setWindowBrightness(brightness: number): Promise<void>
 
@@ -6871,7 +6871,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWindowFocusable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowFocusable(isFocusable: boolean, callback: AsyncCallback<void>): void
 
@@ -6923,7 +6923,7 @@ try {
 
 ## setWindowFocusable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowFocusable(isFocusable: boolean): Promise<void>
 
@@ -6978,7 +6978,7 @@ try {
 
 ## setWindowKeepScreenOn^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowKeepScreenOn(isKeepScreenOn: boolean, callback: AsyncCallback<void>): void
 
@@ -7030,7 +7030,7 @@ try {
 
 ## setWindowKeepScreenOn^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowKeepScreenOn(isKeepScreenOn: boolean): Promise<void>
 
@@ -7085,7 +7085,7 @@ try {
 
 ## setWindowPrivacyMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowPrivacyMode(isPrivacyMode: boolean, callback: AsyncCallback<void>): void
 
@@ -7142,7 +7142,7 @@ try {
 
 ## setWindowPrivacyMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowPrivacyMode(isPrivacyMode: boolean): Promise<void>
 
@@ -7202,7 +7202,7 @@ try {
 
 ## setWindowTouchable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowTouchable(isTouchable: boolean, callback: AsyncCallback<void>): void
 
@@ -7254,7 +7254,7 @@ try {
 
 ## setWindowTouchable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowTouchable(isTouchable: boolean): Promise<void>
 
@@ -7309,7 +7309,7 @@ try {
 
 ## snapshot^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 snapshot(callback: AsyncCallback<image.PixelMap>): void
 
@@ -7353,7 +7353,7 @@ windowClass.snapshot((err: BusinessError, pixelMap: image.PixelMap) => {
 
 ## snapshot^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 snapshot(): Promise<image.PixelMap>
 
@@ -7395,7 +7395,7 @@ promise.then((pixelMap: image.PixelMap) => {
 
 ## snapshotSync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 snapshotSync(): image.PixelMap
 
@@ -7439,7 +7439,7 @@ try {
 
 ## snapshotIgnorePrivacy^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 snapshotIgnorePrivacy(): Promise<image.PixelMap>
 
@@ -7697,7 +7697,7 @@ export default class EntryAbility extends UIAbility {
 
 ## resetAspectRatio^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resetAspectRatio(): Promise<void>
 
@@ -7757,7 +7757,7 @@ export default class EntryAbility extends UIAbility {
 
 ## resetAspectRatio^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resetAspectRatio(callback: AsyncCallback<void>): void
 
@@ -7819,7 +7819,7 @@ export default class EntryAbility extends UIAbility {
 
 ## minimize^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minimize(callback: AsyncCallback<void>): void
 
@@ -7872,7 +7872,7 @@ windowClass.minimize((err: BusinessError) => {
 
 ## minimize^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minimize(): Promise<void>
 
@@ -8139,7 +8139,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setResizeByDragEnabled^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setResizeByDragEnabled(enable: boolean, callback: AsyncCallback<void>): void
 
@@ -8190,7 +8190,7 @@ try {
 
 ## setResizeByDragEnabled^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setResizeByDragEnabled(enable: boolean): Promise<void>
 
@@ -8446,7 +8446,7 @@ export default class EntryAbility extends UIAbility {
 
 ## restoreMainWindow^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 restoreMainWindow(wantParameters?: Record<string, Object>): Promise<void>
 
@@ -8588,7 +8588,7 @@ struct FloatWindowInfo {
 
 ## getWindowLimits^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowLimits(): WindowLimits
 
@@ -8626,7 +8626,7 @@ try {
 
 ## getWindowLimitsVP^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getWindowLimitsVP(): WindowLimits
 
@@ -8664,7 +8664,7 @@ try {
 
 ## setWindowLimits^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowLimits(windowLimits: WindowLimits): Promise<WindowLimits>
 
@@ -8809,7 +8809,7 @@ try {
 
 ## setWindowMask^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowMask(windowMask: Array<Array<number>>): Promise<void>
 
@@ -8877,7 +8877,7 @@ try {
 
 ## setWindowMaskWithAlpha
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setWindowMaskWithAlpha(windowMask: Uint8Array, maskWidth: number, maskHeight: number): Promise<void>
 
@@ -8945,7 +8945,7 @@ try {
 
 ## clearWindowMask^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 clearWindowMask(): Promise<void>
 
@@ -9004,7 +9004,7 @@ try {
 
 ## setTouchableAreas
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setTouchableAreas(rects: Array<Rect>): Promise<void>
 
@@ -9070,7 +9070,7 @@ try {
 
 ## keepKeyboardOnFocus^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keepKeyboardOnFocus(keepKeyboardFlag: boolean): void
 
@@ -9330,7 +9330,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setSubWindowModal^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSubWindowModal(isModal: boolean): Promise<void>
 
@@ -9406,7 +9406,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setSubWindowModal^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSubWindowModal(isModal: boolean, modalityType: ModalityType): Promise<void>
 
@@ -9695,7 +9695,7 @@ windowClass.setUIContent('pages/WindowPage').then(() => {
 
 ## getTitleButtonRect^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTitleButtonRect(): TitleButtonRect
 
@@ -9753,7 +9753,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getWindowStatus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowStatus(): WindowStatusType
 
@@ -9866,7 +9866,7 @@ export default class EntryAbility extends UIAbility {
 
 ## isFocused^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFocused(): boolean
 
@@ -10042,7 +10042,7 @@ try {
 
 ## getParentWindow^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getParentWindow(): Window
 
@@ -10259,7 +10259,7 @@ struct Index {
 
 ## raiseToAppTop^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 raiseToAppTop(): Promise<void>
 
@@ -10320,7 +10320,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setRaiseByClickEnabled^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRaiseByClickEnabled(enable: boolean): Promise<void>
 
@@ -10394,7 +10394,7 @@ export default class EntryAbility extends UIAbility {
 
 ## enableLandscapeMultiWindow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableLandscapeMultiWindow(): Promise<void>
 
@@ -10454,7 +10454,7 @@ export default class EntryAbility extends UIAbility {
 
 ## disableLandscapeMultiWindow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableLandscapeMultiWindow(): Promise<void>
 
@@ -10514,7 +10514,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setDialogBackGestureEnabled^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDialogBackGestureEnabled(enabled: boolean): Promise<void>
 
@@ -10615,7 +10615,7 @@ struct Index {
 
 ## enableDrag^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 enableDrag(enable: boolean): Promise<void>
 
@@ -10667,7 +10667,7 @@ try {
 
 ## startMoving^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 20+ | wearable 20+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 startMoving(): Promise<void>
 
@@ -10907,7 +10907,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setGestureBackEnabled^13+^
 
-> phone 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setGestureBackEnabled(enabled: boolean): Promise<void>
 
@@ -10987,7 +10987,7 @@ export default class EntryAbility extends UIAbility {
 
 ## isGestureBackEnabled^13+^
 
-> phone 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isGestureBackEnabled(): boolean
 
@@ -11050,7 +11050,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setSeparationTouchEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setSeparationTouchEnabled(enabled: boolean): Promise<void>
 
@@ -11113,7 +11113,7 @@ try {
 
 ## isSeparationTouchEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isSeparationTouchEnabled():boolean
 
@@ -11155,7 +11155,7 @@ try {
 
 ## setReceiveDragEventEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setReceiveDragEventEnabled(enabled: boolean): Promise<void>
 
@@ -11212,7 +11212,7 @@ try {
 
 ## isReceiveDragEventEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isReceiveDragEventEnabled():boolean
 
@@ -11409,7 +11409,7 @@ try {
 
 ## setExclusivelyHighlighted^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExclusivelyHighlighted(exclusivelyHighlighted: boolean): Promise<void>
 
@@ -11466,7 +11466,7 @@ try {
 
 ## isWindowHighlighted^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWindowHighlighted(): boolean
 
@@ -11574,7 +11574,7 @@ try {
 
 ## setFollowParentWindowLayoutEnabled^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFollowParentWindowLayoutEnabled(enabled: boolean): Promise<void>
 
@@ -12040,7 +12040,7 @@ export default class EntryAbility extends UIAbility {
 
 ## isInFreeWindowMode^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 isInFreeWindowMode(): boolean
 
@@ -12075,7 +12075,7 @@ console.info(`isInFreeWindowMode: ${isInFreeWindowMode}`);
 
 ## on('freeWindowModeChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'freeWindowModeChange', callback: Callback<boolean>): void
 
@@ -12116,7 +12116,7 @@ try {
 
 ## off('freeWindowModeChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'freeWindowModeChange', callback?: Callback<boolean>): void
 
@@ -12163,7 +12163,7 @@ try {
 
 ## isInWindowPostureMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isInWindowPostureMode(mode: WindowPostureMode): boolean
 
@@ -12211,7 +12211,7 @@ try {
 
 ## onWindowPostureModeChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onWindowPostureModeChange(mode: WindowPostureMode, callback: Callback<boolean>): void
 
@@ -12255,7 +12255,7 @@ try {
 
 ## offWindowPostureModeChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offWindowPostureModeChange(mode: WindowPostureMode, callback?: Callback<boolean>): void
 
@@ -12316,7 +12316,7 @@ convertOrientationAndRotation(from: RotationInfoType, to: RotationInfoType, valu
 >
 > 示意图和表格展示了直板机窗口方向、屏幕方向和屏幕角度的关系。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/8ucOfP_fTRa-Nz8r96R_zw/zh-cn_image_0000002826513303.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=643DBB1C77DF9B3DA1177B116B73A50A22D20D510B99E69D2937EC36EC4FE1DC)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/VsPVRBFwRtaRCqW25chw4A/zh-cn_image_0000002829748589.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D7A2E17E2AA4A91A42AD99F0AC0E2D4CD1F7CE943B68B954B8688E7359B35F2)
 
 |value|WINDOW_ORIENTATION （窗口方向）|DISPLAY_ORIENTATION （屏幕方向）|DISPLAY_ROTATION （屏幕角度）|
 |:----|:------------------------|:-------------------------|:----------------------|
@@ -12370,7 +12370,7 @@ try {
 
 ## setWindowSystemBarProperties^(deprecated)^
 
-> phone 12+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowSystemBarProperties(systemBarProperties: SystemBarProperties, callback: AsyncCallback<void>): void
 
@@ -12449,7 +12449,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWindowSystemBarEnable^(deprecated)^
 
-> phone 12+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowSystemBarEnable(names: Array<'status' | 'navigation'>, callback: AsyncCallback<void>): void
 
@@ -12524,7 +12524,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setWindowLayoutFullScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowLayoutFullScreen(isLayoutFullScreen: boolean, callback: AsyncCallback<void>): void
 
@@ -12606,7 +12606,7 @@ export default class EntryAbility extends UIAbility {
 
 ## show^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 show(callback: AsyncCallback<void>): void
 
@@ -12641,7 +12641,7 @@ windowClass.show((err: BusinessError) => {
 
 ## show^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 show(): Promise<void>
 
@@ -12674,7 +12674,7 @@ promise.then(() => {
 
 ## destroy^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(callback: AsyncCallback<void>): void
 
@@ -12709,7 +12709,7 @@ windowClass.destroy((err: BusinessError) => {
 
 ## destroy^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(): Promise<void>
 
@@ -12742,7 +12742,7 @@ promise.then(() => {
 
 ## moveTo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveTo(x: number, y: number, callback: AsyncCallback<void>): void
 
@@ -12781,7 +12781,7 @@ windowClass.moveTo(300, 300, (err: BusinessError) => {
 
 ## moveTo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveTo(x: number, y: number): Promise<void>
 
@@ -12823,7 +12823,7 @@ promise.then(() => {
 
 ## resetSize^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resetSize(width: number, height: number, callback: AsyncCallback<void>): void
 
@@ -12874,7 +12874,7 @@ windowClass.resetSize(500, 1000, (err: BusinessError) => {
 
 ## resetSize^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resetSize(width: number, height: number): Promise<void>
 
@@ -12928,7 +12928,7 @@ promise.then(() => {
 
 ## getProperties^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProperties(callback: AsyncCallback<WindowProperties>): void
 
@@ -12963,7 +12963,7 @@ windowClass.getProperties((err: BusinessError, data) => {
 
 ## getProperties^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProperties(): Promise<WindowProperties>
 
@@ -12996,7 +12996,7 @@ promise.then((data) => {
 
 ## getAvoidArea^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAvoidArea(type: AvoidAreaType, callback: AsyncCallback<AvoidArea>): void
 
@@ -13039,7 +13039,7 @@ windowClass.getAvoidArea(type, (err: BusinessError, data) => {
 
 ## getAvoidArea^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAvoidArea(type: AvoidAreaType): Promise<AvoidArea>
 
@@ -13085,7 +13085,7 @@ promise.then((data) => {
 
 ## setFullScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setFullScreen(isFullScreen: boolean, callback: AsyncCallback<void>): void
 
@@ -13143,7 +13143,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setFullScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setFullScreen(isFullScreen: boolean): Promise<void>
 
@@ -13204,7 +13204,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setLayoutFullScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setLayoutFullScreen(isLayoutFullScreen: boolean, callback: AsyncCallback<void>): void
 
@@ -13262,7 +13262,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setLayoutFullScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setLayoutFullScreen(isLayoutFullScreen: boolean): Promise<void>
 
@@ -13382,7 +13382,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setSystemBarEnable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSystemBarEnable(names: Array<'status' | 'navigation'>): Promise<void>
 
@@ -13444,7 +13444,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setSystemBarProperties^(deprecated)^
 
-> phone 12+ | tablet 12+ | tv 19+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setSystemBarProperties(systemBarProperties: SystemBarProperties, callback: AsyncCallback<void>): void
 
@@ -13506,7 +13506,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setSystemBarProperties^(deprecated)^
 
-> phone 12+ | tablet 12+ | tv 19+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setSystemBarProperties(systemBarProperties: SystemBarProperties): Promise<void>
 
@@ -13571,7 +13571,7 @@ export default class EntryAbility extends UIAbility {
 
 ## loadContent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContent(path: string, callback: AsyncCallback<void>): void
 
@@ -13611,7 +13611,7 @@ windowClass.loadContent('pages/page2/page3', (err: BusinessError) => {
 
 ## loadContent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContent(path: string): Promise<void>
 
@@ -13654,7 +13654,7 @@ promise.then(() => {
 
 ## isShowing^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isShowing(callback: AsyncCallback<boolean>): void
 
@@ -13689,7 +13689,7 @@ windowClass.isShowing((err: BusinessError, data) => {
 
 ## isShowing^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isShowing(): Promise<boolean>
 
@@ -13722,7 +13722,7 @@ promise.then((data) => {
 
 ## on('systemAvoidAreaChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'systemAvoidAreaChange', callback: Callback<AvoidArea>): void
 
@@ -13751,7 +13751,7 @@ windowClass.on('systemAvoidAreaChange', (data) => {
 
 ## off('systemAvoidAreaChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'systemAvoidAreaChange', callback?: Callback<AvoidArea>): void
 
@@ -13784,7 +13784,7 @@ windowClass.off('systemAvoidAreaChange');
 
 ## isSupportWideGamut^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSupportWideGamut(callback: AsyncCallback<boolean>): void
 
@@ -13819,7 +13819,7 @@ windowClass.isSupportWideGamut((err: BusinessError, data) => {
 
 ## isSupportWideGamut^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSupportWideGamut(): Promise<boolean>
 
@@ -13852,7 +13852,7 @@ promise.then((data) => {
 
 ## setColorSpace^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorSpace(colorSpace:ColorSpace, callback: AsyncCallback<void>): void
 
@@ -13888,7 +13888,7 @@ windowClass.setColorSpace(window.ColorSpace.WIDE_GAMUT, (err: BusinessError) => 
 
 ## setColorSpace^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorSpace(colorSpace:ColorSpace): Promise<void>
 
@@ -13927,7 +13927,7 @@ promise.then(() => {
 
 ## getColorSpace^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorSpace(callback: AsyncCallback<ColorSpace>): void
 
@@ -13962,7 +13962,7 @@ windowClass.getColorSpace((err: BusinessError, data) => {
 
 ## getColorSpace^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorSpace(): Promise<ColorSpace>
 
@@ -13995,7 +13995,7 @@ promise.then((data) => {
 
 ## setBackgroundColor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBackgroundColor(color: string, callback: AsyncCallback<void>): void
 
@@ -14032,7 +14032,7 @@ windowClass.setBackgroundColor(color, (err: BusinessError) => {
 
 ## setBackgroundColor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBackgroundColor(color: string): Promise<void>
 
@@ -14072,7 +14072,7 @@ promise.then(() => {
 
 ## setBrightness^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 setBrightness(brightness: number, callback: AsyncCallback<void>): void
 
@@ -14111,7 +14111,7 @@ windowClass.setBrightness(brightness, (err: BusinessError) => {
 
 ## setBrightness^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 setBrightness(brightness: number): Promise<void>
 
@@ -14153,7 +14153,7 @@ promise.then(() => {
 
 ## setDimBehind^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDimBehind(dimBehindValue: number, callback: AsyncCallback<void>): void
 
@@ -14189,7 +14189,7 @@ windowClass.setDimBehind(0.5, (err: BusinessError) => {
 
 ## setDimBehind^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDimBehind(dimBehindValue: number): Promise<void>
 
@@ -14228,7 +14228,7 @@ promise.then(() => {
 
 ## setFocusable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFocusable(isFocusable: boolean, callback: AsyncCallback<void>): void
 
@@ -14265,7 +14265,7 @@ windowClass.setFocusable(isFocusable, (err: BusinessError) => {
 
 ## setFocusable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFocusable(isFocusable: boolean): Promise<void>
 
@@ -14305,7 +14305,7 @@ promise.then(() => {
 
 ## setKeepScreenOn^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setKeepScreenOn(isKeepScreenOn: boolean, callback: AsyncCallback<void>): void
 
@@ -14342,7 +14342,7 @@ windowClass.setKeepScreenOn(isKeepScreenOn, (err: BusinessError) => {
 
 ## setKeepScreenOn^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setKeepScreenOn(isKeepScreenOn: boolean): Promise<void>
 
@@ -14382,7 +14382,7 @@ promise.then(() => {
 
 ## setOutsideTouchable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOutsideTouchable(touchable: boolean, callback: AsyncCallback<void>): void
 
@@ -14420,7 +14420,7 @@ windowClass.setOutsideTouchable(true, (err: BusinessError) => {
 
 ## setOutsideTouchable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOutsideTouchable(touchable: boolean): Promise<void>
 
@@ -14461,7 +14461,7 @@ promise.then(() => {
 
 ## setPrivacyMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPrivacyMode(isPrivacyMode: boolean, callback: AsyncCallback<void>): void
 
@@ -14498,7 +14498,7 @@ windowClass.setPrivacyMode(isPrivacyMode, (err: BusinessError) => {
 
 ## setPrivacyMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPrivacyMode(isPrivacyMode: boolean): Promise<void>
 
@@ -14538,7 +14538,7 @@ promise.then(() => {
 
 ## setTouchable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTouchable(isTouchable: boolean, callback: AsyncCallback<void>): void
 
@@ -14575,7 +14575,7 @@ windowClass.setTouchable(isTouchable, (err: BusinessError) => {
 
 ## setTouchable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTouchable(isTouchable: boolean): Promise<void>
 

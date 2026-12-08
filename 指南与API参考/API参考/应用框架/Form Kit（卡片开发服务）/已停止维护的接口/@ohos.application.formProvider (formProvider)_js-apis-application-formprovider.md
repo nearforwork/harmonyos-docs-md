@@ -1,6 +1,6 @@
 # @ohos.application.formProvider (formProvider)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FormProvider模块提供了卡片提供方相关接口的能力，开发者在开发卡片时，可通过该模块提供接口实现刷新卡片，设置卡片刷新时间，获取卡片信息，请求发布卡片等。
 > 说明
@@ -11,7 +11,7 @@ FormProvider模块提供了卡片提供方相关接口的能力，开发者在�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { formProvider } from '@kit.FormKit';
@@ -19,7 +19,7 @@ import { formProvider } from '@kit.FormKit';
 
 ## formProvider.setFormNextRefreshTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFormNextRefreshTime(formId: string, minute: number, callback: AsyncCallback<void>): void
 
@@ -51,7 +51,7 @@ formProvider.setFormNextRefreshTime(formId, 5, (error: BusinessError) => {
 
 ## formProvider.setFormNextRefreshTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFormNextRefreshTime(formId: string, minute: number): Promise<void>
 
@@ -88,7 +88,7 @@ formProvider.setFormNextRefreshTime(formId, 5).then(() => {
 
 ## formProvider.updateForm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateForm(formId: string, formBindingData: formBindingData.FormBindingData, callback: AsyncCallback<void>): void
 
@@ -126,7 +126,7 @@ formProvider.updateForm(formId, obj, (error: BusinessError) => {
 
 ## formProvider.updateForm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateForm(formId: string, formBindingData: formBindingData.FormBindingData): Promise<void>
 

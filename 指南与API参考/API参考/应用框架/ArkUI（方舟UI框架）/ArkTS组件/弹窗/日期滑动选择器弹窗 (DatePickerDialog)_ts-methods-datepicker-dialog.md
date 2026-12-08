@@ -1,6 +1,6 @@
 # 日期滑动选择器弹窗 (DatePickerDialog)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 根据指定的日期范围创建日期滑动选择器并展示在弹窗上。该组件适用于需要用户快速选择日期的应用场景，如日程安排、活动安排、生日设置等。使用该组件可以简化开发流程，提供统一的日期选择用户体验，并支持多种自定义选项以满足不同需求。
 > 说明
@@ -15,11 +15,11 @@
 
 ## DatePickerDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ### show^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static show(options?: DatePickerDialogOptions)
 
@@ -44,7 +44,7 @@ static show(options?: DatePickerDialogOptions)
 
 ## DatePickerDialogOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 日期选择器弹窗选项。
 
@@ -92,7 +92,7 @@ static show(options?: DatePickerDialogOptions)
 
 ## LunarSwitchStyle^14+^对象说明
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 定义了DatePickerDialog组件中农历切换开关的样式。
 
@@ -112,14 +112,14 @@ static show(options?: DatePickerDialogOptions)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 > 说明
 >
 > 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)中的[showDatePickerDialog](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#showdatepickerdialog)来明确UI的执行上下文。
 
 ### 示例1（设置显示时间）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过showTime、useMilitaryTime、dateTimeOptions设置显示时间。
 
@@ -172,11 +172,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/5Pdg6CnFQuKIqdB_-wv2Ag/zh-cn_image_0000002798153944.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=6637D3458C6E84758CE18B4CEAD090D914AC5FCF620443A74A12D424A2693229)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/T5C1N4T0S0KhEEqLxl13JA/zh-cn_image_0000002801309372.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B128E5AC37C913E439FDAAAFF6D76FC9A1F69C4954E42B1BFFC09F871CBCD8B3)
 
 ### 示例2（自定义样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置disappearTextStyle、textStyle、selectedTextStyle、acceptButtonStyle、cancelButtonStyle实现了自定义文本以及按钮样式。
 
@@ -253,14 +253,14 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/43IyryRKRn--PXSxl40W0g/zh-cn_image_0000002797994012.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CAE5180CA6C996218051F97198A0CCF6C936842A4653C7A6E1D4FDEC025AE62)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/keXjkEbMQA6LwmBsOfv_lQ/zh-cn_image_0000002801149428.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A57DB20B7BD87E1552815AA08AB05380FCFD5DEE288F1ED11BF2A314F5384557)
 > 说明
 >
 > 如需完全自定义实现日期滑动选择器弹窗，可以通过先使用[自定义弹窗 (CustomDialog)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-custom-dialog-box)，然后使用[DatePicker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-datepicker)组件来实现。
 
 ### 示例3（悬停态弹窗）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例展示了在折叠屏悬停态下设置弹窗布局区域的效果。
 
@@ -316,11 +316,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/uND6pjgqQASUzCZcITC9TA/zh-cn_image_0000002826633881.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F8BD9D3D4977773C97E27386025D24DB6EF36CA49BC7ADEC9D72D6A2F5F3CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/IxIXonU1TS6m_zlIFoT3ow/zh-cn_image_0000002829709281.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=7609958C2A5A2891E6341E88384DA60BEF8CBFE38F450796907A30CE80C8B792)
 
 ### 示例4（设置弹窗位置）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过alignment、offset设置弹窗的位置。
 
@@ -354,11 +354,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/KB-RozHfQVuKpBbFjXH82g/zh-cn_image_0000002826513945.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=315C63F2070EDC97D6BFB5E8D0E33EB3EE1A3074D8BB214501014B1937611A1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/VbUlaGvrQwyOBBRies-PHA/zh-cn_image_0000002829749227.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC704040154EC19E1DECB89685B63BDFBFFD14141E67674F55165CA339503ED0)
 
 ### 示例5（设置遮蔽区）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过maskRect设置遮蔽区。
 
@@ -396,11 +396,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/YW-FCXZrTvaXrEA2_6Uw3A/zh-cn_image_0000002798153946.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0810915CBE964E0DEF9097A27F173CC32A1C0DA6B7DC76FF8BEBFDB4CE927E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/56deockFSlGPXJM6rDI3lw/zh-cn_image_0000002801309374.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B5C3510C182DD07E21B94CC0BA4985E8DF991A95272AAA00DAA43D91405A00F)
 
 ### 示例6（设置弹窗背板）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过backgroundColor、backgroundBlurStyle、shadow设置弹窗背板。
 
@@ -435,11 +435,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/cxuBk1wHRrSEbCXcN46iHA/zh-cn_image_0000002797994014.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=C081DAAC8EA5482CC0EEC73C832BB66C90314AFBDF36A10FF1D3D78FB1B5F633)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/IfYN76pfQamn6BR9bGi7RQ/zh-cn_image_0000002801149430.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7ABD7EDA7C9528A12B0649804B35392681A68DD3BABE9B3DCBACAC4EC2BFCBD)
 
 ### 示例7（设置公历农历）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过lunar、lunarSwitch设置弹窗显示公历或农历。
 
@@ -488,11 +488,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/JFiBtboeSWCd35NTLjKuRg/zh-cn_image_0000002826633883.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=19ECB4E2666EBEF4B67D01FC11DE6A1F0610FE85ABEE879B0A3BD04BDF889DE6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/LTdrO7XVQp6jKYyOjpq1eg/zh-cn_image_0000002829709283.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=12BD315A9CDA76DB8291FE03710E17387CE7C738D99577C0EF3D3DD5CE1DC3FF)
 
 ### 示例8（设置显示月、日列）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置mode参数实现显示月、日两列。
 
@@ -525,11 +525,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/x-IqL6MmSv6CRh9f1DE1xA/zh-cn_image_0000002826513947.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=135A16ECA128554DDC9006F8F4B98C4BE6D2CD71AC681FF9F32332E69E1BE878)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/sypK22lrRR-KWrX62DZU4g/zh-cn_image_0000002829749229.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB80C240F669AB596579494E730257B7953FE852518F19A32FA2FC752F76F8BF)
 
 ### 示例9（设置循环滚动）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 20开始，可以通过配置canLoop参数设置是否循环滚动。
 
@@ -571,11 +571,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/4Ecgl2grTVqtfiQz-MxCYg/zh-cn_image_0000002798153948.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=653CD016E52ECFAC83125B7926F5B8FE2F6930B74432DC2CF0F99F076EACC25C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/TsDmGgtzSEmpBe_cFNHSNA/zh-cn_image_0000002801309376.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=362C91C4F70F3E00D940DADAD429E1AB7980C911F43240B9C1423802D29C34B1)
 
 ### 示例10（自定义背景模糊效果参数）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 19开始，可以通过配置[backgroundBlurStyleOptions](#datepickerdialogoptions对象说明)，实现自定义背景模糊效果。
 
@@ -613,11 +613,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/EMmnQdowSO2AhiLRUxxq3g/zh-cn_image_0000002797994016.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA35BF6C696E95B7D20E33B5D95CD24BE2625BEEBBA3B17864B344CA4CD056D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Uw0nnhZoRo27AAUwn6TTUQ/zh-cn_image_0000002801149432.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DD3747A39AD69FCF6A9EB5594BE3315CEDDC621BD84AE6FF6CDBC6C920283EE)
 
 ### 示例11（自定义背景效果参数）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 19开始，该示例通过配置[backgroundEffect](#datepickerdialogoptions对象说明)，实现自定义背景效果。
 
@@ -656,11 +656,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/VKSRli9wRNCcsY7J-Os4Jw/zh-cn_image_0000002826633885.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=F51F7FB3959EDD1089F165C2AF0427060E363B0682C92BA67B21D120FB1AA495)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/nV_Pr9vpRwuBdzox-un0BQ/zh-cn_image_0000002829709285.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E772562159F600D519896A2A8E16855CD5286D74672A0FAA1F58406A9A438C8)
 
 ### 示例12（设置沉浸光感）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置[systemMaterial](#datepickerdialogoptions对象说明)，实现沉浸光感效果。
 
@@ -696,5 +696,5 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/TscnSz-RROWBRYwW8ocOFQ/zh-cn_image_0000002826513949.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F19D29AAC9240816E9DEF941DC254E88602432D0E1A66EEE2B26C66C1967BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/pIUIyprdQ5mJW4ydUNFL0g/zh-cn_image_0000002829749231.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D79A76B5D2FC83C2AE5BE897CB0B541D6852742823C95F91A40FB0C520C13C13)
 

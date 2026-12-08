@@ -1,6 +1,6 @@
 # Class (UserAgentMetadata)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 UserAgentMetadata是ArkWeb框架中用于配置User-Agent Client Hints（UA客户端提示）完整元数据的类。User-Agent Client Hints是一种现代化的HTTP请求标头机制，通过一组Sec-CH-UA系列标头向服务器报告客户端信息，替代传统User-Agent字符串实现更安全、更细粒度的浏览器身份标识。通过UserAgentMetadata，应用可以自定义Web组件向服务器报告的所有客户端信息字段。
 > 说明
@@ -13,7 +13,7 @@ UserAgentMetadata是ArkWeb框架中用于配置User-Agent Client Hints（UA客�
 
 ## setBrandVersionList
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setBrandVersionList(brandVersionList: Array<UserAgentBrandVersion>): void
 
@@ -35,7 +35,7 @@ setBrandVersionList(brandVersionList: Array<UserAgentBrandVersion>): void
 
 ## getBrandVersionList
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getBrandVersionList(): Array<UserAgentBrandVersion>
 
@@ -62,7 +62,7 @@ getBrandVersionList(): Array<UserAgentBrandVersion>
 
 ## setArchitecture
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setArchitecture(arch: string): void
 
@@ -84,7 +84,7 @@ setArchitecture(arch: string): void
 
 ## getArchitecture
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getArchitecture(): string
 
@@ -111,7 +111,7 @@ getArchitecture(): string
 
 ## setBitness
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setBitness(bitness: string): void
 
@@ -133,7 +133,7 @@ setBitness(bitness: string): void
 
 ## getBitness
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getBitness(): string
 
@@ -160,7 +160,7 @@ getBitness(): string
 
 ## setFormFactors
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setFormFactors(formFactors: Array<UserAgentFormFactor>): void
 
@@ -182,7 +182,7 @@ setFormFactors(formFactors: Array<UserAgentFormFactor>): void
 
 ## getFormFactors
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getFormFactors(): Array<UserAgentFormFactor>
 
@@ -209,7 +209,7 @@ getFormFactors(): Array<UserAgentFormFactor>
 
 ## setFullVersion
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setFullVersion(fullVersion: string): void
 
@@ -231,7 +231,7 @@ setFullVersion(fullVersion: string): void
 
 ## getFullVersion
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getFullVersion(): string
 
@@ -258,7 +258,7 @@ getFullVersion(): string
 
 ## setMobile
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setMobile(isMobile: boolean): void
 
@@ -280,7 +280,7 @@ setMobile(isMobile: boolean): void
 
 ## getMobile
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getMobile(): boolean
 
@@ -307,7 +307,7 @@ getMobile(): boolean
 
 ## setModel
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setModel(model: string): void
 
@@ -329,7 +329,7 @@ setModel(model: string): void
 
 ## getModel
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getModel(): string
 
@@ -356,7 +356,7 @@ getModel(): string
 
 ## setPlatform
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setPlatform(platform: string): void
 
@@ -378,7 +378,7 @@ setPlatform(platform: string): void
 
 ## getPlatform
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getPlatform(): string
 
@@ -405,7 +405,7 @@ getPlatform(): string
 
 ## setPlatformVersion
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setPlatformVersion(platformVersion: string): void
 
@@ -427,7 +427,7 @@ setPlatformVersion(platformVersion: string): void
 
 ## getPlatformVersion
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getPlatformVersion(): string
 
@@ -454,7 +454,7 @@ getPlatformVersion(): string
 
 ## setWow64
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setWow64(isWow64: boolean): void
 
@@ -476,7 +476,7 @@ setWow64(isWow64: boolean): void
 
 ## getWow64
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getWow64(): boolean
 

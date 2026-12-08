@@ -1,6 +1,6 @@
 # Class (XMPMetadata)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 XMP（Extensible Metadata Platform）元数据。
 
@@ -8,7 +8,7 @@ XMP（Extensible Metadata Platform）元数据。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -16,7 +16,7 @@ import { image } from '@kit.ImageKit';
 
 ## XMP路径语法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 XMP路径用于定位元数据中的具体标签。路径由以下语法构件组合而成：
 
@@ -30,7 +30,7 @@ XMP路径用于定位元数据中的具体标签。路径由以下语法构件�
 
 ## registerXMPNamespace
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 registerXMPNamespace(xmpNamespace: XMPNamespace): Promise<void>
 
@@ -83,7 +83,7 @@ async function RegisterNamespacePrefix() {
 
 ## setValue
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setValue(path: string, type: XMPTagType, value?: string): Promise<void>
 
@@ -138,7 +138,7 @@ async function SetValue() {
 
 ## getTag
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getTag(path: string): Promise<XMPTag | null>
 
@@ -191,7 +191,7 @@ async function GetTag() {
 
 ## removeTag
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 removeTag(path: string): Promise<void>
 
@@ -245,7 +245,7 @@ async function RemoveTag() {
 
 ## enumerateTags
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enumerateTags(callback: (path: string, tag: XMPTag) => boolean, rootPath?: string, options?: XMPEnumerateOptions): void
 
@@ -303,7 +303,7 @@ async function EnumerateTags(imageSourceObj: image.ImageSource) {
 
 ## getTags
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getTags(rootPath?: string, options?: XMPEnumerateOptions): Promise<Record<string, XMPTag>>
 
@@ -364,7 +364,7 @@ async function GetTags(imageSourceObj: image.ImageSource) {
 
 ## getBlob
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getBlob(): Promise<ArrayBuffer>
 
@@ -417,7 +417,7 @@ async function GetBlob(imageSourceObj: image.ImageSource) {
 
 ## setBlob
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setBlob(buffer: ArrayBuffer): Promise<void>
 

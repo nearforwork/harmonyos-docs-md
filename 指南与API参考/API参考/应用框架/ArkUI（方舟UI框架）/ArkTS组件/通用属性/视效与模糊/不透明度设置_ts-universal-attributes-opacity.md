@@ -1,6 +1,6 @@
 # 不透明度设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的不透明度。
 > 说明
@@ -9,7 +9,7 @@
 
 ## opacity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 opacity(value: number | Resource): T
 
@@ -35,7 +35,7 @@ opacity(value: number | Resource): T
 
 ## opacity^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 opacity(opacity: Optional<number | Resource>): T
 
@@ -63,7 +63,7 @@ opacity(opacity: Optional<number | Resource>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要显示通过[opacity](#opacity)设置组件的不透明度。
 
@@ -91,5 +91,5 @@ struct OpacityExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/abeRftBaQ4uJWzEnMQJSNw/zh-cn_image_0000002798153356.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF27DD65A675CA33EA0D427A970A08C8D2F454ACA1089DD6C546E9F95DD85944)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/F0Gkx4HlSBuzMB12VeY6Mw/zh-cn_image_0000002801308786.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=551D8264E06B9428F7094A8589E9A3DA904B1F202973164ECB8E77DEFE89D481)
 

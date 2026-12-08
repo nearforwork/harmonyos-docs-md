@@ -1,6 +1,6 @@
 # OH_TrafficFilter_IPAddress
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_IPAddress {...} OH_TrafficFilter_IPAddress
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_IPAddress {...} OH_TrafficFilter_IPAddress
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 二进制形式的IP地址，支持IPv4和IPv6。
 
@@ -20,11 +20,11 @@ typedef struct OH_TrafficFilter_IPAddress {...} OH_TrafficFilter_IPAddress
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

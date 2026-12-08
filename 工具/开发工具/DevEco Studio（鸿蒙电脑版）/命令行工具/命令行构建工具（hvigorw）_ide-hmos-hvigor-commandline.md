@@ -52,7 +52,7 @@ hvigorw [taskNames...] <options>
 |-p debuggable=true/false|该配置会覆盖构建模式中对应的buildOption中的debuggable配置。 关于debuggable的合并优先级，请参考[合并编译选项规则](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-compilation-options-customizing-guide#section1727865610255)。|
 |-p product={ProductName}|指定product进行编译，编译product下配置的module target。 缺省时：默认为default。|
 |-p module={ModuleName}@{TargetName}|指定模块及target进行编译，可指定多个相同类型的模块进行编译，以逗号隔开；TargetName不指定时默认为default。 限制：此参数需要与--mode module参数搭配使用。 缺省时：执行AssembleHap任务会编译工程下所有模块，默认指定target为default。|
-|-p parameterFile=param.json/json5|设置oh-package.json5文件的参数配置文件，其中"param"可自行修改为对应配置文件名称。详细使用请参考[parameterFile](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-oh-package-json5#section122411462820)。|
+|-p parameterFile=param.json5|设置oh-package.json5文件的参数配置文件，其中param可自行修改为对应配置文件名称。详细使用请参考[parameterFile](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-oh-package-json5#section122411462820)。|
 |-p buildVersion=1|设置构建版本号为1，详细使用请参考[app.json5的buildVersion](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file#配置文件标签)。|
 
 ### 日志

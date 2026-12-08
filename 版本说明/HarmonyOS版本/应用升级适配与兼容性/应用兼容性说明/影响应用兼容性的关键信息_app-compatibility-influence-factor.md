@@ -50,7 +50,7 @@
 
   关于本机的进入方式如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/LEMmunkiTTiH-RZ172KOEQ/zh-cn_image_0000002379286636.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=389D8A36D6CF37261118E3D11558F130C4833762D5A51E711EE29ECDBCF56829 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/efvAySuUQvCkMwAvyv9Xtg/zh-cn_image_0000002412806157.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D533641E2864F59AB5CFB30BCB721703292EF6ABCAD0FA2A873438C8F957E3B "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/kGpsYy79SK6OKt1FiNba2Q/zh-cn_image_0000002379126760.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE4ACC33572B7EC364B135CA06AEBEBEA9A6241FA43A6439C9603527E1794F00 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/yREtpBpqT_2o1KndqlUWFA/zh-cn_image_0000002379286636.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=59AB87D7A651B2197BA509A68048CFAE9C72524224DB3BB74E806AA11F3C9369 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/mtHfoH4ySkmBVx40AJxEqA/zh-cn_image_0000002412806157.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=C39CF5D88809471A2736F88833E799767917445627B438B9AC20CC1959200044 "点击放大")![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/d9t2b-bRTmqp67rYXvyL1g/zh-cn_image_0000002379126760.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=6550B5F14D2CC7E18B521196DEEDDCECBE253F1DC1894AF1CAAF8B5B04ECB669 "点击放大")
 
   注意：上述界面的API版本的取值是从deviceInfo的distributionOSApiName和sdkApiVersion属性组合而成。
 * **【方式二】** 可通过以下hdc命令来查询设备ROM的API版本号。
@@ -92,7 +92,7 @@
 
 当用户设备的API版本低于应用包中的minAPIVersion时，该应用仍可在该设备的应用市场推荐页被展示，或通过搜索被查看到。但当用户点击安装此应用时，会提示此应用"无法安装"并给出所需要的系统版本要求（如下图所示）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YOZRwYr0Svq_7rOt-VuC0w/zh-cn_image_0000002515801291.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=000BD2D5A942B28904A326F289DC6B6A5650099B7AFEA917CD4FEFDF707B00B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/eTLX7TpFSr69FSIM4CyuzA/zh-cn_image_0000002515801291.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=2401EB38CED3EA7E651FA2740FE1B99E77299DE276FF6B96E387E88B2C42C850)
 
 ### 对API的行为变更进行API版本隔离
 

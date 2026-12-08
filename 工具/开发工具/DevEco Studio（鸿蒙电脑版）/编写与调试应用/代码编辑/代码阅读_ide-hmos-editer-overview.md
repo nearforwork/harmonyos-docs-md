@@ -6,7 +6,7 @@
 
 支持对代码的关键字、运算符、字符串、类、标识符、注释等进行高亮显示。通过切换主题，代码高亮的颜色也会随之变化。开发者可以在**文件** **> 设置** **>** **应用程序 > 外观** 中切换**主题** ，当前支持**深色模式** 和**浅色模式**两种，选择主题之后，代码会有不同的高亮显示效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/0UcKr-y4S7KkRgNZLul9Aw/zh-cn_image_0000002791841212.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=D758E64BBF297CC049DCB9CA900AC95A52C1A366269B9C9568C90336E557D8D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/w0zEx-GdT0KYnTh7TFaFtA/zh-cn_image_0000002827031233.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=8991B5041A24BFCB0C62E5CE8E848D1CA6DDDD5C02C9F014826D9EDBAD5A1DCB)
 
 ## 代码跳转
 
@@ -16,25 +16,25 @@
 
 在编辑器中，可以按住**Ctrl** 键，鼠标单击代码中引用的类、方法、参数、变量等名称，会自动跳转到定义位置；也可以在名称处点击鼠标右键，在弹框中选择**转到** > **转到定义** （或单击快捷键**Ctrl+B**），跳转到定义位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/VNXoxzf3RhihbQ4Wc5X0zQ/zh-cn_image_0000002820721147.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=0975CF2D29BBACD553C2F673624EA0EE1850CF9F0F92392FC1587B162F3C2DF3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/5b08fq0cR_CLIm8PIpd0DQ/zh-cn_image_0000002827191187.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=97DBCC96A4EB9E732C83EC0BF06D46AF5E1BF5B0ED563503D3C648D728BBCA0C "单击放大")
 
 ### 跳转到实现位置
 
 在编辑器中，选中引用的类、方法、参数、变量等名称后单击鼠标右键，在弹窗中选择**转到 > 转到实现** （或使用快捷键**Ctrl+Alt+B**）跳转到实现位置 。若变量名有多个实现，在弹窗中可选择想要查看的实现位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/5Z1Kis7fRKmvzUpfivuXcg/zh-cn_image_0000002791841208.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32FE53531115480529F71954C37BB67186747A32FAEB202649893C14FBA59C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/6yb7SCMWRaCmPgQOjshacQ/zh-cn_image_0000002798591340.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E221931EB2CA5274F3F37F8FFB1E20217EDBEA5FE80BD572A446D56649E864D)
 
 ### 跳转到引用位置
 
 在编辑器中，选中引用的类、方法、参数、变量等名称后单击鼠标右键，在弹框中选择**转到 >转到引用** （或使用快捷键**Ctrl+Shift+B**），可以跳转到变量被引用位置。若有多处引用，在弹窗中可选择想要查看的引用位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/7m12sbjVR6WnoO6GlxoGJA/zh-cn_image_0000002820681143.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=D87C9B08E9B78261B42F2752A6784A014D0B64DA49430E91AAF815E2EC4289B9 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/FhCEQP-PRQC74fpOB8sZ4g/zh-cn_image_0000002798591326.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=66199BD7C1EBE77AF602466C31F0B3D06D22F23342B72ACE08A95E0161306A2C "单击放大")
 
 ## 跨语言跳转
 
 支持在声明或引用了Native接口的文件中（如d.ts）跨语言跳转至其对应的C++函数，从而提升混合语言开发的开发效率。开发者可以选中接口名称单击右键，在弹出的菜单中选择**转到 >转到实现** （或使用快捷键**Ctrl+Alt+B**）实现跨语言跳转。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/P1u9d_bWRD6r6qKRavY2DQ/zh-cn_image_0000002820681149.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D139CC2AB733229C5FA62F4CB026C6BB84BDC3A43A36FE2CF5FD4E4C2690B31 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/LRcf4Pw7RTO1nR6BRta7SA/zh-cn_image_0000002798591336.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=7224C935E3564374ECDF71BC876B3CAF092F38CA32D067EC567CFC4734E4AA48 "单击放大")
 
 ## 代码格式化
 
@@ -42,19 +42,19 @@
 
 若想要快速对整个文件的代码进行格式化，可以点击鼠标右键，在弹框中选择**格式化文档** （或使用快捷键**Ctrl+Shift+L** ） ；若想要对选定范围的代码进行格式化，可以选中代码并点击鼠标右键，在弹窗中选择**格式化选中内容**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/EoFmB_FfQ9yg8R8qwcHozw/zh-cn_image_0000002820681141.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=85B16F7397E7A01D2A4852020A719130B79A5898AFD8DCB517BFBF539EA3E68E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/nERTXhbvQGSt3FCCZasWvQ/zh-cn_image_0000002798591332.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=43DC21B83163CEA92AB13ACDFAD6412A8CA545C51E6ECD7BC20DC60C2D342BA8 "单击放大")
 
 ## 代码折叠
 
 单击编辑器左侧边栏的折叠和展开按钮对代码块进行快速折叠和展开操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/7jgFjZYTRPqcFTRo60fjhQ/zh-cn_image_0000002820721149.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F1B4AD3E3B06ED2318C5C5766C1DCC3CD9B155C18B58A7F419764BB5AB6DDC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/LpP1LkvESsuWp94JRCzATA/zh-cn_image_0000002827031221.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E26AD33FE82DC301F04390DC4D1EC3D6185A547E39723F5FBAD6FAD307F704 "单击放大")
 
 ## 代码快速注释
 
 支持对选择的代码块进行快速注释，使用快捷键**Ctrl+/** 进行快速注释，对于已注释的代码块，再次使用快捷键**Ctrl+/**取消注释。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/RbPdQHF_S3eTZuz7fa46cg/zh-cn_image_0000002791841214.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4451AEA4A833D442A44AD21820E494C7253ABA3E08D9F5D38BD19D1CCAF1E43 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/HH_kWVXUS-emGpnUaHRGVw/zh-cn_image_0000002798751258.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B36C82D49761481CCD4DE075EE296A7CC8E389AD0CE50AA59C80D2D4B235AE2 "单击放大")
 
 ## 代码查找
 
@@ -63,7 +63,7 @@
 支持开发者在当前文件中快速查找目标代码，操作步骤如下：
 
 1. 打开目标文件，使用快捷键**Ctrl+F**打开查找界面。
-2. 输入需要查找的代码字符串，支持通过大小写匹配、全字符匹配或正则匹配缩小搜索范围。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/V2QhpdjiQC6dYrY-ObsPRQ/zh-cn_image_0000002820681151.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAC918ED7A779E3A5840FECA3B39A1541F8B8F3CB4B2706A8E2C532DE335815E)
+2. 输入需要查找的代码字符串，支持通过大小写匹配、全字符匹配或正则匹配缩小搜索范围。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/8PNervj2Rgmz3ABKmKoZ9w/zh-cn_image_0000002798591346.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=50B50085F3E7460C0B496B85BC66801AA4646DCAE86C49F9C4B77E8B5AAF53EF)
 
 > 说明
 >
@@ -73,26 +73,26 @@
 
 支持在整个项目中查找特定的文本或代码片段，操作步骤如下：
 
-1. 在左侧菜单栏中点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/KBVT3yxXSaO6GgvzyKXwJg/zh-cn_image_0000002792001178.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=551EAD8AF2861CFE1589915F67E80DC93197F4AD706F92C165911E68F4BA36AE "点击放大")打开查找界面，在搜索框中输入查找内容后，编辑器会在项目中匹配并显示所有搜索结果，点击查找界面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/pJD3tmJcS_qDG06oofGwjA/zh-cn_image_0000002820721155.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=04C1E20B88556FCF7CE4A02B14564D8AED6CD772F5AF973F3395AC0EDA2F183A "点击放大")收起搜索结果。
+1. 在左侧菜单栏中点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/n6-ba5vAR0C-ae24UAJyQw/zh-cn_image_0000002798591330.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6988697DE46B6D2C68C2A0CED9BDC7B284CF4690F07E5A9E0F93BAFF0D9F170 "单击放大")打开查找界面，在搜索框中输入查找内容后，编辑器会在项目中匹配并显示所有搜索结果，点击查找界面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/Mo3ZFZjyQ56cmmnldU93LQ/zh-cn_image_0000002798751264.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=445079E9B82547C13AA997548D10AEEB9461B5DD75A7F17AA58AE86F010D8398 "单击放大")收起搜索结果。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/T_TVuTHvSEiyEU2DE3I72w/zh-cn_image_0000002791841206.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE4F5122418EB27F3C77475A02E6E5FE891F31738479DE05E60EC56C76F5D2D)
-2. 支持通过文件类型和搜索范围过滤搜索结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/OK8h-OFMTFWV9dNY0mYvuw/zh-cn_image_0000002792001184.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F56702BF23FBF16FABA2C612EB9D5BD018BA522632D1492F0729BCD53BA5657)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/tl2xjRfUQe-RQwxaCRRRtA/zh-cn_image_0000002798591334.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBE73F0D5F772B0A7897C9E718635E4589B55D2454C7B71CC9D1BDF2EB45DCE4)
+2. 支持通过文件类型和搜索范围过滤搜索结果。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/qves22eGQeqZ_2R96c1MyQ/zh-cn_image_0000002827031225.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=934461B6B16EDAA830287BD053C6A3C6280C69FF090ECD637E558D91B6B6A0E5)
 
-3. 点击搜索框右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/_H36rtG9TwKo4ReYMg3S5w/zh-cn_image_0000002820681147.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC0AB154539780BF2F15EC1D58EB869A6411164855E50EDB4D07BC3239E75F60)支持替换操作，选择**替换全部** 替换所有匹配内容。
+3. 点击搜索框右侧![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/mWracC_IQ_O9v39Nnsymvw/zh-cn_image_0000002827031219.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3D8CCDD0E919D48AA2370F7E6EA57612FD6A81915FD900C4D99E9DDD05DC37F)支持替换操作，选择**替换全部** 替换所有匹配内容。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/LdPCVTL_S1iO0efKZ6Mmww/zh-cn_image_0000002792001182.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E3C81241E8BD01E4CA459EBA83C9B03BF8BADFB8173BC67D73E813ADFD73C3D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/zr-_ygseR6e9YQJ1pkN5Zg/zh-cn_image_0000002798591328.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EF3761DF231D5AD222B855A2E8A7949998B0AF0056B9BC7FD0325625BEEC83F)
 
 ### 全局查找
 
 支持文件名、符号、命令及文本的全局查找。通过连续点击**两次** **Shift**快捷键，打开代码查找界面，在搜索框中输入需要查找内容，下方窗口实时展示搜索结果。单击查找的结果可以快速打开所在文件的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/LvwFsSAqRu6lBgAzxOtUHw/zh-cn_image_0000002820721145.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=62903E9D5F75EFC17785A1E1F7A43C23C2F843C6DA455CF416FBF6D444E9DDB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/7ZXy3zXrRcSb7Ct4r-PY3w/zh-cn_image_0000002827031239.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA488C6DD86BF7E7641EFD13B4DC7152DE7AA82CA341ADA29890391752EA1AF2)
 
 ## 函数注释生成
 
 DevEco Studio支持在函数定义处，快速生成对应的注释。在函数定义的代码块前，输入**"** **/**** **"+回车键**，快速生成注释信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/bhE3RTcISQi_W5WTplIxmA/zh-cn_image_0000002792001180.gif?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=22B732824AEEBE564918C901775D9608028C496FA6033BD281B136E4CDAED943)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/J93WaB5FS9qj53h4eaVx3A/zh-cn_image_0000002827191181.gif?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=352FB9A263B0453F7EAE4D1DFB0059C18FEF7FEF686E436E0A7445385DE7DB75)
 
 ## 文件引用查找
 
@@ -100,11 +100,11 @@ DevEco Studio提供对文件或文件夹的查找引用，可以帮助开发者�
 
 选中文件或文件夹，单击鼠标右键选择**查找用法**。在左侧搜索窗口查看文件被引用的位置，点击引用位置自动跳转到对应文件中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/z0S7dZxxQpWcYAlUMzPLjA/zh-cn_image_0000002820681145.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E001DD63128C2EA61D65801BA6F7345BEAD295BF13A91B2D32DEBB3E8D492CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/SKh0ptQfSyCZeN_u9Nz6EA/zh-cn_image_0000002827031223.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=15DC2F420416052098356765541AEF1E9C18FF8310B1A428E9FBF8964ECC4EFF)
 
 ## 字体设置
 
 编辑器支持开发者设置字体，选择**文件** **> 设置** (或使用快捷键Ctrl+Alt+S打开)，在设置界面点击**编辑器 > 字体**，设置字体大小、字体样式和制表符大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/ZTyluZyRQ4mrnsMbZm0whg/zh-cn_image_0000002791841210.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2F1FC446AB1107A0CD3DDEC2DCB9B8E396D6912269FC038BA6536B3DB3412D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Wcw-jsfrTbCdCcQVl1K-Xw/zh-cn_image_0000002827031217.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3B61AF75D35780D817A683CD5B6667F476B6520341DD5D2C08C37ED138E06D6)
 

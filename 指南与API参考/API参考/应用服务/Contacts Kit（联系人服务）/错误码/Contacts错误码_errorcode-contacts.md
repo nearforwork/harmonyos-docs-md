@@ -1,6 +1,6 @@
 # Contacts错误码
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 16700001 系统内部错误
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ General error.
 
 ## 16700002 参数检查失败
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -52,7 +52,7 @@ Invalid parameter value.
 
 ## 16700003 禁止后台调用
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -72,7 +72,7 @@ Background usage is prohibited.
 
 ## 16700004 联系人数量超过限制
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -92,7 +92,7 @@ The number of contacts exceeds the limit.
 
 ## 16700101 查询数据库失败
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -112,7 +112,7 @@ Failed to get value from contacts data.
 
 ## 16700102 增删改数据库失败
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -132,7 +132,7 @@ Failed to set value to contacts data.
 
 ## 16700103 用户取消
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -152,11 +152,11 @@ User cancel.
 
 ## Contacts调用失败返回401
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 内部关联联系人ID无效
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -176,7 +176,7 @@ Internal error. Invalid contact id. Failed to generate contact profile.
 
 ### 保存联系人头像失败
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -196,7 +196,7 @@ Internal error. Failed to save contact portrait.
 
 ### 数据库查询插入结果集为空指针
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -216,7 +216,7 @@ Internal error. The query resultSet is nullptr.
 
 ### 数据库查询插入结果集存在但无数据
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -236,7 +236,7 @@ Internal error. The query resultSet is empty.
 
 ### 内部关联联系人rawId无效
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -256,7 +256,7 @@ Internal error. Invalid contact rawId.
 
 ### 打开联系人头像文件失败
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 

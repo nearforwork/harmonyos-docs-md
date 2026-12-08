@@ -1,6 +1,6 @@
 # Interface (Transaction)
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供以事务方式管理数据库的方法。事务对象是通过[createTransaction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-data-relationalstore-rdbstore#createtransaction14)接口创建的，不同事务对象之间的操作是隔离的，不同类型事务的区别见[TransactionType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-data-relationalstore-e#transactiontype14) 。
 
@@ -59,7 +59,7 @@ export default class EntryAbility extends UIAbility {
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { relationalStore } from '@kit.ArkData';
@@ -67,7 +67,7 @@ import { relationalStore } from '@kit.ArkData';
 
 ## commit^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 commit(): Promise<void>
 
@@ -120,7 +120,7 @@ if (store != undefined) {
 
 ## rollback^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rollback(): Promise<void>
 
@@ -173,7 +173,7 @@ if (store != undefined) {
 
 ## insert^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(table: string, values: ValuesBucket, conflict?: ConflictResolution): Promise<number>
 
@@ -256,7 +256,7 @@ if (store != undefined) {
 
 ## insertSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertSync(table: string, values: ValuesBucket | sendableRelationalStore.ValuesBucket, conflict?: ConflictResolution): number
 
@@ -346,7 +346,7 @@ if (store != undefined) {
 
 ## batchInsert^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsert(table: string, values: Array<ValuesBucket>): Promise<number>
 
@@ -443,7 +443,7 @@ if (store != undefined) {
 
 ## batchInsertSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsertSync(table: string, values: Array<ValuesBucket>): number
 
@@ -540,7 +540,7 @@ if (store != undefined) {
 
 ## batchInsertWithConflictResolution^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsertWithConflictResolution(table: string, values: Array<ValuesBucket>, conflict: ConflictResolution): Promise<number>
 
@@ -650,7 +650,7 @@ if (store != undefined) {
 
 ## batchInsertWithConflictResolutionSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsertWithConflictResolutionSync(table: string, values: Array<ValuesBucket>, conflict: ConflictResolution): number
 
@@ -759,7 +759,7 @@ if (store != undefined) {
 
 ## batchInsertWithReturning^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 batchInsertWithReturning(table: string, values: Array<ValuesBucket>, config: ReturningConfig, conflict?: ConflictResolution): Promise<Result>
 
@@ -842,7 +842,7 @@ async function transBatchInsertWithReturningExample(trans: relationalStore.Trans
 
 ## batchInsertWithReturningSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 batchInsertWithReturningSync(table: string, values: Array<ValuesBucket>, config: ReturningConfig, conflict?: ConflictResolution): Result
 
@@ -925,7 +925,7 @@ function transBatchInsertWithReturningSyncExample(trans: relationalStore.Transac
 
 ## update^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(values: ValuesBucket, predicates: RdbPredicates, conflict?: ConflictResolution): Promise<number>
 
@@ -1010,7 +1010,7 @@ if (store != undefined) {
 
 ## updateSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSync(values: ValuesBucket, predicates: RdbPredicates, conflict?: ConflictResolution): number
 
@@ -1095,7 +1095,7 @@ if (store != undefined) {
 
 ## updateWithReturning^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 updateWithReturning(values: ValuesBucket, predicates: RdbPredicates, config: ReturningConfig, conflict?: ConflictResolution): Promise<Result>
 
@@ -1176,7 +1176,7 @@ async function transUpdateWithReturningExample(trans: relationalStore.Transactio
 
 ## updateWithReturningSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 updateWithReturningSync(values: ValuesBucket, predicates: RdbPredicates, config: ReturningConfig, conflict?: ConflictResolution): Result
 
@@ -1257,7 +1257,7 @@ function transUpdateWithReturningSyncExample(trans: relationalStore.Transaction)
 
 ## delete^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(predicates: RdbPredicates):Promise<number>
 
@@ -1326,7 +1326,7 @@ if (store != undefined) {
 
 ## deleteSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteSync(predicates: RdbPredicates): number
 
@@ -1394,7 +1394,7 @@ if (store != undefined) {
 
 ## deleteWithReturning^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 deleteWithReturning(predicates: RdbPredicates, config: ReturningConfig): Promise<Result>
 
@@ -1460,7 +1460,7 @@ async function transDeleteWithReturningExample(trans: relationalStore.Transactio
 
 ## deleteWithReturningSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 deleteWithReturningSync(predicates: RdbPredicates, config: ReturningConfig): Result
 
@@ -1526,7 +1526,7 @@ function transDeleteWithReturningSyncExample(trans: relationalStore.Transaction)
 
 ## query^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(predicates: RdbPredicates, columns?: Array<string>): Promise<ResultSet>
 
@@ -1601,7 +1601,7 @@ if (store != undefined) {
 
 ## querySync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySync(predicates: RdbPredicates, columns?: Array<string>): ResultSet
 
@@ -1677,7 +1677,7 @@ if (store != undefined) {
 
 ## querySql^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySql(sql: string, args?: Array<ValueType>): Promise<ResultSet>
 
@@ -1750,7 +1750,7 @@ if (store != undefined) {
 
 ## querySqlSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySqlSync(sql: string, args?: Array<ValueType>): ResultSet
 
@@ -1823,7 +1823,7 @@ if (store != undefined) {
 
 ## queryWithoutRowCount^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 queryWithoutRowCount(predicates: RdbPredicates, columns?: Array<string>): Promise<LiteResultSet>
 
@@ -1896,7 +1896,7 @@ async function queryWithoutRowCountExample(store : relationalStore.RdbStore) {
 
 ## queryWithoutRowCountSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 queryWithoutRowCountSync(predicates: RdbPredicates, columns?: Array<string>): LiteResultSet
 
@@ -1969,7 +1969,7 @@ async function queryWithoutRowCountSyncExample(store : relationalStore.RdbStore)
 
 ## querySqlWithoutRowCount^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 querySqlWithoutRowCount(sql: string, bindArgs?: Array<ValueType>): Promise<LiteResultSet>
 
@@ -2041,7 +2041,7 @@ async function querySqlWithoutRowCountExample(store : relationalStore.RdbStore) 
 
 ## querySqlWithoutRowCountSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 querySqlWithoutRowCountSync(sql: string, bindArgs?: Array<ValueType>):LiteResultSet
 
@@ -2113,7 +2113,7 @@ async function querySqlWithoutRowCountSyncExample(store : relationalStore.RdbSto
 
 ## execute^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute(sql: string, args?: Array<ValueType>): Promise<ValueType>
 
@@ -2191,7 +2191,7 @@ if (store != undefined) {
 
 ## executeSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeSync(sql: string, args?: Array<ValueType>): ValueType
 

@@ -11,11 +11,11 @@ import { OhosPluginId } from '@ohos/hvigor-ohos-plugin';
 ```
 
 |常量名|类型|描述|
-|:--------------|:-----|:------------|
-|OHOS_APP_PLUGIN|string|AppPlugin插件ID|
-|OHOS_HAP_PLUGIN|string|HapPlugin插件ID|
-|OHOS_HSP_PLUGIN|string|HspPlugin插件ID|
-|OHOS_HAR_PLUGIN|string|HarPlugin插件ID|
+|:--------------|:-----|:-------------|
+|OHOS_APP_PLUGIN|string|AppPlugin插件ID。|
+|OHOS_HAP_PLUGIN|string|HapPlugin插件ID。|
+|OHOS_HSP_PLUGIN|string|HspPlugin插件ID。|
+|OHOS_HAR_PLUGIN|string|HarPlugin插件ID。|
 
 ## OhosAppContext
 
@@ -36,8 +36,8 @@ getProjectName: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---|
-|string|工程名称|
+|:-----|:----|
+|string|工程名称。|
 
 **示例：**
 
@@ -67,8 +67,8 @@ getProjectPath: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---|
-|string|工程路径|
+|:-----|:----|
+|string|工程路径。|
 
 **示例：**
 
@@ -98,8 +98,8 @@ getBuildRootPath: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:----|
-|string|构建根路径|
+|:-----|:-----|
+|string|构建根路径。|
 
 **示例：**
 
@@ -129,8 +129,8 @@ getBuildProductOutputPath: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:-----------------|
-|string|当前product构建的打包输出路径|
+|:-----|:------------------|
+|string|当前product构建的打包输出路径。|
 
 **示例：**
 
@@ -160,8 +160,8 @@ getCurrentProduct: () => Product
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------------------------------------------------------------|:---------------|
-|[Product](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-api#section1553414254713)|当前构建指定的product对象|
+|:----------------------------------------------------------------------------------------------------------------|:----------------|
+|[Product](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-api#section1553414254713)|当前构建指定的product对象。|
 
 **示例：**
 
@@ -190,8 +190,8 @@ getBuildMode: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---------------|
-|string|当前构建指定的BuildMode|
+|:-----|:----------------|
+|string|当前构建指定的BuildMode。|
 
 **示例：**
 
@@ -221,8 +221,8 @@ getAppJsonOpt: () => AppJson.AppOptObj
 **返回值：**
 
 |类型|说明|
-|:--------------------------------------------------------------------------------------------------------|:------------------------|
-|[AppJson.AppOptObj](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file)|当前构建的app.json5文件中内容的obj对象|
+|:--------------------------------------------------------------------------------------------------------|:-------------------------|
+|[AppJson.AppOptObj](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file)|当前构建的app.json5文件中内容的obj对象。|
 
 **示例：**
 
@@ -252,8 +252,8 @@ setAppJsonOpt: (appJsonOpt: AppJson.AppOptObj) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---------|:--------------------------------------------------------------------------------------------------------|:-|:--------------------------|
-|appJsonOpt|[AppJson.AppOptObj](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file)|是|设置当前构建的app.json5文件中内容的obj对象|
+|:---------|:--------------------------------------------------------------------------------------------------------|:-|:---------------------------|
+|appJsonOpt|[AppJson.AppOptObj](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file)|是|设置当前构建的app.json5文件中内容的obj对象。|
 
 > 说明
 >
@@ -294,8 +294,8 @@ getBuildProfileOpt: () => ProjectBuildProfile.ProjectProfileOpt
 **返回值：**
 
 |类型|说明|
-|:---------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------|
-|[ProjectBuildProfile.ProjectProfileOpt](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile-app)|当前构建的根目录下build-profile.json5文件中内容的obj对象|
+|:---------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------|
+|[ProjectBuildProfile.ProjectProfileOpt](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile-app)|当前构建的根目录下build-profile.json5文件中内容的obj对象。|
 
 **示例：**
 
@@ -324,8 +324,8 @@ setBuildProfileOpt: (buildProfileOpt: ProjectBuildProfile.ProjectProfileOpt) => 
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--------------|:---------------------------------------------------------------------------------------------------------------------------------------|:-|:--------------------------------------|
-|buildProfileOpt|[ProjectBuildProfile.ProjectProfileOpt](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile-app)|是|当前构建的根目录下build-profile.json5文件中内容的obj对象|
+|:--------------|:---------------------------------------------------------------------------------------------------------------------------------------|:-|:---------------------------------------|
+|buildProfileOpt|[ProjectBuildProfile.ProjectProfileOpt](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile-app)|是|当前构建的根目录下build-profile.json5文件中内容的obj对象。|
 
 > 说明
 >
@@ -367,15 +367,15 @@ getOhpmDependencyInfo: () => Record<string, OhpmDependencyInfo> | object
 获取工程下的依赖信息，包括dependencies和dynamicDependencies中的har和hsp。
 > 说明
 >
-> 在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmDependencyInfoV2](#section1897251184819)接口替代。
+> 在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmDependencyInfoV2()](#section1897251184819)接口替代。
 
 **起始版本：**Hvigor 5.0.0
 
 **返回值：**
 
 |类型|说明|
-|:-------------------------------------------------------------------|:-------|
-|Record<string, [OhpmDependencyInfo](#section5282354105510)> | object|工程下的依赖信息|
+|:-------------------------------------------------------------------|:--------|
+|Record<string, [OhpmDependencyInfo](#section5282354105510)> | object|工程下的依赖信息。|
 
 **示例：**
 
@@ -417,8 +417,8 @@ getOhpmDependencyInfoV2: () => Record<string, OhpmDependencyInfo>
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------|:-------|
-|Record<string, [OhpmDependencyInfo](#section5282354105510)>|工程下的依赖信息|
+|:----------------------------------------------------------|:--------|
+|Record<string, [OhpmDependencyInfo](#section5282354105510)>|工程下的依赖信息。|
 
 > 说明
 >
@@ -464,8 +464,8 @@ getAllDependencyInfo: () => Record<string, OhpmDependencyInfo>
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------|:---------|
-|Record<string, [OhpmDependencyInfo](#section5282354105510)>|工程下所有的依赖信息|
+|:----------------------------------------------------------|:----------|
+|Record<string, [OhpmDependencyInfo](#section5282354105510)>|工程下所有的依赖信息。|
 
 > 说明
 >
@@ -509,21 +509,21 @@ getOhpmRemoteHspDependencyInfo: (isSigned: boolean | undefined) => Record<string
 获取工程下的hsp包依赖信息，包括dependencies和dynamicDependencies中的hsp包依赖。
 > 说明
 >
-> 在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmRemoteHspDependencyInfoV2](#section1697717782918)接口替代。
+> 在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmRemoteHspDependencyInfoV2()](#section1697717782918)接口替代。
 
 **起始版本：**Hvigor 5.6.2
 
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:------------------|:-|:---------------------|
-|isSigned|boolean | undefined|否|是否获取签名的hsp包路径，默认为false|
+|:-------|:------------------|:-|:----------------------|
+|isSigned|boolean | undefined|否|是否获取签名的hsp包路径，默认为false。|
 
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------|:-----------|
-|Record<string, [OhpmDependencyInfo](#section5282354105510)>|工程下的hsp包依赖信息|
+|:----------------------------------------------------------|:------------|
+|Record<string, [OhpmDependencyInfo](#section5282354105510)>|工程下的hsp包依赖信息。|
 
 **示例：**
 
@@ -598,14 +598,14 @@ getOhpmRemoteHspDependencyInfoV2: (isSigned: boolean | undefined) => Record<stri
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:------------------|:-|:---------------------|
-|isSigned|boolean | undefined|否|是否获取签名的hsp包路径，默认为false|
+|:-------|:------------------|:-|:----------------------|
+|isSigned|boolean | undefined|否|是否获取签名的hsp包路径，默认为false。|
 
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------|:-----------|
-|Record<string, [OhpmDependencyInfo](#section5282354105510)>|工程下的hsp包依赖信息|
+|:----------------------------------------------------------|:------------|
+|Record<string, [OhpmDependencyInfo](#section5282354105510)>|工程下的hsp包依赖信息。|
 
 > 说明
 >
@@ -658,8 +658,8 @@ getDependenciesOpt: () => any
 **返回值：**
 
 |类型|说明|
-|:--|:------------------------------------|
-|any|工程级别下oh-package.json5中的dependencies信息|
+|:--|:-------------------------------------|
+|any|工程级别下oh-package.json5中的dependencies信息。|
 
 **示例：**
 
@@ -701,8 +701,8 @@ setDependenciesOpt: (dependencies: any) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----------|:--|:-|:-------------------------------------|
-|dependencies|any|是|设置当前工程下oh-package.json5中dependencies依赖|
+|:-----------|:--|:-|:--------------------------------------|
+|dependencies|any|是|设置当前工程下oh-package.json5中dependencies依赖。|
 
 **示例：**
 
@@ -745,8 +745,8 @@ getDevDependenciesOpt: () => any
 **返回值：**
 
 |类型|说明|
-|:--|:----------------------------------------|
-|any|获取工程级别下oh-package.json5中devDependencies信息|
+|:--|:-----------------------------------------|
+|any|获取工程级别下oh-package.json5中devDependencies信息。|
 
 **示例：**
 
@@ -788,8 +788,8 @@ setDevDependenciesOpt: (devDependencies: any) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--------------|:--|:-|:-----------------------------------------|
-|devDependencies|any|是|设置当前工程下oh-package.json5中的devDependencies依赖|
+|:--------------|:--|:-|:------------------------------------------|
+|devDependencies|any|是|设置当前工程下oh-package.json5中的devDependencies依赖。|
 
 **示例：**
 
@@ -832,8 +832,8 @@ getDynamicDependenciesOpt: () => any
 **返回值：**
 
 |类型|说明|
-|:--|:--------------------------------------------|
-|any|获取工程级别下oh-package.json5中DynamicDependencies信息|
+|:--|:---------------------------------------------|
+|any|获取工程级别下oh-package.json5中DynamicDependencies信息。|
 
 **示例：**
 
@@ -875,8 +875,8 @@ setDynamicDependenciesOpt: (dynamicDependencies: any) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:------------------|:--|:-|:--------------------------------------------|
-|dynamicDependencies|any|是|设置当前工程下oh-package.json5中dynamicDependencies依赖|
+|:------------------|:--|:-|:---------------------------------------------|
+|dynamicDependencies|any|是|设置当前工程下oh-package.json5中dynamicDependencies依赖。|
 
 **示例：**
 
@@ -919,8 +919,8 @@ getOverrides: () => any
 **返回值：**
 
 |类型|说明|
-|:--|:-----------------------------------|
-|any|获取工程下oh-package.json5中配置的overrides字段|
+|:--|:------------------------------------|
+|any|获取工程下oh-package.json5中配置的overrides字段。|
 
 **示例：**
 
@@ -953,8 +953,8 @@ setOverrides: (overrides: any) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--------|:--|:-|:---------------------------------|
-|overrides|any|是|设置工程下oh-package.json5中的overrides字段|
+|:--------|:--|:-|:----------------------------------|
+|overrides|any|是|设置工程下oh-package.json5中的overrides字段。|
 
 **示例：**
 
@@ -995,8 +995,8 @@ getSdkDetails: () => SdkDetails
 **返回值：**
 
 |类型|说明|
-|:-------------------------------------------------------------------------------------------------------------------|:-------|
-|[SdkDetails](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-api#section1463642114714)|SDK相关的信息|
+|:-------------------------------------------------------------------------------------------------------------------|:--------|
+|[SdkDetails](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-api#section1463642114714)|SDK相关的信息。|
 
 **示例：**
 
@@ -1047,8 +1047,8 @@ isDebugLineEnable: () => Boolean
 **返回值：**
 
 |类型|说明|
-|:------|:------------|
-|Boolean|是否启用debugLine|
+|:------|:-------------|
+|Boolean|是否启用debugLine。|
 
 **示例：**
 
@@ -1083,8 +1083,8 @@ getAllModuleNameHash: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:----------------|
-|string|工程名和所有模块名拼接结果的哈希值|
+|:-----|:-----------------|
+|string|工程名和所有模块名拼接结果的哈希值。|
 
 **示例：**
 
@@ -1119,8 +1119,8 @@ getFastBuildApp: () => boolean
 **返回值：**
 
 |类型|说明|
-|:------|:--------------------------------------|
-|boolean|工程级build-profile.json5中fastBuildApp字段的值|
+|:------|:---------------------------------------|
+|boolean|工程级build-profile.json5中fastBuildApp字段的值。|
 
 **示例：**
 
@@ -1155,8 +1155,8 @@ getAppWithSignedPkg: () => boolean
 **返回值：**
 
 |类型|说明|
-|:------|:------------------------------------------|
-|boolean|工程级build-profile.json5中appWithSignedPkg字段的值|
+|:------|:-------------------------------------------|
+|boolean|工程级build-profile.json5中appWithSignedPkg字段的值。|
 
 **示例：**
 
@@ -1182,7 +1182,7 @@ export default {
 
 ## OhosHapContext
 
-hap模块Plugin提供的上下文接口，在hap模块的hvigor节点中可通过getContext方法传入OhosPluginId.OHOS_HAP_PLUGIN获取该接口，接口中主要包含了hap模块中module、target信息。
+hap模块Plugin提供的上下文接口，在hap模块的hvigor节点中可通过getContext()方法传入OhosPluginId.OHOS_HAP_PLUGIN获取该接口，接口中主要包含了hap模块中module、target信息。
 
 ### 导入模块
 
@@ -1199,8 +1199,8 @@ getModuleName: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---|
-|string|模块名称|
+|:-----|:----|
+|string|模块名称。|
 
 **示例：**
 
@@ -1234,8 +1234,8 @@ getModulePath: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---|
-|string|模块路径|
+|:-----|:----|
+|string|模块路径。|
 
 **示例：**
 
@@ -1269,8 +1269,8 @@ getModuleType: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---|
-|string|模块类型|
+|:-----|:----|
+|string|模块类型。|
 
 **示例：**
 
@@ -1304,8 +1304,8 @@ getBuildProductRootPath: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---------------|
-|string|模块基于product构建根路径|
+|:-----|:----------------|
+|string|模块基于product构建根路径。|
 
 **示例：**
 
@@ -1339,8 +1339,8 @@ targets: (callback: (target: Target) => void) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:----------------------------------------------------------------------------------------------------------------------------------|:-|:-----------------------|
-|callback|(target: [Target](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-api#section12392182963714)) => void|是|入参类型为Target，返回类型为void的函数|
+|:-------|:----------------------------------------------------------------------------------------------------------------------------------|:-|:------------------------|
+|callback|(target: [Target](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-api#section12392182963714)) => void|是|入参类型为Target，返回类型为void的函数。|
 
 **示例：**
 
@@ -1379,8 +1379,8 @@ getBuildMode: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:---------------|
-|string|当前构建指定的BuildMode|
+|:-----|:----------------|
+|string|当前构建指定的BuildMode。|
 
 **示例：**
 
@@ -1414,8 +1414,8 @@ getModuleJsonOpt: () => ModuleJson.ModuleOptObj
 **返回值：**
 
 |类型|说明|
-|:-----------------------------------------------------------------------------------------------------------------|:---------------------------|
-|[ModuleJson.ModuleOptObj](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)|当前模块的module.json5文件中内容的obj对象|
+|:-----------------------------------------------------------------------------------------------------------------|:----------------------------|
+|[ModuleJson.ModuleOptObj](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)|当前模块的module.json5文件中内容的obj对象。|
 
 **示例：**
 
@@ -1449,8 +1449,8 @@ setModuleJsonOpt: (moduleJsonOpt: ModuleJson.ModuleOptObj) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:------------|:-----------------------------------------------------------------------------------------------------------------|:-|:---------------------------|
-|moduleJsonOpt|[ModuleJson.ModuleOptObj](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)|是|设置当前模块的module.json5文件中的obj对象|
+|:------------|:-----------------------------------------------------------------------------------------------------------------|:-|:----------------------------|
+|moduleJsonOpt|[ModuleJson.ModuleOptObj](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)|是|设置当前模块的module.json5文件中的obj对象。|
 
 > 说明
 >
@@ -1490,8 +1490,8 @@ getBuildProfileOpt: () => ModuleBuildProfile.ModuleBuildOpt
 **返回值：**
 
 |类型|说明|
-|:-------------------------------------------------------------------------------------------------------------------------------|:----------------------------------|
-|[ModuleBuildProfile.ModuleBuildOpt](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile)|当前模块的build-profile.json5文件中内容的obj对象|
+|:-------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------|
+|[ModuleBuildProfile.ModuleBuildOpt](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile)|当前模块的build-profile.json5文件中内容的obj对象。|
 
 **示例：**
 
@@ -1525,8 +1525,8 @@ setBuildProfileOpt: (buildProfileOpt: ModuleBuildProfile.ModuleBuildOpt) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:--------------|:-------------------------------------------------------------------------------------------------------------------------------|:-|:----------------------------------|
-|buildProfileOpt|[ModuleBuildProfile.ModuleBuildOpt](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile)|是|当前模块的build-profile.json5文件中内容的obj对象|
+|:--------------|:-------------------------------------------------------------------------------------------------------------------------------|:-|:-----------------------------------|
+|buildProfileOpt|[ModuleBuildProfile.ModuleBuildOpt](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-build-profile)|是|当前模块的build-profile.json5文件中内容的obj对象。|
 
 > 说明
 >
@@ -1569,8 +1569,8 @@ getVersion: () => string
 **返回值：**
 
 |类型|说明|
-|:-----|:------------------------|
-|string|模块oh-package.json5中配置的版本号|
+|:-----|:-------------------------|
+|string|模块oh-package.json5中配置的版本号。|
 
 **示例：**
 
@@ -1621,8 +1621,8 @@ setVersion: (version: string) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:------|:-----|:-|:------------------------|
-|version|string|是|修改模块oh-package.json5中的版本号|
+|:------|:-----|:-|:-------------------------|
+|version|string|是|修改模块oh-package.json5中的版本号。|
 
 **示例：**
 
@@ -1672,7 +1672,7 @@ getOhpmDependencyInfo: () => Record<string, OhpmDependencyInfo>
 获取模块的依赖信息，包括dependencies和dynamicDependencies中的har和hsp。
 > 说明
 >
-> 在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmDependencyInfoV2](#section1135681818322)接口替代。
+> 在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmDependencyInfoV2()](#section1135681818322)接口替代。
 
 **起始版本：**Hvigor 5.0.0
 
@@ -1732,8 +1732,8 @@ getOhpmDependencyInfoV2: () => Record<string, OhpmDependencyInfo>
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------|:------|
-|Record<string, [OhpmDependencyInfo](#section5282354105510)>|模块的依赖信息|
+|:----------------------------------------------------------|:-------|
+|Record<string, [OhpmDependencyInfo](#section5282354105510)>|模块的依赖信息。|
 
 > 说明
 >
@@ -1784,8 +1784,8 @@ getAllDependencyInfo: () => Record<string, OhpmDependencyInfo>
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------|:--------|
-|Record<string, [OhpmDependencyInfo](#section5282354105510)>|模块所有的依赖信息|
+|:----------------------------------------------------------|:---------|
+|Record<string, [OhpmDependencyInfo](#section5282354105510)>|模块所有的依赖信息。|
 
 > 说明
 >
@@ -1833,21 +1833,21 @@ getOhpmRemoteHspDependencyInfo: (isSigned: boolean | undefined) => Record<string
 获取模块的hsp包依赖信息，包括dependencies和dynamicDependencies中的hsp包依赖。
 > 说明
 >
-> 在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmRemoteHspDependencyInfoV2](#section648452110518)接口替代。
+> 在[taskGraphResolved阶段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hmos-hvigor-life-cycle#section746253616316)之前调用该接口获取的依赖信息不准确，后续使用依赖信息时可能会报错，建议使用[getOhpmRemoteHspDependencyInfoV2()](#section648452110518)接口替代。
 
 **起始版本：**Hvigor 5.6.2
 
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:------------------|:-|:---------------------|
-|isSigned|boolean | undefined|否|是否获取签名的hsp包路径，默认为false|
+|:-------|:------------------|:-|:----------------------|
+|isSigned|boolean | undefined|否|是否获取签名的hsp包路径，默认为false。|
 
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------|:-----------|
-|Record<string, [OhpmDependencyInfo](#section5282354105510)>|模块下的hsp包依赖信息|
+|:----------------------------------------------------------|:------------|
+|Record<string, [OhpmDependencyInfo](#section5282354105510)>|模块下的hsp包依赖信息。|
 
 **示例：**
 
@@ -1914,14 +1914,14 @@ getOhpmRemoteHspDependencyInfoV2: (isSigned: boolean | undefined) => Record<stri
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-------|:------------------|:-|:---------------------|
-|isSigned|boolean | undefined|否|是否获取签名的hsp包路径，默认为false|
+|:-------|:------------------|:-|:----------------------|
+|isSigned|boolean | undefined|否|是否获取签名的hsp包路径，默认为false。|
 
 **返回值：**
 
 |类型|说明|
-|:----------------------------------------------------------|:-----------|
-|Record<string, [OhpmDependencyInfo](#section5282354105510)>|模块下的hsp包依赖信息|
+|:----------------------------------------------------------|:------------|
+|Record<string, [OhpmDependencyInfo](#section5282354105510)>|模块下的hsp包依赖信息。|
 
 > 说明
 >
@@ -1965,27 +1965,27 @@ export default {
 
 ### getDependenciesOpt
 
-与OhosAppContext中的[getDependenciesOpt](#section1085223315215)方法一致，请参考上文中getDependenciesOpt接口描述。
+与OhosAppContext中的[getDependenciesOpt()](#section1085223315215)方法一致，请参考上文中getDependenciesOpt()方法描述。
 
 ### setDependenciesOpt
 
-与OhosAppContext中的[setDependenciesOpt](#section18789410129)方法一致，请参考上文中setDependenciesOpt接口描述。
+与OhosAppContext中的[setDependenciesOpt()](#section18789410129)方法一致，请参考上文中setDependenciesOpt()方法描述。
 
 ### getDevDependenciesOpt
 
-与OhosAppContext中的[getDevDependenciesOpt](#section192992531393)方法一致，请参考上文中getDevDependenciesOpt接口描述。
+与OhosAppContext中的[getDevDependenciesOpt()](#section192992531393)方法一致，请参考上文中getDevDependenciesOpt()方法描述。
 
 ### setDevDependenciesOpt
 
-与OhosAppContext中的[setDevDependenciesOpt](#section8534132541914)方法一致，请参考上文中setDevDependenciesOpt接口描述。
+与OhosAppContext中的[setDevDependenciesOpt()](#section8534132541914)方法一致，请参考上文中setDevDependenciesOpt()方法描述。
 
 ### getDynamicDependenciesOpt
 
-与OhosAppContext中的[getDynamicDependenciesOpt](#section3891011201117)方法一致，请参考上文中getDynamicDependenciesOpt接口描述。
+与OhosAppContext中的[getDynamicDependenciesOpt()](#section3891011201117)方法一致，请参考上文中getDynamicDependenciesOpt()方法描述。
 
 ### setDynamicDependenciesOpt
 
-与OhosAppContext中的[setDynamicDependenciesOpt](#section2756613192210)方法一致，请参考上文中setDynamicDependenciesOpt接口描述。
+与OhosAppContext中的[setDynamicDependenciesOpt()](#section2756613192210)方法一致，请参考上文中setDynamicDependenciesOpt()方法描述。
 
 ### transformAbc
 
@@ -2058,8 +2058,8 @@ loadCompilePlugin: (path: string) => void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:-----|:-|:---------|
-|path|string|是|Rollup插件路径|
+|:---|:-----|:-|:----------|
+|path|string|是|Rollup插件路径。|
 
 **示例：**
 
@@ -2114,8 +2114,8 @@ getTargetArtifactNames: () => Map<string, string>
 **返回值：**
 
 |类型|说明|
-|:------------------|:----------------------|
-|Map<string, string>|target和对应的artifactName值|
+|:------------------|:-----------------------|
+|Map<string, string>|target和对应的artifactName值。|
 
 **示例：**
 
@@ -2156,14 +2156,14 @@ getTargetArtifactName: (targetName: string) => string | undefined
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---------|:-----|:-|:---------|
-|targetName|string|是|模块指定target|
+|:---------|:-----|:-|:----------|
+|targetName|string|是|模块指定target。|
 
 **返回值：**
 
 |类型|说明|
-|:-----------------|:----------------------------|
-|string | undefined|指定target的产物名称，不存在则返回undefined|
+|:-----------------|:-----------------------------|
+|string | undefined|指定target的产物名称，不存在则返回undefined。|
 
 **示例：**
 
@@ -2193,15 +2193,15 @@ export default {
 
 ## OhosHspContext
 
-Hsp模块上下文接口信息与OhosHapContext一致，请参考上文中OhosHapContext接口描述。
+Hsp模块上下文接口信息与OhosHapContext一致，请参考上文中OhosHapContext的接口描述。
 
 ## OhosHarContext
 
-Har模块上下文接口信息与OhosHapContext一致，请参考上文中OhosHapContext接口描述。
+Har模块上下文接口信息与OhosHapContext一致，请参考上文中OhosHapContext的接口描述。
 
 ## OhpmDependencyInfo
 
-工程中配置的依赖相关的信息，可以通过[getOhpmDependencyInfo](#section19083223370)、[getAllDependencyInfo](#section11559101173916)等方法来获取本对象。
+工程中配置的依赖相关的信息，可以通过[getOhpmDependencyInfo()](#section19083223370)、[getAllDependencyInfo()](#section11559101173916)等方法来获取本对象。
 
 |成员|类型|只读|说明|开始支持的版本|
 |:------------------|:---------------------|:-|:------------------------|:------------|

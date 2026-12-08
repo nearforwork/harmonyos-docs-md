@@ -10,7 +10,7 @@
 
 ### 上传
 
-```typescript
+```TypeScript
 import { BusinessError, request } from '@kit.BasicServicesKit';
 
 const uiContext: UIContext | undefined = AppStorage.get('uiContext');
@@ -45,7 +45,7 @@ try {
 
 ### 下载
 
-```typescript
+```TypeScript
 import { BusinessError, request } from '@kit.BasicServicesKit';
 import { common } from '@kit.AbilityKit';
 

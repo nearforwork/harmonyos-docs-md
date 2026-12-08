@@ -1,10 +1,10 @@
 # Functions
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## newCameraPosition
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 newCameraPosition(cameraPosition: mapCommon.CameraPosition): CameraUpdate
 
@@ -62,7 +62,7 @@ let cameraUpdate: map.CameraUpdate = map.newCameraPosition(cameraPosition);
 
 ## newLatLng
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 newLatLng(latLng: mapCommon.LatLng, zoom?: number): CameraUpdate
 
@@ -109,7 +109,7 @@ let cameraUpdate: map.CameraUpdate = map.newLatLng(latLng);
 
 ## newLatLngBounds
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 newLatLngBounds(bounds: mapCommon.LatLngBounds, padding?: number): CameraUpdate
 
@@ -163,7 +163,7 @@ let cameraUpdate: map.CameraUpdate = map.newLatLngBounds(bounds, 5);
 
 ## newLatLngBounds
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 newLatLngBounds(bounds: mapCommon.LatLngBounds, width: number, height: number, padding: number): CameraUpdate
 
@@ -219,7 +219,7 @@ let cameraUpdate: map.CameraUpdate = map.newLatLngBounds(bounds, 1000, 1000, 100
 
 ## newLatLngBounds
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 newLatLngBounds(bounds: mapCommon.LatLngBounds, padding: mapCommon.Padding): CameraUpdate
 
@@ -277,7 +277,7 @@ let cameraUpdate: map.CameraUpdate = map.newLatLngBounds(bounds, padding);
 
 ## scrollBy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 scrollBy(x: number, y: number): CameraUpdate
 
@@ -320,7 +320,7 @@ let cameraUpdate: map.CameraUpdate = map.scrollBy(100, 200);
 
 ## zoomBy
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 zoomBy(amount: number, focus?: mapCommon.MapPoint): CameraUpdate
 
@@ -369,7 +369,7 @@ let cameraUpdate: map.CameraUpdate = map.zoomBy(10, focus);
 
 ## zoomIn
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 zoomIn(): CameraUpdate
 
@@ -397,7 +397,7 @@ let cameraUpdate: map.CameraUpdate = map.zoomIn();
 
 ## zoomOut
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 zoomOut(): CameraUpdate
 
@@ -425,7 +425,7 @@ let cameraUpdate: map.CameraUpdate = map.zoomOut();
 
 ## zoomTo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 zoomTo(zoom: number): CameraUpdate
 
@@ -467,7 +467,7 @@ let cameraUpdate: map.CameraUpdate = map.zoomTo(10);
 
 ## calculateDistance
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 calculateDistance(from: mapCommon.LatLng, to: mapCommon.LatLng): number
 
@@ -511,7 +511,7 @@ let distance = map.calculateDistance(fromLatLng, toLatLng);
 
 ## convertCoordinate
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 convertCoordinate(fromType: mapCommon.CoordinateType, toType: mapCommon.CoordinateType, location: mapCommon.LatLng): Promise<mapCommon.LatLng>
 
@@ -561,7 +561,7 @@ let gcj02Position: mapCommon.LatLng = await map.convertCoordinate(mapCommon.Coor
 
 ## convertCoordinateSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 convertCoordinateSync(fromType: mapCommon.CoordinateType, toType: mapCommon.CoordinateType, location: mapCommon.LatLng): mapCommon.LatLng
 
@@ -611,7 +611,7 @@ let gcj02Position: mapCommon.LatLng =
 
 ## rectifyCoordinate
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 rectifyCoordinate(context: common.Context, locations: Array<mapCommon.CoordinateLatLng>): Promise<Array<mapCommon.CoordinateLatLng>>
 

@@ -1,6 +1,6 @@
 # OH_Drawing_FontConfigInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_FontConfigInfo {...} OH_Drawing_FontConfigInfo
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_FontConfigInfo {...} OH_Drawing_FontConfigInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 系统字体配置信息结构体。
 
@@ -20,11 +20,11 @@ typedef struct OH_Drawing_FontConfigInfo {...} OH_Drawing_FontConfigInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------|

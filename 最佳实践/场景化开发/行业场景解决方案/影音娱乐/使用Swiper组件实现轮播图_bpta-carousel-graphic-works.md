@@ -21,7 +21,7 @@
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/pQSV5951QMG9J4g1mjg6Xg/zh-cn_image_0000002396390305.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4E2580E4E68A0293962A88BCC21672ED4D0D62F8F6F7B39AC3F274D1B29B4A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/WW9MXuIFR-CgL4QufrDKVQ/zh-cn_image_0000002800686614.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B7318467EC9DCB3F0D22A5F41968B8BE829EAB59926899434543468EB97B3A3 "单击放大")
 
 ### 实现原理
 
@@ -60,7 +60,7 @@
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/9lutEwwvTWqQIuRe_2g_3A/zh-cn_image_0000002362872296.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=04321C7005113CC996219E9C5EA2FD8CCD566F9D4A76946A8540804A9D58068C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/OnvWZ-xVQhSEVoRg9q7aLA/zh-cn_image_0000002800526658.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD9E2AB129C51AC4E74E9B44FAF9ED7222763E69B1BB66093F24B88BAE8449B5)
 
 2. 创建进度条自定义组件progressComponent。代码中，this.progressData为图片集合的数组，this.currentIndex为当前播放的图片在图片集合数组中的索引，index为进度条对应的图片在图片集合数组中的索引。当this.currentIndex > index时，表示图片集合数组中索引0-index的进度条都是已完成状态。
 
@@ -97,7 +97,7 @@
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/YTF5euteTQ-M4JACmkec_g/zh-cn_image_0000002396272325.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF82B6501AF75598ACA69C17CFAD23BCBCB61E26B9D4DF29365825ED8A1F4B09)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/hkX_MR8cS2i6TWOpQq0WdA/zh-cn_image_0000002800686616.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9347BF1D565CF94AFB1A7A264D9D9805DAEB3BBDD9E503DC0B35F7CEC4A2A3B)
 
 3. 设置autoPlay属性为.autoPlay(this.slide ? false : true)，滑动切换图片后，关闭自动轮播与循环轮播。此时，开发者需要给Swiper组件添加[onGestureSwipe](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#ongestureswipe10)事件，来判断页面是否跟手滑动。其中slide为布尔值，用来判断页面是否跟手滑动。默认值为false，当页面跟手滑动时，slide的值为true。当进行滑动切换时，autoPlay、loop属性的取值为false，即关闭自动轮播与循环播放功能。若想实现滑动图片后仍自动循环轮播，直接去掉slide相关代码片段即可。
 
@@ -115,7 +115,7 @@
 
    示意效果如下图所示。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/9pT7-JTPQi6Mt_2pqQ8Ezw/zh-cn_image_0000002362712392.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D68F9FD4A65DEB350F4AD7423F9260472E8158E75678333C777625AF7E17B8A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/EwcON1ZHSdauaa_E4ybEow/zh-cn_image_0000002829086531.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=F26340DB4EB6DC85FFB31B91E3612CF6520DEF406A5341E499795D18C3A74AA6 "单击放大")
 
 4. 适配折叠屏，在aboutToAppear生命周期函数中获取设备是否可折叠，并且同时获取折叠状态，通过设备类型以及折叠状态设置Swiper的宽高值。同时绑定change回调事件，当页面变化时，触发回调实时刷新折叠状态值。
 
@@ -161,7 +161,7 @@
 
 效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/9Fd2tpNpQrO7G1zUJQ6bHQ/zh-cn_image_0000002362716188.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=14242FCF71C705F8AA97FDED5C13FAA4D82900CB8B2E5B912BDAA296EC181E56 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/dflOC5zQRMah9Hn0RjHWzQ/zh-cn_image_0000002829086529.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043207Z&HW-CC-Expire=31536000000&HW-CC-Sign=415076C67DFC71A36575009E648F8BEC45B9B94F1476FB8158920EC09E66DBE3 "单击放大")
 
 ### 实现原理
 

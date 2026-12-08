@@ -1,6 +1,6 @@
 # WorkSchedulerExtensionContext (延迟任务调度回调上下文)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WorkSchedulerExtensionContext是WorkSchedulerExtensionAbility的上下文环境，继承自[ExtensionContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-extensioncontext)。
 
@@ -13,7 +13,7 @@ WorkSchedulerExtensionContext可直接作为WorkSchedulerExtension的上下文�
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过WorkSchedulerExtensionAbility子类实例来获取。
 
@@ -29,7 +29,7 @@ class MyWorkSchedulerExtensionAbility extends WorkSchedulerExtensionAbility {
 
 ## WorkSchedulerExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WorkSchedulerExtensionContext是WorkSchedulerExtensionAbility的上下文环境。
 

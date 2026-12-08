@@ -1,6 +1,6 @@
 # Camera_AutoDeviceSwitchStatusInfo
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct Camera_AutoDeviceSwitchStatusInfo {...} Camera_AutoDeviceSwitchStatusInfo
@@ -8,7 +8,7 @@ typedef struct Camera_AutoDeviceSwitchStatusInfo {...} Camera_AutoDeviceSwitchSt
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 自动设备切换状态信息。
 
@@ -20,11 +20,11 @@ typedef struct Camera_AutoDeviceSwitchStatusInfo {...} Camera_AutoDeviceSwitchSt
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------|:-----------------------------|

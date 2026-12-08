@@ -1,6 +1,6 @@
 # @ohos.bundle.overlay (overlay特征模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供overlay特征应用的[OverlayModuleInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager-overlaymoduleinfo)信息查询以及禁用启用的能力。
 
@@ -13,7 +13,7 @@ overlay特征模块指的是当前模块中包含有overlay资源包，而当前
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { overlay } from '@kit.AbilityKit';
@@ -21,7 +21,7 @@ import { overlay } from '@kit.AbilityKit';
 
 ## overlay.setOverlayEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOverlayEnabled(moduleName:string, isEnabled: boolean): Promise<void>
 
@@ -77,7 +77,7 @@ try {
 
 ## overlay.setOverlayEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOverlayEnabled(moduleName: string, isEnabled: boolean, callback: AsyncCallback<void>): void
 
@@ -129,7 +129,7 @@ try {
 
 ## overlay.getOverlayModuleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOverlayModuleInfo(moduleName: string): Promise<OverlayModuleInfo>
 
@@ -182,7 +182,7 @@ let moduleName = "feature";
 
 ## overlay.getOverlayModuleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOverlayModuleInfo(moduleName: string, callback: AsyncCallback<OverlayModuleInfo>): void
 
@@ -233,7 +233,7 @@ try {
 
 ## overlay.getTargetOverlayModuleInfos
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTargetOverlayModuleInfos(targetModuleName: string): Promise<Array<OverlayModuleInfo>>
 
@@ -285,7 +285,7 @@ let targetModuleName = "feature";
 
 ## overlay.getTargetOverlayModuleInfos
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTargetOverlayModuleInfos(targetModuleName: string, callback: AsyncCallback<Array<OverlayModuleInfo>>): void
 
@@ -336,7 +336,7 @@ try {
 
 ## OverlayModuleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OverlayModuleInfo = _OverlayModuleInfo.OverlayModuleInfo
 

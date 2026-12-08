@@ -1,6 +1,6 @@
 # EditableTitleBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 编辑型标题栏，适用于多选界面或者内容的编辑界面，一般采取左叉右勾的形式。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { EditableTitleBar } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { EditableTitleBar } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## EditableTitleBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 EditableTitleBar({leftIconStyle: EditableLeftIconType, imageItem?: EditableTitleBarItem, title: ResourceStr, subtitle?: ResourceStr, menuItems?: Array<EditableTitleBarMenuItem>, isSaveIconRequired: boolean, onSave?: () => void, onCancel?: () =>void, options: EditableTitleBarOptions, contentMargin?: LocalizedMargin, leftIconDefaultFocus?: boolean, saveIconDefaultFocus?: boolean})
 
@@ -60,7 +60,7 @@ EditableTitleBar({leftIconStyle: EditableLeftIconType, imageItem?: EditableTitle
 
 ## EditableLeftIconType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -75,7 +75,7 @@ EditableTitleBar({leftIconStyle: EditableLeftIconType, imageItem?: EditableTitle
 
 ## EditableTitleBarMenuItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -95,7 +95,7 @@ EditableTitleBar({leftIconStyle: EditableLeftIconType, imageItem?: EditableTitle
 
 ## EditableTitleBarItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type EditableTitleBarItem = EditableTitleBarMenuItem
 
@@ -111,7 +111,7 @@ type EditableTitleBarItem = EditableTitleBarMenuItem
 
 ## EditableTitleBarOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -128,17 +128,17 @@ type EditableTitleBarItem = EditableTitleBarMenuItem
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（右侧图标自定义标题栏）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例主要演示EditableTitleBar设置左侧图标、主标题及自定义右侧图标区的效果。
 
@@ -189,11 +189,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/CPee7rGxTA6n7OY__MVU2Q/zh-cn_image_0000002798154010.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=04D0B5025A61E533CF7C6004DDAA1C0A88EFF22A6F829260EA19394CE2C87B3A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/63daHBtVRZSX3wAxPD-QWQ/zh-cn_image_0000002801309438.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E9F3D2D81DF48449D15F7A0D6E5854C14BC3CF678461BB1961E5C388E44D94B)
 
 ### 示例2（头像与背景模糊标题栏）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例主要演示EditableTitleBar设置背景模糊、头像；取消右侧保存图标及自定义标题栏外边距的效果。
 
@@ -296,11 +296,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/-PjHtqpUQRWmL6JTxYhiyw/zh-cn_image_0000002797994078.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B39895C9D80544649E76C653BEF7181FBE0771C51A2F2AD4BAE4410EFB816C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Sp1tHuQoRv64I6FbZnUReA/zh-cn_image_0000002801149494.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=27D025CD54E3F922451F2FAFFF8EE96B553A28729DD1FC52C4FA8C93B7328A9E)
 
 ### 示例3（右侧自定义按钮播报）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过设置标题栏的右侧自定义按钮属性accessibilityText、accessibilityDescription、accessibilityLevel自定义屏幕朗读播报文本。
 
@@ -361,11 +361,11 @@ struct Index1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/PIAxq9coR2y1KIyHFaZibw/zh-cn_image_0000002826633947.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=62F82C6085CB2043565714B186738977AFAAD7FE987AE322131D1DEFEE0F37C4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/FPznhGX8Tomm7nGUz_aq4w/zh-cn_image_0000002829709347.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=966B1C30DE5996E9FE1A82400CDA77454B822899AC3D2BD45E549952DBE9884C)
 
 ### 示例4（左侧图标设置为默认焦点）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 在获焦状态下，该示例通过设置标题栏属性leftIconDefaultFocus使左侧图标默认获焦。
 
@@ -395,11 +395,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/4suTodrDQyuOWsUe0oFQIQ/zh-cn_image_0000002826514011.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBE82EDF07673C453CBD5DDD503E4B316F8DF49C3A66751AC5E54711E8C34C02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/SfvlOc8OQiSGuYh7FhuR0Q/zh-cn_image_0000002829749293.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CF4E597D9E5FC456A37BD4FAFDE3EEB90572C32E5D28CD2C29995D7134C7660)
 
 ### 示例5（右侧自定义图标设置为默认焦点）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 在获焦状态下，该示例通过设置标题栏右侧图标属性defaultFocus使右侧图标默认获焦。
 
@@ -446,11 +446,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/IvIHvbwHRCG2YZMkX3fDnw/zh-cn_image_0000002798154012.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBCF01821DC63C8B185CB90EBA95786C1287C193FB54216B45EBA591173DDE26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/ncA3U58GSR6cFtIo3N_hXg/zh-cn_image_0000002801309440.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=E77D2FA6D5D3543270178BCC52D78F8078D11325D0C73D08A5F9CD9400AA7300)
 
 ### 示例6（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过设置EditableTitleBarMenuItem的属性symbolStyle，展示了自定义Symbol类型图标。
 
@@ -517,5 +517,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/VQmFy7TSQNmlfadhA-qfhw/zh-cn_image_0000002797994082.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBA9D554532DAFABC2C22CF32A40D877EE96C91E784594B2B153FA138BD515CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/rcDNAiIERziA_iYUBH3jzA/zh-cn_image_0000002801149496.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F99B9AD7E09E61E8CD2B8340BB3705DE35B1989622B6FC8E57FCDD5597D47B0)
 

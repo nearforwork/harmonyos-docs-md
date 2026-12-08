@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 > 说明
 >
@@ -9,7 +9,7 @@
 
 ## MediaTab
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 媒体标签页的定义。
 
@@ -26,7 +26,7 @@
 
 ## OperResult
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 操作结果的定义。
 
@@ -41,7 +41,7 @@
 
 ## MediaTabContent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 媒体标签页内容的定义。继承自[OperResult](#operresult)。
 
@@ -56,7 +56,7 @@
 
 ## Compilation
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 合集的定义。继承自[OperResult](#operresult)。
 
@@ -75,7 +75,7 @@
 
 ## Banner
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 海报的定义。继承自[MediaEntity](#mediaentity)。
 
@@ -89,7 +89,7 @@
 
 ## Album
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 专辑的定义。继承自[MediaEntity](#mediaentity)。
 
@@ -106,7 +106,7 @@
 
 ## Ranking
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 排行榜的定义。继承自[MediaEntity](#mediaentity)。
 
@@ -120,7 +120,7 @@
 
 ## MediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 媒体实例的定义。继承自[OperResult](#operresult)。
 
@@ -141,7 +141,7 @@
 
 ## QueryMediaEntityParam
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 查询媒体实例参数的定义。
 
@@ -160,7 +160,7 @@
 
 ## EpisodeRange
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 剧集的范围的定义。
 
@@ -175,7 +175,7 @@
 
 ## PageMediaEntity
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 标签页媒体的定义。继承自[OperResult](#operresult)。
 
@@ -196,7 +196,7 @@
 
 ## Single
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 单曲的定义。继承自[MediaEntity](#mediaentity)。
 
@@ -217,7 +217,7 @@
 
 ## PlayInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 播放信息的定义。
 
@@ -248,7 +248,7 @@
 
 ## FavoriteData
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 收藏/订阅的定义。
 
@@ -264,7 +264,7 @@
 
 ## SettingItem
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 设置项的定义。
 
@@ -283,7 +283,7 @@
 
 ## SettingContent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 设置内容的定义。用于在音频模板的设置页面中展示或配置相关内容。
 
@@ -300,7 +300,7 @@
 
 ## QrCodeInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 二维码信息的定义。
 
@@ -322,7 +322,7 @@
 
 ## DialogActionInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 对话框动作信息的定义。
 
@@ -338,7 +338,7 @@
 
 ## DialogInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 对话框信息的定义。
 
@@ -358,7 +358,7 @@
 
 ## DialogButtonInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 对话框按钮信息的定义。
 
@@ -374,7 +374,7 @@
 
 ## MemberPurchaseInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 会员购买信息的定义。
 
@@ -392,7 +392,7 @@
 
 ## CustomElement
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 "我的主页"（应用内用户个人主页）自定义元素的定义。继承自[OperResult](#operresult)。
 
@@ -409,7 +409,7 @@
 
 ## UserInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 用户信息的定义。
 
@@ -428,7 +428,7 @@
 
 ## SearchPlayInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 搜播（搜索播放）信息的定义。
 
@@ -444,7 +444,7 @@
 
 ## SearchPlayKaraokeInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 搜播的K歌信息的定义。
 
@@ -473,7 +473,7 @@
 
 ## SearchPlayKaraokeItem
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 搜播的K歌项目的定义。
 
@@ -490,7 +490,7 @@
 
 ## SearchPlayMusicInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 搜播的音频信息的定义。
 
@@ -509,7 +509,7 @@
 
 ## SearchPlayMusicItem
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 搜播的音频项目的定义。
 
@@ -524,7 +524,7 @@
 
 ## SearchPlayVideoInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 搜播的视频信息的定义。
 

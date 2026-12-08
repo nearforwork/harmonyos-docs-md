@@ -1,6 +1,6 @@
 # @ohos.hidebug (Debug调试)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为应用提供多种调试、调优的方法，帮助开发者定位性能瓶颈、优化应用性能。主要功能包括：内存数据分析、CPU使用率监控、trace采集、profiler采集、VM堆快照转储。由于该模块的接口大多比较耗费性能，接口调用较为耗时，且基于HiDebug模块定义，该模块内的接口仅建议在应用调试、调优阶段使用。若需要在其他场景使用时，请认真评估所需调用的接口对应用性能的影响。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { hidebug } from '@kit.PerformanceAnalysisKit';
@@ -17,7 +17,7 @@ import { hidebug } from '@kit.PerformanceAnalysisKit';
 
 ## hidebug.getNativeHeapSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNativeHeapSize(): bigint
 
@@ -42,7 +42,7 @@ console.info(`nativeHeapSize = ${nativeHeapSize}`);
 
 ## hidebug.getNativeHeapAllocatedSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNativeHeapAllocatedSize(): bigint
 
@@ -67,7 +67,7 @@ console.info(`nativeHeapAllocatedSize = ${nativeHeapAllocatedSize}`);
 
 ## hidebug.getNativeHeapFreeSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNativeHeapFreeSize(): bigint
 
@@ -92,7 +92,7 @@ console.info(`nativeHeapFreeSize = ${nativeHeapFreeSize}`);
 
 ## hidebug.getPss
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPss(): bigint
 
@@ -120,7 +120,7 @@ console.info(`pss = ${pss}`);
 
 ## hidebug.getVss^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVss(): bigint
 
@@ -145,7 +145,7 @@ console.info(`vss = ${vss}`);
 
 ## hidebug.getSharedDirty
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSharedDirty(): bigint
 
@@ -173,7 +173,7 @@ console.info(`sharedDirty = ${sharedDirty}`);
 
 ## hidebug.getPrivateDirty^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrivateDirty(): bigint
 
@@ -201,7 +201,7 @@ console.info(`privateDirty = ${privateDirty}`);
 
 ## hidebug.getCpuUsage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCpuUsage(): number
 
@@ -229,7 +229,7 @@ console.info(`cpuUsage = ${cpuUsage}`);
 
 ## hidebug.getServiceDump^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getServiceDump(serviceid: number, fd: number, args: Array<string>): void
 
@@ -283,7 +283,7 @@ if (fileFd >= 0) {
 
 ## hidebug.startJsCpuProfiling^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startJsCpuProfiling(filename: string): void
 
@@ -322,7 +322,7 @@ try {
 
 ## hidebug.stopJsCpuProfiling^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopJsCpuProfiling(): void
 
@@ -347,7 +347,7 @@ try {
 
 ## hidebug.dumpJsHeapData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dumpJsHeapData(filename: string): void
 
@@ -387,7 +387,7 @@ try {
 
 ## hidebug.dumpJsHeapData^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 dumpJsHeapData(filename: string, needClean: boolean): void
 
@@ -424,7 +424,7 @@ try {
 
 ## hidebug.startProfiling^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startProfiling(filename: string): void
 > 说明
@@ -455,7 +455,7 @@ hidebug.stopProfiling();
 
 ## hidebug.stopProfiling^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopProfiling(): void
 > 说明
@@ -480,7 +480,7 @@ hidebug.stopProfiling();
 
 ## hidebug.dumpHeapData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dumpHeapData(filename: string): void
 > 说明
@@ -507,7 +507,7 @@ hidebug.dumpHeapData("heap-20220216");
 
 ## hidebug.getAppVMMemoryInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppVMMemoryInfo(): VMMemoryInfo
 
@@ -533,7 +533,7 @@ console.info(`totalHeap = ${vmMemory.totalHeap}, heapUsed = ${vmMemory.heapUsed}
 
 ## hidebug.getAppVMObjectUsedSize^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getAppVMObjectUsedSize(): bigint
 
@@ -557,7 +557,7 @@ console.info(`getAppVMObjectUsedSize = ${hidebug.getAppVMObjectUsedSize()}`);
 
 ## hidebug.getAppThreadCpuUsage^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppThreadCpuUsage(): ThreadCpuUsage[]
 
@@ -587,7 +587,7 @@ for (let i = 0; i < appThreadCpuUsage.length; i++) {
 
 ## hidebug.startAppTraceCapture^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAppTraceCapture(tags: number[], flag: TraceFlag, limitSize: number): string
 
@@ -656,7 +656,7 @@ try {
 
 ## hidebug.stopAppTraceCapture^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopAppTraceCapture(): void
 
@@ -698,7 +698,7 @@ try {
 
 ## hidebug.requestTrace^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 requestTrace(config: RequestTraceConfig): Promise<string>
 
@@ -760,7 +760,7 @@ try {
 
 ## hidebug.getAppMemoryLimit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppMemoryLimit(): MemoryLimit
 
@@ -786,7 +786,7 @@ console.info(`rssLimit: ${appMemoryLimit.rssLimit}, vssLimit: ${appMemoryLimit.v
 
 ## hidebug.getSystemCpuUsage^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemCpuUsage(): number
 
@@ -826,7 +826,7 @@ try {
 
 ## hidebug.setAppResourceLimit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAppResourceLimit(type: string, value: number, enableDebugLog: boolean): void
 
@@ -876,7 +876,7 @@ try {
 
 ## hidebug.getAppNativeMemInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppNativeMemInfo(): NativeMemInfo
 
@@ -908,7 +908,7 @@ console.info(`pss: ${nativeMemInfo.pss}, vss: ${nativeMemInfo.vss}, rss: ${nativ
 
 ## hidebug.getAppNativeMemInfoAsync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAppNativeMemInfoAsync(): Promise<NativeMemInfo>
 
@@ -934,7 +934,7 @@ hidebug.getAppNativeMemInfoAsync().then((nativeMemInfo: hidebug.NativeMemInfo)=>
 
 ## hidebug.getAppNativeMemInfoWithCache^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAppNativeMemInfoWithCache(forceRefresh?: boolean): NativeMemInfo
 
@@ -968,7 +968,7 @@ console.info(`pss: ${nativeMemInfo.pss}, vss: ${nativeMemInfo.vss}, rss: ${nativ
 
 ## hidebug.getSystemMemInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemMemInfo(): SystemMemInfo
 
@@ -995,7 +995,7 @@ console.info(`totalMem: ${systemMemInfo.totalMem}, freeMem: ${systemMemInfo.free
 
 ## hidebug.getVMRuntimeStats^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVMRuntimeStats(): GcStats
 
@@ -1024,7 +1024,7 @@ console.info(`fullgc-longtime-count: ${vMRuntimeStats['ark.gc.fullgc-longtime-co
 
 ## hidebug.getVMRuntimeStat^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVMRuntimeStat(item: string): number
 
@@ -1071,7 +1071,7 @@ try {
 
 ## MemoryLimit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用进程内存限制。
 
@@ -1086,7 +1086,7 @@ try {
 
 ## VMMemoryInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 VM内存信息。
 
@@ -1100,7 +1100,7 @@ VM内存信息。
 
 ## ThreadCpuUsage^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 线程的CPU使用情况。
 
@@ -1114,11 +1114,11 @@ VM内存信息。
 
 ## tags^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持trace使用场景的标签，用户可通过[hitrace](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hitrace)抓取指定标签的trace内容。
 > 注意
@@ -1164,7 +1164,7 @@ VM内存信息。
 
 ## NativeMemInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述应用进程的内存信息。
 
@@ -1182,7 +1182,7 @@ VM内存信息。
 
 ## SystemMemInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述系统内存信息，包括总内存、空闲内存和可用内存。
 
@@ -1196,7 +1196,7 @@ VM内存信息。
 
 ## TraceFlag^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述采集trace线程的类型，包括主线程和所有线程。
 
@@ -1209,7 +1209,7 @@ VM内存信息。
 
 ## GcStats^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type GcStats = Record<string, number>
 
@@ -1223,7 +1223,7 @@ type GcStats = Record<string, number>
 
 ## JsRawHeapTrimLevel^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 转储堆快照的裁剪级别的枚举。
 
@@ -1240,7 +1240,7 @@ TRIM_LEVEL_2相比TRIM_LEVEL_1，裁剪时间更长。冻屏的阈值为6秒。�
 
 ## RssInfo^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 描述应用进程的物理内存信息。
 
@@ -1255,7 +1255,7 @@ TRIM_LEVEL_2相比TRIM_LEVEL_1，裁剪时间更长。冻屏的阈值为6秒。�
 
 ## RequestTraceConfig^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 提供trace采集的参数选项。
 
@@ -1274,7 +1274,7 @@ TRIM_LEVEL_2相比TRIM_LEVEL_1，裁剪时间更长。冻屏的阈值为6秒。�
 
 ## hidebug.isDebugState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDebugState(): boolean
 
@@ -1298,7 +1298,7 @@ console.info(`isDebugState = ${hidebug.isDebugState()}`)
 
 ## hidebug.getGraphicsMemory^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGraphicsMemory(): Promise<number>
 
@@ -1337,7 +1337,7 @@ hidebug.getGraphicsMemory().then((ret: number) => {
 
 ## hidebug.getGraphicsMemorySync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGraphicsMemorySync(): number
 
@@ -1379,7 +1379,7 @@ try {
 
 ## hidebug.getGraphicsMemorySummary^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 getGraphicsMemorySummary(interval?: number): Promise<GraphicsMemorySummary>
 
@@ -1424,7 +1424,7 @@ hidebug.getGraphicsMemorySummary().then((ret: hidebug.GraphicsMemorySummary) => 
 
 ## hidebug.dumpJsRawHeapData^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dumpJsRawHeapData(needGC?: boolean): Promise<string>
 
@@ -1480,7 +1480,7 @@ hidebug.dumpJsRawHeapData().then((filePath: string) => {
 
 ## hidebug.dumpJsRawHeapData^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 dumpJsRawHeapData(needGC: boolean, needClean: boolean): Promise<string>
 
@@ -1540,7 +1540,7 @@ hidebug.dumpJsRawHeapData(true, true).then((filePath: string) => {
 
 ## hidebug.dumpJsRawHeapData
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 dumpJsRawHeapData(needGC: boolean, needClean: boolean, processDump: boolean): Promise<Array<string>>
 
@@ -1603,7 +1603,7 @@ hidebug.dumpJsRawHeapData(true, true, true).then((filePathArray: Array<string>) 
 
 ## hidebug.enableGwpAsanGrayscale^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 enableGwpAsanGrayscale(options?: GwpAsanOptions, duration?: number): void
 
@@ -1663,7 +1663,7 @@ taskpool.execute(enableGwpAsanTask).then(() => {
 
 ## GwpAsanOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 GWP-ASan配置项。可用于配置是否使能、采样频率，以及最大分配的插槽数。
 
@@ -1678,7 +1678,7 @@ GWP-ASan配置项。可用于配置是否使能、采样频率，以及最大分
 
 ## hidebug.disableGwpAsanGrayscale^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 disableGwpAsanGrayscale(): void
 
@@ -1706,7 +1706,7 @@ taskpool.execute(disableGwpAsanTask).then(() => {
 
 ## hidebug.getGwpAsanGrayscaleState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getGwpAsanGrayscaleState(): number
 
@@ -1740,7 +1740,7 @@ taskpool.execute(getGwpAsanStateTask).then((remainDays: Object) => {
 
 ## hidebug.setJsRawHeapTrimLevel^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setJsRawHeapTrimLevel(level: JsRawHeapTrimLevel): void
 
@@ -1769,7 +1769,7 @@ hidebug.setJsRawHeapTrimLevel(hidebug.JsRawHeapTrimLevel.TRIM_LEVEL_2);
 
 ## GraphicsMemorySummary^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 描述应用显存数据，包括gl和graph部分。
 
@@ -1784,7 +1784,7 @@ hidebug.setJsRawHeapTrimLevel(hidebug.JsRawHeapTrimLevel.TRIM_LEVEL_2);
 
 ## hidebug.setProcDumpInSharedOOM^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setProcDumpInSharedOOM(enable: boolean): void
 
@@ -1819,7 +1819,7 @@ hidebug.setProcDumpInSharedOOM(true);
 
 ## hidebug.getRssInfo^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getRssInfo(): RssInfo
 
@@ -1849,7 +1849,7 @@ console.info(`rss: ${rssInfo.rss}, swapRss: ${rssInfo.swapRss}`);
 
 ## hidebug.getAppRunningUniqueId
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getAppRunningUniqueId(): string
 

@@ -1,6 +1,6 @@
 # Checkbox
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供多选框组件，用于在多个选项中进行选择。
 > 说明
@@ -13,13 +13,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Checkbox(options?: CheckboxOptions)
 
@@ -39,7 +39,7 @@ Checkbox(options?: CheckboxOptions)
 
 ## CheckboxOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 多选框的信息。
 
@@ -53,13 +53,13 @@ Checkbox(options?: CheckboxOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### select
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 select(value: boolean)
 
@@ -83,7 +83,7 @@ select(value: boolean)
 
 ### select^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 select(isSelected: Optional<boolean>)
 
@@ -107,7 +107,7 @@ select(isSelected: Optional<boolean>)
 
 ### selectedColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedColor(value: ResourceColor)
 
@@ -127,7 +127,7 @@ selectedColor(value: ResourceColor)
 
 ### selectedColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedColor(resColor: Optional<ResourceColor>)
 
@@ -149,7 +149,7 @@ selectedColor(resColor: Optional<ResourceColor>)
 
 ### unselectedColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unselectedColor(value: ResourceColor)
 
@@ -169,7 +169,7 @@ unselectedColor(value: ResourceColor)
 
 ### unselectedColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unselectedColor(resColor: Optional<ResourceColor>)
 
@@ -189,7 +189,7 @@ unselectedColor(resColor: Optional<ResourceColor>)
 
 ### mark^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mark(value: MarkStyle)
 
@@ -209,7 +209,7 @@ mark(value: MarkStyle)
 
 ### mark^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mark(style: Optional<MarkStyle>)
 
@@ -229,7 +229,7 @@ mark(style: Optional<MarkStyle>)
 
 ### shape^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shape(value: CheckBoxShape)
 
@@ -251,7 +251,7 @@ shape(value: CheckBoxShape)
 
 ### shape^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shape(shape: Optional<CheckBoxShape>)
 
@@ -273,7 +273,7 @@ shape(shape: Optional<CheckBoxShape>)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: ContentModifier<CheckBoxConfiguration>)
 
@@ -293,7 +293,7 @@ contentModifier(modifier: ContentModifier<CheckBoxConfiguration>)
 
 ### contentModifier^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: Optional<ContentModifier<CheckBoxConfiguration>>)
 
@@ -313,13 +313,13 @@ contentModifier(modifier: Optional<ContentModifier<CheckBoxConfiguration>>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: OnCheckboxChangeCallback)
 
@@ -339,7 +339,7 @@ onChange(callback: OnCheckboxChangeCallback)
 
 ### onChange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: Optional<OnCheckboxChangeCallback>)
 
@@ -361,7 +361,7 @@ onChange(callback: Optional<OnCheckboxChangeCallback>)
 
 ## OnCheckboxChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnCheckboxChangeCallback = (value: boolean) => void
 
@@ -383,7 +383,7 @@ type OnCheckboxChangeCallback = (value: boolean) => void
 
 ## CheckBoxConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。继承自[CommonConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-content-modifier#commonconfigurationt)。
 
@@ -401,11 +401,11 @@ type OnCheckboxChangeCallback = (value: boolean) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置多选框形状）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置CheckBoxShape实现圆形和圆角方形多选框样式。
 
@@ -435,11 +435,11 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/Bhv-IAJ3TWaoNp-abcmL7A/zh-cn_image_0000002798153580.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=3775FAD06DEACFC1B1E78815815CF04F9CC9B2F46989F95133218D3E4DC5B392)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/0YTPp91bRuiX4XzS7VQ4FA/zh-cn_image_0000002801309006.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=158F183B32665D00C0F2F1AB797C7862CEE9562B720EDB580B7B618568CAEA58)
 
 ### 示例2（设置多选框颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置mark实现自定义多选框的颜色。
 
@@ -488,11 +488,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/csti6XF3R66nJQo9kQjfOQ/zh-cn_image_0000002797993646.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=325F12E829744B0FFEF1DAD09A5AC6A9E8F430203B4CECAB430957867F3AF6B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/4yFgePS6SRCvlhpc0fdZaQ/zh-cn_image_0000002801149062.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA02701969776969DF9B045A260AB735295161C3801BBCAA1069A4B66AA2B287)
 
 ### 示例3（自定义多选框样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[contentModifier](#contentmodifier12)属性实现自定义多选框样式，自定义样式实现了一个五边形多选框。选中时，内部显示红色三角图案，标题显示"选中"；取消选中时，红色三角图案消失，标题显示"非选中"。
 
@@ -581,11 +581,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/incmRbvdSOG--0h536Cmgg/zh-cn_image_0000002826633517.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=81D2280CB0AAAEBD370190A631EBEC98EE0D3AB23CCD8EE6EA833ECEFB30B610)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/rLduYIvPSsuwi4tCr4lg9w/zh-cn_image_0000002829708917.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=18BDC07AA456A1F72147B1584CE6AD0F4A7D570E0D44FCCF5A1BE001C63FB50B)
 
 ### 示例4（设置文本多选框样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置indicatorBuilder实现选中样式为Text。
 
@@ -640,11 +640,11 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/3PRij3p-Rr-CwVX73W0ROw/zh-cn_image_0000002826513577.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2FF1A4D448DA0B41CE50ED0543479E3B57EBDF13E1BBB6E99281F48C3464A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/7tEiCtVERR6fY3zq82Gtuw/zh-cn_image_0000002829748863.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=80077FD29E9277E0F61B323295FABA36FD98F4E84673BFB40A3C211B02F66E63)
 
 ### 示例5（获取多选框选中信息）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过选中Checkbox以及CheckboxGroup多选框来获取选中的信息。
 
@@ -802,11 +802,11 @@ struct CheckboxExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/MgLtPWs3ToijTUPvdijWvg/zh-cn_image_0000002798153582.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AB5DA4BE1DE86DB883F602079A93774EAAFDA94D80B0453AA97AC69EA0B44B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/T8Mb9OxZSLuhx2FhmxmAhQ/zh-cn_image_0000002801309008.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9F4A4D1D39F30AE40A0583F7046AC8157DEA9582AE880C0FEF96D9893D7D7EA)
 
 ### 示例6（设置滑动多选）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置手势事件实现Checkbox滑动多选。
 
@@ -1017,5 +1017,5 @@ enum SelectedState {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/MYZp6xDpSJK2wzy-IrU2pg/zh-cn_image_0000002797993648.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=86BAAC1DE2BE06497D0939657FB805AE6D1ACD57E7A665ADD70DFFA7273E38B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/Ivp0QOGaQ1iIOcmGSUe9xA/zh-cn_image_0000002801149064.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AB8BB7878A86C282AA53EEBA8A8E15854038B33FE1A2CC4125B9081F2FD9396)
 

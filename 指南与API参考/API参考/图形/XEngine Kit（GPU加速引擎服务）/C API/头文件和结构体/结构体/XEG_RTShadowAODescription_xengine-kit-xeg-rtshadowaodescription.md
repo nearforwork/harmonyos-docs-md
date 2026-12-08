@@ -1,10 +1,10 @@
 # XEG_RTShadowAODescription
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述光线追踪阴影和环境光遮蔽算法渲染命令的输入信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -43,11 +43,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### accelerationStructure
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkAccelerationStructureKHR XEG_RTShadowAODescription::accelerationStructure
@@ -59,7 +59,7 @@ VkAccelerationStructureKHR XEG_RTShadowAODescription::accelerationStructure
 
 ### inputDepthImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_RTShadowAODescription::inputDepthImage
@@ -71,7 +71,7 @@ VkImageView XEG_RTShadowAODescription::inputDepthImage
 
 ### inputMotionVectorImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_RTShadowAODescription::inputMotionVectorImage
@@ -83,7 +83,7 @@ VkImageView XEG_RTShadowAODescription::inputMotionVectorImage
 
 ### inputNormalImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_RTShadowAODescription::inputNormalImage
@@ -95,7 +95,7 @@ VkImageView XEG_RTShadowAODescription::inputNormalImage
 
 ### outputShadowAOImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_RTShadowAODescription::outputShadowAOImage
@@ -107,7 +107,7 @@ VkImageView XEG_RTShadowAODescription::outputShadowAOImage
 
 ### pNext
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 const void* XEG_RTShadowAODescription::pNext
@@ -119,7 +119,7 @@ const void* XEG_RTShadowAODescription::pNext
 
 ### projectionMatrix
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTShadowAODescription::projectionMatrix[16]
@@ -131,7 +131,7 @@ float XEG_RTShadowAODescription::projectionMatrix[16]
 
 ### pRtAOParameters
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 const XEG_RTAOParameters* XEG_RTShadowAODescription::pRtAOParameters
@@ -143,7 +143,7 @@ const XEG_RTAOParameters* XEG_RTShadowAODescription::pRtAOParameters
 
 ### pRtShadowAODenoiserParameters
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 const XEG_RTShadowAODenoiserParameters* XEG_RTShadowAODescription::pRtShadowAODenoiserParameters
@@ -155,7 +155,7 @@ const XEG_RTShadowAODenoiserParameters* XEG_RTShadowAODescription::pRtShadowAODe
 
 ### pRtShadowParameters
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 const XEG_RTShadowParameters* XEG_RTShadowAODescription::pRtShadowParameters
@@ -167,7 +167,7 @@ const XEG_RTShadowParameters* XEG_RTShadowAODescription::pRtShadowParameters
 
 ### sType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 XEG_StructureType XEG_RTShadowAODescription::sType
@@ -179,7 +179,7 @@ XEG_StructureType XEG_RTShadowAODescription::sType
 
 ### viewMatrix
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTShadowAODescription::viewMatrix[16]
@@ -191,7 +191,7 @@ float XEG_RTShadowAODescription::viewMatrix[16]
 
 ### worldCameraOrigin
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTShadowAODescription::worldCameraOrigin[3]
@@ -203,7 +203,7 @@ float XEG_RTShadowAODescription::worldCameraOrigin[3]
 
 ### isAsInTranslatedSpace
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 bool XEG_RTShadowAODescription::isAsInTranslatedSpace = false;
@@ -215,7 +215,7 @@ bool XEG_RTShadowAODescription::isAsInTranslatedSpace = false;
 
 ### translatedViewMatrix
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTShadowAODescription::translatedViewMatrix[16];
@@ -227,7 +227,7 @@ float XEG_RTShadowAODescription::translatedViewMatrix[16];
 
 ### ndcFlipY
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 bool XEG_RTShadowAODescription::ndcFlipY  = false;

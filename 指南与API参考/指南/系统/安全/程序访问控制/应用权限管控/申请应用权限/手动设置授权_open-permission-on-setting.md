@@ -4,7 +4,7 @@
 
 当应用申请manual_settings权限时，需完成以下步骤：
 
-1. 在AppGallery Connect（AGC）申请Profile文件并在Profile内添加ACL权限。申请Profile的操作需在AGC完成，详细步骤请参阅[申请发布Profile](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-profile-0000002248341090)。
+1. 在HarmonyOS开发者中心申请Profile文件并在Profile内添加ACL权限。申请Profile的操作需在AGC完成，详细步骤请参阅[申请受限权限（ACL权限）](https://developer.huawei.com/consumer/cn/doc/doccenter-getting-started/agc-help-apply-acl-0000002394212138#section1845215191112)。
 
 2. 在module.json5配置文件中[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
@@ -75,11 +75,11 @@
 
    路径一：设置 > 隐私和安全 > 权限类型（如键盘输入辅助） > 某个应用
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/iyl9H6YBRQCzhJn_vIWQzA/zh-cn_image_0000002797992046.png?HW-CC-KV=V1&HW-CC-Date=20261202T085835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7618260C1606B4D12F0848A41BF06BAE23547E922E33CAB12D0BB451B209BEB6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/Bnvb8D54Rp6CglHY3H9rqA/zh-cn_image_0000002801147440.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3834D65D0B09CA62A47D09AFBEB1B1D31644F7901E2D12912E43811265D4D6A)
 
    路径二：设置 > 应用和元服务 > 某个应用 > 权限类型（如键盘输入辅助）
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/jHa9kyt3Qs6S55JNQflC0Q/zh-cn_image_0000002826631915.png?HW-CC-KV=V1&HW-CC-Date=20261202T085835Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3679A639924649303987C1900401EB47ED3F1CD8C301588A23B40532A5F115)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/yPGLizdJT0KfDglyb-PfQw/zh-cn_image_0000002829707299.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2C74775EF92D281A483FEA54F64142CDC4267F93D547C52B1C7FA18080B590)
 
    应用在UIAbility的onWindowStageCreate()回调中调用[openPermissionOnSetting()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-abilityaccessctrl#openpermissiononsetting22)方法引导用户跳转到"设置"，或根据业务需要在UI中引导用户跳转到"设置"。
 
@@ -87,7 +87,7 @@
 
    效果展示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/X5GsU9zxQLy-NjWaKmGPoA/zh-cn_image_0000002826511975.png?HW-CC-KV=V1&HW-CC-Date=20261202T085835Z&HW-CC-Expire=31536000000&HW-CC-Sign=554C3B46FBEED361EBE69A513F1CF6CACCA438D7A09A03437ACEFDFF4AAE29FC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/4Dgphpk5QyGpcnq86Mh7wg/zh-cn_image_0000002829747239.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=A508AA6105BCFBCB5A6C431F64AF1BAF2E4E0D286B651EE0A5F1CEB0E8FC1FD7)
    * 在UIAbility中引导用户跳转到系统应用"设置"中的对应路径。
 
      ```TypeScript

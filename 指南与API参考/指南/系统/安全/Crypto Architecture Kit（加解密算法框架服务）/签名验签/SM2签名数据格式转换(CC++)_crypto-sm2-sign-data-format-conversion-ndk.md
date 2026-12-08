@@ -12,13 +12,13 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 **指定签名参数，转换为DER格式**
 
-1. 调用[OH_CryptoEccSignatureSpec_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_create)，创建[OH_CryptoEccSignatureSpec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryptosignatureapi-oh-cryptoeccsignaturespec)对象，用于设置SM2签名参数。
+1. 调用[OH_CryptoEccSignatureSpec_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_create)，创建[OH_CryptoEccSignatureSpec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryptosignatureapi-oh-cryptoeccsignaturespec)对象，用于设置SM2签名参数。
 
-2. 调用[OH_CryptoEccSignatureSpec_SetRAndS](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_setrands)，将r、s设置到OH_CryptoEccSignatureSpec对象中。
+2. 调用[OH_CryptoEccSignatureSpec_SetRAndS()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_setrands)，将r、s设置到OH_CryptoEccSignatureSpec对象中。
 
-3. 调用[OH_CryptoEccSignatureSpec_Encode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_encode)得到转换后的DER格式的签名数据。
+3. 调用[OH_CryptoEccSignatureSpec_Encode()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_encode)得到转换后的DER格式的签名数据。
 
-4. 调用[OH_CryptoEccSignatureSpec_Destroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_destroy)释放对象。
+4. 调用[OH_CryptoEccSignatureSpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_destroy)释放对象。
 
     #include "CryptoArchitectureKit/crypto_common.h"
     #include "CryptoArchitectureKit/crypto_asym_key.h"
@@ -68,11 +68,11 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 **指定DER格式，转换为r、s格式**
 
-1. 调用[OH_CryptoEccSignatureSpec_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_create)传入签名数据，创建[OH_CryptoEccSignatureSpec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryptosignatureapi-oh-cryptoeccsignaturespec)对象，用于获取转换后的数据。
+1. 调用[OH_CryptoEccSignatureSpec_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_create)传入签名数据，创建[OH_CryptoEccSignatureSpec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-cryptosignatureapi-oh-cryptoeccsignaturespec)对象，用于获取转换后的数据。
 
-2. 调用[OH_CryptoEccSignatureSpec_GetRAndS](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_getrands)拿到转换后的数据r、s。
+2. 调用[OH_CryptoEccSignatureSpec_GetRAndS()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_getrands)拿到转换后的数据r、s。
 
-3. 调用[OH_CryptoEccSignatureSpec_Destroy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_destroy)释放内存。
+3. 调用[OH_CryptoEccSignatureSpec_Destroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-signature-h#oh_cryptoeccsignaturespec_destroy)释放内存。
 
     #include "CryptoArchitectureKit/crypto_common.h"
     #include "CryptoArchitectureKit/crypto_asym_key.h"

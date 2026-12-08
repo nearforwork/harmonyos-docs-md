@@ -8,7 +8,7 @@
 
 ## 示例
 
-```screen
+```TypeScript
 import { fileIo } from '@kit.CoreFileKit';
 // ...
 

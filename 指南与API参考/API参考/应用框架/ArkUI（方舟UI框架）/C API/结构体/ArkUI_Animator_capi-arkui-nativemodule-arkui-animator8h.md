@@ -1,6 +1,6 @@
 # ArkUI_Animator*
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_Animator* ArkUI_AnimatorHandle
@@ -8,7 +8,7 @@ typedef struct ArkUI_Animator* ArkUI_AnimatorHandle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义animator动画对象指针，用于对ArkUI（方舟UI框架）动画对象进行操作和控制。
 

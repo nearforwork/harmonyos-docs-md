@@ -1,6 +1,6 @@
 # ArkUI_DragEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct ArkUI_DragEvent ArkUI_DragEvent
@@ -8,7 +8,7 @@ typedef struct ArkUI_DragEvent ArkUI_DragEvent
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 拖拽事件，用于表示ArkUI组件拖拽过程中的事件信息，开发者可通过相关拖拽事件接口获取拖拽状态和事件数据。
 

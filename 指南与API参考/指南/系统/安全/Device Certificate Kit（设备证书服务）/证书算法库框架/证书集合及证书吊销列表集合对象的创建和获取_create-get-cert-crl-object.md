@@ -10,15 +10,15 @@
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 
-2. 基于已有的证书数据，调用[cert.createX509Cert](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert-1)创建X.509证书的对象。
+2. 基于已有的证书数据，调用[cert.createX509Cert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509cert-1)创建X.509证书的对象。
 
-3. 基于已有的CRL数据，调用[cert.createX509CRL](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509crl11-1)创建X.509证书吊销列表的对象。
+3. 基于已有的CRL数据，调用[cert.createX509CRL()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatex509crl11-1)创建X.509证书吊销列表的对象。
 
-4. 调用[cert.createCertCRLCollection](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecertcrlcollection11)创建[CertCRLCollection](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcrlcollection11)的对象，并返回相应的结果。
+4. 调用[cert.createCertCRLCollection()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecertcrlcollection11)创建[CertCRLCollection](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcrlcollection11)的对象，并返回相应的结果。
 
-5. 调用[CertCRLCollection.selectCerts](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#selectcerts11)查找所有与[X509CertMatchParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#x509certmatchparameters11)匹配的证书对象数组，并返回结果。
+5. 调用[CertCRLCollection.selectCerts()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#selectcerts11)查找所有与[X509CertMatchParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#x509certmatchparameters11)匹配的证书对象数组，并返回结果。
 
-6. 调用[CertCRLCollection.selectCRLs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#selectcrls11)查找所有与[X509CRLMatchParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#x509crlmatchparameters11)匹配的证书吊销列表数组，并返回结果。
+6. 调用[CertCRLCollection.selectCRLs()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#selectcrls11)查找所有与[X509CRLMatchParameters](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#x509crlmatchparameters11)匹配的证书吊销列表数组，并返回结果。
 
 ```TypeScript
 import { cert } from '@kit.DeviceCertificateKit';

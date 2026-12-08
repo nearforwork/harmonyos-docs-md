@@ -1,6 +1,6 @@
 # @ohos.convertxml (XML转换JavaScript)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供将XML文本转换为JavaScript对象的解析能力，适用于XML配置文件解析、XML格式网络数据处理、数据迁移与格式转换等场景。转换过程中，XML的各类组件（声明、指令、元素、属性、文本、CDATA、注释和Doctype等）会按照ConvertOptions中配置的键名映射为JavaScript对象的属性，形成层级嵌套的对象结构，简化了XML数据的处理流程，支持通过ConvertOptions自定义键名映射实现灵活的输出结构。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { convertxml } from '@kit.ArkTS';
@@ -17,13 +17,13 @@ import { convertxml } from '@kit.ArkTS';
 
 ## ConvertXML
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ConvertXML类提供将XML文本转换为JavaScript对象的能力，推荐使用[fastConvertToJSObject^14+^](#fastconverttojsobject14)进行常规XML文本解析，当单元素文本内容超过10M时推荐使用[largeConvertToJSObject^23+^](#largeconverttojsobject23)。已废弃的[convertToJSObject](#converttojsobjectdeprecated)和[convert](#convertdeprecated)方法不再维护，建议使用[fastConvertToJSObject^14+^](#fastconverttojsobject14)替代。
 
 ### fastConvertToJSObject^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fastConvertToJSObject(xml: string, options?: ConvertOptions) : Object
 
@@ -101,7 +101,7 @@ try {
 
 ### largeConvertToJSObject^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 largeConvertToJSObject(xml: string, options?: ConvertOptions): Object
 
@@ -189,7 +189,7 @@ try {
 
 ### convertToJSObject^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToJSObject(xml: string, options?: ConvertOptions) : Object
 
@@ -268,7 +268,7 @@ try {
 
 ### convert^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convert(xml: string, options?: ConvertOptions) : Object
 
@@ -330,7 +330,7 @@ console.info(result);
 
 ## ConvertOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 转换选项，用于自定义XML到JavaScript对象的转换行为，如控制是否修剪空白字符、是否忽略特定组件（声明、指令、属性、注释、CDATA、Doctype和文本等），以及指定输出对象中各类型组件的属性键名称。
 > 说明

@@ -1,6 +1,6 @@
 # @ohos.file.PhotoPickerComponent (PhotoPicker组件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PhotoPickerComponent是图片选择器组件，应用可以在布局中嵌入图片选择器组件，通过此组件，应用无需申请权限，即可实现媒体文件选择功能。图片选择器组件支持宫格浏览和大图预览两种视图模式，提供单选和多选两种选择模式，支持相机入口让用户拍摄新照片，并支持动态照片的预览和选择。在用户选择媒体文件后，应用即可访问用户选中的图片或视频文件。仅包含读权限。
 
@@ -14,7 +14,7 @@ PhotoPickerComponent是图片选择器组件，应用可以在布局中嵌入图
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // 在API version 23之前的版本中，需要使用 "import { api1, api2, ... } from '@ohos.file.PhotoPickerComponent'"的导入方式。
@@ -29,13 +29,13 @@ import {
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## PhotoPickerComponent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 PhotoPickerComponent({ pickerOptions?: PickerOptions, onSelect?: (uri: string) => void, onDeselect?: (uri: string) => void, onItemClicked?: (itemInfo: ItemInfo, clickType: ClickType) => boolean, onItemClickedNotify?: ItemClickedNotifyCallback, onEnterPhotoBrowser?: (photoBrowserInfo: PhotoBrowserInfo) => boolean, onExitPhotoBrowser?: (photoBrowserInfo: PhotoBrowserInfo) => boolean, onPickerControllerReady?: () => void, onPhotoBrowserChanged?: (browserItemInfo: BaseItemInfo) => boolean, onSelectedItemsDeleted?: ItemsDeletedCallback, onExceedMaxSelected?: ExceedMaxSelectedCallback, onCurrentAlbumDeleted?: CurrentAlbumDeletedCallback, onVideoPlayStateChanged?: videoPlayStateChangedCallback, pickerController: PickerController })
 
@@ -79,7 +79,7 @@ PhotoPickerComponent({ pickerOptions?: PickerOptions, onSelect?: (uri: string) =
 
 ## PickerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Picker配置选项，继承自[photoAccessHelper.BaseSelectOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-photoaccesshelper-class#baseselectoptions)。
 
@@ -116,7 +116,7 @@ Picker配置选项，继承自[photoAccessHelper.BaseSelectOptions](https://deve
 
 ## ItemsDeletedCallback^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ItemsDeletedCallback = (baseItemInfos: Array<BaseItemInfo>) => void
 
@@ -134,7 +134,7 @@ type ItemsDeletedCallback = (baseItemInfos: Array<BaseItemInfo>) => void
 
 ## ExceedMaxSelectedCallback^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ExceedMaxSelectedCallback = (exceedMaxCountType: MaxCountType) => void
 
@@ -152,7 +152,7 @@ type ExceedMaxSelectedCallback = (exceedMaxCountType: MaxCountType) => void
 
 ## CurrentAlbumDeletedCallback^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CurrentAlbumDeletedCallback = () => void
 
@@ -164,7 +164,7 @@ type CurrentAlbumDeletedCallback = () => void
 
 ## videoPlayStateChangedCallback^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type videoPlayStateChangedCallback = (state: VideoPlayerState) => void
 
@@ -182,7 +182,7 @@ type videoPlayStateChangedCallback = (state: VideoPlayerState) => void
 
 ## MovingPhotoBadgeStateChangedCallback^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type MovingPhotoBadgeStateChangedCallback = (uri: string, state: photoAccessHelper.MovingPhotoBadgeStateType) => void
 
@@ -201,7 +201,7 @@ type MovingPhotoBadgeStateChangedCallback = (uri: string, state: photoAccessHelp
 
 ## ScrollStopAtStartCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type ScrollStopAtStartCallback = () => void
 
@@ -215,7 +215,7 @@ type ScrollStopAtStartCallback = () => void
 
 ## ItemClickedNotifyCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type ItemClickedNotifyCallback = (itemInfo: ItemInfo, clickType: ClickType) => void
 
@@ -384,7 +384,7 @@ struct PickerPage {
 
 ## ScrollStopAtEndCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type ScrollStopAtEndCallback = () => void
 
@@ -398,7 +398,7 @@ type ScrollStopAtEndCallback = () => void
 
 ## PhotoBrowserChangeStartCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type PhotoBrowserChangeStartCallback = (targetPhotoInfo: BaseItemInfo) => void
 
@@ -418,7 +418,7 @@ type PhotoBrowserChangeStartCallback = (targetPhotoInfo: BaseItemInfo) => void
 
 ## PinchGridSwitchedCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type PinchGridSwitchedCallback = (gridLevel: photoAccessHelper.GridLevel) => void
 
@@ -438,7 +438,7 @@ type PinchGridSwitchedCallback = (gridLevel: photoAccessHelper.GridLevel) => voi
 
 ## ErrorCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type ErrorCallback = (pickerError: PickerError) => void
 
@@ -458,7 +458,7 @@ type ErrorCallback = (pickerError: PickerError) => void
 
 ## PhotoBrowserZoomCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type PhotoBrowserZoomCallback = (scale: number) => void
 
@@ -480,7 +480,7 @@ type PhotoBrowserZoomCallback = (scale: number) => void
 
 ## UnselectableItemClickedCallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 type UnselectableItemClickedCallback = (unselectableItemInfo: UnselectableItemInfo) => void
 
@@ -502,7 +502,7 @@ type UnselectableItemClickedCallback = (unselectableItemInfo: UnselectableItemIn
 
 ## PickerController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 应用可通过PickerController向picker组件发送数据。
 > 说明
@@ -517,7 +517,7 @@ type UnselectableItemClickedCallback = (unselectableItemInfo: UnselectableItemIn
 
 ### setData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setData(dataType: DataType, data: Object): void
 
@@ -536,7 +536,7 @@ setData(dataType: DataType, data: Object): void
 
 ### addData^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 addData(dataType: DataType, data: Object): void
 
@@ -555,7 +555,7 @@ addData(dataType: DataType, data: Object): void
 
 ### deleteData^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 deleteData(dataType: DataType, data: Object): void
 
@@ -574,7 +574,7 @@ deleteData(dataType: DataType, data: Object): void
 
 ### setMaxSelected
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMaxSelected(maxSelected: MaxSelected): void
 
@@ -592,7 +592,7 @@ setMaxSelected(maxSelected: MaxSelected): void
 
 ### setPhotoBrowserItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPhotoBrowserItem(uri: string, photoBrowserRange?: PhotoBrowserRange): void
 
@@ -614,7 +614,7 @@ setPhotoBrowserItem(uri: string, photoBrowserRange?: PhotoBrowserRange): void
 
 ### exitPhotoBrowser^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 exitPhotoBrowser(): void
 
@@ -629,7 +629,7 @@ exitPhotoBrowser(): void
 
 ### setPhotoBrowserUIElementVisibility^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPhotoBrowserUIElementVisibility(elements: Array<PhotoBrowserUIElement>, isVisible: boolean): void
 
@@ -651,7 +651,7 @@ setPhotoBrowserUIElementVisibility(elements: Array<PhotoBrowserUIElement>, isVis
 
 ### replacePhotoPickerPreview^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePhotoPickerPreview(originalUri: string, newUri: string, callback: AsyncCallback<void>): void
 
@@ -671,7 +671,7 @@ replacePhotoPickerPreview(originalUri: string, newUri: string, callback: AsyncCa
 
 ### saveTrustedPhotoAssets^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 saveTrustedPhotoAssets(trustedUris: Array<string>, callback: AsyncCallback<Array<string>>, configs?: Array<photoAccessHelper.PhotoCreationConfig>, saveMode?: SaveMode): void
 
@@ -692,7 +692,7 @@ saveTrustedPhotoAssets(trustedUris: Array<string>, callback: AsyncCallback<Array
 
 ### updatePickerOptions^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 updatePickerOptions(updateConfig: UpdatablePickerConfigs): Promise<void>
 
@@ -716,7 +716,7 @@ updatePickerOptions(updateConfig: UpdatablePickerConfigs): Promise<void>
 
 ### saveTrustedPhotoAssetsEx^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 saveTrustedPhotoAssetsEx(trustedUris: Array<string>,settings?: Array<photoAccessHelper.CreationSetting>, saveMode?: SaveMode): Promise<Array<string>>
 
@@ -747,7 +747,7 @@ saveTrustedPhotoAssetsEx(trustedUris: Array<string>,settings?: Array<photoAccess
 
 ### setMovingPhotoState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setMovingPhotoState(movingPhotoState: photoAccessHelper.MovingPhotoBadgeStateType): Promise<void>
 
@@ -784,7 +784,7 @@ setMovingPhotoState(movingPhotoState: photoAccessHelper.MovingPhotoBadgeStateTyp
 
 ### completed
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 completed(): Promise<CompletedResult>
 
@@ -806,7 +806,7 @@ completed(): Promise<CompletedResult>
 
 ## BaseItemInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片、视频相关信息。
 
@@ -828,7 +828,7 @@ completed(): Promise<CompletedResult>
 
 ## ItemInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[BaseItemInfo](#baseiteminfo)，增加私有参数itemType。
 
@@ -844,7 +844,7 @@ completed(): Promise<CompletedResult>
 
 ## PhotoBrowserInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 大图相关信息。
 
@@ -858,7 +858,7 @@ completed(): Promise<CompletedResult>
 
 ## AnimatorParams
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 进退大图动效参数。
 
@@ -873,7 +873,7 @@ completed(): Promise<CompletedResult>
 
 ## MaxSelected
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 最大选择数量。
 
@@ -887,7 +887,7 @@ completed(): Promise<CompletedResult>
 
 ## SingleLineConfig^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 单行显示模式配置项。单行模式下，组件不提供打开大图浏览相关功能。组件不支持大图相关回调，PickerController不支持大图相关的接口，接口调用将无效。
 
@@ -903,7 +903,7 @@ completed(): Promise<CompletedResult>
 
 ## BadgeConfig^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 特殊角标配置项。
 
@@ -918,7 +918,7 @@ completed(): Promise<CompletedResult>
 
 ## ClickResult^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 设置指定URI的资产是否被选中。
 
@@ -935,7 +935,7 @@ completed(): Promise<CompletedResult>
 
 ## PreselectedInfo^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 预选中的文件以及文件对应的图片选择器组件序号。
 
@@ -950,7 +950,7 @@ completed(): Promise<CompletedResult>
 
 ## UpdatablePickerConfigs^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 支持更新的图片选择器组件属性，为[PickerOptions](#pickeroptions)的子集。
 
@@ -982,7 +982,7 @@ completed(): Promise<CompletedResult>
 
 ## PickerError^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 使用图片选择器组件发生错误时返回的错误的接口名称、错误码和错误描述。
 
@@ -1000,7 +1000,7 @@ completed(): Promise<CompletedResult>
 
 ## CompletedResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 Picker上次退出时现场的信息。
 
@@ -1020,7 +1020,7 @@ Picker上次退出时现场的信息。
 
 ## UnselectableItemInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 被点击的不可选中的图片详情。
 
@@ -1039,7 +1039,7 @@ Picker上次退出时现场的信息。
 
 ## UnselectableItemInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 被点击的不可选中的图片详情。
 
@@ -1058,7 +1058,7 @@ Picker上次退出时现场的信息。
 
 ## DataType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 枚举，PickerController向picker组件发送数据的数据类型。
 
@@ -1074,7 +1074,7 @@ Picker上次退出时现场的信息。
 
 ## ItemType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 被点击item的类型。
 
@@ -1089,7 +1089,7 @@ Picker上次退出时现场的信息。
 
 ## ClickType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 点击操作的类型。
 
@@ -1104,7 +1104,7 @@ Picker上次退出时现场的信息。
 
 ## PickerOrientation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Picker宫格页面滑动预览的方向。
 
@@ -1121,7 +1121,7 @@ Picker宫格页面滑动预览的方向。
 
 ## SelectMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 选择模式。
 
@@ -1136,7 +1136,7 @@ Picker宫格页面滑动预览的方向。
 
 ## PickerColorMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Picker的颜色模式。
 
@@ -1152,7 +1152,7 @@ Picker的颜色模式。
 
 ## ReminderMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 最大选择数量提示方式。
 
@@ -1168,7 +1168,7 @@ Picker的颜色模式。
 
 ## MaxCountType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 最大选择数量的类型。
 
@@ -1184,7 +1184,7 @@ Picker的颜色模式。
 
 ## PhotoBrowserRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 打开大图浏览模式后，左右滑动切换浏览图片的范围。
 
@@ -1199,7 +1199,7 @@ Picker的颜色模式。
 
 ## PhotoBrowserUIElement^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 大图页大图预览组件外其他UI元素。
 
@@ -1214,7 +1214,7 @@ Picker的颜色模式。
 
 ## SaveMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片/视频保存模式。
 
@@ -1229,7 +1229,7 @@ Picker的颜色模式。
 
 ## BadgeType^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 表示特殊角标类型的枚举。
 
@@ -1243,7 +1243,7 @@ Picker的颜色模式。
 
 ## VideoPlayerState^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 视频播放状态。
 
@@ -1261,7 +1261,7 @@ Picker的颜色模式。
 
 ## ItemDisplayRatio^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 单行布局宫格显示宽高比模式，包括1:1和原图宽高比两种模式。
 
@@ -1276,7 +1276,7 @@ Picker的颜色模式。
 
 ## 示例一（PhotoPickerComponent组件的使用）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -1504,7 +1504,7 @@ struct PickerDemo {
 
 ## 示例二（使用PhotoPickerComponent实现抽屉组件效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 23开始，可以通过[PickerOptions](#pickeroptions)的isSlidingSupported、[PhotoPickerComponent](#photopickercomponent)的onScrollStopAtStart和onScrollStopAtEnd回调来实现抽屉效果。
 

@@ -6,9 +6,9 @@ Hvigor支持灵活定制构建模式，当您创建新工程时，DevEco Studio�
 
 ### 界面设置
 
-DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/N2dXutrfRkOOLJSdgctVfA/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F436272B5032FD92BE6DB1D26B1EB411205D3B8CC9C37D8DCA04D06CB6A0690A)图标选择构建模式：
+DevEco Studio支持界面配置Build Mode配置选项，点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/ba_3Xpe1Sm6XSSer6dXTjw/zh-cn_image_0000002821743503.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3E3B854B9AE51E33F17243AD53F535A18992B6320C013629B0E10EDB8B56B50)图标选择构建模式：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/ZnsCXix_QtKN76_iY31qqA/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=319173EF992752BC3C529CF9CE24C4B9F1AC1CAFD6D4D9094AA31B15FB3F6DC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/E6W85jAzSSGeRWXanzU9aw/zh-cn_image_0000002821823511.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C067579B78C95D07C5E64051E62B821772F6D796A0DECF6816097A86844C07B)
 
 内置三个选项：<Default>，debug，release。
 
@@ -88,5 +88,5 @@ Hvigor支持定制构建模式，采用buildOption字段声明编译选项，并
 
 优先级：命令行配置>targets配置>buildOptionSet配置>buildOption配置>products配置>buildModeSet配置
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/xK9-_KkDR4msGay8cZQyNg/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=B96B491E0ED7764159E452A472026FA0DFE86D0DA0809EE7BE643653D88FF6F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/st_jhQxcSUGRIm0hJSg9fQ/zh-cn_image_0000002821823507.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A3F86A61295FEA1710799867E086429A11FD2580B3A3CA1095A9E0F799535A0)
 

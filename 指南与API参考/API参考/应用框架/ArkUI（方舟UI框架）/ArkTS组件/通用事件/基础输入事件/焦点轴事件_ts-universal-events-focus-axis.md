@@ -1,6 +1,6 @@
 # 焦点轴事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 焦点轴事件是指在与游戏手柄交互时，通过十字按键或者操纵杆上报的轴事件，此轴事件通过获得焦点的组件分发并回调给应用。若组件默认可获焦，如Button，则不需要额外设置属性。若组件在默认情况下不可获焦，如Text和Image，可以通过将[focusable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#focusable)属性设置为true来启用焦点轴事件。
 > 说明
@@ -11,7 +11,7 @@
 
 ## onFocusAxisEvent
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 onFocusAxisEvent(event: Callback<FocusAxisEvent>): T
 
@@ -35,7 +35,7 @@ onFocusAxisEvent(event: Callback<FocusAxisEvent>): T
 
 ## FocusAxisEvent对象说明
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 焦点轴事件的对象说明，继承于[BaseEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#baseevent8)。
 
@@ -50,7 +50,7 @@ onFocusAxisEvent(event: Callback<FocusAxisEvent>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 该示例通过按钮设置了焦点轴事件，当按钮获得焦点时，操控游戏手柄的十字按键或者操纵杆将触发onFocusAxisEvent回调。
 
@@ -98,5 +98,5 @@ struct FocusAxisEventExample {
 
 游戏手柄操纵杆移动时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/2u5z0eMDSiGLrKx-W1hXhw/zh-cn_image_0000002797993382.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=39DFE092BC89BE0B8BF9B69F411B76D4535E7D32E11BBE1A5E0B54C95FE373AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/J08BM674SxaaOkhpK5y_1w/zh-cn_image_0000002801148798.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A33AAA81F9E31C28DC1D5BAF4AE17E4C9DDBA9497E7A495918996715A05E9E4)
 

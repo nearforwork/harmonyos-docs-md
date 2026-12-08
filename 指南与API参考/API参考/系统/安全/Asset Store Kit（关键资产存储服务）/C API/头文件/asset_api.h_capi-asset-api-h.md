@@ -1,10 +1,10 @@
 # asset_api.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明用于访问关键资产的接口。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -41,11 +41,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Asset_Add()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int32_t OH_Asset_Add(const Asset_Attr *attributes, uint32_t attrCnt)
@@ -74,7 +74,7 @@ int32_t OH_Asset_Add(const Asset_Attr *attributes, uint32_t attrCnt)
 
 ### OH_Asset_Remove()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int32_t OH_Asset_Remove(const Asset_Attr *query, uint32_t queryCnt)
@@ -101,7 +101,7 @@ int32_t OH_Asset_Remove(const Asset_Attr *query, uint32_t queryCnt)
 
 ### OH_Asset_Update()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int32_t OH_Asset_Update(const Asset_Attr *query, uint32_t queryCnt, const Asset_Attr *attributesToUpdate, uint32_t updateCnt)
@@ -130,7 +130,7 @@ int32_t OH_Asset_Update(const Asset_Attr *query, uint32_t queryCnt, const Asset_
 
 ### OH_Asset_PreQuery()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int32_t OH_Asset_PreQuery(const Asset_Attr *query, uint32_t queryCnt, Asset_Blob *challenge)
@@ -145,10 +145,10 @@ int32_t OH_Asset_PreQuery(const Asset_Attr *query, uint32_t queryCnt, Asset_Blob
 **参数：**
 
 |参数项|描述|
-|:---------------------------------------------------------------------------------------------------------------------|:---------------------------------------------|
+|:---------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------|
 |const [Asset_Attr](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-attr) *query|关键资产的查询条件。|
 |uint32_t queryCnt|关键资产查询条件的个数。|
-|[Asset_Blob](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-blob) *challenge|挑战值，在后续调用[OH_Asset_Query](#oh_asset_query)时使用。|
+|[Asset_Blob](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-blob) *challenge|挑战值，在后续调用[OH_Asset_Query()](#oh_asset_query)时使用。|
 
 **返回：**
 
@@ -158,7 +158,7 @@ int32_t OH_Asset_PreQuery(const Asset_Attr *query, uint32_t queryCnt, Asset_Blob
 
 ### OH_Asset_Query()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int32_t OH_Asset_Query(const Asset_Attr *query, uint32_t queryCnt, Asset_ResultSet *resultSet)
@@ -186,7 +186,7 @@ int32_t OH_Asset_Query(const Asset_Attr *query, uint32_t queryCnt, Asset_ResultS
 
 ### OH_Asset_PostQuery()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int32_t OH_Asset_PostQuery(const Asset_Attr *handle, uint32_t handleCnt)
@@ -201,8 +201,8 @@ int32_t OH_Asset_PostQuery(const Asset_Attr *handle, uint32_t handleCnt)
 **参数：**
 
 |参数项|描述|
-|:----------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------|
-|const [Asset_Attr](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-attr) *handle|待处理的查询句柄，当前包含[OH_Asset_PreQuery](#oh_asset_prequery)执行成功返回的挑战值。|
+|:----------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------|
+|const [Asset_Attr](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-attr) *handle|待处理的查询句柄，当前包含[OH_Asset_PreQuery()](#oh_asset_prequery)执行成功返回的挑战值。|
 |uint32_t handleCnt|句柄属性集合中元素的个数。|
 
 **返回：**
@@ -213,7 +213,7 @@ int32_t OH_Asset_PostQuery(const Asset_Attr *handle, uint32_t handleCnt)
 
 ### OH_Asset_QuerySyncResult()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 int32_t OH_Asset_QuerySyncResult(const Asset_Attr *query, uint32_t queryCnt, Asset_SyncResult *syncResult)
@@ -241,7 +241,7 @@ int32_t OH_Asset_QuerySyncResult(const Asset_Attr *query, uint32_t queryCnt, Ass
 
 ### OH_Asset_ParseAttr()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 Asset_Attr *OH_Asset_ParseAttr(const Asset_Result *result, Asset_Tag tag)
@@ -256,8 +256,8 @@ Asset_Attr *OH_Asset_ParseAttr(const Asset_Result *result, Asset_Tag tag)
 **参数：**
 
 |参数项|描述|
-|:--------------------------------------------------------------------------------------------------------------------------|:------------------------------------------|
-|const [Asset_Result](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-result) *result|从[OH_Asset_Query](#oh_asset_query)中获取的查询结果。|
+|:--------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------|
+|const [Asset_Result](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-result) *result|从[OH_Asset_Query()](#oh_asset_query)中获取的查询结果。|
 |[Asset_Tag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asset-type-h#asset_tag) tag|待获取的属性标签。|
 
 **返回：**
@@ -268,7 +268,7 @@ Asset_Attr *OH_Asset_ParseAttr(const Asset_Result *result, Asset_Tag tag)
 
 ### OH_Asset_FreeBlob()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_Asset_FreeBlob(Asset_Blob *blob)
@@ -283,12 +283,12 @@ void OH_Asset_FreeBlob(Asset_Blob *blob)
 **参数：**
 
 |参数项|描述|
-|:--------------------------------------------------------------------------------------------------------------|:----------------------------------------------|
-|[Asset_Blob](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-blob) *blob|从[OH_Asset_PreQuery](#oh_asset_prequery)获取的挑战值。|
+|:--------------------------------------------------------------------------------------------------------------|:------------------------------------------------|
+|[Asset_Blob](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-blob) *blob|从[OH_Asset_PreQuery()](#oh_asset_prequery)获取的挑战值。|
 
 ### OH_Asset_FreeResultSet()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 void OH_Asset_FreeResultSet(Asset_ResultSet *resultSet)
@@ -303,6 +303,6 @@ void OH_Asset_FreeResultSet(Asset_ResultSet *resultSet)
 **参数：**
 
 |参数项|描述|
-|:-----------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------|
-|[Asset_ResultSet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-resultset) *resultSet|从[OH_Asset_Query](#oh_asset_query)得到的查询结果列表。|
+|:-----------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------|
+|[Asset_ResultSet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-assettype-asset-resultset) *resultSet|从[OH_Asset_Query()](#oh_asset_query)得到的查询结果列表。|
 

@@ -1,6 +1,6 @@
 # ScrollBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滚动条组件ScrollBar，用于配合可滚动组件使用，如[ArcList](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-arclist)、[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)、[Grid](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-grid)、[Scroll](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scroll)、[WaterFlow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-waterflow)，提供可视化的滚动指示和控制能力，支持自定义滚动条样式。
 > 说明
@@ -10,13 +10,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含单个子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ScrollBar(value: ScrollBarOptions)
 
@@ -34,13 +34,13 @@ ScrollBar(value: ScrollBarOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### enableNestedScroll^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableNestedScroll(enabled: Optional<boolean>)
 
@@ -68,7 +68,7 @@ enableNestedScroll(enabled: Optional<boolean>)
 
 ### scrollBarColor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 scrollBarColor(color: Optional<ColorMetrics>)
 
@@ -88,7 +88,7 @@ scrollBarColor(color: Optional<ColorMetrics>)
 
 ## ScrollBarOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滚动条组件参数。
 > 说明
@@ -110,7 +110,7 @@ scrollBarColor(color: Optional<ColorMetrics>)
 
 ## ScrollBarDirection枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滚动条方向枚举。
 
@@ -125,7 +125,7 @@ scrollBarColor(color: Optional<ColorMetrics>)
 
 ## 示例1（设置子节点）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为ScrollBar组件有子节点时的滚动条样式。
 
@@ -173,11 +173,11 @@ struct ScrollBarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/grJUDNXiQRCxW5iJRhzlFQ/zh-cn_image_0000002826513523.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8056B6AC4DF8F971C6092B9F2EFB6227ADA68D63D00D855C6BAF7405F76B99E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/8kGhbVzmQCGh6eSWZtGmdw/zh-cn_image_0000002829748809.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=B11458D9CDE083FD2288AEE18EA0C21B86551CCFDAA075F5A109E0A0507F22C3)
 
 ## 示例2（不设置子节点）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为ScrollBar组件没有子节点时的滚动条样式。从API version 20开始，可通过[scrollBarColor](#scrollbarcolor20)设置滚动条颜色。
 
@@ -222,11 +222,11 @@ struct ScrollBarExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/ymT9rnP1T3evfUJqo7bFjQ/zh-cn_image_0000002798153528.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8D0D6681BF8B8307A9E72B8C4FAB3644C37894DBC00EF371615E29ED047278F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/SAA9lVm_Sha5pc9GtaprEQ/zh-cn_image_0000002801308954.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=216459E2418349D18332E9A0390C490E89261254844083233642CE4467068780)
 
 ## 示例3（支持嵌套滚动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 14开始，可通过[enableNestedScroll](#enablenestedscroll14)属性使ScrollBar组件支持嵌套滚动。本示例同时使用从API version 20开始支持的[scrollBarColor](#scrollbarcolor20)属性设置滚动条颜色。
 
@@ -296,5 +296,5 @@ struct StickyNestedScroll {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Qb0GxzbCSBeYPPHbtGGINg/zh-cn_image_0000002797993594.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A4FBA982F7FA6C060FD8AC64BA8F0EF046192EB4071229F957E9FFFF4BA579)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/A3r_ShlSRguKXVfHjJy8aw/zh-cn_image_0000002801149010.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=8748F5EEB52F708978DD66B301CF3D70052938F511A147AC8D2745945ABD1A35)
 

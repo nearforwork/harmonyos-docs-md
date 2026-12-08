@@ -1,6 +1,6 @@
 # FrameNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FrameNode表示组件树的实体节点，支持节点树操作、自定义绘制与布局、位置查询、动画等能力。[NodeController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller)可通过[BuilderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-buildernode)持有的FrameNode将其挂载到[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)上，也可通过FrameNode获取[RenderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-rendernode)，挂载到其他FrameNode上。适用于需要通过代码动态创建和管理组件节点树的场景，可实现声明式组件无法直接满足的灵活UI组合与自定义渲染需求。最佳实践请参考[组件动态创建](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-component-dynamic-creation)。
 > 说明
@@ -19,7 +19,7 @@ FrameNode表示组件树的实体节点，支持节点树操作、自定义绘�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { FrameNode, LayoutConstraint, ExpandMode, ChildrenCountMode, typeNode, NodeAdapter } from '@kit.ArkUI';
@@ -27,7 +27,7 @@ import { FrameNode, LayoutConstraint, ExpandMode, ChildrenCountMode, typeNode, N
 
 ## LayoutConstraint^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述组件的布局约束。
 
@@ -45,7 +45,7 @@ import { FrameNode, LayoutConstraint, ExpandMode, ChildrenCountMode, typeNode, N
 
 ## CrossLanguageOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该接口用于配置或查询FrameNode的跨语言访问权限。例如，针对ArkTS语言创建的节点，可通过该接口控制是否允许通过非ArkTS语言进行属性访问或修改。
 
@@ -62,7 +62,7 @@ import { FrameNode, LayoutConstraint, ExpandMode, ChildrenCountMode, typeNode, N
 
 ## ExpandMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子节点展开模式枚举。
 
@@ -79,7 +79,7 @@ import { FrameNode, LayoutConstraint, ExpandMode, ChildrenCountMode, typeNode, N
 
 ## ChildrenCountMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 子节点计数模式枚举。用于指定获取子节点数量时的计数方式。
 
@@ -99,7 +99,7 @@ import { FrameNode, LayoutConstraint, ExpandMode, ChildrenCountMode, typeNode, N
 
 ## InteractionEventBindingInfo^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 组件的交互事件绑定状态信息。如果当前节点上绑定了所要查询的交互事件，调用查询接口时返回一个InteractionEventBindingInfo对象，指示事件绑定详细信息。
 
@@ -118,7 +118,7 @@ import { FrameNode, LayoutConstraint, ExpandMode, ChildrenCountMode, typeNode, N
 
 ## UIState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 多态样式状态枚举，用于处理多态样式。
 
@@ -137,7 +137,7 @@ import { FrameNode, LayoutConstraint, ExpandMode, ChildrenCountMode, typeNode, N
 
 ## UIStatesChangeHandler^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type UIStatesChangeHandler = (node: FrameNode, currentUIStates: number) => void
 
@@ -158,7 +158,7 @@ type UIStatesChangeHandler = (node: FrameNode, currentUIStates: number) => void
 
 ## FrameNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FrameNode表示组件树的实体节点，支持节点树操作、自定义绘制与布局、位置查询、动画等能力。[NodeController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-nodecontroller)可通过[BuilderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-buildernode)持有的FrameNode将其挂载到[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)上，也可通过FrameNode获取[RenderNode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-rendernode)，挂载到其他FrameNode上。适用于需要通过代码动态创建和管理组件节点树的场景，可实现声明式组件无法直接满足的灵活UI组合与自定义渲染需求。[getInspectorInfo返回结果$attrs映射表.xlsx](https://gitcode.com/openharmony/docs/blob/master/zh-cn/application-dev/reference/apis-arkui/figures/getInspectorInfo返回结果$attrs映射表.xlsx)。
 > 说明
@@ -175,7 +175,7 @@ FrameNode表示组件树的实体节点，支持节点树操作、自定义绘�
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(uiContext: UIContext)
 
@@ -195,7 +195,7 @@ FrameNode的构造函数。
 
 ### getRenderNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRenderNode(): RenderNode | null
 
@@ -251,7 +251,7 @@ struct Index {
 
 ### isModifiable^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isModifiable(): boolean
 
@@ -275,7 +275,7 @@ isModifiable(): boolean
 
 ### appendChild^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 appendChild(node: FrameNode): void
 
@@ -308,7 +308,7 @@ appendChild(node: FrameNode): void
 
 ### insertChildAfter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertChildAfter(child: FrameNode, sibling: FrameNode | null): void
 
@@ -342,7 +342,7 @@ insertChildAfter(child: FrameNode, sibling: FrameNode | null): void
 
 ### removeChild^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeChild(node: FrameNode): void
 
@@ -374,7 +374,7 @@ removeChild(node: FrameNode): void
 
 ### clearChildren^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearChildren(): void
 
@@ -400,7 +400,7 @@ clearChildren(): void
 
 ### getChild^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getChild(index: number): FrameNode | null
 
@@ -430,7 +430,7 @@ getChild(index: number): FrameNode | null
 
 ### getChild^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getChild(index: number, expandMode?: ExpandMode): FrameNode | null
 
@@ -461,7 +461,7 @@ getChild(index: number, expandMode?: ExpandMode): FrameNode | null
 
 ### getFirstChildIndexWithoutExpand^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFirstChildIndexWithoutExpand(): number
 
@@ -485,7 +485,7 @@ getFirstChildIndexWithoutExpand(): number
 
 ### getLastChildIndexWithoutExpand^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastChildIndexWithoutExpand(): number
 
@@ -509,7 +509,7 @@ getLastChildIndexWithoutExpand(): number
 
 ### getFirstChild^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFirstChild(): FrameNode | null
 
@@ -533,7 +533,7 @@ getFirstChild(): FrameNode | null
 
 ### getNextSibling^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNextSibling(): FrameNode | null
 
@@ -557,7 +557,7 @@ getNextSibling(): FrameNode | null
 
 ### getPreviousSibling^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreviousSibling(): FrameNode | null
 
@@ -581,7 +581,7 @@ getPreviousSibling(): FrameNode | null
 
 ### getParent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParent(): FrameNode | null
 
@@ -605,7 +605,7 @@ getParent(): FrameNode | null
 
 ### getChildrenCount^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getChildrenCount(): number
 
@@ -629,7 +629,7 @@ getChildrenCount(): number
 
 ### getChildrenCount
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getChildrenCount(countMode?: ChildrenCountMode): number
 
@@ -882,7 +882,7 @@ struct Index {
 
 ### moveTo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveTo(targetParent: FrameNode, index?: number): void
 
@@ -921,7 +921,7 @@ moveTo(targetParent: FrameNode, index?: number): void
 
 ### getPositionToWindow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPositionToWindow(): Position
 
@@ -1006,7 +1006,7 @@ struct Index {
 
 ### getPositionToParent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPositionToParent(): Position
 
@@ -1092,7 +1092,7 @@ struct Index {
 
 ### getPositionToScreen^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPositionToScreen(): Position
 
@@ -1178,7 +1178,7 @@ struct Index {
 
 ### getGlobalPositionOnDisplay^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getGlobalPositionOnDisplay(): Position
 
@@ -1202,7 +1202,7 @@ getGlobalPositionOnDisplay(): Position
 
 ### getPositionToParentWithTransform^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPositionToParentWithTransform(): Position
 
@@ -1288,7 +1288,7 @@ struct Index {
 
 ### getPositionToWindowWithTransform^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPositionToWindowWithTransform(): Position
 
@@ -1373,7 +1373,7 @@ struct Index {
 
 ### getPositionToScreenWithTransform^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPositionToScreenWithTransform(): Position
 
@@ -1459,7 +1459,7 @@ struct Index {
 
 ### getMeasuredSize^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMeasuredSize(): Size
 
@@ -1483,7 +1483,7 @@ getMeasuredSize(): Size
 
 ### getLayoutPosition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLayoutPosition(): Position
 
@@ -1507,7 +1507,7 @@ getLayoutPosition(): Position
 
 ### getUserConfigBorderWidth^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUserConfigBorderWidth(): Edges<LengthMetrics>
 
@@ -1531,7 +1531,7 @@ getUserConfigBorderWidth(): Edges<LengthMetrics>
 
 ### getUserConfigPadding^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUserConfigPadding(): Edges<LengthMetrics>
 
@@ -1555,7 +1555,7 @@ getUserConfigPadding(): Edges<LengthMetrics>
 
 ### getUserConfigMargin^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUserConfigMargin(): Edges<LengthMetrics>
 
@@ -1579,7 +1579,7 @@ getUserConfigMargin(): Edges<LengthMetrics>
 
 ### getUserConfigSize^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUserConfigSize(): SizeT<LengthMetrics>
 
@@ -1603,7 +1603,7 @@ getUserConfigSize(): SizeT<LengthMetrics>
 
 ### getId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getId(): string
 
@@ -1627,7 +1627,7 @@ getId(): string
 
 ### getUniqueId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUniqueId(): number
 
@@ -1651,7 +1651,7 @@ getUniqueId(): number
 
 ### getNodeType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNodeType(): string
 
@@ -1675,7 +1675,7 @@ getNodeType(): string
 
 ### getOpacity^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOpacity(): number
 
@@ -1699,7 +1699,7 @@ getOpacity(): number
 
 ### isVisible^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isVisible(): boolean
 
@@ -1726,7 +1726,7 @@ isVisible(): boolean
 
 ### isClipToFrame^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isClipToFrame(): boolean
 
@@ -1750,7 +1750,7 @@ isClipToFrame(): boolean
 
 ### isAttached^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAttached(): boolean
 
@@ -1774,7 +1774,7 @@ isAttached(): boolean
 
 ### isDisposed^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isDisposed(): boolean
 
@@ -1798,7 +1798,7 @@ isDisposed(): boolean
 
 ### getInspectorInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInspectorInfo(): Object
 
@@ -1851,7 +1851,7 @@ getInspectorInfo(): Object
 
 ### getCustomProperty^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCustomProperty(name: string): Object | undefined
 
@@ -1881,7 +1881,7 @@ getCustomProperty(name: string): Object | undefined
 
 ### dispose^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dispose(): void
 
@@ -1986,11 +1986,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/qJlhtYMWR2-4cGLrOEVBzg/zh-cn_image_0000002826633229.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=19587B30DEAB677CE0BE4B0215D33DE5D920A1867B8A5B2E26C5A467B7575052)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/nO5xrVOMTyOOPUwV_2KY0A/zh-cn_image_0000002829708629.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB891FD30F537E684D553133F94AF4B1271F7A3DB0B4A984BFC7A10629A8215F)
 
 ### commonAttribute^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get commonAttribute(): CommonAttribute
 
@@ -2021,7 +2021,7 @@ get commonAttribute(): CommonAttribute
 
 ### commonEvent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get commonEvent(): UICommonEvent
 
@@ -2047,7 +2047,7 @@ LazyForEach场景下，由于存在节点的销毁重建，对于重建的节点
 
 ### gestureEvent^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get gestureEvent(): UIGestureEvent
 
@@ -2073,7 +2073,7 @@ LazyForEach场景下，由于存在节点的销毁重建，对于重建的节点
 
 ### onDraw^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDraw?(context: DrawContext): void
 
@@ -2099,7 +2099,7 @@ FrameNode的自绘制方法，该方法会重写默认绘制方法，在FrameNod
 
 ### onMeasure^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onMeasure(constraint: LayoutConstraint): void
 
@@ -2123,7 +2123,7 @@ FrameNode的自定义测量方法，该方法会重写默认测量方法，在Fr
 
 ### onLayout^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onLayout(position: Position): void
 
@@ -2147,7 +2147,7 @@ FrameNode的自定义布局方法，该方法会重写默认布局方法，在Fr
 
 ### setMeasuredSize^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMeasuredSize(size: Size): void
 
@@ -2171,7 +2171,7 @@ setMeasuredSize(size: Size): void
 
 ### setLayoutPosition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setLayoutPosition(position: Position): void
 
@@ -2195,7 +2195,7 @@ setLayoutPosition(position: Position): void
 
 ### measure^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 measure(constraint: LayoutConstraint): void
 
@@ -2219,7 +2219,7 @@ measure(constraint: LayoutConstraint): void
 
 ### layout^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layout(position: Position): void
 
@@ -2243,7 +2243,7 @@ layout(position: Position): void
 
 ### setNeedsLayout^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setNeedsLayout(): void
 
@@ -2261,7 +2261,7 @@ setNeedsLayout(): void
 
 ### invalidate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invalidate(): void
 
@@ -2275,7 +2275,7 @@ invalidate(): void
 
 ### addComponentContent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addComponentContent<T>(content: ComponentContent<T> | ReactiveComponentContent<T>): void
 
@@ -2354,7 +2354,7 @@ struct FrameNodeTypeTest {
 
 ### disposeTree^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disposeTree(): void
 
@@ -2545,11 +2545,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/VCO2MVrtTyCv87jmYqOCvQ/zh-cn_image_0000002826513287.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8373A05E2FCFBC4485F7E27D772044ED3A186698760C6D1E0F83FF845FF337)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/o1ujkgR_QL-9kkEmXRznZw/zh-cn_image_0000002829748573.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D081E3C864F3752742E446046C407241B53E35998612C044B908179BBA63268A)
 
 ### setCrossLanguageOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCrossLanguageOptions(options: CrossLanguageOptions): void
 
@@ -2584,7 +2584,7 @@ setCrossLanguageOptions(options: CrossLanguageOptions): void
 
 ### getCrossLanguageOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCrossLanguageOptions(): CrossLanguageOptions
 
@@ -2608,7 +2608,7 @@ getCrossLanguageOptions(): CrossLanguageOptions
 
 ### getInteractionEventBindingInfo^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getInteractionEventBindingInfo(eventType: EventQueryType): InteractionEventBindingInfo | undefined
 
@@ -2638,7 +2638,7 @@ getInteractionEventBindingInfo(eventType: EventQueryType): InteractionEventBindi
 
 ### recycle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 recycle(): void
 
@@ -2656,7 +2656,7 @@ recycle(): void
 
 ### reuse^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reuse(): void
 
@@ -2674,7 +2674,7 @@ reuse(): void
 
 ### addSupportedUIStates^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 addSupportedUIStates(uiStates: number, statesChangeHandler: UIStatesChangeHandler, excludeInner?: boolean): void
 
@@ -2700,7 +2700,7 @@ addSupportedUIStates(uiStates: number, statesChangeHandler: UIStatesChangeHandle
 
 ### removeSupportedUIStates^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 removeSupportedUIStates(uiStates: number): void
 
@@ -2724,7 +2724,7 @@ removeSupportedUIStates(uiStates: number): void
 
 ### createAnimation^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createAnimation(property: AnimationPropertyType, startValue: Optional<number[]>, endValue: number[], param: AnimateParam): boolean
 
@@ -2757,7 +2757,7 @@ createAnimation(property: AnimationPropertyType, startValue: Optional<number[]>,
 
 ### cancelAnimations^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 cancelAnimations(properties: AnimationPropertyType[]): boolean
 
@@ -2787,7 +2787,7 @@ cancelAnimations(properties: AnimationPropertyType[]): boolean
 
 ### getNodePropertyValue^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getNodePropertyValue(property: AnimationPropertyType): number[]
 
@@ -2817,7 +2817,7 @@ getNodePropertyValue(property: AnimationPropertyType): number[]
 
 ### invalidateAttributes^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 invalidateAttributes(): void
 
@@ -2939,7 +2939,7 @@ struct ListNodeTest {
 
 ### adoptChild^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 adoptChild(child: FrameNode): void
 
@@ -2971,7 +2971,7 @@ adoptChild(child: FrameNode): void
 
 ### removeAdoptedChild^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 removeAdoptedChild(child: FrameNode): void
 
@@ -3003,7 +3003,7 @@ removeAdoptedChild(child: FrameNode): void
 
 ### convertPosition^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 convertPosition(position: Position, targetNode: FrameNode): Position
 
@@ -3109,7 +3109,7 @@ struct ConvertPositionTestOnly {
 
 ### isInRenderState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isInRenderState(): boolean
 
@@ -3196,7 +3196,7 @@ struct Index {
 
 ### isOnMainTree^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isOnMainTree(): boolean
 
@@ -3745,7 +3745,7 @@ struct Index {
 
 ### convertPositionToWindow^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 convertPositionToWindow(positionByLocal: Position): Position
 
@@ -3784,7 +3784,7 @@ convertPositionToWindow(positionByLocal: Position): Position
 
 ### convertPositionFromWindow^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 convertPositionFromWindow(positionByWindow: Position): Position
 
@@ -3823,7 +3823,7 @@ convertPositionFromWindow(positionByWindow: Position): Position
 
 ### createFrameNodes
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static createFrameNodes(uiContext: UIContext, count: number): FrameNode[]
 
@@ -3888,7 +3888,7 @@ struct Index {
 
 ### getFrameNodeById
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getFrameNodeById(id: string): FrameNode | null
 
@@ -3971,7 +3971,7 @@ struct Index {
 
 ### getFrameNodeByUniqueId
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getFrameNodeByUniqueId(id: number): FrameNode | null
 
@@ -4055,13 +4055,13 @@ struct Index {
 
 ## TypedFrameNode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TypedFrameNode继承自[FrameNode](#framenode-1)，用于声明具体类型的FrameNode，支持Text、Image、Button、Column等多种组件类型，适用于通过代码动态创建具体类型组件节点的场景。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -4078,7 +4078,7 @@ TypedFrameNode继承自[FrameNode](#framenode-1)，用于声明具体类型的Fr
 
 ## typeNode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 typeNode提供创建具体类型的FrameNode能力，可通过FrameNode的基础接口进行自定义的挂载，使用占位容器进行显示。适用于需要通过代码动态创建具体类型组件节点并进行自定义挂载的场景。
 
@@ -4090,7 +4090,7 @@ typeNode提供创建具体类型的FrameNode能力，可通过FrameNode的基础
 
 ### Text^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Text = TypedFrameNode<TextInterface, TextAttribute>
 
@@ -4108,7 +4108,7 @@ Text类型的FrameNode节点类型。不允许添加子组件。
 
 ### createNode('Text')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Text'): Text
 
@@ -4171,7 +4171,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Text')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Text'): TextAttribute | undefined
 
@@ -4239,7 +4239,7 @@ struct FrameNodeTypeTest {
 
 ### bindController('Text')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 bindController(node: FrameNode, controller: TextController, nodeType: 'Text'): void
 
@@ -4317,7 +4317,7 @@ struct FrameNodeTypeTest {
 
 ### Column^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Column = TypedFrameNode<ColumnInterface, ColumnAttribute>
 
@@ -4335,7 +4335,7 @@ Column类型的FrameNode节点类型。
 
 ### createNode('Column')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Column'): Column
 
@@ -4397,7 +4397,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Column')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Column'): ColumnAttribute | undefined
 
@@ -4464,7 +4464,7 @@ struct FrameNodeTypeTest {
 
 ### Row^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Row = TypedFrameNode<RowInterface, RowAttribute>
 
@@ -4482,7 +4482,7 @@ Row类型的FrameNode节点类型。
 
 ### createNode('Row')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Row'): Row
 
@@ -4544,7 +4544,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Row')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Row'): RowAttribute | undefined
 
@@ -4611,7 +4611,7 @@ struct FrameNodeTypeTest {
 
 ### Stack^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Stack = TypedFrameNode<StackInterface, StackAttribute>
 
@@ -4629,7 +4629,7 @@ Stack类型的FrameNode节点类型。
 
 ### createNode('Stack')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Stack'): Stack
 
@@ -4695,7 +4695,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Stack')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Stack'): StackAttribute | undefined
 
@@ -4762,7 +4762,7 @@ struct FrameNodeTypeTest {
 
 ### GridRow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type GridRow = TypedFrameNode<GridRowInterface, GridRowAttribute>
 
@@ -4780,7 +4780,7 @@ GridRow类型的FrameNode节点类型。只允许添加GridCol类型子组件。
 
 ### createNode('GridRow')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'GridRow'): GridRow
 
@@ -4849,7 +4849,7 @@ struct FrameNodeTypeTest {
 
 ### GridCol^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type GridCol = TypedFrameNode<GridColInterface, GridColAttribute>
 
@@ -4867,7 +4867,7 @@ GridCol类型的FrameNode节点类型。不允许添加子组件。
 
 ### createNode('GridCol')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'GridCol'): GridCol
 
@@ -4936,7 +4936,7 @@ struct FrameNodeTypeTest {
 
 ### Flex^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Flex = TypedFrameNode<FlexInterface, FlexAttribute>
 
@@ -4954,7 +4954,7 @@ Flex类型的FrameNode节点类型。
 
 ### createNode('Flex')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Flex'): Flex
 
@@ -5016,7 +5016,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Flex')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Flex'): FlexAttribute | undefined
 
@@ -5083,7 +5083,7 @@ struct FrameNodeTypeTest {
 
 ### Swiper^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Swiper = TypedFrameNode<SwiperInterface, SwiperAttribute>
 
@@ -5101,7 +5101,7 @@ Swiper类型的FrameNode节点类型。
 
 ### createNode('Swiper')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Swiper'): Swiper
 
@@ -5182,7 +5182,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Swiper')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Swiper'): SwiperAttribute | undefined
 
@@ -5213,7 +5213,7 @@ getAttribute(node: FrameNode, nodeType: 'Swiper'): SwiperAttribute | undefined
 
 ### bindController('Swiper')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 bindController(node: FrameNode, controller: SwiperController, nodeType: 'Swiper'): void
 
@@ -5248,7 +5248,7 @@ bindController(node: FrameNode, controller: SwiperController, nodeType: 'Swiper'
 
 ### Progress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Progress = TypedFrameNode<ProgressInterface, ProgressAttribute>
 
@@ -5266,7 +5266,7 @@ Progress类型的FrameNode节点类型。不允许添加子组件。
 
 ### createNode('Progress')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Progress'): Progress
 
@@ -5331,7 +5331,7 @@ struct Sample {
 
 ### getAttribute('Progress')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Progress'): ProgressAttribute | undefined
 
@@ -5397,7 +5397,7 @@ struct Sample {
 
 ### Scroll^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Scroll = TypedFrameNode<ScrollInterface, ScrollAttribute>
 
@@ -5415,7 +5415,7 @@ Scroll类型的FrameNode节点类型。允许添加一个子组件。
 
 ### createNode('Scroll')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Scroll'): Scroll
 
@@ -5494,7 +5494,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Scroll')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAttribute(node: FrameNode, nodeType: 'Scroll'): ScrollAttribute | undefined
 
@@ -5525,7 +5525,7 @@ getAttribute(node: FrameNode, nodeType: 'Scroll'): ScrollAttribute | undefined
 
 ### getEvent('Scroll')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getEvent(node: FrameNode, nodeType: 'Scroll'): UIScrollEvent | undefined
 
@@ -5556,7 +5556,7 @@ getEvent(node: FrameNode, nodeType: 'Scroll'): UIScrollEvent | undefined
 
 ### bindController('Scroll')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindController(node: FrameNode, controller: Scroller, nodeType: 'Scroll'): void
 
@@ -5593,7 +5593,7 @@ typeNode.bindController(node, scroller, 'Scroll');
 
 ### RelativeContainer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RelativeContainer = TypedFrameNode<RelativeContainerInterface, RelativeContainerAttribute>
 
@@ -5611,7 +5611,7 @@ RelativeContainer类型的FrameNode节点类型。
 
 ### createNode('RelativeContainer')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'RelativeContainer'): RelativeContainer
 
@@ -5673,7 +5673,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('RelativeContainer')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'RelativeContainer'): RelativeContainerAttribute | undefined
 
@@ -5740,7 +5740,7 @@ struct FrameNodeTypeTest {
 
 ### Divider^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Divider = TypedFrameNode<DividerInterface, DividerAttribute>
 
@@ -5758,7 +5758,7 @@ Divider类型的FrameNode节点类型。不允许添加子组件。
 
 ### createNode('Divider')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Divider'): Divider
 
@@ -5826,7 +5826,7 @@ struct FrameNodeTypeTest {
 
 ### LoadingProgress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LoadingProgress = TypedFrameNode<LoadingProgressInterface, LoadingProgressAttribute>
 
@@ -5844,7 +5844,7 @@ LoadingProgress类型的FrameNode节点类型。不允许添加子组件。
 
 ### createNode('LoadingProgress')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'LoadingProgress'): LoadingProgress
 
@@ -5907,7 +5907,7 @@ struct Sample {
 
 ### getAttribute('LoadingProgress')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'LoadingProgress'): LoadingProgressAttribute | undefined
 
@@ -5971,7 +5971,7 @@ struct Sample {
 
 ### Search^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Search = TypedFrameNode<SearchInterface, SearchAttribute>
 
@@ -5989,7 +5989,7 @@ Search类型的FrameNode节点类型。
 
 ### createNode('Search')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Search'): Search
 
@@ -6053,7 +6053,7 @@ struct FrameNodeTypeTest {
 
 ### Blank^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Blank = TypedFrameNode<BlankInterface, BlankAttribute>
 
@@ -6071,7 +6071,7 @@ Blank类型的FrameNode节点类型。不允许添加子组件。
 
 ### createNode('Blank')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Blank'): Blank
 
@@ -6140,7 +6140,7 @@ struct FrameNodeTypeTest {
 
 ### Image^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Image = TypedFrameNode<ImageInterface, ImageAttribute>
 
@@ -6158,7 +6158,7 @@ Image类型的FrameNode节点类型。不允许添加子组件。
 
 ### createNode('Image')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Image'): Image
 
@@ -6231,7 +6231,7 @@ struct Sample {
 
 ### getAttribute('Image')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Image'): ImageAttribute | undefined
 
@@ -6304,7 +6304,7 @@ struct Sample {
 
 ### List^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type List = TypedFrameNode<ListInterface, ListAttribute>
 
@@ -6322,7 +6322,7 @@ List类型的FrameNode节点类型。只允许添加[ListItem](#listitem12)、[L
 
 ### createNode('List')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'List'): List
 
@@ -6408,7 +6408,7 @@ struct FrameNodeTypeTest {
 
 ### getEvent('List')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getEvent(node: FrameNode, nodeType: 'List'): UIListEvent | undefined
 
@@ -6439,7 +6439,7 @@ getEvent(node: FrameNode, nodeType: 'List'): UIListEvent | undefined
 
 ### getAttribute('List')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'List'): ListAttribute | undefined
 
@@ -6470,7 +6470,7 @@ getAttribute(node: FrameNode, nodeType: 'List'): ListAttribute | undefined
 
 ### bindController('List')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 bindController(node: FrameNode, controller: Scroller, nodeType: 'List'): void
 
@@ -6507,7 +6507,7 @@ typeNode.bindController(node, scroller, 'List');
 
 ### ListItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ListItem = TypedFrameNode<ListItemInterface, ListItemAttribute>
 
@@ -6525,7 +6525,7 @@ ListItem类型的FrameNode节点类型。
 
 ### createNode('ListItem')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'ListItem'): ListItem
 
@@ -6556,7 +6556,7 @@ createNode(context: UIContext, nodeType: 'ListItem'): ListItem
 
 ### getAttribute('ListItem')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'ListItem'): ListItemAttribute | undefined
 
@@ -6587,7 +6587,7 @@ getAttribute(node: FrameNode, nodeType: 'ListItem'): ListItemAttribute | undefin
 
 ### TextInput^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TextInput = TypedFrameNode<TextInputInterface, TextInputAttribute>
 
@@ -6605,7 +6605,7 @@ TextInput类型的FrameNode节点类型。
 
 ### createNode('TextInput')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'TextInput'): TextInput
 
@@ -6667,7 +6667,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('TextInput')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'TextInput'): TextInputAttribute | undefined
 
@@ -6731,7 +6731,7 @@ struct FrameNodeTypeTest {
 
 ### bindController('TextInput')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 bindController(node: FrameNode, controller: TextInputController, nodeType: 'TextInput'): void
 
@@ -6802,7 +6802,7 @@ struct FrameNodeTypeTest {
 
 ### Button^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Button = TypedFrameNode<ButtonInterface, ButtonAttribute>
 
@@ -6820,7 +6820,7 @@ Button类型的FrameNode节点类型。以子组件模式创建允许添加一�
 
 ### createNode('Button')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Button'): Button
 
@@ -6889,7 +6889,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Button')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Button'): ButtonAttribute | undefined
 
@@ -6959,7 +6959,7 @@ struct FrameNodeTypeTest {
 
 ### ListItemGroup^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ListItemGroup = TypedFrameNode<ListItemGroupInterface, ListItemGroupAttribute>
 
@@ -6977,7 +6977,7 @@ ListItemGroup类型的FrameNode节点类型。只允许添加[ListItem](https://
 
 ### createNode('ListItemGroup')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'ListItemGroup'): ListItemGroup
 
@@ -7008,7 +7008,7 @@ createNode(context: UIContext, nodeType: 'ListItemGroup'): ListItemGroup
 
 ### getAttribute('ListItemGroup')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'ListItemGroup'): ListItemGroupAttribute | undefined
 
@@ -7041,7 +7041,7 @@ typeNode.getAttribute(node, 'ListItemGroup');
 
 ### WaterFlow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type WaterFlow = TypedFrameNode<WaterFlowInterface, WaterFlowAttribute>
 
@@ -7059,7 +7059,7 @@ WaterFlow类型的FrameNode节点类型。只允许添加[FlowItem](https://deve
 
 ### createNode('WaterFlow')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'WaterFlow'): WaterFlow
 
@@ -7149,7 +7149,7 @@ struct FrameNodeTypeTest {
 
 ### getEvent('WaterFlow')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getEvent(node: FrameNode, nodeType: 'WaterFlow'): UIWaterFlowEvent | undefined
 
@@ -7180,7 +7180,7 @@ getEvent(node: FrameNode, nodeType: 'WaterFlow'): UIWaterFlowEvent | undefined
 
 ### getAttribute('WaterFlow')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'WaterFlow'): WaterFlowAttribute | undefined
 
@@ -7211,7 +7211,7 @@ getAttribute(node: FrameNode, nodeType: 'WaterFlow'): WaterFlowAttribute | undef
 
 ### bindController('WaterFlow')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 bindController(node: FrameNode, controller: Scroller, nodeType: 'WaterFlow'): void
 
@@ -7248,7 +7248,7 @@ typeNode.bindController(node, scroller, 'WaterFlow');
 
 ### FlowItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type FlowItem = TypedFrameNode<FlowItemInterface, FlowItemAttribute>
 
@@ -7266,7 +7266,7 @@ FlowItem类型的FrameNode节点类型。允许添加一个子组件。
 
 ### createNode('FlowItem')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'FlowItem'): FlowItem
 
@@ -7297,7 +7297,7 @@ createNode(context: UIContext, nodeType: 'FlowItem'): FlowItem
 
 ### getAttribute('FlowItem')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'FlowItem'): FlowItemAttribute | undefined
 
@@ -7328,7 +7328,7 @@ getAttribute(node: FrameNode, nodeType: 'FlowItem'): FlowItemAttribute | undefin
 
 ### XComponent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type XComponent = TypedFrameNode<XComponentInterface, XComponentAttribute>
 
@@ -7346,7 +7346,7 @@ XComponent类型的FrameNode节点类型。
 
 ### createNode('XComponent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'XComponent'): XComponent
 
@@ -7409,7 +7409,7 @@ struct FrameNodeTypeTest {
 
 ### createNode('XComponent')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'XComponent', options: XComponentOptions): XComponent
 
@@ -7479,7 +7479,7 @@ struct FrameNodeTypeTest {
 
 ### createNode('XComponent')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 createNode(context: UIContext, nodeType: 'XComponent', parameters: NativeXComponentParameters): XComponent
 
@@ -7547,7 +7547,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('XComponent')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'XComponent'): XComponentAttribute | undefined
 
@@ -7580,7 +7580,7 @@ typeNode.getAttribute(node, 'XComponent');
 
 ### QRCode^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type QRCode = TypedFrameNode<QRCodeInterface, QRCodeAttribute>
 
@@ -7598,7 +7598,7 @@ QRCode类型的FrameNode节点类型。
 
 ### createNode('QRCode')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'QRCode'): QRCode
 
@@ -7631,7 +7631,7 @@ typeNode.createNode(uiContext, 'QRCode');
 
 ### Badge^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Badge = TypedFrameNode<BadgeInterface, BadgeAttribute>
 
@@ -7649,7 +7649,7 @@ Badge类型的FrameNode节点类型。
 
 ### createNode('Badge')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Badge'): Badge
 
@@ -7682,7 +7682,7 @@ typeNode.createNode(uiContext, 'Badge');
 
 ### Grid^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Grid = TypedFrameNode<GridInterface, GridAttribute>
 
@@ -7700,7 +7700,7 @@ Grid类型的FrameNode节点类型。
 
 ### createNode('Grid')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Grid'): Grid
 
@@ -7785,7 +7785,7 @@ struct FrameNodeTypeTest {
 
 ### getEvent('Grid')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getEvent(node: FrameNode, nodeType: 'Grid'): UIGridEvent | undefined
 
@@ -7816,7 +7816,7 @@ getEvent(node: FrameNode, nodeType: 'Grid'): UIGridEvent | undefined
 
 ### getAttribute('Grid')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Grid'): GridAttribute | undefined
 
@@ -7847,7 +7847,7 @@ getAttribute(node: FrameNode, nodeType: 'Grid'): GridAttribute | undefined
 
 ### bindController('Grid')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 bindController(node: FrameNode, controller: Scroller, nodeType: 'Grid'): void
 
@@ -7884,7 +7884,7 @@ typeNode.bindController(node, scroller, 'Grid');
 
 ### GridItem^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type GridItem = TypedFrameNode<GridItemInterface, GridItemAttribute>
 
@@ -7902,7 +7902,7 @@ GridItem类型的FrameNode节点类型。
 
 ### createNode('GridItem')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'GridItem'): GridItem
 
@@ -7933,7 +7933,7 @@ createNode(context: UIContext, nodeType: 'GridItem'): GridItem
 
 ### getAttribute('GridItem')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'GridItem'): GridItemAttribute | undefined
 
@@ -7964,7 +7964,7 @@ getAttribute(node: FrameNode, nodeType: 'GridItem'): GridItemAttribute | undefin
 
 ### TextClock^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TextClock = TypedFrameNode<TextClockInterface, TextClockAttribute>
 
@@ -7982,7 +7982,7 @@ TextClock类型的FrameNode节点类型。
 
 ### createNode('TextClock')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'TextClock'): TextClock
 
@@ -8015,7 +8015,7 @@ typeNode.createNode(uiContext, 'TextClock');
 
 ### TextTimer^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TextTimer = TypedFrameNode<TextTimerInterface, TextTimerAttribute>
 
@@ -8033,7 +8033,7 @@ TextTimer类型的FrameNode节点类型。
 
 ### createNode('TextTimer')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'TextTimer'): TextTimer
 
@@ -8066,7 +8066,7 @@ typeNode.createNode(uiContext, 'TextTimer');
 
 ### Marquee^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Marquee = TypedFrameNode<MarqueeInterface, MarqueeAttribute>
 
@@ -8084,7 +8084,7 @@ Marquee类型的FrameNode节点类型。
 
 ### createNode('Marquee')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Marquee'): Marquee
 
@@ -8147,7 +8147,7 @@ struct FrameNodeTypeTest {
 
 ### TextArea^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TextArea = TypedFrameNode<TextAreaInterface, TextAreaAttribute>
 
@@ -8165,7 +8165,7 @@ TextArea类型的FrameNode节点类型。
 
 ### createNode('TextArea')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'TextArea'): TextArea
 
@@ -8227,7 +8227,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('TextArea')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'TextArea'): TextAreaAttribute | undefined
 
@@ -8291,7 +8291,7 @@ struct FrameNodeTypeTest {
 
 ### bindController('TextArea')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 bindController(node: FrameNode, controller: TextAreaController, nodeType: 'TextArea'): void
 
@@ -8362,7 +8362,7 @@ struct FrameNodeTypeTest {
 
 ### SymbolGlyph^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SymbolGlyph = TypedFrameNode<SymbolGlyphInterface, SymbolGlyphAttribute>
 
@@ -8380,7 +8380,7 @@ SymbolGlyph类型的FrameNode节点类型。
 
 ### createNode('SymbolGlyph')^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'SymbolGlyph'): SymbolGlyph
 
@@ -8442,7 +8442,7 @@ struct FrameNodeTypeTest {
 
 ### Checkbox^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Checkbox = TypedFrameNode<CheckboxInterface, CheckboxAttribute>
 
@@ -8460,7 +8460,7 @@ Checkbox类型的FrameNode节点类型。
 
 ### createNode('Checkbox')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Checkbox'): Checkbox
 
@@ -8531,7 +8531,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Checkbox')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Checkbox'): CheckboxAttribute | undefined
 
@@ -8603,7 +8603,7 @@ struct FrameNodeTypeTest {
 
 ### CheckboxGroup^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CheckboxGroup = TypedFrameNode<CheckboxGroupInterface, CheckboxGroupAttribute>
 
@@ -8621,7 +8621,7 @@ CheckboxGroup类型的FrameNode节点类型。
 
 ### createNode('CheckboxGroup')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'CheckboxGroup'): CheckboxGroup
 
@@ -8694,7 +8694,7 @@ struct FrameNodeTypeTest {
 
 ### Rating^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Rating = TypedFrameNode<RatingInterface, RatingAttribute>
 
@@ -8712,7 +8712,7 @@ Rating类型的FrameNode节点类型。
 
 ### createNode('Rating')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Rating'): Rating
 
@@ -8778,7 +8778,7 @@ struct FrameNodeTypeTest {
 
 ### Radio^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Radio = TypedFrameNode<RadioInterface, RadioAttribute>
 
@@ -8796,7 +8796,7 @@ Radio类型的FrameNode节点类型。
 
 ### createNode('Radio')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Radio'): Radio
 
@@ -8866,7 +8866,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Radio')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Radio'): RadioAttribute | undefined
 
@@ -8937,7 +8937,7 @@ struct FrameNodeTypeTest {
 
 ### Slider^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Slider = TypedFrameNode<SliderInterface, SliderAttribute>
 
@@ -8955,7 +8955,7 @@ Slider类型的FrameNode节点类型。
 
 ### createNode('Slider')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Slider'): Slider
 
@@ -9020,7 +9020,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Slider')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Slider'): SliderAttribute | undefined
 
@@ -9086,7 +9086,7 @@ struct FrameNodeTypeTest {
 
 ### Select^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Select = TypedFrameNode<SelectInterface, SelectAttribute>
 
@@ -9104,7 +9104,7 @@ Select类型的FrameNode节点类型。
 
 ### createNode('Select')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Select'): Select
 
@@ -9168,7 +9168,7 @@ struct FrameNodeTypeTest {
 
 ### Toggle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Toggle = TypedFrameNode<ToggleInterface, ToggleAttribute>
 
@@ -9186,7 +9186,7 @@ type Toggle = TypedFrameNode<ToggleInterface, ToggleAttribute>
 
 ### createNode('Toggle')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(context: UIContext, nodeType: 'Toggle', options?: ToggleOptions): Toggle
 
@@ -9253,7 +9253,7 @@ struct FrameNodeTypeTest {
 
 ### getAttribute('Toggle')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAttribute(node: FrameNode, nodeType: 'Toggle'): ToggleAttribute | undefined
 
@@ -9319,7 +9319,7 @@ struct FrameNodeTypeTest {
 
 ## NodeAdapter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NodeAdapter提供FrameNode的数据懒加载能力，通过[LazyForEach](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-rendering-control-lazyforeach)实现接口功能。适用于长列表等需要按需加载节点数据的场景，可提升渲染性能并降低内存占用。
 > 说明
@@ -9332,7 +9332,7 @@ NodeAdapter提供FrameNode的数据懒加载能力，通过[LazyForEach](https:/
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -9346,7 +9346,7 @@ NodeAdapter的构造函数。
 
 ### dispose^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dispose(): void
 
@@ -9360,7 +9360,7 @@ dispose(): void
 
 ### totalNodeCount^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set totalNodeCount(count: number)
 
@@ -9396,7 +9396,7 @@ get totalNodeCount(): number
 
 ### reloadAllItems^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reloadAllItems(): void
 
@@ -9410,7 +9410,7 @@ reloadAllItems(): void
 
 ### reloadItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reloadItem(start: number, count: number): void
 
@@ -9431,7 +9431,7 @@ reloadItem(start: number, count: number): void
 
 ### removeItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeItem(start: number, count: number): void
 
@@ -9452,7 +9452,7 @@ removeItem(start: number, count: number): void
 
 ### insertItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertItem(start: number, count: number): void
 
@@ -9473,7 +9473,7 @@ insertItem(start: number, count: number): void
 
 ### moveItem^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveItem(from: number, to: number): void
 
@@ -9494,7 +9494,7 @@ moveItem(from: number, to: number): void
 
 ### getAllAvailableItems^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllAvailableItems(): Array<FrameNode>
 
@@ -9514,7 +9514,7 @@ getAllAvailableItems(): Array<FrameNode>
 
 ### onAttachToNode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAttachToNode?(target: FrameNode): void
 
@@ -9534,7 +9534,7 @@ FrameNode绑定NodeAdapter时回调。
 
 ### onDetachFromNode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDetachFromNode?(): void
 
@@ -9548,7 +9548,7 @@ onDetachFromNode?(): void
 
 ### onGetChildId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onGetChildId?(index: number): number
 
@@ -9574,7 +9574,7 @@ onGetChildId?(index: number): number
 
 ### onCreateChild^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCreateChild?(index: number): FrameNode
 
@@ -9600,7 +9600,7 @@ onCreateChild?(index: number): FrameNode
 
 ### onDisposeChild^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDisposeChild?(id: number, node: FrameNode): void
 
@@ -9621,7 +9621,7 @@ onDisposeChild?(id: number, node: FrameNode): void
 
 ### onUpdateChild^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onUpdateChild?(id: number, node: FrameNode): void
 
@@ -9642,7 +9642,7 @@ onUpdateChild?(id: number, node: FrameNode): void
 
 ### attachNodeAdapter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static attachNodeAdapter(adapter: NodeAdapter, node: FrameNode): boolean
 
@@ -9672,7 +9672,7 @@ static attachNodeAdapter(adapter: NodeAdapter, node: FrameNode): boolean
 
 ### detachNodeAdapter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static detachNodeAdapter(node: FrameNode): void
 
@@ -9692,7 +9692,7 @@ static detachNodeAdapter(node: FrameNode): void
 
 ### isDisposed^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isDisposed(): boolean
 
@@ -9716,7 +9716,7 @@ isDisposed(): boolean
 
 ## 自定义具体类型节点示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以Text节点为例，创建Text类型节点。
 
@@ -9756,11 +9756,11 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/-agOkFqKT5KmZzUjRVPlzA/zh-cn_image_0000002798153288.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC1CA5FE79C236901AFD8AD167BCF2AC5C6A9CD331847EE41E755881466E3558)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/F4UGadwvQt-F_AKLc2GDjw/zh-cn_image_0000002801308718.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5B3CA65159AD22E67D904B2CF370A3074CB1B152D563BCD1A796C4DE5C41C0E)
 
 ## 节点操作示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NodeController, FrameNode, UIContext, typeNode } from '@kit.ArkUI';
@@ -10290,7 +10290,7 @@ struct Index {
 
 ## LazyForEach场景节点操作示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NodeController, FrameNode, UIContext, BuilderNode, ExpandMode, LengthUnit } from '@kit.ArkUI';
@@ -10554,7 +10554,7 @@ struct Index {
 
 ## 基础事件示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NodeController, FrameNode } from '@kit.ArkUI';
@@ -10686,7 +10686,7 @@ struct Index {
 
 ## LazyForEach场景基础事件使用示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // index.ets
@@ -11010,7 +11010,7 @@ export class TrackManager {
 
 ## 手势事件示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NodeController, FrameNode } from '@kit.ArkUI';
@@ -11082,7 +11082,7 @@ struct Index {
 
 ## 节点自定义示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { UIContext, DrawContext, FrameNode, NodeController, LayoutConstraint, Size, Position } from '@kit.ArkUI';
@@ -11211,7 +11211,7 @@ struct Index {
 
 ## NodeAdapter使用示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { FrameNode, NodeController, NodeAdapter, typeNode } from '@kit.ArkUI';
@@ -11411,7 +11411,7 @@ struct ListNodeTest {
 
 ## 节点复用回收使用示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NodeController, BuilderNode, FrameNode, UIContext } from '@kit.ArkUI';
@@ -11513,7 +11513,7 @@ struct Index {
 
 ## 组件设置和删除多态样式状态示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API版本26.0.0开始，[UIState](#uistate20)新增HOVERED枚举。
 
@@ -11636,11 +11636,11 @@ struct FrameNodeTypeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/CPooNRIwQqyFFkjYNs0eZg/zh-cn_image_0000002797993360.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=223FEF49E193FBE92FA1EC7C400EE6CD70F893E1E2445DA368890222C901FAFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/_VCoxqckRGuw1j3V4bZ3jg/zh-cn_image_0000002801148776.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1AA5786241563F953E55C0D16BE4281F763A293BA7CBF92EAF8EA94317B70DC)
 
 ## 动画创建与取消示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例说明在FrameNode上[createAnimation](#createanimation20)、[cancelAnimations](#cancelanimations20)、[getNodePropertyValue](#getnodepropertyvalue20)接口的用法。
 
@@ -11741,11 +11741,11 @@ struct CreateAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Po2fePLlTvKAcGemxyJxAQ/zh-cn_image_0000002826633231.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB8ADDF3F0CDDAF14777A4417C51405CC58A17EFF19CC94B819279F1440BBAF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/qlyVTY_HQCeRA7YTRTv2eg/zh-cn_image_0000002829708631.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A9488A93A826B12879053B7CDB24D0EB7A507DD6CF378B6EA1780AFA7EA4B15)
 
 ## 滚动事件示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NodeController, FrameNode, typeNode } from '@kit.ArkUI';
@@ -11838,7 +11838,7 @@ struct Index {
 
 ## 检验FrameNode是否有效示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了FrameNode释放节点前后分别使用[isDisposed](#isdisposed20)接口验证节点的状态，释放节点前节点调用isDisposed接口返回false，释放节点后节点调用isDisposed接口返回true。
 
@@ -11951,11 +11951,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/NNu7ZwrwTxW4cpKd-WJ23g/zh-cn_image_0000002826513289.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EBF7E7C73DA8AFFF0BD608493EE144155D377BE9E468ECB36939ADBE1233F3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/WF3Lb59MTLqa0yI3IzSyNQ/zh-cn_image_0000002829748575.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABD0EC66DD165F4710B0C5E37347DBAE797AFEABE24FF62F7178DC060D8C972C)
 
 ## 检验NodeAdapter是否有效示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了[NodeAdapter](#nodeadapter12)释放节点前后分别使用[isDisposed](#isdisposed20)接口验证节点的状态，释放节点前节点调用isDisposed接口返回false，释放节点后节点调用isDisposed接口返回true。
 
@@ -12072,11 +12072,11 @@ struct ListNodeTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/CatNak5BSJqAOC5DoWWsVQ/zh-cn_image_0000002798153290.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=57C64DFCFF40889B25B3083C7D6580B5E025F941FE8D066DE12A2C909C3B52FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/1ucl-MQ_TdO8juVsmVfnvQ/zh-cn_image_0000002801308720.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=A222410685BC6088B4C3E43DD2F7F032C97C540F2FB863F499A6F7C210A03C2B)
 
 ## 获取根节点示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了如何通过FrameNode的[getParent](#getparent12)接口获取当前页面根节点。
 
@@ -12130,7 +12130,7 @@ struct Index {
 
 ## 接纳为附属节点示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例演示了如何通过FrameNode的[adoptChild](#adoptchild22)和[removeAdoptedChild](#removeadoptedchild22)接口进行接纳为附属节点的相关操作。
 
@@ -12213,7 +12213,7 @@ struct Index {
 
 ## 局部与窗口坐标转换示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了如何通过FrameNode的[convertPositionToWindow](#convertpositiontowindow23)和[convertPositionFromWindow](#convertpositionfromwindow23)接口进行局部与窗口坐标转换。
 

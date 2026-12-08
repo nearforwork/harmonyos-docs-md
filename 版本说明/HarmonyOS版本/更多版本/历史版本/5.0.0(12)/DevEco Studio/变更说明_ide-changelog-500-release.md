@@ -75,7 +75,7 @@ async function attachAbility(bundleName: string) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/CbT4p0kXQQCtY4q0nJCyzA/zh-cn_image_0000002336528273.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B0BB05D527383D46EF87A4D2BA245AB3FA50EC96F3E6E510AAE301FD77240F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/GDlBOttRQQa93mDEjg6QQQ/zh-cn_image_0000002336528273.png?HW-CC-KV=V1&HW-CC-Date=20261203T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=95E089163B4B7344BA5BB218595D99AF0B7DA2661A790B9133BA43E7B2FE3708)
 
 ## 5.0.3.706至5.0.3.800
 
@@ -133,7 +133,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
     import {MainPage} from '../../../../../library/src/main/ets/MainPage'  // 相对路径跨模块导入，编译报错
     ```
 
-  * 如果工程级build-profile.json5文件的useNormalizedOHMUrl字段为true，则oh-package.json5中依赖的包使用的别名需要和依赖包的oh-package.json5的name保持一致，否则编译会报错。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/fMkLmd4YSlyy8L6Flzw0NA/zh-cn_image_0000002336448501.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=299555C2CAA1F607EBCB215B2C8B28F5E596E3FE5DF38808A6C94530319E12EE "点击放大")
+  * 如果工程级build-profile.json5文件的useNormalizedOHMUrl字段为true，则oh-package.json5中依赖的包使用的别名需要和依赖包的oh-package.json5的name保持一致，否则编译会报错。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/vjcZEX0QQIOB6KTc309zfw/zh-cn_image_0000002336448501.png?HW-CC-KV=V1&HW-CC-Date=20261203T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3257F92FC855DCEE1F3253996BE32F199E2550C988D72CF3E951F0AA05CB3E2 "点击放大")
 
 * 新建工程时，默认构建[字节码格式的HAR](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides-V5/ide-hvigor-build-har-V5#section179161312181613)。
 
@@ -187,7 +187,7 @@ Code Linter检查安全规则@security/specified-interface-call-chain-check中�
 
 打开历史工程，请根据DevEco Studio提示进行操作，点击Enable按钮，配置完成后会在obfuscation-rules.txt文件中增加四项推荐的混淆规则。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/SEoITtg3QHmnxMDCzGL06g/zh-cn_image_0000002302688922.png?HW-CC-KV=V1&HW-CC-Date=20261130T094502Z&HW-CC-Expire=31536000000&HW-CC-Sign=51FDD45A6D8714B4A61554C3CFB0274CE8D915FBCE5EACF0F290630D91319FF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0VyCTzVqSnyiz2IpbzM6sg/zh-cn_image_0000002302688922.png?HW-CC-KV=V1&HW-CC-Date=20261203T083103Z&HW-CC-Expire=31536000000&HW-CC-Sign=08DF80274F57758EE6D24EAF40759FCA9366FF9DA3D124466C2ED98A9EC90500)
 
 ## 5.0.3.500至5.0.3.502
 

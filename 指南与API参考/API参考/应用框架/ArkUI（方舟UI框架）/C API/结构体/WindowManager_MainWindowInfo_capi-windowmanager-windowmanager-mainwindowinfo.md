@@ -1,6 +1,6 @@
 # WindowManager_MainWindowInfo
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 typedef struct {...} WindowManager_MainWindowInfo
@@ -8,7 +8,7 @@ typedef struct {...} WindowManager_MainWindowInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 主窗口信息。
 
@@ -20,11 +20,11 @@ typedef struct {...} WindowManager_MainWindowInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------|:-------------------------------------|

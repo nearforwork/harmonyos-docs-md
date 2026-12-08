@@ -1,10 +1,10 @@
 # NetworkBoost_HandoverComplete
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 连接迁移完成信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -35,11 +35,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### handoverContinue
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 bool NetworkBoost_HandoverComplete::handoverContinue
@@ -55,7 +55,7 @@ false表示当前已经是最后一个HandoverComplete消息，连接迁移流�
 
 ### newDataSpeedAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 NetworkBoost_DataSpeedAction NetworkBoost_HandoverComplete::newDataSpeedAction
@@ -67,7 +67,7 @@ NetworkBoost_DataSpeedAction NetworkBoost_HandoverComplete::newDataSpeedAction
 
 ### newNetHandle
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 NetworkBoost_NetHandle NetworkBoost_HandoverComplete::newNetHandle
@@ -79,7 +79,7 @@ NetworkBoost_NetHandle NetworkBoost_HandoverComplete::newNetHandle
 
 ### oldDataSpeedAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 NetworkBoost_DataSpeedAction NetworkBoost_HandoverComplete::oldDataSpeedAction
@@ -91,7 +91,7 @@ NetworkBoost_DataSpeedAction NetworkBoost_HandoverComplete::oldDataSpeedAction
 
 ### oldPathLifetime
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint32_t NetworkBoost_HandoverComplete::oldPathLifetime
@@ -103,7 +103,7 @@ uint32_t NetworkBoost_HandoverComplete::oldPathLifetime
 
 ### pathTypeChanged
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 bool NetworkBoost_HandoverComplete::pathTypeChanged
@@ -115,7 +115,7 @@ bool NetworkBoost_HandoverComplete::pathTypeChanged
 
 ### reEstAction
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 NetworkBoost_ReEstAction NetworkBoost_HandoverComplete::reEstAction
@@ -127,7 +127,7 @@ NetworkBoost_ReEstAction NetworkBoost_HandoverComplete::reEstAction
 
 ### result
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 NetworkBoost_ErrorResult NetworkBoost_HandoverComplete::result

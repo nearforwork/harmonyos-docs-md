@@ -1,6 +1,6 @@
 # ffrt_rwlock_t
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} ffrt_rwlock_t
@@ -8,7 +8,7 @@ typedef struct {...} ffrt_rwlock_t
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 读写锁结构体，用于存储读写锁的内部数据。
 
@@ -20,11 +20,11 @@ typedef struct {...} ffrt_rwlock_t
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------|:------------------------------------|

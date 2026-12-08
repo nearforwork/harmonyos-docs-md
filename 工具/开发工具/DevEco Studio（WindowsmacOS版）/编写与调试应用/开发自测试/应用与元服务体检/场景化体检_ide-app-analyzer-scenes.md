@@ -10,7 +10,7 @@
 
 1. 通过以下任意一种方式，打开AppAnalyzer。
    * 点击菜单栏**Tools >** **AppAnalyzer**，打开AppAnalyzer页面。
-   * 在编辑窗口右侧的工具栏，点击**AppAnalyzer** 或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/9mKdIRekQbOYg7CGu1MkQQ/zh-cn_image_0000002792862950.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD73E7DE140229C2F615A5F8E09C31B66F198190D48E71AEE361835AF332F258)，打开AppAnalyzer页面。
+   * 在编辑窗口右侧的工具栏，点击**AppAnalyzer** 或![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/qspqD5B3R2KtdS-FqeaQgQ/zh-cn_image_0000002792862950.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=1298A07070BD5BCA4869D2BA4EFDB70200163F2C2CFC1FDF14A3D0DC1C972FA8)，打开AppAnalyzer页面。
 2. 连接设备或启动模拟器，并对应用进行[签名](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-signing)。
    * 真机：参考[使用本地真机运行应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-run-device)连接真机。
    * 模拟器：在AppAnalyzer首页创建或启动模拟器，具体请参考[管理模拟器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-management)。
@@ -21,15 +21,15 @@
 
 ### DevEco Studio 6.0.1 Beta1及以上版本
 
-1. 点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/HRU3L7j6SXGvML7y-rI9Rg/zh-cn_image_0000002792862948.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=3914610823FA0A108FE271026CA65611829C4B1645363124028FB93546BE50ED)图标选择Product、Target和构建模式，点击**Apply** 后，在AppAnalyzer的首页中可查看对应的编译产物和构建模式。关于Product、Target、构建模式的介绍请参考[配置多目标产物](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customized-multi-targets-and-products-guides)和[指定构建模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-compilation-options-customizing-guide#section192461528194916)。
+1. 点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/KYnAXqWdR7GJXlT3-AoBug/zh-cn_image_0000002792862948.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=735153DB2616D3EBE3CFECB2F7906F51605AEEE69A000EF81AE293E5C05E0970)图标选择Product、Target和构建模式，点击**Apply** 后，在AppAnalyzer的首页中可查看对应的编译产物和构建模式。关于Product、Target、构建模式的介绍请参考[配置多目标产物](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customized-multi-targets-and-products-guides)和[指定构建模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-compilation-options-customizing-guide#section192461528194916)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/qzzGRp5QTVCvjEmyiy_sOg/zh-cn_image_0000002793022918.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=ED6C8FEFC5FF4719C1720B4695EA157BAB9DFB394E6B8F49904B45B6EE456BCF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/W77mXXdkQteTbc-fljRJnA/zh-cn_image_0000002793022918.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=6037092C0E6A54EEBC95E50D4E3FD527AFFC96D4AD01392FA32AC49FA51F9196)
 2. 在**AppAnalyzer** 页面，选择**场景化体检** ，选择预置的体检卡片，或根据需要自定义卡片。
-   * 点击预置的卡片开始体检，如需查看卡片包含的体检场景，请点击卡片右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/UInZGcL1TRyCMf0faVfIVQ/zh-cn_image_0000002821742859.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE689AC4FBFA553755F267F769121A3545039CC383A17F89649484B6582179C5)按钮，不同场景对应的检测指标请参考[体检场景](#section578981218613)。
+   * 点击预置的卡片开始体检，如需查看卡片包含的体检场景，请点击卡片右上角的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/tSB4sBykRau-BYt3XlEH8A/zh-cn_image_0000002821742859.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA05388DC61ECD968EA5142B2ED4CD9FD4A16304B53D94DEEE72C7C42969CA3F)按钮，不同场景对应的检测指标请参考[体检场景](#section578981218613)。
    * 如果需要自定义体检场景，点击**+**，选择自动/手动测试和体检场景，部分场景可修改单次录制时长/测试总时长，请根据界面提示进行修改。
 3. 开始体检后，请等待AppAnalyzer完成构建、签名、安装等操作。如果本次体检依赖Python三方库并且本地未安装，AppAnalyzer会同步下载安装三方库。在测试过程中，请保持连接的设备为解锁亮屏状态。
-   * 如果是自动测试，根据界面提示，登录应用账号后点击继续按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/YIM4OREJQ7aKfxBomSW7XQ/zh-cn_image_0000002821742849.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8CA2C9A9A8FBEA790BAB548547412FB87E49BEA62D6609F917D96AA069E23F1)，继续测试；或者无需登录账号，直接点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/0XGUDA0-RXOiwg8Di4J_Xg/zh-cn_image_0000002821742851.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9544F9054C9DBFCC19DDBA5A6CD0367A9BB3A50D11286679DF3AE357C1A871D)按钮继续测试。
-   * 如果是手动测试，根据界面提示，点击开始按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/SKTD5un4RtW6uyqrBjUYrg/zh-cn_image_0000002821822867.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD38078FB95125A3EAF4D918E954E39A544CBB4A10D137237C4B651803CDDDE)开始录制，并手动遍历应用/元服务的功能。如果在录制时间范围内未遍历完成，可继续点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/oqd5lw2yS1mJu-p_1ZXL3A/zh-cn_image_0000002793022922.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=1781BB7FF35853E92E44AF6BA8B47844016AEF3CDE840B3324B0AB3905DE0C6E)按钮，进行多次遍历，遍历完成后点击结束按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/EaMPMLgARpSi27WXD_31Wg/zh-cn_image_0000002792862942.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=987CC689DBA7D21B6334FC3B4EA900732F2861D28D63AB9AF453874256223333)。
+   * 如果是自动测试，根据界面提示，登录应用账号后点击继续按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/QEB_Oj-CTkSTHfboQqhq9A/zh-cn_image_0000002821742849.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=01BD0025156047C905C6B59CD08436D3DFA05F18FD6975723444601F0D5CF26D)，继续测试；或者无需登录账号，直接点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/JbE-iQlqSEaAtNqjfe-lRg/zh-cn_image_0000002821742851.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=84FC857A515F4B74D4D634AD213B74EA9F88C702C4366D33892047ED6ED3A2D2)按钮继续测试。
+   * 如果是手动测试，根据界面提示，点击开始按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/hnfYm_MvRPijDO51tX6O7Q/zh-cn_image_0000002821822867.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD4D4FDA3EE82C894684DCF406D6BB0C494E7A6C8688C8E45F4096710103CB39)开始录制，并手动遍历应用/元服务的功能。如果在录制时间范围内未遍历完成，可继续点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ZUoK_ZAIRpuAdDAkLhANfw/zh-cn_image_0000002793022922.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5BCC039E2B6330DC069FDE701E7A6443D4C5BEB1A6D43A4D0BA6375E34A3EC7)按钮，进行多次遍历，遍历完成后点击结束按钮![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/-i97jshMSv-giCISTY76FA/zh-cn_image_0000002792862942.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF67EE498159EDF6064B8341E444EC4A52CC6337BF7D3EFA942C1F92D38CC8E)。
 4. 查看测试报告，包含以下内容。
    * **源文件、调优文件（包含trace文件和调用栈文件）或snapshot文件、时间戳等**：点击源文件可跳转到问题源码，点击调优文件或snapshot文件支持直接拉起性能分析工具Profiler并导入性能检测的问题数据进行调优分析，点击时间戳可以打开Profiler并定位到问题发生的时间范围。
    * **分析文档**：点击链接可跳转至官网文档，参考文档对检测出来的问题进行分析。
@@ -39,11 +39,11 @@
 
    从DevEco Studio 6.1.0 Release版本开始，支持导出报告，以实现报告的共享，具体可查看[导出报告](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-app-analyzer-history-reports#section78017171818)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/TH2W79qxQWSzT1s2QO5R4w/zh-cn_image_0000002793022914.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBF4F8D88DA640ACA374A99DCEB1F2F37B7D162C0FC00A9054E5789E90360B56)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/oOb7B7MHQKSB87xPsoWFeg/zh-cn_image_0000002793022914.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DD6735AE3C794843D1C2D804ABF7A38AD24ECF4AC4EDD1FB502B3E10110FBB1)
 
 ### DevEco Studio 6.0.1 Beta1以下版本
 
-1. 如果使用DevEco Studio 6.0.0 Beta2及以上的版本，支持在体检过程中自动编译构建打包。点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/rBbKuriWTyiNEqH-ws3mfA/zh-cn_image_0000002821742847.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CB15986A259595648A296464D3FEF1BE4E2C8AAE1F585D06D02B2E8BA31BD40)图标选择Product、Target和构建模式，关于Product、Target、构建模式的介绍请参考[配置多目标产物](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customized-multi-targets-and-products-guides)和[指定构建模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-compilation-options-customizing-guide#section192461528194916)。
+1. 如果使用DevEco Studio 6.0.0 Beta2及以上的版本，支持在体检过程中自动编译构建打包。点击右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/xg47MmZZTM23ogI7MGClJA/zh-cn_image_0000002821742847.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E740E2A8F0B65AA68C507591440C00FF087DE35843D93F070B78968E71CC39D)图标选择Product、Target和构建模式，关于Product、Target、构建模式的介绍请参考[配置多目标产物](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customized-multi-targets-and-products-guides)和[指定构建模式](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-compilation-options-customizing-guide#section192461528194916)。
 2. 在**AppAnalyzer** 页面，选择**场景化体检** ，选择**自动** 或**手动** 方式，**模块** 选择框选择HarmonyOS应用/元服务工程模块。
    * 自动方式：体检时无需手动遍历，AppAnalyzer会自动检测。自动方式下还需要选择具体的运行时长。
    * 手动方式：体检时需要根据提示手动遍历HarmonyOS应用/元服务的功能。
@@ -52,7 +52,7 @@
    > * 如果使用DevEco Studio 6.0.0 Beta2之前的版本，只有已经完成签名编译打包的模块才能被选中。
    > * 支持同时添加多个模块，要求所有模块的bundleName相同，且只能包含一个entry。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/QrbC-ls5Rb-341Xm_GulwA/zh-cn_image_0000002792862940.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A692BB72399B6195C9C73B899BA113C3B8E7D75A41F2F8CEF32BD63E69F82BC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/_IRMPFZzQZaof_mO44mAow/zh-cn_image_0000002792862940.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=15042A0EA7FA3E705B6DBF86651F1A02496D71D3CAB7B55627C1860B1918F081)
 
 3. 勾选体检场景，不同场景对应的检测指标请参考[体检场景](#section578981218613)，然后在**AppAnalyzer** 页面底部单击**开始** 按钮，开始测试。首次测试时，请根据AppAnalyzer的指引，下载Python及三方库，或者登录开发者账号并自动签名音频辅助检测APP。在测试过程中，请保持连接的设备为解锁亮屏状态。 说明
    > * 请勿在测试完成前点击结束，如果提前结束测试会导致测试结果不准确。
@@ -60,13 +60,13 @@
 4. 如果是手动方式，在安装应用/元服务完成后，需要根据提示手动遍历HarmonyOS应用/元服务的功能。手动遍历完成后点击**结束** 按钮停止测试任务，等待数据解析完成后，查看测试结果如下。
    * 测试报告：检测结果的汇总信息，默认展示告警和失败的检测结果，点击**详情链接** 可跳转到对应场景的详情报告。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7mzqxnBiT7CQQNf5fYbC4Q/zh-cn_image_0000002821822869.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5CF6E68D7DC487C362577E0E0DE4C527F2494287609C507DC46A1F18A88CA73)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/5g1SKLz4Sxa8l4G9yjp-9A/zh-cn_image_0000002821822869.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=304F3C576B115B29ECE5175B4BE6720E6CFEA9BA8748EFC1E80AFC83AD0B346B)
    * 详情报告：给出详细的测试结果、相关的定位文件和对应的优化建议。
      * **开始/结束页面、时间戳、调优文件（包含trace文件和调用栈文件）或snapshot文件等**：点击开始/结束页面可跳转到问题源码，点击时间戳可以打开性能分析工具Profiler并定位到问题发生的时间范围，点击调优文件或snapshot文件支持直接拉起Profiler并导入性能检测的问题数据进行调优分析。
      * **分析文档**：点击链接可跳转至官网文档，参考文档对检测出来的问题进行分析。
      * **优化建议**：针对可能的故障原因，给出对应的最佳实践，点击链接可跳转至官网文档。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/6yqTaQfQSNCcvQeMjIs_2Q/zh-cn_image_0000002792862946.png?HW-CC-KV=V1&HW-CC-Date=20261128T013706Z&HW-CC-Expire=31536000000&HW-CC-Sign=A567E5830220E04DFB7FC11B80A26A5DEE136B9574D5C3DBB8065B45D900687D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/-rwHYJDmRu2dKcDk6VQkgA/zh-cn_image_0000002792862946.png?HW-CC-KV=V1&HW-CC-Date=20261208T063336Z&HW-CC-Expire=31536000000&HW-CC-Sign=F69CA4E55D9612F267D3C29BEF0ABF39AE80B4AE770C944D5F43E8DDDBE9D89D)
 
 ## 体检场景
 

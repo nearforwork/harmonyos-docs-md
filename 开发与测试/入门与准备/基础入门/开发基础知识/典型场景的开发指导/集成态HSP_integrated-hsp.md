@@ -76,7 +76,7 @@
 
    (2) 配置release模式。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/r1q0_TpuQOGhxmW7PJlWqg/zh-cn_image_0000002826510705.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C8270D5C4D46980CE18EA02107274B05B19947E579565AB78146E94326C4ACC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Q0m1Ex7XT9G9c_W6xAJ7Vw/zh-cn_image_0000002801306126.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE9A4FE90C757E1E7383F331AAEAEE1DF53C6BAD09FA8E43E0A27FF70FAB7E32)
 
    (3) 选择library目录，执行Build -> Make Module 'library'。
 

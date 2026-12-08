@@ -1,6 +1,6 @@
 # @ohos.hichecker (检测模式)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HiChecker可以作为应用开发阶段使用的检测工具，用于检测代码运行过程中部分易忽略的问题，如应用线程出现耗时调用、应用进程中Ability资源泄漏等问题。开发者可以通过日志记录或进程crash等形式查看具体问题并进行修改，提升应用的使用体验。
 > 说明
@@ -9,7 +9,7 @@ HiChecker可以作为应用开发阶段使用的检测工具，用于检测代�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { hichecker } from '@kit.PerformanceAnalysisKit';
@@ -17,7 +17,7 @@ import { hichecker } from '@kit.PerformanceAnalysisKit';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供了所有规则类型的常量。
 
@@ -34,7 +34,7 @@ import { hichecker } from '@kit.PerformanceAnalysisKit';
 
 ## hichecker.addCheckRule^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addCheckRule(rule: bigint): void
 
@@ -74,7 +74,7 @@ try {
 
 ## hichecker.removeCheckRule^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeCheckRule(rule: bigint): void
 
@@ -114,7 +114,7 @@ try {
 
 ## hichecker.containsCheckRule^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 containsCheckRule(rule: bigint): boolean
 
@@ -161,7 +161,7 @@ try {
 
 ## hichecker.addRule^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addRule(rule: bigint): void
 > 说明
@@ -191,7 +191,7 @@ hichecker.addRule(
 
 ## hichecker.removeRule^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeRule(rule: bigint): void
 > 说明
@@ -221,7 +221,7 @@ hichecker.removeRule(
 
 ## hichecker.getRule
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRule(): bigint
 
@@ -247,7 +247,7 @@ hichecker.getRule();
 
 ## hichecker.contains^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(rule: bigint): boolean
 > 说明

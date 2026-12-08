@@ -12,7 +12,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
 
 1. 在工程中选中模块或文件，右键单击**New > Image Asset**，进入图标配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/KpPoahnyQwauuCknCDYtXw/zh-cn_image_0000002793022664.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=18F42CAF28FBF95DB11BC6AF6BA2481B12E8FB6571A411D8B605A4DCA7BEED86 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/YzOXGCwnRV-Zb8pI5IWltA/zh-cn_image_0000002793022664.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=347E6F37BEAB16881F3305656A86F554859BB9D7E62AD4E941F5A5AC1A883E23 "单击放大")
 
 2. 需要根据向导配置图标样式、大小等基本信息。
 
@@ -24,7 +24,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
      * **Trim**：选择Yes，将调整图标图形与边框之间的距离，同时会去除图片周围多余的透明空间。
      * **Resize**：拖动滑块，设置图形的缩放比例。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/nZ5HMywwS5G05UskmSJMDQ/zh-cn_image_0000002792862696.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=92520BA3C61750F14CDC00661C6BC4C36565466FCB798B61E4E357254DC2333E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/aRxjSNlYSHmq9EwG00Fu4Q/zh-cn_image_0000002792862696.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8FAD7D8DCDC8CCA0689B29EC43EFD0EED88F7D07655B0DC3836AE38D151CEC1)
    * **Background Layer** ：分层图标资源背景层。请配置下列字段信息：
      * **Asset Type** ：设置图标背景类型。可以选择颜色（**Color** ）或图像（**Image**）。
      * **Color**：点击色块区域，选择适当的背景色。
@@ -32,7 +32,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
      * **Trim**：选择Yes，将调整图标图形与边框之间的距离，同时会去除图片周围多余的透明空间。
      * **Resize**：拖动滑块，设置图形的缩放比例。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/ujDw-EN2RwSK8uLeit2NyA/zh-cn_image_0000002821822603.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A97D43F0D10DE7594C82735EA293F7D919EC319D44C4B0485E1F23103D036419)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/qpSUXkxiRLiO0IXmLN99ow/zh-cn_image_0000002821822603.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E0AFBA04E9D6A6AE74A01397DADD9E984A4742615ECF97EA7FBE78BE69AF95A)
 
 3. 点击**Next** ，确认图标的存储路径和相应的尺寸信息，图标将默认存放在**resources** 目录下。点击**Finish**完成图标生成。
 
@@ -44,7 +44,7 @@ DevEco Studio支持Image Asset功能，帮助开发者生成适应不同设备�
    * xxldpi：表示超大规模的屏幕密度（Extra Extra Large-scale Dots Per Inch），适用于dpi取值为(320, 480]的设备。
    * xxxldpi：表示超特大规模的屏幕密度（Extra Extra Extra Large-scale Dots Per Inch），适用于dpi取值为(480, 640]的设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/Q0Q4JMKORdWi30psH4zMtw/zh-cn_image_0000002821742609.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AFC73F0CB26E98349DE4F86F7769001F967785C8132C04588E2D828AFBCBC7F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/gg1b0YkzT4uxT4pabbpPwg/zh-cn_image_0000002821742609.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=7117125A8A164ED94F10606C51BBA8C4F1357F8B9363F45C6EC58F9B8D60E13F)
 
 4. 如需配置桌面或设置页面出现的应用图标，可将module.json5文件中icon字段修改为新生成的图标名称；如需修改启动页的icon图标，可将module.json5文件中startWindowIcon字段修改为新生成的图标名称。
 

@@ -1,6 +1,6 @@
 # ArkUI_AnimatorOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_AnimatorOption ArkUI_AnimatorOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_AnimatorOption ArkUI_AnimatorOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义animator动画参数对象，用于创建animator动画时配置动画属性参数。
 

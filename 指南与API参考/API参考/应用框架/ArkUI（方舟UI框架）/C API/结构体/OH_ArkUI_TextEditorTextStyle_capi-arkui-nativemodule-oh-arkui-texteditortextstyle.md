@@ -1,6 +1,6 @@
 # OH_ArkUI_TextEditorTextStyle
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_TextEditorTextStyle OH_ArkUI_TextEditorTextStyle
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_TextEditorTextStyle OH_ArkUI_TextEditorTextStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义文本编辑器的文本样式，支持设置字体、颜色、大小等文本属性，适用于文本编辑器内容样式控制的场景，可帮助开发者灵活定制编辑器中文本的显示效果。例如在富文本编辑器中设置不同段落或文本的字体、颜色、大小等样式。
 

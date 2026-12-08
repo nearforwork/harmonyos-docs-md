@@ -43,7 +43,7 @@ USB服务系统包含USB API、USB Service、USB HAL三层架构。
 
 **图1** USB服务运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Q-hA_d14TYqntMIEnHyO1w/zh-cn_image_0000002826632039.png?HW-CC-KV=V1&HW-CC-Date=20261202T085835Z&HW-CC-Expire=31536000000&HW-CC-Sign=867CD53D8CF418DA0C486BD2FB01B9240CDDBF6CDFE4F387502CEC287114907C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/Pj9zxCFLSAC6dTkbiAIvYA/zh-cn_image_0000002829707425.png?HW-CC-KV=V1&HW-CC-Date=20261208T060807Z&HW-CC-Expire=31536000000&HW-CC-Sign=35A3DBFFEF1C8EFB9E1726E9D4E292FF751FF6D06A6E5E953F38828AF107B9B0)
 
 * **USB API层**：提供USB基础API，包含查询USB设备列表、权限控制、设备连接等接口。OH_UsbManager C接口属于该层，通过libohusb_manager.so动态链接库提供。
 * **USB Service层**：实现HAL层数据的接收、解析、分发以及对设备的管理。

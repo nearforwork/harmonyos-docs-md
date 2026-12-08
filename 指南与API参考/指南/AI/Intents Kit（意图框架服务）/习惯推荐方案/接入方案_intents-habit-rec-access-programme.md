@@ -4,7 +4,7 @@
 
 当用户在应用/元服务内使用功能时，开发者需要按照标准意图Schema向系统共享行为数据，并支持意图调用（空调用与传参调用），以实现用户点击模板卡后跳转回对应页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/ZDh-rHqwQSG26d1Cg8cXcQ/zh-cn_image_0000002797993154.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AF5457652D2B26F38FE0BBFDDE97C29DCBA95A11EC749B90CB58625CED851CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/e3zEzpXER3qxUkiVTgenYA/zh-cn_image_0000002801148572.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=08276972D72577576511613E64F65848EC2B3115287D87DCC2F98E25FEDC8FCF)
 
 ## 意图注册
 

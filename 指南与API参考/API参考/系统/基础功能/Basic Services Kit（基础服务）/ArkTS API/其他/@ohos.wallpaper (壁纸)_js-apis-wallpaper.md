@@ -1,6 +1,6 @@
 # @ohos.wallpaper (壁纸)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 壁纸管理服务为HarmonyOS系统服务，提供壁纸切换功能。从API 9开始壁纸管理的接口调整为系统API，壁纸的切换只能通过系统应用来完成。壁纸管理提供壁纸切换通道，使用壁纸的应用（如：桌面）需订阅壁纸变化通知并刷新壁纸显示。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { wallpaper } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { wallpaper } from '@kit.BasicServicesKit';
 
 ## WallpaperType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 定义壁纸的枚举类型。
 
@@ -30,7 +30,7 @@ import { wallpaper } from '@kit.BasicServicesKit';
 
 ## RgbaColor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 定义壁纸颜色信息结构。
 > 说明
@@ -48,7 +48,7 @@ import { wallpaper } from '@kit.BasicServicesKit';
 
 ## wallpaper.on('colorChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'colorChange', callback: (colors: Array<RgbaColor>, wallpaperType: WallpaperType) => void): void
 
@@ -84,7 +84,7 @@ try {
 
 ## wallpaper.off('colorChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'colorChange', callback?: (colors: Array<RgbaColor>, wallpaperType: WallpaperType) => void): void
 
@@ -136,7 +136,7 @@ try {
 
 ## wallpaper.getColors^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getColors(wallpaperType: WallpaperType, callback: AsyncCallback<Array<RgbaColor>>): void
 
@@ -170,7 +170,7 @@ wallpaper.getColors(wallpaper.WallpaperType.WALLPAPER_SYSTEM, (error: BusinessEr
 
 ## wallpaper.getColors^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getColors(wallpaperType: WallpaperType): Promise<Array<RgbaColor>>
 
@@ -207,7 +207,7 @@ wallpaper.getColors(wallpaper.WallpaperType.WALLPAPER_SYSTEM).then((data: Array<
 
 ## wallpaper.getId^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getId(wallpaperType: WallpaperType, callback: AsyncCallback<number>): void
 
@@ -241,7 +241,7 @@ wallpaper.getId(wallpaper.WallpaperType.WALLPAPER_SYSTEM, (error: BusinessError,
 
 ## wallpaper.getId^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getId(wallpaperType: WallpaperType): Promise<number>
 
@@ -278,7 +278,7 @@ wallpaper.getId(wallpaper.WallpaperType.WALLPAPER_SYSTEM).then((data: number) =>
 
 ## wallpaper.getMinHeight^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getMinHeight(callback: AsyncCallback<number>): void
 
@@ -311,7 +311,7 @@ wallpaper.getMinHeight((error: BusinessError, data: number) => {
 
 ## wallpaper.getMinHeight^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getMinHeight(): Promise<number>
 
@@ -342,7 +342,7 @@ wallpaper.getMinHeight().then((data: number) => {
 
 ## wallpaper.getMinWidth^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getMinWidth(callback: AsyncCallback<number>): void
 
@@ -375,7 +375,7 @@ wallpaper.getMinWidth((error: BusinessError, data: number) => {
 
 ## wallpaper.getMinWidth^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getMinWidth(): Promise<number>
 
@@ -406,7 +406,7 @@ wallpaper.getMinWidth().then((data: number) => {
 
 ## wallpaper.getFile^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getFile(wallpaperType: WallpaperType, callback: AsyncCallback<number>): void
 
@@ -442,7 +442,7 @@ wallpaper.getFile(wallpaper.WallpaperType.WALLPAPER_SYSTEM, (error: BusinessErro
 
 ## wallpaper.getFile^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getFile(wallpaperType: WallpaperType): Promise<number>
 
@@ -481,7 +481,7 @@ wallpaper.getFile(wallpaper.WallpaperType.WALLPAPER_SYSTEM).then((data: number) 
 
 ## wallpaper.isChangePermitted^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 isChangePermitted(callback: AsyncCallback<boolean>): void
 
@@ -514,7 +514,7 @@ wallpaper.isChangePermitted((error: BusinessError, data: boolean) => {
 
 ## wallpaper.isChangePermitted^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 isChangePermitted(): Promise<boolean>
 
@@ -545,7 +545,7 @@ wallpaper.isChangePermitted().then((data: boolean) => {
 
 ## wallpaper.isOperationAllowed^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 isOperationAllowed(callback: AsyncCallback<boolean>): void
 
@@ -578,7 +578,7 @@ wallpaper.isOperationAllowed((error: BusinessError, data: boolean) => {
 
 ## wallpaper.isOperationAllowed^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 isOperationAllowed(): Promise<boolean>
 
@@ -609,7 +609,7 @@ wallpaper.isOperationAllowed().then((data: boolean) => {
 
 ## wallpaper.reset^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 reset(wallpaperType: WallpaperType, callback: AsyncCallback<void>): void
 
@@ -645,7 +645,7 @@ wallpaper.reset(wallpaper.WallpaperType.WALLPAPER_SYSTEM, (error: BusinessError)
 
 ## wallpaper.reset^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 reset(wallpaperType: WallpaperType): Promise<void>
 
@@ -684,7 +684,7 @@ wallpaper.reset(wallpaper.WallpaperType.WALLPAPER_SYSTEM).then(() => {
 
 ## wallpaper.setWallpaper^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setWallpaper(source: string | image.PixelMap, wallpaperType: WallpaperType, callback: AsyncCallback<void>): void
 
@@ -744,7 +744,7 @@ imageSource.createPixelMap(opts).then((pixelMap: image.PixelMap) => {
 
 ## wallpaper.setWallpaper^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setWallpaper(source: string | image.PixelMap, wallpaperType: WallpaperType): Promise<void>
 

@@ -1,6 +1,6 @@
 # HiDebug_MallocDispatch
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct HiDebug_MallocDispatch {...} HiDebug_MallocDispatch
@@ -8,7 +8,7 @@ typedef struct HiDebug_MallocDispatch {...} HiDebug_MallocDispatch
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用程序进程可替换/恢复的HiDebug_MallocDispatch表结构类型定义。通过该结构体，开发者可以自定义内存管理函数指针，实现对进程内存分配和释放的监控与定制。主要特点包括：支持动态替换和恢复内存管理函数、提供全面的内存操作接口（malloc、calloc、realloc、free、mmap、munmap）、不影响系统默认内存管理行为。使用场景包括：内存泄漏检测、内存使用性能分析、自定义内存分配策略、内存安全监控等。能够帮助开发者及时发现和解决内存问题，提升应用稳定性和性能。
 
@@ -20,11 +20,11 @@ typedef struct HiDebug_MallocDispatch {...} HiDebug_MallocDispatch
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------|:----------------------------------------------------------------------------------|
@@ -37,11 +37,11 @@ typedef struct HiDebug_MallocDispatch {...} HiDebug_MallocDispatch
 
 ## 成员函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### malloc()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 void* (*malloc)(size_t)
@@ -53,7 +53,7 @@ void* (*malloc)(size_t)
 
 ### calloc()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 void* (*calloc)(size_t, size_t)
@@ -65,7 +65,7 @@ void* (*calloc)(size_t, size_t)
 
 ### realloc()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 void* (*realloc)(void*, size_t)
@@ -77,7 +77,7 @@ void* (*realloc)(void*, size_t)
 
 ### free()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 void (*free)(void*)
@@ -89,7 +89,7 @@ void (*free)(void*)
 
 ### mmap()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 void* (*mmap)(void*, size_t, int, int, int, off_t)
@@ -101,7 +101,7 @@ void* (*mmap)(void*, size_t, int, int, int, off_t)
 
 ### munmap()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 int (*munmap)(void*, size_t)

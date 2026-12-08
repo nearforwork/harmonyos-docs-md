@@ -1,6 +1,6 @@
 # Class (GeolocationPermissions)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 GeolocationPermissions是Web组件的地理位置权限管理对象，提供对Web组件中已保存的地理位置权限状态的查询、授权、删除等管理能力。通过GeolocationPermissions，应用可以在网页发起地理位置请求之前预先授权特定源的访问权限，也可以主动查询或清除已保存的权限记录，而无需依赖网页请求时的弹窗授权流程。
 
@@ -17,7 +17,7 @@ GeolocationPermissions适用于需要主动管理Web组件地理位置权限的�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -25,7 +25,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## allowGeolocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static allowGeolocation(origin: string, incognito?: boolean): void
 
@@ -81,7 +81,7 @@ struct WebComponent {
 
 ## deleteGeolocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static deleteGeolocation(origin: string, incognito?: boolean): void
 
@@ -137,7 +137,7 @@ struct WebComponent {
 
 ## getAccessibleGeolocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getAccessibleGeolocation(origin: string, callback: AsyncCallback<boolean>, incognito?: boolean): void
 
@@ -200,7 +200,7 @@ struct WebComponent {
 
 ## getAccessibleGeolocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getAccessibleGeolocation(origin: string, incognito?: boolean): Promise<boolean>
 
@@ -267,7 +267,7 @@ struct WebComponent {
 
 ## getStoredGeolocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getStoredGeolocation(callback: AsyncCallback<Array<string>>, incognito?: boolean): void
 
@@ -328,7 +328,7 @@ struct WebComponent {
 
 ## getStoredGeolocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getStoredGeolocation(incognito?: boolean): Promise<Array<string>>
 
@@ -393,7 +393,7 @@ struct WebComponent {
 
 ## deleteAllGeolocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static deleteAllGeolocation(incognito?: boolean): void
 

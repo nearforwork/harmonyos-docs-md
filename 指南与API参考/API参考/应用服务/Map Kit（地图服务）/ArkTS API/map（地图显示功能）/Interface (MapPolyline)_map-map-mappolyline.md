@@ -1,10 +1,10 @@
 # Interface (MapPolyline)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## MapPolyline
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 折线，继承[BaseOverlay](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-baseoverlay)。在调用map.[MapComponentController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller)类的[addPolyline](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#addpolyline)方法时会返回该类型的实例。
 
@@ -51,7 +51,7 @@ let mapPolyline = await this.mapController.addPolyline(polylineOption);
 
 ### getColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getColor(): number
 
@@ -79,7 +79,7 @@ let color: number = mapPolyline.getColor();
 
 ### getColors
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getColors(): Array<number>
 
@@ -107,7 +107,7 @@ let colors: Array<number> = mapPolyline.getColors();
 
 ### getEndCap
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getEndCap(): mapCommon.CapStyle
 
@@ -135,7 +135,7 @@ let endCap: mapCommon.CapStyle = mapPolyline.getEndCap();
 
 ### getJointType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getJointType(): mapCommon.JointType
 
@@ -163,7 +163,7 @@ let jointType: mapCommon.JointType = mapPolyline.getJointType();
 
 ### getPatterns
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getPatterns(): Array<mapCommon.PatternItem>
 
@@ -191,7 +191,7 @@ let patterns: Array<mapCommon.PatternItem> = mapPolyline.getPatterns();
 
 ### getPoints
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getPoints(): Array<mapCommon.LatLng>
 
@@ -219,7 +219,7 @@ let points: Array<mapCommon.LatLng> = mapPolyline.getPoints();
 
 ### getStartCap
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getStartCap(): mapCommon.CapStyle
 
@@ -247,7 +247,7 @@ let startCap: mapCommon.CapStyle = mapPolyline.getStartCap();
 
 ### getWidth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getWidth(): number
 
@@ -275,7 +275,7 @@ let width: number = mapPolyline.getWidth();
 
 ### isClickable
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isClickable(): boolean
 
@@ -303,7 +303,7 @@ let isClickable: boolean = mapPolyline.isClickable();
 
 ### isGeodesic
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isGeodesic(): boolean
 
@@ -331,7 +331,7 @@ let isGeodesic: boolean = mapPolyline.isGeodesic();
 
 ### isGradient
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 isGradient(): boolean
 
@@ -359,7 +359,7 @@ let isGradient: boolean = mapPolyline.isGradient();
 
 ### setClickable
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setClickable(clickable: boolean): void
 
@@ -387,7 +387,7 @@ mapPolyline.setClickable(true);
 
 ### setColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setColor(color: number): void
 
@@ -415,7 +415,7 @@ mapPolyline.setColor(0xff000000);
 
 ### setColors
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setColors(colors: Array<number>): void
 
@@ -443,7 +443,7 @@ mapPolyline.setColors([0xffffff00, 0xff000000]);
 
 ### setEndCap
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setEndCap(endCap: mapCommon.CapStyle): void
 
@@ -471,7 +471,7 @@ mapPolyline.setEndCap(mapCommon.CapStyle.BUTT);
 
 ### setGeodesic
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setGeodesic(geodesic: boolean): void
 
@@ -499,7 +499,7 @@ mapPolyline.setGeodesic(true);
 
 ### setGradient
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setGradient(gradient: boolean): void
 
@@ -527,7 +527,7 @@ mapPolyline.setGradient(true);
 
 ### setJointType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setJointType(jointType: mapCommon.JointType): void
 
@@ -555,7 +555,7 @@ mapPolyline.setJointType(mapCommon.JointType.DEFAULT);
 
 ### setPatterns
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setPatterns(patterns: Array<mapCommon.PatternItem>): void
 
@@ -588,7 +588,7 @@ mapPolyline.setPatterns(linePattern);
 
 ### setPoints
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setPoints(points: Array<mapCommon.LatLng>): void
 
@@ -623,7 +623,7 @@ mapPolyline.setPoints(points);
 
 ### setStartCap
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setStartCap(startCap: mapCommon.CapStyle): void
 
@@ -651,7 +651,7 @@ mapPolyline.setStartCap(mapCommon.CapStyle.BUTT);
 
 ### setWidth
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setWidth(width: number): void
 
@@ -679,7 +679,7 @@ mapPolyline.setWidth(20);
 
 ### setCustomTexture
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setCustomTexture(customTexture: ResourceStr | image.PixelMap): Promise<void>
 
@@ -714,7 +714,7 @@ await mapPolyline.setCustomTexture("icon/naviline_arrow.png");
 
 ### setCustomTexture
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setCustomTexture(customTexture: ResourceStr | image.PixelMap, isTextureMappingUsed: boolean): Promise<void>
 
@@ -750,7 +750,7 @@ await mapPolyline.setCustomTexture("icon/naviline_arrow.png", true);
 
 ### setCustomTextureIndexes
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 setCustomTextureIndexes(customTextureIndexes: number[]): Promise<void>
 
@@ -784,7 +784,7 @@ await mapPolyline.setCustomTextureIndexes([0,1,0]);
 
 ### addLineText
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 addLineText(lineText: mapCommon.LineText): void
 
@@ -821,7 +821,7 @@ mapPolyline.addLineText(textLine);
 
 ### removeLineText
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 removeLineText(): void
 

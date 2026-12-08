@@ -1,6 +1,6 @@
 # @ohos.geolocation (位置服务)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置服务提供GNSS定位、网络定位、地理编码、逆地理编码、国家码和地理围栏等基本功能。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 申请权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用在使用系统能力前，需要检查是否已经获取用户授权访问设备位置信息。如未获得授权，可以向用户申请需要的位置权限，申请方式请参考下文。
 
@@ -46,7 +46,7 @@ API9及之后的版本，需要申请ohos.permission.APPROXIMATELY_LOCATION或�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import geolocation from '@ohos.geolocation';
@@ -54,7 +54,7 @@ import geolocation from '@ohos.geolocation';
 
 ## geolocation.on('locationChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'locationChange', request: LocationRequest, callback: Callback<Location>): void
 
@@ -88,7 +88,7 @@ geolocation.on('locationChange', requestInfo, locationChange);
 
 ## geolocation.off('locationChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'locationChange', callback?: Callback<Location>): void
 
@@ -122,7 +122,7 @@ geolocation.off('locationChange', locationChange);
 
 ## geolocation.on('locationServiceState')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'locationServiceState', callback: Callback<boolean>): void
 
@@ -154,7 +154,7 @@ geolocation.on('locationServiceState', locationServiceState);
 
 ## geolocation.off('locationServiceState')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'locationServiceState', callback?: Callback<boolean>): void
 
@@ -259,7 +259,7 @@ geolocation.off('cachedGnssLocationsReporting');
 
 ## geolocation.on('gnssStatusChange')^(deprecated)^
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on(type: 'gnssStatusChange', callback: Callback<SatelliteStatusInfo>): void
 
@@ -293,7 +293,7 @@ geolocation.on('gnssStatusChange', gnssStatusCb);
 
 ## geolocation.off('gnssStatusChange')^(deprecated)^
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off(type: 'gnssStatusChange', callback?: Callback<SatelliteStatusInfo>): void
 
@@ -328,7 +328,7 @@ geolocation.off('gnssStatusChange', gnssStatusCb);
 
 ## geolocation.on('nmeaMessageChange')^(deprecated)^
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on(type: 'nmeaMessageChange', callback: Callback<string>): void
 
@@ -362,7 +362,7 @@ geolocation.on('nmeaMessageChange', nmeaCb );
 
 ## geolocation.off('nmeaMessageChange')^(deprecated)^
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off(type: 'nmeaMessageChange', callback?: Callback<string>): void
 
@@ -498,7 +498,7 @@ wantAgent.getWantAgent(wantAgentInfo).then((wantAgentObj) => {
 
 ## geolocation.getCurrentLocation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentLocation(request: CurrentLocationRequest, callback: AsyncCallback<Location>): void
 
@@ -537,7 +537,7 @@ geolocation.getCurrentLocation(requestInfo, locationChange);
 
 ## geolocation.getCurrentLocation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentLocation(callback: AsyncCallback<Location>): void
 
@@ -574,7 +574,7 @@ geolocation.getCurrentLocation(locationChange);
 
 ## geolocation.getCurrentLocation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentLocation(request?: CurrentLocationRequest): Promise<Location>
 
@@ -611,7 +611,7 @@ geolocation.getCurrentLocation(requestInfo).then((result) => {
 
 ## geolocation.getLastLocation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastLocation(callback: AsyncCallback<Location>): void
 
@@ -646,7 +646,7 @@ geolocation.getLastLocation((err, data) => {
 
 ## geolocation.getLastLocation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastLocation(): Promise<Location>
 
@@ -676,7 +676,7 @@ geolocation.getLastLocation().then((result) => {
 
 ## geolocation.isLocationEnabled^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLocationEnabled(callback: AsyncCallback<boolean>): void
 
@@ -711,7 +711,7 @@ geolocation.isLocationEnabled((err, data) => {
 
 ## geolocation.isLocationEnabled^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLocationEnabled(): Promise<boolean>
 
@@ -741,7 +741,7 @@ geolocation.isLocationEnabled().then((result) => {
 
 ## geolocation.requestEnableLocation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestEnableLocation(callback: AsyncCallback<boolean>): void
 
@@ -776,7 +776,7 @@ geolocation.requestEnableLocation((err, data) => {
 
 ## geolocation.requestEnableLocation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestEnableLocation(): Promise<boolean>
 
@@ -806,7 +806,7 @@ geolocation.requestEnableLocation().then((result) => {
 
 ## geolocation.isGeoServiceAvailable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 isGeoServiceAvailable(callback: AsyncCallback<boolean>): void
 
@@ -841,7 +841,7 @@ geolocation.isGeoServiceAvailable((err, data) => {
 
 ## geolocation.isGeoServiceAvailable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 isGeoServiceAvailable(): Promise<boolean>
 
@@ -871,7 +871,7 @@ geolocation.isGeoServiceAvailable().then((result) => {
 
 ## geolocation.getAddressesFromLocation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAddressesFromLocation(request: ReverseGeoCodeRequest, callback: AsyncCallback<Array<GeoAddress>>): void
 
@@ -908,7 +908,7 @@ geolocation.getAddressesFromLocation(reverseGeocodeRequest, (err, data) => {
 
 ## geolocation.getAddressesFromLocation^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAddressesFromLocation(request: ReverseGeoCodeRequest): Promise<Array<GeoAddress>>
 
@@ -945,7 +945,7 @@ geolocation.getAddressesFromLocation(reverseGeocodeRequest).then((data) => {
 
 ## geolocation.getAddressesFromLocationName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAddressesFromLocationName(request: GeoCodeRequest, callback: AsyncCallback<Array<GeoAddress>>): void
 
@@ -982,7 +982,7 @@ geolocation.getAddressesFromLocationName(geocodeRequest, (err, data) => {
 
 ## geolocation.getAddressesFromLocationName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAddressesFromLocationName(request: GeoCodeRequest): Promise<Array<GeoAddress>>
 
@@ -1157,7 +1157,7 @@ geolocation.flushCachedGnssLocations().then((result) => {
 
 ## geolocation.sendCommand^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendCommand(command: LocationCommand, callback: AsyncCallback<boolean>): void
 
@@ -1196,7 +1196,7 @@ geolocation.sendCommand(requestInfo, (err, result) => {
 
 ## geolocation.sendCommand^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendCommand(command: LocationCommand): Promise<boolean>
 
@@ -1235,7 +1235,7 @@ geolocation.sendCommand(requestInfo).then((result) => {
 
 ## ReverseGeoCodeRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 逆地理编码请求参数。
 > 说明
@@ -1255,7 +1255,7 @@ geolocation.sendCommand(requestInfo).then((result) => {
 
 ## GeoCodeRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 地理编码请求参数。
 > 说明
@@ -1278,7 +1278,7 @@ geolocation.sendCommand(requestInfo).then((result) => {
 
 ## GeoAddress^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 地理编码地址信息。
 > 说明
@@ -1312,7 +1312,7 @@ geolocation.sendCommand(requestInfo).then((result) => {
 
 ## LocationRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置信息请求参数。
 > 说明
@@ -1333,7 +1333,7 @@ geolocation.sendCommand(requestInfo).then((result) => {
 
 ## CurrentLocationRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前位置信息请求参数。
 > 说明
@@ -1353,7 +1353,7 @@ geolocation.sendCommand(requestInfo).then((result) => {
 
 ## SatelliteStatusInfo^(deprecated)^
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 卫星状态信息。
 > 说明
@@ -1440,7 +1440,7 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 ## LocationCommand^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扩展命令参数。
 > 说明
@@ -1460,7 +1460,7 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 ## Location^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置信息。
 > 说明
@@ -1486,7 +1486,7 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 ## LocationPrivacyType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定位服务隐私协议类型。
 > 说明
@@ -1507,7 +1507,7 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 ## LocationRequestPriority^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置请求中位置信息优先级类型。
 > 说明
@@ -1527,7 +1527,7 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 ## LocationRequestScenario^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置请求中定位场景类型。
 > 说明
@@ -1549,7 +1549,7 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 ## GeoLocationErrorCode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置服务中的错误码信息。
 > 说明

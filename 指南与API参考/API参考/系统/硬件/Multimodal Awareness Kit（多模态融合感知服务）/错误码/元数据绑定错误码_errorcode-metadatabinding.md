@@ -1,6 +1,6 @@
 # 元数据绑定错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 32100001 文件创建失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -29,7 +29,7 @@ Internal handling failed.
 
 ## 32100004 订阅失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -50,7 +50,7 @@ Subscription Failed. Possible causes: 1. Abnormal system capability. 2. IPC comm
 
 ## 32100005 取消订阅失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

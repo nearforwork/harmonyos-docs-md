@@ -1,6 +1,6 @@
 # @system.fetch (数据请求)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供网络数据请求能力，可通过URL发起HTTP/HTTPS请求并获取服务器返回的数据，支持自定义请求头、请求方法和响应类型，适用于应用需要访问网络资源或与后端服务交互的场景，可满足应用内网络通信需求。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import fetch from '@system.fetch';
@@ -19,7 +19,7 @@ import fetch from '@system.fetch';
 
 ## fetch.fetch^3+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 fetch(options:{
@@ -62,7 +62,7 @@ fetch(options:{
 
 ## FetchResponse^3+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.Communication.NetStack
 

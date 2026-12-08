@@ -158,7 +158,7 @@ AbilityStage组件管理器新增AbilityStage即将创建第一个Ability的回�
 
 ### FAST Kit
 
-* 新增并发哈希表。（[指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-concurrent-hashmap)、[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-fast-ads-concurrent-hashmap-8h)）
+* 新增并发哈希表。（[指南](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/fast-ads-concurrent-hashmap)、[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-fast-ads-concurrent-hashmap-8h)）
 * 新增部分向量运算和复数处理功能。（[指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-dsp-vector-calculation)、[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-fast-dsp-common-8h)）
 * 新增二阶IIR滤波器功能。（[指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-dsp-iir-filter)、[API参考](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/fast-kit-fast-dsp-common-8h)）
 

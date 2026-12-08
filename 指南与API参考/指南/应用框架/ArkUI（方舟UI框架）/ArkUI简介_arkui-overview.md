@@ -26,7 +26,7 @@ ArkUI（方舟UI框架）为应用的UI开发提供了完整的基础设施，�
 
   **图1** 方舟UI框架示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/FIhv-6qSSXKI9yiFpE_Kmg/zh-cn_image_0000002797990884.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=D859F3F4E9B2FD87B0B3893B8AFB6F259DC4EB8C7821D078136F9724524E8F8E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/J7Qwf3OTQRmfu5g22p8NGg/zh-cn_image_0000002801146292.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDDE81E2F6F80BC02C8B904F9CC37B8BDD6468012EC4E0A527D5C4ED49FAB440)
 
 ## 不同应用类型支持的开发范式
 

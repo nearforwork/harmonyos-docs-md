@@ -1,16 +1,16 @@
 # 查询用户优惠券列表
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 商户自定义筛选条件（如创建商户号、归属商户号、发放商户号等），查询指定用户卡包中满足对应条件的所有商家券信息。
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS GET
 
@@ -26,7 +26,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -56,7 +56,7 @@
 
 ## **请求示例**
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 GET /api/merchantgrow/v1/merchantcoupon/coupon/query/user/{openid}?appid=App00001&senderMerchant=10000822 HTTP/1.1
@@ -66,7 +66,7 @@ Content-Type: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -92,7 +92,7 @@ Content-Type: application/json
 
 ## **响应示例**
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK
@@ -181,7 +181,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)。
 

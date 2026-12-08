@@ -1,6 +1,6 @@
 # @ohos.data.sendablePreferences (共享用户首选项)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 共享用户首选项为应用提供Key-Value键值型的数据处理能力，支持应用持久化轻量级数据，并对其修改和查询。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { sendablePreferences } from '@kit.ArkData';
@@ -25,7 +25,7 @@ import { sendablePreferences } from '@kit.ArkData';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -38,7 +38,7 @@ import { sendablePreferences } from '@kit.ArkData';
 
 ## sendablePreferences.getPreferences
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreferences(context: Context, options: Options): Promise<Preferences>
 
@@ -100,7 +100,7 @@ class EntryAbility extends UIAbility {
 
 ## sendablePreferences.getPreferencesSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreferencesSync(context: Context, options: Options): Preferences
 
@@ -155,7 +155,7 @@ class EntryAbility extends UIAbility {
 
 ## sendablePreferences.deletePreferences
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deletePreferences(context: Context, options: Options): Promise<void>
 
@@ -215,7 +215,7 @@ class EntryAbility extends UIAbility {
 
 ## sendablePreferences.removePreferencesFromCache
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removePreferencesFromCache(context: Context, options: Options): Promise<void>
 
@@ -274,7 +274,7 @@ class EntryAbility extends UIAbility {
 
 ## sendablePreferences.removePreferencesFromCacheSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removePreferencesFromCacheSync(context: Context, options: Options):void
 
@@ -321,7 +321,7 @@ class EntryAbility extends UIAbility {
 
 ## Options
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Preferences实例配置选项。
 
@@ -336,7 +336,7 @@ Preferences实例配置选项。
 
 ## Preferences
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Preferences继承自[ISendable](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable#isendable)，可以在ArkTS并发实例间（包括主线程、TaskPool&Worker工作线程）传递，传递的行为是引用传递，提供获取和修改存储数据的接口。
 
@@ -344,7 +344,7 @@ Preferences继承自[ISendable](https://developer.huawei.com/consumer/cn/doc/har
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: string, defValue: lang.ISendable): Promise<lang.ISendable>
 
@@ -393,7 +393,7 @@ promise.then((data: lang.ISendable) => {
 
 ### getSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSync(key: string, defValue: lang.ISendable): lang.ISendable
 
@@ -435,7 +435,7 @@ let value: lang.ISendable = preferences.getSync('startup', 'default');
 
 ### getAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAll(): Promise<lang.ISendable>
 
@@ -477,7 +477,7 @@ promise.then((keyValues: lang.ISendable) => {
 
 ### getAllSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllSync(): lang.ISendable
 
@@ -514,7 +514,7 @@ for (let value of Object.keys(keyValues)) {
 
 ### put
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: string, value: lang.ISendable): Promise<void>
 
@@ -566,7 +566,7 @@ promise.then(() => {
 
 ### putSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 putSync(key: string, value: lang.ISendable): void
 
@@ -605,7 +605,7 @@ preferences.putSync('startup', 'auto');
 
 ### has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(key: string): Promise<boolean>
 
@@ -655,7 +655,7 @@ promise.then((val: boolean) => {
 
 ### hasSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasSync(key: string): boolean
 
@@ -699,7 +699,7 @@ if (isExist) {
 
 ### delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(key: string): Promise<void>
 
@@ -745,7 +745,7 @@ promise.then(() => {
 
 ### deleteSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteSync(key: string): void
 
@@ -778,7 +778,7 @@ preferences.deleteSync('startup');
 
 ### flush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flush(): Promise<void>
 
@@ -820,7 +820,7 @@ promise.then(() => {
 
 ### flushSync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flushSync(): void
 
@@ -849,7 +849,7 @@ preferences.flushSync();
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): Promise<void>
 
@@ -888,7 +888,7 @@ promise.then(() => {
 
 ### clearSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearSync(): void
 
@@ -914,7 +914,7 @@ preferences.clearSync();
 
 ### on('change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'change', callback: Callback<string>): void
 
@@ -969,7 +969,7 @@ preferences.flush().then(() => {
 
 ### on('multiProcessChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'multiProcessChange', callback: Callback<string>): void
 
@@ -1022,7 +1022,7 @@ preferences.flush().then(() => {
 
 ### on('dataChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'dataChange', keys: Array<string>, callback: Callback<lang.ISendable>): void
 
@@ -1074,7 +1074,7 @@ preferences.flush().then(() => {
 
 ### off('change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'change', callback?: Callback<string>): void
 
@@ -1129,7 +1129,7 @@ preferences.flush().then(() => {
 
 ### off('multiProcessChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'multiProcessChange', callback?: Callback<string>): void
 
@@ -1177,7 +1177,7 @@ preferences.flush().then(() => {
 
 ### off('dataChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'dataChange', keys: Array<string>, callback?: Callback<lang.ISendable>): void
 

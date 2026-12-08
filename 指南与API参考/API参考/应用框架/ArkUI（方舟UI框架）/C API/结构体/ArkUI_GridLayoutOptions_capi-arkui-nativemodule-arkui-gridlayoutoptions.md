@@ -1,6 +1,6 @@
 # ArkUI_GridLayoutOptions
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 typedef struct ArkUI_GridLayoutOptions ArkUI_GridLayoutOptions
@@ -8,7 +8,7 @@ typedef struct ArkUI_GridLayoutOptions ArkUI_GridLayoutOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义Grid（网格）布局选项，用于配置Grid组件中不规则GridItem的布局参数，包括不规则项索引和布局回调。不规则GridItem是指在网格布局中跨行跨列或尺寸不同的网格项。
 

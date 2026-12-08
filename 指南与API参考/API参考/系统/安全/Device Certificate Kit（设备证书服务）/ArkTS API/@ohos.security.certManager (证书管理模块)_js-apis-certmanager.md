@@ -1,6 +1,6 @@
 # @ohos.security.certManager (证书管理模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书管理主要提供系统级的证书管理能力，实现证书全生命周期（安装，存储，使用，销毁）的管理和安全使用。
 
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { certificateManager } from '@kit.DeviceCertificateKit';
@@ -19,7 +19,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CmKeyPurpose
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示密钥使用目的的枚举，用于签名、验签。
 
@@ -32,7 +32,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CmKeyDigest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示签名、验签使用的摘要算法的枚举。
 
@@ -51,7 +51,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CmKeyPadding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示签名、验签使用的填充方式的枚举。
 
@@ -65,7 +65,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CMSignatureSpec
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示签名、验签操作使用的参数集合，包括密钥使用目的、填充方式和摘要算法。
 
@@ -79,7 +79,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CertInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书详细信息。
 
@@ -100,7 +100,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CertAbstract
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书简要信息。
 
@@ -115,7 +115,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## Credential
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示凭据详细信息。
 
@@ -133,7 +133,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CredentialAbstract
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示凭据的简要信息。
 
@@ -147,7 +147,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CMResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示接口的返回结果。
 
@@ -167,7 +167,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CMHandle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示签名、验签的初始化操作句柄。
 
@@ -179,7 +179,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CertBlob
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示证书文件数据。
 
@@ -197,7 +197,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CMErrorCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示调用证书管理相关API的错误码。
 
@@ -219,7 +219,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CertType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书类型。
 
@@ -232,7 +232,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CertScope^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书的位置。
 
@@ -245,7 +245,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CertAlgorithm^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示证书的算法类型。
 
@@ -258,7 +258,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CertStoreProperty^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示获取证书存储位置的参数集合，包括证书的类型及证书的位置。
 
@@ -272,7 +272,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## AuthStorageLevel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示凭据的存储级别。
 
@@ -286,7 +286,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CertificatePurpose^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 表示凭据用途的枚举。
 
@@ -301,7 +301,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## UkeyInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 提供USB Key证书凭据属性信息。
 
@@ -313,7 +313,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## CertFileFormat
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示证书文件格式。
 
@@ -330,7 +330,7 @@ import { certificateManager } from '@kit.DeviceCertificateKit';
 
 ## certificateManager.installPrivateCertificate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 installPrivateCertificate(keystore: Uint8Array, keystorePwd: string, certAlias: string, callback: AsyncCallback<CMResult>): void
 
@@ -387,7 +387,7 @@ try {
 
 ## certificateManager.installPrivateCertificate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 installPrivateCertificate(keystore: Uint8Array, keystorePwd: string, certAlias: string): Promise<CMResult>
 
@@ -449,7 +449,7 @@ try {
 
 ## certificateManager.installPrivateCertificate^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 installPrivateCertificate(keystore: Uint8Array, keystorePwd: string, certAlias: string, level: AuthStorageLevel): Promise<CMResult>
 
@@ -514,7 +514,7 @@ try {
 
 ## certificateManager.getPrivateCertificate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrivateCertificate(keyUri: string, callback: AsyncCallback<CMResult>): void
 
@@ -568,7 +568,7 @@ try {
 
 ## certificateManager.getPrivateCertificate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrivateCertificate(keyUri: string): Promise<CMResult>
 
@@ -627,7 +627,7 @@ try {
 
 ## certificateManager.uninstallPrivateCertificate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uninstallPrivateCertificate(keyUri: string, callback: AsyncCallback<void>): void
 
@@ -676,7 +676,7 @@ try {
 
 ## certificateManager.uninstallPrivateCertificate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uninstallPrivateCertificate(keyUri: string): Promise<void>
 
@@ -730,7 +730,7 @@ try {
 
 ## certificateManager.installUserTrustedCertificate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 installUserTrustedCertificate(certificate: CertBlob): Promise<CMResult>
 
@@ -799,7 +799,7 @@ try {
 
 ## certificateManager.installUserTrustedCertificateSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 installUserTrustedCertificateSync(cert: Uint8Array, certScope: CertScope): CMResult
 
@@ -860,7 +860,7 @@ try {
 
 ## certificateManager.uninstallUserTrustedCertificateSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uninstallUserTrustedCertificateSync(certUri: string) : void
 
@@ -902,7 +902,7 @@ try {
 
 ## certificateManager.init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(authUri: string, spec: CMSignatureSpec, callback: AsyncCallback<CMHandle>): void
 
@@ -958,7 +958,7 @@ try {
 
 ## certificateManager.init
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(authUri: string, spec: CMSignatureSpec): Promise<CMHandle>
 
@@ -1019,7 +1019,7 @@ try {
 
 ## certificateManager.update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(handle: Uint8Array, data: Uint8Array, callback: AsyncCallback<void>): void
 
@@ -1074,7 +1074,7 @@ try {
 
 ## certificateManager.update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(handle: Uint8Array, data: Uint8Array): Promise<void>
 
@@ -1134,7 +1134,7 @@ try {
 
 ## certificateManager.finish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finish(handle: Uint8Array, callback: AsyncCallback<CMResult>): void
 
@@ -1190,7 +1190,7 @@ try {
 
 ## certificateManager.finish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finish(handle: Uint8Array, signature: Uint8Array, callback: AsyncCallback<CMResult>): void
 
@@ -1245,7 +1245,7 @@ try {
 
 ## certificateManager.finish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finish(handle: Uint8Array, signature?: Uint8Array): Promise<CMResult>
 
@@ -1320,7 +1320,7 @@ try {
 
 ## certificateManager.abort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abort(handle: Uint8Array, callback: AsyncCallback<void>): void
 
@@ -1371,7 +1371,7 @@ try {
 
 ## certificateManager.abort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abort(handle: Uint8Array): Promise<void>
 
@@ -1427,7 +1427,7 @@ try {
 
 ## certificateManager.getPublicCertificate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPublicCertificate(keyUri: string): Promise<CMResult>
 
@@ -1487,7 +1487,7 @@ try {
 
 ## certificateManager.isAuthorizedApp^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAuthorizedApp(keyUri: string): Promise<boolean>
 
@@ -1544,7 +1544,7 @@ try {
 
 ## certificateManager.getAllUserTrustedCertificates^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllUserTrustedCertificates(): Promise<CMResult>
 
@@ -1596,7 +1596,7 @@ try {
 
 ## certificateManager.getAllUserTrustedCertificates^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllUserTrustedCertificates(scope: CertScope): Promise<CMResult>
 
@@ -1657,7 +1657,7 @@ try {
 
 ## certificateManager.getUserTrustedCertificate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUserTrustedCertificate(certUri: string): Promise<CMResult>
 
@@ -1716,7 +1716,7 @@ try {
 
 ## certificateManager.getPrivateCertificates^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrivateCertificates(): Promise<CMResult>
 
@@ -1770,7 +1770,7 @@ try {
 
 ## certificateManager.getCertificateStorePath^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertificateStorePath(property: CertStoreProperty): string
 

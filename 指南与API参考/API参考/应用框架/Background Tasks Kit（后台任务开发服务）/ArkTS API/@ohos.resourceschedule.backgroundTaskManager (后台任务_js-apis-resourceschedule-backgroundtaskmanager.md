@@ -1,6 +1,6 @@
 # @ohos.resourceschedule.backgroundTaskManager (后台任务管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供申请后台任务的接口。当应用退至后台时，开发者可以通过本模块接口为应用申请短时、长时任务，避免应用进程被终止或挂起。开发指导请参考[长时任务开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/continuous-task)、[短时任务开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/transient-task)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { backgroundTaskManager } from '@kit.BackgroundTasksKit';
@@ -17,7 +17,7 @@ import { backgroundTaskManager } from '@kit.BackgroundTasksKit';
 
 ## backgroundTaskManager.requestSuspendDelay
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestSuspendDelay(reason: string, callback: Callback<void>): DelaySuspendInfo
 
@@ -80,7 +80,7 @@ try {
 
 ## backgroundTaskManager.getRemainingDelayTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemainingDelayTime(requestId: number, callback: AsyncCallback<number>): void
 
@@ -128,7 +128,7 @@ backgroundTaskManager.getRemainingDelayTime(id, (error: BusinessError, res: numb
 
 ## backgroundTaskManager.getRemainingDelayTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemainingDelayTime(requestId: number): Promise<number>
 
@@ -178,7 +178,7 @@ backgroundTaskManager.getRemainingDelayTime(id).then((res: number) => {
 
 ## backgroundTaskManager.cancelSuspendDelay
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelSuspendDelay(requestId: number): void
 
@@ -222,7 +222,7 @@ try {
 
 ## backgroundTaskManager.getTransientTaskInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getTransientTaskInfo(): Promise<TransientTaskInfo>
 
@@ -265,7 +265,7 @@ try {
 
 ## backgroundTaskManager.startBackgroundRunning
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBackgroundRunning(context: Context, bgMode: BackgroundMode, wantAgent: WantAgent, callback: AsyncCallback<void>): void
 
@@ -360,7 +360,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.startBackgroundRunning
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBackgroundRunning(context: Context, bgMode: BackgroundMode, wantAgent: WantAgent): Promise<void>
 
@@ -456,7 +456,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.startBackgroundRunning^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startBackgroundRunning(context: Context, bgModes: string[], wantAgent: WantAgent): Promise<ContinuousTaskNotification>
 
@@ -596,7 +596,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.startBackgroundRunning^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 startBackgroundRunning(context: Context, request: ContinuousTaskRequest): Promise<ContinuousTaskNotification>
 
@@ -706,7 +706,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.startContinuousTask
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 startContinuousTask(context: Context, request: ContinuousTaskRequest): Promise<number>
 
@@ -829,7 +829,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.stopBackgroundRunning
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopBackgroundRunning(context: Context, callback: AsyncCallback<void>): void
 
@@ -890,7 +890,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.stopBackgroundRunning
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopBackgroundRunning(context: Context): Promise<void>
 
@@ -952,7 +952,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.stopBackgroundRunning^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 stopBackgroundRunning(context: Context, continuousTaskId: number): Promise<void>
 
@@ -1014,7 +1014,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.updateBackgroundRunning^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateBackgroundRunning(context: Context, bgModes: string[]): Promise<ContinuousTaskNotification>
 
@@ -1091,7 +1091,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.updateBackgroundRunning^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 updateBackgroundRunning(context: Context, request: ContinuousTaskRequest): Promise<ContinuousTaskNotification>
 
@@ -1199,7 +1199,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.updateDataTransferProgress
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 updateDataTransferProgress(context: Context, progressInfo: DataTransferProgress): void
 
@@ -1303,7 +1303,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.getAllContinuousTasks^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAllContinuousTasks(context: Context): Promise<ContinuousTaskInfo[]>
 
@@ -1361,7 +1361,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.getAllContinuousTasks^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getAllContinuousTasks(context: Context, includeSuspended: boolean): Promise<ContinuousTaskInfo[]>
 
@@ -1420,7 +1420,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.on('continuousTaskCancel')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'continuousTaskCancel', callback: Callback<ContinuousTaskCancelInfo>): void
 
@@ -1471,7 +1471,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.off('continuousTaskCancel')^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'continuousTaskCancel', callback?: Callback<ContinuousTaskCancelInfo>): void
 
@@ -1522,7 +1522,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.on('continuousTaskSuspend')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'continuousTaskSuspend', callback: Callback<ContinuousTaskSuspendInfo>): void
 
@@ -1576,7 +1576,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.off('continuousTaskSuspend')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'continuousTaskSuspend', callback?: Callback<ContinuousTaskSuspendInfo>): void
 
@@ -1628,7 +1628,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.on('continuousTaskActive')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'continuousTaskActive', callback: Callback<ContinuousTaskActiveInfo>): void
 
@@ -1678,7 +1678,7 @@ export default class EntryAbility extends UIAbility {
 
 ## backgroundTaskManager.off('continuousTaskActive')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'continuousTaskActive', callback?: Callback<ContinuousTaskActiveInfo>): void
 
@@ -1728,7 +1728,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DelaySuspendInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 短时任务信息。
 
@@ -1741,7 +1741,7 @@ export default class EntryAbility extends UIAbility {
 
 ## TransientTaskInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 所有短时任务信息。
 
@@ -1754,7 +1754,7 @@ export default class EntryAbility extends UIAbility {
 
 ## BackgroundMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长时任务类型。
 
@@ -1773,7 +1773,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ContinuousTaskNotification^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长时任务通知信息。
 
@@ -1788,7 +1788,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ContinuousTaskCancelInfo^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长时任务取消信息。
 
@@ -1802,7 +1802,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ContinuousTaskCancelReason^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长时任务取消原因。
 
@@ -1824,7 +1824,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ContinuousTaskDetailedCancelReason
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 长时任务取消详细原因。
 
@@ -1853,7 +1853,7 @@ export default class EntryAbility extends UIAbility {
 
 ## BackgroundSubMode^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长时任务子类型。
 
@@ -1865,7 +1865,7 @@ export default class EntryAbility extends UIAbility {
 
 ## BackgroundModeType^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长时任务类型类别。
 
@@ -1877,7 +1877,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ContinuousTaskSuspendInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 长时任务暂停信息。
 
@@ -1892,7 +1892,7 @@ export default class EntryAbility extends UIAbility {
 
 ## SuspendMessage
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 长时任务暂停原因。
 
@@ -1909,7 +1909,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ContinuousTaskSuspendReason^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 长时任务暂停原因。
 
@@ -1938,7 +1938,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ContinuousTaskActiveInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 长时任务激活信息。
 
@@ -1950,7 +1950,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ContinuousTaskInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 长时任务信息。
 
@@ -1975,7 +1975,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ContinuousTaskRequest^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 通常作为[startBackgroundRunning()](#backgroundtaskmanagerstartbackgroundrunning21)和[updateBackgroundRunning()](#backgroundtaskmanagerupdatebackgroundrunning21)接口的入参，用于指定申请或更新的长时任务信息。其中：
 
@@ -1989,7 +1989,7 @@ export default class EntryAbility extends UIAbility {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ResourceSchedule.BackgroundTaskManager.ContinuousTask
 
@@ -2004,7 +2004,7 @@ export default class EntryAbility extends UIAbility {
 
 ### isModeSupported^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 isModeSupported(): boolean
 
@@ -2315,7 +2315,7 @@ export default class EntryAbility extends UIAbility {
 
 ## BackgroundTaskMode^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 长时任务主类型。通常与长时任务子类型[BackgroundTaskSubmode](#backgroundtasksubmode21)配合使用，对照关系请参考长时任务主类型与子类型对照表，两者共同作为API version 21新增的申请[startBackgroundRunning](#backgroundtaskmanagerstartbackgroundrunning21)、更新[updateBackgroundRunning](#backgroundtaskmanagerupdatebackgroundrunning21)长时任务接口入参，用于指定长时任务类型。
 
@@ -2340,7 +2340,7 @@ export default class EntryAbility extends UIAbility {
 
 ## BackgroundTaskSubmode^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 长时任务子类型。通常与长时任务主类型[BackgroundTaskMode](#backgroundtaskmode21)配合使用，对照关系请参考长时任务主类型与子类型对照表，两者共同作为API version 21新增的申请、更新长时任务接口入参，用于指定长时任务类型。
 
@@ -2379,7 +2379,7 @@ export default class EntryAbility extends UIAbility {
 
 ## UserAuthResult^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 用户授权结果。
 
@@ -2395,7 +2395,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ProgressInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 通知进度信息。
 
@@ -2414,7 +2414,7 @@ export default class EntryAbility extends UIAbility {
 
 ## DataTransferProgress
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 长时任务通知进度信息。
 

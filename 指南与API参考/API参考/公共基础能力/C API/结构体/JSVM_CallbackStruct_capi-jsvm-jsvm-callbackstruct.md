@@ -1,6 +1,6 @@
 # JSVM_CallbackStruct
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} JSVM_CallbackStruct
@@ -8,7 +8,7 @@ typedef struct {...} JSVM_CallbackStruct
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 用户提供的Native回调函数的指针和数据，这些函数通过JSVM-API接口暴露给JavaScript。
 
@@ -26,11 +26,11 @@ typedef struct {...} JSVM_CallbackStruct
 
 ## 汇总
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:---------|:------------------|
@@ -38,7 +38,7 @@ typedef struct {...} JSVM_CallbackStruct
 
 ### 成员函数
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------|:------------------|
@@ -46,11 +46,11 @@ typedef struct {...} JSVM_CallbackStruct
 
 ## 成员函数说明
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### callback()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 JSVM_Value(JSVM_CDECL* callback)(JSVM_Env env, JSVM_CallbackInfo info)

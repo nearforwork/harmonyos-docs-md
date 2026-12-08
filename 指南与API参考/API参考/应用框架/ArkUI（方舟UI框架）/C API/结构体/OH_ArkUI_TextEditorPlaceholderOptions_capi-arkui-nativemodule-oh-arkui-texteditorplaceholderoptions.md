@@ -1,6 +1,6 @@
 # OH_ArkUI_TextEditorPlaceholderOptions
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_TextEditorPlaceholderOptions OH_ArkUI_TextEditorPlaceholderOptions
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_TextEditorPlaceholderOptions OH_ArkUI_TextEditorPlacehol
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义文本编辑器无输入时的提示文本选项。当文本编辑器内容为空时，将根据此选项显示占位提示文本；用户输入内容后，占位提示文本自动隐藏，适用于需要为用户提供输入引导的场景。
 

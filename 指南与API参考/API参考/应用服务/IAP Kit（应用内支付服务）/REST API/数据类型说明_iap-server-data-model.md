@@ -1,10 +1,10 @@
 # 数据类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## PurchaseOrderPayload
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 购买数据模型，支持消耗型商品、非消耗型商品、自动续期订阅商品和非续期订阅商品。
 
@@ -42,7 +42,7 @@
 
 ## PurchaseReservedInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 购买优惠策略扩展信息。
 
@@ -53,7 +53,7 @@
 
 ## ProductItem
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 购买商品信息。
 
@@ -64,7 +64,7 @@
 
 ## OfferInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 优惠策略参数。
 

@@ -1,6 +1,6 @@
 # 视频处理引擎错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 29200001 未知错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Some unknown error occurred, such as GPU calculation failure or memcpy failure.
 
 ## 29200002 初始化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -50,7 +50,7 @@ GPU初始化失败。
 
 ## 29200003 创建失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -70,7 +70,7 @@ Failed to create image processing instance. For example, the number of instances
 
 ## 29200004 处理失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -90,7 +90,7 @@ Failed to process image buffer. For example, the processing times out.
 
 ## 29200005 不支持的处理
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -110,7 +110,7 @@ The processing is not supported. You may call OH_ImageProcessing_IsSupported to 
 
 ## 29200006 不被允许的操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -130,7 +130,7 @@ The operation is not permitted. This may be caused by incorrect status.
 
 ## 29200007 内存不足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -150,7 +150,7 @@ Out of memory.
 
 ## 29200008 实例无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -170,7 +170,7 @@ The image processing instance is invalid. This may be caused by null instance.
 
 ## 29200009 值无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

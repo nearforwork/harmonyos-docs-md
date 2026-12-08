@@ -1,6 +1,6 @@
 # OH_TrafficFilter_PacketController
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_PacketController OH_TrafficFilter_PacketController
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_PacketController OH_TrafficFilter_PacketControll
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 报文控制器。
 

@@ -1,6 +1,6 @@
 # ChipGroupV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2组件提供操作块群组容器，支持单选或多选、自定义样式和间距、以及尾部自定义内容。该组件适用于文件或资源内容的分类、标签选择、筛选等场景，可帮助开发者快速构建美观且交互丰富的标签组界面。
 
@@ -15,7 +15,7 @@ ChipGroupV2组件提供操作块群组容器，支持单选或多选、自定义
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ChipV2Size, ChipGroupV2 } from '@kit.ArkUI';
@@ -23,13 +23,13 @@ import { ChipV2Size, ChipGroupV2 } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ChipGroupV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2({
 
@@ -82,7 +82,7 @@ suffix?: Callback<void>
 
 ### build
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 build(): void
 
@@ -100,7 +100,7 @@ build函数用于构造ChipGroupV2高级组件。
 
 ## ChipGroupV2Item
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2Item定义了ChipGroupV2组件中的单个操作块项。
 
@@ -118,7 +118,7 @@ ChipGroupV2Item定义了ChipGroupV2组件中的单个操作块项。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -148,7 +148,7 @@ ChipGroupV2Item定义了ChipGroupV2组件中的单个操作块项。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipGroupV2ItemConfig)
 
@@ -172,7 +172,7 @@ ChipGroupV2Item的构造函数。
 
 ## ChipGroupV2ItemConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2ItemConfig定义每个ChipV2的非通用属性配置。
 
@@ -200,7 +200,7 @@ ChipGroupV2ItemConfig定义每个ChipV2的非通用属性配置。
 
 ## ChipGroupV2Items
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2Items定义了ChipGroupV2项的数组类，继承自Array<[ChipGroupV2Item](#chipgroupv2item)>。
 
@@ -218,7 +218,7 @@ ChipGroupV2Items定义了ChipGroupV2项的数组类，继承自Array<[ChipGroupV
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(items: ChipGroupV2ItemConfig[])
 
@@ -242,7 +242,7 @@ ChipGroupV2Items的构造函数。
 
 ## ChipGroupV2ItemStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2ItemStyle定义了ChipV2的共通属性类。
 
@@ -260,7 +260,7 @@ ChipGroupV2ItemStyle定义了ChipV2的共通属性类。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -284,7 +284,7 @@ ChipGroupV2ItemStyle定义了ChipV2的共通属性类。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipGroupV2ItemStyleConfig)
 
@@ -308,7 +308,7 @@ ChipGroupV2ItemStyle的构造函数。
 
 ## ChipGroupV2ItemStyleConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2ItemStyleConfig定义了ChipV2的共通属性配置。
 
@@ -334,7 +334,7 @@ ChipGroupV2ItemStyleConfig定义了ChipV2的共通属性配置。
 
 ## ChipGroupV2Space
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2Space定义了ChipGroupV2左右内边距，以及ChipV2与ChipV2之间的间距。
 
@@ -352,7 +352,7 @@ ChipGroupV2Space定义了ChipGroupV2左右内边距，以及ChipV2与ChipV2之�
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -372,7 +372,7 @@ ChipGroupV2Space定义了ChipGroupV2左右内边距，以及ChipV2与ChipV2之�
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipGroupV2SpaceConfig)
 
@@ -396,7 +396,7 @@ ChipGroupV2Space的构造函数。
 
 ## ChipGroupV2SpaceConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2SpaceConfig定义了ChipGroupV2左右内边距，以及ChipV2与ChipV2之间的间距配置。
 
@@ -418,7 +418,7 @@ ChipGroupV2SpaceConfig定义了ChipGroupV2左右内边距，以及ChipV2与ChipV
 
 ## ChipGroupV2Padding
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2Padding定义了ChipGroupV2的上下内边距，用于控制其整体高度。
 
@@ -436,7 +436,7 @@ ChipGroupV2Padding定义了ChipGroupV2的上下内边距，用于控制其整体
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **起始版本：** 26.0.0
 
@@ -455,7 +455,7 @@ ChipGroupV2Padding定义了ChipGroupV2的上下内边距，用于控制其整体
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config: ChipGroupV2PaddingConfig)
 
@@ -479,7 +479,7 @@ ChipGroupV2Padding的构造函数。
 
 ## ChipGroupV2PaddingConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2PaddingConfig定义了ChipGroupV2的上下内边距配置，用于控制其整体高度。
 
@@ -500,7 +500,7 @@ ChipGroupV2PaddingConfig定义了ChipGroupV2的上下内边距配置，用于控
 
 ## ChipGroupV2IconGroupSuffix
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```typescript
 ChipGroupV2IconGroupSuffix({
@@ -530,7 +530,7 @@ ChipGroupV2IconGroupSuffix用于在ChipGroupV2组件最右侧显示自定义内�
 
 ### build
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 build(): void
 
@@ -548,7 +548,7 @@ build函数用于构造ChipGroupV2IconGroupSuffix组件。
 
 ## ChipGroupV2IconItemConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2IconItemConfig定义了尾部图标项的配置，用于设置尾部图标的样式、交互和无障碍属性。
 
@@ -572,7 +572,7 @@ ChipGroupV2IconItemConfig定义了尾部图标项的配置，用于设置尾部�
 
 ## ChipGroupV2SymbolItemConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ChipGroupV2SymbolItemConfig定义了尾部Symbol图标的配置类型。
 
@@ -596,11 +596,11 @@ ChipGroupV2SymbolItemConfig定义了尾部Symbol图标的配置类型。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（ChipGroupV2无最右侧自定义组件）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过不设置suffix参数，实现了[ChipGroupV2](#chipgroupv2-1)没有最右侧自定义组件时的效果。
 
@@ -671,11 +671,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/YiYBCf3WQZiy9nfXZDHRMQ/zh-cn_image_0000002826633935.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A92D7319C7DCBF2E49DF216C6D2395BC40303CD641B4B7710A4193D067244A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ybACLKBMQuKB-m0ucdnJXg/zh-cn_image_0000002829709335.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A552338447705124B0F2913320CB56737F0C74A569E72FABEFA85B3C477C48FA)
 
 ### 示例2（ChipGroupV2设置最右侧自定义组件）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过设置suffix参数，实现了[ChipGroupV2](#chipgroupv2-1)最右侧的自定义组件效果。
 
@@ -771,11 +771,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/nNQcsChzQXGJ2hhye6RMPw/zh-cn_image_0000002826513999.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BB8F8C7ECA789F2BF405715276DD89E33AA1D2A5C99AB053E2EA21D5F86CE51)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/1d0_JNQKTXy0kB9AVSay9Q/zh-cn_image_0000002829749281.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C543FA1021D03F350ADBE3DB81F21EF48052FF4523E9BDB20A9AB9B07BD54C9E)
 
 ### 示例3（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过[SymbolGlyphModifier](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-attribute-symbolglyphmodifier#symbolglyphmodifier)实现了[ChipGroupV2IconGroupSuffix](#chipgroupv2icongroupsuffix)和[ChipGroupV2](#chipgroupv2-1)设置Symbol类型图标。
 
@@ -875,11 +875,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/cNzPkVVqT6aGT_MPG1HEzw/zh-cn_image_0000002798154000.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=FED3937448CF8AC49FC935C050B3FA9278E67F19B2B11303F8D1C1E8EC7DA851)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/RVQM1ZwTQhq1a4TDalFVYw/zh-cn_image_0000002801309428.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C061AE7574CC9D1D193A97580B12B80AD3D1A39C7A0FB2AD40D72D235860178B)
 
 ### 示例4（监听ChipGroupV2内对象类型属性的内部属性变化）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 [ChipGroupV2Items](#chipgroupv2items)、[ChipGroupV2Item](#chipgroupv2item)、[ChipGroupV2ItemStyle](#chipgroupv2itemstyle)等类使用了@ObservedV2装饰器，ChipGroupV2组件通过@Param接收各属性参数。对于@Trace装饰的基本类型属性（如ChipGroupV2Space的itemSpace等），@Param已能观测到属性变化并触发UI刷新，无需额外处理。但对于这些类中对象类型属性（如ChipGroupV2Item中prefixIcon的size）的内部属性，这些对象类型本身未被@ObservedV2装饰，其内部属性变化无法被@Param感知，导致修改内部属性时UI不会自动刷新。使用[makeObserved](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#makeobserved)接口对对象类型属性进行包裹，可以为该对象的内部属性补充深度观察能力。makeObserved接口的详细说明请参考[makeObserved接口：将非观察数据变为可观察数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-makeobserved)。
 
@@ -954,11 +954,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/x816LGpwRnCJspMkF7D0Xg/zh-cn_image_0000002797994068.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BF67FADE1C51A08CB20D0D29132CC1825E81B4501E89BB5DC3ABC8336528E6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/WqqTIZFZScqWPAfXWtdHmg/zh-cn_image_0000002801149484.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F71B88CC92DBE2DC450A1910F2169D39CCBC8139EE44F0768B61F3EAB89C26CD)
 
 ### 示例5（设置系统材质样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过设置[ChipGroupV2ItemStyle](#chipgroupv2itemstyle)的backgroundSystemMaterial属性，实现了[ChipGroupV2](#chipgroupv2-1)的系统材质样式效果，包括沉浸式材质和自动反色功能。组件需放置在Navigation的标题栏中，沉浸光感效果才会生效。
 
@@ -1047,5 +1047,5 @@ struct Index {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/o0dQLimxR2WzXtDSJVG3NA/zh-cn_image_0000002826633937.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=86FCA94DF89E92FB9BC213021F7E219D963EE4CBDB720632483E3C50B1065A41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/4HcUoVR0Q-ivN3azLzrAAg/zh-cn_image_0000002829709337.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B362DA67BED6A08435DC2EE794ED9D8AC1A93F44542B04606455EAA4FBB221A)
 

@@ -4,7 +4,7 @@
 
 如果应用展示的是多维信息，还可能出现"嵌套组"的情况。在嵌套组中，应避免两个可获焦对象的功能或朗读内容产生重复。比如下图的天气卡片，父控件已朗读了时间和地点信息，子控件获取到焦点时又分别朗读了相同的信息，导致内容重复朗读；不同焦点的重复朗读会额外增加用户的操作步骤，焦点控制杂乱，这些对同一个信息结构的完整描述应该统一标注在这几个子控件的父控件上。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/o380-H-3So-MPOr3QuPAag/zh-cn_image_0000002826630707.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5391FAFAC6F0E565ECEB72B9467ED26C3E77A4D2909953426AC3EB74B6A536C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/9LMJxVp9QZOm0t7nxF5ZCQ/zh-cn_image_0000002829706101.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4E827F4C3CD4867E5B507D4475D990FE05326152A51392867A4CA05A573D6D8)
 
 ## 开发流程
 

@@ -1,6 +1,6 @@
 # @Consume：与后代组件双向同步
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [@Provide](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-management-provide)和@Consume配套使用，用于[状态管理V1](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-management-overview#状态管理v1)，实现跨组件层级的双向同步，适用于需要在多层嵌套组件间共享状态的场景，能够避免逐层传递的繁琐，简化组件间的通信逻辑。@Consume装饰的变量作为数据消费方，通过别名或变量名与@Provide装饰的变量建立双向绑定关系。当@Provide或@Consume装饰的变量发生变化时，变化会自动同步到对方。匹配规则：优先使用别名匹配，若未设置别名则使用变量名匹配。
 
@@ -15,7 +15,7 @@
 
 ## @Consume
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 const Consume: PropertyDecorator & ((value: string) => PropertyDecorator)
 

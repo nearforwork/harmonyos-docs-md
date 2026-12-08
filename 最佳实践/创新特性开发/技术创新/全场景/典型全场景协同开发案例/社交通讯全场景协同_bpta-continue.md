@@ -57,7 +57,7 @@
 2. 系统将自动唤醒远端设备上的相机、图库或扫描，进入相应的界面。
 3. 使用远端设备完成拍照或选择图片/视频并确认，远端拍摄状态信息实时回传到本端，并将数据插入到本端设备的应用中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/XwC8QVnMTguD5eKmCTf2PQ/zh-cn_image_0000002593266264.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AC9027A231DD94A35D29F3B8E6689550594561F2E18C2566A1A9E0103F9A17C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/qsWLRLeORbmlqvM2a1NT4Q/zh-cn_image_0000002800525276.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=F23C715B8DF26020878AECB0A4CD8C4223838F7B1161BD477657694F16959EBE "单击放大")
 
 **关键技术**
 
@@ -167,7 +167,7 @@
 2. 在此过程中，系统自动处理跨设备的数据传输，开发者无需介入。
 3. 当用户释放鼠标时，触发拖拽松手事件，远端应用处理接收到的拖拽数据，并将其写入远端编辑页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/qvJvuXWdQTuHL1xOBgcNTQ/zh-cn_image_0000002623705771.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=846F78186912E87D3B6B2D532FC293FC535CD682B2DFDD8E171B0A7DD33F0D41 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/zxswLW9vSvKwu7rnn4pNPg/zh-cn_image_0000002829205095.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=5920668E13C76C2F9731F5260AC58C9AC168F80A2BEB05F9E4BB636A2AE6AC0B "单击放大")
 
 **关键技术**
 
@@ -211,19 +211,22 @@
         ForEach(this.mediaUriArray, (item: MediaInfo) => {
           ListItem() {
             if (item.imagePixelMap) {
-              Image(item.imagePixelMap)// ...
+              Image(item.imagePixelMap)
+                // ...
                 .draggable(true)
                 .onDragEnd((event) => {
                   // The logic after dragging and dropping is completed.
                   // ...
-                })// ...
+                })
+                // ...
             } else if (item.videoUri) {
               Video({
                 src: item.videoUri,
                 posterOptions: {
                   showFirstFrame: true
                 }
-              })// ...
+              })
+                // ...
                 .draggable(true)
                 .controls(false)
                 .autoPlay(true)
@@ -231,7 +234,8 @@
                 .onDragEnd((event) => {
                   // The logic after dragging and dropping is completed.
                   // ...
-                })// ...
+                })
+                // ...
             }
           }
         }, (item: MediaInfo, index: number) => JSON.stringify(item) + index)
@@ -288,7 +292,7 @@
 
 3. 用户在远端读取系统剪贴板内容，粘贴来自本端的数据。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/HPdXp572Qre83j3Rud5ugA/zh-cn_image_0000002623545885.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=49C53B5E88EF9D9057F3E35A74F091E93DBDE910EC0BD7DC4FB3808270A608ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/mHENvmpLSKGHPbaShxf4gw/zh-cn_image_0000002829205091.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1963B2744ADBD696DD4F68E88815B753F23781F78F4F83FAD7E56EADD4FA1C9 "单击放大")
 
 **关键技术**
 
@@ -375,7 +379,7 @@
 2. 用户点击远端设备Dock栏图标后，本端设备发起接续，数据进行传输。
 3. 远端设备接收接续数据并显示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/5nbODJE0R1ySnG4kiVXDgw/zh-cn_image_0000002593106346.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DDF39F69F0A2F7E232205641F17BED18CAC1D5048B196FD0079125915AC284F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/zoQgPAIsT1yg2_Yorq_4Ow/zh-cn_image_0000002800525286.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=45EE6518C7B75BF869A6AE31A5A2913C2FC14938C1CD0A1D4FB6B7061407810B "单击放大")
 
 场景核心在于应用接续的过程中如何传递数据。对于文字信息可使用分布式数据对象保存，对于图片/视频可以拷贝到分布式文件目录下，使用分布式数据资产作为分布式数据对象的根属性保存。
 
@@ -659,7 +663,7 @@
 2. 基于图库的碰一碰分享功能，手机顶端轻触电脑屏幕拉起碰一碰分享界面后分享图片。
 3. 电脑端接收到分享的图片后，插入到应用页面中。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/GLZ10k_RR-yoDKgAVeztDg/zh-cn_image_0000002593266266.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=94062D5C7F35708EA7FE7B035CE9E704403FD26450D299FF133C065B248CAEAB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/xyqvvGfuRFeGanbn4l64WQ/zh-cn_image_0000002800685226.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=7115692339B855F163F0F4838714BE15F5C2EA9C5E90978731BC61DE419540AF "单击放大")
 
 具体流程可参考：手机与电脑碰一碰分享概述中[业务流程](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-pc-phones-overview#业务流程)章节的"电脑设备作为数据接收端"部分。
 
@@ -844,7 +848,7 @@
 
 3.远端设备弹出接收面板，点击接收可以直达应用分享页面。若点击拒绝，则本端设备上会显示分享被拒绝的提示弹框。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/x_pxXx6QTP6px0Z8WmqMxw/zh-cn_image_0000002623705773.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=58EDE27E11D225CD375CB3B813E1BECB4202ED04B5C6232AF6CD7F68017ACAAD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/GxZ5u0EDTXu77q7H97fc6g/zh-cn_image_0000002800685234.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=27C9B11059FCF0281F4EB534C0FD408FDFCBAE3D314E9ADE4F00CA9A8E3F88EC "单击放大")
 
 **关键技术**
 
@@ -1090,7 +1094,7 @@ export function getValueFromWant(want: Want, key: string): string {
 
 3. 远端设备识别成功后，可以直达应用分享页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/OTVZjMTOTUCk0xG8L67_Wg/zh-cn_image_0000002623545887.jpg?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA188A00BBE0CAC69E51BB11D8EB4FC70C3FBFDCB32B19A429E8BCDAB995812B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/UVHqw_6qTKWT01RlFIx7tQ/zh-cn_image_0000002829205089.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E64A640DDD2AB0CBEB3017431BCB30A624DB8D5FCE459DB9B32D102720DC12A "单击放大")
 
 **关键技术**
 

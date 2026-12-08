@@ -1,6 +1,6 @@
 # ArcButton
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 弧形按钮组件提供强调、常规、自定义等样式按钮，推荐用于圆形屏幕的设备。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import {
@@ -24,25 +24,25 @@ import {
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通用事件支持[点击事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click)和[触摸事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch)。
 
 ## ArcButton
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ArcButton({ options: ArcButtonOptions })
 
@@ -62,7 +62,7 @@ ArcButton({ options: ArcButtonOptions })
 
 ## ArcButtonOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义ArcButton的默认样式或自定义样式参数。
 
@@ -90,7 +90,7 @@ ArcButton({ options: ArcButtonOptions })
 
 ### constructor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 constructor(options: CommonArcButtonOptions)
 
@@ -108,7 +108,7 @@ constructor(options: CommonArcButtonOptions)
 
 ## CommonArcButtonOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ArcButton的默认样式或自定义样式参数。
 
@@ -136,7 +136,7 @@ ArcButton的默认样式或自定义样式参数。
 
 ## ArcButtonProgressConfig^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ArcButton内进度条的参数配置。
 
@@ -154,7 +154,7 @@ ArcButton内进度条的参数配置。
 
 ## ArcButtonPosition
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 定义ArcButton可设置的弧形按钮的位置。
 
@@ -169,7 +169,7 @@ ArcButton内进度条的参数配置。
 
 ## ArcButtonStyleMode
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义ArcButton可设置弧形按钮样式模式。
 
@@ -187,7 +187,7 @@ ArcButton内进度条的参数配置。
 
 ## ArcButtonStatus
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义ArcButton可设置的弧形按钮状态。
 
@@ -203,11 +203,11 @@ ArcButton内进度条的参数配置。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1 (设置弧形按钮)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了ArcButton的基本用法。从API version 18开始，新增ArcButton。示例配置如下：
 
@@ -294,11 +294,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/JzQuLnwmTY2sQnih0qN4Ug/zh-cn_image_0000002826633553.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=5AAA9B81304AF5FAFA6DE5FCD21590E07D563B6779EB1C8FB9D69AC6E4CFBF2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/kSfqqmMkSQSlcoI-gjP5uA/zh-cn_image_0000002829708953.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=22103AD9D78AD85FC1C0CB35BA096B8B31AED13F07F386B8BC2A449A43F1909A)
 
 ### 示例2 (设置设备进度条按钮)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了ArcButton组件进度条样式的基本用法。从API version 23开始，新增[ArcButtonOptions](#arcbuttonoptions)的progressConfig接口。示例配置如下：
 
@@ -388,5 +388,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/9OqzsG4iQHKhlVnqjGu17A/zh-cn_image_0000002826513613.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=335BC7052E7DC9B9726528635AB51F345904FEE86289ED8F3BFC88F3E3F9DED0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/oOGg9su6QXmoj0FoSXXbow/zh-cn_image_0000002829748899.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=640C202558825A0A7FA4A8C188081FA010E4127CCAA0919F6BC1EAD35D0D7950)
 

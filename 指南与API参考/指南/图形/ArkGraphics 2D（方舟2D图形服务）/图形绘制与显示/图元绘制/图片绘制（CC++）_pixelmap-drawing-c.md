@@ -91,7 +91,7 @@
 
    绘制效果如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/CeF77Fo1Qa2LkeicuphycA/zh-cn_image_0000002826512383.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=19B839DC92961CBEC4615332FCFFD54E5BD546AE6776913C581A00CA3183902B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/lfiG3Q-EQzC8_rnWuOddaA/zh-cn_image_0000002829747667.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=67567B7C35160479D1D1DE3B728FD43E29851BA364F8F97E0DC843A8C86B616C)
 
 ## 示例代码
 

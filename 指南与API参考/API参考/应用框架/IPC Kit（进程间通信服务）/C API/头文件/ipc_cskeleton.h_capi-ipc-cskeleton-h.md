@@ -1,10 +1,10 @@
 # ipc_cskeleton.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供IPC框架的TokenId、凭据、PID/UID、线程池配置等功能C接口，用于进程间通信的上下文管理与线程管理。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------|
@@ -43,11 +43,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_IPCSkeleton_JoinWorkThread()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 void OH_IPCSkeleton_JoinWorkThread(void)
@@ -67,7 +67,7 @@ void OH_IPCSkeleton_JoinWorkThread(void)
 
 ### OH_IPCSkeleton_StopWorkThread()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 void OH_IPCSkeleton_StopWorkThread(void)
@@ -87,7 +87,7 @@ void OH_IPCSkeleton_StopWorkThread(void)
 
 ### OH_IPCSkeleton_GetCallingTokenId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 uint64_t OH_IPCSkeleton_GetCallingTokenId(void)
@@ -109,7 +109,7 @@ uint64_t OH_IPCSkeleton_GetCallingTokenId(void)
 
 ### OH_IPCSkeleton_GetFirstTokenId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 uint64_t OH_IPCSkeleton_GetFirstTokenId(void)
@@ -134,7 +134,7 @@ uint64_t OH_IPCSkeleton_GetFirstTokenId(void)
 
 ### OH_IPCSkeleton_GetSelfTokenId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 uint64_t OH_IPCSkeleton_GetSelfTokenId(void)
@@ -156,7 +156,7 @@ uint64_t OH_IPCSkeleton_GetSelfTokenId(void)
 
 ### OH_IPCSkeleton_GetCallingPid()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 uint64_t OH_IPCSkeleton_GetCallingPid(void)
@@ -178,7 +178,7 @@ uint64_t OH_IPCSkeleton_GetCallingPid(void)
 
 ### OH_IPCSkeleton_GetCallingUid()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 uint64_t OH_IPCSkeleton_GetCallingUid(void)
@@ -200,7 +200,7 @@ uint64_t OH_IPCSkeleton_GetCallingUid(void)
 
 ### OH_IPCSkeleton_IsLocalCalling()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCSkeleton_IsLocalCalling(void)
@@ -222,7 +222,7 @@ int OH_IPCSkeleton_IsLocalCalling(void)
 
 ### OH_IPCSkeleton_SetMaxWorkThreadNum()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCSkeleton_SetMaxWorkThreadNum(const int maxThreadNum)
@@ -256,7 +256,7 @@ int OH_IPCSkeleton_SetMaxWorkThreadNum(const int maxThreadNum)
 
 ### OH_IPCSkeleton_ResetCallingIdentity()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCSkeleton_ResetCallingIdentity(char **identity, int32_t *len, OH_IPC_MemAllocator allocator)
@@ -292,7 +292,7 @@ int OH_IPCSkeleton_ResetCallingIdentity(char **identity, int32_t *len, OH_IPC_Me
 
 ### OH_IPCSkeleton_SetCallingIdentity()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCSkeleton_SetCallingIdentity(const char *identity)
@@ -324,7 +324,7 @@ int OH_IPCSkeleton_SetCallingIdentity(const char *identity)
 
 ### OH_IPCSkeleton_IsHandlingTransaction()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```C
 int OH_IPCSkeleton_IsHandlingTransaction(void)

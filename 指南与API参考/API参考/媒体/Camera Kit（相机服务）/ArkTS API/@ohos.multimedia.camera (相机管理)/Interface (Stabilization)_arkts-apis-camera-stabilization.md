@@ -1,6 +1,6 @@
 # Interface (Stabilization)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 Stabilization继承自[StabilizationQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-stabilizationquery)。
 
@@ -14,7 +14,7 @@ Stabilization继承自[StabilizationQuery](https://developer.huawei.com/consumer
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -22,7 +22,7 @@ import { camera } from '@kit.CameraKit';
 
 ## getActiveVideoStabilizationMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getActiveVideoStabilizationMode(): VideoStabilizationMode
 
@@ -66,7 +66,7 @@ function getActiveVideoStabilizationMode(videoSession: camera.VideoSession): cam
 
 ## setVideoStabilizationMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setVideoStabilizationMode(mode: VideoStabilizationMode): void
 

@@ -59,11 +59,11 @@
    2. 单击选择System Resources下的Threads泳道，如下图2处。
    3. 单击下图3处Call Trees查看内存申请调用栈。
    4. 单击下图4处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
-   5. 筛选出线程个数申请异常的线程及其调用栈，如下图5处框选的内容： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/P37BEmA1QG2j_PZ9Y8mcRw/zh-cn_image_0000002729611091.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=30B5662801B0300FD84C435A9B8F9DA56AE4E3D0F52994E6F2CCE0931E90D193 "点击放大")
+   5. 筛选出线程个数申请异常的线程及其调用栈，如下图5处框选的内容： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/hJ2IqafjSAGMW4m7dZ0lFw/zh-cn_image_0000002800525962.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F7B400F0776077B7A08130DB623B38BFF11BB97F213E6A3D98F4FEB131B44CC "单击放大")
 
 5. 分析调用栈指向的代码段，发现应用循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/O46VLNjIRVO9dE2-z9h-1A/zh-cn_image_0000002699891764.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACCE3D97B4B605243FFD0F677A02E2319DE541EB9510F8339C7CBF93000231F8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/ln_OYn6USdS-Bn7uVdbPGw/zh-cn_image_0000002800525958.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=651A85E7F1E3466EED4CDEDDD981BC68772C1D9D9403BB0802150408BF0227C8)
 
 **开发态分析思路**
 
@@ -101,11 +101,11 @@
 3. 录制完成后，单击System Resources下的Threads泳道，发现线程数异常增长。
 4. 先单击下图1处Call Trees按钮，再单击下图2处筛选Created & Existing，找到异常的线程申请调用栈如下图3处框中所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/zUi9BGvcQ0WRmhIK2-VU6g/zh-cn_image_0000002699731878.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAF88542CE0DB62370EA06F8F2CC1383563541DCCDCD5414C9891A11B5F40488 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/uaa8tnWpQrq77CSFRP4Pbw/zh-cn_image_0000002829085825.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=06D17286055DFC640FBF2D0B5162A17682F491B59887AA1A2F670CB395828D52 "单击放大")
 
 5. 分析调用栈指向的代码段，发现应用正在循环申请线程，且该线程一直运行未释放，最终导致了RSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/2x_EilskSgyeSKLnAHmHcw/zh-cn_image_0000002729491133.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EB316FD56D627E4F0858D15785EAB727D925506B41295231932F68BB43194A1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/0cEdMCJbQ6GNZsfS4sW7tg/zh-cn_image_0000002829205767.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE6F7A4F83B46F3387AEEA805E36EF03255C0BD2D7BD6B20AFFD63F6B5406A15)
 
 ## 修复建议
 

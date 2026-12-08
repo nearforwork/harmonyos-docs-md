@@ -14,7 +14,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/WTSMdKiuQFaCmzPfgXQBZg/zh-cn_image_0000002798152522.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD849099C3A750FE26167898A8F7FE7A471FD9551B539508F8272104A4EF1DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/XYlUr47KSdGW-vtKi0VKbg/zh-cn_image_0000002801307952.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC2F9B73CDC29CF1D87C4FB66641090A9C86853566052EB1F0AD3C6AA0C3D133)
 
 1. 用户下载A应用的基础包。
 
@@ -493,7 +493,7 @@ entry中主要实现如下：
 
 运行结果效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/0QMxC5rBSjmYuyLZvznD-g/zh-cn_image_0000002797992592.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=4303C73F72AE1BFE20B4757B759F67AF8BAA2139EA7166DAAC86F88642C4E9BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/OiUgR6_ORTqZoBdmwhRJZw/zh-cn_image_0000002801148010.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BC7DF62807CAA6724EFF0EB5AC882D1AC6918EA6930DDE559F443EC2755B33E)
 
 ### 接入调试功能
 
@@ -509,6 +509,6 @@ entry中主要实现如下：
 
 3. [访问设备沙箱路径](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-device-file-explorer#section48216711204)，在[应用el2级别加密数据目录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-directory#应用沙箱路径和真实物理路径的对应关系)下，创建cache/moduleinstall/<ModuleName>目录（这里<ModuleName>是AModulelib），将模块调试包AModulelib.hsp上传至对应模块目录下（请确保模块调试包文件应有读写权限）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/l0O0YtqGTBSkuUHuntMUJw/zh-cn_image_0000002826632459.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=68A7D6C60A003E9101E4374F8B34C39620DF09EA6239A82C3FE4E849D9FF436C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/xcmOHSEvRIi4TCXokqwH8Q/zh-cn_image_0000002829707865.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=C729E10179386D3845A1EFE7B70B90AA880DDA66688C1A520DBA27C5BB8ADA53)
 4. 按照[创建按需加载的请求实例](#创建按需加载的请求实例)、[请求按需加载的接口](#请求按需加载模块)、[取消下载任务](#取消下载任务)、[恢复下载任务](#恢复下载任务)和[使用动态模块](#使用动态模块)，无需改动参数即可安装好模块调试包，实现取消及恢复下载任务。监听到安装成功后，对应模块目录下的文件会被自动删除。
 

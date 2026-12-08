@@ -26,7 +26,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 如图1是RecyclerView整体流程图，当节点从可视区移除时，NodeAdapter会通知视图管理器将组件回收，经NodeFactory回收处理之后，组件最终被存入到组件复用池。当节点需要创建时，NodeAdapter通知视图管理器开始创建，NodeFactory会向复用池请求复用节点，获取到节点之后经过一系列更新组件、组件拼接之后返回，最后由NodeAdapter将节点添加到可视区。
 
 **图1**RecyclerView整体流程图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/eVP86l1mTKKsZAlaTpsirA/zh-cn_image_0000002358395533.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=44FFE81D7AAFA30EFA007BCABA2965E45A7AA15CC1E759BA0CCA1F2C9342CE51 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/lHO79zryRc-uXS6qCgl8Zw/zh-cn_image_0000002829085211.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E556F83E8E19FA8549543EBBF52B30ABFA494F9830A4E39993E3532761D4E4A7 "单击放大")
 
 ### 开发流程
 
@@ -194,12 +194,12 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
       当组件将要被销毁时，会移出视图容器并进入到item复用池。当组件将要被创建时，会向item复用池获取item节点，当item节点和目标节点类型存在差异时，会先将差异部分即PartReuse中的组件回收到对应的组件复用池，然后将目标组件所需要的差异组件从对应组件复用池中取出，并和item节点拼接，成为目标组件，并进入到视图容器中。
 
       **图2**可拆分组件复用创建流程图   
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/A5OIj5GySReFIid9BVbkGA/zh-cn_image_0000002324516902.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=D958D10F9DDDDA7D42830520AA127F9775CBA5924D84064804B3123A9311A169 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/Y-3oIkyhQVSUD4yL6BYVrg/zh-cn_image_0000002829205151.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BAD14DFA56B6CD1AA82B6C356BA34C58ADF1C50EA523EAA80F1D13403DA6A7B "单击放大")
 
       开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
 
       **图3**日志效果图   
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/Pidj5YYLTWSN_1rEhBdBEg/zh-cn_image_0000002358435669.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6653C2982B4FFAA5C15986872E91DF5FAF03F7C424E8B1CC453EF2A9D996727 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/0ptDATnHQNSHMJH3LEdE8A/zh-cn_image_0000002829205173.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECE26FC6C1DB31E5E554E778C41C5725AC1FA92D5ACF186FFD448A7ED4C88431 "单击放大")
 
       > 说明
       >
@@ -336,7 +336,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 开发者可能存在多个页面间复用WaterFlow，比如Tab栏切换。ScrollComponents提供了全局复用能力。
 
 **图4**效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Ac1UiO3SQ-mrN62yT4iW1g/zh-cn_image_0000002324357106.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=C29C60E9E508A839FA234EFCC46AADE093C21881C85D226F62BA26010DE0ACDA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/smZZb2MhQemwLXMGJgUjVQ/zh-cn_image_0000002829085217.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=E80A9E9336CE73ED064092704D85EFF0E159CCE8134D47F7B6C6830F5DF1E778 "单击放大")
 
 ### 开发步骤
 
@@ -397,7 +397,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 冷启动后首次打开瀑布流页面，由于页面的图片或者视频等媒体资源过多，出现白屏或者白块，等好几秒才慢慢刷出内容。ScrollComponents库支持组件预创建，能打开页面后瞬间看到文字、图片骨架，减少卡顿。
 
 **图5**效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/jVu6OJB5RX65UWCdTkzySA/zh-cn_image_0000002358395541.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=81E220B42395944A77F1640CFFD5E76AC0CF0C420D237CAC7FE1E0472C2507EF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/ZWtU12jNTt2eCasrFWxVpw/zh-cn_image_0000002829205147.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0F63E952A4D23449874A8B217FDBE7D415FE361636070E5DC91104DBA0C2146 "单击放大")
 
 ### 开发步骤
 
@@ -425,12 +425,12 @@ public aboutToAppear(): void {
 @Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长。
 
 **图6**@Reusable测试结果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/LEyAgN8zRSar_rSO_BjOOA/zh-cn_image_0000002324516906.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF1BD8BCD6C32B495547FE2D9CF9488F52877FBE5AF9261E6F829D1AB776D04C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/xLdXw_vrThOPZHgRR7Vlnw/zh-cn_image_0000002800685304.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A83879C82995C2A16613590024E2403B053E00F85773271834AC634C88DE93B "单击放大")
 
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
 
 **图7**ScrollComponents测试结果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/UtSW5z1ESGONLOJo1cWgMA/zh-cn_image_0000002358435673.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AE66812051F5E35A0D00AC3887C16402FDD73EBD0E12C21DEAB3F5E53A77CD8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Hp8ldfZjROeDjtltOuao5Q/zh-cn_image_0000002829205159.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E21968E2FE146F1689E695DC9B5DCB32244514C16B13AC954265B28F3AEF29E "单击放大")
 
 |  |冷启动完成时延|主线程空闲时间|首屏组件创建时间|
 |:---------------|:------|:------|:-------|
@@ -449,7 +449,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 为了减少快速滑动过程中网络不好产生的白块，ScrollComponents内置了内容预取能力Prefetcher，支持动态自适应网络状态。通过提前下载图片或资源，确保资源在需要时立即显示，减少白块出现。动态预加载适用于数据请求耗时较长的场景，如滑动列表中包含大量图片资源。
 
 **图8**效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/8X_iEsl9QfiG6j6XwtkFZw/zh-cn_image_0000002324357110.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=19E8497B9A98C5B1A2010FBCD5E304EA102EF5DEC4DC6E0D4D77947791BE1C28 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/4WG0JShaQE2iHXzuZM8SbQ/zh-cn_image_0000002800525334.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8280CAB831E27BA6F1FE10F3C5AF3C8D55E3ED197A4364EFA83CFBBF609834E "单击放大")
 
 ### 开发步骤
 
@@ -578,7 +578,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 下拉刷新是提升用户体验的关键功能，既要保证数据无缝加载，又要维持流畅的交互效果。推荐使用懒加载刷新数据避免媒体资源加载造成UI渲染阻塞。实现逻辑可参考[示例6（实现下拉刷新上拉加载更多）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-refresh#示例6实现下拉刷新上拉加载更多)。
 
 **图9**效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/6ghk4A3XSHSBy6alZctfZg/zh-cn_image_0000002324708832.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F242B989AD4B03519426A75FF10DAE279D20C397102398045F3931A04CB458F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/D-AYE-1FR42gHE0FkiXEaw/zh-cn_image_0000002829085209.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB2CE2FD40FB24C6D5BCDE96F80A6092A501B1277E99B2515F5EF1C4DC6A3D19 "单击放大")
 
 ### 开发步骤
 
@@ -627,7 +627,7 @@ ScrollComponents：网络请求期间主线程空闲较少，请求结束后首�
 当开发瀑布流页面涉及大量数据，需要进行分页请求时，结合ScrollComponents提供的懒加载能力实现上拉分页加载的效果。
 
 **图10**效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/fgx157UPQOOwVroO5qWHgA/zh-cn_image_0000002358827425.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=8923F9A5A893844F4B3CB78D568EB4935129E87FC54BAB46AEE658044664934E "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/EPOxhfmWQ3yfOQqH0IJBuQ/zh-cn_image_0000002829205161.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFED8A0A1DEA8AB5F689FCE8EF2049E7EA452A4E189CABC242B5B5E40341BF98 "单击放大")
 
 核心代码参考如下：
 
@@ -666,7 +666,7 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
 长按时显示删除按钮，点击按钮可以删除对应item。
 
 **图11**效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/WXKng4INQ3Ko57Tc4p5PTQ/zh-cn_image_0000002358435681.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=3841F3EBFD653B708F8ADBE9EB33D00E06F6A9565700444D323FD5A818384931 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/h4cXfS6oSqCAaZlYcvVD9Q/zh-cn_image_0000002829205149.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=319D704CB9D83D75A1AE049A0E8C81B2D05CA90C364BE8439DB524BD1172D37C "单击放大")
 
 1. 绑定长按手势。
 
@@ -722,7 +722,7 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
 分组混排瀑布流中，不同区域展示不同的item效果，例如前三个每行一个item，中间每行两个item，每个item保持高度一致，后面的每行两个item，每个item高度不一致。瀑布流分组功能参考：[分组混合布局](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-layout-development-create-waterflow#分组混合布局)。
 
 **图12**效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/AtKUpdccR-uusnk6cNCHEQ/zh-cn_image_0000002324357118.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=769551F8E7B6A6D883134AB0C6997F0FEF36B68ACD9630C761DEE3156D29AB57 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Jxr5djmFSgOjBId2l0QemA/zh-cn_image_0000002829085223.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0170ECDCE628BDFD550A10C882609B347EDA7C7DBB9092F62A4F6F64BC44721 "单击放大")
 
 ### 开发步骤
 
@@ -823,7 +823,7 @@ this.waterFlowView.setViewStyle({ scroller: this.scroller })
 向上滑动瀑布流，当横向列表组件滑动到顶部，达到吸顶效果时，其下方的瀑布流列表可以继续滑动。
 
 **图13**效果图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Ktgj1P1NSRuCLT-7CldgGg/zh-cn_image_0000002358395549.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=664452AFB6291056400B6860C5E01E9ED4790A639D70ED043A7A2C8280068AF0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/u0cHwzcDQBiUfJTtQeLRLQ/zh-cn_image_0000002829085225.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A7117A5FE1176F8EC7EA66DD21DA10455A8CD2DFED89E0A81F657DA67C9A43D "单击放大")
 
 ### 开发步骤
 

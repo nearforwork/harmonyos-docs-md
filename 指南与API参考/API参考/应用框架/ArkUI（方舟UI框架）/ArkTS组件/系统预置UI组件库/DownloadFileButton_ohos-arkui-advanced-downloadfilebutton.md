@@ -1,6 +1,6 @@
 # DownloadFileButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载文件按钮，在下载文件场景中提供统一样式的下载按钮。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { DownloadFileButton } from '@kit.ArkUI';
@@ -17,19 +17,19 @@ import { DownloadFileButton } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## DownloadFileButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DownloadFileButton({ contentOptions: DownloadContentOptions, styleOptions: DownloadStyleOptions })
 
@@ -48,7 +48,7 @@ DownloadFileButton({ contentOptions: DownloadContentOptions, styleOptions: Downl
 
 ## DownloadContentOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载文件按钮中显示的内容。
 
@@ -63,7 +63,7 @@ DownloadFileButton({ contentOptions: DownloadContentOptions, styleOptions: Downl
 
 ## DownloadStyleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载文件按钮中图标和文字的样式。
 
@@ -85,7 +85,7 @@ DownloadFileButton({ contentOptions: DownloadContentOptions, styleOptions: Downl
 
 ## DownloadIconStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载文件按钮中图标的风格。
 
@@ -100,7 +100,7 @@ DownloadFileButton({ contentOptions: DownloadContentOptions, styleOptions: Downl
 
 ## DownloadDescription
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载按钮中文字的内容。不同文本描述适用于不同场景：DOWNLOAD用于一般文件下载场景，DOWNLOAD_FILE用于需要强调文件对象的下载场景，SAVE系列用于保存场景（如保存图片、保存文件），DOWNLOAD_AND_SHARE用于下载后需要分享的场景，RECEIVE系列用于接收文件场景。
 
@@ -121,7 +121,7 @@ DownloadFileButton({ contentOptions: DownloadContentOptions, styleOptions: Downl
 
 ## DownloadLayoutDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载文件按钮中图标和文字的排列方式。
 
@@ -136,13 +136,13 @@ DownloadFileButton({ contentOptions: DownloadContentOptions, styleOptions: Downl
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -211,5 +211,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Tr8haEwTShGIViSX6R57eg/zh-cn_image_0000002826514007.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F731FA54173CA08F09DA0C7E57AB498C3228B364BD53FBE402704EBDB07B53B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/3hvpIoMRSgm3ZCe9A7i53w/zh-cn_image_0000002829749289.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=D190C07F694364BEA00F66532350097EB595C6B1D0FA17C41BC51BA16DBEC705)
 

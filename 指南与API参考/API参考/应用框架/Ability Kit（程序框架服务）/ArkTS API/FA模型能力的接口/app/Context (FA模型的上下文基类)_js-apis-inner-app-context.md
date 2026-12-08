@@ -1,6 +1,6 @@
 # Context (FA模型的上下文基类)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Context模块提供了Ability或Application的上下文的基础能力，包括允许访问特定于应用程序的资源、请求和验证权限等。
 > 说明
@@ -11,7 +11,7 @@ Context模块提供了Ability或Application的上下文的基础能力，包括�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import featureAbility from '@ohos.ability.featureAbility';
@@ -19,7 +19,7 @@ import featureAbility from '@ohos.ability.featureAbility';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Context对象是在featureAbility中创建实例，并通过featureAbility的[getContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-ability-featureability#featureabilitygetcontext)接口返回，因此在使用Context时，必须导入@ohos.ability.featureAbility库。示例如下：
 
@@ -34,7 +34,7 @@ context.getOrCreateLocalDir().then((data) => {
 
 ## Context.getOrCreateLocalDir^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOrCreateLocalDir(callback: AsyncCallback<string>): void
 
@@ -67,7 +67,7 @@ context.getOrCreateLocalDir((error, data)=>{
 
 ## Context.getOrCreateLocalDir^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOrCreateLocalDir(): Promise<string>
 
@@ -96,7 +96,7 @@ context.getOrCreateLocalDir().then((data) => {
 
 ## Context.verifyPermission^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verifyPermission(permission: string, options: PermissionOptions, callback: AsyncCallback<number>): void
 
@@ -135,7 +135,7 @@ bundle.getBundleInfo('com.context.test', 1, (err: BusinessError, datainfo: bundl
 
 ## Context.verifyPermission^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verifyPermission(permission: string, callback: AsyncCallback<number>): void
 
@@ -167,7 +167,7 @@ context.verifyPermission('com.example.permission', (error, data) =>{
 
 ## Context.verifyPermission^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verifyPermission(permission: string, options?: PermissionOptions): Promise<number>
 
@@ -201,7 +201,7 @@ context.verifyPermission('com.context.permission', {pid:1}).then((data) => {
 
 ## Context.requestPermissionsFromUser^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestPermissionsFromUser(permissions: Array<string>, requestCode: number, resultCallback: AsyncCallback<PermissionRequestResult>): void
 
@@ -313,7 +313,7 @@ export default {
 
 ## Context.requestPermissionsFromUser^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestPermissionsFromUser(permissions: Array<string>, requestCode: number): Promise<PermissionRequestResult>
 
@@ -420,7 +420,7 @@ export default {
 
 ## Context.getApplicationInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getApplicationInfo(callback: AsyncCallback<ApplicationInfo>): void
 
@@ -451,7 +451,7 @@ context.getApplicationInfo((error, data) => {
 
 ## Context.getApplicationInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getApplicationInfo(): Promise<ApplicationInfo>
 
@@ -478,7 +478,7 @@ context.getApplicationInfo().then((data) => {
 
 ## Context.getBundleName^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleName(callback: AsyncCallback<string>): void
 
@@ -509,7 +509,7 @@ context.getBundleName((error, data) => {
 
 ## Context.getBundleName^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleName(): Promise<string>
 
@@ -536,7 +536,7 @@ context.getBundleName().then((data) => {
 
 ## Context.getDisplayOrientation^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayOrientation(callback: AsyncCallback<bundle.DisplayOrientation>): void
 
@@ -567,7 +567,7 @@ context.getDisplayOrientation((error, data) => {
 
 ## Context.getDisplayOrientation^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayOrientation(): Promise<bundle.DisplayOrientation>
 
@@ -594,7 +594,7 @@ context.getDisplayOrientation().then((data) => {
 
 ## Context.getExternalCacheDir^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExternalCacheDir(callback: AsyncCallback<string>): void
 
@@ -628,7 +628,7 @@ context.getExternalCacheDir((error, data) => {
 
 ## Context.getExternalCacheDir^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExternalCacheDir(): Promise<string>
 
@@ -658,7 +658,7 @@ context.getExternalCacheDir().then((data) => {
 
 ## Context.setDisplayOrientation^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDisplayOrientation(orientation: bundle.DisplayOrientation, callback: AsyncCallback<void>): void
 
@@ -688,7 +688,7 @@ context.setDisplayOrientation(orientation, (error) => {
 
 ## Context.setDisplayOrientation^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDisplayOrientation(orientation: bundle.DisplayOrientation): Promise<void>
 
@@ -723,7 +723,7 @@ context.setDisplayOrientation(orientation).then((data) => {
 
 ## Context.setShowOnLockScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setShowOnLockScreen(show: boolean, callback: AsyncCallback<void>): void
 
@@ -757,7 +757,7 @@ context.setShowOnLockScreen(show, (error) => {
 
 ## Context.setShowOnLockScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setShowOnLockScreen(show: boolean): Promise<void>
 
@@ -796,7 +796,7 @@ context.setShowOnLockScreen(show).then((data) => {
 
 ## Context.setWakeUpScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWakeUpScreen(wakeUp: boolean, callback: AsyncCallback<void>): void
 
@@ -830,7 +830,7 @@ context.setWakeUpScreen(wakeUp, (error) => {
 
 ## Context.setWakeUpScreen^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWakeUpScreen(wakeUp: boolean): Promise<void>
 
@@ -869,7 +869,7 @@ context.setWakeUpScreen(wakeUp).then((data) => {
 
 ## Context.getProcessInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProcessInfo(callback: AsyncCallback<ProcessInfo>): void
 
@@ -900,7 +900,7 @@ context.getProcessInfo((error, data) => {
 
 ## Context.getProcessInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProcessInfo(): Promise<ProcessInfo>
 
@@ -927,7 +927,7 @@ context.getProcessInfo().then((data) => {
 
 ## Context.getElementName^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getElementName(callback: AsyncCallback<ElementName>): void
 
@@ -960,7 +960,7 @@ context.getElementName((error, data) => {
 
 ## Context.getElementName^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getElementName(): Promise<ElementName>
 
@@ -989,7 +989,7 @@ context.getElementName().then((data) => {
 
 ## Context.getProcessName^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProcessName(callback: AsyncCallback<string>): void
 
@@ -1020,7 +1020,7 @@ context.getProcessName((error, data) => {
 
 ## Context.getProcessName^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProcessName(): Promise<string>
 
@@ -1047,7 +1047,7 @@ context.getProcessName().then((data) => {
 
 ## Context.getCallingBundle^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCallingBundle(callback: AsyncCallback<string>): void
 
@@ -1078,7 +1078,7 @@ context.getCallingBundle((error, data) => {
 
 ## Context.getCallingBundle^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCallingBundle(): Promise<string>
 
@@ -1105,7 +1105,7 @@ context.getCallingBundle().then((data) => {
 
 ## Context.getCacheDir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCacheDir(callback: AsyncCallback<string>): void
 
@@ -1136,7 +1136,7 @@ context.getCacheDir((error, data) => {
 
 ## Context.getCacheDir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCacheDir(): Promise<string>
 
@@ -1163,7 +1163,7 @@ context.getCacheDir().then((data) => {
 
 ## Context.getFilesDir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFilesDir(callback: AsyncCallback<string>): void
 
@@ -1194,7 +1194,7 @@ context.getFilesDir((error, data) => {
 
 ## Context.getFilesDir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFilesDir(): Promise<string>
 
@@ -1221,7 +1221,7 @@ context.getFilesDir().then((data) => {
 
 ## Context.getOrCreateDistributedDir^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOrCreateDistributedDir(callback: AsyncCallback<string>): void
 
@@ -1254,7 +1254,7 @@ context.getOrCreateDistributedDir((error, data) => {
 
 ## Context.getOrCreateDistributedDir^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOrCreateDistributedDir(): Promise<string>
 
@@ -1283,7 +1283,7 @@ context.getOrCreateDistributedDir().then((data) => {
 
 ## Context.getAppType^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppType(callback: AsyncCallback<string>): void
 
@@ -1314,7 +1314,7 @@ context.getAppType((error, data) => {
 
 ## Context.getAppType^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppType(): Promise<string>
 
@@ -1341,7 +1341,7 @@ context.getAppType().then((data) => {
 
 ## Context.getHapModuleInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHapModuleInfo(callback: AsyncCallback<HapModuleInfo>): void
 
@@ -1372,7 +1372,7 @@ context.getHapModuleInfo((error, data) => {
 
 ## Context.getHapModuleInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHapModuleInfo(): Promise<HapModuleInfo>
 
@@ -1399,7 +1399,7 @@ context.getHapModuleInfo().then((data) => {
 
 ## Context.getAppVersionInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppVersionInfo(callback: AsyncCallback<AppVersionInfo>): void
 
@@ -1430,7 +1430,7 @@ context.getAppVersionInfo((error, data) => {
 
 ## Context.getAppVersionInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppVersionInfo(): Promise<AppVersionInfo>
 
@@ -1457,7 +1457,7 @@ context.getAppVersionInfo().then((data) => {
 
 ## Context.getAbilityInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAbilityInfo(callback: AsyncCallback<AbilityInfo>): void
 
@@ -1488,7 +1488,7 @@ context.getAbilityInfo((error, data) => {
 
 ## Context.getAbilityInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAbilityInfo(): Promise<AbilityInfo>
 
@@ -1515,7 +1515,7 @@ context.getAbilityInfo().then((data) => {
 
 ## Context.getApplicationContext^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getApplicationContext(): Context
 
@@ -1539,7 +1539,7 @@ let context: featureAbility.Context = featureAbility.getContext().getApplication
 
 ## Context.isUpdatingConfigurations^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isUpdatingConfigurations(callback: AsyncCallback<boolean>): void
 
@@ -1570,7 +1570,7 @@ context.isUpdatingConfigurations((error, data) => {
 
 ## Context.isUpdatingConfigurations^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isUpdatingConfigurations(): Promise<boolean>
 
@@ -1597,7 +1597,7 @@ context.isUpdatingConfigurations().then((data) => {
 
 ## Context.printDrawnCompleted^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 printDrawnCompleted(callback: AsyncCallback<void>): void
 
@@ -1624,7 +1624,7 @@ context.printDrawnCompleted((err) => {
 
 ## Context.printDrawnCompleted^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 printDrawnCompleted(): Promise<void>
 
@@ -1651,7 +1651,7 @@ context.printDrawnCompleted().then((data) => {
 
 ## PermissionOptions^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 
@@ -1662,7 +1662,7 @@ context.printDrawnCompleted().then((data) => {
 
 ## PermissionRequestResult^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 

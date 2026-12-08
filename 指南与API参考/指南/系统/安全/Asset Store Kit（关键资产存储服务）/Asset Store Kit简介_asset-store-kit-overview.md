@@ -10,7 +10,7 @@ Asset Store Kit（关键资产存储服务，简称ASSET）用于提供用户短
 
 ASSET数据存储结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/o3lnYSemQAC2iZkDonygqA/zh-cn_image_0000002797992064.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3C8F7AF66C68E25465F15944EF1D80B7BF7AE6C8D7D304C69C7AFDA33C9C0B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/IsRyPkbLRL2vJWFgH6IbKA/zh-cn_image_0000002801147458.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=991D9562994D78021FD9B97353EBE235568A7F7170F6A42F9D4D402A8A21A052)
 
 ## 基本概念
 
@@ -78,7 +78,7 @@ ASSET数据存储结构如下图所示：
 
 关键资产有且仅有以下删除时机：
 
-* 业务主动调用remove删除关键资产时，删除符合条件的数据。详见[删除关键资产(ArkTS)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-remove)/[删除关键资产(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-native-remove)开发指导。
+* 业务主动调用[remove()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetremove)删除关键资产时，删除符合条件的数据。详见[删除关键资产(ArkTS)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-remove)/[删除关键资产(C/C++)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-native-remove)开发指导。
 * 应用卸载时，关键资产存储服务会清除对应的数据。[IS_PERSISTENT](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#tag)属性设置为true的数据将保留。
   * 对于API版本21及之后版本：清除存储在ASSET中的非群组数据。群组数据仅在群组内所有应用卸载时清除。
   * 对于API版本20及之前版本：清除存储在ASSET中的非群组和群组数据。

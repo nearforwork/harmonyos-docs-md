@@ -1,6 +1,6 @@
 # @ohos.data.sendableRelationalStore (共享关系型数据库)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块针对关系型数据库（Relational Database，RDB）提供了sendable支持。支持从查询结果集中获取sendable类型ValuesBucket用于并发实例间传递。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 使用场景
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在使用[taskpool](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/taskpool-introduction)进行多线程计算时，因为对跨线程传递的数据类型限制，关系型数据库常规的ValuesBucket、Asset、Assets数据存储容器不能直接用于跨线程传递。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { sendableRelationalStore } from '@kit.ArkData';
@@ -25,7 +25,7 @@ import { sendableRelationalStore } from '@kit.ArkData';
 
 ## sendableRelationalStore.toSendableValuesBucket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toSendableValuesBucket(valuesBucket: NonSendableBucket): ValuesBucket
 
@@ -90,7 +90,7 @@ const sendableValuesBucket = sendableRelationalStore.toSendableValuesBucket(valu
 
 ## sendableRelationalStore.fromSendableValuesBucket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fromSendableValuesBucket(valuesBucket: ValuesBucket): NonSendableBucket
 
@@ -155,7 +155,7 @@ const nonSendableBucket = sendableRelationalStore.fromSendableValuesBucket(senda
 
 ## sendableRelationalStore.toSendableAsset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toSendableAsset(asset: NonSendableAsset): Asset
 
@@ -200,7 +200,7 @@ const sendableAsset = sendableRelationalStore.toSendableAsset(asset1);
 
 ## sendableRelationalStore.fromSendableAsset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fromSendableAsset(asset: Asset): NonSendableAsset
 
@@ -246,7 +246,7 @@ const normalAsset = sendableRelationalStore.fromSendableAsset(sendableAsset);
 
 ## sendableRelationalStore.fromSendableValues^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 fromSendableValues(values: collections.Array<ValueType>): NonSendableValues
 
@@ -289,7 +289,7 @@ const values = sendableRelationalStore.fromSendableValues(array);
 
 ## sendableRelationalStore.toSendableValues^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 toSendableValues(values: NonSendableValues): collections.Array<ValueType>
 
@@ -330,7 +330,7 @@ const values = sendableRelationalStore.toSendableValues(array);
 
 ## Asset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 记录资产附件（文件、图片、视频等类型文件）的相关信息。用于支持资产数据跨线程传递，继承自[lang.ISendable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkts-lang#isendable)。资产类型的相关接口暂不支持Datashare。使用[sendableRelationalStore.toSendableAsset](#sendablerelationalstoretosendableasset)方法创建。
 
@@ -348,7 +348,7 @@ const values = sendableRelationalStore.toSendableValues(array);
 
 ## Assets
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Assets = collections.Array<Asset>
 
@@ -362,7 +362,7 @@ type Assets = collections.Array<Asset>
 
 ## ValueType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValueType = null | number | string | boolean | collections.Uint8Array | Asset | Assets | collections.Float32Array | bigint
 
@@ -384,7 +384,7 @@ type ValueType = null | number | string | boolean | collections.Uint8Array | Ass
 
 ## ValuesBucket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValuesBucket = collections.Map<string, ValueType>
 
@@ -398,7 +398,7 @@ type ValuesBucket = collections.Map<string, ValueType>
 
 ## NonSendableBucket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NonSendableBucket = relationalStore.ValuesBucket
 
@@ -412,7 +412,7 @@ type NonSendableBucket = relationalStore.ValuesBucket
 
 ## NonSendableValues^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type NonSendableValues = Array<relationalStore.ValueType>
 
@@ -426,7 +426,7 @@ type NonSendableValues = Array<relationalStore.ValueType>
 
 ## NonSendableAsset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NonSendableAsset = relationalStore.Asset
 
@@ -440,7 +440,7 @@ type NonSendableAsset = relationalStore.Asset
 
 ## 跨线程传递使用示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 调用taskpool执行数据插入时，主线程调用toSendableValuesBucket方法将数据转为跨线程传递类型，传入taskpool处理。
 

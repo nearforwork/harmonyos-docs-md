@@ -21,7 +21,7 @@ switch为开关选择器，切换开启或关闭状态。具体用法请参考[s
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/BQ-DDUSvS2qLN1gZ0bXliA/zh-cn_image_0000002797991734.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=F25476A981939A7BFE943876A9804326B8232DFB32F2E192807E7A38B9A3BF96)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/yWjRqBcEQjeXeEZlIJWR6w/zh-cn_image_0000002801147136.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B31D93D7A0B20401AD1D1271ED979346C391F2C1B4042A6E9D0EE398D6842E7)
 
 ## 添加属性和方法
 
@@ -69,7 +69,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/TVNsh8J8RcOxlp3dtvDklQ/zh-cn_image_0000002826631603.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BD3D4431FFA9E0612F0FCF11A2D4ADE11A7D08C20C9CEB9CBE3829AD4239FEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/9tTob54OQJWN1PmBVCqckA/zh-cn_image_0000002829706993.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=362FFB0A58E1D3E9C477F3ADC1124C78EDC655254C43588C5404607289A2FFA4)
 > 说明
 >
 > 当showtext属性值设置为true时，texton和textoff设置的文本才会生效。
@@ -177,5 +177,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/jB3S5_aSSQOOt6pHMawuPw/zh-cn_image_0000002826511663.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7D0C2BD1687400EC96D058AF47D415DBB036CDB739EF00A5622727ECB9C403D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/emCDB__gTPSvCCgxnqPeXQ/zh-cn_image_0000002829746935.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD11F84B715A00D01711BE351ED311A2833C7F2A85C141AF7568D2940DEE26A5)
 

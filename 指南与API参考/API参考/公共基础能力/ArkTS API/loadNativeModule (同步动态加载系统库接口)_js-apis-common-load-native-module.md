@@ -1,6 +1,6 @@
 # loadNativeModule (同步动态加载系统库接口)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本模块提供了同步动态加载系统库接口的能力。
 > 说明
@@ -9,7 +9,7 @@
 
 ## loadNativeModule
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadNativeModule(moduleName: string): Object
 
@@ -47,7 +47,7 @@ loadNativeModule接口用于同步动态加载native模块，目的是按需加�
 
 ### 使用注意事项
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * loadNativeModule仅支持在Stage模型的UI主线程中加载native模块。
 * 使用该接口会增加so文件的加载时间，使用前需评估其对应用性能和功能的影响。

@@ -1,6 +1,6 @@
 # OH_PictureMetadata
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_PictureMetadata OH_PictureMetadata
@@ -8,7 +8,7 @@ typedef struct OH_PictureMetadata OH_PictureMetadata
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 OH_PictureMetadata用于承载Picture元数据。
 

@@ -1,6 +1,6 @@
 # OH_AVSeiMessageArray
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_AVSeiMessageArray OH_AVSeiMessageArray;
@@ -8,7 +8,7 @@ typedef struct OH_AVSeiMessageArray OH_AVSeiMessageArray;
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 SEI（Supplemental Enhancement Information）消息数组的结构体类型。用于存储和管理SEI消息的数组结构体，支持批量获取和处理视频流中的SEI消息，适用于需要解析视频补充增强信息的场景。
 

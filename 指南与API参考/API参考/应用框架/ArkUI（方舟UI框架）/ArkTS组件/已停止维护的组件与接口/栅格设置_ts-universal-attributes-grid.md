@@ -1,6 +1,6 @@
 # 栅格设置
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 栅格设置可以为布局提供规律性的结构，解决多尺寸多设备的动态布局问题，保证不同设备上各个模块的布局一致性，适用于响应式布局开发、多设备UI适配、跨设备布局统一等场景。
 > 说明
@@ -15,7 +15,7 @@
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -27,7 +27,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 设置不同设备类型下的栅格配置。gridSpan和gridOffset用于设置默认占用列数和偏移列数，仅在useSizeType未配置对应尺寸时生效。示例中useSizeType配置了sm尺寸的值（span: 2, offset: 1），若要在其他未配置的尺寸下实现相同的栅格效果，可通过gridSpan和gridOffset设置默认值。
 > 说明
@@ -115,17 +115,17 @@ struct GridContainerExample1 {
 
 **图1** 设备宽度为SM
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/LRYEHoFmT2u2joQ53DBssQ/zh-cn_image_0000002826634027.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=658B5563DB3695240CF7558670A2DE0469E36ED294CB7796D59A4789B3BF9B42)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/kLuNQoyARpW1TznMJUYD2g/zh-cn_image_0000002829709427.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE7479B78AE1B311A840C91252FBB77960793818E481AD25582B525F06833099)
 
 **图2** 设备宽度为MD
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/qM_kdgTRQL-_gQFFGHYMVw/zh-cn_image_0000002826514091.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=B74AEA31AFFBEDE18DC02AC4B0AE95320CF24D58D891AC52713CCC3B006E2300)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/BdsCNUPfSZS_bxB7mrDofg/zh-cn_image_0000002829749371.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E7AF8847F4D4772243EEEC7A9252C0C16E98BA4169ED1F8DCA7E670BE663A9)
 
 **图3** 设备宽度为LG
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/29MAQmvhQG6NzrfenKp5Uw/zh-cn_image_0000002798154092.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EE3F29D8B7234E3B749C5ECAD1398F90BCD2B8C1AB62774E174CC65C4084B1F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/kZW4jb6oTySflisUVa8wSg/zh-cn_image_0000002801309520.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D92C32AB06F97068D0EAB51BC9425C8D5D1DE0E85F2DCD430CAA26A7128C736E)
 
 **图4** 单独设置gridSpan和gridOffset在特定屏幕大小下的效果与useSizeType效果一致
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/vPBOKdibScChyC65xO0YAw/zh-cn_image_0000002797994160.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=557AA78A48564C1C4D7E8C492B7AAC57FBB8BC5EE08741BD2251966326DBD05C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/6yy2J_U0TjG0z1l1h_P_wQ/zh-cn_image_0000002801149574.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=7962B2C63CFA7B3A39F733F37EE657EFACD27D85F4FB5FC333E21414FBCF4E4B)
 

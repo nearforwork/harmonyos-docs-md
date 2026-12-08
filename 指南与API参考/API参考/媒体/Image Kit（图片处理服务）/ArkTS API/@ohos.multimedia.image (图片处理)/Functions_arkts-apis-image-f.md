@@ -1,6 +1,6 @@
 # Functions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本模块提供图像处理相关功能，包括创建PixelMap、Picture、ImageSource、ImagePacker、ImageReceiver等图像对象，支持图像解码、编码、像素数据操作、图像变换等能力，适用于图像编辑、图像处理、相机预览截帧等场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -17,7 +17,7 @@ import { image } from '@kit.ImageKit';
 
 ## image.createPicture^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPicture(mainPixelmap : PixelMap): Picture
 
@@ -69,7 +69,7 @@ async function CreatePicture(context: Context) {
 
 ## image.createPictureFromParcel^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPictureFromParcel(sequence: rpc.MessageSequence): Picture
 
@@ -157,7 +157,7 @@ async function marshallingUnmarshalling(context: Context) {
 
 ## image.createPixelMapFromPixels
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createPixelMapFromPixels(pixels: ArrayBuffer, param: InitializationOptions): Promise<PixelMap>
 
@@ -238,7 +238,7 @@ function createPixelMapFromPixels() {
 
 ## image.createPixelMapFromPixelsSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createPixelMapFromPixelsSync(pixels: ArrayBuffer, param: InitializationOptions): PixelMap
 
@@ -320,7 +320,7 @@ function createPixelMapFromPixelsSync() {
 
 ## image.createEmptyPixelMap
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createEmptyPixelMap(param: InitializationOptions): PixelMap
 
@@ -386,7 +386,7 @@ function createEmptyPixelMap() {
 
 ## image.createPixelMap^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMap(colors: ArrayBuffer, options: InitializationOptions): Promise<PixelMap>
 
@@ -435,7 +435,7 @@ function createPixelMap() {
 
 ## image.createPixelMap^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMap(colors: ArrayBuffer, options: InitializationOptions, callback: AsyncCallback<PixelMap>): void
 
@@ -481,7 +481,7 @@ function createPixelMap() {
 
 ## image.createPixelMapSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapSync(colors: ArrayBuffer, options: InitializationOptions): PixelMap
 
@@ -544,7 +544,7 @@ function createPixelMapSync() {
 
 ## image.createPixelMapSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapSync(options: InitializationOptions): PixelMap
 
@@ -600,7 +600,7 @@ function createPixelMapSync() {
 
 ## image.createPixelMapUsingAllocator^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createPixelMapUsingAllocator(colors: ArrayBuffer, param: InitializationOptions, allocatorType?: AllocatorType): Promise<PixelMap>
 
@@ -659,7 +659,7 @@ function createPixelMapUsingAllocator() {
 
 ## image.createPixelMapUsingAllocatorSync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createPixelMapUsingAllocatorSync(colors: ArrayBuffer, param: InitializationOptions, allocatorType?: AllocatorType): PixelMap
 
@@ -724,7 +724,7 @@ function createPixelMapUsingAllocatorSync() {
 
 ## image.createPixelMapUsingAllocatorSync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createPixelMapUsingAllocatorSync(param: InitializationOptions, allocatorType?: AllocatorType): PixelMap
 
@@ -781,7 +781,7 @@ function createPixelMapUsingAllocatorSync() {
 
 ## image.createPixelMapFromParcel^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapFromParcel(sequence: rpc.MessageSequence): PixelMap
 
@@ -881,7 +881,7 @@ async function createPixelMapFromParcel() {
 
 ## image.createPixelMapFromSurface^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapFromSurface(surfaceId: string, region: Region): Promise<PixelMap>
 
@@ -933,7 +933,7 @@ function createPixelMapFromSurface(surfaceId: string) {
 
 ## image.createPixelMapFromSurfaceSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapFromSurfaceSync(surfaceId: string, region: Region): PixelMap
 
@@ -987,7 +987,7 @@ function createPixelMapFromSurfaceSync(surfaceId: string) {
 
 ## image.createPixelMapFromSurface^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapFromSurface(surfaceId: string): Promise<PixelMap>
 
@@ -1037,7 +1037,7 @@ function createPixelMapFromSurface(surfaceId: string) {
 
 ## image.createPixelMapFromSurfaceSync^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapFromSurfaceSync(surfaceId: string): PixelMap
 
@@ -1089,7 +1089,7 @@ function createPixelMapFromSurfaceSync(surfaceId: string) {
 
 ## image.createPixelMapFromSurfaceWithTransformation^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 createPixelMapFromSurfaceWithTransformation(surfaceId: string, transformEnabled: boolean): Promise<PixelMap>
 
@@ -1143,7 +1143,7 @@ function createPixelMapFromSurfaceWithTransformation(surfaceId: string, transfor
 
 ## image.createPixelMapFromSurfaceWithTransformationSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 createPixelMapFromSurfaceWithTransformationSync(surfaceId: string, transformEnabled: boolean): PixelMap
 
@@ -1199,7 +1199,7 @@ function createPixelMapFromSurfaceWithTransformationSync(surfaceId: string, tran
 
 ## image.createPremultipliedPixelMap^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPremultipliedPixelMap(src: PixelMap, dst: PixelMap, callback: AsyncCallback<void>): void
 
@@ -1260,7 +1260,7 @@ function createPremultipliedPixelMap() {
 
 ## image.createPremultipliedPixelMap^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPremultipliedPixelMap(src: PixelMap, dst: PixelMap): Promise<void>
 
@@ -1324,7 +1324,7 @@ function createPremultipliedPixelMap() {
 
 ## image.createUnpremultipliedPixelMap^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createUnpremultipliedPixelMap(src: PixelMap, dst: PixelMap, callback: AsyncCallback<void>): void
 
@@ -1385,7 +1385,7 @@ function createUnpremultipliedPixelMap() {
 
 ## image.createUnpremultipliedPixelMap^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createUnpremultipliedPixelMap(src: PixelMap, dst: PixelMap): Promise<void>
 
@@ -1449,7 +1449,7 @@ function createUnpremultipliedPixelMap() {
 
 ## image.createImageSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(uri: string): ImageSource
 
@@ -1485,7 +1485,7 @@ async function CreateImageSource(context : Context) {
 
 ## image.createImageSource^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(uri: string, options: SourceOptions): ImageSource
 
@@ -1525,7 +1525,7 @@ async function CreateImageSource(context : Context) {
 
 ## image.createImageSource^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(fd: number): ImageSource
 
@@ -1564,7 +1564,7 @@ async function CreateImageSource(context : Context) {
 
 ## image.createImageSource^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(fd: number, options: SourceOptions): ImageSource
 
@@ -1607,7 +1607,7 @@ async function CreateImageSource(context : Context) {
 
 ## image.createImageSource^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(buf: ArrayBuffer): ImageSource
 
@@ -1644,7 +1644,7 @@ async function CreateImageSource() {
 
 ## image.createImageSource^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(buf: ArrayBuffer, options: SourceOptions): ImageSource
 
@@ -1683,7 +1683,7 @@ async function CreateImageSource() {
 
 ## image.createImageSource^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(rawfile: resourceManager.RawFileDescriptor, options?: SourceOptions): ImageSource
 
@@ -1728,7 +1728,7 @@ async function CreateImageSource(context : Context) {
 
 ## image.CreateIncrementalSource^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CreateIncrementalSource(buf: ArrayBuffer): ImageSource
 
@@ -1785,7 +1785,7 @@ async function CreateIncrementalImageSource(context : Context) {
 
 ## image.CreateIncrementalSource^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CreateIncrementalSource(buf: ArrayBuffer, options?: SourceOptions): ImageSource
 
@@ -1838,7 +1838,7 @@ async function CreateIncrementalImageSource(context : Context) {
 
 ## image.getImageSourceSupportedFormats^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getImageSourceSupportedFormats(): string[]
 
@@ -1868,7 +1868,7 @@ async function IsSupportedTiffFormat() {
 
 ## image.createImagePacker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImagePacker(): ImagePacker
 
@@ -1896,7 +1896,7 @@ async function CreateImagePacker() {
 
 ## image.getImagePackerSupportedFormats^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getImagePackerSupportedFormats(): string[]
 
@@ -1921,7 +1921,7 @@ async function GetImagePackerSupportedFormats() {
 
 ## image.createAuxiliaryPicture^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAuxiliaryPicture(buffer: ArrayBuffer, size: Size, type: AuxiliaryPictureType): AuxiliaryPicture
 
@@ -1978,7 +1978,7 @@ async function CreateAuxiliaryPicture(context: Context) {
 
 ## image.createAuxiliaryPictureUsingAllocator^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 createAuxiliaryPictureUsingAllocator(auxiliaryPictureInfo: AuxiliaryPictureInfo, allocatorType?: AllocatorType, pixels?: ArrayBuffer): AuxiliaryPicture
 
@@ -2033,7 +2033,7 @@ function CreateAuxiliaryPictureUsingAllocator(info: image.AuxiliaryPictureInfo, 
 
 ## image.createImageReceiver^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageReceiver(size: Size, format: ImageFormat, capacity: number): ImageReceiver
 
@@ -2077,7 +2077,7 @@ let receiver: image.ImageReceiver = image.createImageReceiver(size, image.ImageF
 
 ## image.createImageReceiver^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 createImageReceiver(options?: ImageReceiverOptions): ImageReceiver | undefined
 
@@ -2121,7 +2121,7 @@ let receiver: image.ImageReceiver | undefined = image.createImageReceiver(option
 
 ## image.createImageCreator^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageCreator(size: Size, format: ImageFormat, capacity: number): ImageCreator
 
@@ -2165,7 +2165,7 @@ let creator: image.ImageCreator = image.createImageCreator(size, image.ImageForm
 
 ## image.createImageReceiver^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageReceiver(width: number, height: number, format: number, capacity: number): ImageReceiver
 
@@ -2201,7 +2201,7 @@ let receiver: image.ImageReceiver = image.createImageReceiver(8192, 8192, image.
 
 ## image.createImageCreator^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageCreator(width: number, height: number, format: number, capacity: number): ImageCreator
 
@@ -2237,7 +2237,7 @@ let creator: image.ImageCreator = image.createImageCreator(8192, 8192, image.Ima
 
 ## SVG标签说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 10开始支持SVG标签，使用版本为(SVG) 1.1，SVG标签需设置width，height。SVG文件可添加xml声明，应以"<?xml"开头，当前支持的标签列表有：
 

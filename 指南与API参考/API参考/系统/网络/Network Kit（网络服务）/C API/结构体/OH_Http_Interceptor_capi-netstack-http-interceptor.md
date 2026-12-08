@@ -1,6 +1,6 @@
 # OH_Http_Interceptor
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_Http_Interceptor {
@@ -14,7 +14,7 @@ typedef struct OH_Http_Interceptor {
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义HTTP全局拦截器的配置信息。
 
@@ -26,11 +26,11 @@ typedef struct OH_Http_Interceptor {
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

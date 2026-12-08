@@ -1,6 +1,6 @@
 # NodeController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NodeController用于管理自定义节点的创建、显示、更新等操作，并负责将自定义节点挂载到[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)上，适用于需要在页面中动态创建、更新、复用自定义节点的场景。
 > 说明
@@ -13,7 +13,7 @@ NodeController用于管理自定义节点的创建、显示、更新等操作，
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NodeController } from '@kit.ArkUI';
@@ -21,7 +21,7 @@ import { NodeController } from '@kit.ArkUI';
 
 ## NodeController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通常搭配[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)使用。用于创建控制器，管理绑定的[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)组件。一个NodeController只允许与一个[NodeContainer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-nodecontainer)进行绑定。最佳实践请参考组件动态创建-[组件动态添加、更新和删除](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-ui-component-dynamic-creation#组件动态添加更新和删除)。
 
@@ -31,7 +31,7 @@ import { NodeController } from '@kit.ArkUI';
 
 ### makeNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abstract makeNode(uiContext : UIContext): FrameNode | null
 
@@ -60,7 +60,7 @@ abstract makeNode(uiContext : UIContext): FrameNode | null
 
 ### aboutToAppear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToAppear?(): void
 
@@ -75,7 +75,7 @@ aboutToAppear?(): void
 
 ### aboutToDisappear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToDisappear?(): void
 
@@ -90,7 +90,7 @@ aboutToDisappear?(): void
 
 ### onAttach^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAttach?(): void
 
@@ -105,7 +105,7 @@ onAttach?(): void
 
 ### onDetach^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDetach?(): void
 
@@ -120,7 +120,7 @@ onDetach?(): void
 
 ### onWillBind^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillBind?(containerId: number): void
 
@@ -138,7 +138,7 @@ onWillBind?(containerId: number): void
 
 ### onWillUnbind^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillUnbind?(containerId: number): void
 
@@ -156,7 +156,7 @@ onWillUnbind?(containerId: number): void
 
 ### onBind^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBind?(containerId: number): void
 
@@ -174,7 +174,7 @@ onBind?(containerId: number): void
 
 ### onUnbind^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onUnbind?(containerId: number): void
 
@@ -192,7 +192,7 @@ onUnbind?(containerId: number): void
 
 ### aboutToResize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToResize?(size: Size): void
 
@@ -210,7 +210,7 @@ aboutToResize?(size: Size): void
 
 ### onTouchEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onTouchEvent?(event: TouchEvent): void
 
@@ -228,7 +228,7 @@ onTouchEvent?(event: TouchEvent): void
 
 ### rebuild
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rebuild(): void
 
@@ -245,11 +245,11 @@ rebuild(): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（添加节点布局、Touch、挂载和卸载时的生命周期回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过aboutToResize、onTouchEvent，实现了NodeContainer节点布局、收到Touch事件时的生命周期回调功能。
 
@@ -321,11 +321,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/dJcLZE4jQ6WBsz5OObXEag/zh-cn_image_0000002826633239.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=F46B47DB7E54CEF4060A4D1ED21AB7ECCA6AA16254E96B811ED8581807111FAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/NhqvybBYQq-djX3q2gkdXA/zh-cn_image_0000002829708639.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=703AB6880582830C43D49D97C2F63D858CF36C94DAA142A2B35AB039B0953961)
 
 ### 示例2（添加节点上下树和绑定解绑前后的生命周期回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过onAttach、onDetach接口，实现了NodeContainer节点上下主节点树的生命周期回调功能。
 
@@ -423,5 +423,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/xK5IYBQzQWqY5t8BOMTnjg/zh-cn_image_0000002826513297.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=C586D8230CF0C7AC9D2D4CCC41B69991B0EE7450B94D99E9C3D496389B118919)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Sejry41vQiua3Td9YJKM0A/zh-cn_image_0000002829748583.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6D6C8B56C82B75AC74A7EF762BEEE2A9FD377630417E1FE356D43593789DAF7)
 

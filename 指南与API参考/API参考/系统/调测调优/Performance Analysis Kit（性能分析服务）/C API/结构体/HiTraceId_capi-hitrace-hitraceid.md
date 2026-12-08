@@ -1,6 +1,6 @@
 # HiTraceId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct HiTraceId {...} HiTraceId
@@ -8,7 +8,7 @@ typedef struct HiTraceId {...} HiTraceId
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用于标识调用链的结构体。
 
@@ -27,11 +27,11 @@ typedef struct HiTraceId {...} HiTraceId
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 如果字节序为小端模式，结构体顺序如下表所示：
 

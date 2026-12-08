@@ -1,6 +1,6 @@
 # PasteButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 安全控件的粘贴控件。用户点击粘贴控件，应用可以临时获取读取剪贴板权限。
 > 说明
@@ -9,11 +9,11 @@
 
 ## 关键Class/Interface介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 核心枚举类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **[PasteIconStyle](#pasteiconstyle)：** 粘贴控件图标风格枚举，用于指定控件展示的图标风格。
 * **[PasteDescription](#pastedescription)：** 粘贴控件文本描述枚举，用于指定控件展示的文本描述。
@@ -21,24 +21,24 @@
 
 ### 核心接口类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **[PasteButtonOptions](#pastebuttonoptions)：** 粘贴控件配置对象，用于指定图标、文字和按钮类型等元素属性。
 * **[PasteButtonCallback](#pastebuttoncallback18)：** 粘贴控件点击回调类型，用于返回点击事件、授权结果和错误信息。
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### PasteButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PasteButton()
 
@@ -54,7 +54,7 @@ PasteButton()
 
 ### PasteButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PasteButton(options: PasteButtonOptions)
 
@@ -76,7 +76,7 @@ PasteButton(options: PasteButtonOptions)
 
 ## PasteButtonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置粘贴控件的图标、文本、按钮类型等属性。
 > 说明
@@ -107,13 +107,13 @@ PasteButton(options: PasteButtonOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持通用属性，仅继承[安全控件通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-securitycomponent-attributes)。
 
 ## PasteIconStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 粘贴控件的图标风格。
 
@@ -129,7 +129,7 @@ PasteButton(options: PasteButtonOptions)
 
 ## PasteDescription
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 粘贴控件的文本描述。
 
@@ -145,7 +145,7 @@ PasteButton(options: PasteButtonOptions)
 
 ## PasteButtonOnClickResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 粘贴控件点击后的授权结果。
 
@@ -162,7 +162,7 @@ PasteButton(options: PasteButtonOptions)
 
 ## PasteButtonCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PasteButtonCallback = (event: ClickEvent, result: PasteButtonOnClickResult, error?: BusinessError<void>) => void
 
@@ -184,13 +184,13 @@ type PasteButtonCallback = (event: ClickEvent, result: PasteButtonOnClickResult,
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持通用事件，仅支持以下事件：
 
 ### onClick
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onClick(event: PasteButtonCallback)
 
@@ -212,7 +212,7 @@ onClick(event: PasteButtonCallback)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -267,5 +267,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/CW6hQiNSRr-2eEptzw5zCw/zh-cn_image_0000002826633905.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D86202DBE53562B447BC263B1DD9EB70217F498DE5F402BB9CE7B0914F1369D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/oQr-lyNjT_mNanHwO_fAcg/zh-cn_image_0000002829709305.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C749A73BE56F1B8053AC5CF8D517901846424B72CA9A26A0527832FD8B83848)
 

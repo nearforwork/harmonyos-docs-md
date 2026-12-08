@@ -1,6 +1,6 @@
 # 自定义字体样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 自定义字体可以是从项目中的字体文件中加载的字体，字体格式支持ttf和otf。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 定义font-face
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```js
 /* xxx.css */
@@ -33,7 +33,7 @@
 
 ## 使用font-face
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 可以在style中定义font-face，然后在font-family样式中指定该font-face的名称，从而应用font-face定义的字体。
 

@@ -1,6 +1,6 @@
 # OH_Drawing_Run
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_Run OH_Drawing_Run
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_Run OH_Drawing_Run
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用于管理文本渲染单元。
 

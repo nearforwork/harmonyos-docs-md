@@ -1,6 +1,6 @@
 # JSVM_CompileOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} JSVM_CompileOptions
@@ -8,7 +8,7 @@ typedef struct {...} JSVM_CompileOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 配合[OH_JSVM_CompileScriptWithOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-jsvm-h#oh_jsvm_compilescriptwithoptions)接口使用，是其参数中options数组的元素类型。
 
@@ -24,11 +24,11 @@ typedef struct {...} JSVM_CompileOptions
 
 ## 汇总
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------|:-------------|

@@ -4,7 +4,7 @@
 
 [Netron](https://github.com/lutzroeder/netron/tags)是一个神经网络模型可视化工具，支持许多主流AI框架模型的可视化。[Netron](https://github.com/lutzroeder/netron/tags) 5.1.6版本开始支持.om模型可视化。如下图所示，使用Netron工具加载.om模型后，可以展示模型的拓扑结构、图、节点的信息等。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/6SO7EAWES0eCdx4WyFdRUA/zh-cn_image_0000002826513071.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=645D6FEC6501FA452DC65E0F5B84AFB7E31B259F06CA5015D19DACE16E9FDE05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/Y2Wfej0fRbu8Q0R8n4q5-w/zh-cn_image_0000002829748359.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=619DED64A0A19A1DE2F5EEDC8F0A6606230C89307E5929F20C42F0D4897063B6)
 
 ## 功能描述
 
@@ -43,11 +43,11 @@
 
 2. 点击子图节点，在右侧查找"ATTRIBUTES->subgraph"，点击"subgraph"的属性值。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/T2mlQlv1QCe1QxRAf9U7lQ/zh-cn_image_0000002798153072.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=409F101F8BC575FEACF502540CFA5AE2DB7AB843CDB62A6136714A8ACBDEA4CC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/5EgeLfFDTW2D07Gg_qpcEw/zh-cn_image_0000002801308502.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A44434623E46F2E951E9B3F61767C22160A97B8899EFAD40D664BBBD72E3FEAD)
 3. 查看子图节点的NODE PROPERTIES、ATTRIBUTES、INPUTS和OUTPUTS等信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/7g0_R6W4QCqTOXNBDgfaaA/zh-cn_image_0000002797993144.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D112CCA7B77B6F8D9B76FD80098B4DAD94D6168556837DA3D7900E65F10A094)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/Aym-MtmCSHuVcTpXy0R8Bw/zh-cn_image_0000002801148562.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A688CBA1617781BBFA278F708282AC49DC709F76DF1D16BEEB6603B80462F19D)
 4. 点击左上角箭头，返回主图。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/A46aZUtrQYqXqLsSq223wA/zh-cn_image_0000002826633013.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3D7D3E493ECF67B3461A17424DA48A95B0AE70AF6E497513FF9D7470A84D80E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/FDk7cOcpRVGiGYiSuDGjMw/zh-cn_image_0000002829708417.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C9A77A09060148A2617D5CDFD0B7F4178341A6FD69E6A35C1505759526123E3)
 

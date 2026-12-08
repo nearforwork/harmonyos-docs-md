@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式、透明度类型、图片元数据、图片属性信息（Exif及各格式图片属性）、辅助图类型、缩放模式、裁剪与缩放策略、动态范围、HDR元数据、内存分配、插值算法、图片方向、焦点模式、颜色模式、XMP标签类型等，用于在图片编解码、处理和显示场景中指定各类配置参数。
 > 说明
@@ -9,7 +9,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## PixelMapFormat^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图片像素格式的枚举，包含像素数据的颜色通道排列和位深信息。
 
@@ -37,7 +37,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## AlphaType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图像的透明度类型的枚举。
 
@@ -56,7 +56,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## AuxiliaryPictureType^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示辅助图的图像类型的枚举。
 
@@ -79,7 +79,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## MetadataType^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图片元数据类型的枚举。
 
@@ -101,7 +101,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## ScaleMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图像的缩放模式的枚举。
 
@@ -118,7 +118,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## PropertyKey^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Exif（Exchangeable image file format）图像信息的枚举。
 
@@ -316,7 +316,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## FragmentMapPropertyKey^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示水印裁剪图图片信息的枚举。
 
@@ -331,7 +331,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## GifPropertyKey^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示GIF图片信息的枚举。
 
@@ -349,7 +349,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## HeifsPropertyKey^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示HEIF序列图片信息的枚举。
 
@@ -366,7 +366,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## WebPPropertyKey^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 表示WebP图片信息的枚举。
 
@@ -384,7 +384,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## DngPropertyKey^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 表示DNG图片信息的枚举。
 > 说明
@@ -490,7 +490,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## PngPropertyKey
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示PNG图片信息的枚举。
 > 说明
@@ -524,7 +524,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## JfifPropertyKey
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示JFIF图片信息的枚举。
 > 说明
@@ -547,7 +547,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## TiffPropertyKey
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示TIFF图片信息的枚举。
 > 说明
@@ -585,7 +585,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## AvisPropertyKey
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示AVIS图片信息的枚举。
 > 说明
@@ -604,7 +604,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## ImageFormat^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图片格式的枚举。
 
@@ -617,7 +617,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## ComponentType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图像的组件类型的枚举。
 
@@ -632,7 +632,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## DecodingDynamicRange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述解码时期望的图像动态范围。
 
@@ -646,7 +646,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## PackingDynamicRange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述编码时期望的图像动态范围。
 
@@ -659,7 +659,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## CropAndScaleStrategy^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示裁剪与缩放的先后策略的枚举。
 
@@ -682,7 +682,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## HdrMetadataKey^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示[PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)使用的HDR相关元数据信息的关键字的枚举。
 
@@ -697,7 +697,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## HdrMetadataType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示[HdrMetadataKey](#hdrmetadatakey12)中HDR_METADATA_TYPE关键字对应的值的枚举。
 
@@ -712,7 +712,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## AntiAliasingLevel^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 缩放时的插值算法。可根据缩放质量和性能需求选择合适的级别。
 
@@ -729,7 +729,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## AllocatorType^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用于图像解码的内存类型的枚举。开发者可根据场景选择合适的内存申请类型。
 
@@ -743,7 +743,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## Orientation^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示图像方向类型的枚举。
 
@@ -764,7 +764,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## FocusMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示焦点模式类型的枚举。
 
@@ -781,7 +781,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## XmageColorMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示XMAGE颜色模式类型的枚举。
 
@@ -798,7 +798,7 @@ Image Kit提供的枚举类型集合，涵盖图片像素格式、图片格式�
 
 ## XMPTagType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示XMP标签类型的枚举。
 

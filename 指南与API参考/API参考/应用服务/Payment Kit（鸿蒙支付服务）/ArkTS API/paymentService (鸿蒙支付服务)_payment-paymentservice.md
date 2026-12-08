@@ -1,6 +1,6 @@
 # paymentService (鸿蒙支付服务)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 本模块提供支付、签约服务能力，包括基础支付、支付并签约、合单支付、签约代扣等。
 
@@ -14,7 +14,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { paymentService } from '@kit.PaymentKit';
@@ -103,7 +103,7 @@ import { paymentService } from '@kit.PaymentKit';
 
 ## requestPayment
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 requestPayment(context: common.UIAbilityContext, orderStr: string): Promise<void>
 
@@ -184,7 +184,7 @@ struct Index {
 
 ## requestPayment
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 requestPayment(context: common.UIAbilityContext, orderStr: string, callback: AsyncCallback<void>): void
 

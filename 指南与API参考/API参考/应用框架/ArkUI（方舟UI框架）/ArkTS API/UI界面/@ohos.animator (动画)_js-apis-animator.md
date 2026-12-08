@@ -1,6 +1,6 @@
 # @ohos.animator (动画)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供组件动画效果，包括定义动画、启动动画和以相反的顺序播放动画等。
 > 说明
@@ -21,7 +21,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { Animator as animator, AnimatorOptions, AnimatorResult, SimpleAnimatorOptions } from '@kit.ArkUI';
@@ -29,7 +29,7 @@ import { Animator as animator, AnimatorOptions, AnimatorResult, SimpleAnimatorOp
 
 ## Animator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义Animator类。
 
@@ -39,7 +39,7 @@ import { Animator as animator, AnimatorOptions, AnimatorResult, SimpleAnimatorOp
 
 ### create^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 create(options: AnimatorOptions): AnimatorResult
 
@@ -99,7 +99,7 @@ animator.create(options); // 建议使用 UIContext.createAnimator()接口
 
 ### create^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 create(options: AnimatorOptions | SimpleAnimatorOptions): AnimatorResult
 
@@ -146,7 +146,7 @@ animator.create(options); // 建议使用 UIContext.createAnimator()接口
 
 ### createAnimator^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAnimator(options: AnimatorOptions): AnimatorResult
 
@@ -192,13 +192,13 @@ this.animator = animator.createAnimator(options);
 
 ## AnimatorResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义AnimatorResult接口，提供动画播放状态回调及动画控制方法。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -215,7 +215,7 @@ this.animator = animator.createAnimator(options);
 
 ### reset^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(options: AnimatorOptions): void
 
@@ -281,7 +281,7 @@ struct AnimatorTest {
 
 ### reset^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(options: AnimatorOptions | SimpleAnimatorOptions): void
 
@@ -335,7 +335,7 @@ animatorResult.reset(optionsNew);
 
 ### play
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 play(): void
 
@@ -356,7 +356,7 @@ animator.play();
 
 ### finish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finish(): void
 
@@ -377,7 +377,7 @@ animator.finish();
 
 ### pause
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): void
 
@@ -398,7 +398,7 @@ animator.pause();
 
 ### cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(): void
 
@@ -419,7 +419,7 @@ animator.cancel();
 
 ### reverse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reverse(): void
 
@@ -440,7 +440,7 @@ animator.reverse();
 
 ### setExpectedFrameRateRange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setExpectedFrameRateRange(rateRange: ExpectedFrameRateRange): void
 
@@ -500,7 +500,7 @@ struct AnimatorTest {
 
 ### update^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(options: AnimatorOptions): void
 
@@ -528,7 +528,7 @@ animator.update(options);
 
 ## AnimatorOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义动画选项。
 
@@ -538,7 +538,7 @@ animator.update(options);
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:---------|:-------------------------------------------------------|:-|:-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -574,13 +574,13 @@ animator.update(options);
 
 ## SimpleAnimatorOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 animator简易动画参数对象。与AnimatorOptions相比，duration、easing、delay、fill、direction、iterations等动画参数有默认值，可不设置。
 
 ### constructor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(begin: number, end: number)
 
@@ -624,7 +624,7 @@ struct AnimatorTest {
 
 ### duration^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 duration(duration: number): SimpleAnimatorOptions
 
@@ -673,7 +673,7 @@ struct AnimatorTest {
 
 ### easing^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 easing(curve: string): SimpleAnimatorOptions
 
@@ -722,7 +722,7 @@ struct AnimatorTest {
 
 ### delay^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delay(delay: number): SimpleAnimatorOptions
 
@@ -771,7 +771,7 @@ struct AnimatorTest {
 
 ### fill^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fill(fillMode: FillMode): SimpleAnimatorOptions
 
@@ -820,7 +820,7 @@ struct AnimatorTest {
 
 ### direction^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 direction(direction: PlayMode): SimpleAnimatorOptions
 
@@ -869,7 +869,7 @@ struct AnimatorTest {
 
 ### iterations^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 iterations(iterations: number): SimpleAnimatorOptions
 
@@ -918,11 +918,11 @@ struct AnimatorTest {
 
 ## 完整示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 基于JS扩展的类Web开发范式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```html
 <!-- hml -->
@@ -1000,11 +1000,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/b10GJbPERlGdIy6MFk_rpQ/zh-cn_image_0000002797993288.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E80EB7FE79BFD22B0A86E5E3B4F0DF2C5FB0A7AD6D66B51B7CE5347F3D85496)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ROZB-rt3TmKJRodT9h93pQ/zh-cn_image_0000002801148704.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=13618BC7E76CB48F198FA6C18C757D283344CA0792014B019B77B6F1335DA631)
 
 ### 基于ArkTS扩展的声明式开发范式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 推荐通过使用[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)中的[createAnimator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#createanimator)接口明确UI上下文。
@@ -1173,11 +1173,11 @@ struct AnimatorTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/vBKSKiMITvKN-Y-EQXNVlg/zh-cn_image_0000002826633159.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5C39C332D7281B713FB5651DB10E4603CC34526D3ADCA3DB22E3DB7AD06DD9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/kJnCCcDiRvuEYEeU0Bq_vg/zh-cn_image_0000002829708559.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=00F2B66A3D8BD7F94A5BC3C1D458366CF2DFD21139556E3A0757A43B7FAC42B2)
 
 ### 位移动画示例（简易入参）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AnimatorResult, SimpleAnimatorOptions } from '@kit.ArkUI';
@@ -1276,5 +1276,5 @@ struct AnimatorTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/d3ghajvzSIOjdFmkWfLUvA/zh-cn_image_0000002826513217.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=B71D2AF3A88D108AB5DF7C053AF612941C93C0E9BB560ABCF4DD200B836E19CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/kvAYEfKUSGytuQ_jvTCvIg/zh-cn_image_0000002829748503.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBE42E119B9FCF9E8B0A70ECE14C3DD9C9F050E9CB7C14D6BFBABDF5B7705EFF)
 

@@ -1,6 +1,6 @@
 # C API错误码
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1010300001 系统内部错误
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Game Service Kit系统内部错误。
 
 ## 1010300002 鉴权失败
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -50,7 +50,7 @@ Auth failed.
 
 ## 1010300003 非法请求
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -70,7 +70,7 @@ Invalid request.
 
 ## 1010300004 参数错误
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 

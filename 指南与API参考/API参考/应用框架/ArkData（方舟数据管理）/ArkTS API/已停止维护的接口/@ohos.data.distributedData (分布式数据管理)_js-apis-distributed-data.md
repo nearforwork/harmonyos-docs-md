@@ -1,6 +1,6 @@
 # @ohos.data.distributedData (分布式数据管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 分布式数据管理为应用程序提供不同设备间数据库的分布式协同能力。通过调用分布式数据各个接口，应用程序可将数据保存到分布式数据库中，并可对分布式数据库中的数据进行增加、删除、修改、查询、同步等操作。
 
@@ -23,7 +23,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import distributedData from '@ohos.data.distributedData';
@@ -31,7 +31,7 @@ import distributedData from '@ohos.data.distributedData';
 
 ## distributedData.createKVManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createKVManager(config: KVManagerConfig, callback: AsyncCallback<KVManager>): void
 
@@ -73,7 +73,7 @@ try {
 
 ## distributedData.createKVManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createKVManager(config: KVManagerConfig): Promise<KVManager>
 
@@ -117,7 +117,7 @@ try {
 
 ## KVManagerConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供KVManager实例的配置信息，包括调用方的Bundle名称和用户信息。
 
@@ -130,7 +130,7 @@ try {
 
 ## UserInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用户信息。
 
@@ -143,7 +143,7 @@ try {
 
 ## UserType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用户类型枚举。
 
@@ -155,13 +155,13 @@ try {
 
 ## KVManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据管理实例，用于获取KVStore的相关信息。在调用KVManager的方法前，需要先通过[createKVManager](#distributeddatacreatekvmanager)构建一个KVManager实例。
 
 ### getKVStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKVStore<T extends KVStore>(storeId: string, options: Options, callback: AsyncCallback<T>): void
 
@@ -206,7 +206,7 @@ try {
 
 ### getKVStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKVStore<T extends KVStore>(storeId: string, options: Options): Promise<T>
 
@@ -254,7 +254,7 @@ try {
 
 ### closeKVStore^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeKVStore(appId: string, storeId: string, kvStore: KVStore, callback: AsyncCallback<void>): void
 
@@ -300,7 +300,7 @@ try {
 
 ### closeKVStore^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeKVStore(appId: string, storeId: string, kvStore: KVStore): Promise<void>
 
@@ -355,7 +355,7 @@ try {
 
 ### deleteKVStore^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteKVStore(appId: string, storeId: string, callback: AsyncCallback<void>): void
 
@@ -400,7 +400,7 @@ try {
 
 ### deleteKVStore^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteKVStore(appId: string, storeId: string): Promise<void>
 
@@ -454,7 +454,7 @@ try {
 
 ### getAllKVStoreId^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllKVStoreId(appId: string, callback: AsyncCallback<string[]>): void
 
@@ -485,7 +485,7 @@ try {
 
 ### getAllKVStoreId^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllKVStoreId(appId: string): Promise<string[]>
 
@@ -524,7 +524,7 @@ try {
 
 ### on('distributedDataServiceDie')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'distributedDataServiceDie', deathCallback: Callback<void>): void
 
@@ -556,7 +556,7 @@ try {
 
 ### off('distributedDataServiceDie')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'distributedDataServiceDie', deathCallback?: Callback<void>): void
 
@@ -589,7 +589,7 @@ try {
 
 ## Options
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于提供创建数据库的配置信息。
 
@@ -605,7 +605,7 @@ try {
 
 ## KVStoreType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 KVStore数据库类型枚举。
 
@@ -617,7 +617,7 @@ KVStore数据库类型枚举。
 
 ## SecurityLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据库的安全级别枚举。
 
@@ -632,7 +632,7 @@ KVStore数据库类型枚举。
 
 ## Constants
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 KVStore常量。
 
@@ -649,7 +649,7 @@ KVStore常量。
 
 ## Schema^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示数据库模式，可以在创建或打开数据库时创建Schema对象并将它们放入[Options](#options)中。
 
@@ -664,7 +664,7 @@ KVStore常量。
 
 ### constructor^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -674,7 +674,7 @@ constructor()
 
 ## FieldNode^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示 Schema 实例的节点，提供定义存储在数据库中的值的方法。
 
@@ -688,7 +688,7 @@ constructor()
 
 ### constructor^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(name: string)
 
@@ -704,7 +704,7 @@ constructor(name: string)
 
 ### appendChild^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 appendChild(child: FieldNode): boolean
 
@@ -748,7 +748,7 @@ try {
 
 ## KvStoreResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供获取KVStore数据库结果集的相关方法，包括查询和移动数据读取位置等。
 
@@ -756,7 +756,7 @@ try {
 
 ### getCount^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCount(): number
 
@@ -791,7 +791,7 @@ try {
 
 ### getPosition^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPosition(): number
 
@@ -826,7 +826,7 @@ try {
 
 ### moveToFirst^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveToFirst(): boolean
 
@@ -861,7 +861,7 @@ try {
 
 ### moveToLast^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveToLast(): boolean
 
@@ -896,7 +896,7 @@ try {
 
 ### moveToNext^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveToNext(): boolean
 
@@ -931,7 +931,7 @@ try {
 
 ### moveToPrevious^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveToPrevious(): boolean
 
@@ -966,7 +966,7 @@ try {
 
 ### move^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 move(offset: number): boolean
 
@@ -1007,7 +1007,7 @@ try {
 
 ### moveToPosition^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveToPosition(position: number): boolean
 
@@ -1048,7 +1048,7 @@ try {
 
 ### isFirst^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFirst(): boolean
 
@@ -1083,7 +1083,7 @@ try {
 
 ### isLast^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLast(): boolean
 
@@ -1118,7 +1118,7 @@ try {
 
 ### isBeforeFirst^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBeforeFirst(): boolean
 
@@ -1153,7 +1153,7 @@ try {
 
 ### isAfterLast^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAfterLast(): boolean
 
@@ -1188,7 +1188,7 @@ try {
 
 ### getEntry^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntry(): Entry
 
@@ -1223,7 +1223,7 @@ try {
 
 ## Query^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用谓词表示数据库查询，提供创建Query实例、查询数据库中的数据和添加谓词的方法。
 
@@ -1231,7 +1231,7 @@ try {
 
 ### constructor^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -1241,7 +1241,7 @@ constructor()
 
 ### reset^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): Query
 
@@ -1272,7 +1272,7 @@ try {
 
 ### equalTo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equalTo(field: string, value: number|string|boolean): Query
 
@@ -1308,7 +1308,7 @@ try {
 
 ### notEqualTo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notEqualTo(field: string, value: number|string|boolean): Query
 
@@ -1344,7 +1344,7 @@ try {
 
 ### greaterThan^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThan(field: string, value: number|string|boolean): Query
 
@@ -1380,7 +1380,7 @@ try {
 
 ### lessThan^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThan(field: string, value: number|string): Query
 
@@ -1416,7 +1416,7 @@ try {
 
 ### greaterThanOrEqualTo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThanOrEqualTo(field: string, value: number|string): Query
 
@@ -1452,7 +1452,7 @@ try {
 
 ### lessThanOrEqualTo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThanOrEqualTo(field: string, value: number|string): Query
 
@@ -1488,7 +1488,7 @@ try {
 
 ### isNull^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNull(field: string): Query
 
@@ -1523,7 +1523,7 @@ try {
 
 ### inNumber^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inNumber(field: string, valueList: number[]): Query
 
@@ -1559,7 +1559,7 @@ try {
 
 ### inString^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inString(field: string, valueList: string[]): Query
 
@@ -1595,7 +1595,7 @@ try {
 
 ### notInNumber^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notInNumber(field: string, valueList: number[]): Query
 
@@ -1631,7 +1631,7 @@ try {
 
 ### notInString^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notInString(field: string, valueList: string[]): Query
 
@@ -1667,7 +1667,7 @@ try {
 
 ### like^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 like(field: string, value: string): Query
 
@@ -1703,7 +1703,7 @@ try {
 
 ### unlike^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unlike(field: string, value: string): Query
 
@@ -1739,7 +1739,7 @@ try {
 
 ### and^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 and(): Query
 
@@ -1770,7 +1770,7 @@ try {
 
 ### or^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 or(): Query
 
@@ -1801,7 +1801,7 @@ try {
 
 ### orderByAsc^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByAsc(field: string): Query
 
@@ -1837,7 +1837,7 @@ try {
 
 ### orderByDesc^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByDesc(field: string): Query
 
@@ -1873,7 +1873,7 @@ try {
 
 ### limit^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 limit(total: number, offset: number): Query
 
@@ -1912,7 +1912,7 @@ try {
 
 ### isNotNull^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNotNull(field: string): Query
 
@@ -1947,7 +1947,7 @@ try {
 
 ### beginGroup^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginGroup(): Query
 
@@ -1978,7 +1978,7 @@ try {
 
 ### endGroup^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endGroup(): Query
 
@@ -2009,7 +2009,7 @@ try {
 
 ### prefixKey^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prefixKey(prefix: string): Query
 
@@ -2045,7 +2045,7 @@ try {
 
 ### setSuggestIndex^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSuggestIndex(index: string): Query
 
@@ -2081,7 +2081,7 @@ try {
 
 ### deviceId^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deviceId(deviceId:string):Query
 
@@ -2115,7 +2115,7 @@ try {
 
 ### getSqlLike^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSqlLike():string
 
@@ -2143,7 +2143,7 @@ try {
 
 ## KVStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 KVStore数据库实例，提供增加数据、删除数据和订阅数据变更、订阅数据同步完成的方法。
 
@@ -2151,7 +2151,7 @@ KVStore数据库实例，提供增加数据、删除数据和订阅数据变更�
 
 ### put
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: string, value: Uint8Array | string | number | boolean, callback: AsyncCallback<void>): void
 
@@ -2188,7 +2188,7 @@ try {
 
 ### put
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: string, value: Uint8Array | string | number | boolean): Promise<void>
 
@@ -2228,7 +2228,7 @@ try {
 
 ### delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(key: string, callback: AsyncCallback<void>): void
 
@@ -2271,7 +2271,7 @@ try {
 
 ### delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(key: string): Promise<void>
 
@@ -2315,7 +2315,7 @@ try {
 
 ### on('dataChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'dataChange', type: SubscribeType, listener: Callback<ChangeNotification>): void
 
@@ -2342,7 +2342,7 @@ kvStore.on('dataChange', distributedData.SubscribeType.SUBSCRIBE_TYPE_LOCAL, fun
 
 ### on('syncComplete')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'syncComplete', syncCallback: Callback<Array<[string, number]>>): void
 
@@ -2368,7 +2368,7 @@ kvStore.on('syncComplete', function (data) {
 
 ### off('dataChange')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event:'dataChange', listener?: Callback<ChangeNotification>): void
 
@@ -2406,7 +2406,7 @@ class KvstoreModel {
 
 ### off('syncComplete')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'syncComplete', syncCallback?: Callback<Array<[string, number]>>): void
 
@@ -2444,7 +2444,7 @@ class KvstoreModel {
 
 ### putBatch^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 putBatch(entries: Entry[], callback: AsyncCallback<void>): void
 
@@ -2492,7 +2492,7 @@ try {
 
 ### putBatch^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 putBatch(entries: Entry[]): Promise<void>
 
@@ -2548,7 +2548,7 @@ try {
 
 ### deleteBatch^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteBatch(keys: string[], callback: AsyncCallback<void>): void
 
@@ -2596,7 +2596,7 @@ try {
 
 ### deleteBatch^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteBatch(keys: string[]): Promise<void>
 
@@ -2653,7 +2653,7 @@ try {
 
 ### startTransaction^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startTransaction(callback: AsyncCallback<void>): void
 
@@ -2706,7 +2706,7 @@ try {
 
 ### startTransaction^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startTransaction(): Promise<void>
 
@@ -2742,7 +2742,7 @@ try {
 
 ### commit^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 commit(callback: AsyncCallback<void>): void
 
@@ -2775,7 +2775,7 @@ try {
 
 ### commit^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 commit(): Promise<void>
 
@@ -2806,7 +2806,7 @@ try {
 
 ### rollback^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rollback(callback: AsyncCallback<void>): void
 
@@ -2839,7 +2839,7 @@ try {
 
 ### rollback^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rollback(): Promise<void>
 
@@ -2870,7 +2870,7 @@ try {
 
 ### enableSync^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableSync(enabled: boolean, callback: AsyncCallback<void>): void
 
@@ -2904,7 +2904,7 @@ try {
 
 ### enableSync^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableSync(enabled: boolean): Promise<void>
 
@@ -2941,7 +2941,7 @@ try {
 
 ### setSyncRange^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSyncRange(localLabels: string[], remoteSupportLabels: string[], callback: AsyncCallback<void>): void
 
@@ -2974,7 +2974,7 @@ try {
 
 ### setSyncRange^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSyncRange(localLabels: string[], remoteSupportLabels: string[]): Promise<void>
 
@@ -3014,7 +3014,7 @@ try {
 
 ## SubscribeType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 订阅类型枚举。
 
@@ -3028,7 +3028,7 @@ try {
 
 ## ChangeNotification
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据变更时通知的对象，包括数据插入的数据、更新的数据、删除的数据和设备ID。
 
@@ -3043,7 +3043,7 @@ try {
 
 ## Entry
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 存储在数据库中的键值对。
 
@@ -3056,7 +3056,7 @@ try {
 
 ## Value
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 存储在数据库中的值对象。
 
@@ -3069,7 +3069,7 @@ try {
 
 ## ValueType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据类型枚举。
 
@@ -3086,7 +3086,7 @@ try {
 
 ## SingleKVStore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 单版本数据库，继承自[KVStore](#kvstore)数据库，提供查询数据和同步数据的方法。
 
@@ -3096,7 +3096,7 @@ try {
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: string, callback: AsyncCallback<Uint8Array | string | boolean | number>): void
 
@@ -3135,7 +3135,7 @@ try {
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: string): Promise<Uint8Array | string | boolean | number>
 
@@ -3179,7 +3179,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(keyPrefix: string, callback: AsyncCallback<Entry[]>): void
 
@@ -3226,7 +3226,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(keyPrefix: string): Promise<Entry[]>
 
@@ -3285,7 +3285,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(query: Query, callback: AsyncCallback<Entry[]>): void
 
@@ -3337,7 +3337,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(query: Query): Promise<Entry[]>
 
@@ -3396,7 +3396,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(keyPrefix: string, callback: AsyncCallback<KvStoreResultSet>): void
 
@@ -3446,7 +3446,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(keyPrefix: string): Promise<KvStoreResultSet>
 
@@ -3507,7 +3507,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(query: Query, callback: AsyncCallback<KvStoreResultSet>): void
 
@@ -3556,7 +3556,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(query: Query): Promise<KvStoreResultSet>
 
@@ -3614,7 +3614,7 @@ try {
 
 ### closeResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeResultSet(resultSet: KvStoreResultSet, callback: AsyncCallback<void>): void
 
@@ -3649,7 +3649,7 @@ try {
 
 ### closeResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeResultSet(resultSet: KvStoreResultSet): Promise<void>
 
@@ -3687,7 +3687,7 @@ try {
 
 ### getResultSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSize(query: Query, callback: AsyncCallback<number>): void
 
@@ -3734,7 +3734,7 @@ try {
 
 ### getResultSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSize(query: Query): Promise<number>
 
@@ -3790,7 +3790,7 @@ try {
 
 ### removeDeviceData^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeDeviceData(deviceId: string, callback: AsyncCallback<void>): void
 
@@ -3833,7 +3833,7 @@ try {
 
 ### removeDeviceData^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeDeviceData(deviceId: string): Promise<void>
 
@@ -3883,7 +3883,7 @@ try {
 
 ### sync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sync(deviceIds: string[], mode: SyncMode, delayMs?: number): void
 
@@ -3928,7 +3928,7 @@ try {
 
 ### on('dataChange')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'dataChange', type: SubscribeType, listener: Callback<ChangeNotification>): void
 
@@ -3955,7 +3955,7 @@ kvStore.on('dataChange', distributedData.SubscribeType.SUBSCRIBE_TYPE_LOCAL, fun
 
 ### on('syncComplete')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'syncComplete', syncCallback: Callback<Array<[string, number]>>): void
 
@@ -3992,7 +3992,7 @@ try {
 
 ### off('dataChange')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event:'dataChange', listener?: Callback<ChangeNotification>): void
 
@@ -4030,7 +4030,7 @@ class KvstoreModel {
 
 ### off('syncComplete')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'syncComplete', syncCallback?: Callback<Array<[string, number]>>): void
 
@@ -4068,7 +4068,7 @@ class KvstoreModel {
 
 ### setSyncParam^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSyncParam(defaultAllowedDelayMs: number, callback: AsyncCallback<void>): void
 
@@ -4099,7 +4099,7 @@ try {
 
 ### setSyncParam^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSyncParam(defaultAllowedDelayMs: number): Promise<void>
 
@@ -4137,7 +4137,7 @@ try {
 
 ### getSecurityLevel^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSecurityLevel(callback: AsyncCallback<SecurityLevel>): void
 
@@ -4166,7 +4166,7 @@ try {
 
 ### getSecurityLevel^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSecurityLevel(): Promise<SecurityLevel>
 
@@ -4197,7 +4197,7 @@ try {
 
 ## DeviceKVStore^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备协同数据库，继承自KVStore，提供查询数据和同步数据的方法。
 
@@ -4209,7 +4209,7 @@ try {
 
 ### get^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(deviceId: string, key: string, callback: AsyncCallback<boolean|string|number|Uint8Array>): void
 
@@ -4245,7 +4245,7 @@ try{
 
 ### get^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(deviceId: string, key: string): Promise<boolean|string|number|Uint8Array>
 
@@ -4290,7 +4290,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(deviceId: string, keyPrefix: string, callback: AsyncCallback<Entry[]>): void
 
@@ -4339,7 +4339,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(deviceId: string, keyPrefix: string): Promise<Entry[]>
 
@@ -4399,7 +4399,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(query: Query, callback: AsyncCallback<Entry[]>): void
 
@@ -4452,7 +4452,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(query: Query): Promise<Entry[]>
 
@@ -4511,7 +4511,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(deviceId: string, query: Query, callback: AsyncCallback<Entry[]>): void
 
@@ -4565,7 +4565,7 @@ try {
 
 ### getEntries^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntries(deviceId: string, query: Query): Promise<Entry[]>
 
@@ -4626,7 +4626,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(deviceId: string, keyPrefix: string, callback: AsyncCallback<KvStoreResultSet>): void
 
@@ -4662,7 +4662,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(deviceId: string, keyPrefix: string): Promise<KvStoreResultSet>
 
@@ -4707,7 +4707,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(query: Query, callback: AsyncCallback<KvStoreResultSet>): void
 
@@ -4760,7 +4760,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(query: Query): Promise<KvStoreResultSet>
 
@@ -4825,7 +4825,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(deviceId: string, query: Query, callback: AsyncCallback<KvStoreResultSet>): void
 
@@ -4878,7 +4878,7 @@ try {
 
 ### getResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSet(deviceId: string, query: Query): Promise<KvStoreResultSet>
 
@@ -4945,7 +4945,7 @@ try {
 
 ### closeResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeResultSet(resultSet: KvStoreResultSet, callback: AsyncCallback<void>): void
 
@@ -4981,7 +4981,7 @@ try {
 
 ### closeResultSet^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeResultSet(resultSet: KvStoreResultSet): Promise<void>
 
@@ -5020,7 +5020,7 @@ try {
 
 ### getResultSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSize(query: Query, callback: AsyncCallback<number>): void
 
@@ -5068,7 +5068,7 @@ try {
 
 ### getResultSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSize(query: Query): Promise<number>
 
@@ -5125,7 +5125,7 @@ try {
 
 ### getResultSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSize(deviceId: string, query: Query, callback: AsyncCallback<number>): void;
 
@@ -5173,7 +5173,7 @@ try {
 
 ### getResultSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResultSize(deviceId: string, query: Query): Promise<number>
 
@@ -5230,7 +5230,7 @@ try {
 
 ### removeDeviceData^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeDeviceData(deviceId: string, callback: AsyncCallback<void>): void
 
@@ -5273,7 +5273,7 @@ try {
 
 ### removeDeviceData^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeDeviceData(deviceId: string): Promise<void>
 
@@ -5323,7 +5323,7 @@ try {
 
 ### sync^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sync(deviceIds: string[], mode: SyncMode, delayMs?: number): void
 
@@ -5368,7 +5368,7 @@ try {
 
 ### on('dataChange')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'dataChange', type: SubscribeType, listener: Callback<ChangeNotification>): void
 
@@ -5395,7 +5395,7 @@ kvStore.on('dataChange', distributedData.SubscribeType.SUBSCRIBE_TYPE_LOCAL, fun
 
 ### on('syncComplete')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'syncComplete', syncCallback: Callback<Array<[string, number]>>): void
 
@@ -5432,7 +5432,7 @@ try {
 
 ### off('dataChange')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event:'dataChange', listener?: Callback<ChangeNotification>): void
 
@@ -5470,7 +5470,7 @@ class KvstoreModel {
 
 ### off('syncComplete')^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'syncComplete', syncCallback?: Callback<Array<[string, number]>>): void
 
@@ -5508,7 +5508,7 @@ class KvstoreModel {
 
 ## SyncMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 同步模式枚举。
 

@@ -1,6 +1,6 @@
 # Intents Kit接入流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/hjAIDmIkQnGqsB-_ULm8gA/zh-cn_image_0000002826633019.png?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=A608AE18F0948CB5CBE88CE005D254EAD10260D921D8317A358313FDA2B6F0E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/N-D4z0X5Qg2utRFJ6JC9Qg/zh-cn_image_0000002829708423.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F696538B98F1C358D3716A8DF95BBE0BB7A4AEF3FBA1AF30272F3B20BFEFEB0)
 
 **阶段一：意向**
 
@@ -13,18 +13,18 @@
 
 1. 登录[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)，选择"开发与服务"，在项目列表选择项目。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/I8BqGL49S4qRWRU_fbNzrQ/zh-cn_image_0000002826513079.png?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F471519D225AF7B42DAB8920E006EC0B7D79A15C54967B504D982B1CD45E0C0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/pQQxriupQRm9VC9l99_8Uw/zh-cn_image_0000002829748367.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B128006B857813DC327F4A8771948030162B2B16B992285F103FDCE0E92B401)
 2. 选择项目后，选择需要申请开通能力的应用。
 
 3. 进入"项目设置 > 开放能力管理"页面，点击"意图框架"对应能力的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/Ftq12C39RgqE-7QLGgKOKg/zh-cn_image_0000002798153080.png?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=A473E7322D8B86EE5D01393388281C7389B64E9ACBB14BCAF46689F108C9AAD0)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/TSar5MVjQIiRSnKfhNqeOA/zh-cn_image_0000002801308512.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=6546A72D29CACF4D7049A87A4824DAACF53ED637A91676B1C7B44E03FB73D547)
 4. 参考"申请原因"中的模版，提供必要的申请信息，然后点击"提交"按钮。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/-ce-saQhRYGefniFBIMPjg/zh-cn_image_0000002797993152.png?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5AE37357D2893D7F89A15E7FA8483E5F1C1DA7EB44440AF45912CEBD3F2C82A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/ZzBq2VY6Saa_mfXfpx1vkw/zh-cn_image_0000002801148570.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3868BE099F04DD31982803CFCD12F05A6C7C4107EACA5E171FA5BC435318C7)
 5. 返回"开放能力管理"页面，原"申请"变为"申请中"，1~3个工作日内反馈申请结果。申请结果请留意互动中心的"服务开通申请"信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/gWIozC2zR0WNwKFbDF3ZKA/zh-cn_image_0000002826633021.png?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=08CA3FFC3A4791FB789A31C2DFAC9B154AE111AFB3D3C78112CBCFAEB5BF5D3C)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ML8XrJiQR3C15J5S150Tjw/zh-cn_image_0000002829708425.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=28C1866E7602FF3ABA040932B6E0B95C3BAE93A36F3A4D151198BD35D2C8CABE)
 
 **阶段二：开发**
 

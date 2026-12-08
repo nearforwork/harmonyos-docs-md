@@ -42,13 +42,13 @@
 
 ## 用户体验设计
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/NwOtTDnCSfKIAxc0Z_mOKA/zh-cn_image_0000002798152486.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A3F2497EA3DE7DE838636CFF77BA66EA807CF4334CE88546CD92D29B767D453)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/wY6omEiBTiq7XoPDCj8fXg/zh-cn_image_0000002801307916.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=296F0EF79C0B17E7B15403011E3663B1ADB94677BEEBE2BF7D36F8C3E4F62824)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zdWTmavFSiuiKXeGY7fqJQ/zh-cn_image_0000002797992556.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=121D62999744340DDAC3FC87945A78DBF162F400B30F2B94EE0DCAF9559B3A2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/aqWl63G-Rm2uMlB4px90ZA/zh-cn_image_0000002801147974.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FF8B744F8016B1FB98FA478D307331A09B018B2931D01D9D76915F16D5AF017)
 
 ## 登录页面UX设计规范
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/J0KOVuyASbWIvf8hfAHLpw/zh-cn_image_0000002826632423.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=55D166BC388AEB59F6382A93295989F1263A4E250EBFFB276F630621D3FF64FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/pt0RbXkFSNGmNGtNUYQ3vA/zh-cn_image_0000002829707829.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC79247430E5B07A7EF72DC6D043844C981907514B9485E4CE930C4F01CC85BE)
 
 一键登录按钮的用户体验和UX设计需符合[【华为账号一键登录】按钮](https://developer.huawei.com/consumer/cn/doc/design-guides/id-0000001880001344#section41792374210)规范，用户体验设计图2中的华为标志按钮可参考[华为账号登录视觉规范](https://developer.huawei.com/consumer/cn/doc/design-guides/id-0000001880001344#section61791745172816)中的样式三。不符合规范的UX设计可能会对应用上架和用户体验带来影响。一键登录按钮的样式设计具体可以参考[华为账号登录按钮类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-component-manager#style)。
 
@@ -56,7 +56,7 @@
 
 用户使用华为账号一键登录能力，注册/登录应用时，可能存在多种场景，应用可参照以下流程，根据自身业务场景进行设计。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/WmaZOqKWQ0WKtx5t-SurKg/zh-cn_image_0000002826512483.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE221751A7FF5E60E3BE7AB8A8839E20D89FA129BE4DFF3B20913341094271E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/79XqU2XMTI6KBjmYlYzl9A/zh-cn_image_0000002829747771.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E8CB5FE7AC1FB28153D883ACB2E74BAFB31D2398667BF59A13E19C1E731807A)
 > 说明
 >
 > **将UnionID/OpenID和手机号同时与应用账号建立关联，可以为用户带来更多便利的功能。如：实现[静默登录](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-silent-login)、[获取华为账号用户信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-user-info-overview)、[获取华为账号风险等级](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-risklevel-byquicklogin)等。实现免用户操作登录，获得安全快捷的应用登录体验。**
@@ -69,7 +69,7 @@
 
 **图1** 华为账号一键登录（用户首次登录应用）流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/AnFEEpzLRVKkbjvoGUjF_w/zh-cn_image_0000002798152488.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA9911BA9F40648A5DE9DB784299F16F8F00D7A99F89285916B528C728147E9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/WcA0mAcGQU-Av4h2HWum2A/zh-cn_image_0000002801307918.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=92D3CDFBE07381A5BC250D405D829E4477501FECC92501C9F8E8A6996DF37289)
 
 流程说明：
 
@@ -98,7 +98,7 @@
 
 **图2** 华为账号一键登录（用户非首次登录应用）流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/yrKwgbCrRgKZ7gpOUhvxyA/zh-cn_image_0000002797992558.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=7631457133CB8370785816FF7BFD502F72479FCC85B4A22E7CFEE6A2B74F7AB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/qLAZN6sEQSKgw55wqpoTtw/zh-cn_image_0000002801147976.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF16791C29166A3EDDCB0C5D512FF0106419E1B840B44C11E019E7B37EC9F6D)
 
 流程说明：
 
@@ -954,7 +954,7 @@
 
 3. 在左侧目录中点击选中AccountKit > QuickLoginButton，并拖拽至新创建的容器中。即可在当前位置插入相应的代码片段。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/s6X0G5oDQumaKpNrjdU5AA/zh-cn_image_0000002826632425.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A81AF8BEF858FDDC76EC96C9F4064E062D4F04E8CCDF7E3379A9E0A3A3EBB3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/6azj4cwBQtKhDLoAKuuwGQ/zh-cn_image_0000002829707831.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=206DA8998E3309AB9DB236914124A7A5929F9EA891B7A39E0DACAF8575072AFE)
 
    若代码片段插入失败，可查询[快速插入场景化代码片段](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-kit-assistant)的说明排查原因。
 4. 在自动生成的代码段的getQuickLoginAnonymousPhone函数中，执行executeRequest函数可获取响应结果。
@@ -988,7 +988,7 @@
 
 业务流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/LgQDXKlzS-2d5ayMnYSg8A/zh-cn_image_0000002826512485.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=979A4991F498C9B1AC7A7C227C2B2041D5C8CA1E3EC7BCD0EE21FA8B71A54349)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/YgoYFI_nSGGxMtFo5fVOxQ/zh-cn_image_0000002829747773.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=040DDD3DB0EDD14EF88F8430689A8CB82A52803BBFA21982BACF156FC8E5BF30)
 
 * 准备：
 
@@ -1069,12 +1069,12 @@
 
 1. 在客户端获取到Authorization Code之后，传送给服务端接口；在服务端使用Authorization Code获取华为账号绑定的手机号、UnionID、OpenID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/Ch79o_5ORPee9zJrQWafUA/zh-cn_image_0000002798152490.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=95E08D6D24503C7ECBAA21B63DD3184793D87F90899B34C6717818B840BD4890)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/8OsYU-W9TcmW2Aw_Y2cnYg/zh-cn_image_0000002801307920.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=541ACDA58C296013E54C7773A44D64313413A8990D882A433419899AC5D8A082)
 2. 根据应用登录方案使用华为账号绑定的手机号、UnionID、OpenID登录成功后，应用服务端返回用户信息给应用客户端，应用客户端可根据需要进行本地持久化存储，例如：登录状态、用户账号名、手机号、用户身份标识等。
 
 3. 在应用客户端首页或个人信息页等位置，对当前登录用户信息进行展示，举例如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/gpkUJuJsQbyKQHB_Z3ox3g/zh-cn_image_0000002797992560.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF04051B22EAD25C6740BF21A02B25DC71D16F02DA67E6F652C08C79FE2620BD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/9pXoitWJS4u-PWZ08F2Xmg/zh-cn_image_0000002801147978.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=25D12E257B710840F10AC4842ED7EB3CA90C0FDAAB3046BD6779E4D885AEF155 "单击放大")
 
 ## 开发后验证
 

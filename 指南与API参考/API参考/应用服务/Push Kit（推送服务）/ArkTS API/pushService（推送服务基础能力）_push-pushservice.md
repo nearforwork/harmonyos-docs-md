@@ -1,6 +1,6 @@
 # pushService（推送服务基础能力）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块作为HarmonyOS消息推送的基础模块，提供Push Token管理、应用内多账号消息推送及消息接收等核心能力。
 
@@ -8,7 +8,7 @@
 
 Push Token是Push Kit为应用分配的推送令牌，每台设备上每个应用的Push Token具有唯一性。开发者获取Push Token后需上报到应用服务器，用于向终端设备推送消息，Push Cloud将根据消息体中携带的Push Token，将消息下发至目标设备的目标应用。推送消息流程图如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/45f1jslQTnq5mRX80PZCnA/zh-cn_image_0000002797994640.png?HW-CC-KV=V1&HW-CC-Date=20261130T072757Z&HW-CC-Expire=31536000000&HW-CC-Sign=B72E6BC4DC33588E3BD8B5DD060F4A296EEF8079E5C210D6046EFA44AE46D386)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/tcuaM2eiT7mIgoEyvXDz5w/zh-cn_image_0000002829750183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060821Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8FE26A96EFD6EB986847ABF1480F3746DFEB0EF1588FDD1026FAE0BB358F21D)
 
 若应用服务器未及时更新Push Token，将影响消息的正常推送。
 
@@ -47,7 +47,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
 
 接收消息流程图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/ATJ3zAA_S7WZ7qGEEESGWw/zh-cn_image_0000002826634509.png?HW-CC-KV=V1&HW-CC-Date=20261130T072757Z&HW-CC-Expire=31536000000&HW-CC-Sign=7197AF93AAC5F4B768EF49FE5ED75E5CA0EE085B06C1B04ECDBFDE2A3E7C4125)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/U44SEFH7STqpiT5m_ZdG9w/zh-cn_image_0000002801310332.png?HW-CC-KV=V1&HW-CC-Date=20261208T060821Z&HW-CC-Expire=31536000000&HW-CC-Sign=55B4DA221AC339BC1A008E342F7F39D1206AF1A5E243FB3662AF238C3F910345)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -59,7 +59,7 @@ Push Token是设备与应用实例的唯一标识，与应用内账号无关。�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { pushService } from '@kit.PushKit';
@@ -67,7 +67,7 @@ import { pushService } from '@kit.PushKit';
 
 ## pushService.getToken
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getToken(callback: AsyncCallback<string>): void
 
@@ -184,7 +184,7 @@ export default class EntryAbility extends UIAbility {
 
 ## pushService.getToken
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getToken(): Promise<string>
 
@@ -298,7 +298,7 @@ export default class EntryAbility extends UIAbility {
 
 ## pushService.deleteToken
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 deleteToken(callback: AsyncCallback<void>): void
 
@@ -369,7 +369,7 @@ export default class EntryAbility extends UIAbility {
 
 ## pushService.deleteToken
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 deleteToken(): Promise<void>
 
@@ -439,7 +439,7 @@ export default class EntryAbility extends UIAbility {
 
 ## pushService.bindAppProfileId
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 bindAppProfileId(appProfileType: pushCommon.AppProfileType, appProfileId: string, callback: AsyncCallback<void>): void
 
@@ -525,7 +525,7 @@ export default class EntryAbility extends UIAbility {
 
 ## pushService.bindAppProfileId
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 bindAppProfileId(appProfileType: pushCommon.AppProfileType, appProfileId: string): Promise<void>
 
@@ -614,7 +614,7 @@ export default class EntryAbility extends UIAbility {
 
 ## pushService.unbindAppProfileId
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 unbindAppProfileId(appProfileId: string, callback: AsyncCallback<void>): void
 
@@ -687,7 +687,7 @@ export default class EntryAbility extends UIAbility {
 
 ## pushService.unbindAppProfileId
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 unbindAppProfileId(appProfileId: string): Promise<void>
 
@@ -761,7 +761,7 @@ export default class EntryAbility extends UIAbility {
 
 ## pushService.PushType
 
-> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type PushType = 'DEFAULT' | 'IM' | 'VoIP' | 'BACKGROUND' | 'EMERGENCY'
 
@@ -783,7 +783,7 @@ type PushType = 'DEFAULT' | 'IM' | 'VoIP' | 'BACKGROUND' | 'EMERGENCY'
 
 ## pushService.receiveMessage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 receiveMessage(pushType: PushType, ability: Ability, onMessage: Callback<pushCommon.PushPayload>): void
 

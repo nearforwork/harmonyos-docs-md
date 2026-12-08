@@ -1,6 +1,6 @@
 # Popup控制
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为组件绑定Popup气泡，并设置气泡内容、交互逻辑和显示状态。
 > 说明
@@ -21,7 +21,7 @@
 
 ## bindPopup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 
@@ -51,7 +51,7 @@ bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 
 ## PopupOptions类型说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 基础气泡的信息。
 
@@ -99,7 +99,7 @@ bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 
 ## PopupMessageOptions^10+^类型说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 气泡文本的样式。
 
@@ -116,7 +116,7 @@ bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 
 ## DismissPopupAction^12+^类型说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 气泡关闭的信息。
 
@@ -133,7 +133,7 @@ bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 
 ## DismissReason^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 关闭原因类型。
 
@@ -151,7 +151,7 @@ bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 
 ## CustomPopupOptions^8+^类型说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹出自定义气泡的信息。
 
@@ -197,7 +197,7 @@ bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 
 ## PopupCommonOptions^18+^类型说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 配置弹出气泡的参数。使用[UIContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext)中的[getPromptAction()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-uicontext#getpromptaction)方法获取到[PromptAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction)对象，再通过该对象调用[openPopup](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction#openpopup18)和[updatePopup](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction#updatepopup18)时传入的options参数。
 
@@ -242,7 +242,7 @@ bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 
 ## PopupStateChangeParam^18+^类型说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 气泡的显示状态。
 
@@ -258,7 +258,7 @@ bindPopup(show: boolean, popup: PopupOptions | CustomPopupOptions): T
 
 ## PopupStateChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PopupStateChangeCallback = (event: PopupStateChangeParam) => void
 
@@ -278,7 +278,7 @@ type PopupStateChangeCallback = (event: PopupStateChangeParam) => void
 
 ## PopupMaskType^18+^类型说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置遮罩层颜色。
 
@@ -294,7 +294,7 @@ type PopupStateChangeCallback = (event: PopupStateChangeParam) => void
 
 ## PopupBorderLinearGradient^20+^类型说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 设置描边线性渐变的颜色和方向。
 
@@ -311,7 +311,7 @@ type PopupStateChangeCallback = (event: PopupStateChangeParam) => void
 
 ## KeyboardAvoidMode^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 气泡避让键盘时，避让模式的枚举类型。
 
@@ -328,7 +328,7 @@ type PopupStateChangeCallback = (event: PopupStateChangeParam) => void
 
 ## AnchoredColorMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 配置组件主题跟随的颜色模式。
 
@@ -347,11 +347,11 @@ type PopupStateChangeCallback = (event: PopupStateChangeParam) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（弹出不同类型的气泡）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[PopupOptions](#popupoptions类型说明)或[CustomPopupOptions](#custompopupoptions8类型说明)中的keyboardAvoidMode属性，设置气泡是否避让软键盘。
 
@@ -436,11 +436,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/gkQR582aQu-UFo5GijjPOw/zh-cn_image_0000002798153402.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5F9709CB88F1869A814E910C3D84CB3734C07DCB53F53FE0AC24813949DA7B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/gXkl68z4Ql2g-q1PlCHZxw/zh-cn_image_0000002801308830.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89502063A5FBE09BC60279A930543B843AD079F3E2C22E958AF64475083DCFF)
 
 ### 示例2（设置气泡的文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[PopupOptions](#popupoptions类型说明)中的messageOptions属性，实现了弹出自定义文本样式的气泡。
 
@@ -485,11 +485,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/WtswSaDeTGCfz1KA3UpJQw/zh-cn_image_0000002797993470.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4ECC1844BF20C45C0AB8AACA5F0B93EDF6F5DC4A767D4DE9C715E8AF5EFD696)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/3OPEsoT6SOq_UqPAy8FKdA/zh-cn_image_0000002801148886.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E29D21F710D3DF7C2DA02D2C0827F74A7241CE83E229741F24DB5E4F070A97EF)
 
 ### 示例3（设置气泡的样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[PopupOptions](#popupoptions类型说明)中的arrowHeight、arrowWidth、radius、shadow和popupColor属性，实现了气泡箭头以及气泡本身的样式。
 
@@ -535,11 +535,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/YXZGJkyNRSWwhOwEVvzFhQ/zh-cn_image_0000002826633341.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCC5B4788A7AA75D982F3CD6D2541F7855715FA8CDFEA44750649A43B23F0BD4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/nHn7LPw9TT-2E1XyFahyVA/zh-cn_image_0000002829708741.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCAF95F5012B2C54C1ED22967AA2A7093797A2FFF4608F3C68E847AFE6FA6DCD)
 
 ### 示例4（设置气泡的动效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[PopupOptions](#popupoptions类型说明)或[CustomPopupOptions](#custompopupoptions8类型说明)中的transition属性，实现了气泡显示以及退出的动效。
 
@@ -607,11 +607,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/a9iIoakfQwe7NJ6GEzxiOw/zh-cn_image_0000002826513401.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=657E62D40F7961FC85BFC26D4FBF4D378016B9B71B5F2D39E9C86FDCEE04DD43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/En2gRaXZRNWhlu5wFxUh7w/zh-cn_image_0000002829748687.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5467DEA7EB92967D30D6471B108CA3B419FD87B9763FB0EB743DB8CC26872F82)
 
 ### 示例5（为气泡添加事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[PopupOptions](#popupoptions类型说明)中的onWillDismiss属性，实现了当气泡退出时，拦截退出事件并执行回调函数。
 
@@ -664,11 +664,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/-gkVGKaETA-Ax4h5tGSm0A/zh-cn_image_0000002798153404.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=99295C5E7FEB778802C697B3A8761AD628741DBF0D41711CF260A49E3FFE5371)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Bspc4QYdRqSoyrna0Uaqyg/zh-cn_image_0000002801308832.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=550FF3E87582FC6DB28323E38864733F1DD167C767BE2123588C6C1DA5F9FDF5)
 
 ### 示例6（为气泡拦截退出事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例将[PopupOptions](#popupoptions类型说明)的onWillDismiss属性设为false，使气泡不响应退出事件。同时，配置[PopupOptions](#popupoptions类型说明)的followTransformOfTarget属性，设置气泡是否跟随宿主组件变换。
 
@@ -724,11 +724,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/76rb4lPHQUynV70t3NULjg/zh-cn_image_0000002797993472.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E91F589DA8ABD725EEDD53CEF7D2F63F3C011D614CD534F18A581FD0A4403FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/LNuEFs1YR2GV6R8bYFCVtA/zh-cn_image_0000002801148888.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=02AAE340D7324F69E530194519B72FC20CCD6DEF09797D4CBAB54F42ABE2439A)
 
 ### 示例7（为气泡内外描边设置线性渐变）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[PopupOptions](#popupoptions类型说明)中的outlineWidth、borderWidth、outlineLinearGradient、borderLinearGradient属性，为气泡设置内外描边线性渐变的颜色和方向。
 
@@ -777,11 +777,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/Xz_J8HWURAOOVp0HLIguaA/zh-cn_image_0000002826633343.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8A57679EB7306E5D47F6CC8EBEBA0DB0E5D18026550FC3E8AFBF40D377B11CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/iiWhl2ZAS4aWhcVV22cfeg/zh-cn_image_0000002829708743.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE70ADB900B13099BE97E1C950F780F16A7584E9A32F250632306C0847389E39)
 
 ### 示例8（设置气泡避让绑定的组件模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[PopupOptions](#popupoptions类型说明)的avoidTarget属性，实现气泡对其绑定组件的避让。
 
@@ -812,11 +812,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/UpBVu7flQM-jX1KGMLbByA/zh-cn_image_0000002826513403.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=5614D8749C38372C731D11F9D617BEC3054C25A098ED8BB91B3C8686671F8897)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/z-fOdsOeRPm00ijVBrYRCQ/zh-cn_image_0000002829748689.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=0854DDAC7BF3AD8A0E6DE2FD7BF00B22F25B66D7160B4E687DA563B9721EC30B)
 
 ### 示例9（设置Popup的沉浸光感视觉效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[PopupOptions](#popupoptions类型说明)中的systemMaterial属性设置组件的系统材质，实现了Popup的沉浸光感视效。
 
@@ -865,15 +865,15 @@ struct PopupExample {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/9jteHRdURNOErBXbhGmDlg/zh-cn_image_0000002798153406.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=96058B0A3456359A10369CAB6C1C454C13A9680BB68DE341BEC2AF2345339381)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/cIvKdmLXQQmiip_iYXJZ6w/zh-cn_image_0000002801308834.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E413C2E5A5F781B5501A9BE6931EC6C14E8A638F1391D8C8B2658900234BE582)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/8G2ybvKsSayfOqFB0y7wIg/zh-cn_image_0000002797993474.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA1B110B397EDFE5D312ECCA01B88D07C07795ECEA61C31FE49979F967461065)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/nAkwDtBmR8CwZx7nnfRaqg/zh-cn_image_0000002801148890.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=F158775D1BED52ADB8BCD554D5466BD1AF80FCC039040DE690CF83615F965783)
 
 ### 示例10（自定义气泡背景效果参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[PopupOptions](#popupoptions类型说明)的backgroundBlurStyleOptions和backgroundEffect属性，实现自定义气泡背景效果。
 
@@ -943,11 +943,11 @@ struct PopupExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/Csj-7SeRR0WXZsHGPQjsbA/zh-cn_image_0000002826633345.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA54797C665D935DD63E86BBF316FC8295D2B2181A980A76ECE44A240BA6CF92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/ZWPw1jQuQMGbeoOlSpr18Q/zh-cn_image_0000002829708745.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=7707EBB61660EBFDD383A87A23C7330E4358F5167391868EE231375466094AD4)
 
 ### 示例11（设置气泡的显示层级模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[PopupOptions](#popupoptions类型说明)的levelMode属性，实现气泡在页面内嵌入显示。点击按钮后页面级的气泡不会显示在下一个路由页面中。
 
@@ -1007,5 +1007,5 @@ struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/HEeMTt-PRimYmntCGbU8kg/zh-cn_image_0000002826513405.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F96D1D978E8DD3A03CFD3C24EE4B649D914B065DC17D9BA6126E23770A051AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/yRQX4JiIT4qco3dcmC_eyQ/zh-cn_image_0000002829748691.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFF3BE43F95B0B5CB0717F2C1E1C98F7626BFEA476FFEB39877DDC9F7593AFA1)
 

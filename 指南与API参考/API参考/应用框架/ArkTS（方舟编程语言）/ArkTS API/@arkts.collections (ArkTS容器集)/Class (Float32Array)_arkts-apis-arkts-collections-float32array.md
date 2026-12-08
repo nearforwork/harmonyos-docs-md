@@ -1,6 +1,6 @@
 # Class (Float32Array)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 一种线性数据结构，底层基于[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-arkts-collections-arraybuffer)实现。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { collections } from '@kit.ArkTS';
@@ -21,7 +21,7 @@ import { collections } from '@kit.ArkTS';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -37,7 +37,7 @@ import { collections } from '@kit.ArkTS';
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -64,7 +64,7 @@ let float32Array: collections.Float32Array = new collections.Float32Array();
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(length: number)
 
@@ -97,7 +97,7 @@ let float32Array: collections.Float32Array = new collections.Float32Array(12);
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(elements: Iterable<number>)
 
@@ -131,7 +131,7 @@ let float32Array: collections.Float32Array = new collections.Float32Array(set);
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(array: ArrayLike<number> | ArrayBuffer)
 
@@ -180,7 +180,7 @@ let float32Array2: collections.Float32Array = new collections.Float32Array(float
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(buffer: ArrayBuffer, byteOffset?: number, length?: number)
 
@@ -218,7 +218,7 @@ console.info("[" + float32Array1 + "]"); // [2, 3, 4, 5, 6]
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from(arrayLike: ArrayLike<number>): Float32Array
 
@@ -249,7 +249,7 @@ let array: collections.Float32Array = collections.Float32Array.from(arrayLike); 
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from<T>(arrayLike: ArrayLike<T>, mapFn: TypedArrayFromMapFn<T, number>): Float32Array
 
@@ -294,7 +294,7 @@ let array: collections.Float32Array = collections.Float32Array.from<string>(
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from(arrayLike: Iterable<number>, mapFn?: TypedArrayFromMapFn<number, number>): Float32Array
 
@@ -334,7 +334,7 @@ let array: collections.Float32Array = collections.Float32Array.from(
 
 ## of^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static of(...items: number[]): Float32Array
 
@@ -366,7 +366,7 @@ console.info(float32Array.toString()); // 预期输出：1,2,3,4
 
 ## toString^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -401,7 +401,7 @@ console.info(stringArray); // 预期输出：1,2,3,4,5
 
 ## toLocaleString^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toLocaleString(): string
 
@@ -437,7 +437,7 @@ console.info(stringArray); // 预期输出：1 000,2 000,3 000
 
 ## copyWithin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copyWithin(target: number, start: number, end?: number): Float32Array
 
@@ -480,7 +480,7 @@ let copied: collections.Float32Array = float32Array.copyWithin(3, 1, 3);
 
 ## some
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 some(predicate: TypedArrayPredicateFn<number, Float32Array>): boolean
 
@@ -522,7 +522,7 @@ float32Array.some((element: number) => element < 0); // true
 
 ## every
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 every(predicate: TypedArrayPredicateFn<number, Float32Array>): boolean
 
@@ -564,7 +564,7 @@ float32Array.every((element: number) => element > 0);  // false
 
 ## fill
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fill(value: number, start?: number, end?: number): Float32Array
 
@@ -611,7 +611,7 @@ new collections.Float32Array(arrayLike).fill(4, 1, 2); // Float32Array [1, 4, 3]
 
 ## filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 filter(predicate: TypedArrayPredicateFn<number, Float32Array>): Float32Array
 
@@ -652,7 +652,7 @@ let filtered: collections.Float32Array = array.filter((element: number) => eleme
 
 ## find
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 find(predicate: TypedArrayPredicateFn<number, Float32Array>): number | undefined
 
@@ -693,7 +693,7 @@ array.find((element: number) => element > 4); // undefined
 
 ## findIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findIndex(predicate: TypedArrayPredicateFn<number, Float32Array>): number
 
@@ -733,7 +733,7 @@ let foundIndex: number = array.findIndex((element: number) => element % 2 === 0)
 
 ## forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: TypedArrayForEachCallback<number, Float32Array>): void
 
@@ -770,7 +770,7 @@ float32Array.forEach((value: number, index: number, array: collections.Float32Ar
 
 ## indexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indexOf(searchElement: number, fromIndex?: number): number
 
@@ -814,7 +814,7 @@ array.indexOf(9, -2); // 2
 
 ## lastIndexOf^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lastIndexOf(searchElement: number, fromIndex?: number): number
 
@@ -858,7 +858,7 @@ console.info(array.lastIndexOf(9, -2) + ''); // 预期输出：-1
 
 ## join
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 join(separator?: string): string
 
@@ -898,7 +898,7 @@ let joined: string = array.join('-'); // "1-2-3-4-5"
 
 ## map
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 map(callbackFn: TypedArrayMapCallback<number, Float32Array>): Float32Array
 
@@ -938,7 +938,7 @@ const mapped: collections.Float32Array = array.map(Math.sqrt); // Float32Array [
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce(callbackFn: TypedArrayReduceCallback<number, number, Float32Array>): number
 
@@ -979,7 +979,7 @@ let reducedValue: number = array.reduce((accumulator: number, value: number) => 
 
 ## reduceRight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduceRight(callbackFn: TypedArrayReduceCallback<number, number, Float32Array>): number
 
@@ -1020,7 +1020,7 @@ console.info(reducedValue + ''); // 预期输出：15
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce<U = number>(callbackFn: TypedArrayReduceCallback<U, number, Float32Array>, initialValue: U): U
 
@@ -1062,7 +1062,7 @@ let reducedValue: number = array.reduce((accumulator: number, value: number) => 
 
 ## reduceRight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduceRight<U = number>(callbackFn: TypedArrayReduceCallback<U, number, Float32Array>, initialValue: U): U
 
@@ -1104,7 +1104,7 @@ console.info(reducedValue + ''); // 预期输出：16
 
 ## reverse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reverse(): Float32Array
 
@@ -1138,7 +1138,7 @@ let reversed: collections.Float32Array = array.reverse(); // Float32Array [5, 4,
 
 ## set
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set(array: ArrayLike<number>, offset?: number): void
 
@@ -1174,7 +1174,7 @@ array.set([1, 2, 3], 3); // Float32Array [0, 0, 0, 1, 2, 3, 0, 0]
 
 ## slice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 slice(start?: number, end?: number): Float32Array
 
@@ -1217,7 +1217,7 @@ array.slice(-2); // Float32Array [4, 5]
 
 ## sort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sort(compareFn?: TypedArrayCompareFn<number>): Float32Array
 
@@ -1262,7 +1262,7 @@ array.sort((first: number, second: number) => second - first); // Float32Array [
 
 ## subarray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subarray(begin?: number, end?: number): Float32Array
 
@@ -1304,7 +1304,7 @@ subArray.set([10, 20, 30]); // Float32Array [10, 20, 30, 4, 5]
 
 ## at
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 at(index: number): number | undefined
 
@@ -1346,7 +1346,7 @@ console.info("element: " + float32Array.at(6));  // element: undefined
 
 ## includes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 includes(searchElement: number, fromIndex?: number): boolean
 
@@ -1389,7 +1389,7 @@ console.info("includes: " + array.includes(3, 3)); // includes: false
 
 ## entries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[number, number]>
 
@@ -1426,7 +1426,7 @@ console.info("value: " + iterator.next().value); // value: 2,33
 
 ## keys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<number>
 
@@ -1463,7 +1463,7 @@ for (const key of iterator) {
 
 ## values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<number>
 
@@ -1500,7 +1500,7 @@ for (const value of iterator) {
 
 ## [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<number>
 
@@ -1539,7 +1539,7 @@ for (let item of float32Array) {
 
 ## [index: number]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [index: number]: number
 

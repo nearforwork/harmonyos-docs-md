@@ -336,13 +336,13 @@ Create engine failed.
 
 **可能原因**
 
-1.引擎服务异常。
+1. 引擎不存在、引擎资源不存在或者资源异常。
 
-2.引擎资源加载异常。
+2. 文本转语音功能设置为在线模式，目前文本转语音功能只支持离线模式。
 
 **处理步骤**
 
-建议稍后尝试。
+检查文本转语音模式中[CreateEngineParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/hms-ai-texttospeech#texttospeechcreateengine).createEngineParams的参数设置，如果在线参数设置正常建议稍后尝试。
 
 ## 1002300008 下载音色错误
 

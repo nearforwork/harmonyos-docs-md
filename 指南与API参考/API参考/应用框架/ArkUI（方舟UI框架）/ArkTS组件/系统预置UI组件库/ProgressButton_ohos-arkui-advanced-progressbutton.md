@@ -1,6 +1,6 @@
 # ProgressButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文本下载按钮，可显示具体下载进度。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ProgressButton } from '@kit.ArkUI';
@@ -21,7 +21,7 @@ import { ProgressButton } from '@kit.ArkUI';
 
 ## ProgressButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ProgressButton({progress: number, content: ResourceStr, progressButtonWidth?: Length, clickCallback: () => void, enable: boolean, colorOptions?: ProgressButtonColorOptions, progressButtonRadius?: LengthMetrics})
 
@@ -43,7 +43,7 @@ ProgressButton({progress: number, content: ResourceStr, progressButtonWidth?: Le
 
 ## ProgressButtonColorOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 下载按钮颜色选项
 
@@ -62,11 +62,11 @@ ProgressButton({progress: number, content: ResourceStr, progressButtonWidth?: Le
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（进度条下载按钮）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了一个简单的带加载进度的文本下载按钮。
 
@@ -120,11 +120,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Ozg8bARJSB-bGT2jxSBsWg/zh-cn_image_0000002797994102.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B051E70217B5079DEAE4C395C3DD43181208345D586788F9A4F8D3D7D8C616D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/5TCP76_fTZ6cjPozVgDhiA/zh-cn_image_0000002801149516.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6DE89880D4D2CE61CC323B4ABE7D7F352004F0998F31D3C2F38605B9D81EFD3)
 
 ### 示例2（自定义颜色按钮）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了一个简单的自定义颜色的文本下载按钮。
 
@@ -185,11 +185,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Yf7uFe7pR6ijoz04FRJihw/zh-cn_image_0000002826633971.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=5481A3EBEE6D83447D91CDDD6647E0E6BCCD15C5FE203D139DBF5AE4D7A457E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/XVq3qhA0TQecUwKnUBIQcw/zh-cn_image_0000002829709371.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=10524AF7C98ECCFA9752095170F28B6973BFE62D212A47BCC498EEED31C77D28)
 
 ### 示例3（自定义圆角按钮）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了一个简单的自定义圆角的文本下载按钮。
 
@@ -244,5 +244,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/BpMLh7p_QY6Gole3g_0XAA/zh-cn_image_0000002826514033.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A9067D2B8EF5C4B6B9E042513A8E9574B919EDD2065C639AA124778E89A95B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QZl0puw9Qy-SIBi8Mbgv-A/zh-cn_image_0000002829749315.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C79CA0851B40DA2DB24F450E638ADD9AE94DD207B198E34F62B119F8EA6879D)
 

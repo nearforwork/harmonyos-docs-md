@@ -1,12 +1,12 @@
 # JS语法参考
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 JS文件用来定义HML页面的业务逻辑，支持ECMA规范的JavaScript语言。基于JavaScript语言的动态化能力，可以使应用更加富有表现力，具备更加灵活的设计。下面讲述JS文件的编译和运行的支持情况。
 
 ## 语法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持ES6语法。轻量级智能穿戴支持的ES6语法有限，仅支持以下ES6 语法：
 
@@ -48,7 +48,7 @@ JS文件用来定义HML页面的业务逻辑，支持ECMA规范的JavaScript语�
 
 ## 对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 * 页面对象
 
@@ -59,7 +59,7 @@ JS文件用来定义HML页面的业务逻辑，支持ECMA规范的JavaScript语�
 
 ## 获取DOM元素
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 1. 通过$refs获取DOM元素
 

@@ -142,7 +142,7 @@ Button('Change state variable')
 
 如下图所示，展示V1和V2组件状态变量更新差异的流程图，相比V1状态管理，V2状态管理在状态变量变化时，会异步标脏组件。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/vPulM_8STvW6eGyYS-Swjw/zh-cn_image_0000002797990960.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D1AA811C6AA561CF748A259CA1B72145FE4D7CAD4E0F337894AC755A22E2B1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/hkjWQJ9CRWi3C-dvAkafwg/zh-cn_image_0000002801146366.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D22BCC1DD659F0D9362DF6F0E30C5368C37B8F829493DF2BAF38407CDF43B7E)
 
 ### V1组件的更新
 

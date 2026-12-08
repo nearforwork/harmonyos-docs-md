@@ -1,6 +1,6 @@
 # @ohos.ability.featureAbility (FeatureAbility模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FeatureAbility模块提供与用户进行交互的Ability的能力，包括启动新的Ability、停止Ability、获取dataAbilityHelper对象、获取当前Ability对应的窗口，连接/断连ServiceAbility等。
 > 说明
@@ -11,13 +11,13 @@ FeatureAbility模块提供与用户进行交互的Ability的能力，包括启�
 
 ## 使用限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 FeatureAbility模块的接口只能在Page类型的Ability中调用。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { featureAbility } from '@kit.AbilityKit';
@@ -25,7 +25,7 @@ import { featureAbility } from '@kit.AbilityKit';
 
 ## featureAbility.startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(parameter: StartAbilityParameter, callback: AsyncCallback<number>): void
 
@@ -77,7 +77,7 @@ featureAbility.startAbility(
 
 ## featureAbility.startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(parameter: StartAbilityParameter): Promise<number>
 
@@ -129,7 +129,7 @@ featureAbility.startAbility(
 
 ## featureAbility.acquireDataAbilityHelper^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 acquireDataAbilityHelper(uri: string): DataAbilityHelper
 
@@ -168,7 +168,7 @@ let dataAbilityHelper = featureAbility.acquireDataAbilityHelper(
 
 ## featureAbility.startAbilityForResult^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityForResult(parameter: StartAbilityParameter, callback: AsyncCallback<AbilityResult>): void
 
@@ -225,7 +225,7 @@ featureAbility.startAbilityForResult(
 
 ## featureAbility.startAbilityForResult^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityForResult(parameter: StartAbilityParameter): Promise<AbilityResult>
 
@@ -293,7 +293,7 @@ featureAbility.startAbilityForResult(
 
 ## featureAbility.terminateSelfWithResult^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelfWithResult(parameter: AbilityResult, callback: AsyncCallback<void>): void
 
@@ -349,7 +349,7 @@ featureAbility.terminateSelfWithResult(
 
 ## featureAbility.terminateSelfWithResult^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelfWithResult(parameter: AbilityResult): Promise<void>
 
@@ -409,7 +409,7 @@ featureAbility.terminateSelfWithResult(
 
 ## featureAbility.hasWindowFocus^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasWindowFocus(callback: AsyncCallback<boolean>): void
 
@@ -441,7 +441,7 @@ featureAbility.hasWindowFocus((error, data) => {
 
 ## featureAbility.hasWindowFocus^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasWindowFocus(): Promise<boolean>
 
@@ -469,7 +469,7 @@ featureAbility.hasWindowFocus().then((data) => {
 
 ## featureAbility.getWant
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWant(callback: AsyncCallback<Want>): void
 
@@ -501,7 +501,7 @@ featureAbility.getWant((error, data) => {
 
 ## featureAbility.getWant
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWant(): Promise<Want>
 
@@ -529,7 +529,7 @@ featureAbility.getWant().then((data) => {
 
 ## featureAbility.getContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getContext(): Context
 
@@ -562,7 +562,7 @@ context.getBundleName((error, data) => {
 
 ## featureAbility.terminateSelf^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(callback: AsyncCallback<void>): void
 
@@ -592,7 +592,7 @@ featureAbility.terminateSelf(
 
 ## featureAbility.terminateSelf^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(): Promise<void>
 
@@ -623,7 +623,7 @@ featureAbility.terminateSelf().then(() => {
 
 ## featureAbility.connectAbility^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connectAbility(request: Want, options:ConnectOptions): number
 
@@ -679,7 +679,7 @@ let connectId = featureAbility.connectAbility(
 
 ## featureAbility.disconnectAbility^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnectAbility(connection: number, callback:AsyncCallback<void>): void
 
@@ -731,7 +731,7 @@ featureAbility.disconnectAbility(connectId, (error) => {
 
 ## featureAbility.disconnectAbility^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnectAbility(connection: number): Promise<void>
 
@@ -787,7 +787,7 @@ featureAbility.disconnectAbility(connectId).then(() => {
 
 ## featureAbility.getWindow^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindow(callback: AsyncCallback<window.Window>): void
 
@@ -821,7 +821,7 @@ featureAbility.getWindow((error: BusinessError, data: window.Window) => {
 
 ## featureAbility.getWindow^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindow(): Promise<window.Window>
 
@@ -853,7 +853,7 @@ featureAbility.getWindow().then((data: window.Window) => {
 
 ## AbilityWindowConfiguration^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示当前Ability对应的窗口配置项，使用时通过featureAbility.AbilityWindowConfiguration获取。
 
@@ -879,7 +879,7 @@ featureAbility.AbilityWindowConfiguration.WINDOW_MODE_UNDEFINED
 
 ## AbilityStartSetting^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示当前Ability对应的窗口属性，abilityStartSetting属性是一个定义为[key: string]: any的对象，key对应设定类型为：AbilityStartSetting枚举类型，value对应设定类型为：AbilityWindowConfiguration枚举类型。
 
@@ -905,7 +905,7 @@ featureAbility.AbilityStartSetting.BOUNDS_KEY
 
 ## ErrorCode^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义启动Ability时返回的错误码。
 
@@ -922,7 +922,7 @@ featureAbility.AbilityStartSetting.BOUNDS_KEY
 
 ## DataAbilityOperationType^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示数据的操作类型。DataAbility批量操作数据时可以通过该枚举值指定操作类型。
 
@@ -939,7 +939,7 @@ featureAbility.AbilityStartSetting.BOUNDS_KEY
 
 ## Context^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Context = _Context
 
@@ -955,7 +955,7 @@ Context模块。
 
 ## AppVersionInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AppVersionInfo = _AppVersionInfo
 
@@ -971,7 +971,7 @@ type AppVersionInfo = _AppVersionInfo
 
 ## ProcessInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProcessInfo = _ProcessInfo
 

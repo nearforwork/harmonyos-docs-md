@@ -12,7 +12,7 @@ IPC/RPC的主要工作是跨进程建立对象通信的连接（客户端进程�
 >
 > * 不支持三方应用实现跨进程通信，三方应用仅可通过[connectServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#connectserviceextensionability)连接系统提供的ServiceExtensionAbility，通过返回的代理对象[ServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/extensionability-overview)进行通信从而达到三方应用和系统服务通信的目的。
 >
-> * 从API version 20开始，在2in1设备上，开发者可使用AppServiceExtensionAbility组件，为应用提供后台服务能力。三方应用可[connectAppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#connectappserviceextensionability20)连接AppServiceExtensionAbility，通过返回的代理对象和[AppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-appserviceextensionability)进行通信从而达到三方和三方应用通信的目的。详细开发步骤参考[AppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-service-extension-ability#连接一个后台服务)。
+> * 从API version 20开始，在2in1设备上，开发者可使用AppServiceExtensionAbility组件，为应用提供后台服务能力。三方应用可[connectAppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#connectappserviceextensionability20)连接AppServiceExtensionAbility，通过返回的代理对象和[AppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-appserviceextensionability)进行通信从而达到三方应用和三方应用通信的目的。详细开发步骤参考[AppServiceExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-service-extension-ability#连接一个后台服务)。
 >
 > * 三方应用之间也可通过[动态订阅公共事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-subscription)进行进程间通信。
 >

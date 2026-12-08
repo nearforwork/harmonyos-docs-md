@@ -1,6 +1,6 @@
 # HiCollie_DetectionParam
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct HiCollie_DetectionParam {...} HiCollie_DetectionParam
@@ -8,7 +8,7 @@ typedef struct HiCollie_DetectionParam {...} HiCollie_DetectionParam
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 检测业务线程卡顿的相关参数，可用于应用线程卡顿检测与分析等场景。请注意，从API version 12及以上支持。
 
@@ -20,11 +20,11 @@ typedef struct HiCollie_DetectionParam {...} HiCollie_DetectionParam
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------|:-------------|

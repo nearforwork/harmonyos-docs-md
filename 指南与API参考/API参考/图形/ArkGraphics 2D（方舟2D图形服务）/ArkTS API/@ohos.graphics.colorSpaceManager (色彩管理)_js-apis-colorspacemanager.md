@@ -1,6 +1,6 @@
 # @ohos.graphics.colorSpaceManager (色彩管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 本模块提供管理抽象化色域对象的基础能力，包括创建标准色域对象（如SRGB、DCI-P3、BT2020等）和自定义色域对象，获取色域类型、白点值、gamma值等属性。适用于需要保证色彩一致性的场景，如图像处理、视频渲染、跨设备色彩显示等，帮助开发者实现准确的色彩管理和转换，提升应用在色彩显示方面的用户体验。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { colorSpaceManager } from '@kit.ArkGraphics2D';
@@ -17,7 +17,7 @@ import { colorSpaceManager } from '@kit.ArkGraphics2D';
 
 ## ColorSpace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 色域类型枚举。
 
@@ -61,7 +61,7 @@ import { colorSpaceManager } from '@kit.ArkGraphics2D';
 
 ## ColorSpacePrimaries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 色域标准三原色（红、绿、蓝）和白色，基于现实世界的色度，使用(x, y)表示其在色彩空间中的位置。
 
@@ -80,7 +80,7 @@ import { colorSpaceManager } from '@kit.ArkGraphics2D';
 
 ## colorSpaceManager.create
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 create(colorSpaceName: ColorSpace): ColorSpaceManager
 
@@ -122,7 +122,7 @@ try {
 
 ## colorSpaceManager.create
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 create(primaries: ColorSpacePrimaries, gamma: number): ColorSpaceManager
 
@@ -178,7 +178,7 @@ try {
 
 ## ColorSpaceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 当前色域对象实例。
 
@@ -186,7 +186,7 @@ try {
 
 ### getColorSpaceName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getColorSpaceName(): ColorSpace
 
@@ -222,7 +222,7 @@ try {
 
 ### getWhitePoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getWhitePoint(): Array<number>
 
@@ -258,7 +258,7 @@ try {
 
 ### getGamma
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getGamma(): number
 

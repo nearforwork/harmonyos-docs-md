@@ -1,12 +1,12 @@
 # 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Account Kit提供了用户实名信息获取和实名信息校验能力，开发者可以通过Account Kit的相关功能，引导用户完成授权并校验其实名信息。
 
 ## 场景介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **获取实名信息**
 

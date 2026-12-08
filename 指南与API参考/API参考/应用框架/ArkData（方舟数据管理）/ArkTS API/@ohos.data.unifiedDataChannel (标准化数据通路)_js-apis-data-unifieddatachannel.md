@@ -1,6 +1,6 @@
 # @ohos.data.unifiedDataChannel (标准化数据通路)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 本模块为统一数据管理框架（Unified Data Management Framework，UDMF）的组成部分，针对多对多跨应用数据共享的不同业务场景提供了标准化的数据通路，提供了标准化的数据接入与读取接口。同时对文本、图片等数据类型提供了标准化定义，方便不同应用间进行数据交互，减少数据类型适配的工作量。
 
@@ -15,7 +15,7 @@ UDMF处理数据时，不会解析用户数据的内容，存储路径安全性�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { unifiedDataChannel } from '@kit.ArkData';
@@ -23,7 +23,7 @@ import { unifiedDataChannel } from '@kit.ArkData';
 
 ## ShareOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 UDMF支持的设备内使用范围类型枚举。
 
@@ -38,7 +38,7 @@ UDMF支持的设备内使用范围类型枚举。
 
 ## GetDelayData^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type GetDelayData = (type: string) => UnifiedData
 
@@ -87,7 +87,7 @@ let getDelayData: unifiedDataChannel.GetDelayData = ((type: string) => {
 
 ## ValueType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type ValueType = number | string | boolean | image.PixelMap | Want | ArrayBuffer | object | null | undefined
 
@@ -111,7 +111,7 @@ type ValueType = number | string | boolean | image.PixelMap | Want | ArrayBuffer
 
 ## UriPermission
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 拖拽场景下的URI授权策略。
 > 说明
@@ -156,7 +156,7 @@ type ValueType = number | string | boolean | image.PixelMap | Want | ArrayBuffer
 
 ## UnifiedDataProperties^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 定义统一数据对象中所有数据记录的属性，包含时间戳、标签、粘贴范围以及一些附加数据等。
 
@@ -211,7 +211,7 @@ properties.getDelayData = ((type: string) => {
 
 ## UnifiedData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 表示UDMF统一数据对象，提供封装一组数据记录的方法。
 
@@ -219,7 +219,7 @@ properties.getDelayData = ((type: string) => {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|类型|只读|可选|说明|
 |:--------------|:------------------------------------------------|:-|:-|:-------------------------------------------------------------------------------------|
@@ -227,7 +227,7 @@ properties.getDelayData = ((type: string) => {
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor()
 
@@ -245,7 +245,7 @@ let unifiedData = new unifiedDataChannel.UnifiedData();
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor(record: UnifiedRecord)
 
@@ -284,7 +284,7 @@ let unifiedData = new unifiedDataChannel.UnifiedData(text);
 
 ### addRecord
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 addRecord(record: UnifiedRecord): void
 
@@ -332,7 +332,7 @@ unifiedData.addRecord(link);
 
 ### getRecords
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getRecords(): Array<UnifiedRecord>
 
@@ -384,7 +384,7 @@ records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
 
 ### hasType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 hasType(type: string): boolean
 
@@ -443,7 +443,7 @@ let hasLink = unifiedData.hasType(uniformTypeDescriptor.UniformDataType.HYPERLIN
 
 ### getTypes^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getTypes(): Array<string>
 
@@ -485,7 +485,7 @@ let types = unifiedData.getTypes();
 
 ## Summary
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 描述统一数据对象的数据摘要，包括数据类型和大小。
 
@@ -525,13 +525,13 @@ function parseSummary(summary: unifiedDataChannel.Summary) {
 
 ## UnifiedRecord
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 对UDMF支持的数据内容的抽象定义，称为数据记录。一个统一数据对象内包含一条或多条数据记录，例如一条文本记录、一条图片记录、一条HTML记录等。从API version 15开始，支持往数据记录中增加同一内容的不同数据格式（例如同一文本可同时以纯文本、HTML或超链接等格式存储），数据使用方根据业务需要通过getEntry方法获取对应格式。
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor()
 
@@ -549,7 +549,7 @@ let unifiedRecord = new unifiedDataChannel.UnifiedRecord();
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 constructor(type: string, value: ValueType)
 
@@ -615,7 +615,7 @@ let pixelMapRecord =
 
 ### getType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getType(): string
 
@@ -653,7 +653,7 @@ if (records[0].getType() == uniformTypeDescriptor.UniformDataType.PLAIN_TEXT) {
 
 ### getValue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getValue(): ValueType
 
@@ -694,7 +694,7 @@ let hyperlinkValue = hyperlinkRecord.getValue();
 
 ### addEntry^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 addEntry(type: string, value: ValueType): void
 
@@ -748,7 +748,7 @@ unifiedData.addRecord(record);
 
 ### getEntry^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 getEntry(type: string): ValueType
 
@@ -829,7 +829,7 @@ records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
 
 ### getEntries^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 getEntries(): Record<string, ValueType>
 
@@ -895,7 +895,7 @@ records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
 
 ### getTypes^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 getTypes(): Array<string>
 
@@ -956,7 +956,7 @@ records.forEach((record: unifiedDataChannel.UnifiedRecord) => {
 
 ## Text
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文本类型数据，是[UnifiedRecord](#unifiedrecord)的子类，也是文本类型数据的基类，用于描述文本类数据，推荐开发者优先使用Text的子类描述数据，如[PlainText](#plaintext)、[Hyperlink](#hyperlink)、[HTML](#html)等具体子类。
 
@@ -981,7 +981,7 @@ let unifiedData = new unifiedDataChannel.UnifiedData(text);
 
 ## PlainText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 [Text](#text)的子类，用于描述纯文本类数据。
 
@@ -1004,7 +1004,7 @@ text.abstract = 'This is abstract';
 
 ## Hyperlink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 [Text](#text)的子类，用于描述超链接类型数据。
 
@@ -1027,7 +1027,7 @@ link.description = 'This is description';
 
 ## HTML
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 HTML类型数据，是[Text](#text)的子类，用于描述超文本标记语言数据。
 
@@ -1053,7 +1053,7 @@ html.uriAuthorizationPolicies = [
 
 ## File
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 File类型数据，是[UnifiedRecord](#unifiedrecord)的子类，也是文件类型数据的基类，用于描述文件类型数据，推荐开发者优先使用File的子类描述数据，如[Image](#image)、[Video](#video)、[Folder](#folder)等具体子类。
 
@@ -1094,7 +1094,7 @@ export default class EntryAbility extends UIAbility {
 
 ## Image
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 图片类型数据，是[File](#file)的子类，用于描述图片文件。
 
@@ -1127,7 +1127,7 @@ export default class EntryAbility extends UIAbility {
 
 ## Video
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 视频类型数据，是[File](#file)的子类，用于描述视频文件。
 
@@ -1160,7 +1160,7 @@ export default class EntryAbility extends UIAbility {
 
 ## Audio
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 音频类型数据，是[File](#file)的子类，用于描述音频文件。
 
@@ -1193,7 +1193,7 @@ export default class EntryAbility extends UIAbility {
 
 ## Folder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文件夹类型数据，是[File](#file)的子类，用于描述文件夹。
 
@@ -1226,7 +1226,7 @@ export default class EntryAbility extends UIAbility {
 
 ## SystemDefinedRecord
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 SystemDefinedRecord是[UnifiedRecord](#unifiedrecord)的子类，也是HarmonyOS系统特有数据类型的基类，用于描述仅在HarmonyOS系统范围内流通的特有数据类型，推荐开发者优先使用SystemDefinedRecord的子类描述数据，如[SystemDefinedForm](#systemdefinedform)、[SystemDefinedAppItem](#systemdefinedappitem)、[SystemDefinedPixelMap](#systemdefinedpixelmap)等具体子类。
 
@@ -1253,7 +1253,7 @@ let unifiedData = new unifiedDataChannel.UnifiedData(sdr);
 
 ## SystemDefinedForm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 系统定义的桌面卡片类型数据，是[SystemDefinedRecord](#systemdefinedrecord)的子类。
 
@@ -1289,7 +1289,7 @@ let unifiedData = new unifiedDataChannel.UnifiedData(form);
 
 ## SystemDefinedAppItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 系统定义的桌面图标类型数据，是[SystemDefinedRecord](#systemdefinedrecord)的子类。
 
@@ -1327,7 +1327,7 @@ let unifiedData = new unifiedDataChannel.UnifiedData(appItem);
 
 ## SystemDefinedPixelMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 与系统侧定义的[PixelMap](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-pixelmap)数据类型对应的图片数据类型，是[SystemDefinedRecord](#systemdefinedrecord)的子类，仅保存PixelMap的二进制数据。
 
@@ -1383,7 +1383,7 @@ image.createPixelMap(color, opts, (error, pixelMap) => {
 
 ## ApplicationDefinedRecord
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ApplicationDefinedRecord是[UnifiedRecord](#unifiedrecord)的子类，也是应用自定义数据类型的基类，用于描述仅在应用生态内部流通的自定义数据类型，应用可基于此类进行自定义数据类型的扩展。
 
@@ -1408,7 +1408,7 @@ let unifiedData = new unifiedDataChannel.UnifiedData(record);
 
 ## Intention
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 UDMF已经支持的数据通路枚举类型。其主要用途是标识各种UDMF数据通路所面向的不同业务场景。
 
@@ -1424,7 +1424,7 @@ UDMF已经支持的数据通路枚举类型。其主要用途是标识各种UDMF
 
 ## Visibility^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 表示数据的可见性等级枚举。
 
@@ -1437,7 +1437,7 @@ UDMF已经支持的数据通路枚举类型。其主要用途是标识各种UDMF
 
 ## Options
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 UDMF提供的数据操作接口包含三个可选参数：intention、key和visibility。如果接口不需要这些参数，可以不填，具体要求请参阅该接口的参数说明。
 
@@ -1451,7 +1451,7 @@ UDMF提供的数据操作接口包含三个可选参数：intention、key和visi
 
 ## FileConflictOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 表示文件拷贝冲突时的可选策略的枚举。
 
@@ -1466,7 +1466,7 @@ UDMF提供的数据操作接口包含三个可选参数：intention、key和visi
 
 ## ProgressIndicator^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 表示进度条指示选项的枚举，可选择是否采用系统默认进度显示。
 
@@ -1481,7 +1481,7 @@ UDMF提供的数据操作接口包含三个可选参数：intention、key和visi
 
 ## ListenerStatus^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 表示从UDMF获取数据时的状态码的枚举。
 
@@ -1502,7 +1502,7 @@ UDMF提供的数据操作接口包含三个可选参数：intention、key和visi
 
 ## ProgressInfo^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 定义进度上报的数据。
 
@@ -1517,7 +1517,7 @@ UDMF提供的数据操作接口包含三个可选参数：intention、key和visi
 
 ## DataProgressListener^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 type DataProgressListener = (progressInfo: ProgressInfo, data: UnifiedData | null) => void
 
@@ -1536,7 +1536,7 @@ type DataProgressListener = (progressInfo: ProgressInfo, data: UnifiedData | nul
 
 ## GetDataParams^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 表示从UDMF获取数据时的参数，包含目标路径、文件冲突选项、进度条类型等。
 
@@ -1556,7 +1556,7 @@ type DataProgressListener = (progressInfo: ProgressInfo, data: UnifiedData | nul
 
 ## DataLoadInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 用于描述被加载数据的类型与数量。
 
@@ -1576,7 +1576,7 @@ type DataProgressListener = (progressInfo: ProgressInfo, data: UnifiedData | nul
 
 ## DataLoadHandler^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 type DataLoadHandler = (acceptableInfo?: DataLoadInfo) => UnifiedData | null
 
@@ -1602,7 +1602,7 @@ type DataLoadHandler = (acceptableInfo?: DataLoadInfo) => UnifiedData | null
 
 ## DelayedDataLoadHandler^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+
 
 type DelayedDataLoadHandler = (acceptableInfo?: DataLoadInfo) => Promise<UnifiedData | null>
 
@@ -1628,7 +1628,7 @@ type DelayedDataLoadHandler = (acceptableInfo?: DataLoadInfo) => Promise<Unified
 
 ## DataLoadParams^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 用于在延迟加载场景下描述发送方的数据加载策略。
 
@@ -1646,7 +1646,7 @@ type DelayedDataLoadHandler = (acceptableInfo?: DataLoadInfo) => Promise<Unified
 
 ## unifiedDataChannel.insertData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 insertData(options: Options, data: UnifiedData, callback: AsyncCallback<string>): void
 
@@ -1707,7 +1707,7 @@ try {
 
 ## unifiedDataChannel.insertData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 insertData(options: Options, data: UnifiedData): Promise<string>
 
@@ -1769,7 +1769,7 @@ try {
 
 ## unifiedDataChannel.updateData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 updateData(options: Options, data: UnifiedData, callback: AsyncCallback<void>): void
 
@@ -1849,7 +1849,7 @@ try {
 
 ## unifiedDataChannel.updateData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 updateData(options: Options, data: UnifiedData): Promise<void>
 
@@ -1933,7 +1933,7 @@ try {
 
 ## unifiedDataChannel.queryData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 queryData(options: Options, callback: AsyncCallback<Array<UnifiedData>>): void
 
@@ -1994,7 +1994,7 @@ try {
 
 ## unifiedDataChannel.queryData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 queryData(options: Options): Promise<Array<UnifiedData>>
 
@@ -2058,7 +2058,7 @@ try {
 
 ## unifiedDataChannel.deleteData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 deleteData(options: Options, callback: AsyncCallback<Array<UnifiedData>>): void
 
@@ -2119,7 +2119,7 @@ try {
 
 ## unifiedDataChannel.deleteData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 deleteData(options: Options): Promise<Array<UnifiedData>>
 
@@ -2183,7 +2183,7 @@ try {
 
 ## unifiedDataChannel.setAppShareOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 setAppShareOptions(intention: Intention, shareOptions: ShareOptions): void
 
@@ -2226,7 +2226,7 @@ try {
 
 ## unifiedDataChannel.removeAppShareOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 removeAppShareOptions(intention: Intention): void
 
@@ -2267,7 +2267,7 @@ try {
 
 ## unifiedDataChannel.convertRecordsToEntries^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+
 
 convertRecordsToEntries(data: UnifiedData): void
 

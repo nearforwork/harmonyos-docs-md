@@ -1,6 +1,6 @@
 # OH_TrafficFilter_PacketDesc
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_PacketDesc {...} OH_TrafficFilter_PacketDesc
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_PacketDesc {...} OH_TrafficFilter_PacketDesc
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 报文描述符。
 
@@ -20,11 +20,11 @@ typedef struct OH_TrafficFilter_PacketDesc {...} OH_TrafficFilter_PacketDesc
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------|

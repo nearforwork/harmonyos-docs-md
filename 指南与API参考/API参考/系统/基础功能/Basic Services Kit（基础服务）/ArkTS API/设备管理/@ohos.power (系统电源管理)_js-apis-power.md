@@ -1,6 +1,6 @@
 # @ohos.power (系统电源管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 该模块主要提供重启、关机、查询屏幕状态等接口。开发者可以使用该模块的接口获取设备的活动状态、电源模式、亮灭屏状态等。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import {power} from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import {power} from '@kit.BasicServicesKit';
 
 ## power.isActive^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isActive(): boolean
 
@@ -43,7 +43,7 @@ console.info('power is active: ' + isActive);
 
 ## power.rebootDevice^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 rebootDevice(reason: string): void
 
@@ -70,7 +70,7 @@ power.rebootDevice('reboot_test');
 
 ## power.getPowerMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 getPowerMode(): DevicePowerMode
 
@@ -93,7 +93,7 @@ console.info('power mode: ' + mode);
 
 ## power.isStandby^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isStandby(): boolean
 
@@ -128,7 +128,7 @@ try {
 
 ## power.isScreenOn^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isScreenOn(callback: AsyncCallback<boolean>): void
 
@@ -159,7 +159,7 @@ power.isScreenOn((err: Error, data: boolean) => {
 
 ## power.isScreenOn^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 isScreenOn(): Promise<boolean>
 
@@ -190,7 +190,7 @@ power.isScreenOn()
 
 ## DevicePowerMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 表示电源模式的枚举值。
 
@@ -206,7 +206,7 @@ power.isScreenOn()
 
 ## PowerKeyFilteringStrategy^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 23+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 23+ | car 26.0.1+ | wearable 21+
 
 表示电源键过滤策略。
 

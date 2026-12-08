@@ -1,6 +1,6 @@
 # Interface (AVTranscoder)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 视频转码管理类，用于视频转码。在调用AVTranscoder的方法前，需要先通过[createAVTranscoder()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-f#mediacreateavtranscoder12)构建一个AVTranscoder实例。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -20,7 +20,7 @@ import { media } from '@kit.MediaKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **元服务API：** 从API version 22开始，该接口支持在元服务中使用。
 
@@ -33,7 +33,7 @@ import { media } from '@kit.MediaKit';
 
 ## addWatermark
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 addWatermark(watermark: image.PixelMap, config: WatermarkConfiguration): Promise<number>
 
@@ -121,7 +121,7 @@ async function test(context: Context) {
 
 ## prepare^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 prepare(config: AVTranscoderConfig): Promise<void>
 
@@ -183,7 +183,7 @@ async function test() {
 
 ## start^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 start(): Promise<void>
 
@@ -230,7 +230,7 @@ async function test() {
 
 ## pause^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 pause(): Promise<void>
 
@@ -277,7 +277,7 @@ async function test() {
 
 ## resume^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 resume(): Promise<void>
 
@@ -324,7 +324,7 @@ async function test() {
 
 ## cancel^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 cancel(): Promise<void>
 
@@ -371,7 +371,7 @@ async function test() {
 
 ## release^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 release(): Promise<void>
 
@@ -417,7 +417,7 @@ async function test() {
 
 ## on('progressUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type:'progressUpdate', callback: Callback<number>):void
 
@@ -450,7 +450,7 @@ async function test() {
 
 ## off('progressUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type:'progressUpdate', callback?: Callback<number>): void
 
@@ -481,7 +481,7 @@ async function test() {
 
 ## on('error')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -532,7 +532,7 @@ async function test() {
 
 ## off('error')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type:'error', callback?: ErrorCallback): void
 
@@ -563,7 +563,7 @@ async function test() {
 
 ## on('complete')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'complete', callback: Callback<void>): void
 
@@ -605,7 +605,7 @@ async function test() {
 
 ## off('complete')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type:'complete', callback?: Callback<void>): void
 

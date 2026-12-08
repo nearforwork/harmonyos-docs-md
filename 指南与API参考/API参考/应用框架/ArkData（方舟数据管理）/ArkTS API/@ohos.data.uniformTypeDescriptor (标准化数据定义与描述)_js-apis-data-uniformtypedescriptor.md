@@ -1,6 +1,6 @@
 # @ohos.data.uniformTypeDescriptor (标准化数据定义与描述)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 本模块对标准化数据类型进行了抽象定义与描述，用于统一表示和管理各类数据类型的层级与归属关系（如JPEG归属于IMAGE、IMAGE归属于MEDIA等），便于跨模块/跨应用的一致化数据交互。详细设计原理参见[UTD预置列表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-type-list)。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```js
 import { uniformTypeDescriptor } from '@kit.ArkData';
@@ -19,7 +19,7 @@ import { uniformTypeDescriptor } from '@kit.ArkData';
 
 ## UniformDataType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 标准化数据类型之间存在归属关系，例如JPEG图片类型归属于IMAGE类型。更多预置数据类型参考[UTD预置列表](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uniform-data-type-list)。
 
@@ -209,13 +209,13 @@ import { uniformTypeDescriptor } from '@kit.ArkData';
 
 ## TypeDescriptor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 标准化数据类型的描述类，它包含了一些属性和方法用于描述标准化数据类型自身以及和其他标准化数据类型之间的归属与层级关系，例如通过typeId与belongingToTypes维护类型映射关系，并提供层级判断等方法。详细属性与方法参见下文说明。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **系统能力：** SystemCapability.DistributedDataManager.UDMF.Core
 
@@ -231,7 +231,7 @@ import { uniformTypeDescriptor } from '@kit.ArkData';
 
 ### belongsTo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 belongsTo(type: string): boolean
 
@@ -286,7 +286,7 @@ try {
 
 ### isLowerLevelType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 isLowerLevelType(type: string): boolean
 
@@ -341,7 +341,7 @@ try {
 
 ### isHigherLevelType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 isHigherLevelType(type: string): boolean
 
@@ -396,7 +396,7 @@ try {
 
 ### equals^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 equals(typeDescriptor: TypeDescriptor): boolean
 
@@ -451,7 +451,7 @@ try {
 
 ## uniformTypeDescriptor.getTypeDescriptor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getTypeDescriptor(typeId: string): TypeDescriptor
 
@@ -515,7 +515,7 @@ try {
 
 ## uniformTypeDescriptor.getUniformDataTypeByFilenameExtension^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getUniformDataTypeByFilenameExtension(filenameExtension: string, belongsTo?: string): string
 
@@ -580,7 +580,7 @@ try {
 
 ## uniformTypeDescriptor.getUniformDataTypeByMIMEType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getUniformDataTypeByMIMEType(mimeType: string, belongsTo?: string): string
 
@@ -645,7 +645,7 @@ try {
 
 ## uniformTypeDescriptor.getUniformDataTypesByFilenameExtension^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 getUniformDataTypesByFilenameExtension(filenameExtension: string, belongsTo?: string): Array<string>
 
@@ -710,7 +710,7 @@ try {
 
 ## uniformTypeDescriptor.getUniformDataTypesByMIMEType^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+
 
 getUniformDataTypesByMIMEType(mimeType: string, belongsTo?: string): Array<string>
 

@@ -478,5 +478,5 @@ export struct DialogController {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/MirK_dpySxenarjgZMQkeg/zh-cn_image_0000002798151396.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=D734672359867A1DF03CFD6928426528557C8C1C790123CD7D10AC85E016F366)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/5xvNNgqBSqKdZqhCMxazNA/zh-cn_image_0000002801306818.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A862B1B3835E924F694ED059C732B6F0F18B67023DE041202B36463935003CA)
 

@@ -1,6 +1,6 @@
 # ArkUI_PixelRoundPolicy
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 typedef struct ArkUI_PixelRoundPolicy ArkUI_PixelRoundPolicy
@@ -8,7 +8,7 @@ typedef struct ArkUI_PixelRoundPolicy ArkUI_PixelRoundPolicy
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义组件的像素取整策略结构体。
 

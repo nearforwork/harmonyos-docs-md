@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/h1hUtN18RfeZ94nEL6idWw/zh-cn_image_0000002826512327.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ED1AE730FDE503CE47FF4EB7279EBA33D44DC748A7DFB9A378FBA4D87F08A65)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/wOSbfptOTdSqcppb1NV6xg/zh-cn_image_0000002829747609.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AC58855AD93797ED9D97E4E0C34A52C4B49CC5EA59DA6F3D30EBC32CFF59BE4)
 
 1. 用户向应用发起识码请求。
 

@@ -2,7 +2,7 @@
 
 屏幕处于不同的屏幕状态时，原始图像需旋转不同的角度，以确保图像在合适的方向显示，效果如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/t9d-s3JDSfq9CQr6_8vaMA/zh-cn_image_0000002826632205.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9E5D922CC6E6FBCB16E3CA9A943CFE4720EB118E08F64A749FD374F6D6C1FD0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/aJmhEv-1Q8iTeT1WQM-VxQ/zh-cn_image_0000002829707605.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC796A00F6AFEE1EB77357A51CF8344ADD12E04DCB985391AD55D718A0D649D8)
 
 本开发指导将指导开发者在预览、拍照、录像等不同场景下，如何适配相机的旋转角度。
 
@@ -357,8 +357,8 @@ enablePhysicalCameraOrientation(cameraInput: camera.CameraInput) {
 
 |设备和镜头方向|处理过程示意图|XComponent布局|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|
-|**设备条件：** 手机竖屏、充电口向下。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 0 - **图像预览旋转角度 = 0°+90° = 90°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/P7e94Ew1QlaJAj8B2ky9-A/zh-cn_image_0000002826512265.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C9FE9A7F2FFA132270928506A0E07A8DD3C0EA947F9373BFCCA9E6A58B4207)|出图与最终成像有90度夹角，布局宽高与图像宽高交换。|
-|**设备条件：** 手机横屏、充电口向右。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 270°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 3 - **图像预览旋转角度 = 270°+90° = 360° = 0°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/YesL5mU7RFe8qFiSjdY3sg/zh-cn_image_0000002798152268.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5E5382C64047E26D40942263A6B28692FA347AFF60566DD92EC39DBC244275B)|出图与最终成像有0度夹角，布局与图像宽高比一致。|
+|**设备条件：** 手机竖屏、充电口向下。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 0°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 0 - **图像预览旋转角度 = 0°+90° = 90°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/l1isV9l4S9-dwIvsILhWUg/zh-cn_image_0000002829747547.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=103B17DF67F2B4218658C28A1C5AC73E05B30062256E131CCC6617896F5B5AB4)|出图与最终成像有90度夹角，布局宽高与图像宽高交换。|
+|**设备条件：** 手机横屏、充电口向右。 使用后置相机拍摄。 **可得：** - 后置相机镜头角度 = 90° - 屏幕旋转角度 = 270°，[Display.rotation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#属性) = 3 - **图像预览旋转角度 = 270°+90° = 360° = 0°**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/1Yz4oibZTki_5OlgS8AMNQ/zh-cn_image_0000002801307696.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA4FECD623117D5B82B7684C986D15A4FA9CB6D9FA0B4603B0233AE5CB518FD4)|出图与最终成像有0度夹角，布局与图像宽高比一致。|
 
 从上图可以看出，当手机从竖屏转换为横屏时，图像始终保持16:9的输出比例，但镜头与屏幕显示方向之间的夹角从90度变为0度。如果布局保持9:16不变，那么16:9的图像数据放置在9:16的空间内显示，会导致图像形变。因此，为确保图像显示正常，横屏时需要将布局的宽高比调整为16:9。
 

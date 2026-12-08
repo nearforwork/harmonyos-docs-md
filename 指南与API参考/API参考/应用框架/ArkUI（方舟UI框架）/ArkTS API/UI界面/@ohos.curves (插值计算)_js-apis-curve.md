@@ -1,6 +1,6 @@
 # @ohos.curves (插值计算)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供设置动画插值曲线功能，用于构造阶梯曲线对象、三阶贝塞尔曲线对象、弹簧曲线对象、弹性动画曲线对象、弹性跟手动画曲线对象、插值器弹簧曲线对象和自定义曲线对象。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { curves } from '@kit.ArkUI';
@@ -17,7 +17,7 @@ import { curves } from '@kit.ArkUI';
 
 ## curves.initCurve^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 initCurve(curve?: Curve): ICurve
 
@@ -41,7 +41,7 @@ initCurve(curve?: Curve): ICurve
 
 ## Curve
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 插值曲线和动效请参考[贝塞尔曲线](https://developer.huawei.com/consumer/cn/doc/design-guides/animation-attributes-0000001797117229)。
 
@@ -74,7 +74,7 @@ curves.initCurve(Curve.EaseIn); // 创建一个默认先慢后快插值曲线
 
 ## curves.stepsCurve^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stepsCurve(count: number, end: boolean): ICurve
 
@@ -106,7 +106,7 @@ curves.stepsCurve(9, true);  // 创建一个阶梯曲线
 
 ## curves.cubicBezierCurve^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cubicBezierCurve(x1: number, y1: number, x2: number, y2: number): ICurve
 
@@ -140,7 +140,7 @@ curves.cubicBezierCurve(0.1, 0.0, 0.1, 1.0); // 创建一个三阶贝塞尔曲�
 
 ## curves.springCurve^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 springCurve(velocity: number, mass: number, stiffness: number, damping: number): ICurve
 
@@ -174,7 +174,7 @@ curves.springCurve(10, 1, 228, 30); // 创建一个弹簧插值曲线
 
 ## curves.springMotion^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 springMotion(response?: number, dampingFraction?: number, overlapDuration?: number): ICurve
 
@@ -210,7 +210,7 @@ curves.springMotion(0.5, 0.6, 0); // 创建三个参数均自定义的弹性动�
 
 ## curves.responsiveSpringMotion^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 responsiveSpringMotion(response?: number, dampingFraction?: number, overlapDuration?: number): ICurve
 
@@ -243,7 +243,7 @@ curves.responsiveSpringMotion(); // 创建一个默认弹性跟手动画曲线
 
 ## curves.interpolatingSpring^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 interpolatingSpring(velocity: number, mass: number, stiffness: number, damping: number): ICurve
 
@@ -279,7 +279,7 @@ curves.interpolatingSpring(10, 1, 228, 30); // 创建一个时长由弹簧参数
 
 ## curves.customCurve^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 customCurve(interpolate: (fraction: number) => number): ICurve
 
@@ -315,13 +315,13 @@ let curve = curves.customCurve(interpolate); // 创建一个用户自定义插�
 
 ## ICurve^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 曲线对象，支持通过本模块中的[curves.initCurve](#curvesinitcurve9)、[curves.stepsCurve](#curvesstepscurve9)、[curves.cubicBezierCurve](#curvescubicbeziercurve9)、[curves.springCurve](#curvesspringcurve9)、[curves.springMotion](#curvesspringmotion9)、[curves.responsiveSpringMotion](#curvesresponsivespringmotion9)、[curves.interpolatingSpring](#curvesinterpolatingspring10)、[curves.customCurve](#curvescustomcurve10)方法创建不同类型的曲线对象，并可通过曲线对象调用其[interpolate](#interpolate9)的成员方法。其中springMotion、responsiveSpringMotion、interpolatingSpring创建的弹性动画曲线为物理曲线，时间不能归一，不能通过interpolate函数获得插值。
 
 ### interpolate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 interpolate(fraction: number): number
 
@@ -353,7 +353,7 @@ let interpolatedValue: number = curveValue.interpolate(0.5); // 计算得到时�
 
 ## curves.init^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 init(curve?: Curve): string
 
@@ -378,7 +378,7 @@ init(curve?: Curve): string
 
 ## curves.steps^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 steps(count: number, end: boolean): string
 
@@ -404,7 +404,7 @@ steps(count: number, end: boolean): string
 
 ## curves.cubicBezier^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cubicBezier(x1: number, y1: number, x2: number, y2: number): string
 
@@ -432,7 +432,7 @@ cubicBezier(x1: number, y1: number, x2: number, y2: number): string
 
 ## curves.spring^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 spring(velocity: number, mass: number, stiffness: number, damping: number): string
 
@@ -460,7 +460,7 @@ spring(velocity: number, mass: number, stiffness: number, damping: number): stri
 
 ## 整体示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -491,5 +491,5 @@ struct ImageComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/AzcUnEfcS2C9OTRSGtrLlQ/zh-cn_image_0000002797993330.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E705D12F1CD64FD1870F442595B3139D160D5605C5A360BD7DA00E3100CFC8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/aquZA1e5Q12jmOdYrV86BA/zh-cn_image_0000002801148746.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F21608C22A2B4935CD66988A81A2BC17FCF9EC79CD1291E1AEAB4CEEEFD96C9)
 

@@ -1,6 +1,6 @@
 # OH_AudioStreamManager
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 typedef struct OH_AudioStreamManager OH_AudioStreamManager;
@@ -8,7 +8,7 @@ typedef struct OH_AudioStreamManager OH_AudioStreamManager;
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明音频流管理器，用于管理音频流相关功能。
 

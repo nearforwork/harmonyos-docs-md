@@ -1,6 +1,6 @@
 # Interface (AtomicServiceBar)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AtomicServiceBar提供对元服务menuBar的属性设置能力，支持设置menuBar的可见性、背景颜色、标题内容、标题字体样式、图标颜色，以及获取menuBar的布局信息和监听布局变化。适用于需要在元服务中自定义menuBar外观和行为的场景。
 > 说明
@@ -17,7 +17,7 @@ AtomicServiceBar提供对元服务menuBar的属性设置能力，支持设置men
 
 ## setVisible^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVisible(visible: boolean): void
 
@@ -67,7 +67,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setBackgroundColor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBackgroundColor(color:Nullable<Color | number | string>): void
 
@@ -117,7 +117,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setTitleContent^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTitleContent(content: string): void
 
@@ -167,7 +167,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setTitleFontStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTitleFontStyle(font: FontStyle): void
 
@@ -217,7 +217,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setIconColor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setIconColor(color:Nullable<Color | number | string>): void
 
@@ -267,7 +267,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getBarRect^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBarRect(): Frame
 
@@ -314,7 +314,7 @@ struct Index {
 
 ## onBarRectChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onBarRectChange(callback: Callback<Frame>): void
 

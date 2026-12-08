@@ -27,7 +27,7 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
 如图1是RecyclerView整体流程图，当节点从可视区移除时，NodeAdapter会通知视图管理器将组件回收，经NodeFactory回收处理之后，组件最终被存入到组件复用池。当节点需要创建时，NodeAdapter通知视图管理器开始创建，NodeFactory会向复用池请求复用节点，获取到节点之后经过一系列更新组件、组件拼接之后返回，最后由NodeAdapter将节点添加到可视区。
 
 **图1**RecyclerView整体流程图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/I1aLFBg5TNeXt7yKCMSypw/zh-cn_image_0000002390335989.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E80A9D8CD57FFB221785271EACB335B1A7D6F6E9F24FFF18FB0602FFFB25AC "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/VDMnxtrbS9Kn6WE07ZqR8A/zh-cn_image_0000002800525150.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AF177D150DB816E4C8B6DC9FC3EEC5E858FCBD69DFBBD6A754E4BC71C8DF0AE "单击放大")
 
 ### 开发流程
 
@@ -176,12 +176,12 @@ ScrollComponents三方库底层封装NodeContainer+FrameNode，结合NodeAdapter
    2. 单元格内子组件可拆分组合 如果复用的单元格组件结构基本相同，存在部分差异，差异的部分会复用失效。ScrollComponents提供了PartReuse来保证命中组件复用。
 
       **图2**可拆分组件复用创建流程图   
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/2Zaug_xuTYyZEm8ZWUMg0w/zh-cn_image_0000002356815874.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF4E1E493AF3794188C921807BA1AE8D57EE7E165D248D63F59E2954512DE183 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/VKjLt-UzRsqh1Vb6_5-TJg/zh-cn_image_0000002800685098.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBDC7187040537A6BAB7BE3346895FCEF0D0B391BE65D443C5CBF53D0B133754 "单击放大")
 
       开发者可参考图3日志打印"generateItem reuse "表示复用，检验是否复用成功。
 
       **图3**日志效果图   
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/_EnTwMIPSi6Dr1z6Gc-jqw/zh-cn_image_0000002390415913.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5AFB5572B8B3F6380862685283149B95D3181EAE892498F4E3C735C531B6E1F "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/WZDjsracQb6kiXe6Lkzo8w/zh-cn_image_0000002829085011.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFFAC8EB7B82AC0B35E4BCA7AC5E6BC4BF5A77D2411CBBE934AFF2250BEB8CB4 "单击放大")
 
       子组件1：
 
@@ -451,12 +451,12 @@ public aboutToAppear(): void {
 @Reusable：网络请求期间主线程大段空闲，请求结束后首屏组件绘帧耗时较长
 
 **图4**@Reusable测试结果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/Q67A-mN1Qpa5Pn_8RUszTw/zh-cn_image_0000002356655986.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C2480A79A0F7C474E60FA1A7B431DF83B7599163C56309758D639AD2695BA49 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/MOZlK9vNR-q4Rcf9uaGICQ/zh-cn_image_0000002829085017.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F0C65B97C6AE81D1A2E7DD0E77C8EB1A58EE74A9DAE2D0B3CEFAB908BB4A1F "单击放大")
 
 ScrollComponents：网络请求期间主线程空闲较少，请求结束后首屏组件绘帧耗时较短
 
 **图5**ScrollComponents测试结果   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/zLm_x_6YSEW8p3Rb7nJAjg/zh-cn_image_0000002390336069.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=4864C117DA2F9AEF054C02F8419C5D2250D9CFA2A71C8929A118B302A8637F7F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Zz2x4f0aQlqUciZvz1ox_w/zh-cn_image_0000002829204967.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C85D248E0CD467B3E6C79EE51FBF73E53B83F5664EEA22976E9A9A213936672 "单击放大")
 
 |实现方式|冷启动完成时延|主线程空闲时间|首屏组件创建时间|
 |:---------------|:------|:------|:-------|

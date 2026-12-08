@@ -53,5 +53,5 @@
 * **CloudDiskService（数据面）**：负责注册/解注册/监听同步根、文件变化通知、操作记录查询、设置/查询文件同步状态等数据面逻辑。
 * **内核文件系统**：负责文件目录树访问、文件增删改查与占位符文件处理，为占位符文件提供受保护的文件系统语义。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/zv3BMtpyQKWXczbE1iCIrQ/zh-cn_image_0000002826631793.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=88A2E653EAB7F31A71822A79C6DC6A72A975BFF05F3A7AF5F250435224B1846D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Tj8aV17-Si6PFFEUebxclg/zh-cn_image_0000002829707179.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC606A5BB21E0EB7FCE437DF8925A8900589BF8DE5C74EB1A1C8B908D719E3C7)
 

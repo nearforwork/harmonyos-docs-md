@@ -1,6 +1,6 @@
 # OH_TrafficFilter_ConnectionInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_TrafficFilter_ConnectionInfo {...} OH_TrafficFilter_ConnectionInfo
@@ -8,7 +8,7 @@ typedef struct OH_TrafficFilter_ConnectionInfo {...} OH_TrafficFilter_Connection
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 连接信息结构体。描述一条网络连接的五元组信息（源IP、目的IP、源端口、目的端口、协议类型），用于查询发起该连接的进程信息。
 
@@ -24,11 +24,11 @@ typedef struct OH_TrafficFilter_ConnectionInfo {...} OH_TrafficFilter_Connection
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------|

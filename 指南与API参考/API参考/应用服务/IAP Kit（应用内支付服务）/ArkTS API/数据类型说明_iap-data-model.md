@@ -1,10 +1,10 @@
 # 数据类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## InAppPurchaseData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 购买数据模型，支持消耗型商品、非消耗型商品。
 
@@ -35,7 +35,7 @@
 
 ## payType
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 payType取值说明。
 
@@ -47,7 +47,7 @@ payType取值说明。
 
 ## PurchaseData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 包含jws格式的订单信息、订阅状态信息。
 
@@ -59,7 +59,7 @@ payType取值说明。
 
 ## PurchaseOrderPayload
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 订单信息模型，支持消耗型商品、非消耗型商品、自动续期订阅商品和非续期订阅商品。
 
@@ -97,7 +97,7 @@ payType取值说明。
 
 ## SubGroupStatusPayload
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 订阅组相关的订阅状态信息。
 
@@ -112,7 +112,7 @@ payType取值说明。
 
 ## SubscriptionStatus
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 订阅状态信息。
 
@@ -129,7 +129,7 @@ payType取值说明。
 
 ## SubRenewalInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 订阅的扣费计划信息。
 

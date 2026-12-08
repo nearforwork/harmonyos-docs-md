@@ -1,6 +1,6 @@
 # Media错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 5400101 内存分配失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -29,7 +29,7 @@ No memory.
 
 ## 5400102 当前状态不支持此操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -53,7 +53,7 @@ Operation not allowed.
 
 ### 触发场景1：调用load加载音频失败-传入无效的资源
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 调用[load](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool#load)返回错误码5400102时，根据系统日志按照以下场景进行排查。
 
@@ -79,7 +79,7 @@ Failed to load sound, the resource path is invalid, please check input parameter
 
 ### 触发场景1：更换资源播放失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **可能原因**
 
@@ -96,7 +96,7 @@ Failed to load sound, the resource path is invalid, please check input parameter
 
 ### 触发场景2：文件播放失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **可能原因**
 
@@ -125,7 +125,7 @@ Failed to load sound, the resource path is invalid, please check input parameter
 
 ## 5400103 出现IO错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -145,7 +145,7 @@ I/O error.
 
 ### 触发场景1：音频渲染器启动失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -171,7 +171,7 @@ I/O error: audio render failed.
 
 ### 触发场景2：视频解码器启动/解码失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -201,7 +201,7 @@ I/O error: video decode failed.
 
 ### 触发场景3：视频解码器初始化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -227,7 +227,7 @@ I/O error: video mimeType Decode create failed.
 
 ### 触发场景4：文件打开失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -257,7 +257,7 @@ I/O error: open file failed.
 
 ### 触发场景5：文件读写失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -287,7 +287,7 @@ I/O error: file access failed.
 
 ### 触发场景6：HTTP数据源IO错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -317,7 +317,7 @@ HTTP数据源I/O（Input/Output）错误。
 
 ### 触发场景7：解封装缓存满
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -345,7 +345,7 @@ I/O error: demuxer buffer malloc failed.
 
 ### 触发场景8：Surface操作失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -374,7 +374,7 @@ Surface操作失败。
 
 ### 触发场景9：未知错误兜底
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -402,7 +402,7 @@ I/O error: unknown error.
 
 ## 5400104 操作超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -424,7 +424,7 @@ Operation timeout.
 
 ## 5400105 播放服务死亡
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -444,7 +444,7 @@ Service died.
 
 ## 5400106 不支持的规格
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -466,7 +466,7 @@ Unsupported format.
 
 ### 触发场景：解封装失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -508,7 +508,7 @@ unsupport container format type.
 
 ## 5400107 音频焦点冲突
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -528,7 +528,7 @@ Audio interrupted.
 
 ## 5400108 参数超过取值范围
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -548,7 +548,7 @@ The parameter check failed, parameter value out of range.
 
 ## 5411001 解析或连接服务端地址错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -569,7 +569,7 @@ Can not find host.
 
 ## 5411002 网络连接超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -590,7 +590,7 @@ Connection timeout.
 
 ## 5411003 网络异常导致的数据或链路异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -610,7 +610,7 @@ Network abnormal.
 
 ## 5411004 网络被禁用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -631,7 +631,7 @@ Network unavailable.
 
 ## 5411005 无权限，访问被拒绝
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -652,7 +652,7 @@ No permission.
 
 ## 5411006 客户端请求参数错误或超出处理能力
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -673,7 +673,7 @@ Network access denied.
 
 ## 5411007 无可用资源
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -694,7 +694,7 @@ Cannot find available network resources.
 
 ## 5411008 服务端校验客户端证书失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -715,7 +715,7 @@ SSL客户端不可信，服务端校验客户端证书失败。
 
 ## 5411009 SSL连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -736,7 +736,7 @@ SSL连接失败。
 
 ## 5411010 客户端校验服务端证书失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -757,7 +757,7 @@ SSL服务端不可信，客户端校验服务端证书失败。
 
 ## 5411011 网络协议的原因导致请求不受支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -778,7 +778,7 @@ Unsupported request.
 
 ## 5411012 HTTP明文拦截导致请求不受支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -799,7 +799,7 @@ Http cleartext traffic is not permitted.
 
 ## 5410002 不支持SEEK_CONTINUOUS模式的Seek
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -819,7 +819,7 @@ Seek continuous is unsupported.
 
 ## 5410003 不支持超分
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -839,7 +839,7 @@ Super resolution not supported.
 
 ## 5410004 未使能超分
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（基础属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的基础属性集合，包含背景、背景图片样式和组件标识等属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_BACKGROUND_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BACKGROUND_COLOR = 2
@@ -46,7 +46,7 @@ NODE_BACKGROUND_COLOR = 2
 
 ## NODE_BACKGROUND_IMAGE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BACKGROUND_IMAGE = 3
@@ -76,7 +76,7 @@ NODE_BACKGROUND_IMAGE = 3
 
 ## NODE_ID
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ID = 5
@@ -102,7 +102,7 @@ NODE_ID = 5
 
 ## NODE_BACKGROUND_IMAGE_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BACKGROUND_IMAGE_SIZE = 30
@@ -130,7 +130,7 @@ NODE_BACKGROUND_IMAGE_SIZE = 30
 
 ## NODE_BACKGROUND_IMAGE_SIZE_WITH_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BACKGROUND_IMAGE_SIZE_WITH_STYLE = 31
@@ -156,7 +156,7 @@ NODE_BACKGROUND_IMAGE_SIZE_WITH_STYLE = 31
 
 ## NODE_BACKGROUND_IMAGE_POSITION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BACKGROUND_IMAGE_POSITION = 56
@@ -188,7 +188,7 @@ NODE_BACKGROUND_IMAGE_POSITION = 56
 
 ## NODE_RENDER_GROUP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RENDER_GROUP = 80
@@ -214,7 +214,7 @@ NODE_RENDER_GROUP = 80
 
 ## NODE_UNIQUE_ID
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_UNIQUE_ID = 95
@@ -236,7 +236,7 @@ NODE_UNIQUE_ID = 95
 
 ## NODE_CLICK_DISTANCE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CLICK_DISTANCE = 97
@@ -256,7 +256,7 @@ NODE_CLICK_DISTANCE = 97
 
 ## NODE_INSPECTOR_LABEL
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_INSPECTOR_LABEL = 126

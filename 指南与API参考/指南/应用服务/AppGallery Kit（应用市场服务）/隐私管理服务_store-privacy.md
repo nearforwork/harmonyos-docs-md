@@ -22,7 +22,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/d4UQa68YRGWjI2clfQ4X4Q/zh-cn_image_0000002797992604.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7434F83925693C67309EF2B3BB8863CEC69BFEDB93D79FA678B5DFE44F5C7D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/xIsZ23_ASgmYD5L-mPWfbg/zh-cn_image_0000002801148022.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B19C2C774905EB9DE3AA0AFD2D023295FA6A7554E625D4853412A827EA1019C0)
 
 ### 查询隐私链接信息
 
@@ -189,7 +189,7 @@
 
 弹框样式如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/NeTgM6gXRdei1BJVGtm1SA/zh-cn_image_0000002826632471.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8DD725DAA5554022874711F1537E9FD9649C689EE90F2CEA89D700E9134FEF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/idYWQYtIRQOqqROvXcAAxg/zh-cn_image_0000002829707877.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A16ECB66659E6283334C83D4031E498C6751AE2092B1F32A035607A4BF23285)
 
 用户点击同意隐私弹框，应用市场会发送隐私弹框签署结果公共事件。应用可通过监听该事件，感知用户隐私签署结果。
 

@@ -1,10 +1,10 @@
 # XEG_DDGIDescription
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述更新DDGI探针辐照度及渲染输出GI图像所需的信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -44,11 +44,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### enableVolumeNumber
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 uint32_t XEG_DDGIDescription::enableVolumeNumber
@@ -60,7 +60,7 @@ uint32_t XEG_DDGIDescription::enableVolumeNumber
 
 ### inputBasecolorMetallicImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_DDGIDescription::inputBasecolorMetallicImage
@@ -72,7 +72,7 @@ VkImageView XEG_DDGIDescription::inputBasecolorMetallicImage
 
 ### inputDepthImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_DDGIDescription::inputDepthImage
@@ -84,7 +84,7 @@ VkImageView XEG_DDGIDescription::inputDepthImage
 
 ### inputDirectionImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_DDGIDescription::inputDirectionImage
@@ -96,7 +96,7 @@ VkImageView XEG_DDGIDescription::inputDirectionImage
 
 ### inputNormalImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_DDGIDescription::inputNormalImage
@@ -108,7 +108,7 @@ VkImageView XEG_DDGIDescription::inputNormalImage
 
 ### inputProbeCount
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 uint32_t XEG_DDGIDescription::inputProbeCount
@@ -120,7 +120,7 @@ uint32_t XEG_DDGIDescription::inputProbeCount
 
 ### inputRayHitNormalAndMetallicImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_DDGIDescription::inputRayHitNormalAndMetallicImage
@@ -132,7 +132,7 @@ VkImageView XEG_DDGIDescription::inputRayHitNormalAndMetallicImage
 
 ### inputRayRadianceDistanceImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_DDGIDescription::inputRayRadianceDistanceImage
@@ -144,7 +144,7 @@ VkImageView XEG_DDGIDescription::inputRayRadianceDistanceImage
 
 ### inputVolumeIndexAndProbeIndex
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkBuffer XEG_DDGIDescription::inputVolumeIndexAndProbeIndex
@@ -156,7 +156,7 @@ VkBuffer XEG_DDGIDescription::inputVolumeIndexAndProbeIndex
 
 ### outputGIImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_DDGIDescription::outputGIImage
@@ -168,7 +168,7 @@ VkImageView XEG_DDGIDescription::outputGIImage
 
 ### outputProbeCount
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkBuffer XEG_DDGIDescription::outputProbeCount
@@ -180,7 +180,7 @@ VkBuffer XEG_DDGIDescription::outputProbeCount
 
 ### outputVolumeIndexAndProbeIndex
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkBuffer XEG_DDGIDescription::outputVolumeIndexAndProbeIndex
@@ -192,7 +192,7 @@ VkBuffer XEG_DDGIDescription::outputVolumeIndexAndProbeIndex
 
 ### pNext
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 const void* XEG_DDGIDescription::pNext
@@ -204,7 +204,7 @@ const void* XEG_DDGIDescription::pNext
 
 ### projectionMatrix
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_DDGIDescription::projectionMatrix[16]
@@ -216,7 +216,7 @@ float XEG_DDGIDescription::projectionMatrix[16]
 
 ### pVolumeEntryParameters
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 const struct XEG_DDGIVolumeEntryParameters* XEG_DDGIDescription::pVolumeEntryParameters
@@ -228,7 +228,7 @@ const struct XEG_DDGIVolumeEntryParameters* XEG_DDGIDescription::pVolumeEntryPar
 
 ### sType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 XEG_StructureType XEG_DDGIDescription::sType
@@ -240,7 +240,7 @@ XEG_StructureType XEG_DDGIDescription::sType
 
 ### viewMatrix
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_DDGIDescription::viewMatrix[16]

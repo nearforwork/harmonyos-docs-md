@@ -12,7 +12,7 @@ JSVM的内存占用包括Native内存占用(C/C++侧的内存占用)和底层的
 hidumper --mem $(pidof dest_app)
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/0KFfU47rQ7iAgIvj5gOQJQ/zh-cn_image_0000002826633105.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=A54D58A2861509FCC599E7268B34A39470A6BAFA63412D42CEEC5F776CFB6DEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/91_dLaqcTqG6G9kVCzUxig/zh-cn_image_0000002829708507.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=01ACB69ACBAC6B053A98EEBD4D02C10FDF7C49E750DB1CDCDF49D39DED14D97A)
 
 ## Native内存泄漏定位
 
@@ -39,10 +39,10 @@ hidumper --mem $(pidof dest_app)
 
 1. 使用Profiler的Allocation模块记录一段时间内的Native内存信息。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/8qqn0gOyRwGannrNlYIDUw/zh-cn_image_0000002826513165.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE4D4992D2CC0671A2D924B7E5CFD8D6EB346366D57273CE69449B978266714)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/_Ab91wInReOWEMg1eslJ4g/zh-cn_image_0000002829748451.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=B60064849F6A0CCE66C91702EF7C6A00B0E343670CE9D5C4F1637D884DFD77F1)
 2. 比较这段时间内"Created & Existing"的内存变化情况，如果存在占比较大且Count较大的未释放内存，则怀疑存在内存泄漏，展开进一步查看调用栈。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/3Pxpk7hHSyumotj41gm7Xw/zh-cn_image_0000002798153164.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=25DE82676DA62006D464D91A2FE664B11ABDF86FFC25DA38EE620622F79C2670)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/iom2BD35TDG-fPtoJRZrOA/zh-cn_image_0000002801308596.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=841FEF71EEB04C169E187D72C79009577762A3A441D542D95E098F80D7356E16)
 
 ## JS引擎堆内存泄漏定位
 
@@ -66,7 +66,7 @@ function createElements() {
 JSVM目前提供了OH_JSVM_OpenInspector开启inspector，参考[使用OH_JSVM_OpenInspector](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-debugger-cpuprofiler-heapsnapshot#使用-oh_jsvm_openinspector)，在此基础上可以[使用 Chrome inspect 页面进行调试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/jsvm-debugger-cpuprofiler-heapsnapshot#使用-chrome-inspect-页面进行调试)。
 
 通过使用DevTools工具，对目标场景内的堆内存进行快照（快照前先点击上方的垃圾回收按钮进行垃圾回收），利用快照对比功能，找到未释放的JS对象和其所在源码中的位置，进一步指导定位堆内存未释放的原因。
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/j8BlBImaS-SruOqOCIDGFw/zh-cn_image_0000002797993236.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=B461E02DE88B72B11AEC32D1AA94A968F28E9EEA3FC012C1D26756440ABB6F35)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/RvHUBlpJT7enCl_Z02A5hA/zh-cn_image_0000002801148654.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=581876B6D0A94D668FD08ED987683BEB188A3A74DAAD8B903B095910C18ADAE4)
 
 ### 通过 --heap-dump-on-oom 在OOM时自动导出堆转储
 

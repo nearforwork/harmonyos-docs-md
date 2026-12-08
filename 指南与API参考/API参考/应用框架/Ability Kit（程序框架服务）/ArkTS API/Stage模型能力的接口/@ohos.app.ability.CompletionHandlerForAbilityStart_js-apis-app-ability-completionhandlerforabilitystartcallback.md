@@ -1,6 +1,6 @@
 # @ohos.app.ability.CompletionHandlerForAbilityStartCallback (拉起应用结果回调的操作类)
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 CompletionHandlerForAbilityStartCallback作为[AbilityStartCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitystartcallback)的可选参数，用于返回垂域面板拉起指定类型的Ability组件的回调结果。
 > 说明
@@ -11,7 +11,7 @@ CompletionHandlerForAbilityStartCallback作为[AbilityStartCallback](https://dev
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { CompletionHandlerForAbilityStartCallback } from '@kit.AbilityKit';
@@ -19,13 +19,13 @@ import { CompletionHandlerForAbilityStartCallback } from '@kit.AbilityKit';
 
 ## CompletionHandlerForAbilityStartCallback
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 CompletionHandlerForAbilityStartCallback提供了onRequestSuccess和onRequestFailure两个回调函数属性，分别在拉起指定类型的Ability组件成功和失败时回调。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 
@@ -36,7 +36,7 @@ CompletionHandlerForAbilityStartCallback提供了onRequestSuccess和onRequestFai
 
 ## OnRequestSuccessFn
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 type OnRequestSuccessFn = (name: string) => void
 
@@ -58,7 +58,7 @@ type OnRequestSuccessFn = (name: string) => void
 
 ## OnRequestFailureFn
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 type OnRequestFailureFn = (name: string, failureCode: AbilityStartFailureCode, failureMessage: string) => void
 
@@ -132,7 +132,7 @@ struct Index {
 
 ## AbilityStartFailureCode
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 拉起指定类型的Ability组件失败的特定错误码。
 

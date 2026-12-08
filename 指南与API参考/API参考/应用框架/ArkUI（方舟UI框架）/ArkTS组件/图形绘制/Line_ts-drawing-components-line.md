@@ -1,6 +1,6 @@
 # Line
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Line组件用于在应用界面中绘制直线，支持自定义直线的起点、终点、颜色、宽度、透明度、虚线样式、端点样式等属性。适用于绘制分隔线、装饰性线条、图表中的坐标轴或连接线、自定义图形边框等场景。
 > 说明
@@ -14,17 +14,17 @@ Line组件用于在应用界面中绘制直线，支持自定义直线的起点�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Line
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 new Line(options?: LineOptions)
 
@@ -44,7 +44,7 @@ new Line(options?: LineOptions)
 
 ### Line
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Line(options?: LineOptions)
 
@@ -64,7 +64,7 @@ Line(options?: LineOptions)
 
 ## LineOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于描述Line组件绘制属性。
 > 说明
@@ -86,13 +86,13 @@ Line(options?: LineOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)以及[图形绘制通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-drawing-components-common)外，还支持以下属性：
 
 ### startPoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startPoint(value: Array<any>)
 
@@ -112,7 +112,7 @@ startPoint(value: Array<any>)
 
 ### endPoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endPoint(value: Array<any>)
 
@@ -132,11 +132,11 @@ endPoint(value: Array<any>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（组件属性绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过startPoint、endPoint、strokeOpacity、stroke、strokeWidth、strokeDashArray、strokeDashOffset属性分别绘制直线的起始点、结束点、透明度、直线颜色、线条宽度、边框间隙、绘制起点。
 
@@ -191,11 +191,11 @@ struct LineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/2DmhZmtjQJi52qhYzYgbnw/zh-cn_image_0000002797993960.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=B50B142006D36DF7BFB9B6B2ABDDB1B06DE2820D84AF38BE907A1671D32CD7E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/KJ-JOpdOSai9OxIeSSmzRg/zh-cn_image_0000002801149378.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B85C793D3F517C7A053894EFA959F508B91BE9839504D8DC98762765A6276D)
 
 ### 示例2（线条端点绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过strokeLineCap属性绘制直线的线条端点样式。
 
@@ -242,11 +242,11 @@ struct LineExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/a9bmonPGTnG_RGLqbT0Gfw/zh-cn_image_0000002826633831.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=78D21107139B6942FF24D6516A53AE89BA39F860D6DC43589921B328819B7346)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/BzojuyM8SfWZcNcUapqSGg/zh-cn_image_0000002829709231.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE5A56DAFB498DF56DD7DA25DB70BF0530EC68521C2DE62EE2D7D3421130D569)
 
 ### 示例3（线条间隙绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过strokeDashArray属性绘制直线的线条间隙。
 
@@ -305,11 +305,11 @@ struct LineExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/jPvoC9JmTuGbZ2gESpNlKA/zh-cn_image_0000002826513895.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=D36457AF6C5B8AD27A3F1A473C7B0374D93EE0880008086E69D98CCB893964BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/4Qdo1d_3Rpi19tuzygib8A/zh-cn_image_0000002829749177.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE5516585F4374EBF4A0E30A256C2397BA62E40B5FCD6B936DAD6A5DCB949E3A)
 
 ### 示例4（宽和高使用不同参数类型绘制直线）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 width、height属性分别使用不同的长度类型绘制直线。
 
@@ -349,11 +349,11 @@ struct LineTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/bQ4v-6vmTWGRm18m6lfQTQ/zh-cn_image_0000002798153896.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C3D6D377C85524D021FA5BE84E3E6B7CF7E5C9231D2CA5769FC60ECD9B54315)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/TZOB0RrvStmYj6V3kMGFpg/zh-cn_image_0000002801309324.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BC203E4CD7B64D96352FA48522392FF03C483443EEEE803A6DF982AA1C64E42)
 
 ### 示例5（使用attributeModifier动态设置Line组件的属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何使用attributeModifier动态设置Line组件的startPoint、endPoint、stroke、strokeDashArray、strokeDashOffset、strokeLineCap、strokeOpacity、strokeWidth和antiAlias属性。
 
@@ -389,5 +389,5 @@ struct LineModifierDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/YhfkhVycSaqIvvHyIpZIoA/zh-cn_image_0000002797993962.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=9743C779650A89FB904F4E4E55CE0CF972A745EF927039B4A6F9B79C0D23031F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/i0YV6qO3SYCEazi0ucCABw/zh-cn_image_0000002801149380.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3DDA67481A84DB910677DCC8D637F547289C1DAC57DEB09E9EAD92890A67003)
 

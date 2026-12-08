@@ -1,6 +1,6 @@
 # @ohos.app.ability.ChildProcessArgs (子进程参数)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 传递到子进程的参数。[childProcessManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-childprocessmanager)启动子进程时，可以通过ChildProcessArgs传递参数到子进程中。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ChildProcessArgs } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { ChildProcessArgs } from '@kit.AbilityKit';
 
 ## ChildProcessArgs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 

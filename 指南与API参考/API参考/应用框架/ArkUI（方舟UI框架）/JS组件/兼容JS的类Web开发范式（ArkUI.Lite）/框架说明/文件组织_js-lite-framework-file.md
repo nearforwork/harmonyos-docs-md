@@ -1,16 +1,16 @@
 # 文件组织
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ## 目录结构
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 JS FA应用的JS模块(entry/src/main/js/module)的典型开发目录结构如下：
 
 **图1** 目录结构
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/AWa0HIteTZ2TlZBXvDF06Q/zh-cn_image_0000002798154258.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=021FFD9224413ED975BCD6787AEB834D0D06E3C3285B3C6C9CA00E55D793CAF0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/iSh95rOUSO2Fo6C3P6_bcw/zh-cn_image_0000002801309682.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=161786B9986B0FB378542009BA4E130EC2363CED7EE452F2AFE3B10BA3B2C33F)
 
 目录结构中文件分类如下：
 
@@ -35,7 +35,7 @@ JS FA应用的JS模块(entry/src/main/js/module)的典型开发目录结构如�
 
 ## 文件访问规则
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 应用资源可通过绝对路径或相对路径的方式进行访问。本开发框架中绝对路径以"/"开头，相对路径以"./"或"../"，具体访问规则如下：
 
@@ -57,7 +57,7 @@ JS FA应用的JS模块(entry/src/main/js/module)的典型开发目录结构如�
 
 ## 媒体文件格式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **表1** 支持的图片格式
 
@@ -69,7 +69,7 @@ JS FA应用的JS模块(entry/src/main/js/module)的典型开发目录结构如�
 
 ## 存储目录定义
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 从API version 5开始，[image](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-components-basic-image)组件支持应用私有目录内的图片资源访问。
 

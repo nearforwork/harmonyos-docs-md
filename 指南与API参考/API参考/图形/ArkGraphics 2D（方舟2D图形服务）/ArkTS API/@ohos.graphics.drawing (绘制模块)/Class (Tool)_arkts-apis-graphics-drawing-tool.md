@@ -1,6 +1,6 @@
 # Class (Tool)
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块定义的工具类，仅提供静态的方法，主要完成其他模块和[common2D](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-graphics-common2d)中定义的数据结构的转换功能。
 > 说明
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -23,7 +23,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## makeColorFromResourceColor^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static makeColorFromResourceColor(resourceColor: ResourceColor): common2D.Color
 

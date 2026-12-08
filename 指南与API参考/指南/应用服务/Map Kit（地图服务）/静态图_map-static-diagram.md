@@ -6,7 +6,7 @@
 
 **图1** 静态图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/S0bLhDglRVaHrcdjiL_6cg/zh-cn_image_0000002797992876.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0242AD47668805CB630F2388321FD54DDF2EF3A798A4CC3ABB068AAC7E33D7C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/hBxzTrnsRYmNOFRG_jx5Sg/zh-cn_image_0000002801148294.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9C29F99C9B58E4B95B6C7C91819F02D544EA92C8DB3BB89884724E479096031 "单击放大")
 
 ## 接口说明
 
@@ -130,5 +130,5 @@
 
    **图2** 调用getMapImage方法获取静态图
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/rHADW-maTcyl_MCsRD5ceQ/zh-cn_image_0000002826632743.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=28810E8C4405F9C90CD5F1F037E6AF3F988878C430DF0C3ED8960FB6A7D5FDE3 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/ALM6Yji6Q8uLAWE0K8SycA/zh-cn_image_0000002829708149.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD0EA8AFB969BD0303732B2F2ABD2ED604BED48C022E1B181C06E3E9C919E5B1 "单击放大")
 

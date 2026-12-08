@@ -26,10 +26,10 @@
 
 |名称|描述|
 |:------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|int32_t [left](#left)|横坐标左边界（![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/h-EOEBATReGikv0BfzxlUg/zh-cn_image_0000002797994552.png?HW-CC-KV=V1&HW-CC-Date=20261130T072824Z&HW-CC-Expire=31536000000&HW-CC-Sign=9655E90C8EDEAA84A185492B4DC165E73C21FD7714E31CF090FE5838C76B1018)）。|
-|int32_t [top](#top)|纵坐标上边界（![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/kdq24o71SemZb_9PsntZpw/zh-cn_image_0000002826634421.png?HW-CC-KV=V1&HW-CC-Date=20261130T072824Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC68CED2172AC13F119ADA79BA2DCADBCC58A82638260E8503015DAA2FA6449)）。|
-|int32_t [right](#right)|横坐标右边界（![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/l2HtYOupTS2TIq-yAjee0A/zh-cn_image_0000002797994552.png?HW-CC-KV=V1&HW-CC-Date=20261130T072824Z&HW-CC-Expire=31536000000&HW-CC-Sign=988947AB8AEC4B4A0CEA56E9076AE3E639F928DE0C32DCC2F1ACED4D88D8823C)）。|
-|int32_t [bottom](#bottom)|纵坐标下边界（![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/t-83kqLpRfCyLg3E9rG5-A/zh-cn_image_0000002826634421.png?HW-CC-KV=V1&HW-CC-Date=20261130T072824Z&HW-CC-Expire=31536000000&HW-CC-Sign=38BEC5E13347C87EEECD950C51FF603C492DB318DEBD33B50B03FD707F394A18)）。|
+|int32_t [left](#left)|横坐标左边界（![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/e1Xq4dCeTGKn0hLx333GDg/zh-cn_image_0000002801149962.png?HW-CC-KV=V1&HW-CC-Date=20261208T060855Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF687AE6E64C1FE281ED5654F41ED4BBFFB2949158AFD6CE74FEAA18C0F7605C)）。|
+|int32_t [top](#top)|纵坐标上边界（![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/4UqhLWN5SeOM8qS9upDNaw/zh-cn_image_0000002829709817.png?HW-CC-KV=V1&HW-CC-Date=20261208T060855Z&HW-CC-Expire=31536000000&HW-CC-Sign=C156B24878F332B9C631AFE8FA0DC9B698BCAAD9B24422F526B2650BF5A63623)）。|
+|int32_t [right](#right)|横坐标右边界（![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/ulJ9qmnzQz-XWNFlGubM5Q/zh-cn_image_0000002801149962.png?HW-CC-KV=V1&HW-CC-Date=20261208T060855Z&HW-CC-Expire=31536000000&HW-CC-Sign=269C05CA7F5190E333C110AF4D3578560E329944475BA2DA5D49179F0292A11B)）。|
+|int32_t [bottom](#bottom)|纵坐标下边界（![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/3R0XWVjHRpqojm8oJewvTw/zh-cn_image_0000002829709817.png?HW-CC-KV=V1&HW-CC-Date=20261208T060855Z&HW-CC-Expire=31536000000&HW-CC-Sign=D503BACB0D6A41CA121D59A098ADAEEF9D144C6ECB5001E1BDD5B954AA079EBF)）。|
 
 ## 结构体成员变量说明
 

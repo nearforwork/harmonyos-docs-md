@@ -2,7 +2,7 @@
 
 在动态卡片中使用[postCardAction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-postcardaction#postcardaction-1)接口的router能力，能够快速拉起动态卡片提供方应用的指定UIAbility(页面)，因此UIAbility较多的应用往往会通过卡片提供不同的跳转按钮，实现一键直达的效果。例如相机卡片，卡片上提供拍照、录像等按钮，点击不同按钮将拉起相机应用的不同UIAbility，从而提升用户的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/7OVg-TL3TQiDqUUTt8Vr5g/zh-cn_image_0000002826631815.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=04754F962EFF52C0B346302A01F26B4C4648FC5E67AC24592D4E1554C34AF563)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/fu3n8XqXSvqBEXqCwcN0Fg/zh-cn_image_0000002829707201.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=53612013B1534950128BC01491618D9F56301DA598D283B6086CB4FB78F40F65)
 > 说明
 >
 > 本文主要介绍动态卡片的事件开发。对于静态卡片，请参见[FormLink](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-formlink)。
@@ -289,5 +289,5 @@
 
 ## 运行效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/YQIOfC9tSGSMlKd9hgG1EA/zh-cn_image_0000002826511875.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=679A232B2146DEF542EEE30F82B87F2F364A7B5DDB7DD8EA01297D7C9E26433D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/ATtCfv6IROW5_FxL6ZjZHg/zh-cn_image_0000002829747141.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABEA49B7852301CD818C1633E95EC3654BC2A64C1DA8EE345D8BDD09368442DA)
 

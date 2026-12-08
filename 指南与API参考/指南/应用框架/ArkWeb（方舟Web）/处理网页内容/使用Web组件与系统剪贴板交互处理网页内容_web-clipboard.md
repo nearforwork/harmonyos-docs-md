@@ -187,7 +187,7 @@ module.json5权限配置：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/Sbk5NoatTbyXKPExHjb7NA/zh-cn_image_0000002797991872.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=422EBD46E1DB15397EBDDBF9EA99A5B256C94D46940A4FDF002CE9614633986C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/u8SxSW2iTn2flpy5Y2nCtg/zh-cn_image_0000002801147272.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=61181EA394DFDD06DC4D19FFD9A1E4AEECC7F444A40CA846E106E65E41222AC4)
 
 ## 通过W3C剪贴板事件接口与系统剪贴板交互
 
@@ -270,7 +270,7 @@ struct WebComponent {
 </html>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/hZMtGWDYQQi-uMmTwaTQow/zh-cn_image_0000002826631743.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6521869810A9489CE3A9BB90E904265CEF44B43758AAFCAB6C7FF1C077ACA977)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/JNCcLuA-T2aM_Pf7TWcH8Q/zh-cn_image_0000002829707131.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=529550636F3107ECC14E1CCE7008749AD5B08BB0D54E9EC70226FE2D358631DA)
 
 ## 设置剪贴板复制范围选项
 

@@ -40,7 +40,7 @@ ArkGraphics Editor插件支持的主要功能如下：
 
 3. 点击Plugins窗口的顶部设置按钮，选择Install Plugin from Disk...。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/Wxfv8q5-QUGV_VrTenT8hQ/zh-cn_image_0000002826512435.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F8566A91A4F80E16AEEBEEE52D47A145EE8B4D71C799BCE43C2003A0184421)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/eGYzX7PhSm28TsA9hjiZYA/zh-cn_image_0000002829747723.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=93235DAF4AAE9A18CB3103FDE6FEC203FCCB0840415F9B66A52D00C9C8FF1861)
 4. 选择下载的插件，进行安装。
 
 5. 安装成功后，关闭DevEco Studio，再重新打开，选择3D工程里的*.scene文件，可在DevEco Studio里打开显示3D场景内容。
@@ -57,22 +57,22 @@ ArkGraphics Editor插件支持的主要功能如下：
    >
    > * 编辑器生成的3D资源文件，目前只支持在HarmonyOS 6.0.0及以上版本的设备上加载呈现。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/etuL7j9WQUWqwgWbfOO3DA/zh-cn_image_0000002798152438.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8FED9033E7C1E462E4D4DF22E64BB42F357629875F1E65BEC70B6671D0873AC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/5BwBkEjaQSSzajMItUrwww/zh-cn_image_0000002801307870.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=89B5131E6E70AE50E052D5E6A086ABFCB964F381FD6E6AAD7B4FAB6CC38468E3)
 
 ## 创建使用3D编辑器资源的工程
 
 1. 创建一个新工程或在已有工程下，右键工程名，选择New，选择Ark Graphics Editor Project。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/AQs076sHTHu6Gx6m_j-RCg/zh-cn_image_0000002797992510.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBD2B73CD1ACF7DB8860EAC662BE511CF59566D3D695E46198DC704418A6C210)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/LREcYKnORmagRwdNeINlxQ/zh-cn_image_0000002801147926.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D9512F1D8A2C75E560BA665095E74AEF903C4242C1D67067A2867AED0B5088B)
 2. 输入3D资源工程名。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/42QkCAYBS4K0IDoA0E3IAw/zh-cn_image_0000002826632377.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F5BBF36572C32AACB16723D86166C440B8F9E7F46C0B645C8F8BEF3D3218E5B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/9L1qUnDpTeuIhhmLrFuC9A/zh-cn_image_0000002829707783.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=D439B6AA92F0A03E2BD9B57D09CF7C7327551D59E231C85CF4660B50FEA757D3)
 3. 双击default.scene，可显示创建的3D场景资源。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ubfIlPpXSA-gM576O-5dzw/zh-cn_image_0000002826512437.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E39D9FBA025B8BE2444A9D4CECE67B2E30CA450BCA9EED39908657E2866E436)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/fa4pR-s5TuuFc69RJXm0pQ/zh-cn_image_0000002829747725.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1EE2EA614E0DC9CEEC90E64E7F852EDAD3D0793ED7A2AE7AB5F01D8A888B2BC)
 4. 点击右下角Editor，可打开编辑器编辑3D资源，编辑保存后，可显示编辑后的资源。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/N5OGVoBmRNiqSbPXBZVknQ/zh-cn_image_0000002798152440.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=01BDC02D95E27660AA690F8DCC627234008D82CFDD1C539B6961D54B027A1638)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/S41CGqDyR2mbNzfP2Muriw/zh-cn_image_0000002801307872.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=5708A61E5DA5224F9E7497B7FCC4A2DC8FADE949E07352839433F9859AA7A94E)
 5. 修改复制资源脚本文件。
 
    脚本文件路径：xxx/MyApplication/entry/hvigorfile.ts

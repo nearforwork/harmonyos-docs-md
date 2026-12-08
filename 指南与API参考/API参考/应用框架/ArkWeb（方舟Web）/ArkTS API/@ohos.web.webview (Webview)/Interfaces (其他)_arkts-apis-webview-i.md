@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本页面汇总了ArkWeb Webview模块（@kit.ArkWeb）中的辅助接口与数据结构类型。这些类型主要作为Web组件各能力的方法入参、回调出参或状态枚举使用，配合[WebviewController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller)、[WebCookieManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webcookiemanager)、[WebStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webstorage)等核心类共同完成Web网页的加载、渲染、交互、媒体接管及性能优化等控制能力。
 
@@ -18,7 +18,7 @@
 
 ## WebStorageOrigin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供Web SQL数据库的使用信息。
 
@@ -32,7 +32,7 @@
 
 ## WebHeader
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Web组件返回的请求/响应头对象。
 
@@ -45,7 +45,7 @@ Web组件返回的请求/响应头对象。
 
 ## WebCustomScheme
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义协议配置。
 
@@ -65,7 +65,7 @@ Web组件返回的请求/响应头对象。
 
 ## RequestInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Web组件发送的资源请求信息。
 
@@ -79,7 +79,7 @@ Web组件发送的资源请求信息。
 
 ## CacheOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制字节码缓存更新。
 
@@ -91,7 +91,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## SnapshotInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 获取全量绘制结果入参。
 
@@ -104,7 +104,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## SnapshotResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 全量绘制回调结果。
 
@@ -119,7 +119,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## OfflineResourceMap^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本地离线资源配置对象，用于配置将被[injectOfflineResources](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#injectofflineresources12)接口注入到内存缓存的本地离线资源的相关信息，内核会根据此信息生成资源缓存，并据此控制缓存的有效期。
 
@@ -134,7 +134,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## PdfConfiguration^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [createPdf](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#createpdf14)函数输入参数。
 > 说明
@@ -156,7 +156,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## ScrollOffset^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网页当前的滚动偏移量。
 
@@ -169,7 +169,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## HitTestValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供点击区域的元素信息。示例代码参考[getLastHitTest](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#getlasthittest18)。
 
@@ -230,7 +230,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## HistoryItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面历史记录项。
 
@@ -245,7 +245,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## MediaInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [CreateNativeMediaPlayerCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-t#createnativemediaplayercallback12)回调函数的一个参数。包含了网页中媒体的信息。应用可以根据这些信息来创建接管网页媒体播放的播放器。
 
@@ -267,7 +267,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## RectEvent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 矩形定义。
 
@@ -282,7 +282,7 @@ Web组件预编译JavaScript生成字节码缓存的配置对象，用于控制�
 
 ## WebHttpCookie^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 cookie的相关字段。
 

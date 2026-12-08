@@ -73,7 +73,7 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
 
 若构建日志中出现BinXO编译告警，请参见[适配常见问题](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-stability-address-sanitizer-faq)中的BinXO相关说明。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/uWBQGMOuTie6XG3mYxDFIQ/zh-cn_image_0000002613938015.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA39260235E7437BBF752036DDE55861B8CAD1C57F6FED6A1E7E1DB84AF3B2DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/uM-n0np1QWuTX023UzSCUw/zh-cn_image_0000002800526448.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=021922D3ED6C11605CAE904D516C551323A6FE566AF1537474EEB7F53692C4D7 "单击放大")
 
 **流水线场景**
 
@@ -83,7 +83,7 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
    "hwasanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/-gAajUeeT7WeGmUwzidhvw/zh-cn_image_0000002404125093.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=40EF6B3B86DCCF54DA8A12774DFF5C61F97302B40D4A8D7ECD3317ABDFC57999)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/eB3VBwlLTci-_3N4upV1gg/zh-cn_image_0000002800526446.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=24E31CCCF748488A8810F0FCA361B9936D75D95FC7C370ECFEAD72DC18FF63EF)
 2. 在hvigorw命令后加上**-p** **ohos-enable-hwasan=true** 的选项，执行hvigorw命令，更多options参考[hvigorw文档](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-commandline)。
 
    ```screen
@@ -100,7 +100,7 @@ HWASAN_OPTIONS支持在"app.json5"中配置。
    "hwasanEnabled": true
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/LuUwqn1lS3qNC-4pQqIkgw/zh-cn_image_0000002370405544.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B3B0B8414140743A8FEC000FE2218E2F62CC342FAF356A3B675E48D00F264F8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/nJMD0SmjS8289vGTtjrwoA/zh-cn_image_0000002800686392.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=508DC1CDF3B7861E9772A5810E4C955B113B80C7CBED365AE87BEF96BD184393)
 2. 在需要使能HWASan的模块中，通过添加构建参数开启HWASan检测插桩，在对应模块的模块级build-profile.json5中添加命令参数。
 
    ```screen
@@ -160,7 +160,7 @@ llvm-readelf -s libthird_party.so | grep '__hwasan_init'
 ## 运行HWASan
 
 1. 运行或调试当前应用。
-2. 当程序出现内存错误时，弹出HWASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/JezZV74VQwenK8SbFq3XIg/zh-cn_image_0000002370565428.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=239C0E284FCE4F8971847083EF5C8EA1CE42984EF8682DA6FC3B39B907BE1EE2)
+2. 当程序出现内存错误时，弹出HWASan log信息，点击信息中的链接即可跳转至引起内存错误的代码处。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/VbpEUrF6QAq06UNt3FApmA/zh-cn_image_0000002800686394.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A974DA5E156342210D207AFA2D699830135DE081727571DA070B73B18EB56E)
 
 ## HWASan异常检测类型
 
@@ -224,7 +224,7 @@ Cause: stack tag-mismatch
 
 如果有工程代码，直接开启HWASan检测，debug模式运行后复现该错误，可以触发HWASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/UO1FazfnSyCnGWWG9nnYzg/zh-cn_image_0000002505468708.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACC8913DBFDE5026542B7BD5C3B982E8157655B9AD2930F5FF48DCD38BB0A835)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/eBexrkSeQECC8iCYOgP3uw/zh-cn_image_0000002829206263.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BA50810527076B15829285DC5E173725ECE78C5EA84BF1EE28FD0B0119E54A1)
 
 **优化建议**
 
@@ -278,7 +278,7 @@ Cause: heap-buffer-overflow
 
 如果有工程代码，直接开启HWASan检测，debug模式运行后复现该错误，可以触发HWASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/f7OLaKaITvOFxkDVNSs-pw/zh-cn_image_0000002537308659.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=78D0C4278B971026F538CB56EE923FF65C32A91E45CBD474A98B2DEC35E13718)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/GN3_IFMcTyOOhxjEl18gaQ/zh-cn_image_0000002829206261.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EC8202D0539E7CF5F3BF20C455CE5661A4E63CE605B655D0998DB0F90C6991A)
 
 **修改方法**
 
@@ -337,7 +337,7 @@ Cause: use-after-free
 
 如果有工程代码，直接开启HWASan检测，debug模式运行后复现该错误，可以触发HWASan，直接点击堆栈中的超链接定位到代码行，能看到错误代码的位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/smUHpa-GTMecTwXVP8R91g/zh-cn_image_0000002505469052.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC22F53EFC2168C6C3D40D2D86D1435F9AB075259FD3D0E6B4FF5E1D5CA48EE3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/wPCP_P2aTIasFCeIuz-YwA/zh-cn_image_0000002829086313.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F21B477CC16B45BB0805A0E26259FC7506D848357A82BFA777B412655FC8D0D)
 
 **修改方法**
 

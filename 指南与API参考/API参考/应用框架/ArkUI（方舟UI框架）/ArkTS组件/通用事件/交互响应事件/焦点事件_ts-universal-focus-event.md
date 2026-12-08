@@ -1,6 +1,6 @@
 # 焦点事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 焦点事件指页面焦点在可获焦组件间移动时触发的事件，组件可使用焦点事件来处理相关逻辑。
 > 说明
@@ -17,7 +17,7 @@
 
 ## onFocus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFocus(event: () => void): T
 
@@ -41,7 +41,7 @@ onFocus(event: () => void): T
 
 ## onBlur
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBlur(event:() => void): T
 
@@ -65,7 +65,7 @@ onBlur(event:() => void): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了组件获焦和失焦的情况，按钮获焦和失焦时会改变按钮的颜色。
 
@@ -122,5 +122,5 @@ struct FocusEventExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/CFgNdlbBQNm4puhK85s_ug/zh-cn_image_0000002826633257.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5FBD569BFAB3351AE3FD3DF4A0A96E3F2543F402190D382C8A67FEFCCDFFF30)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/SD0dwsZFSUea-xiBJd1ftw/zh-cn_image_0000002829708657.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A087313BCE38706440063D444114A49F6B9F844447A23A61E159E0A504BBDAE)
 

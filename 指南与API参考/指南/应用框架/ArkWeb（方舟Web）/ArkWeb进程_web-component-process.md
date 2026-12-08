@@ -7,7 +7,7 @@ ArkWeb是多进程模型，分为应用进程、Web渲染进程、Web GPU进程�
 
 **图1** ArkWeb进程模型图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/I0m2Q_8QRTy_ci6CU5v3qQ/zh-cn_image_0000002797991834.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=18B1B95BCAAA4FA11EC74350E216E1D6D057F6521B62ADF87BE849B92A1A296A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/lpCrRLu1RcmUeQyuMjNTDQ/zh-cn_image_0000002801147234.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=8801FA76E96679A4F64D21BBF8E89A1AE3FD61FB80EAF475ACD21BE29F8D7EB0)
 
 * 应用进程中Web相关线程（应用唯一）
 

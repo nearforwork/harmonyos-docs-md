@@ -1,6 +1,6 @@
 # @ohos.app.ability.appMemoryOptimizer (应用内存优化器)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 appMemoryOptimizer提供应用内存优化的能力，包括释放指定文件的文件页缓存、释放指定模块的文件页缓存等。例如，应用进入后台或设备内存紧张时，调用evictFilePages释放已加载文件的文件页缓存，可降低应用自身的内存占用。
 
@@ -8,7 +8,7 @@ appMemoryOptimizer提供应用内存优化的能力，包括释放指定文件�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { appMemoryOptimizer } from '@kit.AbilityKit';
@@ -16,7 +16,7 @@ import { appMemoryOptimizer } from '@kit.AbilityKit';
 
 ## appMemoryOptimizer.evictFilePages
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 evictFilePages(fileNames: Array<string>): Promise<void>
 
@@ -69,7 +69,7 @@ try {
 
 ## appMemoryOptimizer.evictModuleFilePages
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 evictModuleFilePages(moduleNames: Array<string>): Promise<void>
 

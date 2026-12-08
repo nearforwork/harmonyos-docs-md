@@ -1,6 +1,6 @@
 # @ohos.window.floatingBall (闪控球窗口)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 该模块提供闪控球的基础功能，包括判断设备是否支持闪控球功能，以及创建闪控球控制器来启动、更新或停止闪控球。
 
@@ -21,7 +21,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { floatingBall } from '@kit.ArkUI';
@@ -29,7 +29,7 @@ import { floatingBall } from '@kit.ArkUI';
 
 ## floatingBall.isFloatingBallEnabled
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isFloatingBallEnabled(): boolean
 
@@ -115,7 +115,7 @@ try {
 
 ## FloatingBallConfiguration
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 创建闪控球控制器时需要提供的参数配置。
 
@@ -127,7 +127,7 @@ try {
 
 ## FloatingBallController
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 闪控球控制器实例，用于启动、更新、停止闪控球以及注册回调等操作。
 
@@ -723,7 +723,7 @@ try {
 
 ## FloatingBallParams
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 启动和更新闪控球的配置参数。
 
@@ -742,7 +742,7 @@ try {
 
 ## FloatingBallState
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 闪控球生命周期状态的枚举。
 
@@ -755,7 +755,7 @@ try {
 
 ## FloatingBallTemplate
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 闪控球模板类型的枚举。
 
@@ -770,7 +770,7 @@ try {
 
 ## FloatingBallWindowInfo
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 闪控球窗口信息。
 
@@ -782,7 +782,7 @@ try {
 
 ## FloatingBallTextUpdateAnimationType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 闪控球文本更新动画类型的枚举。
 

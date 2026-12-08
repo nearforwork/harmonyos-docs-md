@@ -1,6 +1,6 @@
 # Interface (WhiteBalance)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 WhiteBalance继承自[WhiteBalanceQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalancequery)。
 
@@ -12,7 +12,7 @@ WhiteBalance继承自[WhiteBalanceQuery](https://developer.huawei.com/consumer/c
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## setWhiteBalanceMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 setWhiteBalanceMode(mode: WhiteBalanceMode): void
 
@@ -64,7 +64,7 @@ function setWhiteBalanceMode(session: camera.PhotoSession | camera.VideoSession)
 
 ## getWhiteBalanceMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 getWhiteBalanceMode(): WhiteBalanceMode
 
@@ -107,7 +107,7 @@ function getWhiteBalanceMode(session: camera.PhotoSession | camera.VideoSession)
 
 ## setWhiteBalance^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 setWhiteBalance(whiteBalance: number): void
 
@@ -156,7 +156,7 @@ function setWhiteBalance(session: camera.PhotoSession | camera.VideoSession, whi
 
 ## getWhiteBalance^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 getWhiteBalance(): number
 
@@ -199,7 +199,7 @@ function getWhiteBalance(session: camera.PhotoSession | camera.VideoSession): nu
 
 ## setColorTint
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setColorTint(colorTint: number): void
 
@@ -251,7 +251,7 @@ function setColorTint(session: camera.PhotoSession | camera.VideoSession, colorT
 
 ## getColorTint
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getColorTint(): number
 

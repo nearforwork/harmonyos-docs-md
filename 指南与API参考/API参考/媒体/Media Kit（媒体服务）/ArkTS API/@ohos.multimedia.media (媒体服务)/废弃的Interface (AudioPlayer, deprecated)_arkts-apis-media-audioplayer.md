@@ -1,6 +1,6 @@
 # 废弃的Interface (AudioPlayer, deprecated)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -18,13 +18,13 @@ import { media } from '@kit.MediaKit';
 
 ## 属性^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Media.AudioPlayer
 
 |名称|类型|只读|可选|说明|
 |:---------------------|:-------------------------------------------------------------------------------------------------------------------------|:-|:-|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|src|string|否|否|音频媒体URI，支持当前主流的音频格式(m4a、aac、mp3、ogg、wav、amr)。 **支持路径示例**： 1. fd类型播放：fd://xx ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/WIpXGAQXS8qQH1OwGqlqkg/zh-cn_image_0000002798154514.png?HW-CC-KV=V1&HW-CC-Date=20261130T072752Z&HW-CC-Expire=31536000000&HW-CC-Sign=20F27D71A89A904AE206E19D6DA7A4997706992898DB15482AB3CF740966FFCD) 2. http网络播放：http://xx 3. https网络播放：https://xx 4. hls网络播放路径：http://xx或者https://xx **需要权限：** ohos.permission.READ_MEDIA 或 ohos.permission.INTERNET。|
+|src|string|否|否|音频媒体URI，支持当前主流的音频格式(m4a、aac、mp3、ogg、wav、amr)。 **支持路径示例**： 1. fd类型播放：fd://xx ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/smKAs698TKS8DgAUGy5Wqw/zh-cn_image_0000002829710183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060817Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D4FB0F64D5EBAD9D46F3162F77C1BDB604DCBF9A8D255074585F27EB638E7E0) 2. http网络播放：http://xx 3. https网络播放：https://xx 4. hls网络播放路径：http://xx或者https://xx **需要权限：** ohos.permission.READ_MEDIA 或 ohos.permission.INTERNET。|
 |fdSrc^9+^|[AVFileDescriptor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-i#avfiledescriptor9)|否|否|音频媒体文件描述，使用场景：应用中的音频资源被连续存储在同一个文件中。 **使用示例**： 假设一个连续存储的音乐文件: 音乐1(地址偏移:0，字节长度:100) 音乐2(地址偏移:101，字节长度:50) 音乐3(地址偏移:151，字节长度:150) 1. 播放音乐1：AVFileDescriptor { fd = 资源句柄; offset = 0; length = 100; } 2. 播放音乐2：AVFileDescriptor { fd = 资源句柄; offset = 101; length = 50; } 3. 播放音乐3：AVFileDescriptor { fd = 资源句柄; offset = 151; length = 150; } 假设是一个独立的音乐文件: 请使用src=fd://xx|
 |loop|boolean|否|否|音频循环播放属性，设置为'true'表示循环播放。|
 |audioInterruptMode^9+^|[audio.InterruptMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-e#interruptmode9)|否|是|音频焦点模型。|
@@ -34,7 +34,7 @@ import { media } from '@kit.MediaKit';
 
 ## play^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 play(): void
 
@@ -56,7 +56,7 @@ audioPlayer.play();
 
 ## pause^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): void
 
@@ -78,7 +78,7 @@ audioPlayer.pause();
 
 ## stop^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): void
 
@@ -100,7 +100,7 @@ audioPlayer.stop();
 
 ## reset^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): void
 
@@ -122,7 +122,7 @@ audioPlayer.reset();
 
 ## seek^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 seek(timeMs: number): void
 
@@ -154,7 +154,7 @@ audioPlayer.seek(30000);    // seek到30000ms的位置。
 
 ## setVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolume(vol: number): void
 
@@ -182,7 +182,7 @@ audioPlayer.setVolume(1);    // 设置音量到100%。
 
 ## release^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): void
 
@@ -202,7 +202,7 @@ audioPlayer = undefined;
 
 ## getTrackDescription^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTrackDescription(callback: AsyncCallback<Array<MediaDescription>>): void
 
@@ -235,7 +235,7 @@ audioPlayer.getTrackDescription((error: BusinessError, arrList: Array<media.Medi
 
 ## getTrackDescription^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTrackDescription(): Promise<Array<MediaDescription>>
 
@@ -266,7 +266,7 @@ audioPlayer.getTrackDescription().then((arrList: Array<media.MediaDescription>) 
 
 ## on('bufferingUpdate')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'bufferingUpdate', callback: (infoType: BufferingInfoType, value: number) => void): void
 
@@ -295,7 +295,7 @@ audioPlayer.on('bufferingUpdate', (infoType: media.BufferingInfoType, value: num
 
 ## on('play' | 'pause' | 'stop' | 'reset' | 'dataLoad' | 'finish' | 'volumeChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'play' | 'pause' | 'stop' | 'reset' | 'dataLoad' | 'finish' | 'volumeChange', callback: () => void): void
 
@@ -374,7 +374,7 @@ fileIo.open(path).then((file) => {
 
 ## on('timeUpdate')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'timeUpdate', callback: Callback<number>): void
 
@@ -407,7 +407,7 @@ audioPlayer.play();    // 开始播放后，自动触发时间戳更新事件。
 
 ## on('audioInterrupt')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioInterrupt', callback: (info: audio.InterruptEvent) => void): void
 
@@ -437,7 +437,7 @@ audioPlayer.on('audioInterrupt', (info: audio.InterruptEvent) => {
 
 ## on('error')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 

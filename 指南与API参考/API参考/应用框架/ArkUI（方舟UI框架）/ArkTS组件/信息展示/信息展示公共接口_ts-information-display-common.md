@@ -1,6 +1,6 @@
 # 信息展示公共接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于修饰组件，为Gauge和DataPanel组件提供投影等视觉信息展示能力的公共接口，支持统一配置投影模糊半径、偏移量等参数，简化多组件投影样式的统一管理，适用于需要为仪表盘、数据面板等组件添加一致投影效果的场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## MultiShadowOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 投影样式。
 

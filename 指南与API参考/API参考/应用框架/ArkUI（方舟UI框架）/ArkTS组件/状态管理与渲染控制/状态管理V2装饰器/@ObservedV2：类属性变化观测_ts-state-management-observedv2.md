@@ -1,6 +1,6 @@
 # @ObservedV2：类属性变化观测
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @ObservedV2是类装饰器，用于[状态管理V2](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-management-overview#状态管理v2)中。@ObservedV2与[@Trace](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-management-trace)配套使用，装饰类以及类中的属性，使得被装饰的类和属性具有深度观测的能力。相较于[状态管理V1](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-state-management-overview#状态管理v1)的[@Observed](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-state-management-observed)，@ObservedV2提供了更细粒度的属性级深度观测能力，适用于需要精确追踪嵌套对象属性变化并驱动UI更新的场景，能够有效提升状态管理的性能和灵活性。
 
@@ -11,7 +11,7 @@
 
 ## @ObservedV2
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 const ObservedV2: ClassDecorator
 

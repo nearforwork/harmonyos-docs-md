@@ -14,7 +14,7 @@
 
 在工程中导入文件和HAR时，某些文件使用了如[@Observed装饰器和@ObjectLink装饰器：嵌套类对象属性变化](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-observed-and-objectlink)、[AppStorage：应用全局的UI状态存储](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/arkts-appstorage)等UI装饰器或状态变量，这些UI装饰器或状态变量即使没有被显式调用也可能会被解析执行。然而目前子线程并不支持UI属性，当解析到这些UI装饰器或状态变量时，会抛出异常并返回，导致本模块的解析会被中断。访问这些包含UI的文件中的某些变量时可能会抛出错误：xxx is not initialized，导致功能失效甚至crash。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/kuFgHrzIRK6-TgHmf0WiVg/zh-cn_image_0000002798150780.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F2362E33FC07E31C5027942349BBB0B1526257C13A53F66F0DDC5839CA8FFB33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0tDqg0Z5SzWNkHFzDzLFjQ/zh-cn_image_0000002801306202.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=C46DCDBA50272975D41ADC5BC411F0E82DA9DC5ADBBC190E676D53E4D671EE2E)
 
 另外在一些复杂项目中，即使本模块未发生改动，也可能由于SDK或其他依赖模块发生变更而导致该问题。此类问题排查起来较为困难，因此推荐在开发和迭代阶段就做好相应的约束和验证。
 
@@ -137,7 +137,7 @@ taskpool.execute(correctConcurrentFunc)
 
 因此，当开发者有监听需求时，推荐使用长时任务，主动管理任务所在线程的生命周期。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/pQuMnYm5Rdef7xbW66khCQ/zh-cn_image_0000002797990850.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1BF568C1A9A43EFDC89F44E2A9D61A9E057398DCC632802640F507FD7B83B54)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/ijjH3O63T7edzzFfFqJfLg/zh-cn_image_0000002801146258.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D9B46A364B0D803E5AAD1B1E198DD8146FFA29AA716BD958A9320C3639F97A2)
 
 **反例**
 
@@ -229,7 +229,7 @@ TaskPool提供了支持TaskPool子线程和宿主线程通信的接口[sendData(
 
 如果有需要，推荐使用emitter，emitter能够方便地实现宿主线程和子线程之间的双向通信。另外emitter的on()接口具有监听性质，在没有取消注册的情况下，能在任意时间被触发，因此需要在LongTask中注册。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/lp77tRJhSX2_Jfpz74FcOg/zh-cn_image_0000002826630721.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7155A3FF83196375704B0768D12CEE22C846F1E6163EB6E27F39B27B3093A94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WbxxUm4oRlaYPfVVfTIQow/zh-cn_image_0000002829706115.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C14C69ADFE6047C08313D4D4D5F50FC4E5AC4DB006C078E6016E49D20C74FF3)
 
 **反例**
 
@@ -320,7 +320,7 @@ taskpool.execute(task)
 
 在合适的场景下也可以使用[SequenceRunner](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-taskpool#sequencerunner11)()等API，以避免短时间内大量任务连续进入任务池，使线程数瞬间提升到最大。主线程连续处理大量任务密集返回时的回调和微任务会阻塞UI，影响用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/NV3wtdSDQCyodNMT19o0OA/zh-cn_image_0000002826510781.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=A799A64242F45F9EB3986CE1E172F8D71C64BF15110F3B0D978ABCED18096221)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/kPaWRrhIT12oXhZ-T7xI7A/zh-cn_image_0000002829746059.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=28ABE2B11543B7B9D00E77A1B04C3EDB5E415256401B5AF456E2BD4B54E110D3)
 
 ```ts
 // Sample5.ets

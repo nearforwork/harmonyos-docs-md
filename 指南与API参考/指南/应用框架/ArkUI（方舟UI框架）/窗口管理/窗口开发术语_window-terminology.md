@@ -36,7 +36,7 @@
 
 部分Phone设备上，可通过下拉控制中心，点击"自由多窗"按钮开启自由多窗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ZIXLuLsISOewFT-ZZLvdHw/zh-cn_image_0000002826511747.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=1310D85524DD57E70B98AE7AD183C3058C3D4850E846BDC3E59C3F354C942692)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/fcX1ySDLQquK8PUYn-iugg/zh-cn_image_0000002829747017.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=19636987B4D392253A719C7E4779551F855C60375646D5F325F9211312C350C5)
 
 ### Freeform Window；自由窗口
 
@@ -50,7 +50,7 @@
 
 自由窗口可以通过拖动窗口边缘调节窗口大小，可以通过拖动标题栏移动窗口位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/poLi0e0PQHuOXympr42OCA/zh-cn_image_0000002826631687.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC5D3BAE22049D478558FDDC539F1B24C70ACF469024D512C863F8A34837D1E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/bx8qH1ehTlme40uEXUXWTA/zh-cn_image_0000002829707077.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF641F6F9C4A28E4D52818F81F5F7E3B99DDB915F1186CD5F2CA8DA9BE2A2240)
 
 当前设备支持情况：
 
@@ -66,7 +66,7 @@
 
 在该坐标系中，所有物理屏幕被映射到同一连续的虚拟坐标空间内，各类窗口操作、坐标转换及窗口矩形变化事件均基于该坐标空间进行计算和回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/voqn0BHnRoeNMm-5Hz30eQ/zh-cn_image_0000002826631701.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC0250873C9243C69E6F1E5373D2C2A954D0582E8648565D25DD83CCC9FE81FB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/aCQ-mqvMQSahX4gIJ1Vc7Q/zh-cn_image_0000002829707091.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C2AADF9E8AB146D18ED39AC8AE293AEF8186E4F7CB335399FB13CD55022D137)
 
 使用场景：
 
@@ -115,7 +115,7 @@
 
   桌面模式适用于折叠屏设备半折叠状态下，窗口铺满整个屏幕并在上下半屏之间适配不同布局的场景，例如视频播放、阅读等。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/axOkyQVASC-hG6eZ9xhgtg/zh-cn_image_0000002826511761.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E18C9317983D8700BA5F064E3703182C3970E554E7B42403564398F7342E3A9)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/hpLc8Ld2RPWGvcgRn1k9iA/zh-cn_image_0000002829747031.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFB6D09EB76E6448DD35FA982E8AF1DAB75D362A852B77C9D7427D2F85FEF12D)
 
 ### Window Privacy Mode；隐私模式
 

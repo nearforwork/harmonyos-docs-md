@@ -1,10 +1,10 @@
 # ModuleInstall
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | tv 5.1.1(19)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 描述AppGallery kit提供按需分发能力。
 
@@ -12,11 +12,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 文件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------|:--------------|
@@ -25,7 +25,7 @@
 
 ### 类型定义
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|
@@ -40,7 +40,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------|
@@ -55,7 +55,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------|
@@ -100,11 +100,11 @@
 
 ## 类型定义说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### ModuleInstall_InstalledModule^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 typedef struct ModuleInstall_InstalledModule ModuleInstall_InstalledModule
@@ -122,7 +122,7 @@ typedef struct ModuleInstall_InstalledModule ModuleInstall_InstalledModule
 
 ### ModuleInstall_FetchModulesResult^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 typedef struct ModuleInstall_FetchModulesResult ModuleInstall_FetchModulesResult
@@ -140,7 +140,7 @@ typedef struct ModuleInstall_FetchModulesResult ModuleInstall_FetchModulesResult
 
 ### ModuleInstall_StatusCallback^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 typedef struct ModuleInstall_StatusCallback ModuleInstall_StatusCallback
@@ -158,7 +158,7 @@ typedef struct ModuleInstall_StatusCallback ModuleInstall_StatusCallback
 
 ### ModuleInstall_OnStatusCallback^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 typedef void (*ModuleInstall_OnStatusCallback)(char *bundleName, char *eventInfo)
@@ -183,7 +183,7 @@ typedef void (*ModuleInstall_OnStatusCallback)(char *bundleName, char *eventInfo
 
 ### HMS_ModuleInstall_InstalledModule
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef struct HMS_ModuleInstall_InstalledModule HMS_ModuleInstall_InstalledModule
@@ -197,7 +197,7 @@ typedef struct HMS_ModuleInstall_InstalledModule HMS_ModuleInstall_InstalledModu
 
 ### HMS_ModuleInstall_FetchModulesResult
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef struct HMS_ModuleInstall_FetchModulesResult HMS_ModuleInstall_FetchModulesResult
@@ -211,7 +211,7 @@ typedef struct HMS_ModuleInstall_FetchModulesResult HMS_ModuleInstall_FetchModul
 
 ### HMS_ModuleInstall_StatusCallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef struct HMS_ModuleInstall_StatusCallback HMS_ModuleInstall_StatusCallback
@@ -225,7 +225,7 @@ typedef struct HMS_ModuleInstall_StatusCallback HMS_ModuleInstall_StatusCallback
 
 ### HMS_ModuleInstall_OnStatusCallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 typedef void (*HMS_ModuleInstall_OnStatusCallback)(char *bundleName, char *eventInfo)
@@ -246,11 +246,11 @@ typedef void (*HMS_ModuleInstall_OnStatusCallback)(char *bundleName, char *event
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### ModuleInstall_ErrCode^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 enum ModuleInstall_ErrCode
@@ -284,7 +284,7 @@ enum ModuleInstall_ErrCode
 
 ### ModuleInstall_InstallStatus^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 enum ModuleInstall_InstallStatus
@@ -307,7 +307,7 @@ enum ModuleInstall_InstallStatus
 
 ### ModuleInstall_RequestCode^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 enum ModuleInstall_RequestCode
@@ -338,7 +338,7 @@ enum ModuleInstall_RequestCode
 
 ### ModuleInstall_TaskStatus^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 enum ModuleInstall_TaskStatus
@@ -374,7 +374,7 @@ enum ModuleInstall_TaskStatus
 
 ### HMS_ModuleInstall_ErrCode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 enum HMS_ModuleInstall_ErrCode
@@ -404,7 +404,7 @@ enum HMS_ModuleInstall_ErrCode
 
 ### HMS_ModuleInstall_InstallStatus
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 enum HMS_ModuleInstall_InstallStatus
@@ -423,7 +423,7 @@ enum HMS_ModuleInstall_InstallStatus
 
 ### HMS_ModuleInstall_RequestCode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 enum HMS_ModuleInstall_RequestCode
@@ -450,7 +450,7 @@ enum HMS_ModuleInstall_RequestCode
 
 ### HMS_ModuleInstall_TaskStatus
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 enum HMS_ModuleInstall_TaskStatus
@@ -482,11 +482,11 @@ enum HMS_ModuleInstall_TaskStatus
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### HMS_ModuleInstall_GetInstalledModule^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_ErrCode HMS_ModuleInstall_GetInstalledModule(const char *moduleName, unsigned int length,
@@ -519,7 +519,7 @@ ModuleInstall_ErrCode HMS_ModuleInstall_GetInstalledModule(const char *moduleNam
 
 ### HMS_ModuleInstall_GetInstalledModuleName^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 char *HMS_ModuleInstall_GetInstalledModuleName(const ModuleInstall_InstalledModule *installedModule)
@@ -549,7 +549,7 @@ char *HMS_ModuleInstall_GetInstalledModuleName(const ModuleInstall_InstalledModu
 
 ### HMS_ModuleInstall_GetInstalledModuleType^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 int HMS_ModuleInstall_GetInstalledModuleType(const ModuleInstall_InstalledModule *installedModule)
@@ -579,7 +579,7 @@ int HMS_ModuleInstall_GetInstalledModuleType(const ModuleInstall_InstalledModule
 
 ### HMS_ModuleInstall_GetModuleInstallStatus^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_InstallStatus HMS_ModuleInstall_GetModuleInstallStatus(const ModuleInstall_InstalledModule *installedModule)
@@ -609,7 +609,7 @@ ModuleInstall_InstallStatus HMS_ModuleInstall_GetModuleInstallStatus(const Modul
 
 ### HMS_ModuleInstall_FetchModules^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_ErrCode HMS_ModuleInstall_FetchModules(const char *bundleName, unsigned int length, char **moduleNames, unsigned int moduleNamesLength, ModuleInstall_FetchModulesResult **fetchModulesResult)
@@ -643,7 +643,7 @@ ModuleInstall_ErrCode HMS_ModuleInstall_FetchModules(const char *bundleName, uns
 
 ### HMS_ModuleInstall_GetFetchModulesRequestCode^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_RequestCode HMS_ModuleInstall_GetFetchModulesRequestCode(const ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -673,7 +673,7 @@ ModuleInstall_RequestCode HMS_ModuleInstall_GetFetchModulesRequestCode(const Mod
 
 ### HMS_ModuleInstall_GetFetchModulesTaskStatus^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_TaskStatus HMS_ModuleInstall_GetFetchModulesTaskStatus(const ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -703,7 +703,7 @@ ModuleInstall_TaskStatus HMS_ModuleInstall_GetFetchModulesTaskStatus(const Modul
 
 ### HMS_ModuleInstall_GetFetchModulesTaskId^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 char *HMS_ModuleInstall_GetFetchModulesTaskId(const ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -733,7 +733,7 @@ char *HMS_ModuleInstall_GetFetchModulesTaskId(const ModuleInstall_FetchModulesRe
 
 ### HMS_ModuleInstall_GetFetchModulesDesc^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 char *HMS_ModuleInstall_GetFetchModulesDesc(const ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -763,7 +763,7 @@ char *HMS_ModuleInstall_GetFetchModulesDesc(const ModuleInstall_FetchModulesResu
 
 ### HMS_ModuleInstall_GetFetchModules^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 char* HMS_ModuleInstall_GetFetchModules(const ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -793,7 +793,7 @@ char* HMS_ModuleInstall_GetFetchModules(const ModuleInstall_FetchModulesResult *
 
 ### HMS_ModuleInstall_GetFetchModulesTotalSize^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 int HMS_ModuleInstall_GetFetchModulesTotalSize(const ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -823,7 +823,7 @@ int HMS_ModuleInstall_GetFetchModulesTotalSize(const ModuleInstall_FetchModulesR
 
 ### HMS_ModuleInstall_GetFetchModulesDownloadedSize^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 int HMS_ModuleInstall_GetFetchModulesDownloadedSize(const ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -853,7 +853,7 @@ int HMS_ModuleInstall_GetFetchModulesDownloadedSize(const ModuleInstall_FetchMod
 
 ### HMS_ModuleInstall_CancelTask^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_ErrCode HMS_ModuleInstall_CancelTask(const char *taskId, unsigned int length, unsigned int cancelResult)
@@ -885,7 +885,7 @@ ModuleInstall_ErrCode HMS_ModuleInstall_CancelTask(const char *taskId, unsigned 
 
 ### HMS_ModuleInstall_PauseTask^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_ErrCode HMS_ModuleInstall_PauseTask(const char *taskId)
@@ -915,7 +915,7 @@ ModuleInstall_ErrCode HMS_ModuleInstall_PauseTask(const char *taskId)
 
 ### HMS_ModuleInstall_ShowCellularDataConfirmation^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_ErrCode HMS_ModuleInstall_ShowCellularDataConfirmation(const char *taskId, unsigned int length, unsigned int showResult)
@@ -947,7 +947,7 @@ ModuleInstall_ErrCode HMS_ModuleInstall_ShowCellularDataConfirmation(const char 
 
 ### HMS_ModuleInstall_CreateStatusCallback^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_StatusCallback *HMS_ModuleInstall_CreateStatusCallback(ModuleInstall_OnStatusCallback *onStatusCallback)
@@ -977,7 +977,7 @@ ModuleInstall_StatusCallback *HMS_ModuleInstall_CreateStatusCallback(ModuleInsta
 
 ### HMS_ModuleInstall_On^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_ErrCode HMS_ModuleInstall_On(const char *bundleName, unsigned int length, unsigned int appIndex, unsigned int period, ModuleInstall_StatusCallback **callback)
@@ -1011,7 +1011,7 @@ ModuleInstall_ErrCode HMS_ModuleInstall_On(const char *bundleName, unsigned int 
 
 ### HMS_ModuleInstall_ReleaseStatusCallback^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 void HMS_ModuleInstall_ReleaseStatusCallback(ModuleInstall_StatusCallback *statusCallback)
@@ -1037,7 +1037,7 @@ void HMS_ModuleInstall_ReleaseStatusCallback(ModuleInstall_StatusCallback *statu
 
 ### HMS_ModuleInstall_Off^(deprecated)^
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```c
 ModuleInstall_ErrCode HMS_ModuleInstall_Off(const char *bundleName, unsigned int length, unsigned int appIndex)
@@ -1069,7 +1069,7 @@ ModuleInstall_ErrCode HMS_ModuleInstall_Off(const char *bundleName, unsigned int
 
 ### HMS_ModuleInstall_GetInstalledModuleV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_ErrCode HMS_ModuleInstall_GetInstalledModuleV2(const char *moduleName, unsigned int length,
@@ -1098,7 +1098,7 @@ HMS_ModuleInstall_ErrCode HMS_ModuleInstall_GetInstalledModuleV2(const char *mod
 
 ### HMS_ModuleInstall_GetInstalledModuleNameV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 char *HMS_ModuleInstall_GetInstalledModuleNameV2(const HMS_ModuleInstall_InstalledModule *installedModule)
@@ -1124,7 +1124,7 @@ char *HMS_ModuleInstall_GetInstalledModuleNameV2(const HMS_ModuleInstall_Install
 
 ### HMS_ModuleInstall_GetInstalledModuleTypeV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 int HMS_ModuleInstall_GetInstalledModuleTypeV2(const HMS_ModuleInstall_InstalledModule *installedModule)
@@ -1150,7 +1150,7 @@ int HMS_ModuleInstall_GetInstalledModuleTypeV2(const HMS_ModuleInstall_Installed
 
 ### HMS_ModuleInstall_GetModuleInstallStatusV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_InstallStatus HMS_ModuleInstall_GetModuleInstallStatusV2(
@@ -1177,7 +1177,7 @@ HMS_ModuleInstall_InstallStatus HMS_ModuleInstall_GetModuleInstallStatusV2(
 
 ### HMS_ModuleInstall_FetchModulesV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_ErrCode HMS_ModuleInstall_FetchModulesV2(const char *bundleName, unsigned int length,
@@ -1208,7 +1208,7 @@ HMS_ModuleInstall_ErrCode HMS_ModuleInstall_FetchModulesV2(const char *bundleNam
 
 ### HMS_ModuleInstall_GetFetchModulesRequestCodeV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_RequestCode HMS_ModuleInstall_GetFetchModulesRequestCodeV2(
@@ -1235,7 +1235,7 @@ HMS_ModuleInstall_RequestCode HMS_ModuleInstall_GetFetchModulesRequestCodeV2(
 
 ### HMS_ModuleInstall_GetFetchModulesTaskStatusV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_TaskStatus HMS_ModuleInstall_GetFetchModulesTaskStatusV2(
@@ -1262,7 +1262,7 @@ HMS_ModuleInstall_TaskStatus HMS_ModuleInstall_GetFetchModulesTaskStatusV2(
 
 ### HMS_ModuleInstall_GetFetchModulesTaskIdV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 char *HMS_ModuleInstall_GetFetchModulesTaskIdV2(const HMS_ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -1288,7 +1288,7 @@ char *HMS_ModuleInstall_GetFetchModulesTaskIdV2(const HMS_ModuleInstall_FetchMod
 
 ### HMS_ModuleInstall_GetFetchModulesDescV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 char *HMS_ModuleInstall_GetFetchModulesDescV2(const HMS_ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -1314,7 +1314,7 @@ char *HMS_ModuleInstall_GetFetchModulesDescV2(const HMS_ModuleInstall_FetchModul
 
 ### HMS_ModuleInstall_GetFetchModulesV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 char *HMS_ModuleInstall_GetFetchModulesV2(const HMS_ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -1340,7 +1340,7 @@ char *HMS_ModuleInstall_GetFetchModulesV2(const HMS_ModuleInstall_FetchModulesRe
 
 ### HMS_ModuleInstall_GetFetchModulesTotalSizeV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 int HMS_ModuleInstall_GetFetchModulesTotalSizeV2(const HMS_ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -1366,7 +1366,7 @@ int HMS_ModuleInstall_GetFetchModulesTotalSizeV2(const HMS_ModuleInstall_FetchMo
 
 ### HMS_ModuleInstall_GetFetchModulesDownloadedSizeV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 int HMS_ModuleInstall_GetFetchModulesDownloadedSizeV2(const HMS_ModuleInstall_FetchModulesResult *fetchModulesResult)
@@ -1392,7 +1392,7 @@ int HMS_ModuleInstall_GetFetchModulesDownloadedSizeV2(const HMS_ModuleInstall_Fe
 
 ### HMS_ModuleInstall_CancelTaskV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_ErrCode HMS_ModuleInstall_CancelTaskV2(const char *taskId, unsigned int length,
@@ -1421,7 +1421,7 @@ HMS_ModuleInstall_ErrCode HMS_ModuleInstall_CancelTaskV2(const char *taskId, uns
 
 ### HMS_ModuleInstall_PauseTaskV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_ErrCode HMS_ModuleInstall_PauseTaskV2(const char *taskId)
@@ -1447,7 +1447,7 @@ HMS_ModuleInstall_ErrCode HMS_ModuleInstall_PauseTaskV2(const char *taskId)
 
 ### HMS_ModuleInstall_ShowCellularDataConfirmationV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_ErrCode HMS_ModuleInstall_ShowCellularDataConfirmationV2(const char *taskId, unsigned int length,
@@ -1476,7 +1476,7 @@ HMS_ModuleInstall_ErrCode HMS_ModuleInstall_ShowCellularDataConfirmationV2(const
 
 ### HMS_ModuleInstall_CreateStatusCallbackV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_StatusCallback *HMS_ModuleInstall_CreateStatusCallbackV2(
@@ -1503,7 +1503,7 @@ HMS_ModuleInstall_StatusCallback *HMS_ModuleInstall_CreateStatusCallbackV2(
 
 ### HMS_ModuleInstall_OnV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_ErrCode HMS_ModuleInstall_OnV2(const char *bundleName, unsigned int length, unsigned int appIndex,
@@ -1534,7 +1534,7 @@ HMS_ModuleInstall_ErrCode HMS_ModuleInstall_OnV2(const char *bundleName, unsigne
 
 ### HMS_ModuleInstall_ReleaseStatusCallbackV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 void HMS_ModuleInstall_ReleaseStatusCallbackV2(HMS_ModuleInstall_StatusCallback *statusCallback)
@@ -1556,7 +1556,7 @@ void HMS_ModuleInstall_ReleaseStatusCallbackV2(HMS_ModuleInstall_StatusCallback 
 
 ### HMS_ModuleInstall_OffV2
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 ```c
 HMS_ModuleInstall_ErrCode HMS_ModuleInstall_OffV2(const char *bundleName, unsigned int length, unsigned int appIndex)

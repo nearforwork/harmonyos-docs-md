@@ -1,6 +1,6 @@
 # 组件预览
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件预览支持以自定义组件为最小单位进行预览，方便开发者查看单个自定义组件UI效果。
 > 说明
@@ -11,7 +11,7 @@
 
 ## @Preview装饰器
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 @Preview装饰器用来装饰自定义组件，从而实现组件预览。
 > 说明
@@ -26,7 +26,7 @@
 
 ## PreviewParams^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @Preview参数对象。
 
@@ -55,7 +55,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例分别使用了不传参@Preview和传参的@Preview。
 

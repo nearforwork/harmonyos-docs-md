@@ -1,6 +1,6 @@
 # LongPressGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于触发长按手势事件，触发长按手势的最少手指数为1，默认最短长按时间为500毫秒。可配置duration参数控制最短长按时长，适用于需要通过用户长按操作触发组件交互的场景。
 > 说明
@@ -11,11 +11,11 @@
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### LongPressGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LongPressGesture(value?: { fingers?: number; repeat?: boolean; duration?: number })
 
@@ -42,7 +42,7 @@ LongPressGesture(value?: { fingers?: number; repeat?: boolean; duration?: number
 
 ### LongPressGesture^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LongPressGesture(options?: LongPressGestureHandlerOptions)
 
@@ -68,7 +68,7 @@ LongPressGesture(options?: LongPressGestureHandlerOptions)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > * 在[GestureEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gesture-common#gestureevent对象说明)的fingerList元素中，手指索引编号与位置相对应，即fingerList[index]的id为index。对于先按下但未参与当前手势触发的手指，fingerList中对应的位置为undefined。建议优先使用fingerInfos。
@@ -77,7 +77,7 @@ LongPressGesture(options?: LongPressGestureHandlerOptions)
 
 ### onAction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAction(event: (event: GestureEvent) => void)
 
@@ -95,7 +95,7 @@ onAction(event: (event: GestureEvent) => void)
 
 ### onActionEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionEnd(event: (event: GestureEvent) => void)
 
@@ -113,7 +113,7 @@ onActionEnd(event: (event: GestureEvent) => void)
 
 ### onActionCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: () => void)
 
@@ -131,7 +131,7 @@ onActionCancel(event: () => void)
 
 ### onActionCancel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<GestureEvent>)
 
@@ -151,7 +151,7 @@ onActionCancel(event: Callback<GestureEvent>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过LongPressGesture实现了长按手势的识别。从API version 22开始，支持通过[LongPressGestureHandlerOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gesturehandler#longpressgesturehandleroptions)的allowableMovement属性设置识别手势的最大移动距离。
 
@@ -190,5 +190,5 @@ struct LongPressGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/geGFwGrTRBOCgGVjI642Vw/zh-cn_image_0000002797993512.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=085578FA8F71F43DA3D4D8F0A94BAAE5946C31124C36C9497D555C49D64CD38A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/DC96FIHnRAO89EAftsL76w/zh-cn_image_0000002801148928.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=68494943831BA95465DEA6B28BD7D74EE94E44FFA59583BB2BF087A707EBAB21)
 

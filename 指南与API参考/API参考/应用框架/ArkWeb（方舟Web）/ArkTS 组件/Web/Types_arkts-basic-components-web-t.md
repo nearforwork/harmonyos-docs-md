@@ -1,6 +1,6 @@
 # Types
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本文档提供 ArkWeb 组件中使用的类型定义，包括 Web 控制器及各类事件回调函数类型。其中，WebviewController 用于控制 Web 组件的行为；各类回调函数类型为开发者提供 Web 组件运行过程中多种事件场景的事件监听和处理能力。
 > 说明
@@ -11,7 +11,7 @@
 
 ## WebviewController^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type WebviewController = import('../api/@ohos.web.webview').default.WebviewController
 
@@ -25,7 +25,7 @@ type WebviewController = import('../api/@ohos.web.webview').default.WebviewContr
 
 ## OnAdsBlockedCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type OnAdsBlockedCallback = (details: AdsBlockedDetails) => void
 
@@ -37,11 +37,11 @@ type OnAdsBlockedCallback = (details: AdsBlockedDetails) => void
 
 |参数名|类型|必填|说明|
 |:------|:--------------------------------------------------------------------------------------------------------------------------------------|:-|:--------------|
-|details|[AdsBlockedDetails](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-i#adsblockeddetails12)|是|发生广告拦截时，广告资源信息。|
+|details|[AdsBlockedDetails](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-i#adsblockeddetails12)|是|发生广告过滤时，广告资源信息。|
 
 ## OnSslErrorEventCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnSslErrorEventCallback = (sslErrorEvent: SslErrorEvent) => void
 
@@ -57,7 +57,7 @@ type OnSslErrorEventCallback = (sslErrorEvent: SslErrorEvent) => void
 
 ## OnVerifyPinCallback^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type OnVerifyPinCallback = (verifyPinEvent: VerifyPinEvent) => void
 
@@ -73,7 +73,7 @@ type OnVerifyPinCallback = (verifyPinEvent: VerifyPinEvent) => void
 
 ## OnContextMenuHideCallback^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnContextMenuHideCallback = () => void
 
@@ -83,7 +83,7 @@ type OnContextMenuHideCallback = () => void
 
 ## OnRenderProcessNotRespondingCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnRenderProcessNotRespondingCallback = (data : RenderProcessNotRespondingData) => void
 
@@ -99,7 +99,7 @@ type OnRenderProcessNotRespondingCallback = (data : RenderProcessNotRespondingDa
 
 ## OnRenderProcessRespondingCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnRenderProcessRespondingCallback = () => void
 
@@ -109,7 +109,7 @@ type OnRenderProcessRespondingCallback = () => void
 
 ## OnViewportFitChangedCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type OnViewportFitChangedCallback = (viewportFit: ViewportFit) => void
 
@@ -125,7 +125,7 @@ type OnViewportFitChangedCallback = (viewportFit: ViewportFit) => void
 
 ## OnNativeEmbedVisibilityChangeCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnNativeEmbedVisibilityChangeCallback = (nativeEmbedVisibilityInfo: NativeEmbedVisibilityInfo) => void
 
@@ -141,7 +141,7 @@ type OnNativeEmbedVisibilityChangeCallback = (nativeEmbedVisibilityInfo: NativeE
 
 ## OnFullScreenEnterCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnFullScreenEnterCallback = (event: FullScreenEnterEvent) => void
 
@@ -157,7 +157,7 @@ Web组件进入全屏时触发的回调。
 
 ## OnFirstMeaningfulPaintCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnFirstMeaningfulPaintCallback = (firstMeaningfulPaint: [FirstMeaningfulPaint](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-i#firstmeaningfulpaint12)) => void
 
@@ -173,7 +173,7 @@ type OnFirstMeaningfulPaintCallback = (firstMeaningfulPaint: [FirstMeaningfulPai
 
 ## OnLargestContentfulPaintCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnLargestContentfulPaintCallback = (largestContentfulPaint: [LargestContentfulPaint](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-i#largestcontentfulpaint12)) => void
 
@@ -189,7 +189,7 @@ type OnLargestContentfulPaintCallback = (largestContentfulPaint: [LargestContent
 
 ## OnNavigationEntryCommittedCallback^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnNavigationEntryCommittedCallback = (loadCommittedDetails: [LoadCommittedDetails](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-i#loadcommitteddetails11)) => void
 
@@ -205,7 +205,7 @@ type OnNavigationEntryCommittedCallback = (loadCommittedDetails: [LoadCommittedD
 
 ## OnSafeBrowsingCheckResultCallback^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnSafeBrowsingCheckResultCallback = (threatType: ThreatType) => void
 
@@ -221,7 +221,7 @@ type OnSafeBrowsingCheckResultCallback = (threatType: ThreatType) => void
 
 ## OnIntelligentTrackingPreventionCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type OnIntelligentTrackingPreventionCallback = (details: IntelligentTrackingPreventionDetails) => void
 
@@ -237,7 +237,7 @@ type OnIntelligentTrackingPreventionCallback = (details: IntelligentTrackingPrev
 
 ## OnOverrideUrlLoadingCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnOverrideUrlLoadingCallback = (webResourceRequest: WebResourceRequest) => boolean
 
@@ -259,7 +259,7 @@ type OnOverrideUrlLoadingCallback = (webResourceRequest: WebResourceRequest) => 
 
 ## WebKeyboardCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type WebKeyboardCallback = (keyboardCallbackInfo: WebKeyboardCallbackInfo) => WebKeyboardOptions
 
@@ -281,7 +281,7 @@ type WebKeyboardCallback = (keyboardCallbackInfo: WebKeyboardCallbackInfo) => We
 
 ## OnOverrideErrorPageCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type OnOverrideErrorPageCallback = (errorPageEvent: OnErrorReceiveEvent) => string
 
@@ -303,7 +303,7 @@ onOverrideErrorPage的回调函数，网页加载失败时触发。
 
 ## MouseInfoCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type MouseInfoCallback = (event: NativeEmbedMouseInfo) => void
 
@@ -323,7 +323,7 @@ type MouseInfoCallback = (event: NativeEmbedMouseInfo) => void
 
 ## OnNativeEmbedObjectParamChangeCallback^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 type OnNativeEmbedObjectParamChangeCallback = (event: NativeEmbedParamDataInfo) => void
 
@@ -343,7 +343,7 @@ type OnNativeEmbedObjectParamChangeCallback = (event: NativeEmbedParamDataInfo) 
 
 ## OnDetectBlankScreenCallback^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type OnDetectBlankScreenCallback = (event: BlankScreenDetectionEventInfo) => void
 
@@ -363,7 +363,7 @@ type OnDetectBlankScreenCallback = (event: BlankScreenDetectionEventInfo) => voi
 
 ## OnMonitorBlankScreenCallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 type OnMonitorBlankScreenCallback = (event: MonitoredBlankScreenEventInfo) => void
 
@@ -387,7 +387,7 @@ Web组件检测到白屏时会触发回调。
 
 ## OnCameraCaptureStateChangeCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type OnCameraCaptureStateChangeCallback = (event: CameraCaptureStateChangeInfo) => void
 
@@ -403,7 +403,7 @@ type OnCameraCaptureStateChangeCallback = (event: CameraCaptureStateChangeInfo) 
 
 ## OnMicrophoneCaptureStateChangeCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type OnMicrophoneCaptureStateChangeCallback = (event: MicrophoneCaptureStateChangeInfo) => void
 
@@ -419,7 +419,7 @@ type OnMicrophoneCaptureStateChangeCallback = (event: MicrophoneCaptureStateChan
 
 ## TextSelectionChangeCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type TextSelectionChangeCallback = (selectionText: string) => void
 
@@ -439,7 +439,7 @@ onTextSelectionChange的回调，选区内容改变时触发。
 
 ## OnFirstScreenPaintCallback^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type OnFirstScreenPaintCallback = (firstScreenPaint: FirstScreenPaint) => void
 
@@ -459,7 +459,7 @@ type OnFirstScreenPaintCallback = (firstScreenPaint: FirstScreenPaint) => void
 
 ## OnCreateAISession
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnCreateAISession = (id: string, params: string, result: OnAISessionCallback) => boolean
 
@@ -487,7 +487,7 @@ AI会话创建回调函数类型。允许自定义模型初始化和结果处理
 
 ## OnExecuteAIAction
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnExecuteAIAction = (id: string, params: string, result: OnAISessionCallback) => void
 
@@ -509,7 +509,7 @@ AI会话执行操作回调函数类型。用于自定义实现AI模型执行。
 
 ## OnDestroyAISession
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnDestroyAISession = (id: string) => void
 
@@ -529,7 +529,7 @@ AI会话销毁回调函数类型。用于清理与自定义AI模型关联的资�
 
 ## OnAISessionCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnAISessionCallback = (state: AISessionResultType, content: string) => void
 
@@ -550,7 +550,7 @@ AI会话操作结果回调函数类型。用于报告会话创建或执行的结
 
 ## OnInputmethodAttachedCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnInputmethodAttachedCallback = () => void;
 

@@ -1,6 +1,6 @@
 # NativePixelMap_
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct NativePixelMap_ NativePixelMap
@@ -8,7 +8,7 @@ typedef struct NativePixelMap_ NativePixelMap
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义Native层PixelMap数据类型名称。作为Native层操作PixelMap的句柄类型，适用于在C/C++层对PixelMap进行像素读写、属性查询、图像变换等操作的场景。
 

@@ -1,6 +1,6 @@
 # ArchiveReadCtx*
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct ArchiveReadCtx *OH_Archive_Reader_Ctx
@@ -8,7 +8,7 @@ typedef struct ArchiveReadCtx *OH_Archive_Reader_Ctx
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 文件解压缩器的上下文结构体指针。
 

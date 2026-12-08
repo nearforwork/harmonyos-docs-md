@@ -1,6 +1,6 @@
 # @ohos.net.http (数据请求)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供HTTP数据请求能力。应用可以通过HTTP发起一个数据请求，支持常见的GET、POST、OPTIONS、HEAD、PUT、DELETE、PATCH、TRACE、CONNECT方法。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { http } from '@kit.NetworkKit';
@@ -17,7 +17,7 @@ import { http } from '@kit.NetworkKit';
 
 ## 完整示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 在本文档的示例中，通过this.context来获取UIAbilityContext，其中this代表继承自UIAbility的UIAbility实例。如需在页面中使用UIAbilityContext提供的能力，请参见[获取UIAbility的上下文信息](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-usage#获取uiability的上下文信息)。
@@ -153,7 +153,7 @@ httpRequest.request(// 填写HTTP请求的URL地址，可以带参数也可以�
 
 ## http.createHttp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createHttp(): HttpRequest
 
@@ -182,13 +182,13 @@ let httpRequest = http.createHttp();
 
 ## HttpRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HTTP请求任务。在调用HttpRequest的方法前，需要先通过[createHttp()](#httpcreatehttp)创建一个任务。
 
 ### request
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 request(url: string, callback: AsyncCallback<HttpResponse>): void
 
@@ -278,7 +278,7 @@ httpRequest.request("EXAMPLE_URL", (err: Error, data: http.HttpResponse) => {
 
 ### request
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 request(url: string, options: HttpRequestOptions, callback: AsyncCallback<HttpResponse>):void
 
@@ -394,7 +394,7 @@ httpRequest.request("EXAMPLE_URL", options, (err: Error, data: http.HttpResponse
 
 ### request
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 request(url: string, options? : HttpRequestOptions): Promise<HttpResponse>
 
@@ -504,7 +504,7 @@ promise.then((data:http.HttpResponse) => {
 
 ### destroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(): void
 
@@ -525,7 +525,7 @@ httpRequest.destroy();
 
 ### requestInStream^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestInStream(url: string, callback: AsyncCallback<number>): void
 
@@ -605,7 +605,7 @@ httpRequest.requestInStream("EXAMPLE_URL", (err: BusinessError, data: number) =>
 
 ### requestInStream^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestInStream(url: string, options: HttpRequestOptions, callback: AsyncCallback<number>): void
 
@@ -708,7 +708,7 @@ httpRequest.requestInStream("EXAMPLE_URL", options, (err: BusinessError<void> , 
 
 ### requestInStream^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestInStream(url: string, options? : HttpRequestOptions): Promise<number>
 
@@ -805,7 +805,7 @@ promise.then((data: number) => {
 
 ### requestSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 requestSync(url: string, options?: HttpRequestOptions): HttpResponse
 
@@ -927,7 +927,7 @@ httpRequest.destroy();
 
 ### enableAutoCookie
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableAutoCookie(enable: boolean): void
 
@@ -984,7 +984,7 @@ httpRequest.request(url, {
 
 ### on("headerReceive")^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: "headerReceive", callback: AsyncCallback<Object>): void
 
@@ -1016,7 +1016,7 @@ httpRequest.on("headerReceive", (data: BusinessError) => {
 
 ### off("headerReceive")^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: "headerReceive", callback?: AsyncCallback<Object>): void
 
@@ -1045,7 +1045,7 @@ httpRequest.off("headerReceive");
 
 ### on("headersReceive")^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: "headersReceive", callback: Callback<Object>): void
 
@@ -1076,7 +1076,7 @@ httpRequest.off("headersReceive");
 
 ### off("headersReceive")^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: "headersReceive", callback?: Callback<Object>): void
 
@@ -1107,7 +1107,7 @@ httpRequest.off("headersReceive");
 
 ### once("headersReceive")^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 once(type: "headersReceive", callback: Callback<Object>): void
 
@@ -1137,7 +1137,7 @@ httpRequest.once("headersReceive", (header: Object) => {
 
 ### on("dataReceive")^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: "dataReceive", callback: Callback<ArrayBuffer>): void
 
@@ -1168,7 +1168,7 @@ httpRequest.off("dataReceive");
 
 ### off("dataReceive")^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: "dataReceive", callback?: Callback<ArrayBuffer>): void
 
@@ -1199,7 +1199,7 @@ httpRequest.off("dataReceive");
 
 ### on("dataEnd")^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: "dataEnd", callback: Callback<void>): void
 
@@ -1230,7 +1230,7 @@ httpRequest.off("dataEnd");
 
 ### off("dataEnd")^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: "dataEnd", callback?: Callback<void>): void
 
@@ -1261,7 +1261,7 @@ httpRequest.off("dataEnd");
 
 ### on('dataReceiveProgress')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'dataReceiveProgress', callback: Callback<DataReceiveProgressInfo>): void
 
@@ -1292,7 +1292,7 @@ httpRequest.off("dataReceiveProgress");
 
 ### off('dataReceiveProgress')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'dataReceiveProgress', callback?: Callback<DataReceiveProgressInfo>): void
 
@@ -1323,7 +1323,7 @@ httpRequest.off("dataReceiveProgress");
 
 ### on('dataSendProgress')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'dataSendProgress', callback: Callback<DataSendProgressInfo>): void
 
@@ -1354,7 +1354,7 @@ httpRequest.off("dataSendProgress");
 
 ### off('dataSendProgress')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'dataSendProgress', callback?: Callback<DataSendProgressInfo>): void
 
@@ -1385,7 +1385,7 @@ httpRequest.off("dataSendProgress");
 
 ## HttpRequestOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 发起HTTP请求时，可选配置信息。
 
@@ -1432,7 +1432,7 @@ httpRequest.off("dataSendProgress");
 
 ## RequestMethod
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HTTP 请求方法。
 
@@ -1452,7 +1452,7 @@ HTTP 请求方法。
 
 ## ResponseCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 发起请求返回的响应码。
 
@@ -1499,7 +1499,7 @@ HTTP 请求方法。
 
 ## HttpResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 request方法回调函数的返回值类型。
 
@@ -1517,7 +1517,7 @@ request方法回调函数的返回值类型。
 
 ## ClientCert^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 客户端证书类型。
 
@@ -1532,7 +1532,7 @@ request方法回调函数的返回值类型。
 
 ## PerformanceTiming^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 性能打点(单位：ms)。
 
@@ -1553,7 +1553,7 @@ request方法回调函数的返回值类型。
 
 ## ConnectionExtraInfo^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 HTTP请求交互的详细信息。
 
@@ -1577,7 +1577,7 @@ HTTP请求交互的详细信息。
 
 ## DataReceiveProgressInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据接收信息。
 
@@ -1592,7 +1592,7 @@ HTTP请求交互的详细信息。
 
 ## DataSendProgressInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据发送信息。
 
@@ -1602,7 +1602,7 @@ HTTP请求交互的详细信息。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------|:-----|:-|:-|:------------------|
@@ -1611,7 +1611,7 @@ HTTP请求交互的详细信息。
 
 ## MultiFormData^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 多部分表单数据的类型。
 
@@ -1627,7 +1627,7 @@ HTTP请求交互的详细信息。
 
 ## http.createHttpResponseCache^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createHttpResponseCache(cacheSize?: number): HttpResponseCache
 
@@ -1659,7 +1659,7 @@ let httpResponseCache = http.createHttpResponseCache();
 
 ## HttpResponseCache^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 存储HTTP访问请求响应的对象。在调用HttpResponseCache的方法前，需要先通过[createHttpResponseCache()](#httpcreatehttpresponsecache9)创建一个任务。
 
@@ -1701,7 +1701,7 @@ Cache-Control为通用报头，但通常是在服务器端进行的，允许定�
 
 ### flush^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flush(callback: AsyncCallback<void>): void
 
@@ -1744,7 +1744,7 @@ httpRequest.request("EXAMPLE_URL", (err: BusinessError, data: http.HttpResponse)
 
 ### flush^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flush(): Promise<void>
 
@@ -1783,7 +1783,7 @@ promise.then((data: http.HttpResponse) => {
 
 ### delete^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(callback: AsyncCallback<void>): void
 
@@ -1827,7 +1827,7 @@ httpRequest.request("EXAMPLE_URL").then(data => {
 
 ### delete^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(): Promise<void>
 
@@ -1865,7 +1865,7 @@ httpRequest.request("EXAMPLE_URL").then(data => {
 
 ## HttpDataType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HTTP的数据类型。
 
@@ -1881,7 +1881,7 @@ HTTP的数据类型。
 
 ## HttpProtocol^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HTTP协议版本。
 
@@ -1895,7 +1895,7 @@ HTTP协议版本。
 
 ## CertType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，证书类型。
 
@@ -1909,7 +1909,7 @@ HTTP协议版本。
 
 ## CertificatePinning^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 由应用配置的证书。
 
@@ -1922,7 +1922,7 @@ HTTP协议版本。
 
 ## HttpProxy^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type HttpProxy = connection.HttpProxy
 
@@ -1938,7 +1938,7 @@ type HttpProxy = connection.HttpProxy
 
 ## Socks5Proxy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type Socks5Proxy = connection.Socks5Proxy
 
@@ -1956,7 +1956,7 @@ SOCKS5代理配置信息。
 
 ## QueryParamValue
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type QueryParamValue = string | number | boolean | null | undefined
 
@@ -1978,7 +1978,7 @@ QueryParamObject中允许使用的单个参数值类型。
 
 ## QueryParamObject
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type QueryParamObject = Record<string, QueryParamValue | QueryParamValue[]>
 
@@ -1996,7 +1996,7 @@ type QueryParamObject = Record<string, QueryParamValue | QueryParamValue[]>
 
 ## AddressFamily^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，解析目标域名时限定的地址类型。
 
@@ -2010,7 +2010,7 @@ type QueryParamObject = Record<string, QueryParamValue | QueryParamValue[]>
 
 ## Credential^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 会话中服务器身份验证设置所使用的身份验证凭据，包括用户名和密码。
 
@@ -2025,7 +2025,7 @@ type QueryParamObject = Record<string, QueryParamValue | QueryParamValue[]>
 
 ## ServerAuthentication^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HTTP服务器身份验证。
 
@@ -2040,7 +2040,7 @@ HTTP服务器身份验证。
 
 ## TlsConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TLS加密版本及套件配置。
 
@@ -2056,7 +2056,7 @@ TLS加密版本及套件配置。
 
 ## TlsVersion^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，TLS版本号。
 
@@ -2073,7 +2073,7 @@ TLS加密版本及套件配置。
 
 ## TlsOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TlsOptions = 'system' | TlsConfig
 
@@ -2090,7 +2090,7 @@ TLS配置。
 
 ## RemoteValidation^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RemoteValidation = 'system' | 'skip' | ValidationCallback
 
@@ -2108,7 +2108,7 @@ type RemoteValidation = 'system' | 'skip' | ValidationCallback
 
 ## X509Cert
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type X509Cert = cert.X509Cert
 
@@ -2126,7 +2126,7 @@ X509证书对象。
 
 ## ValidationContext
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 验证远端服务器身份时的证书上下文信息，作为[ValidationCallback](#validationcallback)的参数传入。
 
@@ -2145,7 +2145,7 @@ X509证书对象。
 
 ## ValidationCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type ValidationCallback = (context: ValidationContext) => boolean | Promise<boolean>
 
@@ -2171,7 +2171,7 @@ type ValidationCallback = (context: ValidationContext) => boolean | Promise<bool
 
 ## AuthenticationType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AuthenticationType = 'basic' | 'ntlm' | 'digest'
 
@@ -2189,7 +2189,7 @@ type AuthenticationType = 'basic' | 'ntlm' | 'digest'
 
 ## CipherSuite^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CipherSuite = TlsV13CipherSuite
 
@@ -2205,7 +2205,7 @@ type CipherSuite = TlsV13CipherSuite
 
 ## TlsV13CipherSuite^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TlsV13CipherSuite = TlsV12CipherSuite | TlsV13SpecificCipherSuite
 
@@ -2222,7 +2222,7 @@ TLS1.3的加密套件声明函数，支持TLS1.3版本，兼容TLS1.2版本。
 
 ## TlsV12CipherSuite^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TlsV12CipherSuite = TlsV11CipherSuite | TlsV12SpecificCipherSuite
 
@@ -2239,7 +2239,7 @@ TLS1.2的加密套件声明函数，支持TLS1.2版本，兼容TLS1.1版本。
 
 ## TlsV11CipherSuite^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TlsV11CipherSuite = TlsV10CipherSuite
 
@@ -2255,7 +2255,7 @@ TLS1.1的加密套件声明函数，与TLS1.0的加密套件相同。
 
 ## TlsV10CipherSuite^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TlsV10CipherSuite = TlsV10SpecificCipherSuite
 
@@ -2271,7 +2271,7 @@ TLS1.0的加密套件声明函数。
 
 ## TlsV13SpecificCipherSuite^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TlsV13SpecificCipherSuite = 'TLS_AES_128_GCM_SHA256' | 'TLS_AES_256_GCM_SHA384' | 'TLS_CHACHA20_POLY1305_SHA256'
 
@@ -2289,7 +2289,7 @@ TLS1.3及以上版本支持的加密套件。
 
 ## TlsV12SpecificCipherSuite^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TlsV12SpecificCipherSuite = 'TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256' | 'TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256' |
 
@@ -2318,7 +2318,7 @@ TLS1.2及以上版本支持的加密套件。
 
 ## TlsV10SpecificCipherSuite^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TlsV10SpecificCipherSuite = 'TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA' | 'TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA' |
 
@@ -2344,7 +2344,7 @@ TLS1.0及以上版本支持的加密套件。
 
 ## SslType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type SslType = 'TLS' | 'TLCP'
 
@@ -2361,7 +2361,7 @@ type SslType = 'TLS' | 'TLCP'
 
 ## InterceptorType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 HTTP拦截器的类型枚举。
 
@@ -2379,7 +2379,7 @@ HTTP拦截器的类型枚举。
 
 ## HttpRequestContext^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 HTTP请求上下文数据。该对象实例在拦截器的[interceptorHandle](#interceptorhandle22)方法中作为参数传入，开发者可以通过该对象获取和修改HTTP请求的相关信息。
 
@@ -2389,7 +2389,7 @@ HTTP请求上下文数据。该对象实例在拦截器的[interceptorHandle](#i
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-----|:-----|:-|:-|:----------------------------------|
@@ -2399,7 +2399,7 @@ HTTP请求上下文数据。该对象实例在拦截器的[interceptorHandle](#i
 
 ## ChainContinue^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type ChainContinue = boolean
 
@@ -2415,7 +2415,7 @@ type ChainContinue = boolean
 
 ## HttpInterceptor^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 HTTP拦截器接口。用户可以实现此接口来定义拦截处理函数。
 
@@ -2425,7 +2425,7 @@ HTTP拦截器接口。用户可以实现此接口来定义拦截处理函数。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------------|:------------------------------------|:-|:-|:-----------------|
@@ -2433,7 +2433,7 @@ HTTP拦截器接口。用户可以实现此接口来定义拦截处理函数。
 
 ### interceptorHandle^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 interceptorHandle(reqContext: HttpRequestContext, rspContext: HttpResponse): Promise<ChainContinue>
 
@@ -2478,7 +2478,7 @@ let customInterceptor = new CustomInterceptor();
 
 ## HttpInterceptorChain^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 HTTP拦截器链。
 
@@ -2496,7 +2496,7 @@ let interceptorChain = new http.HttpInterceptorChain();
 
 ### addChain^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 addChain(chain: HttpInterceptor[]): boolean
 
@@ -2578,7 +2578,7 @@ try {
 
 ### getChain^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getChain(): HttpInterceptor[]
 
@@ -2632,7 +2632,7 @@ console.info(`Current interceptor chain has ${chain.length} interceptors`);
 
 ### apply^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 apply(httpRequest: HttpRequest): boolean
 
@@ -2739,7 +2739,7 @@ httpRequest.request("EXAMPLE_URL", {
 
 ## PathPreference^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type PathPreference = 'auto' | 'primaryCellular' | 'secondaryCellular'
 

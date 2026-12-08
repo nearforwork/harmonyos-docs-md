@@ -1,6 +1,6 @@
 # ArkUI_MotionPathOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```cpp
 typedef struct ArkUI_MotionPathOptions ArkUI_MotionPathOptions
@@ -8,7 +8,7 @@ typedef struct ArkUI_MotionPathOptions ArkUI_MotionPathOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义路径动画的运动路径配置项，用于配置组件在动画过程中沿指定路径运动的轨迹及相关参数，使组件能够按照预设的运动路径进行位移动画。
 

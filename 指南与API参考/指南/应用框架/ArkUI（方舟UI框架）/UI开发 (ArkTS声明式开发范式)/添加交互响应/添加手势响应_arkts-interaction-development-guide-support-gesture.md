@@ -28,19 +28,19 @@
 
 **场景1:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/ytT6xxsFRHukKg_FL01hvQ/zh-cn_image_0000002826631399.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=F870A0DE9C53994B2CFCAC9E44D67EBF518340D4D3302CEBB2C1839ECF51A198)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/O8Rmn3FKQ8WqtsuBTvd55g/zh-cn_image_0000002829706791.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=45EFB57DBD7E32FB55886CF59CBEE56728E0C261A94B3511000D98D552246161)
 
 Pan A与Pan B为相同阈值条件的滑动手势，Pan B为子组件上的，因此优先级高于父组件上的Pan A，Pan B优先响应成功；
 
 **场景2:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/pV01nTEuTb-bSFUnoM424g/zh-cn_image_0000002826511455.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FB14B7586270E5583D2A447FDD3C70BE3219CDB6AC1794D0B03A24F287BFEA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XBEiEL09S421usQ-yuynxg/zh-cn_image_0000002829746735.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCCCCCA41DFB8BC55E382B56D6F7C30DB40928DD2E70C6F8161D37F0A1B3106D)
 
 Pan A与 Pan B为不同阈值条件的滑动手势，Pan B为子组件上的，优先级高于父组件上的Pan A，但由于Pan A的阈值小，因此在相同的报点序列情况下，Pan A会优先判定成功；但要注意的是，如果移动速度特别快，那么同一个报点的间距可能都可以使Pan A和Pan B成功，那么这时候就会是Pan B竞争成功，因为是B先处理报点。
 
 **场景3:**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/eKYFSIWfRhOq-yl4MLebaA/zh-cn_image_0000002798151460.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=057D3A749AC7AFBBF8520FDF1C14CE3A740D221D83902F91090CE72B3377C74B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/1hfNDO5GTP2jjEK3cQn6Zg/zh-cn_image_0000002801306882.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=D99E342AD55CA05A0B9DEA6757D302570250C41F20968C02A02A3F758558FD71)
 
 以实际操作能够响应的手势为准；
 

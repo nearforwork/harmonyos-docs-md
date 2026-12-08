@@ -1,6 +1,6 @@
 # HdsActionBar (操作栏)
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 提供多个按钮操作，如果有主按钮则支持展开和收缩的动效，其内部包含了0或1个主按钮、0或多个非主按钮和背板，其中主按钮可以用户自定义CustomBuilder。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { HdsActionBar } from '@kit.UIDesignKit';
@@ -16,7 +16,7 @@ import { HdsActionBar } from '@kit.UIDesignKit';
 
 ## HdsActionBar
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsActionBar({ primaryButton?: ActionBarButton, primaryButtonBuilder?: CustomBuilder, primaryButtonBuilderWidth?: LengthMetrics, startButtons?: Array<ActionBarButton>, endButtons?: Array<ActionBarButton>, actionBarStyle?: ActionBarStyle, isExpand?: boolean, $isExpand?: Callback<boolean>, blurStrategy?: BlurStrategy})
 
@@ -46,7 +46,7 @@ HdsActionBar核心操作组件。
 
 ## ActionBarButton
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义HdsActionBar的按钮。
 
@@ -60,7 +60,7 @@ HdsActionBar核心操作组件。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ActionBarButton的属性。
 
@@ -93,7 +93,7 @@ ActionBarButton的属性。
 
 ### constructor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 constructor(options: ActionBarButtonOptions)
 
@@ -113,7 +113,7 @@ ActionBarButton的构造函数。
 
 ## ActionBarButtonOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义ActionBarButton的constructor参数。
 
@@ -147,7 +147,7 @@ ActionBarButton的构造函数。
 
 ## ActionBarStyle
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义HdsActionBar的样式。
 
@@ -161,7 +161,7 @@ ActionBarButton的构造函数。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ActionBarStyle的属性。
 
@@ -188,7 +188,7 @@ ActionBarStyle的属性。
 
 ### constructor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 constructor(options: ActionBarStyleOptions)
 
@@ -208,7 +208,7 @@ ActionBarStyle的构造函数。
 
 ## ActionBarStyleOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 定义ActionBarStyle的constructor参数。
 
@@ -235,7 +235,7 @@ ActionBarStyle的构造函数。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 HdsActionBar提供一种多按钮组件。
 
@@ -289,5 +289,5 @@ struct TestActionBar {
 
 效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/KOSmVuz8RqKwPJyTm-EcHw/zh-cn_image_0000002798154462.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=08D1B130090C38AA6AEE813F7DE23E7545B35FF49B57529E4EB8836F4563DC26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/nRBG_Y_YT2O7TvNQWPKxfQ/zh-cn_image_0000002801309880.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E74B2316DD3C80E30CB8136DF1B79F9A93E8E60CB4240A29D84F3024D700405)
 

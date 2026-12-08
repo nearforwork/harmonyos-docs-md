@@ -1,6 +1,6 @@
 # appInfoManager（应用元数据管理服务）
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 提供查询动态图标信息、选择动态图标、禁用动态图标功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { appInfoManager } from '@kit.AppGalleryKit';
@@ -19,7 +19,7 @@ import { appInfoManager } from '@kit.AppGalleryKit';
 
 ## DynamicIconInfo
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 动态图标信息。
 
@@ -37,7 +37,7 @@ import { appInfoManager } from '@kit.AppGalleryKit';
 
 ## appInfoManager.queryDynamicIcons
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+
 
 queryDynamicIcons(): Promise<DynamicIconInfo[]>
 
@@ -119,7 +119,7 @@ struct DynamicIconPage {
 
 ## appInfoManager.selectDynamicIcon
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+
 
 selectDynamicIcon(iconId: string): Promise<void>
 
@@ -175,7 +175,7 @@ try {
 
 ## appInfoManager.disableDynamicIcon
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+
 
 disableDynamicIcon(): Promise<void>
 

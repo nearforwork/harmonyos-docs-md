@@ -1,6 +1,6 @@
 # ArkUI_AlignmentRuleOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_AlignmentRuleOption ArkUI_AlignmentRuleOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_AlignmentRuleOption ArkUI_AlignmentRuleOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 指定设置在相对容器中子组件的对齐规则。
 

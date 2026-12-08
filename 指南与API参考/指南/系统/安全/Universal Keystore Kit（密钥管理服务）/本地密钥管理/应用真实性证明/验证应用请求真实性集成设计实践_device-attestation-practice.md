@@ -2,7 +2,7 @@
 
 本文档提供了验证应用请求真实性的集成设计方案实践。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/U6ekTMARQ-CWqFN6orugsQ/zh-cn_image_0000002826631987.png?HW-CC-KV=V1&HW-CC-Date=20261202T085835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5B657C909FFA9109734734318B116FCABAE4FF43F7A7D3592E3662828A5C0FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/EYU74DTTRGuMD5JWHigyOA/zh-cn_image_0000002829707371.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D8AA40D7587F07EDD612B182B03DB3C122B69CB2402015B3BDA5CECDF1CE7AF)
 
 ## 创建密钥确立可信凭证流程
 

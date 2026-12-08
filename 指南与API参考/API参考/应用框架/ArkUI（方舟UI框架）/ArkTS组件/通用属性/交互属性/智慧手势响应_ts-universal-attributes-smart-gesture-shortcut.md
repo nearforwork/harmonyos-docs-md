@@ -1,6 +1,6 @@
 # 智慧手势响应
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 智慧手势响应用于配置组件是否响应智慧手势、是否展示并保留选中态以及响应优先级，适用于需要控制组件在智慧手势操作中是否可被选中或优先响应的场景，可提升智慧手势交互中目标组件响应的可控性。
 
@@ -8,7 +8,7 @@
 
 ## smartGestureShortcut
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 smartGestureShortcut(options?: SmartGestureShortcutOptions): T
 
@@ -40,7 +40,7 @@ smartGestureShortcut(options?: SmartGestureShortcutOptions): T
 
 ## SmartGestureShortcutOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 智慧手势响应行为配置对象。
 

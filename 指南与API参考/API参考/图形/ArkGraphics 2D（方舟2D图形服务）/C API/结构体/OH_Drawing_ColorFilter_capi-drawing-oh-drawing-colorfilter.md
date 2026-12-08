@@ -1,6 +1,6 @@
 # OH_Drawing_ColorFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_ColorFilter OH_Drawing_ColorFilter
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_ColorFilter OH_Drawing_ColorFilter
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义颜色滤波器，传入一个颜色并返回一个新的颜色。
 

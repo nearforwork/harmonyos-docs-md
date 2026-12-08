@@ -1,6 +1,6 @@
 # accessoryAccessManager (配件接入管理)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 配件接入管理模块面向华为生态合作配件设备及其生态应用提供关联唤醒、系统服务关联、按需调度和安全授信管理等能力。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { accessoryAccessManager } from '@kit.AccessoryKit';
@@ -16,7 +16,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## DiscoveryType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 枚举类型，配件设备被主机设备发现和识别的通信类型。
 
@@ -32,7 +32,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## ServiceName
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 枚举类型，设备关联的服务名称。
 
@@ -50,7 +50,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## WakeupType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 枚举类型，唤醒应用的方式。
 
@@ -66,7 +66,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## StringResourceInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 被唤醒应用信息的简要说明。
 
@@ -84,7 +84,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## WakeupInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 唤醒类型以及被唤醒应用的信息。
 
@@ -103,7 +103,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## ServiceInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 关联的服务类型和对应的服务参数。
 
@@ -120,7 +120,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## PickerItemInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 配件的信息及配件关联的服务。
 
@@ -144,7 +144,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## AccessoryInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 配件信息。
 
@@ -163,7 +163,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## AccessEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 枚举类型，配件设备接入事件。触发参考[showAccessPicker接口事件回调数据结构说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/accessory-dev-guides#showaccesspicker接口事件回调数据结构说明)。
 
@@ -185,7 +185,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## AttachServiceInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 挂载配件信息和服务信息。
 
@@ -203,7 +203,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## AccessEventInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 配件接入事件信息。
 
@@ -222,7 +222,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## DetachServiceEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 枚举类型，移除配件服务状态。
 
@@ -239,7 +239,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ## AccessManager
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 配件接入管理器。
 
@@ -251,7 +251,7 @@ import { accessoryAccessManager } from '@kit.AccessoryKit';
 
 ### showAccessPicker
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 showAccessPicker(items: Array<PickerItemInfo>, callback: Callback<AccessEventInfo>): number
 
@@ -389,7 +389,7 @@ hilog.info(0x0000, TAG, `showAccessPicker result: ${result}`);
 
 ### modifyDisplayName
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 modifyDisplayName(accessoryId: string, displayName: string): number
 
@@ -441,7 +441,7 @@ hilog.info(0x0000, TAG, `modifyDisplayName code: ${result}`);
 
 ### queryAttachedService
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 queryAttachedService(): Array<AttachServiceInfo>
 
@@ -480,7 +480,7 @@ let resultArr: Array<accessoryAccessManager.AttachServiceInfo> = accessoryManage
 
 ### detachService
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 detachService(attachId: number, callback: Callback<DetachServiceEvent>): number
 
@@ -537,7 +537,7 @@ hilog.info(0x0000, TAG, `detachService result: ${result}`);
 
 ## ChannelType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 枚举类型，连接的通道类型。
 
@@ -553,7 +553,7 @@ hilog.info(0x0000, TAG, `detachService result: ${result}`);
 
 ## ChannelEvent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 枚举类型，连接的通道状态。
 
@@ -572,7 +572,7 @@ hilog.info(0x0000, TAG, `detachService result: ${result}`);
 
 ## ChannelEventInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 连接的通道信息。
 
@@ -593,7 +593,7 @@ hilog.info(0x0000, TAG, `detachService result: ${result}`);
 
 ## ConnectRequestInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 连接请求的信息。
 
@@ -611,7 +611,7 @@ hilog.info(0x0000, TAG, `detachService result: ${result}`);
 
 ## ConnectManager
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 连接管理器。
 
@@ -623,7 +623,7 @@ hilog.info(0x0000, TAG, `detachService result: ${result}`);
 
 ### registerConnectListener
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 registerConnectListener(attachId: number, stateCallback: Callback<ChannelEventInfo>): number
 
@@ -688,7 +688,7 @@ hilog.info(0x0000, TAG, `registerConnectListener code: ${result}`);
 
 ### unregisterConnectListener
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 unregisterConnectListener(attachId: number): number
 
@@ -738,7 +738,7 @@ hilog.info(0x0000, TAG, `unregisterConnectListener result: ${JSON.stringify(resu
 
 ### connect
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 connect(connectRequestInfo: ConnectRequestInfo): number
 
@@ -799,7 +799,7 @@ hilog.info(0x0000, TAG, `connect result: ${JSON.stringify(result)}`);
 
 ### disconnect
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 disconnect(attachId: number): number
 

@@ -1,6 +1,6 @@
 # ToolBarV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 工具栏用于展示针对当前界面内容的操作选项，在界面底部显示。底部最多显示5个入口，超过则收纳入"更多"子项中，在最右侧显示。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ToolBarV2 } from '@kit.ArkUI';
@@ -25,13 +25,13 @@ import { ToolBarV2 } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ToolBarV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 ToolBarV2({toolBarList: ToolBarV2Item[], activatedIndex?: number, dividerModifier?: DividerModifier, toolBarModifier?: ToolBarV2Modifier})
 
@@ -54,7 +54,7 @@ ToolBarV2({toolBarList: ToolBarV2Item[], activatedIndex?: number, dividerModifie
 
 ## ToolBarV2Item
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 定义工具栏子项。
 
@@ -68,7 +68,7 @@ ToolBarV2({toolBarList: ToolBarV2Item[], activatedIndex?: number, dividerModifie
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|类型|只读|可选|说明|
 |:-----------------------|:----------------------------------------------------------------------------------------------------|:-|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -82,7 +82,7 @@ ToolBarV2({toolBarList: ToolBarV2Item[], activatedIndex?: number, dividerModifie
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(options: ToolBarV2ItemOptions)
 
@@ -102,7 +102,7 @@ ToolBarV2Item的构造函数。
 
 ## ToolBarV2ItemOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 用于构建ToolBarV2Item对象。
 
@@ -124,7 +124,7 @@ ToolBarV2Item的构造函数。
 
 ## ToolBarV2ItemAction
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type ToolBarV2ItemAction = (index: number) => void
 
@@ -144,7 +144,7 @@ type ToolBarV2ItemAction = (index: number) => void
 
 ## ToolBarV2ItemText
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 定义工具栏子项的文本。
 
@@ -158,7 +158,7 @@ type ToolBarV2ItemAction = (index: number) => void
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|类型|只读|可选|说明|
 |:-------------|:----------------------------------------------------------------------------------------------------------------------|:-|:-|:---------------------------------------------------------------|
@@ -168,7 +168,7 @@ type ToolBarV2ItemAction = (index: number) => void
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(options: ToolBarV2ItemTextOptions)
 
@@ -188,7 +188,7 @@ ToolBarV2ItemText的构造函数。
 
 ## ToolBarV2ItemTextOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 用于构建ToolBarV2ItemText对象。
 
@@ -206,7 +206,7 @@ ToolBarV2ItemText的构造函数。
 
 ## ToolBarV2ItemImage
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 定义工具栏子项的普通图标。
 
@@ -220,7 +220,7 @@ ToolBarV2ItemText的构造函数。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|类型|只读|可选|说明|
 |:-------------|:----------------------------------------------------------------------------------------------------------------------|:-|:-|:---------------------------------------------------------------|
@@ -230,7 +230,7 @@ ToolBarV2ItemText的构造函数。
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(options: ToolBarV2ItemImageOptions)
 
@@ -250,7 +250,7 @@ ToolBarV2ItemImage的构造函数。
 
 ## ToolBarV2ItemImageOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 用于构建ToolBarV2ItemImage对象。
 
@@ -268,7 +268,7 @@ ToolBarV2ItemImage的构造函数。
 
 ## ToolBarV2ItemIconType
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type ToolBarV2ItemIconType = ToolBarV2ItemImage | ToolBarV2SymbolGlyph
 
@@ -287,7 +287,7 @@ type ToolBarV2ItemIconType = ToolBarV2ItemImage | ToolBarV2SymbolGlyph
 
 ## ToolBarV2Modifier
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 ToolBarV2Modifier提供设置工具栏高度(height)、背景色(backgroundColor)、左右内边距（padding，仅在item小于5个时生效）、是否显示按压态（stateEffect）的方法。
 
@@ -299,7 +299,7 @@ ToolBarV2Modifier提供设置工具栏高度(height)、背景色(backgroundColor
 
 ### backgroundColor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 backgroundColor(backgroundColor: ColorMetrics): ToolBarV2Modifier
 
@@ -325,7 +325,7 @@ backgroundColor(backgroundColor: ColorMetrics): ToolBarV2Modifier
 
 ### padding
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 padding(padding: LengthMetrics): ToolBarV2Modifier
 
@@ -351,7 +351,7 @@ padding(padding: LengthMetrics): ToolBarV2Modifier
 
 ### height
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 height(height: LengthMetrics): ToolBarV2Modifier
 
@@ -377,7 +377,7 @@ height(height: LengthMetrics): ToolBarV2Modifier
 
 ### stateEffect
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 stateEffect(stateEffect: boolean): ToolBarV2Modifier
 
@@ -403,7 +403,7 @@ stateEffect(stateEffect: boolean): ToolBarV2Modifier
 
 ## ToolBarV2ItemState
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 工具栏子项状态枚举。
 
@@ -421,7 +421,7 @@ stateEffect(stateEffect: boolean): ToolBarV2Modifier
 
 ## ToolBarV2SymbolGlyph
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 ToolBarV2SymbolGlyph定义Symbol图标的属性。
 
@@ -435,7 +435,7 @@ ToolBarV2SymbolGlyph定义Symbol图标的属性。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|类型|只读|可选|说明|
 |:--------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:-|:-----------------------------------------------------------------------------------------|
@@ -444,7 +444,7 @@ ToolBarV2SymbolGlyph定义Symbol图标的属性。
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(options: ToolBarV2SymbolGlyphOptions)
 
@@ -464,7 +464,7 @@ ToolBarV2SymbolGlyph的构造函数。
 
 ## ToolBarV2SymbolGlyphOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 ToolBarV2SymbolGlyphOptions定义图标的属性。
 
@@ -481,11 +481,11 @@ ToolBarV2SymbolGlyphOptions定义图标的属性。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（工具栏不同状态的默认效果）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例展示了工具栏子项state属性分别设置ENABLE、DISABLE、ACTIVATE状态的不同显示效果。
 
@@ -600,11 +600,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/7iFKHgB2S9evqamrVKlzbg/zh-cn_image_0000002798154056.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0FBD3BA0EB571568765600C01BA74C5F9CEA07AF4BD8C4F702C7C86B1F73B8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/782DEpHxSx-0baIQXRY_1A/zh-cn_image_0000002801309486.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE5C45F1679198F648901A97BFD0258679A064B829E46475B061599A766ADE96)
 
 ### 示例2（设置工具栏自定义样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过设置属性ToolBarV2Modifier自定义工具栏高度、背景色、按压效果等样式。
 
@@ -734,11 +734,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/AWtm-42qS3-R-CVwwMVcwg/zh-cn_image_0000002797994126.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=B938A31FA1D4193EA3D094C824D570B7FC056ED41F274CFE61FBBCBB871E3A8C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/Yy7FPT3VTOmKhH6thG7kKw/zh-cn_image_0000002801149540.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F295DF12026349E08D03E71C20F2484A9597AFCC15A3FB1EB02B697A2934ECE)
 
 ### 示例3（设置工具栏自定义播报）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过设置工具栏子项属性accessibilityText、accessibilityDescription、accessibilityLevel自定义屏幕朗读播报文本。
 
@@ -862,5 +862,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/HddkLKoaQu6Dnl6EcGrWXw/zh-cn_image_0000002798154056.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0818B08504DE79940DA47F1F4DEBFD419A53BEFCD7A6D19A1930D437C9E0422)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/UugLbnwcTMq9Hqelbg3Bxw/zh-cn_image_0000002801309486.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06CBEF56E0E6383CF1C16F6EFAA6D4466EF00E6D71D4F02286B52FD8ABA07A6)
 

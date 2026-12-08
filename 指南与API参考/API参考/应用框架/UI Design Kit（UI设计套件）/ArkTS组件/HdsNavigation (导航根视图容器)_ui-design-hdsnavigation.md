@@ -1,6 +1,6 @@
 # HdsNavigation (导航根视图容器)
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 本模块提供导航组件的能力，默认支持标题栏随内容区滚动的动态模糊样式。6.0.0(20)及以上版本，推荐使用[bindToScrollable](#bindtoscrollable)、[bindToNestedScrollable](#bindtonestedscrollable)属性绑定导航组件和可滚动容器组件后，再使用导航组件滚动相关的功能，从而获得更优的体验。如滚动生效动态模糊样式，标题栏随内容区滚动动态显隐功能等。
 
@@ -10,7 +10,7 @@ HdsNavigation组件是路由导航的根视图容器，一般作为Page页面的
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 > 说明
 >
 > * HdsNavigationAttribute是用于配置HdsNavigation组件属性的关键接口。6.0.1(21)及之前版本，导入HdsNavigation组件后需要开发者手动导入HdsNavigationAttribute，否则会编译报错。从6.0.2(22)版本开始，编译工具链识别到导入HdsNavigation组件后，会自动导入HdsNavigationAttribute，无需开发者手动导入。
@@ -30,7 +30,7 @@ import { HdsNavigation } from '@kit.UIDesignKit';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 可以包含子组件。 推荐使用[NavPathStack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#navpathstack10)配合[HdsNavDestination (导航子页面容器)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavdestination)属性进行页面路由。
 
@@ -57,7 +57,7 @@ HdsNavigation(pathInfos?: NavPathStack, homeDestination?: HomePathInfo)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
@@ -251,7 +251,7 @@ mode(value: NavigationMode)
 
 ### divider
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 divider(style: NavigationDividerStyle | null)
 
@@ -561,7 +561,7 @@ enableModeChangeAnimation(isEnabled: Optional<boolean>)
 
 ### withTheme
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 withTheme(value: WithThemeOptions)
 
@@ -579,7 +579,7 @@ withTheme(value: WithThemeOptions)
 
 ### splitPlaceholder
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 splitPlaceholder(placeholder: ComponentContent)
 
@@ -597,7 +597,7 @@ HdsNavigation双栏模式下，支持设置右侧页面显示默认占位页，�
 
 ### enableVisibilityLifecycleWithContentCover
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 enableVisibilityLifecycleWithContentCover(isEnabled: Optional<boolean>)
 
@@ -844,7 +844,7 @@ bottomBuilder显示类型枚举。
 
 ## TitleSize
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 标题字号大小。
 
@@ -1401,7 +1401,7 @@ HdsNavigation标题栏动态显隐配置信息。
 
 ## WithThemeOptions
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | tv 6.1.0(23)+ | car 26.0.1+
 
 标题栏[WithTheme](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-with-theme)能力配置信息。
 
@@ -1453,11 +1453,11 @@ HdsNavigation标题栏动态显隐配置信息。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 设置动态模糊样式
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过titleBar属性，自定义设置标题栏随内容区滚动的动态模糊样式。
 
@@ -1584,11 +1584,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/sx8EfuRvSSiVUv8rF0BZ1g/zh-cn_image_0000002797994522.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE69154FB766AC7E55E93FEE948D143F57C2BDBC76A90FA0F3BF402522166763)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/_1NmUIW0TjWfrshiVrH01w/zh-cn_image_0000002801149928.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7357788B4BFFF2DDFB52F6E8DC6B8DDBFA27E5C160779EAD46F14588485F7DD)
 
 ### 设置菜单消息提醒
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过设置标题栏上菜单配置中的badge属性，使用信息提醒能力，在菜单项右上角附加消息提醒。
 
@@ -1650,11 +1650,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/d3BTJoZWRimOz-wKYvWhNg/zh-cn_image_0000002826634393.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C99FDB9D7B832758D088E498668EAEB03CF21500FCAC8829B7EE7D9FC4DD91EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/GC5JlfMZRiC1Y4M7TYVQ3g/zh-cn_image_0000002829709783.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=A33C3B424AF9A4DC3E7AB28B039E427589D1CC544652BAC7967FB769021EE7C3)
 
 ### 设置自定义区域
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过设置titleBar属性中的stackBuilder，bottomBuilder属性，可以使用标题栏的自定义区域设置能力。
 
@@ -1740,11 +1740,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/O6hP7YWCSSKaIXsrMgQg6Q/zh-cn_image_0000002826514453.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=27C123C98EF12955B81FD7E4963F960E08EFDFBB34E8FB6F1F689860DE43F056)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/WPKCmzjsTiWMkXwd4GLNQQ/zh-cn_image_0000002829749727.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CF9A6DB79283DD7AD6965E8CB1C39085F6305BFE704CDCB0CC972E9D960DCE8)
 
 ### 设置标题栏的动态显隐
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过设置dynamicHideTitleBar属性，可以使用标题栏随内容区动态显隐能力。
 
@@ -1809,11 +1809,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/lamHWC5jQjC9V10pPI9kEQ/zh-cn_image_0000002798154456.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7118F06566DFAA5ECCB04A00919855F8288B5E74D7F880EBFF37BAD49AD43D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/YY12S6nrRQ2_CAFCwP7KPQ/zh-cn_image_0000002801309874.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB1695B55F0A65E51F0A4F040F49F49BC7F19CF4F592DC02E75551EC97EA362A)
 
 ### 设置标题栏图标样式
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过设置[HdsNavigationIconOptions](#hdsnavigationiconoptions)属性中的type属性，可以设置图标为文字型或者图片型图标。
 
@@ -1887,11 +1887,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/pQGoZCJ-QzaHew_BA0rzKA/zh-cn_image_0000002797994524.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC15A2C584E7F8BE68F5CCB046F1C5DD6AE0989BEF5B13F96183DD4423708EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/MAE18I8TQIeR4efQwz-QKA/zh-cn_image_0000002801149930.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4020FE1B3CF42FFCDC003DF48E8B6AAB21D1D4F08864C51F60CEB72D269FBE5)
 
 ### 半模态标题栏样式
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过titleMode设置半模态标题栏显示模式，半模态模式下，可以在subTitle右侧区域设置用户自定义的subTitleBuilder。半模态样式下，设置图标类型为IconStyleMode.SMALL，同时不设置图标资源时，默认显示关闭按钮。
 
@@ -1982,11 +1982,11 @@ struct SheetTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/nVRURwmaTDmEsIjyXzSPwg/zh-cn_image_0000002826634395.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=35FADBA254D1BF55DF6AF8296BD129A26F5C90BA48B08E55023AE104F33470E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Ew9qgDYuTXyJhRsoV7DHcQ/zh-cn_image_0000002829709785.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=B90326EB4F5141082EB6CEFC8848C4143E6260D61719C236548B10CDB762F07B)
 
 ### 图标上绑定自定义menu
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过设置菜单项[HdsNavigationIconOptions](#hdsnavigationiconoptions)中的componentId属性，结合[promptAction.openMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction#openmenu18)方法，绑定[TargetInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-i#targetinfo18)中的Id属性为设置的componentId，可以在对应的图标上弹出用户自定义菜单。
 
@@ -2077,11 +2077,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/6_9UxL72REKMyEBeK0OX1Q/zh-cn_image_0000002826514455.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=93FEBD0266500CA838CDDDEB5370BA89F477A5C34154F0FBC1A943ED52323B74)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/qQU-ygtHTzKkblrHctNjlQ/zh-cn_image_0000002829749729.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4F2F291E59F3D055FC569D2240C6D3702D23F14F1EBEA1C49525BFC55AFF773)
 
 ### 设置应用内多窗图标
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 创建一级导航组件，通过配置titleBar中的menu上的multiWindowEntryInAPPMenu属性，实现应用内多窗图标设置。
 
@@ -2132,11 +2132,11 @@ struct MultiWindowEntryInAPPTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/vm2-YnylTUCTyLiCPLR58g/zh-cn_image_0000002798154458.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE68BE5E2291BF207F2C8A0877806D275880BEC9FAAFCAF7A695E143F055DF38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/z9wErgy8Rru6J9FwUYLX1A/zh-cn_image_0000002801309876.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6ED9A1C79CAA2863581EC38997ABD221614444B64EDD454D89F4B3F9ABA678C)
 
 ### 设置HdsNavigation双栏模式
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例主要展示HdsNavigation在双栏模式下，右侧显示默认占位页。
 
@@ -2201,11 +2201,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/WVzXt6zxQ_S2JIL3ewtKSg/zh-cn_image_0000002797994526.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=150CD303EAAF9F9112CF5AF7008C8E69BDA878F3BAAF64005467201672F0F29A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/BZEkVnKkRmuPAAWSznYLLQ/zh-cn_image_0000002801149932.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9575962E0089EE5CF79A6ECE93350C099368ECF0049569DD07380802FE8E7B)
 
 ### 设置标题栏沉浸式样式
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例主要展示HdsNavigation配置沉浸式模糊和材质的各类型效果。
 
@@ -2311,11 +2311,11 @@ struct Index {
 
 执行上述代码展示的效果如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Bj6cIUUBQgaJgXurPXIeHA/zh-cn_image_0000002826634397.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF5F67806F57ADE5328661691BC905466576478BE040AC0EFE01A14AC82EE120)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/snTrhah8T5uz5mCe6EY4OQ/zh-cn_image_0000002829709787.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=21A82E597B9E2AEAE11A12B85E52AD767FAD2204C47073E8265BBDFD8CEC31F1)
 
 ### 通过onReady获取栈
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例主要演示如下两点功能：
 
@@ -2455,5 +2455,5 @@ struct NavigationExample2 {
 
 执行上述代码，效果展示如下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/L0_eSnRxT1em-gkeBL-UnQ/zh-cn_image_0000002826514457.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072800Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F93C919271F8C3A4E52AFB9063BD6D1443D432807E87EBCEAD5AA2B4C3273F8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/fQcHe9o1QJej0hU7joHtdg/zh-cn_image_0000002829749731.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060824Z&HW-CC-Expire=31536000000&HW-CC-Sign=020DACA74A936C0DD076DA3321E090B980D85B31801C111290259C6391FAA93D)
 

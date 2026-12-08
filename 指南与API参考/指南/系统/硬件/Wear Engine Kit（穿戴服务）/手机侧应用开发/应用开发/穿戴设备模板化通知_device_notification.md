@@ -4,7 +4,7 @@
 
 该接口无需用户授权，仅需要确保应用已申请消息通知权限（参见[申请接入Wear Engine服务](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_apply)），否则接口将调用失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/bS_HZ3JHQO2b8-_cv5OaIg/zh-cn_image_0000002797992214.png?HW-CC-KV=V1&HW-CC-Date=20261202T085835Z&HW-CC-Expire=31536000000&HW-CC-Sign=38A0EC76C30C36F385F19B245D9BCBC7834119290D39244B84E968355412C105)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/LNPkUKYuR8Kxy5xwvnspfQ/zh-cn_image_0000002829747417.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=6073E15333EB5233CAF53AC9D085EE226683A33C763E57E3070AFEEFD8B7B654)
 > 说明
 >
 > * 穿戴设备侧无对应的应用也可以显示模板化通知。

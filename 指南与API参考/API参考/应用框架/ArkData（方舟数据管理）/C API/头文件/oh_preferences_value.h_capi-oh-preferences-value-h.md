@@ -1,10 +1,10 @@
 # oh_preferences_value.h
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供访问Preferences值（PreferencesValue）对象的接口、枚举类型与数据结构。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------------------------------------------------------------|:------------------|:-------------------------|
@@ -33,7 +33,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------|:-------------------|:-----------------------|
@@ -41,7 +41,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -76,11 +76,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Preference_ValueType
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Preference_ValueType
@@ -110,11 +110,11 @@ enum Preference_ValueType
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_PreferencesPair_GetKey()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_PreferencesPair_GetKey(const OH_PreferencesPair *pairs, uint32_t index)
@@ -141,7 +141,7 @@ const char *OH_PreferencesPair_GetKey(const OH_PreferencesPair *pairs, uint32_t 
 
 ### OH_PreferencesPair_GetPreferencesValue()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const OH_PreferencesValue *OH_PreferencesPair_GetPreferencesValue(const OH_PreferencesPair *pairs, uint32_t index)
@@ -168,7 +168,7 @@ const OH_PreferencesValue *OH_PreferencesPair_GetPreferencesValue(const OH_Prefe
 
 ### OH_PreferencesValue_GetValueType()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 Preference_ValueType OH_PreferencesValue_GetValueType(const OH_PreferencesValue *object)
@@ -194,7 +194,7 @@ Preference_ValueType OH_PreferencesValue_GetValueType(const OH_PreferencesValue 
 
 ### OH_PreferencesValue_GetInt()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_PreferencesValue_GetInt(const OH_PreferencesValue *object, int *value)
@@ -221,7 +221,7 @@ int OH_PreferencesValue_GetInt(const OH_PreferencesValue *object, int *value)
 
 ### OH_PreferencesValue_GetBool()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_PreferencesValue_GetBool(const OH_PreferencesValue *object, bool *value)
@@ -248,7 +248,7 @@ int OH_PreferencesValue_GetBool(const OH_PreferencesValue *object, bool *value)
 
 ### OH_PreferencesValue_GetString()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_PreferencesValue_GetString(const OH_PreferencesValue *object, char **value, uint32_t *valueLen)
@@ -276,7 +276,7 @@ int OH_PreferencesValue_GetString(const OH_PreferencesValue *object, char **valu
 
 ### OH_PreferencesPair_Destroy()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 void OH_PreferencesPair_Destroy(OH_PreferencesPair *pairs, uint32_t count)
@@ -297,7 +297,7 @@ void OH_PreferencesPair_Destroy(OH_PreferencesPair *pairs, uint32_t count)
 
 ### OH_PreferencesValue_Create()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 OH_PreferencesValue* OH_PreferencesValue_Create(void)
@@ -317,7 +317,7 @@ OH_PreferencesValue* OH_PreferencesValue_Create(void)
 
 ### OH_PreferencesValue_Destroy()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 void OH_PreferencesValue_Destroy(OH_PreferencesValue *value)
@@ -337,7 +337,7 @@ void OH_PreferencesValue_Destroy(OH_PreferencesValue *value)
 
 ### OH_PreferencesValue_SetInt()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetInt(const OH_PreferencesValue *object, int value)
@@ -364,7 +364,7 @@ int OH_PreferencesValue_SetInt(const OH_PreferencesValue *object, int value)
 
 ### OH_PreferencesValue_SetBool()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetBool(const OH_PreferencesValue *object, bool value)
@@ -391,7 +391,7 @@ int OH_PreferencesValue_SetBool(const OH_PreferencesValue *object, bool value)
 
 ### OH_PreferencesValue_SetString()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetString(const OH_PreferencesValue *object, const char *value)
@@ -418,7 +418,7 @@ int OH_PreferencesValue_SetString(const OH_PreferencesValue *object, const char 
 
 ### OH_PreferencesValue_SetInt64()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetInt64(const OH_PreferencesValue *object, int64_t value)
@@ -445,7 +445,7 @@ int OH_PreferencesValue_SetInt64(const OH_PreferencesValue *object, int64_t valu
 
 ### OH_PreferencesValue_GetInt64()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_GetInt64(const OH_PreferencesValue *object, int64_t *value)
@@ -472,7 +472,7 @@ int OH_PreferencesValue_GetInt64(const OH_PreferencesValue *object, int64_t *val
 
 ### OH_PreferencesValue_SetDouble()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetDouble(const OH_PreferencesValue *object, double value)
@@ -499,7 +499,7 @@ int OH_PreferencesValue_SetDouble(const OH_PreferencesValue *object, double valu
 
 ### OH_PreferencesValue_GetDouble()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_GetDouble(const OH_PreferencesValue *object, double *value)
@@ -526,7 +526,7 @@ int OH_PreferencesValue_GetDouble(const OH_PreferencesValue *object, double *val
 
 ### OH_PreferencesValue_SetIntArray()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetIntArray(const OH_PreferencesValue *object, const int *value, uint32_t count)
@@ -554,7 +554,7 @@ int OH_PreferencesValue_SetIntArray(const OH_PreferencesValue *object, const int
 
 ### OH_PreferencesValue_GetIntArray()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_GetIntArray(const OH_PreferencesValue *object, int **value, uint32_t *count)
@@ -582,7 +582,7 @@ int OH_PreferencesValue_GetIntArray(const OH_PreferencesValue *object, int **val
 
 ### OH_PreferencesValue_SetBoolArray()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetBoolArray(const OH_PreferencesValue *object, const bool *value, uint32_t count)
@@ -610,7 +610,7 @@ int OH_PreferencesValue_SetBoolArray(const OH_PreferencesValue *object, const bo
 
 ### OH_PreferencesValue_GetBoolArray()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_GetBoolArray(const OH_PreferencesValue *object, bool **value, uint32_t *count)
@@ -638,7 +638,7 @@ int OH_PreferencesValue_GetBoolArray(const OH_PreferencesValue *object, bool **v
 
 ### OH_PreferencesValue_SetStringArray()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetStringArray(const OH_PreferencesValue *object, const char **value, uint32_t count)
@@ -666,7 +666,7 @@ int OH_PreferencesValue_SetStringArray(const OH_PreferencesValue *object, const 
 
 ### OH_PreferencesValue_GetStringArray()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_GetStringArray(const OH_PreferencesValue *object, char ***value, uint32_t *count)
@@ -694,7 +694,7 @@ int OH_PreferencesValue_GetStringArray(const OH_PreferencesValue *object, char *
 
 ### OH_PreferencesValue_SetInt64Array()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetInt64Array(const OH_PreferencesValue *object, const int64_t *value, uint32_t count)
@@ -722,7 +722,7 @@ int OH_PreferencesValue_SetInt64Array(const OH_PreferencesValue *object, const i
 
 ### OH_PreferencesValue_GetInt64Array()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_GetInt64Array(const OH_PreferencesValue *object, int64_t **value, uint32_t *count)
@@ -750,7 +750,7 @@ int OH_PreferencesValue_GetInt64Array(const OH_PreferencesValue *object, int64_t
 
 ### OH_PreferencesValue_SetDoubleArray()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetDoubleArray(const OH_PreferencesValue *object, const double *value, uint32_t count)
@@ -778,7 +778,7 @@ int OH_PreferencesValue_SetDoubleArray(const OH_PreferencesValue *object, const 
 
 ### OH_PreferencesValue_GetDoubleArray()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_GetDoubleArray(const OH_PreferencesValue *object, double **value, uint32_t *count)
@@ -806,7 +806,7 @@ int OH_PreferencesValue_GetDoubleArray(const OH_PreferencesValue *object, double
 
 ### OH_PreferencesValue_SetBlob()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_SetBlob(const OH_PreferencesValue *object, const uint8_t *value, uint32_t count)
@@ -834,7 +834,7 @@ int OH_PreferencesValue_SetBlob(const OH_PreferencesValue *object, const uint8_t
 
 ### OH_PreferencesValue_GetBlob()
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 int OH_PreferencesValue_GetBlob(const OH_PreferencesValue *object, uint8_t **value, uint32_t *count)

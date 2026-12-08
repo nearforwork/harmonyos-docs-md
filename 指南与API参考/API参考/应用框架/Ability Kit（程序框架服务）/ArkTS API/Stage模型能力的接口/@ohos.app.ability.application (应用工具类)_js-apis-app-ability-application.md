@@ -1,6 +1,6 @@
 # @ohos.app.ability.application (应用工具类)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者可以通过该模块管理和获取应用的上下文[Context](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage)，以及控制应用进程的状态。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { application } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { application } from '@kit.AbilityKit';
 
 ## AppPreloadType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 表示应用当前进程的预加载类型枚举。
 
@@ -35,7 +35,7 @@ import { application } from '@kit.AbilityKit';
 
 ## application.createModuleContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createModuleContext(context: Context, moduleName: string): Promise<Context>
 
@@ -98,7 +98,7 @@ export default class EntryAbility extends UIAbility {
 
 ## application.getApplicationContext^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getApplicationContext(): ApplicationContext
 
@@ -145,7 +145,7 @@ export default class EntryAbility extends UIAbility {
 
 ## application.getApplicationContextInstance^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getApplicationContextInstance(): ApplicationContext
 
@@ -192,7 +192,7 @@ export default class EntryAbility extends UIAbility {
 
 ## application.createPluginModuleContext^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 createPluginModuleContext(context: Context, pluginBundleName: string, pluginModuleName: string): Promise<Context>
 
@@ -422,7 +422,7 @@ export default class EntryAbility extends UIAbility {
 
 ## application.getAppPreloadType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getAppPreloadType(): AppPreloadType
 
@@ -454,7 +454,7 @@ export default class MyAbilityStage extends AbilityStage{
 
 ## application.createModuleContextSync
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 createModuleContextSync(context: Context, moduleName: string): Context
 

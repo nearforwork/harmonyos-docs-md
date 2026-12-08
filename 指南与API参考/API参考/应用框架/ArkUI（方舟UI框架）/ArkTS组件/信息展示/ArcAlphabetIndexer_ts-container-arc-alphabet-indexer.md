@@ -1,6 +1,6 @@
 # ArcAlphabetIndexer
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 弧形索引条是一种弧形的、可按字母顺序排序进行快速定位的组件，可以与容器组件联动，按逻辑结构快速定位至容器显示区域。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > * ArcAlphabetIndexerAttribute是用于配置ArcAlphabetIndexer组件属性的关键接口。API version 21及之前版本，导入ArcAlphabetIndexer组件后需要开发者手动导入ArcAlphabetIndexerAttribute，否则会编译报错。从API version 22开始，编译工具链识别到导入ArcAlphabetIndexer组件后，会自动导入ArcAlphabetIndexerAttribute，无需开发者手动导入ArcAlphabetIndexerAttribute。
@@ -31,13 +31,13 @@ import { ArcAlphabetIndexer } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcAlphabetIndexer(info: ArcAlphabetIndexerInitInfo)
 
@@ -55,13 +55,13 @@ ArcAlphabetIndexer(info: ArcAlphabetIndexerInitInfo)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### color
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 color(color: Optional<ColorMetrics>)
 
@@ -79,7 +79,7 @@ color(color: Optional<ColorMetrics>)
 
 ### selectedColor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 selectedColor(color: Optional<ColorMetrics>)
 
@@ -97,7 +97,7 @@ selectedColor(color: Optional<ColorMetrics>)
 
 ### popupColor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 popupColor(color: Optional<ColorMetrics>)
 
@@ -115,7 +115,7 @@ popupColor(color: Optional<ColorMetrics>)
 
 ### selectedBackgroundColor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 selectedBackgroundColor(color: Optional<ColorMetrics>)
 
@@ -133,7 +133,7 @@ selectedBackgroundColor(color: Optional<ColorMetrics>)
 
 ### popupBackground
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 popupBackground(color: Optional<ColorMetrics>)
 
@@ -155,7 +155,7 @@ popupBackground(color: Optional<ColorMetrics>)
 
 ### usePopup
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 usePopup(enabled: Optional<boolean>)
 
@@ -173,7 +173,7 @@ usePopup(enabled: Optional<boolean>)
 
 ### selectedFont
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 selectedFont(font: Optional<Font>)
 
@@ -191,7 +191,7 @@ selectedFont(font: Optional<Font>)
 
 ### popupFont
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 popupFont(font: Optional<Font>)
 
@@ -209,7 +209,7 @@ popupFont(font: Optional<Font>)
 
 ### font
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 font(font: Optional<Font>)
 
@@ -227,7 +227,7 @@ font(font: Optional<Font>)
 
 ### itemSize
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 itemSize(size: Optional<LengthMetrics>)
 
@@ -245,7 +245,7 @@ itemSize(size: Optional<LengthMetrics>)
 
 ### selected
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 selected(index: Optional<number>)
 
@@ -263,7 +263,7 @@ selected(index: Optional<number>)
 
 ### autoCollapse
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 autoCollapse(enable: Optional<boolean>)
 
@@ -281,7 +281,7 @@ autoCollapse(enable: Optional<boolean>)
 
 ### popupBackgroundBlurStyle
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 popupBackgroundBlurStyle(style: Optional<BlurStyle>)
 
@@ -302,13 +302,13 @@ popupBackgroundBlurStyle(style: Optional<BlurStyle>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onSelect
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onSelect(handler: Optional<OnSelectCallback>)
 
@@ -326,7 +326,7 @@ onSelect(handler: Optional<OnSelectCallback>)
 
 ## ArcAlphabetIndexerInitInfo对象说明
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 定义弧形字母索引条的初始化参数。
 
@@ -341,7 +341,7 @@ onSelect(handler: Optional<OnSelectCallback>)
 
 ## OnSelectCallback
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type OnSelectCallback = (index: number) => void
 
@@ -359,11 +359,11 @@ type OnSelectCallback = (index: number) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置联动控制和定位）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了弧形索引条和弧形列表联动控制和定位。
 
@@ -464,11 +464,11 @@ struct ArcListAndIndexer {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/BSCPmx6VTBWhabYkT7r15A/zh-cn_image_0000002826513805.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABE55D07C2FE51EB3F0BF455F1E35E1FA1517B0AB69E832E981C771930092830 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/SiCB5DAoRneT8i0yQ8L5Uw/zh-cn_image_0000002829749089.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA02B42B0A13768ACFE8766DDB1DE4B516FEA3D67B6F3144A8DA1CCC4268E3F4 "单击放大")
 
 ### 示例2（设置弹窗显示）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[popupColor](#popupcolor)和[popupBackground](#popupbackground)接口实现了提示弹窗的显示背景颜色和文字颜色。
 
@@ -564,5 +564,5 @@ struct ArcListAndIndexer {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/eNnezSpeRkuYg9PuUCqAAA/zh-cn_image_0000002798153808.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=0778628E1FCE7DD62FE96DE04F78EC257BBA5D287D8A92451E637814C7729A61 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/rwuL_fAjTZ2ti7pCdAGskg/zh-cn_image_0000002801309236.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=34EF803C4CFCEA4FB59331E2BB1AF7FF14BFF70EE31BB7A15CF7EF39C49C2A72 "单击放大")
 

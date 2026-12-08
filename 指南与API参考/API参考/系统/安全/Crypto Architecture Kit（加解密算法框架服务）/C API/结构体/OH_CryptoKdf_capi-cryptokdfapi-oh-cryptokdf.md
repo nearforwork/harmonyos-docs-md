@@ -1,6 +1,6 @@
 # OH_CryptoKdf
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_CryptoKdf OH_CryptoKdf
@@ -8,7 +8,7 @@ typedef struct OH_CryptoKdf OH_CryptoKdf
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 KDF结构体，表示KDF上下文。
 

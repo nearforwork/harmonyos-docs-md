@@ -1,6 +1,6 @@
 # ArkUI_SelectionOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct ArkUI_SelectionOptions ArkUI_SelectionOptions
@@ -8,7 +8,7 @@ typedef struct ArkUI_SelectionOptions ArkUI_SelectionOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI中选择操作的配置选项，适用于应用内需要进行选择交互的场景，为开发者提供选择行为的定制能力。
 

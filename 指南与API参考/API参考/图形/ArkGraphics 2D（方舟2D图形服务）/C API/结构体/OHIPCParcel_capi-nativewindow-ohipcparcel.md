@@ -1,6 +1,6 @@
 # OHIPCParcel
 
-> phone 12+ | phone 23+ | 2in1 13+ | 2in1 23+ | tablet 12+ | tablet 23+ | tv 19+ | tv 23+ | wearable 18+ | wearable 23+
+> phone 12+ | phone 23+ | 2in1 13+ | 2in1 23+ | tablet 12+ | tablet 23+ | tv 19+ | tv 23+ | car 26.0.1+ | wearable 18+ | wearable 23+
 
 ```c
 typedef struct OHIPCParcel OHIPCParcel
@@ -8,7 +8,7 @@ typedef struct OHIPCParcel OHIPCParcel
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供对IPC序列化对象的访问功能。
 

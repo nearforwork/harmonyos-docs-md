@@ -1,6 +1,6 @@
 # SkillInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 技能（Skill）是系统为AI代理提供的能力封装单元。技能通过[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#skillprofiles标签)中的skillProfiles标签声明能力。应用可以通过[skillManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-skillmanager)中提供的接口查询已安装的技能信息，发现并调用设备上的AI代理能力。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { skillManager } from '@kit.AbilityKit';
@@ -16,7 +16,7 @@ import { skillManager } from '@kit.AbilityKit';
 
 ## SkillInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 技能配置信息，用于定义AI代理的技能能力。
 
@@ -46,7 +46,7 @@ import { skillManager } from '@kit.AbilityKit';
 
 ## SkillType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 技能类型的枚举。
 

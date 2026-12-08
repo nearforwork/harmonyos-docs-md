@@ -1,6 +1,6 @@
 # @ohos.bluetooth.socket (蓝牙socket模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供一种蓝牙套接字功能，可实现设备间连接和数据传输。当两个设备间进行蓝牙套接字通信交互时，依据设备功能的不同，可区分客户端与服务端。
 
@@ -18,7 +18,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { socket } from '@kit.ConnectivityKit';
@@ -26,7 +26,7 @@ import { socket } from '@kit.ConnectivityKit';
 
 ## socket.sppListen
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppListen(name: string, options: SppOptions, callback: AsyncCallback<number>): void
 
@@ -89,7 +89,7 @@ try {
 
 ## socket.getL2capPsm^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getL2capPsm(serverSocket: number): number
 
@@ -127,7 +127,7 @@ try {
 
 ## socket.sppAccept
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppAccept(serverSocket: number, callback: AsyncCallback<number>): void
 
@@ -186,7 +186,7 @@ try {
 
 ## socket.sppConnect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppConnect(deviceId: string, options: SppOptions, callback: AsyncCallback<number>): void
 
@@ -249,7 +249,7 @@ try {
 
 ## socket.getDeviceId^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceId(clientSocket: number): string
 
@@ -301,7 +301,7 @@ try {
 
 ## socket.sppCloseServerSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppCloseServerSocket(socket: number): void
 
@@ -345,7 +345,7 @@ try {
 
 ## socket.sppCloseClientSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppCloseClientSocket(socket: number): void
 
@@ -389,7 +389,7 @@ try {
 
 ## socket.sppWrite
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppWrite(clientSocket: number, data: ArrayBuffer): void
 
@@ -441,7 +441,7 @@ try {
 
 ## socket.on('sppRead')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'sppRead', clientSocket: number, callback: Callback<ArrayBuffer>): void
 
@@ -494,7 +494,7 @@ try {
 
 ## socket.off('sppRead')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'sppRead', clientSocket: number, callback?: Callback<ArrayBuffer>): void
 
@@ -538,7 +538,7 @@ try {
 
 ## socket.sppWriteAsync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppWriteAsync(clientSocket: number, data: ArrayBuffer): Promise<void>
 
@@ -595,7 +595,7 @@ try {
 
 ## socket.sppReadAsync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sppReadAsync(clientSocket: number): Promise<ArrayBuffer>
 
@@ -659,7 +659,7 @@ async function readAsync(clientNumber: number) {
 
 ## socket.getMaxReceiveDataSize^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getMaxReceiveDataSize(clientSocket: number): number
 
@@ -699,7 +699,7 @@ try {
 
 ## socket.getMaxTransmitDataSize^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getMaxTransmitDataSize(clientSocket: number): number
 
@@ -739,7 +739,7 @@ try {
 
 ## socket.isConnected^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 isConnected(clientSocket: number): boolean
 
@@ -775,7 +775,7 @@ try {
 
 ## SppOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述套接字的配置参数。
 
@@ -790,7 +790,7 @@ try {
 
 ## SppType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙套接字链路类型。
 

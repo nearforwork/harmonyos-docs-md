@@ -1,6 +1,6 @@
 # OH_Http_Interceptor_Headers
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_Http_Interceptor_Headers {
@@ -11,7 +11,7 @@ typedef struct OH_Http_Interceptor_Headers {
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义拦截器的请求/响应头信息。
 
@@ -23,11 +23,11 @@ typedef struct OH_Http_Interceptor_Headers {
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------------|:-----------|

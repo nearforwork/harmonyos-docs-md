@@ -16,24 +16,24 @@
 
   用户在应用市场安装游戏后、或在应用市场更新游戏后，在游戏未启动状态下，若检测到该游戏有资源包需要更新，将自动触发资源包下载。用户下拉通知栏，实时查看资源包下载进度。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/TsBz6ay9TYmSQlvzOsmf-g/zh-cn_image_0000002797992520.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=76835FBEACC1EF22FD1A3DD673A69B094711C84512E7A673CAB2F93F8BDDB6FD "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/E9t14f82QSm3J2cUZG7-ew/zh-cn_image_0000002801147936.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=A51FC6321FDDC636F640ED94B486B7CFE1F5AAB37EB3051C2B5B6F006C07FE23 "单击放大")
 * 场景二
 
   待用户设备满足闲时条件时，在游戏未启动状态下，若检测到上次更新资源包未完成，或该游戏有新的资源包需要更新，将自动触发资源包下载。用户下拉通知栏，实时查看资源包下载进度。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/XtL5o7Q7TaaM1i3p0Zf9tg/zh-cn_image_0000002826632387.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1B033228103B9826BBECB3E124160F2DCCCA43198B89F3874C81477AE2AA9C7 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/iQ0Me-JrRDacAZVK-YHkeQ/zh-cn_image_0000002829707793.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A196CC637B5A9FB82F8F2E67A651037D846C17C3E410894AFC223D1C63EC572 "单击放大")
 
 ### 系统后台切应用前台接续下载资源包
 
 用户在应用市场安装游戏后、或在应用市场更新游戏后，在游戏未启动状态下，若检测到该游戏有资源包需要更新，将自动触发资源包下载。用户下拉通知栏，实时查看资源包下载进度。在下载过程中点击游戏App，游戏接管未完成的下载任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/h4qjiGfTSo-xeV0DeL-OTA/zh-cn_image_0000002826512447.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1156AC445A5E37DDE29A6C851496D9BC9920605A7575784A0FDD0859BD24520 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/7s_yllhSTNCnX3LgZwL02w/zh-cn_image_0000002829747735.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEC8A3C5E08143702963E7F2EC14D703A05FF8DDA50CB1F503179AE53B9AF1E7 "单击放大")
 
 ### 应用前台下载资源包
 
 用户点击游戏App，若检测到上次更新资源包未完成，或该游戏有新的资源包需要更新，游戏将接续执行未完成的下载任务或提交新的下载任务。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/llxm0DAEQn6yRthn4gYUIA/zh-cn_image_0000002798152450.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1246EDBA8E921DC6A0FCC4F1EF24EB633C6CF73E3AC68DC97CA91F271E92E31 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/ZRUuciSlQdS_Xuj9DpZuyw/zh-cn_image_0000002801307882.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7BE7E7AF19E31C29E2227811E04B9B3795DE47E12AE6042AA2187A221B062CD "单击放大")
 
 ### 应用前台切应用后台下载资源包
 
@@ -43,7 +43,7 @@
 
 应用前台下载资源包的过程中，将游戏切至后台，资源包下载任务不中断。用户下拉通知栏，实时查看资源包下载进度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/p2MbNEsPT_O6s1VRjWL5_Q/zh-cn_image_0000002797992522.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=09DD059C3847725A0B069099A0DF0B140EA7043FAF8B491860C0D89D9C587A35 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/-FOqB_OKTNy6fJKr3KAJaw/zh-cn_image_0000002801147938.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D3B6F3B9CF4216F57C17D175B10018460FB761FEAD418538BD70F1D4953A4EC "单击放大")
 
 ## 实现流程
 

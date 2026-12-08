@@ -1,6 +1,6 @@
 # 设置主题样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 卡片目前支持修改的主题样式如下：
 

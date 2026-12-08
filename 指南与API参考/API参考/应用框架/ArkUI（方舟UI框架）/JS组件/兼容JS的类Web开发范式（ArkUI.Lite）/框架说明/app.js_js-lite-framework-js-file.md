@@ -1,12 +1,12 @@
 # app.js
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 app.js用于定义应用级生命周期函数和应用全局数据对象，可在应用创建、销毁等阶段执行初始化或资源释放逻辑，并支持在不同页面间共享全局数据，适用于需要统一管理应用状态和生命周期处理的场景。
 
 ## 应用生命周期^4+^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 每个应用可以在app.js中自定义应用级生命周期的实现逻辑，包括：
 
@@ -30,7 +30,7 @@ export default {
 
 ## 应用对象^10+^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |属性|类型|描述|
 |:-----|:-------|:-----------------------------------------------------------------------------|

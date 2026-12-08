@@ -1,10 +1,10 @@
 # hidebug_type.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 HiDebug模块代码结构体定义。
 
@@ -20,11 +20,11 @@ HiDebug模块代码结构体定义。
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -46,7 +46,7 @@ HiDebug模块代码结构体定义。
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------|:--------------------------------|:------------------------------------------------------------------------------------------|
@@ -60,7 +60,7 @@ HiDebug模块代码结构体定义。
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------|:------------------------------|
@@ -99,7 +99,7 @@ HiDebug模块代码结构体定义。
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------|:------------------------------|:----------------|
@@ -108,11 +108,11 @@ HiDebug模块代码结构体定义。
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### HiDebug_ErrorCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum HiDebug_ErrorCode
@@ -162,7 +162,7 @@ enum HiDebug_ErrorCode
 
 ### HiDebug_TraceFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum HiDebug_TraceFlag
@@ -181,7 +181,7 @@ enum HiDebug_TraceFlag
 
 ### HiDebug_StackFrameType
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum HiDebug_StackFrameType
@@ -200,7 +200,7 @@ enum HiDebug_StackFrameType
 
 ### HiDebug_CrashObjType
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 enum HiDebug_CrashObjType
@@ -223,7 +223,7 @@ enum HiDebug_CrashObjType
 
 ### OH_HiDebug_ResourceType
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 enum OH_HiDebug_ResourceType
@@ -248,7 +248,7 @@ enum OH_HiDebug_ResourceType
 
 ### OH_HiDebug_MemListenerType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 enum OH_HiDebug_MemListenerType
@@ -268,7 +268,7 @@ enum OH_HiDebug_MemListenerType
 
 ### OH_HiDebug_ProfilerStackTraceMode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 enum OH_HiDebug_ProfilerStackTraceMode
@@ -287,11 +287,11 @@ enum OH_HiDebug_ProfilerStackTraceMode
 
 ## 宏定义说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### HIDEBUG_TRACE_TAG_FFRT
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_FFRT (1ULL << 13)
@@ -305,7 +305,7 @@ FFRT任务标签。
 
 ### HIDEBUG_TRACE_TAG_COMMON_LIBRARY
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_COMMON_LIBRARY (1ULL << 16)
@@ -319,7 +319,7 @@ FFRT任务标签。
 
 ### HIDEBUG_TRACE_TAG_HDF
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_HDF (1ULL << 18)
@@ -333,7 +333,7 @@ HDF子系统标签。
 
 ### HIDEBUG_TRACE_TAG_NET
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_NET (1ULL << 23)
@@ -347,7 +347,7 @@ HDF子系统标签。
 
 ### HIDEBUG_TRACE_TAG_NWEB
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_NWEB (1ULL << 24)
@@ -361,7 +361,7 @@ NWeb标签。
 
 ### HIDEBUG_TRACE_TAG_DISTRIBUTED_AUDIO
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_DISTRIBUTED_AUDIO (1ULL << 27)
@@ -375,7 +375,7 @@ NWeb标签。
 
 ### HIDEBUG_TRACE_TAG_FILE_MANAGEMENT
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_FILE_MANAGEMENT (1ULL << 29)
@@ -389,7 +389,7 @@ NWeb标签。
 
 ### HIDEBUG_TRACE_TAG_OHOS
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_OHOS (1ULL << 30)
@@ -403,7 +403,7 @@ OHOS通用标签。
 
 ### HIDEBUG_TRACE_TAG_ABILITY_MANAGER
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_ABILITY_MANAGER (1ULL << 31)
@@ -417,7 +417,7 @@ Ability Manager标签。
 
 ### HIDEBUG_TRACE_TAG_CAMERA
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_CAMERA (1ULL << 32)
@@ -431,7 +431,7 @@ Ability Manager标签。
 
 ### HIDEBUG_TRACE_TAG_MEDIA
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_MEDIA (1ULL << 33)
@@ -445,7 +445,7 @@ Ability Manager标签。
 
 ### HIDEBUG_TRACE_TAG_IMAGE
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_IMAGE (1ULL << 34)
@@ -459,7 +459,7 @@ Ability Manager标签。
 
 ### HIDEBUG_TRACE_TAG_AUDIO
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_AUDIO (1ULL << 35)
@@ -473,7 +473,7 @@ Ability Manager标签。
 
 ### HIDEBUG_TRACE_TAG_DISTRIBUTED_DATA
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_DISTRIBUTED_DATA (1ULL << 36)
@@ -487,7 +487,7 @@ Ability Manager标签。
 
 ### HIDEBUG_TRACE_TAG_GRAPHICS
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_GRAPHICS (1ULL << 38)
@@ -501,7 +501,7 @@ Ability Manager标签。
 
 ### HIDEBUG_TRACE_TAG_ARKUI
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_ARKUI (1ULL << 39)
@@ -515,7 +515,7 @@ ArkUI开发框架标签。
 
 ### HIDEBUG_TRACE_TAG_NOTIFICATION
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_NOTIFICATION (1ULL << 40)
@@ -529,7 +529,7 @@ ArkUI开发框架标签。
 
 ### HIDEBUG_TRACE_TAG_MISC
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_MISC (1ULL << 41)
@@ -543,7 +543,7 @@ MISC模块标签。
 
 ### HIDEBUG_TRACE_TAG_MULTIMODAL_INPUT
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_MULTIMODAL_INPUT (1ULL << 42)
@@ -557,7 +557,7 @@ MISC模块标签。
 
 ### HIDEBUG_TRACE_TAG_RPC
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_RPC (1ULL << 46)
@@ -571,7 +571,7 @@ RPC标签。
 
 ### HIDEBUG_TRACE_TAG_ARK
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_ARK (1ULL << 47)
@@ -585,7 +585,7 @@ JSVM虚拟机标签。
 
 ### HIDEBUG_TRACE_TAG_WINDOW_MANAGER
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_WINDOW_MANAGER (1ULL << 48)
@@ -599,7 +599,7 @@ JSVM虚拟机标签。
 
 ### HIDEBUG_TRACE_TAG_DISTRIBUTED_SCREEN
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_DISTRIBUTED_SCREEN (1ULL << 50)
@@ -613,7 +613,7 @@ JSVM虚拟机标签。
 
 ### HIDEBUG_TRACE_TAG_DISTRIBUTED_CAMERA
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_DISTRIBUTED_CAMERA (1ULL << 51)
@@ -627,7 +627,7 @@ JSVM虚拟机标签。
 
 ### HIDEBUG_TRACE_TAG_DISTRIBUTED_HARDWARE_FRAMEWORK
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_DISTRIBUTED_HARDWARE_FRAMEWORK (1ULL << 52)
@@ -641,7 +641,7 @@ JSVM虚拟机标签。
 
 ### HIDEBUG_TRACE_TAG_GLOBAL_RESOURCE_MANAGER
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_GLOBAL_RESOURCE_MANAGER (1ULL << 53)
@@ -655,7 +655,7 @@ JSVM虚拟机标签。
 
 ### HIDEBUG_TRACE_TAG_DISTRIBUTED_HARDWARE_DEVICE_MANAGER
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_DISTRIBUTED_HARDWARE_DEVICE_MANAGER (1ULL << 54)
@@ -669,7 +669,7 @@ JSVM虚拟机标签。
 
 ### HIDEBUG_TRACE_TAG_SAMGR
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_SAMGR (1ULL << 55)
@@ -683,7 +683,7 @@ SA标签。
 
 ### HIDEBUG_TRACE_TAG_POWER_MANAGER
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_POWER_MANAGER (1ULL << 56)
@@ -697,7 +697,7 @@ SA标签。
 
 ### HIDEBUG_TRACE_TAG_DISTRIBUTED_SCHEDULER
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_DISTRIBUTED_SCHEDULER (1ULL << 57)
@@ -711,7 +711,7 @@ SA标签。
 
 ### HIDEBUG_TRACE_TAG_DISTRIBUTED_INPUT
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_DISTRIBUTED_INPUT (1ULL << 59)
@@ -725,7 +725,7 @@ SA标签。
 
 ### HIDEBUG_TRACE_TAG_BLUETOOTH
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 #define HIDEBUG_TRACE_TAG_BLUETOOTH (1ULL << 60)
@@ -739,11 +739,11 @@ SA标签。
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_HiDebug_RequestTraceCallback()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef void (*OH_HiDebug_RequestTraceCallback)(HiDebug_ErrorCode errorCode, const char* filePath)
@@ -764,7 +764,7 @@ typedef void (*OH_HiDebug_RequestTraceCallback)(HiDebug_ErrorCode errorCode, con
 
 ### OH_HiDebug_ProfilingCallback()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef void (*OH_HiDebug_ProfilingCallback)(OH_HiDebug_ProfilingResult* result)

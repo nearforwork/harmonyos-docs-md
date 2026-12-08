@@ -1,6 +1,6 @@
 # Class (DynamicSyncScene)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供组件自定义场景下相关帧率的配置。
 > 说明
@@ -15,7 +15,7 @@
 
 ## setFrameRateRange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFrameRateRange(range: ExpectedFrameRateRange): void
 
@@ -85,7 +85,7 @@ struct Frame {
 
 ## getFrameRateRange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFrameRateRange(): ExpectedFrameRateRange
 

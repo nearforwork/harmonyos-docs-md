@@ -1,6 +1,6 @@
 # AIPageCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#executeaipagecommand)支持的JSON命令协议，包括不同命令的入参格式和返回格式。调用该接口前，应用需要将命令对象序列化为JSON字符串。
 > 说明
@@ -12,7 +12,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ## 命令总览
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |method|功能|入参格式|返回格式|说明|
 |:------------------------------|:----------|:--------------------------------------------|:------------------------------------------|:-------------------------------------|
@@ -25,7 +25,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ## 通用命令格式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:--|:-----|:-|:-----------------------------------------|
@@ -34,13 +34,13 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ## getFullDom
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 获取当前网页的完整DOM树结构。该命令从文档根节点开始遍历，返回树形节点列表。
 
 ### FullDomCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -57,7 +57,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:----|:--|:------------|:-|:--------------------------------------------------------------------------------------------------------------------------------|
@@ -71,7 +71,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### getFullDom的params.wants字段取值说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |取值|返回字段|返回类型|说明|
 |:---------------|:---------------|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -111,7 +111,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### FullDomResult
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |字段|子字段|字段项|类型|说明|
 |:-------------|:-----------------|:---------------|:------------|:-------------------------------------------------|
@@ -178,7 +178,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -195,7 +195,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -250,13 +250,13 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ## getLiteDom
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 获取当前网页的轻量DOM节点列表。该命令会先根据rules筛选节点，再根据wants返回指定字段。
 
 ### LiteDomCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -283,7 +283,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:----|:-----------|:---------------------|:-|:-----------------------------------------------------------------------------------------------|
@@ -309,7 +309,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### getLiteDom的params.wants字段取值说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |取值|返回字段|返回类型|说明|
 |:---------------|:---------------|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -349,7 +349,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### LiteDomResult
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |字段|子字段|字段项|类型|说明|
 |:----|:-----------------|:---------------|:------------|:-------------------------------------------------|
@@ -416,7 +416,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -443,7 +443,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -472,17 +472,17 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ## screenCapture
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 获取当前网页视口截图或视口内目标元素截图，返回Base64编码的图片数据。
 
 ### ScreenCaptureCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:-----|:--|:-----|:-|:-----------------------------------------------------------------------------|
@@ -498,7 +498,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### ScreenCaptureResult
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 成功时返回PNG格式的Base64编码字符串。
 > 说明
@@ -508,7 +508,7 @@ AIPageCommand定义[executeAIPageCommand](https://developer.huawei.com/consumer/
 
 ### 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过节点标识获取目标元素截图：
 
@@ -626,13 +626,13 @@ struct Index {
 
 ## getZoomLevel
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 获取当前网页的缩放比例。该命令为纯查询操作，不受[zoomControlAccess](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-attributes#zoomcontrolaccess22)限制。
 
 ### GetZoomLevelCommand
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -643,7 +643,7 @@ struct Index {
 
 ### 入参说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|子参数|参数项|类型|必填|说明|
 |:-----|:--|:--|:-----|:-|:------------------------------|
@@ -658,7 +658,7 @@ struct Index {
 
 ### ZoomLevelResult
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |字段|类型|说明|
 |:--------|:-----|:-----------------------------------------------------------------------------------------------------------------------------------|
@@ -668,7 +668,7 @@ struct Index {
 
 ### 测试页面
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```html
 <!-- index.html -->
@@ -683,7 +683,7 @@ struct Index {
 
 ### 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json
 {
@@ -694,7 +694,7 @@ struct Index {
 
 ### 返回示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 成功时（页面当前缩放比例为1.5）：
 

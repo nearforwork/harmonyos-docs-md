@@ -1,6 +1,6 @@
 # @ohos.arkui.inspector (布局回调)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供注册组件布局和组件绘制送显完成回调通知的能力。开发者可通过注册回调，在组件布局完成或绘制送显完成后及时获取通知，适用于需要精确感知组件渲染时机并据此执行自定义逻辑的场景。适用于需要在组件布局或绘制送显完成后执行自定义逻辑的场景，帮助开发者精准掌控组件渲染时机。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { inspector } from '@kit.ArkUI';
@@ -19,7 +19,7 @@ import { inspector } from '@kit.ArkUI';
 
 ## inspector.createComponentObserver^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createComponentObserver(id: string): ComponentObserver
 
@@ -56,13 +56,13 @@ let listener: inspector.ComponentObserver = inspector.createComponentObserver('C
 
 ## ComponentObserver
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件布局和组件绘制送显完成回调的句柄，通过该句柄可调用以下方法。
 
 ### on('layout')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'layout', callback: () => void): void
 
@@ -83,7 +83,7 @@ on(type: 'layout', callback: () => void): void
 
 ### off('layout')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'layout', callback?: () => void): void
 
@@ -104,7 +104,7 @@ off(type: 'layout', callback?: () => void): void
 
 ### on('draw')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'draw', callback: () => void): void
 
@@ -125,7 +125,7 @@ on(type: 'draw', callback: () => void): void
 
 ### off('draw')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'draw', callback?: () => void): void
 
@@ -146,7 +146,7 @@ off(type: 'draw', callback?: () => void): void
 
 ### on('drawChildren')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'drawChildren', callback: Callback<void>): void
 
@@ -167,7 +167,7 @@ on(type: 'drawChildren', callback: Callback<void>): void
 
 ### off('drawChildren')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'drawChildren', callback?: Callback<void>): void
 
@@ -188,7 +188,7 @@ off(type: 'drawChildren', callback?: Callback<void>): void
 
 ### onLayoutChildren^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onLayoutChildren(callback: Callback<void>): void
 
@@ -210,7 +210,7 @@ onLayoutChildren(callback: Callback<void>): void
 
 ### offLayoutChildren^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offLayoutChildren(callback?: Callback<void>): void
 
@@ -301,7 +301,7 @@ struct ImageExample {
 
 ### onDrawChildren^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onDrawChildren(callback: Callback<number[]>): void
 
@@ -360,7 +360,7 @@ struct ImageExample {
 
 ### offDrawChildren^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 offDrawChildren(callback?: Callback<number[]>): void
 

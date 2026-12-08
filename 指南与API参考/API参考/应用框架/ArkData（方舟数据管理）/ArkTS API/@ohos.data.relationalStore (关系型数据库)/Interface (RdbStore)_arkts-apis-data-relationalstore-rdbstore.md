@@ -1,6 +1,6 @@
 # Interface (RdbStore)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供管理关系数据库（RDB）方法的接口。
 
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { relationalStore } from '@kit.ArkData';
@@ -21,7 +21,7 @@ import { relationalStore } from '@kit.ArkData';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
@@ -92,7 +92,7 @@ class EntryAbility extends UIAbility {
 
 ## insert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(table: string, values: ValuesBucket, callback: AsyncCallback<number>):void
 
@@ -184,7 +184,7 @@ if (store != undefined) {
 
 ## insert^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(table: string, values: ValuesBucket, conflict: ConflictResolution, callback: AsyncCallback<number>):void
 
@@ -278,7 +278,7 @@ if (store != undefined) {
 
 ## insert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(table: string, values: ValuesBucket):Promise<number>
 
@@ -375,7 +375,7 @@ if (store != undefined) {
 
 ## insert^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insert(table: string, values: ValuesBucket, conflict: ConflictResolution):Promise<number>
 
@@ -473,7 +473,7 @@ if (store != undefined) {
 
 ## insertSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertSync(table: string, values: ValuesBucket, conflict?: ConflictResolution):number
 
@@ -570,7 +570,7 @@ if (store != undefined) {
 
 ## insertSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertSync(table: string, values: sendableRelationalStore.ValuesBucket, conflict?: ConflictResolution):number
 
@@ -652,7 +652,7 @@ if (store != undefined) {
 
 ## batchInsert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsert(table: string, values: Array<ValuesBucket>, callback: AsyncCallback<number>):void
 
@@ -758,7 +758,7 @@ if (store != undefined) {
 
 ## batchInsert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsert(table: string, values: Array<ValuesBucket>):Promise<number>
 
@@ -892,7 +892,7 @@ await store!.batchInsert("test", valueBucketArray); // 执行批量写入
 
 ## batchInsertSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsertSync(table: string, values: Array<ValuesBucket>):number
 
@@ -1004,7 +1004,7 @@ if (store != undefined) {
 
 ## batchInsertWithConflictResolution^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsertWithConflictResolution(table: string, values: Array<ValuesBucket>, conflict: ConflictResolution): Promise<number>
 
@@ -1116,7 +1116,7 @@ if (store != undefined) {
 
 ## batchInsertWithConflictResolutionSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 batchInsertWithConflictResolutionSync(table: string, values: Array<ValuesBucket>, conflict: ConflictResolution): number
 
@@ -1227,7 +1227,7 @@ if (store != undefined) {
 
 ## batchInsertWithReturning^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 batchInsertWithReturning(table: string, values: Array<ValuesBucket>, config: ReturningConfig, conflict?: ConflictResolution): Promise<Result>
 
@@ -1312,7 +1312,7 @@ async function batchInsertWithReturningExample(rdbStore: relationalStore.RdbStor
 
 ## batchInsertWithReturningSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 batchInsertWithReturningSync(table: string, values: Array<ValuesBucket>, config: ReturningConfig, conflict?: ConflictResolution): Result
 
@@ -1397,7 +1397,7 @@ function batchInsertWithReturningSyncExample(rdbStore: relationalStore.RdbStore)
 
 ## update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(values: ValuesBucket, predicates: RdbPredicates, callback: AsyncCallback<number>):void
 
@@ -1491,7 +1491,7 @@ if (store != undefined) {
 
 ## update^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(values: ValuesBucket, predicates: RdbPredicates, conflict: ConflictResolution, callback: AsyncCallback<number>):void
 
@@ -1586,7 +1586,7 @@ if (store != undefined) {
 
 ## update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(values: ValuesBucket, predicates: RdbPredicates):Promise<number>
 
@@ -1685,7 +1685,7 @@ if (store != undefined) {
 
 ## update^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(values: ValuesBucket, predicates: RdbPredicates, conflict: ConflictResolution):Promise<number>
 
@@ -1785,7 +1785,7 @@ if (store != undefined) {
 
 ## updateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSync(values: ValuesBucket, predicates: RdbPredicates, conflict?: ConflictResolution):number
 
@@ -1884,7 +1884,7 @@ if (store != undefined) {
 
 ## updateWithReturning^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 updateWithReturning(values: ValuesBucket, predicates: RdbPredicates, config: ReturningConfig, conflict?: ConflictResolution): Promise<Result>
 
@@ -1961,7 +1961,7 @@ async function updateWithReturningExample(rdbStore: relationalStore.RdbStore)
 
 ## updateWithReturningSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 updateWithReturningSync(values: ValuesBucket, predicates: RdbPredicates, config: ReturningConfig, conflict?: ConflictResolution): Result
 
@@ -2038,7 +2038,7 @@ function updateWithReturningSyncExample(rdbStore: relationalStore.RdbStore)
 
 ## delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(predicates: RdbPredicates, callback: AsyncCallback<number>):void
 
@@ -2098,7 +2098,7 @@ if (store != undefined) {
 
 ## delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(predicates: RdbPredicates):Promise<number>
 
@@ -2163,7 +2163,7 @@ if (store != undefined) {
 
 ## deleteSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteSync(predicates: RdbPredicates):number
 
@@ -2227,7 +2227,7 @@ if (store != undefined) {
 
 ## deleteWithReturning^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 deleteWithReturning(predicates: RdbPredicates, config: ReturningConfig): Promise<Result>
 
@@ -2295,7 +2295,7 @@ async function deleteWithReturningExample(rdbStore: relationalStore.RdbStore)
 
 ## deleteWithReturningSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 deleteWithReturningSync(predicates: RdbPredicates, config: ReturningConfig): Result
 
@@ -2363,7 +2363,7 @@ function deleteWithReturningSyncExample(rdbStore: relationalStore.RdbStore)
 
 ## query^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(predicates: RdbPredicates, callback: AsyncCallback<ResultSet>):void
 
@@ -2422,7 +2422,7 @@ if (store != undefined) {
 
 ## query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(predicates: RdbPredicates, columns: Array<string>, callback: AsyncCallback<ResultSet>):void
 
@@ -2482,7 +2482,7 @@ if (store != undefined) {
 
 ## query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(predicates: RdbPredicates, columns?: Array<string>):Promise<ResultSet>
 
@@ -2547,7 +2547,7 @@ if (store != undefined) {
 
 ## querySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySync(predicates: RdbPredicates, columns?: Array<string>):ResultSet
 
@@ -2610,7 +2610,7 @@ if (store != undefined) {
 
 ## queryWithoutRowCount^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 queryWithoutRowCount(predicates: RdbPredicates, columns?: Array<string>): Promise<LiteResultSet>
 
@@ -2675,7 +2675,7 @@ async function queryWithoutRowCountEmployee(store : relationalStore.RdbStore) {
 
 ## queryWithoutRowCountSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 queryWithoutRowCountSync(predicates: RdbPredicates, columns?: Array<string>): LiteResultSet
 
@@ -2738,7 +2738,7 @@ if (store != undefined) {
 
 ## querySqlWithoutRowCount^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 querySqlWithoutRowCount(sql: string, bindArgs?: Array<ValueType>): Promise<LiteResultSet>
 
@@ -2802,7 +2802,7 @@ async function querySqlWithoutRowCountEmployee(store : relationalStore.RdbStore)
 
 ## querySqlWithoutRowCountSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 querySqlWithoutRowCountSync(sql: string, bindArgs?: Array<ValueType>):LiteResultSet
 
@@ -2864,7 +2864,7 @@ if (store != undefined) {
 
 ## remoteQuery
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remoteQuery(device: string, table: string, predicates: RdbPredicates, columns: Array<string> , callback: AsyncCallback<ResultSet>): void
 
@@ -2949,7 +2949,7 @@ if (store != undefined && deviceId != undefined) {
 
 ## remoteQuery
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remoteQuery(device: string, table: string, predicates: RdbPredicates, columns: Array<string>): Promise<ResultSet>
 
@@ -3037,7 +3037,7 @@ if (store != undefined && deviceId != undefined) {
 
 ## querySql^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySql(sql: string, callback: AsyncCallback<ResultSet>):void
 
@@ -3116,7 +3116,7 @@ let resultSet2 = await store.querySql(querySql2);
 
 ## querySql
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySql(sql: string, bindArgs: Array<ValueType>, callback: AsyncCallback<ResultSet>):void
 
@@ -3178,7 +3178,7 @@ if (store != undefined) {
 
 ## querySql
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySql(sql: string, bindArgs?: Array<ValueType>):Promise<ResultSet>
 
@@ -3256,7 +3256,7 @@ let resultSet = await store.querySql(querySql, [vectorValue, 1, vectorValue, vec
 
 ## querySqlSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySqlSync(sql: string, bindArgs?: Array<ValueType>):ResultSet
 
@@ -3317,7 +3317,7 @@ if (store != undefined) {
 
 ## queryByStep
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 queryByStep(sql: string, bindArgs?: Array<ValueType>): Promise<ResultSet>
 
@@ -3383,7 +3383,7 @@ if (store != undefined) {
 
 ## queryByStep
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 queryByStep(predicates: RdbPredicates, columns?: Array<string>): Promise<ResultSet>
 
@@ -3449,7 +3449,7 @@ if (store != undefined) {
 
 ## executeSql^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeSql(sql: string, callback: AsyncCallback<void>):void
 
@@ -3513,7 +3513,7 @@ if (store != undefined) {
 
 ## executeSql
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeSql(sql: string, bindArgs: Array<ValueType>, callback: AsyncCallback<void>):void
 
@@ -3578,7 +3578,7 @@ if (store != undefined) {
 
 ## executeSql
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeSql(sql: string, bindArgs?: Array<ValueType>):Promise<void>
 
@@ -3648,7 +3648,7 @@ if (store != undefined) {
 
 ## execute^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute(sql: string, args?: Array<ValueType>):Promise<ValueType>
 
@@ -3762,7 +3762,7 @@ await store!.execute("insert into test values(1, '[3.5, 1.8]');");
 
 ## execute^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 execute(sql: string, txId: number, args?: Array<ValueType>): Promise<ValueType>
 
@@ -3846,7 +3846,7 @@ if (store != null) {
 
 ## executeSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 executeSync(sql: string, args?: Array<ValueType>): ValueType
 
@@ -3941,7 +3941,7 @@ if (store != undefined) {
 
 ## getModifyTime^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getModifyTime(table: string, columnName: string, primaryKeys: PRIKeyType[], callback: AsyncCallback<ModifyTime>): void
 
@@ -4002,7 +4002,7 @@ if (store != undefined) {
 
 ## getModifyTime^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getModifyTime(table: string, columnName: string, primaryKeys: PRIKeyType[]): Promise<ModifyTime>
 
@@ -4070,7 +4070,7 @@ if (store != undefined) {
 
 ## beginTransaction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginTransaction():void
 
@@ -4130,7 +4130,7 @@ if (store != undefined) {
 
 ## beginTrans^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginTrans(): Promise<number>
 
@@ -4202,7 +4202,7 @@ if (store != null) {
 
 ## createTransaction^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createTransaction(options?: TransactionOptions): Promise<Transaction>
 
@@ -4267,7 +4267,7 @@ if (store != undefined) {
 
 ## commit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 commit():void
 
@@ -4326,7 +4326,7 @@ if (store != undefined) {
 
 ## commit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 commit(txId : number):Promise<void>
 
@@ -4400,7 +4400,7 @@ if (store != null) {
 
 ## rollBack
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rollBack():void
 
@@ -4468,7 +4468,7 @@ if (store != undefined) {
 
 ## rollback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rollback(txId : number):Promise<void>
 
@@ -4542,7 +4542,7 @@ if (store != null) {
 
 ## backup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backup(destName:string, callback: AsyncCallback<void>):void
 
@@ -4602,7 +4602,7 @@ if (store != undefined) {
 
 ## backup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backup(destName:string): Promise<void>
 
@@ -4667,7 +4667,7 @@ if (store != undefined) {
 
 ## restore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restore(srcName:string, callback: AsyncCallback<void>):void
 
@@ -4726,7 +4726,7 @@ if (store != undefined) {
 
 ## restore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restore(srcName:string): Promise<void>
 
@@ -4791,7 +4791,7 @@ if (store != undefined) {
 
 ## setDistributedTables
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDistributedTables(tables: Array<string>, callback: AsyncCallback<void>): void
 
@@ -4835,7 +4835,7 @@ if (store != undefined) {
 
 ## setDistributedTables
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDistributedTables(tables: Array<string>): Promise<void>
 
@@ -4884,7 +4884,7 @@ if (store != undefined) {
 
 ## setDistributedTables^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDistributedTables(tables: Array<string>, type: DistributedType, callback: AsyncCallback<void>): void
 
@@ -4930,7 +4930,7 @@ if (store != undefined) {
 
 ## setDistributedTables^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDistributedTables(tables: Array<string>, type: DistributedType, config: DistributedConfig, callback: AsyncCallback<void>): void
 
@@ -4979,7 +4979,7 @@ if (store != undefined) {
 
 ## setDistributedTables^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDistributedTables(tables: Array<string>, type?: DistributedType, config?: DistributedConfig): Promise<void>
 
@@ -5033,7 +5033,7 @@ if (store != undefined) {
 
 ## obtainDistributedTableName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 obtainDistributedTableName(device: string, table: string, callback: AsyncCallback<string>): void
 
@@ -5101,7 +5101,7 @@ if (store != undefined && deviceId != undefined) {
 
 ## obtainDistributedTableName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 obtainDistributedTableName(device: string, table: string): Promise<string>
 
@@ -5172,7 +5172,7 @@ if (store != undefined && deviceId != undefined) {
 
 ## sync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sync(mode: SyncMode, predicates: RdbPredicates, callback: AsyncCallback<Array<[string, number]>>): void
 
@@ -5240,7 +5240,7 @@ if (store != undefined) {
 
 ## sync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sync(mode: SyncMode, predicates: RdbPredicates): Promise<Array<[string, number]>>
 
@@ -5311,7 +5311,7 @@ if (store != undefined) {
 
 ## syncEx
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 syncEx(mode: SyncMode, predicates: RdbPredicates): Promise<Array<SyncResult>>
 
@@ -5390,7 +5390,7 @@ store.syncEx(relationalStore.SyncMode.SYNC_MODE_PUSH, predicates).then((result: 
 
 ## cloudSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 cloudSync(mode: SyncMode, progress: Callback<ProgressDetails>, callback: AsyncCallback<void>): void
 
@@ -5434,7 +5434,7 @@ if (store != undefined) {
 
 ## cloudSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 cloudSync(mode: SyncMode, progress: Callback<ProgressDetails>): Promise<void>
 
@@ -5483,7 +5483,7 @@ if (store != undefined) {
 
 ## cloudSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 cloudSync(mode: SyncMode, tables: string[], progress: Callback<ProgressDetails>, callback: AsyncCallback<void>): void
 
@@ -5530,7 +5530,7 @@ if (store != undefined) {
 
 ## cloudSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 cloudSync(mode: SyncMode, tables: string[], progress: Callback<ProgressDetails>): Promise<void>
 
@@ -5582,7 +5582,7 @@ if (store != undefined) {
 
 ## cloudSyncEx
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 cloudSyncEx(config: CloudSyncConfig, progress: Callback<ProgressDetails>): Promise<void>
 
@@ -5661,7 +5661,7 @@ if (store != undefined) {
 
 ## stopCloudSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 stopCloudSync(): Promise<void>
 
@@ -5704,7 +5704,7 @@ if (store != undefined) {
 
 ## on('dataChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'dataChange', type: SubscribeType, observer: Callback<Array<string>>): void
 
@@ -5756,7 +5756,7 @@ try {
 
 ## on('dataChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'dataChange', type: SubscribeType, observer: Callback<Array<string>>| Callback<Array<ChangeInfo>>): void
 
@@ -5853,7 +5853,7 @@ try {
 
 ## on^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: string, interProcess: boolean, observer: Callback<void>): void
 
@@ -5903,7 +5903,7 @@ try {
 
 ## on('autoSyncProgress')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'autoSyncProgress', progress: Callback<ProgressDetails>): void
 
@@ -5950,7 +5950,7 @@ try {
 
 ## on('statistics')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'statistics', observer: Callback<SqlExecutionInfo>): void
 
@@ -6023,7 +6023,7 @@ try {
 
 ## on('sqliteErrorOccurred')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(event: 'sqliteErrorOccurred', observer: Callback<ExceptionMessage>): void
 
@@ -6087,7 +6087,7 @@ try {
 
 ## on('perfStat')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(event: 'perfStat', observer: Callback<SqlExecutionInfo>): void
 
@@ -6159,7 +6159,7 @@ try {
 
 ## off('dataChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event:'dataChange', type: SubscribeType, observer: Callback<Array<string>>): void
 
@@ -6222,7 +6222,7 @@ try {
 
 ## off('dataChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event:'dataChange', type: SubscribeType, observer?: Callback<Array<string>>| Callback<Array<ChangeInfo>>): void
 
@@ -6285,7 +6285,7 @@ try {
 
 ## off^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: string, interProcess: boolean, observer?: Callback<void>): void
 
@@ -6345,7 +6345,7 @@ try {
 
 ## off('autoSyncProgress')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'autoSyncProgress', progress?: Callback<ProgressDetails>): void
 
@@ -6402,7 +6402,7 @@ try {
 
 ## off('statistics')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'statistics', observer?: Callback<SqlExecutionInfo>): void
 
@@ -6446,7 +6446,7 @@ try {
 
 ## off('sqliteErrorOccurred')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(event: 'sqliteErrorOccurred', observer?: Callback<ExceptionMessage>): void
 
@@ -6488,7 +6488,7 @@ try {
 
 ## off('perfStat')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(event: 'perfStat', observer?: Callback<SqlExecutionInfo>): void
 
@@ -6530,7 +6530,7 @@ try {
 
 ## emit^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 emit(event: string): void
 
@@ -6566,7 +6566,7 @@ if (store != undefined) {
 
 ## cleanDirtyData^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 cleanDirtyData(table: string, cursor: number, callback: AsyncCallback<void>): void
 
@@ -6625,7 +6625,7 @@ if (store != undefined) {
 
 ## cleanDirtyData^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 cleanDirtyData(table: string, callback: AsyncCallback<void>): void
 
@@ -6683,7 +6683,7 @@ if (store != undefined) {
 
 ## cleanDirtyData^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 cleanDirtyData(table: string, cursor?: number): Promise<void>
 
@@ -6747,7 +6747,7 @@ if (store != undefined) {
 
 ## attach^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attach(fullPath: string, attachName: string, waitTime?: number) : Promise<number>
 
@@ -6821,7 +6821,7 @@ if (store != undefined) {
 
 ## attach^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attach(context: Context, config: StoreConfig, attachName: string, waitTime?: number) : Promise<number>
 
@@ -6938,7 +6938,7 @@ relationalStore.getRdbStore(this.context, STORE_CONFIG2).then(async (rdbStore: r
 
 ## detach^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 detach(attachName: string, waitTime?: number) : Promise<number>
 
@@ -7005,7 +7005,7 @@ if (store != undefined) {
 
 ## lockRow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lockRow(predicates: RdbPredicates):Promise<void>
 
@@ -7076,7 +7076,7 @@ if (store != undefined) {
 
 ## unlockRow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unlockRow(predicates: RdbPredicates):Promise<void>
 
@@ -7147,7 +7147,7 @@ if (store != undefined) {
 
 ## queryLockedRow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryLockedRow(predicates: RdbPredicates, columns?: Array<string>):Promise<ResultSet>
 
@@ -7227,7 +7227,7 @@ if (store != undefined) {
 
 ## close^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): Promise<void>
 
@@ -7266,7 +7266,7 @@ if (store != undefined) {
 
 ## rekey^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 rekey(cryptoParam?: CryptoParam): Promise<void>
 
@@ -7457,7 +7457,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setLocale^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setLocale(locale: string) : Promise<void>
 
@@ -7513,7 +7513,7 @@ try {
 
 ## rekeyEx^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 rekeyEx(cryptoParam: CryptoParam): Promise<void>
 

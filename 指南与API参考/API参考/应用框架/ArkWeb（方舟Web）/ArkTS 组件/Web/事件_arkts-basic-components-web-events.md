@@ -1,6 +1,6 @@
 # 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Web组件事件模块是ArkWeb框架中Web组件的事件回调接口集合，为开发者提供监听和响应Web组件各类运行时事件的机制。这些事件覆盖了Web页面加载的完整生命周期（从加载开始到完成）、JavaScript对话框交互、资源请求拦截与错误处理、安全认证（HTTP Auth、SSL错误、客户端证书）、权限管理、渲染进程状态、UI交互（上下文菜单、滚动、缩放、全屏）、窗口管理、同层渲染、性能度量以及多媒体设备状态等场景。开发者通过注册对应的事件回调，可以在Web组件运行过程中获取关键信息、拦截或自定义处理逻辑，实现应用对Web内容的精细管控和用户体验优化。
 
@@ -15,7 +15,7 @@ Web组件事件模块是ArkWeb框架中Web组件的事件回调接口集合，�
 
 ## onAlert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAlert(callback: Callback<OnAlertEvent, boolean>)
 
@@ -93,7 +93,7 @@ struct WebComponent {
 
 ## onBeforeUnload
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBeforeUnload(callback: Callback<OnBeforeUnloadEvent, boolean>)
 
@@ -180,7 +180,7 @@ struct WebComponent {
 
 ## onConfirm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onConfirm(callback: Callback<OnConfirmEvent, boolean>)
 
@@ -274,7 +274,7 @@ struct WebComponent {
 
 ## onPrompt^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPrompt(callback: Callback<OnPromptEvent, boolean>)
 
@@ -399,7 +399,7 @@ struct WebComponent {
 
 ## onConsole
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onConsole(callback: Callback<OnConsoleEvent, boolean>)
 
@@ -464,7 +464,7 @@ struct WebComponent {
 
 ## onDownloadStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDownloadStart(callback: Callback<OnDownloadStartEvent>)
 
@@ -508,7 +508,7 @@ struct WebComponent {
 
 ## onErrorReceive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onErrorReceive(callback: Callback<OnErrorReceiveEvent>)
 
@@ -560,7 +560,7 @@ struct WebComponent {
 
 ## onHttpErrorReceive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onHttpErrorReceive(callback: Callback<OnHttpErrorReceiveEvent>)
 
@@ -618,7 +618,7 @@ struct WebComponent {
 
 ## onPageBegin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPageBegin(callback: Callback<OnPageBeginEvent>)
 
@@ -658,7 +658,7 @@ struct WebComponent {
 
 ## onPageEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPageEnd(callback: Callback<OnPageEndEvent>)
 
@@ -698,7 +698,7 @@ struct WebComponent {
 
 ## onLoadStarted^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onLoadStarted(callback: Callback<OnLoadStartedEvent>)
 
@@ -741,7 +741,7 @@ struct WebComponent {
 
 ## onLoadFinished^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onLoadFinished(callback: Callback<OnLoadFinishedEvent>)
 
@@ -786,7 +786,7 @@ struct WebComponent {
 
 ## onProgressChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onProgressChange(callback: Callback<OnProgressChangeEvent>)
 
@@ -825,7 +825,7 @@ struct WebComponent {
 
 ## onTitleReceive
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onTitleReceive(callback: Callback<OnTitleReceiveEvent>)
 
@@ -866,7 +866,7 @@ struct WebComponent {
 
 ## onRefreshAccessedHistory
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRefreshAccessedHistory(callback: Callback<OnRefreshAccessedHistoryEvent>)
 
@@ -907,7 +907,7 @@ struct WebComponent {
 
 ## onRenderExited^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRenderExited(callback: Callback<OnRenderExitedEvent>)
 
@@ -953,7 +953,7 @@ struct WebComponent {
 
 ## onRenderProcessNotResponding^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRenderProcessNotResponding(callback: OnRenderProcessNotRespondingCallback)
 
@@ -996,7 +996,7 @@ struct WebComponent {
 
 ## onRenderProcessResponding^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRenderProcessResponding(callback: OnRenderProcessRespondingCallback)
 
@@ -1034,7 +1034,7 @@ struct WebComponent {
 
 ## onShowFileSelector^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onShowFileSelector(callback: Callback<OnShowFileSelectorEvent, boolean>)
 
@@ -1194,7 +1194,7 @@ onShowFileSelector(callback: Callback<OnShowFileSelectorEvent, boolean>)
 
 ## onResourceLoad^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onResourceLoad(callback: Callback<OnResourceLoadEvent>)
 
@@ -1232,7 +1232,7 @@ struct WebComponent {
 
 ## onScaleChange^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScaleChange(callback: Callback<OnScaleChangeEvent>)
 
@@ -1270,7 +1270,7 @@ struct WebComponent {
 
 ## onInterceptRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onInterceptRequest(callback: Callback<OnInterceptRequestEvent, WebResourceResponse>)
 
@@ -1353,7 +1353,7 @@ struct WebComponent {
 
 ## onHttpAuthRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onHttpAuthRequest(callback: Callback<OnHttpAuthRequestEvent, boolean>)
 
@@ -1423,7 +1423,7 @@ struct WebComponent {
 
 ## onSslErrorEventReceive^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSslErrorEventReceive(callback: Callback<OnSslErrorEventReceiveEvent>)
 
@@ -1531,7 +1531,7 @@ struct WebComponent {
 
 ## onSslErrorEvent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSslErrorEvent(callback: OnSslErrorEventCallback)
 
@@ -1642,7 +1642,7 @@ struct WebComponent {
 
 ## onClientAuthenticationRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onClientAuthenticationRequest(callback: Callback<OnClientAuthenticationEvent>)
 
@@ -1946,7 +1946,7 @@ struct Index {
 
 ## onVerifyPin^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onVerifyPin(callback: OnVerifyPinCallback)
 
@@ -2054,7 +2054,7 @@ struct Index {
 
 ## onPermissionRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPermissionRequest(callback: Callback<OnPermissionRequestEvent>)
 
@@ -2170,7 +2170,7 @@ struct WebComponent {
 
 ## onContextMenuShow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onContextMenuShow(callback: Callback<OnContextMenuShowEvent, boolean>)
 
@@ -2365,7 +2365,7 @@ struct WebComponent {
 
 ## onContextMenuHide^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onContextMenuHide(callback: OnContextMenuHideCallback)
 
@@ -2403,7 +2403,7 @@ struct WebComponent {
 
 ## onScroll^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScroll(callback: Callback<OnScrollEvent>)
 
@@ -2449,7 +2449,7 @@ struct WebComponent {
 
 ## onGeolocationShow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onGeolocationShow(callback: Callback<OnGeolocationShowEvent>)
 
@@ -2554,7 +2554,7 @@ function showPosition(position){
 
 ## onGeolocationHide
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onGeolocationHide(callback: () => void)
 
@@ -2593,7 +2593,7 @@ struct WebComponent {
 
 ## onFullScreenEnter^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFullScreenEnter(callback: OnFullScreenEnterCallback)
 
@@ -2635,7 +2635,7 @@ struct WebComponent {
 
 ## onFullScreenExit^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFullScreenExit(callback: () => void)
 
@@ -2680,7 +2680,7 @@ struct WebComponent {
 
 ## onWindowNew^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowNew(callback: Callback<OnWindowNewEvent>)
 
@@ -2783,7 +2783,7 @@ struct WebComponent {
 
 ## onWindowNewExt^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onWindowNewExt(callback: Callback<OnWindowNewExtEvent>)
 
@@ -2891,7 +2891,7 @@ build() {
 
 ## onActivateContent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onActivateContent(callback: Callback<void>)
 
@@ -2994,7 +2994,7 @@ struct WebComponent {
 
 ## onWindowExit^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWindowExit(callback: () => void)
 
@@ -3032,7 +3032,7 @@ struct WebComponent {
 
 ## onSearchResultReceive^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSearchResultReceive(callback: Callback<OnSearchResultReceiveEvent>)
 
@@ -3073,7 +3073,7 @@ struct WebComponent {
 
 ## onDataResubmitted^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDataResubmitted(callback: Callback<OnDataResubmittedEvent>)
 
@@ -3140,7 +3140,7 @@ struct WebComponent {
 
 ## onPageVisible^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPageVisible(callback: Callback<OnPageVisibleEvent>)
 
@@ -3178,7 +3178,7 @@ struct WebComponent {
 
 ## onInterceptKeyEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onInterceptKeyEvent(callback: (event: KeyEvent) => boolean)
 
@@ -3220,7 +3220,7 @@ struct WebComponent {
 
 ## onTouchIconUrlReceived^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onTouchIconUrlReceived(callback: Callback<OnTouchIconUrlReceivedEvent>)
 
@@ -3258,7 +3258,7 @@ struct WebComponent {
 
 ## onFaviconReceived^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFaviconReceived(callback: Callback<OnFaviconReceivedEvent>)
 
@@ -3299,7 +3299,7 @@ struct WebComponent {
 
 ## onAudioStateChanged^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAudioStateChanged(callback: Callback<OnAudioStateChangedEvent>)
 
@@ -3340,7 +3340,7 @@ struct WebComponent {
 
 ## onFirstContentfulPaint^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFirstContentfulPaint(callback: Callback<OnFirstContentfulPaintEvent>)
 
@@ -3382,7 +3382,7 @@ struct WebComponent {
 
 ## onFirstMeaningfulPaint^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFirstMeaningfulPaint(callback: [OnFirstMeaningfulPaintCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-t#onfirstmeaningfulpaintcallback12))
 
@@ -3421,7 +3421,7 @@ struct WebComponent {
 
 ## onLargestContentfulPaint^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onLargestContentfulPaint(callback: [OnLargestContentfulPaintCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-t#onlargestcontentfulpaintcallback12))
 
@@ -3464,7 +3464,7 @@ struct WebComponent {
 
 ## onLoadIntercept^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onLoadIntercept(callback: Callback<OnLoadInterceptEvent, boolean>)
 
@@ -3515,7 +3515,7 @@ struct WebComponent {
 
 ## onRequestSelected
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRequestSelected(callback: () => void)
 
@@ -3553,7 +3553,7 @@ struct WebComponent {
 
 ## onScreenCaptureRequest^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScreenCaptureRequest(callback: Callback<OnScreenCaptureRequestEvent>)
 
@@ -3615,7 +3615,7 @@ struct WebComponent {
 
 ## onOverScroll^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onOverScroll(callback: Callback<OnOverScrollEvent>)
 
@@ -3654,7 +3654,7 @@ struct WebComponent {
 
 ## onControllerAttached^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onControllerAttached(callback: () => void)
 
@@ -3740,7 +3740,7 @@ struct WebComponent {
 
 ## onNavigationEntryCommitted^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onNavigationEntryCommitted(callback: [OnNavigationEntryCommittedCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-t#onnavigationentrycommittedcallback11))
 
@@ -3782,7 +3782,7 @@ struct WebComponent {
 
 ## onSafeBrowsingCheckResult^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSafeBrowsingCheckResult(callback: OnSafeBrowsingCheckResultCallback)
 
@@ -3825,7 +3825,7 @@ struct WebComponent {
 
 ## onSafeBrowsingCheckFinish^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 onSafeBrowsingCheckFinish(callback: OnSafeBrowsingCheckResultCallback)
 
@@ -3868,7 +3868,7 @@ struct WebComponent {
 
 ## onNativeEmbedLifecycleChange^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onNativeEmbedLifecycleChange(callback: (event: NativeEmbedDataInfo) => void)
 
@@ -4054,7 +4054,7 @@ struct WebComponent {
 
 ## onNativeEmbedGestureEvent^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onNativeEmbedGestureEvent(callback: (event: NativeEmbedTouchInfo) => void)
 
@@ -4218,7 +4218,7 @@ struct WebComponent {
 
 ## onIntelligentTrackingPreventionResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 onIntelligentTrackingPreventionResult(callback: OnIntelligentTrackingPreventionCallback)
 
@@ -4270,7 +4270,7 @@ struct WebComponent {
 
 ## onOverrideUrlLoading^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onOverrideUrlLoading(callback: OnOverrideUrlLoadingCallback)
 
@@ -4332,7 +4332,7 @@ struct WebComponent {
 
 ## onViewportFitChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onViewportFitChanged(callback: OnViewportFitChangedCallback)
 
@@ -4393,7 +4393,7 @@ struct WebComponent {
 
 ## onInterceptKeyboardAttach^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onInterceptKeyboardAttach(callback: WebKeyboardCallback)
 
@@ -4574,7 +4574,7 @@ struct WebComponent {
 
 ## onNativeEmbedVisibilityChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onNativeEmbedVisibilityChange(callback: OnNativeEmbedVisibilityChangeCallback)
 
@@ -4720,7 +4720,7 @@ struct WebComponent {
 
 ## onNativeEmbedMouseEvent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onNativeEmbedMouseEvent(callback: MouseInfoCallback)
 
@@ -4869,7 +4869,7 @@ struct WebComponent {
 
 ## onNativeEmbedObjectParamChange^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 onNativeEmbedObjectParamChange(callback: OnNativeEmbedObjectParamChangeCallback)
 
@@ -5017,7 +5017,7 @@ onNativeEmbedObjectParamChange(callback: OnNativeEmbedObjectParamChangeCallback)
 
 ## onOverrideErrorPage^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onOverrideErrorPage(callback: OnOverrideErrorPageCallback)
 
@@ -5074,7 +5074,7 @@ struct WebComponent {
 
 ## onSslErrorReceive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSslErrorReceive(callback: (event?: { handler: Function, error: object }) => void)
 
@@ -5093,7 +5093,7 @@ onSslErrorReceive(callback: (event?: { handler: Function, error: object }) => vo
 
 ## onFileSelectorShow^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFileSelectorShow(callback: (event?: { callback: Function, fileSelector: object }) => void)
 
@@ -5112,7 +5112,7 @@ onFileSelectorShow(callback: (event?: { callback: Function, fileSelector: object
 
 ## onUrlLoadIntercept^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onUrlLoadIntercept(callback: (event?: { data:string | WebResourceRequest }) => boolean)
 
@@ -5156,7 +5156,7 @@ struct WebComponent {
 
 ## onPdfLoadEvent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onPdfLoadEvent(callback: Callback<OnPdfLoadEvent>)
 
@@ -5195,7 +5195,7 @@ struct WebComponent {
 
 ## onPdfScrollAtBottom^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onPdfScrollAtBottom(callback: Callback<OnPdfScrollEvent>)
 
@@ -5234,7 +5234,7 @@ struct WebComponent {
 
 ## onDetectedBlankScreen^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onDetectedBlankScreen(callback: OnDetectBlankScreenCallback)
 
@@ -5283,7 +5283,7 @@ struct WebComponent {
 
 ## onMonitoredBlankScreen
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 onMonitoredBlankScreen(callback: OnMonitorBlankScreenCallback)
 
@@ -5331,7 +5331,7 @@ struct WebComponent {
 
 ## onRenderExited^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRenderExited(callback: (event?: { detail: object }) => boolean)
 
@@ -5356,7 +5356,7 @@ onRenderExited(callback: (event?: { detail: object }) => boolean)
 
 ## onCameraCaptureStateChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onCameraCaptureStateChange(callback: OnCameraCaptureStateChangeCallback)
 
@@ -5495,7 +5495,7 @@ struct WebComponent {
 
 ## onMicrophoneCaptureStateChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onMicrophoneCaptureStateChange(callback: OnMicrophoneCaptureStateChangeCallback)
 
@@ -5640,7 +5640,7 @@ struct WebComponent {
 
 ## onTextSelectionChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onTextSelectionChange(callback: TextSelectionChangeCallback)
 
@@ -5700,7 +5700,7 @@ struct WebComponent {
 
 ## onFirstScreenPaint^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onFirstScreenPaint(callback: OnFirstScreenPaintCallback)
 
@@ -5749,7 +5749,7 @@ struct WebComponent {
 
 ## onInputmethodAttached
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onInputmethodAttached(callback: OnInputmethodAttachedCallback)
 

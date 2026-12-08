@@ -1,6 +1,6 @@
 # FormMenu
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本组件封装了一个"添加至桌面"菜单，用于实现应用内长按组件生成"添加至桌面"菜单，点击该菜单，触发卡片添加至桌面操作。通过桌面访问该应用快捷卡片，可以直接访问该组件功能。在应用使用过程中，该组件作为留存和复访入口，可吸引用户将功能快捷添加到桌面。
 
@@ -24,7 +24,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AddFormMenuItem } from '@kit.ArkUI';
@@ -32,19 +32,19 @@ import { AddFormMenuItem } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## AddFormMenuItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AddFormMenuItem(want: Want, componentId: string, options?: AddFormOptions): void
 
@@ -64,7 +64,7 @@ AddFormMenuItem(want: Want, componentId: string, options?: AddFormOptions): void
 
 ## AddFormOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -80,7 +80,7 @@ AddFormMenuItem(want: Want, componentId: string, options?: AddFormOptions): void
 
 ## FormMenuItemStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -98,13 +98,13 @@ AddFormMenuItem(want: Want, componentId: string, options?: AddFormOptions): void
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持菜单点击事件。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // index.ets
@@ -232,11 +232,11 @@ struct WidgetCard {
 
 **高级自定义控件界面**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/zZn-S0HkTfGOLOEif4IAcg/zh-cn_image_0000002798154028.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=78E725A8E490191CE6AA1E5C1261BFC36AE32C7F15B66A7997A0E9E79557FCA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/yO0M4_iBSr-O8gyWGKE7cQ/zh-cn_image_0000002801309456.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A5A1F596912A7A792C141B9439CA082E060AA942B96151A95AF6444BF7D67EF)
 
 **调用高级自定义控件桌面加桌结果**
 
 左侧是formBindingData为空加桌结果，右侧是formBindingData为{ data: 'share' }的加桌结果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Il9Ile2cQAaMmfUaIniN3Q/zh-cn_image_0000002797994098.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=348BB4AE3F29578F0ED2CC967E318FF24E8DDA7D4D08905870D93DC668C0A9D1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/AxRGGg4RRTC79eor8PU1Pg/zh-cn_image_0000002801149512.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4561CB1385AA28F8BB24626E6AE878A3BE244B9797BB192D1673E57A9EE17C30)
 

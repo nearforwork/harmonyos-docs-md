@@ -1,6 +1,6 @@
 # @ohos.app.appstartup.startupManager (启动框架管理能力)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供[应用启动框架](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-startup)管理启动任务的能力，只能在主线程调用。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { startupManager }  from '@kit.AbilityKit';
@@ -21,7 +21,7 @@ import { startupManager }  from '@kit.AbilityKit';
 
 ## startupManager.run
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 run(startupTasks: Array<string>, config?: StartupConfig): Promise<void>
 
@@ -91,7 +91,7 @@ export default class EntryAbility extends UIAbility {
 
 ## startupManager.run^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 run(startupTasks: Array<string>, context: common.AbilityStageContext, config: StartupConfig): Promise<void>
 
@@ -167,7 +167,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ## startupManager.removeAllStartupTaskResults
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAllStartupTaskResults(): void
 
@@ -216,7 +216,7 @@ export default class EntryAbility extends UIAbility {
 
 ## startupManager.getStartupTaskResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStartupTaskResult(startupTask: string): Object
 
@@ -283,7 +283,7 @@ export default class EntryAbility extends UIAbility {
 
 ## startupManager.isStartupTaskInitialized
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isStartupTaskInitialized(startupTask: string): boolean
 
@@ -361,7 +361,7 @@ export default class EntryAbility extends UIAbility {
 
 ## startupManager.removeStartupTaskResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeStartupTaskResult(startupTask: string): void
 

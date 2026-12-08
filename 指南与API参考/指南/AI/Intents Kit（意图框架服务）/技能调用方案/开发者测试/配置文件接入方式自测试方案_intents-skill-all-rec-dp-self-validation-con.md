@@ -24,13 +24,13 @@ Intents Kit向开发者提供意图调用调试能力。开发者完成代码开
 
 3. 打开开发者调试模式：进入"设置 > 机型 > 关于手机"，连续点击软件版本7次，弹出"开启开发者选项"弹窗，点击"确认开启"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/8CLu36ZSSfib79xtbl7jSA/zh-cn_image_0000002826513083.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=74057CA8D2E71C70EBDCA8BD6BA47D0C069875E43ED9342EDE69C132442DBBAA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/DMhEIeaITTS-b9CgoGmkUw/zh-cn_image_0000002829748371.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB7035F39B4053C0B2C5AE641CA431430B783FAA277682E255D0A4260D6E8FE6)
 4. 长按电源键唤醒小艺，将半屏态小艺向上拉升至全屏态，点击左上角返回上层，返回后点击右上角的头像，进入"设置"，找到并进入应用网络设置，打开"WLAN下自动更新"开关。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/d-IhzrMlT6-P0FqmJajrlg/zh-cn_image_0000002798153084.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB7256E00AAADE5016104A9717850A06B562993612BB1331EE2F8EBD3AFE1E7A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/dhQo7hAiQTGPxvNtuP8i7A/zh-cn_image_0000002801308516.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=738F0E5B2D13BAE0C4B6CE0725B94B8D323D2ED008B19CBFEC1A85E20E5990B2)
 5. 进入"设置 > 系统 > 开发者选项 > 意图框架调试"，打开意图框架调试开关，如果下方显示"已切换至真机模式"，则代表真机模式切换成功。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/OcZrQQawSjWRF782NK2epg/zh-cn_image_0000002826633025.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=651938BFC4450BC4C7D6159B1EB388B48027D121B720818872D651516BA1911B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/B79PXeSfTHSw1g-O9bs5sg/zh-cn_image_0000002829708429.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C30518B0914C4B715EDAC109CAC89F0E061F448F199A8493B33901AC33D978F)
 
    【提示】如果出现意图框架调试开关打开后，设备长时间无法出现"已切换至真机模式"时，可以尝试以下操作：
    * 登出华为账号，再登录之后重新开启意图框架调试开关。
@@ -39,7 +39,7 @@ Intents Kit向开发者提供意图调用调试能力。开发者完成代码开
 
 6. 打开意图调试助手：进入小艺App，返回主页面，切换"发现"页签，在搜索框内搜索"意图调试助手"，点击进入意图调试助手。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/R8VR3BZdQyW1Bo2so_OfAA/zh-cn_image_0000002826513103.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=99ECEB6126A726644CCD07051A5915B1265A66E1CDD5706FFE60BBD4582C7FC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/B-V7E5pORUqnzroYO-wLNw/zh-cn_image_0000002829748389.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=12FC190A9D4D3459BE43DE6290FB4B7E454317ADD9538BCDF0C86576754B703E)
 
 完成以上所有步骤，即可进行联调。
 

@@ -1,6 +1,6 @@
 # OH_AbilityRuntime_ConnectOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct OH_AbilityRuntime_ConnectOptions OH_AbilityRuntime_ConnectOptions
@@ -8,7 +8,7 @@ typedef struct OH_AbilityRuntime_ConnectOptions OH_AbilityRuntime_ConnectOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义OH_AbilityRuntime_ConnectOptions结构体类型，用于配置连接ExtensionAbility时的回调选项，包括连接成功、断开连接和连接失败的回调。
 

@@ -10,7 +10,7 @@
 * 在DevEco Studio底部/左侧的工具栏中单击"Profiler"。
 * 使用"Ctrl+Shift+A"（macOS中为双击"Shift"）打开搜索功能，搜索"Profiler"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/MFbrv-JsS5S-1mv1S0uXSw/zh-cn_image_0000002821743475.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A89909C08F6D7DE2CD015C5F9A2347D2B009E8DB4F0B9A9D47B08D88341E22D6 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/7c53LRgSQ0CFqnPPwb5UrA/zh-cn_image_0000002821743475.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=D303D54F5C5E64BCAF33623D5D61330501A1A559B99866284FF77569BB9D8E6C "单击放大")
 
 DevEco Profiler工具的界面分为两大区域：
 
@@ -22,5 +22,5 @@ DevEco Profiler工具的界面分为两大区域：
 
 ②[数据区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-profiler-data)：负责性能数据的可视化呈现。包含工具控制栏、时间轴、泳道区域、详情区域，通过不同泳道展示，直观展示调优详情。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/fr3pPjhgSMuUSI8UYELMQg/zh-cn_image_0000002793023532.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=E571A228ADEDFE59CB220AAD8AC433AB6D3E8B3F91F401C0F16A49FA8561E3F8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/IcBn28emSTe4_VgKHg-grQ/zh-cn_image_0000002793023532.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=3646AC23552AB1BCA84C3FDEF8443D5AA1E211702DF38A20482D4954DD188154 "单击放大")
 

@@ -1,6 +1,6 @@
 # MapComponent（地图组件）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块提供Map组件，您需要提供mapOptions和回调，通过回调获取MapComponentController对象。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { MapComponent } from '@kit.MapKit';
@@ -16,7 +16,7 @@ import { MapComponent } from '@kit.MapKit';
 
 ## MapComponent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 MapComponent提供map组件，通过回调获取MapComponentController对象。
 
@@ -121,7 +121,7 @@ struct MarkerDemo {
 
 ### build
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 build(): void
 
@@ -137,7 +137,7 @@ MapComponent的默认构造函数，无法直接调用此方法。
 
 ## customInfoWindowCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type customInfoWindowCallback = (markerDelegate: map.MarkerDelegate) => void
 

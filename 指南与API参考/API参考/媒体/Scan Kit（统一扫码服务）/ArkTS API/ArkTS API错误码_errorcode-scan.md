@@ -1,6 +1,6 @@
 # ArkTS API错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,13 +8,13 @@
 
 ## 1000500001 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 根据实际错误原因的不同，Scan Kit会上报不同的错误信息，具体如下。
 
 ### Failed to encode
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -34,7 +34,7 @@ Internal error. Failed to encode.
 
 ### Failed to decode
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -54,7 +54,7 @@ Internal error. Failed to decode.
 
 ### Failed to decode image
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -74,7 +74,7 @@ Internal error. Failed to decode image.
 
 ### Failed to create pixelMap
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -94,7 +94,7 @@ Internal error. Failed to create pixelMap.
 
 ### Failed to read file
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -114,7 +114,7 @@ Internal error. Failed to read file.
 
 ### Get context failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -134,7 +134,7 @@ Internal error. Get context failed.
 
 ### Get UI content failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -154,7 +154,7 @@ Internal error. Get UI content failed.
 
 ### Get callback failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -174,7 +174,7 @@ Internal error. Get callback failed.
 
 ### This interface must be invoked after the customScan.start interface
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -194,7 +194,7 @@ Internal error. This interface must be invoked after the customScan.start interf
 
 ### This interface cannot be used after the camera session is paused
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -214,7 +214,7 @@ Internal error. This interface cannot be used after the camera session is paused
 
 ### ScanOption is null, please call customScan.init first
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -234,7 +234,7 @@ Internal error. ScanOption is null, please call customScan.init first.
 
 ### The interface can't be used in promise interface
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -254,7 +254,7 @@ start()的Promise方式中调用了rescan()接口。
 
 ### CustomScan stop session failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -274,7 +274,7 @@ Internal error. CustomScan stop session failed.
 
 ### CustomScan release failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -294,7 +294,7 @@ Internal error. CustomScan release failed.
 
 ### Open camera flash failed, flashlight is not available
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -314,7 +314,7 @@ Internal error. Open camera flash failed, flashlight is not available.
 
 ### Close camera flash failed, flashlight is not available
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -334,7 +334,7 @@ Internal error. Close camera flash failed, flashlight is not available.
 
 ### Camera setZoom failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -354,7 +354,7 @@ Internal error. Camera setZoom failed.
 
 ### Camera getZoom failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -374,7 +374,7 @@ Internal error. Camera getZoom failed.
 
 ### Camera setFocusPoint failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -394,7 +394,7 @@ Internal error. Camera setFocusPoint failed.
 
 ### Reset focus mode failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -414,7 +414,7 @@ Internal error. Reset focus mode failed.
 
 ### Camera config captureSession failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -434,7 +434,7 @@ Internal error. Camera config captureSession failed.
 
 ### Camera create cameraManager failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -454,7 +454,7 @@ Internal error. Camera create cameraManager failed.
 
 ### Camera create camera session failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -474,7 +474,7 @@ Internal error. Camera create camera session failed.
 
 ### Camera restart camera session failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -494,7 +494,7 @@ Internal error. Camera restart camera session failed.
 
 ### Camera create preview output failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -514,7 +514,7 @@ Internal error. Camera create preview output failed.
 
 ### Camera get supported output capability failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -534,7 +534,7 @@ Internal error. Camera get supported output capability failed.
 
 ### Capability not supported. Failed to call the API due to limited device capabilities
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -554,7 +554,7 @@ Internal error. Capability not supported. Failed to call the API due to limited 
 
 ## 1000500002 用户取消扫码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

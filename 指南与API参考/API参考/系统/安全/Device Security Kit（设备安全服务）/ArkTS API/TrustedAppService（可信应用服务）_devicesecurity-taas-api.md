@@ -939,7 +939,7 @@ await trustedAppService.procSecImageTransform(srcSecImageBuffer, procParams).the
 |width|number|否|否|裁剪区域的宽度，即横向的长度，取值范围在 0 到 640 之间的偶数，且需满足 x 与 width 的和不大于 640。单位：像素（pixel）。|
 |height|number|否|否|裁剪区域的高度，即纵向的长度，取值范围在 0 到 480 之间的偶数，且需满足 y 与 height 的和不大于 480。单位：像素（pixel）。|
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/F7b0W80tSfCyOO1CG0yVfA/zh-cn_image_0000002826634407.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F0315CAAC8E02D81420B2879C9E73DA77527ABB3E506DE858566B3AF327EE69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/PT_v7xXMRqKAM5P-sWYl0Q/zh-cn_image_0000002829709797.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0BB333B790D39791097CBE0FE83D698855BF321277B18EAB21BA3416CCC543C)
 
 ## SecImageBuffer
 

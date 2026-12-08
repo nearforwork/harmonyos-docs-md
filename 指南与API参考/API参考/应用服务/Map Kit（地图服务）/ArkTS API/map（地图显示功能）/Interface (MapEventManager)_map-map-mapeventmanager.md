@@ -1,10 +1,10 @@
 # Interface (MapEventManager)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { map, mapCommon } from '@kit.MapKit';
@@ -12,7 +12,7 @@ import { map, mapCommon } from '@kit.MapKit';
 
 ## MapEventManager
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 地图监听事件管理器。获取地图的控制器类mapController参见[MapComponentController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-mapcomponentcontroller#mapcomponentcontroller)。
 
@@ -32,7 +32,7 @@ let mapEventManager: map.MapEventManager = this.mapController.getEventManager();
 
 ### on('cameraChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraChange', callback: Callback<mapCommon.LatLng>): void
 
@@ -72,7 +72,7 @@ mapEventManager.on("cameraChange", callback3);
 
 ### off('cameraChange')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraChange', callback?: Callback<mapCommon.LatLng>): void
 
@@ -116,7 +116,7 @@ mapEventManager.off('cameraChange');
 
 ### on('cameraIdle')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraIdle', callback: Callback<void>): void
 
@@ -156,7 +156,7 @@ mapEventManager.on("cameraIdle", callback3);
 
 ### off('cameraIdle')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraIdle', callback?: Callback<void>): void
 
@@ -200,7 +200,7 @@ mapEventManager.off('cameraIdle');
 
 ### on('cameraMoveCancel')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraMoveCancel', callback: Callback<void>): void
 
@@ -240,7 +240,7 @@ mapEventManager.on("cameraMoveCancel", callback3);
 
 ### off('cameraMoveCancel')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraMoveCancel', callback?: Callback<void>): void
 
@@ -284,7 +284,7 @@ mapEventManager.off('cameraMoveCancel');
 
 ### on('cameraMove')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraMove', callback: Callback<void>): void
 
@@ -324,7 +324,7 @@ mapEventManager.on("cameraMove", callback3);
 
 ### off('cameraMove')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraMove', callback?: Callback<void>): void
 
@@ -368,7 +368,7 @@ mapEventManager.off('cameraMove');
 
 ### on('cameraMoveStart')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'cameraMoveStart', callback: Callback<number>): void
 
@@ -408,7 +408,7 @@ mapEventManager.on("cameraMoveStart", callback3);
 
 ### off('cameraMoveStart')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'cameraMoveStart', callback?: Callback<number>): void
 
@@ -453,7 +453,7 @@ mapEventManager.off('cameraMoveStart');
 
 ### on('mapClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'mapClick', callback: Callback<mapCommon.LatLng>): void
 
@@ -493,7 +493,7 @@ mapEventManager.on("mapClick", callback3);
 
 ### off('mapClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'mapClick', callback?: Callback<[mapCommon.LatLng](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-common#latlng)>): void
 
@@ -538,7 +538,7 @@ mapEventManager.off('mapClick');
 
 ### on('mapLoad')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'mapLoad', callback: Callback<void>): void
 
@@ -578,7 +578,7 @@ mapEventManager.on("mapLoad", callback3);
 
 ### off('mapLoad')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'mapLoad', callback?: Callback<void>): void
 
@@ -623,7 +623,7 @@ mapEventManager.off('mapLoad');
 
 ### on('mapLongClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'mapLongClick', callback: Callback<mapCommon.LatLng>): void
 
@@ -663,7 +663,7 @@ mapEventManager.on("mapLongClick", callback3);
 
 ### off('mapLongClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'mapLongClick', callback?: Callback<mapCommon.LatLng>): void
 
@@ -708,7 +708,7 @@ mapEventManager.off('mapLongClick');
 
 ### on('myLocationButtonClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'myLocationButtonClick', callback: Callback<void>): void
 
@@ -748,7 +748,7 @@ mapEventManager.on("myLocationButtonClick", callback3);
 
 ### off('myLocationButtonClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'myLocationButtonClick', callback?: Callback<void>): void
 
@@ -793,7 +793,7 @@ mapEventManager.off('myLocationButtonClick');
 
 ### on('myLocationClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'myLocationClick', callback: Callback<mapCommon.LatLng>): void
 
@@ -833,7 +833,7 @@ mapEventManager.on("myLocationClick", callback3);
 
 ### off('myLocationClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'myLocationClick', callback?: Callback<mapCommon.LatLng>): void
 
@@ -878,7 +878,7 @@ mapEventManager.off('myLocationClick');
 
 ### on('poiClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'poiClick', callback: Callback<mapCommon.Poi>): void
 
@@ -918,7 +918,7 @@ mapEventManager.on("poiClick", callback3);
 
 ### off('poiClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'poiClick', callback?: Callback<mapCommon.Poi>): void
 
@@ -963,7 +963,7 @@ mapEventManager.off('poiClick');
 
 ### on('markerClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'markerClick', callback: Callback<Marker>): void
 
@@ -1003,7 +1003,7 @@ mapEventManager.on("markerClick", callback3);
 
 ### off('markerClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'markerClick', callback?: Callback<Marker>): void
 
@@ -1048,7 +1048,7 @@ mapEventManager.off('markerClick');
 
 ### on('markerDragStart')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'markerDragStart', callback: Callback<Marker>): void
 
@@ -1088,7 +1088,7 @@ mapEventManager.on("markerDragStart", callback3);
 
 ### off('markerDragStart')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'markerDragStart', callback?: Callback<Marker>): void
 
@@ -1133,7 +1133,7 @@ mapEventManager.off('markerDragStart');
 
 ### on('markerDrag')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'markerDrag', callback: Callback<Marker>): void
 
@@ -1173,7 +1173,7 @@ mapEventManager.on("markerDrag", callback3);
 
 ### off('markerDrag')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'markerDrag', callback?: Callback<Marker>): void
 
@@ -1218,7 +1218,7 @@ mapEventManager.off('markerDrag');
 
 ### on('markerDragEnd')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'markerDragEnd', callback: Callback<Marker>): void
 
@@ -1258,7 +1258,7 @@ mapEventManager.on("markerDragEnd", callback3);
 
 ### off('markerDragEnd')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'markerDragEnd', callback?: Callback<Marker>): void
 
@@ -1303,7 +1303,7 @@ mapEventManager.off('markerDragEnd');
 
 ### on('circleClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'circleClick', callback: Callback<MapCircle>): void
 
@@ -1343,7 +1343,7 @@ mapEventManager.on("circleClick", callback3);
 
 ### off('circleClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'circleClick', callback?: Callback<MapCircle>): void
 
@@ -1388,7 +1388,7 @@ mapEventManager.off('circleClick');
 
 ### on('polylineClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'polylineClick', callback: Callback<MapPolyline>): void
 
@@ -1428,7 +1428,7 @@ mapEventManager.on("polylineClick", callback3);
 
 ### off('polylineClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'polylineClick', callback?: Callback<MapPolyline>): void
 
@@ -1473,7 +1473,7 @@ mapEventManager.off('polylineClick');
 
 ### on('polygonClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'polygonClick', callback: Callback<MapPolygon>): void
 
@@ -1513,7 +1513,7 @@ mapEventManager.on("polygonClick", callback3);
 
 ### off('polygonClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'polygonClick', callback?: Callback<MapPolygon>): void
 
@@ -1558,7 +1558,7 @@ mapEventManager.off('polygonClick');
 
 ### on('infoWindowClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'infoWindowClick', callback: Callback<Marker>): void
 
@@ -1598,7 +1598,7 @@ mapEventManager.on("infoWindowClick", callback3);
 
 ### off('infoWindowClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'infoWindowClick', callback?: Callback<[Marker](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/map-map-marker)>): void
 
@@ -1643,7 +1643,7 @@ mapEventManager.off('infoWindowClick');
 
 ### on('infoWindowClose')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'infoWindowClose', callback: Callback<Marker>): void
 
@@ -1683,7 +1683,7 @@ mapEventManager.on("infoWindowClose", callback3);
 
 ### off('infoWindowClose')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'infoWindowClose', callback?: Callback<Marker>): void
 
@@ -1728,7 +1728,7 @@ mapEventManager.off('infoWindowClose');
 
 ### on('pointAnnotationClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'pointAnnotationClick', callback: Callback<PointAnnotation>): void
 
@@ -1768,7 +1768,7 @@ mapEventManager.on("pointAnnotationClick", callback3);
 
 ### off('pointAnnotationClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'pointAnnotationClick', callback?: Callback<PointAnnotation>): void
 
@@ -1813,7 +1813,7 @@ mapEventManager.off('pointAnnotationClick');
 
 ### on('bubbleClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'bubbleClick', callback: Callback<Bubble>): void
 
@@ -1853,7 +1853,7 @@ mapEventManager.on("bubbleClick", callback3);
 
 ### off('bubbleClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'bubbleClick', callback?: Callback<Bubble>): void
 
@@ -1898,7 +1898,7 @@ mapEventManager.off('bubbleClick');
 
 ### on('imageOverlayClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'imageOverlayClick', callback: Callback<ImageOverlay>): void
 
@@ -1938,7 +1938,7 @@ mapEventManager.on("imageOverlayClick", callback3);
 
 ### off('imageOverlayClick')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'imageOverlayClick', callback?: Callback<ImageOverlay>): void
 
@@ -1983,7 +1983,7 @@ mapEventManager.off('imageOverlayClick');
 
 ### on('error')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -2025,7 +2025,7 @@ mapEventManager.on("error", callback3);
 
 ### off('error')
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -2072,7 +2072,7 @@ mapEventManager.off('error');
 
 ### on('indoorMapEnter')
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+
 
 on(type: 'indoorMapEnter', callback: Callback<IndoorMapInfo>): void
 
@@ -2114,7 +2114,7 @@ mapEventManager.on("indoorMapEnter", callback);
 
 ### off('indoorMapEnter')
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+
 
 off(type: 'indoorMapEnter', callback?: Callback<IndoorMapInfo>): void
 
@@ -2159,7 +2159,7 @@ mapEventManager.off('indoorMapEnter', callback);
 
 ### on('indoorMapExit')
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+
 
 on(type: 'indoorMapExit', callback: Callback<void>): void
 
@@ -2201,7 +2201,7 @@ mapEventManager.on("indoorMapExit", callback);
 
 ### off('indoorMapExit')
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+
 
 off(type: 'indoorMapExit', callback?: Callback<void>): void
 
@@ -2246,7 +2246,7 @@ mapEventManager.off('indoorMapExit', callback);
 
 ### on('massPointOverlayClick')
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 on(type: 'massPointOverlayClick', callback: MassPointOverlayCallback): void
 
@@ -2281,7 +2281,7 @@ mapEventManager.on('massPointOverlayClick', massCallback);
 
 ### off('massPointOverlayClick')
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 off(type: 'massPointOverlayClick', callback?: MassPointOverlayCallback): void
 
@@ -2320,7 +2320,7 @@ mapEventManager.off('massPointOverlayClick');
 
 ### onMarkerLongClick
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 onMarkerLongClick(callback: Callback<Marker>): void
 
@@ -2359,7 +2359,7 @@ mapEventManager.onMarkerLongClick(callback3);
 
 ### offMarkerLongClick
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 offMarkerLongClick(callback?: Callback<Marker>): void
 
@@ -2403,7 +2403,7 @@ mapEventManager.offMarkerLongClick();
 
 ### onPoiLongClick
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 onPoiLongClick(callback: Callback<mapCommon.Poi>): void
 
@@ -2442,7 +2442,7 @@ mapEventManager.onPoiLongClick(callback3);
 
 ### offPoiLongClick
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 offPoiLongClick(callback?: Callback<mapCommon.Poi>): void
 

@@ -1,6 +1,6 @@
 # List
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 List是ArkUI中的列表容器组件，用于呈现连续、多行或多列的同类数据，例如图片和文本，支持垂直或水平滚动。配合LazyForEach或Repeat可实现懒加载，提升长列表场景下的启动速度并减少内存消耗；支持预加载以减少滚动丢帧、提升流畅性；支持单列/多列布局、分组列表、吸顶吸底等能力，适用于消息列表、商品列表、设置页面等场景。
 
@@ -30,7 +30,7 @@ List的预加载是指除了加载显示区域内可见的子组件外，还支�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 仅支持[ListItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-listitem)、[ListItemGroup](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-listitemgroup)子组件和[自定义组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-custom-components)。自定义组件在List下使用时，请使用ListItem或ListItemGroup作为自定义组件的顶层组件，请勿直接给自定义组件设置属性和事件方法，因为List通过ListItem或ListItemGroup管理子组件的布局和事件处理，直接设置可能导致部分功能无法正常生效。
 
@@ -57,7 +57,7 @@ List的预加载是指除了加载显示区域内可见的子组件外，还支�
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 List(options?: [ListOptions](#listoptions18对象说明))
 
@@ -77,7 +77,7 @@ List(options?: [ListOptions](#listoptions18对象说明))
 
 ## ListOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置List组件参数。
 > 说明
@@ -101,7 +101,7 @@ List(options?: [ListOptions](#listoptions18对象说明))
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)和[滚动组件通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#属性)外，还支持以下属性：
 > 说明
@@ -110,7 +110,7 @@ List(options?: [ListOptions](#listoptions18对象说明))
 
 ### listDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 listDirection(value: Axis)
 
@@ -130,7 +130,7 @@ listDirection(value: Axis)
 
 ### divider
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 divider(value: [ListDividerOptions](#listdivideroptions18对象说明) | null)
 
@@ -156,7 +156,7 @@ ListItem设置[多态样式](https://developer.huawei.com/consumer/cn/doc/harmon
 
 ### scrollBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollBar(value: BarState)
 
@@ -176,7 +176,7 @@ scrollBar(value: BarState)
 
 ### cachedCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cachedCount(value: number)
 
@@ -200,7 +200,7 @@ List下嵌套使用LazyForEach，并且LazyForEach下嵌套使用ListItemGroup�
 
 ### cachedCount^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cachedCount(count: number, show: boolean)
 
@@ -228,7 +228,7 @@ List设置cachedCount后，显示区域外上下各会预加载并布局cachedCo
 
 ### cachedCount^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 cachedCount(count: number | CacheCountInfo, show: boolean)
 
@@ -262,7 +262,7 @@ cachedCount(count: number | CacheCountInfo, show: boolean)
 
 ### edgeEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 edgeEffect(value: EdgeEffect, options?: EdgeEffectOptions)
 
@@ -286,7 +286,7 @@ edgeEffect(value: EdgeEffect, options?: EdgeEffectOptions)
 
 ### chainAnimation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 chainAnimation(value: boolean)
 
@@ -312,7 +312,7 @@ chainAnimation(value: boolean)
 
 ### multiSelectable^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 multiSelectable(value: boolean)
 
@@ -332,7 +332,7 @@ multiSelectable(value: boolean)
 
 ### lanes^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lanes(value: number | LengthConstrain, gutter?: Dimension)
 
@@ -360,7 +360,7 @@ lanes(value: number | LengthConstrain, gutter?: Dimension)
 
 ### lanes^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 lanes(value: number | LengthConstrain | ItemFillPolicy, gutter?: Dimension)
 
@@ -383,7 +383,7 @@ lanes(value: number | LengthConstrain | ItemFillPolicy, gutter?: Dimension)
 
 ### alignListItem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignListItem(value: ListItemAlign)
 
@@ -403,7 +403,7 @@ alignListItem(value: ListItemAlign)
 
 ### sticky^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sticky(value: StickyStyle)
 
@@ -426,7 +426,7 @@ sticky(value: StickyStyle)
 
 ### scrollSnapAlign^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollSnapAlign(value: ScrollSnapAlign)
 
@@ -448,7 +448,7 @@ scrollSnapAlign(value: ScrollSnapAlign)
 
 ### scrollSnapAnimationSpeed^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 scrollSnapAnimationSpeed(speed: ScrollSnapAnimationSpeed)
 
@@ -468,7 +468,7 @@ scrollSnapAnimationSpeed(speed: ScrollSnapAnimationSpeed)
 
 ### enableScrollInteraction^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableScrollInteraction(value: boolean)
 
@@ -492,7 +492,7 @@ enableScrollInteraction(value: boolean)
 
 ### nestedScroll^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 nestedScroll(value: NestedScrollOptions)
 
@@ -512,7 +512,7 @@ nestedScroll(value: NestedScrollOptions)
 
 ### friction^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 friction(value: number | Resource)
 
@@ -532,7 +532,7 @@ friction(value: number | Resource)
 
 ### contentStartOffset^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentStartOffset(value: number)
 
@@ -554,7 +554,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 
 ### contentStartOffset^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 contentStartOffset(offset: number | Resource)
 
@@ -576,7 +576,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 
 ### contentEndOffset^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentEndOffset(value: number)
 
@@ -598,7 +598,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 
 ### contentEndOffset^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 contentEndOffset(offset: number | Resource)
 
@@ -620,7 +620,7 @@ contentStartOffset + contentEndOffset超过List内容区长度后contentStartOff
 
 ### childrenMainSize^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 childrenMainSize(value: ChildrenMainSize)
 
@@ -646,7 +646,7 @@ childrenMainSize(value: ChildrenMainSize)
 
 ### maintainVisibleContentPosition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maintainVisibleContentPosition(enabled: boolean)
 
@@ -673,7 +673,7 @@ maintainVisibleContentPosition(enabled: boolean)
 
 ### stackFromEnd^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 stackFromEnd(enabled: boolean)
 
@@ -699,7 +699,7 @@ stackFromEnd(enabled: boolean)
 
 ### focusWrapMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 focusWrapMode(mode: Optional<FocusWrapMode>)
 
@@ -719,7 +719,7 @@ focusWrapMode(mode: Optional<FocusWrapMode>)
 
 ### syncLoad^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 syncLoad(enable: boolean)
 
@@ -739,7 +739,7 @@ syncLoad(enable: boolean)
 
 ### editModeOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 editModeOptions(options?: EditModeOptions)
 
@@ -759,7 +759,7 @@ editModeOptions(options?: EditModeOptions)
 
 ### editMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 editMode(value: boolean)
 
@@ -778,7 +778,7 @@ editMode(value: boolean)
 
 ### supportEmptyBranchInLazyLoading^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 supportEmptyBranchInLazyLoading(supported: boolean | undefined)
 
@@ -798,7 +798,7 @@ supportEmptyBranchInLazyLoading(supported: boolean | undefined)
 
 ### backPressBehavior
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 backPressBehavior(behavior: ListBackPressBehavior | undefined)
 
@@ -820,7 +820,7 @@ backPressBehavior(behavior: ListBackPressBehavior | undefined)
 
 ### enableEditMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableEditMode(enabled: boolean | undefined)
 
@@ -842,7 +842,7 @@ enableEditMode(enabled: boolean | undefined)
 
 ## ListItemAlign^9+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置子组件在List交叉轴方向的对齐方式。
 
@@ -860,7 +860,7 @@ enableEditMode(enabled: boolean | undefined)
 
 ## StickyStyle^9+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItemGroup吸顶或吸底效果枚举。
 
@@ -875,7 +875,7 @@ ListItemGroup吸顶或吸底效果枚举。
 
 ## ScrollSnapAlign^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置列表项滚动结束对齐效果。
 
@@ -894,7 +894,7 @@ ListItemGroup吸顶或吸底效果枚举。
 
 ## ScrollSnapAnimationSpeed^22+^枚举说明
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 设置列表项滚动限位动画速度。
 
@@ -911,7 +911,7 @@ ListItemGroup吸顶或吸底效果枚举。
 
 ## ListBackPressBehavior
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义List组件的系统返回键行为。
 
@@ -929,7 +929,7 @@ ListItemGroup吸顶或吸底效果枚举。
 
 ## CloseSwipeActionOptions^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 收起[EXPANDED](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-listitem#swipeactionstate11枚举说明)状态[ListItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-listitem)回调事件集合，用于设置收起动画完成后回调事件。
 
@@ -945,7 +945,7 @@ ListItemGroup吸顶或吸底效果枚举。
 
 ## ListDividerOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置List或ListItemGroup组件的分割线样式。
 > 说明
@@ -969,13 +969,13 @@ ListItemGroup吸顶或吸底效果枚举。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)和[滚动组件通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#事件)外，还支持以下事件：
 
 ### onScrollIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollIndex(event: (start: number, end: number, center: number) => void)
 
@@ -1006,7 +1006,7 @@ List的边缘效果为弹簧效果时，在List滑动到边缘继续滑动和松
 
 ### onReachStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReachStart(event: () => void)
 
@@ -1028,7 +1028,7 @@ List初始化时如果initialIndex为0会触发一次，List滚动到起始位�
 
 ### onReachEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReachEnd(event: () => void)
 
@@ -1052,7 +1052,7 @@ List边缘效果为弹簧效果时，滑动经过末尾位置时触发一次，�
 
 ### onScrollFrameBegin^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollFrameBegin(event: OnScrollFrameBeginCallback)
 
@@ -1086,7 +1086,7 @@ onScrollFrameBegin(event: OnScrollFrameBeginCallback)
 
 ### onScrollStart^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollStart(event: () => void)
 
@@ -1106,7 +1106,7 @@ onScrollStart(event: () => void)
 
 ### onScrollStop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollStop(event: () => void)
 
@@ -1126,7 +1126,7 @@ onScrollStop(event: () => void)
 
 ### onItemMove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemMove(event: (from: number, to: number) => boolean)
 
@@ -1151,7 +1151,7 @@ List的子组件[ListItem](https://developer.huawei.com/consumer/cn/doc/harmonyo
 
 ### onItemDragStart^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDragStart(event: OnItemDragStartCallback)
 
@@ -1174,7 +1174,7 @@ onItemDragStart(event: OnItemDragStartCallback)
 
 ### onItemDragEnter^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDragEnter(event: (event: ItemDragInfo) => void)
 
@@ -1192,7 +1192,7 @@ onItemDragEnter(event: (event: ItemDragInfo) => void)
 
 ### onItemDragMove^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDragMove(event: (event: ItemDragInfo, itemIndex: number, insertIndex: number) => void)
 
@@ -1212,7 +1212,7 @@ onItemDragMove(event: (event: ItemDragInfo, itemIndex: number, insertIndex: numb
 
 ### onItemDragLeave^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDragLeave(event: (event: ItemDragInfo, itemIndex: number) => void)
 
@@ -1231,7 +1231,7 @@ onItemDragLeave(event: (event: ItemDragInfo, itemIndex: number) => void)
 
 ### onItemDrop^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDrop(event: (event: ItemDragInfo, itemIndex: number, insertIndex: number, isSuccess: boolean) => void)
 
@@ -1254,7 +1254,7 @@ onItemDrop(event: (event: ItemDragInfo, itemIndex: number, insertIndex: number, 
 
 ### onScrollVisibleContentChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollVisibleContentChange(handler: OnScrollVisibleContentChangeCallback)
 
@@ -1281,7 +1281,7 @@ List的边缘效果为弹簧效果时，在List滑动到边缘继续滑动和松
 
 ### onItemDelete^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onItemDelete(event: (index: number) => boolean)
 
@@ -1306,7 +1306,7 @@ onItemDelete(event: (index: number) => boolean)
 
 ### onScroll^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScroll(event: (scrollOffset: number, scrollState: [ScrollState](#scrollstate枚举说明)) => void)
 
@@ -1330,7 +1330,7 @@ onScroll(event: (scrollOffset: number, scrollState: [ScrollState](#scrollstate�
 
 ### onEditModeChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onEditModeChange(callback: Callback<boolean> | undefined)
 
@@ -1352,7 +1352,7 @@ onEditModeChange(callback: Callback<boolean> | undefined)
 
 ## ScrollState枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动状态枚举。
 
@@ -1370,7 +1370,7 @@ onEditModeChange(callback: Callback<boolean> | undefined)
 
 ## ListScroller^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 List组件的滚动控制器，通过它控制List组件的滚动，仅支持一对一绑定到List组件。
 
@@ -1385,7 +1385,7 @@ List组件的滚动控制器，通过它控制List组件的滚动，仅支持一
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 listScroller: ListScroller = new ListScroller();
@@ -1393,7 +1393,7 @@ listScroller: ListScroller = new ListScroller();
 
 ### getItemRectInGroup^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getItemRectInGroup(index: number, indexInGroup: number): RectResult
 
@@ -1436,7 +1436,7 @@ getItemRectInGroup(index: number, indexInGroup: number): RectResult
 
 ### getVisibleListContentInfo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVisibleListContentInfo(x: number, y: number): VisibleListContentInfo
 
@@ -1481,7 +1481,7 @@ getVisibleListContentInfo(x: number, y: number): VisibleListContentInfo
 
 ### scrollToItemInGroup^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scrollToItemInGroup(index: number, indexInGroup: number, smooth?: boolean, align?: ScrollAlign): void
 
@@ -1513,7 +1513,7 @@ scrollToItemInGroup(index: number, indexInGroup: number, smooth?: boolean, align
 
 ### closeAllSwipeActions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeAllSwipeActions(options?: CloseSwipeActionOptions): void
 
@@ -1546,7 +1546,7 @@ closeAllSwipeActions(options?: CloseSwipeActionOptions): void
 
 ## OnScrollVisibleContentChangeCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnScrollVisibleContentChangeCallback = (start: VisibleListContentInfo, end: VisibleListContentInfo) => void
 
@@ -1574,7 +1574,7 @@ start和end的index同时返回0，代表List内只有一个子组件。
 
 ## VisibleListContentInfo^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示List可见内容区子组件的详细信息。
 
@@ -1592,7 +1592,7 @@ start和end的index同时返回0，代表List内只有一个子组件。
 
 ## ListItemGroupArea^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举了ListItemGroup各个区域。
 
@@ -1611,7 +1611,7 @@ start和end的index同时返回0，代表List内只有一个子组件。
 
 ## UIListEvent^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 frameNode中[getEvent('List')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#geteventlist19)方法的返回值，可用于给List节点设置滚动事件。
 
@@ -1619,7 +1619,7 @@ UIListEvent继承于[UIScrollableCommonEvent](https://developer.huawei.com/consu
 
 ### setOnWillScroll^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnWillScroll(callback: OnWillScrollCallback | undefined): void
 
@@ -1641,7 +1641,7 @@ setOnWillScroll(callback: OnWillScrollCallback | undefined): void
 
 ### setOnDidScroll^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnDidScroll(callback: OnScrollCallback | undefined): void
 
@@ -1663,7 +1663,7 @@ setOnDidScroll(callback: OnScrollCallback | undefined): void
 
 ### setOnScrollIndex^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnScrollIndex(callback: OnListScrollIndexCallback | undefined): void
 
@@ -1685,7 +1685,7 @@ setOnScrollIndex(callback: OnListScrollIndexCallback | undefined): void
 
 ### setOnScrollVisibleContentChange^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setOnScrollVisibleContentChange(callback: OnScrollVisibleContentChangeCallback | undefined): void
 
@@ -1707,7 +1707,7 @@ setOnScrollVisibleContentChange(callback: OnScrollVisibleContentChangeCallback |
 
 ## OnListScrollIndexCallback^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 type OnListScrollIndexCallback = (start: number, end: number, center: number) => void
 
@@ -1731,11 +1731,11 @@ List组件可见区域item变化事件的回调类型。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（添加滚动事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了设置纵向列表，并在当前显示界面发生改变时回调索引。
 
@@ -1862,11 +1862,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/LyXbTLcMRg6WP26YUEbmcw/zh-cn_image_0000002826513469.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=B433E44F551AC6A8D7072915D5BAD6ABFDF0E2FD0EEB6B34E8B35BB9B1EEB187)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/-gdGpbt9QuGbKnjd0aizLg/zh-cn_image_0000002829748755.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8BCDE8B28AEEEBBC5FEE4EF984454551EE3DE8DF5C84EA561E465FA66AF6D4E)
 
 ### 示例2（设置子元素对齐）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了不同ListItemAlign枚举值下，List组件交叉轴方向子元素对齐效果。
 
@@ -1920,11 +1920,11 @@ struct ListLanesExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/Uq6eYJehRWSCv4VqVpqt2g/zh-cn_image_0000002798153474.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=7698D51ED050F82A419673AAE9CF433ACBFF64E9FF7E159430DFF51CAD5339F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/zG7AKAs0QcSi1jMcuXPG4A/zh-cn_image_0000002801308900.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C96D952AAFF8BE0144B0914C09DAE0B917284C3F7C213335838BCE7808DBE52)
 
 ### 示例3（自定义编辑和删除模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了如何通过自定义状态变量控制删除按钮的显示与隐藏，并在删除按钮的点击事件中更新数据源，实现列表项删除效果。
 
@@ -1986,11 +1986,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/zr0Gy3kKRUKoC4Wjy3IoUw/zh-cn_image_0000002797993540.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=F65125084AFC16DDAC2E781A0B6665F460A5AE3A852FA6FB36D95546EF5D2BFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/mxqeHHkqSWaoRoM9VSj_2A/zh-cn_image_0000002801148956.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=6305A3AE59269E687C6B399478CAD11951DB2B694D35980ADDEDE0E8601C61CE)
 
 ### 示例4（设置限位对齐）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了List组件设置居中限位的实现效果。
 
@@ -2047,11 +2047,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/rRUyKCrXSJiei1hJjp0reA/zh-cn_image_0000002826633411.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=BFA4D9B65ABE18C9231A8029392D35102B6BF38B07EA33D1A22966ADB2F5961F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/XfYyHywDSlOHkk2sL85V-w/zh-cn_image_0000002829708811.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4EC18B6B0EF62933AFAC6D5FC439D9AEA1AA9CFE01F2B64AC77DA722EEA62C7)
 
 ### 示例5（跳转准确）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[childrenMainSize](#childrenmainsize12)属性，实现了List在子组件高度不一致时调用scrollTo接口也可以跳转准确。
 
@@ -2128,11 +2128,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/a18E0ybMR76YTb3CrZBRRw/zh-cn_image_0000002826513471.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=5421CEA8B674297774F3547794BCD43B4E6CD6C00024CBED1122B7188FF6C737)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/5t4BjDXfR12p2GD6RYZuPg/zh-cn_image_0000002829748757.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=03900C4FAB4CE98F0E7641A1F61E5BC13747D3402026D5CA3DBC633A9DDD745A)
 
 ### 示例6（获得子组件索引信息）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了含有group时，获得List组件的Item索引相关信息。
 
@@ -2292,11 +2292,11 @@ interface TimeTable {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ylCjF0V5RYeeCgDRIy4yKQ/zh-cn_image_0000002798153476.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF656242DF49631D294B90F8CE2986854C7868FDA68D191B6A05B15FA7DAA25B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/vmqgwuImRMuM0qYEdKBeMQ/zh-cn_image_0000002801308902.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=03839032104BA052488562D6E81CBC4A4F8CB66A3505EAE053CEDCB393063478)
 
 ### 示例7（设置边缘渐隐）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了List组件开启边缘渐隐效果并设置边缘渐隐长度。
 
@@ -2333,11 +2333,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/w2p2PN-_SQCKH8YZ56GBUw/zh-cn_image_0000002797993542.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=C05A549AEF23BAC704034372F4E2B8128F6006DD51EEBA5AF0D4D4D83CAD4310)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/T6giZaB0RM-0Y1kjmfjj3w/zh-cn_image_0000002801148958.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=12C631C6E6E3E46D10BBF2E9C187CB44D4BAA15FBEB2886DE45AF511C5A693F0)
 
 ### 示例8（单边边缘效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过edgeEffect接口，实现了List组件设置单边边缘效果。
 
@@ -2374,11 +2374,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/mfvRbenoTpamtmuJ80J5_A/zh-cn_image_0000002826633413.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD88E0359F4879FC0C373B0B4DBE05D26F6E707E7E4808DA1C1EAAB4D28CB73F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/Y_gxKlr_Q4-tuZSgxzobhg/zh-cn_image_0000002829708813.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F3C813E752CB3DD961079A7006201947E01D3F0AC23641A96425BB1CF29C44A)
 
 ### 示例9（设置折行走焦）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[focusWrapMode](#focuswrapmode20)接口，实现了List组件方向键走焦换行效果。
 
@@ -2423,11 +2423,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/AwwFGjlJT06m0EoSGIMoTw/zh-cn_image_0000002826513473.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB8BDA2618BC2EEF179C343E3B311B4510D52F62892ECE99D796A453204B674)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/e4783XGpTRavg-5DQGTiYQ/zh-cn_image_0000002829748759.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=4373415F45CA5FAB5DB25F69A2C3FC65CD25F0E0D2E74C69DB990B958BBAACAD)
 
 ### 示例10（设置显示区域外插入数据时，保持显示内容不变）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过maintainVisibleContentPosition接口，实现了上滑无限加载历史消息场景。
 
@@ -2471,11 +2471,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/eH4dQljHR262cv9YlASmMw/zh-cn_image_0000002798153478.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=D03A5C468E79B80FBEA1494A95E6D5855A282C1EC659CA48BED01B7EBF028ACB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/2l5yqvzrQdWoA9J7MauzKw/zh-cn_image_0000002801308904.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C929B10FF8A06230E31175276F78252F6183276C039F50C3D1609F6787660E2)
 
 ### 示例11（设置滚动条的边距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例展示了通过[scrollBarMargin](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#scrollbarmargin20)属性设置滚动条边距并避让[contentStartOffset](#contentstartoffset11)、[contentEndOffset](#contentendoffset11)区域的效果。
 
@@ -2517,11 +2517,11 @@ struct ListScrollBarMarginExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/XE5OFGboTBalku5zDTaTBQ/zh-cn_image_0000002797993544.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F85F1483BF21EF835CBF9274F9A0FD3E938DC1B2D6F93EA1C114CE52E845B8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/HQRzbI4TRXK7A2nquQDNFw/zh-cn_image_0000002801148960.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D2C96A54608201EB96ECC31D78988CD275F56688F9822059E2BCD30886122B8)
 
 ### 示例12（使用onMove进行拖拽）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例展示了使用ForEach的[onMove](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-drag-sorting#onmove)接口进行拖拽排序的效果，支持拖动到List边缘时触发List的自动滚动。
 
@@ -2563,11 +2563,11 @@ struct ForEachSort {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/lotThNPTSPatpqc2-A2PMw/zh-cn_image_0000002826633415.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F22B6602F6026A0EA482C5F29480C2BBA8A39704AC0FA5C69207520E0A135D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/0okTTzn3SBKidIPLMFAJOA/zh-cn_image_0000002829708815.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3AB4E51389A8421D1EB0B678EE74340F4FD70C1EBD5EA019BEEAC344613F25B)
 
 ### 示例13（基于断点配置lanes）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例展示了List组件支持基于断点配置lanes效果。
 
@@ -2607,19 +2607,19 @@ struct ListExample {
 
 List宽度属于sm及更小的断点区间时显示2列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/K-mCS1P_TMysUlfObNkF3g/zh-cn_image_0000002826513475.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=897B8F5EA5100477904BFF15A4DDEAC56A71C784360353B373976615C349AFB9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/BQZ07xkbTgWzQJg303cmDQ/zh-cn_image_0000002829748761.png?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C55245EC8000E33619737CFAEECBDB62CC670B2C67ECCFF2993C47DFCBF63AD)
 
 List宽度属于md断点区间时显示3列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/QP-ExXbtT2CY_uxQO7O01A/zh-cn_image_0000002798153480.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=62D43A9DC48C8286BD5B63670C81A743FAEBA479960B563EC5C01F85E26E252E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/WCoQTxXLTQaiS_1zqJZOLQ/zh-cn_image_0000002801308906.png?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=AEE5F74DB2B4C0AD1CDF07C4F3AC59B9B42871585E83CC0A73D4572FB3E25B07)
 
 List宽度属于lg及更大的断点区间时显示5列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/czeikPkUSl-XWbQYpfoRGQ/zh-cn_image_0000002797993546.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D40BABC70037890B851B87A45BD2DFACB5B1D84BBB119CF025F5F09A3B4BC1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/4-HltBZyTTeZ9lYMEYoLzw/zh-cn_image_0000002801148962.png?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=B868B238C2305EEE52B94123277C3EB1D8D563DE759A7830288FFED7A51AECDA)
 
 ### 示例14（获取内容总大小）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22 开始，该示例实现了List组件获取内容总大小的功能。
 
@@ -2679,11 +2679,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/EA2TQtdCTXG6aixkZrg5IQ/zh-cn_image_0000002826633417.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D4EA96C4B7881FCCC508C0C928659BA178635DE0337FC1843312BBA197BEED8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/wQjSYVL1QBOBJ-GOdVR0aQ/zh-cn_image_0000002829708817.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=01F470F22B11C17CD50A26BC66EA4C28AA07B2A17A820B53C60326FD2F65EA16)
 
 ### 示例15（在两个列表之间实现拖拽功能）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过onItemDragStart等事件实现了ListItem在两个List组件间的拖拽效果。
 
@@ -2801,11 +2801,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/-GcWpy-VSQqSrUeghTf2aw/zh-cn_image_0000002826513477.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=C287A68BA459DD6278B80CE35FB9B909E254147BCCD8EB23DDA40918ABEAEDE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/9KMD5j5jTou1EVBHD4VP4Q/zh-cn_image_0000002829748763.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=24A8F323B5D10322FD18B90F2BDE1E325B7D8B186B7583A9B3841DC47D809785)
 
 ### 示例16（实现ListItemGroup中点击项的居中效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用[scrollToItemInGroup](#scrolltoitemingroup11)接口，实现了单击[ListItemGroup](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-listitemgroup)中的[ListItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-listitem)时将其居中的效果。
 
@@ -2912,11 +2912,11 @@ struct ContactsList {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/rz-QBeKrQIW8l00_Nxd1bg/zh-cn_image_0000002798153482.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC7EC47FD80A28B7AFDC5B107FE6EE47261904D6030FB992ECC0017AD8CA4FE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/iTOelSkkSOWoE3hKwG-eZA/zh-cn_image_0000002801308908.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E89983E88ACF858B6D982E7143A42BEECA58B6410B6EE1EBACCD7D56C46334C)
 
 ### 示例17（设置多选聚拢动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过打开List多选聚拢动画开关，实现了通过[bindContextMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-menu#bindcontextmenu8)在ListItem上长按弹出菜单时聚拢显示范围内被选中的ListItem。
 
@@ -3013,11 +3013,11 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/PhoaJOaMSxePuE-XIVw_7g/zh-cn_image_0000002797993548.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ABD732F651981AD32075AFF18D8A24DFEC0AC5516C65ECD899ABAA532D77B66)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/rPHa32LGQ5iEOH638vHSfw/zh-cn_image_0000002801148964.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAFE9B1DD192789EC4B10B451E0C9E133A34520563E9D4B131C26CFB41D52003)
 
 ### 示例18（设置滑动多选）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过使用[enableEditMode](#enableeditmode)接口和[onEditModeChange](#oneditmodechange)事件，在List上实现了手指滑动多选的效果。
 
@@ -3091,5 +3091,5 @@ struct ListExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/CR9f2zE4TNWwf6VSp0cTEA/zh-cn_image_0000002826633419.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=8250A69871A49C0D63A03F1815673815672D28FD61500CE9AD5E387254974D9E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/DQod0DOXSw2ekx-gRgPLSg/zh-cn_image_0000002829708819.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A8496DE166CAE20F3D51289E0DE6FED92514DA07EBCFA7AD8C79200BC5A693)
 

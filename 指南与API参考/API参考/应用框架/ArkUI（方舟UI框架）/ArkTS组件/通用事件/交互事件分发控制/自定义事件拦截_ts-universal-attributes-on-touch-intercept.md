@@ -1,6 +1,6 @@
 # 自定义事件拦截
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为组件提供自定义的事件拦截能力，适用于需要根据事件在控件上按下时的位置、输入源等事件信息动态决定控件HitTestMode属性的场景，用于控制组件的触摸测试和事件响应行为。
 > 说明
@@ -11,7 +11,7 @@
 
 ## onTouchIntercept
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onTouchIntercept(callback: Callback<TouchEvent, HitTestMode>): T
 
@@ -38,7 +38,7 @@ onTouchIntercept(callback: Callback<TouchEvent, HitTestMode>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过onTouchIntercept修改组件的HitTestMode属性。
 

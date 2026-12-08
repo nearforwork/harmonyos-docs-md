@@ -16,7 +16,7 @@
 
 1. 检查是否存在日志：get network status error, code: 201, message:Permission denied。日志存在，说明应用缺少获取网络状态的权限。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/5FQZNttoS4qVOdrEFkqg3Q/zh-cn_image_0000002826512809.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=024B62659FC984E096D2ABD919B0FAB38AEA55785C48367A3766FFD08844E4D3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/dkVO5mY8SQeeDpPrqC5LJg/zh-cn_image_0000002829748099.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=C774D4392C78F17D9AFD14CF993EB064376DD63F6BA7DCBBAE9F465F0B9668AF)
 
    请在应用的module.json5文件中配置获取网络状态的权限。
 
@@ -44,13 +44,13 @@
 
    请检查应用日志中是否存在日志：The network is unavailable。日志存在，说明设备网络存在问题，请检查网络状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/bw4l5B4PTualmb9vmkkI_A/zh-cn_image_0000002798152814.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=54C5DF14988A8796CFBD7E305B5B23A926C39BD486C23F4338CBC4391CA62D3B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/9CGiKZGuRMKL_HS5ObyyMQ/zh-cn_image_0000002801308244.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CF7E3028DEE158563A333C23A79D3C2C95E4EE6C2B5B926D907F988CBB30FD9)
 2. 请检查应用日志中是否存在日志：The app does not have map permission。日志存在，说明应用身份校验失败。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/plTLIiJ3TriHcMBUIYsksw/zh-cn_image_0000002797992886.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F37A6FD70F73254160CAE846C8F46C2F30BD434CE3AF0CAB70260FA9557748)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/vl_7TNSIRpS1BEmBr5u95g/zh-cn_image_0000002801148304.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=507A82F9C83367A55C742C618D3292ECAA4051B7926F4B3200030AC2E63BD736)
 
    查看com.huawei.hms.mapservice进程日志，检查是否存在该日志：App authentication failed. code: 1002600003。参考[1002600003](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-map#section1002600003-应用身份校验失败)完成应用身份校验。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/UAbvGa8vSbSVVdX9ArBdog/zh-cn_image_0000002826632753.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECD88072FDD9E59BD51421DFF7FDF6BC10EA83FE720AF09844B8114D08A5B1AA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/HhFVNfTLTPye6uKMIWWRcQ/zh-cn_image_0000002829708159.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9F4889205A2D8383D930DD7F498BF72CABAD9817808100DD29B0F14950063E)
 3. 请参考"[应用开发准备](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-dev-overview)"检查是否完成基本准备工作。
 

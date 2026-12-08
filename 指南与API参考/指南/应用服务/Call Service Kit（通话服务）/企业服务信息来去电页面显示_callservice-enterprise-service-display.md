@@ -34,10 +34,10 @@
 
 3. 进入"项目设置 > 开放能力管理"页面，点击"企业服务信息展示"对应的"申请"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/1OXEJGkJRIWbuhJlWahogg/zh-cn_image_0000002826632517.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7F6FBE83BA9234FE1F3789C25C1CB51A8BFE3A3F7DFFCEFF10CFA2A6C340C5B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/j-PeMYUbTySBmn8mz4wyFQ/zh-cn_image_0000002829707923.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=7854E23B88A4C186F3C4F7C5D8F2DD42D7EDC5543DC0B189299899B2F3EF55C5)
 4. 请根据实际业务需求在弹框中填写对应信息，完成后，点击右上角"提交"，提交后将在3个工作日内完成审核，审核结果请在[互动中心](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/interactive)查看。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/cT9zvhZtTwCMVnWqQKYpsA/zh-cn_image_0000002826512577.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6709C177FF6BB735489D2664254D77E56DDA1E2A2229C2DED9BCF01C3221ABE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/vM0umY5BTiWPb5EX5Essqg/zh-cn_image_0000002829747865.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=50FF9037C6D5030C2A4674056413EF7E95A196703BA65817CF74791D0C4E96B4)
 
 ## 替换调试Profile
 

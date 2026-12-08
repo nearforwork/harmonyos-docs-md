@@ -1,6 +1,6 @@
 # Functions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -16,7 +16,7 @@ import { media } from '@kit.MediaKit';
 
 ## media.createAVPlayer^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVPlayer(callback: AsyncCallback<AVPlayer>): void
 
@@ -62,7 +62,7 @@ media.createAVPlayer((error: BusinessError, video: media.AVPlayer) => {
 
 ## media.createAVPlayer^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVPlayer(): Promise<AVPlayer>
 
@@ -110,7 +110,7 @@ media.createAVPlayer().then((video: media.AVPlayer) => {
 
 ## media.createAVRecorder^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVRecorder(callback: AsyncCallback<AVRecorder>): void
 
@@ -153,7 +153,7 @@ media.createAVRecorder((error: BusinessError, recorder: media.AVRecorder) => {
 
 ## media.createAVRecorder^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVRecorder(): Promise<AVRecorder>
 
@@ -199,7 +199,7 @@ media.createAVRecorder().then((recorder: media.AVRecorder) => {
 
 ## media.createAVTranscoder^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 createAVTranscoder(): Promise<AVTranscoder>
 
@@ -246,7 +246,7 @@ media.createAVTranscoder().then((transcoder: media.AVTranscoder) => {
 
 ## media.createAVMetadataExtractor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVMetadataExtractor(callback: AsyncCallback<AVMetadataExtractor>): void
 
@@ -286,7 +286,7 @@ media.createAVMetadataExtractor((error: BusinessError, extractor: media.AVMetada
 
 ## media.createAVMetadataExtractor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVMetadataExtractor(): Promise<AVMetadataExtractor>
 
@@ -328,7 +328,7 @@ media.createAVMetadataExtractor().then((extractor: media.AVMetadataExtractor) =>
 
 ## media.createSoundPool^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSoundPool(maxStreams: number, audioRenderInfo: audio.AudioRendererInfo, callback: AsyncCallback<SoundPool>): void
 
@@ -380,7 +380,7 @@ media.createSoundPool(5, audioRendererInfo, (error, soundPool_: media.SoundPool)
 
 ## media.createSoundPool^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSoundPool(maxStreams: number, audioRenderInfo: audio.AudioRendererInfo): Promise<SoundPool>
 
@@ -439,7 +439,7 @@ media.createSoundPool(5, audioRendererInfo).then((soundpool_: media.SoundPool) =
 
 ## media.createAVScreenCaptureRecorder^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 createAVScreenCaptureRecorder(): Promise<AVScreenCaptureRecorder>
 
@@ -481,7 +481,7 @@ media.createAVScreenCaptureRecorder().then((captureRecorder: media.AVScreenCaptu
 
 ## media.createAVImageGenerator^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVImageGenerator(callback: AsyncCallback<AVImageGenerator>): void
 
@@ -521,7 +521,7 @@ media.createAVImageGenerator((error: BusinessError, generator: media.AVImageGene
 
 ## media.createAVImageGenerator^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAVImageGenerator(): Promise<AVImageGenerator>
 
@@ -563,7 +563,7 @@ media.createAVImageGenerator().then((generator: media.AVImageGenerator) => {
 
 ## media.createMediaSourceWithUrl^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createMediaSourceWithUrl(url: string, headers?: Record<string, string>): MediaSource
 
@@ -625,7 +625,7 @@ async function test(context: Context){
 
 ## media.createMediaSourceWithStreamData^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 createMediaSourceWithStreamData(streams: Array<MediaStream>): MediaSource
 
@@ -659,7 +659,7 @@ let mediaSource : media.MediaSource = media.createMediaSourceWithStreamData(stre
 
 ## media.createMediaSourceWithFd
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createMediaSourceWithFd(fdSrc: AVFileDescriptor): MediaSource | undefined
 
@@ -699,7 +699,7 @@ async test() {
 
 ## media.createMediaSourceWithDataSource
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createMediaSourceWithDataSource(dataSrc: AVDataSrcDescriptor): MediaSource | undefined
 
@@ -755,7 +755,7 @@ async test() {
 
 ## media.createAudioPlayer^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAudioPlayer(): AudioPlayer
 
@@ -780,7 +780,7 @@ let audioPlayer: media.AudioPlayer = media.createAudioPlayer();
 
 ## media.createVideoPlayer^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createVideoPlayer(callback: AsyncCallback<VideoPlayer>): void
 
@@ -815,7 +815,7 @@ media.createVideoPlayer((error: BusinessError, video: media.VideoPlayer) => {
 
 ## media.createVideoPlayer^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createVideoPlayer(): Promise<VideoPlayer>
 
@@ -852,7 +852,7 @@ media.createVideoPlayer().then((video: media.VideoPlayer) => {
 
 ## media.createAudioRecorder^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAudioRecorder(): AudioRecorder
 
@@ -877,7 +877,7 @@ let audioRecorder: media.AudioRecorder = media.createAudioRecorder();
 
 ## media.createAVAdsController
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createAVAdsController(player: AVPlayer): Promise<AVAdsController | undefined>
 
@@ -930,7 +930,7 @@ async function test() {
 
 ## media.createMediaSourceWithDirectory
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createMediaSourceWithDirectory(path: string): Promise<MediaSource | undefined>
 
@@ -982,7 +982,7 @@ async function test() {
 
 ## media.createAVDownloaderManager
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createAVDownloaderManager(): Promise<AVDownloaderManager>
 

@@ -1,6 +1,6 @@
 # Interface (ResultSet)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供通过查询数据库生成的数据库结果集的访问方法。结果集是指用户调用关系型数据库查询接口之后返回的结果集合，提供了多种灵活的数据访问方式，以便用户获取各项数据。
 
@@ -13,7 +13,7 @@ ResultSet实例不会实时刷新。使用结果集后，如果数据库中的�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { relationalStore } from '@kit.ArkData';
@@ -21,7 +21,7 @@ import { relationalStore } from '@kit.ArkData';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
@@ -39,7 +39,7 @@ import { relationalStore } from '@kit.ArkData';
 
 ## getColumnNames^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getColumnNames(): Array<string>
 
@@ -89,7 +89,7 @@ try {
 
 ## getColumnIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColumnIndex(columnName: string): number
 
@@ -149,7 +149,7 @@ if (resultSet != undefined) {
 
 ## getColumnName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColumnName(columnIndex: number): string
 
@@ -208,7 +208,7 @@ if (resultSet != undefined) {
 
 ## getColumnType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColumnType(columnIdentifier: number | string): Promise<ColumnType>
 
@@ -274,7 +274,7 @@ if (resultSet != undefined) {
 
 ## getColumnTypeSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColumnTypeSync(columnIdentifier: number | string): ColumnType
 
@@ -340,7 +340,7 @@ if (resultSet != undefined) {
 
 ## goTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goTo(offset:number): boolean
 
@@ -397,7 +397,7 @@ if (resultSet != undefined) {
 
 ## goToRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToRow(position: number): boolean
 
@@ -454,7 +454,7 @@ if (resultSet != undefined) {
 
 ## goToFirstRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToFirstRow(): boolean
 
@@ -504,7 +504,7 @@ if (resultSet != undefined) {
 
 ## goToLastRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToLastRow(): boolean
 
@@ -554,7 +554,7 @@ if (resultSet != undefined) {
 
 ## goToNextRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToNextRow(): boolean
 
@@ -604,7 +604,7 @@ if (resultSet != undefined) {
 
 ## goToPreviousRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToPreviousRow(): boolean
 
@@ -654,7 +654,7 @@ if (resultSet != undefined) {
 
 ## getValue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValue(columnIndex: number): ValueType
 
@@ -717,7 +717,7 @@ if (resultSet !== undefined) {
 
 ## getBlob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBlob(columnIndex: number): Uint8Array
 
@@ -774,7 +774,7 @@ if (resultSet != undefined) {
 
 ## getString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getString(columnIndex: number): string
 
@@ -831,7 +831,7 @@ if (resultSet != undefined) {
 
 ## getLong
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLong(columnIndex: number): number
 
@@ -894,7 +894,7 @@ if (resultSet !== undefined) {
 
 ## getDouble
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDouble(columnIndex: number): number
 
@@ -957,7 +957,7 @@ if (resultSet !== undefined) {
 
 ## getAsset^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAsset(columnIndex: number): Asset
 
@@ -1014,7 +1014,7 @@ if (resultSet != undefined) {
 
 ## getAssets^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAssets(columnIndex: number): Assets
 
@@ -1071,7 +1071,7 @@ if (resultSet != undefined) {
 
 ## getRow^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRow(): ValuesBucket
 
@@ -1121,7 +1121,7 @@ if (resultSet != undefined) {
 
 ## getRows^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRows(maxCount: number, position?: number): Promise<Array<ValuesBucket>>
 
@@ -1197,7 +1197,7 @@ async function processRows(resultSet: relationalStore.ResultSet) {
 
 ## getCurrentRowData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getCurrentRowData(): RowData
 
@@ -1247,7 +1247,7 @@ try {
 
 ## getRowsData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getRowsData(maxCount: number, position?: number): Promise<RowsData>
 
@@ -1331,7 +1331,7 @@ try {
 
 ## getSendableRow^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSendableRow(): sendableRelationalStore.ValuesBucket
 
@@ -1421,7 +1421,7 @@ export default class EntryAbility extends UIAbility {
 
 ## isColumnNull
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isColumnNull(columnIndex: number): boolean
 
@@ -1484,7 +1484,7 @@ if (resultSet !== undefined) {
 
 ## close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 

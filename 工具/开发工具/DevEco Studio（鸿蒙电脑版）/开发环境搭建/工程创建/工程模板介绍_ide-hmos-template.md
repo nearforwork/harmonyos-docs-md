@@ -2,7 +2,7 @@
 
 鸿蒙电脑DevEco Studio支持多种品类的应用和元服务开发，预置丰富的工程模板，可以根据工程向导轻松创建适应于各类设备的工程，并自动生成对应的代码和资源模板。同时，DevEco Studio还提供了多种编程语言供开发者进行应用/元服务开发，包括ArkTS和C/C++。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/nQXLPZx_SzScg9lXKrrpeQ/zh-cn_image_0000002820720833.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=04F4C5D05681DC26E38BE96E27339A818E60291982249EBDED5FD61B7C33B729 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/Wn6tGseUR9GqnPyOE7QctQ/zh-cn_image_0000002827031023.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6BD462CE26B5988DE4D655CD89B97E0D4F42172D8B0C8BFFAB015F6BFE717DC "单击放大")
 
 应用工程支持的开发语言及模板说明如下表所示：
 

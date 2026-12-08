@@ -1,6 +1,6 @@
 # 动作感知错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 31500001 服务异常
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -29,7 +29,7 @@ Service exception. Possible causes: 1. A system error, such as null pointer, con
 
 ## 31500002 订阅失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -50,7 +50,7 @@ Subscription failed. Possible causes: 1. Callback registration failure; 2. Faile
 
 ## 31500003 取消订阅失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

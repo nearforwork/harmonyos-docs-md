@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/up3X10AEQaOAXjony1xlKg/zh-cn_image_0000002798152640.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=A01E07EBB37674799922D63BC31372CCEB8F6FEC9A146EE8FA00EB45D7D6A531)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/FO1PueOzSX6GtTQXYH48jQ/zh-cn_image_0000002801308070.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE5795B2BE6A76348B8C32F761F838FAC6FA51AEA1F60862D9454D43B8A6DBDC)
 
 1. 玩家启动游戏。
 
@@ -50,7 +50,7 @@
 
 接入游戏官方账号登录的接口调用流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c/v3/b1LGmc_LSI6JvAMmDUMfAA/zh-cn_image_0000002797992712.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FA94FDE499949F195AC3BBFA6777D218B2C13C14712629D036315676A7B7614)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/NN1Jq5z_SuCCubV7KwHVDg/zh-cn_image_0000002801148128.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=D03AF84E9C486493F6D407D65845D544F7B697754247167D33D1035ADE0DE027)
 
 ### 合规校验
 
@@ -67,6 +67,6 @@
 
 1. 建议在游戏内为玩家提供一个"切换账号"按钮。按钮常见的位置如下：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/RaPC9uQNRWel2f9apCP-RQ/zh-cn_image_0000002826632579.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=948DD1FC69796AC3FD6742BB7784D893FD8C4D29B0CF9F5EB4945C909B6FC8DC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/FEDuv_uMSAecMTDplrnMGw/zh-cn_image_0000002829707983.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=017C90F0234A41FB738CF545FF5B03CDF58174E8CD80841374A99FCFF84D95CA)
 2. 玩家点击切换账号按钮时，开发者重新调用[unionLogin()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-gameplayer#gameplayerunionlogin)接口，将showLoginDialog参数设置为true，即可强制拉起联合登录面板，允许玩家重新选择华为账号登录或游戏官方账号登录。
 

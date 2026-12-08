@@ -1,6 +1,6 @@
 # OH_AI_ShapeInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_AI_ShapeInfo {...} OH_AI_ShapeInfo
@@ -8,7 +8,7 @@ typedef struct OH_AI_ShapeInfo {...} OH_AI_ShapeInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 形状维度大小，预留最大维度是32，当前实际支持的最大维度是8。
 
@@ -20,11 +20,11 @@ typedef struct OH_AI_ShapeInfo {...} OH_AI_ShapeInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------|:------|

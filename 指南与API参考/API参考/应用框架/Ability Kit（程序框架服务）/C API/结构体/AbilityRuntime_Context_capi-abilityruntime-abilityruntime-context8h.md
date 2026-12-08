@@ -1,6 +1,6 @@
 # AbilityRuntime_Context*
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct AbilityRuntime_Context* AbilityRuntime_ContextHandle
@@ -8,7 +8,7 @@ typedef struct AbilityRuntime_Context* AbilityRuntime_ContextHandle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义AbilityRuntime_Context对象指针。
 

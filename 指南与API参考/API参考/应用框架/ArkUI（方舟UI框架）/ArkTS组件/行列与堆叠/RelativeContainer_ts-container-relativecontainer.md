@@ -1,6 +1,6 @@
 # RelativeContainer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 相对布局组件，用于复杂场景中元素对齐的布局。通过设置子组件的对齐规则，实现子组件相对于容器或其他子组件的对齐，适用于需要灵活布局、减少嵌套层级的复杂界面。
 
@@ -15,13 +15,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持多个子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RelativeContainer()
 
@@ -35,7 +35,7 @@ RelativeContainer()
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持如下属性：
 > 说明
@@ -44,7 +44,7 @@ RelativeContainer()
 
 ### guideLine^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 guideLine(value: Array<GuideLineStyle>)
 
@@ -64,7 +64,7 @@ guideLine(value: Array<GuideLineStyle>)
 
 ### barrier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barrier(value: Array<BarrierStyle>)
 
@@ -84,7 +84,7 @@ barrier(value: Array<BarrierStyle>)
 
 ### barrier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barrier(barrierStyle: Array<LocalizedBarrierStyle>)
 
@@ -104,7 +104,7 @@ barrier(barrierStyle: Array<LocalizedBarrierStyle>)
 
 ## GuideLineStyle^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 guideLine参数，用于定义一条guideLine的id、方向和位置，辅助子组件在RelativeContainer中进行定位和对齐。
 
@@ -122,7 +122,7 @@ guideLine参数，用于定义一条guideLine的id、方向和位置，辅助子
 
 ## GuideLinePosition^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 guideLine位置参数，用于定义guideLine的位置。
 
@@ -139,7 +139,7 @@ guideLine位置参数，用于定义guideLine的位置。
 
 ## BarrierStyle^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barrier参数，用于定义一条barrier的id、方向和生成时所依赖的组件，子组件可通过barrier的id引用屏障作为锚点进行对齐定位。
 
@@ -157,7 +157,7 @@ barrier参数，用于定义一条barrier的id、方向和生成时所依赖的�
 
 ## BarrierDirection^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义屏障线的方向。
 
@@ -176,7 +176,7 @@ barrier参数，用于定义一条barrier的id、方向和生成时所依赖的�
 
 ## LocalizedBarrierStyle^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barrier参数，用于定义一条支持镜像模式的barrier的id、方向和生成时所依赖的组件，子组件可通过barrier的id引用屏障作为锚点进行对齐定位。
 
@@ -194,7 +194,7 @@ barrier参数，用于定义一条支持镜像模式的barrier的id、方向和�
 
 ## LocalizedBarrierDirection^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义支持镜像模式的屏障线的方向。
 
@@ -213,17 +213,17 @@ barrier参数，用于定义一条支持镜像模式的barrier的id、方向和�
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（以容器和容器内组件作为锚点进行布局）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过alignRules接口实现了以容器和容器内组件作为锚点进行布局的功能。
 
@@ -306,11 +306,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/37lHkcB5RvSP4aNmYRybKQ/zh-cn_image_0000002798153462.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=7131F12F1C46B2127B5BC453FAE66D97430F141D0786E45D73DCB4F2577396EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/Gr7lsUBTTCKNoMEJk2I16w/zh-cn_image_0000002801308888.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1AF446089B11F35AE19E9ECA9095067D3F012375588FF5273B71D4E20B75321)
 
 ### 示例2（子组件设置外边距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示容器内子组件设置外边距的方法。
 
@@ -384,11 +384,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/e_w3455EQAy_xwia88numQ/zh-cn_image_0000002797993528.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7B1040B16B3707F7A4D1408760C983B6977689D0F6082612DAD80B2F8895C4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/wAcVxtOtT1eAAoLsVET06Q/zh-cn_image_0000002801148944.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=85D8862AD33A4471CA621E7FF6F0CA967BA573FECBD256CAD3EA33A5189D5747)
 
 ### 示例3（设置容器大小自适应内容）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了容器大小适应内容（声明width或height为"auto"）的用法。
 
@@ -456,11 +456,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/6692-kHYS_WXr0_S2DXJNA/zh-cn_image_0000002826633399.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=D014ED79FEFCDE19979983F12C4D190E99D5F3D1FADEEFC42751D1B763A3AAE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/e2SR1aZlQR2KQNf76gI0dA/zh-cn_image_0000002829708799.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=271C05793110BD8C5F8F07E7B6F9E994EBC5B28E754323054BBA8B722D27A64D)
 
 ### 示例4（设置偏移）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[bias](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#bias11对象说明)实现了子组件的位置在垂直方向的两个锚点间偏移的效果。
 
@@ -493,11 +493,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Yl7WStnISxK02wccLvLdyA/zh-cn_image_0000002826513459.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B1AA8648A211EB1CB762BDD8206A6CAF55D7077114D5A05DE021FF256EB0C93)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/01WMvdXBRmi7GdcFou6Mvw/zh-cn_image_0000002829748745.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBBB3918900278125BDDC4F85567DC9B376A860FF9CFABD96C40D9BB9801A37E)
 
 ### 示例5（设置辅助线）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了相对布局组件通过[guideLine](#guideline12)接口设置辅助线，子组件以辅助线为锚点的功能。
 
@@ -530,11 +530,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/KUNw1YgsRmWGZWqcTk8OZQ/zh-cn_image_0000002798153464.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=974B3C5C95522EC4AB23F4AE849283EC6363E873C5E22CE264E6450226DCEAC5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/eYmDejlKRLCzkiKzQ7qBlA/zh-cn_image_0000002801308890.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=46E90FE7EC9460FD971E5BC29B18F130C1B591201AC860AC615DCADF21EEE190)
 
 ### 示例6（设置屏障）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了相对布局组件通过[barrier](#barrier12)接口设置屏障，子组件以屏障为锚点的用法。
 
@@ -605,11 +605,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/f8OhkjwdRFm3qrZ-hWvi1Q/zh-cn_image_0000002797993530.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=1DE87A9844981DA62240378C08B7696919F9363915A3EA9343C5A37066AE74FD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Yr-yfYo1QNuB2df-VDrRrA/zh-cn_image_0000002801148946.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEAB79DB044090E3F8774AD1B8D72C678EBC195E5E654A2522751330802223DA)
 
 ### 示例7（设置链）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[chainMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#chainmode12)接口从上至下分别实现了水平方向的[SPREAD](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#chainstyle12)链、[SPREAD_INSIDE](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#chainstyle12)链和[PACKED](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#chainstyle12)链。
 
@@ -758,11 +758,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/bb4JHwadQx6OxSTOZQdFFA/zh-cn_image_0000002826633401.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=A59FCC6F728D83B3A996848A39CE4C35B88A7A38F8BC9101DAD4EC6BDC4A4142)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/vDOFQO2FSHeR8RXrhn4SUg/zh-cn_image_0000002829708801.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD0D41E439022CBA3D133680F5F01BC73257B6105E0F3C168D9A1DF5DDAB1B81)
 
 ### 示例8（链中设置偏移）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[chainMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#chainmode12)和[bias](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#bias11对象说明)接口实现了水平方向的带偏移的[PACKED](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#chainstyle12)链。
 
@@ -826,11 +826,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/sTYDdiDORxW0O4XyRXdrdg/zh-cn_image_0000002826513461.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=71D5A2D4B2C3E08E25CDD0D58825329331D16F519F817E26CCF0DD1995377AD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/M0SnuwNBT9eEKgDxEt61iA/zh-cn_image_0000002829748747.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=276733F6BCF8005865ED33B9C6F881F3AAAAC06EAFF1ABBD5418C1533900ABB6)
 
 ### 示例9（设置镜像模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了在镜像模式（direction声明Direction.Rtl）下以屏障为锚点时使用[LocalizedAlignRuleOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#localizedalignruleoptions12对象说明)和[LocalizedBarrierDirection](#localizedbarrierdirection12枚举说明)设置对齐方式的用法。
 
@@ -902,11 +902,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/LVMP_hVtQ8SxK9hy-lKKng/zh-cn_image_0000002798153466.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8E3E020B8E87B320E15F82DBEDD34F991AB892E77AB7AC054DEBD20A82455E3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/TGGfYH0aRJ6Bk77N6vFmsQ/zh-cn_image_0000002801308892.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7511624D969201D868DB728C3F2C51F556966F3F2FB19D7CE0F0B58E0784CA9)
 
 ### 示例10（设置链中节点权重）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例展示了链中节点使用[chainWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#chainweight14)设置尺寸权重的用法。
 
@@ -973,5 +973,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/ZNRWD-MfTFKpYwihgQQ3Kw/zh-cn_image_0000002797993532.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1893B2D15AE5143F6276C486EDCA16FD18061E2B6E2589CAB0731693F58B4C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/RtlqJR_ORHG_DCiLoTHgHA/zh-cn_image_0000002801148948.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=79D860098F85FDD15A6BAB40731BF926A37BE57A2F7A43901BF1956C448EFB0F)
 

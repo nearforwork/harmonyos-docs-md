@@ -1,6 +1,6 @@
 # OH_UdsContentForm
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_UdsContentForm OH_UdsContentForm
@@ -8,7 +8,7 @@ typedef struct OH_UdsContentForm OH_UdsContentForm
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 描述内容卡片类型的统一数据结构。
 

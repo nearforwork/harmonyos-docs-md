@@ -1,6 +1,6 @@
 # @Env：环境变量
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 @Env装饰器用于获取系统环境变量，帮助开发者感知系统环境变化并动态调整UI显示。
 > 说明
@@ -11,7 +11,7 @@
 
 ## @Env
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Env<T>(key: SystemEnvKey<T> | SystemProperties): PropertyDecorator
 
@@ -57,7 +57,7 @@ struct Index {
 
 ## EnvDecorator
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type EnvDecorator = (value: SystemProperties) => PropertyDecorator
 
@@ -91,7 +91,7 @@ type EnvDecorator = (value: SystemProperties) => PropertyDecorator
 
 ## SystemProperties
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 定义环境变量枚举值，用于通过[@Env](#env)装饰器获取系统环境变量。
 
@@ -107,13 +107,13 @@ type EnvDecorator = (value: SystemProperties) => PropertyDecorator
 
 ## SystemEnvKey<T>
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 系统环境变量Key对应的类型。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **起始版本：** 26.0.0
 
@@ -129,7 +129,7 @@ type EnvDecorator = (value: SystemProperties) => PropertyDecorator
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 protected constructor()
 
@@ -145,7 +145,7 @@ protected constructor()
 
 ## WritableSystemEnvKey<T>
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义可写的系统环境变量Key，继承自[SystemEnvKey<T>](#systemenvkeyt)。
 
@@ -159,7 +159,7 @@ protected constructor()
 
 ## ReadonlySystemEnvKey<T>
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义只读的系统环境变量Key，继承自[SystemEnvKey<T>](#systemenvkeyt)。
 
@@ -173,7 +173,7 @@ protected constructor()
 
 ## WritableEnvKey
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义可写的系统环境变量Key集合，用于通过@Env装饰器获取对应的系统环境变量。可通过[WithEnv](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-with-env)中的[env](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-with-env#env)方法设置局部环境变量值以影响后代组件渲染，具体示例请参见[示例2（设置局部布局方向）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-with-env#示例2设置局部布局方向)。
 
@@ -192,7 +192,7 @@ protected constructor()
 
 ## ReadonlyEnvKey
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义只读的系统环境变量key集合，用于通过@Env装饰器获取对应的系统环境变量。
 
@@ -204,7 +204,7 @@ protected constructor()
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------------------|:--------------------------------------------------------------------------------|:-|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

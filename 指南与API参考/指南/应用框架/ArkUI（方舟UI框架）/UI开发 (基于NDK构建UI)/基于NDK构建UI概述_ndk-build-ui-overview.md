@@ -28,11 +28,11 @@ ArkUI NDK接口能力主要包括：
 
 **图1** NDK接口和ArkTS声明式关系架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/nQPT9-xkRaulr5xLb-tUmA/zh-cn_image_0000002797991670.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=8682D9ABDC7C86C46614AD5E4DA5792CE53C294A78CB2F7055A89F76D1F237A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/7HZw0oBfQ3G8CrOzOkw_xA/zh-cn_image_0000002801147074.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=9380C41637BEC052100F0272A7AB5FEE1FA613A4F431AD90E2283D6EDF3CB89A)
 
 **图2** 通过NDK接口创建的组件挂载示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yX0nlg-8TNmacEv1tze2Ug/zh-cn_image_0000002826631539.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAD766095C3D01870E050CB762B51236CBC8BBCAB394AA969DA248D49310C26F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/8ZK6g1e2S8WcP7ryPpUK5g/zh-cn_image_0000002829706931.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AFA7BDBD0684C2538803E08135C175F569131FBC2F53D7982C9E700ECCE6102)
 
 * ArkTS声明式UI前端和NDK接口都是针对ArkUI底层实现的接口暴露，NDK接口相比于ArkTS声明式UI前端，除了剥离状态管理等声明式UI语法外，还精简了组件能力，将ArkUI组件核心功能通过C接口进行封装暴露。
 

@@ -1,6 +1,6 @@
 # list
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 列表包含一系列相同宽度的列表项。适合连续、多行呈现同类数据，例如图片和文本。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 仅支持<[list-item](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-lite-components-container-list-item)>。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|默认值|必填|描述|
 |:----|:-----|:--|:-|:-------------------------------------|
@@ -26,7 +26,7 @@
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|参数|描述|
 |:---------------|:---------------------------------------------------------------------------------------------------------------|:------------|
@@ -39,7 +39,7 @@
 
 ## 样式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|默认值|必填|描述|
 |:------------------------------|:--------------------------|:-----|:-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -60,7 +60,7 @@
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|参数|描述|
 |:-------|:----------------------|:---------------------------------------------------------------------------------------|
@@ -69,7 +69,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```html
 <!-- index.hml -->
@@ -145,5 +145,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/p1jXmoq1RyKWeD6pxBYBMw/zh-cn_image_0000002826514335.png?HW-CC-KV=V1&HW-CC-Date=20261130T072819Z&HW-CC-Expire=31536000000&HW-CC-Sign=C694DCDCD73F68FEDED18103F92976AEC98E6BC7195EF6E03341C7A5E21EE1B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/bWzqPcPMQ_uiEHtz9CitTQ/zh-cn_image_0000002829749611.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=715FDC8B1C08443E5ABF8349103A4764E05576486DE04C53337D16F152E84EEE)
 

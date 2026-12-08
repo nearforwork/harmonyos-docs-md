@@ -1,6 +1,6 @@
 # SaveButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 安全控件的保存控件系统接口，适用于应用需要临时获取媒体库访问权限以保存图片或视频的场景，例如图片保存到相册、媒体内容导出等。
 
@@ -15,11 +15,11 @@
 
 ## 关键Class/Interface介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 核心枚举类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **[SaveIconStyle](#saveiconstyle)：** 保存控件图标风格枚举，用于指定控件展示的图标风格。
 * **[SaveDescription](#savedescription)：** 保存控件文本描述枚举，用于指定控件展示的文本描述。
@@ -27,24 +27,24 @@
 
 ### 核心接口类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **[SaveButtonOptions](#savebuttonoptions)：** 保存控件配置对象，用于指定图标、文字和按钮类型等元素属性。
 * **[SaveButtonCallback](#savebuttoncallback18)：** 保存控件点击回调类型，用于返回点击事件、授权结果和错误信息。
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### SaveButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SaveButton()
 
@@ -64,7 +64,7 @@ SaveButton()
 
 ### SaveButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SaveButton(options: SaveButtonOptions)
 
@@ -90,7 +90,7 @@ SaveButton(options: SaveButtonOptions)
 
 ## SaveButtonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置保存控件的图标、文本、按钮类型等属性。
 > 说明
@@ -121,7 +121,7 @@ SaveButton(options: SaveButtonOptions)
 
 ## SaveIconStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 保存控件的图标风格。
 
@@ -138,7 +138,7 @@ SaveButton(options: SaveButtonOptions)
 
 ## SaveDescription
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 保存控件的文本描述。
 
@@ -164,7 +164,7 @@ SaveButton(options: SaveButtonOptions)
 
 ## SaveButtonOnClickResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 保存控件点击后的授权结果。
 
@@ -180,7 +180,7 @@ SaveButton(options: SaveButtonOptions)
 
 ## SaveButtonCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SaveButtonCallback = (event: ClickEvent, result: SaveButtonOnClickResult, error?: BusinessError<void>) => void
 
@@ -202,13 +202,13 @@ type SaveButtonCallback = (event: ClickEvent, result: SaveButtonOnClickResult, e
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持通用属性，除了继承[安全控件通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-securitycomponent-attributes)，还支持以下属性。
 
 ### setIcon^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setIcon(icon: Resource)
 
@@ -230,7 +230,7 @@ setIcon(icon: Resource)
 
 ### setText^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setText(text: string | Resource)
 
@@ -252,7 +252,7 @@ setText(text: string | Resource)
 
 ### iconSize^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 iconSize(size: Dimension | SizeOptions)
 
@@ -277,7 +277,7 @@ iconSize(size: Dimension | SizeOptions)
 
 ### iconBorderRadius^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 iconBorderRadius(radius: Dimension | BorderRadiuses)
 
@@ -299,7 +299,7 @@ iconBorderRadius(radius: Dimension | BorderRadiuses)
 
 ### stateEffect^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 stateEffect(enabled: boolean)
 
@@ -321,7 +321,7 @@ stateEffect(enabled: boolean)
 
 ### userCancelEvent^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 userCancelEvent(enabled: boolean)
 
@@ -341,7 +341,7 @@ userCancelEvent(enabled: boolean)
 
 ### symbolIconColor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 symbolIconColor(color: Array<ResourceColor>)
 
@@ -369,7 +369,7 @@ symbolIconColor(color: Array<ResourceColor>)
 
 ### symbolFontWeight
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 symbolFontWeight(fontWeight: number | FontWeight | string | Resource)
 
@@ -396,7 +396,7 @@ symbolFontWeight(fontWeight: number | FontWeight | string | Resource)
 
 ### symbolRenderingStrategy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 symbolRenderingStrategy(strategy: SymbolRenderingStrategy)
 
@@ -424,17 +424,17 @@ symbolRenderingStrategy(strategy: SymbolRenderingStrategy)
 
 不同渲染策略效果可参考以下示意图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/KDjpH9NTSWuNnKhBKiVb1Q/zh-cn_image_0000002826513713.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=03F8C6DA074F735BCA52C838BD909506A0747542B8A4F3CC672245460F15D87D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/DlBGAT2iT1anTxG5QXxpIA/zh-cn_image_0000002829748999.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9707697AD5A99EF8BB20F65EC662F6967247BE9ABC566E84B8F69EB22FD2E39)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持通用事件，仅支持以下事件：
 
 ### onClick
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onClick(event: SaveButtonCallback)
 
@@ -454,7 +454,7 @@ onClick(event: SaveButtonCallback)
 
 ## 示例1
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets
@@ -531,11 +531,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/1OB8BZepRGi9kcNAjqFHIg/zh-cn_image_0000002826513969.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D27C4209664F0E31B1AE2CC3E41439CE60E99DE991B692B6A8B8A47750BD86AE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/QJo8UsNfROqUGp2Of6JbFg/zh-cn_image_0000002829749251.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7B3AF18CD6E1F1CDE8A382D746F9102BBFF28D688B912ED41BA12ECC9E9139D)
 
 ## 示例2
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用需要申请权限：ohos.permission.CUSTOMIZE_SAVE_BUTTON
 
@@ -608,11 +608,11 @@ struct SetIcon {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/XHtjH3CRSm6MthzZ17r3rQ/zh-cn_image_0000002798153970.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F9F7E39D39C5200AB2DE7C9DFF0C6AB2E494F5E5CD36A3B1A2AB9B93F04613)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/XjQzKJIuTsSa0QW8gc3GPw/zh-cn_image_0000002801309398.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7D20E752D030605165E84D87B99B632522537F595D7AEB7CE6375352826E2A1)
 
 ## 示例3
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用需要申请权限：ohos.permission.CUSTOMIZE_SAVE_BUTTON
 
@@ -674,5 +674,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/WSqF8xobTUeN5sD0jzM_pA/zh-cn_image_0000002797994038.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=A49C8FCCA0917A2A36C7F643DB8AFDCB298AF8F3AEE1666D3EEE76D19779922D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/RoWeBx6JRdi-B-RtXo67pg/zh-cn_image_0000002801149454.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F6496827314B8C744BB9E5FA53E054D2D188CAC314335CDABB6EC0F873ECA42)
 

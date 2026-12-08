@@ -1,6 +1,6 @@
 # ArkUI_Vector2Property*
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_Vector2Property* ArkUI_Vector2PropertyHandle
@@ -8,7 +8,7 @@ typedef struct ArkUI_Vector2Property* ArkUI_Vector2PropertyHandle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义二维向量属性指针，用于在ArkUI原生渲染属性接口中创建、附加、设置、获取和释放二维向量属性。
 

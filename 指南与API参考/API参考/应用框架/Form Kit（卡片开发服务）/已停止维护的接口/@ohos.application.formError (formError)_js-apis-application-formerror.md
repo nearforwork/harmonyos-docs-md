@@ -1,6 +1,6 @@
 # @ohos.application.formError (formError)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 formError模块提供获取卡片错误码的能力。
 > 说明
@@ -11,7 +11,7 @@ formError模块提供获取卡片错误码的能力。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { formError } from '@kit.FormKit';
@@ -19,13 +19,13 @@ import { formError } from '@kit.FormKit';
 
 ## 权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## FormError
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，卡片错误码。
 

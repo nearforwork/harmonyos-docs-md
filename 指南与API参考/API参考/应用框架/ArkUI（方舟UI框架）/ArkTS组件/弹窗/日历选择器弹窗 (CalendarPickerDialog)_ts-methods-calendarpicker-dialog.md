@@ -1,6 +1,6 @@
 # 日历选择器弹窗 (CalendarPickerDialog)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 点击日期弹出日历选择器弹窗，可在弹窗内选择日期。适用于需要在应用中进行日期选择的场景，如日程管理、预订系统、表单填写等。
 > 说明
@@ -13,11 +13,11 @@
 
 ## CalendarPickerDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ### show
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 static show(options?: CalendarDialogOptions): void
 
@@ -39,7 +39,7 @@ static show(options?: CalendarDialogOptions): void
 
 ## CalendarDialogOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 日历选择器弹窗选项。
 
@@ -78,11 +78,11 @@ static show(options?: CalendarDialogOptions): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（设置弹窗背板）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过[CalendarDialogOptions](#calendardialogoptions对象说明)的backgroundColor、backgroundBlurStyle、shadow设置日历选择器弹窗背板。
 
@@ -136,11 +136,11 @@ struct CalendarPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/PVyF3W8cT7uHC3kf4LXaIg/zh-cn_image_0000002826513939.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=D84A1E3537F1B462B77A363B1030F33AF4BDA142E1D06B4F39FF69B49B1E5132)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/woAFDBujSoexazxjRQIksA/zh-cn_image_0000002829749221.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6911375EE792FCE4B7E224E64AB11795E58C59E4D4232DFCAA834B7082007C7)
 
 ### 示例2（自定义按钮样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 12开始，该示例通过配置[CalendarDialogOptions](#calendardialogoptions对象说明)的acceptButtonStyle、cancelButtonStyle实现自定义日历选择器弹窗按钮样式。
 
@@ -194,11 +194,11 @@ struct CalendarPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/nIWDitzLRXqe-AhuWzuGPQ/zh-cn_image_0000002798153940.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF06B3555F3E3D698E74FCD9857073A52BEAD550C90F973C5120CF243746F7B3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Vsnfe2fuRJuFKyF7lHAMrA/zh-cn_image_0000002801309368.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D64A2BD3DE893EA6B8BF56C159636BDE0F800CA41EE147E03978D265E789F59)
 
 ### 示例3（悬停态弹窗）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 14开始，该示例展示了在折叠屏悬停态下设置dialog布局区域的效果。
 
@@ -246,11 +246,11 @@ struct CalendarPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/erAu_lWyQJWhywaEhxb5sQ/zh-cn_image_0000002797994008.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2038B2FCB9EF59878C1734A39822E1011E704626CEC6428CE3398FBBF0FDD5A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/OtB6wX4DRU6-kXHnWTMyUg/zh-cn_image_0000002801149424.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DD6CD03ED036FF5BB83E23D3B8F50039345D978686F4FA997DFDA0CB8F3C561)
 
 ### 示例4（设置日期选中态底板样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 10开始，该示例通过[CalendarOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-calendarpicker#calendaroptions对象说明)的hintRadius设置日期选中态底板样式。
 
@@ -282,11 +282,11 @@ struct CalendarPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/S7D0J1FmQ-27BJ2QXfiwCg/zh-cn_image_0000002826633877.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB98FFD898772DB2113EB1413B2452364F5EBC1C6D64181C416E7CFBB129B09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/A3lKaX3bT8mgfWEwX2z0uw/zh-cn_image_0000002829709277.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D343EBD8A20C9292FA94D5BED952132C5104D203DECED2884588DBDE236B992A)
 
 ### 示例5（设置开始日期和结束日期）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过[CalendarOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-calendarpicker#calendaroptions对象说明)的start和end设置日历选择器弹窗的开始日期和结束日期。
 
@@ -317,11 +317,11 @@ struct CalendarPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/SeX5APu6TiWFxVBNhGV6-Q/zh-cn_image_0000002826513941.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=4449FDD8A3B185EFF7BEA3A3FA07E5F25875723C4C07027A3696377088D7246C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/JP4KuexpQOuA_Ogj-Jhw9Q/zh-cn_image_0000002829749223.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B2C1FACEB136E22D9CCC4E5C5D618DF1BC09C07F865132D78FE6C156AC9C972)
 
 ### 示例6（设置系统当前日期在日历选择器弹窗内保持高亮显示，并设置禁用日期区间）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 19开始，该示例通过配置[CalendarDialogOptions](#calendardialogoptions对象说明)的markToday，使系统当前日期在日历选择器弹窗内保持高亮显示，并通过配置[CalendarOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-calendarpicker#calendaroptions对象说明)的disabledDateRange设置禁用的日期区间。
 
@@ -351,11 +351,11 @@ struct CalendarPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/NPqQ1zTuQq-T53jYCRq1cg/zh-cn_image_0000002798153942.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=D60214ED1FB1F37D856E36C3C609FA0B0FBA9105F7DC3588F250067F7675491E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/hOVTKE7qTW-W-2S9frn_Bw/zh-cn_image_0000002801309370.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB5BC1827F40A9ABF92C65F7DCD090281E348169DF0F07DE3E7814385787FB50)
 
 ### 示例7（自定义背景模糊效果参数）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 19开始，该示例通过配置[backgroundBlurStyleOptions](#calendardialogoptions对象说明)，实现自定义背景模糊效果。
 
@@ -392,11 +392,11 @@ struct CalendarPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/80usrbnETbmuKaYnuTnQNQ/zh-cn_image_0000002797994010.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=209856159DABAF0A657D85FBA5C7BA8302608F41845B740B5819E10D1A21D3CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/6jJ5ntL9TNaeaUR2g_7XzQ/zh-cn_image_0000002801149426.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E2DED4B964069DD4FF283A9BD4B988337684FD5DE7F6C119015873E40FC708)
 
 ### 示例8（自定义背景效果参数）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 19开始，该示例通过配置[backgroundEffect](#calendardialogoptions对象说明)，实现自定义背景效果。
 
@@ -434,11 +434,11 @@ struct CalendarPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/a-31hoUuTAqSCk91LqhW8A/zh-cn_image_0000002826633879.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F39B809690A0516BBF1D71570B2EE19933DC799CEBB4B215C94FBC55E023AC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/kb59srZPR4KoOskslN4isQ/zh-cn_image_0000002829709279.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBD781E4EF5221FD8B16E3AE702889153F2877869408FFBCF07D91DE15759B02)
 
 ### 示例9（设置沉浸光感）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置[systemMaterial](#calendardialogoptions对象说明)，实现沉浸光感效果。
 
@@ -474,5 +474,5 @@ struct CalendarPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/LYiEYR7iQbGgIz0yWsIOYg/zh-cn_image_0000002826513943.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A21026C77F9804B5A62DB5EA00DD9F81BB0E942EB8F99F6E726540FBEF177FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/TaHqE0EzT-ukmQQrnBwd5A/zh-cn_image_0000002829749225.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6F489615FEBEE3239AA4B7AA57CE0BF60E75256D1AD365560F0CBEF77DEDBF)
 

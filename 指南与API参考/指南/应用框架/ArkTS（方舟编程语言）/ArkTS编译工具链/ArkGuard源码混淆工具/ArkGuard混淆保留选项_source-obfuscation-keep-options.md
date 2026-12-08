@@ -414,7 +414,7 @@ filepath仅支持相对路径，./和../为相对于混淆配置文件所在目�
 
 模块级oh_modules和工程级oh_modules在DevEco Studio中的目录结构如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/nW1O1G5XQNCYPnR8kIl3yA/zh-cn_image_0000002826630749.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=B38510C2FA533616F46789DA82C955A35460DD7EC5597FCB7FAB127CB20EC481)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/Y6q5fCxyQAS9hYlTe4EXSQ/zh-cn_image_0000002829706141.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF558F4F4A72DA7E8D2379F704EE693B60C04129B251C3DE5DD92C903A096A4B)
 
 **使用该选项时，需要注意以下事项：**
 

@@ -72,5 +72,5 @@
 
 3. 用户可在卡片管理页面，点击"添加至桌面"或者"添加至负一屏"，此时在桌面或者负一屏即可看到新添加的卡片。结果示例如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/7UIYBCNKRJa0l69cAQ5wqg/zh-cn_image_0000002826631819.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=35866EC337977C41CABF14BD89875C4677097D7057CE6D80FA18BC2C3E5EEE84)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/pjq6HsZmQtmGMiS4YOqq6A/zh-cn_image_0000002829707205.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B2637B006A2B0F14EAAD0D7F7705977FF0667D6F7B49D47E9FF9D77B9985F6C)
 

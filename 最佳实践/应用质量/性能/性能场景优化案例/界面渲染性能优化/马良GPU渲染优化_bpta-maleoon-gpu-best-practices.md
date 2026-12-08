@@ -2,14 +2,15 @@
 
 ## 概述
 
-本文档主要指导开发者如何在马良（Maleoon）GPU上达到最佳的性能表现，只针对Maleoon GPU的优化实践，帮助开发者高效完成渲染任务，如果想要达成该目标，首先需要通过[Graphics Profiler](https://developer.huawei.com/consumer/cn/doc/Tools-Guides/overview-0000001050741459)等GPU分析工具，找到当前的能效瓶颈点，并遵循以下两个基本优化原则进行性能调优。本文所有优化建议，都将围绕这两个基本优化原则展开。
+本文档主要指导开发者如何在马良（Maleoon）GPU上达到最佳的性能表现，只针对Maleoon GPU的优化实践，帮助开发者高效完成渲染任务，如果想要达成该目标，首先需要通过[Graphics Profiler使用指导](https://developer.huawei.com/consumer/cn/doc/Tools-Guides/graphic-usage-guide-0000001678525281)等GPU分析工具，找到当前的能效瓶颈点，并遵循以下两个基本优化原则进行性能调优。本文所有优化建议，都将围绕这两个基本优化原则展开。
 
 1. 结合Maleoon GPU的软硬件架构，让驱动和硬件各模块并发执行，使芯片能力充分释放出来。
+
 2. 利用硬件能力高效执行任务，从而降低芯片负载。
 
 图形渲染的基本流程如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/WJWV4J2ETGeaLI6Bdaj0Rw/zh-cn_image_0000002229450553.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=4668B5E51C6376CBC6345428427DA19B67FE7AD87F63CCA1F525BB9812D5B339 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/n_xUNzQiSNu_Vb7fBnxacw/zh-cn_image_0000002829343407.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B84DA94EADAADBAB41A5930D453234F2A3894A18DF221C43C3954B7329FF3373)
 > 说明
 >
 > 本文档主要适用于以下开发者：
@@ -20,7 +21,8 @@
 
 ### Memory
 
-**1. Device Memory分配与释放** 说明
+**1. Device Memory分配与释放**
+> 说明
 >
 > 仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
 
@@ -30,18 +32,19 @@ vkAllocateMemory为了避免分配的内存没有真正被渲染线程使用，�
 
 根据资源需求，选择最为匹配的内存类型进行内存分配，相同类型的memory按照用户实际需求一次分配大块size用于不同类型的资源（比如index buffer、vertex buffer及uniform buffer），可以提升内存申请的效率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/KdKaQHfMTke3uBrmSzG1Bg/zh-cn_image_0000002229336081.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A55A692D4700815759B889A1ECB65F7C7DF1823EAF5B75F9FEC36F0BF33C82C8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/5TOzdGcCRwOODF2R5d93DQ/zh-cn_image_0000002829303359.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=074295735EE9D42F414DD5BA50DB04B9887F1B648A7AC3AD2A344D7EEEE3A3D6)
 
 * vkFreeMemory一定要与vkAllocateMemory成对使用，避免内存泄漏。
+
 * 绑定的memory资源尽量分时复用。
+
 * 如果存在CPU访问内存，建议使用VK_MEMORY_PROPERTY_HOST_CACHED_BIT进行申请。
 
 **【不推荐】**
 
 频繁使用vkAllocateMemory。设备内存申请次数支持的最大数量可以通过maxMemoryAllocationCount limits属性获取。
 
-**2. D** **evice Memory访问**
-
+**2. Device Memory访问**
 > 说明
 >
 > 仅适用于[Vulkan](https://registry.khronos.org/vulkan/#apispecs)。
@@ -50,32 +53,35 @@ vkAllocateMemory为了避免分配的内存没有真正被渲染线程使用，�
 
 * VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT | VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT | VK_MEMORY_PROPERTY_HOST_COHERENT_BIT
 
-
 * VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT | VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT | VK_MEMORY_PROPERTY_HOST_CACHED_BIT
 
-
 * VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT | VK_MEMORY_PROPERTY_LAZILY_ALLOCATED_BIT
-
 
 * VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT | VK_MEMORY_PROPERTY_PROTECTED_BIT
 
 对于不同类型的memory资源，有不同的使用方法：
 
 * DEVICE_LOCAL | HOST_VISIBLE | HOST_COHERENT类型：属于CPU non-cache的内存，最好是用于CPU只写的资源。
+
 * DEVICE_LOCAL | HOST_VISIBLE | HOST_CACHED类型：HOST_CACHED内存的访问要考虑一致性问题，该类型内存写操作后要使用如下接口进行cache同步操作：
+
   * vkFlushMappedMemoryRanges：CPU修改对GPU可见，CPU到GPU的同步。
   * vkInvalidateMappedMemoryRanges：GPU对memory的更新对CPU可见，GPU到CPU的同步。
 
   以上这两个操作对性能都有一定的消耗。
 * DEVICE_LOCAL | LAZILY_ALLOCATED类型：此种类型的内存允许只分配虚拟地址空间而不分配物理页，如果存在内存访问，则按需分配更多的物理页，支持内存增长。
+
 * DEVICE_LOCAL | PROTECTED类型：Protected Flag将内存分成了Protected device memory和Unprotected device memory两种。
+
   * Protected device memory只对device（即GPU）可见，对host（即CPU）不可见。
   * Unprotected device memory对device可见，也可以对host可见，取决于host visible属性。
 
 **【推荐】**
 
 * DEVICE_LOCAL | HOST_VISIBLE | HOST_COHERENT类型的内存用于CPU只写的资源。
+
 * DEVICE_LOCAL | HOST_VISIBLE | HOST_CACHED类型的内存用于CPU回读的资源。
+
 * DEVICE_LOCAL | LAZILY_ALLOCATED类型的内存只能用于TRANSIENT_ATTACHMENT用途的image。
 
 **【不推荐】**
@@ -96,7 +102,7 @@ Pipeline是整个渲染过程的状态集合，包括可编程的shader和不可
 
 * 在shader中如果需要用同一个sampler对同一个纹理多次采样的结果进行加权处理（比如模糊处理）并且权值和坐标是都mediump，建议可以使用base采样坐标加多组偏移的方式进行采样，并且用一层for循环进行多次采样加权操作。base采样坐标、偏移值和加权值需要是uniform，例如编译时常量或者来自uniform buffer（循环次数为编译时常量，最大为64）。
 
-  ```screen
+  ```CPP
   vec2 baseCoord = vec2(0.0);
   vec2 offset[4] = {...};
   float weight[4] = {...};
@@ -107,20 +113,31 @@ Pipeline是整个渲染过程的状态集合，包括可编程的shader和不可
   ```
 
 * shader中如果访问小批量的常量数据，推荐使用push constant。
+
 * shader中访问uniform buffer array时，索引下标使用编译时常量。
+
 * shader中访问uniform buffer时，访问的位置使用编译时常量。
+
 * compute shader的一个workgroup size的三个维度的乘积为32的整数倍。
+
 * fragment shader中，使用input attribute作为采样坐标去采样的次数小于等于8次，且所有采样用的texture和sampler都放到同一个descriptor set中。
 
 **【不推荐】**
 
 * 使用tessellation shader和geometry shader。
+
 * create VkDevice时使能VkPhysicalDeviceProtectedMemoryFeatures::protectedMemory(或者VkPhysicalDeviceVulkan11Features::protectedMemory)。
+
 * 需要使能depth test时，fragment shader中使用discard指令。
+
 * 需要使能depth test时，fragment shader中写gl_FragDepth。
+
 * 需要使能depth test时，fragment shader中写了storage image或者storage buffer。
+
 * 需要使能depth test时，fragment shader中写了gl_SampleMask。
+
 * fragment shader中使用highp。
+
 * 需要使能blend时，fragment shader的输出color值与color attachment format的精度不匹配。例如color format是VK_FORMAT_B10G11R11_UFLOAT_PACK32，针对R通道，预期颜色在0.0~1.0f精度范围内时11bit的float可以表示较为精准，但是数值越大能够表示的精度越差。两个相邻像素本来预期的颜色假如是1024.0f和1024.1f，但是11bit可以精确表示1024.0f，但是无法精确表示1024.1f，所以1024.1f被存储成1040.0f，导致视觉效果上产生突变。
 
 **2. Fixed State**
@@ -128,7 +145,9 @@ Pipeline是整个渲染过程的状态集合，包括可编程的shader和不可
 **【推荐】**
 
 * 不同的vertex attribute在vertex buffer内连续排布。
+
 * 不同的vertex attribute其所属的vertex buffer的binding号从0开始连续编排。比如有2个vertex buffer，其binding号配置为0和1性能较友好，配置为1和3性能不友好。
+
 * App如果需要提前使用vkCreateGraphicsPipelines进行场景预热，建议create info中（主要是renderpass、pipeline layout、blend state、multisample count、alpha to coverage）要填充真实场景所使用的create info，因为这些info会影响shader的编译，如果预热时填充的create info与真实场景不一致，pipeline cache起不到作用，达不到预热的目的。
 
 **【不推荐】**
@@ -175,17 +194,18 @@ Command buffer usage flags会影响command buffer的执行性能。当使用了S
 
 一些典型的Draw call Batching场景：
 
-* 使用shader相同，资源不同 所使用的vertex buffers或者texture等资源变化，这些draw可以通过合并vertex buffer或使用texture arrays等方式来合并。
+* 使用shader相同，资源不同
 
+  所使用的vertex buffers或者texture等资源变化，这些draw可以通过合并vertex buffer或使用texture arrays等方式来合并。
+* 使用shader和Mesh相同
 
-* 使用shader和Mesh相同 通常绘制石头、树、灌木丛等情况，游戏会使用多个相同几何形状的instance去绘制，这种情况建议使用instance draw来完成。
-
-
+  通常绘制石头、树、灌木丛等情况，游戏会使用多个相同几何形状的instance去绘制，这种情况建议使用instance draw来完成。
 * 使用Multi-Draw indirect功能
 
 **【不推荐】**
 
 * 使用大量顶点数少的draw call。
+
 * 频繁切换管线状态，例如program、uniform等，对应相同管线状态的draw call尽量集中处理。
 
 ## GPU优化
@@ -207,14 +227,16 @@ InstanceID经常会参与uniform buffer索引值的计算，此种情况下，Ma
 **【推荐】**
 
 * InstanceID参与uniform buffer索引值计算时，uniform buffer中尽量精简只保留有效数据。
+
 * 条件允许下，InstanceID每个实例可以多画一些点，性能收益更大。
+
 * InstanceID参与uniform buffer索引值计算时，尽量不要在复杂的嵌套之内。
 
 **【示例】**
 
 原始shader：
 
-```screen
+```CPP
 struct UnityType {
   vec4 MemberA[4];
   vec4 MemberB[4];
@@ -231,7 +253,7 @@ void main() {
 
 推荐shader：
 
-```screen
+```CPP
 struct UnityType {
     vec4 MemberA[4];
 };
@@ -266,16 +288,23 @@ Renderpass整体的CompareOp是以第一次满足"可进行深度剔除"时的Op
 **【推荐】**
 
 * 尽可能开启depth write enable。不开启会导致当下draw无法更新深度剔除值，从而产生overdraw。
+
 * renderpass内各个draw的compareOp保持一致。当renderpass中，某个draw的compareOp与该renderpass的主要方向的compareOp相反。此时，当下draw无法进行深度剔除及深度更新，从而产生overdraw。
+
 * Clear attachment尽可能放在renderpass的最开始或者是renderpass尚未赋予主要方向。若出现主要方向后，某draw有clear attachment操作，则从此draw开始无法进行深度剔除及深度值更新。
 
 **【不推荐】**
 
 * 当Draw的compareOp为equal、not_equal、always、never这些状态时，当下draw无法进行深度更新。
+
 * 当renderpass已确定主要方向后，若之后的过程中出现compareOp为always或者是not_equal，从此always或not_equal的draw开始，包含之后所有的draw，无法进行深度剔除及更新深度剔除值。
+
 * Draw同时使能depth bound enable和depth write enable。若出现此种情况，从此draw开始，无法进行深度剔除及深度值更新。
+
 * Draw同时使能blend和depth write enable。若出现此种情况，从此draw开始，无法再更新深度剔除值，从而降低剔除率。
+
 * shader使用discard、gl_SampleMask、gl_FragDepth、alpha2coverage等配置。若出现此种情况，当下draw的深度剔除值将无法更新。
+
 * renderpass中绑定不同组pipeline，其PipelineColorBlendAttachmentState -> colorWriteMask会出现不一致的情况，当下的draw无法进行深度更新。若满足该条件且depth write enable，从此draw开始，无法进行深度剔除及深度值更新。
 
 ### Fragment Shading
@@ -291,16 +320,23 @@ Vulkan API明确定义了每个attachment在渲染开始和结束时行为，比
 **【推荐】**
 
 * 在不依赖于attachment初始内容的情况下，attachment的loadOp设置为LOAD_OP_NONE来初始化。
+
 * Attachment的loadOp设置为LOAD_OP_CLEAR来清除内存。
+
 * 不依赖的attachment，其storeOp设置为STORE_OP_NONE节省带宽。
 
 **【不推荐】**
 
 * 使用vkCmdClearColorImage或者vkCmdClearDepthStencilImage接口来清除作为attachment的image。
+
 * 使用vkCmdClearAttachments接口来清除attachment。
+
 * 使用shader写固定颜色来清除attachment。
+
 * 在不依赖于attachment初始内容的情况下，attachment的loadOp设置为LOAD_OP_LOAD。
+
 * 配置不需要的attachment。
+
 * 不依赖的attachment，storeOp设置为STORE_OP_STORE。
 
 **OpenGL ES**
@@ -312,14 +348,18 @@ OpenGL ES并没有明确的API来定义render pass的开始和结束，而是由
 **【推荐】**
 
 * 全屏绘制的render pass，在render pass开头增加一个glClear操作。如果一个render pass前没有glClear操作，GPU将会在render pass的开始插入一个回读的操作从内存中读取attachment初始内容到GPU片上，带来不必要的带宽开销。
+
 * 如果attachments的内容在接下来的渲染操作中将是不再需要的，调用glInvalidateFramebuffer通知GPU，GPU会做相应的优化处理。
 
 **【不推荐】**
 
-* 来回切换FBO。 每次FBO切换GPU都需要完成上下文切换从而带来开销。通常开发者都注意不会频繁做不必要的FBO切换，然而有一些特殊场景比较容易忽略。
+* 来回切换FBO。
+
+  每次FBO切换GPU都需要完成上下文切换从而带来开销。通常开发者都注意不会频繁做不必要的FBO切换，然而有一些特殊场景比较容易忽略。
 
   例如，用户先clear FBO A，然后在另一个FBO B上开始一个新的render pass，最后再回到FBO A上开始渲染。这样第一个clear操作将开始一个单独包含clear操作的render pass，最终实际上有3个render pass被执行，且第3个渲染过程将有额外的回读操作。如果将第一个clear操作往后移动到真正相关的FBO渲染之前，将仅生成2个render pass，并且不会出现额外的回读操作。
 * 在一个render pass内部调用glFlush和glFinish，有性能开销。
+
 * 使用glReadPixels，CPU会等GPU job执行完成，在这之前都是阻塞状态，破坏CPU和GPU的并行。
 
 **1.2 Multisample**
@@ -331,14 +371,19 @@ OpenGL ES并没有明确的API来定义render pass的开始和结束，而是由
 **【推荐】**
 
 * multisample attachment的loadOp设置为LOAD_OP_NONE或者LOAD_OP_CLEAR。
+
 * multisample attachment的storeOp设置为STORE_OP_NONE。
+
 * 通过在subpass中设置pResolveAttachments来将multisample解析为singlesample。
 
 **【不推荐】**
 
 * multisample attachment的loadOp设置为LOAD_OP_LOAD。
+
 * multisample attachment的storeOp设置为STORE_OP_STORE。
+
 * 使用vkCmdResolveImage接口将multisample image解析为singlesample image。
+
 * 针对depth attachment进行resolve操作。
 
 **OpenGL ES**
@@ -360,9 +405,11 @@ Texture Prefetch是Maleoon GPU上一种资源预读取的加速技术。通过�
 shader中texture prefetch需要满足以下条件：
 
 * 采样坐标为输入变量。如果在fragment shader中包含采样操作，其采样坐标是输入变量与立即数或输入变量与uniform线性运算的结果，可以尝试将线性运算放到vertex shader中执行，详见以下【示例】。
+
 * 以下采样函数支持texture prefetch。
 
-  |----------------------------------------------------------------------------------------------------------------------------|
+  |采样函数|
+  |:---------------------------------------------------------------------------------------------------------------------------|
   |gvec4 texture(gsampler2D sampler, vec2 P, [float bias]); bias is imm value or some other uniform variable|
   |gvec4 textureLod(gsampler2D sampler, vec2 P, float lod); lod is imm value or some other uniform variable|
   |gvec4 textureProj(gsampler2D sampler, vec4(or vec3) P, [float bias]); bias = 0.0 (or no bias parameter)|
@@ -376,7 +423,7 @@ shader中texture prefetch需要满足以下条件：
 
 原始shader：
 
-```cpp
+```CPP
 // Vertex shader
 #version 300 es
 in vec4 in_position;
@@ -404,7 +451,7 @@ void main() {
 
 推荐shader：
 
-```cpp
+```CPP
 // Vertex shader
 #version 300 es
 in vec4 in_position;
@@ -438,31 +485,37 @@ Texture Reuse是一种指令的合并方法，因为在Fragment Shader中texture
 
 Texture Reuse可以分为三种模式：TSLOOP、POLOOP和OFFSETLOOP。
 
-* TSLOOP：不同的sampler，相同的texcoord。 推荐shader：
+* TSLOOP：不同的sampler，相同的texcoord。
 
-  ```cpp
+  推荐shader：
+
+  ```CPP
   highp vec4 t0 = texture(texture_unit0, texcoord, bias);
   highp vec4 t1 = texture(texture_unit1, texcoord, bias);
   highp vec4 t2 = texture(texture_unit2, texcoord, bias);
   highp vec4 t3 = texture(texture_unit3, texcoord, bias);
   ```
 
-* POLOOP：相同的sampler，相同的texcoord，不同的offset。 offset支持immediate。
+* POLOOP：相同的sampler，相同的texcoord，不同的offset。
+
+  offset支持immediate。
 
   推荐shader：
 
-  ```cpp
+  ```CPP
   vec4 t0 = texelFetchOffset(texture_unit0, texcoord0, lod, offset0);
   vec4 t1 = texelFetchOffset(texture_unit0, texcoord0, lod, offset1);
   vec4 t2 = texelFetchOffset(texture_unit0, texcoord0, lod, offset2);
   vec4 t3 = texelFetchOffset(texture_unit0, texcoord0, lod, offset3);
   ```
 
-* OFFSETLOOP：相同的sampler，texcoord相同的base（texcoord0），不同的offset。 offset支持immediate和uniform。
+* OFFSETLOOP：相同的sampler，texcoord相同的base（texcoord0），不同的offset。
+
+  offset支持immediate和uniform。
 
   推荐shader：
 
-  ```cpp
+  ```CPP
   vec4 t0 = texture(texture_unit0, texcoord0 + vec2(-0.25, 0), bias0);
   vec4 t1 = texture(texture_unit0, texcoord0 + vec2(0.0, 0.25), bias1);
   vec4 t2 = texture(texture_unit0, texcoord0 + vec2(0.0, 0.0), bias2);
@@ -479,11 +532,13 @@ Texture Reuse可以分为三种模式：TSLOOP、POLOOP和OFFSETLOOP。
 
 根据texture reuse的不同使用场景加入了三种高阶采样优化：Convolution、Max和Min。
 
-* Convolution：卷积操作 sampler支持lowp/mediump，weight支持mediump，可以为immediate或者uniform
+* Convolution：卷积操作
+
+  sampler支持lowp/mediump，weight支持mediump，可以为immediate或者uniform
 
   推荐shader：
 
-  ```cpp
+  ```CPP
   uniform lowp/mediump sampler2D texture_unit0;
   uniform highp float w[4];
   vec4 t0 = texelFetchOffset(texture_unit0, texcoord0, lod, offset0);
@@ -493,11 +548,13 @@ Texture Reuse可以分为三种模式：TSLOOP、POLOOP和OFFSETLOOP。
   vec4 conv_enable = w[0] * t0 + w[1] * t1 + w[2] * t2 + w[3] * t3;
   ```
 
-* Max：取最大值操作 sampler支持lowp/mediump
+* Max：取最大值操作
+
+  sampler支持lowp/mediump
 
   推荐shader：
 
-  ```cpp
+  ```CPP
   uniform lowp/mediump sampler2D texture_unit0;
   vec4 t0 = texelFetchOffset(texture_unit0, texcoord0, lod, offset0);
   vec4 t1 = texelFetchOffset(texture_unit0, texcoord0, lod, offset1);
@@ -506,11 +563,13 @@ Texture Reuse可以分为三种模式：TSLOOP、POLOOP和OFFSETLOOP。
   vec4 max_enable = max(max(max(t0, t1), t2), t3);
   ```
 
-* Min：取最小值操作 sampler支持lowp/mediump
+* Min：取最小值操作
+
+  sampler支持lowp/mediump
 
   推荐shader：
 
-  ```cpp
+  ```CPP
   uniform lowp/mediump sampler2D texture_unit0;
   vec4 t0 = texelFetchOffset(texture_unit0, texcoord0, lod, offset0);
   vec4 t1 = texelFetchOffset(texture_unit0, texcoord0, lod, offset1);
@@ -527,10 +586,13 @@ Maleoon GPU上，Blend可以通过Fixed Function（硬件加速）的方式，�
 
 **【推荐】**
 
-* Blend mode为add、sub。 说明
+* Blend mode为add、sub。
+
+  > 说明
   >
   > 仅适用于Maleoon 910 GPU。
 * App本身不需要使能blend时，如果color attachment为以下format时，建议VkPipelineColorBlendAttachmentState::colorWriteMask配置成0xf，并且fragment shader中对应attachment输出color的四个通道都有赋值。
+
   * A2R10G10B10_UINT_PACK32
   * A2R10G10B10_SINT_PACK32
   * A2B10G10R10_UINT_PACK32
@@ -548,12 +610,13 @@ Maleoon GPU上，Blend可以通过Fixed Function（硬件加速）的方式，�
 
 **【不推荐】**
 
-* Blend mode为min、max。 说明
+* Blend mode为min、max。
+
+  > 说明
   >
   > 仅适用于Maleoon 910 GPU。
-
-
 * App本身需要开启blend时，color attachment为以下format：
+
   * R32_SFLOAT
   * R32G32_SFLOAT
   * R32G32B32_SFLOAT
@@ -564,9 +627,11 @@ Maleoon GPU上，Blend可以通过Fixed Function（硬件加速）的方式，�
   * R16G16B16A16_UNORM
 * 对于不透明的primitive，使能blend。
 
+* Shader中大量使用EXT_shader_framebuffer_fetch，会影响GPU的执行效率。建议开发者识别如果是Maleoon GPU时，请关闭framebuffer fetch功能。
 
-* Shader中大量使用EXT_shader_framebuffer_fetch，会影响GPU的执行效率。建议开发者识别如果是Maleoon GPU时，请关闭framebuffer fetch功能。 说明
+  > 说明
   > * 仅适用于[OpenGL ES](https://www.khronos.org/opengles/)。
+  >
   > * Maleoon 920及以上的GPU，在单个三角形覆盖全屏区域的场景下，推荐使用EXT_shader_framebuffer_fetch。
 
 ### Transfer
@@ -580,7 +645,9 @@ Maleoon GPU上，Blend可以通过Fixed Function（硬件加速）的方式，�
 **【推荐】**
 
 * 使用vkCmdCopyImageToBuffer/vkCmdCopyImageToBuffer2时，buffer的offset对应的地址建议对齐到optimalBufferCopyOffsetAlignment，单位为Byte。
+
 * 使用vkCmdCopyImageToBuffer/vkCmdCopyImageToBuffer2时，buffer的rowStride建议对齐到optimalBufferCopyRowPitchAlignment，单位为Byte。
+
 * 使用vkCmdCopyImage/vkCmdCopyImage2/vkCmdBlitImage/vkCmdBlitImage2时，如果image的format是FORMAT_D24_UNORM_S8_UINT，并且需要copy/blit depth和stencil两个aspect，那么建议使用一个region，aspectMask指定为VK_IMAGE_ASPECT_DEPTH_BIT | VK_IMAGE_ASPECT_STENCIL_BIT。
 
 ### Compute
@@ -594,6 +661,7 @@ Workgroup size大小调优是一种简单有效的优化方法。
 **【推荐】**
 
 * 应用中的compute shader建议重新适配Maleoon GPU。
+
 * Workgroup size为32/64，Maleoon GPU运行效率更佳。
 
 **1.2 Barrier**
@@ -620,18 +688,24 @@ Loop Reduction是用OpenCL有效实现数组求和，Maleoon GPU支持Vulkan与O
 
 **【推荐】**
 
-* 对于相同的Kernel算子，需要在应用开始阶段编译一次 OpenCL的算子在应用开始阶段，只编译一次，然后把binary保存下来，后面在应用中直接使用，减少多次编译引起的耗时。
+* 对于相同的Kernel算子，需要在应用开始阶段编译一次
 
-* clEnqueueNDRangeKernel的work-items数量尽可能大 GPU的shader优点是多核多线程操作，clEnqueueNDRangeKernel的work-items数量应该尽可能的大，充分发挥多warps的优势。
+  OpenCL的算子在应用开始阶段，只编译一次，然后把binary保存下来，后面在应用中直接使用，减少多次编译引起的耗时。
+* clEnqueueNDRangeKernel的work-items数量尽可能大
 
-* 使用异步操作，避开任务提交和任务执行导致CPU侧阻塞 在调用一个或者多个clEnqueueNDRange()后，再执行clFlush()，最后调用clWaitForEvent()。同步操作需要在任务下发后在CPU侧进行等待，阻塞CPU任务执行。
+  GPU的shader优点是多核多线程操作，clEnqueueNDRangeKernel的work-items数量应该尽可能的大，充分发挥多warps的优势。
+* 使用异步操作，避开任务提交和任务执行导致CPU侧阻塞
 
+  在调用一个或者多个clEnqueueNDRange()后，再执行clFlush()，最后调用clWaitForEvent()。同步操作需要在任务下发后在CPU侧进行等待，阻塞CPU任务执行。
 * 为了获取最优的性能，使用的workgroup size为32/64或者是32的倍数关系。
+
 * 如果global size的值不能被workgroup size整除，需要补齐到workgroup size，或者使用non-uniform workgroup。
+
 * 如果需要获得最优的OpenCL性能，需要去轮询workgroup size，使得并行度等最优，从而获取最优的性能。
+
 * 使用cl_arm_import_memory_dma_buf的扩展特性。
 
-  ```cpp
+  ```CPP
   cl_mem clImportMemoryARM(cl_context context,
       cl_mem_flags flags,
       const cl_import_properties_arm *properties,
@@ -646,9 +720,11 @@ Kernel算子是OpenCL的核心模块，算子的写法会影响OpenCL程序的�
 
 **【推荐】**
 
-* 使用合理的内建函数 通常在精度允许的情况下，可以使用half_or native_等内建函数版本，这样可以获取比数学函数更好的性能。
+* 使用合理的内建函数
 
-  ```cpp
+  通常在精度允许的情况下，可以使用half_or native_等内建函数版本，这样可以获取比数学函数更好的性能。
+
+  ```CPP
   native_sin();
   native_cos();
   native_tan();
@@ -658,37 +734,52 @@ Kernel算子是OpenCL的核心模块，算子的写法会影响OpenCL程序的�
   half_sqrt();
   ```
 
+* 编译优化选项
 
-* 编译优化选项 对于精度不高，计算单元负载大的场景，可以使用-cl-fast-relaxed-math。
+  对于精度不高，计算单元负载大的场景，可以使用-cl-fast-relaxed-math。
+* 合并一些小的，并且数据复合度很大的kernel。
 
-* 合并一些小的，并且数据复合度很大的kernel。 如果在流程中有一系列算子，算子的数据复合度很高，并且算子的逻辑很简单，考虑将小kernel进行适当的合并，但是如果数据没有依赖性的算子就尽可能不要合并。
+  如果在流程中有一系列算子，算子的数据复合度很高，并且算子的逻辑很简单，考虑将小kernel进行适当的合并，但是如果数据没有依赖性的算子就尽可能不要合并。
+* 拆分一些复杂算子
 
-* 拆分一些复杂算子 如果一些算子逻辑中有大量的barrier，或者寄存器使用量太大，可以考虑对这类算子进行拆分，降低单个算子使用寄存器的数目，以提升warp的并行度。
+  如果一些算子逻辑中有大量的barrier，或者寄存器使用量太大，可以考虑对这类算子进行拆分，降低单个算子使用寄存器的数目，以提升warp的并行度。
+* 在算子中使用向量化操作，避免标量化处理加载数据
 
-* 在算子中使用向量化操作，避免标量化处理加载数据 使用向量化的逻辑提升数据加载的效率和EU的指令数目，可以考虑vload16()等操作。
-
+  使用向量化的逻辑提升数据加载的效率和EU的指令数目，可以考虑vload16()等操作。
 * 使用正确的数据类型
+
   * 使用尽可能小的数据类型，使得加载的数据量小。
   * 如果精度允许，可以使用ushort或者uchar等替换int等类型。
-* OpenCL算子中临时变量尽可能集中，防止寄存器的溢出 需要避免在OpenCL算子中使用大量的临时变量，而且使用尽可能集中，减少寄存器的使用，汇编指令中寄存器的使用量超过64时，会大大降低warp的并行度。
+* OpenCL算子中临时变量尽可能集中，防止寄存器的溢出
 
-* 在算子中使用常量寄存器（可以对输入buffer使用restrict和const的关键字） 算子中使用const关键字等，方便编译时优化为常量寄存器。
+  需要避免在OpenCL算子中使用大量的临时变量，而且使用尽可能集中，减少寄存器的使用，汇编指令中寄存器的使用量超过64时，会大大降低warp的并行度。
+* 在算子中使用常量寄存器（可以对输入buffer使用restrict和const的关键字）
 
-* 使用离线编译binary的方式替换在线编译 使用hv_clcc离线编译binary的方式替换在线编译的方式，减少编译器编译binary的时间，提升整体性能。
+  算子中使用const关键字等，方便编译时优化为常量寄存器。
+* 使用离线编译binary的方式替换在线编译
 
-* Vload3的数据操作需要进行vector4对齐 通过vload3加载global memory时，内存需要按照vector4的格式进行数据对齐。
+  使用hv_clcc离线编译binary的方式替换在线编译的方式，减少编译器编译binary的时间，提升整体性能。
+* Vload3的数据操作需要进行vector4对齐
 
-* 使用constant和__attribute__((max_constant_size(字节数)))，使用FAU常量寄存器 针对uniform的buffer，使用constant和max_constant_size关键字，把相关参数存入到FAU常量寄存器中，节省多个线程加载数据的执行时间。
+  通过vload3加载global memory时，内存需要按照vector4的格式进行数据对齐。
+* 使用constant和__attribute__((max_constant_size(字节数)))，使用FAU常量寄存器
+
+  针对uniform的buffer，使用constant和max_constant_size关键字，把相关参数存入到FAU常量寄存器中，节省多个线程加载数据的执行时间。
 
 **【不推荐】**
 
-* 算子中进行不必要的类型转换 在算子中对数据进行类型转换，可能会导致数据的对齐格式发生变化，那么在加载数据时需要额外的操作，会拉低执行效率。
+* 算子中进行不必要的类型转换
 
-* 算子中对数据进行类型转化，无法使用只读buffer的优化 对于global内存，不要在算法内部进行数据的转换。例如，输入的全局内存是int*或者short *，不要让它转换为char*再作一个偏移，然后又转换为int*或者short*的类型，这样只读buffer优化就无法使用，无法将只读buffer带宽大的优势体现出来。
+  在算子中对数据进行类型转换，可能会导致数据的对齐格式发生变化，那么在加载数据时需要额外的操作，会拉低执行效率。
+* 算子中对数据进行类型转化，无法使用只读buffer的优化
 
-* 算子中使用大量分支逻辑 Warp中的多个线程尽可能走同一跳转分支，如果算法中包含的分支数太多，例如switch，if，while等操作，使得warp中各个线程会走不同的分支逻辑。这样会导致ALU把所有的分支逻辑都走一遍，降低算子的性能。
+  对于global内存，不要在算法内部进行数据的转换。例如，输入的全局内存是int*或者short *，不要让它转换为char*再作一个偏移，然后又转换为int*或者short*的类型，这样只读buffer优化就无法使用，无法将只读buffer带宽大的优势体现出来。
+* 算子中使用大量分支逻辑
 
-* 算子中使用大量atomic操作 在算子中使用大量global memory的atomic操作，会拉低warp的并行度，建议使用shared memory的atomic。
+  Warp中的多个线程尽可能走同一跳转分支，如果算法中包含的分支数太多，例如switch，if，while等操作，使得warp中各个线程会走不同的分支逻辑。这样会导致ALU把所有的分支逻辑都走一遍，降低算子的性能。
+* 算子中使用大量atomic操作
+
+  在算子中使用大量global memory的atomic操作，会拉低warp的并行度，建议使用shared memory的atomic。
 
 ### Window System Integration
 
@@ -703,9 +794,13 @@ Kernel算子是OpenCL的核心模块，算子的写法会影响OpenCL程序的�
 **【推荐】**
 
 * 低负载模式下，将minImageCount配置为2。
+
 * 重负载模式下，将minImageCount配置为3或4。
+
 * 尽量把调用image的时机，延迟到本帧最后一个renderpass（该pass一般即是送显的renderpass）之前执行。
+
 * 请确保交换链的preTransform与vkGetPhysicalDeviceSurfaceCapabilityKHR返回的currentTransform值匹配。
+
 * 如果vkAcquireNextImageKHR或vkQueuePresentKHR返回VK_SUBOPTIMAL_KHR或VK_ERROR_OUT_OF_DATE_KHR，建议此时根据surface属性变化重建交换链。
 
 ### Resource
@@ -721,8 +816,11 @@ HEBC是Maleoon GPU独有的硬件压缩算法，纹理的数据以无损的压�
 **【推荐】**
 
 * Image tiling必须为optimal。
+
 * Image type必须为IMAGE_TYPE_2D。
+
 * Image usage只能包含以下取值：
+
   * IMAGE_USAGE_COLOR_ATTACHMENT_BIT
   * IMAGE_USAGE_DEPTH_STENCIL_ATTACHMENT_BIT
   * IMAGE_USAGE_SAMPLED_BIT
@@ -793,6 +891,7 @@ HEBC是Maleoon GPU独有的硬件压缩算法，纹理的数据以无损的压�
 **【推荐】**
 
 * 纹理尺寸大于32，小于等于8192。
+
 * 支持压缩的纹理internal format如下：
 
   |序号|可支持的format|
@@ -838,7 +937,9 @@ HEBC是Maleoon GPU独有的硬件压缩算法，纹理的数据以无损的压�
 为了在Maleoon GPU上获得更好的性能，我们建议：
 
 * 仅在必要的情况下使用AF和三线性滤波。使用AF时，检查性能尽量达成性能和效果的平衡。
+
 * 尽量避免将各向异性滤波和三线性滤波的结果应用于阶跃函数或控制代码端（if-else代码结构等）。
+
 * 检查图像质量是否需要各向异性滤波或三线性滤波。
 
 **1.3 三通道Texture Buffer**
@@ -888,13 +989,16 @@ Vulkan提供了多种不同的同步原语供App使用，用户可以用这些�
 **【推荐】**
 
 * 尽量减少不必要的同步操作，同步操作中的srcStageMask应当包含尽量少的pipelineStages。
+
 * graphics等待的transfer/compute jobs尽早提交、尽早解除对graphics的阻塞，且vkCmdPipelineBarrier()应当尽早下发。
+
 * 等待transfer/compute jobs的graphics jobs尽量晚执行，避免graphics jobs被阻塞而导致GPU绘制性能下降。
+
 * 如果compute/transfer jobs与某个graphics存在依赖，尽量使之与其他graphics jobs并发执行，从而提升graphics这类重载job的并发度。
 
 例如以下序列，compute执行时graphics是闲置的，导致graphics并发度低。
 
-```cpp
+```CPP
 vkCmdBeginRenderPass(renderpass1)；
 vkCmdDraw()；
 vkCmdEndRenderPass()；
@@ -908,11 +1012,11 @@ vkCmdEndRenderPass()；
 
 Job的执行顺序如下图所示，可见graphics jobs之间存在较大空隙，compute和graphics jobs为串行执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/QRkQNL2AQ-eIVif1VD8yfg/zh-cn_image_0000002194010276.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=81BB817C4051AD9D1AC11B78DFDFDC1BD83A040D4A7CA3B909D23E1D378A8F81 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/ZC05PwyHRCuzrDiRkNnRKQ/zh-cn_image_0000002800943478.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE49E1B86AA7BCDD6091992C8CAC190DC6A23F4BF90AD8B47CEFD8326D90E625)
 
 为了避免以上情况出现，compute执行时，尽量让可以并行的graphics任务与compute同时执行。API序列如下所示：
 
-```cpp
+```CPP
 vkCmdBeginRenderPass(renderpass1);
 vkCmdDraw();
 vkCmdEndRenderPass();
@@ -929,11 +1033,12 @@ vkCmdEndRenderPass();
 
 Job的执行顺序如下图所示，此时compute和graphics jobs可以并发执行。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/xusDGnF-QbKZCcI2YQqNkg/zh-cn_image_0000002193850692.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=220331476D4B12C8F8BF20BAA57948494FEBDDB4AFA323EA1629A037A3F0BD88 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/zbSPtejAS0yUIvfzLWR41w/zh-cn_image_0000002800783550.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF10B6D93DAA460392760552254E8038F07A5FBF72CFEECAAC0218E25D0F5A9D)
 
 **【不推荐】**
 
 * DstStageMask中包含VK_PIPELINE_STAGE_DRAW_INDIRECT_BIT、VK_PIPELINE_STAGE_VERTEX_*、VK_PIPELINE_STAGE_TESSELLATION_*或者VK_PIPELINE_STAGE_GEOMETRY_SHADER_BIT这些Bit。
+
 * SrcStageMask中包含VK_PIPELINE_STAGE_VERTEX_* Bit。如果必须使用它们，需要尽早下发vkCmdPipelineBarrier()。
 
 影响
@@ -957,16 +1062,26 @@ Maleoon GPU硬件支持在满足以下条件时，允许后面的subpass按照�
 当merge-subpass满足以下条件，能够实现merge-subpass方案。
 
 * Subpass总数大于1。
+
 * 所有的attachment必须是singlesample。
+
 * 第一个subpass最多有8个color attachment，其他subpass最多4个color attachment，所有subpass的color attachment总数不能超过8个。
+
 * 所有subpass的depthstencil attachment如果存在，则必须是同一个。
+
 * depthstencil attachment只能有一次写操作。
+
 * 必须存在前面subpass的输出被后面subpass作为input attachment的情况。
-* Input attachment的format不能是srgb格式。 说明
+
+* Input attachment的format不能是srgb格式。
+
+  > 说明
   >
   > 仅适用于Maleoon 910 GPU。
 * 非multiview和multilayer场景。
+
 * SrcAccessMask和dstAccessMask只包含以下BIT:
+
   * INPUT_ATTACHMENT_READ_BIT
   * COLOR_ATTACHMENT_READ_BIT
   * COLOR_ATTACHMENT_WRITE_BIT
@@ -976,6 +1091,7 @@ Maleoon GPU硬件支持在满足以下条件时，允许后面的subpass按照�
 **【不推荐】**
 
 * Input attachment的storeOp配置为STORE_OP_STORE。
+
 * 在一个subpass内针对同一个attachment进行读写操作。
 
 ## Shader编码优化
@@ -998,7 +1114,7 @@ Maleoon GPU在内存访问操作上使用向量化是更加高效的行为，向
 
 推荐shader写法：
 
-```cpp
+```CPP
 struct FCocTileSample {
     vec4 Fgd;
 };
@@ -1016,7 +1132,7 @@ void main() {
 
 原始shader写法：
 
-```cpp
+```CPP
 struct FCocTileSample {
     float FgdMinCoc;
     float FgdMaxCoc;
@@ -1043,11 +1159,12 @@ Maleoon GPU同时支持高精度和低精度，并且在软硬件上对低精度
 **【推荐】**
 
 * shader内部使用低精度可以加快shader的执行速度，在input/output上使用低精度可以有效减少带宽。因此推荐开发者在不影响视觉效果的情况下，尽可能在fragment shader和compute shader中使用低精度。
+
 * 在OpenGL ES和Vulkan GLSL上，可以通过将全局变量或者临时变量的精度修改为mediump使用低精度运算，在SPIR-V上，可以通过对变量或者result使用relaxed-precision decoration使用低精度运算。需要注意的是，Maleoon GPU上lowp会按照mediump实现。
 
 推荐shader写法：
 
-```cpp
+```CPP
 precision highp float;
 varying mediump vec4 in0;
 mediump vec2 var0 = in0.xw;
@@ -1060,11 +1177,12 @@ mediump vec2 var2 = (var0 + var1) / 2.0f;
 以下场景不建议使用低精度运算：
 
 * Position计算
+
 * Coordinate计算，尤其是采样坐标
 
 原始shader写法：
 
-```cpp
+```CPP
 precision highp float;
 varying vec4 in0;
 vec2 var0 = in0.xw;
@@ -1087,7 +1205,9 @@ Maleoon GPU可以将部分uniform data转换成shader core的register，从而�
 **【推荐】**
 
 * 一个shader内，使用不超过1024 bytes uniform data。
+
 * 避免非必要的uniform dynamic indexing写法。
+
 * 不相关的dynamic data请不要merge到uniform vector或者uniform matrix中。
 
 **【不推荐】**
@@ -1095,6 +1215,7 @@ Maleoon GPU可以将部分uniform data转换成shader core的register，从而�
 以下uniform data无法转换成register：
 
 * Uniform data过多，导致shader core内部constant register用尽。
+
 * 通过dynamic indexing的uniform data，且编译器无法通过loop unroll/动态索引寄存器等技术优化。
 
 ### Uniform Expressions
@@ -1112,13 +1233,14 @@ Maleoon GPU对于Uniform relative indexing的一般做法为将动态索引的�
 **【推荐】**
 
 * 从mem中load数据开销较大，因此避免非必要的uniform dynamic indexing写法。
+
 * 如果有必要，可以通过向量化操作拉长整个变量的生命周期，减少load mem的次数。
 
 **【示例】**
 
 原始shader写法：
 
-```cpp
+```CPP
 if (_61.x) {
     vec3 _513 = (-_37.xyz) * _462._m0[_440 / 8]._m0.www + _462._m0[_440 / 8]._m0.xyz;
     _179.x = _516 + _462._m0[_440 / 8]._m3.w;
@@ -1131,7 +1253,7 @@ if (_61.x) {
 
 推荐shader写法：
 
-```cpp
+```CPP
 if (_61.x) {
     vec4 ldubo_mo = _462._m0[_440 / 8]._m0.xyzw;
     vec4 ldubo_m2 = _462._m0[_440 / 8]._m2.xyzw;
@@ -1150,16 +1272,23 @@ if (_61.x) {
 分支（branching）在GPU上代价较大，原因如下：
 
 * 分支使得一个warp内的线程会出现分叉，同一时刻可能只有一部分线程是active的，线程利用率降低。Maleoon GPU是大核结构（SIMD32/SIMD64），分支越多性能，利用率会越低。
+
 * GPU硬件上需要额外的硬件单元记录branch和branch合并时的信息，这些资源是有限的，过多的branch可能导致warp并发度降低。
+
 * 分支给编译器优化带来更多可变因子，而图形渲染大部分是在线编译，需要平衡优化效果和编译时间。
+
 * uniform branch相比普通的branch，可以避免分叉的产生，但还是会有其它的影响。开发过程中还是要尽可能避免使用branch。
 
 **【推荐】**
 
 * 尽量减少复杂的分支结构，减少嵌套深度， 嵌套深度尽量控制在8层以内。
+
 * 可以使用min()、max()、clamp()、mix()，三目运算符等方式减少简单的分支跳转。
+
 * 如果冗余计算的代价不大，可以去掉分支结构保留冗余计算。
+
 * 使用宏常量代替uniform变量。
+
 * Vulkan使用push constant代替uniform变量。
 
 **【不推荐】**
@@ -1170,7 +1299,7 @@ if (_61.x) {
 
 原始shader写法：
 
-```cpp
+```CPP
 vec4 UniformArrayDynamicIndex(int i) {
     if (i <= 0) return UArray[0];
     else if (i == 1) return UArray[1];
@@ -1210,7 +1339,7 @@ vec4 UniformArrayDynamicIndex(int i) {
 
 推荐shader写法：
 
-```cpp
+```CPP
 vec4 UniformArrayDynamicIndex(int i) {
     if (i <0 || i > 31)
         i = 0;
@@ -1227,11 +1356,12 @@ Loop运行过程中，会产生较多的分叉，且会有大量的分支指令�
 如果一定要使用loop，建议使用如下的for循环：
 
 * for循环的循环次数优先使用常量，uniform变量次之。
+
 * 简化for循环的条件，使得for循环的起始值、step值都是常量或者常量表达式。
 
 推荐shader：
 
-```cpp
+```CPP
 for (i = 0; i < 2 ; i++) {}
 ```
 
@@ -1239,7 +1369,7 @@ for (i = 0; i < 2 ; i++) {}
 
 原始shader：
 
-```cpp
+```CPP
 i = 0;
 for (;;) {
     if (((i * 2 ) + 1 >=4)) {

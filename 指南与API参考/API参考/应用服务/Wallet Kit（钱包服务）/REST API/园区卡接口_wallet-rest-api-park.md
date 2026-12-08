@@ -504,7 +504,7 @@ public HwWalletObject invokeHwCreateKeyParkObject() {
 |:----------|:---|:-----|:----------------------------|
 |signType|是|String|签名方式。固定值：'SHA256WithRSA/PSS'。|
 |sign|是|String|对整个消息体的签名值。|
-|signVersion|否|String|本次签名使用的秘钥版本号，默认值为0。|
+|signVersion|否|String|本次签名使用的密钥版本号，默认值为0。|
 |version|是|String|接口版本号，固定值：'V1'。|
 
 **Request Body**
@@ -625,7 +625,7 @@ public HwWalletObject applyAuthCode(@RequestBody ApplyAuthCodeRequest request, @
 |Accept|是|String|响应的数据格式，取值为：application/json;charset=UTF-8。|
 |signType|是|String|签名方式。固定值：'SHA256WithRSA/PSS'。|
 |sign|是|String|对整个消息体的签名值。|
-|signVersion|否|String|本次签名使用的秘钥版本号，默认值为0。|
+|signVersion|否|String|本次签名使用的密钥版本号，默认值为0。|
 |version|是|String|接口版本号，固定值：'V1'。|
 
 **Request Body**

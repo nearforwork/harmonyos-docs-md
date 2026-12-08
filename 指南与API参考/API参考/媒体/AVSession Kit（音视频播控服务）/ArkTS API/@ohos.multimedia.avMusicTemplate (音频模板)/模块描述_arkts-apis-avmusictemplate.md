@@ -1,6 +1,6 @@
 # 模块描述
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 音频模板提供数据交互功能，支持媒体应用接入音频模板控制方，由控制方统一展示页面并响应操作指令。
 
@@ -14,7 +14,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 ```ts
 import { avMusicTemplate } from '@kit.AVSessionKit';

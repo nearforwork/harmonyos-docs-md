@@ -1,6 +1,6 @@
 # @ohos.promptAction (弹窗)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 创建并显示即时反馈、对话框和操作菜单，适用于系统通知、交互确认、菜单选择等场景。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { promptAction } from '@kit.ArkUI';
@@ -21,7 +21,7 @@ import { promptAction } from '@kit.ArkUI';
 
 ## promptAction.openToast^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openToast(options: ShowToastOptions): Promise<number>
 
@@ -106,11 +106,11 @@ struct toastExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/ILZ8WOiVQqudotHtBYGrFA/zh-cn_image_0000002798153264.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A908DC13036A70414A8680E4BB85310E4A7757782AE2B377BDB177777333049)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/F9xTXDSKTM-5MGH45tUFzA/zh-cn_image_0000002801308694.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A20882BB2230F66B4EA1E9A7EE42ECFA37AC19CA15F065C4BF729A33A16489F)
 
 ## promptAction.closeToast^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeToast(toastId: number): void
 
@@ -147,7 +147,7 @@ closeToast(toastId: number): void
 
 ## ShowToastOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Toast的选项。
 
@@ -158,7 +158,7 @@ Toast的选项。
 |message|string | [Resource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resource)|否|否|显示的文本信息。 **说明：** 默认字体为'Harmony Sans'，不支持设置其他字体。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |duration|number|否|是|设置Toast弹出的持续时间。 **单位：ms** 默认值：1500ms 取值范围：[1500, 10000]。若小于1500ms则取默认值，若大于10000ms则取上限值10000ms。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |bottom|string | number|否|是|设置Toast底部边框距离导航条的高度。软键盘拉起时，若bottom值过小且Toast会被遮挡，则自动避让至距离软键盘80vp处。 默认值：80vp **说明：** 当底部没有导航条时，bottom为设置弹窗底部边框距离窗口底部的高度。 设置对齐方式alignment后，bottom不生效。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
-|alignment^12+^|[Alignment](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#alignment)|否|是|对齐方式。默认值：undefined，当未设置alignment且存在导航条或软键盘时，Toast会自动根据导航条或软键盘位置进行调整，可参考bottom的说明。 **说明：** 不同alignment下，Toast位置对齐效果，如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/c5xjkvH9TOyooWeMe-04Uw/zh-cn_image_0000002797993336.png?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDCCFD949E7F167EA2FCCB6F19DF48AB81EE75EB84784E53C70C0095669F28E6) Toast的文本显示默认自左向右，不支持其他对齐方式。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
+|alignment^12+^|[Alignment](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#alignment)|否|是|对齐方式。默认值：undefined，当未设置alignment且存在导航条或软键盘时，Toast会自动根据导航条或软键盘位置进行调整，可参考bottom的说明。 **说明：** 不同alignment下，Toast位置对齐效果，如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/xvCLJKI2SuaST8LcoYJ1Bw/zh-cn_image_0000002801148752.png?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=13D4000A24B2D3888EED5478BE519B31F7487CFE5E5E968902FFBE9ECF1C492A) Toast的文本显示默认自左向右，不支持其他对齐方式。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
 |offset^12+^|[Offset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#offset)|否|是|在对齐方式上的偏移。 默认值：{ dx: 0, dy: 0 }，默认没有偏移。 **说明：** 仅支持设置px类型的数值。如需设置其他类型的数值，应将其他类型转换为px类型后传入。例如，若需设置vp，应将其转换为px后传入。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
 |showMode^11+^|[ToastShowMode](#toastshowmode11)|否|是|设置Toast层级。 默认值：ToastShowMode.DEFAULT，默认显示在应用内。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
 |backgroundColor^12+^|[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor)|否|是|Toast的背板颜色。 默认值：Color.Transparent **说明：** backgroundColor会与模糊属性backgroundBlurStyle叠加产生效果，如果不符合预期，可将backgroundBlurStyle设置为BlurStyle.NONE，即可取消模糊。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。 **模型约束：** 此接口仅可在Stage模型下使用。|
@@ -171,7 +171,7 @@ Toast的选项。
 
 ## ToastShowMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置Toast的显示模式，默认显示在应用内，支持显示在子窗。
 
@@ -188,7 +188,7 @@ Toast的选项。
 
 ## ShowDialogOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 对话框的选项。
 
@@ -223,7 +223,7 @@ Toast的选项。
 
 ## ShowDialogSuccessResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 对话框的响应结果。
 
@@ -237,7 +237,7 @@ Toast的选项。
 
 ## ActionMenuOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 操作菜单的选项。
 
@@ -260,7 +260,7 @@ Toast的选项。
 
 ## ActionMenuSuccessResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 操作菜单的响应结果。
 
@@ -274,7 +274,7 @@ Toast的选项。
 
 ## CommonState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 自定义弹窗的状态。
 
@@ -295,7 +295,7 @@ Toast的选项。
 
 ## DialogController^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义弹窗控制器，继承自[CommonController](#commoncontroller18)。
 
@@ -309,7 +309,7 @@ DialogController可作为UIContext弹出自定义弹窗的成员变量，具体�
 
 ## CommonController^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 公共控制器，可以控制promptAction相关组件。
 
@@ -321,7 +321,7 @@ DialogController可作为UIContext弹出自定义弹窗的成员变量，具体�
 
 ### constructor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -335,7 +335,7 @@ constructor()
 
 ### close^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 
@@ -349,7 +349,7 @@ close(): void
 
 ### getState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getState(): CommonState
 
@@ -369,7 +369,7 @@ getState(): CommonState
 
 ## LevelOrder^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗层级，可以控制弹窗显示的顺序。
 
@@ -381,7 +381,7 @@ getState(): CommonState
 
 ### clamp^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clamp(order: number): LevelOrder
 
@@ -407,7 +407,7 @@ static clamp(order: number): LevelOrder
 
 ### getOrder^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOrder(): number
 
@@ -427,7 +427,7 @@ getOrder(): number
 
 ## DialogOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义弹窗的内容，继承自[BaseDialogOptions](#basedialogoptions11)，用于配置自定义弹窗的显示参数和行为。
 
@@ -451,7 +451,7 @@ getOrder(): number
 
 ## DialogOptionsCornerRadius^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DialogOptionsCornerRadius = Dimension | BorderRadiuses
 
@@ -470,7 +470,7 @@ type DialogOptionsCornerRadius = Dimension | BorderRadiuses
 
 ## DialogOptionsBorderWidth^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DialogOptionsBorderWidth = Dimension | EdgeWidths
 
@@ -489,7 +489,7 @@ type DialogOptionsBorderWidth = Dimension | EdgeWidths
 
 ## DialogOptionsBorderColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DialogOptionsBorderColor = ResourceColor | EdgeColors
 
@@ -508,7 +508,7 @@ type DialogOptionsBorderColor = ResourceColor | EdgeColors
 
 ## DialogOptionsBorderStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DialogOptionsBorderStyle = BorderStyle | EdgeStyles
 
@@ -527,7 +527,7 @@ type DialogOptionsBorderStyle = BorderStyle | EdgeStyles
 
 ## DialogOptionsShadow^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DialogOptionsShadow = ShadowOptions | ShadowStyle
 
@@ -546,7 +546,7 @@ type DialogOptionsShadow = ShadowOptions | ShadowStyle
 
 ## CustomDialogOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义弹窗的内容，继承自[BaseDialogOptions](#basedialogoptions11)。
 
@@ -571,7 +571,7 @@ type DialogOptionsShadow = ShadowOptions | ShadowStyle
 
 ## BaseDialogOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗的选项。
 
@@ -612,7 +612,7 @@ type DialogOptionsShadow = ShadowOptions | ShadowStyle
 
 ## DismissDialogAction^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Dialog关闭的信息。
 
@@ -624,7 +624,7 @@ Dialog关闭的信息。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------|:-----------------------------------------------------------------------------------------------------------------------------------|:-|:-|:-----------------------------------------------------------------------------|
@@ -633,7 +633,7 @@ Dialog关闭的信息。
 
 ## LevelMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗显示层级模式。
 
@@ -650,7 +650,7 @@ Dialog关闭的信息。
 
 ## ImmersiveMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面内弹窗蒙层显示区域模式。
 
@@ -667,7 +667,7 @@ Dialog关闭的信息。
 
 ## Button
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗或菜单中的按钮信息。
 
@@ -681,7 +681,7 @@ Dialog关闭的信息。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例实现了在promptAction.DialogController中调用getState获取弹窗当前状态。
 
@@ -788,7 +788,7 @@ struct Index {
 
 ## promptAction.showToast^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showToast(options: ShowToastOptions): void
 
@@ -855,15 +855,15 @@ struct toastExample {
 
 API version 11及之前Toast样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/WN21VBmNQFWzJtIg5gl-Zg/zh-cn_image_0000002826633207.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DA81454FE0AA90FF0017C82AB03DA9A3CFE551EDBEAE91EA526EC6AE1033B77)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/v7FsONZUSniFI8Kfyer5fQ/zh-cn_image_0000002829708607.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=09E1854DFC3B370DEB72F19362E382C572C8C97AADA6295866462B657983FE13)
 
 API version 12及之后Toast样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/nef1QUrfT0yPIiIIMOi_DA/zh-cn_image_0000002826513265.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD57A650C6D37E432E1C99E2ED09D06FBF32CB2EC3B43DC135DC5F19AF8C3F6B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/vYHtg6Z5QT-9eZBaffMaWA/zh-cn_image_0000002829748551.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9E3B26C8108C165CD84A099821B8A357FE18240A9C98980490336A78CE3752C)
 
 ## promptAction.showDialog^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showDialog(options: ShowDialogOptions): Promise<ShowDialogSuccessResponse>
 
@@ -926,11 +926,11 @@ promptAction.showDialog({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/njJot7aZTQaB82j7YnPi0Q/zh-cn_image_0000002798153266.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=25863428C27C17D1809C38A948E7C2B61D697DF94C6CD2D8C2B803FF71D8C01B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/M6ptbTdQRPqpu26bt53Xog/zh-cn_image_0000002801308696.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=69A68F5601A7E9A14B90BDE94EAFAA0C2742FF6F2590B53841F1A74E394519D9)
 
 ## promptAction.showDialog^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showDialog(options: ShowDialogOptions, callback: AsyncCallback<ShowDialogSuccessResponse>):void
 
@@ -995,7 +995,7 @@ try {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/tUt2MBKTQzS8wklAQhUnwA/zh-cn_image_0000002797993338.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=292F61A028E3C0F0F7D4AE836D16F04A7E0A4E2220BD93B9303C89D6B377FBE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/1gupVUYWQTaFD0dwoR9wDw/zh-cn_image_0000002801148754.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC440947E61FAEA9389F0DD2F5A13173444CE621C8082E85DE6189C9C59DAAE3)
 
 当弹窗的showInSubWindow属性为true时，弹窗可显示在窗口外。
 
@@ -1033,7 +1033,7 @@ try {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/aDaq65N6QISyq3J2Lt-Lkw/zh-cn_image_0000002826633209.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=39C45F76275197A17FB2FE7CF30E694496E804DC090220F47DDC4863F7739EC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/GTY962P4Qm6x6V961diBjw/zh-cn_image_0000002829708609.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=57349DF82271CB9DC59410A8C80FB890677E6A0CB58505646D69E0850EB7044A)
 
 从API version 19开始，该示例通过调用[ShowDialogOptions](#showdialogoptions)中的onDidAppear、onDidDisappear、onWillAppear和onWillDisappear属性展示了弹窗生命周期的相关接口的使用方法。
 
@@ -1096,11 +1096,11 @@ struct DialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/v8ijhAhdSKmS3RxSm8rQYg/zh-cn_image_0000002826513267.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=066D4B63313588E2F1F2B7DF1D0376E6C942F736303FB260126EE98B72CD51AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/xOTAWUxPRA-ln1lYCBrrEg/zh-cn_image_0000002829748553.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=B265665BA3F30F49498035588C2338AA91734D95D2F7D079E608DD7E872D85CC)
 
 ## promptAction.showActionMenu^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showActionMenu(options: ActionMenuOptions, callback: AsyncCallback<ActionMenuSuccessResponse>):void
 
@@ -1164,7 +1164,7 @@ try {
 };
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/HhoHZqmASn6E4oAaXRk0Lg/zh-cn_image_0000002798153268.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AE733F1EA520B882E9B609751907C88940F933BD9DE2832C84D2627F60814FC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/Sm0tPUUbTK64zBzdBJmzyw/zh-cn_image_0000002801308698.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=798103FF5977CA943D32804F8BD2DB0DE4198F5FC73EDE8F236426B36B43F7F3)
 
 **示例：2**
 
@@ -1239,11 +1239,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/JF5tSaRgRICth1RKFzw08A/zh-cn_image_0000002797993340.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=692AF13D838E3C74380F6658541151591344620B0DA97DEA5C7BCB699A32CD82)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/WKqv_Rb-SViYzgb1vWy90A/zh-cn_image_0000002801148756.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1F17FD62014173A181E044E9F2B3B8752D498E6411B5EB23FF913F37132DC37)
 
 ## promptAction.showActionMenu^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showActionMenu(options: ActionMenuOptions): Promise<ActionMenuSuccessResponse>
 
@@ -1305,11 +1305,11 @@ promptAction.showActionMenu({
   })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/x6_HacYJQS2nIkwowN12wQ/zh-cn_image_0000002826633211.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BDAABB74776F3256966A2A846A930A0D6D7204A7A0FBBB7A78496A905EA2B6E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/GUuQAR6fRmytRyXd-2thPw/zh-cn_image_0000002829708611.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=1CFB00A6D9A4EAEDCE17D0E256B2796B19377490A16D6269505D2CF4DDC6C03D)
 
 ## promptAction.openCustomDialog^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openCustomDialog(options: CustomDialogOptions): Promise<number>
 
@@ -1502,7 +1502,7 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/UugsxBpeQ56AiojeVKKCSw/zh-cn_image_0000002826513269.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=F260B394A2400C8A7D43125246F71A2ABCA93184397AAED9322B861D3BA24A29)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/w9pA7mrhQDGnynrv5mz8gw/zh-cn_image_0000002829748555.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=8448F7E6EB43B1276685A272C68E76801030F0B84FEFE46B586A3359DE9699B3)
 
 该示例实现了一个页面内的弹窗。
 > 说明
@@ -1591,11 +1591,11 @@ struct Next {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Vm1EsYI-QTSMC71I7-8gxQ/zh-cn_image_0000002798153270.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E871F41371B945B09BA06EB52B330A98B1FB79C57401659F91297E355B02A90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/64YxXFrWQMScQVaUHw987g/zh-cn_image_0000002801308700.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060837Z&HW-CC-Expire=31536000000&HW-CC-Sign=105CF9316A472B4D5CA1AD4CB37AC8A2EFEB2F87826D207435708A72A907294B)
 
 ## promptAction.closeCustomDialog^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeCustomDialog(dialogId: number): void
 

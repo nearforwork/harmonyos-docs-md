@@ -1,6 +1,6 @@
 # OH_Udmf_ProgressInfo
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_Udmf_ProgressInfo OH_Udmf_ProgressInfo
@@ -8,7 +8,7 @@ typedef struct OH_Udmf_ProgressInfo OH_Udmf_ProgressInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义进度信息的数据结构。
 

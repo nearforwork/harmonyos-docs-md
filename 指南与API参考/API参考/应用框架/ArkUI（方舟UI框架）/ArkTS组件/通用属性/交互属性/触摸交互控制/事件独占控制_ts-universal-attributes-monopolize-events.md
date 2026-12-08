@@ -1,6 +1,6 @@
 # 事件独占控制
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件是否独占事件，事件范围包括组件自带的事件和开发者自定义的点击、触摸、手势事件。
 
@@ -13,7 +13,7 @@
 
 ## monopolizeEvents
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 monopolizeEvents(monopolize: boolean): T
 
@@ -37,7 +37,7 @@ monopolizeEvents(monopolize: boolean): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示如何通过配置monopolizeEvents设置组件是否独占事件。
 
@@ -115,5 +115,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/qsX5-SbNRR6hdxso4UFdOA/zh-cn_image_0000002826633337.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB438868FB136B5FAA5BA22ED9BEC8326DEC8B1DA4ED00076EF96D5792620A44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/BAsZXmo3T52zv3G-1qpdIQ/zh-cn_image_0000002829708737.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=D448526BD35EC98D060A8D1226EEE62753E20E706EB83DD70CB7FC78C84241E5)
 

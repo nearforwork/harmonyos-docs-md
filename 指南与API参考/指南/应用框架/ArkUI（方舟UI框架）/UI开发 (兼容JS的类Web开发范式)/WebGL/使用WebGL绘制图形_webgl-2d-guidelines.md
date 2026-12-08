@@ -323,5 +323,5 @@ WebGL的全称为Web Graphics Library（网页图形库），主要用于交互�
 
 最终实现效果示意如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/_YxFs3j1TOOyXsOCNKhICQ/zh-cn_image_0000002826511697.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B81EF5B90B7B8F731D8386F9D3909931788B3ADC9CEBA56B630853B8839EF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/HbmiGp8cRRiA_tJtuXYDlQ/zh-cn_image_0000002829746967.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=476D6E94DD13BB070F90BEDF8650F2FEB25BFE5FB6D55CFC8767788D5BEB47D2)
 

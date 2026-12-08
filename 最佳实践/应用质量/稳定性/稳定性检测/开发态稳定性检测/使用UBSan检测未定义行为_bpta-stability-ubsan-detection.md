@@ -20,7 +20,7 @@ ASan、TSan、UBSan 和 HWASan 不能同时开启，只能启用其中一个。
 
 点击**Run > Edit Configurations > Diagnostics** ，勾选**UndefinedBehaviorSanitizer**开启检测。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/70-RHD4rS5GiEZL72nynhQ/zh-cn_image_0000002193851168.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D464C3F0EF1F31A57D1B81526E9363F0FB509E666D37F63D845C6029CC226FF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/ILhOi8xmQOqc4FnKC7OZ6w/zh-cn_image_0000002800526222.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0E087834DB7959962481948B4AAA42A086A14FCEFB0D8384FAD4BB6790E640)
 
 **流水线场景**
 
@@ -40,7 +40,7 @@ hvigorw [taskNames...] ohos-enable-ubsan=true  <options>
 "arguments": "-DOHOS_ENABLE_UBSAN=ON"
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/r7O2y_3zTTW7hWZNriYL2Q/zh-cn_image_0000002193851164.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=78019FC41AE621CDEA416CB62009AC1E0489C1DF9DFA8D65B9A6D474C39AC595)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/zQF_uZF2R-uLKk4HYACHrw/zh-cn_image_0000002829206031.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=662E666AEF6D2B51E83BF9093A774BB99222EC4FD7EC48328D0E4D315BC85D35)
 
 **流水线场景**
 

@@ -8,7 +8,7 @@
 
 ## 示例
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { geoLocationManager } from '@kit.LocationKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';

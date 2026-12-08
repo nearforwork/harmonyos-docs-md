@@ -1,6 +1,6 @@
 # pdfViewManager（PDF预览）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 本模块为应用提供统一的PDF预览能力。
 
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { pdfViewManager } from '@kit.PDFKit';
@@ -18,7 +18,7 @@ import { pdfViewManager } from '@kit.PDFKit';
 
 ## PdfController
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF文档控制器类。
 
@@ -30,7 +30,7 @@ PDF文档控制器类。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor()
 
@@ -50,7 +50,7 @@ let pdfController = new pdfViewManager.PdfController();
 
 ### setViewOffset
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setViewOffset(offsetX: number, offsetY: number, refreshView: boolean): void
 
@@ -87,7 +87,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPagePixelMap
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPagePixelMap(pageIndex: number, isSync?: boolean): Promise<image.PixelMap>
 
@@ -129,7 +129,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### registerScrollListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerScrollListener(listener: Callback<ScrollParam>): void
 
@@ -158,7 +158,7 @@ pdfController.registerScrollListener((scrollParam: pdfViewManager.ScrollParam) =
 
 ### enablePageDrag
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 enablePageDrag(verticalEnabled: boolean, horizontalEnabled: boolean): void
 
@@ -194,7 +194,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### loadDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 loadDocument(path: string, password?: string, initPageIndex?: number, onProgress?: Callback<number>): Promise<pdfService.ParseResult>
 
@@ -235,7 +235,7 @@ let loadResult: pdfService.ParseResult = await pdfController.loadDocument(tempFi
 
 ### releaseDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 releaseDocument(): void
 
@@ -264,7 +264,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setHighlightRects
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setHighlightRects(rectArray: Array<PageRects>, color?: number): void
 
@@ -305,7 +305,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setHighlightText
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setHighlightText(pageIndex: number, textArray: string[], color: number): void
 
@@ -342,7 +342,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setPageZoom
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setPageZoom(zoom: number): void
 
@@ -377,7 +377,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPageZoom
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPageZoom(): number
 
@@ -412,7 +412,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setMaxZoom
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 setMaxZoom(maxZoom: number): boolean
 
@@ -467,7 +467,7 @@ struct PdfPage {
 
 ### getMaxZoom
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 getMaxZoom(): number
 
@@ -513,7 +513,7 @@ struct PdfPage {
 
 ### setMinZoom
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 setMinZoom(minZoom: number): boolean
 
@@ -568,7 +568,7 @@ struct PdfPage {
 
 ### getMinZoom
 
-> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+
+> phone 6.1.0(23)+ | 2in1 6.1.0(23)+ | tablet 6.1.0(23)+ | car 26.0.1+
 
 getMinZoom(): number
 
@@ -614,7 +614,7 @@ struct PdfPage {
 
 ### setPageLayout
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setPageLayout(columnCount: pdfService.PageLayout): void
 
@@ -649,7 +649,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPageLayout
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPageLayout(): pdfService.PageLayout
 
@@ -684,7 +684,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setPageContinuous
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setPageContinuous(isContinuous: boolean): void
 
@@ -719,7 +719,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### isPageContinuous
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 isPageContinuous(): boolean
 
@@ -754,7 +754,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setPageFit
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setPageFit(pageFit: pdfService.PageFit): void
 
@@ -789,7 +789,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPageFit
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPageFit(): pdfService.PageFit
 
@@ -824,7 +824,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setPageSpacing
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setPageSpacing(horizontal: number, vertical?: number): void
 
@@ -860,7 +860,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPageHorizontalSpacing
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPageHorizontalSpacing(): number
 
@@ -895,7 +895,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPageVerticalSpacing
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPageVerticalSpacing(): number
 
@@ -930,7 +930,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPageCount
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPageCount(): number
 
@@ -965,7 +965,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPageIndex
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPageIndex(): number
 
@@ -1000,7 +1000,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### goToPage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 goToPage(pageIndex: number): void
 
@@ -1035,7 +1035,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setPageRotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setPageRotation(pageIndex: number, angle: pdfService.RotationAngle): void
 
@@ -1071,7 +1071,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getPageRotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getPageRotation(pageIndex: number): pdfService.RotationAngle
 
@@ -1112,7 +1112,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### enableAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 enableAnnotation(annotationType: SupportedAnnotationType, color?: number): void
 
@@ -1148,7 +1148,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### addMarkupAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 addMarkupAnnotation(annotationType: SupportedAnnotationType, selectedRects: Array<SelectedRects>, color: number): void
 
@@ -1187,7 +1187,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### disableAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 disableAnnotation(): void
 
@@ -1216,7 +1216,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### deleteSelectedAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deleteSelectedAnnotation(annotationIndex: number, pageIndex: number): void
 
@@ -1253,7 +1253,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### updateMarkupAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 updateMarkupAnnotation(annotationIndex: number, pageIndex: number, color: number): void
 
@@ -1291,7 +1291,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### enablePen
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+
 
 enablePen(style?: PenStyle): void
 
@@ -1341,7 +1341,7 @@ private pdfController: pdfViewManager.PdfController = new pdfViewManager.PdfCont
 
 ### disablePen
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+
 
 disablePen(): void
 
@@ -1376,7 +1376,7 @@ private pdfController: pdfViewManager.PdfController = new pdfViewManager.PdfCont
 
 ### enableEraser
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+
 
 enableEraser(): void
 
@@ -1411,7 +1411,7 @@ struct PdfPage {
 
 ### disableEraser
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+
 
 disableEraser(): void
 
@@ -1446,7 +1446,7 @@ private pdfController: pdfViewManager.PdfController = new pdfViewManager.PdfCont
 
 ### changePenStyle
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+
 
 changePenStyle(style: PenStyle): void
 
@@ -1492,7 +1492,7 @@ private pdfController: pdfViewManager.PdfController = new pdfViewManager.PdfCont
 
 ### setHighlightRectsWithColors
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 setHighlightRectsWithColors(highlightRects: Array<HighlightRect>): void
 
@@ -1594,7 +1594,7 @@ struct Index {
 
 ### saveDocument
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 saveDocument(path: string, onProgress?: Callback<number>): Promise<number>
 
@@ -1648,7 +1648,7 @@ pdfController.releaseDocument();
 
 ### registerSelectedRectsChangedListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerSelectedRectsChangedListener(listener: Callback<Array<SelectedRects>>): void
 
@@ -1677,7 +1677,7 @@ pdfController.registerSelectedRectsChangedListener((pageRects: Array<pdfViewMana
 
 ### registerPageFitChangedListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerPageFitChangedListener(listener: Callback<pdfService.PageFit>): void
 
@@ -1706,7 +1706,7 @@ pdfController.registerPageFitChangedListener((pageFit: pdfService.PageFit) => {}
 
 ### registerPageChangedListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerPageChangedListener(listener: Callback<number>): void
 
@@ -1735,7 +1735,7 @@ pdfController.registerPageChangedListener((pageIndex: number) => {});
 
 ### registerScaleChangedListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerScaleChangedListener(listener: Callback<number>): void
 
@@ -1764,7 +1764,7 @@ pdfController.registerScaleChangedListener((scale: number) => {});
 
 ### registerTextSelectedListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerTextSelectedListener(listener: Callback<TextSelectedParam>): void
 
@@ -1793,7 +1793,7 @@ pdfController.registerTextSelectedListener((pageText: pdfViewManager.TextSelecte
 
 ### registerAnnotationSelectedListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerAnnotationSelectedListener(listener: Callback<SelectedAnnotation>): void
 
@@ -1822,7 +1822,7 @@ pdfController.registerAnnotationSelectedListener((pdfAnnotation: pdfViewManager.
 
 ### registerImageSelectedListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerImageSelectedListener(listener: Callback<ImageSelectedParam>): void
 
@@ -1851,7 +1851,7 @@ pdfController.registerImageSelectedListener((image: pdfViewManager.ImageSelected
 
 ### registerActionClickListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerActionClickListener(listener: Callback<RedirectInfo>): void
 
@@ -1880,7 +1880,7 @@ pdfController.registerActionClickListener((redirectInfo: pdfViewManager.Redirect
 
 ### registerAnnotationChangedListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerAnnotationChangedListener(listener: Callback<AnnotationChangedParam>): void
 
@@ -1909,7 +1909,7 @@ pdfController.registerAnnotationChangedListener((annotationChange: pdfViewManage
 
 ### registerPageCountChangedListener
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 registerPageCountChangedListener(listener: Callback<number>): void
 
@@ -1938,7 +1938,7 @@ pdfController.registerPageCountChangedListener((pageCount: number) => {});
 
 ### searchKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 searchKey(text: string, listener: Callback<number>): void
 
@@ -1974,7 +1974,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### clearSearch
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 clearSearch(): void
 
@@ -2003,7 +2003,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### getSearchIndex
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getSearchIndex(): number
 
@@ -2038,7 +2038,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setSearchIndex
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 setSearchIndex(index: number): void
 
@@ -2073,7 +2073,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setDisplayDirection
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 setDisplayDirection(displayDirection: DisplayDirection): void
 
@@ -2108,7 +2108,7 @@ if (pdfService.ParseResult.PARSE_SUCCESS === loadResult) {
 
 ### setNestedScroll
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 setNestedScroll(value: PdfNestedScrollOptions): void
 
@@ -2167,7 +2167,7 @@ struct PdfPage {
 
 ### setRenderMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 setRenderMode(renderMode: PresetRenderMode): void
 
@@ -2248,7 +2248,7 @@ struct Index {
 
 ### loadDocumentFromMemory
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 loadDocumentFromMemory(data: ArrayBuffer, password?: string, initPageIndex?: number, onProgress?: Callback<number>): Promise<pdfService.ParseResult>
 
@@ -2334,7 +2334,7 @@ private pdfBuffer: ArrayBuffer | null | undefined = null;
 
 ### getPageIndexFromViewPoint
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 getPageIndexFromViewPoint(viewPoint: Point): number
 
@@ -2425,7 +2425,7 @@ private filePath = this.context.resourceDir + '/input.pdf';
 
 ### viewRectToPDFRect
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 viewRectToPDFRect(pageIndex: number, viewRect: ViewRect): pdfService.PdfRect
 
@@ -2520,7 +2520,7 @@ private filePath = this.context.resourceDir + '/input.pdf';
 
 ### pdfPointToViewPoint
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 pdfPointToViewPoint(pageIndex: number, pdfPoint: pdfService.PdfPoint): Point
 
@@ -2613,7 +2613,7 @@ struct Index {
 
 ### viewPointToPDFPoint
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 viewPointToPDFPoint(pageIndex: number, viewPoint: Point): pdfService.PdfPoint
 
@@ -2706,7 +2706,7 @@ struct Index {
 
 ### pdfRectToViewRect
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 pdfRectToViewRect(pageIndex: number, pdfRect: pdfService.PdfRect): ViewRect
 
@@ -2800,7 +2800,7 @@ struct Index {
 
 ## RedirectInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面重定向信息类。
 
@@ -2812,7 +2812,7 @@ PDF页面重定向信息类。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:---------|:----------------------------|:-|:-|:-------|
@@ -2821,7 +2821,7 @@ PDF页面重定向信息类。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor(content: string, actionType: RedirectType)
 
@@ -2848,7 +2848,7 @@ let redirectInfo = new pdfViewManager.RedirectInfo('https://www.test.com', pdfVi
 
 ## SelectedAnnotation
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF选择的批注信息。
 
@@ -2869,7 +2869,7 @@ PDF选择的批注信息。
 
 ## PageRects
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 页面中矩形区域类。
 
@@ -2881,7 +2881,7 @@ PDF选择的批注信息。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:--------|:--------------------------------------------------------------------------------------------------------------------------|:-|:-|:-----------|
@@ -2890,7 +2890,7 @@ PDF选择的批注信息。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor(pageIndex: number, rectArray: Array<pdfService.PdfRect>)
 
@@ -2911,7 +2911,7 @@ constructor(pageIndex: number, rectArray: Array<pdfService.PdfRect>)
 
 ## SelectedRects
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面中选定文本的矩形区域类，继承[PageRects](#pagerects)。
 
@@ -2923,7 +2923,7 @@ PDF页面中选定文本的矩形区域类，继承[PageRects](#pagerects)。
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:--------|:-----|:-|:-|:--------------|
@@ -2931,7 +2931,7 @@ PDF页面中选定文本的矩形区域类，继承[PageRects](#pagerects)。
 
 ### constructor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 constructor(pageIndex: number, rectArray: Array<pdfService.PdfRect>, isRotated: number)
 
@@ -2964,7 +2964,7 @@ let selectedRects: pdfViewManager.SelectedRects = new pdfViewManager.SelectedRec
 
 ## ScrollParam
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面[registerScrollListener](#registerscrolllistener)监听函数回调参数。
 
@@ -2985,7 +2985,7 @@ PDF页面[registerScrollListener](#registerscrolllistener)监听函数回调参�
 
 ## TextSelectedParam
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面[registerTextSelectedListener](#registertextselectedlistener)监听函数回调参数。
 
@@ -3002,7 +3002,7 @@ PDF页面[registerTextSelectedListener](#registertextselectedlistener)监听函�
 
 ## ImageSelectedParam
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面[registerImageSelectedListener](#registerimageselectedlistener)监听函数回调参数。
 
@@ -3021,7 +3021,7 @@ PDF页面[registerImageSelectedListener](#registerimageselectedlistener)监听�
 
 ## AnnotationChangedParam
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面[registerAnnotationChangedListener](#registerannotationchangedlistener)监听函数回调参数。
 
@@ -3040,7 +3040,7 @@ PDF页面[registerAnnotationChangedListener](#registerannotationchangedlistener)
 
 ## HighlightRect
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+
 
 高亮矩形信息类。包含页面索引、高亮矩形位置信息、高亮矩形颜色。
 
@@ -3052,7 +3052,7 @@ PDF页面[registerAnnotationChangedListener](#registerannotationchangedlistener)
 
 ### 属性
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|类型|只读|可选|说明|
 |:--------|:-------------------------------------------------------------------------------------------------------------------|:-|:-|:---------------|
@@ -3062,7 +3062,7 @@ PDF页面[registerAnnotationChangedListener](#registerannotationchangedlistener)
 
 ### constructor
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+
 
 constructor(pageIndex: number, pdfRect: pdfService.PdfRect, color: number)
 
@@ -3082,7 +3082,7 @@ constructor(pageIndex: number, pdfRect: pdfService.PdfRect, color: number)
 
 ## SupportedAnnotationType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面支持的批注类型。
 
@@ -3107,7 +3107,7 @@ PDF页面支持的批注类型。
 
 ## AnnotationEditType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 PDF页面上支持的批注更改类型。
 
@@ -3125,7 +3125,7 @@ PDF页面上支持的批注更改类型。
 
 ## RedirectType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 需要进行重定向的ActionType。
 
@@ -3142,7 +3142,7 @@ PDF页面上支持的批注更改类型。
 
 ## DisplayDirection
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+
 
 非连续显示时的翻页方向。
 
@@ -3159,7 +3159,7 @@ PDF页面上支持的批注更改类型。
 
 ## PdfNestedScrollOptions
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 可以设置上下左右四个方向的嵌套滑动规则。
 
@@ -3178,7 +3178,7 @@ PDF页面上支持的批注更改类型。
 
 ## PdfNestedScrollMode
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 定义嵌套滑动组件中的嵌套模式。
 
@@ -3195,7 +3195,7 @@ PDF页面上支持的批注更改类型。
 
 ## PresetRenderMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 预设渲染模式。
 
@@ -3212,7 +3212,7 @@ PDF页面上支持的批注更改类型。
 
 ## Point
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 坐标系中的点位置信息。
 
@@ -3229,7 +3229,7 @@ PDF页面上支持的批注更改类型。
 
 ## ViewRect
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+
 
 视图坐标系中的矩形区域，单位为px，原点(0,0)位于PdfView组件左上角。X轴正方向向右，Y轴正方向向下。left、top、right、bottom分别表示矩形四条边到原点的垂直距离。
 
@@ -3248,7 +3248,7 @@ PDF页面上支持的批注更改类型。
 
 ## PenType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+
 
 画笔类型的枚举。
 
@@ -3264,7 +3264,7 @@ PDF页面上支持的批注更改类型。
 
 ## PenStyle
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | car 26.0.1+
 
 画笔样式，用于配置画笔的笔类型、颜色、线宽和不透明度。
 

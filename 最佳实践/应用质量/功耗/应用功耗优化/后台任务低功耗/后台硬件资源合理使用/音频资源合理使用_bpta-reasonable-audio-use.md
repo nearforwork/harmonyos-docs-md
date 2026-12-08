@@ -10,7 +10,7 @@ NA
 
 ### 播音场景（audioRenderer）
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { audio } from '@kit.AudioKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -33,7 +33,7 @@ export default class EntryAbility extends UIAbility {
 
 ### 播音场景（AVPlayer）
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 
@@ -61,7 +61,7 @@ export default class EntryAbility extends UIAbility {
 
 ### 播音场景（OpenSL ES）
 
-```cpp
+```CPP
 //The foreground scene starts to play
 SLPlayItfplayItf=nullptr;
 (*pcmPlayerObject)->GetInterface(pcmPlayerObject,SL_IID_PLAY,&playItf);
@@ -74,7 +74,7 @@ SLPlayItfplayItf=nullptr;
 
 ### 播音场景（OHAudio）
 
-```cpp
+```CPP
 //Construct the audio stream to play
 OH_AudioRenderer*audioRenderer;
 ret=OH_AudioStreamBuilder_GenerateRenderer(builder,&audioRenderer);
@@ -87,7 +87,7 @@ ret=OH_AudioRenderer_Stop(audioRenderer);
 
 ### 播音场景（SoundPool）
 
-```screen
+```TypeScript
 import { fileIo } from '@kit.CoreFileKit';
 import { media } from '@kit.MediaKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -126,7 +126,7 @@ const SoundPool = async () => {
 
 ### 录音场景
 
-```screen
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { audio } from '@kit.AudioKit';

@@ -1,6 +1,6 @@
 # Interface (AudioManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AudioManager是音频系统的核心管理模块。本模块提供音频系统管理能力，包括音频场景模式获取、音量控制、音频流管理、设备路由、会话管理、空间音频管理、录音管理等。开发者可通过AudioManager获取各个子管理器的实例以完成具体的音频管理任务。
 
@@ -11,7 +11,7 @@ AudioManager是音频系统的核心管理模块。本模块提供音频系统�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -19,7 +19,7 @@ import { audio } from '@kit.AudioKit';
 
 ## getAudioScene^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioScene(callback: AsyncCallback<AudioScene>): void
 
@@ -49,7 +49,7 @@ audioManager.getAudioScene((err: BusinessError, value: audio.AudioScene) => {
 
 ## getAudioScene^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioScene(): Promise<AudioScene>
 
@@ -77,7 +77,7 @@ audioManager.getAudioScene().then((value: audio.AudioScene) => {
 
 ## getAudioSceneSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioSceneSync(): AudioScene
 
@@ -107,7 +107,7 @@ try {
 
 ## on('audioSceneChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'audioSceneChange', callback: Callback<AudioScene>): void
 
@@ -132,7 +132,7 @@ audioManager.on('audioSceneChange', (audioScene: audio.AudioScene) => {
 
 ## off('audioSceneChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'audioSceneChange', callback?: Callback<AudioScene>): void
 
@@ -165,7 +165,7 @@ audioManager.off('audioSceneChange', audioSceneChangeCallback);
 
 ## getVolumeManager^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolumeManager(): AudioVolumeManager
 
@@ -189,7 +189,7 @@ let audioVolumeManager: audio.AudioVolumeManager = audioManager.getVolumeManager
 
 ## getStreamManager^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStreamManager(): AudioStreamManager
 
@@ -211,7 +211,7 @@ let audioStreamManager: audio.AudioStreamManager = audioManager.getStreamManager
 
 ## getRoutingManager^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRoutingManager(): AudioRoutingManager
 
@@ -233,7 +233,7 @@ let audioRoutingManager: audio.AudioRoutingManager = audioManager.getRoutingMana
 
 ## getSessionManager^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSessionManager(): AudioSessionManager
 
@@ -257,7 +257,7 @@ let audioSessionManager: audio.AudioSessionManager = audioManager.getSessionMana
 
 ## getSpatializationManager^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 getSpatializationManager(): AudioSpatializationManager
 
@@ -305,7 +305,7 @@ let audioDeviceEnhanceManager: audio.AudioDeviceEnhanceManager = audioManager.ge
 
 ## getDebuggingManager
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getDebuggingManager(): AudioDebuggingManager
 
@@ -331,7 +331,7 @@ let debugManager: audio.AudioDebuggingManager = audioManager.getDebuggingManager
 
 ## getRecordingManager
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getRecordingManager(): AudioRecordingManager
 
@@ -357,7 +357,7 @@ let audioRecordingManager: audio.AudioRecordingManager = audioManager.getRecordi
 
 ## setAudioParameter^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAudioParameter(key: string, value: string, callback: AsyncCallback<void>): void
 
@@ -396,7 +396,7 @@ audioManager.setAudioParameter('key_example', 'value_example', (err: BusinessErr
 
 ## setAudioParameter^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAudioParameter(key: string, value: string): Promise<void>
 
@@ -438,7 +438,7 @@ audioManager.setAudioParameter('key_example', 'value_example').then(() => {
 
 ## getAudioParameter^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioParameter(key: string, callback: AsyncCallback<string>): void
 
@@ -474,7 +474,7 @@ audioManager.getAudioParameter('key_example', (err: BusinessError, value: string
 
 ## getAudioParameter^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioParameter(key: string): Promise<string>
 
@@ -513,7 +513,7 @@ audioManager.getAudioParameter('key_example').then((value: string) => {
 
 ## setVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolume(volumeType: AudioVolumeType, volume: number, callback: AsyncCallback<void>): void
 
@@ -552,7 +552,7 @@ audioManager.setVolume(audio.AudioVolumeType.MEDIA, 10, (err: BusinessError) => 
 
 ## setVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolume(volumeType: AudioVolumeType, volume: number): Promise<void>
 
@@ -594,7 +594,7 @@ audioManager.setVolume(audio.AudioVolumeType.MEDIA, 10).then(() => {
 
 ## getVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolume(volumeType: AudioVolumeType, callback: AsyncCallback<number>): void
 
@@ -628,7 +628,7 @@ audioManager.getVolume(audio.AudioVolumeType.MEDIA, (err: BusinessError, value: 
 
 ## getVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolume(volumeType: AudioVolumeType): Promise<number>
 
@@ -665,7 +665,7 @@ audioManager.getVolume(audio.AudioVolumeType.MEDIA).then((value: number) => {
 
 ## getMinVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinVolume(volumeType: AudioVolumeType, callback: AsyncCallback<number>): void
 
@@ -699,7 +699,7 @@ audioManager.getMinVolume(audio.AudioVolumeType.MEDIA, (err: BusinessError, valu
 
 ## getMinVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinVolume(volumeType: AudioVolumeType): Promise<number>
 
@@ -736,7 +736,7 @@ audioManager.getMinVolume(audio.AudioVolumeType.MEDIA).then((value: number) => {
 
 ## getMaxVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxVolume(volumeType: AudioVolumeType, callback: AsyncCallback<number>): void
 
@@ -770,7 +770,7 @@ audioManager.getMaxVolume(audio.AudioVolumeType.MEDIA, (err: BusinessError, valu
 
 ## getMaxVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxVolume(volumeType: AudioVolumeType): Promise<number>
 
@@ -807,7 +807,7 @@ audioManager.getMaxVolume(audio.AudioVolumeType.MEDIA).then((data: number) => {
 
 ## mute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mute(volumeType: AudioVolumeType, mute: boolean, callback: AsyncCallback<void>): void
 
@@ -844,7 +844,7 @@ audioManager.mute(audio.AudioVolumeType.MEDIA, true, (err: BusinessError) => {
 
 ## mute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mute(volumeType: AudioVolumeType, mute: boolean): Promise<void>
 
@@ -884,7 +884,7 @@ audioManager.mute(audio.AudioVolumeType.MEDIA, true).then(() => {
 
 ## isMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMute(volumeType: AudioVolumeType, callback: AsyncCallback<boolean>): void
 
@@ -918,7 +918,7 @@ audioManager.isMute(audio.AudioVolumeType.MEDIA, (err: BusinessError, value: boo
 
 ## isMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMute(volumeType: AudioVolumeType): Promise<boolean>
 
@@ -955,7 +955,7 @@ audioManager.isMute(audio.AudioVolumeType.MEDIA).then((value: boolean) => {
 
 ## isActive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isActive(volumeType: AudioVolumeType, callback: AsyncCallback<boolean>): void
 
@@ -989,7 +989,7 @@ audioManager.isActive(audio.AudioVolumeType.MEDIA, (err: BusinessError, value: b
 
 ## isActive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isActive(volumeType: AudioVolumeType): Promise<boolean>
 
@@ -1026,7 +1026,7 @@ audioManager.isActive(audio.AudioVolumeType.MEDIA).then((value: boolean) => {
 
 ## setRingerMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRingerMode(mode: AudioRingMode, callback: AsyncCallback<void>): void
 
@@ -1064,7 +1064,7 @@ audioManager.setRingerMode(audio.AudioRingMode.RINGER_MODE_NORMAL, (err: Busines
 
 ## setRingerMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRingerMode(mode: AudioRingMode): Promise<void>
 
@@ -1105,7 +1105,7 @@ audioManager.setRingerMode(audio.AudioRingMode.RINGER_MODE_NORMAL).then(() => {
 
 ## getRingerMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRingerMode(callback: AsyncCallback<AudioRingMode>): void
 
@@ -1138,7 +1138,7 @@ audioManager.getRingerMode((err: BusinessError, value: audio.AudioRingMode) => {
 
 ## getRingerMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRingerMode(): Promise<AudioRingMode>
 
@@ -1169,7 +1169,7 @@ audioManager.getRingerMode().then((value: audio.AudioRingMode) => {
 
 ## getDevices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDevices(deviceFlag: DeviceFlag, callback: AsyncCallback<AudioDeviceDescriptors>): void
 
@@ -1203,7 +1203,7 @@ audioManager.getDevices(audio.DeviceFlag.OUTPUT_DEVICES_FLAG, (err: BusinessErro
 
 ## getDevices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDevices(deviceFlag: DeviceFlag): Promise<AudioDeviceDescriptors>
 
@@ -1240,7 +1240,7 @@ audioManager.getDevices(audio.DeviceFlag.OUTPUT_DEVICES_FLAG).then((data: audio.
 
 ## setDeviceActive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDeviceActive(deviceType: ActiveDeviceType, active: boolean, callback: AsyncCallback<void>): void
 
@@ -1275,7 +1275,7 @@ audioManager.setDeviceActive(audio.ActiveDeviceType.SPEAKER, true, (err: Busines
 
 ## setDeviceActive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDeviceActive(deviceType: ActiveDeviceType, active: boolean): Promise<void>
 
@@ -1313,7 +1313,7 @@ audioManager.setDeviceActive(audio.ActiveDeviceType.SPEAKER, true).then(() => {
 
 ## isDeviceActive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDeviceActive(deviceType: ActiveDeviceType, callback: AsyncCallback<boolean>): void
 
@@ -1347,7 +1347,7 @@ audioManager.isDeviceActive(audio.ActiveDeviceType.SPEAKER, (err: BusinessError,
 
 ## isDeviceActive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDeviceActive(deviceType: ActiveDeviceType): Promise<boolean>
 
@@ -1384,7 +1384,7 @@ audioManager.isDeviceActive(audio.ActiveDeviceType.SPEAKER).then((value: boolean
 
 ## setMicrophoneMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void
 
@@ -1420,7 +1420,7 @@ audioManager.setMicrophoneMute(true, (err: BusinessError) => {
 
 ## setMicrophoneMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMicrophoneMute(mute: boolean): Promise<void>
 
@@ -1459,7 +1459,7 @@ audioManager.setMicrophoneMute(true).then(() => {
 
 ## isMicrophoneMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMicrophoneMute(callback: AsyncCallback<boolean>): void
 
@@ -1494,7 +1494,7 @@ audioManager.isMicrophoneMute((err: BusinessError, value: boolean) => {
 
 ## isMicrophoneMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMicrophoneMute(): Promise<boolean>
 
@@ -1527,7 +1527,7 @@ audioManager.isMicrophoneMute().then((value: boolean) => {
 
 ## on('deviceChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'deviceChange', callback: Callback<DeviceChangeAction>): void
 
@@ -1555,7 +1555,7 @@ audioManager.on('deviceChange', (deviceChanged: audio.DeviceChangeAction) => {
 
 ## off('deviceChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'deviceChange', callback?: Callback<DeviceChangeAction>): void
 
@@ -1591,7 +1591,7 @@ audioManager.off('deviceChange', deviceChangeCallback);
 
 ## on('interrupt')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'interrupt', interrupt: AudioInterrupt, callback: Callback<InterruptAction>): void
 
@@ -1630,7 +1630,7 @@ audioManager.on('interrupt', interAudioInterrupt, (interruptAction: audio.Interr
 
 ## off('interrupt')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'interrupt', interrupt: AudioInterrupt, callback?: Callback<InterruptAction>): void
 

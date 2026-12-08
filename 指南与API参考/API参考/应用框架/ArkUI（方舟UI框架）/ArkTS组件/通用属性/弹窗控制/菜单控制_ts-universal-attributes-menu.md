@@ -1,6 +1,6 @@
 # 菜单控制
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为组件绑定弹出式菜单，支持长按、点击或鼠标右键来触发菜单的弹出，菜单项以垂直列表形式显示。菜单控制适用于需要提供快捷操作选项、设置选项或上下文相关操作的场景，为用户提供便捷的操作入口，提升应用交互体验。支持自定义菜单内容和样式，灵活适配不同业务需求。
 > 说明
@@ -29,7 +29,7 @@
 
 ## bindMenu
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindMenu(content: Array<MenuElement> | CustomBuilder, options?: MenuOptions): T
 
@@ -57,7 +57,7 @@ bindMenu(content: Array<MenuElement> | CustomBuilder, options?: MenuOptions): T
 
 ## bindMenu^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindMenu(isShow: boolean, content: Array<MenuElement> | CustomBuilder, options?: MenuOptions): T
 
@@ -88,7 +88,7 @@ bindMenu(isShow: boolean, content: Array<MenuElement> | CustomBuilder, options?:
 
 ## bindContextMenu^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindContextMenu(content: CustomBuilder, responseType: ResponseType, options?: ContextMenuOptions): T
 
@@ -119,7 +119,7 @@ bindContextMenu(content: CustomBuilder, responseType: ResponseType, options?: Co
 
 ## bindContextMenu^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindContextMenu(isShown: boolean, content: CustomBuilder, options?: ContextMenuOptions): T
 
@@ -156,7 +156,7 @@ bindContextMenu(isShown: boolean, content: CustomBuilder, options?: ContextMenuO
 
 ## bindContextMenuWithResponse^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | undefined, options?: ContextMenuOptions): T
 
@@ -188,7 +188,7 @@ bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | undefined, o
 
 ## bindContextMenuByResponseType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 bindContextMenuByResponseType(content: CustomBuilder | Array<MenuElement>, responseType: ResponseType, options?: ContextMenuOptions): T
 
@@ -223,7 +223,7 @@ bindContextMenuByResponseType(content: CustomBuilder | Array<MenuElement>, respo
 
 ## bindContextMenuWithResponse
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | Array<MenuElement> | undefined, options?: ContextMenuOptions): T
 
@@ -257,7 +257,7 @@ bindContextMenuWithResponse(content: CustomBuilderT<ResponseType> | Array<MenuEl
 
 ## bindContextMenuByIsShow
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElement>, options?: ContextMenuOptions): T
 
@@ -296,7 +296,7 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
 
 ## MenuElement
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单项的图标、文本和交互信息。
 
@@ -312,7 +312,7 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
 
 ## MenuOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 配置弹出菜单的参数，继承自[ContextMenuOptions](#contextmenuoptions10)。
 
@@ -327,7 +327,7 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
 
 ## ContextMenuOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单项的信息。
 
@@ -358,7 +358,7 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
 |borderRadius^12+^|[Length](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#length) | [BorderRadiuses](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#borderradiuses9) | [LocalizedBorderRadiuses](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#localizedborderradiuses12)|否|是|设置菜单的边框圆角半径。 默认值：PC/2in1设备上默认值8vp，其他设备上默认值20vp。 **说明：** 支持百分比。 当水平方向两个圆角半径之和的最大值超出菜单宽度或垂直方向两个圆角半径之和的最大值超出菜单高度时，采用菜单默认圆角半径值。 当设置Length类型且传参为异常值时，菜单圆角取默认值。 当设置BorderRadiuses或LocalizedBorderRadiuses类型且传参为异常值时，菜单默认没有圆角。 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |backgroundBlurStyleOptions^18+^|[BackgroundBlurStyleOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-background#backgroundblurstyleoptions10对象说明)|否|是|背景模糊效果。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 |backgroundEffect^18+^|[BackgroundEffectOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-background#backgroundeffectoptions11)|否|是|背景效果参数。 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
-|hapticFeedbackMode^18+^|[HapticFeedbackMode](#hapticfeedbackmode18)|否|是|菜单弹出时振动效果。 默认值：HapticFeedbackMode.DISABLED，菜单弹出时不振动。 **说明：** 只有一级菜单可配置弹出时振动效果。 仅当用户启用系统触感反馈且在工程的[module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中配置requestPermissions字段开启ohos.permission.VIBRATE振动权限时，方可生效。配置如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/_h8v3v4fRWGWQWsRB0BDfA/zh-cn_image_0000002798153410.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA89DF871B50BDAD2A93140B98CBDC2E944425C3BA1F5B190EB870A6A6657CA4) **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
+|hapticFeedbackMode^18+^|[HapticFeedbackMode](#hapticfeedbackmode18)|否|是|菜单弹出时振动效果。 默认值：HapticFeedbackMode.DISABLED，菜单弹出时不振动。 **说明：** 只有一级菜单可配置弹出时振动效果。 仅当用户启用系统触感反馈且在工程的[module.json5](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)中配置requestPermissions字段开启ohos.permission.VIBRATE振动权限时，方可生效。配置如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/S08ASkzaS52jBYdNC9s10Q/zh-cn_image_0000002801308838.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=496684431524A8A1E9F18CFB47638EB6D496909230B54857AF6A941666702EF5) **元服务API：** 从API version 18开始，该接口支持在元服务中使用。|
 |outlineWidth^20+^|[Dimension](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#dimension10) | [EdgeOutlineWidths](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#edgeoutlinewidths11对象说明)|否|是|设置菜单边框外描边宽度。 默认值：0vp **说明：** 不支持百分比，若需要外描边效果，outlineWidth为必填项。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。|
 |outlineColor^20+^|[ResourceColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#resourcecolor) | [EdgeColors](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#edgecolors9)|否|是|设置菜单边框外描边颜色。 **说明：** 默认值：'#19ffffff' **元服务API：** 从API version 20开始，该接口支持在元服务中使用。|
 |mask^20+^|boolean | [MenuMaskType](#menumasktype20类型说明)|否|是|设置菜单是否有蒙层及蒙层样式。 true：有蒙层；false：没有蒙层；MenuMaskType：自定义蒙层的样式。 默认值：菜单有预览图时默认显示蒙层，否则不显示。 **说明：** 当设备配置$r('sys.string.ohos_id_menu_has_filter')为true时，该接口生效；配置为false时，该接口不生效。 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。|
@@ -408,7 +408,7 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
 
 ## MenuPreviewMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单的预览样式。
 
@@ -425,7 +425,7 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
 
 ## ContextMenuAnimationOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 长按预览时显示的样式信息。
 
@@ -442,7 +442,7 @@ bindContextMenuByIsShow(isShow: boolean, content: CustomBuilder | Array<MenuElem
 
 ## AnimationRange^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AnimationRange<T>=[from: T, to: T]
 
@@ -460,7 +460,7 @@ type AnimationRange<T>=[from: T, to: T]
 
 ## HapticFeedbackMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单弹出时振动效果。
 
@@ -478,7 +478,7 @@ type AnimationRange<T>=[from: T, to: T]
 
 ## BorderRadiusType^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 type BorderRadiusType = [Length](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#length) | [BorderRadiuses](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#borderradiuses9) | [LocalizedBorderRadiuses](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#localizedborderradiuses12)
 
@@ -498,7 +498,7 @@ type BorderRadiusType = [Length](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## MenuMaskType^20+^类型说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 设置蒙层样式。
 
@@ -515,7 +515,7 @@ type BorderRadiusType = [Length](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## ModalMode^20+^枚举说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 子窗菜单的模态模式。
 
@@ -533,7 +533,7 @@ type BorderRadiusType = [Length](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## PreviewScaleMode^20+^枚举说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 预览图的缩放方式。
 
@@ -551,7 +551,7 @@ type BorderRadiusType = [Length](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## AvailableLayoutArea^20+^枚举说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 预览图宽高设置为百分比时的参考可布局区域大小。
 
@@ -567,7 +567,7 @@ type BorderRadiusType = [Length](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## MenuKeyboardAvoidMode^23+^枚举说明
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 菜单避让软键盘的模式。
 
@@ -584,7 +584,7 @@ type BorderRadiusType = [Length](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## MenuGridPosition
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 栅格菜单在菜单中的位置枚举值。
 
@@ -603,7 +603,7 @@ type BorderRadiusType = [Length](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## MenuGridStyleOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 菜单栅格样式选项。
 
@@ -623,11 +623,11 @@ type BorderRadiusType = [Length](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（弹出普通菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindMenu通过配置[MenuElement](#menuelement)弹出普通菜单。
 
@@ -659,11 +659,11 @@ struct MenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/88-Aiu1YRKmpO3p95_hksA/zh-cn_image_0000002797993478.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=42B7B8888A955675B855D0075E56B55158DDA392684106CBAFE8B700A0961745)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/FLQS02QYRtSpBU2TUpWb0Q/zh-cn_image_0000002801148894.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=32780AF04F3D5341CF58DAAF78CF48B06756E2FF7F7394CB7886CF36BCD0D6C5)
 
 ### 示例2（弹出自定义菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindMenu通过配置CustomBuilder弹出自定义菜单。同时，从API version 18开始支持通过配置[ContextMenuOptions](#contextmenuoptions10)中的hapticFeedbackMode属性实现菜单弹出时的振动效果。
 
@@ -712,11 +712,11 @@ struct MenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/kHvIAQvXRu2Y292aoPE_pg/zh-cn_image_0000002826633349.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=020158D9AEBB2316F70F6DECC7BE4E3A8D75468EC2A6489CEED7CD2B5D1DDF94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/BQNJm6RnQSqgezmQhS9EFQ/zh-cn_image_0000002829708749.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=A51396FF46BB0B66B0F63A2173393560AAA87DFFD46DF6396EA6F1F4E060E9F7)
 
 ### 示例3（长按弹出菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindContextMenu通过配置[responseType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#responsetype8).LongPress弹出菜单。
 
@@ -751,11 +751,11 @@ struct ContextMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/XDMGVQ4hQMCNQSYyjzWdvA/zh-cn_image_0000002826513409.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFB0ED526D2E7044565A691FA405E377C284799833091BC3E0008CC755D560D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/XZnkDxw-QcySt77RriFpjw/zh-cn_image_0000002829748695.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3624D6480688B40867938F39882A5CD9288820BD3F885DF0316014B9C70F8AD)
 
 ### 示例4（右键弹出指向型菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindContextMenu通过配置[responseType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#responsetype8).RightClick和[ContextMenuOptions](#contextmenuoptions10)中的enableArrow属性弹出指向型菜单。同时，从API version 18开始支持通过配置[ContextMenuOptions](#contextmenuoptions10)中的hapticFeedbackMode属性实现菜单弹出时的振动效果。
 
@@ -796,11 +796,11 @@ struct DirectiveMenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/xMABg8FsTnyRAP7IQ4Grrg/zh-cn_image_0000002798153412.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D0D87DA47FB852D4DFCA2FFE2ECA55429557D2A491AB2504C783869E040C252)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/z2WB_z_ySJ277_leYz-rUQ/zh-cn_image_0000002801308840.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=21E0EF4416CDCE2F31406D0063E3DAE4BD35B7C577B6EB71044ECD337B4C5720)
 
 ### 示例5（长按弹出菜单的截图预览样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindContextMenu通过配置[responseType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#responsetype8).LongPress和[ContextMenuOptions](#contextmenuoptions10)中preview属性的[MenuPreviewMode](#menupreviewmode11)类型弹出菜单预览样式。
 
@@ -842,11 +842,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/KDS7AzzUS4mZyDbh3AbKcA/zh-cn_image_0000002797993480.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=800344744B92028225CBB2D9328CD22E4135C98B3D44B72B28D3C084147368BF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/7seuwv4CTsOnzLdJhELyCA/zh-cn_image_0000002801148896.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8E43A6DAC78C62B120C56018C0A3F64D6461B9EB94BED72D3B6442CA7B04DFF)
 
 ### 示例6（长按弹出菜单的自定义预览样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindContextMenu通过配置[responseType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#responsetype8).LongPress和[ContextMenuOptions](#contextmenuoptions10)中preview属性的[CustomBuilder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#custombuilder8)类型弹出菜单自定义预览样式。
 
@@ -896,11 +896,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/zu6i9n2UQWeGy5cWOWCrRQ/zh-cn_image_0000002826633351.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=346F92A6B46C1FFE4E7ED2ECED4B7024AE42A9BB08B79EBC60DA4944AF40F060)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/teWNwyZ1Qa-gyVJMOmm5Xg/zh-cn_image_0000002829708751.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E8CBE5C04AD1DC81AC315D5200281CFA83BF5EF6E2830BD256943D597608480)
 
 ### 示例7（设置状态变量弹出菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为[bindContextMenu](#bindcontextmenu12)通过配置isShown弹出菜单预览样式。
 
@@ -958,11 +958,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/iS8mqCPCTtCECu3JuOYh8Q/zh-cn_image_0000002826633351.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=24F4A6CD64DC7C8035F873FE902A6CD94370962E7AC7C6897BF436F24D1B37AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/1s0-a8VCQxaOEXSwu_PKfw/zh-cn_image_0000002829708751.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=B07C5A47E9E97F36109E3771A6A16215223D9682CC27EF503CF3A34DDD2DC18F)
 
 ### 示例8（设置菜单和预览的动效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindContextMenu通过配置[ContextMenuOptions](#contextmenuoptions10)中的transition属性，实现自定义菜单以及菜单预览时的显示和退出动效。
 
@@ -1020,11 +1020,11 @@ struct MenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/LKNsvqk3TOGjsyzOyZYv1Q/zh-cn_image_0000002826513411.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=82787222AF6D6DB7FA501511E0C8DAEC982A81D60DA7FFCBE6C95C5EAA05B713)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/plJXFbUBQNKQnle_-oeOMg/zh-cn_image_0000002829748697.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5A15F599415737BB1A9C6C2FE82F332C4C10F4EDD758E4010D9DD0FF0728D89)
 
 ### 示例9（设置symbol类型图标）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindMenu通过配置[MenuElement](#menuelement)的symbolIcon弹出菜单。
 
@@ -1061,11 +1061,11 @@ struct MenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/1CeFqE1zSp2aBuYRncNexQ/zh-cn_image_0000002798153414.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=77E005E6D15297F4C64E534D02986F37E09A9164823CBD1782A76A8631989C57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/TATpEKS1QhaDwhQp9KqCqA/zh-cn_image_0000002801308842.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC6053EF9F111964185B9700F383F680DD722F0E671CDB3087001715EC51B82C)
 
 ### 示例10（设置一镜到底动效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindContextMenu通过配置[ContextMenuOptions](#contextmenuoptions10)中previewAnimationOptions属性的hoverScale，实现组件截图到自定义预览图的一镜到底过渡动效。
 
@@ -1116,11 +1116,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/BrpOPCZeRL-TsH-eEKWr1A/zh-cn_image_0000002797993482.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=55E64D55787F89B33C4DB436EAC077915A6CC6F4A91BCC267888AFADD1545A6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/eg-lNYI1Tl6nk8tUn2UdLg/zh-cn_image_0000002801148898.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC4CC5186839DBC699E8CDE986F979E42674BE798E2EDB74CB2F9E4B2F4C3F75)
 
 ### 示例11（自定义背景模糊效果参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindMenu通过配置[ContextMenuOptions](#contextmenuoptions10)中的backgroundBlurStyleOptions属性，实现了自定义菜单背景模糊效果。
 
@@ -1169,11 +1169,11 @@ struct MenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/f5O9UxdQRemAbvNvLwqEXw/zh-cn_image_0000002826633353.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E51D5413960167B15C89AA2185CF7761B793C3C919358A13ABF31D28A95A34B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/pRe3JpgcTjan-WYMavNRDw/zh-cn_image_0000002829708753.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C7F85F6CB211DB8B8D323EAA5BD47D1CAF50288726F584E1A868821836E9357)
 
 ### 示例12（自定义背景效果参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindMenu通过配置[ContextMenuOptions](#contextmenuoptions10)中的backgroundEffect属性，实现了自定义菜单背景效果。
 
@@ -1223,11 +1223,11 @@ struct MenuExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/JbeivK9sRnuZ1YUJRFJaFg/zh-cn_image_0000002826513413.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=73500E4A610236CCA8D9989D8A3CB752394F5E2A211E416D4609A5E77D17ACC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/IzkPtSJrT7qMhkErqXL8ig/zh-cn_image_0000002829748699.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCDFA14BCF27F6BE4A09B82F3169093DCAC93DE521BA75BE6272EC6B5002AC85)
 
 ### 示例13（设置一镜到底动效支持抬手打断）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过为bindContextMenu配置[ContextMenuOptions](#contextmenuoptions10)中的previewAnimationOptions属性实现了一镜到底过渡动效的同时，再配置hoverScaleInterruption控制是否允许长按抬手取消菜单弹出。
 
@@ -1284,11 +1284,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/Xn4LBgo7S0u6i7-Mb4IZ0A/zh-cn_image_0000002798153416.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD2F2E0698CF03F2BA98D96CA3F9651FB1DCAF0F5BFC108D57C1A65144FB65F4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/1UZRs52pQYCaeiBsFEgPag/zh-cn_image_0000002801308844.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B0726B1F1E20CACA815E9ADB2AC0EB3DFE44AC03C290FBD8BDA4E3C2A54D99C)
 
 ### 示例14（设置预览图边框圆角半径）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过bindContextMenu配置[responseType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#responsetype8).LongPress来实现功能。同时，在[ContextMenuOptions](#contextmenuoptions10)中配置preview属性的[MenuPreviewMode](#menupreviewmode11)类型来设置菜单预览样式。最后，通过设置previewBorderRadius来实现预览图边框的圆角半径。
 
@@ -1333,11 +1333,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/-vpDrpU_SbulQx4K3bJJxg/zh-cn_image_0000002797993484.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA920F2D086C646EF61961B9F418B5A5359A46BE0D584F207B8D6B9203BFE39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/5hQJFIjWTC-lGEj8S0ppmQ/zh-cn_image_0000002801148900.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=34334AA46EB9CC922A143173BF5928F72CFC89B4639617A99394C634E5ACF397)
 
 ### 示例15（bindMenu配置生命周期回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindMenu^11+^配置生命周期回调。
 
@@ -1411,11 +1411,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/uUeUi39MR4yDKcZrqr122A/zh-cn_image_0000002826633355.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D6193AE864596B0F3D66F9BC439AFF0116BA3BB9EFC84B302EE888DDA0207B5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/73CxGoUWRrSL-f3uN1Rmqg/zh-cn_image_0000002829708755.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=1853DB9BCA093BF360FEC79C28FF6D8ED0A76327E2A9CA8F6B985E00FDFCCEC2)
 
 ### 示例16（设置菜单蒙层）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindMenu通过配置mask属性设置菜单蒙层。
 
@@ -1461,11 +1461,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/q2k2UwxIQ72NsdUsSLYmXQ/zh-cn_image_0000002826513415.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CCC2F04F7B3F272DAE0454A0B4822C549556702D62209209265B429B48FFF78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/pVsFF9kLSceXT63OJ7MGFQ/zh-cn_image_0000002829748701.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D567915A97E75C411E22AF02A2A5FC43807F85C059AF87A5D3FAEBE5826E88F)
 
 ### 示例17（bindMenu设置下拉菜单外描边样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindMenu通过配置outlineWidth和outlineColor属性设置下拉菜单外描边样式。
 
@@ -1509,11 +1509,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/h8YPdwmXThOhp3YF6br14Q/zh-cn_image_0000002798153418.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB78135092DD67201756C1AA8DD258A8A8DE175C02CDC4E1751272C5E6DEF094)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/iKPdhqq2RF6dtjtQGKB_VA/zh-cn_image_0000002801308846.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1DD55BEB12AB89D942F02F8E943A4F2888102C2045E9A3BA8E08790AB1D2A94)
 
 ### 示例18（bindMenu传入带参数的CustomBuilder）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过在bindMenu中传入带参数的CustomBuilder来配置菜单的具体属性。
 
@@ -1559,11 +1559,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/eozF34v_QdigJDlpvzOWwg/zh-cn_image_0000002797993486.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4D788CB393041F2AA721A0322754A4B5CBE39D3E08D4AF4330346C4987FFBB3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/DDPpWcvIQMyTKxWR8pMvlQ/zh-cn_image_0000002801148902.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25FF7D1BE3FA9684D1C7E59B72A429B03368BA9B4D9F9E0E66E2DE9A982D564)
 
 ### 示例19（根据触发方式弹出不同内容的菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过在[bindContextMenuWithResponse](#bindcontextmenuwithresponse23)中传入CustomBuilderT<ResponseType>给目标组件绑定菜单，组件会在UI函数中返回弹出菜单的触发方式，开发者可根据返回的触发方式实现差异化显示。
 
@@ -1612,11 +1612,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/S2BekqriRoaoRdKVrate_A/zh-cn_image_0000002826633357.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F12720B8AF990D9415C012D5F1137A1F900A52FEDB019D1785DBD825A5C9299)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ASeUaVadRbi6Br9bhPMzJA/zh-cn_image_0000002829708757.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B6B1A406AE5432D9207B3C9BE9CB70C0E190BF414B8EB03D9F49ED899738E38)
 
 ### 示例20（设置菜单避让软键盘）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过在bindMenu中配置keyboardAvoidMode设置菜单避让软键盘，通过minKeyboardAvoidDistance设置菜单避让软键盘的最小距离。
 
@@ -1680,11 +1680,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/DwzGCHJfTaGjN1zE0Aylnw/zh-cn_image_0000002826513417.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F8C2175208FB9F19B575D3FA66ADFB20D8574086FA84A43D49F746DC1A670A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/nYjplHtzRgWLjexwh0rDyw/zh-cn_image_0000002829748703.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=80D4D25EA7E17FFCCAA931859FE6848E0F61E3D1CEDC3B633A68EA3A77FE2B9E)
 
 ### 示例21（设置菜单相对于绑定组件左上角的弹出位置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[ContextMenuOptions](#contextmenuoptions10)中的anchorPosition属性，实现了菜单相对于绑定组件左上角弹出的效果。
 
@@ -1755,11 +1755,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/BVusAiNsTG2arYqfVVHFWg/zh-cn_image_0000002798153420.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EC05A43E2BAB116B94BE05AF4339FA5A2B1CA0AF09B45F33866B6DA7C6575D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/Ww3rb96sQduDGpxFdZZzKg/zh-cn_image_0000002801308848.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=72E07F39DA254D56E5B8BABD58F13F9DBC25245DA1BF174160E4F96EF8497F2A)
 
 ### 示例22（设置菜单的最大高度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为bindContextMenu通过配置[ContextMenuOptions](#contextmenuoptions10)中的maxHeight属性，设置菜单的最大高度。
 
@@ -1813,11 +1813,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/b57_jwfiR3Wo624MEqsk6A/zh-cn_image_0000002797993488.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C9BF9479CBB2446BA9B440EC37B4A293FFD041F5F7FE753ADEC0D4518E2DE9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/-WpB2dM-TdG2TX_8LZZoFw/zh-cn_image_0000002801148904.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D84884C286CB338B3FB9B283AE3C996DBC3CA696202BAD65B64508D75C9A6465)
 
 ### 示例23（设置菜单与目标组件间距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[ContextMenuOptions](#contextmenuoptions10)中的targetSpace属性，介绍如何增加菜单与目标组件之间的间距。
 
@@ -1864,11 +1864,11 @@ struct Alone {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/3jMnsY9rSrygmc3uQF8sWQ/zh-cn_image_0000002826633359.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=045764739405FDCB1A213CC8A1BD18F95BCC97D04C85860715F880AA9838A7FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/oFsXmRvYTnaAuxL0LxkSFg/zh-cn_image_0000002829708759.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=466F9EE28971ADE3315A1F6D0F8EF4DF255411EAE42739F34C5C3E13BBF7F270)
 
 ### 示例24（设置菜单的沉浸光感）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[ContextMenuOptions](#contextmenuoptions10)中的systemMaterial属性设置组件的系统材质，实现了菜单的沉浸光感视效。设置系统材质后，Menu弹出过程中会有非线性形变和边缘流光。
 
@@ -1910,15 +1910,15 @@ struct Index {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/NecmwZYTSI2FsWp-LQj46g/zh-cn_image_0000002826513419.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A30140527717FCCD25508796CBA3F8C5677337AE12C1809FAF077C44735E27C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/a39PRYuaRPyxg2r0vMtbSg/zh-cn_image_0000002829748705.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6A77F505D1F3C09A4B57752E9ED4E180362135E2A2E24D092DF47668F4B9F32)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/pp0MERvtSRqHbxlEuTp63g/zh-cn_image_0000002798153422.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD95B346CC78AE6F9D52FDA7ADA0D8ADF1E3E9538A4DF2F4B50654DE8239064D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/vlWBZbIxS9GUh9PPurv0mQ/zh-cn_image_0000002801308850.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=157B556661D4D4E6EF8C8DDAEC7CAF573FBDB38B4E0C0C97839B4FA5A1AD1788)
 
 ### 示例25（使用gridStyle设置栅格菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了如何在[bindContextMenuByIsShow](#bindcontextmenubyisshow)中使用gridStyle设置栅格菜单样式。通过设置count、horizontalSize和position属性，可以自定义菜单的栅格布局。
 
@@ -1969,5 +1969,5 @@ struct ContextMenuGridStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/pSo6_YD0TkeW8n6DhfGwxg/zh-cn_image_0000002797993490.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F645112DE57EDDF020795467C6966DDFD9FC1DA7B3F24F301B88E1A503DCA3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/plkpq9L2S3O8QAGiocLf_w/zh-cn_image_0000002801148906.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=D18CB4B03BE1D7FBAE63545EE2A39FB21304FCED4E49B4CB651D2E29908905AA)
 

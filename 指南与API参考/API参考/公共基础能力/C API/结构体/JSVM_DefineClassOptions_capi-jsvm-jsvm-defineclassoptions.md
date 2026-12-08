@@ -1,6 +1,6 @@
 # JSVM_DefineClassOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} JSVM_DefineClassOptions
@@ -8,7 +8,7 @@ typedef struct {...} JSVM_DefineClassOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 定义Class的选项。
 
@@ -22,11 +22,11 @@ typedef struct {...} JSVM_DefineClassOptions
 
 ## 汇总
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------------|:------------------|

@@ -16,9 +16,9 @@
 
 |产品名称|示意图|
 |:-------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**MateBook Pro系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/vwGOmNkkTYib3WQxuY56xQ/zh-cn_image_0000002818072973.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=02A8AF423A44ED7BB015DD01605B2BB8AE2DA9BA3E0008074C4ACDBAB7DD9215)|
-|**MateBook Pro S系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/w1NgtuL1TrWzFybQMDHTOQ/zh-cn_image_0000002788913632.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=3685B5BC4D15DD495E90D45FF5BA8F3465FFEC5FCAFD86346C80AD933B1204A5)|
-|**擎云HM650系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/Uuxs1mLeQni39yknnqp5Jg/zh-cn_image_0000002817953047.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE8ADD50EAC4F2F8F6BB48C3ECC72838A040199640A61DF0EAF04DCFF5E521C4)|
+|**MateBook Pro系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/MQcA5hoeQMKnCCI_IiMTzg/zh-cn_image_0000002829205961.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7627416B8BB8C9D95260D46CDDF5609371890311D797921BA301385914A04F17)|
+|**MateBook Pro S系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/pBT1kLU5TcGV-6PE5EIPQQ/zh-cn_image_0000002829086011.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=64B376CEF9724052549F853B2DAA906A6C0D5D2332BC828AC0FEC2EB02D2B274)|
+|**擎云HM650系列**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/hOd1Qc53SVa04-CmJyJdAg/zh-cn_image_0000002829086017.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0A302969A78539260B096C9805CF3CB1C18B12AF141D47EF11F840F2D10881B)|
 
 > 说明
 >
@@ -32,9 +32,9 @@
 
 以MateBook Pro设备为例，其效果图、分辨率以及横纵断点等参数如下表所示：
 
-| |MateBook Pro（笔记本形态）|外接显示器|
-|:-------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/OLDZPGgVTOuHky3o6gjmPA/zh-cn_image_0000002789073562.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4418E8D18A3E4A47E7432AABEF190902765DE45A8FFE0E6E65926BF3E86DA6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/X6iBzZYVRbqZiaTlhrajKw/zh-cn_image_0000002818072975.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=8472E3D442EBF9F957C99474D63EDEB234447CD48B4BDAA2E14D83E2234257D9)|
+|  |MateBook Pro（笔记本形态）|外接显示器|
+|:-------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/aSdlzjV-Q5qSbLEp3YByyQ/zh-cn_image_0000002800686100.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3CE2F9426963C1EE065C4B3AB6B9EEC51E087B68D5BAB5D17897097B3D4DABC)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/vFzeOsS_TnKSzDLe2kiWJA/zh-cn_image_0000002800526154.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7D1F08020C5B0298ABDF6FF6E212747FEBAA3072232E0B6E47005AED8C8930)|
 |**屏幕ID**|0|主显示器：0 外接显示器：与连接的MateBook Pro端口有关|
 |屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10))|横屏LANDSCAPE|NA|
 |**分辨率(px)**|3120*2080|主显示器：3120*2080 外接显示器：取决于外接显示器的分辨率|
@@ -56,7 +56,7 @@
 
 |屏幕旋转角度（rotation）|0(0度)|1(90度)|2(180度)|3(270度)|
 |:------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/DLNJOsZaTrGRkSLDsLz6JA/zh-cn_image_0000002788913634.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=A4959F112AB9F03AA7E9122FE6F250415219A3D9BB40B04F4C74765D73ED0296)|NA|NA|NA|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/DEafDab-QeSGpH98OQY1Og/zh-cn_image_0000002829205955.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=693370079B0799968BDCBF22292C9E44CBD72A4ED1630B015ED8BD1B6C16ED70)|NA|NA|NA|
 |前置相机镜头安装角度|0°|NA|NA|NA|
 |前置相机[预览旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#预览旋转角度)|0°+0°=0°|NA|NA|NA|
 
@@ -64,7 +64,7 @@
 
 |屏幕旋转角度(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |:------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----|:------|:------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/UUBiHXHQTBG_FxZ4llsUgg/zh-cn_image_0000002817953049.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=20D261E134B72B2CC22C7BA472A5CA88F35175C59AC527174BB59D7FDF31795E)|NA|NA|NA|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/nCIv-B5sRl2YLhmnm3dv0Q/zh-cn_image_0000002829086015.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=14A3E1912194C73545B163A08059B2D713613A45A528346DD104C3225AFE8898)|NA|NA|NA|
 |前置相机镜头安装角度|0°|NA|NA|NA|
 |前置相机[预览旋转角度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/camera-rotation-term#预览旋转角度)|0°+0°=0°|NA|NA|NA|
 |后置相机镜头安装角度|0°|NA|NA|NA|
@@ -78,7 +78,7 @@
 
 ### 性能优化
 
-电脑应用的性能优化，直接关系到用户体验、运行效率和硬件资源利用率。HarmonyOS为开发者提供[DevEco Profiler](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-optimization-overview#section2012922312284)工具，可实现全维度性能监控（CPU/GPU/内存/帧率/能耗/网络等），并支持代码级问题定位分析，协助开发者快速发现并优化性能瓶颈。性能工具使用指导可参考[性能调优工具简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-description)，性能场景优化案例可参考[性能场景优化案例](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-performance-optimization)。
+电脑应用的性能优化，直接关系到用户体验、运行效率和硬件资源利用率。HarmonyOS为开发者提供[DevEco Profiler](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-optimization-overview#deveco-profiler)工具，可实现全维度性能监控（CPU/GPU/内存/帧率/能耗/网络等），并支持代码级问题定位分析，协助开发者快速发现并优化性能瓶颈。性能工具使用指导可参考[性能调优工具简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-description)，性能场景优化案例可参考[性能场景优化案例](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-scenario-performance-optimization)。
 
 对于电脑中的关键线程，可以通过提升任务调度优先级，确保其获得充足的连续执行时长和资源，从而保障应用流畅运行，优化用户体验。详情可参考[高负载场景线程优先级设置](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-thread-priority-setting)。
 
@@ -206,10 +206,10 @@
 
 * 若应用支持横屏，将以固定大小的横屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为1:1）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/P9fo1wj0Tvmg28ypidfDfg/zh-cn_image_0000002789073566.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCD6B27E7C3B8D103FFB342FB943C231E27CCD4B8EF884C7E2F78FAB6636EE6A)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/sN50AkGOS0mqwvMA1fB8hA/zh-cn_image_0000002800686094.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC72A664D0E05F22C8A49AA372847EA0B28E93CB5BB225F6308891724D108ABA)
 * 若应用仅支持竖屏，则以固定大小的竖屏窗口展示（窗口高度为屏幕高度的2/3，宽高比为9:18）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/kFfVCOo3RaayxJiOFRAxbg/zh-cn_image_0000002818072977.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2B150C28D1435E57AE67453B36D4E5F2F626A207B1CA7DCB66BCC4B2FFD1A4C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/YUfIPANZSoyRorbMfuHs2Q/zh-cn_image_0000002829205959.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2210FB29B66297555A8A2FE30A14629FB4E20AB69B0E76B9127A038669BAA02F)
 
 > 说明
 >
@@ -241,13 +241,13 @@
 
 应用安装后，可进入设置->显示和亮度->应用显示布局，将应用显示比例调整为原始比例，即可退出兼容模式，方便开发者调试。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/Jzjm6dTvSFqox6d4hFk6OA/zh-cn_image_0000002788913636.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7414E5621FE3F76AE080C2D3E19ECAE45673FF8ADC50B36F695889706A479DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/JnGznQPlSweJm9ZAIgg8EA/zh-cn_image_0000002800686098.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=626DC21BDECED1D9A57799EC55ED8C9913ED59FB1D03D365D80EC44CE88B836F)
 
 ### 兼容运行上架配置
 
 应用上架时，在基本信息中勾选"兼容分发到PC/2in1的AppGallery"选项，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/OSyvbpDEQOm4ReYkoD03RQ/zh-cn_image_0000002817953051.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=094585AF47C31511C47407914ED1D23133BD6101F116DDC36400899F931A1FD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/GdG9fHQaQzi98qtjz6A4RQ/zh-cn_image_0000002829086021.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0EE373F62F3312850F30146AD5DAF14B1CC6C1634EE3C5967C4D0B6A1B13D7A)
 > 说明
 >
 > 若在支持设备处选择"PC/2in1"上架，应用将不会进入兼容运行模式，系统兼容能力不会生效。
@@ -280,7 +280,7 @@
 
   由于手机与电脑操作方式存在差异，部分页面未提供返回按钮：手机端可通过屏幕边缘向内滑动返回上一页，电脑端无该手势操作。为此电脑系统在应用窗口界面增设返回键，模拟边缘侧滑返回的交互效果，效果如下图所示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/yYhJN08HQoGaE0uOiI803w/zh-cn_image_0000002789073568.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=51C58B3F2463C6F444F741BBBC5E45DEC8E7963EBB95B1D5100FD12D698EC2DA)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/2wiyvjh8Rnq21C62EiAEtA/zh-cn_image_0000002800686096.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9180B9A8A62D102734E60C879A333A71DD508CB7EEE9B1B6E2549339DAC05D9)
 * 安全键盘的差异
 
   电脑设备自带物理键盘，在安全登录场景中，若应用基于私有安全键盘SDK开发，用户通过物理键盘输入密码时，可能出现密码明文显示、无法输入、输入后无法提交等问题。对于上述情况，建议采用如下方案进行优化。

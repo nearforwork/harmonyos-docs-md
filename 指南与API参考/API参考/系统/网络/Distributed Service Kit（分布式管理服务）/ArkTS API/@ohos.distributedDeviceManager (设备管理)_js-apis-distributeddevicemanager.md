@@ -1,6 +1,6 @@
 # @ohos.distributedDeviceManager (设备管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供分布式设备管理能力，包括设备的发现、认证、状态监听和信息查询等功能。设备管理基于设备信任模型，通过发现周边设备并进行认证绑定来建立可信连接，已认证的可信设备可用于分布式业务。
 
@@ -18,7 +18,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { distributedDeviceManager } from '@kit.DistributedServiceKit';
@@ -26,7 +26,7 @@ import { distributedDeviceManager } from '@kit.DistributedServiceKit';
 
 ## distributedDeviceManager.createDeviceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createDeviceManager(bundleName: string): DeviceManager
 
@@ -50,11 +50,13 @@ createDeviceManager(bundleName: string): DeviceManager
 
 **错误码：**
 
-以下的错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
+以下的错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)和[设备管理错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-device-manager)。
 
 |错误码ID|错误信息|
-|:----|:---------------------------------------------------------------------------------------------------------------------------------------------|
+|:-------|:---------------------------------------------------------------------------------------------------------------------------------------------|
 |401|Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; 2. Incorrect parameter type; 3. Parameter verification failed.|
+|11600101|Failed to execute the function.|
+|11600102|Failed to obtain the service.|
 
 **示例：**
 
@@ -73,7 +75,7 @@ try {
 
 ## distributedDeviceManager.releaseDeviceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 releaseDeviceManager(deviceManager: DeviceManager): void
 
@@ -117,7 +119,7 @@ try {
 
 ## DeviceBasicInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 分布式设备基本信息。
 
@@ -134,7 +136,7 @@ try {
 
 ## DeviceStateChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备状态。
 
@@ -150,7 +152,7 @@ try {
 
 ## DeviceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备管理实例，是分布式设备管理方法的调用入口，提供设备发现、设备认证、状态监听和信息查询等能力。在调用DeviceManager的方法前，需要先通过createDeviceManager构建一个DeviceManager实例dmInstance。
 
@@ -160,7 +162,7 @@ try {
 
 ### getAvailableDeviceListSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAvailableDeviceListSync(): Array<DeviceBasicInfo>
 
@@ -206,7 +208,7 @@ try {
 
 ### getAvailableDeviceList
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAvailableDeviceList(callback: AsyncCallback<Array<DeviceBasicInfo>>): void
 
@@ -258,7 +260,7 @@ try {
 
 ### getAvailableDeviceList
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAvailableDeviceList(): Promise<Array<DeviceBasicInfo>>
 
@@ -308,7 +310,7 @@ try {
 
 ### getLocalDeviceNetworkId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalDeviceNetworkId(): string
 
@@ -355,7 +357,7 @@ try {
 
 ### getLocalDeviceName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalDeviceName(): string
 
@@ -402,7 +404,7 @@ try {
 
 ### getLocalDeviceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalDeviceType(): number
 
@@ -449,7 +451,7 @@ try {
 
 ### getLocalDeviceId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalDeviceId(): string
 
@@ -496,7 +498,7 @@ try {
 
 ### getDeviceName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceName(networkId: string): string
 
@@ -552,7 +554,7 @@ try {
 
 ### getDeviceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceType(networkId: string): number
 
@@ -608,7 +610,7 @@ try {
 
 ### startDiscovering
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startDiscovering(discoverParam: {[key: string]: Object;} , filterOptions?: {[key: string]: Object;} ): void
 
@@ -681,7 +683,7 @@ try {
 
 ### stopDiscovering
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopDiscovering(): void
 
@@ -721,7 +723,7 @@ try {
 
 ### bindTarget
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindTarget(deviceId: string, bindParam: {[key: string]: Object;} , callback: AsyncCallback<{deviceId: string;}>): void
 
@@ -791,7 +793,7 @@ try {
 
 ### unbindTarget
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unbindTarget(deviceId: string): void
 
@@ -840,7 +842,7 @@ try {
 
 ### on('deviceStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'deviceStateChange', callback: Callback<{ action: DeviceStateChange; device: DeviceBasicInfo; }>): void
 
@@ -899,7 +901,7 @@ try {
 
 ### off('deviceStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'deviceStateChange', callback?: Callback<{ action: DeviceStateChange; device: DeviceBasicInfo; }>): void
 
@@ -958,7 +960,7 @@ try {
 
 ### on('discoverSuccess')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'discoverSuccess', callback: Callback<{ device: DeviceBasicInfo; }>): void
 
@@ -1016,7 +1018,7 @@ try {
 
 ### off('discoverSuccess')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'discoverSuccess', callback?: Callback<{ device: DeviceBasicInfo; }>): void
 
@@ -1074,7 +1076,7 @@ try {
 
 ### on('deviceNameChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'deviceNameChange', callback: Callback<{ deviceName: string; }>): void
 
@@ -1127,7 +1129,7 @@ try {
 
 ### off('deviceNameChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'deviceNameChange', callback?: Callback<{ deviceName: string; }>): void
 
@@ -1180,7 +1182,7 @@ try {
 
 ### on('discoverFailure')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'discoverFailure', callback: Callback<{ reason: number; }>): void
 
@@ -1233,7 +1235,7 @@ try {
 
 ### off('discoverFailure')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'discoverFailure', callback?: Callback<{ reason: number; }>): void
 
@@ -1286,7 +1288,7 @@ try {
 
 ### on('serviceDie')
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 on(type: 'serviceDie', callback?: Callback<{}>): void
 
@@ -1335,7 +1337,7 @@ try {
 
 ### off('serviceDie')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'serviceDie', callback?: Callback<{}>): void
 

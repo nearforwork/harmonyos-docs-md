@@ -1,6 +1,6 @@
 # PdfView（PDF预览组件）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 本模块提供PdfView组件，HarmonyOS应用通过集成该组件完成PDF文件的预览功能。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { pdfService, pdfViewManager, PdfView } from '@kit.PDFKit';
@@ -16,7 +16,7 @@ import { pdfService, pdfViewManager, PdfView } from '@kit.PDFKit';
 
 ## PdfView
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 该类是用来展示PDF文档预览的UI组件。
 
@@ -38,7 +38,7 @@ import { pdfService, pdfViewManager, PdfView } from '@kit.PDFKit';
 
 ### build
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 build(): void
 

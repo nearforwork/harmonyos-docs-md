@@ -1,6 +1,6 @@
 # 图形变换
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于对组件进行旋转、平移、缩放、矩阵变换等操作。
 > 说明
@@ -9,7 +9,7 @@
 
 ## rotate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(value: RotateOptions): T
 
@@ -28,7 +28,7 @@ rotate(value: RotateOptions): T
 
 |参数名|类型|必填|说明|
 |:----|:----------------------------------|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|value|[RotateOptions](#rotateoptions对象说明)|是|可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。 旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。 默认值: 在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。 { centerX: '50%', centerY: '50%', centerZ: 0, perspective: 0 } centerX、centerY、centerZ的单位为vp，perspective的单位为px ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/X7gXz6vfSIWjpDMUrJ37ew/zh-cn_image_0000002798151764.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB3767086B8F332F6CE1F378D2F8848CD2C9F2A40E980E153664FED9038E1844)|
+|value|[RotateOptions](#rotateoptions对象说明)|是|可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。 旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。 默认值: 在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。 { centerX: '50%', centerY: '50%', centerZ: 0, perspective: 0 } centerX、centerY、centerZ的单位为vp，perspective的单位为px ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/C-tbmDl3RlONvjIy33u1xA/zh-cn_image_0000002801307180.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEDFE2490FB48977DF5141FD5D8E05B7AFC5C7FA4AAE15466A6F48E962093C8D)|
 
 **返回值：**
 
@@ -38,7 +38,7 @@ rotate(value: RotateOptions): T
 
 ## rotate^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(options: Optional<RotateOptions>): T
 
@@ -56,7 +56,7 @@ rotate(options: Optional<RotateOptions>): T
 
 |参数名|类型|必填|说明|
 |:------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|options|[Optional](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-custom-property#optionalt)<[RotateOptions](#rotateoptions对象说明)>|是|可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，（x, y, z）指定一个矢量，作为旋转轴。 旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。 默认值: 在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。 { centerX: '50%', centerY: '50%', centerZ: 0, perspective: 0 } centerX、centerY、centerZ的单位为vp，perspective的单位为px ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/JQerWHTaQICshRW0ivac_w/zh-cn_image_0000002798151764.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=66CCC40018BDA032DD366E7B9BD3A263B39D7EBFD60DDBA7DE428D531ECFC38C)。 当options的值为undefined时，恢复为无旋转效果。|
+|options|[Optional](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-custom-property#optionalt)<[RotateOptions](#rotateoptions对象说明)>|是|可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，（x, y, z）指定一个矢量，作为旋转轴。 旋转轴和旋转中心点都基于坐标系设定，组件发生位移时，坐标系不会随之移动。 默认值: 在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。 { centerX: '50%', centerY: '50%', centerZ: 0, perspective: 0 } centerX、centerY、centerZ的单位为vp，perspective的单位为px ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/QdSaiudfRDGqCk3wjwxTQQ/zh-cn_image_0000002801307180.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A27CE66DFDA7E14E13679ED8F2392440607B38E35E7312E9A95C66C8C2428DA5)。 当options的值为undefined时，恢复为无旋转效果。|
 
 **返回值：**
 
@@ -66,7 +66,7 @@ rotate(options: Optional<RotateOptions>): T
 
 ## rotate^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 rotate(options: Optional<RotateOptions | RotateAngleOptions>): T
 
@@ -84,7 +84,7 @@ rotate(options: Optional<RotateOptions | RotateAngleOptions>): T
 
 |参数名|类型|必填|说明|
 |:------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|options|[Optional](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-custom-property#optionalt)<[RotateOptions](#rotateoptions对象说明) | [RotateAngleOptions](#rotateangleoptions20对象说明)>|是|RotateOptions可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。 旋转轴和旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。 默认值：在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。 { centerX: '50%', centerY: '50%', centerZ: 0, perspective: 0 } RotateAngleOptions可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(angleX, angleY, angleZ)指定三个轴方向上的旋转角。 旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。 默认值： { angleX:0, angleY:0, angleZ:0, centerX: '50%', centerY: '50%', centerZ: 0, perspective: 0 } ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/jnh4SJJQTBqR7fG3D1e_7A/zh-cn_image_0000002798151764.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6E591CB42F562C125725C6C3AFC8471B7F732EBD4D149F2383D708D343259C3) 当options的值为undefined时，恢复为无旋转效果。|
+|options|[Optional](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-custom-property#optionalt)<[RotateOptions](#rotateoptions对象说明) | [RotateAngleOptions](#rotateangleoptions20对象说明)>|是|RotateOptions可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(x, y, z)指定一个矢量，作为旋转轴。 旋转轴和旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。 默认值：在x、y、z都不指定时，x、y、z的默认值分别为0、0、1。指定了x、y、z任何一个值时，x、y、z中未指定的值默认为0。 { centerX: '50%', centerY: '50%', centerZ: 0, perspective: 0 } RotateAngleOptions可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行旋转（坐标系如下图所示）。其中，(angleX, angleY, angleZ)指定三个轴方向上的旋转角。 旋转中心点都基于[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)设定，组件发生位移时，坐标系不会随之移动。 默认值： { angleX:0, angleY:0, angleZ:0, centerX: '50%', centerY: '50%', centerZ: 0, perspective: 0 } ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ACHuBkJ0RImA_fO2qO2Hew/zh-cn_image_0000002801307180.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=873FA0A1DC5F2A1CD6E0FFB4C0299496776C38F30DFFE78AE40D85FBC50944F8) 当options的值为undefined时，恢复为无旋转效果。|
 
 **返回值：**
 
@@ -94,7 +94,7 @@ rotate(options: Optional<RotateOptions | RotateAngleOptions>): T
 
 ## translate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(value: TranslateOptions): T
 
@@ -110,7 +110,7 @@ translate(value: TranslateOptions): T
 
 |参数名|类型|必填|说明|
 |:----|:----------------------------------------|:-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|value|[TranslateOptions](#translateoptions对象说明)|是|可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行移动（坐标系如下图所示）。其中，x、y、z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。 默认值： { x: 0, y: 0, z: 0 } 单位：vp ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/VKh6zJpxQomj1Un2triUTg/zh-cn_image_0000002798151764.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BF14C84B771344B47F38756560E1929DCED741AB81A849E236C7D04B7F09764) **说明：** z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/XlsapqANTiKSYLZ2RJRv5w/zh-cn_image_0000002797993426.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C717BDE12CA1468FE8AA61FFD893F6143456908A4A272EC69A2A6397FCFA6B6)|
+|value|[TranslateOptions](#translateoptions对象说明)|是|可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行移动（坐标系如下图所示）。其中，x、y、z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。 默认值： { x: 0, y: 0, z: 0 } 单位：vp ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/z4v8w5tBScOg_OXP9FB7rQ/zh-cn_image_0000002801307180.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2235671E83C9DA5CFFA7A530D010EF2E86ABB376A91F6804147BF5F3DCDDC3) **说明：** z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/fl6Y14UrS1mm4qi4VwJAdA/zh-cn_image_0000002801148842.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=5660AE90427EF7B2F038844C6471AE4E57E94343E1B4879FF85FB7D292401D0E)|
 
 **返回值：**
 
@@ -120,7 +120,7 @@ translate(value: TranslateOptions): T
 
 ## translate^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(translate: Optional<TranslateOptions>): T
 
@@ -138,7 +138,7 @@ translate(translate: Optional<TranslateOptions>): T
 
 |参数名|类型|必填|说明|
 |:--------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|translate|[Optional](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-custom-property#optionalt)<[TranslateOptions](#translateoptions对象说明)>|是|可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行移动（坐标系如下图所示）。其中，x，y，z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。 默认值： { x: 0, y: 0, z: 0 } 单位：vp ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/Z6W1diZASte_rveDp9C1qg/zh-cn_image_0000002798151764.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=97F71754820F4A708A9E87A572C5F555DEBF19B5A021B0875D017CADDC216652) **说明：** z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/wdsHubncRAavfqDVN0wV8A/zh-cn_image_0000002797993426.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD368D62039F868E7C522505322F03B99822696838339BCD7EB30AD51C8EB3CE) 当translate的值为undefined时，恢复为无平移效果。|
+|translate|[Optional](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-custom-property#optionalt)<[TranslateOptions](#translateoptions对象说明)>|是|可使组件在以组件左上角为坐标原点的[组件坐标系](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkui-glossary#组件坐标系)中进行移动（坐标系如下图所示）。其中，x，y，z的值分别表示在对应轴移动的距离，值为正时表示向对应轴的正向移动，值为负时表示向对应轴的反向移动。移动距离支持数字和字符串（比如'10px'，'10%'）两种类型。 默认值： { x: 0, y: 0, z: 0 } 单位：vp ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ts-j-RdYRyiRj3Baiz6rGg/zh-cn_image_0000002801307180.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=B622C4ED8AE46A4D0B073782E4E462ACF4AF3C4EE4B26E504DE9DE5F4C413D5E) **说明：** z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/odmartbRRkuXqdrFOAz76w/zh-cn_image_0000002801148842.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E557632C470551C07AE30F2144DFEB9816480B26781C518FC30D120D8E7490) 当translate的值为undefined时，恢复为无平移效果。|
 
 **返回值：**
 
@@ -148,7 +148,7 @@ translate(translate: Optional<TranslateOptions>): T
 
 ## scale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(value: ScaleOptions): T
 
@@ -174,7 +174,7 @@ scale(value: ScaleOptions): T
 
 ## scale^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(options: Optional<ScaleOptions>): T
 
@@ -202,7 +202,7 @@ scale(options: Optional<ScaleOptions>): T
 
 ## transform
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transform(value: object): T
 
@@ -226,7 +226,7 @@ transform(value: object): T
 
 ## transform^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transform(transform: Optional<object>): T
 
@@ -252,7 +252,7 @@ transform(transform: Optional<object>): T
 
 ## transform3D^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 transform3D(transform: Optional<Matrix4Transit>): T
 
@@ -278,7 +278,7 @@ transform3D(transform: Optional<Matrix4Transit>): T
 
 ## Matrix4Transit^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
 
@@ -294,7 +294,7 @@ type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
 
 ## RotateOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件旋转参数。
 > 说明
@@ -318,7 +318,7 @@ type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
 
 ## RotateAngleOptions^20+^对象说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 指定各轴旋转角的旋转参数选项。
 > 说明
@@ -345,7 +345,7 @@ type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
 
 ## TranslateOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -361,7 +361,7 @@ type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
 
 ## ScaleOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -383,11 +383,11 @@ type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（为组件添加图形变换效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[rotate](#rotate)、[translate](#translate)、[scale](#scale)、[transform](#transform)为组件添加旋转、平移、缩放、变换矩阵效果。
 
@@ -439,11 +439,11 @@ struct TransformExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/M6ySd0akRKCY7u6SvZSamg/zh-cn_image_0000002826633297.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EBC60C8D11579978DAAFDE6A55BF73E7656361BD8C645398C2DCD16553777F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/phSxIOTgSqmhV1zUWqIs9Q/zh-cn_image_0000002829708697.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=370BC14AB149BBE82242FE3319B458EEB25153CF360D4C9E35C38E2C951232CC)
 
 ### 示例2（设置旋转视距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[perspective](#rotateoptions对象说明)为组件添加视距效果。
 
@@ -485,11 +485,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/soQcBfP4TJGA3G-TeIJsaw/zh-cn_image_0000002826513357.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=9559A5261EC79F3ACE4D5F47443A729A1E8D7D10CC0680D3A6233F9FF5D12980)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/f7KXf48fTNqGLxkda4d68g/zh-cn_image_0000002829748641.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=7972751EE743B134FBC28DF6899B8099A9994B965D25A8126A05B7929C2696B9)
 
 ### 示例3（按中心点旋转）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[rotate](#rotate)和[transform](#transform)为不同的参数实现相同的旋转效果。
 
@@ -561,11 +561,11 @@ struct MatrixExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/vgzZeG-cTnyl4PoJVu8wsw/zh-cn_image_0000002798153358.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=36CC1E4217ABC2BC76251A79B7CA1BB8EAE3781C6870D14DBE7D3F6DFF86A0DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/U7kj59h0TGyzNZoqFsdNag/zh-cn_image_0000002801308788.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=59F73D4A2F3A2AEF99F9726BFF8FAD508FEE1DF3F730F12D570D5EDA6299FD91)
 
 ### 示例4（通过transform3D实现图形变换）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过设置[transform3D](#transform3d20)实现图形变换效果。
 
@@ -601,11 +601,11 @@ struct Transform3DExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/drAvOQVjQeqpLJS53lwq8A/zh-cn_image_0000002797993428.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CD4B9E0ED15EAAC7F739497BF7331E7F065227758D36C8B535A9FDDFB7B15EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/El2yTih1Q2u-cw0YKGnGaQ/zh-cn_image_0000002801148844.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A4A0B48C23FC7EB0DDF1DB59C65F55C5EA7C42B20BC7609A25084118ECF9943)
 
 ### 示例5（按各轴旋转角的方式实现旋转）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过设置rotate的[RotateAngleOptions](#rotateangleoptions20对象说明)参数实现旋转效果。
 
@@ -644,5 +644,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/pcWNqKayTTWH8YPhlQ2tAQ/zh-cn_image_0000002826633299.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=E670A4A0FD5A54527C4685DE950EEC26AC75EF0880722F89E451B1DEAF1B8D75)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/th6Qf8HYS3uF-JLaEjRnLg/zh-cn_image_0000002829708699.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=747B65157E35B5A062D0179BE814C20BB411CF02DD586A148565E820D7BC4162)
 

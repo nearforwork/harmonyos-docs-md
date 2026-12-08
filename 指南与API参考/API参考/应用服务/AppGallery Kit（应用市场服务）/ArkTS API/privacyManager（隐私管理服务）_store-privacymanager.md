@@ -1,6 +1,6 @@
 # privacyManager（隐私管理服务）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 提供查询隐私链接地址、查询隐私签署状态、撤销同意记录、请求用户同意功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { privacyManager } from '@kit.AppGalleryKit';
@@ -19,7 +19,7 @@ import { privacyManager } from '@kit.AppGalleryKit';
 
 ## AppPrivacyMgmtType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私管理类型的枚举。
 
@@ -38,7 +38,7 @@ import { privacyManager } from '@kit.AppGalleryKit';
 
 ## AppPrivacyResultType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私签署结果类型的枚举。
 
@@ -58,7 +58,7 @@ import { privacyManager } from '@kit.AppGalleryKit';
 
 ## AppPrivacyLinkType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私链接类型的枚举。
 
@@ -77,7 +77,7 @@ import { privacyManager } from '@kit.AppGalleryKit';
 
 ## AppPrivacyType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私类型的枚举。
 
@@ -96,7 +96,7 @@ import { privacyManager } from '@kit.AppGalleryKit';
 
 ## AppPrivacyMgmtInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私管理信息。
 
@@ -115,7 +115,7 @@ import { privacyManager } from '@kit.AppGalleryKit';
 
 ## AppPrivacyLink
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私链接。
 
@@ -137,7 +137,7 @@ import { privacyManager } from '@kit.AppGalleryKit';
 
 ## AppPrivacyResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私签署结果。
 
@@ -157,7 +157,7 @@ import { privacyManager } from '@kit.AppGalleryKit';
 
 ## ConsentResult
 
-> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 拉起标准化隐私弹框结果。
 
@@ -175,7 +175,7 @@ import { privacyManager } from '@kit.AppGalleryKit';
 
 ## privacyManager.getAppPrivacyMgmtInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getAppPrivacyMgmtInfo(): AppPrivacyMgmtInfo
 
@@ -257,7 +257,7 @@ struct GetAppPrivacyMgmtInfo {
 
 ## privacyManager.getAppPrivacyResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 getAppPrivacyResult(): AppPrivacyResult[]
 
@@ -340,7 +340,7 @@ struct GetAppPrivacyResult {
 
 ## privacyManager.disableService
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 disableService(): void
 
@@ -380,7 +380,7 @@ try {
 
 ## privacyManager.requestAppPrivacyConsent
 
-> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+
+> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 requestAppPrivacyConsent(context:common.UIAbilityContext):Promise<ConsentResult>
 

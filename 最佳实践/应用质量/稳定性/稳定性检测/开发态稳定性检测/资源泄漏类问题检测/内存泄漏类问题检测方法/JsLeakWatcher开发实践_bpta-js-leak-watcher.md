@@ -47,7 +47,7 @@ ArkTS对象内存泄漏，通常会带来以下影响：
    2. 尝试去解除引用（参考[dispose](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-framenode#dispose12)()）的组件对象会被记录在列表list1。当组件对象生命周期结束时，FinalizationRegistry对象会通过a步骤注册的回调函数上报销毁组件对象，并将其记录在列表list2；list1与list2的差集（对应下图LeakObjMap）会记录到泄漏对象列表jsleaklist文件，最终会随ArkTS堆快照（rawheap）文件一起落盘至应用沙箱。
 3. 应用在退出时调用enableLeakWatcher接口关闭ArkTS泄漏检测功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/ASB-_q-iReGuDcgQAuyhJA/zh-cn_image_0000002533197977.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=506A9EE440D2269091535BE874FD39AC8E9D1DDC5A839102C1F6818A2E8E491F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/gv57EWT3ThCxRHXCOI5QVw/zh-cn_image_0000002800685358.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FF9EA1D2B65C26EE55C9C433E2C5E0DE3CDBC0127EEC864B26182149B1D28AD "单击放大")
 
 ### 生成文件类型介绍
 
@@ -154,28 +154,28 @@ hdc shell "param set hiviewdfx.hichecker.jsleakwatcher.leak.check enable.com.exa
 
 5. **分析生成的文件**
 
-   1. 将*.rawheap文件导入IDE DevEco Studio执行解析： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/xyBk5I9eSi-8qrDlg1QTrw/zh-cn_image_0000002533077929.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=5402D6A8DAA87679903C1B02AD16EF041658A29BD8341DD21E326BD1500729F7 "点击放大")
+   1. 将*.rawheap文件导入IDE DevEco Studio执行解析： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/ypRP7bl7Sti6S6RwKEhiAA/zh-cn_image_0000002800685360.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EFD91628763331443F5C3E4AE826FB0371C56DD6DD26F485A72D0B7CB11C98F "单击放大")
 
       解析结果：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/N-I6d-KjQ82z-XEDDxsiwg/zh-cn_image_0000002501437912.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD4DF4FE42BF482F95976D7E4F401CF80FC608AB7399CB5AE0DFC4ED6C82A860 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/wzg7fFVdRLyzKhSuOY3Xlg/zh-cn_image_0000002829205217.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D647F590117E93D79C4FB9EE00CD22E712D2362879BCB71E1D5E659F8F608FF "单击放大")
 
       上图展示了ArkTS Snapshot的信息，其中记录了ArkTS对象的属性，包括成员变量、占用内存大小、类型名等。
 
       ArkTS Snapshot介绍参考资料：[内存泄漏：Snapshot分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-snapshot)。
 
       ArkTS Snapshot分析方法，详细请参考资料：[分析Snapshot数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-arkts-memory-leak-analysis#section87474517134)。
-   2. 将*.jsleaklist文件导入DevEco Studio解析： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/nxb5xEGrTw-3yiY1WVt8rw/zh-cn_image_0000002501278062.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A79D2D292C26658712EE598B1DA6741183FBF002F3348ECA7F2C86713EEB35)
+   2. 将*.jsleaklist文件导入DevEco Studio解析： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/sWF6-5z4QoOmX-mBB1yJ7Q/zh-cn_image_0000002829205215.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=4800CD81B4F63E6590E124B5FCEC3F85AE0A0BF1229C7BE4295BA436990656C1)
 
       解析之后展示泄漏对象的信息，是ArkTS堆快照的子集，分析方法和上述ArkTS Snapshot分析方式相同。
 
       查看[应用对象名称解析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-snapshot-basic-operations#section17661924162612)数据以及泄漏对象对应代码行号：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/piFn26DYR8KzzPIdDWnUyw/zh-cn_image_0000002533197979.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACD971B8451D917F18A3993C079164EF0F52A0F086D164DA3CDAA3C10AE93395 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/tlb-Mp-GRkCY1fnRfixYDA/zh-cn_image_0000002829085279.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC830E9ABCC2612800002AD2FBC58A851476E6BBB2D207E0941D34B6400A05D5 "单击放大")
 
       查看泄漏对象的[查看节点属性和引用链](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-snapshot-basic-operations#section1964818525439)：
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/cyV5gVc9QUmH9pTKeYuqnw/zh-cn_image_0000002533077931.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=F069641FA6E367694B241951DE7C9CA39921137287896F4A186FC3A26F2C71D1 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/3A0jLuMaTKy_EIguB62rEQ/zh-cn_image_0000002829205213.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B67BA975A4161B23F0C6462B926567E0F5F838FA81996B6066EB48A5CE07AF5 "单击放大")
 
       DevEco支持导入jsleaklist文件的约束限制参考：[离线导入内存快照文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-snapshot-basic-operations#section6760173514388)。
 

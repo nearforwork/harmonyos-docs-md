@@ -6,11 +6,11 @@
 
 当开发者正在开发一款浏览器类应用，或是备忘录、笔记、邮件等富文本编辑类应用时，均可接入跨设备剪贴板，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/ok40dt2eRKix-P8guYbwUA/zh-cn_image_0000002757092113.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=35328A0FC0D8424AD8F7DBF1F5FA70F83AD634B410398856EB1AB8E0D182B7DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/_KA_rm55RTibxwt47z4u2Q/zh-cn_image_0000002800685138.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB93B88BFD8CD0A639E9F320CD3B16FC3D087CF21DF0F9684D88718D4D956F99 "单击放大")
 
 ## 运作机制
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/zog-2JfoTlm9IxKMIwJe3w/zh-cn_image_0000002563685436.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=3171A7F6B6422CE6F7071C291D1A750288CE9E9165BE281F646849CCBA429F2A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/FYTKQWQ2SOuPo9x3_JNXVg/zh-cn_image_0000002800685140.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=21EE9EF46B651F6DD74C0C24D799E3BD934408A97B9F688EDE5C8EEBAC16BECF "单击放大")
 
 1. 用户在设备A复制数据。
 

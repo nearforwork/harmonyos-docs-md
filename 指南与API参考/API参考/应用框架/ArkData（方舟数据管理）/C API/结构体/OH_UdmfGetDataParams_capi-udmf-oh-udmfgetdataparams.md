@@ -1,6 +1,6 @@
 # OH_UdmfGetDataParams
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_UdmfGetDataParams OH_UdmfGetDataParams
@@ -8,7 +8,7 @@ typedef struct OH_UdmfGetDataParams OH_UdmfGetDataParams
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义异步获取UDMF数据的请求参数。
 

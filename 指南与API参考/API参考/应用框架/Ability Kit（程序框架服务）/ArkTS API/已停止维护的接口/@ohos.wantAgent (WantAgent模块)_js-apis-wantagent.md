@@ -1,6 +1,6 @@
 # @ohos.wantAgent (WantAgent模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WantAgent模块提供了创建WantAgent实例、获取实例的用户ID、获取Want信息、比较WantAgent实例和获取Bundle名称等能力。
 > 说明
@@ -9,7 +9,7 @@ WantAgent模块提供了创建WantAgent实例、获取实例的用户ID、获取
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import wantAgent from '@ohos.wantAgent';
@@ -17,7 +17,7 @@ import wantAgent from '@ohos.wantAgent';
 
 ## wantAgent.getWantAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWantAgent(info: WantAgentInfo, callback: AsyncCallback<WantAgent>): void
 
@@ -79,7 +79,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.getWantAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWantAgent(info: WantAgentInfo): Promise<WantAgent>
 
@@ -138,7 +138,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.getBundleName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleName(agent: WantAgent, callback: AsyncCallback<string>): void
 
@@ -211,7 +211,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.getBundleName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBundleName(agent: WantAgent): Promise<string>
 
@@ -279,7 +279,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.getUid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUid(agent: WantAgent, callback: AsyncCallback<number>): void
 
@@ -352,7 +352,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.getUid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUid(agent: WantAgent): Promise<number>
 
@@ -420,7 +420,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(agent: WantAgent, callback: AsyncCallback<void>): void
 
@@ -493,7 +493,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(agent: WantAgent): Promise<void>
 
@@ -562,7 +562,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.trigger
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 trigger(agent: WantAgent, triggerInfo: TriggerInfo, callback?: Callback<CompleteData>): void
 
@@ -637,7 +637,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.equal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equal(agent: WantAgent, otherAgent: WantAgent, callback: AsyncCallback<boolean>): void
 
@@ -713,7 +713,7 @@ wantAgent.getWantAgent({
 
 ## wantAgent.equal
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equal(agent: WantAgent, otherAgent: WantAgent): Promise<boolean>
 
@@ -784,7 +784,7 @@ wantAgent.getWantAgent({
 
 ## WantAgentFlags
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API**：从API version 12开始，该接口支持在元服务中使用。
 
@@ -805,7 +805,7 @@ wantAgent.getWantAgent({
 
 ## OperationType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API**：从API version 12开始，该接口支持在元服务中使用。
 
@@ -821,7 +821,7 @@ wantAgent.getWantAgent({
 
 ## CompleteData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API**：从API version 12开始，该接口支持在元服务中使用。
 
@@ -837,7 +837,7 @@ wantAgent.getWantAgent({
 
 ## WantAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type WantAgent = object
 

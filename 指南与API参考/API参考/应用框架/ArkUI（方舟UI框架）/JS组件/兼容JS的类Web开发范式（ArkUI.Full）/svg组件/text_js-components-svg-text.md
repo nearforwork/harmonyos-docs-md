@@ -1,6 +1,6 @@
 # text
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本，用于呈现一段信息。
 > 说明
@@ -15,19 +15,19 @@
 
 ## 权限列表
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[tspan](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-svg-tspan)、[textPath](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-svg-textpath)、[animate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-svg-animate)、[animateTransform](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-svg-animatetransform)。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持以下表格中的属性。
 
@@ -49,7 +49,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```css
 /* xxx.css */
@@ -80,7 +80,7 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/htjxczfKQmOJXodD08V7bQ/zh-cn_image_0000002797994240.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB2A057A5480F58EA56AC29E3D77E6AEBBFEA65E03DE84833B01EABFF9D1936A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/Oy6kWEpkTt2DZs_Zt5nrtQ/zh-cn_image_0000002801149650.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB213DDD797CAC1E70302B098C0A232411C2A91AD08F0C92966476F84385194C)
 
 属性动画示例
 
@@ -109,7 +109,7 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/c-3DkSuFSb2Q6Oseg9iBTQ/zh-cn_image_0000002826634107.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F2ABAB96D3AAA5C9FAB0A4A2A337ADA99EF95FF8AE2551A29861FB2B48BDBB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Lkp7nUr6RtGSRbV0yt-32w/zh-cn_image_0000002829709505.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A16C3086E67706003E98B140DBE6AFEC192305CCF8A5C3DF550A4DB6888A9D69)
 
 ```html
 <!-- xxx.hml -->
@@ -124,7 +124,7 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/Kg5XcjsARaKHqz4_5kU5VQ/zh-cn_image_0000002826514173.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC9F1A74D26FC5D6E4E54684011F057D5DDFD2B2A7FF479D09EF7D0B1E02E453)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/cilSvHsPSbCAbpAPgAAImw/zh-cn_image_0000002829749451.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=11C40CB2D57BDFA6924BD12944DAEA4614205C6CB90AD84110DA36409E776A4E)
 
 ```html
 <!-- xxx.hml -->
@@ -143,5 +143,5 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/kmYlUr7BQHOop-6AekXFXQ/zh-cn_image_0000002798154170.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20F92F02FF1A4A6BB3AC89A8DD93331A3BF9EA8133F49FE324E72E9CA88265C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/RA0H5XQLQ3ab2L9d5QW8jw/zh-cn_image_0000002801309598.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A85C0E0E533E0E11DE18F4928F77D2971FD53ABAF2937A3DEB7CCB91DD085DC6)
 

@@ -21,7 +21,7 @@
 
 手势拖拽（手指/手写笔）触发拖拽流程：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/ziDaG_ngSlewyUIHm-TK4g/zh-cn_image_0000002797991538.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B472CB40D745F1FE349E371CEE570705CDBC11AB81DA2AA922FB127F9F25C95)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/G9j0eKqRQdOFVUGDFKGXxw/zh-cn_image_0000002801146946.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=93336C66D8FB313A8B6D3E74EAF1D2FC3F6A855C4391FBF81FE54620060BF7EC)
 
 ### ​鼠标拖拽
 
@@ -82,7 +82,7 @@
 
 拖拽背板图当前支持设置透明度、圆角、阴影和模糊，具体用法见[拖拽控制](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-drag-drop)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/MZb2NNhMR1uMoSLs4q1Y6g/zh-cn_image_0000002826631409.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=777E823AF5E1AF6B108664DB0AA3709D9738302158971A25E403A467ACD73C3C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/CFBuMfIzTIqzpxQ0ZJMqXg/zh-cn_image_0000002829706801.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=C805023F8D5F84DA860418A1B5B9422F04426A302CE807E1199CDC64DF07BE42)
 
 **约束限制：**
 
@@ -463,7 +463,7 @@ export struct DefaultDrag {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/Umq9WcElQFOqfIzH6Powhw/zh-cn_image_0000002826511465.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA9EDE2D35B8C3D618A4F7D9CEFBAA1F1937BBD55AD98EF9C4E0F4AE6D07DB39)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Ie3zuc7VQU2pnKBaRuQalw/zh-cn_image_0000002829746745.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A8BC8BBF311AD05BA9481C8CF9741F46CEF1D2E798A8B7E4C431E7000AE4ED7)
 
 ### 多选拖拽适配
 
@@ -751,7 +751,7 @@ build() {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/mp8ceRTzSOausLOnIpCL8A/zh-cn_image_0000002798151470.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CCB0755A4F85021EEFA4A033DB153D71B58BD6D9C223EC0B29796C043550F9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/0Yx3xDSsTWKsj-kUHaQC_g/zh-cn_image_0000002801306892.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=046EE360569E58BAACFB1DC0776DCCF9812DFA36664D0000E8E6F9DB51D80EF5)
 
 ### 适配自定义落位动效
 
@@ -905,7 +905,7 @@ export struct DropAnimationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/iz6jlnRVS1ezFksjpAr3Xw/zh-cn_image_0000002797991540.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=D9BCD53F2DB001A944F58C9300CB4E698EE66CCA96346E6802233B04C26E4705)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/TXm0UzoHR2qQmJdF1L97mA/zh-cn_image_0000002801146948.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5E3B26772DBE4E5C508B3F6C31A2076AF60E489714919B81242ECF06F09EF82)
 
 ### 处理大批量数据
 
@@ -1203,7 +1203,7 @@ struct GridEts {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/Ef48c2cVR2CfrVzZLzgYgA/zh-cn_image_0000002826631411.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD346DB86543ADC32EF370BF77D1EF92EF876E025DF43A972B8863D8B699E70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/ylIyvF3OQoW0oTAWIZwyOQ/zh-cn_image_0000002829706803.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F60EB76BAC9F9ABAA8558F0CA081F573CA9E321C7906EBF8F3A4A4AD1B43A65)
 
 ## 支持悬停检测
 
@@ -1218,7 +1218,7 @@ Spring Loading，即拖拽悬停检测（又叫弹簧加载）是拖拽操作的
 
 除了实现视图切换跳转功能，该能力也可用于特定视图的激活。例如，在用户将一段文本拖拽至按钮上停留后，可激活一个文本输入框。用户随后可将所拖拽文本移动至该输入框上方释放，触发搜索结果展示，实现单手高效完成整个操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/K9i74oKaSmOZsvhJys5M5Q/zh-cn_image_0000002826511467.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=45859DF4C92936BFDC4025BB9ED1AB39203B4918A0036AFE9F5965403E5A9B16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/6oXXcWzKTZKYBxPcTec5oQ/zh-cn_image_0000002829746747.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=9905AC1291804A39431BFD8D13F0789611DF56844C4C4088CDE84C983B8E532E)
 
 ### 触发原理
 
@@ -1226,7 +1226,7 @@ Spring Loading，即拖拽悬停检测（又叫弹簧加载）是拖拽操作的
 
 Spring Loading的整个过程包含三个阶段：悬停检测 -> 回调通知 -> 结束。在结束之前，如果用户重新开始移动，会自动中断Spring Loading，并通知应用取消。如果在悬停检测期间移动，且尚未进入Spring Loading状态，则不会触发取消通知。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/s0016-98Sk-DNLlX1iEh_w/zh-cn_image_0000002798151472.png?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=84247E94B132E5760F78968751CDB70D115C69C68BCFC4AA4A8F0F0FA3203008)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/-GBj_vz2QGCKWOjY_4k60Q/zh-cn_image_0000002801306894.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=801D2EAA87D3835B52F3EC6E1DEBFFF016552F3599799F4B14CDFDD4271C9ECD)
 
 应用通过回调接收当前的状态，动态改变UI显示，从而达到用户提醒的效果。
 
@@ -1561,7 +1561,7 @@ export struct SpringLoadingPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/G78JzzHKTjSo5xryHXoYHw/zh-cn_image_0000002797991542.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=5820F7C393C5CC7DF5B4E549D9F445CB7298BC6A15C27AB12EF2FDB9136222D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/lnkXJU9SRIuhHhinKelMvg/zh-cn_image_0000002801146950.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CED3E511D4C24EAD66504EFF48C2AFA443B4764BF2859FF81AB99566C37535B)
 
 ## 示例代码
 

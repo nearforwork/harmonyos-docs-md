@@ -1,6 +1,6 @@
 # @AnimatableExtend：定义可动画属性
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @AnimatableExtend装饰器用于自定义可动画的属性方法，该装饰器内定义的函数需要配合[animation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-animatorproperty#animation)属性使用，且必须在animation属性前调用，改变该属性值时才能使animation属性的动画效果生效。在动画过程中该函数会被逐帧调用，直到动画结束。该装饰器的常见用途有：
 
@@ -22,7 +22,7 @@
 
 ## 语法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 @AnimatableExtend(UIComponentName) function functionName(value: typeName) {
@@ -37,7 +37,7 @@
 
 ## AnimatableArithmetic<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该接口定义非number数据类型的动画运算规则。对非number类型的数据（如数组、结构体、颜色等）做动画，需要实现AnimatableArithmetic<T>接口中加法、减法、乘法和判断相等函数，使得该数据能参与动画的插值运算和识别该数据是否发生改变。即定义它们为实现了AnimatableArithmetic<T>接口的类型。
 
@@ -47,7 +47,7 @@
 
 ### plus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 plus(rhs: AnimatableArithmetic<T>): AnimatableArithmetic<T>
 
@@ -71,7 +71,7 @@ plus(rhs: AnimatableArithmetic<T>): AnimatableArithmetic<T>
 
 ### subtract
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subtract(rhs: AnimatableArithmetic<T>): AnimatableArithmetic<T>
 
@@ -95,7 +95,7 @@ subtract(rhs: AnimatableArithmetic<T>): AnimatableArithmetic<T>
 
 ### multiply
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 multiply(scale: number): AnimatableArithmetic<T>
 
@@ -119,7 +119,7 @@ multiply(scale: number): AnimatableArithmetic<T>
 
 ### equals
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equals(rhs: AnimatableArithmetic<T>): boolean
 
@@ -143,11 +143,11 @@ equals(rhs: AnimatableArithmetic<T>): boolean
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（逐帧布局的效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例通过改变Text组件宽度实现逐帧布局的效果。
 
@@ -177,11 +177,11 @@ struct AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/72Q27PQsSZ2dpUGn3xDJvg/zh-cn_image_0000002826633923.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=0E341D13BDC7EA57FB85142130BB081BA12277BE8B5D7EF4891E0A23E7E72CE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/rHhRpNHLQiqCibarCqjeqg/zh-cn_image_0000002829709323.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF974B046653553BE920D2F0953336BEC15401521E92F1093D49BA1ED979AC54)
 
 ### 示例2（折线的动画效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例实现折线的动画效果。
 
@@ -300,5 +300,5 @@ struct AnimatablePropertyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/bAiBZwGuQHiXSXLRDRciaQ/zh-cn_image_0000002826513987.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=55580344A956F7F1F9886D0D591AE4D7A6A46B284C7B21E802FD5A1865381DE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/JFlkI5-9SW6_D2rNpBTesQ/zh-cn_image_0000002829749269.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=974BAD5759144E9D48AA9214D129D53F65CA87BC58A53ABF72BEA7C0133F08E1)
 

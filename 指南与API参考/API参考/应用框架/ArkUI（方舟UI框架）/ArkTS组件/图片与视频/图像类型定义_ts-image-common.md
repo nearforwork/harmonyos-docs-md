@@ -1,6 +1,6 @@
 # 图像类型定义
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## PixelMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PixelMap = import('../api/@ohos.multimedia.image').default.PixelMap
 
@@ -24,7 +24,7 @@ type PixelMap = import('../api/@ohos.multimedia.image').default.PixelMap
 
 ## ImageAnalyzerConfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像AI分析配置项。
 
@@ -40,7 +40,7 @@ type PixelMap = import('../api/@ohos.multimedia.image').default.PixelMap
 
 ## ImageAnalyzerType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像AI分析类型，未设置时默认开启主体识别和文字识别功能。
 
@@ -58,7 +58,7 @@ type PixelMap = import('../api/@ohos.multimedia.image').default.PixelMap
 
 ## ImageAIOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像AI分析选项。
 
@@ -81,7 +81,7 @@ type PixelMap = import('../api/@ohos.multimedia.image').default.PixelMap
 
 ## ImageAnalyzerController^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像AI分析控制器。可以将此对象绑定至支持的组件，通过控制器来调用支持的方法。
 
@@ -93,7 +93,7 @@ type PixelMap = import('../api/@ohos.multimedia.image').default.PixelMap
 
 ### constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -107,7 +107,7 @@ constructor()
 
 ### getImageAnalyzerSupportTypes^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageAnalyzerSupportTypes(): ImageAnalyzerType[]
 
@@ -127,13 +127,13 @@ getImageAnalyzerSupportTypes(): ImageAnalyzerType[]
 
 ## ContentTransitionEffect^21+^对象说明
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 定义内容切换时的过渡效果。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从 API version 21开始，该接口支持在元服务中使用。
 

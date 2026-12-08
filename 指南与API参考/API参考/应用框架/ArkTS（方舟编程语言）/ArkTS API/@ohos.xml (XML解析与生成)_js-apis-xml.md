@@ -1,6 +1,6 @@
 # @ohos.xml (XML解析与生成)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供XML生成和解析的接口，支持多种方式的XML文本生成与解析，可帮助开发者高效处理结构化XML数据。
 
@@ -20,7 +20,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { xml } from '@kit.ArkTS';
@@ -28,13 +28,13 @@ import { xml } from '@kit.ArkTS';
 
 ## XmlSerializer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 XmlSerializer接口用于生成XML文件。该接口基于预分配的ArrayBuffer缓存区域，通过顺序调用元素写入方法（如startElement、setAttributes、setText和endElement）将XML文本写入缓存。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(buffer: ArrayBuffer | DataView, encoding?: string)
 
@@ -63,7 +63,7 @@ let xmlSerializer = new xml.XmlSerializer(arrayBuffer, "utf-8");
 
 ### setAttributes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAttributes(name: string, value: string): void
 
@@ -102,7 +102,7 @@ console.info(result); // <note importance="high"/>
 
 ### addEmptyElement
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addEmptyElement(name: string): void
 
@@ -136,7 +136,7 @@ console.info(result); // <d/>
 
 ### setDeclaration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDeclaration(): void
 
@@ -162,7 +162,7 @@ console.info(result);
 
 ### startElement
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startElement(name: string): void
 
@@ -201,7 +201,7 @@ console.info(result);
 
 ### endElement
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endElement(): void
 
@@ -232,7 +232,7 @@ console.info(result);
 
 ### setNamespace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setNamespace(prefix: string, namespace: string): void
 
@@ -272,7 +272,7 @@ console.info(result);
 
 ### setComment
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setComment(text: string): void
 
@@ -303,7 +303,7 @@ console.info(result); // <!--Hello, World!-->
 
 ### setCDATA
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCDATA(text: string): void
 
@@ -337,7 +337,7 @@ console.info(result); // <![CDATA[root SYSTEM]]>
 
 ### setText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setText(text: string): void
 
@@ -371,7 +371,7 @@ console.info(result); // <note importance="high">Happy</note>
 
 ### setDocType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDocType(text: string): void
 
@@ -402,7 +402,7 @@ console.info(result); // <!DOCTYPE root SYSTEM "http://www.test.org/test.dtd">
 
 ## XmlDynamicSerializer^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 XmlDynamicSerializer类用于动态生成XML字符串。当无法确定XML内容长度时，推荐使用该类。
 > 说明
@@ -411,7 +411,7 @@ XmlDynamicSerializer类用于动态生成XML字符串。当无法确定XML内容
 
 ### constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(encoding?: string)
 
@@ -443,7 +443,7 @@ let serializer = new xml.XmlDynamicSerializer('utf-8');
 
 ### getOutput^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getOutput(): ArrayBuffer
 
@@ -476,7 +476,7 @@ console.info(result); // <note>Happy</note>
 
 ### setAttributes^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setAttributes(name: string, value: string): void
 
@@ -525,7 +525,7 @@ console.info(result); // <note importance="high"/>
 
 ### addEmptyElement^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 addEmptyElement(name: string): void
 
@@ -568,7 +568,7 @@ console.info(result); // <d/>
 
 ### setDeclaration^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setDeclaration(): void
 
@@ -602,7 +602,7 @@ console.info(result); // <?xml version="1.0" encoding="utf-8"?>
 
 ### startElement^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 startElement(name: string): void
 
@@ -649,7 +649,7 @@ console.info(result); // <note>Happy</note>
 
 ### endElement^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 endElement(): void
 
@@ -688,7 +688,7 @@ console.info(result); // <note>Happy</note>
 
 ### setNamespace^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setNamespace(prefix: string, namespace: string): void
 
@@ -736,7 +736,7 @@ console.info(result); // <h:note xmlns:h="http://www.w3.org/TR/html4/"/>
 
 ### setComment^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setComment(text: string): void
 
@@ -776,7 +776,7 @@ console.info(result); // <!--Hello, World!-->
 
 ### setCdata^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setCdata(text: string): void
 
@@ -792,8 +792,8 @@ setCdata(text: string): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:-----|:-|:---------------------------------|
-|text|string|是|CDATA标签中的数据内容。所组成的XML长度不能超过100000。|
+|:---|:-----|:-|:-----------------------------------------|
+|text|string|是|CDATA标签中的数据内容。所组成的XML长度不能超过100000。不能为空字符串。|
 
 **错误码：**
 
@@ -819,7 +819,7 @@ console.info(result); // <![CDATA[root SYSTEM]]>
 
 ### setText^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setText(text: string): void
 
@@ -865,7 +865,7 @@ console.info(result); // <note importance="high">Happy</note>
 
 ### setDocType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setDocType(text: string): void
 
@@ -878,8 +878,8 @@ setDocType(text: string): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:---|:-----|:-|:-----------------------------|
-|text|string|是|文档类型声明的内容。所组成的XML长度不能超过100000。|
+|:---|:-----|:-|:-------------------------------------|
+|text|string|是|文档类型声明的内容。所组成的XML长度不能超过100000。不能为空字符串。|
 
 **错误码：**
 
@@ -905,13 +905,13 @@ console.info(result); // <!DOCTYPE root SYSTEM "http://www.test.org/test.dtd">
 
 ## XmlPullParser
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 XmlPullParser接口用于解析现有的XML文件，适用于对XML文本进行随机访问和灵活解析的场景。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(buffer: ArrayBuffer | DataView, encoding?: string)
 
@@ -941,7 +941,7 @@ let xmlParser = new xml.XmlPullParser(uint8Array.buffer as object as ArrayBuffer
 
 ### parseXml^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 parseXml(option: ParseOptions): void
 
@@ -986,7 +986,7 @@ pullParser.parseXml(options);
 
 ### parse^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 parse(option: ParseOptions): void
 
@@ -1039,9 +1039,11 @@ that.parse(options);
 
 ## AttributeWithTagCb^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type AttributeWithTagCb = (tagName: string, key: string, value: string) => boolean
+
+ParseOptions中attributeWithTagCallbackFunction的回调方法，三个字符串参数都是由XML解析器在解析过程中自动提取的，开发者无法直接自定义这些值。开发者只能在回调函数中通过返回值来决定如何处理这些已存在的属性。
 
 **元服务API**：从API version 20开始，该接口支持在元服务中使用。
 
@@ -1063,7 +1065,7 @@ type AttributeWithTagCb = (tagName: string, key: string, value: string) => boole
 
 ## ParseOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 XML解析选项，用于配置XmlPullParser的解析行为。开发者可通过supportDoctype和ignoreNameSpace控制解析范围，通过注册回调函数（tagValueCallbackFunction、attributeValueCallbackFunction、tokenValueCallbackFunction等）接收不同类型的解析事件。
 
@@ -1080,13 +1082,13 @@ XML解析选项，用于配置XmlPullParser的解析行为。开发者可通过s
 
 ## ParseInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前XML解析信息。
 
 ### getColumnNumber
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColumnNumber(): number
 
@@ -1124,7 +1126,7 @@ console.info(str);
 
 ### getDepth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDepth(): number
 
@@ -1169,7 +1171,7 @@ console.info(str);
 
 ### getLineNumber
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineNumber(): number
 
@@ -1207,7 +1209,7 @@ console.info(str);
 
 ### getName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getName(): string
 
@@ -1245,7 +1247,7 @@ console.info(str);
 
 ### getNamespace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNamespace(): string
 
@@ -1287,7 +1289,7 @@ console.info(str);
 
 ### getPrefix
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrefix(): string
 
@@ -1329,7 +1331,7 @@ console.info(str);
 
 ### getText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getText(): string
 
@@ -1367,7 +1369,7 @@ console.info(str);
 
 ### isEmptyElementTag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmptyElementTag(): boolean
 
@@ -1409,7 +1411,7 @@ console.info(str);
 
 ### isWhitespace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWhitespace(): boolean
 
@@ -1451,7 +1453,7 @@ console.info(str);
 
 ### getAttributeCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAttributeCount(): number
 
@@ -1489,7 +1491,7 @@ console.info(str);
 
 ## EventType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事件类型枚举，定义了XmlPullParser在解析XML过程中可能触发的各类事件。解析时事件按START_DOCUMENT→START_TAG→TEXT/CDSECT→END_TAG→END_DOCUMENT等顺序依次触发，开发者可通过tokenValueCallbackFunction回调接收对应事件。
 
@@ -1513,7 +1515,7 @@ console.info(str);
 
 ## XmlSAXParser^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 XmlSAXParser类用于以流式方式解析XML文本。适用于需要边读取边处理的场景，支持从[stream.Readable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-stream#readable) 流中读取XML数据并进行解析。
 > 说明
@@ -1522,7 +1524,7 @@ XmlSAXParser类用于以流式方式解析XML文本。适用于需要边读取�
 
 ### constructor^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 constructor(inputStream: stream.Readable, encoding?: string)
 
@@ -1564,7 +1566,7 @@ let saxParser = new xml.XmlSAXParser(readableStream, 'utf-8');
 
 ### parse^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 parse(xmlSAXHandler: XmlSAXHandler): void
 
@@ -1623,13 +1625,13 @@ saxParser.parse(handler);
 
 ## XmlSAXHandler^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 XmlSAXHandler定义了SAX解析XML文本时的回调方法。开发者需要实现这些回调方法来处理XML文本的不同部分。这些回调方法会在XML解析过程的对应时机触发。startDocument会在开始解析文档时触发，endDocument会在结束文档解析时触发，startElement会在开始解析元素时触发，endElement会在结束解析元素时触发，characters则会在解析元素间文本内容时触发。
 
 ### startDocument^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 startDocument(): void
 
@@ -1643,7 +1645,7 @@ startDocument(): void
 
 ### endDocument^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 endDocument(): void
 
@@ -1660,7 +1662,7 @@ endDocument(): void
 
 ### startElement^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 startElement(elementName: string, namespaceURI: string | undefined, qName: string | undefined, attributes: Map<string, string>): void
 
@@ -1683,7 +1685,7 @@ startElement(elementName: string, namespaceURI: string | undefined, qName: strin
 
 ### endElement^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 endElement(elementName: string, namespaceURI: string | undefined, qName: string | undefined): void
 
@@ -1705,7 +1707,7 @@ endElement(elementName: string, namespaceURI: string | undefined, qName: string 
 
 ### characters^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 characters(content: string): void
 

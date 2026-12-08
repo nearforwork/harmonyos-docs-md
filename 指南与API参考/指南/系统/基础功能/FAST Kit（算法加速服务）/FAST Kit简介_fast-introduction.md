@@ -12,9 +12,9 @@ FAST Kit（算法加速服务）以理论计算机为基础、面向开发者提
 
 * 容器（Collections）加速功能域旨在提供高性能的容器数据结构，当前提供[哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-collections-hashmap)。
 
-* 算法（Algorithm）加速功能域旨在提供高性能的通用算法，当前提供[通用排序算法](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-utils-algorithm-sort)，支持任意数据类型的完整排序、部分排序以及自然语言字符串排序。
+* 算法（Algorithm）加速功能域旨在提供高性能的通用算法，当前提供[通用排序算法](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-utils-algorithm)，支持任意数据类型的完整排序、部分排序以及自然语言字符串排序。
 
-* 数理预测（Math Prediction）加速功能域旨在提供基于历史采样数据的预测能力，当前提供[智能序列预测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-math-prediction-mathprediction)。
+* 数理预测（Math Prediction）加速功能域旨在提供基于历史采样数据的预测能力，当前提供[智能序列预测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-math-prediction)。
 
 * 系统性能优化（Scheduling Optimization）加速功能域旨在允许应用程序向系统提供性能场景信息，系统据此在API生效范围内尽可能优化应用性能，以提升用户体验，当前提供[系统性能优化接口（ArkTS）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-scheduling-optimization-arkts)和[系统性能优化接口（C/C++）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-scheduling-optimization-c)。
 
@@ -99,8 +99,8 @@ FAST Kit基于理论计算机科学，通过理论算法优化，为应用的性
 |[FFT变换](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-dsp-transform)|Phone、Tablet、PC/2in1|
 |[二阶IIR滤波](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-dsp-iir-filter)|Phone、Tablet、PC/2in1|
 |[哈希表数据结构](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-collections-hashmap)|Phone、Tablet、PC/2in1|
-|[通用排序算法](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-utils-algorithm-sort)|Phone、Tablet、PC/2in1|
-|[智能序列预测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-math-prediction-mathprediction)|Phone、Tablet、PC/2in1|
+|[通用排序算法](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-utils-algorithm)|Phone、Tablet、PC/2in1|
+|[智能序列预测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-math-prediction)|Phone、Tablet、PC/2in1|
 |[系统性能优化（ArkTS）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-scheduling-optimization-arkts)|Phone、Tablet、PC/2in1、Wearable、TV 从API版本26.0.1开始，新增支持Car设备|
 |[系统性能优化（C/C++）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-scheduling-optimization-c)|Phone、Tablet、PC/2in1、Wearable、TV 从API版本26.0.1开始，新增支持Car设备|
 

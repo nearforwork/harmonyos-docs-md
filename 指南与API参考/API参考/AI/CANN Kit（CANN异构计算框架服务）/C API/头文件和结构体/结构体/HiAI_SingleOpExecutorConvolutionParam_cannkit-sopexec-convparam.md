@@ -1,6 +1,6 @@
 # HiAI_SingleOpExecutorConvolutionParam
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 typedef struct HiAI_SingleOpExecutorConvolutionParam {...} HiAI_SingleOpExecutorConvolutionParam
@@ -8,7 +8,7 @@ typedef struct HiAI_SingleOpExecutorConvolutionParam {...} HiAI_SingleOpExecutor
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 [HMS_HiAISingleOpExecutor_CreateConvolution](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/cannkit#hms_hiaisingleopexecutor_createconvolution)输入参数。
 
@@ -20,11 +20,11 @@ typedef struct HiAI_SingleOpExecutorConvolutionParam {...} HiAI_SingleOpExecutor
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -37,11 +37,11 @@ typedef struct HiAI_SingleOpExecutorConvolutionParam {...} HiAI_SingleOpExecutor
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### bias
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpTensor* HiAI_SingleOpExecutorConvolutionParam::bias
@@ -53,7 +53,7 @@ HiAI_SingleOpTensor* HiAI_SingleOpExecutorConvolutionParam::bias
 
 ### filter
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpTensor* HiAI_SingleOpExecutorConvolutionParam::filter
@@ -65,7 +65,7 @@ HiAI_SingleOpTensor* HiAI_SingleOpExecutorConvolutionParam::filter
 
 ### input
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpTensorDesc* HiAI_SingleOpExecutorConvolutionParam::input
@@ -77,7 +77,7 @@ HiAI_SingleOpTensorDesc* HiAI_SingleOpExecutorConvolutionParam::input
 
 ### opDesc
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpDescriptor* HiAI_SingleOpExecutorConvolutionParam::opDesc
@@ -89,7 +89,7 @@ HiAI_SingleOpDescriptor* HiAI_SingleOpExecutorConvolutionParam::opDesc
 
 ### options
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpOptions* HiAI_SingleOpExecutorConvolutionParam::options
@@ -101,7 +101,7 @@ HiAI_SingleOpOptions* HiAI_SingleOpExecutorConvolutionParam::options
 
 ### output
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 HiAI_SingleOpTensorDesc* HiAI_SingleOpExecutorConvolutionParam::output

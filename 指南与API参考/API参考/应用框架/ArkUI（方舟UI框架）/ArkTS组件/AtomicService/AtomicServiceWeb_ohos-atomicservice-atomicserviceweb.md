@@ -1,6 +1,6 @@
 # AtomicServiceWeb
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为开发者提供满足定制化诉求的Web高阶组件，屏蔽原生Web组件中无需关注的接口，并提供JS扩展能力。
 > 说明
@@ -10,13 +10,13 @@
 
 ## 需要权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 访问在线网页时需添加网络权限：ohos.permission.INTERNET，具体申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AtomicServiceWeb } from '@kit.ArkUI';
@@ -24,25 +24,25 @@ import { AtomicServiceWeb } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## AtomicServiceWeb
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```ts
 AtomicServiceWeb({
@@ -92,7 +92,7 @@ AtomicServiceWeb({
 
 ## AtomicServiceWebController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通过AtomicServiceWebController可以控制AtomicServiceWeb组件各种行为。一个AtomicServiceWebController对象只能控制一个AtomicServiceWeb组件，且必须在AtomicServiceWeb组件和AtomicServiceWebController绑定后，才能调用AtomicServiceWebController上的方法。
 
@@ -104,7 +104,7 @@ AtomicServiceWeb({
 
 ### getUserAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUserAgent(): string
 
@@ -130,7 +130,7 @@ getUserAgent(): string
 
 ### getCustomUserAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCustomUserAgent(): string
 
@@ -156,7 +156,7 @@ getCustomUserAgent(): string
 
 ### setCustomUserAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCustomUserAgent(userAgent: string): void
 
@@ -188,7 +188,7 @@ setCustomUserAgent(userAgent: string): void
 
 ### refresh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 refresh(): void
 
@@ -208,7 +208,7 @@ refresh(): void
 
 ### forward
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forward(): void
 
@@ -228,7 +228,7 @@ forward(): void
 
 ### backward
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backward(): void
 
@@ -248,7 +248,7 @@ backward(): void
 
 ### accessForward
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessForward(): boolean
 
@@ -274,7 +274,7 @@ accessForward(): boolean
 
 ### accessBackward
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessBackward(): boolean
 
@@ -300,7 +300,7 @@ accessBackward(): boolean
 
 ### accessStep
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 accessStep(step: number): boolean
 
@@ -333,7 +333,7 @@ accessStep(step: number): boolean
 
 ### loadUrl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadUrl(url: string | Resource, headers?: Array<WebHeader>): void
 
@@ -363,7 +363,7 @@ loadUrl(url: string | Resource, headers?: Array<WebHeader>): void
 
 ## WebHeader
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Web组件返回的请求/响应头对象。
 
@@ -378,7 +378,7 @@ Web组件返回的请求/响应头对象。
 
 ## OnMessageEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义页面返回或销毁时触发该回调。
 
@@ -392,7 +392,7 @@ Web组件返回的请求/响应头对象。
 
 ## OnErrorReceiveEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义网页加载遇到错误时触发该回调。
 
@@ -407,7 +407,7 @@ Web组件返回的请求/响应头对象。
 
 ## OnHttpErrorReceiveEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义网页加载资源遇到HTTP错误时触发该回调。
 
@@ -422,7 +422,7 @@ Web组件返回的请求/响应头对象。
 
 ## OnPageBeginEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义网页加载开始时触发该回调。
 
@@ -436,7 +436,7 @@ Web组件返回的请求/响应头对象。
 
 ## OnPageEndEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义网页加载结束时触发该回调。
 
@@ -450,7 +450,7 @@ Web组件返回的请求/响应头对象。
 
 ## OnLoadInterceptEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义Web组件加载url之前触发的加载拦截事件。
 
@@ -464,7 +464,7 @@ Web组件返回的请求/响应头对象。
 
 ## OnProgressChangeEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义网页加载进度变化时触发该回调。
 
@@ -478,7 +478,7 @@ Web组件返回的请求/响应头对象。
 
 ## OnLoadInterceptCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnLoadInterceptCallback = (event: OnLoadInterceptEvent) => boolean
 
@@ -502,11 +502,11 @@ type OnLoadInterceptCallback = (event: OnLoadInterceptEvent) => boolean
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 加载本地网页。
 
@@ -529,7 +529,7 @@ struct WebComponent {
 
 ### 示例2
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 加载在线网页。
 
@@ -552,7 +552,7 @@ struct WebComponent {
 
 ### 示例3
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 NavDestination容器中加载网页。
 
@@ -583,7 +583,7 @@ struct WebComponent {
 
 ### 示例4
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置onMessage()事件回调。
 
@@ -651,7 +651,7 @@ struct WebComponent {
 
 ### 示例5
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置网页加载事件回调。
 
@@ -714,7 +714,7 @@ struct WebComponent {
 
 ### 示例6
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AtomicServiceWeb跟AtomicServiceWebController的使用示例。
 
@@ -828,7 +828,7 @@ struct WebComponent {
 
 ### 示例7
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置嵌套滚动。
 

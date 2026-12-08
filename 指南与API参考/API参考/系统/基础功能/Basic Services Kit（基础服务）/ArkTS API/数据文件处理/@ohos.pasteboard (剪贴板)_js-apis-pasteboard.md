@@ -1,6 +1,6 @@
 # @ohos.pasteboard (剪贴板)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供管理系统剪贴板的能力，支持系统复制、粘贴功能。系统剪贴板支持对文本、HTML、URI、Want、PixelMap等内容的操作。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本模块提供系统剪贴板管理能力。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { pasteboard } from '@kit.BasicServicesKit';
@@ -23,7 +23,7 @@ import { pasteboard } from '@kit.BasicServicesKit';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -40,7 +40,7 @@ import { pasteboard } from '@kit.BasicServicesKit';
 
 ## ValueType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValueType = string | image.PixelMap | Want | ArrayBuffer
 
@@ -59,7 +59,7 @@ type ValueType = string | image.PixelMap | Want | ArrayBuffer
 
 ## pasteboard.createData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createData(mimeType: string, value: ValueType): PasteData
 
@@ -110,7 +110,7 @@ let pasteData: pasteboard.PasteData = pasteboard.createData(pasteboard.MIMETYPE_
 
 ## pasteboard.createData^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createData(data: Record<string, ValueType>): PasteData
 
@@ -163,7 +163,7 @@ let pasteData: pasteboard.PasteData = pasteboard.createData(record);
 
 ## pasteboard.createRecord^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createRecord(mimeType: string, value: ValueType): PasteDataRecord
 
@@ -219,7 +219,7 @@ pasteData.replaceRecord(0, record);
 
 ## pasteboard.getSystemPasteboard
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemPasteboard(): SystemPasteboard
 
@@ -244,7 +244,7 @@ const systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteb
 
 ## ShareOption^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 可粘贴数据的范围类型枚举。
 
@@ -260,7 +260,7 @@ const systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteb
 
 ## pasteboard.createHtmlData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createHtmlData(htmlText: string): PasteData
 
@@ -292,7 +292,7 @@ let pasteData: pasteboard.PasteData = pasteboard.createHtmlData(html);
 
 ## pasteboard.createWantData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createWantData(want: Want): PasteData
 
@@ -329,7 +329,7 @@ let pasteData: pasteboard.PasteData = pasteboard.createWantData(object);
 
 ## pasteboard.createPlainTextData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPlainTextData(text: string): PasteData
 
@@ -360,7 +360,7 @@ let pasteData: pasteboard.PasteData = pasteboard.createPlainTextData('content');
 
 ## pasteboard.createUriData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createUriData(uri: string): PasteData
 
@@ -391,7 +391,7 @@ let pasteData: pasteboard.PasteData = pasteboard.createUriData('dataability:///c
 
 ## pasteboard.createHtmlTextRecord^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createHtmlTextRecord(htmlText: string): PasteDataRecord
 
@@ -423,7 +423,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createHtmlTextRecord(html);
 
 ## pasteboard.createWantRecord^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createWantRecord(want: Want): PasteDataRecord
 
@@ -460,7 +460,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createWantRecord(object);
 
 ## pasteboard.createPlainTextRecord^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPlainTextRecord(text: string): PasteDataRecord
 
@@ -491,7 +491,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createPlainTextRecord('hello
 
 ## pasteboard.createUriRecord^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createUriRecord(uri: string): PasteDataRecord
 
@@ -522,7 +522,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createUriRecord('dataability
 
 ## PasteDataProperty^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义剪贴板中所有内容条目的属性，包含时间戳、数据类型、粘贴范围以及一些附加数据等，该属性必须通过[setProperty](#setproperty9)方法，才能设置到剪贴板中。
 
@@ -541,7 +541,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createUriRecord('dataability
 
 ## FileConflictOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义文件拷贝冲突时的选项。
 
@@ -556,7 +556,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createUriRecord('dataability
 
 ## ProgressIndicator^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义进度条指示选项，可选择是否采用系统默认进度显示。
 
@@ -571,7 +571,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createUriRecord('dataability
 
 ## ProgressInfo^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义进度上报的数据结构，且仅当进度指示选项[ProgressIndicator](#progressindicator15)设置为NONE时才会上报此信息。
 
@@ -585,7 +585,7 @@ let record: pasteboard.PasteDataRecord = pasteboard.createUriRecord('dataability
 
 ## ProgressListener^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProgressListener = (progress: ProgressInfo) => void
 
@@ -603,7 +603,7 @@ type ProgressListener = (progress: ProgressInfo) => void
 
 ## ProgressSignal^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义进度取消的函数，在粘贴过程中可选择取消任务，且仅当进度指示选项[ProgressIndicator](#progressindicator15)设置为NONE时此参数才生效。
 
@@ -611,7 +611,7 @@ type ProgressListener = (progress: ProgressInfo) => void
 
 ### cancel^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(): void
 
@@ -667,7 +667,7 @@ struct PasteboardTest {
 
 ## GetDataParams^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用在使用剪贴板提供的文件拷贝能力的情况下需要的参数，包含目标路径、文件冲突选项、进度条类型等。调用本接口前，需确保无其他拷贝或粘贴操作正在进行。
 
@@ -685,13 +685,13 @@ struct PasteboardTest {
 
 ## PasteDataRecord^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 对于剪贴板中内容记录的抽象定义，称之为条目。剪贴板内容部分由一个或者多个条目构成，例如一条文本内容、一份HTML、一个URI或者一个Want。不支持在创建PasteDataRecord之后，修改PasteDataRecord的默认数据类型的值，应在创建PasteDataRecord时指定正确的默认数据类型的值。如需刷新PasteDataRecord的属性值，请使用[addEntry](#addentry14)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -709,7 +709,7 @@ struct PasteboardTest {
 
 ### toPlainText^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toPlainText(): string
 
@@ -735,7 +735,7 @@ console.info(`Succeeded in converting to text. Text: ${text}`);
 
 ### addEntry^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addEntry(type: string, value: ValueType): void
 
@@ -773,7 +773,7 @@ record.addEntry(pasteboard.MIMETYPE_TEXT_HTML, html);
 
 ### getValidTypes^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValidTypes(types: Array<string>): Array<string>
 
@@ -819,7 +819,7 @@ let types: string[] = record.getValidTypes([
 
 ### getData^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getData(type: string): Promise<ValueType>
 
@@ -872,7 +872,7 @@ record.getData(pasteboard.MIMETYPE_TEXT_URI).then((value: pasteboard.ValueType) 
 
 ### convertToText^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToText(callback: AsyncCallback<string>): void
 
@@ -914,7 +914,7 @@ record.convertToText((err: BusinessError, data: string) => {
 
 ### convertToText^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToText(): Promise<string>
 
@@ -946,7 +946,7 @@ record.convertToText().then((data: string) => {
 
 ## PasteData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 剪贴板内容对象。剪贴板内容包含一个或者多个内容条目（[PasteDataRecord](#pastedatarecord7)）以及属性描述对象（[PasteDataProperty](#pastedataproperty7)）。
 
@@ -956,7 +956,7 @@ record.convertToText().then((data: string) => {
 
 ### getPrimaryText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrimaryText(): string
 
@@ -991,7 +991,7 @@ systemPasteboard.getData().then((pasteData: pasteboard.PasteData) => {
 
 ### getPrimaryHtml^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrimaryHtml(): string
 
@@ -1022,7 +1022,7 @@ systemPasteboard.getData().then((pasteData: pasteboard.PasteData) => {
 
 ### getPrimaryWant^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrimaryWant(): Want
 
@@ -1054,7 +1054,7 @@ systemPasteboard.getData().then((pasteData: pasteboard.PasteData) => {
 
 ### getPrimaryUri^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrimaryUri(): string
 
@@ -1085,7 +1085,7 @@ systemPasteboard.getData().then((pasteData: pasteboard.PasteData) => {
 
 ### getPrimaryPixelMap^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrimaryPixelMap(): image.PixelMap
 
@@ -1125,7 +1125,7 @@ image.createPixelMap(buffer, opt).then((pixelMap: image.PixelMap) => {
 
 ### addRecord^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addRecord(record: PasteDataRecord): void
 
@@ -1156,7 +1156,7 @@ pasteData.addRecord(htmlRecord);
 
 ### addRecord^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addRecord(mimeType: string, value: ValueType): void
 
@@ -1193,7 +1193,7 @@ pasteData.addRecord('app/xml', dataXml);
 
 ### getMimeTypes^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMimeTypes(): Array<string>
 
@@ -1218,7 +1218,7 @@ let types: string[] = pasteData.getMimeTypes();
 
 ### getPrimaryMimeType^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrimaryMimeType(): string
 
@@ -1243,7 +1243,7 @@ let type: string = pasteData.getPrimaryMimeType();
 
 ### getProperty^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProperty(): PasteDataProperty
 
@@ -1268,7 +1268,7 @@ let property: pasteboard.PasteDataProperty = pasteData.getProperty();
 
 ### setProperty^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setProperty(property: PasteDataProperty): void
 
@@ -1344,7 +1344,7 @@ pasteData.setProperty(prop);
 
 ### getRecord^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRecord(index: number): PasteDataRecord
 
@@ -1384,7 +1384,7 @@ let record: pasteboard.PasteDataRecord = pasteData.getRecord(0);
 
 ### getRecordCount^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRecordCount(): number
 
@@ -1409,7 +1409,7 @@ let count: number = pasteData.getRecordCount();
 
 ### getTag^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTag(): string
 
@@ -1434,7 +1434,7 @@ let tag: string = pasteData.getTag();
 
 ### hasType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasType(mimeType: string): boolean
 
@@ -1473,7 +1473,7 @@ let hasType: boolean = pasteData.hasType(pasteboard.MIMETYPE_TEXT_PLAIN);
 
 ### removeRecord^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeRecord(index: number): void
 
@@ -1507,7 +1507,7 @@ pasteData.removeRecord(0);
 
 ### replaceRecord^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceRecord(index: number, record: PasteDataRecord): void
 
@@ -1543,7 +1543,7 @@ pasteData.replaceRecord(0, record);
 
 ### pasteStart^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pasteStart(): void
 
@@ -1574,7 +1574,7 @@ systemPasteboard.getData((err: BusinessError, pasteData: pasteboard.PasteData) =
 
 ### pasteComplete^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pasteComplete(): void
 
@@ -1608,7 +1608,7 @@ systemPasteboard.getData((err: BusinessError, pasteData: pasteboard.PasteData) =
 
 ### addHtmlRecord^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addHtmlRecord(htmlText: string): void
 
@@ -1635,7 +1635,7 @@ pasteData.addHtmlRecord(html);
 
 ### addWantRecord^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addWantRecord(want: Want): void
 
@@ -1667,7 +1667,7 @@ pasteData.addWantRecord(object);
 
 ### addTextRecord^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addTextRecord(text: string): void
 
@@ -1693,7 +1693,7 @@ pasteData.addTextRecord('good');
 
 ### addUriRecord^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addUriRecord(uri: string): void
 
@@ -1719,7 +1719,7 @@ pasteData.addUriRecord('dataability:///com.example.myapplication1/user.txt');
 
 ### getRecordAt^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRecordAt(index: number): PasteDataRecord
 
@@ -1759,7 +1759,7 @@ let record: pasteboard.PasteDataRecord = pasteData.getRecordAt(0);
 
 ### hasMimeType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasMimeType(mimeType: string): boolean
 
@@ -1799,7 +1799,7 @@ let hasType: boolean = pasteData.hasMimeType(pasteboard.MIMETYPE_TEXT_PLAIN);
 
 ### removeRecordAt^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeRecordAt(index: number): boolean
 
@@ -1839,7 +1839,7 @@ let isRemove: boolean = pasteData.removeRecordAt(0);
 
 ### replaceRecordAt^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceRecordAt(index: number, record: PasteDataRecord): boolean
 
@@ -1873,7 +1873,7 @@ let isReplace: boolean = pasteData.replaceRecordAt(0, record);
 
 ## SystemPasteboard
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 系统剪贴板对象。
 
@@ -1885,7 +1885,7 @@ const systemPasteboard: pasteboard.SystemPasteboard = pasteboard.getSystemPasteb
 
 ### on('update')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'update', callback: () =>void): void
 
@@ -1927,7 +1927,7 @@ systemPasteboard.on('update', listener);
 
 ### off('update')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'update', callback?: () =>void): void
 
@@ -1969,7 +1969,7 @@ systemPasteboard.off('update', listener);
 
 ### clearData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearData(callback: AsyncCallback<void>): void
 
@@ -2010,7 +2010,7 @@ systemPasteboard.clearData((err, data) => {
 
 ### clearData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearData(): Promise<void>
 
@@ -2041,7 +2041,7 @@ systemPasteboard.clearData().then((data: void) => {
 
 ### setData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setData(data: PasteData, callback: AsyncCallback<void>): void
 
@@ -2087,7 +2087,7 @@ systemPasteboard.setData(pasteData, (err, data) => {
 
 ### setData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setData(data: PasteData): Promise<void>
 
@@ -2138,7 +2138,7 @@ systemPasteboard.setData(pasteData).then((data: void) => {
 
 ### getData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getData(callback: AsyncCallback<PasteData>): void
 
@@ -2188,7 +2188,7 @@ systemPasteboard.getData((err: BusinessError, pasteData: pasteboard.PasteData) =
 
 ### getData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getData(): Promise<PasteData>
 
@@ -2235,7 +2235,7 @@ systemPasteboard.getData().then((pasteData: pasteboard.PasteData) => {
 
 ### hasRemoteData^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 hasRemoteData(): boolean
 
@@ -2262,7 +2262,7 @@ console.info(`Succeeded in checking the remote data. Result: ${result}`);
 
 ### hasData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasData(callback: AsyncCallback<boolean>): void
 
@@ -2303,7 +2303,7 @@ systemPasteboard.hasData((err: BusinessError, data: boolean) => {
 
 ### hasData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasData(): Promise<boolean>
 
@@ -2334,7 +2334,7 @@ systemPasteboard.hasData().then((data: boolean) => {
 
 ### clear^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(callback: AsyncCallback<void>): void
 
@@ -2374,7 +2374,7 @@ systemPasteboard.clear((err, data) => {
 
 ### clear^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): Promise<void>
 
@@ -2406,7 +2406,7 @@ systemPasteboard.clear().then((data) => {
 
 ### getPasteData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPasteData(callback: AsyncCallback<PasteData>): void
 
@@ -2451,7 +2451,7 @@ systemPasteboard.getPasteData((err: BusinessError, pasteData: pasteboard.PasteDa
 
 ### getPasteData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPasteData(): Promise<PasteData>
 
@@ -2486,7 +2486,7 @@ systemPasteboard.getPasteData().then((pasteData: pasteboard.PasteData) => {
 
 ### hasPasteData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasPasteData(callback: AsyncCallback<boolean>): void
 
@@ -2528,7 +2528,7 @@ systemPasteboard.hasPasteData((err: BusinessError, data: boolean) => {
 
 ### hasPasteData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasPasteData(): Promise<boolean>
 
@@ -2560,7 +2560,7 @@ systemPasteboard.hasPasteData().then((data: boolean) => {
 
 ### setPasteData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPasteData(data: PasteData, callback: AsyncCallback<void>): void
 
@@ -2602,7 +2602,7 @@ systemPasteboard.setPasteData(pasteData, (err, data) => {
 
 ### setPasteData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPasteData(data: PasteData): Promise<void>
 
@@ -2641,7 +2641,7 @@ systemPasteboard.setPasteData(pasteData).then((data: void) => {
 
 ### isRemoteData^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRemoteData(): boolean
 
@@ -2679,7 +2679,7 @@ try {
 
 ### getDataSource^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDataSource(): string
 
@@ -2717,7 +2717,7 @@ try {
 
 ### hasDataType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasDataType(mimeType: string): boolean
 
@@ -2762,7 +2762,7 @@ try {
 
 ### clearDataSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearDataSync(): void
 
@@ -2794,7 +2794,7 @@ try {
 
 ### getDataSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDataSync(): PasteData
 
@@ -2837,7 +2837,7 @@ try {
 
 ### setDataSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDataSync(data: PasteData): void
 
@@ -2877,7 +2877,7 @@ try {
 
 ### hasDataSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasDataSync(): boolean
 
@@ -2915,7 +2915,7 @@ try {
 
 ### getUnifiedData^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUnifiedData(): Promise<unifiedDataChannel.UnifiedData>
 
@@ -2966,7 +2966,7 @@ systemPasteboard.getUnifiedData().then((data) => {
 
 ### getUnifiedDataSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUnifiedDataSync(): unifiedDataChannel.UnifiedData
 
@@ -3011,7 +3011,7 @@ try {
 
 ### setUnifiedData^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setUnifiedData(data: unifiedDataChannel.UnifiedData): Promise<void>
 
@@ -3072,7 +3072,7 @@ systemPasteboard.setUnifiedData(data).then((data: void) => {
 
 ### setUnifiedDataSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setUnifiedDataSync(data: unifiedDataChannel.UnifiedData): void
 
@@ -3129,7 +3129,7 @@ try {
 
 ### setAppShareOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAppShareOptions(shareOptions: ShareOption): void
 
@@ -3172,7 +3172,7 @@ try {
 
 ### removeAppShareOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAppShareOptions(): void
 
@@ -3208,7 +3208,7 @@ try {
 
 ### Pattern^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 剪贴板支持检测的模式类型。
 
@@ -3224,7 +3224,7 @@ try {
 
 ### detectPatterns^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 detectPatterns(patterns: Array<Pattern>): Promise<Array<Pattern>>
 
@@ -3277,7 +3277,7 @@ systemPasteboard.detectPatterns(patterns).then((data: Array<pasteboard.Pattern>)
 
 ### getMimeTypes^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMimeTypes(): Promise<Array<string>>
 
@@ -3308,7 +3308,7 @@ systemPasteboard.getMimeTypes().then((data: Array<string>) => {
 
 ### getDataWithProgress^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDataWithProgress(params: GetDataParams): Promise<PasteData>
 
@@ -3392,7 +3392,7 @@ struct PasteboardTest {
 
 ### getChangeCount^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getChangeCount(): number
 
@@ -3430,7 +3430,7 @@ try {
 
 ### UpdateCallback^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type UpdateCallback = () => void
 
@@ -3440,7 +3440,7 @@ type UpdateCallback = () => void
 
 ### onRemoteUpdate^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onRemoteUpdate(callback: UpdateCallback): void
 
@@ -3470,7 +3470,7 @@ systemPasteboard.onRemoteUpdate(listener);
 
 ### offRemoteUpdate(callback?: UpdateCallback)^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 offRemoteUpdate(callback?: UpdateCallback): void
 

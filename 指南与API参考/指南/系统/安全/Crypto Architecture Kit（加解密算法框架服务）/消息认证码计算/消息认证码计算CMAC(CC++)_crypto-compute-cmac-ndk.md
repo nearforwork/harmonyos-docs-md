@@ -16,19 +16,19 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ### CMAC（一次性传入）
 
-1. 调用[OH_CryptoSymKeyGenerator_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)、[OH_CryptoSymKeyGenerator_Generate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)生成密钥算法为AES128的对称密钥（symKey）。
+1. 调用[OH_CryptoSymKeyGenerator_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_create)、[OH_CryptoSymKeyGenerator_Generate()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-sym-key-h#oh_cryptosymkeygenerator_generate)生成密钥算法为AES128的对称密钥（symKey）。
 
-2. 调用[OH_CryptoMac_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_create)，指定字符串参数'CMAC'，创建MAC算法为CMAC的MAC生成器。
+2. 调用[OH_CryptoMac_Create()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_create)，指定字符串参数'CMAC'，创建MAC算法为CMAC的MAC生成器。
 
-3. 调用[OH_CryptoMac_SetParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_setparam)，指定参数CRYPTO_MAC_CIPHER_NAME_STR，设置分组密码算法名称。
+3. 调用[OH_CryptoMac_SetParam()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_setparam)，指定参数CRYPTO_MAC_CIPHER_NAME_STR，设置分组密码算法名称。
 
-4. 调用[OH_CryptoMac_Init](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_init)，指定共享对称密钥（symKey），初始化MAC对象。
+4. 调用[OH_CryptoMac_Init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_init)，指定共享对称密钥（symKey），初始化MAC对象。
 
-5. 调用[OH_CryptoMac_Update](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_update)，传入自定义消息，进行消息认证码计算。
+5. 调用[OH_CryptoMac_Update()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_update)，传入自定义消息，进行消息认证码计算。
 
-6. 调用[OH_CryptoMac_Final](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_final)，获取MAC计算结果。
+6. 调用[OH_CryptoMac_Final()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_final)，获取MAC计算结果。
 
-7. 调用[OH_CryptoMac_GetLength](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_getlength)，获取MAC消息认证码的长度，单位为字节。
+7. 调用[OH_CryptoMac_GetLength()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_getlength)，获取MAC消息认证码的长度，单位为字节。
 
     #include "CryptoArchitectureKit/crypto_architecture_kit.h"
     #include <cstdio>
@@ -113,7 +113,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
         return CRYPTO_SUCCESS;
     }
 
-    OH_Crypto_ErrCode doTestCmacOnce()
+    OH_Crypto_ErrCode DoTestCmacOnce()
     {
         OH_CryptoSymKey *keyCtx = nullptr;
         OH_CryptoMac *ctx = nullptr;
@@ -158,7 +158,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
 
 ### CMAC（分段传入）
 
-与一次性传入的步骤基本相同，区别在于多次调用[OH_CryptoMac_Update](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_update)来处理分段数据。
+与一次性传入的步骤基本相同，区别在于多次调用[OH_CryptoMac_Update()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-crypto-mac-h#oh_cryptomac_update)来处理分段数据。
 
     #include "CryptoArchitectureKit/crypto_architecture_kit.h"
     #include <cstdio>
@@ -249,7 +249,7 @@ target_link_libraries(entry PUBLIC libohcrypto.so)
         return CRYPTO_SUCCESS;
     }
 
-    OH_Crypto_ErrCode doTestCmacBySegments()
+    OH_Crypto_ErrCode DoTestCmacBySegments()
     {
         OH_CryptoSymKey *keyCtx = nullptr;
         OH_CryptoMac *ctx = nullptr;

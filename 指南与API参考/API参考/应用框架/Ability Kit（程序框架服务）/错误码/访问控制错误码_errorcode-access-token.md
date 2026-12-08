@@ -1,6 +1,6 @@
 # 访问控制错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 12100001 入参错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -39,7 +39,7 @@ Invalid Parameter. Error message: messageInfo.
 
 ## 12100004 接口未配套使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -67,7 +67,7 @@ The API is not used in pair with others.
 
 ## 12100005 监听器数量超过限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -87,7 +87,7 @@ The number of listeners exceeds the limit.
 
 ## 12100007 系统服务工作异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ Service exception.
 
 ## 12100009 服务内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -139,7 +139,7 @@ Common inner error.
 
 ## 12100010 存在未被处理的请求
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -159,7 +159,7 @@ The request already exists.
 
 ## 12100011 输入的所有权限均已被授权
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -179,7 +179,7 @@ All permissions in the permission list have been granted.
 
 ## 12100012 输入的权限中存在未被用户拒绝过的权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -199,7 +199,7 @@ The permission list contains the permission that has not been revoked by the use
 
 ## 12100013 全局开关已开启
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -219,7 +219,7 @@ The specific global switch is already open.
 
 ## 12100014 非预期的权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

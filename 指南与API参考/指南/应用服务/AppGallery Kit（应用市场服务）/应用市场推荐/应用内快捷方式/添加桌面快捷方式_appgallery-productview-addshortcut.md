@@ -13,7 +13,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/aEU83Yo7R4qNgRzgKDzMyw/zh-cn_image_0000002797992588.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E00DC76E6E942C157A38E3D34F17BF027AE67C142F4150C43CD89FAB563AC53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/hqY_GrCrS6-yNFNO0I1U7g/zh-cn_image_0000002801148006.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE4E904489CF5C60AC9A5F1EFE31A8572DFBC0A61E2C988D1B00324BF489460C)
 
 1. 应用预先调用[checkPinShortcutPermitted](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/store-productviewmanager#productviewmanagercheckpinshortcutpermitted)接口检查是否允许快捷方式加桌。
 

@@ -1,6 +1,6 @@
 # UIExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIExtensionContext是[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)的上下文环境，继承自[ExtensionContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-extensioncontext)，提供[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)的相关配置信息以及操作[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)的能力。如启动[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)等。
 > 说明
@@ -11,7 +11,7 @@ UIExtensionContext是[UIExtensionAbility](https://developer.huawei.com/consumer/
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -19,11 +19,11 @@ import { common } from '@kit.AbilityKit';
 
 ## UIExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(want: Want, callback: AsyncCallback<void>): void
 
@@ -114,7 +114,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(want: Want, options: StartOptions, callback: AsyncCallback<void>): void
 
@@ -207,7 +207,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### startAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbility(want: Want, options?: StartOptions): Promise<void>
 
@@ -306,7 +306,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### startAbilityForResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityForResult(want: Want, callback: AsyncCallback<AbilityResult>): void
 
@@ -401,7 +401,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### startAbilityForResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityForResult(want: Want, options: StartOptions, callback: AsyncCallback<AbilityResult>): void
 
@@ -499,7 +499,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### startAbilityForResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityForResult(want: Want, options?: StartOptions): Promise<AbilityResult>
 
@@ -603,7 +603,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### connectServiceExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connectServiceExtensionAbility(want: Want, options: ConnectOptions): number
 
@@ -694,7 +694,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### disconnectServiceExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnectServiceExtensionAbility(connection: number): Promise<void>
 
@@ -760,7 +760,7 @@ let connection = 1; // 示例值，实际开发中应使用连接时返回的con
 
 ### disconnectServiceExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnectServiceExtensionAbility(connection: number, callback: AsyncCallback<void>): void
 
@@ -823,7 +823,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### terminateSelf^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(callback: AsyncCallback<void>): void
 
@@ -876,7 +876,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### terminateSelf^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(): Promise<void>
 
@@ -921,7 +921,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### terminateSelfWithResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelfWithResult(parameter: AbilityResult, callback: AsyncCallback<void>): void
 
@@ -986,7 +986,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### terminateSelfWithResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelfWithResult(parameter: AbilityResult): Promise<void>
 
@@ -1054,7 +1054,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### reportDrawnCompleted^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reportDrawnCompleted(callback: AsyncCallback<void>): void
 
@@ -1116,7 +1116,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### openAtomicService^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openAtomicService(appId: string, options?: AtomicServiceOptions): Promise<AbilityResult>
 
@@ -1199,7 +1199,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### openLink^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openLink(link: string, options?: OpenLinkOptions, callback?: AsyncCallback<AbilityResult>): Promise<void>
 
@@ -1328,7 +1328,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### startUIServiceExtensionAbility^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startUIServiceExtensionAbility(want: Want): Promise<void>
 
@@ -1414,7 +1414,7 @@ struct Index {
 
 ### connectUIServiceExtensionAbility^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connectUIServiceExtensionAbility(want: Want, callback: UIServiceExtensionConnectCallback) : Promise<UIServiceProxy>
 
@@ -1503,7 +1503,7 @@ struct Page_UIServiceExtensionAbility {
 
 ### disconnectUIServiceExtensionAbility^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disconnectUIServiceExtensionAbility(proxy: UIServiceProxy): Promise<void>
 
@@ -1565,7 +1565,7 @@ struct Page_UIServiceExtensionAbility {
 
 ### setColorMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorMode(colorMode: ConfigurationConstant.ColorMode): void
 

@@ -1,6 +1,6 @@
 # @ohos.file.BackupExtensionContext (备份恢复扩展能力)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 BackupExtensionContext是BackupExtensionAbility的上下文环境，继承自[ExtensionContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-extensioncontext)，用于在备份恢复过程中获取临时目录。
 
@@ -12,7 +12,7 @@ BackupExtensionContext模块提供访问特定BackupExtensionAbility资源的能
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { BackupExtensionContext } from '@kit.CoreFileKit';
@@ -20,11 +20,11 @@ import { BackupExtensionContext } from '@kit.CoreFileKit';
 
 ## BackupExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.FileManagement.StorageService.Backup
 
@@ -34,7 +34,7 @@ import { BackupExtensionContext } from '@kit.CoreFileKit';
 
 ### 使用场景
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 BackupExtensionContext主要用于获取备份恢复过程中的临时路径。
 

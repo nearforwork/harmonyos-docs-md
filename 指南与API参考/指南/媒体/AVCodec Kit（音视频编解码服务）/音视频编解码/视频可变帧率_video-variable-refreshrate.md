@@ -8,7 +8,7 @@
 
 适用于视频源帧率大于30fps的高帧率播放场景；视频帧率小于或等于30fps的场景建议以30Hz的刷新率运行。下图以播放一段60fps的视频为例，算法根据视频内容实时调整屏幕刷新率，调节过程中，当刷新率小于视频帧率时，会通过丢帧（显示前丢弃部分视频帧）使送显帧率与屏幕刷新率匹配，从而节省功耗。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/aiXIR4lMQCCbd-BEY8334A/zh-cn_image_0000002826632159.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA87FA524F8252DA8B0940B7383AE1E035BFBC392274B7750C92000707D2D76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/eOQJXjdkTVO04uDkDJTD5A/zh-cn_image_0000002829707559.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D869503C48AD5E38445E76D5899FE7BC460FD034D428622D1A7D2BEC5EA0E6)
 
 ## 约束与限制
 

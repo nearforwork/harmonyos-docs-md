@@ -1,6 +1,6 @@
 # Class (WebDownloadItem)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebDownloadItem是ArkWeb框架中用于表示和管理单个下载任务的类。通过[WebDownloadDelegate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webdownloaddelegate)的回调参数，应用可以获取到WebDownloadItem实例，进而对下载任务进行查询和控制，包括启动下载到指定路径、查询下载进度和状态、暂停/恢复/取消任务、序列化失败任务以便后续恢复等。
 > 说明
@@ -17,7 +17,7 @@ WebDownloadItem是ArkWeb框架中用于表示和管理单个下载任务的类�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -25,7 +25,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## getGuid^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGuid(): string
 
@@ -92,7 +92,7 @@ struct WebComponent {
 
 ## getCurrentSpeed^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentSpeed(): number
 
@@ -159,7 +159,7 @@ struct WebComponent {
 
 ## getPercentComplete^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPercentComplete(): number
 
@@ -170,8 +170,8 @@ getPercentComplete(): number
 **返回值：**
 
 |类型|说明|
-|:-----|:--------------------------|
-|number|下载完成的进度，100代表下载完成，-1代表进度未知。|
+|:-----|:------------------------|
+|number|下载的进度，100代表下载完成，-1代表进度未知。|
 
 **示例：**
 
@@ -226,7 +226,7 @@ struct WebComponent {
 
 ## getTotalBytes^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTotalBytes(): number
 
@@ -293,7 +293,7 @@ struct WebComponent {
 
 ## getState^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): WebDownloadState
 
@@ -360,7 +360,7 @@ struct WebComponent {
 
 ## getLastErrorCode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastErrorCode(): WebDownloadErrorCode
 
@@ -428,7 +428,7 @@ struct WebComponent {
 
 ## getMethod^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMethod(): string
 
@@ -495,7 +495,7 @@ struct WebComponent {
 
 ## getMimeType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMimeType(): string
 
@@ -562,7 +562,7 @@ struct WebComponent {
 
 ## getUrl^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUrl(): string
 
@@ -629,7 +629,7 @@ struct WebComponent {
 
 ## getSuggestedFileName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSuggestedFileName(): string
 
@@ -696,7 +696,7 @@ struct WebComponent {
 
 ## getReceivedBytes^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getReceivedBytes(): number
 
@@ -764,7 +764,7 @@ struct WebComponent {
 
 ## getFullPath^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFullPath(): string
 
@@ -832,7 +832,7 @@ struct WebComponent {
 
 ## getOriginalUrl^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getOriginalUrl(): string
 
@@ -901,7 +901,7 @@ struct WebComponent {
 
 ## getReferrerUrl^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getReferrerUrl(): string
 
@@ -970,7 +970,7 @@ struct WebComponent {
 
 ## serialize^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 serialize(): Uint8Array
 
@@ -1040,7 +1040,7 @@ struct WebComponent {
 
 ## deserialize^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static deserialize(serializedData: Uint8Array): WebDownloadItem
 
@@ -1132,7 +1132,7 @@ struct WebComponent {
 
 ## start^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(downloadPath: string): void
 
@@ -1221,7 +1221,7 @@ struct WebComponent {
 
 ## cancel^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(): void
 
@@ -1303,7 +1303,7 @@ struct WebComponent {
 
 ## pause^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): void
 
@@ -1401,7 +1401,7 @@ struct WebComponent {
 
 ## resume^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resume(): void
 

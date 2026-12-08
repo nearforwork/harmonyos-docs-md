@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## AVCastControlCommand^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 投播控制器接收的命令的对象描述。
 
@@ -41,7 +41,7 @@
 
 ## AVMetadata^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体元数据的相关属性。
 
@@ -78,7 +78,7 @@
 
 ## AVMediaDescription^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放列表媒体元数据的相关属性。
 
@@ -111,7 +111,7 @@
 
 ## AVQueueItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放列表中单项的相关属性。
 
@@ -126,7 +126,7 @@
 
 ## AVPlaybackState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体播放状态的相关属性。
 
@@ -151,7 +151,7 @@
 
 ## PlaybackPosition^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体播放位置的相关属性。
 
@@ -166,7 +166,7 @@
 
 ## CallMetadata^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通话会话元数据相关属性。
 
@@ -182,7 +182,7 @@
 
 ## AVCallState^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通话状态相关属性。
 
@@ -197,7 +197,7 @@
 
 ## DeviceInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放设备的相关信息。
 
@@ -216,7 +216,7 @@
 
 ## OutputDeviceInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放设备的相关信息。
 
@@ -230,7 +230,7 @@
 
 ## AVControlCommand^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 会话接收的命令的对象描述。
 
@@ -244,7 +244,7 @@
 
 ## AVCastPickerOptions^14+^
 
-> phone 14+ | 2in1 23+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 23+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 拉起的投播组件包含的配置属性。
 
@@ -260,7 +260,7 @@
 
 ## AudioCapabilities^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 表示投播设备支持的音频能力。
 
@@ -274,7 +274,7 @@
 
 ## CommandInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 定义要发送到会话的命令信息。
 
@@ -289,7 +289,7 @@
 
 ## MenuPosition^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+
 
 定义可弹出菜单的组件的位置。
 
@@ -306,7 +306,7 @@
 
 ## AVSessionDescriptor^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 会话的相关描述信息。
 
@@ -323,7 +323,7 @@
 
 ## DesktopLyricState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 桌面歌词状态。
 

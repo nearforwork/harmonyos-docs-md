@@ -1,6 +1,6 @@
 # DatePickerComponent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 DatePickerComponent组件用于选择日期（年月日）和时间（时分秒）。
 
@@ -8,7 +8,7 @@ DatePickerComponent组件用于选择日期（年月日）和时间（时分秒�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { DatePickerComponent, DatePickerComponentOptions, DisplayMode, DateMode, TimeFormat, DatePickerComponentResult } from '@kit.ArkUI';
@@ -16,13 +16,13 @@ import { DatePickerComponent, DatePickerComponentOptions, DisplayMode, DateMode,
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## DatePickerComponent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 DatePickerComponent({ options: DatePickerComponentOptions })
 
@@ -44,7 +44,7 @@ DatePickerComponent({ options: DatePickerComponentOptions })
 
 ## DatePickerComponentOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 DatePickerComponentOptions定义日期时间选择器组件的选项。
 
@@ -64,7 +64,7 @@ DatePickerComponentOptions定义日期时间选择器组件的选项。
 
 ## DisplayMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 DisplayMode枚举用于定义选择器的显示模式。
 
@@ -84,7 +84,7 @@ DisplayMode枚举用于定义选择器的显示模式。
 
 ## DateMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 DateMode枚举用于定义日期选择器的模式。
 
@@ -104,7 +104,7 @@ DateMode枚举用于定义日期选择器的模式。
 
 ## TimeFormat
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 TimeFormat枚举用于定义时间选择器的格式。
 
@@ -123,7 +123,7 @@ TimeFormat枚举用于定义时间选择器的格式。
 
 ## DatePickerComponentResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 DatePickerComponentResult定义日期时间选择器的选择结果，包含用户选择的年、月、日、时、分、秒信息，用于在onChange和onScrollStop回调中传递选择的具体日期时间值。
 
@@ -146,7 +146,7 @@ DatePickerComponentResult定义日期时间选择器的选择结果，包含用�
 
 ## CommonOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 CommonOptions定义日期时间选择器的通用选项。
 > 说明
@@ -212,7 +212,7 @@ CommonOptions定义日期时间选择器的通用选项。
 
 ## DateOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 DateOptions定义日期选择器的选项。
 
@@ -233,7 +233,7 @@ DateOptions定义日期选择器的选项。
 
 ## TimeOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 TimeOptions定义时间选择器的选项。
 
@@ -257,11 +257,11 @@ TimeOptions定义时间选择器的选项。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（日期选择器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[DatePickerComponentOptions](#datepickercomponentoptions)中的displayMode为DisplayMode.DATE，实现日期选择器。
 
@@ -311,11 +311,11 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/3HlcYDcMT1-h0aqCdXA9aQ/zh-cn_image_0000002826514063.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=48A46BB014C5E2F7138BD099A7A563F3FD955B199CFC8132C0EBC4083FF1B8D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_y7lNheVQPCJXBthjPdUkQ/zh-cn_image_0000002829749343.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC0C1B86A5BDAB31A108DCD06C50A766A83516FA0F2CC47B5CF4E547D0F9AFA4)
 
 ### 示例2（时间选择器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[DatePickerComponentOptions](#datepickercomponentoptions)中的displayMode为DisplayMode.TIME，实现时间选择器。
 
@@ -350,11 +350,11 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/ieo0ahbiStOBAsCU888ZIA/zh-cn_image_0000002798154062.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBD3B486C6B8035BA1E1CECF9B037237D0E1897DB9D6AF01C0B3AF97C3BEF498)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/E-XPQbu1QGaJwN-gVE5GHQ/zh-cn_image_0000002801309492.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FD791C9CD9539D0F13041DA3E6E9068047C6A8CBB3C70CC2FAB7553F3E484AB)
 
 ### 示例3（日期时间选择器）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[DatePickerComponentOptions](#datepickercomponentoptions)中的displayMode为DisplayMode.DATE_TIME，同时选择日期和时间。
 
@@ -399,11 +399,11 @@ struct DateTimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/ZXbJNyk2Q1G4i714R7WqPQ/zh-cn_image_0000002797994132.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECC188FFB1AB3DAF5036E6B3AA0287131D568B5D09F1AE3A8F925278A3921910)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/IKxy4299QaiAXD358Z7NjQ/zh-cn_image_0000002801149546.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=26C2629DFF55F3A0A2595D0B4395EC284894FE983E5EC6217E45E048FB843A3C)
 
 ### 示例4（关闭循环模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[DateOptions](#dateoptions)中的loop为false，关闭选择器的循环滚动模式。
 
@@ -437,5 +437,5 @@ struct NoLoopPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/0cBsU1jUSiSgObjso2GUuw/zh-cn_image_0000002826634001.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BEC5D5B3EE099B008BEC6D92A86DB227B3105372FEEC29D07B16EDD593035A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/FYNfy6D2RKK72FpogrkuLg/zh-cn_image_0000002829709401.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE299CA4DC2DA0CEDFF513974E587F2621472C1403EFEE092A34A78DD0515F8)
 

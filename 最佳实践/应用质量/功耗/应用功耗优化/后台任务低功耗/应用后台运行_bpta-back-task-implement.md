@@ -8,8 +8,10 @@
 
 当前系统将对切换至后台的应用程序所使用的资源进行严格管控，具体措施包括挂起和终止进程。如果不进行后台处理，可能会导致应用程序功能异常。请参考官网指南和最佳实践文档，了解具体的限制条件和建议。
 
-* [后台硬件资源使用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/standard-background-hardware)、[后台硬件资源合理使用](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-use-of-background-hardware-resources)：后台进程CPU负载约束（长时任务、短时任务）；应用退到后台无长时任务时使用蓝牙、网络资源、麦克风或者扬声器、GPS资源；退到后台禁止使用传感器。
-* [后台软件资源使用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/standard-background-software)、[后台软件资源合理使用](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-use-of-background-software-resources)：后台合理使用上传下载、使用音频服务、使用定位导航服务、使用系统资源。
+* [后台硬件资源合理使用](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-use-of-background-hardware-resources)、[后台硬件资源使用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/standard-background-hardware)：后台进程CPU负载约束（长时任务、短时任务）；应用退到后台无长时任务时使用蓝牙、网络资源、麦克风或者扬声器、GPS资源；退到后台禁止使用传感器。
+
+* [后台软件资源合理使用](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-use-of-background-software-resources)、[后台软件资源使用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/standard-background-software)：后台合理使用上传下载、使用音频服务、使用定位导航服务、使用系统资源。
+
 * [Background Tasks Kit简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/background-task-overview)：后台任务的功能介绍、资源使用约束、后台任务类型。
 
 ## 实现原理
@@ -18,7 +20,7 @@
 
 标准系统支持规范内受约束的后台任务，包括短时任务、长时任务、延迟任务、代理提醒。开发者可以根据如下介绍，选择合适的[后台任务类型](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/background-task-overview#后台任务类型)，以满足应用退至后台后继续运行的需求。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/Fk8nxUbFT8C8FvmdmVZKJw/zh-cn_image_0000002193850856.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=2619602930290550F7DE1FC59A1F1D7B22EAE18B016D6C5C8DFD9B72786F89FD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/l-g_Dbe4SbylnRT0v9pWOg/zh-cn_image_0000002829302157.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=73653EFF1EB16F324F778731F143D81958F72CFF128F0E4C4046EBFDE28C457D)
 
 以下表格对比总结了各类后台任务的概念、适用场景以及任务执行过程中的应用状态。
 
@@ -36,11 +38,11 @@
 
 在应用进行小文件下载、缓存、信息发送等业务场景时，如果应用短暂退至后台导致进程被挂起，重新切换到前台，可能因应用的前后台周期回调中存在业务代码逻辑，导致应用使用状态异常。此时，可以申请短时任务作为解决方案。以下示例展示了如何使用ApplicationContext订阅应用前后台切换的回调，以在应用切后台时申请短时任务，解决因短暂切换前后台导致的消息发送异常问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/bMKaYPB8Sn6XQLGDgqkZpQ/zh-cn_image_0000002193850852.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CDA592DA0A62C475FFE984558BF915CF43B3EB2A6B3FBB2A6C49F4D7C932971 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/beGsX8nQQiG47sJVf0LdkA/zh-cn_image_0000002800942284.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0ECCFADFBCC15A1632673AF306DCE11570F5B68BF874D2A8B58E58462965E2E)
 
 1. 定义短时任务信息SuspendTaskInfo()接口，包括短时任务的ID和获取对应短时任务的剩余时间delayTime。
 
-   ```typescript
+   ```TypeScript
    export interface SuspendTaskInfo {
      id: number; // Short-time task ID
      delayTime: number; // The remaining time of this request short assignment
@@ -49,7 +51,7 @@
 
 2. 在信息发送的场景中，当应用处于前台时，在onAppear()回调函数中启动一个定时器，每隔2秒发送一条消息，模拟后台业务。
 
-   ```typescript
+   ```TypeScript
    NavDestination() {
      // ...
    }
@@ -65,7 +67,7 @@
 
 3. 在信息发送的场景中，通过ApplicationContext.on('applicationStateChange')注册对当前应用前后台变化的监听。当应用退至后台时，触发onApplicationBackground()回调函数，在此回调函数中申请短时任务。
 
-   ```typescript
+   ```TypeScript
    // Apply front - and back-end status monitoring
    subscribeStateChange() {
      let that = this;
@@ -93,9 +95,9 @@
    }
    ```
 
-4. 在小文件下载、缓存、信息发送等场景中，应用退至后台时，可使用backgroundTaskManager.requestSuspendDelay()接口，后台应用申请短时任务。短时任务的申请和使用过程中的约束与限制请参考短时任务（ArkTS）的[约束与限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/transient-task#约束与限制)。
+4. 在小文件下载、缓存、信息发送等场景中，应用退至后台时，可使用backgroundTaskManager.requestSuspendDelay()接口，后台应用申请短时任务。短时任务的申请和使用过程中的约束与限制请参考短时任务(ArkTS)的[约束与限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/transient-task#约束与限制)。
 
-   ```typescript
+   ```TypeScript
    /**
     *
     * @param reason Set the delay task suspension reason
@@ -130,7 +132,7 @@
 
 5. 应用返回前台后，调用backgroundTaskManager.getRemainingDelayTime()接口，获取对应短时任务的剩余时间。
 
-   ```typescript
+   ```TypeScript
    async getRemainingDelayTime(id: number): Promise<number> {
      let delayTime: number = -1;
      await backgroundTaskManager.getRemainingDelayTime(id).then((res: number) => {
@@ -145,7 +147,7 @@
 
 6. 应用退至后台，可调用backgroundTaskManager.cancelSuspendDelay()接口取消短时任务。
 
-   ```typescript
+   ```TypeScript
    cancelSuspendDelay(id: number): boolean {
      try {
        backgroundTaskManager.cancelSuspendDelay(id);
@@ -160,18 +162,19 @@
 
 **实现效果**
 
-* **系统息屏场景/应用置于后台场景：** 前台应用在自动息屏后，会被识别为置于后台。此时，应用可以申请短时任务，剩余时长上限为3分钟（如下图所示，delayTime为180000ms）。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/FR5_zcvRS5ucynHF8MILxA/zh-cn_image_0000002193850864.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=11EA3B1593EA9E34C53606A194871E6EB558D935C1FBAA8A5CD6D21ADF220BB6)
-* 当短时任务的剩余时间不足时，系统会触发回调，停止任务。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/LDWCnI4zQb67NLxOn3K8Uw/zh-cn_image_0000002229450725.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=571984AED1E6BA32EF85D40F6AA330A68D2D4316596849147880D59B9E462E40)
+* **系统息屏场景/应用置于后台场景：** 前台应用在自动息屏后，会被识别为置于后台。此时，应用可以申请短时任务，剩余时长上限为3分钟（如下图所示，delayTime为180000ms）。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/XgvXQ8M-TIy0995w3D6DTA/zh-cn_image_0000002800782356.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E33C710FC0F84C284DC13BFB689131FFCA9BCBA3F4D962B39BC46A2C56E239F)
+
+* 当短时任务的剩余时间不足时，系统会触发回调，停止任务。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/WygDL4uWQ9Khw2OiTSvZRw/zh-cn_image_0000002829342215.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D4E42DF9A2DC237C582B63BF89BF99CED164615A5AFBBB842FFFE2251F585C5)
 
 ### 应用后台长时间运行不中断
 
 当应用涉及数据传输、音频播放、录音操作、定位导航、蓝牙和WLAN相关应用、多设备互联、音视频通话、复杂计算任务等场景时，需要应用在后台长时间运行。为了确保应用在这些情况下正常运作，可以申请后台长时任务来实现。以下示例展示了如何使用长时任务管理应用的定位服务，以实现应用在后台长时间运行时，持续获取设备位置信息的功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/QxcFHFfqTw6ZRdNvYWeNSg/zh-cn_image_0000002194010444.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6B1C03A2AFFF04BB719DD51902D846D1416920012603514585D7E3AED148A6C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ADX3Kst-Su2oRVqEb7jnUw/zh-cn_image_0000002829302159.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FE35D9F7BB3C388A47918B124B3369882DF39D597A3ACB4597A3DC2CD8DB256)
 
 1. 在定位、导航类的应用场景下，为了确保应用在后台仍能使用定位服务，需在module.json5配置文件中为EntryAbility声明定位类型的长时任务，并申请定位相关权限。
 
-   ```json
+   ```JSON5
    {
      "module": {
        // ...
@@ -210,7 +213,7 @@
 
 2. 应用跳转到定位功能页面，系统请求定位权限和网络访问权限。
 
-   ```typescript
+   ```TypeScript
    // Apply for location-related permissions
    requestPermissionsFromUser(): void {
      let atManager: abilityAccessCtrl.AtManager = abilityAccessCtrl.createAtManager();
@@ -231,7 +234,7 @@
 
 3. 应用需获取位置信息，使用geoLocationManager.on('locationChange')接口，开启位置变化订阅并发起定位请求。
 
-   ```typescript
+   ```TypeScript
    locationCallback = async (location: geoLocationManager.Location) => {
      hilog.info(0x0000, TAG, `locationCallback: data: ${JSON.stringify(location)}`);
    };
@@ -255,7 +258,7 @@
 
 4. 应用退至后台需持续运行时，应调用backgroundTaskManager.startBackgroundRunning()接口申请长时任务。
 
-   ```typescript
+   ```TypeScript
    // Start a long task
    startLongTask(): void {
      let wantAgentInfo: wantAgent.WantAgentInfo = {
@@ -291,13 +294,13 @@
 
 5. 在定位和导航类的应用场景中，当应用退出时，需调用geoLocationManager.off('locationChange')接口，关闭位置变化订阅。
 
-   ```typescript
+   ```TypeScript
    geoLocationManager.off('locationChange');
    ```
 
 6. 应用退出时，调用backgroundTaskManager.stopBackgroundRunning()接口，取消长时任务。
 
-   ```typescript
+   ```TypeScript
    // Stop a long task
    stopLongTask(): void {
      backgroundTaskManager.stopBackgroundRunning(this.context).then(() => {
@@ -310,10 +313,9 @@
 
 **实现效果**
 
-* 在定位和导航应用场景中，应用前台运行时开启位置订阅，控制台定期打印位置信息。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/pkkoNQZpQuGC1KhMm9oPJA/zh-cn_image_0000002229450733.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1FD585712D55DD10DE06D0C9014D7602BA1F194E2B1B0C1F6522F7FF970D7E5)
+* 在定位和导航应用场景中，应用前台运行时开启位置订阅，控制台定期打印位置信息。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ia2rbvXaRueVMdpbNyoWrw/zh-cn_image_0000002800942286.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FDDB56B7F0E14B46A76201537219D9EFDEAD40AC564FAD31A15F82EB4D03831)
 
-
-* 在定位和导航应用场景中，应用退至后台持续运行，控制台日志定时打印位置信息。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/mj66ladoSa-vLamxO1luuQ/zh-cn_image_0000002194010448.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0C1A7E4993A10F7420D18F7E1C359BEDF731680DCDF5B1778358B60DAB14CC0)
+* 在定位和导航应用场景中，应用退至后台持续运行，控制台日志定时打印位置信息。![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/C8P_q6tYSie9V1BFYtArMw/zh-cn_image_0000002800782358.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=33AFA340CEBDC2644EDD05C0E8280DEAB9DEAA899137EDA80669958DCA527341)
 
 ## 示例代码
 

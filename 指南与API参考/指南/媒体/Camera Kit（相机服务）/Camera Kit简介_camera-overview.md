@@ -22,7 +22,7 @@
 
 **图1** 相机工作流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Z9_QvyioSIOq2pO3-lnoyA/zh-cn_image_0000002826512249.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A1617D6FD732CA321C20965043FAECE1AC509E39467D64F806CB82C89E6F33)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/iY1nHzc_Q5S7ommru4W_vg/zh-cn_image_0000002829747529.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30711DC1A38C4A0910CA7A2618F63A25C2F4DAF9034AB3F104686077A40B7FE)
 
 为便于开发者更好地开发相机应用，建议先了解相机开发工作流程，再了解相机的开发模型（如图2所示）。
 
@@ -32,7 +32,7 @@
 
 **图2** 相机开发模型
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/PCTAgefuSWS1kVW7Lc2XKw/zh-cn_image_0000002798152252.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=64C2A7FF66F0F6BE36D961131B37F4D089BD457FB230502AD3A7FB185C597CD2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/dpw69UQWS6GxuBLC75rCJg/zh-cn_image_0000002801307680.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=20EA87EE7D930978982650B23CF0D690400C2B3922311171329513D644D3B8CF)
 
 ## 模拟器支持情况
 

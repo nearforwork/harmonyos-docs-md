@@ -1,16 +1,16 @@
 # 对返回结果验签
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 IAP服务器API返回结果以及服务端关键事件通知返回的是JSON Web Signature （JWS）格式的数据。JWS表示的是使用基于JSON的数据结构、通过数字签名或消息认证码（MACs）来保护的内容，保证数据在传输过程中的完整性，防止数据被篡改。
 
 ## JWS结构
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 JWS由三部分组成：
 
@@ -32,7 +32,7 @@ JWS由三部分组成：
 
 ## JWS解码和验签
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 1. 解析JWS，获取Header、 Payload和Signature。
 
@@ -46,7 +46,7 @@ JWS由三部分组成：
 
 ## JWS解码和验签示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 以下示例代码仅以Java语言为例，Python、PHP、JS、Golang语言示例代码可通过在 **[IAP Kit-Sample-ServerDemo](https://gitcode.com/HarmonyOS_Samples/iapkit-sample-serverdemo)** 中切换代码分支查看。

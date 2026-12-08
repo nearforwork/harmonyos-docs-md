@@ -78,8 +78,7 @@ API接口的具体使用说明（参数使用限制、具体取值范围等）�
    ```screen
    Button("writeTest").onClick(() => {
      let eventParams: Record<string, number> = { 'clickTime': 100 };
-     let eventInfo: hiAppEvent.AppEventInfo = {
-        domain: "button",
+     let eventInfo: hiAppEvent.AppEventInfo = {domain: "button",
        name: "click",
        eventType: hiAppEvent.EventType.BEHAVIOR,
        params: eventParams,

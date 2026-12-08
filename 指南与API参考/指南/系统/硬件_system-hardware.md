@@ -1,5 +1,6 @@
 # 硬件
 
+* **[Car Kit（车服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/car-kit-guide)**   
 * **[Driver Development Kit（驱动开发服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/driver-development-kit)**   
 * **[Multimodal Awareness Kit（多模态融合感知服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/multimodal-awareness-kit)**   
 * **[Pen Kit（手写笔服务）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/pen-kit-guide)**   

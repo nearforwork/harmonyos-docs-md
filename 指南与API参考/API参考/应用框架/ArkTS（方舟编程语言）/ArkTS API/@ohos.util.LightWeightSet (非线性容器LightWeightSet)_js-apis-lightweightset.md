@@ -1,6 +1,6 @@
 # @ohos.util.LightWeightSet (非线性容器LightWeightSet)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LightWeightSet可用于存储一系列值，存储元素中value唯一。
 
@@ -23,7 +23,7 @@ T：Type，表示LightWeightSet中存储元素的类型。
 
 ## 规格限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 当LightWeightSet存入的value为number类型且值大于INT32_MAX（2147483647）或小于INT32_MIN（-2147483648）时，针对LightWeightSet的操作，其结果可能与预期不一致。
 
@@ -41,7 +41,7 @@ console.info("result:", lightWeightSet.has(value));  // result: true
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { LightWeightSet } from '@kit.ArkTS';
@@ -49,11 +49,11 @@ import { LightWeightSet } from '@kit.ArkTS';
 
 ## LightWeightSet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -65,7 +65,7 @@ import { LightWeightSet } from '@kit.ArkTS';
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -92,7 +92,7 @@ let lightWeightSet = new LightWeightSet<number | string>();
 
 ### isEmpty
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmpty(): boolean
 
@@ -127,7 +127,7 @@ console.info("result:", result);  // result: true
 
 ### add
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 add(obj: T): boolean
 
@@ -168,7 +168,7 @@ console.info("result:", result);  // result: true
 
 ### addAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addAll(set: LightWeightSet<T>): boolean
 
@@ -214,7 +214,7 @@ console.info("result:", result);  // result: true
 
 ### hasAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasAll(set: LightWeightSet<T>): boolean
 
@@ -259,7 +259,7 @@ console.info("result:", result);  // result: true
 
 ### has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(key: T): boolean
 
@@ -301,7 +301,7 @@ console.info("result:", result);  // result: true
 
 ### increaseCapacityTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 increaseCapacityTo(minimumCapacity: number): void
 
@@ -336,7 +336,7 @@ lightWeightSet.increaseCapacityTo(10);
 
 ### getIndexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndexOf(key: T): number
 
@@ -379,7 +379,7 @@ console.info("result:", result);  // result: 0
 
 ### remove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(key: T): T
 
@@ -422,7 +422,7 @@ console.info("result:", result);  // result: sparrow
 
 ### removeAt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAt(index: number): boolean
 
@@ -465,7 +465,7 @@ console.info("result:", result);  // result: true
 
 ### getValueAt
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValueAt(index: number): T
 
@@ -508,7 +508,7 @@ console.info("result:", result);  // result: squirrel
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -540,7 +540,7 @@ console.info("result:", result);  // result: true
 
 ### toString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): String
 
@@ -569,7 +569,7 @@ console.info("result:", result);  // result: sparrow,squirrel
 
 ### toArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toArray(): Array<T>
 
@@ -607,7 +607,7 @@ console.info(result.toString());
 
 ### values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<T>
 
@@ -648,7 +648,7 @@ for (let value of values) {
 
 ### forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: (value?: T, key?: T, set?: LightWeightSet<T>) => void, thisArg?: Object): void
 
@@ -708,7 +708,7 @@ for (let i = 0; i < 10; i++) {
 
 ### entries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[T, T]>
 
@@ -759,7 +759,7 @@ for(let i = 0; i < 10; i++) {
 
 ### [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<T>
 
@@ -821,7 +821,7 @@ for (let i = 0; i < 10; i++) {
 
 ### equal^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equal(obj: Object): boolean
 

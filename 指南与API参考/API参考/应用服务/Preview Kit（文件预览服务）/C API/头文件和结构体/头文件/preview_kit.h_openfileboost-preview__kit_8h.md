@@ -1,10 +1,10 @@
 # preview_kit.h
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 声明Preview Kit所包含的所有头文件。
 

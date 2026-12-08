@@ -1,6 +1,6 @@
 # @ohos.inputMethodList (输入法切换列表控件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @ohos.inputMethodList模块是面向系统应用和输入法应用的UI控件模块，提供了输入法切换列表弹窗组件。
 
@@ -59,7 +59,7 @@ listController.open();
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { InputMethodListDialog } from '@kit.IMEKit';
@@ -67,19 +67,19 @@ import { InputMethodListDialog } from '@kit.IMEKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)
 
 ## InputMethodListDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 InputMethodListDialog({controller: CustomDialogController, patternOptions?: PatternOptions})
 
@@ -111,7 +111,7 @@ InputMethodListDialog({controller: CustomDialogController, patternOptions?: Patt
 
 ## PatternOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法模式选项配置，用于定义键盘模式的切换选项。
 
@@ -125,7 +125,7 @@ InputMethodListDialog({controller: CustomDialogController, patternOptions?: Patt
 
 ## Pattern
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 输入法模式选项的图标资源定义，用于配置键盘模式在弹窗中的视觉表现。仅当前输入法（即系统预置输入法）可使用。
 
@@ -138,7 +138,7 @@ InputMethodListDialog({controller: CustomDialogController, patternOptions?: Patt
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { PatternOptions, InputMethodListDialog } from '@kit.IMEKit';
@@ -197,5 +197,5 @@ struct SettingsItem {
 
 示例效果图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/EWku4erPR5K-IlNH7S9HKQ/zh-cn_image_0000002826634389.png?HW-CC-KV=V1&HW-CC-Date=20261130T072809Z&HW-CC-Expire=31536000000&HW-CC-Sign=43D965752411B8D00287D34F8912B976BA82953EFDC24F819D355513E7EEEDAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/jU2uMLpEQyKRcR___HNu2w/zh-cn_image_0000002829709779.png?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=142FD05EE40794469852E9775B8275E60C17DDD3292ABD1E0BA280B537D3301F)
 

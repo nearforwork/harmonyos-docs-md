@@ -23,9 +23,9 @@
 > phone | 2in1 | tablet
 
 |名称|描述|
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------|
+|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------|
 |[Uint8Buff](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_uint8_buff) [attestationObject](#attestationobject)|注册凭证的响应报文中，用于向服务器证明新生成密钥对合法性的数据结构。|
-|[Uint8Buff](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_uint8_buff) [clientDataJson](#clientdatajson)|获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。|
+|[Uint8Buff](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_uint8_buff) [clientDataJson](#clientdatajson)|获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。其中，origin为ohos:app-id:应用签名公钥的base64编码。|
 |[Uint8Buff](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_uint8_buff) [publicKey](#publickey)|注册时生成的公钥数据，包含公钥算法类型和密钥参数，用于服务器保存并后续验证认证签名。|
 |[Uint8Buff](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_uint8_buff) [authenticatorData](#authenticatordata)|认证器数据，包含依赖方ID哈希、用户存在/已验证标志位、签名计数器、凭证数据等信息，用于验证认证响应的合法性。|
 |[FIDO2_Algorithm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/passkey#fido2_algorithm-1) [publicKeyAlgorithm](#publickeyalgorithm)|密码算法。|
@@ -69,7 +69,7 @@ Uint8Buff FIDO2_AuthenticatorAttestationResponse::clientDataJson
 
 **描述**
 
-获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。
+获取客户端数据，表示WebAuthn依赖方和客户端的上下文绑定，包含类型、挑战值及源等数据。其中，origin为ohos:app-id:应用签名公钥的base64编码。
 
 ### publicKey
 

@@ -1,6 +1,6 @@
 # @ohos.multimodalInput.gestureEvent (手势事件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备上报的手势事件。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { Rotate, Pinch, ThreeFingersSwipe, FourFingersSwipe, ThreeFingersTap, ActionType } from '@kit.InputKit';
@@ -17,7 +17,7 @@ import { Rotate, Pinch, ThreeFingersSwipe, FourFingersSwipe, ThreeFingersTap, Ac
 
 ## Pinch
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 捏合手势事件。
 
@@ -30,7 +30,7 @@ import { Rotate, Pinch, ThreeFingersSwipe, FourFingersSwipe, ThreeFingersTap, Ac
 
 ## Rotate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 旋转手势事件。
 
@@ -43,7 +43,7 @@ import { Rotate, Pinch, ThreeFingersSwipe, FourFingersSwipe, ThreeFingersTap, Ac
 
 ## ThreeFingersSwipe
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 三指滑动手势事件。
 
@@ -57,7 +57,7 @@ import { Rotate, Pinch, ThreeFingersSwipe, FourFingersSwipe, ThreeFingersTap, Ac
 
 ## FourFingersSwipe
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 四指滑动手势事件。
 
@@ -71,7 +71,7 @@ import { Rotate, Pinch, ThreeFingersSwipe, FourFingersSwipe, ThreeFingersTap, Ac
 
 ## ThreeFingersTap^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 三指轻点手势事件。
 
@@ -83,7 +83,7 @@ import { Rotate, Pinch, ThreeFingersSwipe, FourFingersSwipe, ThreeFingersTap, Ac
 
 ## ActionType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 手势事件类型。
 

@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（富文本类组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的富文本类组件属性样式集合，用于定制TextEditor组件的外观样式、交互行为和排版效果，满足不同业务场景下对富文本编辑器的差异化配置需求。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_TEXT_EDITOR_ENTER_KEY_TYPE
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_ENTER_KEY_TYPE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TEXT_EDITOR = 22000
@@ -46,7 +46,7 @@ TextEditor组件回车键类型，支持属性设置、属性重置和属性获�
 
 ## NODE_TEXT_EDITOR_CARET_COLOR
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_CARET_COLOR = 22001
@@ -72,7 +72,7 @@ TextEditor组件光标颜色，支持属性设置、属性重置和属性获取�
 
 ## NODE_TEXT_EDITOR_SCROLL_BAR_COLOR
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_SCROLL_BAR_COLOR = 22002
@@ -98,7 +98,7 @@ TextEditor组件滚动条颜色，支持属性设置、属性重置和属性获�
 
 ## NODE_TEXT_EDITOR_BAR_STATE
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_BAR_STATE = 22003
@@ -124,7 +124,7 @@ TextEditor组件滚动条显示模式，支持属性设置、属性重置和属�
 
 ## NODE_TEXT_EDITOR_ENABLE_DATA_DETECTOR
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_ENABLE_DATA_DETECTOR = 22004
@@ -150,7 +150,7 @@ TextEditor组件文本实体识别功能开关，启用后，文本中的电话�
 
 ## NODE_TEXT_EDITOR_DATA_DETECTOR_CONFIG
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_DATA_DETECTOR_CONFIG = 22005
@@ -170,7 +170,7 @@ TextEditor组件文本实体识别配置，设置后，可配置识别类型、�
 
 ## NODE_TEXT_EDITOR_EDIT_MENU_OPTIONS
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_EDIT_MENU_OPTIONS = 22006
@@ -190,7 +190,7 @@ TextEditor组件扩展菜单选项，支持属性设置和属性重置。
 
 ## NODE_TEXT_EDITOR_PLACEHOLDER
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_PLACEHOLDER = 22007
@@ -210,7 +210,7 @@ TextEditor组件无输入时的提示文本选项，支持属性设置和属性�
 
 ## NODE_TEXT_EDITOR_STYLED_STRING_CONTROLLER
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_STYLED_STRING_CONTROLLER = 22008
@@ -230,7 +230,7 @@ TextEditor组件属性字符串控制器，支持属性设置。设置后，可�
 
 ## NODE_TEXT_EDITOR_ENABLE_PREVIEW_TEXT
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_ENABLE_PREVIEW_TEXT = 22009
@@ -256,7 +256,7 @@ TextEditor组件预上屏功能开关，启用后，组件内显示输入法输�
 
 ## NODE_TEXT_EDITOR_LAYOUT_MANAGER
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_LAYOUT_MANAGER = 22010
@@ -276,7 +276,7 @@ TextEditor组件TextLayoutManager获取，获取后，可通过布局管理器�
 
 ## NODE_TEXT_EDITOR_ENABLE_SELECTED_DATA_DETECTOR
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_ENABLE_SELECTED_DATA_DETECTOR = 22011
@@ -302,7 +302,7 @@ TextEditor组件的AI菜单开关，用于控制选中特殊文本实体时是�
 
 ## NODE_TEXT_EDITOR_SELECTED_BACKGROUND_COLOR
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_SELECTED_BACKGROUND_COLOR = 22012
@@ -328,7 +328,7 @@ TextEditor组件选中内容背景颜色，支持属性设置、属性重置和�
 
 ## NODE_TEXT_EDITOR_ENABLE_KEYBOARD_ON_FOCUS
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_ENABLE_KEYBOARD_ON_FOCUS = 22013
@@ -354,7 +354,7 @@ TextEditor组件非点击获焦时拉起输入法开关，支持属性设置、�
 
 ## NODE_TEXT_EDITOR_MAX_LENGTH
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_MAX_LENGTH = 22014
@@ -380,7 +380,7 @@ TextEditor组件最大字符数，支持属性设置、属性重置和属性获�
 
 ## NODE_TEXT_EDITOR_MAX_LINES
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_MAX_LINES = 22015
@@ -406,7 +406,7 @@ TextEditor组件内容最大行数，支持属性设置、属性重置和属性�
 
 ## NODE_TEXT_EDITOR_ENABLE_HAPTIC_FEEDBACK
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_ENABLE_HAPTIC_FEEDBACK = 22016
@@ -432,7 +432,7 @@ TextEditor组件触感反馈开关，启用后，在文本拖选等交互操作�
 
 ## NODE_TEXT_EDITOR_COPY_OPTIONS
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_COPY_OPTIONS = 22017
@@ -458,7 +458,7 @@ TextEditor组件复制选项，支持属性设置、属性重置和属性获取�
 
 ## NODE_TEXT_EDITOR_KEYBOARD_APPEARANCE
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_KEYBOARD_APPEARANCE = 22018
@@ -484,7 +484,7 @@ TextEditor组件键盘外观，支持属性设置、属性重置和属性获取�
 
 ## NODE_TEXT_EDITOR_STOP_BACK_PRESS
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_STOP_BACK_PRESS = 22019
@@ -510,7 +510,7 @@ TextEditor组件是否阻止返回键事件向上层传播，支持属性设置�
 
 ## NODE_TEXT_EDITOR_ENABLE_AUTO_SPACING
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_ENABLE_AUTO_SPACING = 22020
@@ -536,7 +536,7 @@ TextEditor组件中西文自动间距开关，支持属性设置、属性重置�
 
 ## NODE_TEXT_EDITOR_CUSTOM_KEYBOARD
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_CUSTOM_KEYBOARD = 22021
@@ -564,7 +564,7 @@ TextEditor组件自定义键盘。当需要替换系统默认键盘时传入此�
 
 ## NODE_TEXT_EDITOR_BIND_SELECTION_MENU
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_BIND_SELECTION_MENU = 22022
@@ -584,7 +584,7 @@ TextEditor组件自定义文本选择菜单绑定，支持属性设置和属性�
 
 ## NODE_TEXT_EDITOR_INCLUDE_FONT_PADDING
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_INCLUDE_FONT_PADDING = 22023
@@ -610,7 +610,7 @@ TextEditor组件首行尾行防截断间距开关，启用后，在首行和尾�
 
 ## NODE_TEXT_EDITOR_FALLBACK_LINE_SPACING
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_FALLBACK_LINE_SPACING = 22024
@@ -636,7 +636,7 @@ TextEditor组件行高自适应开关，在多行文字叠加时，行高可以�
 
 ## NODE_TEXT_EDITOR_COMPRESS_LEADING_PUNCTUATION
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_COMPRESS_LEADING_PUNCTUATION = 22025
@@ -662,7 +662,7 @@ TextEditor组件行首标点符号压缩开关，启用后，行首的标点符�
 
 ## NODE_TEXT_EDITOR_SELECTED_DRAG_PREVIEW_STYLE
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_SELECTED_DRAG_PREVIEW_STYLE = 22026
@@ -688,7 +688,7 @@ TextEditor组件选中拖拽预览样式，支持属性设置、属性重置和�
 
 ## NODE_TEXT_EDITOR_SINGLE_LINE
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_EDITOR_SINGLE_LINE = 22027
@@ -714,7 +714,7 @@ TextEditor组件单行模式开关，支持属性设置、属性重置和属性�
 
 ## NODE_TEXT_EDITOR_ORPHAN_CHAR_OPTIMIZATION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_EDITOR_ORPHAN_CHAR_OPTIMIZATION = 22028
@@ -740,7 +740,7 @@ TextEditor组件孤字优化开关，支持属性设置、属性重置和属性�
 
 ## NODE_TEXT_EDITOR_HORIZONTAL_SCROLLING
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_EDITOR_HORIZONTAL_SCROLLING = 22029
@@ -766,7 +766,7 @@ NODE_TEXT_EDITOR_HORIZONTAL_SCROLLING = 22029
 
 ## NODE_TEXT_EDITOR_PUNCTUATION_OVERFLOW
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_EDITOR_PUNCTUATION_OVERFLOW = 22030

@@ -1,6 +1,6 @@
 # TreeViewV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 树视图V2组件。树视图作为一种分层显示的列表，适合显示嵌套结构。拥有父列表项和子列表项，可展开或折叠。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { TreeViewV2 } from '@kit.ArkUI';
@@ -25,13 +25,13 @@ import { TreeViewV2 } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## TreeViewV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 TreeViewV2({ treeControllerV2: TreeControllerV2 })
 
@@ -55,13 +55,13 @@ TreeViewV2({ treeControllerV2: TreeControllerV2 })
 
 ## TreeControllerV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 树视图组件的控制器，可以将此对象绑定至树视图组件，然后通过它控制树的节点信息，同一个控制器不可以控制多个树视图组件。
 
 ### addNode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 addNode(nodeParam?: NodeParamV2): TreeControllerV2
 
@@ -91,7 +91,7 @@ addNode(nodeParam?: NodeParamV2): TreeControllerV2
 
 ### removeNode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 removeNode(): void
 
@@ -109,7 +109,7 @@ removeNode(): void
 
 ### modifyNode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 modifyNode(): void
 
@@ -127,7 +127,7 @@ modifyNode(): void
 
 ### buildDone
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 buildDone(): void
 
@@ -145,7 +145,7 @@ buildDone(): void
 
 ### refreshNode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 refreshNode(parentId: number, parentSubTitle: ResourceStr, currentSubtitle: ResourceStr): void
 
@@ -171,7 +171,7 @@ refreshNode(parentId: number, parentSubTitle: ResourceStr, currentSubtitle: Reso
 
 ## NodeParamV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 节点参数接口，用于配置树节点的属性。
 
@@ -202,13 +202,13 @@ refreshNode(parentId: number, parentSubTitle: ResourceStr, currentSubtitle: Reso
 
 ## TreeListenerManagerV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 树视图组件的监听管理器，可以将此对象绑定至树视图组件，然后通过它管理树视图监听器的变化，同一个监听管理器不可以控制多个树视图组件。
 
 ### getInstance
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 static getInstance(): TreeListenerManagerV2
 
@@ -232,7 +232,7 @@ static getInstance(): TreeListenerManagerV2
 
 ### getTreeListener
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 getTreeListener(): TreeListenerV2
 
@@ -256,13 +256,13 @@ getTreeListener(): TreeListenerV2
 
 ## TreeListenerV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 树视图组件的监听器，可以将此对象绑定至树视图组件，然后通过它监听树视图的节点的变化，同一个树视图监听器不可以控制多个树视图组件。
 
 ### onNodeClick
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onNodeClick(callback: OnChangedCallback): void
 
@@ -286,7 +286,7 @@ onNodeClick(callback: OnChangedCallback): void
 
 ### onceNodeClick
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onceNodeClick(callback: OnChangedCallback): void
 
@@ -310,7 +310,7 @@ onceNodeClick(callback: OnChangedCallback): void
 
 ### offNodeClick
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 offNodeClick(callback?: OnChangedCallback): void
 
@@ -334,7 +334,7 @@ offNodeClick(callback?: OnChangedCallback): void
 
 ### onNodeAdd
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onNodeAdd(callback: OnChangedCallback): void
 
@@ -358,7 +358,7 @@ onNodeAdd(callback: OnChangedCallback): void
 
 ### onceNodeAdd
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onceNodeAdd(callback: OnChangedCallback): void
 
@@ -382,7 +382,7 @@ onceNodeAdd(callback: OnChangedCallback): void
 
 ### offNodeAdd
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 offNodeAdd(callback?: OnChangedCallback): void
 
@@ -406,7 +406,7 @@ offNodeAdd(callback?: OnChangedCallback): void
 
 ### onNodeDelete
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onNodeDelete(callback: OnChangedCallback): void
 
@@ -430,7 +430,7 @@ onNodeDelete(callback: OnChangedCallback): void
 
 ### onceNodeDelete
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onceNodeDelete(callback: OnChangedCallback): void
 
@@ -454,7 +454,7 @@ onceNodeDelete(callback: OnChangedCallback): void
 
 ### offNodeDelete
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 offNodeDelete(callback?: OnChangedCallback): void
 
@@ -478,7 +478,7 @@ offNodeDelete(callback?: OnChangedCallback): void
 
 ### onNodeModify
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onNodeModify(callback: OnChangedCallback): void
 
@@ -502,7 +502,7 @@ onNodeModify(callback: OnChangedCallback): void
 
 ### onceNodeModify
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onceNodeModify(callback: OnChangedCallback): void
 
@@ -526,7 +526,7 @@ onceNodeModify(callback: OnChangedCallback): void
 
 ### offNodeModify
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 offNodeModify(callback?: OnChangedCallback): void
 
@@ -550,7 +550,7 @@ offNodeModify(callback?: OnChangedCallback): void
 
 ### onNodeMove
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onNodeMove(callback: OnChangedCallback): void
 
@@ -574,7 +574,7 @@ onNodeMove(callback: OnChangedCallback): void
 
 ### onceNodeMove
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onceNodeMove(callback: OnChangedCallback): void
 
@@ -598,7 +598,7 @@ onceNodeMove(callback: OnChangedCallback): void
 
 ### offNodeMove
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 offNodeMove(callback?: OnChangedCallback): void
 
@@ -622,7 +622,7 @@ offNodeMove(callback?: OnChangedCallback): void
 
 ## OnChangedCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type OnChangedCallback = (callbackParam: CallbackParamV2) => void
 
@@ -644,7 +644,7 @@ type OnChangedCallback = (callbackParam: CallbackParamV2) => void
 
 ## CallbackParamV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 节点回调参数接口，用于传递节点事件回调的参数信息。
 
@@ -666,7 +666,7 @@ type OnChangedCallback = (callbackParam: CallbackParamV2) => void
 
 ## OnContainerCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type OnContainerCallback = () => void
 
@@ -684,17 +684,17 @@ type OnContainerCallback = () => void
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（设置树视图）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，支持以下示例通过树视图组件的控制器接口对树视图的节点进行新增、删除、重命名等功能。
 
@@ -884,11 +884,11 @@ struct TreeViewV2Demo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/SNICgIDwT9--wxHQezpNow/zh-cn_image_0000002798154058.png?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=003385DF748CF1F4E0DBCFC87D50776A6DEB3B136F5EA300EE4E39A11FD6D381)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/aef8BRQjQrua_rPRBLpzZA/zh-cn_image_0000002801309488.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D2149620D1DDAC8DD5D1ECD2C8BAA8A75B810E88BEFDC0D439BF3E29EA74278)
 
 ### 示例2（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，支持以下示例通过设置[NodeParamV2](#nodeparamv2)的symbolIconStyle、symbolEditIconStyle、symbolSelectedIconStyle等属性接口，实现树视图中自定义Symbol类型图标的功能。
 
@@ -1101,5 +1101,5 @@ struct TreeViewV2Demo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/c1F41Vo6RlyAsi57aUEqUQ/zh-cn_image_0000002797994128.png?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=B65D31E7810230CC042E8CA0FA5434C0A28D8B7094C43A094415CAE12EA3D904)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/0znQW1mxT5KiSfkGi3PXEQ/zh-cn_image_0000002801149542.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A9D5C462D267E08B31F4FF4CAD71C6AFAEA807EAA8939B3366BBDAD7C79A13C)
 

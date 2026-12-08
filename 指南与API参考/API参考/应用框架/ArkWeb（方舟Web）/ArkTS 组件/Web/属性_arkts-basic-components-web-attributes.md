@@ -1,6 +1,6 @@
 # 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通用属性仅支持[aspectRatio](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#aspectratio)、[backdropBlur](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-background#backdropblur)、[backgroundColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-background#backgroundcolor)、[bindContentCover](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-modal-transition#bindcontentcover)、[bindContextMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-menu#bindcontextmenu8)、[bindMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-menu#bindmenu)、[bindSheet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition#bindsheet)、[borderColor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-border#bordercolor)、[borderRadius](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-border#borderradius)、[borderStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-border#borderstyle)、[borderWidth](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-border#borderwidth)、[clip](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sharp-clipping#clip12)、[constraintSize](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#constraintsize)、[defaultFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#defaultfocus9)、[focusable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#focusable)、[tabIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#tabindex9)、[groupDefaultFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-focus#groupdefaultfocus9)、[displayPriority](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-layout-constraints#displaypriority)、[enabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-enable#enabled)、[flexBasis](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-flex-layout#flexbasis)、[flexShrink](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-flex-layout#flexshrink)、[layoutWeight](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#layoutweight)、[id](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-component-id#id)、[gridOffset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-grid#属性)、[gridSpan](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-grid#属性)、[useSizeType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-grid#属性)、[height](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#height)、[touchable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-click#touchabledeprecated)、[margin](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#margin)、[markAnchor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#markanchor)、[offset](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#offset)、[width](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#width)、[zIndex](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-z-order#zindex)、[visibility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-visibility#visibility)、[scale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-transformation#scale)、[translate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-transformation#translate)、[responseRegion](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-touch-target#responseregion)、[size](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#size)、[opacity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-opacity#opacity)、[shadow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#shadow)、[sharedTransition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-transition-animation-shared-elements)、[transition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-transition-animation-component)、[position](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#position)、[direction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-location#direction)。
 > 说明
@@ -11,13 +11,13 @@
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Web组件属性用于在ArkUI声明式语法下以链式调用的方式配置Web组件的网页加载行为、安全策略、运行环境与交互能力，是定制Web组件行为的主要入口。其中通用的样式与布局类属性（如尺寸、边距、背景、可见性等）请参考[尺寸设置](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size)，本章仅描述Web组件特有的属性；运行期动态控制类能力（如加载URL、前进后退、注册/反注册JS对象、运行JavaScript、注入CSS等）请配合[WebviewController](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller)使用。
 
 ## domStorageAccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 domStorageAccess(domStorageAccess: boolean)
 
@@ -57,7 +57,7 @@ struct WebComponent {
 
 ## fileAccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fileAccess(fileAccess: boolean)
 
@@ -93,7 +93,7 @@ struct WebComponent {
 
 ## imageAccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 imageAccess(imageAccess: boolean)
 
@@ -129,7 +129,7 @@ struct WebComponent {
 
 ## javaScriptProxy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 javaScriptProxy(javaScriptProxy: JavaScriptProxy)
 
@@ -210,7 +210,7 @@ struct WebComponent {
 
 ## javaScriptAccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 javaScriptAccess(javaScriptAccess: boolean)
 
@@ -245,7 +245,7 @@ struct WebComponent {
 
 ## overScrollMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 overScrollMode(mode: OverScrollMode)
 
@@ -281,7 +281,7 @@ struct WebComponent {
 
 ## mixedMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mixedMode(mixedMode: MixedMode)
 
@@ -317,7 +317,7 @@ struct WebComponent {
 
 ## onlineImageAccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onlineImageAccess(onlineImageAccess: boolean)
 
@@ -353,7 +353,7 @@ struct WebComponent {
 
 ## zoomAccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 zoomAccess(zoomAccess: boolean)
 
@@ -389,7 +389,7 @@ struct WebComponent {
 
 ## overviewModeAccess
 
-> phone 12+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 overviewModeAccess(overviewModeAccess: boolean)
 
@@ -427,7 +427,7 @@ struct WebComponent {
 
 ## databaseAccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 databaseAccess(databaseAccess: boolean)
 
@@ -466,7 +466,7 @@ struct WebComponent {
 
 ## geolocationAccess
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 geolocationAccess(geolocationAccess: boolean)
 
@@ -502,7 +502,7 @@ struct WebComponent {
 
 ## mediaPlayGestureAccess^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mediaPlayGestureAccess(access: boolean)
 
@@ -559,7 +559,7 @@ struct WebComponent {
 
 ## multiWindowAccess^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 multiWindowAccess(multiWindow: boolean)
 
@@ -577,7 +577,7 @@ multiWindowAccess(multiWindow: boolean)
 
 ## horizontalScrollBarAccess^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 horizontalScrollBarAccess(horizontalScrollBar: boolean)
 
@@ -661,7 +661,7 @@ Scroll Test
 
 ## verticalScrollBarAccess^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verticalScrollBarAccess(verticalScrollBar: boolean)
 
@@ -745,7 +745,7 @@ Scroll Test
 
 ## cacheMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cacheMode(cacheMode: CacheMode)
 
@@ -782,7 +782,7 @@ struct WebComponent {
 
 ## copyOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copyOptions(value: CopyOptions)
 
@@ -821,7 +821,7 @@ struct WebComponent {
 
 ## textZoomRatio^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textZoomRatio(textZoomRatio: number)
 
@@ -858,7 +858,7 @@ struct WebComponent {
 
 ## initialScale^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 initialScale(percent: number)
 
@@ -895,7 +895,7 @@ struct WebComponent {
 
 ## blockNetwork^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blockNetwork(block: boolean)
 
@@ -932,7 +932,7 @@ struct WebComponent {
 
 ## defaultFixedFontSize^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 defaultFixedFontSize(size: number)
 
@@ -971,7 +971,7 @@ struct WebComponent {
 
 ## defaultFontSize^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 defaultFontSize(size: number)
 
@@ -1010,7 +1010,7 @@ struct WebComponent {
 
 ## minFontSize^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minFontSize(size: number)
 
@@ -1049,7 +1049,7 @@ struct WebComponent {
 
 ## minLogicalFontSize^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minLogicalFontSize(size: number)
 
@@ -1093,7 +1093,7 @@ struct WebComponent {
 
 ## webFixedFont^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 webFixedFont(family: string)
 
@@ -1132,7 +1132,7 @@ struct WebComponent {
 
 ## webSansSerifFont^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 webSansSerifFont(family: string)
 
@@ -1171,7 +1171,7 @@ struct WebComponent {
 
 ## webSerifFont^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 webSerifFont(family: string)
 
@@ -1210,7 +1210,7 @@ struct WebComponent {
 
 ## webStandardFont^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 webStandardFont(family: string)
 
@@ -1249,7 +1249,7 @@ struct WebComponent {
 
 ## webFantasyFont^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 webFantasyFont(family: string)
 
@@ -1287,7 +1287,7 @@ struct WebComponent {
 
 ## webCursiveFont^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 webCursiveFont(family: string)
 
@@ -1326,7 +1326,7 @@ struct WebComponent {
 
 ## darkMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 darkMode(mode: WebDarkMode)
 
@@ -1365,7 +1365,7 @@ struct WebComponent {
 
 ## forceDarkAccess^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forceDarkAccess(access: boolean)
 
@@ -1404,7 +1404,7 @@ struct WebComponent {
 
 ## pinchSmooth^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pinchSmooth(isEnabled: boolean)
 
@@ -1440,7 +1440,7 @@ struct WebComponent {
 
 ## allowWindowOpenMethod^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 allowWindowOpenMethod(flag: boolean)
 
@@ -1550,7 +1550,7 @@ struct WebComponent {
 
 ## mediaOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mediaOptions(options: WebMediaOptions)
 
@@ -1593,7 +1593,7 @@ struct WebComponent {
 
 ## javaScriptOnDocumentStart^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 javaScriptOnDocumentStart(scripts: Array<ScriptItem>)
 
@@ -1677,7 +1677,7 @@ struct Index {
 
 ## javaScriptOnDocumentEnd^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 javaScriptOnDocumentEnd(scripts: Array<ScriptItem>)
 
@@ -1748,7 +1748,7 @@ Hello world!
 
 ## runJavaScriptOnDocumentStart^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 runJavaScriptOnDocumentStart(scripts: Array<ScriptItem>)
 
@@ -1831,7 +1831,7 @@ struct Index {
 
 ## runJavaScriptOnDocumentEnd^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 runJavaScriptOnDocumentEnd(scripts: Array<ScriptItem>)
 
@@ -1900,7 +1900,7 @@ Hello world!
 
 ## runJavaScriptOnHeadEnd^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 runJavaScriptOnHeadEnd(scripts: Array<ScriptItem>)
 
@@ -1967,7 +1967,7 @@ Hello world!
 
 ## layoutMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layoutMode(mode: WebLayoutMode)
 
@@ -2048,7 +2048,7 @@ layoutMode(mode: WebLayoutMode)
 
 ## nestedScroll^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 nestedScroll(value: NestedScrollOptions | NestedScrollOptionsExt)
 
@@ -2156,7 +2156,7 @@ struct WebComponent {
 
 ## enableScrollDirectionalLock
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableScrollDirectionalLock(value: boolean, type: ScrollDirectionalLockType)
 
@@ -2200,7 +2200,7 @@ struct WebComponent {
 
 ## bypassVsyncCondition^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 bypassVsyncCondition(condition: WebBypassVsyncCondition)
 
@@ -2241,7 +2241,7 @@ struct WebComponent {
 
 ## enableNativeEmbedMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableNativeEmbedMode(enabled: boolean)
 
@@ -2279,7 +2279,7 @@ struct WebComponent {
 
 ## forceDisplayScrollBar^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forceDisplayScrollBar(enabled: boolean)
 
@@ -2346,7 +2346,7 @@ Scroll Test
 
 ## registerNativeEmbedRule^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerNativeEmbedRule(tag: string, type: string)
 
@@ -2493,7 +2493,7 @@ struct WebComponent {
 
 ## defaultTextEncodingFormat^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 defaultTextEncodingFormat(textEncodingFormat: string)
 
@@ -2548,7 +2548,7 @@ struct WebComponent {
 
 ## metaViewport^12+^
 
-> phone 12+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 metaViewport(enabled: boolean)
 
@@ -2604,7 +2604,7 @@ struct WebComponent {
 
 ## textAutosizing^12+^
 
-> phone 12+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textAutosizing(textAutosizing: boolean)
 
@@ -2651,7 +2651,7 @@ struct WebComponent {
 
 ## enableNativeMediaPlayer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableNativeMediaPlayer(config: NativeMediaPlayerConfig)
 
@@ -2687,7 +2687,7 @@ struct WebComponent {
 
 ## onAdsBlocked^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 onAdsBlocked(callback: OnAdsBlockedCallback)
 
@@ -2731,7 +2731,7 @@ struct WebComponent {
 
 ## keyboardAvoidMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keyboardAvoidMode(mode: WebKeyboardAvoidMode)
 
@@ -2785,7 +2785,7 @@ struct WebComponent {
 
 ## editMenuOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 editMenuOptions(editMenu: EditMenuOptions)
 
@@ -2947,7 +2947,7 @@ struct WebComponent {
 
 ## enableHapticFeedback^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableHapticFeedback(enabled: boolean)
 
@@ -2999,7 +2999,7 @@ struct WebComponent {
 
 ## bindSelectionMenu^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindSelectionMenu(elementType: WebElementType, content: CustomBuilder, responseType: WebResponseType, options?: SelectionMenuOptionsExt)
 
@@ -3065,7 +3065,6 @@ struct SelectionMenuLongPress {
           .style({ strokeWidth: 3, enableSmoothEffect: true })
           .backgroundColor(Color.White)
           .opacity(this.progressVisible?1:0)
-          .backgroundColor(Color.White)
       }.alignContent(Alignment.Bottom)
       Web({src:$$.url,controller: new webview.WebviewController()})
         .javaScriptAccess(true)
@@ -3337,7 +3336,7 @@ struct SelectionMenuLongPress {
 
 ## blurOnKeyboardHideMode^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blurOnKeyboardHideMode(mode: BlurOnKeyboardHideMode)
 
@@ -3395,7 +3394,7 @@ struct WebComponent {
 
 ## enableFollowSystemFontWeight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableFollowSystemFontWeight(follow: boolean)
 
@@ -3433,7 +3432,7 @@ struct WebComponent {
 
 ## optimizeParserBudget^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optimizeParserBudget(optimizeParserBudget: boolean)
 
@@ -3474,7 +3473,7 @@ struct WebComponent {
 
 ## enableWebAVSession^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableWebAVSession(enabled: boolean)
 
@@ -3531,7 +3530,7 @@ struct WebComponent {
 
 ## nativeEmbedOptions^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 nativeEmbedOptions(options?: EmbedOptions)
 
@@ -3586,7 +3585,7 @@ struct WebComponent {
 
 ## enableDataDetector^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 enableDataDetector(enable: boolean)
 
@@ -3662,7 +3661,7 @@ struct WebComponent {
 
 ## dataDetectorConfig^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 dataDetectorConfig(config: TextDataDetectorConfig)
 
@@ -3743,7 +3742,7 @@ struct WebComponent {
 
 ## enableSelectedDataDetector^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 enableSelectedDataDetector(enable: boolean)
 
@@ -3807,7 +3806,7 @@ struct WebComponent {
 
 ## gestureFocusMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 gestureFocusMode(mode: GestureFocusMode)
 
@@ -3858,7 +3857,7 @@ struct WebComponent {
 
 ## rotateRenderEffect^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 rotateRenderEffect(effect: WebRotateEffect)
 
@@ -3909,7 +3908,7 @@ struct WebComponent {
 
 ## forceEnableZoom^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 forceEnableZoom(enable: boolean)
 
@@ -3962,7 +3961,7 @@ struct WebComponent {
 
 ## backToTop^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 backToTop(backToTop: boolean)
 
@@ -4035,7 +4034,7 @@ struct WebComponent {
 
 ## blankScreenDetectionConfig^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 blankScreenDetectionConfig(detectConfig: BlankScreenDetectionConfig)
 
@@ -4087,7 +4086,7 @@ struct WebComponent {
 
 ## enableBlankScreenMonitor
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 enableBlankScreenMonitor(enable: boolean)
 
@@ -4132,7 +4131,7 @@ struct WebComponent {
 
 ## enableImageAnalyzer^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 enableImageAnalyzer(enable: boolean)
 
@@ -4202,7 +4201,7 @@ struct WebComponent {
 
 ## enableAutoFill^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 enableAutoFill(value: boolean)
 
@@ -4268,7 +4267,7 @@ struct WebComponent {
 
 ## enableDefaultContextMenu^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 enableDefaultContextMenu(enable: boolean)
 
@@ -4310,7 +4309,7 @@ struct WebComponent {
 
 ## enableDrag
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableDrag(value: boolean)
 
@@ -4370,7 +4369,7 @@ struct Index {
 
 ## password^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 password(password: boolean)
 
@@ -4389,7 +4388,7 @@ password(password: boolean)
 
 ## textZoomAtio^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textZoomAtio(textZoomAtio: number)
 
@@ -4426,7 +4425,7 @@ struct WebComponent {
 
 ## userAgent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 userAgent(userAgent: string)
 
@@ -4466,7 +4465,7 @@ struct WebComponent {
 
 ## tableData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 tableData(tableData: boolean)
 
@@ -4485,7 +4484,7 @@ tableData(tableData: boolean)
 
 ## wideViewModeAccess^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 wideViewModeAccess(wideViewModeAccess: boolean)
 
@@ -4504,7 +4503,7 @@ wideViewModeAccess(wideViewModeAccess: boolean)
 
 ## selectionMenuOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectionMenuOptions(expandedMenuOptions: Array<ExpandedMenuItemOptions>)
 
@@ -4571,7 +4570,7 @@ struct WebComponent {
 
 ## zoomControlAccess^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 zoomControlAccess(zoomControlAccess: boolean)
 
@@ -4626,7 +4625,7 @@ struct WebComponent {
 
 ## aiSessionOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 aiSessionOptions(aiSessions: Array<AISessionEvent>)
 
@@ -4754,7 +4753,7 @@ struct DemoPage {
 
 ## scrollbarLayoutPolicy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 scrollbarLayoutPolicy(policy: ScrollbarLayoutPolicy)
 
@@ -4797,7 +4796,7 @@ struct WebComponent {
 
 ## keyboardAppearance
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 keyboardAppearance(mode: WebKeyboardAppearanceMode)
 
@@ -4853,7 +4852,7 @@ struct WebComponent {
 
 ## enableFullscreenVideoOverlay
 
-> phone 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableFullscreenVideoOverlay(enabled: boolean)
 
@@ -4899,7 +4898,7 @@ struct WebComponent {
 
 ## enableMediaNetworkProxy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableMediaNetworkProxy(enabled: boolean)
 

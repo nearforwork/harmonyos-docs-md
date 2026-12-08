@@ -1,10 +1,10 @@
 # NetworkBoost_MultiPathQuota
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 应用配额信息，包含应用已使用配额信息和剩余配额信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------|
@@ -29,11 +29,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## used
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 NetworkBoost_MultiPathQuotaInfo NetworkBoost_MultiPathQuota::used
@@ -45,7 +45,7 @@ NetworkBoost_MultiPathQuotaInfo NetworkBoost_MultiPathQuota::used
 
 ## remaining
 
-> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+
+> phone 6.0.2(22)+ | 2in1 6.0.2(22)+ | tablet 6.0.2(22)+ | car 26.0.1+
 
 ```c
 NetworkBoost_MultiPathQuotaInfo NetworkBoost_MultiPathQuota::remaining

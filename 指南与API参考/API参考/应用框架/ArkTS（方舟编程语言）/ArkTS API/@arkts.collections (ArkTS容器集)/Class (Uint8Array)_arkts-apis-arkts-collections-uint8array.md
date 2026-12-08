@@ -1,6 +1,6 @@
 # Class (Uint8Array)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 一种线性数据结构，底层基于[ArrayBuffer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-arkts-collections-arraybuffer)实现。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { collections } from '@kit.ArkTS';
@@ -21,7 +21,7 @@ import { collections } from '@kit.ArkTS';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -37,7 +37,7 @@ import { collections } from '@kit.ArkTS';
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -63,7 +63,7 @@ let uint8Array: collections.Uint8Array = new collections.Uint8Array();
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(length: number)
 
@@ -96,7 +96,7 @@ let uint8Array: collections.Uint8Array = new collections.Uint8Array(12);
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(elements: Iterable<number>)
 
@@ -131,7 +131,7 @@ let uint8Array: collections.Uint8Array = new collections.Uint8Array(set);
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(array: ArrayLike<number> | ArrayBuffer)
 
@@ -180,7 +180,7 @@ let uint8Array2: collections.Uint8Array = new collections.Uint8Array(uint8Array1
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(buffer: ArrayBuffer, byteOffset?: number, length?: number)
 
@@ -218,7 +218,7 @@ console.info(`[${uint8Array1}]`); // [2, 3, 4, 5, 6]
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from(arrayLike: ArrayLike<number>): Uint8Array
 
@@ -249,7 +249,7 @@ let uint8Array: collections.Uint8Array = collections.Uint8Array.from(arrayLike);
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from<T>(arrayLike: ArrayLike<T>, mapFn: TypedArrayFromMapFn<T, number>): Uint8Array
 
@@ -297,7 +297,7 @@ let uint8Array: collections.Uint8Array = collections.Uint8Array.from<string>(
 
 ## from
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static from(arrayLike: Iterable<number>, mapFn?: TypedArrayFromMapFn<number, number>): Uint8Array
 
@@ -339,7 +339,7 @@ let uint8Array: collections.Uint8Array = collections.Uint8Array.from(
 
 ## of^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static of(...items: number[]): Uint8Array
 
@@ -370,7 +370,7 @@ console.info(uint8Array.toString()); // 预期输出：1,2,3,4
 
 ## toString^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -405,7 +405,7 @@ console.info(resultString); // 预期输出：1,2,3,4,5
 
 ## toLocaleString^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toLocaleString(): string
 
@@ -441,7 +441,7 @@ console.info(resultString); // 预期输出：100,110,120
 
 ## copyWithin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copyWithin(target: number, start: number, end?: number): Uint8Array
 
@@ -484,7 +484,7 @@ let copied: collections.Uint8Array = uint8Array.copyWithin(3, 1, 3);
 
 ## some
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 some(predicate: TypedArrayPredicateFn<number, Uint8Array>): boolean
 
@@ -525,7 +525,7 @@ uint8Array.some((element: number) => element < 1); // false
 
 ## every
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 every(predicate: TypedArrayPredicateFn<number, Uint8Array>): boolean
 
@@ -566,7 +566,7 @@ uint8Array.every((element: number) => element > 1);  // true
 
 ## fill
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fill(value: number, start?: number, end?: number): Uint8Array
 
@@ -610,7 +610,7 @@ new collections.Uint8Array(arrayLike).fill(4, 1, 2); // Uint8Array [1, 4, 3]
 
 ## filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 filter(predicate: TypedArrayPredicateFn<number, Uint8Array>): Uint8Array
 
@@ -651,7 +651,7 @@ let filtered: collections.Uint8Array = uint8Array.filter((element: number) => el
 
 ## find
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 find(predicate: TypedArrayPredicateFn<number, Uint8Array>): number | undefined
 
@@ -692,7 +692,7 @@ uint8Array.find((element: number) => element > 4); // undefined
 
 ## findIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findIndex(predicate: TypedArrayPredicateFn<number, Uint8Array>): number
 
@@ -732,7 +732,7 @@ let foundIndex: number = uint8Array.findIndex((element: number) => element % 2 =
 
 ## forEach
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 forEach(callbackFn: TypedArrayForEachCallback<number, Uint8Array>): void
 
@@ -768,7 +768,7 @@ uint8Array.forEach((value: number, index: number, array: collections.Uint8Array)
 
 ## indexOf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indexOf(searchElement: number, fromIndex?: number): number
 
@@ -812,7 +812,7 @@ uint8Array.indexOf(9, -2); // 2
 
 ## lastIndexOf^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lastIndexOf(searchElement: number, fromIndex?: number): number
 
@@ -856,7 +856,7 @@ console.info(`${uint8Array.lastIndexOf(9, -2)}`); // 预期输出：-1
 
 ## join
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 join(separator?: string): string
 
@@ -896,7 +896,7 @@ let joined: string = uint8Array.join('-'); // "1-2-3-4-5"
 
 ## map
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 map(callbackFn: TypedArrayMapCallback<number, Uint8Array>): Uint8Array
 
@@ -936,7 +936,7 @@ const mapped: collections.Uint8Array = uint8Array.map(Math.sqrt); // Uint8Array 
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce(callbackFn: TypedArrayReduceCallback<number, number, Uint8Array>): number
 
@@ -977,7 +977,7 @@ let reducedValue: number = uint8Array.reduce((accumulator: number, value: number
 
 ## reduceRight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduceRight(callbackFn: TypedArrayReduceCallback<number, number, Uint8Array>): number
 
@@ -1018,7 +1018,7 @@ console.info(`${reducedValue}`); // 预期输出：15
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce(callbackFn: TypedArrayReduceCallback<number, number, Uint8Array>, initialValue: number): number
 
@@ -1060,7 +1060,7 @@ let reducedValue: number = uint8Array.reduce((accumulator: number, value: number
 
 ## reduceRight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduceRight<U = number>(callbackFn: TypedArrayReduceCallback<U, number, Uint8Array>, initialValue: U): U
 
@@ -1102,7 +1102,7 @@ console.info(`${reducedValue}`); // 预期输出：16
 
 ## reduce
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reduce<U>(callbackFn: TypedArrayReduceCallback<U, number, Uint8Array>, initialValue: U): U
 
@@ -1144,7 +1144,7 @@ let reducedValue: string = uint8Array.reduce<string>((accumulator: string, value
 
 ## reverse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reverse(): Uint8Array
 
@@ -1178,7 +1178,7 @@ let reversed: collections.Uint8Array = uint8Array.reverse(); // Uint8Array [5, 4
 
 ## set
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set(array: ArrayLike<number>, offset?: number): void
 
@@ -1214,7 +1214,7 @@ uint8Array.set([1, 2, 3], 3); // Uint8Array [0, 0, 0, 1, 2, 3, 0, 0]
 
 ## slice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 slice(start?: number, end?: number): Uint8Array
 
@@ -1257,7 +1257,7 @@ uint8Array.slice(-2); // Uint8Array [4, 5]
 
 ## sort
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sort(compareFn?: TypedArrayCompareFn<number>): Uint8Array
 
@@ -1299,7 +1299,7 @@ uint8Array.sort((a: number, b: number) => b - a); // Uint8Array [5, 4, 3, 2, 1]
 
 ## subarray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subarray(begin?: number, end?: number): Uint8Array
 
@@ -1341,7 +1341,7 @@ subArray.set([10, 20, 30]); // Uint8Array [10, 20, 30, 4, 5]
 
 ## at
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 at(index: number): number | undefined
 
@@ -1383,7 +1383,7 @@ console.info(`element: ${uint8Array.at(6)}`);  // element: undefined
 
 ## includes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 includes(searchElement: number, fromIndex?: number): boolean
 
@@ -1426,7 +1426,7 @@ console.info(`includes: ${uint8Array.includes(3, 3)}`); // includes: false
 
 ## entries
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[number, number]>
 
@@ -1463,7 +1463,7 @@ console.info(`value: ${iterator.next().value}`); // value: 2,33
 
 ## keys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<number>
 
@@ -1500,7 +1500,7 @@ for (const key of iterator) {
 
 ## values
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): IterableIterator<number>
 
@@ -1537,7 +1537,7 @@ for (const value of iterator) {
 
 ## [Symbol.iterator]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [Symbol.iterator](): IterableIterator<number>
 
@@ -1576,7 +1576,7 @@ for (let item of uint8Array) {
 
 ## [index: number]
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [index: number]: number
 

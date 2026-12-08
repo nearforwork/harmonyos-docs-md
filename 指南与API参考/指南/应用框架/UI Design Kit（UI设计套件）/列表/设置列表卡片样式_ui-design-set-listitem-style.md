@@ -6,7 +6,7 @@
 
 应用使用[HdsListItemCard (列表卡片)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdslistitemcard)组件实现多设备上的系统列表样式。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/-ht7ewLwSbys6NjzHparMQ/zh-cn_image_0000002826631907.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B2F3A648F0000323187D4FD00BEC92ADBA5307E220B7BA27DAD65DAFF78E61A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/-eajDdyWSim8CXLlZ9Fhkw/zh-cn_image_0000002829707291.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5DE8DD76E30144DEA1C536B43D8E8E02503A22B9F2CDCD8E6A856D435B5F5E6)
 
 ## 开发步骤
 

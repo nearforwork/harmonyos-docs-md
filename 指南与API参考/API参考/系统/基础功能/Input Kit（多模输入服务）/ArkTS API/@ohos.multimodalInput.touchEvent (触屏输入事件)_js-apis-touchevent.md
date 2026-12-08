@@ -1,6 +1,6 @@
 # @ohos.multimodalInput.touchEvent (触屏输入事件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备上报的触屏输入事件，继承自[InputEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inputevent)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { KeyAction,ToolType,SourceType,Touch,TouchEvent } from '@kit.InputKit';
@@ -17,7 +17,7 @@ import { KeyAction,ToolType,SourceType,Touch,TouchEvent } from '@kit.InputKit';
 
 ## Action
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触屏输入事件类型。
 
@@ -35,7 +35,7 @@ import { KeyAction,ToolType,SourceType,Touch,TouchEvent } from '@kit.InputKit';
 
 ## ToolType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 操作触屏的工具类型。
 
@@ -54,7 +54,7 @@ import { KeyAction,ToolType,SourceType,Touch,TouchEvent } from '@kit.InputKit';
 
 ## SourceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触屏来源的设备类型，当前支持触屏、手写笔、触控板类型上报。
 
@@ -68,7 +68,7 @@ import { KeyAction,ToolType,SourceType,Touch,TouchEvent } from '@kit.InputKit';
 
 ## Touch
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触屏点信息。
 
@@ -99,7 +99,7 @@ import { KeyAction,ToolType,SourceType,Touch,TouchEvent } from '@kit.InputKit';
 
 ## TouchEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 触屏输入事件。
 

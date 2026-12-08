@@ -1,6 +1,6 @@
 # 证书错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 19020001 内存错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -29,7 +29,7 @@ Memory malloc failed.
 
 ## 19020002 运行时错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -53,7 +53,7 @@ Runtime error.
 
 ## 19020003 参数检查失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -73,7 +73,7 @@ Parameter check failed.
 
 ## 19030001 调用三方算法库API出错
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -94,7 +94,7 @@ Crypto operation error.
 
 ## 19030002 证书签名验证错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -114,7 +114,7 @@ The certificate signature verification failed.
 
 ## 19030003 证书尚未生效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -136,7 +136,7 @@ The certificate has not taken effect.
 
 ## 19030004 证书过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -158,7 +158,7 @@ The certificate has expired.
 
 ## 19030005 无法获取证书的颁发者
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -178,7 +178,7 @@ Failed to obtain the certificate issuer.
 
 ## 19030006 证书的密钥用途不含证书签名
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -198,7 +198,7 @@ The key cannot be used for signing a certificate.
 
 ## 19030007 证书的密钥用途不含数字签名
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -218,7 +218,7 @@ The key cannot be used for digital signature.
 
 ## 19030008 私钥密码可能不正确
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -238,7 +238,7 @@ Maybe wrong password.
 
 ## 19030009 证书不受信任
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -258,7 +258,7 @@ Untrusted certificate.
 
 ## 19030010 证书已被吊销
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -278,7 +278,7 @@ The certificate has been revoked.
 
 ## 19030011 未知的关键扩展
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -298,7 +298,7 @@ Unsupported critical extension.
 
 ## 19030012 主机名不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -318,7 +318,7 @@ Hostname mismatch in the certificate.
 
 ## 19030013 邮箱地址不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -338,7 +338,7 @@ Email address mismatch in the certificate.
 
 ## 19030014 密钥用途不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -358,7 +358,7 @@ Key usage mismatch in the certificate.
 
 ## 19030015 无法获取证书吊销列表
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -383,7 +383,7 @@ Failed to obtain the certificate revocation list.
 
 ## 19030016 证书吊销列表尚未生效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -405,7 +405,7 @@ CRL的生效时间晚于当前验证时间。
 
 ## 19030017 证书吊销列表已过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -427,7 +427,7 @@ CRL的失效时间早于当前验证时间。
 
 ## 19030018 证书吊销列表签名验证失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -447,7 +447,7 @@ CRL的签名验证失败，可能是签名错误或颁发者证书不匹配。
 
 ## 19030019 无法获取证书吊销列表颁发者
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -467,7 +467,7 @@ Failed to find the issuer of the certificate revocation list.
 
 ## 19030020 无法获取在线证书状态协议（OCSP）响应
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -492,7 +492,7 @@ Failed to obtain the OCSP response.
 
 ## 19030021 无效的OCSP响应
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -512,7 +512,7 @@ OCSP响应数据格式错误、无法解析或已过期。
 
 ## 19030022 OCSP签名验证失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -532,7 +532,7 @@ OCSP响应的签名验证失败，可能是签名错误或签名者证书不匹�
 
 ## 19030023 OCSP证书状态未知
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -552,7 +552,7 @@ OCSP服务器无法确定证书的状态。
 
 ## 19030024 网络连接超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

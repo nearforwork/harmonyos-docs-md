@@ -1,6 +1,6 @@
 # @ohos.app.ability.ConfigurationConstant (环境变量相关的常量定义)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ConfigurationConstant模块提供了[Configuration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-configuration)操作相关的系统预置枚举。
 > 说明
@@ -9,7 +9,7 @@ ConfigurationConstant模块提供了[Configuration](https://developer.huawei.com
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ConfigurationConstant } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { ConfigurationConstant } from '@kit.AbilityKit';
 
 ## ColorMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示深浅色模式的枚举，用于[Configuration.colorMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-configuration#configuration)字段。开发者可以使用这些预置枚举设置或获取系统/应用的深浅色模式。
 
@@ -33,7 +33,7 @@ import { ConfigurationConstant } from '@kit.AbilityKit';
 
 ## Direction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示屏幕方向的枚举，用于[Configuration.direction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-configuration#configuration)字段。开发者可以使用这些预置枚举设置或获取系统/应用的显示方向。
 
@@ -49,7 +49,7 @@ import { ConfigurationConstant } from '@kit.AbilityKit';
 
 ## ScreenDensity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示屏幕像素密度的枚举，用于[Configuration.screenDensity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-configuration#configuration)字段。开发者可以使用这些预置枚举设置或获取屏幕的像素密度。
 

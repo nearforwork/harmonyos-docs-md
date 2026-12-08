@@ -1,6 +1,6 @@
 # ArkUI_ColorAnimatableProperty*
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_ColorAnimatableProperty* ArkUI_ColorAnimatablePropertyHandle
@@ -8,7 +8,7 @@ typedef struct ArkUI_ColorAnimatableProperty* ArkUI_ColorAnimatablePropertyHandl
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义可动画的颜色属性指针。
 

@@ -1,6 +1,6 @@
 # @ohos.bytrace (性能打点)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供了追踪进程轨迹的能力，用于应用性能分析场景。开发者可以通过性能打点来追踪关键代码段的执行时间，定位性能瓶颈，优化应用性能。适用于应用启动耗时分析、业务流程性能监控、帧率分析等场景。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { bytrace } from '@kit.PerformanceAnalysisKit';
@@ -18,7 +18,7 @@ import { bytrace } from '@kit.PerformanceAnalysisKit';
 
 ## bytrace.startTrace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startTrace(name: string, taskId: number, expectedTime?: number): void
 
@@ -47,7 +47,7 @@ bytrace.startTrace("myTestFunc", 1, 5); // 从startTrace到finishTrace流程的�
 
 ## bytrace.finishTrace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishTrace(name: string, taskId: number): void
 
@@ -96,7 +96,7 @@ bytrace.finishTrace("myTestFunc", 1);
 
 ## bytrace.traceByValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 traceByValue(name: string, count: number): void
 

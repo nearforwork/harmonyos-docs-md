@@ -1,6 +1,6 @@
 # OH_VBucket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_VBucket {...} OH_VBucket
@@ -8,7 +8,7 @@ typedef struct OH_VBucket {...} OH_VBucket
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 用于存储键值对的类型。
 
@@ -20,7 +20,7 @@ typedef struct OH_VBucket {...} OH_VBucket
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------|:-------------------|
@@ -29,7 +29,7 @@ typedef struct OH_VBucket {...} OH_VBucket
 
 ### 成员函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------|:-------------------------------------|
@@ -43,11 +43,11 @@ typedef struct OH_VBucket {...} OH_VBucket
 
 ## 成员函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### putText()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*putText)(OH_VBucket *bucket, const char *field, const char *value)
@@ -75,7 +75,7 @@ int (*putText)(OH_VBucket *bucket, const char *field, const char *value)
 
 ### putInt64()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*putInt64)(OH_VBucket *bucket, const char *field, int64_t value)
@@ -103,7 +103,7 @@ int (*putInt64)(OH_VBucket *bucket, const char *field, int64_t value)
 
 ### putReal()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*putReal)(OH_VBucket *bucket, const char *field, double value)
@@ -131,7 +131,7 @@ int (*putReal)(OH_VBucket *bucket, const char *field, double value)
 
 ### putBlob()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*putBlob)(OH_VBucket *bucket, const char *field, const uint8_t *value, uint32_t size)
@@ -160,7 +160,7 @@ int (*putBlob)(OH_VBucket *bucket, const char *field, const uint8_t *value, uint
 
 ### putNull()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*putNull)(OH_VBucket *bucket, const char *field)
@@ -187,7 +187,7 @@ int (*putNull)(OH_VBucket *bucket, const char *field)
 
 ### clear()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*clear)(OH_VBucket *bucket)
@@ -213,7 +213,7 @@ int (*clear)(OH_VBucket *bucket)
 
 ### destroy()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*destroy)(OH_VBucket *bucket)

@@ -1,6 +1,6 @@
 # 应用级变量的状态管理
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 状态管理模块提供了应用的数据存储能力、持久化数据管理能力、UIAbility数据存储能力和环境状态查询能力。[AppStorage](#appstorage)是与应用进程绑定的全局UI状态存储中心，[LocalStorage](#localstorage9)提供了页面级的UI状态存储能力，[PersistentStorage](#persistentstorage)提供了状态变量持久化的能力，[Environment](#environment)提供了读取系统环境变量并将其值写入AppStorage的能力。
 
@@ -18,7 +18,7 @@
 
 ## AppStorage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AppStorage是与应用进程绑定的全局UI状态存储中心，由UI框架在应用启动时创建，将UI状态数据存储于运行内存，实现应用级全局状态共享。具体UI使用说明，详见[AppStorage：应用全局的UI状态存储](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage)。
 > 说明
@@ -27,7 +27,7 @@ AppStorage是与应用进程绑定的全局UI状态存储中心，由UI框架在
 
 ### ref^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static ref<T>(propName: string): AbstractProperty<T> | undefined
 
@@ -62,7 +62,7 @@ refToPropA1?.set(48); // 同步修改AppStorage：refToPropA1.get() == refToProp
 
 ### setAndRef^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setAndRef<T>(propName: string, defaultValue: T): AbstractProperty<T>
 
@@ -97,7 +97,7 @@ let ref2: AbstractProperty<number> = AppStorage.setAndRef('PropA', 50); // PropA
 
 ### link^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static link<T>(propName: string): SubscribedAbstractProperty<T>
 
@@ -132,7 +132,7 @@ linkToPropA1.set(48); // 双向同步：linkToPropA1.get() == linkToPropA2.get()
 
 ### setAndLink^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setAndLink<T>(propName: string, defaultValue: T): SubscribedAbstractProperty<T>
 
@@ -165,7 +165,7 @@ let link2: SubscribedAbstractProperty<number> = AppStorage.setAndLink('PropA', 5
 
 ### prop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static prop<T>(propName: string): SubscribedAbstractProperty<T>
 
@@ -198,7 +198,7 @@ prop1.set(1); // 单向同步：prop1.get()的值为1，prop2.get()的值为47
 
 ### setAndProp^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setAndProp<T>(propName: string, defaultValue: T): SubscribedAbstractProperty<T>
 
@@ -230,7 +230,7 @@ let prop: SubscribedAbstractProperty<number> = AppStorage.setAndProp('PropB', 49
 
 ### has^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static has(propName: string): boolean
 
@@ -260,7 +260,7 @@ AppStorage.has('simpleProp');
 
 ### get^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static get<T>(propName: string): T | undefined
 
@@ -291,7 +291,7 @@ let value: number = AppStorage.get('PropA') as number; // 47
 
 ### set^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static set<T>(propName: string, newValue: T): boolean
 
@@ -324,7 +324,7 @@ let res1: boolean = AppStorage.set('PropB', 47); // false
 
 ### setOrCreate^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setOrCreate<T>(propName: string, newValue: T): void
 
@@ -351,7 +351,7 @@ AppStorage.setOrCreate('simpleProp', 121);
 
 ### delete^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static delete(propName: string): boolean
 
@@ -400,7 +400,7 @@ let res1: boolean = AppStorage.delete('PropB'); // true，PropB 已从AppStorage
 
 ### keys^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static keys(): IterableIterator<string>
 
@@ -425,7 +425,7 @@ let keys: IterableIterator<string> = AppStorage.keys();
 
 ### clear^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clear(): boolean
 
@@ -452,7 +452,7 @@ let res: boolean = AppStorage.clear(); // true，已经没有订阅者
 
 ### size^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static size(): number
 
@@ -477,7 +477,7 @@ let res: number = AppStorage.size(); // 1
 
 ### Link^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Link(propName: string): any
 
@@ -515,7 +515,7 @@ linkToPropA1.set(48); // 双向同步：linkToPropA1.get() == linkToPropA2.get()
 
 ### SetAndLink^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static SetAndLink<T>(propName: string, defaultValue: T): SubscribedAbstractProperty<T>
 
@@ -549,7 +549,7 @@ let link2: SubscribedAbstractProperty<number> = AppStorage.SetAndLink('PropA', 5
 
 ### Prop^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Prop(propName: string): any
 
@@ -585,7 +585,7 @@ prop1.set(1); // 单向同步：prop1.get()的值为1，prop2.get()的值为47
 
 ### SetAndProp^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static SetAndProp<S>(propName: string, defaultValue: S): SubscribedAbstractProperty<S>
 
@@ -618,7 +618,7 @@ let prop: SubscribedAbstractProperty<number> = AppStorage.SetAndProp('PropB', 49
 
 ### Has^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Has(propName: string): boolean
 
@@ -649,7 +649,7 @@ AppStorage.Has('simpleProp');
 
 ### Get^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Get<T>(propName: string): T | undefined
 
@@ -681,7 +681,7 @@ let value: number = AppStorage.Get('PropA') as number; // 47
 
 ### Set^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Set<T>(propName: string, newValue: T): boolean
 
@@ -715,7 +715,7 @@ let res1: boolean = AppStorage.Set('PropB', 47); // false
 
 ### SetOrCreate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static SetOrCreate<T>(propName: string, newValue: T): void
 
@@ -741,7 +741,7 @@ AppStorage.SetOrCreate('simpleProp', 121);
 
 ### Delete^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Delete(propName: string): boolean
 
@@ -781,7 +781,7 @@ let res1: boolean = AppStorage.Delete('PropB'); // true，PropB 已从AppStorage
 
 ### Keys^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Keys(): IterableIterator<string>
 
@@ -807,7 +807,7 @@ let keys: IterableIterator<string> = AppStorage.Keys();
 
 ### staticClear^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static staticClear(): boolean
 
@@ -832,7 +832,7 @@ let clearResult = AppStorage.staticClear();
 
 ### Clear^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Clear(): boolean
 
@@ -860,7 +860,7 @@ let res: boolean = AppStorage.Clear(); // true，已经没有订阅者
 
 ### IsMutable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static IsMutable(propName: string): boolean
 
@@ -892,7 +892,7 @@ let res: boolean = AppStorage.IsMutable('PropA');
 
 ### Size^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Size(): number
 
@@ -918,7 +918,7 @@ let res: number = AppStorage.Size(); // 1
 
 ## LocalStorage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 LocalStorage是页面级的UI状态存储，通过[@Entry](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-entry#entry)装饰器接收的参数可以在页面内共享同一个LocalStorage实例。具体UI使用说明，详见[LocalStorage：页面级UI状态存储](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-localstorage)。
 > 说明
@@ -927,7 +927,7 @@ LocalStorage是页面级的UI状态存储，通过[@Entry](https://developer.hua
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(initializingProperties?: Object)
 
@@ -954,7 +954,7 @@ let storage: LocalStorage = new LocalStorage(initialData);
 
 ### getShared^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getShared(): LocalStorage
 
@@ -981,7 +981,7 @@ static getShared(): LocalStorage
 
 ### has^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(propName: string): boolean
 
@@ -1015,7 +1015,7 @@ storage.has('PropA'); // true
 
 ### get^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get<T>(propName: string): T | undefined
 
@@ -1049,7 +1049,7 @@ let value: number = storage.get('PropA') as number; // 47
 
 ### set^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set<T>(propName: string, newValue: T): boolean
 
@@ -1085,7 +1085,7 @@ let res1: boolean = storage.set('PropB', 47); // false
 
 ### setOrCreate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOrCreate<T>(propName: string, newValue: T): boolean
 
@@ -1124,7 +1124,7 @@ let res2: boolean = storage.setOrCreate('PropB', null); // true（API version 12
 
 ### ref^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ref<T>(propName: string): AbstractProperty<T> | undefined
 
@@ -1160,7 +1160,7 @@ refToPropA1?.set(48); // refToPropA1.get() == refToPropA2.get() == 48
 
 ### setAndRef^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAndRef<T>(propName: string, defaultValue: T): AbstractProperty<T>
 
@@ -1196,7 +1196,7 @@ let ref2: AbstractProperty<number> = storage.setAndRef('PropA', 50); // PropA已
 
 ### link^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 link<T>(propName: string): SubscribedAbstractProperty<T>
 
@@ -1234,7 +1234,7 @@ linkToPropA1.set(48); // 双向同步：linkToPropA1.get() == linkToPropA2.get()
 
 ### setAndLink^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAndLink<T>(propName: string, defaultValue: T): SubscribedAbstractProperty<T>
 
@@ -1270,7 +1270,7 @@ let link2: SubscribedAbstractProperty<number> = storage.setAndLink('PropA', 50);
 
 ### prop^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prop<S>(propName: string): SubscribedAbstractProperty<S>
 
@@ -1306,7 +1306,7 @@ prop1.set(1); // 单向同步：prop1.get()的值为1，prop2.get()的值为47
 
 ### setAndProp^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAndProp<S>(propName: string, defaultValue: S): SubscribedAbstractProperty<S>
 
@@ -1341,7 +1341,7 @@ let prop: SubscribedAbstractProperty<number> = storage.setAndProp('PropB', 49); 
 
 ### delete^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(propName: string): boolean
 
@@ -1391,7 +1391,7 @@ let res2: boolean = storage.delete('PropB'); // true，PropB 已从storage成功
 
 ### keys^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): IterableIterator<string>
 
@@ -1419,7 +1419,7 @@ let keys: IterableIterator<string> = storage.keys();
 
 ### size^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 size(): number
 
@@ -1447,7 +1447,7 @@ let res: number = storage.size(); // 1
 
 ### clear^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): boolean
 
@@ -1477,7 +1477,7 @@ let res: boolean = storage.clear(); // true，已经没有订阅者
 
 ### GetShared^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static GetShared(): LocalStorage
 
@@ -1506,7 +1506,7 @@ let storage: LocalStorage = LocalStorage.GetShared();
 
 ## AbstractProperty<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AbstractProperty是AppStorage/LocalStorage中属性的引用，提供读取、修改所引用属性数据及查询属性名的能力。与SubscribedAbstractProperty不同，AbstractProperty实例无需手动释放。
 > 说明
@@ -1515,7 +1515,7 @@ AbstractProperty是AppStorage/LocalStorage中属性的引用，提供读取、�
 
 ### get^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(): T
 
@@ -1541,7 +1541,7 @@ ref1?.get(); // ref1.get()=47
 
 ### set^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set(newValue: T): void
 
@@ -1578,7 +1578,7 @@ ref3.set(undefined);
 
 ### info^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 info(): string
 
@@ -1604,7 +1604,7 @@ ref1?.info(); // ref1.info()='PropA'
 
 ## SubscribedAbstractProperty<T>^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SubscribedAbstractProperty是[AppStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-appstorage)/[LocalStorage](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-localstorage)中属性的单/双向同步绑定对象，用于与AppStorage/LocalStorage中的属性建立数据同步关系。SubscribedAbstractProperty实例需要通过[aboutToBeDeleted](#abouttobedeleted10)接口手动释放，以取消同步关系并无效化实例。
 > 说明
@@ -1613,7 +1613,7 @@ SubscribedAbstractProperty是[AppStorage](https://developer.huawei.com/consumer/
 
 ### get^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abstract get(): T
 
@@ -1641,7 +1641,7 @@ prop1.get(); // prop1.get()=47
 
 ### set^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abstract set(newValue: T): void
 
@@ -1681,7 +1681,7 @@ prop3.set(undefined);
 
 ### aboutToBeDeleted^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abstract aboutToBeDeleted(): void
 
@@ -1701,7 +1701,7 @@ link.aboutToBeDeleted();
 
 ### info^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 info(): string
 
@@ -1727,7 +1727,7 @@ prop1.info(); // prop1.info() = 'PropA'
 
 ## PersistPropsOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于指定持久化属性及其默认值的键值对对象，作为[persistProps](#persistprops10)参数传入。
 
@@ -1742,7 +1742,7 @@ prop1.info(); // prop1.info() = 'PropA'
 
 ## PersistentStorage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PersistentStorage提供了UI状态的持久化存储能力，将选定的AppStorage属性持久化到文件中，在应用重启时从文件中恢复这些属性值并写入到AppStorage。具体UI使用说明，详见[PersistentStorage：持久化存储UI状态](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-persiststorage)。
 > 说明
@@ -1751,7 +1751,7 @@ PersistentStorage提供了UI状态的持久化存储能力，将选定的AppStor
 
 ### persistProp^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static persistProp<T>(key: string, defaultValue: T): void
 
@@ -1784,7 +1784,7 @@ persistProp具体用法详见[从AppStorage中访问PersistentStorage初始化�
 
 ### deleteProp^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static deleteProp(key: string): void
 
@@ -1808,7 +1808,7 @@ PersistentStorage.deleteProp('highScore');
 
 ### persistProps^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static persistProps(props: PersistPropsOptions[]): void
 
@@ -1832,7 +1832,7 @@ PersistentStorage.persistProps([{ key: 'highScore', defaultValue: '0' }, { key: 
 
 ### keys^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static keys(): Array<string>
 
@@ -1856,7 +1856,7 @@ let keys: Array<string> = PersistentStorage.keys();
 
 ### PersistProp^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static PersistProp<T>(key: string, defaultValue: T): void
 
@@ -1892,7 +1892,7 @@ PersistentStorage.PersistProp('highScore', '0');
 
 ### DeleteProp^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static DeleteProp(key: string): void
 
@@ -1917,7 +1917,7 @@ PersistentStorage.DeleteProp('highScore');
 
 ### PersistProps^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static PersistProps(properties: {key: string; defaultValue: any;}[]): void
 
@@ -1942,7 +1942,7 @@ PersistentStorage.PersistProps([{ key: 'highScore', defaultValue: '0' }, { key: 
 
 ### Keys^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Keys(): Array<string>
 
@@ -1967,7 +1967,7 @@ let keys: Array<string> = PersistentStorage.Keys();
 
 ## EnvPropsOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于指定环境变量名称及其默认值的键值对对象，作为[envProps](#envprops10)参数传入。
 
@@ -1982,13 +1982,13 @@ let keys: Array<string> = PersistentStorage.Keys();
 
 ## Environment
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Environment提供设备环境状态的查询能力，可将系统环境变量（如深浅色模式、语言、字体缩放、布局方向等）注入AppStorage，使应用能够感知和响应设备环境变化。具体UI使用说明，详见[Environment：设备环境查询](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-environment)。
 
 ### envProp^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static envProp<S>(key: string, value: S): boolean
 
@@ -2019,7 +2019,7 @@ envProp具体使用，详见[从UI中访问Environment参数](https://developer.
 
 ### envProps^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static envProps(props: EnvPropsOptions[]): void
 
@@ -2046,7 +2046,7 @@ Environment.envProps([{ key: 'accessibilityEnabled', defaultValue: 'default' }, 
 
 ### keys^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static keys(): Array<string>
 
@@ -2075,7 +2075,7 @@ let keys: Array<string> = Environment.keys(); // keys 包含 accessibilityEnable
 
 ### EnvProp^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static EnvProp<S>(key: string, value: S): boolean
 
@@ -2109,7 +2109,7 @@ Environment.EnvProp('accessibilityEnabled', 'default');
 
 ### EnvProps^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static EnvProps(props: {key: string; defaultValue: any;}[]): void
 
@@ -2137,7 +2137,7 @@ Environment.EnvProps([{ key: 'accessibilityEnabled', defaultValue: 'default' }, 
 
 ### Keys^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static Keys(): Array<string>
 
@@ -2167,7 +2167,7 @@ let keys: Array<string> = Environment.Keys(); // keys 包含 accessibilityEnable
 
 ## 内置环境变量说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |key|类型|说明|
 |:-------------------|:---------------------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------------|

@@ -1,6 +1,6 @@
 # @ohos.data.cloudData (端云服务)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 端云服务提供端云策略能力。
 
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { cloudData } from '@kit.ArkData';
@@ -19,7 +19,7 @@ import { cloudData } from '@kit.ArkData';
 
 ## StrategyType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 云同步策略类型枚举。
 
@@ -31,7 +31,7 @@ import { cloudData } from '@kit.ArkData';
 
 ## NetWorkStrategy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 网络策略参数枚举。
 
@@ -44,7 +44,7 @@ import { cloudData } from '@kit.ArkData';
 
 ## AutoSyncTriggerMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 自动同步触发模式枚举。
 
@@ -64,7 +64,7 @@ import { cloudData } from '@kit.ArkData';
 
 ## AutoSyncTriggerInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 自动同步触发信息。
 
@@ -80,7 +80,7 @@ import { cloudData } from '@kit.ArkData';
 
 ## cloudData.setCloudStrategy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setCloudStrategy(strategy: StrategyType, param?: Array<commonType.ValueType>): Promise<void>
 
@@ -125,7 +125,7 @@ cloudData.setCloudStrategy(cloudData.StrategyType.NETWORK, [cloudData.NetWorkStr
 
 ## cloudData.onAutoSyncTrigger
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 onAutoSyncTrigger(observer: Callback<AutoSyncTriggerInfo>): void
 
@@ -163,7 +163,7 @@ cloudData.onAutoSyncTrigger(autoSyncTriggerObserver);
 
 ## cloudData.offAutoSyncTrigger
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 offAutoSyncTrigger(observer?: Callback<AutoSyncTriggerInfo>): void
 

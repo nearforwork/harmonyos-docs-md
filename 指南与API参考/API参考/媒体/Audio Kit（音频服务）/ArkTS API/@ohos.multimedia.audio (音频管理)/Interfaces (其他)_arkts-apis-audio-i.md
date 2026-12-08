@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## AudioStreamInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音频流信息。
 
@@ -24,7 +24,7 @@
 
 ## AudioRendererInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音频渲染器信息。
 
@@ -37,7 +37,7 @@
 
 ## AudioRendererOptions^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音频渲染器选项信息。
 
@@ -49,7 +49,7 @@
 
 ## InterruptEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音频中断时，应用接收的中断事件。
 
@@ -65,7 +65,7 @@
 
 ## DeviceBlockStatusInfo^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述音频设备被堵塞状态和设备信息。
 
@@ -78,7 +78,7 @@
 
 ## AudioSessionStrategy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音频会话策略。
 
@@ -92,7 +92,7 @@
 
 ## AudioSessionDeactivatedEvent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音频会话停用事件。
 
@@ -104,7 +104,7 @@
 
 ## AudioSessionStateChangedEvent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 音频会话状态变更事件。
 
@@ -116,7 +116,7 @@
 
 ## AudioRendererChangeInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述音频渲染器更改信息。
 
@@ -130,7 +130,7 @@
 
 ## AudioCapturerChangeInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述音频采集器更改信息。
 
@@ -145,7 +145,7 @@
 
 ## AudioDeviceDescriptor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述音频设备。
 
@@ -167,7 +167,7 @@
 
 ## AudioDevicePair
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述返听使用的音频设备对，包含输入设备和输出设备。
 
@@ -184,7 +184,7 @@
 
 ## VolumeEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音量改变时，应用接收到的事件。
 
@@ -199,7 +199,7 @@
 
 ## MicStateChangeEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 麦克风状态变化时，应用接收到的事件。
 
@@ -211,7 +211,7 @@
 
 ## StreamVolumeEvent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 音频流音量变化时，应用接收到的事件。
 
@@ -226,7 +226,7 @@
 
 ## DeviceChangeAction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述设备连接状态变化和设备信息。
 
@@ -239,7 +239,7 @@
 
 ## AudioStreamDeviceChangeInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 流设备变更时，应用接收到的事件。
 
@@ -253,7 +253,7 @@
 
 ## CurrentOutputDeviceChangedEvent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 应用接收到输出设备的变更事件。
 
@@ -268,7 +268,7 @@
 
 ## CurrentInputDeviceChangedEvent^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 应用接收到输入设备的变更事件。
 
@@ -281,7 +281,7 @@
 
 ## AudioTimestampInfo^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 音频流时间戳和当前数据帧位置信息。
 
@@ -294,7 +294,7 @@
 
 ## AudioCapturerInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述音频采集器信息。
 
@@ -307,7 +307,7 @@
 
 ## AudioCapturerOptions^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音频采集器选项信息。
 
@@ -320,7 +320,7 @@
 
 ## AudioInterrupt^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音频监听事件传入的参数。
 > 说明
@@ -343,7 +343,7 @@
 
 ## CaptureFilterOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 待录制的播放音频流的筛选信息。
 > 说明
@@ -358,7 +358,7 @@
 
 ## AudioPlaybackCaptureConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 音频内录的配置信息。
 > 说明
@@ -373,7 +373,7 @@
 
 ## InterruptAction^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 音频打断/获取焦点事件的回调方法。
 > 说明
@@ -391,7 +391,7 @@
 
 ## SystemRecordControllerConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 系统录音控制面板的配置信息。
 

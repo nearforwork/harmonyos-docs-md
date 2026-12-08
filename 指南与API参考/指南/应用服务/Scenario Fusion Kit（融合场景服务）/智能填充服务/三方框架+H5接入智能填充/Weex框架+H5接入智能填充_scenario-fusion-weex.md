@@ -18,7 +18,7 @@
 
 ## 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/aBCmXlgzTROrSkZVb9pfaw/zh-cn_image_0000002797993002.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA39E9F5BBAE910AF90246E996CD943724B262A40245E0B592ABF32822BB5F58)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/7ARz1xxvRWSACtwPenxXSA/zh-cn_image_0000002801148420.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4E0BEBDB4D6CDA917DC4E76C17CCB7BC2FA4A2BF65F445B2F1562B68310B789)
 
 ## 示例代码
 

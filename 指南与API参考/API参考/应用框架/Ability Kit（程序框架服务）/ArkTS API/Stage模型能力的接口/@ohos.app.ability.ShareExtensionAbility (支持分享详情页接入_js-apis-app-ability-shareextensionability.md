@@ -1,6 +1,6 @@
 # @ohos.app.ability.ShareExtensionAbility (支持分享详情页接入的ExtensionAbility组件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ShareExtensionAbility继承自[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)，为开发者提供接入分享详情页能力。
 
@@ -15,7 +15,7 @@ ShareExtensionAbility继承自[UIExtensionAbility](https://developer.huawei.com/
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ShareExtensionAbility } from '@kit.AbilityKit';
@@ -23,7 +23,7 @@ import { ShareExtensionAbility } from '@kit.AbilityKit';
 
 ## ShareExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ShareExtensionAbility继承自[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)，为开发者提供分享详情页扩展能力。
 

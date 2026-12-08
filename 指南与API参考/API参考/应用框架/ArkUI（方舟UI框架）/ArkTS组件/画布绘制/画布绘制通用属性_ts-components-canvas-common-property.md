@@ -1,6 +1,6 @@
 # 画布绘制通用属性
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 画布绘制组件[CanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-canvasrenderingcontext2d)和[OffscreenCanvasRenderingContext2D](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-offscreencanvasrenderingcontext2d)的通用属性。
 > 说明
@@ -11,7 +11,7 @@
 
 ## fillStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定绘制的填充色，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -87,11 +87,11 @@ struct FillStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/_w8Dl3APRcGOcnaAYyGNEg/zh-cn_image_0000002826513855.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7245E849AC107F3DA2AE2BE82BC2EED2E771FDA0F331162E93DC47F80F75F02)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/Tr6DCryjTRSYMCcj1CfQYQ/zh-cn_image_0000002829749139.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6FDAD51B8741B8FE7719FFDFA8C40BAC52296E01CCF2713B72A2D0A83A21AE4)
 
 ## lineWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置绘制线条的宽度，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -137,11 +137,11 @@ struct LineWidthExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Vc3rzH4BSyqtdtGTC0zS4g/zh-cn_image_0000002798153858.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2100C257DFE0ABE7D5BB0E00D28B1DB47F1F0896340FE7FF8FCA4CF1F60AFEB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/0cIUi_LqSaewTMupXqMh_w/zh-cn_image_0000002801309286.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF873E76D7D6C976E147742D94D390CDDF4268E99222877EDA343EB5318F84A9)
 
 ## strokeStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置线条的颜色，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -219,11 +219,11 @@ struct StrokeStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/LkstGVXjSrGTUWoD1WEdfA/zh-cn_image_0000002797993924.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=18DC5AC57B65421D73698A12FE88A15A757982418D6077332F7D52C15964E169)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/S0FgdeedTcucdKrwMK6nWg/zh-cn_image_0000002801149342.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=DABF026055ED68DC2697B6A2BAE075F6D870398E875E549379ACBA3A94ED34E0)
 
 ## lineCap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定线端点的样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -273,11 +273,11 @@ struct LineCapExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/065OQzxrQyCBCm1t1lCx3w/zh-cn_image_0000002826633795.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=F76873547238F8730E4092099E14C4133BD639E89B575A7E447713CEF9348E2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/IclNVdKtQqSV694VdMXRPw/zh-cn_image_0000002829709195.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=F09D45A469FC4E3A7F3B3E7B288441BF29A94D193DFED1DBD53BFF36D3C5349F)
 
 ## lineJoin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 指定线段间相交的交点样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -328,11 +328,11 @@ struct LineJoinExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Td-gKa9_TdyE7HLUg8lXzA/zh-cn_image_0000002826513857.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=740A5B1CE2C92003285C4427A358C5C0A59D81268768EAE1A0A778392A54A207)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/6e4LudRhRQWSYD-7OSqNJg/zh-cn_image_0000002829749141.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EF1468BCED530A381358786DB2FFDE678F6E61B640F9382B946E69CFA5854F1)
 
 ## miterLimit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置斜接面限制值，该值指定了线条相交处内角和外角的距离，仅当设置了lineJoin为miter才生效，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -383,11 +383,11 @@ struct MiterLimit {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/ph2_RzN8S7qltuHvAbTzHw/zh-cn_image_0000002798153860.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A30D01FB1A7857F8F97BB0B0DBBFFDE155700173051177307A5B3F09E3166692)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/wtxc_AEtSXa3vdbf7lZxLA/zh-cn_image_0000002801309288.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C8E930AAF64C997078D2D362CBEED2523D49CE68DF5B0A913150EBF41208195)
 
 ## font
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置文本绘制中的字体样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -455,11 +455,11 @@ struct FontDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Uk98H9XsSXOwXvnu21LrMA/zh-cn_image_0000002797993926.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6F02150757A32ECE52C9E4F0D0D73D2EE872052547A018D0223926FE3AF3191)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/zjXfZTJ6Tke0qd1fhvGpmA/zh-cn_image_0000002801149344.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE8F2EAFD9CB57A2FA13572D01E137E7FCF0E6E8E43A2737499CA3586F40C62D)
 
 ## textAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置文本绘制中的文本对齐方式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -524,11 +524,11 @@ struct CanvasExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4/v3/XA9CMmBhRryeZ3cjsewErQ/zh-cn_image_0000002826633797.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7DDF1071DE41F3586A638FDDDFC1FF4C406735999DA60E1C3B67B0876AB0CD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/X_hh22GpQ1-srpFi4gjcsA/zh-cn_image_0000002829709197.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=043B21A9BF855A4560C3FF415DC13B6E2A8DEFEEE7D3AA1D18BBC9CDFF34C9C4)
 
 ## textBaseline
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置文本绘制中的基线对齐方式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -593,11 +593,11 @@ struct TextBaseline {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/AJJ000jsTvKpOg__MG9obg/zh-cn_image_0000002826513859.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=55B04009388116ABAC54E2CDF6287F4BB16FEE730E8E091022F82EA9D60C9EE2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/DASnJNwUT0SZWTSJ0C4GIA/zh-cn_image_0000002829749143.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B806BB4EE49EEB382718E81532C4FE14A1A92A537EB5874A59DF2D8A15245C1D)
 
 ## globalAlpha
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置透明度，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -646,11 +646,11 @@ struct GlobalAlpha {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/k6HCdnEbRJOtt6_Yo7a4Sg/zh-cn_image_0000002798153862.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=52618F2F096AF1022AF45897ABF94A69F26756F2F6A7842F2ADD404888ADCDF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/js6Azz98SjW2QXdobCTzXA/zh-cn_image_0000002801309290.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=18AB856E06953292B887A65040A90E28A8E5C5B3B0B930063A944F55A00E0587)
 
 ## lineDashOffset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置画布的虚线偏移量，精度为float，仅当设置setLineDash时属性才生效，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -698,11 +698,11 @@ struct LineDashOffset {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/j27o00TBRWKPmIEaxWI1oA/zh-cn_image_0000002797993928.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BA78601AAD6F7A6F9605A7690820E2F228C9B79501D2D91EF6DA9497322282B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/GEh0xejjS62oESOcc8-x9Q/zh-cn_image_0000002801149346.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A23272A7D73AA6A76F6DE8F0661CF5C763A4CD5C2FAEB4E120DA9E73F6DFCD2B)
 
 ## globalCompositeOperation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置合成操作的方式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -894,11 +894,11 @@ struct GlobalCompositeOperation {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/1ir0ydVPRHCnvZaQHfpF9A/zh-cn_image_0000002826633799.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC7AD4F725A8184C5DAFCBAD64D1D4BE268CB677C65428F29B3FE7DEC1A918D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/pNsd-p-qR_CqNl0-GsMfCw/zh-cn_image_0000002829709199.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADEF502F275EE7FD59B3855579557837A06967282F921FE05E6988E52F10360A)
 
 ## shadowBlur
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置绘制阴影时的模糊级别，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -946,11 +946,11 @@ struct ShadowBlur {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/r63ArRp1RPmse8FZ_wsLug/zh-cn_image_0000002826513861.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=50CFF16FC9B4ED2A0FE9DE08C01369404D08FE968484692F60FCB9CBCBE2012A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kLHeD_s-Sl-6OANDJfe1_g/zh-cn_image_0000002829749145.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C60545A3605E0ABA6A4BB95A9EC5B175E62F2C666F2B83858F30AC7CAC9A8A9E)
 
 ## shadowColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置绘制阴影时的阴影颜色，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -998,11 +998,11 @@ struct ShadowColor {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/buXb1JP7QSOnq2EUhS3VdA/zh-cn_image_0000002798153864.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=E800861B6FA851EC91C5A4AC766A51D281CCAD3FDE956926880A8CDC1A08D4D5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/X8P2L31JRae_HSEofhAH3g/zh-cn_image_0000002801309292.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1BDCDE4D0D2641B33EEF55F7581B226864213D6983AE6AFECB48D6F3286E49)
 
 ## shadowOffsetX
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置绘制阴影时和原有对象的水平偏移值，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -1051,11 +1051,11 @@ struct ShadowOffsetX {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/jSboF1cnSJqBCWNouQnikg/zh-cn_image_0000002797993930.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C46022DF3FE87CCECE441FE71FBBD7FC7BDB81973F9CE948C56674072FE6B514)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/RsaJhebeSWWEPNvOSsNphw/zh-cn_image_0000002801149348.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=9982DEDB86ED83DBB30B0F70CD5558730A4EC95B454BD71110BC131EF2211240)
 
 ## shadowOffsetY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置绘制阴影时和原有对象的垂直偏移值，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -1104,11 +1104,11 @@ struct ShadowOffsetY {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/5vdHEE2rTtKH469vKpJ2ow/zh-cn_image_0000002826633801.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=1162227EC269303B719FD7D6A5C07F5F091C9F91334B03D12B2C2734534F3038)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/L3QaqzU1QVek872pUjk_Vw/zh-cn_image_0000002829709201.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CD52CC639AFFDC24AE21D9807F7114740746AEA271F07DA6AC4FD5FF7B8084B)
 
 ## imageSmoothingEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置绘制图片时是否进行图像平滑度调整，true为启用，false为不启用，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -1159,11 +1159,11 @@ struct ImageSmoothingEnabled {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/Z6HGA5wHR2Sqx2wIBrvOIg/zh-cn_image_0000002826513863.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB204194C8C3347DCA65EAFB00A18C270E09F0B1BA3156920B9510AAD2669628)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/slI4eNjFSNqIXNY1qhI0mw/zh-cn_image_0000002829749147.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=030E94691F7C5C442A86B9A9081C877819D62A344A55CBED9065FBAEF02A2E6B)
 
 ## imageSmoothingQuality
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 imageSmoothingEnabled为true时，用于设置图像平滑度，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -1219,11 +1219,11 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/qU9KrUVNQgubGWTPIaUDdw/zh-cn_image_0000002798153866.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AEFF44C8E366BEDC60CDC0647EBA471ECA45EFA6AF09916F00DF1FB8B17C59F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/hTwSotwcRSmppImEegUs6Q/zh-cn_image_0000002801309294.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=B649787E34E78E19C272485743A81FC60DB6143442C1F04A3BD027BB840401F1)
 
 ## direction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置绘制文字时使用的文字方向，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -1277,11 +1277,11 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/2VedA9L1SNe4Qt0L7siRbw/zh-cn_image_0000002797993932.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A53C76C3BB21BE9968BE4A90EA4E6DA285B943B4855E2865FAF7C8CB609DAC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/FEZDQYLDRzeUBPmb04rMaA/zh-cn_image_0000002801149350.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=60A0C63589ECD4CDAD4DDB7899F226B3D61051DC7525B837670119A623D34E24)
 
 ## filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置图像的滤镜，可以组合任意数量的滤镜，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -1363,11 +1363,11 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/-7L9puz2QEmZ5j8VfY30uQ/zh-cn_image_0000002826633803.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=47A06290CD623208213C2E516ED426417C4FA6FA6CE1C355C7FEB1CD838323DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/9OlpOee7SJ6QmMSRV2iAmQ/zh-cn_image_0000002829709203.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F2F7EF2DAE0F35FDC14142263FA5E625BC366EFA769FA7E16F2B2EA326D0BDF)
 
 ## letterSpacing^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于指定绘制文本时字母之间的间距，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
@@ -1419,11 +1419,11 @@ justifyContent: FlexAlign.Center }) {
   }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/8pNrPsoOQhappmGx6WdzMw/zh-cn_image_0000002826513865.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=BAB93980647AB5DAB4D14ED93A4686F62E825A762420E3D91FEEB224243E9E7E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/tO8nVqRpRh2D5ztNA5yQCw/zh-cn_image_0000002829749149.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=858D731315969F77EF3E7218C43D54F24C8B3AE3209AB979938B92F1A778BA11)
 
 ## antialias^24+^
 
-> phone 24+ | phone 23+ | phone 12+ | 2in1 24+ | 2in1 23+ | 2in1 13+ | tablet 24+ | tablet 23+ | tablet 12+ | tv 24+ | tv 23+ | tv 19+ | wearable 24+ | wearable 23+ | wearable 18+
+> phone 24+ | phone 23+ | phone 12+ | 2in1 24+ | 2in1 23+ | 2in1 13+ | tablet 24+ | tablet 23+ | tablet 12+ | tv 24+ | tv 23+ | tv 19+ | car 26.0.1+ | wearable 24+ | wearable 23+ | wearable 18+
 
 用于设置绘制图形和文本时是否开启抗锯齿。设置此接口会覆盖[RenderingContextSettings](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-canvasrenderingcontext2d#renderingcontextsettings)中的抗锯齿效果，未通过该接口设置时，默认值为undefined，与[RenderingContextSettings](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-canvasrenderingcontext2d#renderingcontextsettings)中的抗锯齿效果保持一致。
 
@@ -1489,11 +1489,11 @@ struct AntialiasDemoOff {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/60kO_8_CRGS8HHegZYc8hQ/zh-cn_image_0000002798153868.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=90A6E3060181438DCA5C978EB25C4FA66BDA919C25C8132533FEA8D782B29C9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/CN3yT4gpQEywANSMarYfEA/zh-cn_image_0000002801309296.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=59587B94E3FFA77CCEEF0066709FA86D909171C583A8293427E6C057C2A85BBE)
 
 ## CanvasDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CanvasDirection = "inherit" | "ltr" | "rtl"
 
@@ -1513,7 +1513,7 @@ type CanvasDirection = "inherit" | "ltr" | "rtl"
 
 ## CanvasLineCap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CanvasLineCap = "butt" | "round" | "square"
 
@@ -1533,7 +1533,7 @@ type CanvasLineCap = "butt" | "round" | "square"
 
 ## CanvasLineJoin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CanvasLineJoin = "bevel" | "miter" | "round"
 
@@ -1553,7 +1553,7 @@ type CanvasLineJoin = "bevel" | "miter" | "round"
 
 ## CanvasTextAlign
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CanvasTextAlign = "center" | "end" | "left" | "right" | "start"
 
@@ -1575,7 +1575,7 @@ type CanvasTextAlign = "center" | "end" | "left" | "right" | "start"
 
 ## CanvasTextBaseline
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CanvasTextBaseline = "alphabetic" | "bottom" | "hanging" | "ideographic" | "middle" | "top"
 
@@ -1598,7 +1598,7 @@ type CanvasTextBaseline = "alphabetic" | "bottom" | "hanging" | "ideographic" | 
 
 ## ImageSmoothingQuality
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ImageSmoothingQuality = "high" | "low" | "medium"
 

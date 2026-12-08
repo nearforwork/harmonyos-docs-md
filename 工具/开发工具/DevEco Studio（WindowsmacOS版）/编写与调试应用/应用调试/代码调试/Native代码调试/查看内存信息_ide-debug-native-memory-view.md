@@ -6,11 +6,11 @@
 
 在内存视图中，填写地址，点击"View"按钮，查看对应地址处的内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/otZyGMVOQOmmbzkyABxoGg/zh-cn_image_0000002821743437.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBD2E36340653E7A512D952F7797EC4C75E16CAB7EAD9593F2115B2FE6AEC874)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/64_tp3nrSOCIWVu_jiGRJw/zh-cn_image_0000002821743437.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=A570E045809F8CF9F486C87946F7A04B03A339B5CD1C329676B311FF6ECA2717)
 
 点击"Settings"按钮，设置进制、偏移量和展示的内存字节数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/5l_cNCXtRje5xCAtaAWYzg/zh-cn_image_0000002793023500.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=34D359A1DC25A44EC14C81B9F0F83EB35DDDDCDD0709F62F24C3075ED8331B19)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/_Rx15wIrRxK3rNWQYuSnjA/zh-cn_image_0000002793023500.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=C07B60B6EE17A9AA0F131D41000F68793568FCEB970B2A76A8DD714327CD3F61)
 
 ## 内存转换
 
@@ -20,7 +20,7 @@
 
 在"Variables"变量列表中的某一个变量处右键，在弹出菜单中选择"Inspect Memory"，自动跳转到内存视图展示变量存储地址处的内存。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/hyY1_3nUQSSkBhCP_Rtb6Q/zh-cn_image_0000002792863528.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E326D0919385E1BC37002B56C531F331C109F1039DF2F72DC866E87103001A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/8JyBseZ1QR2BWAwy_u-3ZA/zh-cn_image_0000002792863528.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA5CB4742F2A884339520A627DB0F8E749849952C971B11F33909EE3AD9DECA4)
 
 ## 内存修改
 

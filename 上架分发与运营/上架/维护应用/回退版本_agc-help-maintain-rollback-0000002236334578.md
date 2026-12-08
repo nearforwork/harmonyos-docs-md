@@ -14,11 +14,11 @@
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，进入"应用管理"页面。
 2. 左上角筛选要发布的应用。
 3. 左侧导航栏选择"分发 > 应用上架 > 版本信息"，点击已在架的版本信息。
-4. 点击右上角的"版本回退"，在弹出框中填写回退原因，并点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ft-ckNl9S0OlGHJRedvVgA/zh-cn_image_0000002735948738.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=456874808CE5537C69E82559FB9BFCFBBC37A949DA223EC9F7C65547E14461D2 "点击放大")
+4. 点击右上角的"版本回退"，在弹出框中填写回退原因，并点击"确认"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ft-ckNl9S0OlGHJRedvVgA/zh-cn_image_0000002735948738.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CA981481D6BFF196829355CEA25D6B0531427E4F65AD12C98C32D0C7844031A "点击放大")
 
    此时版本信息页面显示该版本"已上架（回退申请中）"，为确保您回退版本符合当前华为应用市场的发布标准，华为方会对回退申请进行审核，请耐心等待审核通过即可。
    > 注意
    >
    > 当您的应用从版本2回退到版本1后，如果您想再次对版本1升级，您需要确保您提交的应用签名与版本2的应用签名一致，否则选取软件包时会弹出错误提示框。相关内容请参见[软件包签名不一致如何处理](https://developer.huawei.com/consumer/cn/doc/app/agc-help-maintain-upgrade-0000002236494386#section17520173352618)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/EcevjLM7TCG6BFKl8YuGfA/zh-cn_image_0000002765308319.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=27919F0C312F8CBD3A8C199929441145838A1EA3BFC11CDE101DFEC3B3E639F7 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/EcevjLM7TCG6BFKl8YuGfA/zh-cn_image_0000002765308319.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EBEF73364AAD3E15F0C379EEF5A0BA9676A6EEC0482C16F229F5705A5A9B80F "点击放大")

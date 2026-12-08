@@ -1,12 +1,12 @@
 # 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 对典型推送场景按类型进行拆分，并为不同场景定义独立的**push-type**，提供基于场景的消息发送、治理及差异化能力，有效提升消息触达效果与用户使用体验。
 
 ## 场景介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |push-type|名称|场景介绍|备注|
 |:--------|:------|:------------------------------------------------|:-------------------------------------------------------------------------------------------------------------|
@@ -20,7 +20,7 @@
 
 ## 使用约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 消息体最大不能超过4096Bytes（不包括Push Token），若超过请求会返回错误码[80300008](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-response#section80300008-消息体大小超过4096bytes不包括push-token)。
 

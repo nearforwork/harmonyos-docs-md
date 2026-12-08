@@ -1,6 +1,6 @@
 # SOTER
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 SOTER提供移动端免密认证能力，支持使用SOTER协议的应用实现免密登录，免密支付等业务场景。
 
@@ -8,7 +8,7 @@ SOTER提供移动端免密认证能力，支持使用SOTER协议的应用实现�
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { soter } from '@kit.OnlineAuthenticationKit';
@@ -16,7 +16,7 @@ import { soter } from '@kit.OnlineAuthenticationKit';
 
 ## KeyType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 密钥选型，为枚举值。
 
@@ -34,7 +34,7 @@ import { soter } from '@kit.OnlineAuthenticationKit';
 
 ## SignedResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 表示签名结果。
 
@@ -54,7 +54,7 @@ import { soter } from '@kit.OnlineAuthenticationKit';
 
 ## soter.getVersionSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getVersionSync(): string
 
@@ -91,7 +91,7 @@ let res: string = soter.getVersionSync();// 开发者处理结果
 
 ## soter.getVersion
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getVersion(): Promise<string>
 
@@ -136,7 +136,7 @@ resPromise.then(result => {
 
 ## soter.hasAppSecureKeySync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasAppSecureKeySync(keyType: KeyType): boolean
 
@@ -184,7 +184,7 @@ console.info('Succeeded in doing hasAppSecureKeySync. hasAppSecureKey:', hasAppS
 
 ## soter.hasAppSecureKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasAppSecureKey(keyType: KeyType): Promise<boolean>
 
@@ -239,7 +239,7 @@ hasAppSecureKeyPromise.then(result => {
 
 ## soter.generateAppSecureKeySync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 generateAppSecureKeySync(keyType: KeyType): Uint8Array
 
@@ -287,7 +287,7 @@ console.info('Succeeded in doing generateAppSecureKeySync. appSecureKey:', appSe
 
 ## soter.generateAppSecureKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 generateAppSecureKey(keyType: KeyType): Promise<Uint8Array>
 
@@ -342,7 +342,7 @@ appSecureKeyPromise.then(result => {
 
 ## soter.getAppSecureKeySync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAppSecureKeySync(keyType: KeyType): Uint8Array
 
@@ -390,7 +390,7 @@ console.info('Succeeded in doing getAppSecureKeySync. appSecureKey:', appSecureK
 
 ## soter.getAppSecureKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAppSecureKey(keyType: KeyType): Promise<Uint8Array>
 
@@ -445,7 +445,7 @@ appSecureKeyPromise.then(result => {
 
 ## soter.hasAuthKeySync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasAuthKeySync(keyAlias: string, keyType: KeyType): boolean
 
@@ -495,7 +495,7 @@ console.info('Succeeded in doing hasAuthKeySync. hasAuthKey:', hasAuthKey);
 
 ## soter.hasAuthKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasAuthKey(keyAlias: string, keyType: KeyType): Promise<boolean>
 
@@ -552,7 +552,7 @@ hasAuthKeyPromise.then((result: boolean) => {
 
 ## soter.generateAuthKeySync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 generateAuthKeySync(keyAlias: string, keyType: KeyType): SignedResult
 
@@ -603,7 +603,7 @@ console.info('Succeeded in doing generateAuthKeySync. authKey:', authKey);
 
 ## soter.generateAuthKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 generateAuthKey(keyAlias: string, keyType: KeyType): Promise<SignedResult>
 
@@ -660,7 +660,7 @@ authKeyPromise.then(result => {
 
 ## soter.getAuthKeySync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAuthKeySync(keyAlias: string, keyType: KeyType): SignedResult
 
@@ -711,7 +711,7 @@ console.info('Succeeded in doing getAuthKeySync. authKey:', authKey);
 
 ## soter.getAuthKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 getAuthKey(keyAlias: string, keyType: KeyType): Promise<SignedResult>
 
@@ -768,7 +768,7 @@ authKeyPromise.then(result => {
 
 ## soter.generateChallengeSync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 generateChallengeSync(keyAlias: string): Uint8Array
 
@@ -816,7 +816,7 @@ console.info('Succeeded in doing generateChallengeSync. challenge:', challenge);
 
 ## soter.generateChallenge
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 generateChallenge(keyAlias: string): Promise<Uint8Array>
 
@@ -871,7 +871,7 @@ challengePromise.then(result => {
 
 ## soter.signWithAuthKeySync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 signWithAuthKeySync(keyAlias: string, authToken: Uint8Array, info: string): SignedResult
 
@@ -922,7 +922,7 @@ console.info('Succeeded in doing signWithAuthKeySync. authResult:', JSON.stringi
 
 ## soter.signWithAuthKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 signWithAuthKey(keyAlias: string, authToken: Uint8Array, info: string): Promise<SignedResult>
 
@@ -980,7 +980,7 @@ authResultPromise.then(result => {
 
 ## soter.deleteAuthKeySync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deleteAuthKeySync(keyAlias: string): void
 
@@ -1020,7 +1020,7 @@ soter.deleteAuthKeySync(keyAlias);
 
 ## soter.deleteAuthKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deleteAuthKey(keyAlias: string): Promise<void>
 
@@ -1073,7 +1073,7 @@ delPromise.then(() => {
 
 ## soter.deleteAppSecureKeySync
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deleteAppSecureKeySync(): void
 
@@ -1105,7 +1105,7 @@ soter.deleteAppSecureKeySync();
 
 ## soter.deleteAppSecureKey
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 deleteAppSecureKey(): Promise<void>
 

@@ -1,6 +1,6 @@
 # urpc（高性能rpc通信库）
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块提供URPC功能。应用程序可通过URPC提供的生成代码接口发起RPC请求。常见的URPC方法包括[urpcStubCreate](#urpcstubcreate)、[UrpcCall](#urpccall)、[UrpcCancel](#urpccancel)、[UrpcDestroy](#urpcdestroy)。
 
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { urpc } from '@kit.RemoteCommunicationKit';
@@ -18,7 +18,7 @@ import { urpc } from '@kit.RemoteCommunicationKit';
 
 ## FlowbufType
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type FlowbufType =
 
@@ -76,7 +76,7 @@ type FlowbufType =
 
 ## FlowbufElement<T>
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 FlowbufElement<T>用于定义非数组的URPC入参和返回值类型。
 
@@ -102,7 +102,7 @@ let version: urpc.FlowbufElement<number> = {type: 'INT8', value: 0, name: ''};
 
 ## FlowbufArrayElement<T>
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 FlowbufArrayElement<T>用于定义数组类型的URPC入参和返回值类型。
 
@@ -128,7 +128,7 @@ let version: urpc.FlowbufArrayElement<number> = {type: 'ARRAY_INT8', value: [1,2
 
 ## urpcStubCreate
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 urpcStubCreate(config: UrpcInitConfiguration, funcList: string | string[]): Promise<UrpcStub>
 
@@ -196,7 +196,7 @@ urpc.urpcStubCreate(config, funcList).then((urpcStub: urpc.UrpcStub) => {
 
 ## UrpcCall
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type UrpcCall = (funcName: string, request: object, returnValue: object, config?: CallingOption) => UrpcPromise
 
@@ -227,7 +227,7 @@ type UrpcCall = (funcName: string, request: object, returnValue: object, config?
 
 ## UrpcCancel
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type UrpcCancel = (callingId?: number | number[]) => void
 
@@ -249,7 +249,7 @@ type UrpcCancel = (callingId?: number | number[]) => void
 
 ## UrpcDestroy
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type UrpcDestroy = () => void
 
@@ -265,7 +265,7 @@ type UrpcDestroy = () => void
 
 ## UrpcStub
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 表示可用于发出URPC请求的通信会话。它提供了各种远程调用方法（call、cancel、destroy）。
 
@@ -286,7 +286,7 @@ type UrpcDestroy = () => void
 
 ## UrpcInitConfiguration
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 定义会话的配置参数，为开发者提供了对HTTP会话各个方面的详细控制。
 
@@ -325,7 +325,7 @@ let config: urpc.UrpcInitConfiguration = {
 
 ## UrpcMode
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type UrpcMode = 'client'
 
@@ -343,7 +343,7 @@ type UrpcMode = 'client'
 
 ## UrpcConnectConfiguration
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 UrpcConnectConfiguration配置URPC连接的关键信息，可以配置连接的ip和端口号，以及传输协议等可选参数。
 
@@ -384,7 +384,7 @@ let connect: urpc.UrpcConnectConfiguration = {
 
 ## IpAndPort
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 IpAndPort用于配置URPC的连接IP和端口号。
 
@@ -413,7 +413,7 @@ let node: urpc.IpAndPort = {
 
 ## UrpcPromise
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 表示URPC请求的返回值
 
@@ -430,7 +430,7 @@ let node: urpc.IpAndPort = {
 
 ## UrpcProtocol
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 type UrpcProtocol = 'eat'
 
@@ -448,7 +448,7 @@ type UrpcProtocol = 'eat'
 
 ## CallingOption
 
-> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | wearable 5.1.0(18)+
+> phone 5.0.1(13)+ | 2in1 5.0.1(13)+ | tablet 5.0.1(13)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 用于配置URPC请求的优先级。
 

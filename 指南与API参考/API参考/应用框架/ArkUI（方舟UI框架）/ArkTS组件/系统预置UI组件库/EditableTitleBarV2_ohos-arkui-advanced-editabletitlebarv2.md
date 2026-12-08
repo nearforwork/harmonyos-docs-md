@@ -1,6 +1,6 @@
 # EditableTitleBarV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 编辑型标题栏，适用于多选界面或内容编辑界面，一般采取左叉右勾的形式。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { EditableTitleBarV2 } from '@kit.ArkUI';
@@ -23,13 +23,13 @@ import { EditableTitleBarV2 } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## EditableTitleBarV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 EditableTitleBarV2({leftIcon?: EditableLeftIconV2, title: ResourceStr | EditableTitleV2, imageItem?: EditableTitleBarItemV2, menuItems?: Array<EditableTitleBarMenuItemV2>, saveButton?: EditableSaveButtonV2, options: EditableTitleBarStyleV2})
 
@@ -63,7 +63,7 @@ EditableTitleBarV2({leftIcon?: EditableLeftIconV2, title: ResourceStr | Editable
 
 ## OnActionCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type OnActionCallback = () => void
 
@@ -81,7 +81,7 @@ type OnActionCallback = () => void
 
 ## EditableLeftIconTypeV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 左侧图标类型枚举。
 
@@ -102,7 +102,7 @@ type OnActionCallback = () => void
 
 ## EditableLeftIconV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 左侧图标配置选项接口。
 
@@ -124,7 +124,7 @@ type OnActionCallback = () => void
 
 ## EditableLeftIconV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 左侧图标配置类，使用@ObservedV2装饰器，支持状态观察。
 
@@ -148,7 +148,7 @@ type OnActionCallback = () => void
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: EditableLeftIconV2Options)
 
@@ -172,7 +172,7 @@ EditableLeftIconV2的构造函数。
 
 ## EditableTitleV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 标题配置选项接口。
 
@@ -193,7 +193,7 @@ EditableLeftIconV2的构造函数。
 
 ## EditableTitleV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 标题配置类。
 
@@ -216,7 +216,7 @@ EditableLeftIconV2的构造函数。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: EditableTitleV2Options)
 
@@ -240,7 +240,7 @@ EditableTitleV2的构造函数。
 
 ## EditableTitleBarMenuItemV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 菜单项配置选项接口。
 
@@ -268,7 +268,7 @@ EditableTitleV2的构造函数。
 
 ## EditableTitleBarMenuItemV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 菜单项配置类。
 
@@ -298,7 +298,7 @@ EditableTitleV2的构造函数。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: EditableTitleBarMenuItemV2Options)
 
@@ -322,7 +322,7 @@ EditableTitleBarMenuItemV2的构造函数。
 
 ## EditableTitleBarItemV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type EditableTitleBarItemV2 = EditableTitleBarMenuItemV2
 
@@ -344,7 +344,7 @@ type EditableTitleBarItemV2 = EditableTitleBarMenuItemV2
 
 ## EditableTitleBarItemV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type EditableTitleBarItemV2Options = EditableTitleBarMenuItemV2Options
 
@@ -366,7 +366,7 @@ type EditableTitleBarItemV2Options = EditableTitleBarMenuItemV2Options
 
 ## EditableSaveButtonV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 保存按钮配置选项接口。
 
@@ -388,7 +388,7 @@ type EditableTitleBarItemV2Options = EditableTitleBarMenuItemV2Options
 
 ## EditableSaveButtonV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 保存按钮配置类，使用@ObservedV2装饰器，支持状态观察。
 
@@ -412,7 +412,7 @@ type EditableTitleBarItemV2Options = EditableTitleBarMenuItemV2Options
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: EditableSaveButtonV2Options)
 
@@ -436,7 +436,7 @@ EditableSaveButtonV2的构造函数。
 
 ## EditableTitleBarStyleV2Options
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 标题栏样式配置选项接口。
 
@@ -460,7 +460,7 @@ EditableSaveButtonV2的构造函数。
 
 ## EditableTitleBarStyleV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 标题栏样式配置类，使用@ObservedV2装饰器，支持状态观察。
 
@@ -486,7 +486,7 @@ EditableSaveButtonV2的构造函数。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(options?: EditableTitleBarStyleV2Options)
 
@@ -510,17 +510,17 @@ EditableTitleBarStyleV2的构造函数。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（右侧图标自定义标题栏）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 本示例通过EditableTitleBarV2接口实现了编辑型标题栏左侧图标、主标题及自定义右侧图标区内容的展示。
 
@@ -592,11 +592,11 @@ struct EditableTitleBarV2Demo01 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/YOZ5Suf9ReyCDrKxdNqFrQ/zh-cn_image_0000002826633949.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9B44C3C74B7CA061781D97F76E166A79C25206F4D48B77AFCE988DD6CFDC8F3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/-mN4EpEuQUixwO_DIbzqGA/zh-cn_image_0000002829709349.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5CE3BC6527A994D768081F78B6599FAB0673C215A1C6CA4BF393BEED23E137B)
 
 ### 示例2（头像与背景模糊标题栏）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 本示例通过EditableTitleBarV2接口leftIcon、title、saveButton等，实现了编辑型标题栏设置背景模糊、头像、取消右侧保存图标及自定义标题栏外边距的功能。
 
@@ -743,11 +743,11 @@ struct EditableTitleBarV2Demo02 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/RQ_8ipzhTyC_X0bwWN3ccg/zh-cn_image_0000002826514013.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=003E110F98B2751A92260DE78CCEFB16E9F56C9BCA43B61DF6603D49532A1696)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/We48l3mLRGOfu5Vuq5B6fA/zh-cn_image_0000002829749295.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=17E5AEDE0B950085F70C9116081AA0D0B575E71E0A0E0E4EED8B64EB72E84496)
 
 ### 示例3（右侧自定义按钮播报）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 本示例通过EditableTitleBarV2接口右侧自定义按钮属性接口accessibilityText、accessibilityDescription、accessibilityLevel等，实现了编辑型标题栏屏幕朗读播报文本内容的自定义功能。
 
@@ -826,11 +826,11 @@ struct EditableTitleBarV2Demo03 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/QRLPklVMR7iN7A2fpuVa4g/zh-cn_image_0000002798154014.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=83D31E6844EF78702DE182B2F112C3AA9096C24B8B69FDA07B969178CAB84A53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/MNKn-3d1T_6MMcu53h2ekA/zh-cn_image_0000002801309442.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8F69AE1D14D967D28E3C44CCE340088410B853C355C875B426E23B7C34390C2)
 
 ### 示例4（左侧图标设置为默认焦点）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 在获焦状态下，本示例通过EditableTitleBarV2接口leftIconDefaultFocus等，实现了编辑型标题栏左侧图标默认获焦功能。
 
@@ -864,11 +864,11 @@ struct EditableTitleBarV2Demo04 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/7P6aUVYtQdeWmV1FwxZySA/zh-cn_image_0000002797994084.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F5BC4D4E9741F5E3B8AE3E315F693EC2B96753CC7A281C58DA227C319C8D2F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/mAN-8A9yRyiCKOUWH2ao-w/zh-cn_image_0000002801149498.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DDC6C8DD5803DAFC6134121A41E667259AF434A543888EECA8946B5DAA08B00)
 
 ### 示例5（右侧自定义图标设置为默认焦点）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 在获焦状态下，本示例通过EditableTitleBarV2接口右侧图标属性defaultFocus接口，实现了编辑型标题栏右侧图标默认获焦功能。
 
@@ -926,11 +926,11 @@ struct EditableTitleBarV2Demo05 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/2_-TWCb3TECYclvEJmq50w/zh-cn_image_0000002826633951.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=E17554A5FCAF5B76EA5C62B0EF4ECF574CDAD72E083D86C26F24B2D4DBD550DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/lRnbZUgVQQGnoxz3XzS05g/zh-cn_image_0000002829709351.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=22F321E231DD1570CE7FE6E5FC7F249AE4F8B31CB89C6B7BE89F21A4DF6CF94A)
 
 ### 示例6（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 本示例通过EditableTitleBarV2接口symbolStyle，实现了编辑型标题栏自定义Symbol类型图标功能。
 
@@ -1018,5 +1018,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/vaK15oNtSBaZjUczveD9mQ/zh-cn_image_0000002826514015.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=267FBA40793F1F60D3A0D985ED1468461647FCFB7CD3CDAA96CA8EDDBBAF5F5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/GnPHWcJvSHmD2WNnz8uixw/zh-cn_image_0000002829749297.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B443B577CB63BF10A00EBF6B5BA93177BF9D7B427009801F5FE42B373C5E7D6)
 

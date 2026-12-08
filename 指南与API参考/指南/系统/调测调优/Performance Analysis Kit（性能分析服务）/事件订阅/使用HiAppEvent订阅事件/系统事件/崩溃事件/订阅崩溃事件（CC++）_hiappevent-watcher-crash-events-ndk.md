@@ -36,7 +36,7 @@
                jsoncpp:    //  放置jsoncpp关联三方库的文件夹
            - types:
                libentry:
-                 - index.d.ts
+                 - Index.d.ts
            - CMakeLists.txt
            - napi_init.cpp
          ets:
@@ -268,9 +268,9 @@
              return {};
          }
 
-6. 将RegisterWatcher注册为ArkTS接口。
+6. 将RegisterWatcherCrashEvent和RegisterWatcherClickCrash注册为ArkTS接口。
 
-   在"napi_init.cpp"文件中，将RegisterWatcher注册为ArkTS接口：
+   在"napi_init.cpp"文件中，将RegisterWatcherCrashEvent和RegisterWatcherClickCrash注册为ArkTS接口：
 
        static napi_value Init(napi_env env, napi_value exports)
        {
@@ -286,7 +286,7 @@
            return exports;
        }
 
-   在"index.d.ts"文件中，定义ArkTS接口：
+   在"Index.d.ts"文件中，定义ArkTS接口：
 
    ```TypeScript
    export const registerWatcherClickCrash: () => void;
@@ -297,9 +297,9 @@
 
    ```TypeScript
    // 在onCreate()函数中添加C API接口调用
-   // 启动时，注册崩溃事件观察者
-   testNapi.registerWatcherClickCrash();
    // 启动时，注册按钮点击事件观察者
+   testNapi.registerWatcherClickCrash();
+   // 启动时，注册崩溃事件观察者
    testNapi.registerWatcherCrashEvent();
    ```
 

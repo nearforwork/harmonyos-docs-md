@@ -17,7 +17,7 @@
    >
    > 当前仅支持通用云开发模板（[CloudDev]Empty Ability）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/h8KVX2WASae9EsO9yDOdUQ/zh-cn_image_0000002462973802.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=6606F14D631E031272ABC1DD09B8D9386FF78A4BC7FED8AECFD13CEE9C403F79)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/4RLHWQmATr-Oo5OyIf_DwA/zh-cn_image_0000002462973802.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E75FC57F138F70B449C85967A461400F45EBEFC4E06A9345E80A45DA65ED606)
 
 ### 配置工程信息
 
@@ -28,7 +28,7 @@
    |Device type|该工程模板支持的设备类型，目前仅支持手机设备。|
    |Enable CloudDev|是否启用云开发。云开发模板默认启用且无法更改。|
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/JgW3U2fZRSq4t0QLghg0rw/zh-cn_image_0000002547465643.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BFD0F60DFAF23D0A563F91941224DE9886ADAB5935FB6CF26A2F46295A796B2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/UQXavskLSBicex7I9OfSuw/zh-cn_image_0000002547465643.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0369089D60BBE7D4903DE2656B1788BC23CE8C7CF8D2F23EC208346958E4FAE)
 
 
 2. 点击"Next"，开始关联云开发资源。
@@ -39,50 +39,50 @@
 
 1. （可选）如您尚未登录DevEco Studio，点击"Sign In"，在弹出的账号登录页面，使用[已实名认证](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agc-harmonyos-clouddev-account)的华为开发者账号完成登录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/XnTNQLXVRhO4A_kUjckmdg/zh-cn_image_0000002214858793.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CF60B7582AD5031C1EA2EA87A7894C84A88ADA3D48E8DB88DFE5E8B33436E24)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/u_rbqHsRTJKKU7y_CIa6aQ/zh-cn_image_0000002214858793.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=224393916A79165ED2131DB246B1C91E1970DFFA225AB4C733DA6DD5296DC7C8)
 
    登录成功后，界面将展示账号昵称。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/_ZNGowFoSfG961r4bk62Yw/zh-cn_image_0000002179338404.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=04843591CE53B155E5933EE1FFFB99876E72BC1B2387F61C191167986CF4C809)
-2. 点击"Team"下拉框，选择开发团队。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/mFeQY9NBTp-eBHFvotOlfw/zh-cn_image_0000002500639597.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=67B8EF1893397EABCB0DDA75FA76A6E49D14CAAB30FCD89F560F3A26650AECDD)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/BRgyi6yBQa6ZIJqymeL9dQ/zh-cn_image_0000002179338404.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE6D5AA45D8DE900F6F16796ED0E65549F64FE715B15BCAE7C0AABE76EEB55F8)
+2. 点击"Team"下拉框，选择开发团队。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/WYl0rmscT7-jAQYDSh5OOw/zh-cn_image_0000002500639597.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=268D49C71089C39E2507D8733A98C405345F575EDA77F2D5A39FAC6FED3CCDDE)
 
 3. 关联应用。 选中团队后，系统根据工程Bundle name在该团队中自动查询HarmonyOS 开发者中心的同包名应用。
 
-   * 如查询到应用，选中该应用，点击"Finish"即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/ojCUGjHXQ6K9n4VSdHxfkQ/zh-cn_image_0000002214704349.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F8A1F45691EFE502B0B93ECDDD7B5FBEC072BB05B998B25D24064FE8BF4C8A8)
+   * 如查询到应用，选中该应用，点击"Finish"即可。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/pOVVGZnOQuOCJOiOck2_8Q/zh-cn_image_0000002214704349.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=F21F00900E5ED9DF91FCDC6DD4C75C9A8BD812734CFCD30E016905599B04A980)
 
    * 如查询到的应用尚未关联任何项目（即为游离应用），则无法选中。请先[将游离应用添加到项目下](#section152521927193013)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/_rDJDukBS9W3IYAMauLKxQ/zh-cn_image_0000002179498144.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F6FA134E2024F754AE0E490D9843FB2E7777960A3468A9C8C7850CA6E6E8D73)
-   * 如果查询到的应用所属项目尚未启用数据处理位置，请点击界面提示内的"AppGallery Connect"[设置数据处理位置](https://developer.huawei.com/consumer/cn/doc/app/agc-help-datalocation-0000001160439813)。设置完成后返回DevEco Studio界面，点击Bundle name后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/UJDYEiIkT3iPoFe53n9G-g/zh-cn_image_0000002495893905.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=A64AB043C3D43BAC6473729E7B923A911D107E9396B7E90B7243036864778059)刷新当前APP ID列表，即可看到设置的数据处理位置。 注意
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/7RObijCjRmqwlPAoq8-J2A/zh-cn_image_0000002179498144.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BAB5ECDA5BDC0B89D20AC4D8F3BCEFB50B243EB37A823AB9E9AFD0A5D2ADD21)
+   * 如果查询到的应用所属项目尚未启用数据处理位置，请点击界面提示内的"AppGallery Connect"[设置数据处理位置](https://developer.huawei.com/consumer/cn/doc/app/agc-help-datalocation-0000001160439813)。设置完成后返回DevEco Studio界面，点击Bundle name后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/b24qzr-MRleZVlo7xU9EMQ/zh-cn_image_0000002495893905.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FB01F651FE3C9A7EBB98AB31FE36E24C72B970653A1C9DF2C1443321ED01A82)刷新当前APP ID列表，即可看到设置的数据处理位置。 注意
      > * 由于云开发目前仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外），请确保项目启用的数据处理位置包含"中国"。
      > * 无论项目启用的默认数据处理位置为哪个站点，后续开发的云服务资源都将部署在"中国"站点。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/J-3vx3gaRQibZpkOtLECMg/zh-cn_image_0000002495893753.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=A281DC11698DED2A1C36BEC82C1B682C6F0096C77279304002D793ED340792EB)
-   * 如查询到应用但出现如下提示，表明查询到的应用类型为元服务，与当前工程类型不一致。请修改以确保当前工程与HarmonyOS 开发者中心同包名应用均为HarmonyOS应用类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/I4Wxs-FMTEymHxeFD8iL7w/zh-cn_image_0000002462815550.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=7140F957773B248D8C47966539D62ABCA8C67F8F7A673E0303E70E030CC726FD)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/-zMZsj7fSBKT5YYligx3CA/zh-cn_image_0000002495893753.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A820879163FFB6A441925F43BF019DFF1CE07AE34C6638EDFE6D77941C8E83)
+   * 如查询到应用但出现如下提示，表明查询到的应用类型为元服务，与当前工程类型不一致。请修改以确保当前工程与HarmonyOS 开发者中心同包名应用均为HarmonyOS应用类型。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Sf1bpEhRTeyEN_di2mjqUw/zh-cn_image_0000002462815550.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E5332AE06F8AA5ABE8B76959AA02487E96A614306840B89E66BE7B815C96EC0)
 
 
    * 如在当前团队中未查询到同包名应用，请先确认填写的包名是否有误。
      * 如包名有误，点击界面提示中的"go back"返回工程信息配置界面进行修改。
      * 如包名无误，则表明当前团队尚未在HarmonyOS 开发者中心创建与当前工程包名相同的应用。您可点击界面提示中的"AppGallery Connect"，[前往HarmonyOS 开发者中心进行补充创建](#section397317130308)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/3mGnTPjcSAKrqFMyvEFULw/zh-cn_image_0000002214858765.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=536387484411FC60EF2CCAEBA3A40A0A090D8D771FA3E54F74CF3AF0C8A4483D)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/jSLcbUuzQ1622JhRNCDNsg/zh-cn_image_0000002214858765.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=5150A9D08F68AB4E9E8ACA347A470D059A91C433D3C7108B0A7C358E4C497F14)
 
      完成以上操作后，DevEco Studio即可获取到同包名应用信息。选中应用后，点击"Finish"。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/9k1xwuLfSdmnrVEOV25I5g/zh-cn_image_0000002214858801.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=5730B1B00583A94A9F379113CF6BEA2199D0FB93663CA9B587223D91825174B6)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/BBqw0jybQKaq_ahIlXtz6g/zh-cn_image_0000002214858801.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=579DCB71FDBAB017C08F6B3D9CAAC6E7A26D0DA16F48810CCBA360E2782F6F38)
 4. 如您所属的团队尚未签署云开发相关协议，点击协议链接仔细阅读协议内容后，勾选同意协议，点击"Finish"。 说明
    >
    > 只有账号持有者和法务角色才有权限签署协议。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/dm47QZh0TzOSGP6u8y1sVA/zh-cn_image_0000002179498108.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=65E39385A16F4C68DB5AB3F71F4434A899CFECCEF36788BD6AB6371C176BE642)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/9LhJAETRTb2ZIyb1PLaKGA/zh-cn_image_0000002179498108.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=5133CDD5DEFE089FDBA9A5089663ED75FD8F13892C4FC7D6ACF8836DD8977BEE)
 5. 进入主开发界面，DevEco Studio执行工程同步操作，端侧工程会自动执行"ohpm install"，云侧工程会自动执行"npm install"，以分别下载端侧和云侧依赖。 说明
    >
    > 若云侧执行"npm install"失败，请排查是否尚未[配置NPM代理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-environment-config#section197296441787)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/_5fRDQOrRMSB09bqS8qADw/zh-cn_image_0000002179498148.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=871AD42F79655FD71910787EEEF4C43409CC3170D38910C86A7BBC1022931C96)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/BObgYFlZSPunm1kEX-kreg/zh-cn_image_0000002179498148.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F99CB71F0BC3010C868F69C2F3C36399C540961AE7E806D59BF37779BEFF4D4)
 6. 在主开发界面，可查看刚刚新建的工程。关于工程的详细目录结构介绍，请参见[端云一体化开发工程目录结构](#section20250910164411)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/k2kq_pJ5QgKBymYiN7Kc4Q/zh-cn_image_0000002214704397.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FB4C908C363FD06BB4BC94E2E8F4CF3F3E328CAA57697C966ABA722CE3A7CEF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/VdO-XnHGQYifJjBbB3kZ_A/zh-cn_image_0000002214704397.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9312EAFAE052C3DC0EC50CD1ABED4DF9A27185E0DAB34188043F0A9FB04769D)
 
 ## 工程初始化配置
 
@@ -106,25 +106,25 @@ DevEco Studio为工程关联的项目自动开通云函数、云数据库、云�
 
 "Application/cloud_objects"模块用于存放云对象的端侧调用接口类，"src/main/ets/pages"目录下包含了云存储、云数据库和云函数页面，其他目录文件介绍请参见[工程目录结构](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-project-structure)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/vr1Rgq6dQFKWCoqmns2u2A/zh-cn_image_0000002214858825.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2A921A222869E3B14396FDC515D6987F88F51E049A632884054501EB80048AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/QOr-gPk0TFiMDnQtPCoaeA/zh-cn_image_0000002214858825.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5BBBDCDAF88D6B2C638C85A050999174C71331A1C8E613AFF4E160845A8731D)
 
 ### 云开发工程（CloudProgram）
 
 在云开发工程中，您可为您的应用开发云端代码，包括云函数和云数据库服务代码。使用通用云开发模板创建的云开发工程目录结构如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/Wo7T3LTGRkGQpjial7sOnw/zh-cn_image_0000002279845320.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA7FAA568590E8B6EBCDD2269B05076E4BB47E198704B6C1DCB677F50D60A3E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/7Yh_kOgVSs20SYpDZeF2bw/zh-cn_image_0000002279845320.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A5F1DA8D0ADC53DF5C46D52F78785B87E1F131F4D60D3122407C8166E0D85A5)
 
 * clouddb：云数据库目录，包含数据条目目录（dataentry）、对象类型目录（objecttype）以及云数据库配置文件 （db-config.json）。
   * dataentry：用于存放数据条目文件。 该目录下一般会根据您选择的云开发模板预置数据条目示例文件。在通用云开发模板工程中，该目录下会预置名为"d_Post.json"的数据条目示例文件，内含两条示例数据。您可按需使用、修改或删除。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/re342MqsRdyxzkcxIZRuCw/zh-cn_image_0000002314788585.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D956FF71063CAE0BB782DCBE1D7E6E866CA6A56BF50BF2D1DF351B375B504A8)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/cs9xescASfKzQRVDl5nbHQ/zh-cn_image_0000002314788585.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FC9381F947EBAAF0E777A0CB565F08EAF50FF76F7D5FCC40EDE0D921E2E88FC)
   * objecttype：用于存放对象类型文件。 该目录下一般会根据您选择的云开发模板预置对象类型示例文件。在通用云开发模板工程中，该目录下会预置名为"Post.json"的对象类型示例文件，内含对象类型"Post"的权限、索引、字段名称和字段值等。您可按需使用、修改或删除。
 
-    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/kaXaQwtAQtuStKHRS3ssng/zh-cn_image_0000002179498164.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E72F04798554DF47BA57A48D0FA0C522CDF01B338BF40F6C59AD539D80C9E86)
+    ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/MUMiwDS0THuFk-wn_mHlEA/zh-cn_image_0000002179498164.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E68AD0FCABEEF268EB63B531FA06D86F298630E7D76BB00723C735AE024A3AA)
   * db-config.json：配置文件，主要包含云数据库工程的配置信息，如默认存储区名称、默认数据处理位置。
 * cloudfunctions：云函数目录，包含各个云函数/云对象子目录。每个子目录下包含了云函数/云对象的配置文件、入口文件、依赖文件等。 该目录下一般会根据您选择的云开发模板预置示例函数。通用云开发模板工程下预置了一个用于生成UUID的示例云对象"id-generator"，您可按需使用、修改或删除。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/V8r0qTPSQK6-KUm8oQRn_Q/zh-cn_image_0000002179498100.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=00E7DE50BB191567608E8A0AE4E85E4167E38AF739DD67F22813FE19A1A71B40)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/eczN57tIT9uyyDOfUWdZJQ/zh-cn_image_0000002179498100.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCA638E6B0E393BF7E61378F49FA653D9D564DFD6212DFC0074C12FE6D40DF0A)
 * node_modules：工程同步时执行"npm install"生成，包含"typescript"和"@types/node"公共依赖。
 * cloud-config.json：云开发工程配置文件，包含应用名称与ID、项目名称与ID、启用的数据处理位置、支持的设备类型等。
 * package.json：定义了"typescript"和"@types/node"公共依赖。
@@ -136,9 +136,9 @@ DevEco Studio为工程关联的项目自动开通云函数、云数据库、云�
 
 如创建工程时，发现尚未在HarmonyOS 开发者中心创建与工程包名相同的应用，可进行补充创建。
 
-1. 点击界面提示内的"AppGallery Connect"，浏览器打开HarmonyOS 开发者中心页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/nclZZ2yDSAmp_fThgYH8eA/zh-cn_image_0000002214858733.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=139C2375071E9E551B0930C0018DAA68EB3971E6E443A11D2FC859809E9A2424)
+1. 点击界面提示内的"AppGallery Connect"，浏览器打开HarmonyOS 开发者中心页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/BugcgGU_R2yUmZTu6p9Gkg/zh-cn_image_0000002214858733.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=580BBB4EFF856722A4A94B887DD26751ADE4FA031850DF282BCBBAC8A57F4F1F)
 
-2. 在"应用开发基础信息"页面，填写待创建的应用信息，完成后点击"下一步"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/ek5Ub7F6QzuvPyz1rPKx6g/zh-cn_image_0000002312627449.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=65C36B27C80CD3009A9B69DF813A4517326B8A9AFDD9C5A5932B62441FE7380D)
+2. 在"应用开发基础信息"页面，填写待创建的应用信息，完成后点击"下一步"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/Ra7tSYPCTEmMyxaTtTta2w/zh-cn_image_0000002312627449.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BA6C099A107C9F12E60321DA8095D30726233A5453C5D9A5069E28D10BC3847)
 
    |参数|说明|
    |:---|:----------------------------------------|
@@ -151,25 +151,25 @@ DevEco Studio为工程关联的项目自动开通云函数、云数据库、云�
    * 如需将应用添加到已有项目，点击下拉框进行选择。
    * 如需将应用添加到新项目，直接在框中填写新项目名称。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/laX4IFeJRk-qgRlLP-Yg2A/zh-cn_image_0000002312628981.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD574BD8CC30BFB62F8E34EC2A84DE79830322F1F0EFD41DE000D984F5DCB89D)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/mkVnOAWRTcS1e-ftFJYTWQ/zh-cn_image_0000002312628981.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E2C1D15353A0EBB1DC30DFB7F854D8BD1C4572D8F4D1EE668D2C5513DE55168)
 
 4. 进入"云开发数据处理位置"页面，设置或管理项目的数据处理位置。
    * 如项目尚未设置数据处理位置：
-     1. 点击"启用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/XNZgAtbmTPSEXUm2ZLQhbQ/zh-cn_image_0000002312516673.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB7FAF060E960E37E835645B14A5D4B0948204EFE51F1B9123AA46A259B90A6F)
+     1. 点击"启用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/KUd-3lvXS6K7Zds4DiTMsw/zh-cn_image_0000002312516673.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=B822484B2E69C7F73D4FEEBA24DCCCB812EDA7DA0CDA1393512DE75DD0216E1A)
 
      2. 仔细阅读提示框的文字说明后，在"启用"栏为您的项目勾选一个或多个数据处理位置，并在"设为默认"栏将其中一个设置为默认数据处理位置。 注意
         >
         > 启用的数据处理位置必须包含中国站点。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/mApw03XfS6apM_rgIBBJZQ/zh-cn_image_0000002214858805.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0119BDA85F599699FA663BA02244C9B48D88D665CB02EB3BB9E2CBD259801E33)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/g0x05uvkQXmG5pn_x7OqgQ/zh-cn_image_0000002214858805.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BFE14EBDCAF8B30AD7E43E1D04818591AC31850BB1B9A080F0E3DB2EAF3A0F7)
 
-   * 如项目已设置过数据处理位置，可点击"管理"启用新的数据处理位置、取消已启用的数据处理位置，或修改默认数据处理位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/iNXmk71NQ0qDMnt7xxF7pw/zh-cn_image_0000002312630869.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=1262A01386D38D15B04EF000D8A73264823442ABFBEC6DF643AA1664F277D787)
+   * 如项目已设置过数据处理位置，可点击"管理"启用新的数据处理位置、取消已启用的数据处理位置，或修改默认数据处理位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/kifOHcTiTIq5-01Fy2-3TQ/zh-cn_image_0000002312630869.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=E22A642B7501CA02D823BE324F0EA96174006F2DF95DA1CCDD115DE60AC5B5C9)
 
-5. 点击"确认"，应用创建完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/m0ydFh3GQteQi22vGbkkxw/zh-cn_image_0000002214858821.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B49E053A2845D5E363689030ED43824FF51641D872B104DBFBCF18E239CF186)
+5. 点击"确认"，应用创建完成。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/iBk4h0DxRE2vP6Yy1np5kg/zh-cn_image_0000002214858821.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDCFE89FD001E167460B895A9D8CBE8E98C2FB74DC4F3854FD0713CFCC4B3279)
 
-6. 返回DevEco Studio，可看到界面已获取并展示了刚刚创建的应用信息。若不展示，可点击Bundle name后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/_zKkZbljQ9qQfGnfBViQ4g/zh-cn_image_0000002500745449.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F02BA449262E3851033A133126C76A612923A7F5D9B311B924860535CE1F1FA)刷新。
+6. 返回DevEco Studio，可看到界面已获取并展示了刚刚创建的应用信息。若不展示，可点击Bundle name后的![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/JGESe7-8SISzcxB61UbT_Q/zh-cn_image_0000002500745449.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=BECF27A408CB1C4BD14E943D77E608D2AA39DD59060A5D6EDFE330385E20DC64)刷新。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/N0iwKYOwSQGA1E_DN8Sg-w/zh-cn_image_0000002179338492.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=7868DB165D2B0F773617370843777EDC0A61D2AE61652E78BBC0446340A12698)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/rJnzBYrQQGOV1XxClkGAuA/zh-cn_image_0000002179338492.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=463205B423EC5ED4390B9E4B840ECCFCD655639E5C34972A8E0562D5B88F8E77)
 
 ### 将游离应用添加到项目下
 
@@ -178,27 +178,27 @@ DevEco Studio为工程关联的项目自动开通云函数、云数据库、云�
 >
 > 应用与项目的关联关系一旦创建则无法再修改，请谨慎操作。
 
-1. 点击"Not associated yet"，或点击界面下方提示内的"AppGallery Connect"，可打开HarmonyOS 开发者中心"开发与服务"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/M1tvDIHYTdW84FRagYl9cw/zh-cn_image_0000002214704437.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F3C4A71032C9FE5E5F8B08AED676BEC0F76D2BE17AF2B4880BCD1D5F78751D)
+1. 点击"Not associated yet"，或点击界面下方提示内的"AppGallery Connect"，可打开HarmonyOS 开发者中心"开发与服务"页面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/8d_005EqRcmJWEzMZOShdg/zh-cn_image_0000002214704437.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=B65501E4017155BBE96D8A227B8DAB5A872B40F23A1678AC735272B4E22FC246)
 
-2. 点击选择希望为应用关联的项目，或者点击"添加项目"新建一个项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/s4lIG0pqRlm8ELseVENdog/zh-cn_image_0000002496495517.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=048E138BCF9A6FAFB1E5836F7582FDDB6835682027D712190B1596B5A46E48A2)
+2. 点击选择希望为应用关联的项目，或者点击"添加项目"新建一个项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/sJWj-7H5Rz2lBzEOvmOBUA/zh-cn_image_0000002496495517.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF2045115CED7DD10802D72054347C0D51EB0FF00D6CBADAED88C3E3C3470B85)
 
 3. 如选择了新建一个项目，设置项目名称，点击"确认"。 如选择了已有项目，则忽略此步骤。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/3BTCKkv5RgC8Nf5eEP53-w/zh-cn_image_0000002214704389.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=3653D1020D6A2DFF70900454049A417739CA903E8BA1B0F89F09A9C978405BED)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/gtQNQJ69SEW-XLwYBaRXWw/zh-cn_image_0000002214704389.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=AAE1B156A061C2DE8888BEE003CFE19A49FFDE747643C8AC9F66688941CC5BD3)
 
 4. 设置或管理项目的数据处理位置。
    * 如项目尚未设置数据处理位置：
-     1. 点击"启用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/P2y5XzdGQpilWXpLTUDBcQ/zh-cn_image_0000002214704417.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A8636B3A787B9D93648549BC72D83629532CA7DDF04123B224DFEC7304C5B0)
+     1. 点击"启用"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/poMHCzU0StiIh8WvNnVNWQ/zh-cn_image_0000002214704417.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=9177A78B90D3FE8292333F95305800075E84FC1C634AE7F48C227796C81098D0)
 
      2. 仔细阅读提示框的文字说明后，在"启用"栏为您的项目勾选一个或多个数据处理位置，并在"设为默认"栏将其中一个设置为默认数据处理位置。 注意
         >
         > 启用的数据处理位置必须包含中国站点。
 
-        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/crtE81dnQxuxKZrXKgrTxw/zh-cn_image_0000002179338436.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE2D97B42A101E7E207529FDBBB47F8E4B21DDE99836A935FE8FE7C37CF6AAA2)
+        ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/qnaUs7ozS8uPJfLmFKT41g/zh-cn_image_0000002179338436.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=19D05D8685936B1B002284234566BF816DB2A8BAB39CCAFEA26D2E0E7EDCE34D)
 
-   * 如项目已设置过数据处理位置，可点击"管理"启用新的数据处理位置、取消已启用的数据处理位置，或修改默认数据处理位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/-nPpfUeWRzSW7NmJjtFLGw/zh-cn_image_0000002179338464.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFCF813F0EFF3FB64BBDCF5F52AE8863DA26C7536F2D34D681FA2AC10B89D563)
+   * 如项目已设置过数据处理位置，可点击"管理"启用新的数据处理位置、取消已启用的数据处理位置，或修改默认数据处理位置。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/eMF9PDrySY2gMOGlQYM9mA/zh-cn_image_0000002179338464.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E2CCB5EC214370ACE4C7015D3968034714C05E770AE5725C71A3A61CC28C071)
 
-5. 点击"确认"，应用成功关联项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/CD_N8c3TQQ2Uwa4u8XMgFQ/zh-cn_image_0000002179498200.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE09426CD2B16861D07879642798893DC993D5046B4A31B80D276F6776ED231C)
+5. 点击"确认"，应用成功关联项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/kU20O2IyQuawOg4UcsAetQ/zh-cn_image_0000002179498200.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=2001A1F790D22040BFF87899F3BAE509801459F47452263DE9A16C545B6DFCF5)
 
-6. 返回DevEco Studio，可看到应用已关联上了项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/J_0_P00BSY6H2H8CwURAqA/zh-cn_image_0000002214858777.png?HW-CC-KV=V1&HW-CC-Date=20261128T013709Z&HW-CC-Expire=31536000000&HW-CC-Sign=0302EF6ED0B8E10D667F5D9517E219759283C3C07FA30A53BABAE7294296FD49)
+6. 返回DevEco Studio，可看到应用已关联上了项目。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/dMgY6uxGS7yESKyb8JQLjQ/zh-cn_image_0000002214858777.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC177635AC4D642B1BBA332E789D9C3D983EF3CF3C15755AFB069D95129342B4)
 

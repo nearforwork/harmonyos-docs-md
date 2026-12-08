@@ -1,10 +1,10 @@
 # ohbattery_info.h
 
-> phone 13+ | 2in1 13+ | tablet 13+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 声明电池API以获取当前电池容量和电源类型的信息，定义电池相应常见事件。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 枚举
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------|:-----------------------------|:------|
@@ -32,7 +32,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------|:-----------|
@@ -41,7 +41,7 @@
 
 ### 变量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------|:-----------------------------|
@@ -51,11 +51,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### BatteryInfo_BatteryPluggedType
 
-> phone 13+ | 2in1 13+ | tablet 13+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum BatteryInfo_BatteryPluggedType
@@ -77,11 +77,11 @@ enum BatteryInfo_BatteryPluggedType
 
 ## 函数说明
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### OH_BatteryInfo_GetCapacity()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | car 26.0.1+ | wearable 18+
 
 ```c
 int32_t OH_BatteryInfo_GetCapacity()
@@ -103,7 +103,7 @@ int32_t OH_BatteryInfo_GetCapacity()
 
 ### OH_BatteryInfo_GetPluggedType()
 
-> phone 13+ | 2in1 13+ | tablet 13+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | car 26.0.1+ | wearable 18+
 
 ```c
 BatteryInfo_BatteryPluggedType OH_BatteryInfo_GetPluggedType()

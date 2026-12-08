@@ -36,7 +36,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/t0HugcR7Tn-ItLk8IgaFYw/zh-cn_image_0000002826631977.png?HW-CC-KV=V1&HW-CC-Date=20261202T085832Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA28B02D763B7C339D1B1B05DECF6E1725B820EB45C19E8ED5D26CF9A96CA144)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/3yxw51CURSelyv4JH7HOAw/zh-cn_image_0000002829707361.png?HW-CC-KV=V1&HW-CC-Date=20261208T060807Z&HW-CC-Expire=31536000000&HW-CC-Sign=8787C72E90BA9BA99567EF80634ED94B0F083101ECCE113A734384412F214F01)
 
 **注册流程说明：**
 
@@ -358,7 +358,7 @@
           console.error(`Failed to call processUAFOperation. Code is ${err.code}, message is ${err.message}`);
           // 业务根据错误码判断异常类型，进行相应处理
         }
-        // 发送认证响应报文至FIDO服务端进行验证并返回认证结果
+        // 发送注销响应报文至FIDO服务端进行验证并返回注销结果
       }
       ```
 

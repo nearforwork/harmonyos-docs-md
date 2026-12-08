@@ -1,6 +1,6 @@
 # REST API错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 公共错误码说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 Payment Kit开放网关会对开发者的应用/元服务接口的非业务类型调用返回错误码。
 
@@ -46,7 +46,7 @@ Payment Kit开放网关会对开发者的应用/元服务接口的非业务类�
 
 ## 业务错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 响应的错误码示例，具体请参考业务接口（**resultCode** 非400000的错误码请查看[公共错误码说明](#公共错误码说明)）
 

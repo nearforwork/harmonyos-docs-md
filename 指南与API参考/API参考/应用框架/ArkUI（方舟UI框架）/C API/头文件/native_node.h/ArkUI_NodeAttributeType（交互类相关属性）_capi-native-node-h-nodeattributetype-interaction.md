@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（交互类相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的交互类相关属性集合，包含触摸测试、响应热区、焦点控制、安全区域扩展、可见区域监听和走焦等属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_HIT_TEST_BEHAVIOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_HIT_TEST_BEHAVIOR = 26
@@ -46,7 +46,7 @@ NODE_HIT_TEST_BEHAVIOR = 26
 
 ## NODE_DEFAULT_FOCUS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DEFAULT_FOCUS = 40
@@ -72,7 +72,7 @@ NODE_DEFAULT_FOCUS = 40
 
 ## NODE_RESPONSE_REGION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RESPONSE_REGION = 41
@@ -109,7 +109,7 @@ NODE_RESPONSE_REGION = 41
 
 ## NODE_OVERLAY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_OVERLAY = 42
@@ -145,7 +145,7 @@ NODE_OVERLAY = 42
 
 ## NODE_FOCUS_STATUS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FOCUS_STATUS = 66
@@ -174,7 +174,7 @@ NODE_FOCUS_STATUS = 66
 
 ## NODE_FOCUS_ON_TOUCH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FOCUS_ON_TOUCH = 84
@@ -200,7 +200,7 @@ NODE_FOCUS_ON_TOUCH = 84
 
 ## NODE_EXPAND_SAFE_AREA
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_EXPAND_SAFE_AREA = 92
@@ -228,7 +228,7 @@ NODE_EXPAND_SAFE_AREA = 92
 
 ## NODE_VISIBLE_AREA_CHANGE_RATIO
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_VISIBLE_AREA_CHANGE_RATIO = 93
@@ -256,7 +256,7 @@ NODE_VISIBLE_AREA_CHANGE_RATIO = 93
 
 ## NODE_FOCUS_BOX
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FOCUS_BOX = 96
@@ -278,7 +278,7 @@ NODE_FOCUS_BOX = 96
 
 ## NODE_TAB_STOP
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TAB_STOP = 98
@@ -304,7 +304,7 @@ NODE_TAB_STOP = 98
 
 ## NODE_NEXT_FOCUS
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_NEXT_FOCUS = 101
@@ -325,7 +325,7 @@ NODE_NEXT_FOCUS = 101
 
 ## NODE_VISIBLE_AREA_APPROXIMATE_CHANGE_RATIO
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_VISIBLE_AREA_APPROXIMATE_CHANGE_RATIO = 102
@@ -380,7 +380,7 @@ NODE_ENABLE_CLICK_SOUND_EFFECT = 110
 
 ## NODE_HOVER_EFFECT
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_HOVER_EFFECT = 112
@@ -406,7 +406,7 @@ NODE_HOVER_EFFECT = 112
 
 ## NODE_FOCUS_SCOPE_ID
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_FOCUS_SCOPE_ID = 113
@@ -436,7 +436,7 @@ NODE_FOCUS_SCOPE_ID = 113
 
 ## NODE_FOCUS_SCOPE_PRIORITY
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_FOCUS_SCOPE_PRIORITY = 114
@@ -464,7 +464,7 @@ NODE_FOCUS_SCOPE_PRIORITY = 114
 
 ## NODE_ON_CLICK_EVENT_DISTANCE_THRESHOLD
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_ON_CLICK_EVENT_DISTANCE_THRESHOLD = 115
@@ -493,7 +493,7 @@ NODE_ON_CLICK_EVENT_DISTANCE_THRESHOLD = 115
 
 ## NODE_RESPONSE_REGION_LIST
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_RESPONSE_REGION_LIST = 116
@@ -532,7 +532,7 @@ NODE_RESPONSE_REGION_LIST = 116
 
 ## NODE_MONOPOLIZE_EVENTS
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_MONOPOLIZE_EVENTS = 117

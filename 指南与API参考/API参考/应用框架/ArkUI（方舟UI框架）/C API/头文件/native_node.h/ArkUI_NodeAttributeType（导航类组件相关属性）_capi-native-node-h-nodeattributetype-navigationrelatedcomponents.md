@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（导航类组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的导航类组件相关属性样式集合，包含Swiper组件、ArcSwiper组件和ArcAlphabetIndexer组件属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_SWIPER_LOOP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_LOOP = MAX_NODE_SCOPE_NUM * ARKUI_NODE_SWIPER = 1001000
@@ -46,7 +46,7 @@ Swiper是否开启循环，支持属性设置，属性重置和属性获取接�
 
 ## NODE_SWIPER_AUTO_PLAY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_AUTO_PLAY = 1001001
@@ -74,7 +74,7 @@ Swiper子组件是否自动播放，支持属性设置，属性重置和属性�
 
 ## NODE_SWIPER_SHOW_INDICATOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_SHOW_INDICATOR = 1001002
@@ -100,7 +100,7 @@ Swiper是否显示导航点指示器，支持属性设置，属性重置和属�
 
 ## NODE_SWIPER_INTERVAL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_INTERVAL = 1001003
@@ -126,7 +126,7 @@ NODE_SWIPER_INTERVAL = 1001003
 
 ## NODE_SWIPER_VERTICAL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_VERTICAL = 1001004
@@ -152,7 +152,7 @@ NODE_SWIPER_VERTICAL = 1001004
 
 ## NODE_SWIPER_DURATION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_DURATION = 1001005
@@ -178,7 +178,7 @@ NODE_SWIPER_DURATION = 1001005
 
 ## NODE_SWIPER_CURVE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_CURVE = 1001006
@@ -204,7 +204,7 @@ NODE_SWIPER_CURVE = 1001006
 
 ## NODE_SWIPER_ITEM_SPACE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_ITEM_SPACE = 1001007
@@ -230,7 +230,7 @@ NODE_SWIPER_ITEM_SPACE = 1001007
 
 ## NODE_SWIPER_INDEX
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_INDEX = 1001008
@@ -257,7 +257,7 @@ NODE_SWIPER_INDEX = 1001008
 
 ## NODE_SWIPER_DISPLAY_COUNT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_DISPLAY_COUNT = 1001009
@@ -286,7 +286,7 @@ NODE_SWIPER_DISPLAY_COUNT = 1001009
 
 ## NODE_SWIPER_DISABLE_SWIPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_DISABLE_SWIPE = 1001010
@@ -312,7 +312,7 @@ NODE_SWIPER_DISABLE_SWIPE = 1001010
 
 ## NODE_SWIPER_SHOW_DISPLAY_ARROW
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_SHOW_DISPLAY_ARROW = 1001011
@@ -340,7 +340,7 @@ NODE_SWIPER_SHOW_DISPLAY_ARROW = 1001011
 
 ## NODE_SWIPER_EDGE_EFFECT_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_EDGE_EFFECT_MODE = 1001012
@@ -366,7 +366,7 @@ NODE_SWIPER_EDGE_EFFECT_MODE = 1001012
 
 ## NODE_SWIPER_NODE_ADAPTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_NODE_ADAPTER = 1001013
@@ -392,7 +392,7 @@ swiper组件适配器，支持属性设置，属性重置和属性获取接口�
 
 ## NODE_SWIPER_CACHED_COUNT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_CACHED_COUNT = 1001014
@@ -422,7 +422,7 @@ swiper组件Adapter缓存数量，支持属性设置，属性重置和属性获�
 
 ## NODE_SWIPER_PREV_MARGIN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_PREV_MARGIN = 1001015
@@ -450,7 +450,7 @@ NODE_SWIPER_PREV_MARGIN = 1001015
 
 ## NODE_SWIPER_NEXT_MARGIN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_NEXT_MARGIN = 1001016
@@ -478,7 +478,7 @@ NODE_SWIPER_NEXT_MARGIN = 1001016
 
 ## NODE_SWIPER_INDICATOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_INDICATOR = 1001017
@@ -506,7 +506,7 @@ NODE_SWIPER_INDICATOR = 1001017
 
 ## NODE_SWIPER_NESTED_SCROLL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_NESTED_SCROLL = 1001018
@@ -532,7 +532,7 @@ NODE_SWIPER_NESTED_SCROLL = 1001018
 
 ## NODE_SWIPER_SWIPE_TO_INDEX
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_SWIPE_TO_INDEX = 1001019
@@ -553,7 +553,7 @@ NODE_SWIPER_SWIPE_TO_INDEX = 1001019
 
 ## NODE_SWIPER_INDICATOR_INTERACTIVE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_INDICATOR_INTERACTIVE = 1001020
@@ -579,7 +579,7 @@ NODE_SWIPER_INDICATOR_INTERACTIVE = 1001020
 
 ## NODE_SWIPER_PAGE_FLIP_MODE
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWIPER_PAGE_FLIP_MODE = 1001021
@@ -605,7 +605,7 @@ NODE_SWIPER_PAGE_FLIP_MODE = 1001021
 
 ## NODE_SWIPER_AUTO_FILL
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 NODE_SWIPER_AUTO_FILL = 1001022
@@ -633,7 +633,7 @@ NODE_SWIPER_AUTO_FILL = 1001022
 
 ## NODE_SWIPER_MAINTAIN_VISIBLE_CONTENT_POSITION
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_SWIPER_MAINTAIN_VISIBLE_CONTENT_POSITION = 1001023
@@ -659,7 +659,7 @@ NODE_SWIPER_MAINTAIN_VISIBLE_CONTENT_POSITION = 1001023
 
 ## NODE_SWIPER_ITEMFILLPOLICY
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_SWIPER_ITEMFILLPOLICY = 1001024
@@ -687,7 +687,7 @@ Swiper组件的响应式列数布局策略，支持属性设置，属性重置�
 
 ## NODE_ARC_ALPHABET_INDEXER_ARRAY
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_ARRAY = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_ALPHABET_INDEXER = 23000
@@ -713,7 +713,7 @@ NODE_ARC_ALPHABET_INDEXER_ARRAY = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_ALPHABET_I
 
 ## NODE_ARC_ALPHABET_INDEXER_COLOR
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_COLOR = 23001
@@ -739,7 +739,7 @@ NODE_ARC_ALPHABET_INDEXER_COLOR = 23001
 
 ## NODE_ARC_ALPHABET_INDEXER_SELECTED_COLOR
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_SELECTED_COLOR = 23002
@@ -765,7 +765,7 @@ NODE_ARC_ALPHABET_INDEXER_SELECTED_COLOR = 23002
 
 ## NODE_ARC_ALPHABET_INDEXER_POPUP_COLOR
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_POPUP_COLOR = 23003
@@ -791,7 +791,7 @@ NODE_ARC_ALPHABET_INDEXER_POPUP_COLOR = 23003
 
 ## NODE_ARC_ALPHABET_INDEXER_SELECTED_BACKGROUND_COLOR
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_SELECTED_BACKGROUND_COLOR = 23004
@@ -817,7 +817,7 @@ NODE_ARC_ALPHABET_INDEXER_SELECTED_BACKGROUND_COLOR = 23004
 
 ## NODE_ARC_ALPHABET_INDEXER_POPUP_BACKGROUND_COLOR
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_POPUP_BACKGROUND_COLOR = 23005
@@ -843,7 +843,7 @@ NODE_ARC_ALPHABET_INDEXER_POPUP_BACKGROUND_COLOR = 23005
 
 ## NODE_ARC_ALPHABET_INDEXER_USE_POPUP
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_USE_POPUP = 23006
@@ -869,7 +869,7 @@ NODE_ARC_ALPHABET_INDEXER_USE_POPUP = 23006
 
 ## NODE_ARC_ALPHABET_SELECTED_FONT
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_SELECTED_FONT = 23007
@@ -901,7 +901,7 @@ NODE_ARC_ALPHABET_SELECTED_FONT = 23007
 
 ## NODE_ARC_ALPHABET_INDEXER_POPUP_FONT
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_POPUP_FONT = 23008
@@ -933,7 +933,7 @@ NODE_ARC_ALPHABET_INDEXER_POPUP_FONT = 23008
 
 ## NODE_ARC_ALPHABET_FONT
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_FONT = 23009
@@ -965,7 +965,7 @@ NODE_ARC_ALPHABET_FONT = 23009
 
 ## NODE_ARC_ALPHABET_INDEXER_ITEM_SIZE
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_ITEM_SIZE = 23010
@@ -991,7 +991,7 @@ NODE_ARC_ALPHABET_INDEXER_ITEM_SIZE = 23010
 
 ## NODE_ARC_ALPHABET_INDEXER_SELECTED
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_INDEXER_SELECTED = 23011
@@ -1017,7 +1017,7 @@ NODE_ARC_ALPHABET_INDEXER_SELECTED = 23011
 
 ## NODE_ARC_ALPHABET_AUTO_COLLAPSE
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_AUTO_COLLAPSE = 23012
@@ -1043,7 +1043,7 @@ NODE_ARC_ALPHABET_AUTO_COLLAPSE = 23012
 
 ## NODE_ARC_ALPHABET_POPUP_BACKGROUND_BLUR_STYLE
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_ALPHABET_POPUP_BACKGROUND_BLUR_STYLE = 23013
@@ -1069,7 +1069,7 @@ NODE_ARC_ALPHABET_POPUP_BACKGROUND_BLUR_STYLE = 23013
 
 ## NODE_ARC_SWIPER_INDEX
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_SWIPER_INDEX = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_SWIPER = 1022000
@@ -1095,7 +1095,7 @@ NODE_ARC_SWIPER_INDEX = MAX_NODE_SCOPE_NUM * ARKUI_NODE_ARC_SWIPER = 1022000
 
 ## NODE_ARC_SWIPER_INDICATOR
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_SWIPER_INDICATOR = 1022001
@@ -1131,7 +1131,7 @@ NODE_ARC_SWIPER_INDICATOR = 1022001
 
 ## NODE_ARC_SWIPER_DURATION
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_SWIPER_DURATION = 1022002
@@ -1157,7 +1157,7 @@ NODE_ARC_SWIPER_DURATION = 1022002
 
 ## NODE_ARC_SWIPER_VERTICAL
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_SWIPER_VERTICAL = 1022003
@@ -1183,7 +1183,7 @@ NODE_ARC_SWIPER_VERTICAL = 1022003
 
 ## NODE_ARC_SWIPER_DISABLE_SWIPE
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_SWIPER_DISABLE_SWIPE = 1022004
@@ -1209,7 +1209,7 @@ NODE_ARC_SWIPER_DISABLE_SWIPE = 1022004
 
 ## NODE_ARC_SWIPER_DIGITAL_CROWN_SENSITIVITY
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_SWIPER_DIGITAL_CROWN_SENSITIVITY = 1022005
@@ -1235,7 +1235,7 @@ NODE_ARC_SWIPER_DIGITAL_CROWN_SENSITIVITY = 1022005
 
 ## NODE_ARC_SWIPER_EFFECT_MODE
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_SWIPER_EFFECT_MODE = 1022006
@@ -1261,7 +1261,7 @@ NODE_ARC_SWIPER_EFFECT_MODE = 1022006
 
 ## NODE_ARC_SWIPER_DISABLE_TRANSITION_ANIMATION
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_ARC_SWIPER_DISABLE_TRANSITION_ANIMATION = 1022007

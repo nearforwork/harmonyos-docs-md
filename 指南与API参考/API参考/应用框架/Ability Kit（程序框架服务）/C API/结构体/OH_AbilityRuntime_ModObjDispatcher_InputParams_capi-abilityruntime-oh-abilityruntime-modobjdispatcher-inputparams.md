@@ -1,6 +1,6 @@
 # OH_AbilityRuntime_ModObjDispatcher_InputParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct {...} OH_AbilityRuntime_ModObjDispatcher_InputParams
@@ -8,7 +8,7 @@ typedef struct {...} OH_AbilityRuntime_ModObjDispatcher_InputParams
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义方法调用的参数结构。rgvarg指向参数变体数组，数组长度由cArgs指定。参数顺序应与方法定义中的参数顺序一致。
 
@@ -20,11 +20,11 @@ typedef struct {...} OH_AbilityRuntime_ModObjDispatcher_InputParams
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------|

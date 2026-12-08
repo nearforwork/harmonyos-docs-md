@@ -1,6 +1,6 @@
 # 输入法框架错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 12800001 包管理服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Bundle manager error.
 
 ## 12800002 输入法应用异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -52,7 +52,7 @@ Input method engine error. Possible causes:
 
 ## 12800003 客户端应用异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -80,7 +80,7 @@ Input method client error. Possible causes:
 
 ## 12800004 不是输入法应用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -100,7 +100,7 @@ Not an input method application.
 
 ## 12800005 配置持久化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -120,7 +120,7 @@ Configuration persistence error.
 
 ## 12800006 输入法控制器异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -140,7 +140,7 @@ Input method controller error. Possible cause: create InputMethodController obje
 
 ## 12800007 输入法设置器异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -160,7 +160,7 @@ Input method setter error. Possible cause: create InputMethodSetting object fail
 
 ## 12800008 输入法管理服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -180,7 +180,7 @@ Input method manager service error. Possible cause: a system error, such as null
 
 ## 12800009 输入法客户端未绑定
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -200,7 +200,7 @@ Input method client detached.
 
 ## 12800010 不是系统配置的默认输入法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -220,7 +220,7 @@ Not the preconfigured default input method.
 
 ## 12800011 当前输入框不支持预上屏
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -240,7 +240,7 @@ Text preview not supported.
 
 ## 12800012 软键盘类型面板未创建
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -260,7 +260,7 @@ The input method panel does not exist.
 
 ## 12800013 窗口管理服务错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -280,7 +280,7 @@ Window manager service error.
 
 ## 12800014 输入法应用非完全访问模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -300,7 +300,7 @@ The input method is in basic mode.
 
 ## 12800015 消息接收端无法接收自定义通信数据
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -320,7 +320,7 @@ The other side does not accept the request.
 
 ## 12800016 输入法客户端未处于编辑状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -340,7 +340,7 @@ Input method client is not editable.
 
 ## 12800017 无效的面板类型或面板状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -360,7 +360,7 @@ Invalid panel type or panel flag. Valid values are defined in PanelType and Pane
 
 ## 12800020 沉浸效果参数配置错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -388,7 +388,7 @@ Invalid immersive effect.
 
 ## 12800021 调用顺序错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -419,7 +419,7 @@ This operation is allowed only after adjustPanelRect or resize is called.
 
 ## 12800022 无效的displayId
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

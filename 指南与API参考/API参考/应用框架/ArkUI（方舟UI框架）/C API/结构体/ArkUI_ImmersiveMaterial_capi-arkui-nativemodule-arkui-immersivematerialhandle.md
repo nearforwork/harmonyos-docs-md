@@ -1,6 +1,6 @@
 # ArkUI_ImmersiveMaterial*
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct ArkUI_ImmersiveMaterial* ArkUI_ImmersiveMaterialHandle
@@ -8,7 +8,7 @@ typedef struct ArkUI_ImmersiveMaterial* ArkUI_ImmersiveMaterialHandle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义指向沉浸式材质对象的指针，沉浸式材质用于实现沉浸式视觉效果对象。
 

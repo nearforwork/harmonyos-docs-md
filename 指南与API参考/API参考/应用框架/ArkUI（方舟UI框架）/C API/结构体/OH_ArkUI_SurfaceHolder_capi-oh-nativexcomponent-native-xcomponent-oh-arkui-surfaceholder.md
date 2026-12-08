@@ -1,6 +1,6 @@
 # OH_ArkUI_SurfaceHolder
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 typedef struct OH_ArkUI_SurfaceHolder OH_ArkUI_SurfaceHolder
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_SurfaceHolder OH_ArkUI_SurfaceHolder
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 OH_ArkUI_SurfaceHolder用于封装和管理Native XComponent的Surface，提供对底层渲染表面的访问与操作能力。可通过[OH_ArkUI_SurfaceHolder_Create](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-interface-xcomponent-h#oh_arkui_surfaceholder_create)接口创建实例，适用于在Native侧需要进行自定义渲染或与图形/媒体组件对接的场景。
 

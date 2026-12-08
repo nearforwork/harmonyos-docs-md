@@ -5,28 +5,34 @@
 低功耗是指设备在执行各种任务时，通过应用一系列技术和策略来减少能耗，从而延长电池寿命和设备使用时间。手机等移动设备因其便携的特性，续航时间的长短直接影响用户对品牌的体验和满意度，更长的续航时间可减少充电频率，提升户外使用体验。为了延长续航时间，可采取多种技术和方法来降低功耗、优化电池管理，例如优化软件算法、调整屏幕亮度和显示等。其中，省电模式和深色模式是常用的功耗优化手段：
 
 * 省电模式：一种通过调整设备的设置来降低系统功耗的功能，例如适当降低屏幕亮度和CPU性能。
+
 * 深色模式：是应用程序的一种背景颜色设置，用于将应用程序显示背景颜色改为深色调，例如黑色或深灰色。
 
 为了有效去测量手机运行时的功耗，DevEco Profiler提供实时监控（Realtime Monitor）能力，可帮助开发者实时监控设备资源（如CPU、内存、FPS、GPU、Energy等）使用情况，其中Energy以3秒为周期进行刷新，体现统计周期内总功耗以及各耗能部件（包括CPU、Display、GPU、Location、Other）的功耗占用情况。综合考虑业界共识指标和实际用户使用体验，实验将主要对比显示耗电量、CPU耗电量、GPU耗电量以及最终总耗电量，关键指标如下所示：
 
 * 显示耗电量：是手机耗电的主要来源之一，它通常占总能耗的很大比例，影响显示耗电量的关键因素包括屏幕亮度、显示内容、刷新率等。
 
-
 * CPU耗电量：高性能的任务通常需要更多的CPU计算能力，导致较高的CPU耗电量，影响CPU耗电量的关键因素包括CPU的工作频率、功耗管理策略以及对任务的调度和分配等。
+
 * GPU耗电量：类似于CPU，高性能的图形任务会导致较高的GPU耗电量，影响GPU耗电量的关键因素包括GPU的工作频率、工作负载、绘制内容、分辨率、绘制帧率等。
+
 * 最终总耗电量：是指设备在特定使用场景下的总能耗，包括屏幕显示、CPU计算和GPU图形处理等。它反映了设备在某种使用情境下的总体能耗水平。
 
 本文以"HMOS世界"APP为例，验证省电模式和深色模式对手机功耗的影响，观察电量消耗变化。同时探讨主动降低应用亮度和停止冗余动画两项措施，测试不同条件下的电量消耗。实验结果表明：
 
 * 主动省电模式：设置省电模式后，系统会自动调节屏幕亮度和灭屏时间等配置项，从而显著降低显示模块的功耗，总耗电量降低约12%。
+
 * 主动深色模式：切换深色模式后，OLED屏幕使用更少的像素点和背光，实现更低的亮度和对比度，相对于正常模式，总耗电量降低约24.5%。
+
 * 主动调节屏幕亮度：主动调节屏幕亮度时，应用可以降低屏幕亮度，减少显示屏功耗，延长设备续航时间。相对于正常模式，总耗电量降低约36.9%。
+
 * 停止冗余动画：冗余的动画绘制指的是在屏幕上绘制不必要或重复的动画效果，通过停止冗余动画可以减少GPU的工作量，从而降低GPU的功耗。相对于正常模式，总耗电量降幅约为40.2%。
 
 通过设置省电模式、深色模式、调节屏幕亮度、停止冗余动画，最终测量的总耗电量对比如下图所示：
 
-**图1**总耗电量对比（相对于正常模式）   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/nxvnR9G5QBSXarfs2YOBmw/zh-cn_image_0000002194011364.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4722CA6CB3F3D1CA54856139985C2BB75ED1BC0314BF990028B9C4935AA2306 "点击放大")
+**图1** 总耗电量对比（相对于正常模式）
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/teOm3kkiSVCBkv1xJtO7Gw/zh-cn_image_0000002829342217.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9395C01DC6DA548FBFCC8FEFC3BB6CDD8D2E2C235AE2B5CECBBB72DF8886A47)
 
 ## 功耗测量工具
 
@@ -35,22 +41,27 @@
 DevEco Profiler 应用调优工具（以下简称 Profiler）已内置在 DevEco Studio 中，提供场景化的调优体验。Profiler 不仅帮助开发者及时了解应用或服务的 CPU、内存和图形资源使用情况，还提供高效的问题定位功能，帮助开发者快速找到问题代码。使用 Profiler 测试应用程序功耗的方法如下：
 
 1. 打开Profiler：在DevEco Studio内可以通过以下三种方式打开Profiler
+
    * 在DevEco Studio顶部菜单栏中选择"View->Tool Windows->Profiler"。
    * 在DevEco Studio底部工具栏中单击"Profiler"。
    * 按"Double Shift"或者"Ctrl+Shift+A"打开搜索功能，搜索"Profiler"。
 2. 连接设备：将设备通过USB连接到计算机上。
+
 3. 选择应用程序：在Profiler中，选择要测试的应用程序并开启Realtime Monitor。
+
 4. 进行应用程序操作：在设备上进行应用程序操作，如浏览网页、播放视频等。
+
 5. 查看结果：右侧区域展示时间窗内Energy资源的实时使用情况。将鼠标悬浮在统计图的任意位置，打开时间标线，左右移动鼠标，结合时间轴查看不同时间点的实时信息。
 
 Profiler耗电量示意图如下所示，详细信息及使用可参考[性能问题定界：实时监控](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/realtime-monitor)。
 
-**图2**ProfilerEnergy模块示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/Y0UGnBkYSuW1FzAl86Ql9A/zh-cn_image_0000002193851784.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF627E5DBD4522912D4A7E2564357DCED5FA909A6C03FC8A57DF41C20C4518DC "点击放大")
+**图2** ProfilerEnergy模块示意图
 
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/r7ReqWKiR3OTL7jxJS73Hw/zh-cn_image_0000002829302161.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=0FECDB619FCF98BAE446C888E3ABF9BF1F469AB4EBFBFBF1BEE8934F5A1C66C9)
 > 说明
 >
 > * 上图区域展示时间窗内CPU、Memory、FPS、GPU、Energy资源的实时使用情况，将鼠标悬浮于统计图中任意位置，打开时间标线，左右移动鼠标并结合时间轴可查看不同时间点上的实时信息。
+>
 > * Energy以3秒为周期进行刷新，体现统计周期内总功耗以及各耗能部件（包括CPU、Display、GPU、Location、Other）的功耗占用情况。
 
 ### 程控电源
@@ -60,8 +71,11 @@ Profiler耗电量示意图如下所示，详细信息及使用可参考[性能�
 使用程控电源测试应用程序功耗的方法如下所示：
 
 1. 连接设备：首先需要将程控电源连接到待测设备的电源输入端，并确保连接正确。
+
 2. 设置测试条件：在程控电源上设置测试条件，包括电压、电流、功率等参数。
+
 3. 进行应用程序操作：在设备上运行待测应用程序，并进行应用程序操作，如浏览网页、播放视频等。
+
 4. 收集数据：在测试过程中，程控电源会实时记录设备的功耗数据，包括电压、电流、功率等信息。
 
 ## 省电模式
@@ -71,14 +85,20 @@ Profiler耗电量示意图如下所示，详细信息及使用可参考[性能�
 HarmonyOS默认提供了电源模式的特性，主要分为以下三类：
 
 * 正常模式：默认的电源模式，无特殊需求的情况下，此模式下的系统亮度、灭屏时间，进入睡眠时间等均适合大部分用户的需要。
+
 * 性能模式：强调性能表现的电源模式，如增加系统亮度、关闭灭屏时间、防止进入睡眠等。
-* 省电模式：强调省电表现的电源模式，如降低系统亮度、缩短灭屏时间等。 切换了电源模式后，随之更改的配置项有：
 
+* 省电模式：强调省电表现的电源模式，如降低系统亮度、缩短灭屏时间等。
 
+  切换了电源模式后，随之更改的配置项有：
 * 灭屏时间：可设置时长或关闭灭屏功能。主要涉及模块为显示。
+
 * 自动调节亮度：可以设置开启或关闭自动调节亮度功能。主要涉及模块为传感器和显示。
+
 * 自动调节屏幕旋转：可以设置开启或关闭自动调节屏幕旋转功能。主要涉及模块为传感器和显示。
+
 * 系统亮度：可以设置0~255的取值。主要涉及模块为显示。
+
 * 震动开关：可以设置开启或关闭震动功能，主要涉及模块为马达。
 
 > 说明
@@ -92,11 +112,12 @@ HarmonyOS默认提供了电源模式的特性，主要分为以下三类：
 获取当前设备的电源模式可以通过以下步骤实现：
 
 1. 引入系统电源管理模块power，该模块主要提供重启、关机、查询屏幕状态等接口。
+
 2. 调用power的getPowerMode()来获取当前设备的电源模式。
 
 省电模式下，获取当前系统电源模式的代码如下：
 
-```typescript
+```TypeScript
 // Introduction of power module
 import { power } from '@kit.BasicServicesKit';
 import { LearningResource } from '../model/LearningResource';
@@ -160,14 +181,16 @@ export struct ArticleCardView {
 
 同一界面下滑动列表项，分别对比正常模式和省电模式来测试关闭和开启省电模式情况下的总耗电量和CPU模块、GPU模块、显示模块的耗电量。最终，使用DevEco Studio的Profiler工具测量得到的数据如下所示：
 
-**图3**使用省电模式前后耗电量对比
+**图3** 使用省电模式前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/3IWCoBXDTKWYTXTFfAe9Dg/zh-cn_image_0000002194011352.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=940CD3F450169D6D37076B1B6C9FCA8040CDE068436BE0CB860A5511D7983120 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/EW_NLUQgQ0WIsJjF8_vrCA/zh-cn_image_0000002800942288.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD52B0EF2CB22E36D6D0BA71E6AED3593E91FC34C59C9A916141C3C429F814E0)
 
 从测试数据可以看出：
 
 1. CPU和GPU模块的耗电量几乎没有变化。这表明在测试条件下，这两个模块的能耗表现相对稳定，不受省电模式的影响。
+
 2. 显示模块耗电量下降明显，降幅达到13.2%。这表明省电模式对于显示模块的能耗有着显著的影响。
+
 3. 总耗电量有部分下降，降幅接近12.0%。
 
 这一结果表明省电模式显著节能，通过降低亮度和自动调节亮度，减少显示模块的能耗，从而达到了降低总体能耗的目的。
@@ -179,6 +202,7 @@ export struct ArticleCardView {
 通过启用深色模式，可以进一步实现能耗的降低。首先，深色模式使用更少的像素点和背光，因此能够减少能量的消耗。其次，深色模式在OLED屏幕上可以关闭像素点，这一特性进一步减少了能耗。在实际开发过程中，应用需要根据当前设备状态来适配深色模式，开发者可以通过设置分层参数数据实现：
 
 1. 新建一个资源目录，选择需要根据深浅颜色模式（Color Mode）区分，进行分层数据读取。
+
 2. 在color.json文件中，设计对应组件读取的数据。
 
 ### 场景案例
@@ -187,30 +211,35 @@ export struct ArticleCardView {
 
 1. 创建深色模式资源文件夹：在项目的resources文件下，创建深色模式的Dark资源文件夹，如下图1所示。
 
-   **图4**创建深色模式资源文件夹   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/uE0PYbMbTj6a2F4yXw8bcg/zh-cn_image_0000002229337161.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C409F4B7E5E59D484EC181EC508FD723400A635CF987E5C0576EF18E96EA3500 "点击放大")
+   **图4** 创建深色模式资源文件夹
 
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/LrrtvhllQrSiPfnIujlv8Q/zh-cn_image_0000002800782360.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FA9ABECA5A013E440A7D90EEEAA2046770EF2768F3F02DD0BC62CC87F5E295D)
 2. 资源文件适配：为深色模式下的界面设计相应的颜色和图标资源文件。
+
 3. 在主题中设置深色模式样式：在应用的主题中定义深色模式的样式，包括背景色、文本颜色、图标颜色等。
+
 4. 动态切换模式：在应用中实现动态切换深色模式和浅色模式的功能，使用户可以根据自己的喜好随时切换应用的界面模式。
+
 5. 测试和优化：实现深色模式后，需充分测试界面显示效果和用户体验，确保符合预期，并提供友好的提示和引导。
 
-**图5**深色模式示意图
+**图5** 深色模式示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/KfsPjBQaTrOVZiyYyIO2Hg/zh-cn_image_0000002229451645.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=23583B6F2E91B4BC6934252A23C5972377BAB2B8E8F83C75D33D9CBA2A2EE93F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/Nb9ayCDgTyGBkVMKIemlJQ/zh-cn_image_0000002829342219.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=51A2C49535D9C891A19971CA082A259338D54784BB97D3BCB5E825D55FC29F6B)
 
 ### 功耗分析
 
 同一界面下，分别对比测试关闭和开启深色模式情况下的总耗电量和CPU模块、GPU模块、Display模块的耗电量。最终，使用DevEco Studio的Profiler工具检测得到的数据如下所示：
 
-**图6**使用深色模式前后耗电量对比
+**图6** 使用深色模式前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/uhnnjfU_SGC6xSMh-HKuJQ/zh-cn_image_0000002615254841.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A83057BF63216C7F44117E01DF44EADED3AB8B547D8C99769B1FA63FC76FA360 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/-QNN8wOwTgOx9-GEI9G5UA/zh-cn_image_0000002829302163.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=B30A8F91E91132E5D4240BA212DC8053319D10768D716BE702FE0E25BDCF6750)
 
 根据测试数据分析，得出以下结论：
 
 1. CPU和GPU模块耗电量保持稳定。这表明在当前测试条件下，CPU和GPU的能耗未受到深色模式的影响。
+
 2. 显示模块的耗电量大幅下降，降幅达到了21.9%。
+
 3. 综合考虑以上数据，总耗电量有小幅度下降，降幅达到了12.5%。
 
 这一结果表明深色模式的使用对设备的整体能耗具有积极的影响，可以有效降低设备的能耗水平。深色模式通过减少需要点亮的像素点数量，从而有效降低了显示模块的功耗。
@@ -222,8 +251,11 @@ export struct ArticleCardView {
 在省电模式和深色模式下，根据不同的应用场景，常用的优化方式包括：
 
 * 主动降低应用亮度：可以通过主动降低应用的亮度来减少显示屏的功耗，延长设备的续航时间。
+
 * 主动降低音量大小：降低设备的音量大小可以减少功耗，尤其是在使用耳机或扬声器时。这一优化方式可以在一定程度上减少设备的能耗，延长电池的使用时间。
+
 * 停止一些冗余动效：减少动效的运行可以降低系统功耗的开销，例如过度的页面切换动画、图标动效等。
+
 * 视频场景数据缓存按聚合方式下载：视频的WiFi下载建议一次下载大量内容然后空闲一段时间，不建议连续不断的以小流量的速度下载（如每20s下载一次，每次下载3~5s）。
 
 采用上述优化方法，可在省电模式和深色模式下降低设备能耗，延长电池使用时间，提升用户体验。结合测试数据，可明确了解各优化方式对设备能耗的影响，指导实际优化工作。
@@ -237,12 +269,14 @@ export struct ArticleCardView {
 主动降低应用亮度步骤如下：
 
 1. 根据UIAbility的context的配置信息，判断当前是否深色模式。
+
 2. 通过WindowStage的[getMainWindowSync()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-windowstage#getmainwindowsync9)方法，获取当前主窗口Window对象。
+
 3. 使用Window对象的[setWindowBrightness()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-window-window#setwindowbrightness9)方法设置当前应用的屏幕亮度。
 
 在深色模式下增加主动降低应用亮度，具体代码实现如下：
 
-```typescript
+```TypeScript
 export default class EntryAbility extends UIAbility {
   // ...
   onWindowStageCreate(windowStage: window.WindowStage): void {
@@ -274,15 +308,18 @@ export default class EntryAbility extends UIAbility {
 在"HMOS世界"App的案例中，点赞和收藏的动画在省电和深色模式下会消耗更多资源。可以关闭这些冗余动效，关闭步骤如下：
 
 1. 导入系统电源管理power模块。
+
 2. 根据[power.getPowerMode](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-power#powergetpowermode9)获取当前设备的电源模式，并判断当前是否为省电模式。
+
 3. 根据实际场景，停止或者替换冗余的动效。
 
-**图7**省电和深色模式下停止冗余动效   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/ThjIecOfQLWb3E9eZHaOIA/zh-cn_image_0000002193851772.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8C6A8CF3B9190282157FC5D7B7A00BD22966082AABE3CB66E8C5A47C1317BCF "点击放大")
+**图7** 省电和深色模式下停止冗余动效
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/knNyu3ekSVCU5bPg9kLjiA/zh-cn_image_0000002800942290.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=25669D6448DD86CD20C99A283024362E6C69B6CA0EE1E10D9A463C1257910FAC)
 
 在省电模式下，停止点赞和收藏动画，具体代码实现如下：
 
-```typescript
+```TypeScript
 import { power } from '@kit.BasicServicesKit';
 import { ArticleCardButtonView } from './ArticleCardButtonView';
 import { ActionButtonView } from './ActionButtonView';
@@ -369,41 +406,47 @@ export struct ArticleCardView {
 
 同一界面下，设置省电模式和深色模式，测试主动减少应用亮度前后、去掉冗余动画前后CPU、GPU、显示模块的耗电量和总耗电量。使用DevEco Studio的Profiler工具检测得到数据如下：
 
-**图8**主动降低应用亮度前后耗电量对比
+**图8** 主动降低应用亮度前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/GhP9f07dSHuE-l4cVTzBQw/zh-cn_image_0000002614971219.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=87C06BD3A52879DD721C106D975943C8A4011236D9C3BE894F8968C15D8DFFD0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/lfTsPjZlRrSNIqCqIkQz6w/zh-cn_image_0000002800782362.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFE793E077DB7DBACCF79019276CBECBE8E546BEE92A9721FB1225DF18D148DD)
 
-**图9**去掉冗余动画前后耗电量对比
+**图9** 去掉冗余动画前后耗电量对比
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/ubOrAvzUR9a377jTxlwMJA/zh-cn_image_0000002615186285.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=200D945C626B6F49AD4B1B74E61074479F99EA0AD0940C2F10A530B74A48AFA6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/iGaEqs6ARbWXYdwrluiRCA/zh-cn_image_0000002829342221.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=A321C34AD67554367AF896721A3AA8F06EE84AAF79DA3E016F1C332CFB11B73A)
 
 测试数据显示：
 
 1. 主动降低应用亮度的主要效用体现在显示模块，降幅约为15.4%。
+
 2. 停止冗余动画的效用体现在GPU模块，降幅约为17.7%。
+
 3. 主动降低应用亮度后，总耗电量减少约12.4%。停止点赞、收藏动画后，总耗电量减少约3.3%。
 
 ## 总结
 
 针对"HMOS世界"的功耗优化，分别使用省电模式和深色模式进行优化，并增加其他可选的推荐优化项，测试其在对应的GPU模块和显示模块的耗电量。测试表明，与正常模式相比，开启省电模式和深色模式后，功耗显著下降。针对应用需求，主动降低应用亮度、去掉冗余动画等措施后，功耗在对应模块持续下降。各项对比指标数据如下所示：
 
+**表1** 显示模块功耗优化
+
 |性能指标|开启省电模式|开启深色模式（开启省电模式的基础上）|主动降低应用亮度（开启省电模式和深色模式的基础上）|
 |:-------|:-----|:-----------------|:------------------------|
 |显示耗电量下降率|13.2%|21.9%|15.4%|
 |总耗电量下降率|12.0%|12.5%|12.4%|
-[**表1**显示模块功耗优化]
 
 在开启省电模式和深色模式，主动降低应用亮度的基础上，去掉冗余动画的对比指标数据如下所示：
 
-|  |GPU耗电量下降率|总耗电量下降率|
+**表2** GPU模块功耗优化
+
+| |GPU耗电量下降率|总耗电量下降率|
 |:-----|:--------|:------|
 |去掉冗余动画|17.7%|3.3%|
-[**表2**GPU模块功耗优化]
 
 通过上述数据，可以看出启用省电模式和深色模式能够显著降低设备能耗。
 
 * 省电模式能够有效延长电池使用时间，减少设备发热和功耗，提升用户设备使用体验的持久性。
+
 * 相比亮色界面，深色模式在OLED和AMOLED屏幕上能减少功耗，因为这些屏幕在显示黑色时会关闭相应像素。此外，深色模式还能减少夜间或低光环境下的眩光，提高视觉舒适度。
+
 * 除了省电模式和深色模式，还可以通过针对特定场景的定制优化措施进一步降低设备功耗。这些措施能够更精确地满足用户需求，提供个性化和高效的节能方案。
 
 在应用开发中，开发者可以采用特定技术手段来降低应用的功耗，为用户提供节能高效的体验，满足用户对续航能力的需求。

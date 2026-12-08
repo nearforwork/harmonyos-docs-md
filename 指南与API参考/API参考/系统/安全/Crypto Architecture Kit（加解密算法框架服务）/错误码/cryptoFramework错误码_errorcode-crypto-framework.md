@@ -1,6 +1,6 @@
 # cryptoFramework错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 17620001 内存操作失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -29,7 +29,7 @@ Memory operation failed.
 
 ## 17620002 获取Native对象失败或参数转换失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -53,7 +53,7 @@ Failed to obtain the native object or convert parameters.
 
 ## 17620003 参数检查失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -73,7 +73,7 @@ Parameter check failed.
 
 ## 17620004 无效的函数调用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -93,7 +93,7 @@ Invalid function call.
 
 ## 17630001 密码操作错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -115,7 +115,7 @@ Crypto operation error.
 
 ### 使用AES-GCM算法解密时调用doFinal失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **问题现象**
 
@@ -141,7 +141,7 @@ doFinal失败，表示校验tag失败，解密输入的tag和解密过程中计�
 
 ### 使用AES-CBC算法解密时调用doFinal失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **问题现象**
 
@@ -166,7 +166,7 @@ doFinal失败，表示校验padding失败，doFinal对最后一块密文数据�
 
 ### 使用AES-CCM算法解密时调用doFinal失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **问题现象**
 
@@ -193,7 +193,7 @@ doFinal失败，表示校验tag失败，解密输入的tag和解密过程中计�
 
 ### 使用AES-ECB算法解密时调用doFinal失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **问题现象**
 
@@ -218,7 +218,7 @@ doFinal失败，表示校验padding失败，doFinal对最后一块密文数据�
 
 ### 使用DES/3DES算法解密时调用doFinal失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **问题现象**
 
@@ -246,7 +246,7 @@ doFinal失败，表示校验padding失败。解密输入的key内容错误（长
 
 ### 使用SM4-GCM算法解密时调用doFinal失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **问题现象**
 
@@ -273,7 +273,7 @@ doFinal失败，表示校验tag失败，解密输入的tag和解密过程中计�
 
 ### 使用SM4-ECB/CBC算法解密时调用doFinal失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **问题现象**
 
@@ -299,7 +299,7 @@ doFinal失败，表示校验padding失败。解密输入的key和ciphertext，�
 
 ### 使用ChaCha20-Poly1305算法解密时调用doFinal失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **问题现象**
 

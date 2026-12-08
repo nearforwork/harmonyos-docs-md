@@ -1,6 +1,6 @@
 # 运动模糊
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件由缩放大小或位移变化引起的运动过程中的运动模糊效果。需要与动画的[AnimateParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-explicit-animation#animateparam对象说明)的onFinish参数配合使用。
 > 说明
@@ -11,7 +11,7 @@
 
 ## motionBlur
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 motionBlur(value: MotionBlurOptions): T
 
@@ -48,7 +48,7 @@ motionBlur(value: MotionBlurOptions): T
 
 ## motionBlur^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 motionBlur(motionBlur: Optional<MotionBlurOptions>): T
 
@@ -85,7 +85,7 @@ motionBlur(motionBlur: Optional<MotionBlurOptions>): T
 
 ## MotionBlurOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 运动模糊选项。
 
@@ -100,7 +100,7 @@ motionBlur(motionBlur: Optional<MotionBlurOptions>): T
 
 ## MotionBlurAnchor对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 运动模糊锚点坐标。
 
@@ -115,7 +115,7 @@ motionBlur(motionBlur: Optional<MotionBlurOptions>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 属性动画状态下添加运动模糊效果。
 
@@ -167,5 +167,5 @@ struct MotionBlurTest {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/y2vWs93kR2OJ6f1nmIz45Q/zh-cn_image_0000002797993444.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=26B856E92AE77180077B36A595ED269E59CEF6A48E9F11D8AF9C0C5C93B5F6BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/XpcxhoUmRPmxh9eTPAN6pg/zh-cn_image_0000002801148860.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE5809044CBD3953529946F63813270B94E13C0787F779E5694B10CB42DB2939)
 

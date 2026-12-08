@@ -13,7 +13,7 @@
 
 当前平板产品主要包括：MatePad Edge系列、MatePad Pro系列、MatePad Mini系列、MatePad Air系列、MatePad系列和MatePad SE系列。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/CLi55mERRn64z36v3GAerg/zh-cn_image_0000002640420444.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7ACD0CD1D6C6B39974B2B08120419BBC1DF2954B46B51726315E5F7FC142892 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/F6AVrKgaQgq7RqEExoqN6g/zh-cn_image_0000002800526418.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=31E3F1438D5F1626C34EC2E29D87436A854CEF20EFA2B6CC0F36F95D8432A95D "单击放大")
 > 说明
 >
 > 本文聚焦于平板应用的体验提升开发指导。如需多设备开发的基础通用能力指导，请参考"[一次开发，多端部署概览](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-overview)"系列文章。
@@ -28,7 +28,7 @@
 
 |屏幕旋转角(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/GpqfvoIPThSSnwIr9M2a8Q/zh-cn_image_0000002585626746.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A2E4FD2D5FD04A1061C27788F36BECAA38B99BEA8AF36C79A4B0AF2E09A4AAB "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/qa1z5AAiT6uqHEK7qZhp0g/zh-cn_image_0000002615986461.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=302CC65CC0BAC57FA71CAAAD6254F6370A76FFBFD84A353DBD8EAA7FDA6E8365 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/5a7imMPJTfizNGR2ZfW02Q/zh-cn_image_0000002616066557.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D5C5AB7EE5129DB7DBE1BDF0AB01C3275F31DD6FABF459DEA69B2D7FB19573A "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/yvzOBL0rTe2XuF_63qJLZw/zh-cn_image_0000002585466816.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BB8B8B8950B253704CAC4E432A1F685A51DDFE25B9D412F50C51043C6161403 "点击放大")|
+|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/FECoOD5qQaSmRglA0GtSlw/zh-cn_image_0000002829206227.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD2082EB816A24BF04D53938DA9F12A9A04EB606F16E59CD42E0C3DDC8EEE89F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/wRNiTqfkRjuH17tgF1keCg/zh-cn_image_0000002829206249.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D736B76DD35D6E8D6ACA48EB10CAD084F3268AA5C6C8DB6B030FAD16A609E0EC "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/EHY2QNoPRyaE2QOoJjNGqQ/zh-cn_image_0000002800526430.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E47991ED29B44613ED2AB37B382599929B60E9D2CDF4195156595F9B813360DE "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/rgL4ZSV9RGOt8ZT8hwoyVQ/zh-cn_image_0000002829206237.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=F147DF2BC7A5230F245247427A2CCC2D80B9E26FE290F2BB819CD6A65851C870 "单击放大")|
 |**屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10))**|横屏LANDSCAPE|竖屏PORTRAIT|反向横屏LANDSCAPE_INVERTED|反向竖屏PORTRAIT_INVERTED|
 |屏幕ID|0|0|0|0|
 
@@ -40,7 +40,7 @@
 
 |屏幕旋转角(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |:-----------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/-LqC7PtXQeiKJJgcQFRl_Q/zh-cn_image_0000002585626752.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BE41F550CC3CD337B08791ED0251CAE064515F4D42DA5BBBC090830539CA2D "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/R9hykaqTSpeX8oORks6Kvw/zh-cn_image_0000002615986469.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=2506C1E2BC5E6C03C31B21C20A5B93CB3ACD9E79FD618C140A6145F5703F11F8 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/UF75IA5eTxiQixCAaa301Q/zh-cn_image_0000002616066565.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=ABD2B0583FB7645E745A615E8992C42454345639A293594964CDF42747A6058F "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/DKTEhg-QQiak83eEu1A6Sg/zh-cn_image_0000002585466822.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=166D94612E26A2642A0DD0CBA739BDCBBF4F0EE2F638362A98816FC985B28F00 "点击放大")|
+|**效果图**|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/-EzPflt6R46UKID9mrkqtw/zh-cn_image_0000002829206235.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1653B687E08EAAEAB9CAF38971360C88941E656AAD29D4923AFF14CD203DCB93 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/yDMcaxsJRJqnzlQ-EjVipQ/zh-cn_image_0000002800526420.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=47D9B9CECA911DCE5BCB7EE81A1FB907F5B9DD438042A9FBCCEBEE48192E242F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/-oGlxd2tRI6hU3gr6awvkg/zh-cn_image_0000002829086309.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6483A4C35B34DA4B9F303A0916B8C4E425106BD1B2566DB7763280C081C1DA1F "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/rLPf-uGdRICyxXIfbc_9eA/zh-cn_image_0000002800686378.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCF6C27AFA8D22E160A4DE9A506B20FFFF3489FAB78E0CC0850229AEFCD59BAD "单击放大")|
 |**屏幕方向([Orientation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-display#orientation10))**|竖屏PORTRAIT|反向横屏LANDSCAPE_INVERTED|反向竖屏PORTRAIT_INVERTED|横屏LANDSCAPE|
 |屏幕ID|0|0|0|0|
 
@@ -60,7 +60,7 @@
 
 |屏幕旋转角度(rotation)|0(0度)|1(90度)|2(180度)|3(270度)|
 |----------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/iLtQ5ZJBTECbXL96RX2csQ/zh-cn_image_0000002585626758.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AAC2C7BD16E6D96689C981BA96293382BB66C893F44576B93ACC97D4A97EAA7 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Nn4vv9pCSf6qMnrJqb39_Q/zh-cn_image_0000002615986473.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=03CBCE5C0937E0394EF0A12BB109646FEFDD4DB36B57A7C2F1766F732BDB8F3F "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/KRX4VUotTxqfa6CZrAkbBQ/zh-cn_image_0000002616066571.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E44F585CCB58745F205A3A51D7956AC627870779B64FABBE7BEB559F1160EB5A "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/MXZKdA6vSAeMmSZypa89wQ/zh-cn_image_0000002585466828.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B4A948EC4DD62B3F64DAF1C6F574A3C278ACDCA7A5C266B985F7919C5BC2EE9 "点击放大")|
+|示意图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Y10WKYWDQ22nElbhio3SrA/zh-cn_image_0000002829086283.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EC9A200D7AC2E7CF56674B66524F16F2B497BFCF4D278781607EF45E4489DAE "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/p1napWVmQdS4BqrtDerJ1g/zh-cn_image_0000002800686388.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=770041356FB4B57A51C8CDD837F159796EC406E56168D967CBD695059C27810C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/Van86rlfSZ-2MP9uGxTdTg/zh-cn_image_0000002829086307.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A4B02FBCA542D32D6E17D99DC8DEF14D92E491DA7CF47D80B4120020167AD26 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/zmREHv4qQTWI2MZzy1MENw/zh-cn_image_0000002800526424.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A802CE6DAFFFB128957DE943E4E8E8EB8680269FC393B69E8C7EEFAF92751A7C "单击放大")|
 |后置相机镜头角度|90度|90度|90度|90度|
 |后置相机拍摄预览流旋转角度|90度|180度|270度|0度|
 |前置相机镜头角度|270度|270度|270度|270度|
@@ -74,12 +74,12 @@
 
 1. **跟手弹框** ：为了减少用户操作路径过长的情况，在平板上可通过跟手弹窗进行展示，弹出框的弹出位置离手更近，以便用户能够快速操作。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/5TlLQRMDSOWALyJw-uH18w/zh-cn_image_0000002585626766.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=A62710601BE2CCB76C52B122C2859928634767A1F75ABB60CB10F6C76B1BEF19 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/DF7HzSKVRcS8Ne1-VyxlrQ/zh-cn_image_0000002800686366.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B36823A4CBD9924180FD845D602EC94154BEBD643B25E3347BABCA1806F25940 "单击放大")
 
    通过订阅握持手状态变化感知事件[motion.on('holdingHandChanged')](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-awareness-motion#motiononholdinghandchanged-20)，获取到握持手信息后，更改组件的显示位置。
 2. **跟手半模态** ：在平板上，可以考虑跟手半模态窗口或者居中半模态窗口显示，具体根据业务需要选择。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/QzchlZoZR6OtVNnqLp9UTA/zh-cn_image_0000002615986481.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A652E7FBE3212D93B51CD4BC6B548D83E61C08DB241E01AC4D3DC069ED7F9D4 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/1ptQBeboTSKrSNlKJQex8A/zh-cn_image_0000002800526440.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BE47B3459F673B5B1378C7CF286B9BCD690EA64D36A4EF99781E5963F7D3ED4 "单击放大")
 
    使用[bindSheet](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition#bindsheet)绑定半模态转场时，设置半模态属性preferType为[SheetType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition#sheettype11枚举说明).POPUP。设置该属性后，窗口宽度小于600vp的设备将默认显示底部弹窗，其他设备则自动适配为跟手弹窗。
 
@@ -87,13 +87,13 @@
 
 在平板设备上，可借助[HdsTab](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs)组件的[barFloatingStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#barfloatingstyle)属性实现悬浮导航栏，进一步释放屏幕可视区域；通过悬浮材质参数[SystemMaterialParams](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#systemmaterialparams)配置透明磨砂材质效果，提升界面通透感，适配沉浸式浏览体验。搭配[HdsTabsMiniBar](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdstabs#hdstabsminibar)可扩展迷你标签栏，拓展多维度快捷入口，可适配大屏的分区操作，有效提升操作效率与使用体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/HIvc4SYgSoi19zrxkrIqVQ/zh-cn_image_0000002616066579.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=C93C790AB7ACF0BB790743CF76AE92DFF7056E2BD112024845DA84F40AFDE293 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/j9lZZWjISvet91bTrm_qUw/zh-cn_image_0000002829206245.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1660DD64638807B66F13B38E73217A9E8B9BA02EEBB541AB557CFC62AD0469B4 "单击放大")
 
 ### 视频自适应沉浸
 
 平板设备可依托大屏带来的开阔视野提升视频观看体验，同时为避免画面出现拉伸、裁剪、比例异常等问题，建议采用自适应沉浸全屏播放方案，精简界面元素、减少视觉干扰，引导用户聚焦视频内容，提升整体观看体验。具体实现方案，可参考[视频适配不同尺寸屏幕](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-multi-device-screen-diff#section1452572513130)章节。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/xAdbnH5kQN2HUOAn8Wyi4g/zh-cn_image_0000002585466834.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=F52717FBD298E92BA06D19386A4BE8CAEA89E6CCFEE5230E6708D29F1E962F83 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/IVncW1wuTt6xvWxQZ94dUQ/zh-cn_image_0000002829086301.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA42952FF7AF8D846C873C669B386D3859E400B9DB003705792B3D464C6E9D3A "单击放大")
 
 ### 手写笔适配
 
@@ -133,9 +133,9 @@
 
 应用在横屏状态运行时将自动进入兼容模式（可通过竖屏旋转为横屏、横屏冷启动两种方式触发）。窗口高度有两种设置方式：
 
-1. 设置为屏幕高度，且窗口宽度与高度的比例为9:18。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/LM9MMF3wReGuak3FCn_yzA/zh-cn_image_0000002585626788.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EF122DC64A5527D97EBB720137D9577E6997D878C8BB53F43DA72ECC1EA9B60 "点击放大")
+1. 设置为屏幕高度，且窗口宽度与高度的比例为9:18。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/QvWwokkTTA-WG2_fNrSI4w/zh-cn_image_0000002829206231.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=96CF88CBCBF9F4438C564E53D8912386AA29D23702565B99DA31AF8C463B0ADD "单击放大")
 
-2. 设置为屏幕高度，且窗口宽度与高度的比例为1:1。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/FNZycVhYT4m5xW9PkxyNnA/zh-cn_image_0000002615986503.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C7288B95DA9E92FD1A742E244EA2CB3894671C160A595C784B4B141D1E398BD "点击放大")
+2. 设置为屏幕高度，且窗口宽度与高度的比例为1:1。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/NmYc7kzhR1SHVDnak18pLg/zh-cn_image_0000002800686376.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAFA4B8C6A043D6D6C1C9DE8EB79BEAD38EB6FB4D5A1EB1E22155CE1629FB7C9 "单击放大")
 
 ### 兼容运行工程配置
 
@@ -163,13 +163,13 @@
 
 应用安装完成后，进入设置->显示和亮度->强制横屏，将显示比例调整为原始比例，即可退出兼容模式，用于调试适配。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/m-EMH8qpT1aTgq2e901LLg/zh-cn_image_0000002616066601.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=436D6D9B3D1D1301BDF50355179C37077BB747B6658B9BDEB314378E20EA6AA6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ESMvm9OXTI61-VxMz04Weg/zh-cn_image_0000002800526436.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=59088679F5CB5D14776C42C57153523389806215C9D2C281F0C02D67BBEA7A6F "单击放大")
 
 ### 兼容运行上架配置
 
 应用上架过程中，默认将以兼容模式上架平板设备，如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/9CJAcga5QHinInzA8XXFLw/zh-cn_image_0000002585466856.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDF33BFD91437556A0E580B5E19131437911BDD41B5CFE441E3789B6FA19CF31 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/qg60wSpoRpK40MW_Q9Qb0A/zh-cn_image_0000002800686384.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0BB68CBE746C7D9B2E5CA78B25956FC900056D168C47D9135E13A2D8AA17A7 "单击放大")
 
 ### 需要排查或简单适配的内容
 
@@ -213,12 +213,12 @@
 
   PlaceHolder显示效果如下图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/dejb-gcaQWa6nr5Iz0KW6A/zh-cn_image_0000002585626794.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=61E96DF5BE718B30B4AFD46FA6D4D3E4AFF82A186B0C195CF5B10FA9728E66C1 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/S_Rd0Iq3SPShmHzfm-PF7Q/zh-cn_image_0000002829086295.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=13B73F3A33533CF030387A6FFA33F785DECF0BA8D5279BC684B942468B05EFA8 "单击放大")
 
   Page分栏显示效果如下图所示。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/yF5jD93MQq-YkeyX_QiAGA/zh-cn_image_0000002615986507.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=12FAD40C74CCA674064B7951BBC7C33132CE43706131B83F10DB0157DCB28529 "点击放大")
-* 强制分栏下的页面跳转规则 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/bpVh118nTQm51tL9Iq7lww/zh-cn_image_0000002616066605.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE7A77387646A9F4737107B7C51D19F4FD45B3E1CAC0C55A02D59A7DC74B4A0 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/wKrawQy6T9WMdtQw9QZtGQ/zh-cn_image_0000002829206233.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=A91024D8A199969212E37E955284317B50CAD86E00E706062D1FECEBD69DD74F "单击放大")
+* 强制分栏下的页面跳转规则 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/I2BFaBlIQiiURgjQpvecPw/zh-cn_image_0000002829206243.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=85BE126D67B1223B908BFE3412305F7EA45154DA2F810943C45F0C52193AD60B "单击放大")
 
 * 分栏显示模式下的应用优化建议
   * 应用需根据Page页面父容器尺寸实现自适应布局，避免固定窗口或屏幕尺寸。

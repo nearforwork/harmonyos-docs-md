@@ -1,6 +1,6 @@
 # PictureInPicture_PipConfig
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef void* PictureInPicture_PipConfig
@@ -8,7 +8,7 @@ typedef void* PictureInPicture_PipConfig
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 画中画参数配置器。
 

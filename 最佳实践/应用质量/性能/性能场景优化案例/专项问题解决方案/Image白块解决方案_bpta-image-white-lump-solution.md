@@ -7,11 +7,12 @@
 为减少白块出现，开发者可采用预下载与缓存机制：
 
 * 预下载阶段：在组件创建前（如父页面初始化时），将网络图片通过[@ohos.file.fs (文件管理)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-file-fs)进行提前缓存。
+
 * 缓存复用阶段：当Image组件加载时，首先检查应用沙箱是否存在缓存。若存在，则直接读取缓存数据；若不存在，再发起网络请求。非首次请求时，该机制可避免重复下载，从而缩短白块持续时间。
 
-**图1**Image加载网络图片两种方式对比   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/sk12stClQVyj8dGDFZo7EQ/zh-cn_image_0000002429762245.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9EB27FE00C5CE331421D1AA2C8C65590B1C16A46DBC11C5563044EAD6743F82 "点击放大")
+**图1** Image加载网络图片两种方式对比
 
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/zePL58XnTMOYklHqR6pBRA/zh-cn_image_0000002829303395.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=433D55F8D7885D434C11073CC25B7BCEA866F29F0AAC629D206E42F621DBF46B)
 > 说明
 >
 > 1. 开发者在使用Image加载较大的网络图片时，网络下载推荐使用HTTP工具提前预下载，参考链接：[使用HTTP访问网络](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/http-request)。
@@ -30,7 +31,7 @@
 
 使用Image组件直接加载网络地址。
 
-```screen
+```TypeScript
 @Builder
 export function PageOneBuilder() {
   PageOne();
@@ -65,20 +66,19 @@ export struct PageOne {
 >
 > * 使用Image直接加载网络图片时，可以使用.alt()的方式，在网络图片加载成功前使用占位图，避免白块出现时长过长，优化用户体验。
 >
->
 > * 使用网络图片时，需要申请权限ohos.permission.INTERNET。具体申请方式请参考[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)。
 
 ### 【优化后】：通过预下载的方式
 
 子页面PageOne中需展示一张较大的网络图片，在父组件的aboutToAppear()中提前发起网络请求，并做判断文件是否存在，已下载的不再重复请求，存储在应用沙箱中。当父页面点击按钮跳转子页面PageOne，此时触发读取应用沙箱中已缓存解码的网络图片请求并存储，通过在子页面的Image中传入被[@LocalStorageLink](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-localstorage#localstoragelink)修饰的变量imageData进行数据刷新，图片送显。
 
-**图2**使用预下载的方式，由开发者灵活地处理网络图片，减少白块出现时长
+**图2** 使用预下载的方式，由开发者灵活地处理网络图片，减少白块出现时长
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/bncRO2PCRaOsO8Nk5tU96A/zh-cn_image_0000002651406702.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=FF01512D42EB94938D527D54BCD0D0A6BC93EE514653B6CDB36FA755B14846B0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/UIlmUKNHSqirEdiQkEIt8A/zh-cn_image_0000002800943514.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4414200BBDE337659D74C7AA969F96BD51E511D1FAFEF41FAC6C450E050791CE)
 
 1. 在父组件里aboutToAppear()中提前发起网络请求，当父页面点击按钮跳转子页面PageOne，此时触发读取应用沙箱中已缓存解码的网络图片请求并存储。非首次点击时，不再重复调用getPixMap()，避免每次点击都从沙箱里读取文件。
 
-   ```screen
+   ```TypeScript
    import { fileIo } from '@kit.CoreFileKit';
    import { image } from '@kit.ImageKit';
    import { common } from '@kit.AbilityKit';
@@ -165,7 +165,7 @@ export struct PageOne {
 
 2. 在NetRequest.ets中定义网络请求httpRequest()，通过fileIo.access()检查文件是否存在，当文件存在时不再重复请求，并写入沙箱中。
 
-   ```screen
+   ```TypeScript
    import { http } from '@kit.NetworkKit';
    import { BusinessError } from '@kit.BasicServicesKit';
    import { fileIo } from '@kit.CoreFileKit';
@@ -221,7 +221,7 @@ export struct PageOne {
 
 3. 在子组件中通过在子页面的Image中传入被[@LocalStorageLink](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-localstorage#localstoragelink)修饰的变量imageData进行数据刷新，图片送显。
 
-   ```screen
+   ```TypeScript
    @Builder
    export function PageOneBuilder() {
      PageOne();
@@ -254,24 +254,23 @@ export struct PageOne {
 
 ## 性能分析
 
-下面使用trace对优化前后性能进行对比分析。开发者可以通过使用[DevEco Profiler](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-optimization-overview#section2012922312284)工具来抓捕trace图并识别分析应用中的性能问题。
+下面使用trace对优化前后性能进行对比分析。开发者可以通过使用[DevEco Profiler](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-optimization-overview#deveco-profiler)工具来抓捕trace图并识别分析应用中的性能问题。
 
 【优化前】
 
 分析阶段的起点为父页面点击按钮开始计时即trace的H:DispatchTouchEvent，结束点为子页面图片渲染的首帧出现即H:CreateImagePixelMap标签后的第一个Vsync，记录白块出现时间为1.3s，其中以H:HttpRequestInner的标签起始为起点到H:DownloadImageSuccess标签结束为终点记录时间，即为网络下载耗时1.2s，因此使用Image直接加载网络图片时，出现长时间Image白块，其原因是需要等待网络下载资源完成。
 
-**图3**直接使用Image加载网络数据
+**图3** 直接使用Image加载网络数据
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/qudn4x8ITn6p-v-2w-smjQ/zh-cn_image_0000002681606227.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B58637435C83440D3FC2FAD25003AFE33CC6882CDBC7036739B7BD238189652 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/6IQi-O3vQjCfSnDrYcdYuA/zh-cn_image_0000002800783586.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF6C2CE86BD0F213AA6EDF512FCA43AA1A3537F64AAB4911B8D545E43D253CFC)
 
 【优化后】
 
 分析阶段的起点为父页面点击按钮开始计时即trace的H:DispatchTouchEvent，结束点为子页面图片渲染的首帧出现即H:CreateImagePixelMap标签后的第一个Vsync，记录白块出现时间为32.6ms，其中记录H:HttpRequestInner的标签耗时即为提前网络下载的耗时1.16s，对比白块时长可知提前预下载可以减少白块出现时长。
 
-**图4**使用预下载的方式
+**图4** 使用预下载的方式
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/JML1rkkcQKGY30ihy2yK1A/zh-cn_image_0000002651566612.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=F07A3A2FDDC264662D8B6D29EEDADD4C1D8E54D5A8BA64BD6DC74CD292356B3E "点击放大")
-
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/2y4Fw5C_ShaYvdjqEv_3DQ/zh-cn_image_0000002829343445.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAA2EDF4386A9E9891C603CF77D551B25F5B648825EC59AF5446E6C9482A7AD5)
 > 说明
 >
 > 网络下载耗时实际受到网络波动影响，优化前后的网络下载耗时数据总体差异在1s内，提供的性能数值仅供参考。
@@ -279,8 +278,8 @@ export struct PageOne {
 ## 效果对比
 
 |（优化前）直接使用Image加载网络数据，未使用预下载|（优化后）使用预下载|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/0ugiaKsCRzyOrEUVzP47Yw/zh-cn_image_0000002681486391.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DCCCA05D15A7889A461D93BF2A722CC76053A63B2C6909C1901CEE0303FB40F "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/cIVRxOeHTZK939plnj9EIA/zh-cn_image_0000002651406704.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9121DFC4C4508C80512AE3840A2169EBB1799CB48DD81762A23047BE2586B5B "点击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/nfimmYgnR3K-ZaebcHs4Xg/zh-cn_image_0000002829303397.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=54759E1310F19380D2227B3E718157BF02FB169003F7936D17ECE4791EDE97B6)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/9hc89U8CTpC-ZHehvpp_yg/zh-cn_image_0000002800943516.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CFEC70F4003152E3458904F5D91B1F0CD6367C1D05E9BBA198E4DD3566940FB)|
 
 ## 性能对比
 

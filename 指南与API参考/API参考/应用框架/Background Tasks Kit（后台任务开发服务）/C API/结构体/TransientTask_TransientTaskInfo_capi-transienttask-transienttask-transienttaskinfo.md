@@ -1,6 +1,6 @@
 # TransientTask_TransientTaskInfo
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct TransientTask_TransientTaskInfo {...} TransientTask_TransientTaskInfo
@@ -8,7 +8,7 @@ typedef struct TransientTask_TransientTaskInfo {...} TransientTask_TransientTask
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义所有短时任务信息结构体。用于返回当日剩余总配额和已申请的所有短时任务信息。
 
@@ -20,11 +20,11 @@ typedef struct TransientTask_TransientTaskInfo {...} TransientTask_TransientTask
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------|

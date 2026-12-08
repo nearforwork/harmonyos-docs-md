@@ -1,6 +1,6 @@
 # @ohos.graphics.common2D (2D图形通用数据类型)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块定义了一些2D图形领域的通用数据类型，包括颜色、矩形区域、坐标点等，适用于2D图形绘制等场景，为开发者提供了通用的图形数据结构，便于进行图形计算和渲染操作。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common2D } from '@kit.ArkGraphics2D';
@@ -19,7 +19,7 @@ import { common2D } from '@kit.ArkGraphics2D';
 
 ## Color
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ARGB格式的颜色描述。
 
@@ -36,7 +36,7 @@ ARGB格式的颜色描述。
 
 ## Rect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 矩形区域，通过左上角点和右下角点两个坐标点定义。
 
@@ -53,7 +53,7 @@ ARGB格式的颜色描述。
 
 ## Point^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 坐标点。
 
@@ -68,7 +68,7 @@ ARGB格式的颜色描述。
 
 ## Color4f^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ARGB格式的颜色描述，颜色分量值为0.0~1.0的浮点数。
 
@@ -83,7 +83,7 @@ ARGB格式的颜色描述，颜色分量值为0.0~1.0的浮点数。
 
 ## Point3d^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 三维的坐标点。继承自[Point](#point12)。
 

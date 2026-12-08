@@ -1,6 +1,6 @@
 # SelectionMenu
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 文本选择菜单，适用于[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)组件通过[bindSelectionMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor#bindselectionmenu)或[Text](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text)组件通过[bindSelectionMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#bindselectionmenu11)绑定自定义文本选择菜单，支持编辑菜单和扩展下拉菜单两种类型，可通过配置实现复制、粘贴、剪切、全选等内置功能，也可通过自定义菜单项和事件回调实现扩展功能。建议绑定鼠标右键或鼠标选中方式弹出，不支持作为普通组件单独使用。适用于富文本编辑场景，可为用户提供便捷的文本操作入口，提升文本编辑效率。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { SelectionMenu, EditorMenuOptions, ExpandedMenuOptions, EditorEventInfo, SelectionMenuOptions } from '@kit.ArkUI';
@@ -19,13 +19,13 @@ import { SelectionMenu, EditorMenuOptions, ExpandedMenuOptions, EditorEventInfo,
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无。
 
 ## SelectionMenu
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 SelectionMenu(options: SelectionMenuOptions): void
 
@@ -47,7 +47,7 @@ SelectionMenu(options: SelectionMenuOptions): void
 
 ## SelectionMenuOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 SelectionMenuOptions定义SelectionMenu的可选菜单类型项及其配置参数。
 
@@ -68,7 +68,7 @@ SelectionMenuOptions定义SelectionMenu的可选菜单类型项及其配置参�
 
 ## EditorMenuOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 编辑菜单选项。
 
@@ -85,7 +85,7 @@ SelectionMenuOptions定义SelectionMenu的可选菜单类型项及其配置参�
 
 ## ExpandedMenuOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 扩展下拉菜单。
 
@@ -103,7 +103,7 @@ SelectionMenuOptions定义SelectionMenu的可选菜单类型项及其配置参�
 
 ## EditorEventInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 选中内容信息。
 
@@ -119,23 +119,23 @@ SelectionMenuOptions定义SelectionMenu的可选菜单类型项及其配置参�
 
 ## 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)，宽度默认224vp， 高度自适应内容。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（RichEditor绑定不同触发方式的自定义文本选择菜单）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例展示了文本绑定不同触发方式的自定义文本选择菜单的效果。
 
@@ -472,11 +472,11 @@ struct Index {
 >
 > 示例图为鼠标操作触发的自定义菜单弹出效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/sMlmka_TTn6P_WcbbFHPqg/zh-cn_image_0000002798154044.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=341B8AF098949EBB05284A49D0806579E2F273FFA838E8DF490AA3351F766CE1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/_XmcHVdPTR2g-v-XZyPpIA/zh-cn_image_0000002801309474.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7903F04680136D08ED19F975E1D3CC32EB89C7119138ACDC19E3AE3AE4F84A1)
 
 ### 示例2（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API version 18开始，该示例通过设置[EditorMenuOptions](#editormenuoptions)的属性symbolStyle，展示了使用系统Symbol图标的方法。
 
@@ -811,11 +811,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/rYClErKRSJiXKd3sJvoMCA/zh-cn_image_0000002797994114.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D7C99D2D8AD312D86A58D92791BD782F4DF678B61C060EED851B0D325902A8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/3DLUf8B7RISlKMpii9fQHg/zh-cn_image_0000002801149528.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC3D29406D0789C462AC1017F5229BE9E13D32D9E7A4D0F1160D371D0D847607)
 
 ### 示例3（设置背景板材质）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过设置[SelectionMenuOptions](#selectionmenuoptions)的属性backgroundSystemMaterial，展示了超薄样式的背景板材质。
 
@@ -929,9 +929,9 @@ struct Index {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/FSA4Ne4IRa-L4t-8qSNPTA/zh-cn_image_0000002826633983.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B8298E8CE8BF8594C10A1F961F01E438F60108079C2F4E6AC86E146E9E2A630)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/7DtdcBSET3ufmRmIO6FX3Q/zh-cn_image_0000002829709383.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7FBF4E6D4A2D0B29F2A03A613EA7A3459F1B1933367A4FD48C069DD900137E5)
 
 设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/U8MyXB9yQOqMVA3Oc_5U3g/zh-cn_image_0000002826514045.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4E26F94098EA167FCE5AACAFFFB667301A0C4C0A74A0315D573DC6986C798DB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/m4dJZb5DQmOeoO4TDw2ugA/zh-cn_image_0000002829749327.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=0883CE523EEC29D11BD46E2649D04CD442D404685019045C20BFB8943DDC8046)
 

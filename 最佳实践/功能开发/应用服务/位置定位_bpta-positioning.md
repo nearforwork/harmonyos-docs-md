@@ -65,7 +65,7 @@
 5. 运行效果如下图所示
 
    **图1**获取当前位置信息效果展示   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/pcrB5xrpTEeQSRc3sUmLPw/zh-cn_image_0000002193852028.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=79373DEFD8961B98E20EF60F2D0F8A17FFFEB502AA088C3FAF3DC7B63D787087 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/UtfXpFogQPuk4NB9WcxsAw/zh-cn_image_0000002829085701.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=6712CF3DE9B90B3698F75C00C9C734FA0FA9A2F968E1B980C768FD7005D3CBE5 "单击放大")
 
 ## 实时位置定位
 
@@ -120,9 +120,9 @@
 6. 运行效果如下图所示
 
    **图2**持续获取实时位置信息效果展示   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ohiGh3BaSsSB1eZ9IwSmaw/zh-cn_image_0000002194011616.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3D1AD9B5323D03015A68E05F156C25E3484C0963986244E364C7EE502387B32 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/UT9Setx_S-SGIwz0TQHidQ/zh-cn_image_0000002800525840.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=ADCBED58EC277115C2B6612CB9D2B652CF0F8CE2BD3D8D051D87C9457D8BC649 "单击放大")
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/zGGyPat-TzuPtTPy3nkjZQ/zh-cn_image_0000002229451909.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8D4483F55B95F072260E93C73EDEFBF201EA1E2F9952D1EE3EBF0AC64AD7574)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/aka6S7uvSxqlc-589_WJ6A/zh-cn_image_0000002800685788.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E59EA57752B655F454B970351C5396742326CCA0B64251F0AD08AB36C11C43C)
 
 ## 应用后台定位
 
@@ -266,9 +266,9 @@
 6. 运行效果如下图所示
 
 **图3**在应用后台持续获取位置信息效果展示   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/X3yReqHyRkKCDE-Ba8MiQw/zh-cn_image_0000002229337413.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=782D60B4E4A5DA568E1396321B3AC5DD567E89B5649A5E33C8F2D0FCD244A684 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/rGlIKj_BQpe-kqWAZekwsA/zh-cn_image_0000002829205651.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F1A8C26B6CD523C21A7943F5553E4ECE4256CA91D617C93CF251AFAE1979298 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Bk7vQvs6TMCrz5OpD7jvOg/zh-cn_image_0000002229451897.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FD44466FA6006F2BF89EBD410E5BB3C91F871C42FD4EF6091F513317F077AD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/T4Ac0pYFRTuKn1NbdK7QLQ/zh-cn_image_0000002829205649.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=399A5D1794FA8B3FD753424FE55301B89042ACA2027CB00A9CF21D83BA1CE8F8)
 
 ## 历史定位获取
 
@@ -310,7 +310,7 @@
 4. 运行效果如下图所示
 
    **图4**获取缓存位置信息效果展示   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/pch4KDunQ1ezPg8QlXkBgg/zh-cn_image_0000002193852040.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B7CC74AC1356A8AD53D594C7C9E1E0E9E2264A55E5A42E50A8700AA28DED05 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/veiuQ6FRQTmfXOmimLiVvw/zh-cn_image_0000002800525842.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=42B710CF8C1B91A23939AF093559BF13CE65871DEC00F46C0A6C96C2E596054F "单击放大")
 
 ## 常见问题
 

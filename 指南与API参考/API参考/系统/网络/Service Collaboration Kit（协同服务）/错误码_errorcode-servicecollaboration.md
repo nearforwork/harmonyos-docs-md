@@ -1,6 +1,6 @@
 # 错误码
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1001202001 代表对端取消流程
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The peer end cancels the operation.
 
 ## 1001202002 代表协同框架内部出现错误
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -48,7 +48,7 @@ An error occurred within the collaborative framework.
 
 ## 1001202003 代表本端取消流程
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -68,7 +68,7 @@ The local end cancels the operation.
 
 ## 1001202004 代表跨设备互通能力开始
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -88,7 +88,7 @@ The device interconnectivity has been established.
 
 ## 1001202005 代表图片全部回传结束
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -108,7 +108,7 @@ All images have been successfully sent back.
 
 ## 1001202006 正在回传多个图片
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -128,7 +128,7 @@ Multiple images are being sent back.
 
 ## 1001202007 代表传入的自定义图片张数小于等于0
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -148,7 +148,7 @@ The number of input custom images is less than or equal to 0.
 
 ## 1001202015 代表视频回传成功
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -168,7 +168,7 @@ All videos have been successfully sent back.
 
 ## 1001202016 正在回传多个视频
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Multiple videos are being sent back.
 
 ## 1001202017 内存不足视频回传失败
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -208,7 +208,7 @@ Out of memory, video send back failed.
 
 ## 1028501001 IPC通信异常
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 
@@ -228,7 +228,7 @@ IPC通信异常。
 
 ## 1028501002 参数错误
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **错误信息**
 

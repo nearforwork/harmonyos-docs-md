@@ -1,6 +1,6 @@
 # ArkUI_IntOffset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} ArkUI_IntOffset
@@ -8,7 +8,7 @@ typedef struct {...} ArkUI_IntOffset
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 偏移量，用于描述当前组件相对于父组件的位置。
 
@@ -20,11 +20,11 @@ typedef struct {...} ArkUI_IntOffset
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------|:-----------------------------------|

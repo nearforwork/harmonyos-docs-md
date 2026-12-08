@@ -6,11 +6,11 @@
 
 **图1** Forward+读取过程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/TgIVdG-YRFWQYltu5pGOmQ/zh-cn_image_0000002826632413.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D4371DCEC55790919D779C474CB130E854140FBA1B3DF653BDAD3E3EAFBFC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/X5zxT0XhTz-PeFiJhmmmNg/zh-cn_image_0000002829707819.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=177C89609C54B7894A99254C0C00A2B33BD8294F625EA871E08AF45B0BD7136F)
 
 **图2** Subpass Shading读取过程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/90_Cg8d-RCWlDQWt4iXa1A/zh-cn_image_0000002826512473.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=0246303509F368A721D762A492B7EE90D059A1418DF0FA56C832F0E607ED8E99)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/IxfYNnVbS1mRjgIyX2266Q/zh-cn_image_0000002829747761.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=56223A7CD7098BC3F0534062543F38B2DBBC1F5360651014A7BAAA902C895F72)
 
 ## 约束与限制
 

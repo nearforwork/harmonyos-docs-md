@@ -108,7 +108,7 @@
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/MATIUGLhRpm1OHcaasPC8g/zh-cn_image_0000002826511145.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F00045ECB0953AB23002AA6F734CF5FDF30960A3E5107446C90FDD2559C3FE)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/rbXx4YjHQDS4QDh1syqVDw/zh-cn_image_0000002829746425.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=77005775F4AF1DCFA26CB2864ED5ED55851177841DD1AC109C1461AA89E9EAD5)
 
 ### 布局的总列数
 
@@ -143,11 +143,11 @@ GridRow中通过columns设置栅格布局的总列数。
 
   API version 20之前布局显示：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/GqXIDy3QTlCY86zlmxemHA/zh-cn_image_0000002798151148.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=67B465DAC05E1F287D34F9CEBBDE056AB215DB9AD8837DBCE315A70100E98CA6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/WQcZV0ljS9OoIdgZQ7aYSw/zh-cn_image_0000002801306568.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=A38230CE9C1044E6EB580BB4EAA4BAB45B6AB29814109DF4D36C37005EDA01EB)
 
   API version 20及以后布局显示（以sm设备为例，默认栅格列数为4）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/8S-scV46SQmAkw84Yy9D3A/zh-cn_image_0000002797991220.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B822B7668B729687A8D1926FF81EAB4F8DB9DE42C47A380832EB74A99F07C90)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/Ek61jH2kRZWzR4rNEsF03A/zh-cn_image_0000002801146626.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CF1B83E17DEC4E1BE3EF1F78F1266757BFA21ED777407DFB750F2DE09A35AE6)
 
 columns支持number和[GridRowColumnOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow#gridrowcolumnoption)两种类型，可按两种方式设置栅格布局的总列数。
 
@@ -219,7 +219,7 @@ columns支持number和[GridRowColumnOption](https://developer.huawei.com/consume
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/OQWsozUXSYKiF-P1ZAS8GA/zh-cn_image_0000002826631089.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=A611584ECAC5CAEDFA2FD2E55FB566D283CFE74BDB13385DAFE550A8875AE8E6)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/NlnE6zJyS5aHAdja_bHFfQ/zh-cn_image_0000002829706483.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F09EB7DC22DE99A70F018D3D223EE92EBAA8F731508312367CBF45EC15199B31)
 * 当columns类型为[GridRowColumnOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow#gridrowcolumnoption)时，支持下面6种不同尺寸（xs，sm，md，lg，xl，xxl）设备的栅格列数设置，不同尺寸的设备支持配置不同的栅格列数。
 
   ```TypeScript
@@ -253,13 +253,13 @@ columns支持number和[GridRowColumnOption](https://developer.huawei.com/consume
 
   API version 20之前布局显示（xs设备未配置栅格列数，取默认列数12）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/2Nfc7jWPTYOCkiftopiTew/zh-cn_image_0000002826511147.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A4FCAF8303BE53C52A0BD66AA5208C4AF2D07CDB62890650CA758AF2920CD4A "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/8XIxL0ckRjC6McWgLkDFTg/zh-cn_image_0000002829746427.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=8AB9B9030629B7898C656BEBD7B2A1C56610FF87F353B5E264A837C16794227C "单击放大")
 
   API version 20及以后布局显示（xs设备继承sm设备栅格列数）：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/vYmPbw2TRYmTZsnThSZwQg/zh-cn_image_0000002798151150.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF32ADFE2703C4B0159D586DCA5D54141011C3CAB50F72B7F162C5A8464199AF "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/7nQb49oISv-Unh2pTWKJ-A/zh-cn_image_0000002801306570.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF09302936688C0326567F68A5BE7781BC914E209A3D0D5B32EA395C82CA4ADB "单击放大")
 
-  仅部分设置sm、md的栅格列数，未配置的xs、lg、xl、xxl设备根据栅格列数补全（见[GridRowColumnOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow#gridrowcolumnoption)）取默认值。
+  仅部分设置sm、md的栅格列数，未配置的xs、lg、xl、xxl设备根据栅格列数补全（见[GridRowColumnOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow#gridrowcolumnoption)）：API版本20之前，lg、xl、xxl设备取相邻较小断点md的栅格列数补全，xs设备因无相邻较小断点，以默认栅格列数12补全；从API版本20开始，lg、xl、xxl设备仍取相邻较小断点md的栅格列数补全，xs设备取相邻较大断点sm的栅格列数补全。
 
 ### 排列方向
 
@@ -271,14 +271,14 @@ columns支持number和[GridRowColumnOption](https://developer.huawei.com/consume
   GridRow({ direction: GridRowDirection.Row }) { /* ... */ }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/lSHoiL2XQzyHh7sYq_aK1Q/zh-cn_image_0000002797991222.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=A27AC34FE1A4239A17ACE137F3F51D5ED127B3E875AB9F3B312FE0D3EB7D00F1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/iyN_-wXqRQSs6Y0euhWamg/zh-cn_image_0000002801146628.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=3359CFFFB8688D1F471428D0E0C5F1CD2F10F6A8A68F3D1902F06FEE7CF80EFF)
 * 子组件从右往左排列。
 
   ```TypeScript
   GridRow({ direction: GridRowDirection.RowReverse }) { /* ... */ }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/F-xhWXWaTH2JZbzOvcxX_Q/zh-cn_image_0000002826631091.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DAA6A73B1F5E583155088709D503BA2386B67CE411B8DACC7D9496EB94F1086)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/ombWU2IVRrOuQZBNUTN0_w/zh-cn_image_0000002829706485.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=067A8EF2E31A7318FD0B206D3E70B5171AA6F47CB5DCB3547A1A6EE30374D529)
 
 ### 子组件间距
 
@@ -290,14 +290,14 @@ GridRow中通过[gutter](https://developer.huawei.com/consumer/cn/doc/harmonyos-
   GridRow({ gutter: 10 }) { /* ... */ }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/HhI7-D0rQb2kncyfM0KGDA/zh-cn_image_0000002826511149.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=58535947440C5FED564185D7C2FE5D589B653595F9C65573556BF8684654C75F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/FVJsNrdjQFCtZEqyIi-b8w/zh-cn_image_0000002829746429.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B0B7AFCA530B6213A3A2C9721A2FCA3B9B5A4C267EBFFCCB030CD984ADAD0F6)
 * 当gutter类型为[GutterOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow#gutteroption)时，单独设置栅格子组件水平垂直边距，x属性为水平方向间距，y为垂直方向间距。
 
   ```TypeScript
   GridRow({ gutter: { x: 20, y: 50 } }) { /* ... */ }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/qLRriBxwSUK5EXIgsdxKiA/zh-cn_image_0000002798151152.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD4D596517FA828936101E6E1E3D613CD057B03AA29C6888FF3090061718BA8C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/LfYMhGaCS9u76B16DVSg5w/zh-cn_image_0000002801306572.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E256ACB83457F111D7493D9B7CF25F2474818040FDF5B20A33B837E2455DE00)
 
 ## 子组件GridCol
 
@@ -375,7 +375,7 @@ span支持number和[GridColColumnOption](https://developer.huawei.com/consumer/c
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/eo8aXJckQWeNuUIw2Q94Lw/zh-cn_image_0000002797991224.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=4951EA9BD724F3873D62BD50A97887EB8F5C1841014A723D6C91707E5386F144)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/7xqE-62fS_u7wnz_-vg-1w/zh-cn_image_0000002801146630.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C391D40BF0C7B649DBBE6C0DB2F93258061B879D7EBB5B7D6AACB86EE5A234F)
 * 当span类型为GridColColumnOption时，支持6种不同尺寸（xs，sm，md，lg，xl，xxl）设备中子组件所占列数设置，不同尺寸的设备下子组件支持配置不同列数。若仅部分设置sm、md的列数，未配置的xs、lg、xl、xxl设备根据列数补全（见[GridColColumnOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol#gridcolcolumnoption)）取默认值。
 
   ```TypeScript
@@ -418,7 +418,7 @@ span支持number和[GridColColumnOption](https://developer.huawei.com/consumer/c
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ushAtcnER3qs1DVSFOXp6A/zh-cn_image_0000002826631093.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=34FBD51745E841D13423580FF034B983B6E4554F779D0B55BBCE4A2037009EBB)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/7gL1LUtTSnyMwaN8uQdpRw/zh-cn_image_0000002829706487.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8F7D9A23216CFC740868F211268739D97873FAEFF2149FC9AD316A255BDF89B)
 
 ### offset
 
@@ -453,7 +453,7 @@ span支持number和[GridColColumnOption](https://developer.huawei.com/consumer/c
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/sT67LblmTBKw3yP2yNYHwQ/zh-cn_image_0000002826511151.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=98FD360F3FF47F802F36F149E66491CE47C1DCD541BCECCFE60F07D3A516A98E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/AnfZwYbET_67ihIDVP6oaA/zh-cn_image_0000002829746431.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECDE36DD2DD2B697F695C84F8210388E4EE241ACE0DECBADA526A8A6BFF65274)
 
   在lg及以上尺寸的设备上，栅格分成12列，每一个子组件占1列，偏移2列，每个子组件及间距共占3列，1行放4个子组件。
 * 当offset类型为GridColColumnOption时，支持6种不同尺寸（xs，sm，md，lg，xl，xxl）设备中子组件所占列数设置，各个尺寸下数值可不同。
@@ -499,7 +499,7 @@ span支持number和[GridColColumnOption](https://developer.huawei.com/consumer/c
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/yBMMpYq7RQafJGRgtel72A/zh-cn_image_0000002798151154.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=AED4EA7CD4B553561E7435BCFF99A19CACE116F1A94229B3C014FD26DB610C4C)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/wQofBapJR1mUuwcn4jgyEg/zh-cn_image_0000002801306574.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBA1F5D65700918A40978B50DBF511BB081F8BD480E83F649EBC97E8F3F6BC22)
 
 ### order
 
@@ -537,7 +537,7 @@ span支持number和[GridColColumnOption](https://developer.huawei.com/consumer/c
   }.border({ width: 1, color: 'rgb(39,135,217)' }).height('200vp')
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/R2WuzePLSrq8gSET_gE3Xg/zh-cn_image_0000002797991226.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D95F07B268DCFA737508C1700C61F51FAB1E8BCDAE62F71C29F6B0BE948251B)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/UM0MsdA-QrWpCnzIjaxQBA/zh-cn_image_0000002801146632.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6FEE6893E6BEE06E4589D3E2AD81B7CF20DD2F90A33D9CA0763F8C440B0A230)
 * 当order类型为GridColColumnOption时，支持6种不同尺寸（xs，sm，md，lg，xl，xxl）设备中子组件排序次序设置。在xs设备中，子组件排列顺序为1234；sm为2341，md为3412，lg为2431。
 
   ```TypeScript
@@ -584,7 +584,7 @@ span支持number和[GridColColumnOption](https://developer.huawei.com/consumer/c
   }
   ```
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/JTX9NPvTSJqEadSsPPmZJQ/zh-cn_image_0000002826631095.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2D98CA2D658B608AC5801AD29FA092613900B6E92BB10DA99A7F34274CDEDF3)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/tw_rbEzvS_WpUfv9lWSRJw/zh-cn_image_0000002829706489.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F07D20AD5A114C58648558B89DB2E0B297C7BE354AB870313A1731279DAAB19D)
 
 ## 栅格组件的嵌套使用
 
@@ -629,7 +629,7 @@ struct GridRowExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/TAToM5iiS4Ks3lnzDGN3SA/zh-cn_image_0000002826511153.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A55A8FE822372BC7479C5736F74DB1E9548864298D6BC9BA5B1BA5E983D01CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/iZlR134PSgCO_LnzCxFvgw/zh-cn_image_0000002829746433.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5D7F95D34CC8463D5B7448C95C4A06CC45EDD773BCFA5EC1ADEE3E2A4122254)
 
 综上所述，栅格组件提供了丰富的自定义能力，功能非常灵活和强大。只需要明确栅格在不同断点下的[columns](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow#gridrowoptions对象说明)、[margin](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#margin)、[gutter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridrow#gridrowoptions对象说明)及[span](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-gridcol#gridcoloptions对象说明)等参数，即可确定最终布局，无需关心具体的设备类型及设备状态（如横竖屏）等。
 

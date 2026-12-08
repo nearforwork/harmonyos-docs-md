@@ -1,6 +1,6 @@
 # @ohos.wifiext (WLAN扩展接口)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块主要提供Wi-Fi扩展接口，供非通用类型产品使用。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import wifiext from '@ohos.wifiext';
@@ -21,7 +21,7 @@ import wifiext from '@ohos.wifiext';
 
 ## wifiext.enableHotspot^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 enableHotspot(): boolean;
 
@@ -44,7 +44,7 @@ enableHotspot(): boolean;
 
 ## wifiext.disableHotspot^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 disableHotspot(): boolean;
 
@@ -67,7 +67,7 @@ disableHotspot(): boolean;
 
 ## wifiext.getSupportedPowerModel^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getSupportedPowerModel(): Promise<Array<PowerModel>>
 
@@ -90,7 +90,7 @@ getSupportedPowerModel(): Promise<Array<PowerModel>>
 
 ## PowerModel
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示功率模式的枚举。
 
@@ -104,7 +104,7 @@ getSupportedPowerModel(): Promise<Array<PowerModel>>
 
 ## wifiext.getSupportedPowerModel^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getSupportedPowerModel(callback: AsyncCallback<Array<PowerModel>>): void
 
@@ -125,7 +125,7 @@ getSupportedPowerModel(callback: AsyncCallback<Array<PowerModel>>): void
 
 ## wifiext.getPowerModel^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getPowerModel(): Promise<PowerModel>
 
@@ -148,7 +148,7 @@ getPowerModel(): Promise<PowerModel>
 
 ## wifiext.getPowerModel^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getPowerModel(callback: AsyncCallback<PowerModel>): void
 
@@ -171,7 +171,7 @@ getPowerModel(callback: AsyncCallback<PowerModel>): void
 
 ## wifiext.setPowerModel^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 setPowerModel(model: PowerModel) : boolean;
 

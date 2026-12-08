@@ -7,8 +7,11 @@
 HarmonyOS提供系统安全、DevEco Studio工具安全和应用安全生态三个层面的安全能力。
 
 * 在系统安全层面，HarmonyOS通过完整性保护、漏洞防利用和安全可信环境等技术，支持应用的安全运行，保证业务的安全可靠。
+
 * 在DevEco Studio和工具层面，生态开发者提供的应用来自不同的开发者，用途各异。除了优质的生态应用外，还存在恶意牟利、黑产、诈骗、恶意营销广告推广（如恶意弹框）等各种风险应用。为确保生态应用的安全、纯净和可控，HarmonyOS将构建端到端的安全可控生态模式。
+
 * 在应用安全生态方面，HarmonyOS通过多种软硬件基础设施保障应用的安全性。具体措施包括实现敏感数据存储和用户隐私保护：
+
   * 敏感数据等级划分：通过设备和数据等级划分，保护用户数据安全，确保分布式设备间数据正确流动。
   * 文件分级保护：应用根据数据安全等级，保存到系统加密目录，确保数据安全。
   * 关键资产数据加密保护：提供基于TEE的安全保护和管理API，开发者无需关注底层实现。
@@ -20,13 +23,14 @@ HarmonyOS提供系统安全、DevEco Studio工具安全和应用安全生态三�
 HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态，包括设备和数据的安全等级划分。
 
 * 在分布式场景中，不同设备的安全等级不同，需要进行设备分级，确保数据跨设备流动的安全性。
+
 * 对流动的数据进行分级，例如数据能否流动到普通设备上，不同敏感程度的数据有不同的流动限制。这些分级应在系统层面决定，而非应用层面。如果在应用层面划分数据等级，且应用开发者缺乏等级概念，会导致系统数据严重泄露。
 
 ### 设备等级划分
 
 根据设备安全能力，如是否有TEE和安全存储芯片等，将设备安全等级分为SL1、SL2、SL3、SL4和SL5五个等级。例如，智能穿戴设备通常为低安全的SL1设备，手机和平板通常为高安全的设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/XY6viNApTO2ySnmY4-cO0Q/zh-cn_image_0000002229450445.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=721CE547734C8A06D52774ED35ED8554523F8D53E161138DE66812E2CB5D9DD7 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/NzOedIPjQE6WB0ajY5BkBQ/zh-cn_image_0000002829341879.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=710105C91BE227CECEE15C35304AE20E4B2ED2DA4F489A0BE7798155DC53B708)
 
 设备从SL1到SL5分级，在完整性保护、加密及数据保护、权限及访问控制、可信执行环境和漏洞防利用这几个维度对应的安全能力要求逐渐提高。
 
@@ -34,8 +38,10 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 
 敏感数据分类可帮助应用开发者根据数据的敏感性、价值以及数据泄露时的潜在影响来识别和分类数据。开发者需要了解不同类型的数据及其使用方式，并对数据进行分类，针对分类制定适当的安全措施和控制措施来保护数据并确保遵守相关法规和标准。下表举例说明了个人数据的分类：
 
-|个人数据分类||数据分级|举例|
-|:------|--------|:---|:----------------------------------------------------------|
+**表1** 个人数据分类表
+
+|个人数据分类|个人数据分类|数据分级|举例|
+|:------|:-------|:---|:----------------------------------------------------------|
 |个人/敏感数据|关键资产数据|严重|口令、认证Token、密保问题答案|
 |个人/敏感数据|个人种族数据|严重|种族血统|
 |个人/敏感数据|权威社会识别标识|高|身份证号码、军官证、社会/保险保障号码（社会号码）、驾照、护照号码、签证授权编号|
@@ -50,13 +56,14 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 |个人/敏感数据|正向名誉数据|低|专业成就|
 |非个人数据|非个人数据|公开|匿名化处理后的个人数据|
 |非个人数据|非个人数据|公开|系统、设备信息中公开发布的数据，如：TCB模块的版本信息、完整性度量值、访问控制策略数据的完整性度量值、策略数据本身等|
-[**表1**个人数据分类表]
 
 除了对数据进行内容分类，开发者还需遵守相关法律法规，例如通用数据保护条例（GDPR）和个人信息保护法，以保护用户隐私和数据安全。具体的数据分类图如图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/tNF8ggKwQv6Jsx7SCqPAGA/zh-cn_image_0000002229335969.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=80AB1103A5C847C0887B302E3610BAEBD11EB88AAF060B531A159B88D7AE8B1B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QnUf8tzzRba6iUpBLYfYLA/zh-cn_image_0000002800941952.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=9949903BC0BE8FB91F34E7E2A7D4EE2D24A859F9DEBE7050D7F5A39BB55158CD)
 
 按照个人数据分类分级规范要求，可将数据分为S1、S2、S3、S4四个安全等级。
+
+**表2** 数据安全等级
 
 |风险等级|风险标准|定义|样例|
 |:---|:---|:----------------------------------------------------------------|:--------------------------------------------------------------|
@@ -64,11 +71,12 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 |高|S3|数据泄露、篡改、破坏、销毁可能给个人或组织带来严峻不利影响。|个人实时精确定位信息、运动轨迹等。|
 |中|S2|数据泄露、篡改、破坏、销毁可能给个人或组织带来严重不利影响。|个人的详细通信地址、姓名昵称等。|
 |低|S1|数据泄露、篡改、破坏、销毁可能给个人或组织带来有限不利影响。|性别、国籍、用户申请记录等。|
-[**表2**数据安全等级]
 
 数据安全标签和设备安全等级越高，加密措施和访问控制措施越严格，从而确保数据安全性更高。
 
 数据跨设备同步时，根据数据安全标签和设备安全等级进行访问控制。规则如下：数据从本设备同步到对端设备的前提是，本设备的数据安全标签不高于对端设备的设备安全等级，否则无法同步。具体访问控制矩阵如下：
+
+**表3** 访问控制矩阵
 
 |设备安全级别|可同步的数据安全标签|
 |:-----|:---------|
@@ -77,7 +85,6 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 |SL3|S1~S3|
 |SL4|S1~S4|
 |SL5|S1~S4|
-[**表3**访问控制矩阵]
 
 手表为低安全级别的SL1设备。若创建数据安全标签为S1的数据库，则此数据库数据可以在这些设备间同步；若创建的数据库标签为S2至S4，则不能在这些设备间同步。
 
@@ -88,13 +95,16 @@ HarmonyOS安全能力以分级安全为架构基础，构建安全应用生态�
 不同的文件路径具有独特的属性和特征。应用沙箱保护分级数据，防止恶意路径穿越访问。在应用文件目录中，根据文件加密类型区分不同的目录。
 
 * el1，设备级加密区：设备开机后即可访问的数据区。
-* el2，用户级加密区：设备开机后，需要至少一次解锁对应用户的锁屏界面（密码、指纹、人脸等方式或无密码状态）后，才能够访问的加密数据区。 应用如无特殊需要，应将数据存放在el2加密目录下，以尽可能保证数据安全。但是对于某些场景，一些应用文件需要在用户解锁前就可被访问，例如时钟、闹铃、壁纸等，此时应用需要将这些文件存放到设备级加密区（el1）。切换应用文件加密类型目录的方法请参见[获取和修改加密分区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#获取和修改加密分区)。
+
+* el2，用户级加密区：设备开机后，需要至少一次解锁对应用户的锁屏界面（密码、指纹、人脸等方式或无密码状态）后，才能够访问的加密数据区。
+
+  应用如无特殊需要，应将数据存放在el2加密目录下，以尽可能保证数据安全。但是对于某些场景，一些应用文件需要在用户解锁前就可被访问，例如时钟、闹铃、壁纸等，此时应用需要将这些文件存放到设备级加密区（el1）。切换应用文件加密类型目录的方法请参见[获取和修改加密分区](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#获取和修改加密分区)。
 
 应用文件目录的详细介绍请参考[应用文件目录与应用文件路径](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-sandbox-directory#应用文件目录与应用文件路径)。
 
 分级数据文件路径使用应用通用文件路径，获取路径代码如下：
 
-```screen
+```TypeScript
 getEl2Path(): void {
   let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
   context.area = contextConstant.AreaMode.EL2;
@@ -105,7 +115,7 @@ getEl2Path(): void {
 
 需要获取el1的路径时，修改AreaMode。代码如下：
 
-```screen
+```TypeScript
 getEl1Path(): void {
   let context = this.getUIContext().getHostContext() as common.UIAbilityContext;
   context.area = contextConstant.AreaMode.EL1;
@@ -118,13 +128,14 @@ getEl1Path(): void {
 
 系统提供4种文件级加密类型以实现文件保护。应用可根据需求将文件保存到对应的数据目录。下表列出了各加密区所对应的策略：
 
+**表4** 分级加密策略
+
 |分级加密|策略|
 |:---|:---------------------------------------------------------------------------|
 |el4|用户锁定设备后 10 秒钟，解密的数据保护类密钥会被从内存丢弃，此类的所有数据都无法访问，除非用户再次输入密码或使用指纹或面容解锁设备。|
 |el3|用户锁定设备后，如果文件已经被打开，则文件始终可以被继续访问，一旦文件关闭（锁屏），文件将不能被再次访问，除非用户再次输入密码或使用指纹或面容解锁设备。|
 |el2|用户开机后首次解锁设备后，即可对文件进行访问。这是未分配给数据保护类的所有第三方应用数据的默认数据保护类。|
 |el1|设备在直接启动模式下和用户解锁设备后均可对文件进行访问。|
-[**表4**分级加密策略]
 
 ### 数据加密算法
 
@@ -142,9 +153,9 @@ getEl1Path(): void {
 
 程序的场景包含三个页面：体检列表页、数据录入页和数据详情页。页面如下：
 
-**图1**场景设计图
+**图1** 场景设计图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/YKYxHRJCRh-dd4GrvgZGCQ/zh-cn_image_0000002651598502.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=82F1F7DA266D6802EC6D4CEAD4C6DBF88E006B64D1CEC84CFB93CA45A605B54C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/nufy2gvFTZinWlEeXwAC7w/zh-cn_image_0000002800782022.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C6FB25E7574CF5EB722030D163D0AC021320653AC07FE7C437B7EF3A631F0D1)
 
 ### 场景开发
 
@@ -153,23 +164,28 @@ getEl1Path(): void {
 * 数据录入的实现方式
 
 1. 在列表页点击录入按钮，进入数据录入页。
+
 2. 在数据录入页中录入信息，以标签提示字符为键，将数据组装成JSON对象。
+
 3. 对录入的信息进行加密。组装好的JSON对象序列化为字符串，再将字符串转换为字节数组，使用HUKS接口对字节数组进行加密，得到加密后的字节数组。
+
 4. 对加密后的数据进行分级加密，然后将加密后的字节数组使用fileio接口写入分级加密文件。
 
 * 数据详情的实现方式
 
 1. 在列表页点击数据项，进入数据详情页，使用pushUrl()接口的params参数传递分级加密文件的文件名。
+
 2. 对加密数据进行解密。根据params传入的分级加密文件名，调用fileio接口读取加密数据，然后调用huks接口解密读取的字节数组，获得解密后的字节数组。
+
 3. 展示数据详情。将解密后的字节数组转换为字符串，再将字符串转换为JSON对象，并将其展示到页面。
 
 ### 代码实现
 
 * 分级加密数据读写
 
-参考[分级数据保护](#section1433616432387)中代码获取到数据路径后按正常的文件读写即可，以下是文件读写的代码：
+参考[分级数据保护](#分级数据保护)中代码获取到数据路径后按正常的文件读写即可，以下是文件读写的代码：
 
-```screen
+```TypeScript
 function writeFile(filePath: string, data: string): void {
   try {
     let file = fileIo.openSync(filePath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE);
@@ -211,7 +227,7 @@ function readFile(filePath: string): string {
 
 在生成算法key的配置函数中，需要指定算法类型HUKS_ALG_AES、算法key的大小以及密钥用途。
 
-```screen
+```TypeScript
 function GetAesGenerateProperties(): Array<huks.HuksParam> {
   let properties: Array<huks.HuksParam> = [{
     tag: huks.HuksTag.HUKS_TAG_ALGORITHM,
@@ -233,12 +249,14 @@ function GetAesGenerateProperties(): Array<huks.HuksParam> {
 HUKS_TAG_PADDING填充模式有三种。
 
 * NoPadding：不带填充；
+
 * PKCS5：填充字符由一个字节序列组成，每个字节填充该填充字节序列的长度，规定8字节填充；
+
 * PKCS7：填充字符和PKCS5填充方法一样，但是可以在1-255字节之间任意填充。
 
 HUKS_TAG_BLOCK_MODE有7种分组模式。对于CBC、CTR、OFB、CFB模式，仅使用HUKS_TAG_IV加解密参数。对于GCM、CCM模式，需要设置HUKS_TAG_NONCE、HUKS_TAG_ASSOCIATED_DATA，并配置HUKS_TAG_IV。
 
-```screen
+```TypeScript
 function GetAesEncryptProperties(): Array<huks.HuksParam> {
   let properties: Array<huks.HuksParam> = [{
     tag: huks.HuksTag.HUKS_TAG_ALGORITHM,
@@ -265,7 +283,7 @@ function GetAesEncryptProperties(): Array<huks.HuksParam> {
 
 解密函数的算法规格应与加密算法的配置一致，但需将密钥用途设置为解密。
 
-```screen
+```TypeScript
 function GetAesDecryptProperties(): Array<huks.HuksParam> {
   let properties: Array<huks.HuksParam> = [{
     tag: huks.HuksTag.HUKS_TAG_ALGORITHM,
@@ -292,7 +310,7 @@ function GetAesDecryptProperties(): Array<huks.HuksParam> {
 
 完成上述配置后，调用生成算法的key函数。
 
-```screen
+```TypeScript
 async function GenerateAesKey(): Promise<void> {
   let genProperties = GetAesGenerateProperties();
   let options: huks.HuksOptions = {
@@ -310,7 +328,7 @@ async function GenerateAesKey(): Promise<void> {
 
 生成算法密钥后即可进行加解密。加解密过程中，先获取相应配置，然后调用initSession()和finishSession()完成操作。
 
-```screen
+```TypeScript
 async function EncryptData(): Promise<void> {
   let encryptProperties = GetAesEncryptProperties();
   let options: huks.HuksOptions = {
@@ -370,11 +388,13 @@ async function DecryptData(): Promise<void> {
 数据安全在应用开发中至关重要，必须在分析评估和设计开发两个阶段综合考虑。
 
 * 对应用中涉及的各类数据进行全面的风险评估和分类分析，根据数据的敏感程度和重要性确定相应的安全保护策略。
+
 * 采用分级数据保护和合适的加密算法规格 ，避免敏感数据泄露。
 
 本文中，针对体检报表中的数据进行了安全等级划分，并根据定义的等级采取了相应的加密措施。
 
 * 数据安全分级是根据数据的重要性和敏感程度进行分类保护的方法。通过分类，采取相应的安全措施，确保数据安全。开发人员应根据业务场景选择合适的数据分级保护策略，降低数据管理复杂度，提高数据安全性。例如，对敏感的个人隐私数据，应实施严格的访问控制，防止未经授权的访问和泄露。
+
 * 数据加密技术保护数据机密性。合理选择加密算法和规格，平衡安全性和计算复杂度，确保用户正常使用。还需考虑数据的传输加密和存储加密。
 
 在实际应用开发中，开发者应重视数据安全，持续完善数据安全保护措施，确保用户数据安全和隐私得到有效保护。

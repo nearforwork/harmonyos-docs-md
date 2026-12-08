@@ -12,7 +12,7 @@ MetadataBinding（元数据绑定）指由第三方应用提供[鸿蒙App Linkin
 
 ## 演示示例
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/HCXgEg09T9mOynCUb47icg/zh-cn_image_0000002797992200.gif?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A4643A72A055B97BA6D39C468EA4A8F5DD4E322088A2441308A50A59A5F8499)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/crZzLsRSQ36SI7o6uUGQ4g/zh-cn_image_0000002829747403.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4F348355A6F72D2232163D0C55D65322D0BF05AFED5D7E7C587A49669705755)
 
 ## 接口说明
 

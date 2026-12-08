@@ -1,6 +1,6 @@
 # 页面级像素取整
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面级像素取整是一种像素对齐机制，通过对组件尺寸和位置的计算结果进行取整处理，解决因浮点数像素值导致的显示模糊或边缘锯齿问题。页面级像素取整将像素取整模式设为页面的上下文属性，以便在页面层面统一控制像素对齐方式，提升UI显示的清晰度和一致性。适用于需要精确控制像素对齐的场景，如高质量图片渲染、精细动画效果等。
 > 说明
@@ -17,7 +17,7 @@
 
 ## setPixelRoundMode
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPixelRoundMode(mode: PixelRoundMode): void
 
@@ -57,7 +57,7 @@ onWindowStageCreate(windowStage: window.WindowStage) {
 
 ## getPixelRoundMode
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPixelRoundMode(): PixelRoundMode
 

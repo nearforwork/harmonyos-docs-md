@@ -1,6 +1,6 @@
 # OH_ArkUI_TextEditorParagraphStyle
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_TextEditorParagraphStyle OH_ArkUI_TextEditorParagraphStyle
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_TextEditorParagraphStyle OH_ArkUI_TextEditorParagraphSty
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义文本编辑器的段落样式，用于描述文本编辑器中段落的格式属性，调用相关接口可对段落样式进行设置和获取。适用于需要设置段落对齐、缩进、行间距等样式属性的场景。
 

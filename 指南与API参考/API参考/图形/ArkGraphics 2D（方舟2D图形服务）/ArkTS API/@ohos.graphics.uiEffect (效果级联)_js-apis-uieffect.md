@@ -1,6 +1,6 @@
 # @ohos.graphics.uiEffect (效果级联)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供组件效果的一些基础能力，包括模糊、边缘像素扩展、提亮等。效果被分为Filter和VisualEffect大类，同类效果可以级联在一个效果大类的实例下。在实际开发中，模糊可用于背景虚化，提亮可用于亮屏显示等。
 
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { uiEffect } from "@kit.ArkGraphics2D";
@@ -21,7 +21,7 @@ import { uiEffect } from "@kit.ArkGraphics2D";
 
 ## uiEffect.createFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createFilter(): Filter
 
@@ -43,7 +43,7 @@ let filter : uiEffect.Filter = uiEffect.createFilter()
 
 ## uiEffect.createEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createEffect(): VisualEffect
 
@@ -67,13 +67,13 @@ let visualEffect : uiEffect.VisualEffect = uiEffect.createEffect()
 
 ## Filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Filter效果类，用于将相应的效果添加到指定的组件上。在调用Filter的方法前，需要先通过[createFilter](#uieffectcreatefilter)创建一个Filter实例。
 
 ### blur
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blur(blurRadius: number): Filter
 
@@ -122,11 +122,11 @@ struct UIEffectFilterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/PGNy5hfsSISzBU8UDNhB4Q/zh-cn_image_0000002826514555.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A204D145A95F2B5EC21AC996514F127498C0E08F27FB40D5796E54AF74EE7D37)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/UDYeh7PJQB2Gn4YLKuN8Bw/zh-cn_image_0000002801150370.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=18C416F9B7A46D44503718A7E7CC69F1826EFAD8CC5DC634C9DEA535CE92E590)
 
 ### hdrBrightnessRatio^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 hdrBrightnessRatio(ratio: number): Filter
 
@@ -171,7 +171,7 @@ filter.hdrBrightnessRatio(2.0)
 
 ## VisualEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 VisualEffect效果类，用于将相应的效果添加到指定的组件上。在调用VisualEffect的方法前，需要先通过[createEffect](#uieffectcreateeffect)创建一个VisualEffect实例。
 

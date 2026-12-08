@@ -22,7 +22,7 @@ HarmonyOS应用和元服务（为方便描述，下文简称为应用）的开�
 
 应用兼容性主要是通过API版本信息进行兼容性处理，下图简要说明API版本在各个环节的关键作用：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/YXsxy-q-SbOCkfgg4yBR5g/zh-cn_image_0000002592596724.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5EBABFB25E3E794774851BBE32F45A21114962508FBE97AB063154E15FBA9C91 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/5k2far7XRdqxk1VspLgU4Q/zh-cn_image_0000002592596724.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7BC31BF2AEA9F2EFFD6929A0B8AE4EC6F427B04FC0A8565B840242F62DF2B41 "点击放大")
 > 说明
 >
 > 本文所描述的SDK版本和API版本两者本质上是一个版本号，取值格式一致，两者配套使用。 SDK版本是提供给开发者使用的接口和工具集合；API版本是指设备侧支持的最高的API能力集合。
@@ -49,7 +49,7 @@ App2是基于SDK版本5.0.3(15）开发的应用，并且使用了新API D， �
 
 App3是基于SDK版本5.0.4(16）开发的应用，并且使用了API D和E ， 默认可以在API版本为5.0.4(16)的HarmonyOS现网设备正常运行；如果要在API版本为5.0.2(14)的HarmonyOS现网老设备正常运行，则开发者需对D和E进行条件判断保护；如果要在API版本为5.0.3(15)的HarmonyOS现网老设备正常运行，则开发者需对E进行条件判断保护。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/lcyknOktTDWIhnoRfXBrxw/zh-cn_image_0000002441209013.png?HW-CC-KV=V1&HW-CC-Date=20261203T064230Z&HW-CC-Expire=31536000000&HW-CC-Sign=A73DD4710824BA12CA86A8B173E37E129B0437D8D46F5CA7DD2799E333089B77 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/fOVcrt2JTiWxSDYjxia0aA/zh-cn_image_0000002441209013.png?HW-CC-KV=V1&HW-CC-Date=20261203T083101Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA5587DFE41A8C5953224B374EB068F657F36D6A8BEA3629645C7225E4AC7C25 "点击放大")
 
 本文旨在阐述应用兼容性的原理以及影响兼容性的因素，希望开发者在了解这些内容后能正确配置应用兼容性的参数，或者提前识别兼容性风险，保障终端用户的使用体验。
 

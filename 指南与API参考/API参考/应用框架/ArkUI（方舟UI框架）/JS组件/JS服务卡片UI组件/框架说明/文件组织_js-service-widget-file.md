@@ -1,10 +1,10 @@
 # 文件组织
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ## 目录结构
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 JS服务卡片(entry/src/main/js/Widget)的典型开发目录结构如下：
 
@@ -40,7 +40,7 @@ JS服务卡片(entry/src/main/js/Widget)的典型开发目录结构如下：
 
 ## 文件访问规则
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 应用资源可通过绝对路径或相对路径的方式进行访问，本开发框架中绝对路径以"/"开头，相对路径以"./"或"../"。具体访问规则如下：
 
@@ -64,7 +64,7 @@ JS服务卡片(entry/src/main/js/Widget)的典型开发目录结构如下：
 
 ## 配置文件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 FA卡片需要在应用配置文件config.json中进行配置。详细的配置内容请参考[应用配置文件概述（FA模型）](https://developer.huawei.com/consumer/cn/doc/lite-wearable-guides/application-configuration-file-overview-fa)。
 

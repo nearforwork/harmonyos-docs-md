@@ -1,6 +1,6 @@
 # OH_AudioInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_AudioInfo {...} OH_AudioInfo
@@ -8,7 +8,7 @@ typedef struct OH_AudioInfo {...} OH_AudioInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 音频信息。
 
@@ -24,11 +24,11 @@ OH_AudioInfo作为OH_AVScreenCaptureConfig的音频配置成员，包含麦克�
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------|

@@ -1,6 +1,6 @@
 # 窗口错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1300001 重复操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Repeated operation.
 
 ## 1300002 窗口状态异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -50,7 +50,7 @@ This window state is abnormal.
 
 ### 窗口销毁时调用getLastWindow崩溃
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **可能原因**
 
@@ -119,7 +119,7 @@ onWindowStageDestroy() {
 
 ### 子窗口调用setResizeByDragEnabled接口失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **可能原因**
 
@@ -183,7 +183,7 @@ windowStage.createSubWindowWithOptions('mySubWindow', options).then((windowClass
 
 ### 窗口名不存在，调用findWindow查找崩溃
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **可能原因**
 
@@ -247,7 +247,7 @@ if (currWindow) {
 
 ### 销毁未完成导致createSubWindow创建同名子窗口失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **可能原因**
 
@@ -324,7 +324,7 @@ let windowClass = await windowStage.createSubWindow(windowName);
 
 ### 窗口销毁时调用off('avoidAreaChange')崩溃
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **可能原因**
 
@@ -378,7 +378,7 @@ onPageHide() {
 
 ## 1300003 系统服务工作异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -398,7 +398,7 @@ This window manager service works abnormally.
 
 ## 1300004 无权限操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -422,7 +422,7 @@ Unauthorized operation.
 
 ### 子窗口调用restore失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **可能原因**
 
@@ -453,7 +453,7 @@ restore()接口只能对主窗口进行恢复操作，否则会报1300004错误�
 
 ### 子窗口调用getWindowSystemBarProperties崩溃
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **可能原因**
 
@@ -524,7 +524,7 @@ onWindowStageCreate(windowStage: window.WindowStage) {
 
 ## 1300005 WindowStage异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -544,7 +544,7 @@ This window stage is abnormal.
 
 ## 1300006 窗口上下文异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -564,7 +564,7 @@ This window context is abnormal.
 
 ## 1300007 恢复当前窗口的主窗口到前台显示失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -586,7 +586,7 @@ Restore parent main window failed.
 
 ## 1300008 显示设备异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -610,7 +610,7 @@ The display device is abnormal.
 
 ## 1300009 父窗口无效
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -634,7 +634,7 @@ The parent window is invalid.
 
 ## 1300010 当前窗口模式不支持该操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -658,7 +658,7 @@ The operation in the current window status is invalid.
 
 ## 1300011 销毁画中画窗口失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -678,7 +678,7 @@ Failed to destroy the PiP window.
 
 ## 1300012 画中画窗口状态异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -708,7 +708,7 @@ The PiP window state is abnormal.
 
 ### 画中画窗口销毁后访问导致崩溃
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **可能原因**
 
@@ -761,7 +761,7 @@ async stopPiPSafely(pipController: PiPController) {
 
 ### 画中画窗口重复启动导致崩溃
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **可能原因**
 
@@ -814,7 +814,7 @@ async startPiPSafely(pipController: PiPController) {
 
 ## 1300013 创建画中画窗口失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -838,7 +838,7 @@ Failed to create the PiP window.
 
 ## 1300014 画中画内部错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -860,7 +860,7 @@ PiP internal error.
 
 ## 1300015 重复操作画中画
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -880,7 +880,7 @@ Repeated PiP operation.
 
 ## 1300016 参数错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -904,7 +904,7 @@ Parameter error.
 
 ## 1300018 API调用超时
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -930,7 +930,7 @@ API call timed out.
 
 ## 1300019 闪控球参数校验错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -964,7 +964,7 @@ Wrong parameters for operating the floating ball.
 
 ## 1300020 创建闪控球窗口失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -992,7 +992,7 @@ Failed to create the floating ball window.
 
 ## 1300021 启动多个闪控球失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1012,7 +1012,7 @@ Failed to start multiple floating ball windows.
 
 ## 1300022 重复操作闪控球
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1040,7 +1040,7 @@ Repeated floating ball operation.
 
 ## 1300023 闪控球内部错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1064,7 +1064,7 @@ Floating ball internal error.
 
 ## 1300024 闪控球窗口状态异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1084,7 +1084,7 @@ The floating ball window state is abnormal.
 
 ## 1300025 闪控球状态不支持该操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1116,7 +1116,7 @@ The floating ball state does not support this operation.
 
 ## 1300026 闪控球拉起应用窗口失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1144,7 +1144,7 @@ Failed to restore the main window.
 
 ## 1300027 更新闪控球时不能改变模板类型
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1164,7 +1164,7 @@ When updating the floating ball, the template type cannot be changed.
 
 ## 1300028 不支持更新静态模板类型闪控球
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1184,7 +1184,7 @@ Updating static template-based floating balls is not supported.
 
 ## 1300030 重复操作闪控窗
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1212,7 +1212,7 @@ Repeated operations on the float view.
 
 ## 1300031 闪控窗状态不支持该操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1240,7 +1240,7 @@ The floatView state does not support this operation.
 
 ## 1300032 恢复主窗口失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1272,7 +1272,7 @@ Failed to restore the main window.
 
 ## 1300033 启动闪控窗失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1296,7 +1296,7 @@ Failed to start float view.
 
 ## 1300034 闪控窗与其他悬浮窗口操作冲突
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1316,7 +1316,7 @@ This operation conflicts with other floating windows.
 
 ## 1300035 不允许创建子窗口
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1336,7 +1336,7 @@ Creating a subwindow is not allowed in the current context.
 
 ## 1001 窗口空指针异常^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1356,7 +1356,7 @@ A window null pointer occurs.
 
 ## 1002 无效的窗口类型^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1376,7 +1376,7 @@ This window type is invalid.
 
 ## 1003 无效的窗口参数^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1396,7 +1396,7 @@ This window parameter is invalid.
 
 ## 1004 元能力服务异常^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1416,7 +1416,7 @@ This system ability service works abnormally.
 
 ## 1005 IPC通信失败^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1436,7 +1436,7 @@ This window IPC failed.
 
 ## 1007 WindowExtension拉起应用失败^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

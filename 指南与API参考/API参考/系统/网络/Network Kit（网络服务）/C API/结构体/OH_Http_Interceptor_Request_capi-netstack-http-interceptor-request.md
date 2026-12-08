@@ -1,6 +1,6 @@
 # OH_Http_Interceptor_Request
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef struct OH_Http_Interceptor_Request {
@@ -13,7 +13,7 @@ typedef struct OH_Http_Interceptor_Request {
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义拦截器的HTTP请求数据包结构。
 
@@ -25,11 +25,11 @@ typedef struct OH_Http_Interceptor_Request {
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------|

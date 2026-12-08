@@ -1,6 +1,6 @@
 # ArkUI_FloatProperty*
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_FloatProperty* ArkUI_FloatPropertyHandle
@@ -8,7 +8,7 @@ typedef struct ArkUI_FloatProperty* ArkUI_FloatPropertyHandle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI原生浮点渲染属性指针，用于创建、传递并管理目标内容修改器上的浮点属性。
 

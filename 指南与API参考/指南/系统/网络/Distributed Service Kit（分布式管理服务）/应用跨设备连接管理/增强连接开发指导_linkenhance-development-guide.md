@@ -12,7 +12,7 @@ HarmonyOS提供了分布式增强连接能力，实现跨设备互联，完成�
 
 两个设备的交互实现如下，在使用[linkEnhance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-link-enhance)能力后，当两端同时发起连接时，会自动识别合并底层多余物理链路，减少实际物理链路的个数，减少蓝牙链路资源的消耗，增加可用连接数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/wld35gK2TZCbJc2Zfk0HKg/zh-cn_image_0000002797992132.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3716F6084C3871F9D60E440A8F05A689FFE3576C53F7179BA9AC7191178837C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/5V8BwNgfQS6WmpyrpedozA/zh-cn_image_0000002801147526.png?HW-CC-KV=V1&HW-CC-Date=20261208T060808Z&HW-CC-Expire=31536000000&HW-CC-Sign=F54DC0E447AB497C5FD6D95EAB3907CE97619105CFAA4B461CF7DEC3B600DA82)
 
 ### 约束与限制
 

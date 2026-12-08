@@ -1,6 +1,6 @@
 # JSVM_CompileProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef const struct {...} JSVM_CompileProfile
@@ -8,7 +8,7 @@ typedef const struct {...} JSVM_CompileProfile
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 与JSVM_COMPILE_COMPILE_PROFILE一起传递的编译采样文件。
 
@@ -24,11 +24,11 @@ typedef const struct {...} JSVM_CompileProfile
 
 ## 汇总
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|描述|
 |:------------|:---------|

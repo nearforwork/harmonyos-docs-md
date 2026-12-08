@@ -1,6 +1,6 @@
 # cdsm（星闪合作设备集合管理能力）
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 本模块提供了查询星闪合作设备集合信息的功能。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { cdsm } from '@kit.NearLinkKit';
@@ -16,7 +16,7 @@ import { cdsm } from '@kit.NearLinkKit';
 
 ## createCdsmClient
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 createCdsmClient(address: string): CdsmClient
 
@@ -72,7 +72,7 @@ try {
 
 ## CdsmClient
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 提供获取远端设备的合作设备集合信息的方法，使用前需要使用cdsm.createCdsmClient方法创建一个CdsmClient实例。
 
@@ -86,7 +86,7 @@ try {
 
 ### getCdsmInfo
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 getCdsmInfo(): CdsmInfo
 
@@ -135,7 +135,7 @@ try {
 
 ### onCdsmInfoChange
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 onCdsmInfoChange(callback: Callback<CdsmInfo>): void
 
@@ -185,7 +185,7 @@ try {
 
 ### offCdsmInfoChange
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 offCdsmInfoChange(callback?: Callback<CdsmInfo>): void
 
@@ -236,7 +236,7 @@ try {
 
 ## CdsmInfo
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 表示合作设备集合信息。
 
@@ -252,7 +252,7 @@ try {
 
 ## CdsmMemberInfo
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 表示合作设备集合的成员信息。
 
@@ -269,7 +269,7 @@ try {
 
 ## CdsmConnectionState
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | wearable 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+ | wearable 6.1.1(24)+
 
 表示和远端设备的合作设备集合连接状态，为枚举值。
 

@@ -1,6 +1,6 @@
 # Class (SendableLruCache)
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SendableLruCache在缓存空间不足时，会用新数据替换近期最少使用的数据。此设计基于资源访问的考虑：近期访问的数据可能在不久的将来再次访问，因此最少访问的数据价值最小，应优先移出缓存。SendableLruCache支持Sendable（可跨线程安全共享的）特性，可保存Sendable对象，确保跨线程安全访问。
 > 说明
@@ -15,7 +15,7 @@ SendableLruCache在缓存空间不足时，会用新数据替换近期最少使�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ArkTSUtils } from '@kit.ArkTS';
@@ -23,7 +23,7 @@ import { ArkTSUtils } from '@kit.ArkTS';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -46,7 +46,7 @@ console.info(`result = ${result}`);
 
 ## constructor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(capacity?: number)
 
@@ -70,7 +70,7 @@ let lruCache = new ArkTSUtils.SendableLruCache<number, number>();
 
 ## updateCapacity^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateCapacity(newCapacity: number): void
 
@@ -95,7 +95,7 @@ lruCache.updateCapacity(100);
 
 ## toString^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -125,7 +125,7 @@ console.info(lruCache.toString());
 
 ## getCapacity^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapacity(): number
 
@@ -152,7 +152,7 @@ console.info(`result = ${result}`);
 
 ## clear^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -178,7 +178,7 @@ console.info(`res = ${res}`);
 
 ## getCreateCount^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCreateCount(): number
 
@@ -220,7 +220,7 @@ console.info(`res = ${res}`);
 
 ## getMissCount^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMissCount(): number
 
@@ -249,7 +249,7 @@ console.info(`result = ${result}`);
 
 ## getRemoveCount^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRemoveCount(): number
 
@@ -279,7 +279,7 @@ console.info(`result = ${result}`);
 
 ## getMatchCount^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMatchCount(): number
 
@@ -308,7 +308,7 @@ console.info(`result = ${result}`);
 
 ## getPutCount^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPutCount(): number
 
@@ -336,7 +336,7 @@ console.info(`result = ${result}`);
 
 ## isEmpty^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEmpty(): boolean
 
@@ -364,7 +364,7 @@ console.info('result = ' + result);
 
 ## get^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: K): V | undefined
 
@@ -398,7 +398,7 @@ console.info(`result = ${result}`);
 
 ## put^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: K, value: V): V
 
@@ -432,7 +432,7 @@ console.info(`result = ${result}`);
 
 ## values^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 values(): V[]
 
@@ -462,7 +462,7 @@ console.info(`result = ${result}`);
 
 ## keys^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keys(): K[]
 
@@ -491,7 +491,7 @@ console.info(`result = ${result}`);
 
 ## remove^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(key: K): V | undefined
 
@@ -525,7 +525,7 @@ console.info(`result = ${result}`);
 
 ## contains^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(key: K): boolean
 
@@ -559,7 +559,7 @@ console.info(`result = ${result}`);
 
 ## entries^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 entries(): IterableIterator<[K,V]>
 

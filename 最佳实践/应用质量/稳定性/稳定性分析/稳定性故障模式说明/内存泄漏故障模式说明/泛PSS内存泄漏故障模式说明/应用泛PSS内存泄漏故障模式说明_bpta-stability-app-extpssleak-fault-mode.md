@@ -127,11 +127,11 @@
 
    2. 将内存栈日志导入DevEco Studio中Profiler工具，并按照[运维态问题分析思路](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-nativeheap-fault-mode#section151162273105)找到异常申请的内存及其调用栈如下图所示。从筛选出的内存调用栈可以看出这份内存共申请了12次，总共申请了4.5GB内存，单次申请内存约402653184字节，恰好与分析NMD维测日志得到的结果一致，进一步证实此调用栈为泄漏的内存栈。
 
-      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/L-yQvLgPRBqiYRIPAOx8Rw/zh-cn_image_0000002699731884.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA039F5B9F28209E3932760C26C430A186C1C15E242AFFEA494365F7E85FD272 "点击放大")
+      ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/VyPN4uv5Qoe1t-zbYAqxSA/zh-cn_image_0000002800526074.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=7310417EA9B358E08FB5F44CC8B06693912518C23443F242946D1D56ACC9E6D1 "单击放大")
 
 4. 分析内存调用栈指向的代码段，发现应用循环申请超大内存未释放，最终导致了泛PSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/Ok2EXEFoSfyHNB6x7D3FfA/zh-cn_image_0000002729491139.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=E6342CBD7305FA4E0B67B8D4E8A53C046B0706EAFD082A368583F1588C14A48D "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/JC0YxvVyRv2Qj1nsot-J0Q/zh-cn_image_0000002829205887.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A59CA5CD57D6E2588CE414862456E858570173C8D810F446591365EA0F0CA07 "单击放大")
 
 **开发态分析思路**
 
@@ -140,15 +140,15 @@
 1. 启动抓取后，遍历可疑的泄漏场景复现泛PSS内存泄漏问题。
 2. 录制完成后，单击All Heap中的Native Heap泳道，发现NativeHeap内存异常增长：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/bhfKjLE4QO-ujLZ-IIjKbA/zh-cn_image_0000002729611099.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=20F536635B8AD75AFBE58A5C6AD50C7483281C294A539EF74373238A6DD3AB18)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/uaO5rJOOQGuwja8Er6RnpA/zh-cn_image_0000002829205885.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F4212AB89CE93A7DD02A2138D2C5FE04F095B13A043AB8A1381684014E1C0F3)
 
 3. 参考[内存栈日志分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-rssleak-fault-mode-overreview#section94641340515)点击Native Heap泳道，找到可疑的内存调用栈如下图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/J0K-ukwXTV-uC78LbVA59g/zh-cn_image_0000002699891772.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=36DB9D08E50F25ECB06DFE520B88BD628B844B614D29A0391268F6073D6D74B8 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/geAYOn-VRLKktETGCkSvXQ/zh-cn_image_0000002800526076.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=B88A10084AB52381A50CD9B1F330E0785796B192FE68FDC746AAB9ECED81CC61 "单击放大")
 
 4. 分析内存调用栈指向的代码段，发现应用正在循环申请超大内存未释放，最终导致了泛PSS内存泄漏：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/PreqPkawRzC84VVsTn29IA/zh-cn_image_0000002699731886.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BC93A329A1F0DD6B53EB466997E9617F1E3AF710A4FF8D63912FA76F37897D1 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/YjbCrif5TUq8G2Y-w-DgIg/zh-cn_image_0000002829085941.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=94E9DDBA46A1E8F842662D1C012861FE2051A131E360AED299C2BC8267246735 "单击放大")
 
 **修复建议**
 

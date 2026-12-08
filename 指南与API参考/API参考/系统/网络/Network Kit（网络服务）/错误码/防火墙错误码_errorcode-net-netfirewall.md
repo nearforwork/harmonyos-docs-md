@@ -1,6 +1,6 @@
 # 防火墙错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 29400000 指定用户不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The specified user does not exist.
 
 ## 29400001 防火墙规则数量超过最大值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -50,7 +50,7 @@ The number of firewall rules exceeds the maximum.
 
 ## 29400002 防火墙规则中的IP地址规则数量超过最大值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -70,7 +70,7 @@ IP类型的防火墙规则中，IP地址规则数量超过最大值。
 
 ## 29400003 防火墙规则中的port规则数量超过最大值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -90,7 +90,7 @@ IP类型的防火墙规则中，port规则数量超过最大值。
 
 ## 29400004 防火墙规则中的域名规则数量超过最大值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -112,7 +112,7 @@ domain类型的防火墙规则中，域名规则数量超过最大值。
 
 ## 29400005 模糊域名规则数量超过最大值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -132,7 +132,7 @@ domain类型的防火墙规则中，模糊域名规则数量超过最大值。
 
 ## 29400006 指定的规则不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -152,7 +152,7 @@ The specified rule does not exist.
 
 ## 29400007 DNS规则重复
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -172,7 +172,7 @@ DNS规则重复。
 
 ## 2100001 非法参数值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

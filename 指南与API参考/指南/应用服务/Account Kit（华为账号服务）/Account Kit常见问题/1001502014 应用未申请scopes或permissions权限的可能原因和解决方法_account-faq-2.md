@@ -16,15 +16,15 @@
 
 1. 申请对应权限，请见[申请账号权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-config-permissions)章节。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/Q_jTUkCiRPGhXoQBcnWKZA/zh-cn_image_0000002826512477.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=4EA81BAE0111B6ABD82C7A91F2E9E5E998642FE4D748E848751AD82CE02C2A86)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/KogpvaGoTaeTvTVSlHEe1Q/zh-cn_image_0000002829747765.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB79997AA0CA91DDE102EEDEA53E9461C15A85BB1FAF512995DD64258BA59F9A)
 2. 权限申请通过后，您可通过修改应用工程 > app.json5中的versionCode触发权限生效。
 
    **图1** 修改前
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/HIDwLanaT6uWrNRFcLvTDw/zh-cn_image_0000002797992552.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE234C94903A1F35D15D55C54A4101C5280FAA2BFF76CB152ED41AD880A9B48F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/beJseeAPQYmpm2OBQod2LQ/zh-cn_image_0000002801147970.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1EB6D5D7A3C3649C41D405CCD8E24A90667CF27E8935F53AD5C5CE5E4CC1072)
 
    **图2** 修改后
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/gH-3amg9RnmI__tIbcWofQ/zh-cn_image_0000002826632419.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=89CFB4C2F6D9646BD6FB38AC7F730C6EE3D11B3A2AA658D6B5270BBA85F7C59E)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/a-bugoeET2Sm09Z5747ErQ/zh-cn_image_0000002829707825.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=1677BDF60303F5698FE38C8411CF00F4555C9CE65327C49D1979897E8788E017)
 3. 确认是否需要使用获取风险等级能力，如需使用，请参考[获取风险等级](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-get-risklevel-introduction)申请对应权限。
 

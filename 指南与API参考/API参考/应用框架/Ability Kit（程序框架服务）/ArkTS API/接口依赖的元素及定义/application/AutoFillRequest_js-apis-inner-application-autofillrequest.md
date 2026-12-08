@@ -1,6 +1,6 @@
 # AutoFillRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供自动填充与自动保存场景下的页面请求数据，以及自动填充失败时的返回结果。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { autoFillManager } from '@kit.AbilityKit';
@@ -16,7 +16,7 @@ import { autoFillManager } from '@kit.AbilityKit';
 
 ## FillRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自动填充请求信息。
 
@@ -36,7 +36,7 @@ import { autoFillManager } from '@kit.AbilityKit';
 
 ## SaveRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自动保存请求信息。
 
@@ -54,7 +54,7 @@ import { autoFillManager } from '@kit.AbilityKit';
 
 ## FillFailureResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 自动填充失败结果。
 

@@ -6,13 +6,13 @@ DevEco CodeGenie是DevEco Studio AI辅助编程工具，支持智能问答、代
 
 在DevEco Studio右侧边栏点击**CodeGenie** ，26.0.0 Beta1之前版本，可直接进入CodeGenie问答界面；从26.0.0 Beta1版本开始，进入CodeGenie后界面如下图显示，点击**View Installation Guide** 可查看DevEco Code的具体操作指导，点击**Continue with CodeGenie**可进入CodeGenie问答界面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/AT--c1m2TNSlcirFnTAXLA/zh-cn_image_0000002821743837.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E7D770368DB80C371357F0E0D95B19BA7D95863DAD33F79E89BB16E72483D1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/RNNsQ3ZURBmhaCja2-t-NQ/zh-cn_image_0000002821743837.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D4E4562F7392C543B1B7E48CA6DAED67C7CA17E42EA2E977A7457005288BB05 "单击放大")
 
 进入CodeGenie问答界面后，若未登录点击**Sign in** ，跳转至华为账号登录页面。授权登录完成后返回DevEco Studio，提示登录成功后点击**Agree**，同意隐私安全政策及使用条款后开始体验。
 
 若需使用最新版本的CodeGenie，可通过[下载中心](https://developer.huawei.com/consumer/cn/download/deveco-codegenie)获取并使用相关功能，具体请参考[插件获取及安装](#section18337533718)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/qjHAjmK7StqQFkxu9cDCLw/zh-cn_image_0000002792863936.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB024AA93FA1401196734052AF3E2CB42BFABDE44A80951CD720E92D6A236A53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/YuFmxaJ1TCmQh_udhwOU3Q/zh-cn_image_0000002792863936.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=33BBCC76CB4A4AF79A2FC5CC435CDF294646228EC710FB4E0BBF811297B48379)
 > 说明
 >
 > * 若已经安装DevEco Code，打开CodeGenie后直接进入CodeGenie问答界面。
@@ -24,15 +24,15 @@ DevEco CodeGenie是DevEco Studio AI辅助编程工具，支持智能问答、代
 
 下载完成后，插件安装包**无需解压**，依照下方步骤进行安装：
 
-1. 在DevEco Studio菜单栏，点击**File > Settings** （macOS为**DevEco Studio > Preferences** **/** **Settings** ）**> Plugins** ，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/mtcfSgi0SXuvR-AfediWdQ/zh-cn_image_0000002793023888.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=27F1ACA14E14E3B8A7AEF948466C9773C5367F90986D0BBEC94BB8CDF3E43A2F) **> Install Plugin from Disk...** 安装本地插件。
+1. 在DevEco Studio菜单栏，点击**File > Settings** （macOS为**DevEco Studio > Preferences** **/** **Settings** ）**> Plugins** ，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/I5IXLosbSDGY41G-czR-JA/zh-cn_image_0000002793023888.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=4923E0A8F11FDB323A7050998F3EC571CEEFFF213F4F5AFBE5D4F7039C7066BA) **> Install Plugin from Disk...** 安装本地插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/KAnZKeCmShiiarsze4CSbg/zh-cn_image_0000002821743835.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A01F45C7A21B39D14D2E1DC352DE73C6DDA5E79D8FB17C52B683C010112FA59B)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hETTlSIlTSC7tJNeZxWp_g/zh-cn_image_0000002821743835.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=248D6A8F3F126F8E8665D563B9379B8AA7096E7F598A863AA0C751877D448B96)
 2. 在弹出的文件选择窗口中，选择**未解压的插件** **包** 的存放位置，点击**OK** 确认安装插件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/9nTlLCerRaiLqpBrHNJ3og/zh-cn_image_0000002792863934.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F07F904EDAC67551C662851061846923FCACA05405EC421FCA600013EC86C1F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ce/v3/x-qnxoA0QxihfAHjx3-PRg/zh-cn_image_0000002792863934.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=A42A0551B3E6DDD607FF6F6B92E64D85268FA30EF776074052925BC91842F246)
 3. 点击**Restart IDE** ，重新启动DevEco Studio。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/njphDNruSjGoeW-KtKt1HQ/zh-cn_image_0000002821823841.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=906162F49F8BCE680F2FB8C78A243D79BF2BC4630136629E902D9FE98AD28D97)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/byfJjB9QSleSqnQ5AWPejw/zh-cn_image_0000002821823841.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A70A5C49A49109CC15D7CB78DE867C9CBBD7BF4E6ED500CAAC52AD8E29580B7)
 4. 在DevEco Studio右侧边栏点击**CodeGenie**，完成登录并开始体验。
 
 > 说明

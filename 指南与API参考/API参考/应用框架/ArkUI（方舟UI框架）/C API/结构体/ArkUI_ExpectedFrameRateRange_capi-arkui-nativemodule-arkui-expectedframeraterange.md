@@ -1,6 +1,6 @@
 # ArkUI_ExpectedFrameRateRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} ArkUI_ExpectedFrameRateRange
@@ -8,7 +8,7 @@ typedef struct {...} ArkUI_ExpectedFrameRateRange
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置动画的期望帧率。该结构体通过min、max和expected三个字段定义帧率范围，系统尽可能满足期望帧率。
 
@@ -20,11 +20,11 @@ typedef struct {...} ArkUI_ExpectedFrameRateRange
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------|:---------------------------------------------------------------------------------------------------|

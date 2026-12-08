@@ -1,6 +1,6 @@
 # @ohos.app.form.FormExtensionAbility (FormExtensionAbility)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FormExtensionAbility为卡片扩展模块，提供卡片创建、销毁、刷新等生命周期回调。适用于需要在应用中实现卡片功能的场景，帮助开发者快速构建卡片数据更新机制，提升用户与应用的交互体验。
 > 说明
@@ -11,7 +11,7 @@ FormExtensionAbility为卡片扩展模块，提供卡片创建、销毁、刷新
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为保障系统安全性和稳定性，防止 FormExtensionAbility 滥用系统资源，系统对其能力进行管控， 不支持以下模块的引用：
 
@@ -23,7 +23,7 @@ FormExtensionAbility为卡片扩展模块，提供卡片创建、销毁、刷新
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { FormExtensionAbility } from '@kit.FormKit';
@@ -31,13 +31,13 @@ import { FormExtensionAbility } from '@kit.FormKit';
 
 ## FormExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片扩展类。包含卡片提供方接收创建卡片、修改可见性等的通知接口。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -51,7 +51,7 @@ import { FormExtensionAbility } from '@kit.FormKit';
 
 ### FormExtensionAbility.onAddForm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAddForm(want: Want): formBindingData.FormBindingData
 
@@ -103,7 +103,7 @@ export default class MyFormExtensionAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onCastToNormalForm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCastToNormalForm(formId: string): void
 
@@ -136,7 +136,7 @@ export default class MyFormExtensionAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onUpdateForm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onUpdateForm(formId: string, wantParams?: Record<string, Object>): void
 
@@ -181,7 +181,7 @@ export default class MyFormExtensionAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onChangeFormVisibility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChangeFormVisibility(newStatus: Record<string, number>): void
 
@@ -235,7 +235,7 @@ export default class MyFormExtensionAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onFormEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onFormEvent(formId: string, message: string): void
 
@@ -268,7 +268,7 @@ export default class MyFormExtensionAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onRemoveForm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRemoveForm(formId: string): void
 
@@ -300,7 +300,7 @@ export default class MyFormExtensionAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onConfigurationUpdate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onConfigurationUpdate(newConfig: Configuration): void
 
@@ -335,7 +335,7 @@ export default class MyFormExtensionAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onAcquireFormState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAcquireFormState?(want: Want): formInfo.FormState
 
@@ -375,7 +375,7 @@ export default class MyFormExtensionAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onStop^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStop?(): void
 
@@ -401,7 +401,7 @@ export default class MyFormExtensionAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onFormLocationChanged^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onFormLocationChanged(formId: string, newFormLocation: formInfo.FormLocation): void
 
@@ -441,7 +441,7 @@ export default class EntryFormAbility extends FormExtensionAbility {
 
 ### FormExtensionAbility.onSizeChanged^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onSizeChanged(formId: string, newDimension: formInfo.FormDimension, newRect: formInfo.Rect): void
 

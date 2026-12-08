@@ -10,7 +10,7 @@
 
 整个过程中，实际编译工作由服务端承担，本地仅负责发起构建和接收结果，无需保留完整的编译中间产物，从而有效释放本地内存资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/p_rXttM7T4SlkBPXZKpWMw/zh-cn_image_0000002821742799.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=48D79097190513DAFDC250165107C2AE14E5807788EC301ACFA8FC3F044931C8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/6qAvhqc8QuSvkDhZcTpzyA/zh-cn_image_0000002821742799.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B0D526B210DB2C8B9B11BE5F5261BD90C912A0AC6943A0B61C13DF666D3494E "单击放大")
 
 ## 使用示例
 
@@ -141,7 +141,7 @@
        "base_path": "/path/to/project"  // 项目路径
      },
      "output": {
-       "host": "client_ip",  // 服务端IP
+       "host": "client_ip",  // 客户端IP
      }
    }
    ```
@@ -217,7 +217,7 @@
 
 启动rsync服务和Python脚本后，在本地启动构建，即可自动转移到远端服务器进行构建。查看日志信息如下说明远程编译启动成功。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/0QmImcJ3SEqAz9HSx9nj5Q/zh-cn_image_0000002792862896.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B50ECA4E7E8C6242EF56B73F52ED3E6D8017C953185089024292D7E9CF7F5B5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/rZxkfXrgQNug4zSf2WaUWg/zh-cn_image_0000002792862896.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=102B5021F8C6786426A01A613CDADE93E043E4620FE6C3C6868B5C69E999B197)
 
 ### 示例代码
 

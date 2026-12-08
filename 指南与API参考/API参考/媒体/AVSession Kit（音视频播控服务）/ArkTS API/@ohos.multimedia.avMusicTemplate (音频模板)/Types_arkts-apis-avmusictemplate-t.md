@@ -1,6 +1,6 @@
 # Types
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 > 说明
 >
@@ -9,7 +9,7 @@
 
 ## NoParamAsyncCallback
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type NoParamAsyncCallback = () => Promise<void>
 
@@ -27,7 +27,7 @@ type NoParamAsyncCallback = () => Promise<void>
 
 ## QueryMainTabsEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryMainTabsEvent = () => Promise<MediaTab[]>
 
@@ -45,7 +45,7 @@ type QueryMainTabsEvent = () => Promise<MediaTab[]>
 
 ## QueryMediaTabContentEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryMediaTabContentEvent = (tabId: string) => Promise<MediaTabContent>
 
@@ -69,7 +69,7 @@ type QueryMediaTabContentEvent = (tabId: string) => Promise<MediaTabContent>
 
 ## QueryMediaEntityEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryMediaEntityEvent = (params: QueryMediaEntityParam) => Promise<PageMediaEntity>
 
@@ -93,7 +93,7 @@ type QueryMediaEntityEvent = (params: QueryMediaEntityParam) => Promise<PageMedi
 
 ## QueryCompilationEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryCompilationEvent = (compilationId: string, pageIndex: number) => Promise<PageMediaEntity>
 
@@ -118,7 +118,7 @@ type QueryCompilationEvent = (compilationId: string, pageIndex: number) => Promi
 
 ## QueryPlaylistEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryPlaylistEvent = (pageIndex: number, sort: Sort) => Promise<PageMediaEntity>
 
@@ -143,7 +143,7 @@ type QueryPlaylistEvent = (pageIndex: number, sort: Sort) => Promise<PageMediaEn
 
 ## QueryCurrentSingleEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryCurrentSingleEvent = () => Promise<Single>
 
@@ -161,7 +161,7 @@ type QueryCurrentSingleEvent = () => Promise<Single>
 
 ## QueryCompilationByKeywordEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryCompilationByKeywordEvent = (keyword: string) => Promise<Compilation[]>
 
@@ -185,7 +185,7 @@ type QueryCompilationByKeywordEvent = (keyword: string) => Promise<Compilation[]
 
 ## QueryMediaEntityByKeywordEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryMediaEntityByKeywordEvent = (keyword: string, searchType: EntityType, pageIndex: number) => Promise<PageMediaEntity>
 
@@ -211,7 +211,7 @@ type QueryMediaEntityByKeywordEvent = (keyword: string, searchType: EntityType, 
 
 ## QueryRecommendMediaEntityListEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryRecommendMediaEntityListEvent = () => Promise<MediaEntity[]>
 
@@ -229,7 +229,7 @@ type QueryRecommendMediaEntityListEvent = () => Promise<MediaEntity[]>
 
 ## QueryHotWordsEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryHotWordsEvent = () => Promise<string[]>
 
@@ -247,7 +247,7 @@ type QueryHotWordsEvent = () => Promise<string[]>
 
 ## QuerySearchHistoryEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QuerySearchHistoryEvent = () => Promise<string[]>
 
@@ -265,7 +265,7 @@ type QuerySearchHistoryEvent = () => Promise<string[]>
 
 ## ClearSearchHistoryEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type ClearSearchHistoryEvent = () => Promise<OperResult>
 
@@ -283,7 +283,7 @@ type ClearSearchHistoryEvent = () => Promise<OperResult>
 
 ## LoginEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type LoginEvent = (controlType: LoginType, id?: string) => Promise<QrCodeInfo[]>
 
@@ -308,7 +308,7 @@ type LoginEvent = (controlType: LoginType, id?: string) => Promise<QrCodeInfo[]>
 
 ## LoginType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type LoginType = 'queryLoginInfo' | 'refreshLoginInfo' | 'cancel' | 'logout'
 
@@ -327,7 +327,7 @@ type LoginType = 'queryLoginInfo' | 'refreshLoginInfo' | 'cancel' | 'logout'
 
 ## RequestDialogInfoEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type RequestDialogInfoEvent = (actionType: DialogActionType, actionInfo?: DialogActionInfo) => Promise<DialogInfo>
 
@@ -352,7 +352,7 @@ type RequestDialogInfoEvent = (actionType: DialogActionType, actionInfo?: Dialog
 
 ## DialogActionType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type DialogActionType = 'open' | 'close' | 'refresh'
 
@@ -370,7 +370,7 @@ type DialogActionType = 'open' | 'close' | 'refresh'
 
 ## HandleMemberPurchaseEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type HandleMemberPurchaseEvent = (info: MemberPurchaseInfo) => Promise<DialogInfo>
 
@@ -394,7 +394,7 @@ type HandleMemberPurchaseEvent = (info: MemberPurchaseInfo) => Promise<DialogInf
 
 ## QueryMemberPurchaseEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryMemberPurchaseEvent = (memberPurchaseType: MemberPurchaseType) => Promise<MemberPurchaseInfo[]>
 
@@ -418,7 +418,7 @@ type QueryMemberPurchaseEvent = (memberPurchaseType: MemberPurchaseType) => Prom
 
 ## QueryCustomContentEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type QueryCustomContentEvent = (queryType: CustomType[]) => Promise<CustomElement>
 
@@ -442,7 +442,7 @@ type QueryCustomContentEvent = (queryType: CustomType[]) => Promise<CustomElemen
 
 ## CustomType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type CustomType = 'USER_INFO' | 'TAB' | 'COMPILATION' | 'SETTINGS'
 
@@ -461,7 +461,7 @@ type CustomType = 'USER_INFO' | 'TAB' | 'COMPILATION' | 'SETTINGS'
 
 ## DownloadMediaEntityEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type DownloadMediaEntityEvent = (controlType: DownloadControlType, mediaEntity: MediaEntity) => Promise<OperResult>
 
@@ -486,7 +486,7 @@ type DownloadMediaEntityEvent = (controlType: DownloadControlType, mediaEntity: 
 
 ## DownloadControlType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type DownloadControlType = 'startDownload' | 'deleteDownload' | 'resumeDownload' | 'pauseDownload'
 
@@ -505,7 +505,7 @@ type DownloadControlType = 'startDownload' | 'deleteDownload' | 'resumeDownload'
 
 ## SettingsChangeEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type SettingsChangeEvent = (settingItem: SettingItem) => Promise<SettingItem>
 
@@ -529,7 +529,7 @@ type SettingsChangeEvent = (settingItem: SettingItem) => Promise<SettingItem>
 
 ## ProblemAndAdviceEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type ProblemAndAdviceEvent = (advice: string) => Promise<OperResult>
 
@@ -553,7 +553,7 @@ type ProblemAndAdviceEvent = (advice: string) => Promise<OperResult>
 
 ## PlayForSearchEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type PlayForSearchEvent = (command: SearchPlayInfoType, args: SearchPlayInfo) => Promise<OperResult>
 
@@ -578,7 +578,7 @@ type PlayForSearchEvent = (command: SearchPlayInfoType, args: SearchPlayInfo) =>
 
 ## CustomCommandEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type CustomCommandEvent = (command: string, args: string) => Promise<OperResult>
 
@@ -605,7 +605,7 @@ type CustomCommandEvent = (command: string, args: string) => Promise<OperResult>
 
 ## ExecuteActionEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type ExecuteActionEvent = (actionType: string, params: string) => Promise<string>
 
@@ -630,7 +630,7 @@ type ExecuteActionEvent = (actionType: string, params: string) => Promise<string
 
 ## PlayMediaEntityEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type PlayMediaEntityEvent = (mediaEntity: MediaEntity) => Promise<void>
 
@@ -654,7 +654,7 @@ type PlayMediaEntityEvent = (mediaEntity: MediaEntity) => Promise<void>
 
 ## FavoriteMediaEntityEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type FavoriteMediaEntityEvent = (actionType: MediaFavoriteType, mediaEntity: MediaEntity) => Promise<OperResult>
 
@@ -679,7 +679,7 @@ type FavoriteMediaEntityEvent = (actionType: MediaFavoriteType, mediaEntity: Med
 
 ## MediaFavoriteType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type MediaFavoriteType = 'addFavorite' | 'removeFavorite'
 
@@ -696,7 +696,7 @@ type MediaFavoriteType = 'addFavorite' | 'removeFavorite'
 
 ## DialogControlType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type DialogControlType = 'open' | 'close' | 'refresh' | 'toast'
 
@@ -715,7 +715,7 @@ type DialogControlType = 'open' | 'close' | 'refresh' | 'toast'
 
 ## ActionType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type ActionType = 'add' | 'remove'
 
@@ -732,7 +732,7 @@ type ActionType = 'add' | 'remove'
 
 ## ReportDialogCommandEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type ReportDialogCommandEvent = (type: DialogControlType, buttonInfo: DialogInfo) => void
 
@@ -751,7 +751,7 @@ type ReportDialogCommandEvent = (type: DialogControlType, buttonInfo: DialogInfo
 
 ## ReportTabContentEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type ReportTabContentEvent = (tabId: string, tabContent: MediaTabContent) => void
 
@@ -770,7 +770,7 @@ type ReportTabContentEvent = (tabId: string, tabContent: MediaTabContent) => voi
 
 ## ReportCustomElementsChangeEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type ReportCustomElementsChangeEvent = (actionType: ActionType, customType: CustomType, customElement: CustomElement) => void
 
@@ -790,7 +790,7 @@ type ReportCustomElementsChangeEvent = (actionType: ActionType, customType: Cust
 
 ## ReportExecuteActionEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type ReportExecuteActionEvent = (actionType: string, params: string) => void
 
@@ -809,7 +809,7 @@ type ReportExecuteActionEvent = (actionType: string, params: string) => void
 
 ## ReportExecuteAbilityEvent
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 type ReportExecuteAbilityEvent = (want: WantAgent) => void
 

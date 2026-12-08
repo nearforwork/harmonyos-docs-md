@@ -17,5 +17,5 @@
 
 2. 在无网络电脑上创建模拟器，注意创建时将镜像路径更改为上一步骤的路径，如D:\No-network\Sdk，具体可参考[创建模拟器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-emulator-create)，创建成功后即可使用模拟器。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/BhZM4ivVS4OZzf1U6479hg/zh-cn_image_0000002821741951.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C74CA2106975FE7C6027E554C225070EED9CB59CF047CDADCE6844AF4FDF289)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/esQ0ITQZRqS9OE1NgRTn2g/zh-cn_image_0000002821741951.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=F05EEF427DF6E2F400D7B059CF253DFDE740A7A3F626D854949C836786324870)
 

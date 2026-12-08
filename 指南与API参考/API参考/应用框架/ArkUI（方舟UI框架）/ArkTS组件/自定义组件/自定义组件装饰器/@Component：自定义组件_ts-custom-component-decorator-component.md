@@ -1,6 +1,6 @@
 # @Component：自定义组件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @Component装饰器能装饰struct关键字声明的结构体。struct被@Component装饰后具备组件化的能力，可实现UI的封装与复用，适用于构建可复用的自定义组件、拆分复杂界面等场景。使用时需要实现build方法描述UI，一个struct只能被一个@Component装饰。
 
@@ -15,7 +15,7 @@
 
 ## @Component
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 const Component: ClassDecorator & ((options: ComponentOptions) => ClassDecorator)
 

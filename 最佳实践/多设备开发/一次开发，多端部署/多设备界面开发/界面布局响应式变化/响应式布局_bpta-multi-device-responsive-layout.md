@@ -9,10 +9,10 @@
 响应式布局是基于响应式设计方法论进行布局的方法，核心思想是页面根据不同屏幕尺寸自动调整布局，提供更舒适的界面和更好的用户体验。响应式布局页面的效果图如下：
 
 **图1**响应式布局示意图1   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/-BL15w8RT_aEIWt9ERWAFw/zh-cn_image_0000002355146009.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AF904BD7C673EA73EFC7C4DBDFD00512CF87F5D610FFF1E4D2D2254D93CE7D3 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/DPysTgUITPa3bqN3MDW-Bw/zh-cn_image_0000002800685452.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D127075BB67225768FB0DE3C2F606C1C4C0B800CD68C58D764105CA3E2ACF772 "单击放大")
 
 **图2**响应式布局示意图2   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/ofVxnh-LSlmhKqBSEgdnBQ/zh-cn_image_0000002321147306.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB669F7A078613EEF5B40B5557E00272B1FF5BC2F2125330D9105546611D032C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/tKuPHRmpQIehpSLTrIuoAQ/zh-cn_image_0000002829085407.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1A76F2BBA4C800C4989A4D4A64E67E4B8A4DB4FF5BA5E1E07B17F2E1EADDEBD "单击放大")
 
 本文将详细介绍实现响应式布局的四种响应式布局能力，帮助开发者实现响应式布局效果。
 
@@ -64,7 +64,7 @@
 |lg|[1.2, +∞)|
 
 **图3**HarmonyOS常用设备断点区间表   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/UY6XNP5LRQ2scCdm5SItcQ/zh-cn_image_0000002748577159.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=074E005334B2C0C31EB7185D2FFD2B64B74B211942645C61E35EB72597FDA9C8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/C9VR_UITQS2SRGQInCFRcQ/zh-cn_image_0000002800525498.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=077D94AB2397BC6E7F172A17CEFEADFE8185AEF2447EEF859DD0CC77D04F92D9 "单击放大")
 
 > 说明
 >
@@ -234,7 +234,7 @@
 
 |sm|md|lg|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/7lYYsQDnTeOb23-Qh26syg/zh-cn_image_0000002321307158.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=88622B7358293F8D5B2CD40274EC4207CABAD35F2A1593E4C26F68F8D7D2D544 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/ROM869tkQqePMwduJhSLAw/zh-cn_image_0000002355146041.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC07A3D7E08206BBA2EC6B88BC5131C67A82D9D095B04A5E08580ABD16228CE9 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/K4K7OmehS7ieWf1rb2R7Yg/zh-cn_image_0000002321147338.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=312BCFAB785BB47DC0F24A01DD8C3310F3236552574709F23B9CA4118415ED40 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/gtYsm_qOT7eDHnTebSEQeQ/zh-cn_image_0000002800525520.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=C599DD5AC22B24E897FCBB76EDD6C4986AC109AB1FB606D5602DE42DC06CAF1E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/bP1vHyrYRbCY9vT2E8enyA/zh-cn_image_0000002800685484.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=36B72B9319AB2F63BC72617DE9F99EADA767A019F38D1F535EA59453F185996C "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/66lhCueWSr-FZLs7L-QLPA/zh-cn_image_0000002800685464.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5971E85D058B82A8836EB7085DF0219671367F9D3E9CC575A19D020B59364E10 "单击放大")|
 
 在实际应用开发中，可能不会涉及到全部的横向断点。开发者可以根据应用的实际需求，灵活选用并整理工具类，为响应式布局的属性赋值。例如，如果应用仅需适配手机、双折叠和平板设备，可以设计工具类 "WidthBreakpointType"，覆盖三个横向断点下的成员变量，从而实现具体的响应式布局。
 
@@ -290,7 +290,7 @@ Text('Test')
 
 |窗口类型|横向窗口|类方形窗口|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/WvE1DFj2TnmotEjxZVPCcA/zh-cn_image_0000002355265889.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=78DB77ABC29B32105C24B74228E27C360062033832258689B519F920BC128748 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/eVcS5yLiS1iIu2l-r8OVKA/zh-cn_image_0000002321307194.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=587C4C3B11F150FC691812707717506324DFA3F93FD6B6FFE1CE99F4205BCE3D)|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/23/v3/urr11AEnQUafh5v2u3dZ_g/zh-cn_image_0000002829205325.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C0CFFACE30EBB822FA1CE57825CE3B8364BDE8C8825E5472AF7B32961E7258E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/sbKU-K88TuughhJH9jOvwA/zh-cn_image_0000002829085397.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5F8CFD79787C7DBFACC95F114DAFAFB87A256F3266F898725D3C074F9C014D0)|
 |判断条件|纵向断点为sm或窗口高宽比小于0.8|纵向断点为md或窗口高宽比在[0.8, 1.2)之间|
 
 ```screen
@@ -310,7 +310,7 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 
 为了提供独特的用户体验，类方形小窗口设计为独特布局。常见场景为手机上下1:1分屏或小方形屏（如Pura X的外屏），可使用横向断点为sm，纵向断点为md进行区分，示意图如下。更多详情和示例代码请参考[阔折叠/阔直板应用开发](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-purax-guide)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/UnyfsmdZQ3WVm4EdawhauQ/zh-cn_image_0000002355146073.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F8932B9B070641113C7A3806DD5C381C9036D271C8905A3D3E2D1F38A5FEAC2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/iFnG0RY_TmCY73xkFQmG3Q/zh-cn_image_0000002800525512.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6F1DCA78DD27359506FA9B051A672683157DD5610EE5FD571AB4DB7C62F1F4CB)
 
 **其他特殊场景**
 
@@ -318,16 +318,16 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 
 本章节以视频类应用的全屏播放页为例。在手机横屏时，不支持旋转；在双折叠展开态和平板竖屏时，支持旋转。由于这三种场景的横向断点都在md范围内，无法区分，因此需要结合横向断点和纵向断点进行区分，以兼容多种设备的全屏播放窗口旋转方案。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/0arL6tUVSO6buITFVPzp1g/zh-cn_image_0000002321147370.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=91CB04967772BA3897CCDEE2C5347D6D5B986E8B07207625DA37136B72816DA5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/sq8s8VcORdmhP7S7ZkEh6g/zh-cn_image_0000002829205329.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6878EA5471C8A3B8B609D829B28CF103DD12C50772ED7593DDE0EE836C5DD37F "单击放大")
 
 1. 确保已完成[通过断点刷新UI](#section175001836203617)中的初始化操作。
 2. 使用@Watch装饰器监听状态变量isFullScreen的变化，以判断视频是否全屏播放，并在显示或隐藏时同步修改窗口方向。全屏播放时，未使用断点的窗口设置逻辑如下：需要将窗口设置为AUTO_ROTATION_LANDSCAPE属性的情况包括手机、双折叠屏（X 系列）的折叠态与半折态。
 
    **图4** **手机效果图**   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/p25GaSISTYidSpRnGzSNvg/zh-cn_image_0000002355265933.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1BC4D2BD3FE042BB272033FCD04B2B67CFB3AAC168C5CE7F8FF7420FF7BEE3A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/KvHYon-tSBSD85eBiMDcBg/zh-cn_image_0000002829205345.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D9A02328F217B90E6A8894E0FBE5759EAA7121A0473A0B87A27111CE5D170CD "单击放大")
 
    **图5** **双折叠屏（X系列）半折态**   
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/dZjU-5qCRiO6GvRuJZXGhQ/zh-cn_image_0000002321307226.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=F68027221DA2627A15CE508118CC6F3FB419072FEE69A711680BF77F7DBFED65 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/qXuDzj-KTc-I0u3JQSkEBA/zh-cn_image_0000002829205321.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3733BB0127024DD590BF4AE9D8884AB06E1CB16B8C2762B357B64AC39DCF99BD "单击放大")
 
    **反例：**
 
@@ -413,8 +413,8 @@ if (this.currentHeightBreakpoint === HeightBreakpoint.HEIGHT_MD &&
 通过媒体查询，监听应用窗口宽度变化，获取当前应用所处的断点值。
 
 |sm|md|lg|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/XWdEndwqTMq_5_UpE3V0Mw/zh-cn_image_0000002355146105.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0BDCDB9A1D6FBDA4486E7DA03461D3073122944EF31A1269B85CC2E3C34A913 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/2akoROR1QOqMiTZJKWaR6w/zh-cn_image_0000002321147406.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=67CF2D918A1A45E35CBEE012DF354AB599DCF548B5100DF4243CD0F8179E093C "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/EGHagwgESem5diDCblmIPQ/zh-cn_image_0000002355265965.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E805ED1150EC020A97EBE74C3131E673B853571A18EAA00D0D0603171ADFE544 "点击放大")|
+|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/BW0iK3aWT4aGAt6DwK262g/zh-cn_image_0000002800685492.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E483C06A97052E6E2CA3A4CC4FEEFDE4219D2BA2826A6013291A9380C5E022E6 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/KIvgKb3VTYaMnGc0CbyiRQ/zh-cn_image_0000002829085405.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E667BD9B81BE43BAE0C0CCA271DCB03EF2742DC235BB3B04084E431D9A5A0E2 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/ntOpOI-BSdCBIOX5Dh3-gw/zh-cn_image_0000002829205327.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FAA45BC4476ADCCBDC0288EEDFF6C75C610C7496148B0BCD2918A091615951B "单击放大")|
 
 1. 对通过媒体查询监听[断点](#section1532120147301)的功能做简单的封装，方便后续使用。
 
@@ -594,7 +594,7 @@ HarmonyOS的栅格系统采用了12列设计，因为12可以被2、3、4、6整
 4. 自动换行和自适应：栅格布局可以完成一对多布局的自动换行和自适应。当页面元素的数量超出了一行或一列的容量时，他们会自动换到下一行或下一列，并且在不同的设备上自适应排版，使得页面布局更加灵活和适应性强。
 
 **图6**栅格示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/u7m4Zgs5SeawwW__xRVo6Q/zh-cn_image_0000002461092273.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=A62582A4058EA5E978547D86516080A5D440FB7C45D88E39DAD579A2993AC913 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/lsqfc0g9TE6S8oqpoj5cCA/zh-cn_image_0000002829085409.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=F24C747EC5748740A408F716B21021BBA847F61806E5F9D185B78F4E0E12B889 "单击放大")
 
 栅格的样式由Margin、Gutter、Columns三个属性决定。
 
@@ -641,7 +641,7 @@ Gutter： 24vp
 
 |sm断点|md断点|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/dqmu3cDlQKOrvNtRnKXzzw/zh-cn_image_0000002355146129.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA34D58A5977C44E02E774C4A4E9BFDE0DD6566CBF3BCD8ACF806A222F5349E9)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/80TeXeNzSrmlk985-eqcXA/zh-cn_image_0000002321147438.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=9161ADB71B5F9FD995BE05E1B8C27DA2F629CC14E5A71219921924C94A6AF933 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/o7R5GeUcTt-46Ya4u5cxVA/zh-cn_image_0000002800685494.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E94E4388BB9770AD357E0458875E46F4C7B0ACE4A26597E8B262BE273AF6078)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/vytAtepSQnqA_ldVf2pD2Q/zh-cn_image_0000002800525514.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=80EB3AEDF1FD3CF78447D4323EE451D8DA78C56D9F6C126D94A84637928BA1F7 "单击放大")|
 
 > 说明
 >
@@ -665,7 +665,7 @@ Gutter： 24vp
 
 图片左下角显示了当前设备屏幕的尺寸（即应用窗口尺寸），可以看到随着窗口尺寸发生变化，栅格的断点也相应发生了改变（为了便于理解，下图中将设备的DPI设置为160，此时1vp=1px）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/mvo03stXQzO7sFZsNvT08g/zh-cn_image_0000002355265993.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D468FD864A3D831AC10A281967303D81DC3FCADEFA87C7EDC3CA6AF182C5DF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/KYOe2PDWSQGnbHed7B3rVg/zh-cn_image_0000002800525506.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCC2B673F13A839AF9A457EAC27A3DE7B127809EFA540FA4561ACDEB0A6D9E3E "单击放大")
 
 ```screen
 @Entry
@@ -792,7 +792,7 @@ struct GridRowSample2 {
 
 |sm|md|lg|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/FU7z83F_SeO7grBoIC4GFQ/zh-cn_image_0000002321307322.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7B07CCBC513119A2D1B7AE34B316D48DB84CCEA4E1D64FA561CB492EF59ABA3 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/r8hnwC_LTEGJC81472_yxQ/zh-cn_image_0000002355146169.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=06FFB2C76186B966AFE18E84E6FA421EA4D3D0EEF35D61F206E24C1D8283056B "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/wxr1uC5pSNOdd9ChRd2dWw/zh-cn_image_0000002321147474.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9BE0FBB05200A7A8A8088527FEA615C79D6E915B1F9A7AD1A3D9BB60C8B472E "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/l3Uhx859TDy0mBsNpZtegw/zh-cn_image_0000002829085373.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3EEAE72EA717CAD1EA01679E3928EE82E7D1CC1588D00D93BEC68892AAB39029 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/Yga9zbr0QWqcH5YzFbTbGQ/zh-cn_image_0000002829085413.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBDE9D7E80C145FA417E1017B5BEADC8B627E0345C0FE954FAB16980276D1E11 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/uaoCZVKQQ8q4TeDW1VLjRg/zh-cn_image_0000002800685472.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F7FEB709B11FCDDE52A44AA526CE7395B1062336B8E1B93BE39F184CE33A6F6 "单击放大")|
 
 ```screen
 @Entry
@@ -833,7 +833,7 @@ struct GridRowSample3 {
 
 通过通用属性margin或者padding，均可以控制栅格组件与其父容器左右两侧的距离，但padding区域计算在栅格组件内而margin区域计算在栅格组件外。此外，借助onBreakpointChange事件，还可以改变不同断点下margin或padding值。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/TE1x14B-RquokIA6_EV7-Q/zh-cn_image_0000002355266017.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A11BED87130A9AA6A2A351C2B1E0258F9A3FB2B9C8497DB62942B347A278845 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Bq_ocZB5R7-yuYOQQjXvuw/zh-cn_image_0000002829205335.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0D8DE61EE97211C228726F5A4F053FBBC1A59013D06B641BAA38105473D6221 "单击放大")
 
 ```screen
 @Entry
@@ -924,8 +924,8 @@ struct GridRowSample4 {
 通过span参数配置GridCol在不同断点下占据不同的列数。特别的，将md断点下3和6的span配置为0，这样在md断点下3和6不会渲染和显示。
 
 |sm|md|lg|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/8tRvDlxVQjaIhHkxoqENhA/zh-cn_image_0000002321307338.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C7F19C315C1F1663CB70357467D6D5D47631548172B46DAE2E562A6D814103F "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/Q6RDFb2kRjijF2FXEwYCRQ/zh-cn_image_0000002355146185.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=30A3431AE6BF45A88C8CD7818A0803F0F837A5E0354EEAB878CB38037AE1D0B7)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/wEdELEAnR7e0MAJEzm0Wnw/zh-cn_image_0000002321147478.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=B93E50B69981330D794F78F4EF3A20D90877C359E8FF4EC8C5CB5BF7D1039C43 "点击放大")|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/QqJ314MLR1aDgXZxRtXpZg/zh-cn_image_0000002829205339.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=41DF7CC968A402B65B280BD89BC29343277675E818FEB8AD4F73BE6E1E4C0322 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/al2RTMlETJusDNfDkgbpbQ/zh-cn_image_0000002800525528.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=78888F42C93D0DB3FE2885DD1C3FB35266268E93B43A16F6696CC1917D3A5B28)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/rwt6vn6uSOix_K37HGqIXQ/zh-cn_image_0000002800525508.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=01A3EEA2CFF8CD7804B284482F89710F53EEEFCEEF043FFA76E220A8846B6BCD "单击放大")|
 
 ```screen
 @Entry
@@ -965,7 +965,7 @@ struct GridRowSample5 {
 
 |sm|md|lg|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/sWnarlg4QXWN2uHiDF_RtQ/zh-cn_image_0000002355266041.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=4650CC31FDA3CCF6FE7B31083CF2743F8A640BD1909EEAEC0ACFEF6860EDFD73 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/mFeON4UJQYS52gkLIosVYg/zh-cn_image_0000002321307350.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=C751441329A20EBB3C93B271C2901634FBB9DDBD4993319893D30D3449A17683 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/kae_wqf_RHi_VsIOdTh49A/zh-cn_image_0000002355146205.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=829AD8B7B9E7669C9DC16CABEA39CB054E8D17955C1F1A2A218CCD022F3B6BE3 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/pn2nfXC_Qfq_RsAOu8shhQ/zh-cn_image_0000002800525496.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5E74D8D5C04056149FA68E369F1CE56B75B219D0D1A1D37D1B79F46815F50FD "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/ywe28dPSSX2SxZjrsF1ffg/zh-cn_image_0000002800685490.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4680A58C24DDC037DDF3C09FF1C69611C7CD126FBE2499BD03C55829E0444DC "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/UDG2Kix0RI6M7pnyV33R_A/zh-cn_image_0000002829205355.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B0709FF1C822B77DB991470A77B1A0503F388E53FC60984394570EA3340DE22 "单击放大")|
 
 ```screen
 @Entry
@@ -1008,7 +1008,7 @@ struct GridRowSample6 {
 
 |sm|md|lg|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/CyvGgnr-SgaR7DKKrRXwaw/zh-cn_image_0000002321147502.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=4626859AEEBB5C000822E946CE0622C1AFFD3F0E43E45032B05D60DD43F4863C "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/UykXqoAeSdWDQuNHYdmEgw/zh-cn_image_0000002355266053.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=C35915B729C8F05457B21457E13FA80353FE058B33B276749C80415A96E3750C "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/JZbZafmBQmeWnNE0K2oS0g/zh-cn_image_0000002321307358.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=D32BB464C6CEEFDE94AB0B80B4780EF7BE098D9660C946F8D7271E35EB866F77 "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/bp7_sHbIQ7We9XThsMbbAQ/zh-cn_image_0000002800685488.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F0A09FFCC7B7B7865B8D3BD3001170AE7B434C979A56FEEB912945344EFF8B1 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/LEwFOVnOSlyEodQzi9_QVg/zh-cn_image_0000002800525518.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6FCF7084A5E5CD7C2CED7ED78F81508395BB2F89880CCD64F849754E686B82E "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/zXvSsmsAQaK5IET5KOhRVw/zh-cn_image_0000002800685480.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A8EBE955C649F6A7EBFFEB35102AC929461C64EADE5F2A4449E8AAFEBFF5A8E "单击放大")|
 
 ```screen
 @Entry
@@ -1051,7 +1051,7 @@ struct GridRowSample7 {
 
 |sm|md|lg|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/KWz87gLYS2KTjnUEVz7O6g/zh-cn_image_0000002355146209.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=41E0CC83C7F7A268EAC9A53A1127ABE086EDEA8B9E6616792AC6D8D2D78F43C0 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/swefhdMfSByfSMTcZwnDIQ/zh-cn_image_0000002321147506.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E88A708094DCC87A13B419AFAD6374D272F944636FC5CC993085C74CBAB83C "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/yHh0upRtSve0ytq_ujFrzA/zh-cn_image_0000002355266065.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=2DBDFEC367A85B1E9632F51A7ACBDDEEF343207FF887930556B693DF03EEFC7C "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/7MNL7qGdQQiARQK0iU-G3g/zh-cn_image_0000002800685456.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=38F03B696FD1C66622EF8A6749C23CCB63890CB7DBC2419E1059A3F0E390A4C8 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/uTrVoDOTT1-6vwmYi2jdkg/zh-cn_image_0000002829205319.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FDA67C4EDD893E564AFAA7BD474CF26ED64A0D9651985745E9D2F93DFAC644B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/Hws0YFq-RjC-pANDjk9DGw/zh-cn_image_0000002800685450.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=301078336C5C3F1968E52BA32D27B0D5DA9C2B1CFFEC20A0A546AA3B78F99D5F "单击放大")|
 
 ```screen
 @Entry
@@ -1098,7 +1098,7 @@ struct GridRowSample8 {
 
 |sm|md|lg|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/EQnKc6whSgmi2Hf0FWViZw/zh-cn_image_0000002321307374.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=30F68E812EAFC03B7E74F290983FA3D2294879BAE6C1BDDC98A9E5096E598629 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/RteNqxcYSzuBWeqR5wLzJQ/zh-cn_image_0000002355146217.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=41F4B06239695B8A3004DFE22F2B66D0CC02EEE704090969C1EBE7919EBA0A65 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/UIQFVDiHTaOLY4a1U9-sMA/zh-cn_image_0000002321147518.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCDE4AD4523A4E1E72F8966D1CDD0186946F353F118939E47B5AC5AED1645A6F "点击放大")|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/Dnhf3NwgS1GX7wxr2p-9Ug/zh-cn_image_0000002829085403.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=28AF5AF507B25AAECB4364294D927622564A13E454F79A7D48FE1E9A1EFE14CE "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/lnIDfN9XSF6XP3jk_xSsZQ/zh-cn_image_0000002800525516.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF7713A676EA2E49B00453278E304A612873B83154A5DE2C0A9750E488CCA5A "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/O42q7fuIR6-elEDJ_l8Mjg/zh-cn_image_0000002829085393.jpg?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=EECABB06822642EE9D7E91D955BC20BA674A135F84A8DEEF63BC98D5E2EC6598 "单击放大")|
 
 ```screen
 @Entry
@@ -1158,7 +1158,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 当横向vp大于等于600vp时，显示分栏布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/_8NFJEKKR2GjcTHMOyuceQ/zh-cn_image_0000002427564766.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E19B34058F7E2B84250467ADADA06DF2C3FC79974DEC955192390F92DD0D8F77 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/8MHjOx8TS1uEDCXxHbLKbw/zh-cn_image_0000002800685454.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BEE262389961DD282A37ECFA15250E911E22E18712896BC99A472A6F185E971 "单击放大")
 
 ### 重复布局
 
@@ -1166,7 +1166,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 重复布局适用于对宽高比敏感的图片和组合内容，当内容放大以后导致原图放大超过150%的场景。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/40zjxAxrST-dZ5Qs0aosPA/zh-cn_image_0000002460966061.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=7127E70DE1A02C1B6B25D0AA0B2DAAF389D52D3EF48BE4B69DC980CC5A6DD766 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/YkI_RiooTKWoAO1EfjsRBQ/zh-cn_image_0000002800525524.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=B296BAAE7534D0F264CC203A9000D1AA6921EC487215F36C045DAB5F55407B04 "单击放大")
 
 ### 挪移布局
 
@@ -1176,7 +1176,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 例如上下布局的插画和文字，横屏后左右布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/XBmslXY-QTSkVOK5jzUeVw/zh-cn_image_0000002427408746.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B1C5D5C8720F10E7ACAB42D67019EC4B9BE446F92BC46531D6B9264817D389 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/6h6m_f0DQEK2QntyGDk1DQ/zh-cn_image_0000002829205333.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=6BB96B0566000258184E1644D9A7EF00A4422BB2E223DC9E6C241F731206FAE1 "单击放大")
 
 ### 缩进布局
 
@@ -1184,7 +1184,7 @@ HarmonyOS提供的一些组件支持响应式布局，例如： Tabs、Swiper、
 
 缩进布局适用于纯段落文本/上图下段落文本/卡片的布局结构的场景，在其对应的栅格规格下，缩进的规则占用栅格数量进行布局。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/69hHO6zhTMOpoc7eV5iZog/zh-cn_image_0000002321147530.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF344477E67A312ED9271EE207913F8E1A5B737A415A73EA29C51D507BB18009 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/FAizZ9xWTvmMjn-ueIzTiQ/zh-cn_image_0000002829205331.png?HW-CC-KV=V1&HW-CC-Date=20261207T043206Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4DD093C1D8A53EF94AB341764ABDC977F91EB517ADC4377AA1726D0E7CB3649 "单击放大")
 
 当栅格为8 columns或12 columns时可以使用6 columns和8 columns的缩进布局。
 > 说明

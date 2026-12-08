@@ -1,6 +1,6 @@
 # HiAppEvent_Processor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct HiAppEvent_Processor HiAppEvent_Processor
@@ -8,7 +8,7 @@ typedef struct HiAppEvent_Processor HiAppEvent_Processor
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 应用事件上报的处理者。用于事件的上报和管理，开发者可自定义数据处理配置，满足不同的数据处理需求。
 

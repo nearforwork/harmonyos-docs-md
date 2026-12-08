@@ -1,6 +1,6 @@
 # @ohos.application.appManager (appManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 appManager模块提供应用管理的能力，包括查询当前系统是否处于稳定性测试场景、查询当前设备是否为RAM（Random Access Memory，随机存取存储器）受限设备、获取当前应用程序可以使用的最大内存值、获取有关运行进程的信息等。
 > 说明
@@ -9,7 +9,7 @@ appManager模块提供应用管理的能力，包括查询当前系统是否处�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import appManager from '@ohos.application.appManager';
@@ -17,7 +17,7 @@ import appManager from '@ohos.application.appManager';
 
 ## appManager.isRunningInStabilityTest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRunningInStabilityTest(callback: AsyncCallback<boolean>): void
 
@@ -50,7 +50,7 @@ appManager.isRunningInStabilityTest((error, flag) => {
 
 ## appManager.isRunningInStabilityTest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRunningInStabilityTest(): Promise<boolean>
 
@@ -82,7 +82,7 @@ appManager.isRunningInStabilityTest().then((flag) => {
 
 ## appManager.isRamConstrainedDevice^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRamConstrainedDevice(): Promise<boolean>
 
@@ -111,7 +111,7 @@ appManager.isRamConstrainedDevice().then((data) => {
 
 ## appManager.isRamConstrainedDevice^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRamConstrainedDevice(callback: AsyncCallback<boolean>): void
 
@@ -141,7 +141,7 @@ appManager.isRamConstrainedDevice((error, data) => {
 
 ## appManager.getAppMemorySize^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppMemorySize(): Promise<number>
 
@@ -170,7 +170,7 @@ appManager.getAppMemorySize().then((data) => {
 
 ## appManager.getAppMemorySize^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppMemorySize(callback: AsyncCallback<number>): void
 
@@ -200,7 +200,7 @@ appManager.getAppMemorySize((error, data) => {
 
 ## appManager.getProcessRunningInfos^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProcessRunningInfos(): Promise<Array<ProcessRunningInfo>>
 
@@ -233,7 +233,7 @@ appManager.getProcessRunningInfos().then((data) => {
 
 ## appManager.getProcessRunningInfos^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProcessRunningInfos(callback: AsyncCallback<Array<ProcessRunningInfo>>): void
 

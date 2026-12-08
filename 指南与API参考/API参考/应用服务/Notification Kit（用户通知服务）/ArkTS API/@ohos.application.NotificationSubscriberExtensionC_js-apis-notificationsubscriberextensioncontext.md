@@ -1,6 +1,6 @@
 # @ohos.application.NotificationSubscriberExtensionContext (通知订阅扩展上下文)
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 NotificationSubscriberExtensionContext模块提供[通知订阅](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-subscription通知订阅)者扩展能力。
 > 说明
@@ -11,7 +11,7 @@ NotificationSubscriberExtensionContext模块提供[通知订阅](https://develop
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NotificationSubscriberExtensionContext } from '@kit.NotificationKit';
@@ -19,7 +19,7 @@ import { NotificationSubscriberExtensionContext } from '@kit.NotificationKit';
 
 ## NotificationSubscriberExtensionContext
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 NotificationSubscriberExtensionContext继承自[ExtensionContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-extensioncontext)类，是NotificationSubscriberExtensionAbility的上下文。
 

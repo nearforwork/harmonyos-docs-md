@@ -1,6 +1,6 @@
 # @ohos.net.webSocket (WebSocket连接)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 给第三方应用提供webSocket客户端和服务端服务器，实现客户端与服务端的双向连接。
 
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webSocket } from '@kit.NetworkKit';
@@ -21,7 +21,7 @@ import { webSocket } from '@kit.NetworkKit';
 
 ## webSocket.createWebSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createWebSocket(): WebSocket
 
@@ -45,13 +45,13 @@ let ws: webSocket.WebSocket = webSocket.createWebSocket();
 
 ## WebSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 在调用WebSocket的方法前，需要先通过[webSocket.createWebSocket](#websocketcreatewebsocket)创建一个WebSocket。
 
 ### connect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(url: string, callback: AsyncCallback<boolean>): void
 
@@ -109,7 +109,7 @@ ws.connect(url, (err: BusinessError, value: boolean) => {
 
 ### connect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(url: string, options: WebSocketRequestOptions, callback: AsyncCallback<boolean>): void
 
@@ -192,7 +192,7 @@ ws.connect(url, options, (err: BusinessError, value: Object) => {
 
 ### connect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 connect(url: string, options?: WebSocketRequestOptions): Promise<boolean>
 
@@ -254,7 +254,7 @@ promise.then((value: boolean) => {
 
 ### send
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(data: string | ArrayBuffer, callback: AsyncCallback<boolean>): void
 
@@ -319,7 +319,7 @@ ws.on('open', (err: BusinessError, value: Object) => {
 
 ### send
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 send(data: string | ArrayBuffer): Promise<boolean>
 
@@ -389,7 +389,7 @@ ws.on('open', (err: BusinessError, value: Object) => {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(callback: AsyncCallback<boolean>): void
 
@@ -434,7 +434,7 @@ ws.close((err: BusinessError) => {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(options: WebSocketCloseOptions, callback: AsyncCallback<boolean>): void
 
@@ -486,7 +486,7 @@ ws.close(options, (err: BusinessError) => {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(options?: WebSocketCloseOptions): Promise<boolean>
 
@@ -540,7 +540,7 @@ promise.then((value: boolean) => {
 
 ### on('open')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'open', callback: AsyncCallback<Object>): void
 
@@ -575,7 +575,7 @@ ws.on('open', (err: BusinessError, value: Object) => {
 
 ### off('open')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'open', callback?: AsyncCallback<Object>): void
 
@@ -616,7 +616,7 @@ ws.off('open', callback1);
 
 ### on('openInfo')
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 on(type: 'openInfo', callback: AsyncCallback<WebSocketOpenInfo>): void
 
@@ -653,7 +653,7 @@ ws.on('openInfo', (err: BusinessError, value: webSocket.WebSocketOpenInfo) => {
 
 ### off('openInfo')
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 off(type: 'openInfo', callback?: AsyncCallback<WebSocketOpenInfo>): void
 
@@ -696,7 +696,7 @@ ws.off('openInfo', callback1);
 
 ### on('message')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'message', callback: AsyncCallback<string | ArrayBuffer>): void
 
@@ -730,7 +730,7 @@ ws.on('message', (err: BusinessError<void>, value: string | ArrayBuffer) => {
 
 ### off('message')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'message', callback?: AsyncCallback<string | ArrayBuffer>): void
 
@@ -763,7 +763,7 @@ ws.off('message');
 
 ### on('close')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'close', callback: AsyncCallback<CloseResult>): void
 
@@ -794,7 +794,7 @@ ws.on('close', (err: BusinessError, value: webSocket.CloseResult) => {
 
 ### off('close')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'close', callback?: AsyncCallback<CloseResult>): void
 
@@ -825,7 +825,7 @@ ws.off('close');
 
 ### on('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -858,7 +858,7 @@ ws.on('error', (err: BusinessError) => {
 
 ### off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -889,7 +889,7 @@ ws.off('error');
 
 ### on('dataEnd')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'dataEnd', callback: Callback<void>): void
 
@@ -917,7 +917,7 @@ ws.on('dataEnd', () => {
 
 ### off('dataEnd')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'dataEnd', callback?: Callback<void>): void
 
@@ -946,7 +946,7 @@ ws.off('dataEnd');
 
 ### on('headerReceive')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'headerReceive', callback: Callback<ResponseHeaders>): void
 
@@ -974,7 +974,7 @@ ws.on('headerReceive', (data) => {
 
 ### off('headerReceive')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'headerReceive', callback?: Callback<ResponseHeaders>): void
 
@@ -1003,7 +1003,7 @@ ws.off('headerReceive');
 
 ## webSocket.createWebSocketServer^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 createWebSocketServer(): WebSocketServer
 
@@ -1028,13 +1028,13 @@ let ws: webSocket.WebSocketServer = webSocket.createWebSocketServer();
 
 ## WebSocketServer^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 在调用WebSocketServer方法前，需要先通过[webSocket.createWebSocketServer](#websocketcreatewebsocketserver19)创建一个WebSocketServer。
 
 ### start^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 start(config: WebSocketServerConfig): Promise<boolean>
 
@@ -1099,7 +1099,7 @@ localServer.start(config).then((success: boolean) => {
 
 ### send^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 send(data: string | ArrayBuffer, connection: WebSocketConnection): Promise<boolean>
 
@@ -1175,7 +1175,7 @@ localServer.on('connect', async (connection: webSocket.WebSocketConnection) => {
 
 ### listAllConnections^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 listAllConnections(): WebSocketConnection[]
 
@@ -1244,7 +1244,7 @@ localServer.on('connect', async (connection: webSocket.WebSocketConnection) => {
 
 ### close^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 close(connection: WebSocketConnection, options?: webSocket.WebSocketCloseOptions): Promise<boolean>
 
@@ -1314,7 +1314,7 @@ localServer.on('connect', (connection: webSocket.WebSocketConnection) => {
 
 ### stop^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 stop(): Promise<boolean>
 
@@ -1373,7 +1373,7 @@ localServer.stop().then((success: boolean) => {
 
 ### on('connect')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 on(type: 'connect', callback: Callback<WebSocketConnection>): void
 
@@ -1402,7 +1402,7 @@ localServer.on('connect', (connection: webSocket.WebSocketConnection) => {
 
 ### off('connect')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 off(type: 'connect', callback?: Callback<WebSocketConnection>): void
 
@@ -1432,7 +1432,7 @@ localServer.off('connect');
 
 ### on('messageReceive')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 on(type: 'messageReceive', callback: Callback<WebSocketMessage>): void
 
@@ -1461,7 +1461,7 @@ localServer.on('messageReceive', (message: webSocket.WebSocketMessage) => {
 
 ### off('messageReceive')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 off(type: 'messageReceive', callback?: Callback<WebSocketMessage>): void
 
@@ -1491,7 +1491,7 @@ localServer.off('messageReceive');
 
 ### on('close')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 on(type: 'close', callback: ClientConnectionCloseCallback): void
 
@@ -1520,7 +1520,7 @@ localServer.on('close', (clientConnection: webSocket.WebSocketConnection, closeR
 
 ### off('close')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 off(type: 'close', callback?: ClientConnectionCloseCallback): void
 
@@ -1550,7 +1550,7 @@ localServer.off('close');
 
 ### on('error')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -1579,7 +1579,7 @@ wsServer.on('error', (err: BusinessError) => {
 
 ### off('error')^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -1609,7 +1609,7 @@ localServer.off('error');
 
 ## WebSocketRequestOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 建立WebSocket连接时，可选参数的类型和说明。
 
@@ -1630,7 +1630,7 @@ localServer.off('error');
 
 ## ClientCert^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 客户端证书类型。
 
@@ -1644,7 +1644,7 @@ localServer.off('error');
 
 ## ProxyConfiguration^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ProxyConfiguration = 'system' | 'no-proxy' | HttpProxy
 
@@ -1660,7 +1660,7 @@ type ProxyConfiguration = 'system' | 'no-proxy' | HttpProxy
 
 ## WebSocketCloseOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 关闭WebSocket连接时，可选参数的类型和说明。
 
@@ -1675,7 +1675,7 @@ type ProxyConfiguration = 'system' | 'no-proxy' | HttpProxy
 
 ## CloseResult^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 关闭WebSocket连接时，订阅close事件得到的关闭结果。
 
@@ -1690,7 +1690,7 @@ type ProxyConfiguration = 'system' | 'no-proxy' | HttpProxy
 
 ## ResponseHeaders^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ResponseHeaders = { [k: string]: string | string[] | undefined; }
 
@@ -1704,7 +1704,7 @@ type ResponseHeaders = { [k: string]: string | string[] | undefined; }
 
 ## close错误码说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 发送给服务端的错误码必须为正整数，取值范围为[1000,1015],可以自行定义，如果未指定错误码或传入值不在上述范围内，错误码将会被设置为默认值1000。下面的列表仅供参考。
 
@@ -1720,7 +1720,7 @@ type ResponseHeaders = { [k: string]: string | string[] | undefined; }
 
 ## HttpProxy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type HttpProxy = connection.HttpProxy
 
@@ -1734,7 +1734,7 @@ type HttpProxy = connection.HttpProxy
 
 ## WebSocketServerConfig^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 启动服务端的service时，需要输入的配置信息和说明。
 
@@ -1751,7 +1751,7 @@ type HttpProxy = connection.HttpProxy
 
 ## ServerCert^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 指定服务端证书的信息，包括服务端证书文件路径和服务端证书的私钥文件路径。
 
@@ -1764,7 +1764,7 @@ type HttpProxy = connection.HttpProxy
 
 ## WebSocketMessage^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 从指定客户端接收到的消息，包括客户端的信息和数据。
 
@@ -1777,7 +1777,7 @@ type HttpProxy = connection.HttpProxy
 
 ## WebSocketConnection^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 客户端信息，包括客户端的ip地址和端口号port。
 
@@ -1790,7 +1790,7 @@ type HttpProxy = connection.HttpProxy
 
 ## ClientConnectionCloseCallback^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 type ClientConnectionCloseCallback = (clientConnection: WebSocketConnection, closeReason: CloseResult) => void
 
@@ -1807,7 +1807,7 @@ type ClientConnectionCloseCallback = (clientConnection: WebSocketConnection, clo
 
 ## TlsProtocol
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 TLS协议类型。
 
@@ -1826,7 +1826,7 @@ TLS协议类型。
 
 ## WebSocketOpenInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 WebSocket连接成功后的详细信息。
 

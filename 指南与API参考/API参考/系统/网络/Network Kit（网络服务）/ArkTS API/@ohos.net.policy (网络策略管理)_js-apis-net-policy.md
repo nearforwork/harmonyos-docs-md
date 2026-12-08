@@ -1,6 +1,6 @@
 # @ohos.net.policy (网络策略管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供网络策略管理能力，采用防火墙技术对用户使用数据流量进行控制管理。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { policy } from '@kit.NetworkKit';
@@ -17,7 +17,7 @@ import { policy } from '@kit.NetworkKit';
 
 ## NetBearType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NetBearType = connection.NetBearType
 
@@ -75,7 +75,7 @@ policy.showAppNetPolicySettings(context).then(() => {
 
 ## policy.getNetAccessPolicy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getNetAccessPolicy(): Promise<NetAccessPolicy>
 
@@ -117,7 +117,7 @@ policy.getNetAccessPolicy().then((policyInfo: policy.NetAccessPolicy) => {
 
 ## NetAccessPolicy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 应用联网策略信息。
 

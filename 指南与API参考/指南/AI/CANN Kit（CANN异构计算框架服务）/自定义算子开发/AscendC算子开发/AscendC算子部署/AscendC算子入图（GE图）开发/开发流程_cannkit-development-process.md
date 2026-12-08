@@ -8,7 +8,7 @@
 
 **图1** shape与datatype推导示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/w7eUUpSBTEuCy8yr9Eh-nQ/zh-cn_image_0000002826632995.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=EAF31F0A78A508FFBC45854FC173D0139DEF0E077631952DAE49D1A9ADEBE383)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/X7y3uhQRTZqQsU7tgmS9fw/zh-cn_image_0000002829708399.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=87B9923A8CDABAEC30E3EF690330083239E2423429D28EF8CBC9D1D843397B46)
 
 除了tiling实现外，算子入图时需要额外提供的实现代码有以下几种：
 

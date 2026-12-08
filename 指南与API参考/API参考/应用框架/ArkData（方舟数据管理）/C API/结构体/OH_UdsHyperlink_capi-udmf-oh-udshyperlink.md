@@ -1,6 +1,6 @@
 # OH_UdsHyperlink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_UdsHyperlink OH_UdsHyperlink
@@ -8,7 +8,7 @@ typedef struct OH_UdsHyperlink OH_UdsHyperlink
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 描述超链接类型的统一数据结构。
 

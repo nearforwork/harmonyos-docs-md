@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（图类组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的图类组件相关属性样式集合，包含Image和ImageAnimator组件属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_IMAGE_SRC
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_SRC = MAX_NODE_SCOPE_NUM * ARKUI_NODE_IMAGE = 4000
@@ -48,7 +48,7 @@ NODE_IMAGE_SRC = MAX_NODE_SCOPE_NUM * ARKUI_NODE_IMAGE = 4000
 
 ## NODE_IMAGE_OBJECT_FIT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_OBJECT_FIT = 4001
@@ -74,7 +74,7 @@ NODE_IMAGE_OBJECT_FIT = 4001
 
 ## NODE_IMAGE_INTERPOLATION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_INTERPOLATION = 4002
@@ -100,7 +100,7 @@ NODE_IMAGE_INTERPOLATION = 4002
 
 ## NODE_IMAGE_OBJECT_REPEAT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_OBJECT_REPEAT = 4003
@@ -126,7 +126,7 @@ NODE_IMAGE_OBJECT_REPEAT = 4003
 
 ## NODE_IMAGE_COLOR_FILTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_COLOR_FILTER = 4004
@@ -156,7 +156,7 @@ NODE_IMAGE_COLOR_FILTER = 4004
 
 ## NODE_IMAGE_AUTO_RESIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_AUTO_RESIZE = 4005
@@ -182,7 +182,7 @@ NODE_IMAGE_AUTO_RESIZE = 4005
 
 ## NODE_IMAGE_ALT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_ALT = 4006
@@ -210,7 +210,7 @@ NODE_IMAGE_ALT = 4006
 
 ## NODE_IMAGE_DRAGGABLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_DRAGGABLE = 4007
@@ -236,7 +236,7 @@ NODE_IMAGE_DRAGGABLE = 4007
 
 ## NODE_IMAGE_RENDER_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_RENDER_MODE = 4008
@@ -262,7 +262,7 @@ NODE_IMAGE_RENDER_MODE = 4008
 
 ## NODE_IMAGE_FIT_ORIGINAL_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_FIT_ORIGINAL_SIZE = 4009
@@ -288,7 +288,7 @@ NODE_IMAGE_FIT_ORIGINAL_SIZE = 4009
 
 ## NODE_IMAGE_FILL_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_FILL_COLOR = 4010
@@ -314,7 +314,7 @@ NODE_IMAGE_FILL_COLOR = 4010
 
 ## NODE_IMAGE_RESIZABLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_RESIZABLE = 4011
@@ -348,7 +348,7 @@ NODE_IMAGE_RESIZABLE = 4011
 
 ## NODE_IMAGE_SYNC_LOAD
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_IMAGE_SYNC_LOAD = 4012
@@ -376,7 +376,7 @@ NODE_IMAGE_SYNC_LOAD = 4012
 
 ## NODE_IMAGE_SOURCE_SIZE
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_SOURCE_SIZE = 4013
@@ -404,7 +404,7 @@ NODE_IMAGE_SOURCE_SIZE = 4013
 
 ## NODE_IMAGE_IMAGE_MATRIX
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_IMAGE_MATRIX = 4014
@@ -430,7 +430,7 @@ NODE_IMAGE_IMAGE_MATRIX = 4014
 
 ## NODE_IMAGE_MATCH_TEXT_DIRECTION
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_MATCH_TEXT_DIRECTION = 4015
@@ -456,7 +456,7 @@ NODE_IMAGE_MATCH_TEXT_DIRECTION = 4015
 
 ## NODE_IMAGE_COPY_OPTION
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_COPY_OPTION = 4016
@@ -482,7 +482,7 @@ NODE_IMAGE_COPY_OPTION = 4016
 
 ## NODE_IMAGE_ENABLE_ANALYZER
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_ENABLE_ANALYZER = 4017
@@ -508,7 +508,7 @@ NODE_IMAGE_ENABLE_ANALYZER = 4017
 
 ## NODE_IMAGE_DYNAMIC_RANGE_MODE
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_DYNAMIC_RANGE_MODE = 4018
@@ -534,7 +534,7 @@ NODE_IMAGE_DYNAMIC_RANGE_MODE = 4018
 
 ## NODE_IMAGE_HDR_BRIGHTNESS
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_HDR_BRIGHTNESS = 4019
@@ -560,7 +560,7 @@ NODE_IMAGE_HDR_BRIGHTNESS = 4019
 
 ## NODE_IMAGE_ORIENTATION
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_ORIENTATION = 4020
@@ -586,7 +586,7 @@ NODE_IMAGE_ORIENTATION = 4020
 
 ## NODE_IMAGE_SUPPORT_SVG2
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_SUPPORT_SVG2 = 4021
@@ -612,7 +612,7 @@ NODE_IMAGE_SUPPORT_SVG2 = 4021
 
 ## NODE_IMAGE_CONTENT_TRANSITION
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_IMAGE_CONTENT_TRANSITION = 4022
@@ -638,7 +638,7 @@ NODE_IMAGE_CONTENT_TRANSITION = 4022
 
 ## NODE_IMAGE_ALT_PLACEHOLDER
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_IMAGE_ALT_PLACEHOLDER = 4023
@@ -666,7 +666,7 @@ NODE_IMAGE_ALT_PLACEHOLDER = 4023
 
 ## NODE_IMAGE_ALT_ERROR
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_IMAGE_ALT_ERROR = 4024
@@ -694,7 +694,7 @@ NODE_IMAGE_ALT_ERROR = 4024
 
 ## NODE_IMAGE_ANTIALIASED
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_IMAGE_ANTIALIASED = 4025
@@ -720,7 +720,7 @@ NODE_IMAGE_ANTIALIASED = 4025
 
 ## NODE_IMAGE_ANIMATOR_IMAGES
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_ANIMATOR_IMAGES = ARKUI_NODE_IMAGE_ANIMATOR * MAX_NODE_SCOPE_NUM = 19000
@@ -748,7 +748,7 @@ NODE_IMAGE_ANIMATOR_IMAGES = ARKUI_NODE_IMAGE_ANIMATOR * MAX_NODE_SCOPE_NUM = 19
 
 ## NODE_IMAGE_ANIMATOR_STATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_ANIMATOR_STATE = 19001
@@ -774,7 +774,7 @@ NODE_IMAGE_ANIMATOR_STATE = 19001
 
 ## NODE_IMAGE_ANIMATOR_DURATION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_ANIMATOR_DURATION = 19002
@@ -800,7 +800,7 @@ NODE_IMAGE_ANIMATOR_DURATION = 19002
 
 ## NODE_IMAGE_ANIMATOR_REVERSE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_ANIMATOR_REVERSE = 19003
@@ -826,7 +826,7 @@ NODE_IMAGE_ANIMATOR_REVERSE = 19003
 
 ## NODE_IMAGE_ANIMATOR_FIXED_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_ANIMATOR_FIXED_SIZE = 19004
@@ -852,7 +852,7 @@ NODE_IMAGE_ANIMATOR_FIXED_SIZE = 19004
 
 ## NODE_IMAGE_ANIMATOR_FILL_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_ANIMATOR_FILL_MODE = 19005
@@ -878,7 +878,7 @@ NODE_IMAGE_ANIMATOR_FILL_MODE = 19005
 
 ## NODE_IMAGE_ANIMATOR_ITERATION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_IMAGE_ANIMATOR_ITERATION = 19006
@@ -904,7 +904,7 @@ NODE_IMAGE_ANIMATOR_ITERATION = 19006
 
 ## NODE_IMAGE_ANIMATOR_INTERPOLATION
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_IMAGE_ANIMATOR_INTERPOLATION = 19007

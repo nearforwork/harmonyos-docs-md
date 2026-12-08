@@ -10,7 +10,7 @@
 
 ### HTTP数据请求
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { http } from '@kit.NetworkKit';
 
@@ -34,7 +34,7 @@ export default class EntryAbility extends UIAbility {
 
 ### Socket连接
 
-```typescript
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { socket } from '@kit.NetworkKit';
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -63,7 +63,7 @@ export default class EntryAbility extends UIAbility {
 
 ### WebSocket连接
 
-```screen
+```TypeScript
 import { UIAbility } from '@kit.AbilityKit';
 import { webSocket } from '@kit.NetworkKit';
 import { BusinessError } from '@kit.BasicServicesKit';

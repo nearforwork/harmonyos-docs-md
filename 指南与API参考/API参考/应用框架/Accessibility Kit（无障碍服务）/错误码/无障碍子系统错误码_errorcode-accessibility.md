@@ -1,6 +1,6 @@
 # 无障碍子系统错误码
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 9300000 无障碍系统服务工作异常
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -43,7 +43,7 @@ System abnormality.
 
 ## 9300003 不具备执行该操作的无障碍权限
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -64,7 +64,7 @@ No accessibility permission to perform the operation.
 
 ## 9300004 属性不存在
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -85,7 +85,7 @@ This property does not exist.
 
 ## 9300005 不支持该操作
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 
@@ -106,7 +106,7 @@ This action is not supported.
 
 ## 9300008 应用分身索引不合法
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **错误信息**
 

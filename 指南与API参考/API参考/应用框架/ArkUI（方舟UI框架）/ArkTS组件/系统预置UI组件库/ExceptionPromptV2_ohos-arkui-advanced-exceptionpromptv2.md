@@ -1,6 +1,6 @@
 # ExceptionPromptV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 异常提示V2组件，适用于有异常需要提示异常内容的情况。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ExceptionPromptV2, PromptOptionsV2, MarginTypeV2 } from '@kit.ArkUI';
@@ -23,13 +23,13 @@ import { ExceptionPromptV2, PromptOptionsV2, MarginTypeV2 } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ExceptionPromptV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ExceptionPromptV2({ options: PromptOptionsV2, onTipClick?: OnTipClickCallback, onActionTextClick?: OnActionTextClickCallback })
 
@@ -55,7 +55,7 @@ ExceptionPromptV2({ options: PromptOptionsV2, onTipClick?: OnTipClickCallback, o
 
 ## PromptOptionsV2Config
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 PromptOptionsV2Config定义用于构造PromptOptionsV2对象的配置信息接口。
 
@@ -81,7 +81,7 @@ PromptOptionsV2Config定义用于构造PromptOptionsV2对象的配置信息接�
 
 ## PromptOptionsV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 PromptOptionsV2用于定义异常提示组件的配置信息。
 
@@ -109,7 +109,7 @@ PromptOptionsV2用于定义异常提示组件的配置信息。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 constructor(config?: PromptOptionsV2Config)
 
@@ -133,7 +133,7 @@ PromptOptionsV2的构造函数。
 
 ## MarginTypeV2
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 异常提示的边距样式类型。
 
@@ -154,7 +154,7 @@ PromptOptionsV2的构造函数。
 
 ## OnTipClickCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type OnTipClickCallback = () => void
 
@@ -172,7 +172,7 @@ OnTipClickCallback定义点击左侧提示文本的回调函数类型。
 
 ## OnActionTextClickCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 type OnActionTextClickCallback = () => void
 
@@ -190,17 +190,17 @@ OnActionTextClickCallback定义点击右侧图标按钮的回调函数类型。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（设置异常提示）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，该示例展示了如何设置异常提示的异常图标、异常提示的文字、边距样式和右侧图标按钮的文字内容。
 
@@ -235,11 +235,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/lqFd8lWJTLOYs_Qprgu3GA/zh-cn_image_0000002826514017.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DECF5CDF926F9C465233564D6345C96B52D36F83598004F6F0DCFD841999CC9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Zpt4-yGBSCuMaQt_8XEAPg/zh-cn_image_0000002829749299.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1684CD736B2921502B000673100432064177FEE7EA9B4D6BF5559518CDDE9D14)
 
 ### 示例2（设置弹窗类型的异常提示）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，该示例使用自定义弹窗设置弹窗类型的异常提示。
 
@@ -360,11 +360,11 @@ struct Index1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/wmycljUeTGq3mGFmQILIxQ/zh-cn_image_0000002798154018.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9AD307A5FBB6341BE69DDA18372C4168979B928A57038C21974E4E8EDFCDC17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/91nLbBBxSRqhMrvVD6sS8Q/zh-cn_image_0000002801309446.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=87A873A5103EFA7C6E35EB85F9CE4EF5CA70BB3BFBB369D33950297303BD3044)
 
 ### 示例3（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 从API版本26.0.0开始，该示例通过设置PromptOptionsV2的属性symbolStyle，展示了自定义Symbol类型图标。
 
@@ -406,5 +406,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/SWCpR5owTumBesL8pQmWqQ/zh-cn_image_0000002797994088.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=0604B83A596ED47D88E203848EDAF12B112F59D5595A9A221FBE543D229592DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/pJ0wmSJoTX2oQpHgx8C3Wg/zh-cn_image_0000002801149502.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A84384DCC6B465800053E49A1DFD9044766FB77C03720C96B386F2D723A1B74)
 

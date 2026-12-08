@@ -4,8 +4,8 @@ Hvigor支持在hvigorfile.ts中接收部分编译配置，以实现动态修改�
 
 目前有两种实现方式：
 
-* 以Hvigor hook能力为基础，通过插件上下文实现动态配置。(推荐使用)
-* 在hvigorfile.ts中通过overrides关键字导出动态配置。(不推荐使用)
+* 以Hvigor hook能力为基础，通过插件上下文实现动态配置。（推荐使用）
+* 在hvigorfile.ts中通过overrides关键字导出动态配置。（不推荐使用）
 
 ## 通过hook以及插件上下文实现动态配置
 
@@ -14,7 +14,7 @@ Hvigor支持Stage模型在Hvigor hook中操作从硬盘上读取的以下配置�
 * 每个hvigorNode中的build-profile.json5
 * module.json5
 * app.json5
-* 每个module下的oh-package.json5文件中的dependency、devDependency、dynamicDependency以及version。
+* 每个module下的oh-package.json5文件中的dependency、devDependency、dynamicDependency以及version
 
 目前可以通过Hvigor对象提供的上下文直接获取和动态修改配置，并将其应用到构建过程与结果中。
 

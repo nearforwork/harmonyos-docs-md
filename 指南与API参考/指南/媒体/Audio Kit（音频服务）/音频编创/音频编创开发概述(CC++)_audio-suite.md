@@ -6,7 +6,7 @@
 
 **图1**：音频编创实现原理图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/D38GQw_YRlqOTSN0sLXuvA/zh-cn_image_0000002826512199.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBE39E4CF633B813B64EB53C1C33DE798F9AD468592D8B2747112B92BA538D70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/pkbneRu3SJei6MCC4SgGbg/zh-cn_image_0000002829747479.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A9378F6602659B270916F0F19B415257ACFF49AFE0A046E1C4B14B2C3D6DEB)
 
 ## 引擎
 
@@ -50,7 +50,7 @@
 
 **图2**：管线运行状态图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/qvGya2tuRfKDB7QgaPl1yw/zh-cn_image_0000002798152200.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=67C0B378B2B62FC67EF1121C9B335CFCDE7A5F2A89FFA51A9C30FD4C2129AC4A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/ZwSAXn7JQq-9NH5SkVM-kg/zh-cn_image_0000002801307628.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BA98F6143D69958C2317D4BFD384BBE32E5280B28C20F7526B7920DD9978479)
 
 状态的功能如下表所示。
 

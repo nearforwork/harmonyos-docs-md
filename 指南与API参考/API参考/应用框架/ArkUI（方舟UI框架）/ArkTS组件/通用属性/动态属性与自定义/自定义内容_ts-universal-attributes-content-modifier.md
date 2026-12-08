@@ -1,6 +1,6 @@
 # 自定义内容
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支持通过样式builder自定义特定组件的内容区。
 > 说明
@@ -11,13 +11,13 @@
 
 ## ContentModifier<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。
 
 ### applyContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyContent(): WrappedBuilder<[T]>
 
@@ -43,7 +43,7 @@ applyContent(): WrappedBuilder<[T]>
 
 ## CommonConfiguration<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。
 
@@ -58,7 +58,7 @@ applyContent(): WrappedBuilder<[T]>
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过ContentModifier实现自定义复选框样式的功能，用一个五边形复选框替换原本Checkbox的样式。如果选中，内部会出现红色三角图案，标题会显示选中字样；如果取消选中，红色三角图案消失，标题会显示非选中字样。
 
@@ -140,5 +140,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/YLJQ0RjKQXytXKNWZpHhww/zh-cn_image_0000002797993508.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=F107CE6F8CE800101307FB287136690AB1C5B6910F65BF8FD21379229E6F1EC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/KaWMMt6yTvy4UyeKZFrR5Q/zh-cn_image_0000002801148924.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=0296195D45AE2E0AD1CEBC3F600C99B8A943B2EAE5D1D6D9E202B4155CD4761E)
 

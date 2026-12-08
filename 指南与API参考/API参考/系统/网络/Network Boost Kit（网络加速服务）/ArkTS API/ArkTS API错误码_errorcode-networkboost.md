@@ -1,6 +1,6 @@
 # ArkTS API错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1013600001 内部错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Internal error.
 
 ## 1013600002 系统服务处理异常
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -48,7 +48,7 @@ IPC通信异常。
 
 ## 1013620000 多网功能没有使能
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -68,7 +68,7 @@ Multi-path capability is disabled.
 
 ## 1013620001 多网已经激活或者是在激活的过程中
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -88,7 +88,7 @@ Multi-path links are already active or in the process of being established.
 
 ## 1013620002 应用多网请求已经达到上限
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -108,7 +108,7 @@ App request limit reached.
 
 ## 1013620003 功耗限制不允许发起多网
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -128,7 +128,7 @@ Request denied due to power consumption restrictions.
 
 ## 1013620004 配额耗尽
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -148,7 +148,7 @@ No quota.
 
 ## 1013620005 多网请求冲突
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -168,7 +168,7 @@ Conflict.
 
 ## 1013620006 发起太频繁
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Requests are too frequent.
 
 ## 1013620007 没有合适的多网链路可用
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -208,7 +208,7 @@ No suitable path.
 
 ## 1013620008 流量不足
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -228,7 +228,7 @@ Insufficient traffic.
 
 ## 1013620009 不支持并发
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -248,7 +248,7 @@ Concurrency is not allowed.
 
 ## 1013620100 多网释放信息不匹配
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -268,7 +268,7 @@ Release request mismatch.
 
 ## 1013620101 多网不在激活态
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

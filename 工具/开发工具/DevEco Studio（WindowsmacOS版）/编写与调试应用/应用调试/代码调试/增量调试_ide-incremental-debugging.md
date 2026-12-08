@@ -9,12 +9,12 @@
 
 ### 调试C++代码
 
-1. 在工具栏中，选择调试的设备，并单击**Run** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/2liYmj8MQ9yFw5eUDsxK-w/zh-cn_image_0000002793023274.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=5207073974B439AA116292BF78E002B3A756E4B692D481C3FF6B5BDF5DB44692)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/3X8NHUJZR_my8ovJtSIAjw/zh-cn_image_0000002792863310.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DB2E5009BB1514432635A9412B3E4A343343FDE15C85961C0E416279139FD1B)启动工程。
-2. 在修改完代码后，点击**Apply Changes** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/gSP0U4HrQ_-xGuVfWGRDNw/zh-cn_image_0000002792863312.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=B4F7C8739B053D192BA9FB91ACC258D63C06275ECC2C3BF0943661DE7494D974)推送增量包安装至设备。
+1. 在工具栏中，选择调试的设备，并单击**Run** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/RVTs_CUISia4POS8l_-VGQ/zh-cn_image_0000002793023274.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=E928BC08DCA00DB4225F613B6F0362FE81D1875713CD85CD2D4C781B6A5D9C7E)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/Xusf2hCLSGiMF_-TpzdIyA/zh-cn_image_0000002792863310.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCBAB711089965533106A7F7DD1F40CB6B84ACE6E62AB9D4D0879D7CEC2F4310)启动工程。
+2. 在修改完代码后，点击**Apply Changes** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ibDyo-eaRr6X6Z7w1IYbLA/zh-cn_image_0000002792863312.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F09529029F79EC44A34AD662D9F7327516949F9366F9FCFCB106EC7189A1E2B)推送增量包安装至设备。
 
    点击Apply Changes按钮后，DevEco Studio启动构建的增量构建任务，构建出增量包hqf。增量包构建完成后，将推送安装至设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/Fmaq1UrhTnOyx5D8YiKVqg/zh-cn_image_0000002793023278.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BA4D0C725C7253416EFE91845667F425A02288814873ED20642EE867FEFE331)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/x750j_LLSFOrPG4etd3Qig/zh-cn_image_0000002793023278.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=47E552599F3947E8F212EF2A5DB25813493782E8D5C06DDDA2FE8B2C5D1EC3B8)
    > 说明
    >
    > 当前增量运行Apply Changes功能，不支持新建和删除代码文件，不支持修改装饰器相关的代码，不支持在代码中使用import新增引用文件。
@@ -23,15 +23,15 @@
 
 从DevEco Studio 5.1.0 Release版本开始支持增量调试rawfile资源。
 
-1. 在工具栏中，选择调试的设备，并单击**Run** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ZmbOlv4DTTa2-ujDxKtSoQ/zh-cn_image_0000002821743225.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE343B98C409C8149CB41598AF252314B9DD5EB86EB61A72473EA5E6F597945A)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/uUL5sFB3RUmV___3t-Y0GA/zh-cn_image_0000002821743219.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=A68E122B5163E938D48FEBD84D8B1621E78ADD8908654B0AF8ED2E321B1D06B5)启动工程。
+1. 在工具栏中，选择调试的设备，并单击**Run** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/RZHNt8b2TEua0-rxMbQeRQ/zh-cn_image_0000002821743225.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=0026B979AD772CB6E745601EFF52DE4390DCBAAD5D94051AEE1DCEAF0B1A3F18)或**Debug** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/J0C5T1DATrWa_I_hb1GPxg/zh-cn_image_0000002821743219.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFA1F5E5D29D954816C3B1499A21FC7DF699F6C53A98377091CBA6C421CCFC32)启动工程。
 2. 在工程的资源resources文件目录下的resfile或rawfile目录下，新增或者修改资源文件。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/TJKgfwL-Qc-CJXJzvcMk2w/zh-cn_image_0000002821743227.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCF7C7ED12E50AC52A278F4E8E743C1CF9719089657CD7D2C41AEAFF8B3D4739)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/UYgQp2gIRQ2JLZOW9dTTIQ/zh-cn_image_0000002821743227.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BACD0BD1490DA11B37F28F4FDCDE6D1F365EFC2DBE82187460B19926D654D6E)
    > 说明
    >
    > 当前对rawfile/resfile资源的增量调试，仅支持代码中直接调用的资源文件。
 
-3. 点击**Apply Changes** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/GQguahoBRTO-dWkjDaG0GA/zh-cn_image_0000002821823227.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=095BD9165A368497A3538B0E9389FD8548EB9B4B4E6E6E45BD5067212833265F)推送增量包安装至设备。
+3. 点击**Apply Changes** ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/MtoiT8DQS123yeUFdGu89g/zh-cn_image_0000002821823227.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7E5B89D51C77B6FC9186440FE806734735099F5F58BD55B29657491BCCD7F1E)推送增量包安装至设备。
 
    点击Apply Changes按钮后，DevEco Studio启动构建的增量构建任务，构建出增量包hqf。增量包构建完成后，将推送安装至设备。
 
@@ -105,7 +105,7 @@
 
 ### 通过SDK工具构建hqf包
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/nBYXIEacQ0--EzcZCdWovQ/zh-cn_image_0000002821743221.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=F80DF18BAB4EB12C250930C8C484405BAC87197D5008C0088C68AF02C620F224 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/675mOFA0TwGSpl_Xdc-SZQ/zh-cn_image_0000002821743221.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8E2024D72A7722025921E88651169936C7076C9D53ED99855D07017C922CA98 "单击放大")
 
 1. 全量编译应用并安装到设备。
 
@@ -116,7 +116,7 @@
 
 2. 开发者通过独立的构建流程，识别出希望构建增量hqf包的so，根据ABI编译环境（可查看build-profile.json5的[abiFilters](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-cpp#section0721057575)字段），汇总到某一目录下，例如汇总在change_test目录下，编译环境是arm64-v8a，示例如下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/mXtJQcZhRZWL1bZM5_8Lgg/zh-cn_image_0000002821823225.png?HW-CC-KV=V1&HW-CC-Date=20261128T013707Z&HW-CC-Expire=31536000000&HW-CC-Sign=31750BADA8026B19032F35EA4E11A899442E13891AA86C281A261BC4FE436E89)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/dwOlYqApQByTDL-ZnFx-hA/zh-cn_image_0000002821823225.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9EAF2C42520F9AFDF1F3EE8C2D2898FC2C31155AC85B05292CC98C766837CB)
 
 3. （可选）进行资源文件修改。如果修改了HAP/HSP模块的rawfile或resfile目录下的资源文件，则需要在对应模块的build/default/intermediates/patch/default目录下新建changedFileList.json并写入修改的文件；如果修改了HAR模块的资源文件，则需要在依赖该HAR的模块下写入修改的文件，示例如下。
 

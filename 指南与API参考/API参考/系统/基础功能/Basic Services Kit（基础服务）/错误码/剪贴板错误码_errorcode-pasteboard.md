@@ -1,10 +1,10 @@
 # 剪贴板错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 本文档介绍剪贴板模块相关的错误码，帮助开发者定位和解决剪贴板操作过程中遇到的问题。文档涵盖了索引操作、容量限制、操作冲突、权限设置、系统异常等场景的错误码说明。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 12900001 索引超过范围
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -34,7 +34,7 @@ The index is out of range.
 
 ## 12900002 Record数量超过最大限制
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -55,7 +55,7 @@ The number of records exceeds the upper limit.
 
 ## 12900003 另外一个复制或粘贴正在进行
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 与错误码[27787277](#section27787277-另外一个复制或粘贴正在进行)含义相同。
 
@@ -78,7 +78,7 @@ Another copy or paste operation is in progress.
 
 ## 12900004 禁止复制
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 与错误码[27787278](#section27787278-禁止复制)含义相同。
 
@@ -101,7 +101,7 @@ Replication is prohibited.
 
 ## 12900005 请求超时
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -121,7 +121,7 @@ Excessive processing time for internal data.
 
 ## 12900006 设置已存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -142,7 +142,7 @@ Settings already exist.
 
 ## 12900007 文件拷贝失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -164,7 +164,7 @@ Invalid destUri or file system error.
 
 ## 12900008 启动进度条hap失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Failed to start progress.
 
 ## 12900009 进度上报异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -211,7 +211,7 @@ Progress exits abnormally.
 
 ## 12900010 获取粘贴数据失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -233,7 +233,7 @@ System error occurred during paste execution.
 
 ## 27787277 另外一个复制或粘贴正在进行
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 与错误码[12900003](#section12900003-另外一个复制或粘贴正在进行)含义相同。
 
@@ -256,7 +256,7 @@ Another copy or paste operation is in progress.
 
 ## 27787278 禁止复制
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 与错误码[12900004](#section12900004-禁止复制)含义相同。
 

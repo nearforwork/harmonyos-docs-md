@@ -1,6 +1,6 @@
 # TimePicker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TimePicker是用于滑动选择时间的组件，支持12/24小时制、多种时间格式（小时/分钟/秒）、循环滚动、样式定制和时间范围限制等功能。适用于日程安排、时间预约、任务管理等需要用户选择时间的场景，能够提升用户体验，减少输入错误，并可快速集成到应用中。
 > 说明
@@ -13,13 +13,13 @@ TimePicker是用于滑动选择时间的组件，支持12/24小时制、多种�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该组件为基础组件，不建议包含子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TimePicker(options?: TimePickerOptions)
 
@@ -37,7 +37,7 @@ TimePicker(options?: TimePickerOptions)
 
 ## TimePickerOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 时间选择器组件的参数说明。
 
@@ -89,7 +89,7 @@ Date对象用于处理日期和时间，使用方式如下。
 
 ## TimePickerFormat^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 时间选择器的数据格式。
 
@@ -106,13 +106,13 @@ Date对象用于处理日期和时间，使用方式如下。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### useMilitaryTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 useMilitaryTime(value: boolean)
 
@@ -130,7 +130,7 @@ useMilitaryTime(value: boolean)
 
 ### useMilitaryTime^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 useMilitaryTime(isMilitaryTime: Optional<boolean>)
 
@@ -150,7 +150,7 @@ useMilitaryTime(isMilitaryTime: Optional<boolean>)
 
 ### disappearTextStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disappearTextStyle(value: PickerTextStyle)
 
@@ -174,7 +174,7 @@ disappearTextStyle(value: PickerTextStyle)
 
 ### disappearTextStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disappearTextStyle(style: Optional<PickerTextStyle>)
 
@@ -198,7 +198,7 @@ disappearTextStyle(style: Optional<PickerTextStyle>)
 
 ### textStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textStyle(value: PickerTextStyle)
 
@@ -222,7 +222,7 @@ textStyle(value: PickerTextStyle)
 
 ### textStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textStyle(style: Optional<PickerTextStyle>)
 
@@ -246,7 +246,7 @@ textStyle(style: Optional<PickerTextStyle>)
 
 ### selectedTextStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 selectedTextStyle(value: PickerTextStyle)
 
@@ -266,7 +266,7 @@ selectedTextStyle(value: PickerTextStyle)
 
 ### selectedTextStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 selectedTextStyle(style: Optional<PickerTextStyle>)
 
@@ -286,7 +286,7 @@ selectedTextStyle(style: Optional<PickerTextStyle>)
 
 ### loop^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loop(value: boolean)
 
@@ -306,7 +306,7 @@ loop(value: boolean)
 
 ### loop^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loop(isLoop: Optional<boolean>)
 
@@ -329,7 +329,7 @@ loop(isLoop: Optional<boolean>)
 
 ### dateTimeOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dateTimeOptions(value: DateTimeOptions)
 
@@ -349,7 +349,7 @@ dateTimeOptions(value: DateTimeOptions)
 
 ### dateTimeOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dateTimeOptions(timeFormat: Optional<DateTimeOptions>)
 
@@ -369,7 +369,7 @@ dateTimeOptions(timeFormat: Optional<DateTimeOptions>)
 
 ### enableHapticFeedback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableHapticFeedback(enable: boolean)
 
@@ -403,7 +403,7 @@ enableHapticFeedback(enable: boolean)
 
 ### enableHapticFeedback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableHapticFeedback(enable: Optional<boolean>)
 
@@ -433,7 +433,7 @@ enableHapticFeedback(enable: Optional<boolean>)
 
 ### enableCascade^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableCascade(enabled: boolean)
 
@@ -486,13 +486,13 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: (value: TimePickerResult ) => void)
 
@@ -512,7 +512,7 @@ onChange(callback: (value: TimePickerResult ) => void)
 
 ### onChange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: Optional<OnTimePickerChangeCallback>)
 
@@ -534,7 +534,7 @@ onChange(callback: Optional<OnTimePickerChangeCallback>)
 
 ### onEnterSelectedArea^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onEnterSelectedArea(callback: Callback<TimePickerResult>)
 
@@ -559,7 +559,7 @@ onEnterSelectedArea(callback: Callback<TimePickerResult>)
 
 ## DateTimeOptions^12+^类型说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DateTimeOptions = import('../api/@ohos.intl').default.DateTimeOptions
 
@@ -577,7 +577,7 @@ type DateTimeOptions = import('../api/@ohos.intl').default.DateTimeOptions
 
 ## OnTimePickerChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnTimePickerChangeCallback = (result: TimePickerResult) => void
 
@@ -597,7 +597,7 @@ type OnTimePickerChangeCallback = (result: TimePickerResult) => void
 
 ## TimePickerResult对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 返回选中的时间结果，hour取值0-23，与展示制式无关。
 
@@ -613,11 +613,11 @@ type OnTimePickerChangeCallback = (result: TimePickerResult) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[disappearTextStyle](#disappeartextstyle10)、[textStyle](#textstyle10)和[selectedTextStyle](#selectedtextstyle10)实现文本选择器中的文本样式。
 
@@ -645,11 +645,11 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/ds-ZAlyNQYyZ0SJ4q9g_gQ/zh-cn_image_0000002826633535.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6548A8F8E7BE150A8AD1BB9956D14749A6DE7480CFF90472AFFE425B335A49F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/D0bPvIBfSKuHt6iYxCngoA/zh-cn_image_0000002829708935.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=92B4C9B25BFFABC8A3F5C5CB45FED62C15D2F60627A17413261C16C1AEE75331)
 
 ### 示例2（切换小时制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置useMilitaryTime实现12小时制、24小时制的切换。
 
@@ -687,11 +687,11 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/x30fYA45SY6JFJwk6AU5Pg/zh-cn_image_0000002826513595.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EBD3F510798D252F28870C02E74214311331DB48F23128D1D13000E1A120ED7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/pfy-YfnMTwuSNQg2yccqSQ/zh-cn_image_0000002829748881.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=182D27C62B0C58BEC476F2D6D5C252F5A961DE7447C9BD725A29550A5190F106)
 
 ### 示例3（设置时间格式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用format和dateTimeOptions设置TimePicker时间格式。
 
@@ -720,11 +720,11 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/2vQ3qSzcRROHmAsyJYxLsQ/zh-cn_image_0000002798153600.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AC7FE10624B66499A611834B36323A6C0B5FE14C2D65C65C7A92E795DC3445E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/0ba6xKP6QFyG4caZ7dLPCw/zh-cn_image_0000002801309026.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CA3A88E37B99FC1191247F554DB3076E96AA441BD14567B92E0FC6CADE82A24)
 
 ### 示例4（设置循环滚动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[loop](#loop11)设置TimePicker是否循环滚动。
 
@@ -763,11 +763,11 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/iMnEggc5RKibKLupZrexaw/zh-cn_image_0000002797993666.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=39D6BFED28344A37E87860BC171FD0674B0FD3561F151500F0134598EE60BA76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/M03ozNhMT6-FmM6gu-6AiQ/zh-cn_image_0000002801149082.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=21BEC5829E9F0CE8A86C8B6B072B13E3073F2C6A76AFF96E352373AB7761FB3C)
 
 ### 示例5（设置时间选择组件的起始时间）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例设置TimePicker的起始时间。
 
@@ -797,11 +797,11 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/6TePBLqDQjSnGB3Roh87gQ/zh-cn_image_0000002826633537.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=DFE939BFCC464B2981C5F740D1DE77A170AF1232EB0466F34CD060633DFC2973)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/ITQ7kleyTXyQm470MifO8A/zh-cn_image_0000002829708937.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=785AFD9B43255149B33722D7D9C7E4EB740B35F22A2EB053CC367E410D556616)
 
 ### 示例6（设置时间选择组件的结束时间）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例设置TimePicker的结束时间。
 
@@ -831,11 +831,11 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/badMfVgHTvib8W8LWdS50A/zh-cn_image_0000002826513597.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C9AE293245D673FE7CD2B414C01E4F1BAFC737B2D911299805FB9791193FC92)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/fg7i-d30QvuQt-Lad7kInw/zh-cn_image_0000002829748883.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0E58F715861FF3822132B137D6D70049D4BE4EE8072D5EB99C53926827D238A)
 
 ### 示例7（设置上午/下午跟随时间联动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[enableCascade](#enablecascade18)、[loop](#loop11)实现12小时制时上午/下午跟随时间联动。
 
@@ -867,5 +867,5 @@ struct TimePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/H-sjnGA1Qcu9-Z3JzmAgAw/zh-cn_image_0000002798153602.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=A71A62303A211D7E375717491A28C49A2CF58F2AE69007200EC3E97533C6B421)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/5YuZwI4tSmmZnrBk-wxNRw/zh-cn_image_0000002801309028.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=221D89488F99E249489474D70039918837550A0D3006901B07461E482FEF0E5A)
 

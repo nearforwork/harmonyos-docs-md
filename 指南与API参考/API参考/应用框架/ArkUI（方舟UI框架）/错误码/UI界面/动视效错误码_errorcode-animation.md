@@ -1,6 +1,6 @@
 # 动视效错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 106211 无法获取属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The attribute was not found because it was not set before.
 
 ## 106212 子动画参数无效
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -52,7 +52,7 @@ The sub-animation parameter is invalid.
 
 ## 106213 在UIContext上未找到指定的动画组
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -73,7 +73,7 @@ The animation group is not found on the UIContext.
 
 ## 106214 检测到同一线程上对动画组接口的重入调用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -93,7 +93,7 @@ A re-entrant call to animation group APIs is detected on the same thread.
 
 ## 106215 动画组未处于操作所需的状态
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -115,7 +115,7 @@ The animation group is not in the required state for the operation.
 
 ## 106216 解析的目标节点不属于注册动画组时传入的context所在的UIContext
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

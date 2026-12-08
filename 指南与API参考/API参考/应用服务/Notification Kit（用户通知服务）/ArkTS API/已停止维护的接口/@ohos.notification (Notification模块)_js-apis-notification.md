@@ -1,6 +1,6 @@
 # @ohos.notification (Notification模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供通知管理的能力，包括发布、取消发布通知，创建、获取、移除通知通道，订阅、取消订阅通知，获取通知的使能状态、角标使能状态，获取通知的相关信息等。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import Notification from '@ohos.notification';
@@ -21,7 +21,7 @@ import Notification from '@ohos.notification';
 
 ## Notification.publish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 publish(request: NotificationRequest, callback: AsyncCallback<void>): void
 
@@ -67,7 +67,7 @@ Notification.publish(notificationRequest, publishCallback);
 
 ## Notification.publish
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 publish(request: NotificationRequest): Promise<void>
 
@@ -114,7 +114,7 @@ Notification.publish(notificationRequest).then(() => {
 
 ## Notification.cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(id: number, label: string, callback: AsyncCallback<void>): void
 
@@ -148,7 +148,7 @@ Notification.cancel(0, "label", cancelCallback);
 
 ## Notification.cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(id: number, label?: string): Promise<void>
 
@@ -183,7 +183,7 @@ Notification.cancel(0).then(() => {
 
 ## Notification.cancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(id: number, callback: AsyncCallback<void>): void
 
@@ -216,7 +216,7 @@ Notification.cancel(0, cancelCallback);
 
 ## Notification.cancelAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelAll(callback: AsyncCallback<void>): void
 
@@ -248,7 +248,7 @@ Notification.cancelAll(cancelAllCallback);
 
 ## Notification.cancelAll
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelAll(): Promise<void>
 
@@ -276,7 +276,7 @@ Notification.cancelAll().then(() => {
 
 ## Notification.addSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addSlot(type: SlotType, callback: AsyncCallback<void>): void
 
@@ -309,7 +309,7 @@ Notification.addSlot(Notification.SlotType.SOCIAL_COMMUNICATION, addSlotCallback
 
 ## Notification.addSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addSlot(type: SlotType): Promise<void>
 
@@ -343,7 +343,7 @@ Notification.addSlot(Notification.SlotType.SOCIAL_COMMUNICATION).then(() => {
 
 ## Notification.getSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSlot(slotType: SlotType, callback: AsyncCallback<NotificationSlot>): void
 
@@ -377,7 +377,7 @@ Notification.getSlot(slotType, getSlotCallback);
 
 ## Notification.getSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSlot(slotType: SlotType): Promise<NotificationSlot>
 
@@ -412,7 +412,7 @@ Notification.getSlot(slotType).then((data) => {
 
 ## Notification.getSlots
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSlots(callback: AsyncCallback<Array<NotificationSlot>>): void
 
@@ -444,7 +444,7 @@ Notification.getSlots(getSlotsCallback);
 
 ## Notification.getSlots
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSlots(): Promise<Array<NotificationSlot>>
 
@@ -472,7 +472,7 @@ Notification.getSlots().then((data) => {
 
 ## Notification.removeSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeSlot(slotType: SlotType, callback: AsyncCallback<void>): void
 
@@ -506,7 +506,7 @@ Notification.removeSlot(slotType, removeSlotCallback);
 
 ## Notification.removeSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeSlot(slotType: SlotType): Promise<void>
 
@@ -541,7 +541,7 @@ Notification.removeSlot(slotType).then(() => {
 
 ## Notification.removeAllSlots
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAllSlots(callback: AsyncCallback<void>): void
 
@@ -572,7 +572,7 @@ Notification.removeAllSlots(removeAllCallback);
 
 ## Notification.removeAllSlots
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeAllSlots(): Promise<void>
 
@@ -600,7 +600,7 @@ Notification.removeAllSlots().then(() => {
 
 ## Notification.getActiveNotificationCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getActiveNotificationCount(callback: AsyncCallback<number>): void
 
@@ -632,7 +632,7 @@ Notification.getActiveNotificationCount(getActiveNotificationCountCallback);
 
 ## Notification.getActiveNotificationCount
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getActiveNotificationCount(): Promise<number>
 
@@ -660,7 +660,7 @@ Notification.getActiveNotificationCount().then((data: number) => {
 
 ## Notification.getActiveNotifications
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getActiveNotifications(callback: AsyncCallback<Array<NotificationRequest>>): void
 
@@ -693,7 +693,7 @@ Notification.getActiveNotifications(getActiveNotificationsCallback);
 
 ## Notification.getActiveNotifications
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getActiveNotifications(): Promise<Array<[NotificationRequest](#notificationrequest)>>
 
@@ -722,7 +722,7 @@ Notification.getActiveNotifications().then((data: NotificationManager.Notificati
 
 ## Notification.cancelGroup^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelGroup(groupName: string, callback: AsyncCallback<void>): void
 
@@ -757,7 +757,7 @@ Notification.cancelGroup(groupName, cancelGroupCallback);
 
 ## Notification.cancelGroup^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelGroup(groupName: string): Promise<void>
 
@@ -792,7 +792,7 @@ Notification.cancelGroup(groupName).then(() => {
 
 ## Notification.isSupportTemplate^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSupportTemplate(templateName: string, callback: AsyncCallback<boolean>): void
 
@@ -826,7 +826,7 @@ Notification.isSupportTemplate(templateName, isSupportTemplateCallback);
 
 ## Notification.isSupportTemplate^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSupportTemplate(templateName: string): Promise<boolean>
 
@@ -861,7 +861,7 @@ Notification.isSupportTemplate(templateName).then((data: boolean) => {
 
 ## Notification.requestEnableNotification^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestEnableNotification(callback: AsyncCallback<void>): void
 
@@ -893,7 +893,7 @@ Notification.requestEnableNotification(requestEnableNotificationCallback);
 
 ## Notification.requestEnableNotification^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requestEnableNotification(): Promise<void>
 
@@ -921,7 +921,7 @@ Notification.requestEnableNotification().then(() => {
 
 ## Notification.isDistributedEnabled^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 isDistributedEnabled(callback: AsyncCallback<boolean>): void
 
@@ -953,7 +953,7 @@ Notification.isDistributedEnabled(isDistributedEnabledCallback);
 
 ## Notification.isDistributedEnabled^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 isDistributedEnabled(): Promise<boolean>
 
@@ -981,7 +981,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## ContentType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Notification.Notification
 
@@ -995,7 +995,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## SlotLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Notification.Notification
 
@@ -1009,7 +1009,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## BundleOption^deprecated^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Notification.Notification
 > 说明
@@ -1023,7 +1023,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationKey^deprecated^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Notification.Notification
 > 说明
@@ -1037,7 +1037,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## SlotType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Notification.Notification
 
@@ -1051,7 +1051,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationActionButton
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述通知中显示的操作按钮。
 
@@ -1066,7 +1066,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationBasicContent
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述普通文本通知。
 
@@ -1080,7 +1080,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationLongTextContent
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述长文本通知。
 
@@ -1097,7 +1097,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationMultiLineContent
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述多行文本通知。
 
@@ -1114,7 +1114,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationPictureContent
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述附有图片的通知。
 
@@ -1131,7 +1131,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationContent
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述通知类型。
 
@@ -1147,7 +1147,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationRequest
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述通知的请求。
 
@@ -1191,7 +1191,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## DistributedOptions^8+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述分布式选项。
 
@@ -1205,7 +1205,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationSlot
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述通知槽
 
@@ -1228,7 +1228,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationTemplate^8+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通知模板。
 
@@ -1241,7 +1241,7 @@ Notification.isDistributedEnabled().then((data: boolean) => {
 
 ## NotificationUserInput^8+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 保存用户输入的通知消息。
 

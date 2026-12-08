@@ -1,6 +1,6 @@
 # Interface (ImagePacker)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ImagePacker类，用于图片压缩和编码。
 
@@ -17,7 +17,7 @@ ImagePacker类，用于图片压缩和编码。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -25,7 +25,7 @@ import { image } from '@kit.ImageKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Image.ImagePacker
 
@@ -35,7 +35,7 @@ import { image } from '@kit.ImageKit';
 
 ## packToData^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packToData(source: ImageSource, options: PackingOption): Promise<ArrayBuffer>
 
@@ -96,7 +96,7 @@ async function PackToData(context : Context) {
 
 ## packToData^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packToData(source: PixelMap, options: PackingOption): Promise<ArrayBuffer>
 
@@ -163,7 +163,7 @@ async function PackToData() {
 
 ## packing^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packing(picture: Picture, options: PackingOption): Promise<ArrayBuffer>
 
@@ -229,7 +229,7 @@ async function Packing(context: Context) {
 
 ## packToDataFromPixelmapSequence^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packToDataFromPixelmapSequence(pixelmapSequence: Array<PixelMap>, options: PackingOptionsForSequence): Promise<ArrayBuffer>
 
@@ -289,7 +289,7 @@ async function PackToDataFromPixelmapSequence(context : Context) {
 
 ## release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -326,7 +326,7 @@ async function Release() {
 
 ## release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -361,7 +361,7 @@ async function Release() {
 
 ## packToFile^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packToFile(source: ImageSource, fd: number, options: PackingOption, callback: AsyncCallback<void>): void
 
@@ -420,7 +420,7 @@ async function PackToFile(context : Context) {
 
 ## packToFile^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packToFile (source: ImageSource, fd: number, options: PackingOption): Promise<void>
 
@@ -482,7 +482,7 @@ async function PackToFile(context : Context) {
 
 ## packToFile^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packToFile (source: PixelMap, fd: number, options: PackingOption, callback: AsyncCallback<void>): void
 
@@ -545,7 +545,7 @@ async function PackToFile(context : Context) {
 
 ## packToFile^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packToFile (source: PixelMap, fd: number, options: PackingOption): Promise<void>
 
@@ -612,7 +612,7 @@ async function PackToFile(context : Context) {
 
 ## packToFile^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packToFile(picture: Picture, fd: number, options: PackingOption): Promise<void>
 
@@ -680,7 +680,7 @@ async function PackToFile(context: Context) {
 
 ## packToFileFromPixelmapSequence^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packToFileFromPixelmapSequence(pixelmapSequence: Array<PixelMap>, fd: number, options: PackingOptionsForSequence): Promise<void>
 
@@ -744,7 +744,7 @@ async function PackToFile(context : Context) {
 
 ## packBinaryImageToTiffFile
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 packBinaryImageToTiffFile(bufferInfo: BinaryBufferInfo, fd: number, options?: PackingOptionsForTiff): Promise<void>
 
@@ -823,7 +823,7 @@ async function PackBinaryImageToTiffFile(context: Context) {
 
 ## packBinaryImageToTiffData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 packBinaryImageToTiffData(bufferInfo: BinaryBufferInfo, options?: PackingOptionsForTiff): Promise<ArrayBuffer>
 
@@ -896,7 +896,7 @@ async function PackBinaryImageToTiffData() {
 
 ## packing^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packing(source: ImageSource, option: PackingOption, callback: AsyncCallback<ArrayBuffer>): void
 
@@ -940,7 +940,7 @@ async function Packing(context : Context) {
 
 ## packing^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packing(source: ImageSource, option: PackingOption): Promise<ArrayBuffer>
 
@@ -988,7 +988,7 @@ async function Packing(context : Context) {
 
 ## packing^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packing(source: PixelMap, option: PackingOption, callback: AsyncCallback<ArrayBuffer>): void
 
@@ -1037,7 +1037,7 @@ async function Packing() {
 
 ## packing^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 packing(source: PixelMap, option: PackingOption): Promise<ArrayBuffer>
 

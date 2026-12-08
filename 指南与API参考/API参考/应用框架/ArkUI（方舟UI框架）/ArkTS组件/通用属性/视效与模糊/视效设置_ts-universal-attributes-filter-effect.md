@@ -1,6 +1,6 @@
 # 视效设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供接口设置组件视觉效果，包括滤镜效果（如：模糊、像素扩展等）和非滤镜效果（如：点光源等）。
 > 说明
@@ -11,7 +11,7 @@
 
 ## visualEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 visualEffect(effect: VisualEffect): T
 
@@ -38,7 +38,7 @@ visualEffect(effect: VisualEffect): T
 
 ## backgroundFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundFilter(filter: Filter): T
 
@@ -65,7 +65,7 @@ backgroundFilter(filter: Filter): T
 
 ## foregroundFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 foregroundFilter(filter: Filter): T
 
@@ -92,7 +92,7 @@ foregroundFilter(filter: Filter): T
 
 ## compositingFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compositingFilter(filter: Filter): T
 
@@ -119,7 +119,7 @@ compositingFilter(filter: Filter): T
 
 ## materialFilter^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 materialFilter(filter: Filter | undefined): T
 
@@ -146,7 +146,7 @@ materialFilter(filter: Filter | undefined): T
 
 ## Filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Filter = import('../api/@ohos.graphics.uiEffect').default.Filter
 
@@ -162,7 +162,7 @@ type Filter = import('../api/@ohos.graphics.uiEffect').default.Filter
 
 ## VisualEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type VisualEffect = import('../api/@ohos.graphics.uiEffect').default.VisualEffect
 
@@ -178,7 +178,7 @@ type VisualEffect = import('../api/@ohos.graphics.uiEffect').default.VisualEffec
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示前景滤镜、背景滤镜和合成滤镜的模糊效果。
 
@@ -232,5 +232,5 @@ struct FilterEffectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/Kd327hO-RlShjqrpRM2GEw/zh-cn_image_0000002826513373.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE06A42CE12CFECC71A42B067A556A2D6A4DB116FFBA5E768756C525810EAF12)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/zNaEtogBRFeYWtbE5dfl-Q/zh-cn_image_0000002829748659.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EAD8D1DFB5654D82E932016D583C34A75DA2186E84917B2FD56A180B2DA4ECC)
 

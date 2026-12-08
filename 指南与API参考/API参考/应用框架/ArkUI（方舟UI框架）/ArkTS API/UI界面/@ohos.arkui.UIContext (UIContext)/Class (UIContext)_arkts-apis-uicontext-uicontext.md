@@ -1,6 +1,6 @@
 # Class (UIContext)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIContext实例对象，用于提供与当前UI实例关联的上下文能力，支持获取UI相关控制器、管理弹窗与动画、查询节点和窗口信息、进行像素单位转换等，适用于在指定UI实例中管理页面、组件和交互行为的场景。
 > 说明
@@ -57,7 +57,7 @@ struct Index {
 
 ## constructor^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 constructor()
 
@@ -144,7 +144,7 @@ struct Index {
 
 ## getCallingScopeUIContext^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static getCallingScopeUIContext(): UIContext | undefined
 
@@ -198,7 +198,7 @@ struct Index {
 
 ## getLastFocusedUIContext^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static getLastFocusedUIContext(): UIContext | undefined
 
@@ -249,7 +249,7 @@ struct Index {
 
 ## getLastForegroundUIContext^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static getLastForegroundUIContext(): UIContext | undefined
 
@@ -300,7 +300,7 @@ struct Index {
 
 ## getAllUIContexts^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static getAllUIContexts(): UIContext[]
 
@@ -351,7 +351,7 @@ struct Index {
 
 ## resolveUIContext^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static resolveUIContext(): ResolvedUIContext
 
@@ -405,7 +405,7 @@ struct Index {
 
 ## isAvailable^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isAvailable(): boolean
 
@@ -483,11 +483,11 @@ struct UIContextCompare {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/lvm7ZyO8T86pE2meOONIfA/zh-cn_image_0000002826633181.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=9067ECC8C1DB64298039F8E562B3B758B06DDD4C857830DE227FE7943B45B2D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/wAuLhxyISnWrJWh2Ep7iNg/zh-cn_image_0000002829708581.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D408C2CA54D0E3FD9E8D7E87D3492DC56AEEF59809D2ED39A524C9F9413100)
 
 ## getFont
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFont(): Font
 
@@ -511,7 +511,7 @@ getFont(): Font
 
 ## getComponentUtils
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getComponentUtils(): ComponentUtils
 
@@ -535,7 +535,7 @@ getComponentUtils(): ComponentUtils
 
 ## getUIInspector
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUIInspector(): UIInspector
 
@@ -559,7 +559,7 @@ getUIInspector(): UIInspector
 
 ## getUIObserver^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUIObserver(): UIObserver
 
@@ -627,7 +627,7 @@ struct Index {
 
 ## getId^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getId(): number
 
@@ -664,7 +664,7 @@ struct Index{
 
 ## getMediaQuery
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaQuery(): MediaQuery
 
@@ -688,7 +688,7 @@ getMediaQuery(): MediaQuery
 
 ## getRouter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRouter(): Router
 
@@ -712,7 +712,7 @@ getRouter(): Router
 
 ## getPromptAction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPromptAction(): PromptAction
 
@@ -736,7 +736,7 @@ getPromptAction(): PromptAction
 
 ## getDialogPresenter
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getDialogPresenter(): DialogPresenter
 
@@ -762,7 +762,7 @@ getDialogPresenter(): DialogPresenter
 
 ## getOverlayManager^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOverlayManager(): OverlayManager
 
@@ -786,7 +786,7 @@ getOverlayManager(): OverlayManager
 
 ## setOverlayManagerOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOverlayManagerOptions(options: OverlayManagerOptions): boolean
 
@@ -816,7 +816,7 @@ setOverlayManagerOptions(options: OverlayManagerOptions): boolean
 
 ## getOverlayManagerOptions^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOverlayManagerOptions(): OverlayManagerOptions
 
@@ -840,7 +840,7 @@ getOverlayManagerOptions(): OverlayManagerOptions
 
 ## animateToImmediately^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 animateToImmediately(param: AnimateParam, processor: Callback<void>): void
 
@@ -920,11 +920,11 @@ struct AnimateToImmediatelyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NVg7tSxER4q2Ik60IZtK7g/zh-cn_image_0000002826513239.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=A21700A225C59DC3ECC4CEE4EAA94DA99996F4D3F161E2F33E9466B9F70DFC08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/Aqyl51vlSDynqZUXdIMk1g/zh-cn_image_0000002829748525.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=828AB0F7D55DD00861FF8601129AE72541D4C10FB8A7752F527924A7DF37CFAC)
 
 ## animateTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 animateTo(value: AnimateParam, event: () => void): void
 
@@ -1035,7 +1035,7 @@ struct AnimateToExample {
 
 ## getSharedLocalStorage^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSharedLocalStorage(): LocalStorage | undefined
 
@@ -1098,7 +1098,7 @@ struct SharedLocalStorage {
 
 ## getHostContext^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHostContext(): Context | undefined
 
@@ -1145,7 +1145,7 @@ struct Index {
 
 ## getFrameNodeById^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFrameNodeById(id: string): FrameNode | null
 
@@ -1179,7 +1179,7 @@ getFrameNodeById(id: string): FrameNode | null
 
 ## getAttachedFrameNodeById^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAttachedFrameNodeById(id: string): FrameNode | null
 
@@ -1238,7 +1238,7 @@ struct MyComponent {
 
 ## getFrameNodeByUniqueId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFrameNodeByUniqueId(id: number): FrameNode | null
 
@@ -1292,7 +1292,7 @@ struct MyComponent {
 
 ## getPageInfoByUniqueId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPageInfoByUniqueId(id: number): PageInfo
 
@@ -1370,7 +1370,7 @@ struct MyComponent {
 
 ## getNavigationInfoByUniqueId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNavigationInfoByUniqueId(id: number): observer.NavigationInfo | undefined
 
@@ -1403,7 +1403,7 @@ getNavigationInfoByUniqueId(id: number): observer.NavigationInfo | undefined
 
 ## showAlertDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showAlertDialog(options: AlertDialogParamWithConfirm | AlertDialogParamWithButtons | AlertDialogParamWithOptions): void
 
@@ -1461,11 +1461,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/dcRSEWjyRLCiKO55BhTHOA/zh-cn_image_0000002798153240.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=D221BDC777E2A0CC4ECC5A572DF2AABBF2EB860DF126398C0248674C4880CB25)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/S0lL9n0lS4yJ9PrEGsLJ6Q/zh-cn_image_0000002801308670.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D7246F71E2717A261C539B113C592E86A0E3DF9AE40260BD12660826018EFC8)
 
 ## showActionSheet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showActionSheet(value: ActionSheetOptions): void
 
@@ -1537,11 +1537,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Mxba3DF9RIemyo2OA1ETsA/zh-cn_image_0000002797993312.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=432491B994B0336AA4D9104CD21F3D0699DC7E3B7E060267F96A57D681B4E29B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/3wdD96_HQd2uDEH0uI6ftg/zh-cn_image_0000002801148728.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=932741C263BDB47F646E86A0BD23D7FB84CE8CA9A0EC5FB0DCFFFEA9C2221CF3)
 
 ## showDatePickerDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 showDatePickerDialog(options: DatePickerDialogOptions): void
 
@@ -1617,11 +1617,11 @@ struct DatePickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/HKgA7bKNTSqiGehzAalurQ/zh-cn_image_0000002826633183.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FFA51BC87497DDBB68D1E1775985D734AFCD45B596CAC516C0AA06C664B6EAD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/c4XcX2ZOQIm4pkVb9q_IvA/zh-cn_image_0000002829708583.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A6B4CB747DEE9D6D78E9708E6CF7B54B35487DB371D48CD160E1776CBA6F3A6)
 
 ## showTimePickerDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 showTimePickerDialog(options: TimePickerDialogOptions): void
 
@@ -1691,7 +1691,7 @@ struct TimePickerDialogExample {
 
 ## showTextPickerDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 showTextPickerDialog(options: TextPickerDialogOptions): void
 
@@ -1769,11 +1769,11 @@ struct TextPickerDialogExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Ri5iIMUKSbqBhhi64qxMqQ/zh-cn_image_0000002826513241.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1C2ACE7218532BBA06AF90AADC37805E4E2D6E32B39B13C19BD97819532BBD8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/kcbGOpg5QBWlbS6E4_lQ_Q/zh-cn_image_0000002829748527.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B0F1EDC204AFA4353CFA422B0025B952E070EE3864ED0C167C6A842AF88397D)
 
 ## showTextPickerDialog^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 showTextPickerDialog(style: TextPickerDialogOptions|TextPickerDialogOptionsExt): void
 
@@ -1798,7 +1798,7 @@ showTextPickerDialog(style: TextPickerDialogOptions|TextPickerDialogOptionsExt):
 
 ## createAnimator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAnimator(options: AnimatorOptions): AnimatorResult
 
@@ -1867,7 +1867,7 @@ export default class EntryAbility extends UIAbility {
 
 ## createAnimator^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAnimator(options: AnimatorOptions | SimpleAnimatorOptions): AnimatorResult
 
@@ -1927,7 +1927,7 @@ export default class EntryAbility extends UIAbility {
 
 ## runScopedTask
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 runScopedTask(callback: () => void): void
 
@@ -1969,7 +1969,7 @@ struct Index {
 
 ## setKeyboardAvoidMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setKeyboardAvoidMode(value: KeyboardAvoidMode): void
 
@@ -2016,7 +2016,7 @@ export default class EntryAbility extends UIAbility{
 
 ## getKeyboardAvoidMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyboardAvoidMode(): KeyboardAvoidMode
 
@@ -2059,7 +2059,7 @@ export default class EntryAbility extends UIAbility{
 
 ## getAtomicServiceBar^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAtomicServiceBar(): Nullable<AtomicServiceBar>
 
@@ -2103,7 +2103,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getDragController^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDragController(): DragController
 
@@ -2127,7 +2127,7 @@ getDragController(): DragController
 
 ## keyframeAnimateTo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keyframeAnimateTo(param: KeyframeAnimateParam, keyframes: Array<KeyframeState>): void
 
@@ -2208,7 +2208,7 @@ struct KeyframeDemo {
 
 ## getFocusController^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFocusController(): FocusController
 
@@ -2232,7 +2232,7 @@ getFocusController(): FocusController
 
 ## getFilteredInspectorTree^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFilteredInspectorTree(filters?: Array<string>): string
 
@@ -2332,7 +2332,7 @@ InsTree ----| type: Button, ID: 18
 
 ## getFilteredInspectorTreeById^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFilteredInspectorTreeById(id: string, depth: number, filters?: Array<string>): string
 
@@ -2415,7 +2415,7 @@ result3: {"$type":"Text","$ID":6,"type":"build-in","$rect":"[457.00, 123.00],[80
 
 ## getCursorController^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCursorController(): CursorController
 
@@ -2439,7 +2439,7 @@ getCursorController(): CursorController
 
 ## getContextMenuController^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getContextMenuController(): ContextMenuController
 
@@ -2459,7 +2459,7 @@ getContextMenuController(): ContextMenuController
 
 ## getSmartGestureController
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getSmartGestureController(): SmartGestureController
 
@@ -2485,7 +2485,7 @@ getSmartGestureController(): SmartGestureController
 
 ## getMeasureUtils^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMeasureUtils(): MeasureUtils
 
@@ -2509,7 +2509,7 @@ getMeasureUtils(): MeasureUtils
 
 ## getComponentSnapshot^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getComponentSnapshot(): ComponentSnapshot
 
@@ -2535,7 +2535,7 @@ getComponentSnapshot(): ComponentSnapshot
 
 ## vp2px^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 vp2px(value : number) : number
 
@@ -2596,7 +2596,7 @@ struct MatrixExample {
 
 ## px2vp^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 px2vp(value : number) : number
 
@@ -2657,7 +2657,7 @@ struct MatrixExample {
 
 ## fp2px^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fp2px(value : number) : number
 
@@ -2718,7 +2718,7 @@ struct MatrixExample {
 
 ## px2fp^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 px2fp(value : number) : number
 
@@ -2779,7 +2779,7 @@ struct MatrixExample {
 
 ## lpx2px^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lpx2px(value : number) : number
 
@@ -2836,7 +2836,7 @@ struct MatrixExample {
 
 ## px2lpx^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 px2lpx(value : number) : number
 
@@ -2893,7 +2893,7 @@ struct MatrixExample {
 
 ## getWindowName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowName(): string | undefined
 
@@ -2947,7 +2947,7 @@ struct Index {
 
 ## getWindowId^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getWindowId(): number | undefined
 
@@ -2999,7 +2999,7 @@ struct Index {
 
 ## getWindowWidthBreakpoint^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowWidthBreakpoint(): WidthBreakpoint
 
@@ -3052,7 +3052,7 @@ struct Index {
 
 ## getWindowHeightBreakpoint^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowHeightBreakpoint(): HeightBreakpoint
 
@@ -3106,7 +3106,7 @@ struct Index {
 
 ## postFrameCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postFrameCallback(frameCallback: FrameCallback): void
 
@@ -3158,7 +3158,7 @@ struct Index {
 
 ## postDelayedFrameCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postDelayedFrameCallback(frameCallback: FrameCallback, delayTime: number): void
 
@@ -3211,7 +3211,7 @@ struct Index {
 
 ## requireDynamicSyncScene^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 requireDynamicSyncScene(id: string): Array<DynamicSyncScene>
 
@@ -3287,7 +3287,7 @@ struct Frame {
 
 ## openBindSheet^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOptions?: SheetOptions, targetId?: number): Promise<void>
 
@@ -3424,7 +3424,7 @@ struct UIContextBindSheet {
 
 ## updateBindSheet^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>, sheetOptions: SheetOptions, partialUpdate?: boolean ): Promise<void>
 
@@ -3554,7 +3554,7 @@ struct UIContextBindSheet {
 
 ## closeBindSheet^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeBindSheet<T extends Object>(bindSheetContent: ComponentContent<T>): Promise<void>
 
@@ -3682,7 +3682,7 @@ struct UIContextBindSheet {
 
 ## isFollowingSystemFontScale^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFollowingSystemFontScale(): boolean
 
@@ -3720,7 +3720,7 @@ struct Index {
 
 ## getMaxFontScale^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxFontScale(): number
 
@@ -3758,7 +3758,7 @@ struct Index {
 
 ## bindTabsToScrollable^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindTabsToScrollable(tabsController: TabsController, scroller: Scroller): void
 
@@ -3877,11 +3877,11 @@ struct TabsExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/B1_w38ZHTlC8Msyw3uu7Sg/zh-cn_image_0000002798153242.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DB1093422BB67380A81AB4DCFAC9BDB4D82E08C85F3B30DC61FEBAD02849246)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/I18iymn1RfyRapsRF9diaw/zh-cn_image_0000002801308672.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=78C9BBB80C93816B85945102B10088D57B83F792962C06526619D0B252B1F5C8)
 
 ## unbindTabsFromScrollable^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unbindTabsFromScrollable(tabsController: TabsController, scroller: Scroller): void
 
@@ -3906,7 +3906,7 @@ unbindTabsFromScrollable(tabsController: TabsController, scroller: Scroller): vo
 
 ## bindTabsToNestedScrollable^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindTabsToNestedScrollable(tabsController: TabsController, parentScroller: Scroller, childScroller: Scroller): void
 
@@ -3932,7 +3932,7 @@ bindTabsToNestedScrollable(tabsController: TabsController, parentScroller: Scrol
 
 ## unbindTabsFromNestedScrollable^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unbindTabsFromNestedScrollable(tabsController: TabsController, parentScroller: Scroller, childScroller: Scroller): void
 
@@ -3958,7 +3958,7 @@ unbindTabsFromNestedScrollable(tabsController: TabsController, parentScroller: S
 
 ## enableSwipeBack^18+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 enableSwipeBack(enabled: Optional<boolean>): void
 
@@ -3997,7 +3997,7 @@ struct Index {
 
 ## getTextMenuController^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTextMenuController(): TextMenuController
 
@@ -4021,7 +4021,7 @@ getTextMenuController(): TextMenuController
 
 ## createUIContextWithoutWindow^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createUIContextWithoutWindow(context: common.UIAbilityContext | common.ExtensionContext): UIContext | undefined
 
@@ -4077,7 +4077,7 @@ export default class EntryAbility extends UIAbility {
 
 ## destroyUIContextWithoutWindow^17+^
 
-> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | wearable 18+
+> phone 17+ | 2in1 17+ | tablet 17+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static destroyUIContextWithoutWindow(): void
 
@@ -4110,7 +4110,7 @@ export default class EntryAbility extends UIAbility {
 
 ## dispatchKeyEvent^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dispatchKeyEvent(node: number | string, event: KeyEvent): boolean
 
@@ -4179,7 +4179,7 @@ struct Index {
 
 ## setPixelRoundMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPixelRoundMode(mode: PixelRoundMode): void
 
@@ -4216,7 +4216,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getPixelRoundMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPixelRoundMode(): PixelRoundMode
 
@@ -4253,7 +4253,7 @@ export default class EntryAbility extends UIAbility{
 
 ## setResourceManagerCacheMaxCountForHSP^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 static setResourceManagerCacheMaxCountForHSP(count: number): void
 
@@ -4311,7 +4311,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setImageCacheCount^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setImageCacheCount(value: number): void
 
@@ -4361,7 +4361,7 @@ struct Index {
 
 ## setImageRawDataCacheSize^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setImageRawDataCacheSize(value: number): void
 
@@ -4409,7 +4409,7 @@ struct Index {
 
 ## getMagnifier^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getMagnifier(): Magnifier
 
@@ -4433,7 +4433,7 @@ getMagnifier(): Magnifier
 
 ## setCustomKeyboardContinueFeature^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setCustomKeyboardContinueFeature(feature: CustomKeyboardContinueFeature): void
 
@@ -4562,11 +4562,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/aOrAEoUXSaORbVDoLlYFHg/zh-cn_image_0000002797993314.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=2F57F88CDF8BAB223366CD93DB37BDE3EE295D2825FC4B149F9BFF743C26D3CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/EmFGBihvSWu4kI6xkbRBYA/zh-cn_image_0000002801148730.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE89D3A8AF290B607121183E8D6B84FA080A708B2A1EC6FCB797A1F5A143C15)
 
 ## getPageRootNode^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getPageRootNode(): FrameNode | null
 
@@ -4717,11 +4717,11 @@ export struct PageThree {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/98MEUBDzSGWnBLUUpwz8pw/zh-cn_image_0000002826633185.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=349A9F655D1FF65A1A489862849899CD373109964E5A317F1D66E5D727A04E48)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/dR1Z0MwbTVGA7gPkwAbkXQ/zh-cn_image_0000002829708585.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6F2200C8F3C5BFC7C03333E21C45556D2ED9E5D856E7DE9F1A76856B134590F)
 
 ## isEasySplit^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 isEasySplit(): boolean
 
@@ -4765,7 +4765,7 @@ struct Index {
 
 ## enableEventPassthrough
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableEventPassthrough(enabled: boolean, eventType: RawInputEventType): void
 
@@ -4807,7 +4807,7 @@ struct Index {
 
 ## addLocalInputEventMonitor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 addLocalInputEventMonitor(eventMask: number, listener: InputEventListener): InputEventMonitor
 
@@ -4882,7 +4882,7 @@ struct InputEventMonitorSample {
 
 ## removeLocalInputEventMonitor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 removeLocalInputEventMonitor(monitor: InputEventMonitor): void
 
@@ -4948,7 +4948,7 @@ struct RemoveMonitorSample {
 
 ## setTextSelectionClearPolicy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setTextSelectionClearPolicy(policy: TextSelectionClearPolicy): void
 

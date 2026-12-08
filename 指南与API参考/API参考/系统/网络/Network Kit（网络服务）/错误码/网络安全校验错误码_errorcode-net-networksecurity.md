@@ -1,6 +1,6 @@
 # 网络安全校验错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 2305001 未定义的错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ SSL发生未知错误。
 
 ## 2305002 获取证书颁发者失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Unable to get issuer certificate.
 
 ## 2305003 获取证书吊销列表失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ Unable to get certificate revocation list (CRL).
 
 ## 2305004 无法解密证书签名
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ Unable to decrypt certificate signature.
 
 ## 2305005 无法解密证书吊销列表签名
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ CRL的加密算法不被客户端支持，或者用于加密CRL签名的密钥�
 
 ## 2305006 无法解码颁发者公钥
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -128,7 +128,7 @@ Unable to decode issuer public key.
 
 ## 2305007 证书签名失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -149,7 +149,7 @@ Certificate signature failure.
 
 ## 2305008 证书吊销列表签名失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -169,7 +169,7 @@ CRL的签名计算错误，或者CRL使用的数字签名算法不被客户端�
 
 ## 2305009 证书尚未生效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -189,7 +189,7 @@ Certificate is not yet valid.
 
 ## 2305010 证书已过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -209,7 +209,7 @@ Certificate has expired.
 
 ## 2305011 CRL尚未生效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -230,7 +230,7 @@ CRL的开始日期在当前日期之后。
 
 ## 2305012 CRL已过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -250,7 +250,7 @@ CRL的结束日期在当前日期之前。
 
 ## 2305018 自签名证书
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -270,7 +270,7 @@ Self-signed certificate.
 
 ## 2305020 无法获取本地证书
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -293,7 +293,7 @@ Unable to get local issuer certificate.
 
 ## 2305023 证书已被吊销
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -313,7 +313,7 @@ Certificate has been revoked.
 
 ## 2305024 无效的证书颁发机构（CA）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -333,7 +333,7 @@ Invalid certificate authority (CA).
 
 ## 2305027 证书不可信
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -355,7 +355,7 @@ Certificate is untrusted.
 
 ## 2305062 主机名验证失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -377,7 +377,7 @@ Invalid hostname.
 
 ## 2305069 无效的证书验证上下文
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

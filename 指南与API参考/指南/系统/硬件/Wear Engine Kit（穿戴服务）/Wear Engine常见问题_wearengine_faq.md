@@ -8,4 +8,5 @@
 * **[HR传感器数据中，存在数值为0或255的异常情况](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_faq-5)**   
 * **[手机和轻量级智能穿戴设备通信，提示错误码206](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_faq-6)**   
 * **[手机侧应用发送文件给穿戴设备侧应用时，提示错误码1008500011](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_faq-7)**   
+* **[自定义的表盘功能未在表盘指定的卡片中显示](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/watchface_customize_faq)**   
 * **[更多：若以上FAQ仍不能解决，可通过在线提单反馈](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/wearengine_faq-8)**   

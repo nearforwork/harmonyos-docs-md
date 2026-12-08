@@ -1,6 +1,6 @@
 # Interface (ZoomQuery)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 提供了与设备的缩放相关的查询功能，包括获取支持的缩放比例范围。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -18,7 +18,7 @@ import { camera } from '@kit.CameraKit';
 
 ## getZoomRatioRange^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getZoomRatioRange(): Array<number>
 
@@ -62,7 +62,7 @@ function getZoomRatioRange(photoSession: camera.PhotoSession): Array<number> {
 
 ## getRAWCaptureZoomRatioRange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getRAWCaptureZoomRatioRange(): Array<number>
 
@@ -109,7 +109,7 @@ function getRAWCaptureZoomRatioRange(photoSession: camera.PhotoSession): Array<n
 
 ## getZoomPointInfos
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getZoomPointInfos(): Array<ZoomPointInfo>
 

@@ -12,12 +12,12 @@
 
   当应用的首个进程创建时，意味着应用的启动；当应用的所有进程结束时，则意味着应用退出（具体关联见下图）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/OpVZMKaFSRShKIGT3wakkA/zh-cn_image_0000002797990802.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE64A1D5B873C208099A433BA44A39FCD0657127220C5EE3149F52A0EAF11D27)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/M2yvJ8l1RqSsvEnmB0nG1g/zh-cn_image_0000002801146208.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD4771C3B29DEBFD06DCC57E606077BD4AFF0859698361C13D6B105A786BB76A)
 * 应用进程生命周期与UIAbility组件的关系
 
   应用进程的生命周期直接制约并影响着UIAbility组件的生命周期（具体关联见下图）。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/alFmLgmDT0qet2CLrEU9gA/zh-cn_image_0000002826630673.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8B9B6D8ADA520F8AB3F929E17830BD07F02CA553A8E31657DE6C1978929B352)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/ZQJR30jCR1Odm74XAYclmA/zh-cn_image_0000002829706067.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=88BE3B6C367C4775B9189C358A89C591E275431494AF4C316B8C6C7C036C479A)
 
   [UIAbility组件生命周期](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability-lifecycle)的前后台回调与进程的前后台状态密切相关，但二者并非完全等同：
   * UIAbility的[onForeground()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#onforeground)回调表示该UIAbility实例切换至前台状态。

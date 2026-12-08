@@ -1,6 +1,6 @@
 # Ethernet_MacAddressInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```c
 typedef struct Ethernet_MacAddressInfo {...} Ethernet_MacAddressInfo
@@ -8,7 +8,7 @@ typedef struct Ethernet_MacAddressInfo {...} Ethernet_MacAddressInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 以太网网卡MAC地址信息。
 
@@ -20,11 +20,11 @@ typedef struct Ethernet_MacAddressInfo {...} Ethernet_MacAddressInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------------------------|:----------|

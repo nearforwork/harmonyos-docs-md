@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（无障碍相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的无障碍相关属性集合，包含无障碍文本、说明、模式、状态、值等属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_ACCESSIBILITY_GROUP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ACCESSIBILITY_GROUP = 62
@@ -46,7 +46,7 @@ NODE_ACCESSIBILITY_GROUP = 62
 
 ## NODE_ACCESSIBILITY_TEXT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ACCESSIBILITY_TEXT = 63
@@ -72,7 +72,7 @@ NODE_ACCESSIBILITY_TEXT = 63
 
 ## NODE_ACCESSIBILITY_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ACCESSIBILITY_MODE = 64
@@ -98,7 +98,7 @@ NODE_ACCESSIBILITY_MODE = 64
 
 ## NODE_ACCESSIBILITY_DESCRIPTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ACCESSIBILITY_DESCRIPTION = 65
@@ -124,7 +124,7 @@ NODE_ACCESSIBILITY_DESCRIPTION = 65
 
 ## NODE_ACCESSIBILITY_ID
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ACCESSIBILITY_ID = 87
@@ -144,7 +144,7 @@ NODE_ACCESSIBILITY_ID = 87
 
 ## NODE_ACCESSIBILITY_ACTIONS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ACCESSIBILITY_ACTIONS = 88
@@ -170,7 +170,7 @@ NODE_ACCESSIBILITY_ACTIONS = 88
 
 ## NODE_ACCESSIBILITY_ROLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ACCESSIBILITY_ROLE = 89
@@ -196,7 +196,7 @@ NODE_ACCESSIBILITY_ROLE = 89
 
 ## NODE_ACCESSIBILITY_STATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ACCESSIBILITY_STATE = 90
@@ -222,7 +222,7 @@ NODE_ACCESSIBILITY_STATE = 90
 
 ## NODE_ACCESSIBILITY_VALUE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ACCESSIBILITY_VALUE = 91

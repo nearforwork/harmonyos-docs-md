@@ -6,13 +6,13 @@
 
 ## 功能介绍
 
-Game Controller Kit提供游戏手柄轴事件和按键事件的监听能力。通过轴事件和按键事件的监听注册，在玩家操作手柄按键和摇杆时可获得对应回调通知。
+从API版本6.0.1(21)开始，Game Controller Kit提供游戏手柄轴事件和按键事件的监听能力。通过轴事件和按键事件的监听注册，在玩家操作手柄按键和摇杆时可获得对应回调通知。
 
 ## 按键
 
 Game Controller Kit支持的手柄键位参考图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/nFH-ytItRAC4ks9l6uwe1g/zh-cn_image_0000002797992702.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=2717D0C630F2DCE1BE0EFD8DF045EA3034F8F2FB4E2EC0607535CA610BB720ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/9rLgeCdATt6UNNpGk-jnnw/zh-cn_image_0000002801148118.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACD7265353F961B10FBFC4A0D904D63F28C718705F6D3BF6EC6A5DE0B88EC578)
 
 ## 接口说明
 

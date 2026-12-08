@@ -1,6 +1,6 @@
 # 通用样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -73,11 +73,11 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### box-sizing
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <div class="container" onswipe="touchMove">
@@ -90,5 +90,5 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/cHaFGIxVRY6gH-ZPQiJRJQ/zh-cn_image_0000002797994162.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB25CA0A20CE065E8CBC6FEA7063D8557297FD56E0828625006FCEDFB82D50BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/4J6Qq1G4RjK7t3kJyttC7g/zh-cn_image_0000002801149576.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CCAF3F71A2CF0B9F89BDD48DBB0D1650A4378BF313F625D70771A15D9928E91)
 

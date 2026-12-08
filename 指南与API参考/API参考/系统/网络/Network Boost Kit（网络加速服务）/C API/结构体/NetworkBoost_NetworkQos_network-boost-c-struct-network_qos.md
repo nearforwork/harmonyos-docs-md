@@ -1,10 +1,10 @@
 # NetworkBoost_NetworkQos
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 网络质量回调信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -35,11 +35,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ### linkDownBandwidth
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint64_t NetworkBoost_NetworkQos::linkDownBandwidth
@@ -51,7 +51,7 @@ uint64_t NetworkBoost_NetworkQos::linkDownBandwidth
 
 ### linkDownRate
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint64_t NetworkBoost_NetworkQos::linkDownRate
@@ -63,7 +63,7 @@ uint64_t NetworkBoost_NetworkQos::linkDownRate
 
 ### linkUpBandwidth
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint64_t NetworkBoost_NetworkQos::linkUpBandwidth
@@ -75,7 +75,7 @@ uint64_t NetworkBoost_NetworkQos::linkUpBandwidth
 
 ### linkUpBufferCongestionPercent
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint32_t NetworkBoost_NetworkQos::linkUpBufferCongestionPercent
@@ -87,7 +87,7 @@ uint32_t NetworkBoost_NetworkQos::linkUpBufferCongestionPercent
 
 ### linkUpBufferDelayMs
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint32_t NetworkBoost_NetworkQos::linkUpBufferDelayMs
@@ -99,7 +99,7 @@ uint32_t NetworkBoost_NetworkQos::linkUpBufferDelayMs
 
 ### linkUpRate
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint64_t NetworkBoost_NetworkQos::linkUpRate
@@ -111,7 +111,7 @@ uint64_t NetworkBoost_NetworkQos::linkUpRate
 
 ### pathType
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 NetworkBoost_PathType NetworkBoost_NetworkQos::pathType
@@ -123,7 +123,7 @@ NetworkBoost_PathType NetworkBoost_NetworkQos::pathType
 
 ### rttMs
 
-> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+
+> phone 5.1.0(18)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | car 26.0.1+
 
 ```c
 uint32_t NetworkBoost_NetworkQos::rttMs

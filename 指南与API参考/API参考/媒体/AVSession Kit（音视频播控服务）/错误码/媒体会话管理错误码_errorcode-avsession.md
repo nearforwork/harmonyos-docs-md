@@ -1,6 +1,6 @@
 # 媒体会话管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 6600101 会话服务端异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Session service exception.
 
 ## 6600102 会话不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -52,7 +52,7 @@ The session does not exist.
 
 ## 6600103 会话控制器不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -72,7 +72,7 @@ The session controller does not exist.
 
 ## 6600105 无效会话命令
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -92,7 +92,7 @@ Invalid session command.
 
 ## 6600106 会话未激活
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -114,7 +114,7 @@ The session is not activated.
 
 ## 6600107 命令&消息过载
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -134,7 +134,7 @@ Too many commands or events.
 
 ## 6600109 远端会话不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -154,7 +154,7 @@ The remote connection is not established.
 
 ## 6600110 应用程序的桌面歌词功能未开启
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -174,7 +174,7 @@ The desktop lyrics feature of this application is not enabled.
 
 ## 6600111 当前设备不支持桌面歌词功能
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -194,7 +194,7 @@ The desktop lyrics feature is not supported.
 
 ## 6611000 投播控制器出现未知错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -218,7 +218,7 @@ The error code for cast control is unspecified.
 
 ## 6611001 远端设备出现未知错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -238,7 +238,7 @@ An unspecified error occurs in the remote player.
 
 ## 6611002 加载位置超过投播视频的总进度
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -258,7 +258,7 @@ The playback position falls behind the live window.
 
 ## 6611003 投播控制器加载超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -278,7 +278,7 @@ The process of cast control times out.
 
 ## 6611004 运行时检查失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -300,7 +300,7 @@ The runtime check failed.
 
 ## 6611100 跨设备数据传输被锁定
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -320,7 +320,7 @@ Cross-device data transmission is locked.
 
 ## 6611101 不支持当前进度条模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -340,7 +340,7 @@ The specified seek mode is not supported.
 
 ## 6611102 非法seek目标
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -360,7 +360,7 @@ The position to seek to is out of the range of the media asset or the specified 
 
 ## 6611103 不支持当前播放模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -380,7 +380,7 @@ The specified playback mode is not supported.
 
 ## 6611104 不支持当前播放速度
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -400,7 +400,7 @@ The specified playback speed is not supported.
 
 ## 6611105 设备吊销
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -420,7 +420,7 @@ The action failed because either the media source device or the media sink devic
 
 ## 6611106 传入非法参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -440,7 +440,7 @@ The parameter is invalid, for example, the url is illegal to play.
 
 ## 6611107 内存分配失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -462,7 +462,7 @@ Allocation of memory failed.
 
 ## 6611108 不允许进行当前操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -482,7 +482,7 @@ Operation is not allowed.
 
 ## 6612000 未知的输入/输出错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -503,7 +503,7 @@ An unspecified input/output error occurs.
 
 ## 6612001 网络连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -523,7 +523,7 @@ Network connection failure.
 
 ## 6612002 网络超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -543,7 +543,7 @@ Network timeout.
 
 ## 6612003 无效"Content-Type"HTTP头
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -563,7 +563,7 @@ Invalid "Content-Type" HTTP header.
 
 ## 6612004 HTTP服务器返回异常的HTTP响应状态码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -583,7 +583,7 @@ The HTTP server returns an unexpected HTTP response status code.
 
 ## 6612005 文件不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -603,7 +603,7 @@ The file does not exist.
 
 ## 6612006 缺少执行IO操作的权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -623,7 +623,7 @@ No permission is granted to perform the IO operation.
 
 ## 6612007 网络安全配置不允许此操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -643,7 +643,7 @@ Access to cleartext HTTP traffic is not allowed by the app's network security co
 
 ## 6612008 读取数据超出数据范围
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -663,7 +663,7 @@ Reading data out of the data bound.
 
 ## 6612100 缺少可播放的媒体资源
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -683,7 +683,7 @@ The media does not contain any contents that can be played.
 
 ## 6612101 媒体资源无法被读取
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -703,7 +703,7 @@ The media cannot be read.
 
 ## 6612102 资源正在使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -723,7 +723,7 @@ This resource is already in use.
 
 ## 6612103 内容使用有效期已过
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -743,7 +743,7 @@ The content using the validity interval has expired.
 
 ## 6612104 不允许使用请求的内容
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -763,7 +763,7 @@ Using the requested content to play is not allowed.
 
 ## 6612105 无法验证允许使用的内容
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -783,7 +783,7 @@ The use of the allowed content cannot be verified.
 
 ## 6612106 资源使用频繁
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -803,7 +803,7 @@ The number of times this content has been used as requested has reached the maxi
 
 ## 6612107 本端向远端发送资源包失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -823,7 +823,7 @@ An error occurs when sending packet from source device to sink device.
 
 ## 6613000 未知解析错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -843,7 +843,7 @@ Unspecified error related to content parsing.
 
 ## 6613001 非法类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -863,7 +863,7 @@ Parsing error associated with media container format bit streams.
 
 ## 6613002 相关媒体清单的解析错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -883,7 +883,7 @@ Parsing error associated with the media manifest.
 
 ## 6613003 不支持该媒体格式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -903,7 +903,7 @@ An error occurs when attempting to extract a file with an unsupported media cont
 
 ## 6613004 媒体清单中不支持此功能
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -923,7 +923,7 @@ Unsupported feature in the media manifest.
 
 ## 6614000 未知的解码错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -943,7 +943,7 @@ Unspecified decoding error.
 
 ## 6614001 解码器初始化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -963,7 +963,7 @@ Decoder initialization failed.
 
 ## 6614002 解码器查询失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -983,7 +983,7 @@ Decoder query failed.
 
 ## 6614003 解码媒体样本时失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1003,7 +1003,7 @@ Decoding the media samples failed.
 
 ## 6614004 所需解码的内容格式超出设备能力
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1023,7 +1023,7 @@ The format of the content to decode exceeds the capabilities of the device.
 
 ## 6614005 解码不支持的内容格式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1043,7 +1043,7 @@ The format of the content to decode is not supported.
 
 ## 6615000 音频渲染器相关的未知错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1063,7 +1063,7 @@ Unspecified errors related to the audio renderer.
 
 ## 6615001 音频渲染器初始化异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1083,7 +1083,7 @@ AudioTrack初始化失败。
 
 ## 6615002 音频渲染器写数据异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1103,7 +1103,7 @@ AudioTrack写操作失败。
 
 ## 6616000 DRM相关的未知错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1123,7 +1123,7 @@ DRM相关的未知错误。
 
 ## 6616001 设备不支持所选的DRM保护方案
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1143,7 +1143,7 @@ The chosen DRM protection scheme is not supported by the device.
 
 ## 6616002 调配设备时出现故障
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1163,7 +1163,7 @@ Device provisioning failed.
 
 ## 6616003 尝试播放不兼容的DRM保护内容
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1183,7 +1183,7 @@ The DRM-protected content to play is incompatible.
 
 ## 6616004 许可证获取失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1203,7 +1203,7 @@ Failed to obtain a license.
 
 ## 6616005 许可证策略不允许的操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1223,7 +1223,7 @@ The operation is disallowed by the license policy.
 
 ## 6616006 DRM系统错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1243,7 +1243,7 @@ DRM系统错误导致。
 
 ## 6616007 设备已吊销DRM权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1263,7 +1263,7 @@ The device has revoked DRM privileges.
 
 ## 6616008 已过期的DRM许可证被加载到打开的DRM会话中
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1283,7 +1283,7 @@ DRM许可证已过期。
 
 ## 6616100 DRM进程密钥响应错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1303,7 +1303,7 @@ DRM密钥响应的处理过程出现了问题。
 
 ## 6700101 会话服务未运行
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

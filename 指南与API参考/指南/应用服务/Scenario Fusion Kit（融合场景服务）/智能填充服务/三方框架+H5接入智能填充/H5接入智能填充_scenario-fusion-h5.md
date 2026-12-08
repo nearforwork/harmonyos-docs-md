@@ -12,7 +12,7 @@
 
 ## 效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/5ScIr7lQRweSXCnblV7nLQ/zh-cn_image_0000002797993000.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=A042737DCCA515B98C3BEDF6E5A1B6D0AFEA55EBC3678B46A111AB5FC557B5DC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/0sJ_c19yRNu1ecYRv1xPXQ/zh-cn_image_0000002801148418.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BDBC6AFB93D749E32ADF3DBD9FA651E34CF3BB160DF78B58D3399E03DF19686)
 
 ## 示例代码一
 

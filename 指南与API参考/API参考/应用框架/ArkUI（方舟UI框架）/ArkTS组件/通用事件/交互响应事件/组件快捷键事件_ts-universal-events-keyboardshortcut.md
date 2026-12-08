@@ -1,6 +1,6 @@
 # 组件快捷键事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者可以设置组件的自定义组合键，每个组件可以设置多个组合键，适用于需要通过键盘快速触发组件操作的场景，可提升键盘操作效率。
 
@@ -15,7 +15,7 @@
 
 ## keyboardShortcut
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keyboardShortcut(value: string | FunctionKey, keys: Array<ModifierKey>, action?: () => void): T
 
@@ -41,7 +41,7 @@ keyboardShortcut(value: string | FunctionKey, keys: Array<ModifierKey>, action?:
 
 ## 快捷键使用注意事项
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 快捷键是对系统按键的响应，优先于普通的按键事件onKeyEvent，按键事件触发的逻辑详见[按键事件数据流](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interaction-development-guide-keyboard#按键事件数据流)。
 
@@ -62,7 +62,7 @@ keyboardShortcut(value: string | FunctionKey, keys: Array<ModifierKey>, action?:
 
 ### 禁止绑定的系统快捷键
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下组合键绑定为快捷键不生效。
 
@@ -74,7 +74,7 @@ keyboardShortcut(value: string | FunctionKey, keys: Array<ModifierKey>, action?:
 
 ### 系统已存在的按键事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 已存在如下系统响应的按键事件，具体规格如下表。
 
@@ -88,11 +88,11 @@ keyboardShortcut(value: string | FunctionKey, keys: Array<ModifierKey>, action?:
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置组件快捷键）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置组件的快捷键，同时按控制键+对应的字符可以触发组件响应快捷键，并触发onClick事件或自定义事件。
 
@@ -136,11 +136,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/8Wf2i5ZFSjCtWi43YJOwcA/zh-cn_image_0000002826633259.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFCD61F0092519E8B95940CAF7C85F3DA16A41380C024067AC0042C1CF86B29A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/Ow2S1ojIR0mt3glYqB8h_Q/zh-cn_image_0000002829708659.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=54F96E2BEC8C7BBBD03214ADAAAD13A24D47D0D92284F56A02CC84D370E925F0)
 
 ### 示例2（快捷键的绑定和解除绑定）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示了如何实现快捷键的绑定和解除绑定。
 
@@ -178,5 +178,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/VnwRWQUnRzmj56LQxzdeCQ/zh-cn_image_0000002826513319.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EAF007628D75D9357413D89373E062C1528DA2971187963BE11A974C6B3E31C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/_SYg3s71QRqFg4oZFLHZzA/zh-cn_image_0000002829748603.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AEEFA50BF77B27E9A7932D07E5AAF0B0433A41CCB7BBFD94F031E84C59C88CC)
 

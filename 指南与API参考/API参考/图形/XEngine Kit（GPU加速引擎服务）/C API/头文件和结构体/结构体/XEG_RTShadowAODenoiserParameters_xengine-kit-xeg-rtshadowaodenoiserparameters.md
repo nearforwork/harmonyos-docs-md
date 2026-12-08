@@ -1,10 +1,10 @@
 # XEG_RTShadowAODenoiserParameters
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 光线追踪阴影和环境光遮蔽算法去噪参数。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------------------------------------------------------|:------------------------------------------------------------------------------------------------|
@@ -33,11 +33,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### ghostingAlpha
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTShadowAODenoiserParameters::ghostingAlpha = 0.0f
@@ -49,7 +49,7 @@ float XEG_RTShadowAODenoiserParameters::ghostingAlpha = 0.0f
 
 ### positionConstantDistance
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTShadowAODenoiserParameters::positionConstantDistance = 1.0f
@@ -61,7 +61,7 @@ float XEG_RTShadowAODenoiserParameters::positionConstantDistance = 1.0f
 
 ### spatialDenoiseTimes
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 uint32_t XEG_RTShadowAODenoiserParameters::spatialDenoiseTimes = 2
@@ -73,7 +73,7 @@ uint32_t XEG_RTShadowAODenoiserParameters::spatialDenoiseTimes = 2
 
 ### spatialMaxKernelStep
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 uint32_t XEG_RTShadowAODenoiserParameters::spatialMaxKernelStep = 0
@@ -85,7 +85,7 @@ uint32_t XEG_RTShadowAODenoiserParameters::spatialMaxKernelStep = 0
 
 ### spatialNormalWeight
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTShadowAODenoiserParameters::spatialNormalWeight = 1.0f
@@ -97,7 +97,7 @@ float XEG_RTShadowAODenoiserParameters::spatialNormalWeight = 1.0f
 
 ### temporalBlendFactor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_RTShadowAODenoiserParameters::temporalBlendFactor = 0.075f

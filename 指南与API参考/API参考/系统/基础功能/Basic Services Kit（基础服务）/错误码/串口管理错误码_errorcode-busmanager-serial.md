@@ -1,6 +1,6 @@
 # 串口管理错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -12,7 +12,7 @@
 
 ## 错误码汇总
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |错误码ID|错误信息|触发接口|
 |:-------|:--------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -27,7 +27,7 @@
 
 ## 35700001 服务异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -51,7 +51,7 @@ Service error.
 
 ## 35700002 参数错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -83,7 +83,7 @@ Invalid parameter.
 
 ## 35700003 虚拟串口断开
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -107,7 +107,7 @@ Virtual serial port disconnected.
 
 ## 35700004 端口已被占用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -137,7 +137,7 @@ Port already in use.
 
 ## 35700005 端口未打开
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -167,7 +167,7 @@ Port not open.
 
 ## 35700006 传输超时
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -210,7 +210,7 @@ Transmission timeout.
 
 ## 35700007 需要用户授权
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -230,7 +230,7 @@ User authorization required.
 
 ## 35700008 权限被拒绝
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

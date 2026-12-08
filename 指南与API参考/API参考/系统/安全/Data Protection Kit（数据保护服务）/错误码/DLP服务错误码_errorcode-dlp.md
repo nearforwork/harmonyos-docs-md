@@ -1,6 +1,6 @@
 # DLP服务错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 19100001 入参错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -36,7 +36,7 @@ Invalid parameter value.
 
 ## 19100002 加解密出错
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -57,7 +57,7 @@ Credential service busy due to too many tasks or duplicate tasks.
 
 ## 19100003 加解密超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -77,7 +77,7 @@ DLP文件加解密时间超过10秒。
 
 ## 19100004 凭据服务错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -98,7 +98,7 @@ DLP凭据服务发生内部错误，无法正常提供凭据相关服务。
 
 ## 19100005 凭据认证服务器错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -119,7 +119,7 @@ Credential authentication server error.
 
 ## 19100006 非DLP沙箱应用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -139,7 +139,7 @@ No permission to call this API, which is available only for DLP sandbox applicat
 
 ## 19100007 DLP沙箱应用不允许调用此接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -159,7 +159,7 @@ No permission to call this API, which is available only for non-DLP sandbox appl
 
 ## 19100008 非DLP文件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -179,7 +179,7 @@ The file is not a DLP file.
 
 ## 19100009 操作DLP文件失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -203,7 +203,7 @@ Failed to operate the DLP file.
 
 ## 19100011 系统服务工作异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -227,7 +227,7 @@ DLP相关的系统服务无法正常运行，导致相关功能不可用。
 
 ## 19100012 内存申请失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -247,7 +247,7 @@ System memory is insufficient.
 
 ## 19100013 用户无权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -267,7 +267,7 @@ The user does not have the permission.
 
 ## 19100014 账号未登录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -287,7 +287,7 @@ Account not logged in.
 
 ## 19100016 want参数中没有uri
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -307,7 +307,7 @@ The uri field is missing in the want parameter.
 
 ## 19100017 want参数中parameters内没有displayName
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -327,7 +327,7 @@ The displayName field is missing in the want parameter.
 
 ## 19100018 应用未授权
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -347,7 +347,7 @@ The application is not authorized.
 
 ## 19100021 设置企业应用策略失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -367,7 +367,7 @@ Failed to set the enterprise policy.
 
 ## 19110001 参数错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -391,7 +391,7 @@ Parameter error.
 
 ## 19110002 文件敏感信息识别超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -411,7 +411,7 @@ Sensitive file content identification timed out.
 
 ## 19110003 文件不支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -437,7 +437,7 @@ The file is not supported.
 
 ## 19110004 系统功能运行异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -460,7 +460,7 @@ A system error has occurred.
 
 ## 19100023 指定的用户ID与当前用户ID不一致
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -480,7 +480,7 @@ The specified userId is inconsistent with the current userId.
 
 ## 19100024 个人空间用户不支持设置受控应用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -500,7 +500,7 @@ The specified userId belongs to a personal space user and cannot be managed.
 
 ## 19100025 文件无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

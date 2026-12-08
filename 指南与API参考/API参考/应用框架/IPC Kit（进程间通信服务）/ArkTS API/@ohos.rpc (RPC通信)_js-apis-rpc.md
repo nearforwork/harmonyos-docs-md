@@ -1,6 +1,6 @@
 # @ohos.rpc (RPC通信)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供进程间通信能力，包括设备内的进程间通信（IPC）和设备间的进程间通信（RPC），前者基于Binder驱动，后者基于软总线驱动。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { rpc } from '@kit.IPCKit';
@@ -19,7 +19,7 @@ import { rpc } from '@kit.IPCKit';
 
 ## ErrorCode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 从API version 9起，IPC支持异常返回功能。错误码对应数值及含义如下，详细说明请参见[ohos.rpc错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-rpc)。
 
@@ -44,7 +44,7 @@ import { rpc } from '@kit.IPCKit';
 
 ## TypeCode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 从API version 12起，IPC新增[writeArrayBuffer](#writearraybuffer12)和[readArrayBuffer](#readarraybuffer12)方法传递ArrayBuffer数据，传递数据时通过具体类型值来分辨业务是以哪一种TypedArray去进行数据的读写。类型码对应数值及含义如下。
 
@@ -65,7 +65,7 @@ import { rpc } from '@kit.IPCKit';
 
 ## MessageSequence^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 在RPC或IPC过程中，发送方可以使用MessageSequence提供的写方法，将待发送的数据以特定格式写入该对象。接收方可以使用MessageSequence提供的读方法从该对象中读取特定格式的数据。数据格式包括：基础类型及数组、IPC对象、接口描述符和自定义序列化对象。读取顺序必须与写入顺序一致，否则会导致数据解析错误。
 
@@ -73,7 +73,7 @@ import { rpc } from '@kit.IPCKit';
 
 ### create^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create(): MessageSequence
 
@@ -114,7 +114,7 @@ try {
 
 ### reclaim^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reclaim(): void
 
@@ -146,7 +146,7 @@ try {
 
 ### writeRemoteObject^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeRemoteObject(obj: IRemoteObject): void
 
@@ -206,7 +206,7 @@ try {
 
 ### readRemoteObject^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readRemoteObject(): IRemoteObject
 
@@ -266,7 +266,7 @@ try {
 
 ### writeInterfaceToken^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeInterfaceToken(token: string): void
 
@@ -312,7 +312,7 @@ try {
 
 ### readInterfaceToken^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readInterfaceToken(): string
 
@@ -359,7 +359,7 @@ try {
 
 ### getSize^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSize(): number
 
@@ -397,7 +397,7 @@ try {
 
 ### getCapacity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapacity(): number
 
@@ -431,7 +431,7 @@ try {
 
 ### setSize^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSize(size: number): void
 
@@ -474,7 +474,7 @@ try {
 
 ### setCapacity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCapacity(size: number): void
 
@@ -517,7 +517,7 @@ try {
 
 ### getWritableBytes^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWritableBytes(): number
 
@@ -552,7 +552,7 @@ try {
 
 ### getReadableBytes^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getReadableBytes(): number
 
@@ -587,7 +587,7 @@ try {
 
 ### getReadPosition^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getReadPosition(): number
 
@@ -622,7 +622,7 @@ try {
 
 ### getWritePosition^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWritePosition(): number
 
@@ -657,7 +657,7 @@ try {
 
 ### rewindRead^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rewindRead(pos: number): void
 
@@ -705,7 +705,7 @@ try {
 
 ### rewindWrite^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rewindWrite(pos: number): void
 
@@ -751,7 +751,7 @@ try {
 
 ### writeByte^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeByte(val: number): void
 
@@ -799,7 +799,7 @@ try {
 
 ### readByte^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readByte(): number
 
@@ -845,7 +845,7 @@ try {
 
 ### writeShort^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeShort(val: number): void
 
@@ -891,7 +891,7 @@ try {
 
 ### readShort^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readShort(): number
 
@@ -937,7 +937,7 @@ try {
 
 ### writeInt^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeInt(val: number): void
 
@@ -988,7 +988,7 @@ try {
 
 ### readInt^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readInt(): number
 
@@ -1037,7 +1037,7 @@ try {
 
 ### writeLong^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeLong(val: number): void
 
@@ -1082,7 +1082,7 @@ try {
 
 ### readLong^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readLong(): number
 
@@ -1128,7 +1128,7 @@ try {
 
 ### writeFloat^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeFloat(val: number): void
 
@@ -1170,7 +1170,7 @@ try {
 
 ### readFloat^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFloat(): number
 
@@ -1213,7 +1213,7 @@ try {
 
 ### writeDouble^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeDouble(val: number): void
 
@@ -1258,7 +1258,7 @@ try {
 
 ### readDouble^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDouble(): number
 
@@ -1301,7 +1301,7 @@ try {
 
 ### writeBoolean^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBoolean(val: boolean): void
 
@@ -1346,7 +1346,7 @@ try {
 
 ### readBoolean^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBoolean(): boolean
 
@@ -1389,7 +1389,7 @@ try {
 
 ### writeChar^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeChar(val: number): void
 
@@ -1434,7 +1434,7 @@ try {
 
 ### readChar^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readChar(): number
 
@@ -1477,7 +1477,7 @@ try {
 
 ### writeString^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeString(val: string): void
 
@@ -1526,7 +1526,7 @@ try {
 
 ### readString^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readString(): string
 
@@ -1572,7 +1572,7 @@ try {
 
 ### writeParcelable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeParcelable(val: Parcelable): void
 
@@ -1644,7 +1644,7 @@ try {
 
 ### readParcelable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readParcelable(dataIn: Parcelable): void
 
@@ -1714,7 +1714,7 @@ try {
 
 ### writeByteArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeByteArray(byteArray: number[]): void
 
@@ -1761,7 +1761,7 @@ try {
 
 ### readByteArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readByteArray(dataIn: number[]): void
 
@@ -1808,7 +1808,7 @@ try {
 
 ### readByteArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readByteArray(): number[]
 
@@ -1853,7 +1853,7 @@ try {
 
 ### writeShortArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeShortArray(shortArray: number[]): void
 
@@ -1898,7 +1898,7 @@ try {
 
 ### readShortArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readShortArray(dataIn: number[]): void
 
@@ -1943,7 +1943,7 @@ try {
 
 ### readShortArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readShortArray(): number[]
 
@@ -1986,7 +1986,7 @@ try {
 
 ### writeIntArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeIntArray(intArray: number[]): void
 
@@ -2031,7 +2031,7 @@ try {
 
 ### readIntArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readIntArray(dataIn: number[]): void
 
@@ -2079,7 +2079,7 @@ try {
 
 ### readIntArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readIntArray(): number[]
 
@@ -2122,7 +2122,7 @@ try {
 
 ### writeLongArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeLongArray(longArray: number[]): void
 
@@ -2167,7 +2167,7 @@ try {
 
 ### readLongArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readLongArray(dataIn: number[]): void
 
@@ -2212,7 +2212,7 @@ try {
 
 ### readLongArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readLongArray(): number[]
 
@@ -2255,7 +2255,7 @@ try {
 
 ### writeFloatArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeFloatArray(floatArray: number[]): void
 
@@ -2300,7 +2300,7 @@ try {
 
 ### readFloatArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFloatArray(dataIn: number[]): void
 
@@ -2345,7 +2345,7 @@ try {
 
 ### readFloatArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFloatArray(): number[]
 
@@ -2388,7 +2388,7 @@ try {
 
 ### writeDoubleArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeDoubleArray(doubleArray: number[]): void
 
@@ -2433,7 +2433,7 @@ try {
 
 ### readDoubleArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDoubleArray(dataIn: number[]): void
 
@@ -2478,7 +2478,7 @@ try {
 
 ### readDoubleArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDoubleArray(): number[]
 
@@ -2521,7 +2521,7 @@ try {
 
 ### writeBooleanArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBooleanArray(booleanArray: boolean[]): void
 
@@ -2566,7 +2566,7 @@ try {
 
 ### readBooleanArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBooleanArray(dataIn: boolean[]): void
 
@@ -2611,7 +2611,7 @@ try {
 
 ### readBooleanArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBooleanArray(): boolean[]
 
@@ -2657,7 +2657,7 @@ try {
 
 ### writeCharArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeCharArray(charArray: number[]): void
 
@@ -2702,7 +2702,7 @@ try {
 
 ### readCharArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readCharArray(dataIn: number[]): void
 
@@ -2747,7 +2747,7 @@ try {
 
 ### readCharArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readCharArray(): number[]
 
@@ -2793,7 +2793,7 @@ try {
 
 ### writeStringArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeStringArray(stringArray: string[]): void
 
@@ -2839,7 +2839,7 @@ try {
 
 ### readStringArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readStringArray(dataIn: string[]): void
 
@@ -2887,7 +2887,7 @@ try {
 
 ### readStringArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readStringArray(): string[]
 
@@ -2932,7 +2932,7 @@ try {
 
 ### writeNoException^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeNoException(): void
 
@@ -2986,7 +2986,7 @@ class TestRemoteObject extends rpc.RemoteObject {
 
 ### readException^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readException(): void
 
@@ -3090,7 +3090,7 @@ try {
 
 ### writeParcelableArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeParcelableArray(parcelableArray: Parcelable[]): void
 
@@ -3158,7 +3158,7 @@ try {
 
 ### readParcelableArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readParcelableArray(parcelableArray: Parcelable[]): void
 
@@ -3226,7 +3226,7 @@ try {
 
 ### writeRemoteObjectArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeRemoteObjectArray(objectArray: IRemoteObject[]): void
 
@@ -3283,7 +3283,7 @@ try {
 
 ### readRemoteObjectArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readRemoteObjectArray(objects: IRemoteObject[]): void
 
@@ -3343,7 +3343,7 @@ try {
 
 ### readRemoteObjectArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readRemoteObjectArray(): IRemoteObject[]
 
@@ -3397,7 +3397,7 @@ try {
 
 ### closeFileDescriptor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static closeFileDescriptor(fd: number): void
 
@@ -3445,7 +3445,7 @@ try {
 
 ### dupFileDescriptor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static dupFileDescriptor(fd: number): number
 
@@ -3502,7 +3502,7 @@ try {
 
 ### containFileDescriptors^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 containFileDescriptors(): boolean
 
@@ -3539,7 +3539,7 @@ try {
 
 ### writeFileDescriptor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeFileDescriptor(fd: number): void
 
@@ -3594,7 +3594,7 @@ try {
 
 ### readFileDescriptor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFileDescriptor(): number
 
@@ -3646,7 +3646,7 @@ try {
 
 ### writeAshmem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeAshmem(ashmem: Ashmem): void
 
@@ -3710,7 +3710,7 @@ try {
 
 ### readAshmem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readAshmem(): Ashmem
 
@@ -3783,7 +3783,7 @@ try {
 
 ### getRawDataCapacity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawDataCapacity(): number
 
@@ -3817,7 +3817,7 @@ try {
 
 ### writeRawData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeRawData(rawData: number[], size: number): void
 
@@ -3868,7 +3868,7 @@ try {
 
 ### writeRawDataBuffer^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeRawDataBuffer(rawData: ArrayBuffer, size: number): void
 
@@ -3922,7 +3922,7 @@ try {
 
 ### readRawData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readRawData(size: number): number[]
 
@@ -3977,7 +3977,7 @@ try {
 
 ### readRawDataBuffer^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readRawDataBuffer(size: number): ArrayBuffer
 
@@ -4039,7 +4039,7 @@ try {
 
 ### writeArrayBuffer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeArrayBuffer(buf: ArrayBuffer, typeCode: TypeCode): void
 
@@ -4095,7 +4095,7 @@ try {
 
 ### readArrayBuffer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readArrayBuffer(typeCode: TypeCode): ArrayBuffer
 
@@ -4156,7 +4156,7 @@ try {
 
 ## MessageParcel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 在RPC过程中，发送方可以使用MessageParcel提供的写方法，将待发送的数据以特定格式写入该对象。接收方可以使用MessageParcel提供的读方法从该对象中读取特定格式的数据。数据格式包括：基础类型及数组、IPC对象、接口描述符和自定义序列化对象。
 > 说明
@@ -4167,7 +4167,7 @@ try {
 
 ### create^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create(): MessageParcel
 
@@ -4203,7 +4203,7 @@ try {
 
 ### reclaim^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reclaim(): void
 
@@ -4230,7 +4230,7 @@ try {
 
 ### writeRemoteObject^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeRemoteObject(object: IRemoteObject): boolean
 
@@ -4280,7 +4280,7 @@ try {
 
 ### readRemoteObject^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readRemoteObject(): IRemoteObject
 
@@ -4327,7 +4327,7 @@ try {
 
 ### writeInterfaceToken^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeInterfaceToken(token: string): boolean
 
@@ -4367,7 +4367,7 @@ try {
 
 ### readInterfaceToken^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readInterfaceToken(): string
 
@@ -4402,7 +4402,7 @@ try {
 
 ### getSize^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSize(): number
 
@@ -4437,7 +4437,7 @@ try {
 
 ### getCapacity^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCapacity(): number
 
@@ -4471,7 +4471,7 @@ try {
 
 ### setSize^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSize(size: number): boolean
 
@@ -4511,7 +4511,7 @@ try {
 
 ### setCapacity^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCapacity(size: number): boolean
 
@@ -4551,7 +4551,7 @@ try {
 
 ### getWritableBytes^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWritableBytes(): number
 
@@ -4586,7 +4586,7 @@ try {
 
 ### getReadableBytes^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getReadableBytes(): number
 
@@ -4621,7 +4621,7 @@ try {
 
 ### getReadPosition^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getReadPosition(): number
 
@@ -4655,7 +4655,7 @@ try {
 
 ### getWritePosition^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWritePosition(): number
 
@@ -4690,7 +4690,7 @@ try {
 
 ### rewindRead^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rewindRead(pos: number): boolean
 
@@ -4735,7 +4735,7 @@ try {
 
 ### rewindWrite^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rewindWrite(pos: number): boolean
 
@@ -4778,7 +4778,7 @@ try {
 
 ### writeByte^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeByte(val: number): boolean
 
@@ -4818,7 +4818,7 @@ try {
 
 ### readByte^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readByte(): number
 
@@ -4854,7 +4854,7 @@ try {
 
 ### writeShort^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeShort(val: number): boolean
 
@@ -4894,7 +4894,7 @@ try {
 
 ### readShort^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readShort(): number
 
@@ -4930,7 +4930,7 @@ try {
 
 ### writeInt^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeInt(val: number): boolean
 
@@ -4970,7 +4970,7 @@ try {
 
 ### readInt^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readInt(): number
 
@@ -5006,7 +5006,7 @@ try {
 
 ### writeLong^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeLong(val: number): boolean
 
@@ -5046,7 +5046,7 @@ try {
 
 ### readLong^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readLong(): number
 
@@ -5082,7 +5082,7 @@ try {
 
 ### writeFloat^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeFloat(val: number): boolean
 
@@ -5122,7 +5122,7 @@ try {
 
 ### readFloat^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFloat(): number
 
@@ -5158,7 +5158,7 @@ try {
 
 ### writeDouble^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeDouble(val: number): boolean
 
@@ -5198,7 +5198,7 @@ try {
 
 ### readDouble^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDouble(): number
 
@@ -5234,7 +5234,7 @@ try {
 
 ### writeBoolean^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBoolean(val: boolean): boolean
 
@@ -5274,7 +5274,7 @@ try {
 
 ### readBoolean^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBoolean(): boolean
 
@@ -5310,7 +5310,7 @@ try {
 
 ### writeChar^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeChar(val: number): boolean
 
@@ -5350,7 +5350,7 @@ try {
 
 ### readChar^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readChar(): number
 
@@ -5386,7 +5386,7 @@ try {
 
 ### writeString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeString(val: string): boolean
 
@@ -5426,7 +5426,7 @@ try {
 
 ### readString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readString(): string
 
@@ -5462,7 +5462,7 @@ try {
 
 ### writeSequenceable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeSequenceable(val: Sequenceable): boolean
 
@@ -5522,7 +5522,7 @@ try {
 
 ### readSequenceable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readSequenceable(dataIn: Sequenceable): boolean
 
@@ -5585,7 +5585,7 @@ try {
 
 ### writeByteArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeByteArray(byteArray: number[]): boolean
 
@@ -5626,7 +5626,7 @@ try {
 
 ### readByteArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readByteArray(dataIn: number[]): void
 
@@ -5663,7 +5663,7 @@ try {
 
 ### readByteArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readByteArray(): number[]
 
@@ -5700,7 +5700,7 @@ try {
 
 ### writeShortArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeShortArray(shortArray: number[]): boolean
 
@@ -5740,7 +5740,7 @@ try {
 
 ### readShortArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readShortArray(dataIn: number[]): void
 
@@ -5777,7 +5777,7 @@ try {
 
 ### readShortArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readShortArray(): number[]
 
@@ -5813,7 +5813,7 @@ try {
 
 ### writeIntArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeIntArray(intArray: number[]): boolean
 
@@ -5853,7 +5853,7 @@ try {
 
 ### readIntArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readIntArray(dataIn: number[]): void
 
@@ -5890,7 +5890,7 @@ try {
 
 ### readIntArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readIntArray(): number[]
 
@@ -5926,7 +5926,7 @@ try {
 
 ### writeLongArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeLongArray(longArray: number[]): boolean
 
@@ -5966,7 +5966,7 @@ try {
 
 ### readLongArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readLongArray(dataIn: number[]): void
 
@@ -6003,7 +6003,7 @@ try {
 
 ### readLongArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readLongArray(): number[]
 
@@ -6039,7 +6039,7 @@ try {
 
 ### writeFloatArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeFloatArray(floatArray: number[]): boolean
 
@@ -6079,7 +6079,7 @@ try {
 
 ### readFloatArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFloatArray(dataIn: number[]): void
 
@@ -6116,7 +6116,7 @@ try {
 
 ### readFloatArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFloatArray(): number[]
 
@@ -6152,7 +6152,7 @@ try {
 
 ### writeDoubleArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeDoubleArray(doubleArray: number[]): boolean
 
@@ -6192,7 +6192,7 @@ try {
 
 ### readDoubleArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDoubleArray(dataIn: number[]): void
 
@@ -6229,7 +6229,7 @@ try {
 
 ### readDoubleArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDoubleArray(): number[]
 
@@ -6265,7 +6265,7 @@ try {
 
 ### writeBooleanArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBooleanArray(booleanArray: boolean[]): boolean
 
@@ -6305,7 +6305,7 @@ try {
 
 ### readBooleanArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBooleanArray(dataIn: boolean[]): void
 
@@ -6342,7 +6342,7 @@ try {
 
 ### readBooleanArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readBooleanArray(): boolean[]
 
@@ -6378,7 +6378,7 @@ try {
 
 ### writeCharArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeCharArray(charArray: number[]): boolean
 
@@ -6418,7 +6418,7 @@ try {
 
 ### readCharArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readCharArray(dataIn: number[]): void
 
@@ -6455,7 +6455,7 @@ try {
 
 ### readCharArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readCharArray(): number[]
 
@@ -6491,7 +6491,7 @@ try {
 
 ### writeStringArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeStringArray(stringArray: string[]): boolean
 
@@ -6531,7 +6531,7 @@ try {
 
 ### readStringArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readStringArray(dataIn: string[]): void
 
@@ -6568,7 +6568,7 @@ try {
 
 ### readStringArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readStringArray(): string[]
 
@@ -6604,7 +6604,7 @@ try {
 
 ### writeNoException^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeNoException(): void
 
@@ -6646,7 +6646,7 @@ class TestRemoteObject extends rpc.RemoteObject {
 
 ### readException^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readException(): void
 
@@ -6736,7 +6736,7 @@ try {
 
 ### writeSequenceableArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeSequenceableArray(sequenceableArray: Sequenceable[]): boolean
 
@@ -6799,7 +6799,7 @@ try {
 
 ### readSequenceableArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readSequenceableArray(sequenceableArray: Sequenceable[]): void
 
@@ -6858,7 +6858,7 @@ try {
 
 ### writeRemoteObjectArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeRemoteObjectArray(objectArray: IRemoteObject[]): boolean
 
@@ -6910,7 +6910,7 @@ try {
 
 ### readRemoteObjectArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readRemoteObjectArray(objects: IRemoteObject[]): void
 
@@ -6959,7 +6959,7 @@ try {
 
 ### readRemoteObjectArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readRemoteObjectArray(): IRemoteObject[]
 
@@ -7008,7 +7008,7 @@ try {
 
 ### closeFileDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static closeFileDescriptor(fd: number): void
 
@@ -7043,7 +7043,7 @@ try {
 
 ### dupFileDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static dupFileDescriptor(fd: number) :number
 
@@ -7084,7 +7084,7 @@ try {
 
 ### containFileDescriptors^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 containFileDescriptors(): boolean
 
@@ -7123,7 +7123,7 @@ try {
 
 ### writeFileDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeFileDescriptor(fd: number): boolean
 
@@ -7166,7 +7166,7 @@ try {
 
 ### readFileDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFileDescriptor(): number
 
@@ -7204,7 +7204,7 @@ try {
 
 ### writeAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeAshmem(ashmem: Ashmem): boolean
 
@@ -7245,7 +7245,7 @@ try {
 
 ### readAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readAshmem(): Ashmem
 
@@ -7282,7 +7282,7 @@ try {
 
 ### getRawDataCapacity^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawDataCapacity(): number
 
@@ -7316,7 +7316,7 @@ try {
 
 ### writeRawData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeRawData(rawData: number[], size: number): boolean
 
@@ -7358,7 +7358,7 @@ try {
 
 ### readRawData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readRawData(size: number): number[]
 
@@ -7401,7 +7401,7 @@ try {
 
 ## Parcelable^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 在进程间通信（IPC）期间，将类的对象写入MessageSequence并从MessageSequence中恢复它们。
 
@@ -7409,7 +7409,7 @@ try {
 
 ### marshalling^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 marshalling(dataOut: MessageSequence): boolean
 
@@ -7468,7 +7468,7 @@ try {
 
 ### unmarshalling^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unmarshalling(dataIn: MessageSequence): boolean
 
@@ -7527,7 +7527,7 @@ try {
 
 ## Sequenceable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 在进程间通信（IPC）期间，将类的对象写入MessageParcel并从MessageParcel中恢复它们。
 > 说明
@@ -7538,7 +7538,7 @@ try {
 
 ### marshalling^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 marshalling(dataOut: MessageParcel): boolean
 
@@ -7601,7 +7601,7 @@ try {
 
 ### unmarshalling^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unmarshalling(dataIn: MessageParcel): boolean
 
@@ -7664,7 +7664,7 @@ try {
 
 ## IRemoteBroker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 远端对象的代理持有者。用于获取代理对象。
 
@@ -7672,7 +7672,7 @@ try {
 
 ### asObject
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 asObject(): IRemoteObject
 
@@ -7760,7 +7760,7 @@ if (proxy != undefined) {
 
 ## DeathRecipient
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于订阅远端对象的死亡通知。当被订阅该通知的远端对象死亡时，本端可收到消息，调用[onRemoteDied](#onremotedied)接口。远端对象死亡可以为远端对象所在进程死亡，远端对象所在设备关机或重启，当远端对象与本端对象属于不同设备时，也可为远端对象离开组网时。
 
@@ -7768,7 +7768,7 @@ if (proxy != undefined) {
 
 ### onRemoteDied
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRemoteDied(): void
 
@@ -7791,7 +7791,7 @@ class MyDeathRecipient implements rpc.DeathRecipient {
 
 ## RequestResult^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 发送请求的响应结果。
 
@@ -7806,7 +7806,7 @@ class MyDeathRecipient implements rpc.DeathRecipient {
 
 ## SendRequestResult^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 发送请求的响应结果。
 > 说明
@@ -7824,7 +7824,7 @@ class MyDeathRecipient implements rpc.DeathRecipient {
 
 ## CallingInfo^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 IPC上下文信息，包括PID和UID、本端和对端设备ID、检查接口调用是否在同一设备上。
 
@@ -7841,7 +7841,7 @@ IPC上下文信息，包括PID和UID、本端和对端设备ID、检查接口调
 
 ## IRemoteObject
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该接口可用于查询或获取接口描述符、添加或删除死亡通知、转储对象状态到特定文件、发送消息。
 
@@ -7849,7 +7849,7 @@ IPC上下文信息，包括PID和UID、本端和对端设备ID、检查接口调
 
 ### getLocalInterface^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalInterface(descriptor: string): IRemoteBroker
 
@@ -7879,7 +7879,7 @@ getLocalInterface(descriptor: string): IRemoteBroker
 
 ### queryLocalInterface^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryLocalInterface(descriptor: string): IRemoteBroker
 
@@ -7904,7 +7904,7 @@ queryLocalInterface(descriptor: string): IRemoteBroker
 
 ### sendRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption): boolean
 
@@ -7932,7 +7932,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
 
 ### sendMessageRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption): Promise<RequestResult>
 
@@ -7965,7 +7965,7 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
 
 ### sendRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption): Promise<SendRequestResult>
 
@@ -7993,7 +7993,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
 
 ### sendMessageRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption, callback: AsyncCallback<RequestResult>): void
 
@@ -8021,7 +8021,7 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
 
 ### sendRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption, callback: AsyncCallback<SendRequestResult>): void
 
@@ -8044,7 +8044,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
 
 ### registerDeathRecipient^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerDeathRecipient(recipient: DeathRecipient, flags: number): void
 
@@ -8071,7 +8071,7 @@ registerDeathRecipient(recipient: DeathRecipient, flags: number): void
 
 ### addDeathRecipient^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addDeathRecipient(recipient: DeathRecipient, flags: number): boolean
 
@@ -8097,7 +8097,7 @@ addDeathRecipient(recipient: DeathRecipient, flags: number): boolean
 
 ### unregisterDeathRecipient^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unregisterDeathRecipient(recipient: DeathRecipient, flags: number): void
 
@@ -8124,7 +8124,7 @@ unregisterDeathRecipient(recipient: DeathRecipient, flags: number): void
 
 ### removeDeathRecipient^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeDeathRecipient(recipient: DeathRecipient, flags: number): boolean
 
@@ -8150,7 +8150,7 @@ removeDeathRecipient(recipient: DeathRecipient, flags: number): boolean
 
 ### getDescriptor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDescriptor(): string
 
@@ -8174,7 +8174,7 @@ getDescriptor(): string
 
 ### getInterfaceDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInterfaceDescriptor(): string
 
@@ -8193,7 +8193,7 @@ getInterfaceDescriptor(): string
 
 ### isObjectDead
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isObjectDead(): boolean
 
@@ -8209,7 +8209,7 @@ isObjectDead(): boolean
 
 ## RemoteProxy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 实现IRemoteObject代理对象。
 
@@ -8217,7 +8217,7 @@ isObjectDead(): boolean
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Communication.IPC.Core
 
@@ -8231,7 +8231,7 @@ isObjectDead(): boolean
 
 ### sendRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption): boolean
 
@@ -8329,7 +8329,7 @@ try {
 
 ### sendMessageRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption): Promise<RequestResult>
 
@@ -8439,7 +8439,7 @@ try {
 
 ### sendRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption): Promise<SendRequestResult>
 
@@ -8545,7 +8545,7 @@ try {
 
 ### sendMessageRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption, callback: AsyncCallback<RequestResult>): void
 
@@ -8573,7 +8573,7 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
 
 ### sendRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption, callback: AsyncCallback<SendRequestResult>): void
 
@@ -8596,7 +8596,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
 
 ### getLocalInterface^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalInterface(interfaceDes: string): IRemoteBroker
 
@@ -8686,7 +8686,7 @@ if (proxy != undefined) {
 
 ### queryLocalInterface^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryLocalInterface(interface: string): IRemoteBroker
 
@@ -8763,7 +8763,7 @@ if (proxy != undefined) {
 
 ### registerDeathRecipient^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 registerDeathRecipient(recipient: DeathRecipient, flags: number): void
 
@@ -8853,7 +8853,7 @@ if (proxy != undefined) {
 
 ### addDeathRecipient^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addDeathRecipient(recipient: DeathRecipient, flags: number): boolean
 
@@ -8936,7 +8936,7 @@ if (proxy != undefined) {
 
 ### unregisterDeathRecipient^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unregisterDeathRecipient(recipient: DeathRecipient, flags: number): void
 
@@ -9027,7 +9027,7 @@ if (proxy != undefined) {
 
 ### removeDeathRecipient^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeDeathRecipient(recipient: DeathRecipient, flags: number): boolean
 
@@ -9111,7 +9111,7 @@ if (proxy != undefined) {
 
 ### getDescriptor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDescriptor(): string
 
@@ -9195,7 +9195,7 @@ if (proxy != undefined) {
 
 ### getInterfaceDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInterfaceDescriptor(): string
 
@@ -9266,7 +9266,7 @@ if (proxy != undefined) {
 
 ### isObjectDead
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isObjectDead(): boolean
 
@@ -9334,7 +9334,7 @@ if (proxy != undefined) {
 
 ## MessageOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 公共消息选项，使用指定的标志类型，构造指定的MessageOption对象。
 
@@ -9342,7 +9342,7 @@ if (proxy != undefined) {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Communication.IPC.Core
 
@@ -9355,7 +9355,7 @@ if (proxy != undefined) {
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(async?: boolean)
 
@@ -9385,7 +9385,7 @@ class TestRemoteObject extends rpc.MessageOption {
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(syncFlags?: number, waitTime?: number)
 
@@ -9416,7 +9416,7 @@ class TestRemoteObject extends rpc.MessageOption {
 
 ### isAsync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isAsync(): boolean
 
@@ -9448,7 +9448,7 @@ try {
 
 ### setAsync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAsync(isAsync: boolean): void
 
@@ -9480,7 +9480,7 @@ try {
 
 ### getFlags
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFlags(): number
 
@@ -9518,7 +9518,7 @@ try {
 
 ### setFlags
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFlags(flags: number): void
 
@@ -9553,7 +9553,7 @@ try {
 
 ### getWaitTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWaitTime(): number
 
@@ -9589,7 +9589,7 @@ try {
 
 ### setWaitTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWaitTime(waitTime: number): void
 
@@ -9623,7 +9623,7 @@ try {
 
 ## IPCSkeleton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于获取IPC上下文信息，包括获取UID和PID、获取本端和对端设备ID、检查接口调用是否在同一设备上。
 
@@ -9631,7 +9631,7 @@ try {
 
 ### getContextObject
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getContextObject(): IRemoteObject
 
@@ -9661,7 +9661,7 @@ try {
 
 ### getCallingPid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getCallingPid(): number
 
@@ -9697,7 +9697,7 @@ class Stub extends rpc.RemoteObject {
 
 ### getCallingUid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getCallingUid(): number
 
@@ -9733,7 +9733,7 @@ class Stub extends rpc.RemoteObject {
 
 ### getCallingTokenId^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getCallingTokenId(): number
 
@@ -9769,7 +9769,7 @@ class Stub extends rpc.RemoteObject {
 
 ### getCallingDeviceID
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getCallingDeviceID(): string
 
@@ -9805,7 +9805,7 @@ class Stub extends rpc.RemoteObject {
 
 ### getLocalDeviceID
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getLocalDeviceID(): string
 
@@ -9841,7 +9841,7 @@ class Stub extends rpc.RemoteObject {
 
 ### isLocalCalling
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isLocalCalling(): boolean
 
@@ -9877,7 +9877,7 @@ class Stub extends rpc.RemoteObject {
 
 ### flushCmdBuffer^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static flushCmdBuffer(object: IRemoteObject): void
 
@@ -9928,7 +9928,7 @@ try {
 
 ### flushCommands^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static flushCommands(object: IRemoteObject): number
 
@@ -9978,7 +9978,7 @@ try {
 
 ### resetCallingIdentity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static resetCallingIdentity(): string
 
@@ -10014,7 +10014,7 @@ class Stub extends rpc.RemoteObject {
 
 ### restoreCallingIdentity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static restoreCallingIdentity(identity: string): void
 
@@ -10059,7 +10059,7 @@ class Stub extends rpc.RemoteObject {
 
 ### setCallingIdentity^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setCallingIdentity(identity: string): boolean
 
@@ -10106,7 +10106,7 @@ class Stub extends rpc.RemoteObject {
 
 ## RemoteObject
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 实现远程对象。服务提供者必须继承此类。
 
@@ -10114,7 +10114,7 @@ class Stub extends rpc.RemoteObject {
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(descriptor: string)
 
@@ -10142,7 +10142,7 @@ class TestRemoteObject extends rpc.RemoteObject {
 
 ### sendRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption): boolean
 
@@ -10206,7 +10206,7 @@ try {
 
 ### sendMessageRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption): Promise<RequestResult>
 
@@ -10285,7 +10285,7 @@ try {
 
 ### sendRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption): Promise<SendRequestResult>
 
@@ -10359,7 +10359,7 @@ try {
 
 ### sendMessageRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption, callback: AsyncCallback<RequestResult>): void
 
@@ -10387,7 +10387,7 @@ sendMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, 
 
 ### sendRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption, callback: AsyncCallback<SendRequestResult>): void
 
@@ -10410,7 +10410,7 @@ sendRequest(code: number, data: MessageParcel, reply: MessageParcel, options: Me
 
 ### onRemoteMessageRequest^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onRemoteMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption, callingInfo?: CallingInfo): boolean | Promise<boolean>
 
@@ -10532,7 +10532,7 @@ class TestRemoteObject extends rpc.RemoteObject {
 
 ### onRemoteMessageRequest^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRemoteMessageRequest(code: number, data: MessageSequence, reply: MessageSequence, options: MessageOption): boolean | Promise<boolean>
 
@@ -10652,7 +10652,7 @@ class TestRemoteObject extends rpc.RemoteObject {
 
 ### onRemoteRequest^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRemoteRequest(code: number, data: MessageParcel, reply: MessageParcel, options: MessageOption): boolean
 
@@ -10702,7 +10702,7 @@ class TestRemoteObject extends rpc.RemoteObject {
 
 ### getCallingUid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCallingUid(): number
 
@@ -10742,7 +10742,7 @@ try {
 
 ### getCallingPid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCallingPid(): number
 
@@ -10782,7 +10782,7 @@ try {
 
 ### getLocalInterface^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocalInterface(descriptor: string): IRemoteBroker
 
@@ -10839,7 +10839,7 @@ try {
 
 ### queryLocalInterface^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryLocalInterface(descriptor: string): IRemoteBroker
 
@@ -10888,7 +10888,7 @@ try {
 
 ### getDescriptor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDescriptor(): string
 
@@ -10940,7 +10940,7 @@ try {
 
 ### getInterfaceDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInterfaceDescriptor(): string
 
@@ -10985,7 +10985,7 @@ try {
 
 ### modifyLocalInterface^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 modifyLocalInterface(localInterface: IRemoteBroker, descriptor: string): void
 
@@ -11043,7 +11043,7 @@ let testRemoteObject = new TestRemoteObject('testObject');
 
 ### attachLocalInterface^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attachLocalInterface(localInterface: IRemoteBroker, descriptor: string): void
 
@@ -11091,7 +11091,7 @@ let testRemoteObject = new TestRemoteObject('testObject');
 
 ## Ashmem^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供与匿名共享内存对象相关的方法，包括创建、关闭、映射和取消映射Ashmem、从Ashmem读取数据和写入数据、获取Ashmem大小、设置Ashmem保护。
 
@@ -11108,7 +11108,7 @@ let testRemoteObject = new TestRemoteObject('testObject');
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Communication.IPC.Core
 
@@ -11121,7 +11121,7 @@ let testRemoteObject = new TestRemoteObject('testObject');
 
 ### create^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create(name: string, size: number): Ashmem
 
@@ -11171,7 +11171,7 @@ try {
 
 ### createAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createAshmem(name: string, size: number): Ashmem
 
@@ -11213,7 +11213,7 @@ try {
 
 ### create^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static create(ashmem: Ashmem): Ashmem
 
@@ -11262,7 +11262,7 @@ try {
 
 ### createAshmemFromExisting^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static createAshmemFromExisting(ashmem: Ashmem): Ashmem
 
@@ -11303,7 +11303,7 @@ try {
 
 ### closeAshmem^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeAshmem(): void
 
@@ -11330,7 +11330,7 @@ try {
 
 ### unmapAshmem^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unmapAshmem(): void
 
@@ -11354,7 +11354,7 @@ try {
 
 ### getAshmemSize^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAshmemSize(): number
 
@@ -11385,7 +11385,7 @@ try {
 
 ### mapTypedAshmem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mapTypedAshmem(mapType: number): void
 
@@ -11427,7 +11427,7 @@ try {
 
 ### mapAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mapAshmem(mapType: number): boolean
 
@@ -11467,7 +11467,7 @@ try {
 
 ### mapReadWriteAshmem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mapReadWriteAshmem(): void
 
@@ -11502,7 +11502,7 @@ try {
 
 ### mapReadAndWriteAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mapReadAndWriteAshmem(): boolean
 
@@ -11536,7 +11536,7 @@ try {
 
 ### mapReadonlyAshmem^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mapReadonlyAshmem(): void
 
@@ -11571,7 +11571,7 @@ try {
 
 ### mapReadOnlyAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mapReadOnlyAshmem(): boolean
 
@@ -11605,7 +11605,7 @@ try {
 
 ### setProtectionType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setProtectionType(protectionType: number): void
 
@@ -11647,7 +11647,7 @@ try {
 
 ### setProtection^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setProtection(protectionType: number): boolean
 
@@ -11687,7 +11687,7 @@ try {
 
 ### writeDataToAshmem^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeDataToAshmem(buf: ArrayBuffer, size: number, offset: number): void
 
@@ -11741,7 +11741,7 @@ try {
 
 ### writeAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeAshmem(buf: number[], size: number, offset: number): void
 
@@ -11792,7 +11792,7 @@ try {
 
 ### writeToAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeToAshmem(buf: number[], size: number, offset: number): boolean
 
@@ -11839,7 +11839,7 @@ try {
 
 ### readDataFromAshmem^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readDataFromAshmem(size: number, offset: number): ArrayBuffer
 
@@ -11901,7 +11901,7 @@ try {
 
 ### readAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readAshmem(size: number, offset: number): number[]
 
@@ -11959,7 +11959,7 @@ try {
 
 ### readFromAshmem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readFromAshmem(size: number, offset: number): number[]
 

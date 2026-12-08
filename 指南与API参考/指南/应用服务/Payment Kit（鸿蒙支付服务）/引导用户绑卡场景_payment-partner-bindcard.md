@@ -10,7 +10,7 @@
 
 引导用户绑卡页面展示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/CJoFhb3KSNKD6H1CiLN8Rw/zh-cn_image_0000002826512851.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBA896346A7C592AA5793B1A2E8F07DEB174F0BA3B3BB5B4D65C7E49DB3798EF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/_p_mi_vXRl-k59DEffcgyg/zh-cn_image_0000002829748141.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=3484F756D71A662BCE2BC4C0CC4EEE92E23A195A99241DC600DDEA22FCB1D792)
 
 ## 提供绑卡跳转应用信息
 
@@ -24,7 +24,7 @@
 
 开发者接入引导用户绑卡，具体接入流程如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/p9uOpbt5QvaLyuT46mqHgA/zh-cn_image_0000002798152856.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=21EA0C24157C1076BB58BF71CCC96C397CB1D2B0494AE51D93A9685930A339AF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/3eVwjnyNTBy2-rH0sC_4ig/zh-cn_image_0000002801308286.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C946045896049F104E140C0F07F05AC81F6500636EC925CED4556C43FDA25B1C)
 
 **场景1：用户取消绑卡**
 

@@ -18,7 +18,7 @@
 
 下图以RSA密钥材料内存结构为例，其他算法格式见样例下方表格。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/Rc-Qmg0aQsG-1ldDqv5CYg/zh-cn_image_0000002798152042.png?HW-CC-KV=V1&HW-CC-Date=20261202T085832Z&HW-CC-Expire=31536000000&HW-CC-Sign=37CF0E98B969B9C5433CF270FC0850D416F238ADD7EE937BF0E195D436130489)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/JXuYcrc-R1apgwFSHwy3Gw/zh-cn_image_0000002801307456.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB40C78B5FA81B060C2936F884CE15C42A581835D283BD13D04D404B37C7EB4C)
 
 其中，密钥算法的值取自枚举类[HuksKeyAlg](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-huks#hukskeyalg)。
 
@@ -123,7 +123,7 @@ let eccP256PubKey = new Uint8Array([
 
 以RSA私钥材料为例：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/o0fxEEGYTtG0CYLz8EdPgg/zh-cn_image_0000002797992114.png?HW-CC-KV=V1&HW-CC-Date=20261202T085832Z&HW-CC-Expire=31536000000&HW-CC-Sign=C85DD969025ABE67E260634DA12D72E1A515AADB2797E2BA804E62017128024F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/WVrZrvyoTzqxmvwjWZuOMQ/zh-cn_image_0000002801147508.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=F247E08EEE8996FA3824944D40730736A679D252E0732B4347200EC83F1A54A2)
 
 ```ts
 let rsa2048PrivateKeyMaterial = new Uint8Array([

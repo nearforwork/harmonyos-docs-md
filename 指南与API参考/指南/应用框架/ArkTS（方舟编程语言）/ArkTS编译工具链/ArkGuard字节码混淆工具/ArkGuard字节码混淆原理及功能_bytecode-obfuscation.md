@@ -91,7 +91,7 @@ test(a2);
 
 下图为应用编译的简要流程图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/gXg6BYJ6QDqzGm_ygiCFOA/zh-cn_image_0000002826630753.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E0222A65FD7DC0FC515693745686F2B2A48152DDE2FB812ED538D9F348075D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9d/v3/SuT856dfTei0sVX179xmXA/zh-cn_image_0000002829706145.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=69B44F2F309C7E05114026716B87C7F545434A5C61555872EEFEE620B13BF3EB)
 
 开发者可以在模块的build-profile.json5配置文件中开启混淆功能，详细参考[字节码混淆开启指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/bytecode-obfuscation-guide)，从而在编译打包的过程中自动对abc进行混淆处理。
 

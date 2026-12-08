@@ -1,10 +1,10 @@
 # 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## Response Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------|:---|:-----|:-----|
@@ -14,7 +14,7 @@
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **响应成功示例：**
 
@@ -38,7 +38,7 @@
 
 ## HTTP响应码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |HTTP响应码|描述|解决方法|
 |:------|:-----------------|:----------------------------------------------------------------------------------|
@@ -52,7 +52,7 @@
 
 ## 业务响应码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 通过业务响应码定位问题之前，请优先检查[消息推送接口](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-struct)URL（https://push-api.cloud.huawei.com/**v3** /**[projectId]**/messages:send）是否正确：
@@ -63,7 +63,7 @@
 
 ### 80000000 成功
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -83,7 +83,7 @@ Success.
 
 ### 80100000 部分Token发送成功
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -123,7 +123,7 @@ Check Parameter Partial Success.
 
 2. noRight：请检查生成Push Token的应用是否属于请求url中projectId对应的项目，即确保请求URL（https://push-api.cloud.huawei.com/v3/**[projectId]** /messages:send）中的**projectId** 与[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站中该应用所属的"项目ID"一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/HgBVAxjzQmyKdNUrQtP-_w/zh-cn_image_0000002826634515.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C632228B4E34C3816D8C7C4CB3FB18C4FA5B57623708533C01EE559D6A857D6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/B7KpaeSMSzGjiZsbl0aSAg/zh-cn_image_0000002801310338.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AFFD7AD91B386C0BD9729C12E5B2EEDF19F8CDFDA29D4447A7571FC155FDE2D)
 3. atomicUnableSendUnsubscribedMsg：元服务**仅支持**发送授权订阅消息、卡片刷新消息，请排查消息体内容。
 
 4. tokenFormatError：请检查Push Token格式是否错误，并重新[申请Push Token](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/push-get-token)。
@@ -152,7 +152,7 @@ Check Parameter Partial Success.
 
 ### 80100001 请求参数部分错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -172,7 +172,7 @@ Check Parameter Error.
 
 ### 80100003 消息结构体错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -192,7 +192,7 @@ Illegal payload, {errorTips}.
 
 ### 80100022 消息携带图片未验签
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -212,7 +212,7 @@ Anti-Spam: image not verify.
 
 ### 80100024 图片风控已过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -232,7 +232,7 @@ Anti-Spam: verify image expire.
 
 ### 80200001 认证错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -270,7 +270,7 @@ Authentication Error.
 
 ### 80200005 JWT Token过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -290,7 +290,7 @@ JWT Token过期。
 
 ### 80300002 当前应用无权限下发推送消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -316,7 +316,7 @@ No permission to send message to these tmIDs.
 
 ### 80300007 所有Token都是无效的
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -358,7 +358,7 @@ All the tokens are invalid.
 
 2. noRight：请检查生成Push Token的应用是否属于请求url中projectId对应的项目，即确保请求URL（https://push-api.cloud.huawei.com/v3/**[projectId]** /messages:send）中的**projectId** 与[AppGallery Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html)网站中该应用所属的"项目ID"一致。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/bv_WNXW8Q-OXRd--QGWHlg/zh-cn_image_0000002826514577.png?HW-CC-KV=V1&HW-CC-Date=20261130T072759Z&HW-CC-Expire=31536000000&HW-CC-Sign=E60E18755E60AA89C40BFAFD254C8BE9ACCCE3DBE39F2F68AD155654DBA37527)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/uay63ElSS1uGdEmJtxnFeQ/zh-cn_image_0000002801150392.png?HW-CC-KV=V1&HW-CC-Date=20261208T060823Z&HW-CC-Expire=31536000000&HW-CC-Sign=20BE435DD34E5B07C041DF2238D322D751F48237DC9E782761A2D91B9A0B9BE8)
 
    若终端设备升级至HarmonyOS NEXT版本后，需重新生成对应的Push Token（建议您在应用启动时调用getToken接口，若设备的Push Token发生变化，及时上报到您的应用服务器更新Push Token）。并使用[请求体参数说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/push-scenariozed-api-request-param)、V3版本的请求URL（https://push-api.cloud.huawei.com**/v3**/[projectId]/messages:send）发送REST API请求。
 3. atomicUnableSendUnsubscribedMsg：元服务**仅支持**发送授权订阅消息、卡片刷新消息，请排查消息体内容。
@@ -391,7 +391,7 @@ All the tokens are invalid.
 
 ### 80300008 消息体大小超过4096Bytes（不包括Push Token）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -411,7 +411,7 @@ Push message size is too long.
 
 ### 80300010 消息体中的Token数量超过系统设置的默认值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -433,7 +433,7 @@ token count should within {0} and {1}.
 
 ### 80300029 测试消息请求流量限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -453,7 +453,7 @@ When send test message, the api request exceed limit.
 
 ### 80300030 测试消息单次携带Token数量超过系统设置的默认值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -475,7 +475,7 @@ When send test message, token count exceed limit.
 
 ### 80300036 JWT有效期超过1天
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -495,7 +495,7 @@ JWT有效期超过1天。
 
 ### 80300037 由于存在违规处罚导致无法发送推送消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -515,7 +515,7 @@ Disable send huawei msg because of penalty.
 
 ### 81000001 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

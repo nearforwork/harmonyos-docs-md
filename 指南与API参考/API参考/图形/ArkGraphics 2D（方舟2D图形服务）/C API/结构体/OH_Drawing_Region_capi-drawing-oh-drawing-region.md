@@ -1,6 +1,6 @@
 # OH_Drawing_Region
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_Region OH_Drawing_Region
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_Region OH_Drawing_Region
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义一个区域，用于表示画布上的封闭区域，实现更精确的图形控制。
 

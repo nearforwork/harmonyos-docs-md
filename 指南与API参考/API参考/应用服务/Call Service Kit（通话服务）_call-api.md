@@ -1,5 +1,5 @@
 # Call Service Kit（通话服务）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 6.0.0(20)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 * **[ArkTS API](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/call-arkts)**   

@@ -1,6 +1,6 @@
 # Camera_FrameRateRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct Camera_FrameRateRange {...} Camera_FrameRateRange
@@ -8,7 +8,7 @@ typedef struct Camera_FrameRateRange {...} Camera_FrameRateRange
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 帧速率范围。
 
@@ -20,11 +20,11 @@ typedef struct Camera_FrameRateRange {...} Camera_FrameRateRange
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------|:-----------|

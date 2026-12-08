@@ -1,6 +1,6 @@
 # NotificationContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NotificationContent中定义通知的内容结构，提供多种通知类型的内容描述接口。当应用需要发布通知时，可根据通知的展示需求（如普通文本、长文本、多行文本、图片、实况窗），选择对应的内容类型接口构造[通知内容](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-content通知内容)。
 > 说明
@@ -9,7 +9,7 @@ NotificationContent中定义通知的内容结构，提供多种通知类型的�
 
 ## NotificationContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [通知内容](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-content通知内容)。
 
@@ -27,7 +27,7 @@ NotificationContent中定义通知的内容结构，提供多种通知类型的�
 
 ## NotificationBasicContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述普通文本通知，用于展示标题和正文内容，是其他通知类型的基础内容结构。其他通知类型（如长文本、多行文本、图片、实况窗）均继承本接口，在此基础上扩展各自特有字段。
 
@@ -42,7 +42,7 @@ NotificationContent中定义通知的内容结构，提供多种通知类型的�
 
 ## NotificationLongTextContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述长文本通知。继承自[NotificationBasicContent](#notificationbasiccontent)。
 > 说明
@@ -64,7 +64,7 @@ NotificationContent中定义通知的内容结构，提供多种通知类型的�
 
 ## NotificationMultiLineContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述多行文本通知。继承自[NotificationBasicContent](#notificationbasiccontent)。
 > 说明
@@ -86,7 +86,7 @@ NotificationContent中定义通知的内容结构，提供多种通知类型的�
 
 ## NotificationPictureContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述附有图片的通知。继承自[NotificationBasicContent](#notificationbasiccontent)。
 > 说明
@@ -108,7 +108,7 @@ NotificationContent中定义通知的内容结构，提供多种通知类型的�
 
 ## NotificationSystemLiveViewContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述[系统实况窗](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#system-live-view系统实况窗)[通知内容](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-content通知内容)，用于在实况窗中展示实时状态信息。不支持三方应用直接创建该类型通知，可以由系统代理创建系统实况窗类型通知后，三方应用发布同ID的通知来更新指定内容。继承自[NotificationBasicContent](#notificationbasiccontent)。
 > 说明
@@ -127,7 +127,7 @@ NotificationContent中定义通知的内容结构，提供多种通知类型的�
 
 ## NotificationCapsule^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述[通知胶囊](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-capsule通知胶囊)，用于在实况窗中展示胶囊形态。
 > 说明
@@ -144,7 +144,7 @@ NotificationContent中定义通知的内容结构，提供多种通知类型的�
 
 ## NotificationButton^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述[通知按钮](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-button通知按钮)，用于在实况窗中展示可交互的按钮。
 > 说明
@@ -161,7 +161,7 @@ NotificationContent中定义通知的内容结构，提供多种通知类型的�
 
 ## NotificationTime^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述通知计时信息。
 > 说明
@@ -191,7 +191,7 @@ time: {
 
 ## NotificationProgress^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述[通知进度](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-progress通知进度)，用于在实况窗中展示进度条信息。
 > 说明

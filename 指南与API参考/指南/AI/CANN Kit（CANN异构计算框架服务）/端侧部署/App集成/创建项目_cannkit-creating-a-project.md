@@ -4,8 +4,8 @@
 
 1. 创建DevEco Studio项目，选择"Native C++"模板，点击"Next"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/rHktpoH-Q3ikMYZqtV1GCg/zh-cn_image_0000002826632965.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DEA2973FA240BB589FC4EF4E5F6E10D5E80E3A2E64AA6595E86B340310FA411)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/XXc0cgVnQ5-EWKu4RRUIfQ/zh-cn_image_0000002829708371.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5D9399261F7E1B64CDAF85FB81D714C490E509181BFE474E81B9A765B5D4D0C)
 2. 按需填写"Project name"、"Save location"和"Module name"，选择"Compile SDK"为"5.1.0(18)"及以上版本，点击"Finish"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/6b7L5rLiSEy6yNZUUbuMQA/zh-cn_image_0000002826513027.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=76EAE2129E060AC76384D0449CEE08C5FC92D6C42917C1F59A9E663F10A1C277)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/EI9lKsbzTHiexjMHzAU4xg/zh-cn_image_0000002829748315.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=F03EE39AC4846D5D36B988B8EBE98495768DA4379C5450FA01E0DF7DC0791680)
 

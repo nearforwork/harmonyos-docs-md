@@ -1,6 +1,6 @@
 # @ohos.app.ability.common (Ability公共模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供Ability Kit中常用公共能力的纯类型定义，包含各类上下文对象、回调接口和数据结构。本模块仅导出类型声明，不包含具体实现逻辑或可执行代码。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { common } from '@kit.AbilityKit';
 
 ## UIAbilityContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UIAbilityContext = _UIAbilityContext.default
 
@@ -35,7 +35,7 @@ type UIAbilityContext = _UIAbilityContext.default
 
 ## AbilityStageContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityStageContext = _AbilityStageContext.default
 
@@ -53,7 +53,7 @@ type AbilityStageContext = _AbilityStageContext.default
 
 ## ApplicationContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ApplicationContext = _ApplicationContext.default
 
@@ -71,7 +71,7 @@ type ApplicationContext = _ApplicationContext.default
 
 ## BaseContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BaseContext = _BaseContext.default
 
@@ -89,7 +89,7 @@ type BaseContext = _BaseContext.default
 
 ## Context
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Context = _Context.default
 
@@ -107,7 +107,7 @@ type Context = _Context.default
 
 ## ExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ExtensionContext = _ExtensionContext.default
 
@@ -125,7 +125,7 @@ type ExtensionContext = _ExtensionContext.default
 
 ## FormExtensionContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type FormExtensionContext = _FormExtensionContext.default
 
@@ -143,7 +143,7 @@ type FormExtensionContext = _FormExtensionContext.default
 
 ## VpnExtensionContext^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type VpnExtensionContext = _VpnExtensionContext.default
 
@@ -159,7 +159,7 @@ type VpnExtensionContext = _VpnExtensionContext.default
 
 ## EventHub
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EventHub = _EventHub.default
 
@@ -177,7 +177,7 @@ EventHub是系统提供的基于发布-订阅模式实现的事件通信机制�
 
 ## PacMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PacMap = _PacMap
 
@@ -193,7 +193,7 @@ type PacMap = _PacMap
 
 ## AbilityResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityResult = _AbilityResult
 
@@ -211,7 +211,7 @@ type AbilityResult = _AbilityResult
 
 ## AbilityStartCallback^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityStartCallback = _AbilityStartCallback
 
@@ -229,7 +229,7 @@ type AbilityStartCallback = _AbilityStartCallback
 
 ## ConnectOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ConnectOptions = _ConnectOptions
 
@@ -245,7 +245,7 @@ type ConnectOptions = _ConnectOptions
 
 ## UIExtensionContext^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UIExtensionContext = _UIExtensionContext.default
 
@@ -261,7 +261,7 @@ type UIExtensionContext = _UIExtensionContext.default
 
 ## EmbeddableUIAbilityContext^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EmbeddableUIAbilityContext = _EmbeddableUIAbilityContext.default
 
@@ -279,7 +279,7 @@ type EmbeddableUIAbilityContext = _EmbeddableUIAbilityContext.default
 
 ## PhotoEditorExtensionContext^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type PhotoEditorExtensionContext = _PhotoEditorExtensionContext.default
 
@@ -295,7 +295,7 @@ type PhotoEditorExtensionContext = _PhotoEditorExtensionContext.default
 
 ## UIServiceProxy^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UIServiceProxy = _UIServiceProxy.default
 
@@ -313,7 +313,7 @@ UIServiceProxy提供了与UIServiceExtensionAbility服务端数据通信的能�
 
 ## UIServiceExtensionConnectCallback^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UIServiceExtensionConnectCallback = _UIServiceExtensionConnectCallback.default
 
@@ -331,7 +331,7 @@ type UIServiceExtensionConnectCallback = _UIServiceExtensionConnectCallback.defa
 
 ## AppServiceExtensionContext^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type AppServiceExtensionContext = _AppServiceExtensionContext.default
 
@@ -347,7 +347,7 @@ type AppServiceExtensionContext = _AppServiceExtensionContext.default
 
 ## FormEditExtensionContext^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type FormEditExtensionContext = _FormEditExtensionContext.default
 
@@ -365,7 +365,7 @@ type FormEditExtensionContext = _FormEditExtensionContext.default
 
 ## LiveFormExtensionContext^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type LiveFormExtensionContext = _LiveFormExtensionContext.default
 
@@ -383,7 +383,7 @@ type LiveFormExtensionContext = _LiveFormExtensionContext.default
 
 ## AgentCard^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type AgentCard = _AgentCard
 
@@ -401,7 +401,7 @@ type AgentCard = _AgentCard
 
 ## AgentProvider^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type AgentProvider = _AgentProvider
 
@@ -419,7 +419,7 @@ type AgentProvider = _AgentProvider
 
 ## AgentCapabilities^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type AgentCapabilities = _AgentCapabilities
 
@@ -437,7 +437,7 @@ type AgentCapabilities = _AgentCapabilities
 
 ## AgentSkill^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type AgentSkill = _AgentSkill
 
@@ -455,7 +455,7 @@ type AgentSkill = _AgentSkill
 
 ## AgentAppInfo^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type AgentAppInfo = _AgentAppInfo
 
@@ -473,7 +473,7 @@ type AgentAppInfo = _AgentAppInfo
 
 ## AgentHostProxy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type AgentHostProxy = _AgentHostProxy
 
@@ -491,7 +491,7 @@ type AgentHostProxy = _AgentHostProxy
 
 ## AgentExtensionContext^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 type AgentExtensionContext = _AgentExtensionContext
 

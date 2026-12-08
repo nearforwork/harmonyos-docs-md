@@ -2,7 +2,7 @@
 
 APM作为应用性能管理平台，可线上监控应用质量。系统提供采集质量数据的能力，开发者可以收集这类数据构建APM平台。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/n1lc6whTTMSTP_IMFAG0Sg/zh-cn_image_0000002404125277.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F48CD8BA0D9C67513F7796D122BA279B6D9E70DD9DE19E1319D7BE54FB7589 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/HEvorMeDTGKMHWVTSihaaA/zh-cn_image_0000002829086087.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B2C7B7D5B6C58DA3F31CFBE53FBB2610B01340BE82559A686D9071F6BD80703 "单击放大")
 
 本文主要介绍如何通过[@ohos.hiviewdfx.hiAppEvent (应用事件打点)](https://developer.huawei.com/consumer/cn/doc/doccenter-references/api/js-apis-hiviewdfx-hiappevent)订阅接口采集系统事件。其中，系统事件是指应用运行期间，应用进程发生的性能、功耗、稳定性等故障，HiAppEvent会将这些故障通过事件返回给开发者。
 
@@ -43,7 +43,7 @@ APM作为应用性能管理平台，可线上监控应用质量。系统提供�
 
 原理如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/a0vE4fU2S--f3OyUZdK3ag/zh-cn_image_0000002382129722.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A741515A7D442D99D123C2D555E991C01EDEC8AFA9D8CBCF66C2D7A1F6B87D59 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/rKRGwutxSEm1Vp_IQeeDZA/zh-cn_image_0000002829086083.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=5BA49A41E1B8A460D3C48DF4A2AB147CD2D1B0DF7EB2083276450F9DF8A7B073 "单击放大")
 > 说明
 >
 > 发生崩溃、卡死和地址越界故障时，应用会退出，所以需要在应用下次启动时才能获取到相应系统事件。
@@ -78,9 +78,9 @@ import { BusinessError } from '@kit.BasicServicesKit';
 let params: Record<string, hiAppEvent.ParamType> = {
   "test_data": 100,
 };
-/* 添加崩溃事件的自定义参数 */
-// domain.OS表示操作系统级事件
-// event.APP_CRASH指定订阅崩溃事件类型
+/* Add custom parameters for crash events */
+// domain.OS represents operating system level events
+// event.APP_CRASH specifies the type of subscription crash event
 hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRASH).then(() => {
   hilog.info(0x0000, 'testTag', `HiAppEvent success to set event param`);
 }).catch((err: BusinessError) => {
@@ -92,7 +92,7 @@ hiAppEvent.setEventParam(params, hiAppEvent.domain.OS, hiAppEvent.event.APP_CRAS
 
 以崩溃采集为例，可参考如下设计：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/t5MHXjYRQhSLnTL8BXs3kQ/zh-cn_image_0000002404045473.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5A62A7376EF38E70A55888C7E4F6BABAD65A60B4D38F38D4059BA0A5D95BB53)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/dQmA0ho-TPO3ckwIYrmbAw/zh-cn_image_0000002829206027.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B579862EF706945E00A7A3F9E10AB9331BA26247096BA5910270AB7176F0DBB)
 
 1. APM代码早于业务代码。
 2. 应用启动阶段注册ErrorManager()，可以捕获JS异常，发生JsError崩溃时进程不会退出。参考[错误管理开发指导](https://developer.huawei.com/consumer/cn/doc/doccenter-capabilities/errormanager-guidelines)。

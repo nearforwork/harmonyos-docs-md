@@ -1,10 +1,10 @@
 # 批量转换teamPlayerId
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 华为开发者联盟上的游戏从一个账号转移到另一个账号进行维护，该游戏资产归属于转入方。
 
@@ -12,7 +12,7 @@
 
 ## 接口约束
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 * 调用此接口前，请确保转出方/转入方已完成[转移应用](https://developer.huawei.com/consumer/cn/doc/app/game-center-transfer-0000002660168715)，否则均将无权转换teamPlayerId。
 
@@ -22,7 +22,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 * **承载协议**：HTTPS POST
 
@@ -40,11 +40,11 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### Header
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |参数名称|是否必选|类型|参数说明|
 |:------------|:---|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -54,7 +54,7 @@
 
 ### Body
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 请求Body中使用JSON格式携带更相关信息，参数如下表所示。
 
@@ -66,7 +66,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 POST /api/jas/open/players/player-accounts/team-player/convert HTTP/1.1
@@ -88,7 +88,7 @@ Authorization: Bearer ******
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |参数名称|是否必选|类型|参数说明|
 |:---|:---|:----------------------------|:--------------------------------------------------------------------------------------------|
@@ -114,7 +114,7 @@ Authorization: Bearer ******
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 Content-Type: application/json; charset=utf-8
@@ -137,7 +137,7 @@ Content-Type: application/json; charset=utf-8
 
 ## 调用示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 Java

@@ -19,7 +19,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/1iPca89wRJuzenYSR76ctQ/zh-cn_image_0000002826511399.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=11AB73AB92D6FD35FC03FB283242261F0A36F50445496B4A87F7267C22CCF7A3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/raIN38FOQPiaQNFDtM_3WA/zh-cn_image_0000002829746679.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=9F2F3500A1579FF9185F259FA79CEAFA5D9484B23BCB4BB636CB86C909535390)
 
 ### 创建ComponentContent
 
@@ -160,7 +160,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/y39NVqGXSOC40rCEtj8S6g/zh-cn_image_0000002826511399.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E0FA3E1F2AFA66E04A2616D4E7015F9DB9C478774335A7F896FF32D8BCD6C44)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/gbrWCzGNTbqfW4_VtFXu_w/zh-cn_image_0000002829746679.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=169926DB1A27B20FD4911893D5215EE3D0F0C31F5E2710E5B263A4497EEF8DF6)
 
 ## 关闭菜单
 
@@ -177,7 +177,7 @@ this.getUIContext().getPromptAction()
   });
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/GM6NOmJiSY2gMbqrs3mA1A/zh-cn_image_0000002826511399.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=603709488547D49AC1FB789FD187B5BE9472A5F561AECBF653969010287FD2C1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/CGTI0lZaTn2PI2if5fgnww/zh-cn_image_0000002829746679.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=17E3980E385A6B677E5F0066F1D38F1D104FBF9715765E70867DC1429681A0EC)
 > 说明
 >
 > 由于[updateMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction#updatemenu18)和[closeMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-uicontext-promptaction#closemenu18)依赖content来更新或者关闭指定的菜单，开发者需自行维护传入的content。

@@ -1,6 +1,6 @@
 # @Entry：页面入口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @Entry装饰的自定义组件将作为UI页面的入口，被框架识别为页面的根组件，适用于构建独立UI页面的场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## @Entry
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 在单个UI页面中，仅允许存在一个由@Entry装饰的自定义组件作为页面的入口。
 
@@ -34,7 +34,7 @@ struct Index {
 
 ## EntryOptions^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面入口配置选项，用于在@Entry装饰页面时配置路由名称、状态存储和共享存储等参数。
 

@@ -1,6 +1,6 @@
 # ArkUI_DragAndDropInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct ArkUI_DragAndDropInfo ArkUI_DragAndDropInfo
@@ -8,7 +8,7 @@ typedef struct ArkUI_DragAndDropInfo ArkUI_DragAndDropInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 主动发起拖拽后，通过拖拽状态监听返回的系统拖拽相关数据，帮助应用根据拖拽状态进行后续处理。
 

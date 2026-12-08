@@ -1,6 +1,6 @@
 # @ohos.app.ability.AtomicServiceOptions (openAtomicService可选参数)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AtomicServiceOptions可以作为[openAtomicService()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#openatomicservice12)的入参，用于携带参数。继承于[StartOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-startoptions)。
 > 说明
@@ -11,7 +11,7 @@ AtomicServiceOptions可以作为[openAtomicService()](https://developer.huawei.c
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AtomicServiceOptions } from '@kit.AbilityKit';
@@ -19,11 +19,11 @@ import { AtomicServiceOptions } from '@kit.AbilityKit';
 
 ## AtomicServiceOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 12开始，该接口支持在元服务中使用。
 

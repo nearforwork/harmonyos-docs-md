@@ -1,6 +1,6 @@
 # SplitLayout
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 SplitLayout组件提供了常用的页面布局样式，主要用于展示图片、标题和内容容器的组合布局，适用于需要自适应不同屏幕尺寸的分栏展示场景（如详情页、设置页等）。支持自适应不同屏幕宽度（小于等于600vp、大于600vp且小于等于840vp、大于840vp三种布局），解决了在不同尺寸设备上需要展示不同布局样式的需求，提升页面适配性和用户体验。
 > 说明
@@ -13,7 +13,7 @@ SplitLayout组件提供了常用的页面布局样式，主要用于展示图片
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { SplitLayout } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { SplitLayout } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## SplitLayout
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 SplitLayout({mainImage: ResourceStr, primaryText: ResourceStr, secondaryText?: ResourceStr, tertiaryText?: ResourceStr, container: () => void })
 
@@ -51,7 +51,7 @@ SplitLayout是分栏布局组件，支持自适应布局能力，在不同宽度
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过SplitLayout实现了页面布局，并具备自适应能力。
 
@@ -84,13 +84,13 @@ struct Index {
 
 小于等于600vp布局：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/GBNQe5yLToGC8DjCTypReQ/zh-cn_image_0000002798154046.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=59A2FF94FB2C045B29515ABAC626603928A5FDAD117194AB0BE0B6E98AC8718A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/zdu_LMecRHOv9NG-O_f9rg/zh-cn_image_0000002801309476.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=F98F65EF1AA7B85336D4D4E4DBC56788C140292E95E17856870382C822632EF9)
 
 大于600vp且小于等于840vp的布局：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/_wDuAhMRQWi7TEwaHvHU2w/zh-cn_image_0000002797994116.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=3706928F7A0AAE52B019C91CD8C08F92FF936BEEED2DC7AD15660508C538FEAA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/sS6N7Nr0Sf24l9qRO9TcQQ/zh-cn_image_0000002801149530.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=C03E337BD0B17849BCB71F8363901417EDA0BCFB8563C07EC859E7BCDF0AE29D)
 
 大于840vp布局：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/0iql6Ny9Tc-NTve3q5DZHQ/zh-cn_image_0000002826633985.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=05486EDF38AF0E91025E452DF56A71F048D554A5DD44FE664FDDE38744B47130)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/1TmBJnTbTiWcSPhhYGRSbw/zh-cn_image_0000002829709385.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=116D9A973C0896D9B6B72C4A26669DEA1FFE84E75D0B486F0894B02EB87CFA3B)
 

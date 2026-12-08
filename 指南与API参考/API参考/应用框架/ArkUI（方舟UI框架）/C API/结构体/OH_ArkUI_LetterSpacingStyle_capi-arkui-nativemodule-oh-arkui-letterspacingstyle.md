@@ -1,6 +1,6 @@
 # OH_ArkUI_LetterSpacingStyle
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_LetterSpacingStyle OH_ArkUI_LetterSpacingStyle
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_LetterSpacingStyle OH_ArkUI_LetterSpacingStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义字符间距样式，用于对文本设置字符间距以优化排版效果。适用于文本排列过密导致阅读困难等需要调整字符间距的场景，可提升文本可读性和排版美观度。
 

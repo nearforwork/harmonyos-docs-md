@@ -1,6 +1,6 @@
 # @ohos.account.distributedAccount (分布式账号管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供管理分布式账号的一些基础功能，主要包括查询和更新账号登录状态。适用于多设备协同场景，提升跨设备账号管理的一致性和用户体验。典型使用场景包括多设备协同、分布式数据同步、跨设备能力调用等。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { distributedAccount } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { distributedAccount } from '@kit.BasicServicesKit';
 
 ## distributedAccount.getDistributedAccountAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDistributedAccountAbility(): DistributedAccountAbility
 
@@ -40,13 +40,13 @@ const accountAbility: distributedAccount.DistributedAccountAbility = distributed
 
 ## DistributedAccountAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供查询和更新分布式账号登录状态方法（使用前需要先获取分布式账号的单实例对象）。
 
 ### getOsAccountDistributedInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void
 
@@ -96,7 +96,7 @@ try {
 
 ### getOsAccountDistributedInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOsAccountDistributedInfo(): Promise<DistributedInfo>
 
@@ -142,7 +142,7 @@ try {
 
 ### queryOsAccountDistributedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryOsAccountDistributedInfo(callback: AsyncCallback<DistributedInfo>): void
 
@@ -180,7 +180,7 @@ accountAbility.queryOsAccountDistributedInfo(
 
 ### queryOsAccountDistributedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryOsAccountDistributedInfo(): Promise<DistributedInfo>
 
@@ -215,7 +215,7 @@ accountAbility.queryOsAccountDistributedInfo().then((data: distributedAccount.Di
 
 ### setOsAccountDistributedInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void
 
@@ -271,7 +271,7 @@ try {
 
 ### setOsAccountDistributedInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>
 
@@ -330,7 +330,7 @@ try {
 
 ### updateOsAccountDistributedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateOsAccountDistributedInfo(accountInfo: DistributedInfo, callback: AsyncCallback<void>): void
 
@@ -371,7 +371,7 @@ accountAbility.updateOsAccountDistributedInfo(accountInfo, (err: BusinessError) 
 
 ### updateOsAccountDistributedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateOsAccountDistributedInfo(accountInfo: DistributedInfo): Promise<void>
 
@@ -415,7 +415,7 @@ accountAbility.updateOsAccountDistributedInfo(accountInfo).then(() => {
 
 ## DistributedInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供操作系统账号的分布式账号信息。
 
@@ -433,7 +433,7 @@ accountAbility.updateOsAccountDistributedInfo(accountInfo).then(() => {
 
 ## DistributedAccountStatus^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示分布式账号状态枚举。
 

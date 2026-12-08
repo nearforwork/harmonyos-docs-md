@@ -1,6 +1,6 @@
 # HdsSideMenu (侧边菜单)
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 本模块提供一种菜单栏样式组件。设置侧边栏对应的一级菜单和二级菜单，并显示其新消息数量。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { HdsSideMenu, HdsSideMenuMainItem, HdsSideMenuSubItem, HdsSideMenuBadgeParam} from '@kit.UIDesignKit';
@@ -16,7 +16,7 @@ import { HdsSideMenu, HdsSideMenuMainItem, HdsSideMenuSubItem, HdsSideMenuBadgeP
 
 ## HdsSideMenu
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsSideMenu({items?: HdsSideMenuMainItem[], selectedIndex: number, $selectedIndex?: OnSelectedIndexChange, maxItemTextLines?: number})
 
@@ -39,7 +39,7 @@ HdsSideMenu({items?: HdsSideMenuMainItem[], selectedIndex: number, $selectedInde
 
 ### build
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 build(): void
 
@@ -53,7 +53,7 @@ struct的默认构造函数，无法直接调用此方法。
 
 ## HdsSideMenuMainItem
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsSideMenu一级菜单栏。
 
@@ -67,7 +67,7 @@ HdsSideMenu一级菜单栏。
 
 ### constructor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 constructor(param: HdsSideMenuMainItemParam)
 
@@ -87,7 +87,7 @@ HdsSideMenuMainItem的构造函数。
 
 ### getSideMenuSubItem
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 getSideMenuSubItem(): HdsSideMenuSubItem[]
 
@@ -107,7 +107,7 @@ getSideMenuSubItem(): HdsSideMenuSubItem[]
 
 ### updateBadge
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 updateBadge(badge?: HdsSideMenuBadgeParam): HdsSideMenuMainItem
 
@@ -133,7 +133,7 @@ updateBadge(badge?: HdsSideMenuBadgeParam): HdsSideMenuMainItem
 
 ## HdsSideMenuSubItem
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsSideMenu二级菜单栏。
 
@@ -147,7 +147,7 @@ HdsSideMenu二级菜单栏。
 
 ### constructor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 constructor(param: HdsSideMenuSubItemParam)
 
@@ -167,7 +167,7 @@ HdsSideMenuSubItem的构造函数。
 
 ### updateBadge
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 updateBadge(badge?: HdsSideMenuBadgeParam): HdsSideMenuSubItem
 
@@ -193,7 +193,7 @@ updateBadge(badge?: HdsSideMenuBadgeParam): HdsSideMenuSubItem
 
 ## HdsSideMenuBadgeParam
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsSideMenu上带信息提醒的图标配置信息。
 
@@ -210,7 +210,7 @@ HdsSideMenu上带信息提醒的图标配置信息。
 
 ## HdsSideMenuBaseItemParam
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsSideMenu菜单栏基础类。
 
@@ -228,7 +228,7 @@ HdsSideMenu菜单栏基础类。
 
 ## HdsSideMenuMainItemParam
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsSideMenu一级菜单栏配置项，继承自[HdsSideMenuBaseItemParam](#hdssidemenubaseitemparam)。
 
@@ -247,7 +247,7 @@ HdsSideMenu一级菜单栏配置项，继承自[HdsSideMenuBaseItemParam](#hdssi
 
 ## HdsSideMenuSubItemParam
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 HdsSideMenu二级菜单栏配置项，继承自[HdsSideMenuBaseItemParam](#hdssidemenubaseitemparam)。
 
@@ -263,11 +263,11 @@ HdsSideMenu二级菜单栏配置项，继承自[HdsSideMenuBaseItemParam](#hdssi
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ## OnSelectedIndexChange
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 type OnSelectedIndexChange = (selectedIndex: number) => void
 
@@ -287,7 +287,7 @@ HdsSideMenu的selectedIndex发生变化时的回调函数。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 HdsSideMenu提供一种菜单栏样式。
 
@@ -388,5 +388,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/l7ZYvxTyRQmSnwANYUG4cw/zh-cn_image_0000002826514459.png?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=87D4930CDE646EEB24F63257F8E03DA3B5D181AEB3D200DBCEED1149E2F59787)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/bW-_OA3ZQ1q4uWYfGxFDUg/zh-cn_image_0000002829749733.png?HW-CC-KV=V1&HW-CC-Date=20261208T060826Z&HW-CC-Expire=31536000000&HW-CC-Sign=28A68778E8567AB96566EC971E9EE30D8137F45DB57BBBA9D5D2EC83BB062A30)
 

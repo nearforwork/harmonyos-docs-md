@@ -1,6 +1,6 @@
 # Interface (PhotoSession)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 PhotoSession继承自[Session](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-session)、[Flash](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-flash)、[AutoExposure](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-autoexposure)、[WhiteBalance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalance)、[Focus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-focus)、[Zoom](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-zoom)、[ColorManagement](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-colormanagement)、[AutoDeviceSwitch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-autodeviceswitch)、[Macro](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-macro)、[ManualExposure](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-manualexposure)、[ManualFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-manualfocus)、[ManualIso](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-manualiso)、[OIS](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-ois)、[Aperture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-aperture)。
 
@@ -16,7 +16,7 @@ PhotoSession继承自[Session](https://developer.huawei.com/consumer/cn/doc/harm
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -24,7 +24,7 @@ import { camera } from '@kit.CameraKit';
 
 ## canPreconfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 canPreconfig(preconfigType: PreconfigType, preconfigRatio?: PreconfigRatio): boolean
 
@@ -74,7 +74,7 @@ function testCanPreconfig(photoSession: camera.PhotoSession, preconfigType: came
 
 ## preconfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 preconfig(preconfigType: PreconfigType, preconfigRatio?: PreconfigRatio): void
 
@@ -118,7 +118,7 @@ function testPreconfig(photoSession: camera.PhotoSession, preconfigType: camera.
 
 ## on('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -154,7 +154,7 @@ function registerSessionError(photoSession: camera.PhotoSession): void {
 
 ## off('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -181,7 +181,7 @@ function unregisterSessionError(photoSession: camera.PhotoSession): void {
 
 ## on('focusStateChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'focusStateChange', callback: AsyncCallback<FocusState>): void
 
@@ -221,7 +221,7 @@ function registerFocusStateChange(photoSession: camera.PhotoSession): void {
 
 ## off('focusStateChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'focusStateChange', callback?: AsyncCallback<FocusState>): void
 
@@ -248,7 +248,7 @@ function unregisterFocusStateChange(photoSession: camera.PhotoSession): void {
 
 ## on('smoothZoomInfoAvailable')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'smoothZoomInfoAvailable', callback: AsyncCallback<SmoothZoomInfo>): void
 
@@ -288,7 +288,7 @@ function registerSmoothZoomInfo(photoSession: camera.PhotoSession): void {
 
 ## off('smoothZoomInfoAvailable')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'smoothZoomInfoAvailable', callback?: AsyncCallback<SmoothZoomInfo>): void
 
@@ -315,7 +315,7 @@ function unregisterSmoothZoomInfo(photoSession: camera.PhotoSession): void {
 
 ## on('autoDeviceSwitchStatusChange')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'autoDeviceSwitchStatusChange', callback: AsyncCallback<AutoDeviceSwitchStatus>): void
 
@@ -359,7 +359,7 @@ function registerAutoDeviceSwitchStatus(photoSession: camera.PhotoSession): void
 
 ## off('autoDeviceSwitchStatusChange')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'autoDeviceSwitchStatusChange', callback?: AsyncCallback<AutoDeviceSwitchStatus>): void
 
@@ -390,7 +390,7 @@ function unregisterAutoDeviceSwitchStatus(photoSession: camera.PhotoSession): vo
 
 ## on('systemPressureLevelChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 on(type: 'systemPressureLevelChange', callback: AsyncCallback<SystemPressureLevel>): void
 
@@ -430,7 +430,7 @@ function registerSystemPressureLevelChangeCallback(photoSession: camera.PhotoSes
 
 ## off('systemPressureLevelChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 off(type: 'systemPressureLevelChange', callback?: AsyncCallback<SystemPressureLevel>): void
 
@@ -457,7 +457,7 @@ function unregisterSystemPressureLevelChangeCallback(photoSession: camera.PhotoS
 
 ## on('macroStatusChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 on(type: 'macroStatusChanged', callback: AsyncCallback<boolean>): void
 
@@ -498,7 +498,7 @@ function registerMacroStatusChanged(photoSession: camera.PhotoSession): void {
 
 ## off('macroStatusChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 off(type: 'macroStatusChanged', callback?: AsyncCallback<boolean>): void
 
@@ -529,7 +529,7 @@ function unregisterMacroStatusChanged(photoSession: camera.PhotoSession): void {
 
 ## onIsoInfoChange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onIsoInfoChange(callback: Callback<IsoInfo>): void
 
@@ -559,7 +559,7 @@ function onIsoInfoChange(photoSession: camera.PhotoSession): void {
 
 ## offIsoInfoChange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 offIsoInfoChange(callback?: Callback<IsoInfo>): void
 
@@ -587,7 +587,7 @@ function offIsoInfoChange(photoSession: camera.PhotoSession): void {
 
 ## onExposureInfoChange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onExposureInfoChange(callback: Callback<ExposureInfo>): void
 
@@ -617,7 +617,7 @@ function onExposureInfoChange(photoSession: camera.PhotoSession): void {
 
 ## offExposureInfoChange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 offExposureInfoChange(callback?: Callback<ExposureInfo>): void
 
@@ -645,7 +645,7 @@ function offExposureInfoChange(photoSession: camera.PhotoSession): void {
 
 ## onCameraSwitchRequest
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 onCameraSwitchRequest(callback: Callback<CameraDevice>): void
 
@@ -677,7 +677,7 @@ function onCameraSwitchRequest(photoSession: camera.PhotoSession): void {
 
 ## offCameraSwitchRequest
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 offCameraSwitchRequest(callback?: Callback<CameraDevice>): void
 

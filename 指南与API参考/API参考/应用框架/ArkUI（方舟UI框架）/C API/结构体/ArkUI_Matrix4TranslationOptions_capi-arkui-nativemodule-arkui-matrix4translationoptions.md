@@ -1,6 +1,6 @@
 # ArkUI_Matrix4TranslationOptions
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct ArkUI_Matrix4TranslationOptions ArkUI_Matrix4TranslationOptions
@@ -8,7 +8,7 @@ typedef struct ArkUI_Matrix4TranslationOptions ArkUI_Matrix4TranslationOptions
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义矩阵平移变换的参数配置对象。
 

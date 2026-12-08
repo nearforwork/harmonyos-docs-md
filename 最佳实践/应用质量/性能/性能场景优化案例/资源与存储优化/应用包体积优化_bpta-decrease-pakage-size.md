@@ -5,9 +5,12 @@
 减小应用包大小可以提升应用下载和安装体验。压缩、精简或复用代码和资源可以有效降低应用包体积。在优化包大小前，先了解HarmonyOS应用的[应用程序包结构](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-package-structure-stage)，对HAP、HAR、HSP等特点建立一定认知，然后使用扫描工具分析App包，根据报告优化应用。具体优化方法可以参考以下内容：
 
 1. 对于含有so库的App工程，建议不配置so库压缩选项，来适配安装包免解压方案，以减小应用包大小。
-2. 在应用存在多包（HAP、HSP）的场景中，可以使用HSP动态共享包在多个包之间共享代码和资源。该方式可消除使用HAR静态共享包导致的代码和资源重复拷贝，从而减小应用包大小。 但开发者需注意，大量使用HSP替代HAR会增加编译耗时和内存占用。因为在编译引用这些HSP共享包的模块时，会触发更多的语言编译任务。
 
+2. 在应用存在多包（HAP、HSP）的场景中，可以使用HSP动态共享包在多个包之间共享代码和资源。该方式可消除使用HAR静态共享包导致的代码和资源重复拷贝，从而减小应用包大小。
+
+   但开发者需注意，大量使用HSP替代HAR会增加编译耗时和内存占用。因为在编译引用这些HSP共享包的模块时，会触发更多的语言编译任务。
 3. 使用ohpm的override机制或开启'[resolve_conflict](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpmrc#section368717475562)'解决依赖冲突，减少依赖包导致的重复编译问题。
+
 4. 将不常用的功能作为按需加载的模块。
 
 ## 使用扫描工具分析App大小问题
@@ -18,20 +21,21 @@
 
 1. 重复文件
 
-* 删除同一包内的重复资源。多包（HAP、HSP）间重复资源，可以使用HSP实现资源的复用，参考[多包情况下使用HSP共享代码及资源](#section13745162092020)。
+* 删除同一包内的重复资源。多包（HAP、HSP）间重复资源，可以使用HSP实现资源的复用，参考[多包情况下使用HSP共享代码及资源](#多包场景下使用hsp共享代码和资源)。
 
-2. 较大文件
+1. 较大文件
 
 * 确认应用是否必需，是否可以删除。
+
 * JPG、PNG、GIF等文件，可以考虑压缩图片。
 
-3. 特定类型的文件
+1. 特定类型的文件
 
-* so文件，参考[关闭so库压缩配置来适配安装包免解压，消除so库存储冗余](#section15826132851819)。
+* so文件，参考关闭so库压缩配置来适配安装包免解压，消除so库存储冗余。
 
 ## 减小应用包大小的方法
 
-### **关闭so库压缩配置来适配安装包免解压，消除so库存储冗余**
+### 关闭so库压缩配置来适配安装包免解压，消除so库存储冗余
 
 应用安装包（HAP/HSP）中so库的存储方式由compressNativeLibs配置项控制，不仅影响应用包大小，还直接影响安装后的存储占用。HarmonyOS 7.0及以上版本支持安装包免解压能力，建议上架应用将compressNativeLibs配置为false以适配该能力。该能力不受API版本的影响。
 
@@ -39,31 +43,32 @@
 
 so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出的应用包更小，但运行时需要未压缩的so库，安装时必须解压到安装目录，导致包内和安装目录存储冗余。非压缩存储时，HarmonyOS 7.0及以上支持安装包免解压能力，通过文件映射机制直接从包内加载，消除冗余。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/xeGe13G_TMmAn7BLT3_SDA/zh-cn_image_0000002799032245.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=477BF77A249BF990C5EA44B5F5864F45E47ACAD3804E93A84EEB35602AA84F88 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/AxuhFxVNTISOjJRApaExXg/zh-cn_image_0000002800943498.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=617C43CF245E810BD27668EA8B198294851172BE49BBB43EF88004DA118EAE6A)
 
 **配置方法**
 
 1. 修改应用模块配置文件module.json5中的compressNativeLibs字段，将值配置为false，重新编译、打包应用。
 
-```screen
+```json
 {
-  "module": { 
+  "module": {
     // ...
-    
-    "compressNativeLibs": false // Identify whether the so library is packaged in compressed storage. 'true' means compressed so library, 'false' means non-compressed. 
+    "compressNativeLibs": false // Identify whether the so library is packaged in compressed storage. 'true' means compressed so library, 'false' means non-compressed.
   }
 }
 ```
 
-2. 如果在hvigor/hvigor-config.json5配置了"ohos.pack.compressLevel"，需要删除此配置项。
+1. 如果在hvigor/hvigor-config.json5配置了"ohos.pack.compressLevel"，需要删除此配置项。
 
-```screen
-{
-  "properties": {
+   ```json5
+   {
+     "properties": {
     "ohos.pack.compressLevel": "standard"
-  }
-}
-```
+     }
+   }
+   ```
+
+**so压缩效果**
 
 两种配置在编译包大小、安装后大小及适用场景上的对比如下表所示。下载包大小方面，应用市场会对上架包再次压缩，两种配置下大小基本持平。
 
@@ -74,13 +79,13 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 
 以一个libs体积约700MB的示例工程为例，配置"so压缩"（左图）因解压产生冗余导致安装后占用更大，而配置"so不压缩"（右图）借助免解压机制仅保留一份，占用反而更小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/9-lBPOp2SgqUmYxlplhdiw/zh-cn_image_0000002769879828.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D029CCC3412145A405A979A45C8D0C11FA5B6EF11ECDAD4D6A22DC22DA66279D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/ZMWDgihaTBaUxobro1ibVw/zh-cn_image_0000002800783570.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E19AAFB398675148A7956082DA3681BBA8300CB76B9EA56E52EBC5E2D9946A0)
 
 ### 解决依赖冲突，减少依赖包重复编译
 
 对于ohpm 1.5.0之前的版本，如果hap依赖了不同版本的har（例如下图中的V1版本的harC和V2版本的harC），默认情况下，V1和V2两个版本的harC都会被打包到hap中。开发者可以使用ohpm的override机制，指定只打包一个版本。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/0QngQulbQwufoEsunYs5kQ/zh-cn_image_0000002194011048.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=03039B40E433D92CD62158811AE0A06D726A78C2EF77E5F9C5D7B46FB52B4334 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/WQKGJJdrRgKG72su2OzBFA/zh-cn_image_0000002829343429.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8625D2FBC1213B5332C1CF59F3D57FBA46230EFA41311E84C1B3D58EF70DE337)
 
 如果使用的是ohpm 1.4.0版本，可以使用override机制，开发者可以在项目级别的oh-package.json5（即项目根目录下的oh-package.json5）文件中添加overrides配置，将依赖树中的依赖替换为另一个版本。替换的版本既可以是一个具体的版本号，也可以是本地存在的HAR包或源码目录。
 
@@ -90,7 +95,7 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 
 例如，这里以'foo'库为例，如果在项目中始终需要使用'1.0.0'版本，可在项目级的oh-package.json5中添加以下配置：
 
-```screen
+```json
 {
   "overrides": {
     "foo": "1.0.0"
@@ -98,11 +103,11 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 }
 ```
 
-若本地存在 foo 的源码或 HAR 包，确保 foo 始终使用本地版本，可在项目级 oh-package.json5 中进行如下配置：
+若本地存在foo的源码或HAR包，确保foo始终使用本地版本，可在项目级oh-package.json5中进行如下配置：
 
 1. 本地存在"foo"的源码，即配置项目根目录下的foo目录，以"file:./foo"标识其路径。
 
-```screen
+```json
 {
   "overrides": {
     "foo": "file:./foo"
@@ -110,9 +115,9 @@ so库在应用包中可以压缩或非压缩存储。压缩存储时，编译出
 }
 ```
 
-2. 本地存在"foo.har"的HAR包，其存放在libs目录下，即配置"file:./libs/foo.har"。
+1. 本地存在"foo.har"的HAR包，其存放在libs目录下，即配置"file:./libs/foo.har"。
 
-```screen
+```json
 {
   "overrides": {
     "foo": "file:./libs/foo.har"
@@ -136,9 +141,9 @@ HAR中的代码和资源跟随使用方编译，多个使用方会存在多份�
 
 如下图示例：应用模块HAP1和HAP2/HSP1都引用了HAR2和HAR3。打包后，HAR2和HAR3在App包中有多份重复拷贝，导致体积较大。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/H6MLLid0SZumkhXcQLtVMg/zh-cn_image_0000002229451341.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=CFBCB06DBE122591117C976F0C1A29AB1CB6E5C3B16610D350D37A29873EACCF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/mKBQWiVdQTWLVS76IWt2_Q/zh-cn_image_0000002829303381.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B35819A029DCFD0C3E67E882FE4B47A836BF900677A2F8A0200B33E9D990ED)
 
 推荐使用HSP代替HAR实现代码和资源共享。如下图示例，使用HSP2对原应用进行升级改造，打包后，APP包中HAR2和HAR3仅保留一份拷贝。当HAR2和HAR3的总大小超过HSP时，可以减小应用包大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/176hjwXcSq6EhoZHiBw2dg/zh-cn_image_0000002229336845.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=630AA00CF948CD544C1417ADEFC668F3FBBDB01A6951DEA763302BEDDD66066C "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/89W2IreWR4CtLZ5MOQdX2g/zh-cn_image_0000002800943500.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4C8A5CC94E34A323ED97210C12A6542A0915AFAA9C3DF41D88CD45791F541A3)
 

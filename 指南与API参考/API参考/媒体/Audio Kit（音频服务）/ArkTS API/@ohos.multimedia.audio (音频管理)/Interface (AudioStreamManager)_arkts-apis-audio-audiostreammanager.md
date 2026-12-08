@@ -1,6 +1,6 @@
 # Interface (AudioStreamManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AudioStreamManager是音频系统中的音频流管理模块。本模块提供音频流生命周期管理能力，包括音频渲染器和采集器的信息查询、状态监听、音效模式管理等。当开发者需要实时掌握音频流状态变化以优化音频应用用户体验时，使用本模块接口完成相关操作。
 
@@ -12,7 +12,7 @@ AudioStreamManager是音频系统中的音频流管理模块。本模块提供�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -20,7 +20,7 @@ import { audio } from '@kit.AudioKit';
 
 ## getCurrentAudioRendererInfoArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAudioRendererInfoArray(callback: AsyncCallback<AudioRendererChangeInfoArray>): void
 
@@ -53,7 +53,7 @@ audioStreamManager.getCurrentAudioRendererInfoArray((err: BusinessError, audioRe
 
 ## getCurrentAudioRendererInfoArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAudioRendererInfoArray(): Promise<AudioRendererChangeInfoArray>
 
@@ -84,7 +84,7 @@ audioStreamManager.getCurrentAudioRendererInfoArray().then((audioRendererChangeI
 
 ## getCurrentAudioRendererInfoArraySync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAudioRendererInfoArraySync(): AudioRendererChangeInfoArray
 
@@ -117,7 +117,7 @@ try {
 
 ## getCurrentAudioCapturerInfoArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAudioCapturerInfoArray(callback: AsyncCallback<AudioCapturerChangeInfoArray>): void
 
@@ -150,7 +150,7 @@ audioStreamManager.getCurrentAudioCapturerInfoArray((err: BusinessError, audioCa
 
 ## getCurrentAudioCapturerInfoArray^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAudioCapturerInfoArray(): Promise<AudioCapturerChangeInfoArray>
 
@@ -181,7 +181,7 @@ audioStreamManager.getCurrentAudioCapturerInfoArray().then((audioCapturerChangeI
 
 ## getCurrentAudioCapturerInfoArraySync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAudioCapturerInfoArraySync(): AudioCapturerChangeInfoArray
 
@@ -214,7 +214,7 @@ try {
 
 ## on('audioRendererChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioRendererChange', callback: Callback<AudioRendererChangeInfoArray>): void
 
@@ -251,7 +251,7 @@ audioStreamManager.on('audioRendererChange', (audioRendererChangeInfoArray: audi
 
 ## off('audioRendererChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioRendererChange', callback?: Callback<AudioRendererChangeInfoArray>): void
 
@@ -293,7 +293,7 @@ audioStreamManager.off('audioRendererChange', audioRendererChangeCallback);
 
 ## on('audioCapturerChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioCapturerChange', callback: Callback<AudioCapturerChangeInfoArray>): void
 
@@ -330,7 +330,7 @@ audioStreamManager.on('audioCapturerChange', (audioCapturerChangeInfoArray: audi
 
 ## off('audioCapturerChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioCapturerChange', callback?: Callback<AudioCapturerChangeInfoArray>): void
 
@@ -372,7 +372,7 @@ audioStreamManager.off('audioCapturerChange', audioCapturerChangeCallback);
 
 ## isActive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isActive(volumeType: AudioVolumeType, callback: AsyncCallback<boolean>): void
 
@@ -406,7 +406,7 @@ audioStreamManager.isActive(audio.AudioVolumeType.MEDIA, (err: BusinessError, va
 
 ## isActive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isActive(volumeType: AudioVolumeType): Promise<boolean>
 
@@ -443,7 +443,7 @@ audioStreamManager.isActive(audio.AudioVolumeType.MEDIA).then((value: boolean) =
 
 ## isActiveSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isActiveSync(volumeType: AudioVolumeType): boolean
 
@@ -491,7 +491,7 @@ try {
 
 ## isStreamActive^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isStreamActive(streamUsage: StreamUsage): boolean
 
@@ -535,7 +535,7 @@ try {
 
 ## getAudioEffectInfoArray^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioEffectInfoArray(usage: StreamUsage, callback: AsyncCallback<AudioEffectInfoArray>): void
 
@@ -575,7 +575,7 @@ audioStreamManager.getAudioEffectInfoArray(audio.StreamUsage.STREAM_USAGE_MUSIC,
 
 ## getAudioEffectInfoArray^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioEffectInfoArray(usage: StreamUsage): Promise<AudioEffectInfoArray>
 
@@ -618,7 +618,7 @@ audioStreamManager.getAudioEffectInfoArray(audio.StreamUsage.STREAM_USAGE_MUSIC)
 
 ## getAudioEffectInfoArraySync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioEffectInfoArraySync(usage: StreamUsage): AudioEffectInfoArray
 
@@ -663,7 +663,7 @@ try {
 
 ## isAcousticEchoCancelerSupported^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isAcousticEchoCancelerSupported(sourceType: SourceType): boolean
 
@@ -707,7 +707,7 @@ try {
 
 ## isAudioLoopbackSupported^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isAudioLoopbackSupported(mode: AudioLoopbackMode): boolean
 
@@ -751,7 +751,7 @@ try {
 
 ## isRecordingAvailable^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isRecordingAvailable(capturerInfo: AudioCapturerInfo): boolean
 
@@ -819,7 +819,7 @@ audio.createAudioCapturer(audioCapturerOptions, (err: BusinessError, audioCaptur
 
 ## isIntelligentNoiseReductionEnabledForCurrentDevice^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 isIntelligentNoiseReductionEnabledForCurrentDevice(sourceType: SourceType): boolean
 
@@ -863,7 +863,7 @@ try {
 
 ## isFastPlaybackSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isFastPlaybackSupported(streamInfo: AudioStreamInfo, usage: StreamUsage): boolean
 
@@ -912,7 +912,7 @@ try {
 
 ## isOffloadPlaybackSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isOffloadPlaybackSupported(streamInfo: AudioStreamInfo, usage: StreamUsage): boolean
 
@@ -961,7 +961,7 @@ try {
 
 ## isDirectPlaybackSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isDirectPlaybackSupported(streamInfo: AudioStreamInfo, usage: StreamUsage): boolean
 
@@ -1010,7 +1010,7 @@ try {
 
 ## isFastRecordingSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isFastRecordingSupported(streamInfo: AudioStreamInfo, source: SourceType): boolean
 
@@ -1059,7 +1059,7 @@ try {
 
 ## isMultichannelPlaybackSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isMultichannelPlaybackSupported(streamInfo: AudioStreamInfo, usage: StreamUsage): boolean
 

@@ -58,11 +58,11 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
 
 代码中前端按钮调用Native接口no_open_close_handle_scope()，该接口在UV异步任务后触发AfterWorkCallback()回调函数。在AfterWorkCallback()函数中存在300次循环，每次循环创建一个内存大小为1MB的string对象。LocalHandle持有创建的对象，但不添加napi_open_handle_scope()/napi_close_handle_scope()来管理生命周期，该字符串对象为LocalHandleRoot。示例如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/NlNzLuwURHCLevKlB6JP-w/zh-cn_image_0000002729464443.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CE141D89D6B20DB4E4C9F59AD09597E4828680BDE8C4AA57FDF15696D8F981B "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/NHE4KtkRS2KD1zkRuwcahA/zh-cn_image_0000002829205875.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8C0B3900B5F336F6B760B424EDF0F81C406F6925B26CFCD734FC45A8AC05A29 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/zsVTgUgjQbKClb3Fwt7aYw/zh-cn_image_0000002699865072.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C9AD645F4B535E1080EBA26E422230231DE28F5C55F9553FA10AA7D8DE38049 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/VvWdpK3NTsqtYOofqcZhzw/zh-cn_image_0000002800526070.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA76AF1F93E1C9C2BABE54DEDEEDCA6DF170A3F8A4D9D2399AB13A1C16220319 "单击放大")
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/QDrqR4mJT-eKFhC9_ItS-A/zh-cn_image_0000002729584403.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=4563F88819963B6BACBE8B825A0B1455D845CE9AE97C1F826D64404130122880 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/KNsitsWeTlagBK672VU2PA/zh-cn_image_0000002800526068.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7B5247C8E0929D2C04CD1FEADF29D580544DFBA63D1C98085DB0DBD1E8435C0 "单击放大")
 
 **问题分析思路**
 
@@ -72,11 +72,11 @@ LocalHandleRoot：Native代码为了管理临时对象创建了句柄LocalHandle
 
 3. 参考[运维态内存泄漏分析方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkts-memory-leaks-overview#section1289738624)，发现内存快照中有大量Distance为1的string对象，在内存快照中占用了最多的内存。查看string对象的根节点类型为LocalHandleRoot，说明是LocalHandle持有ArkTS对象导致泄漏。内存快照如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/ClwvK_6cQ_6gAEY37m3cZA/zh-cn_image_0000002699705184.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD97A3F5D3D34D4174E59D1940DEE9BEA87BED3E852627E2372C1052BC2AB426 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/5Y33GAAQRDmY_NLv5yaRxw/zh-cn_image_0000002829085933.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C1D7942BF6D35D8C179A5994952A381017FA30184643CADD4EF16E43A32125E "单击放大")
 
 4. 使用[Handle泄漏检测工具使用方法](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-overview-of-arkts-memory-leaks-overview#section1943877608)进行进一步分析，找到对应创建LocalHandle引用的调用栈。检测工具获取的调用栈如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/ShHrHMY1S5aX9MXiYHw1Kw/zh-cn_image_0000002729464445.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=18D7958B93FC3AFFBE05BBEBCA3FC231292BF3BB92DE185B9C4FA9944D2CD57F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/NJ3rCpl2RvmRdxEPYlNvuw/zh-cn_image_0000002800686020.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D5F8CFDF48580C46AECA0F521148EC9BE491DB143D46AA4B174544D46B2EFA4)
 
 5. 分析调用栈可知泄漏对象创建路径，结合业务代码分析是否存在内存泄漏场景。查看该调用栈，发现开发者没有调用napi_open_handle_scope()和napi_close_handle_scope()合理管控napi_value的生命周期导致内存泄漏。
 

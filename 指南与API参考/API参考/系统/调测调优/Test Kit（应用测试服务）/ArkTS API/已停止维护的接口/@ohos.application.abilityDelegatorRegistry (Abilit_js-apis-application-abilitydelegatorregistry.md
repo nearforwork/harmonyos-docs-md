@@ -1,6 +1,6 @@
 # @ohos.application.abilityDelegatorRegistry (AbilityDelegatorRegistry)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AbilityDelegatorRegistry模块提供用于存储已注册的[AbilityDelegator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegator)和[AbilityDelegatorArgs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-abilitydelegatorargs)对象的全局寄存器的能力，包括获取应用程序的AbilityDelegator对象、获取单元测试参数AbilityDelegatorArgs对象。该模块中的接口只能用于测试框架中。
 > 说明
@@ -9,7 +9,7 @@ AbilityDelegatorRegistry模块提供用于存储已注册的[AbilityDelegator](h
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import AbilityDelegatorRegistry from '@ohos.application.abilityDelegatorRegistry';
@@ -17,7 +17,7 @@ import AbilityDelegatorRegistry from '@ohos.application.abilityDelegatorRegistry
 
 ## AbilityLifecycleState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Ability生命周期状态。
 
@@ -33,7 +33,7 @@ Ability生命周期状态。
 
 ## abilityDelegatorRegistry.getAbilityDelegator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAbilityDelegator(): AbilityDelegator
 
@@ -57,7 +57,7 @@ let abilityDelegator = AbilityDelegatorRegistry.getAbilityDelegator();
 
 ## abilityDelegatorRegistry.getArguments
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getArguments(): AbilityDelegatorArgs
 

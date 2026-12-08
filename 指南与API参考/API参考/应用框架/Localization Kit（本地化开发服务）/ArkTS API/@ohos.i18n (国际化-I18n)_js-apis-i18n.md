@@ -1,6 +1,6 @@
 # @ohos.i18n (国际化-I18n)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供系统相关的以及增强的[国际化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/i18n-l10n)能力，包括区域管理、电话号码处理、日历等，相关接口为[ECMA 402](https://dev.ecma-international.org/publications-and-standards/standards/ecma-402/)标准中未定义的补充接口。[国际化-Intl](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-intl)模块提供了ECMA 402标准定义的基础国际化接口，与本模块共同使用可提供完整的国际化能力。接口中使用的名词定义如下：
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { i18n } from '@kit.LocalizationKit';
@@ -25,7 +25,7 @@ import { i18n } from '@kit.LocalizationKit';
 
 ## System^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供系统属性相关的能力，包括语言地区名称翻译、支持的语言地区列表获取和系统语言地区获取等。
 
@@ -35,7 +35,7 @@ import { i18n } from '@kit.LocalizationKit';
 
 ### getDisplayCountry^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getDisplayCountry(country: string, locale: string, sentenceCase?: boolean): string
 
@@ -88,7 +88,7 @@ try {
 
 ### getDisplayLanguage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getDisplayLanguage(language: string, locale: string, sentenceCase?: boolean): string
 
@@ -138,7 +138,7 @@ try {
 
 ### getSystemLanguages^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getSystemLanguages(): Array<string>
 
@@ -165,7 +165,7 @@ let systemLanguages: Array<string> = i18n.System.getSystemLanguages();
 
 ### getSystemCountries^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getSystemCountries(language: string): Array<string>
 
@@ -217,7 +217,7 @@ try {
 
 ### isSuggested^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isSuggested(language: string, region?: string): boolean
 
@@ -270,7 +270,7 @@ try {
 
 ### getSystemLanguage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getSystemLanguage(): string
 
@@ -298,7 +298,7 @@ let systemLanguage: string = i18n.System.getSystemLanguage(); // 如果系统语
 
 ### getSystemRegion^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getSystemRegion(): string
 
@@ -324,7 +324,7 @@ let systemRegion: string = i18n.System.getSystemRegion(); // 如果系统地区�
 
 ### getSystemLocale^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getSystemLocale(): string
 
@@ -352,7 +352,7 @@ let systemLocale: string = i18n.System.getSystemLocale(); // 如果系统语言�
 
 ### getSystemLocaleInstance^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static getSystemLocaleInstance(): Intl.Locale
 
@@ -378,7 +378,7 @@ let systemLocale: Intl.Locale = i18n.System.getSystemLocaleInstance();
 
 ### is24HourClock^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static is24HourClock(): boolean
 
@@ -406,7 +406,7 @@ let is24HourClock: boolean = i18n.System.is24HourClock(); // 如果系统时制�
 
 ### getPreferredLanguageList^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getPreferredLanguageList(): Array<string>
 
@@ -432,7 +432,7 @@ let preferredLanguageList: Array<string> = i18n.System.getPreferredLanguageList(
 
 ### getFirstPreferredLanguage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getFirstPreferredLanguage(): string
 
@@ -458,7 +458,7 @@ let firstPreferredLanguage: string = i18n.System.getFirstPreferredLanguage();
 
 ### setAppPreferredLanguage^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setAppPreferredLanguage(language: string): void
 
@@ -499,7 +499,7 @@ try {
 
 ### getAppPreferredLanguage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getAppPreferredLanguage(): string
 
@@ -525,7 +525,7 @@ let appPreferredLanguage: string = i18n.System.getAppPreferredLanguage();
 
 ### getUsingLocalDigit^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getUsingLocalDigit(): boolean
 
@@ -551,7 +551,7 @@ let usingLocalDigit: boolean = i18n.System.getUsingLocalDigit();
 
 ### getSimplifiedLanguage^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getSimplifiedLanguage(language?: string): string
 
@@ -601,7 +601,7 @@ try {
 
 ### getTemperatureType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getTemperatureType(): TemperatureType
 
@@ -627,7 +627,7 @@ let temperatureType: i18n.TemperatureType = i18n.System.getTemperatureType();
 
 ### getTemperatureName^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getTemperatureName(type: TemperatureType): string
 
@@ -678,7 +678,7 @@ try {
 
 ### getFirstDayOfWeek^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getFirstDayOfWeek(): WeekDay
 
@@ -704,7 +704,7 @@ let firstDayOfWeek: i18n.WeekDay = i18n.System.getFirstDayOfWeek();
 
 ## TemperatureType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 温度单位的枚举。
 
@@ -720,7 +720,7 @@ let firstDayOfWeek: i18n.WeekDay = i18n.System.getFirstDayOfWeek();
 
 ## WeekDay^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 周起始日的枚举，取值范围为周一至周日。
 
@@ -740,7 +740,7 @@ let firstDayOfWeek: i18n.WeekDay = i18n.System.getFirstDayOfWeek();
 
 ## i18n.isRTL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRTL(locale: string): boolean
 
@@ -773,7 +773,7 @@ let isArRTL: boolean = i18n.isRTL('ar-EG'); // 阿语是镜像语言，返回tru
 
 ## EntityRecognizer^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供实体识别相关的能力，可以获取文本中实体的类型和起止位置。当前支持识别的实体包括电话号码和时间日期。
 
@@ -783,7 +783,7 @@ let isArRTL: boolean = i18n.isRTL('ar-EG'); // 阿语是镜像语言，返回tru
 
 ### constructor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(locale?: string)
 
@@ -824,7 +824,7 @@ try {
 
 ### findEntityInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findEntityInfo(text: string): Array<EntityInfoItem>
 
@@ -876,7 +876,7 @@ try {
 
 ## EntityInfoItem^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 实体信息属性。
 
@@ -892,7 +892,7 @@ try {
 
 ## i18n.getCalendar^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCalendar(locale: string, type? : string): Calendar
 
@@ -923,7 +923,7 @@ let calendar: i18n.Calendar = i18n.getCalendar('zh-Hans', 'chinese'); // 获取�
 
 ## Calendar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供历法相关的能力，包括历法名称获取和日期计算等。
 
@@ -933,7 +933,7 @@ let calendar: i18n.Calendar = i18n.getCalendar('zh-Hans', 'chinese'); // 获取�
 
 ### setTime^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTime(date: Date): void
 
@@ -961,7 +961,7 @@ calendar.setTime(date);
 
 ### setTime^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTime(time: number): void
 
@@ -988,7 +988,7 @@ calendar.setTime(10540800000);
 
 ### set^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set(year: number, month: number, date:number, hour?: number, minute?: number, second?: number): void
 
@@ -1020,7 +1020,7 @@ calendar.set(2021, 10, 1, 8, 0, 0); // 设置时间日期为2021.11.1 08:00:00
 
 ### setTimeZone^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTimeZone(timezone: string): void
 
@@ -1047,7 +1047,7 @@ calendar.setTimeZone('Asia/Shanghai');
 
 ### getTimeZone^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTimeZone(): string
 
@@ -1075,7 +1075,7 @@ let timezone: string = calendar.getTimeZone(); // timezone = 'Asia/Shanghai'
 
 ### getFirstDayOfWeek^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFirstDayOfWeek(): number
 
@@ -1102,7 +1102,7 @@ let firstDayOfWeek: number = calendar.getFirstDayOfWeek(); // firstDayOfWeek = 1
 
 ### setFirstDayOfWeek^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFirstDayOfWeek(value: number): void
 
@@ -1130,7 +1130,7 @@ let firstDayOfWeek: number = calendar.getFirstDayOfWeek(); // firstDayOfWeek = 3
 
 ### getMinimalDaysInFirstWeek^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinimalDaysInFirstWeek(): number
 
@@ -1157,7 +1157,7 @@ let minimalDaysInFirstWeek: number = calendar.getMinimalDaysInFirstWeek(); // mi
 
 ### setMinimalDaysInFirstWeek^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMinimalDaysInFirstWeek(value: number): void
 
@@ -1185,7 +1185,7 @@ let minimalDaysInFirstWeek: number = calendar.getMinimalDaysInFirstWeek(); // mi
 
 ### get^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(field: string): number
 
@@ -1219,7 +1219,7 @@ let hourOfDay: number = calendar.get('hour_of_day'); // hourOfDay = 8
 
 ### getDisplayName^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayName(locale: string): string
 
@@ -1252,7 +1252,7 @@ let calendarName: string = calendar.getDisplayName('zh'); // calendarName = '佛
 
 ### isWeekend^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWeekend(date?: Date): boolean
 
@@ -1288,7 +1288,7 @@ isWeekend = calendar.isWeekend(date); // isWeekend = false
 
 ### add^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 add(field: string, amount: number): void
 
@@ -1333,7 +1333,7 @@ try {
 
 ### getTimeInMillis^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTimeInMillis(): number
 
@@ -1361,7 +1361,7 @@ let millisecond: number = calendar.getTimeInMillis(); // millisecond = 5000
 
 ### compareDays^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compareDays(date: Date): number
 
@@ -1410,7 +1410,7 @@ try {
 
 ## i18n.getChineseCalendar
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getChineseCalendar(locale?: Intl.Locale): ChineseCalendar
 
@@ -1445,13 +1445,13 @@ let calendar: i18n.ChineseCalendar = i18n.getChineseCalendar(locale);
 
 ## ChineseCalendar
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 提供农历相关的能力，包括设置农历时间、判断指定年份某月是否存在闰月。继承自[Calendar](#calendar)，支持[Calendar](#calendar)的方法。
 
 ### setChineseCalendarTime
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setChineseCalendarTime(chineseCalendarTime: ChineseCalendarTime): void
 
@@ -1486,7 +1486,7 @@ calendar.setChineseCalendarTime({
 
 ### checkLeapMonth
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static checkLeapMonth(gregorianYear: number, cyclicalYear: number, month: number): boolean
 
@@ -1530,7 +1530,7 @@ let isExist = i18n.ChineseCalendar.checkLeapMonth(2026, 43, 2);
 
 ## ChineseCalendarTime
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 农历时间对象。
 
@@ -1555,7 +1555,7 @@ let isExist = i18n.ChineseCalendar.checkLeapMonth(2026, 43, 2);
 
 ## PhoneNumberFormat^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供电话号码相关的能力，包括电话号码有效性判断、格式化和归属地获取。
 
@@ -1565,7 +1565,7 @@ let isExist = i18n.ChineseCalendar.checkLeapMonth(2026, 43, 2);
 
 ### constructor^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(country: string, options?: PhoneNumberFormatOptions)
 
@@ -1593,7 +1593,7 @@ let phoneNumberFormat: i18n.PhoneNumberFormat = new i18n.PhoneNumberFormat('CN',
 
 ### isValidNumber^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isValidNumber(phoneNumber: string): boolean
 
@@ -1626,7 +1626,7 @@ let isValidNumber: boolean = formatter.isValidNumber('158****2312'); // isValidN
 
 ### format^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 format(phoneNumber: string): string
 
@@ -1673,7 +1673,7 @@ phoneNumber.split('').forEach((char: string) => {
 
 ### getLocationName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocationName(phoneNumber: string, locale: string): string
 
@@ -1722,7 +1722,7 @@ formatResult = typingFormatter.getLocationName('133426', 'en'); // formatResult 
 
 ## PhoneNumberFormatOptions^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 电话号码格式化时可设置的配置项。
 
@@ -1736,7 +1736,7 @@ formatResult = typingFormatter.getLocationName('133426', 'en'); // formatResult 
 
 ## UnitInfo^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 度量衡单位信息。
 
@@ -1751,7 +1751,7 @@ formatResult = typingFormatter.getLocationName('133426', 'en'); // formatResult 
 
 ## i18n.getInstance^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInstance(locale?: string): IndexUtil
 
@@ -1783,7 +1783,7 @@ let indexUtil: i18n.IndexUtil = i18n.getInstance('zh-CN');
 
 ## IndexUtil^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供索引相关的能力，包括区域索引列表和文本索引值获取。
 
@@ -1793,7 +1793,7 @@ let indexUtil: i18n.IndexUtil = i18n.getInstance('zh-CN');
 
 ### getIndexList^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndexList(): Array<string>
 
@@ -1822,7 +1822,7 @@ let indexList: Array<string> = indexUtil.getIndexList();
 
 ### addLocale^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addLocale(locale: string): void
 
@@ -1849,7 +1849,7 @@ indexUtil.addLocale('en-US');
 
 ### getIndex^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndex(text: string): string
 
@@ -1882,7 +1882,7 @@ let index: string = indexUtil.getIndex('hi'); // index = 'H'
 
 ## i18n.getLineInstance^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineInstance(locale: string): BreakIterator
 
@@ -1914,7 +1914,7 @@ let iterator: i18n.BreakIterator = i18n.getLineInstance('en');
 
 ## BreakIterator^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供文本换行相关的能力，包括可换行点的获取、移动和识别等。
 
@@ -1924,7 +1924,7 @@ let iterator: i18n.BreakIterator = i18n.getLineInstance('en');
 
 ### setLineBreakText^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setLineBreakText(text: string): void
 
@@ -1951,7 +1951,7 @@ iterator.setLineBreakText('Apple is my favorite fruit.'); // 设置处理文本
 
 ### getLineBreakText^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineBreakText(): string
 
@@ -1979,7 +1979,7 @@ let breakText: string = iterator.getLineBreakText(); // breakText = 'Apple is my
 
 ### current^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 current(): number
 
@@ -2007,7 +2007,7 @@ let currentPos: number = iterator.current(); // currentPos = 0
 
 ### first^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 first(): number
 
@@ -2035,7 +2035,7 @@ let firstPos: number = iterator.first(); // firstPos = 0
 
 ### last^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 last(): number
 
@@ -2063,7 +2063,7 @@ let lastPos: number = iterator.last(); // lastPos = 27
 
 ### next^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 next(index?: number): number
 
@@ -2099,7 +2099,7 @@ pos = iterator.next(10); // pos = -1
 
 ### previous^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 previous(): number
 
@@ -2129,7 +2129,7 @@ pos = iterator.previous(); // pos = 9
 
 ### following^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 following(offset: number): number
 
@@ -2165,7 +2165,7 @@ pos = iterator.current(); // pos = 27
 
 ### isBoundary^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBoundary(offset: number): boolean
 
@@ -2200,7 +2200,7 @@ isBoundary = iterator.isBoundary(5); // isBoundary = false;
 
 ## i18n.getTimeZone
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTimeZone(zoneID?: string): TimeZone
 
@@ -2232,7 +2232,7 @@ let timezone: i18n.TimeZone = i18n.getTimeZone('Asia/Shanghai');
 
 ## TimeZone
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供时区相关的能力，包括时区名称翻译、偏移量获取和跳变规则获取等。
 
@@ -2242,7 +2242,7 @@ let timezone: i18n.TimeZone = i18n.getTimeZone('Asia/Shanghai');
 
 ### getID
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getID(): string
 
@@ -2269,7 +2269,7 @@ let timezoneID: string = timezone.getID(); // timezoneID = 'Asia/Shanghai'
 
 ### getDisplayName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayName(locale?: string, isDST?: boolean): string
 
@@ -2303,7 +2303,7 @@ let timezoneName: string = timezone.getDisplayName('zh-CN', false); // timezoneN
 
 ### getRawOffset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawOffset(): number
 
@@ -2330,7 +2330,7 @@ let offset: number = timezone.getRawOffset(); // offset = 28800000
 
 ### getOffset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOffset(date?: number): number
 
@@ -2363,7 +2363,7 @@ let offset: number = timezone.getOffset(1234567890); // offset = 28800000
 
 ### getAvailableIDs^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getAvailableIDs(): Array<string>
 
@@ -2390,7 +2390,7 @@ let ids: Array<string> = i18n.TimeZone.getAvailableIDs();
 
 ### getAvailableZoneCityIDs^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getAvailableZoneCityIDs(): Array<string>
 
@@ -2417,7 +2417,7 @@ let cityIDs: Array<string> = i18n.TimeZone.getAvailableZoneCityIDs();
 
 ### getCityDisplayName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getCityDisplayName(cityID: string, locale: string): string
 
@@ -2450,7 +2450,7 @@ let displayName: string = i18n.TimeZone.getCityDisplayName('Shanghai', 'zh-CN');
 
 ### getTimezoneFromCity^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getTimezoneFromCity(cityID: string): TimeZone
 
@@ -2482,7 +2482,7 @@ let timezone: i18n.TimeZone = i18n.TimeZone.getTimezoneFromCity('Shanghai');
 
 ### getTimezonesByLocation^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getTimezonesByLocation(longitude: number, latitude: number): Array<TimeZone>
 
@@ -2534,7 +2534,7 @@ try {
 
 ### getZoneRules^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getZoneRules(): ZoneRules
 
@@ -2577,7 +2577,7 @@ let dateFormat: string =
 
 ### isDaylightSavingTime
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isDaylightSavingTime(date: Date): boolean
 
@@ -2612,7 +2612,7 @@ let isDST = timezone.isDaylightSavingTime(new Date(2026, 3, 15));
 
 ### setAppDefaultTimeZoneById
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static setAppDefaultTimeZoneById(zoneID: string): void
 
@@ -2661,7 +2661,7 @@ try {
 
 ### getAppDefaultTimeZone
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static getAppDefaultTimeZone(): TimeZone
 
@@ -2702,7 +2702,7 @@ console.info(`getAppDefaultTimeZone success, time zone id: ${id}`);
 
 ## ZoneRules^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 提供查询时区跳变规则的能力。
 
@@ -2712,7 +2712,7 @@ console.info(`getAppDefaultTimeZone success, time zone id: ${id}`);
 
 ### nextTransition^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 nextTransition(date?: number): ZoneOffsetTransition
 
@@ -2750,7 +2750,7 @@ let zoneOffsetTransition: i18n.ZoneOffsetTransition = zoneRules.nextTransition(d
 
 ## ZoneOffsetTransition^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 提供解析时区跳变规则的能力。
 
@@ -2760,7 +2760,7 @@ let zoneOffsetTransition: i18n.ZoneOffsetTransition = zoneRules.nextTransition(d
 
 ### getMilliseconds^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getMilliseconds(): number
 
@@ -2791,7 +2791,7 @@ zoneOffsetTransition.getMilliseconds(); // 跳变点的时间戳: 1762074000000
 
 ### getOffsetAfter^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getOffsetAfter(): number
 
@@ -2822,7 +2822,7 @@ zoneOffsetTransition.getOffsetAfter(); // 跳变后的偏移量: -28800000
 
 ### getOffsetBefore^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getOffsetBefore(): number
 
@@ -2853,7 +2853,7 @@ zoneOffsetTransition.getOffsetBefore(); // 跳变前的偏移量: -25200000
 
 ## Transliterator^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供文本音译相关的能力，包括音译支持范围获取和文本音译等。
 
@@ -2863,7 +2863,7 @@ zoneOffsetTransition.getOffsetBefore(); // 跳变前的偏移量: -25200000
 
 ### getAvailableIDs^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getAvailableIDs(): string[]
 
@@ -2891,7 +2891,7 @@ let ids: string[] = i18n.Transliterator.getAvailableIDs();
 
 ### getInstance^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getInstance(id: string): Transliterator
 
@@ -2923,7 +2923,7 @@ let transliterator: i18n.Transliterator = i18n.Transliterator.getInstance('Any-L
 
 ### transform^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 transform(text: string): string
 
@@ -2968,7 +2968,7 @@ transliterateNames = transliterator.transform('长孙无忌'); // transliterateN
 
 ## Unicode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供字符属性相关的能力，包括判断字符是否为空格、数字和字母等。
 
@@ -2978,7 +2978,7 @@ transliterateNames = transliterator.transform('长孙无忌'); // transliterateN
 
 ### isDigit^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isDigit(ch: string): boolean
 
@@ -3010,7 +3010,7 @@ let isDigit: boolean = i18n.Unicode.isDigit('1'); // isDigit = true
 
 ### isSpaceChar^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isSpaceChar(ch: string): boolean
 
@@ -3042,7 +3042,7 @@ let isSpacechar: boolean = i18n.Unicode.isSpaceChar('a'); // isSpacechar = false
 
 ### isWhitespace^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isWhitespace(ch: string): boolean
 
@@ -3074,7 +3074,7 @@ let isWhitespace: boolean = i18n.Unicode.isWhitespace('a'); // isWhitespace = fa
 
 ### isRTL^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isRTL(ch: string): boolean
 
@@ -3106,7 +3106,7 @@ let isRtl: boolean = i18n.Unicode.isRTL('a'); // isRtl = false
 
 ### isIdeograph^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isIdeograph(ch: string): boolean
 
@@ -3138,7 +3138,7 @@ let isIdeograph: boolean = i18n.Unicode.isIdeograph('a'); // isIdeograph = false
 
 ### isLetter^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isLetter(ch: string): boolean
 
@@ -3170,7 +3170,7 @@ let isLetter: boolean = i18n.Unicode.isLetter('a'); // isLetter = true
 
 ### isLowerCase^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isLowerCase(ch: string): boolean
 
@@ -3202,7 +3202,7 @@ let isLowercase: boolean = i18n.Unicode.isLowerCase('a'); // isLowercase = true
 
 ### isUpperCase^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static isUpperCase(ch: string): boolean
 
@@ -3234,7 +3234,7 @@ let isUppercase: boolean = i18n.Unicode.isUpperCase('a'); // isUppercase = false
 
 ### getType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getType(ch: string): string
 
@@ -3266,7 +3266,7 @@ let unicodeType: string = i18n.Unicode.getType('a'); // unicodeType = 'U_LOWERCA
 
 ### detectEncoding
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static detectEncoding(bytes: Uint8Array): EncodingInfo
 
@@ -3303,7 +3303,7 @@ let info = i18n.Unicode.detectEncoding(uint8Array); // info.encodingName = 'UTF-
 
 ## EncodingInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 编码信息。
 
@@ -3322,7 +3322,7 @@ let info = i18n.Unicode.detectEncoding(uint8Array); // info.encodingName = 'UTF-
 
 ## I18NUtil^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 国际化工具类，提供单位转换、获取日期顺序、获取时段名称、区域匹配和路径本地化等能力。
 
@@ -3332,7 +3332,7 @@ let info = i18n.Unicode.detectEncoding(uint8Array); // info.encodingName = 'UTF-
 
 ### unitConvert^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static unitConvert(fromUnit: UnitInfo, toUnit: UnitInfo, value: number, locale: string, style?: string): string
 
@@ -3371,7 +3371,7 @@ let convertResult: string =
 
 ### getDateOrder^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getDateOrder(locale: string): string
 
@@ -3403,7 +3403,7 @@ let order: string = i18n.I18NUtil.getDateOrder('zh-CN'); // order = 'y-L-d'
 
 ### getTimePeriodName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getTimePeriodName(hour:number, locale?: string): string
 
@@ -3451,7 +3451,7 @@ try {
 
 ### getBestMatchLocale^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getBestMatchLocale(locale: string, localeList: string[]): string
 
@@ -3500,7 +3500,7 @@ try {
 
 ### getThreeLetterLanguage^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getThreeLetterLanguage(locale: string): string
 
@@ -3549,7 +3549,7 @@ try {
 
 ### getThreeLetterRegion^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getThreeLetterRegion(locale: string): string
 
@@ -3598,7 +3598,7 @@ try {
 
 ### getUnicodeWrappedFilePath^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static getUnicodeWrappedFilePath(path: string, delimiter?: string, locale?: Intl.Locale): string
 
@@ -3652,7 +3652,7 @@ try {
 
 ### setUnicodeWrappedBidiDirection
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static setUnicodeWrappedBidiDirection(text: string, direction: 'RTL' | 'LTR'): string
 
@@ -3700,7 +3700,7 @@ try {
 
 ### convertCanonicalLocaleIdentifier
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static convertCanonicalLocaleIdentifier(locale: string): string
 
@@ -3734,7 +3734,7 @@ let result: string = i18n.I18NUtil.convertCanonicalLocaleIdentifier('zh-cn'); //
 
 ### getUnicodeWrappedFilePath^(deprecated)^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getUnicodeWrappedFilePath(path: string, delimiter?: string, locale?: intl.Locale): string
 
@@ -3790,7 +3790,7 @@ try {
 
 ## Normalizer^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供文本标准化的能力。
 
@@ -3800,7 +3800,7 @@ try {
 
 ### getInstance^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getInstance(mode: NormalizerMode): Normalizer
 
@@ -3846,7 +3846,7 @@ try {
 
 ### normalize^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 normalize(text: string): string
 
@@ -3893,7 +3893,7 @@ try {
 
 ## NormalizerMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本标准化范式的枚举。
 
@@ -3910,7 +3910,7 @@ try {
 
 ## HolidayManager^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供解析节假日数据的能力，包括节假日判断和指定年份节假日列表获取等。
 
@@ -3920,7 +3920,7 @@ try {
 
 ### constructor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(icsPath: String)
 
@@ -3962,7 +3962,7 @@ try {
 
 ### isHoliday^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isHoliday(date?: Date): boolean
 
@@ -4011,7 +4011,7 @@ try {
 
 ### getHolidayInfoItemArray^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHolidayInfoItemArray(year?: number): Array<[HolidayInfoItem](#holidayinfoitem11)>
 
@@ -4060,7 +4060,7 @@ try {
 
 ## HolidayInfoItem^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 节假日信息。
 
@@ -4078,7 +4078,7 @@ try {
 
 ## HolidayLocalName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 节假日名称在不同语言下的翻译。
 
@@ -4093,7 +4093,7 @@ try {
 
 ## i18n.getSimpleDateTimeFormatByPattern^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getSimpleDateTimeFormatByPattern(pattern: string, locale?: Intl.Locale): SimpleDateTimeFormat
 
@@ -4141,7 +4141,7 @@ try {
 
 ## i18n.getSimpleDateTimeFormatByPattern^(deprecated)^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSimpleDateTimeFormatByPattern(pattern: string, locale?: intl.Locale): SimpleDateTimeFormat
 
@@ -4191,7 +4191,7 @@ try {
 
 ## i18n.getSimpleDateTimeFormatBySkeleton^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getSimpleDateTimeFormatBySkeleton(skeleton: string, locale?: Intl.Locale): SimpleDateTimeFormat
 
@@ -4239,7 +4239,7 @@ try {
 
 ## i18n.getSimpleDateTimeFormatBySkeleton^(deprecated)^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSimpleDateTimeFormatBySkeleton(skeleton: string, locale?: intl.Locale): SimpleDateTimeFormat
 
@@ -4289,7 +4289,7 @@ try {
 
 ## SimpleDateTimeFormat^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供时间日期格式化的能力。
 
@@ -4299,7 +4299,7 @@ try {
 
 ### format^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 format(date: Date): string
 
@@ -4348,13 +4348,13 @@ try {
 
 ## SymbolDateTimeFormat
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 提供自定义时间日期符号的能力。继承自[Intl.DateTimeFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat)，支持[Intl.DateTimeFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat)的方法。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(locale?: Intl.Locale, options?: SymbolDateTimeFormatOptions)
 
@@ -4397,7 +4397,7 @@ let formatter = new i18n.SymbolDateTimeFormat(locale, {
 
 ### format
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 format(date?: Date | number): string
 
@@ -4438,7 +4438,7 @@ let result = formatter.format(new Date(2026, 3, 26, 14, 20, 0)); // result = '�
 
 ### formatToParts
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 formatToParts(date?: Date | number): Intl.DateTimeFormatPart[]
 
@@ -4479,7 +4479,7 @@ let parts = formatter.formatToParts(new Date(2026, 3, 26, 14, 20, 0)); // parts[
 
 ### formatRange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 formatRange(startDate: Date | number | bigint, endDate: Date | number | bigint): string
 
@@ -4523,7 +4523,7 @@ let result = formatter.formatRange(startDate, endDate); // result = '下午2:20�
 
 ### formatRangeToParts
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 formatRangeToParts(startDate: Date | number | bigint, endDate: Date | number | bigint): Intl.DateTimeRangeFormatPart[]
 
@@ -4567,7 +4567,7 @@ let parts = formatter.formatRangeToParts(startDate, endDate); // parts[0].type =
 
 ### parse
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 parse(text: string, lenientMode: boolean): number
 
@@ -4616,7 +4616,7 @@ let result = formatter.parse('2026年5月10日星期日', false); // result = 17
 
 ### resolvedOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 resolvedOptions(): ResolvedSymbolDateTimeFormatOptions
 
@@ -4651,7 +4651,7 @@ let options = formatter.resolvedOptions(); // options.timeStyle = 'short', optio
 
 ### SymbolDateTimeFormatOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 创建自定义符号时间日期格式化对象时的可选配置项。继承自Intl.DateTimeFormatOptions，支持Intl.DateTimeFormatOptions的所有配置项，并且功能与其一致。
 
@@ -4669,7 +4669,7 @@ let options = formatter.resolvedOptions(); // options.timeStyle = 'short', optio
 
 ### ResolvedSymbolDateTimeFormatOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 自定义符号时间日期格式化对象配置项的解析结果。继承自Intl.ResolvedDateTimeFormatOptions，支持Intl.ResolvedDateTimeFormatOptions的所有配置项，并且功能与其一致。
 
@@ -4687,7 +4687,7 @@ let options = formatter.resolvedOptions(); // options.timeStyle = 'short', optio
 
 ## StyledDateTimeFormat^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 提供富文本时间日期格式化的能力。
 
@@ -4697,7 +4697,7 @@ let options = formatter.resolvedOptions(); // options.timeStyle = 'short', optio
 
 ### constructor^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 constructor(dateTimeFormat: Intl.DateTimeFormat | SimpleDateTimeFormat, options?: StyledDateTimeFormatOptions)
 
@@ -4753,7 +4753,7 @@ try {
 
 ### format^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 format(date: Date): StyledString
 
@@ -4804,7 +4804,7 @@ try {
 
 ## StyledDateTimeFormatOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 创建富文本显示的时间日期格式化对象时的可选配置项。
 
@@ -4827,13 +4827,13 @@ try {
 
 ## ISO8601DateTimeFormat
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 符合ISO 8601标准的日期格式化对象。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(options?: ISO8601DateTimeFormatOptions)
 
@@ -4865,7 +4865,7 @@ let formatter = new i18n.ISO8601DateTimeFormat({
 
 ### format
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 format(date: Date): string
 
@@ -4904,7 +4904,7 @@ let result = formatter.format(new Date(2026, 2, 15, 12, 0, 0));
 
 ## ISO8601DateTimeFormatOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 符合ISO 8601标准的日期格式化对象创建时的配置项。
 
@@ -4926,7 +4926,7 @@ let result = formatter.format(new Date(2026, 2, 15, 12, 0, 0));
 
 ## i18n.getSimpleNumberFormatBySkeleton^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getSimpleNumberFormatBySkeleton(skeleton: string, locale?: Intl.Locale): SimpleNumberFormat
 
@@ -4974,7 +4974,7 @@ try {
 
 ## i18n.getSimpleNumberFormatBySkeleton^(deprecated)^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSimpleNumberFormatBySkeleton(skeleton: string, locale?: intl.Locale): SimpleNumberFormat
 
@@ -5024,7 +5024,7 @@ try {
 
 ## SimpleNumberFormat^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 基于框架字符串提供数字格式化的能力。
 
@@ -5034,7 +5034,7 @@ try {
 
 ### format^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 format(value: number): string
 
@@ -5074,13 +5074,13 @@ try {
 
 ## SymbolNumberFormat
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 提供自定义数字符号的能力。继承自[Intl.NumberFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)，支持[Intl.NumberFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat)的方法。
 
 ### constructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 constructor(locale?: Intl.Locale, options?: SymbolNumberFormatOptions)
 
@@ -5116,7 +5116,7 @@ let formatter = new i18n.SymbolNumberFormat(locale, {
 
 ### format
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 format(value: number | bigint): string
 
@@ -5158,7 +5158,7 @@ let result = formatter.format(10); // result = '1(0)天'
 
 ### formatToParts
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 formatToParts(value?: number | bigint): Intl.NumberFormatPart[]
 
@@ -5200,7 +5200,7 @@ let result = formatter.formatToParts(10); // result[0].type = 'integer'
 
 ### formatRange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 formatRange(startRange: number, endRange: number): string
 
@@ -5243,7 +5243,7 @@ let result = formatter.formatRange(10, 20); // result = '1(0)-2(0)天'
 
 ### formatRangeToParts
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 formatRangeToParts(startRange: number, endRange: number): Intl.NumberFormatPart[]
 
@@ -5286,7 +5286,7 @@ let result = formatter.formatRangeToParts(10, 20); // result[0].type = 'integer'
 
 ### parse
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 parse(text: string, lenientMode: boolean): number
 
@@ -5333,7 +5333,7 @@ let result = formatter.parse('125 米', false); // result = 125
 
 ### resolvedOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 resolvedOptions(): ResolvedSymbolNumberFormatOptions
 
@@ -5369,7 +5369,7 @@ let result = formatter.resolvedOptions(); // result.style = 'unit', result.unit 
 
 ### SymbolNumberFormatOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 创建自定义符号数字格式化对象时的可选配置项。继承自Intl.NumberFormatOptions，支持Intl.NumberFormatOptions的所有配置项，并且功能与其一致。
 
@@ -5392,7 +5392,7 @@ let result = formatter.resolvedOptions(); // result.style = 'unit', result.unit 
 
 ### ResolvedSymbolNumberFormatOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 自定义符号数字格式化对象配置项的解析结果。继承自Intl.ResolvedNumberFormatOptions，支持Intl.ResolvedNumberFormatOptions的所有配置项，并且功能与其一致。
 
@@ -5415,7 +5415,7 @@ let result = formatter.resolvedOptions(); // result.style = 'unit', result.unit 
 
 ## StyledNumberFormat^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供富文本数字格式化的能力。
 
@@ -5425,7 +5425,7 @@ let result = formatter.resolvedOptions(); // result.style = 'unit', result.unit 
 
 ### constructor^(deprecated)^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(numberFormat: intl.NumberFormat | SimpleNumberFormat, options?: StyledNumberFormatOptions)
 
@@ -5482,7 +5482,7 @@ try {
 
 ### constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(numberFormat: Intl.NumberFormat | SimpleNumberFormat, options?: StyledNumberFormatOptions)
 
@@ -5537,7 +5537,7 @@ try {
 
 ### format^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 format(value: number): StyledString
 
@@ -5601,7 +5601,7 @@ try {
 
 ## StyledNumberFormatOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 创建富文本显示的数字格式化对象时的可选配置项。
 
@@ -5618,7 +5618,7 @@ try {
 
 ## AdvancedMeasureFormat^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 提供数字格式化能力，支持根据单位使用场景自动转换合适的单位。
 
@@ -5630,7 +5630,7 @@ try {
 
 ### constructor^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 constructor(numberFormat: Intl.NumberFormat, options?: AdvancedMeasureFormatOptions)
 
@@ -5662,7 +5662,7 @@ let advancedMeasureFormat: i18n.AdvancedMeasureFormat = new i18n.AdvancedMeasure
 
 ### format^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 format(num: number): string
 
@@ -5700,7 +5700,7 @@ let result = advancedMeasureFormat.format(100); // result = '37.778°C'
 
 ## AdvancedMeasureFormatOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 创建数字格式化对象时的可选配置项。
 
@@ -5716,7 +5716,7 @@ let result = advancedMeasureFormat.format(100); // result = '37.778°C'
 
 ## UnitUsage^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 单位格式化使用场景的枚举。
 
@@ -5754,7 +5754,7 @@ let result = advancedMeasureFormat.format(100); // result = '37.778°C'
 
 ## i18n.getDisplayCountry^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayCountry(country: string, locale: string, sentenceCase?: boolean): string
 
@@ -5789,7 +5789,7 @@ countryName = i18n.getDisplayCountry('zh-CN', 'en-GB'); // countryName = 'China'
 
 ## i18n.getDisplayLanguage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayLanguage(language: string, locale: string, sentenceCase?: boolean): string
 
@@ -5824,7 +5824,7 @@ languageName = i18n.getDisplayLanguage('zh', 'en-GB'); // languageName = 'Chines
 
 ## i18n.getSystemLanguage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemLanguage(): string
 
@@ -5850,7 +5850,7 @@ let systemLanguage: string = i18n.getSystemLanguage();
 
 ## i18n.getSystemRegion^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemRegion(): string
 
@@ -5876,7 +5876,7 @@ let region: string = i18n.getSystemRegion();
 
 ## i18n.getSystemLocale^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemLocale(): string
 
@@ -5902,7 +5902,7 @@ let locale: string = i18n.getSystemLocale();
 
 ## i18n.is24HourClock^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 is24HourClock(): boolean
 
@@ -5928,7 +5928,7 @@ let is24HourClock: boolean = i18n.is24HourClock();
 
 ## i18n.set24HourClock^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set24HourClock(option: boolean): boolean
 
@@ -5963,7 +5963,7 @@ let success: boolean = i18n.set24HourClock(true);
 
 ## i18n.addPreferredLanguage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addPreferredLanguage(language: string, index?: number): boolean
 
@@ -6001,7 +6001,7 @@ let success: boolean = i18n.addPreferredLanguage(language, index);
 
 ## i18n.removePreferredLanguage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removePreferredLanguage(index: number): boolean
 
@@ -6037,7 +6037,7 @@ let success: boolean = i18n.removePreferredLanguage(index);
 
 ## i18n.getPreferredLanguageList^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreferredLanguageList(): Array<string>
 
@@ -6063,7 +6063,7 @@ let preferredLanguageList: Array<string> = i18n.getPreferredLanguageList();
 
 ## i18n.getFirstPreferredLanguage^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFirstPreferredLanguage(): string
 
@@ -6089,11 +6089,11 @@ let firstPreferredLanguage: string = i18n.getFirstPreferredLanguage();
 
 ## Util^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### unitConvert^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unitConvert(fromUnit: UnitInfo, toUnit: UnitInfo, value: number, locale: string, style?: string): string
 
@@ -6121,11 +6121,11 @@ unitConvert(fromUnit: UnitInfo, toUnit: UnitInfo, value: number, locale: string,
 
 ## Character^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### isDigit^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDigit(ch: string): boolean
 
@@ -6149,7 +6149,7 @@ isDigit(ch: string): boolean
 
 ### isSpaceChar^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSpaceChar(ch: string): boolean
 
@@ -6173,7 +6173,7 @@ isSpaceChar(ch: string): boolean
 
 ### isWhitespace^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWhitespace(ch: string): boolean
 
@@ -6197,7 +6197,7 @@ isWhitespace(ch: string): boolean
 
 ### isRTL^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRTL(ch: string): boolean
 
@@ -6221,7 +6221,7 @@ isRTL(ch: string): boolean
 
 ### isIdeograph^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isIdeograph(ch: string): boolean
 
@@ -6245,7 +6245,7 @@ isIdeograph(ch: string): boolean
 
 ### isLetter^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLetter(ch: string): boolean
 
@@ -6269,7 +6269,7 @@ isLetter(ch: string): boolean
 
 ### isLowerCase^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLowerCase(ch: string): boolean
 
@@ -6293,7 +6293,7 @@ isLowerCase(ch: string): boolean
 
 ### isUpperCase^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isUpperCase(ch: string): boolean
 
@@ -6317,7 +6317,7 @@ isUpperCase(ch: string): boolean
 
 ### getType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getType(ch: string): string
 

@@ -1,6 +1,6 @@
 # @ohos.bluetooth.hid (蓝牙hid模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供基于人机接口协议（Human Interface Device Profile，[HID](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hid)）技术的蓝牙人机交互能力，支持获取连接状态等方法。
 
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { hid } from '@kit.ConnectivityKit';
@@ -19,7 +19,7 @@ import { hid } from '@kit.ConnectivityKit';
 
 ## BaseProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BaseProfile = baseProfile.BaseProfile
 
@@ -33,7 +33,7 @@ type BaseProfile = baseProfile.BaseProfile
 
 ## BluetoothAddress^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type BluetoothAddress = common.BluetoothAddress
 
@@ -49,7 +49,7 @@ type BluetoothAddress = common.BluetoothAddress
 
 ## hid.createHidHostProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createHidHostProfile(): HidHostProfile
 
@@ -85,7 +85,7 @@ try {
 
 ## hid.createHidDeviceProfile^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 createHidDeviceProfile(): HidDeviceProfile
 
@@ -122,7 +122,7 @@ try {
 
 ## HidDeviceProfile^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 该实例表示蓝牙HID通信中的[HID Device](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hid-device)角色。
 
@@ -941,7 +941,7 @@ try {
 
 ## HidDeviceSdp^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 描述HID设备在服务发现协议（[SDP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#sdp)）中的服务注册配置。该结构定义了HID设备的身份标识、能力描述和协议特征，是HID主机发现、识别和连接HID设备的关键参数。
 
@@ -959,7 +959,7 @@ try {
 
 ## HidDeviceQos^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 描述HID设备服务质量（Qos）参数。该结构定义了HID数据传输通道的流量控制、延迟保证和可靠性策略，用于优化蓝牙传输性能，确保设备的实时响应性。
 
@@ -978,7 +978,7 @@ try {
 
 ## GetReportData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 描述HID主机向HID设备发送的[GET_REPORT](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hid)传输请求事件的信息。
 
@@ -994,7 +994,7 @@ try {
 
 ## SetReportData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 描述HID主机向HID设备发送的[SET_REPORT](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hid)传输请求事件的信息。
 
@@ -1010,7 +1010,7 @@ try {
 
 ## InterruptData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 描述从主机收到的中断数据。
 
@@ -1025,7 +1025,7 @@ try {
 
 ## ProtocolData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 描述从HID主机接收的通信协议数据。
 
@@ -1039,7 +1039,7 @@ try {
 
 ## Subclass^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，HID设备的具体类型。
 
@@ -1062,7 +1062,7 @@ try {
 
 ## ReportType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，报告类型。
 
@@ -1078,7 +1078,7 @@ try {
 
 ## ServiceType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，描述HID设备与主机之间连接的服务类型。
 
@@ -1094,7 +1094,7 @@ try {
 
 ## ErrorReason^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，描述错误原因。
 
@@ -1113,7 +1113,7 @@ try {
 
 ## ProtocolType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，HID设备与主机的通信协议类型。
 

@@ -1,6 +1,6 @@
 # NodeContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NodeContent是ArkUI提供的[ContentSlot](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-contentslot)的管理器，用于管理挂载到ContentSlot上的FrameNode节点内容，支持动态添加、删除FrameNode节点。适用于需要通过ContentSlot动态管理FrameNode节点内容的场景，例如根据用户交互动态新增或移除文本、图片等自定义FrameNode节点。
 > 说明
@@ -13,7 +13,7 @@ NodeContent是ArkUI提供的[ContentSlot](https://developer.huawei.com/consumer/
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NodeContent } from '@kit.ArkUI';
@@ -21,7 +21,7 @@ import { NodeContent } from '@kit.ArkUI';
 
 ## NodeContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NodeContent是节点内容的实体封装，提供对FrameNode节点的动态添加、删除等管理能力，适用于需要动态管理ContentSlot中显示内容节点的场景。
 
@@ -31,7 +31,7 @@ NodeContent是节点内容的实体封装，提供对FrameNode节点的动态添
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -69,7 +69,7 @@ struct Parent {
 
 ### addFrameNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addFrameNode(node: FrameNode): void
 
@@ -95,7 +95,7 @@ addFrameNode(node: FrameNode): void
 
 ### removeFrameNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeFrameNode(node: FrameNode): void
 

@@ -1,10 +1,10 @@
 # NativeDisplaySoloist
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 NativeDisplaySoloist是用于在独立线程中实现帧率控制的Native侧模块。该模块允许开发者在独立线程中精确控制帧的生成节奏，适用于需要高性能图形绘制的场景。通过该模块，开发者可以实现自定义的帧调度逻辑，以满足不同场景的需求。
 
@@ -12,7 +12,7 @@ NativeDisplaySoloist是用于在独立线程中实现帧率控制的Native侧模
 
 ## 文件汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------|:--------------------------------|

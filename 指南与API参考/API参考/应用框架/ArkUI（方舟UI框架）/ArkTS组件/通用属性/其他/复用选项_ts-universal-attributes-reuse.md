@@ -1,6 +1,6 @@
 # 复用选项
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reuse属性用于给@ReusableV2装饰的自定义组件指定复用选项。通过复用机制减少组件的重复创建与销毁开销，提升渲染性能，适用于列表滚动、页面滑动、频繁切换等场景。
 
@@ -13,7 +13,7 @@ reuse属性用于给@ReusableV2装饰的自定义组件指定复用选项。通�
 
 ## reuse
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reuse(options: ReuseOptions): T
 
@@ -40,13 +40,13 @@ reuse(options: ReuseOptions): T
 
 ## ReuseOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 复用选项，用于配置复用标识ID，相同复用标识ID的组件会被互相复用，提高复用匹配的精确度。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -58,7 +58,7 @@ reuse(options: ReuseOptions): T
 
 ## ReuseIdCallback
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ReuseIdCallback = () => string
 
@@ -76,7 +76,7 @@ type ReuseIdCallback = () => string
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 @Entry

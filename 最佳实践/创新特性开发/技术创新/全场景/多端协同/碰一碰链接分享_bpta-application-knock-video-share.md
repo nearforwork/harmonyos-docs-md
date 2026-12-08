@@ -14,19 +14,19 @@
 
 系统直接拉起目标应用视频播放页面播放视频，无需经过浏览器中转，实现一键直达，极大提高便捷度和转化率。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/I07fuRDAQg2FMZKlXxfnCA/zh-cn_image_0000002307668620.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=B504D513C4BB269A26897313C69312F4B10886248A5CDC23A6495B2867527086 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Sx8BYQWSRSyPvVSui61oEg/zh-cn_image_0000002800525594.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=939DFDE511991347FECEDF69214F31D9E09CCA1687D925565CD09A8F35200500 "单击放大")
 
 ### 场景二：目标应用未安装，已配置直达应用市场
 
 当对端未安装目标应用且开发者配置了直达应用市场功能时，将直接跳转到应用市场的应用详情页。安装完成后，首次打开应用将[通过延迟链接跳转至应用详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)功能自动跳转到视频播放页面，无需用户重新搜索或操作。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/0DPTPMj8Q7GaqAVuHP06ow/zh-cn_image_0000002340377337.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC953529B087CF7A62CEAF0AA7CB3FF2F8BCA8687A199761983B2B25A727C170 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/z4J6YT7jQv6rebrY86Vtig/zh-cn_image_0000002800525588.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=749A7E273C489C396897FCA9650493D3368D9AF27197698BEEA255DF75353C5A "单击放大")
 
 ### 场景三：目标应用未安装，未配置直达应用市场（有Web页面）
 
 对端收到分享的视频链接之后，系统通过浏览器打开Web页面，用户可直接查看内容。在Web页面可提供"下载"按钮，引导用户安装应用获取更佳体验，安装后仍可通过[延迟链接](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)直达原内容。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/bLNc86JkS0aWs6gdBa-0cA/zh-cn_image_0000002341667937.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=16C77AD91B93380D2CA0F5B6A6156F00741F1DF3111642DD315031D8A54BC2AD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/Yem1bMAqSiaX0qmb-tgYbg/zh-cn_image_0000002800685548.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD693D79A4EE1DD9D836AE01558AF618829A1B9FB6E122A175588AC4663CA897 "单击放大")
 > 说明
 >
 > 对于不提供Web页面的应用，建议开启直达应用市场功能，避免因无法访问内容而造成体验断裂，具体可参考：[通过直达应用市场能力跳转至应用市场下载详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-direct-to-ag)。
@@ -37,11 +37,11 @@
 
 碰一碰视频分享后对端跳转目标应用的流程图如下，对端无论是否安装视频应用，用户都能获得连贯流畅的体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/BsrpAOSqRlye5SJO9b079w/zh-cn_image_0000002306538072.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3EE5CAC58EEC74E8C9CC17F63286D2EE2FC4A9C4656891833DB5A3002F7982 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/rJbZ04P_RP-kLvMUP4EAig/zh-cn_image_0000002829205409.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC543833E1BEE1017BED013E049597520B6D7CAD2B00B5D9B6D4EFBF583CBED2 "单击放大")
 
 碰一碰视频分享时序图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/R23_metWQISVmXgzIAOtlQ/zh-cn_image_0000002306378348.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=51372E63C2C7740752249CF2FD49D9DAFC9BF38AC21493F4A9EB07787E9993DA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/85R19bW_S4iF02ULKZ1mfg/zh-cn_image_0000002800685542.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=AD8001F6B04BDD76BD842E8650764479C1E4DEB526C410B74F887AF7EBEF0B2D "单击放大")
 > 说明
 >
 > 碰一碰分享环境要求请参见[环境要求](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/knock-share-between-phones-overview#环境要求)。
@@ -351,7 +351,7 @@ export class ImageUtil {
 
 卡片效果图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/2JloxF3fSM2B0k8v0BwWOw/zh-cn_image_0000002340377341.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2686A55E9B5470D25473C08A757DE41BE523D1B8E2B045BDE9B94A988A0E543 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/Vqi6elXnR6mK-XpVM6K9vg/zh-cn_image_0000002800525592.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=793CF7EAFC3AA276AC9D044CAA16126F4CF74AC5690CC71AAE72985120BC994B "单击放大")
 
 ### 对端跳转处理
 
@@ -484,11 +484,11 @@ export class ImageUtil {
 
 2. 配置直达应用市场与延迟链接 为提升用户未安装应用时的体验，可配置直达应用市场功能，引导用户下载安装应用，具体可参考：[通过直达应用市场能力跳转至应用市场下载详情页](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-direct-to-ag)。配置完成后，当对端收到源端分享的App Linking链接时，若设备未安装目标应用，系统将直接跳转至应用市场的应用详情页，支持一键下载安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/P1SUSyRgSTeqzkUZuR2aUA/zh-cn_image_0000002340497529.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=316ACFC494F8EE1410FC410419449E63171BC150C69FAB43B6F1B8B6F287FD3B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/JG0HC07iTMGLm52O8-o2ew/zh-cn_image_0000002829205405.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=651D1A9C9CBAA8898CCCE99E3C6C8AC08C9666E06F829BE28D284C6C3015C25A "单击放大")
 
    同时，需要实现[延迟链接](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)功能，确保安装后首次启动可直达内容。安装完应用之后，开发者可以在用户首次打开应用时，使用延迟链接，直接跳转到视频播放页面，这一流程不仅优化了用户体验，还有助于提升链接的转化率。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/Z4y0KYvNSD698oh7j-5Jvw/zh-cn_image_0000002306538076.gif?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=C790E7B92AA0893BF8CEB9477E9A378419C632D017ED1C8922B05A49C3132CC6 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/hFeg3Gi4T4W5ptZYUV4Stw/zh-cn_image_0000002829205403.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DAB974CD8A940E41E469890A4E8AA2520E36BBF96D922235B3CCA060C128404 "单击放大")
 
    通过deferredLink.[popDeferredLink()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/applinking-deferredlink-api#popdeferredlink)接口获取原始App Linking链接，并根据解析该链接直接跳转至视频播放页面。
 
@@ -520,7 +520,7 @@ export class ImageUtil {
 
 3. Web页面开发与部署 当应用未安装且未配置直达应用市场时，系统会打开浏览器加载视频播放Web页面来播放视频，保证应用在未安装的情况下也能体验播放视频功能，特别是与[通过延迟链接跳转至应用详情页功能](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/applinking-deferredlink)结合使用，详细请参见[Web页面开发与部署（可选）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/social-sharing-redirection#web页面开发与部署可选)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/KQmijLsVTMyaJRnlLDTLvQ/zh-cn_image_0000002306378360.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=D33EC7DAD09D94DD30CAF48AA688EFFF3690BAB229F98703E3AE425722B5A8D2 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/EL_8rDx8Q16st38h0MGirQ/zh-cn_image_0000002829085455.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=05D1E5D3A2D2B223DA879CDA42A6D6A5525F9F9A3D591E42D93B4EB2AFF5648B "单击放大")
 
 ## 常见问题
 

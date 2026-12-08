@@ -1,6 +1,6 @@
 # RotationGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于触发旋转手势，最少需要2指，最多5指，最小角度变化为1度，适用于需要识别用户多指旋转操作并实现旋转类交互的场景。该手势不支持通过触控板双指旋转操作触发。
 > 说明
@@ -9,11 +9,11 @@
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### RotationGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RotationGesture(value?: { fingers?: number; angle?: number })
 
@@ -31,7 +31,7 @@ RotationGesture(value?: { fingers?: number; angle?: number })
 
 ### RotationGesture^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RotationGesture(options?: RotationGestureHandlerOptions)
 
@@ -51,14 +51,14 @@ RotationGesture(options?: RotationGestureHandlerOptions)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 在[GestureEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gesture-common#gestureevent对象说明)的fingerList元素中，手指索引编号与位置相对应，即fingerList[index]的id为index。对于先按下但未参与当前手势触发的手指，fingerList中对应的位置为undefined。建议优先使用fingerInfos。
 
 ### onActionStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionStart(event: (event: GestureEvent) => void)
 
@@ -76,7 +76,7 @@ onActionStart(event: (event: GestureEvent) => void)
 
 ### onActionUpdate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionUpdate(event: (event: GestureEvent) => void)
 
@@ -94,7 +94,7 @@ onActionUpdate(event: (event: GestureEvent) => void)
 
 ### onActionEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionEnd(event: (event: GestureEvent) => void)
 
@@ -112,7 +112,7 @@ onActionEnd(event: (event: GestureEvent) => void)
 
 ### onActionCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: () => void)
 
@@ -130,7 +130,7 @@ onActionCancel(event: () => void)
 
 ### onActionCancel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<GestureEvent>)
 
@@ -150,7 +150,7 @@ onActionCancel(event: Callback<GestureEvent>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置RotationGesture实现了双指旋转手势的识别。
 
@@ -196,5 +196,5 @@ struct RotationGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/QTmpj6BlTmGj33wI3I_NWA/zh-cn_image_0000002826633385.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=99AD7673B0D493F077B34F473CFBCE78D87C0311E739D4E9D2D07DBC02D1B43A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/JQo0yHrdQYuTguKpahfxYA/zh-cn_image_0000002829708785.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC0FA4BFA00F67EE85EA958A85CDC50DB29C88FF23CBC632AE7189748CB79B5)
 

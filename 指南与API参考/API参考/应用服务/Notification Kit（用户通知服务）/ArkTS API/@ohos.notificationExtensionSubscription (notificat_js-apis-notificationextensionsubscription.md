@@ -1,6 +1,6 @@
 # @ohos.notificationExtensionSubscription (notificationExtensionSubscription模块)
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 本模块提供管理通知扩展的能力，具体包括：打开通知扩展订阅设置界面、订阅和取消订阅通知扩展、获取和设置[通知授权](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-authorization通知授权)状态。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { notificationExtensionSubscription } from '@kit.NotificationKit';
@@ -299,7 +299,7 @@ notificationExtensionSubscription.isUserGranted().then((isOpen: boolean) => {
 
 ## notificationExtensionSubscription.getUserGrantedEnabledBundles
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getUserGrantedEnabledBundles(): Promise<GrantedBundleInfo[]>
 
@@ -337,7 +337,7 @@ notificationExtensionSubscription.getUserGrantedEnabledBundles().then((data: not
 
 ## NotificationExtensionSubscriptionInfo
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type NotificationExtensionSubscriptionInfo = _NotificationExtensionSubscriptionInfo
 
@@ -351,7 +351,7 @@ type NotificationExtensionSubscriptionInfo = _NotificationExtensionSubscriptionI
 
 ## NotificationInfo
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type NotificationInfo = _NotificationInfo
 
@@ -365,7 +365,7 @@ type NotificationInfo = _NotificationInfo
 
 ## SubscribeType
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 表示通知扩展订阅的类型。
 
@@ -377,7 +377,7 @@ type NotificationInfo = _NotificationInfo
 
 ## BundleOption
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type BundleOption = _BundleOption
 
@@ -391,7 +391,7 @@ type BundleOption = _BundleOption
 
 ## GrantedBundleInfo
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type GrantedBundleInfo = _GrantedBundleInfo
 
@@ -405,7 +405,7 @@ type GrantedBundleInfo = _GrantedBundleInfo
 
 ## UserGrantSetting
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type UserGrantSetting = _UserGrantSetting
 

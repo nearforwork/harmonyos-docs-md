@@ -1,16 +1,16 @@
 # 解绑账号通知
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 华为游戏服务器调用此接口向开发者服务器发送关键事件通知，并提醒开发者解绑账号。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 在AppGallery Connect[配置回调地址](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gameservice-address)后，华为游戏服务器将在玩家注销华为账号后通知开发者，以便开发者解绑账号。若开发者服务器返回结果为非成功响应，华为游戏服务器将周期性发送本次关键事件的通知，建议开发者服务端在收到通知后立即返回成功响应，避免堆积通知消息。
 > 说明
@@ -19,7 +19,7 @@
 
 ## 接口约束
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 * 不建议开发者服务器限制IP，否则华为游戏服务器的出口IP发生变化后，可能会引起服务中断。
 
@@ -27,7 +27,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 * **承载协议**：HTTPS POST
 
@@ -46,7 +46,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **body参数**
 
@@ -58,7 +58,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 POST {接口url} HTTP/1.1
@@ -73,7 +73,7 @@ Content-Type: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |参数|是否必选|类型|描述|
 |:-----|:---|:--|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -81,7 +81,7 @@ Content-Type: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 HTTP/1.1 200 OK
@@ -93,7 +93,7 @@ Content-Type: application/json;charset=UTF-8
 
 ## 验签机制
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 1. 获取请求中的签名字符串，即sign参数。
 

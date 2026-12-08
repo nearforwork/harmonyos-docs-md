@@ -1,6 +1,6 @@
 # updateManager（更新功能）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.0.0(20)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 提供检测新版本及升级功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { updateManager } from '@kit.AppGalleryKit';
@@ -19,7 +19,7 @@ import { updateManager } from '@kit.AppGalleryKit';
 
 ## UpdateAvailableCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.0.0(20)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 检测更新结果码类型的枚举。
 
@@ -38,7 +38,7 @@ import { updateManager } from '@kit.AppGalleryKit';
 
 ## ShowUpdateResultCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.0.0(20)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 显示升级弹框结果码类型的枚举。
 
@@ -55,7 +55,7 @@ import { updateManager } from '@kit.AppGalleryKit';
 
 ## CheckUpdateResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.0.0(20)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 检查是否有"更新"的接口调用结果。
 
@@ -75,7 +75,7 @@ import { updateManager } from '@kit.AppGalleryKit';
 
 ## RequestErrorCode
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 监听元服务更新检查接口结果码类型的枚举。
 
@@ -95,7 +95,7 @@ import { updateManager } from '@kit.AppGalleryKit';
 
 ## UpdateSessionState
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 监听元服务更新检查接口的回调结果。
 
@@ -114,7 +114,7 @@ import { updateManager } from '@kit.AppGalleryKit';
 
 ## updateManager.checkAppUpdate
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.0.0(20)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 checkAppUpdate(context: common.UIAbilityContext): Promise<CheckUpdateResult>
 
@@ -197,7 +197,7 @@ struct Index {
 
 ## updateManager.showUpdateDialog
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | wearable 6.0.0(20)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 showUpdateDialog(context: common.UIAbilityContext): Promise<ShowUpdateResultCode>
 
@@ -279,7 +279,7 @@ struct Index {
 
 ## updateManager.on('updateChange')
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 on(type: 'updateChange', callback: Callback<UpdateSessionState>, timeout?: number): void
 
@@ -369,7 +369,7 @@ struct Index {
 
 ## updateManager.off('updateChange')
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 off(type: 'updateChange', callback?: Callback<UpdateSessionState>): void
 

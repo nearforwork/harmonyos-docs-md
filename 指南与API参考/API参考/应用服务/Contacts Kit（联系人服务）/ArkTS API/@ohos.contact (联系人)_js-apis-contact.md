@@ -1,6 +1,6 @@
 # @ohos.contact (联系人)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 本模块提供联系人管理能力，包括添加联系人、删除联系人、更新联系人等。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```ts
 import { contact } from '@kit.ContactsKit';
@@ -1457,7 +1457,7 @@ promise.then((data) => {
 
 ## contact.selectContacts^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 selectContacts(callback: AsyncCallback<Array<Contact>>): void
 
@@ -1499,7 +1499,7 @@ contact.selectContacts((err: BusinessError, data) => {
 
 ## contact.selectContacts^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 selectContacts(): Promise<Array<Contact>>
 
@@ -1529,7 +1529,7 @@ promise.then((data) => {
 
 ## contact.selectContacts^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 selectContacts(options: ContactSelectionOptions, callback: AsyncCallback<Array<Contact>>): void
 
@@ -1574,7 +1574,7 @@ contact.selectContacts({
 
 ## contact.selectContacts^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+
 
 selectContacts(options: ContactSelectionOptions): Promise<Array<Contact>>
 
@@ -5745,7 +5745,7 @@ let website: contact.Website = {
 
 ## SignificantDateType
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 联系人重要日期类型枚举。
 
@@ -5766,7 +5766,7 @@ let website: contact.Website = {
 
 ## SignificantDate
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 联系人重要日期类。
 

@@ -6,7 +6,7 @@
 
 [HdsSideMenu (侧边菜单)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdssidemenu)提供一种菜单栏样式组件。设置侧边栏对应的一级菜单和二级菜单，并显示其新消息数量。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/r2ypPa5hQRixhDtm-WFIuw/zh-cn_image_0000002798151958.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=8079BBA0DE12669D15221A294F7CB30FA06EF6252D03A22A63CE508153DF9EF7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/iml0YK5dQcyvyxPxmLEyCg/zh-cn_image_0000002801307372.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=2305C82B917051EC5CC61E15C0D1E37C84E6EBEE08BA392FFB93B3370D380A79)
 
 ## 开发步骤
 

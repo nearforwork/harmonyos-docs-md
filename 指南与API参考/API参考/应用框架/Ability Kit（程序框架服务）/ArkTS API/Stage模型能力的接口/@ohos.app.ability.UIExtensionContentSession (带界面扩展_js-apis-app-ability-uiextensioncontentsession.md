@@ -1,6 +1,6 @@
 # @ohos.app.ability.UIExtensionContentSession (带界面扩展能力的界面操作类)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIExtensionContentSession是[UIExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability)组件的界面操作类，提供页面加载、设置宿主应用（UIExtensionAbility组件的拉起方）窗口隐私模式等功能。当宿主应用拉起指定的UIExtensionAbility组件时，系统创建UIExtensionContentSession对象，并通过[onSessionCreate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiextensionability#onsessioncreate)回调传递给开发者。一个UIExtensionAbility组件对应一个UIExtensionContentSession对象，每个UIExtensionAbility组件的UIExtensionContentSession对象之间互不影响。
 > 说明
@@ -11,7 +11,7 @@ UIExtensionContentSession是[UIExtensionAbility](https://developer.huawei.com/co
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { UIExtensionContentSession } from '@kit.AbilityKit';
@@ -19,13 +19,13 @@ import { UIExtensionContentSession } from '@kit.AbilityKit';
 
 ## UIExtensionContentSession
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIExtensionAbility组件的界面操作类，提供页面加载、设置宿主应用窗口隐私模式等功能。
 
 ### loadContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContent(path: string, storage?: LocalStorage): void
 
@@ -77,7 +77,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### loadContentByName^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContentByName(name: string, storage?: LocalStorage): void
 
@@ -160,7 +160,7 @@ struct UIExtensionPage {
 
 ### terminateSelf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(callback: AsyncCallback<void>): void
 
@@ -218,7 +218,7 @@ struct Index {
 
 ### terminateSelf
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelf(): Promise<void>
 
@@ -268,7 +268,7 @@ struct Index {
 
 ### terminateSelfWithResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelfWithResult(parameter: AbilityResult, callback: AsyncCallback<void>): void
 
@@ -337,7 +337,7 @@ struct Index {
 
 ### terminateSelfWithResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 terminateSelfWithResult(parameter: AbilityResult): Promise<void>
 
@@ -411,7 +411,7 @@ struct Index {
 
 ### setWindowPrivacyMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowPrivacyMode(isPrivacyMode: boolean): Promise<void>
 
@@ -475,7 +475,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### setWindowPrivacyMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setWindowPrivacyMode(isPrivacyMode: boolean, callback: AsyncCallback<void>): void
 
@@ -534,7 +534,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### startAbilityByType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityByType(type: string, wantParam: Record<string, Object>, abilityStartCallback: AbilityStartCallback, callback: AsyncCallback<void>): void
 
@@ -603,7 +603,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### startAbilityByType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startAbilityByType(type: string, wantParam: Record<string, Object>, abilityStartCallback: AbilityStartCallback): Promise<void>
 
@@ -677,7 +677,7 @@ export default class ShareExtAbility extends ShareExtensionAbility {
 
 ### getUIExtensionWindowProxy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUIExtensionWindowProxy(): uiExtension.WindowProxy
 

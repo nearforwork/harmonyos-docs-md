@@ -1,6 +1,6 @@
 # @LocalBuilder装饰器：维持组件关系
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 @LocalBuilder拥有和局部[@Builder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-builder-dynamic)相同的功能，且比局部@Builder能够更好地确定组件的父子关系和状态管理的父子关系。
 
@@ -11,7 +11,7 @@
 
 ## @LocalBuilder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 const LocalBuilder: MethodDecorator
 

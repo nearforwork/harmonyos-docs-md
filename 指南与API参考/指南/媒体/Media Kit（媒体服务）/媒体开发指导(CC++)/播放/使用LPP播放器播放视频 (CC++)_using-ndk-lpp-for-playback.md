@@ -9,7 +9,7 @@
 
 **图1** 播放状态变化示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Hwfmp71LT-6HnlZgT1DpCA/zh-cn_image_0000002797992384.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FDDC9829AEA83D4E13B96F7633ACE1CAE9B9FA45CF360D23D9635F95CE47A08)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/cMH-d9JOQvSRJxYheHFP4w/zh-cn_image_0000002801147796.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=921E632F06FD296EB7D9BA31C5B1668B61DAAA7261B0A5A719AEDE7BE2D6D4F6)
 
 播放流程包含：创建（created）、初始化（initialized）、就绪（ready）、解码（decoding）和渲染（rendering）五个阶段。
 

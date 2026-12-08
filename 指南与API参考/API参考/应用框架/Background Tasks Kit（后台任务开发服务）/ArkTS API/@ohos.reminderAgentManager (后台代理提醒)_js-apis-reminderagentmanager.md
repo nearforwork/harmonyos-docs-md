@@ -1,6 +1,6 @@
 # @ohos.reminderAgentManager (后台代理提醒)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供后台代理提醒的能力，即当应用被冻结或应用退出时，定时提醒功能将被系统服务代理。开发者可以调用本模块接口创建定时提醒，提醒类型支持倒计时、日历、闹钟三种。开发指导请参考[代理提醒开发指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/agent-powered-reminder)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { reminderAgentManager } from '@kit.BackgroundTasksKit';
@@ -17,7 +17,7 @@ import { reminderAgentManager } from '@kit.BackgroundTasksKit';
 
 ## reminderAgentManager.publishReminder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 publishReminder(reminderReq: ReminderRequest, callback: AsyncCallback<number>): void
 
@@ -72,7 +72,7 @@ reminderAgentManager.publishReminder(timer, (err: BusinessError, reminderId: num
 
 ## reminderAgentManager.publishReminder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 publishReminder(reminderReq: ReminderRequest): Promise<number>
 
@@ -130,7 +130,7 @@ reminderAgentManager.publishReminder(timer).then((reminderId: number) => {
 
 ## reminderAgentManager.cancelReminder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelReminder(reminderId: number, callback: AsyncCallback<void>): void
 
@@ -173,7 +173,7 @@ reminderAgentManager.cancelReminder(reminderId, (err: BusinessError) => {
 
 ## reminderAgentManager.cancelReminder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelReminder(reminderId: number): Promise<void>
 
@@ -219,7 +219,7 @@ reminderAgentManager.cancelReminder(reminderId).then(() => {
 
 ## reminderAgentManager.getValidReminders
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValidReminders(callback: AsyncCallback<Array<ReminderRequest>>): void
 
@@ -279,7 +279,7 @@ reminderAgentManager.getValidReminders((err: BusinessError, reminders: Array<rem
 
 ## reminderAgentManager.getValidReminders
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValidReminders(): Promise<Array<ReminderRequest>>
 
@@ -337,7 +337,7 @@ reminderAgentManager.getValidReminders().then((reminders: Array<reminderAgentMan
 
 ## reminderAgentManager.cancelAllReminders
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelAllReminders(callback: AsyncCallback<void>): void
 
@@ -377,7 +377,7 @@ reminderAgentManager.cancelAllReminders((err: BusinessError) =>{
 
 ## reminderAgentManager.cancelAllReminders
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelAllReminders(): Promise<void>
 
@@ -415,7 +415,7 @@ reminderAgentManager.cancelAllReminders().then(() => {
 
 ## reminderAgentManager.addNotificationSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addNotificationSlot(slot: NotificationSlot, callback: AsyncCallback<void>): void
 
@@ -460,7 +460,7 @@ reminderAgentManager.addNotificationSlot(mySlot, (err: BusinessError) => {
 
 ## reminderAgentManager.addNotificationSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addNotificationSlot(slot: NotificationSlot): Promise<void>
 
@@ -507,7 +507,7 @@ reminderAgentManager.addNotificationSlot(mySlot).then(() => {
 
 ## reminderAgentManager.removeNotificationSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeNotificationSlot(slotType: notification.SlotType, callback: AsyncCallback<void>): void
 
@@ -549,7 +549,7 @@ reminderAgentManager.removeNotificationSlot(notificationManager.SlotType.CONTENT
 
 ## reminderAgentManager.removeNotificationSlot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeNotificationSlot(slotType: notification.SlotType): Promise<void>
 
@@ -593,7 +593,7 @@ reminderAgentManager.removeNotificationSlot(notificationManager.SlotType.CONTENT
 
 ## reminderAgentManager.getAllValidReminders^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllValidReminders(): Promise<Array<ReminderInfo>>
 
@@ -650,7 +650,7 @@ reminderAgentManager.getAllValidReminders().then((reminders: Array<reminderAgent
 
 ## reminderAgentManager.addExcludeDate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addExcludeDate(reminderId: number, date: Date): Promise<void>
 
@@ -698,7 +698,7 @@ reminderAgentManager.addExcludeDate(reminderId, date).then(() => {
 
 ## reminderAgentManager.deleteExcludeDates^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteExcludeDates(reminderId: number): Promise<void>
 
@@ -743,7 +743,7 @@ reminderAgentManager.deleteExcludeDates(reminderId).then(() => {
 
 ## reminderAgentManager.getExcludeDates^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExcludeDates(reminderId: number): Promise<Array<Date>>
 
@@ -791,7 +791,7 @@ reminderAgentManager.getExcludeDates(reminderId).then((dates) => {
 
 ## reminderAgentManager.updateReminder^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 updateReminder(reminderId: number, reminderReq: ReminderRequest): Promise<void>
 
@@ -845,7 +845,7 @@ reminderAgentManager.updateReminder(reminderId, timer).then(() => {
 
 ## reminderAgentManager.cancelReminderOnDisplay^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 cancelReminderOnDisplay(reminderId: number): Promise<void>
 
@@ -890,7 +890,7 @@ reminderAgentManager.cancelReminderOnDisplay(reminderId).then(() => {
 
 ## reminderAgentManager.subscribeReminderState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 subscribeReminderState(callback: Callback<Array<ReminderState>>): Promise<void>
 
@@ -942,7 +942,7 @@ reminderAgentManager.subscribeReminderState(reminderStateCallback).then(() => {
 
 ## reminderAgentManager.unsubscribeReminderState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 unsubscribeReminderState(callback?: Callback<Array<ReminderState>>): Promise<void>
 
@@ -991,7 +991,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## ActionButtonType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提醒上的按钮的类型。
 
@@ -1004,7 +1004,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## ReminderType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提醒的类型。
 
@@ -1018,7 +1018,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## RingChannel^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 自定义提示音的音频播放通道。
 
@@ -1032,7 +1032,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## TimeZoneType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 时区类型。用于时区变更时，按照变更后的时区重新计算提醒的目标时间。
 
@@ -1050,7 +1050,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## ActionButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹出的提醒中按钮的类型和标题。
 
@@ -1064,7 +1064,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## WantAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 跳转目标的ability信息。
 
@@ -1079,7 +1079,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## MaxScreenWantAgent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通知中心弹出提醒时，全屏显示自动拉起目标的ability信息。该接口为预留接口，暂不支持使用。
 
@@ -1092,7 +1092,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## NotificationRequestProxy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 通知请求信息。
 
@@ -1109,7 +1109,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## ReminderRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 代理提醒对象，用于设置提醒类型、响铃时长等具体信息。
 
@@ -1145,7 +1145,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## ReminderRequestCalendar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 日历实例对象，用于设置提醒的时间。ReminderRequestCalendar继承自[ReminderRequest](#reminderrequest)。
 
@@ -1161,7 +1161,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## ReminderRequestAlarm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 闹钟实例对象，用于设置提醒的时间。ReminderRequestAlarm继承自[ReminderRequest](#reminderrequest)。
 
@@ -1175,7 +1175,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## ReminderRequestTimer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 倒计时实例对象，用于设置提醒的时间。ReminderRequestTimer继承自[ReminderRequest](#reminderrequest)。
 
@@ -1189,7 +1189,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## LocalDateTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于日历类提醒设置时指定时间信息。
 
@@ -1206,7 +1206,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## ReminderInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 代理提醒信息，包含 ReminderRequest 和 ReminderId。
 
@@ -1219,7 +1219,7 @@ reminderAgentManager.unsubscribeReminderState(reminderStateCallback).then(() => 
 
 ## ReminderState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 代理提醒状态信息。状态信息会在如下两种情况发送通知：
 

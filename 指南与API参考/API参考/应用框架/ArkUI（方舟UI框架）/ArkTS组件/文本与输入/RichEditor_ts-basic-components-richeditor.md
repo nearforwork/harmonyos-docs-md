@@ -1,6 +1,6 @@
 # RichEditor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支持图文混排和文本交互式编辑的组件。
 > 说明
@@ -11,17 +11,17 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不包含子组件。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### RichEditor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RichEditor(value: RichEditorOptions)
 
@@ -39,7 +39,7 @@ RichEditor(value: RichEditorOptions)
 
 ### RichEditor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RichEditor(options: RichEditorStyledStringOptions)
 
@@ -57,7 +57,7 @@ RichEditor(options: RichEditorStyledStringOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 > 说明
@@ -68,7 +68,7 @@ RichEditor(options: RichEditorStyledStringOptions)
 
 ### customKeyboard
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 customKeyboard(value: CustomBuilder | ComponentContent | undefined, options?: KeyboardOptions | undefined)
 
@@ -102,7 +102,7 @@ customKeyboard(value: CustomBuilder | ComponentContent | undefined, options?: Ke
 
 ### bindSelectionMenu
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindSelectionMenu(spanType: RichEditorSpanType, content: CustomBuilder, responseType: ResponseType | RichEditorResponseType, options?: SelectionMenuOptions)
 
@@ -125,7 +125,7 @@ bindSelectionMenu(spanType: RichEditorSpanType, content: CustomBuilder, response
 
 ### copyOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 copyOptions(value: CopyOptions)
 
@@ -155,7 +155,7 @@ copyOptions不为CopyOptions.None时，长按组件内容，会弹出文本选�
 
 ### enableDataDetector^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableDataDetector(enable: boolean)
 
@@ -182,9 +182,7 @@ decoration:{
 
 从API version 20开始，组件文本选择菜单支持显示AI菜单。
 
-当enableDataDetector设置为true，并且[copyOptions](#copyoptions)设置为CopyOptions.LocalDevice或CopyOptions.CROSS_DEVICE，组件在非编辑态选中内容，选中区包含单个AI实体时，根据AI实体的类型，在文本选择菜单中显示AI菜单选项。
-
-AI菜单选项包括[TextMenuItemId](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#textmenuitemid12)中的url（打开链接）、email（新建邮件）、phoneNumber（呼叫）、address（导航至该位置）、dateTime（新建日程提醒）。
+当enableDataDetector设置为true，并且[copyOptions](#copyoptions)设置为CopyOptions.LocalDevice或CopyOptions.CROSS_DEVICE，组件在非编辑态选中内容，选中区包含单个AI实体时，根据AI实体的类型，在文本选择菜单中显示AI菜单选项。AI菜单选项包括[TextMenuItemId](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#textmenuitemid12)中的url（打开链接）、email（新建邮件）、phoneNumber（呼叫）、address（导航至该位置）、dateTime（新建日程提醒）。
 
 从API version 20开始，组件文本选择菜单支持显示问问小艺。
 
@@ -204,7 +202,7 @@ AI菜单选项包括[TextMenuItemId](https://developer.huawei.com/consumer/cn/do
 
 ### dataDetectorConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dataDetectorConfig(config: TextDataDetectorConfig)
 
@@ -232,7 +230,7 @@ dataDetectorConfig(config: TextDataDetectorConfig)
 
 ### enableSelectedDataDetector^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 enableSelectedDataDetector(enable: boolean | undefined)
 
@@ -260,7 +258,7 @@ AI菜单生效时，选中范围内需包括且仅包括一个完整的AI实体�
 
 ### enablePreviewText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enablePreviewText(enable: boolean)
 
@@ -296,7 +294,7 @@ enablePreviewText(enable: boolean)
 
 ### placeholder^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 placeholder(value: ResourceStr, style?: PlaceholderStyle)
 
@@ -322,7 +320,7 @@ placeholder(value: ResourceStr, style?: PlaceholderStyle)
 
 ### caretColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 caretColor(value: ResourceColor)
 
@@ -342,7 +340,7 @@ caretColor(value: ResourceColor)
 
 ### selectedBackgroundColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedBackgroundColor(value: ResourceColor)
 
@@ -362,7 +360,7 @@ selectedBackgroundColor(value: ResourceColor)
 
 ### editMenuOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 editMenuOptions(editMenu: EditMenuOptions)
 
@@ -389,7 +387,7 @@ editMenuOptions(editMenu: EditMenuOptions)
 
 ### enterKeyType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enterKeyType(value: EnterKeyType)
 
@@ -411,7 +409,7 @@ enterKeyType(value: EnterKeyType)
 
 ### enableKeyboardOnFocus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableKeyboardOnFocus(isEnabled: boolean)
 
@@ -434,7 +432,7 @@ enableKeyboardOnFocus(isEnabled: boolean)
 
 ### barState^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 barState(state: BarState)
 
@@ -457,7 +455,7 @@ RichEditor滚动条的显示模式。
 
 ### maxLength^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxLength(maxLength: Optional<number>)
 
@@ -477,7 +475,7 @@ maxLength(maxLength: Optional<number>)
 
 ### maxLines^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxLines(maxLines: Optional<number>)
 
@@ -497,7 +495,7 @@ maxLines(maxLines: Optional<number>)
 
 ### enableHapticFeedback^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableHapticFeedback(isEnabled: boolean)
 
@@ -520,7 +518,7 @@ enableHapticFeedback(isEnabled: boolean)
 
 ### keyboardAppearance^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 keyboardAppearance(appearance: Optional<KeyboardAppearance>)
 
@@ -542,7 +540,7 @@ keyboardAppearance(appearance: Optional<KeyboardAppearance>)
 
 ### stopBackPress^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopBackPress(isStopped: Optional<boolean>)
 
@@ -562,7 +560,7 @@ stopBackPress(isStopped: Optional<boolean>)
 
 ### undoStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 undoStyle(style: Optional<UndoStyle>)
 
@@ -584,7 +582,7 @@ undoStyle(style: Optional<UndoStyle>)
 
 ### enableAutoSpacing^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 enableAutoSpacing(enable: Optional<boolean>)
 
@@ -604,7 +602,7 @@ enableAutoSpacing(enable: Optional<boolean>)
 
 ### scrollBarColor^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 scrollBarColor(color: Optional<ColorMetrics>)
 
@@ -624,7 +622,7 @@ scrollBarColor(color: Optional<ColorMetrics>)
 
 ### includeFontPadding^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 includeFontPadding(include: Optional<boolean>)
 
@@ -644,7 +642,7 @@ includeFontPadding(include: Optional<boolean>)
 
 ### fallbackLineSpacing^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 fallbackLineSpacing(enabled: Optional<boolean>)
 
@@ -668,7 +666,7 @@ fallbackLineSpacing(enabled: Optional<boolean>)
 
 ### compressLeadingPunctuation^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 compressLeadingPunctuation(enabled: Optional<boolean>)
 
@@ -695,7 +693,7 @@ compressLeadingPunctuation(enabled: Optional<boolean>)
 
 ### selectedDragPreviewStyle^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 selectedDragPreviewStyle(value: SelectedDragPreviewStyle | undefined)
 
@@ -715,7 +713,7 @@ selectedDragPreviewStyle(value: SelectedDragPreviewStyle | undefined)
 
 ### singleLine^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 singleLine(isEnable: boolean | undefined)
 
@@ -738,7 +736,7 @@ singleLine(isEnable: boolean | undefined)
 
 ### orphanCharOptimization
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 orphanCharOptimization(enabled: Optional<boolean>)
 
@@ -762,7 +760,7 @@ orphanCharOptimization(enabled: Optional<boolean>)
 
 ### horizontalScrolling
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 horizontalScrolling(enabled: Optional<boolean>)
 
@@ -784,7 +782,7 @@ horizontalScrolling(enabled: Optional<boolean>)
 
 ### punctuationOverflow
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 punctuationOverflow(enabled: Optional<boolean>)
 
@@ -808,13 +806,13 @@ punctuationOverflow(enabled: Optional<boolean>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持[OnDidChangeCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#ondidchangecallback12)、[StyledStringChangedListener](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#styledstringchangedlistener12)、[StyledStringChangeValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#styledstringchangevalue12)和以下事件：
 
 ### onReady
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onReady(callback:Callback<void>)
 
@@ -834,7 +832,7 @@ onReady(callback:Callback<void>)
 
 ### onSelect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelect(callback:Callback<[RichEditorSelection](#richeditorselection)>)
 
@@ -860,7 +858,7 @@ onSelect(callback:Callback<[RichEditorSelection](#richeditorselection)>)
 
 ### aboutToIMEInput
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToIMEInput(callback:Callback<[RichEditorInsertValue](#richeditorinsertvalue), boolean>)
 
@@ -884,7 +882,7 @@ aboutToIMEInput(callback:Callback<[RichEditorInsertValue](#richeditorinsertvalue
 
 ### onDidIMEInput^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDidIMEInput(callback:Callback<TextRange>)
 
@@ -909,7 +907,7 @@ onDidIMEInput(callback:Callback<TextRange>)
 
 ### onIMEInputComplete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onIMEInputComplete(callback:Callback<[RichEditorTextSpanResult](#richeditortextspanresult)>)
 
@@ -933,7 +931,7 @@ onIMEInputComplete(callback:Callback<[RichEditorTextSpanResult](#richeditortexts
 
 ### aboutToDelete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aboutToDelete(callback:Callback<[RichEditorDeleteValue](#richeditordeletevalue), boolean>)
 
@@ -957,7 +955,7 @@ aboutToDelete(callback:Callback<[RichEditorDeleteValue](#richeditordeletevalue),
 
 ### onDeleteComplete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDeleteComplete(callback:Callback<void>)
 
@@ -979,7 +977,7 @@ onDeleteComplete(callback:Callback<void>)
 
 ### onPaste^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPaste(callback: [PasteEventCallback](#pasteeventcallback12) )
 
@@ -1001,7 +999,7 @@ onPaste(callback: [PasteEventCallback](#pasteeventcallback12) )
 
 ### onSelectionChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelectionChange(callback:Callback<[RichEditorRange](#richeditorrange)>)
 
@@ -1021,7 +1019,7 @@ onSelectionChange(callback:Callback<[RichEditorRange](#richeditorrange)>)
 
 ### onEditingChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onEditingChange(callback: Callback<boolean>)
 
@@ -1041,7 +1039,7 @@ onEditingChange(callback: Callback<boolean>)
 
 ### onSubmit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSubmit(callback: SubmitCallback)
 
@@ -1061,7 +1059,7 @@ onSubmit(callback: SubmitCallback)
 
 ### onWillChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onWillChange(callback: Callback<[RichEditorChangeValue](#richeditorchangevalue12) , boolean>)
 
@@ -1086,7 +1084,7 @@ onWillChange(callback: Callback<[RichEditorChangeValue](#richeditorchangevalue12
 
 ### onDidChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDidChange(callback: OnDidChangeCallback)
 
@@ -1111,7 +1109,7 @@ onDidChange(callback: OnDidChangeCallback)
 
 ### onCut^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCut(callback: Callback<CutEvent>)
 
@@ -1133,7 +1131,7 @@ onCut(callback: Callback<CutEvent>)
 
 ### onCopy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCopy(callback: Callback<CopyEvent>)
 
@@ -1155,7 +1153,7 @@ onCopy(callback: Callback<CopyEvent>)
 
 ### onWillAttachIME^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 onWillAttachIME(callback: Callback<IMEClient> | undefined)
 
@@ -1179,7 +1177,7 @@ onWillAttachIME(callback: Callback<IMEClient> | undefined)
 
 ## RichEditorInsertValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 插入文本的信息。
 
@@ -1195,7 +1193,7 @@ onWillAttachIME(callback: Callback<IMEClient> | undefined)
 
 ## RichEditorDeleteValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 删除操作和被删除内容的信息。
 
@@ -1214,7 +1212,7 @@ onWillAttachIME(callback: Callback<IMEClient> | undefined)
 
 ## RichEditorDeleteDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 删除方向。
 
@@ -1231,7 +1229,7 @@ onWillAttachIME(callback: Callback<IMEClient> | undefined)
 
 ## RichEditorTextSpanResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本Span信息。
 
@@ -1253,7 +1251,7 @@ onWillAttachIME(callback: Callback<IMEClient> | undefined)
 
 ## RichEditorSpanPosition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Span位置信息。
 
@@ -1270,7 +1268,7 @@ Span位置信息。
 
 ## RichEditorSpanType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Span类型信息。
 
@@ -1288,7 +1286,7 @@ Span类型信息。
 
 ## RichEditorResponseType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单的响应类型。
 
@@ -1305,7 +1303,7 @@ Span类型信息。
 
 ## UndoStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 撤销还原是否保留原样式选项。
 
@@ -1322,7 +1320,7 @@ Span类型信息。
 
 ## RichEditorTextStyleResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 后端返回的文本样式信息。
 
@@ -1376,7 +1374,7 @@ RichEditorSymbolSpanStyle和RichEditorSymbolSpanStyleResult中fontWeight的转�
 
 ## RichEditorSymbolSpanStyleResult^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 后端返回的SymbolSpan样式信息。
 
@@ -1396,7 +1394,7 @@ RichEditorSymbolSpanStyle和RichEditorSymbolSpanStyleResult中fontWeight的转�
 
 ## RichEditorImageSpanResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 后端返回的图片信息。
 
@@ -1416,7 +1414,7 @@ RichEditorSymbolSpanStyle和RichEditorSymbolSpanStyleResult中fontWeight的转�
 
 ## RichEditorImageSpanStyleResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 后端返回的图片样式信息。
 
@@ -1434,7 +1432,7 @@ RichEditorSymbolSpanStyle和RichEditorSymbolSpanStyleResult中fontWeight的转�
 
 ## RichEditorLayoutStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片布局信息。
 
@@ -1451,7 +1449,7 @@ RichEditorSymbolSpanStyle和RichEditorSymbolSpanStyleResult中fontWeight的转�
 
 ## RichEditorOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RichEditor初始化参数。
 
@@ -1467,7 +1465,7 @@ RichEditor初始化参数。
 
 ## RichEditorStyledStringOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RichEditor初始化参数。
 
@@ -1483,7 +1481,7 @@ RichEditor初始化参数。
 
 ## RichEditorChangeValue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图文变化信息。
 
@@ -1502,7 +1500,7 @@ RichEditor初始化参数。
 
 ## RichEditorBaseController^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RichEditor组件控制器基类。
 
@@ -1510,7 +1508,7 @@ RichEditor组件控制器基类。
 
 ### getCaretOffset^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCaretOffset(): number
 
@@ -1532,7 +1530,7 @@ getCaretOffset(): number
 
 ### setCaretOffset^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCaretOffset(offset: number): boolean
 
@@ -1560,7 +1558,7 @@ setCaretOffset(offset: number): boolean
 
 ### closeSelectionMenu^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeSelectionMenu(): void
 
@@ -1576,7 +1574,7 @@ closeSelectionMenu(): void
 
 ### getTypingStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTypingStyle(): RichEditorTextStyle
 
@@ -1596,7 +1594,7 @@ getTypingStyle(): RichEditorTextStyle
 
 ### setTypingStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTypingStyle(value: RichEditorTextStyle): void
 
@@ -1618,7 +1616,7 @@ setTypingStyle(value: RichEditorTextStyle): void
 
 ### setTypingParagraphStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setTypingParagraphStyle(style: RichEditorParagraphStyle): void
 
@@ -1638,7 +1636,7 @@ setTypingParagraphStyle(style: RichEditorParagraphStyle): void
 
 ### setSelection^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSelection(selectionStart: number, selectionEnd: number, options?: SelectionOptions): void
 
@@ -1672,7 +1670,7 @@ selectionStart和selectionEnd均为-1时表示全选，均为0时可以清空选
 
 ### isEditing^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEditing(): boolean
 
@@ -1692,7 +1690,7 @@ isEditing(): boolean
 
 ### stopEditing^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopEditing(): void
 
@@ -1708,7 +1706,7 @@ stopEditing(): void
 
 ### getLayoutManager^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLayoutManager(): LayoutManager
 
@@ -1728,7 +1726,7 @@ getLayoutManager(): LayoutManager
 
 ### getPreviewText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreviewText(): PreviewText
 
@@ -1748,7 +1746,7 @@ getPreviewText(): PreviewText
 
 ### getCaretRect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCaretRect(): RectResult | undefined
 
@@ -1768,7 +1766,7 @@ getCaretRect(): RectResult | undefined
 
 ### deleteBackward^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 deleteBackward(): void
 
@@ -1784,7 +1782,7 @@ deleteBackward(): void
 
 ### setStyledPlaceholder^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setStyledPlaceholder(styledString: StyledString): void
 
@@ -1804,7 +1802,7 @@ setStyledPlaceholder(styledString: StyledString): void
 
 ### scrollToVisible
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 scrollToVisible(range?: TextRange): void
 
@@ -1824,7 +1822,7 @@ scrollToVisible(range?: TextRange): void
 
 ## RichEditorController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RichEditor组件的控制器，继承自[RichEditorBaseController](#richeditorbasecontroller12)。
 
@@ -1835,7 +1833,7 @@ RichEditor组件的控制器，继承自[RichEditorBaseController](#richeditorba
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 controller: RichEditorController = new RichEditorController();
@@ -1843,7 +1841,7 @@ controller: RichEditorController = new RichEditorController();
 
 ### addTextSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addTextSpan(content: ResourceStr, options?: RichEditorTextSpanOptions): number
 
@@ -1870,7 +1868,7 @@ addTextSpan(content: ResourceStr, options?: RichEditorTextSpanOptions): number
 
 ### addImageSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addImageSpan(value: PixelMap | ResourceStr, options?: RichEditorImageSpanOptions): number
 
@@ -1899,7 +1897,7 @@ addImageSpan(value: PixelMap | ResourceStr, options?: RichEditorImageSpanOptions
 
 ### addBuilderSpan^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addBuilderSpan(value: CustomBuilder, options?: RichEditorBuilderSpanOptions): number
 
@@ -1941,7 +1939,7 @@ addBuilderSpan(value: CustomBuilder, options?: RichEditorBuilderSpanOptions): nu
 
 ### addSymbolSpan^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addSymbolSpan(value: Resource, options?: RichEditorSymbolSpanOptions ): number
 
@@ -1970,7 +1968,7 @@ SymbolSpan暂不支持手势、复制操作和拖拽处理。
 
 ### updateSpanStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSpanStyle(value: RichEditorUpdateTextSpanStyleOptions | RichEditorUpdateImageSpanStyleOptions | RichEditorUpdateSymbolSpanStyleOptions): void
 
@@ -1998,7 +1996,7 @@ updateSpanStyle(value: RichEditorUpdateTextSpanStyleOptions | RichEditorUpdateIm
 
 ### updateParagraphStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateParagraphStyle(value: RichEditorParagraphStyleOptions): void
 
@@ -2018,7 +2016,7 @@ updateParagraphStyle(value: RichEditorParagraphStyleOptions): void
 
 ### getSpans
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSpans(value?: RichEditorRange): Array<RichEditorImageSpanResult | RichEditorTextSpanResult>
 
@@ -2044,7 +2042,7 @@ getSpans(value?: RichEditorRange): Array<RichEditorImageSpanResult | RichEditorT
 
 ### deleteSpans
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteSpans(value?: RichEditorRange): void
 
@@ -2064,7 +2062,7 @@ deleteSpans(value?: RichEditorRange): void
 
 ### getParagraphs^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParagraphs(value?: RichEditorRange): Array<RichEditorParagraphResult>
 
@@ -2090,7 +2088,7 @@ getParagraphs(value?: RichEditorRange): Array<RichEditorParagraphResult>
 
 ### getSelection^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSelection(): RichEditorSelection
 
@@ -2110,7 +2108,7 @@ getSelection(): RichEditorSelection
 
 ### fromStyledString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fromStyledString(value: StyledString): Array<RichEditorSpan>
 
@@ -2144,7 +2142,7 @@ fromStyledString(value: StyledString): Array<RichEditorSpan>
 
 ### toStyledString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toStyledString(value: RichEditorRange): StyledString
 
@@ -2178,7 +2176,7 @@ toStyledString(value: RichEditorRange): StyledString
 
 ## RichEditorStyledStringController^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用属性字符串构建的RichEditor组件的控制器，继承自[RichEditorBaseController](#richeditorbasecontroller12)。
 
@@ -2186,7 +2184,7 @@ toStyledString(value: RichEditorRange): StyledString
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 controller: RichEditorStyledStringController = new RichEditorStyledStringController();
@@ -2194,7 +2192,7 @@ controller: RichEditorStyledStringController = new RichEditorStyledStringControl
 
 ### getSelection^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSelection(): RichEditorRange
 
@@ -2214,7 +2212,7 @@ getSelection(): RichEditorRange
 
 ### setStyledString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setStyledString(styledString: StyledString): void
 
@@ -2238,7 +2236,7 @@ setStyledString(styledString: StyledString): void
 
 ### getStyledString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStyledString(): MutableStyledString
 
@@ -2258,7 +2256,7 @@ getStyledString(): MutableStyledString
 
 ### onContentChanged^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onContentChanged(listener: StyledStringChangedListener): void
 
@@ -2278,7 +2276,7 @@ onContentChanged(listener: StyledStringChangedListener): void
 
 ## RichEditorSelection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 选中内容信息。
 
@@ -2295,7 +2293,7 @@ onContentChanged(listener: StyledStringChangedListener): void
 
 ## RichEditorRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义RichEditor的范围。
 
@@ -2312,7 +2310,7 @@ onContentChanged(listener: StyledStringChangedListener): void
 
 ## RichEditorSpanStyleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本样式选项。
 
@@ -2326,7 +2324,7 @@ onContentChanged(listener: StyledStringChangedListener): void
 
 ## RichEditorUpdateTextSpanStyleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本样式选项。
 
@@ -2343,7 +2341,7 @@ onContentChanged(listener: StyledStringChangedListener): void
 
 ## RichEditorUpdateImageSpanStyleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片的样式选项。
 
@@ -2361,7 +2359,7 @@ onContentChanged(listener: StyledStringChangedListener): void
 
 ## RichEditorUpdateSymbolSpanStyleOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SymbolSpan样式选项。
 
@@ -2379,7 +2377,7 @@ SymbolSpan样式选项。
 
 ## RichEditorParagraphStyleOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 段落样式选项。
 
@@ -2401,7 +2399,7 @@ SymbolSpan样式选项。
 
 ## RichEditorParagraphStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 段落样式。
 
@@ -2422,7 +2420,7 @@ SymbolSpan样式选项。
 
 ## LeadingMarginPlaceholder^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 前导边距占位符，用于表示文本段落左侧与组件边缘之间的距离。
 
@@ -2437,7 +2435,7 @@ SymbolSpan样式选项。
 
 ## RichEditorParagraphResult^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 后端返回的段落信息。
 
@@ -2454,7 +2452,7 @@ SymbolSpan样式选项。
 
 ## RichEditorTextSpanOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 添加文本的偏移位置和文本样式信息。
 
@@ -2472,7 +2470,7 @@ SymbolSpan样式选项。
 
 ## RichEditorTextStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本样式信息。
 
@@ -2500,7 +2498,7 @@ SymbolSpan样式选项。
 
 ## PlaceholderStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置提示文本的字体样式。
 
@@ -2517,7 +2515,7 @@ SymbolSpan样式选项。
 
 ## RichEditorImageSpanOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置图片的偏移位置和图片样式信息。
 
@@ -2534,7 +2532,7 @@ SymbolSpan样式选项。
 
 ## RichEditorImageSpanStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片样式。
 
@@ -2552,7 +2550,7 @@ SymbolSpan样式选项。
 
 ## RichEditorSymbolSpanOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置SymbolSpan组件的偏移位置和样式。
 
@@ -2569,7 +2567,7 @@ SymbolSpan样式选项。
 
 ## RichEditorSymbolSpanStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件SymbolSpan样式信息。
 
@@ -2589,7 +2587,7 @@ SymbolSpan样式选项。
 
 ## RichEditorBuilderSpanOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置builder插入的偏移位置和样式。
 
@@ -2604,7 +2602,7 @@ SymbolSpan样式选项。
 
 ## RichEditorSpan^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RichEditorSpan = RichEditorImageSpanResult | RichEditorTextSpanResult
 
@@ -2623,7 +2621,7 @@ RichEditor span信息。
 
 ## SelectionMenuOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单的选项。
 
@@ -2642,7 +2640,7 @@ RichEditor span信息。
 
 ## PreviewMenuOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 预览菜单的选项。
 
@@ -2658,7 +2656,7 @@ RichEditor span信息。
 
 ## PasteEvent^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义用户粘贴事件。
 
@@ -2674,7 +2672,7 @@ RichEditor span信息。
 
 ## CutEvent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义用户剪切事件。
 
@@ -2690,7 +2688,7 @@ RichEditor span信息。
 
 ## CopyEvent^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义用户复制事件。
 
@@ -2706,7 +2704,7 @@ RichEditor span信息。
 
 ## RichEditorGesture^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用户手势事件。
 
@@ -2723,7 +2721,7 @@ RichEditor span信息。
 
 ## KeyboardOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置自定义键盘是否支持避让功能。
 
@@ -2739,7 +2737,7 @@ RichEditor span信息。
 
 ## SubmitCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SubmitCallback = (enterKey: EnterKeyType, event: SubmitEvent) => void
 
@@ -2760,7 +2758,7 @@ type SubmitCallback = (enterKey: EnterKeyType, event: SubmitEvent) => void
 
 ## MenuOnAppearCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type MenuOnAppearCallback = (start: number, end: number) => void
 
@@ -2781,7 +2779,7 @@ type MenuOnAppearCallback = (start: number, end: number) => void
 
 ## MenuCallback^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type MenuCallback = (start: number, end: number) => void
 
@@ -2802,7 +2800,7 @@ type MenuCallback = (start: number, end: number) => void
 
 ## PasteEventCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PasteEventCallback = (event?: PasteEvent) => void
 
@@ -2822,7 +2820,7 @@ type PasteEventCallback = (event?: PasteEvent) => void
 
 ## OnHoverCallback^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnHoverCallback = (status: boolean, event: HoverEvent) => void
 
@@ -2843,7 +2841,7 @@ type OnHoverCallback = (status: boolean, event: HoverEvent) => void
 
 ## RichEditorTextSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本Span信息。
 
@@ -2861,7 +2859,7 @@ type OnHoverCallback = (status: boolean, event: HoverEvent) => void
 
 ## RichEditorImageSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图片Span信息。
 
@@ -2879,7 +2877,7 @@ type OnHoverCallback = (status: boolean, event: HoverEvent) => void
 
 ## RichEditorUrlStyle^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 Url信息。
 
@@ -2895,11 +2893,11 @@ Url信息。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（更新文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[updateSpanStyle](#updatespanstyle)接口更新已有文本样式，更改样式后，使用[getSpans](#getspans)获取文本新的样式信息。
 
@@ -3078,11 +3076,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/JO_KQ0aVTOiiG2gcG0_9_A/zh-cn_image_0000002826633607.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D0A2E09D748BAD493FA1573F25BD0659D154448B5C39D8BC141DA7BA74BB790)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/KbEx8BvcSI2kRm4j4Y62nA/zh-cn_image_0000002829709007.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=61BFC6A906227CCDF2D5ED8DFB3EBBF7C4758F30549811BA34CE31C700A1EFD0)
 
 ### 示例2（绑定自定义键盘）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[customKeyboard](#customkeyboard)给组件绑定自定义键盘。
 
@@ -3131,11 +3129,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/pzvp28d5Rbm5Wwga0vitbA/zh-cn_image_0000002826513667.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=5055D1AFBAF3280A03DD70E4288A451D7F407842F6CB125C75D111236910E8BD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/Da8QvaPhTrKXZuAAEWNHKA/zh-cn_image_0000002829748953.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=75BD2C449664C14B5174FEB513F5863F7129D560C78EC2B5B59CFE1FDD2A8B7A)
 
 ### 示例3（绑定自定义菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[bindSelectionMenu](#bindselectionmenu)给组件绑定自定义菜单。
 
@@ -3668,11 +3666,11 @@ struct SelectionMenu {
 >
 > 系统暂未预置加粗、斜体等图标，示例代码使用系统默认图标，开发者使用时需自行替换icons中的资源。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/TjHAEORoRBa4GkajUosOpg/zh-cn_image_0000002798153672.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A68F70365DCB9D174F53FC4D67B353D65B4AF9C103408DA7BF09C296B8748E8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/XrTIuLyvQv2eHtjiyAwKxg/zh-cn_image_0000002801309098.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB8FEA8ACAEE150B441A19CB4100987348EF5B0C603067DA07C60729240EE75C)
 
 ### 示例4（更新图片样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[updateSpanStyle](#updatespanstyle)接口更新图片样式。
 
@@ -3912,11 +3910,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/o9O65FjUQiCKDasURmrKig/zh-cn_image_0000002797993738.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2117F0F71880BF7A2E3C7FA89DC46DD1356C412519438A973D8F4912CE578E0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/SZhP8a8GTICmNmkYm5ufkw/zh-cn_image_0000002801149154.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE2F77DBCA3892B48AB415B645403FBEAE5E691AEBE98C9DB7A77B4D2101E04)
 
 ### 示例5（Span绑定手势事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为Span绑定[gesture](#richeditorgesture11)回调。
 
@@ -4015,11 +4013,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/c-1S0Gk8Qe2-_lvCH0g5eg/zh-cn_image_0000002826633609.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=96E99FF0E2A40843EBB6B111851817BF619351BAA33CC602B308AF971A1962D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/FtGbd_94QsyqePV40L5mTQ/zh-cn_image_0000002829709009.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=091C9772D548799A5CA204425CD1C82602DE83F08231B51EF89A15967A402275)
 
 ### 示例6（更新和获取段落样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[updateParagraphStyle](#updateparagraphstyle11)接口更新段落样式，通过[getParagraphs](#getparagraphs11)接口获取指定范围段落的信息。
 
@@ -4115,11 +4113,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/rP3-dXigRSuED2JaS0NQPA/zh-cn_image_0000002826513669.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3F00F9E87E47A7214A3ABAD4EEAC8A13814901DF5F2B2903104D80B01E4C901)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/Q0vkS0QkTjO4gKdTDOosSA/zh-cn_image_0000002829748955.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=230944E1D57AB3125406CDF1492B45C85913E57C1BC5D18C8841EF58693568FA)
 
 ### 示例7（更新预设样式与缩进）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[setTypingStyle](#settypingstyle11)接口更新文本预设样式，通过[updateParagraphStyle](#updateparagraphstyle11)接口设置段落缩进。
 
@@ -4387,11 +4385,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/h9i2FeCQRf2d0bK6fBpavQ/zh-cn_image_0000002798153674.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=52E454FC5439A5C2E17C5AFDF11D097BDA5857DDDA88CFB36A4A301DE22148E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/MRiaIltgQJibXe1OFm7LyA/zh-cn_image_0000002801309100.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C91EB75324DD8BE53A61D86FB2F5114B39663775D2015F7E41A4581C156FBCC1)
 
 ### 示例8（设置文本字重与阴影）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[updateSpanStyle](#updatespanstyle)接口设置文本字重与阴影。
 
@@ -4473,11 +4471,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/4TK396XKTXm8DVj_aBUVrQ/zh-cn_image_0000002797993740.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=E334CD57E14522B4687D5B8B4030FE93D2A731C0FAD599E58987E76A37C103E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/CKof-Pk0Q2uh-n-vnERxNQ/zh-cn_image_0000002801149156.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=436DCC85578BF542142E39B751C9E0BFFE61C6C9149C9EBA2FD4406DB815BE75)
 
 ### 示例9（添加用户自定义布局Span）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[addBuilderSpan](#addbuilderspan11)接口添加用户自定义布局Span。
 
@@ -4772,11 +4770,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/Eqg918yXTw6Ip8P3_YaN_A/zh-cn_image_0000002826633611.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF8C44F210437CEFCE4BBA2DD78C9A59C38E13F6357F028FF8EF00B7FF32111A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/rGTFPDRJTyaw1g7H_CqHEg/zh-cn_image_0000002829709011.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E4AE0FE4E26E3DC07BE71776171712E5B6EC0A886770952BA21A982B1F6666AC)
 
 ### 示例10（使用和管理组件内的BuilderSpan）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[addBuilderSpan](#addbuilderspan11)接口添加的自定义布局Span，[getSpans](#getspans)、[onWillChange](#onwillchange12)等API不会返回BuilderSpan内部的信息。开发者需要自行维护BuilderSpan的状态，并且在组件内容发生变化时同步更新。
 
@@ -5120,11 +5118,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/1EDbeiMlQQKEcap3kynYUA/zh-cn_image_0000002826513671.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=94413975AC4F903706268B89A90157B7FFEA594E129A6C9599B3B7B94E8C91E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/0I5izse_Qg6FBt0nuJ7INw/zh-cn_image_0000002829748957.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6FD5AEA796BFE1F97D10F0BDAA5697F0569DAC61614E5EBA39D3FCD91C1E762)
 
 ### 示例11（设置文本识别配置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置[enableDataDetector](#enabledatadetector11)为true时，通过[dataDetectorConfig](#datadetectorconfig11)接口设置文本识别配置。
 
@@ -5192,7 +5190,7 @@ struct TextExample7 {
 
 ### 示例12（设置光标、手柄和高亮颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[caretColor](#caretcolor12)属性设置输入框光标、手柄颜色，通过[selectedBackgroundColor](#selectedbackgroundcolor12)属性设置文本选中高亮颜色。
 
@@ -5227,11 +5225,11 @@ struct RichEditorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/J80AigNnSFGyuohwx2CVVA/zh-cn_image_0000002798153676.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=1BE3BC89A54BA0AFB3038B2682EFC8085EF4BE338F539FBB2B912D963ED5E544)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/6_Ot2eLoQ_2cXyzzUCrcog/zh-cn_image_0000002801309102.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECD95080FF33EFE75900D80E7DE6D8765ED32597F620532A0D6B6C50660581BF)
 
 ### 示例13（设置行高和字符间距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[updateSpanStyle](#updatespanstyle)接口配置文本行高（[lineHeight](#richeditortextstyle)）和字符间距（[letterSpacing](#richeditortextstyle)）。
 
@@ -5353,11 +5351,11 @@ struct RichEditorDemo03 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NR4oCPwmRKaoS1pLTgW-bQ/zh-cn_image_0000002797993742.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB2FA881AA5EF937C38D6D4C6367E9CEAED94A9D9BB1C351AD78ACB9FB3DA4D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/AzPf17FYQLeONfvN1g7Ulw/zh-cn_image_0000002801149158.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F44CD9042EDB586DB359472F7ADF4C41D714E4EEDD0119FC7A2DE1924741BBA6)
 
 ### 示例14（自定义粘贴事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为组件添加[onPaste](#onpaste11)事件，通过[PasteEvent](#pasteevent11)自定义用户粘贴事件。
 
@@ -5390,11 +5388,11 @@ struct RichEditorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/fzcX4HLATnGv9gqSrdy4Eg/zh-cn_image_0000002826633613.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=115A21F72CCA66B49999282FEA5824E172B87F61349D283A45FD5AF1E197CEFC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/We7asXruQxmgycMS1QpQ4A/zh-cn_image_0000002829709013.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E669EC2F705B492A41F0F41A260FD717635023D61F635AEEFBD5203D9267C9AF)
 
 ### 示例15（配置文字特性效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[addTextSpan](#addtextspan)接口设置文字特性效果（[fontFeature](#richeditortextstyle)）。当添加"ss01"特性的FontFeature属性时，数字"0"由原来的椭圆形改变为带有倒圆角形。同时通过[RichEditorTextStyle](#richeditortextstyle)的strokeJoinStyle接口设置文本描边拐角样式。
 
@@ -5444,11 +5442,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/PYHwGgEFRL6EbvZvMPxQuw/zh-cn_image_0000002826513673.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6BFDE98F593CE7A84E7191EDA2A40F72DE64608EF163C6AA8A9113925F48DD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/fMyK94mhTrySBJyOYk9taQ/zh-cn_image_0000002829748959.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA48FA4E404C035388CD5C2E9368902A6048720ACE13A20CE29B770059708D6D)
 
 ### 示例16（自定义键盘避让）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[customKeyboard](#customkeyboard)属性绑定自定义键盘，通过参数[KeyboardOptions](#keyboardoptions12)设置自定义键盘是否支持避让功能。
 
@@ -5530,11 +5528,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/xgw_m8HoROWrgc_Rcr5yVw/zh-cn_image_0000002798153678.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E64D4BD6D8B2CAC3BAE2BEA003F731CD788B7535502615FD9A2018E25A845D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/0n4UfIEvSGSz-M6eZrkgLg/zh-cn_image_0000002801309104.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=94DB7660114BB6FCE2BAB67AD887B054EE41DD6838F26F55B5D3B19091CF5B65)
 
 ### 示例17（查看编辑状态）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[isEditing](#isediting12)接口获取当前富文本的编辑状态。为组件添加[onEditingChange](#oneditingchange12)事件，可通过打印日志，获取当前组件是否在编辑态。
 
@@ -5572,11 +5570,11 @@ struct RichEditorOnEditingChange {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/lCBnBD1mQSKAjG5Bp_nT-Q/zh-cn_image_0000002797993744.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=7760E021871FC110749252BFBE57B59E02D78682C4693D158911B45DAF52769C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/owMVvO1TS-KmAtC9M-FTKg/zh-cn_image_0000002801149160.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDE412DE1A310E3AFA2AA44AFD6D22AC5F196213D06DD88888998EE3A5E69B9D)
 
 ### 示例18（配置文本变化回调）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为组件添加[onWillChange](#onwillchange12)事件，能够在组件执行增删操作前，触发回调。
 
@@ -5680,11 +5678,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/dZmN1r63SIeyr9dEODLKdg/zh-cn_image_0000002826633615.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1C9F247BB63F2EC0514D414F2DA516703C953E7F6A20F615C922B62F3121018)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Dj5_BkdhTye5wwwTiP9Iug/zh-cn_image_0000002829709015.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=61C4C6B2CE801D89F9EB59C628DACFA6B81A2058C7DCB7A2214172F31FD0128D)
 
 ### 示例19（配置输入法回车键功能）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[enterKeyType](#enterkeytype12)属性设置软键盘输入法回车键类型。
 
@@ -5717,11 +5715,11 @@ struct SoftKeyboardEnterTypeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/PDChUbVeQAyZPb-wBO1O1Q/zh-cn_image_0000002826513675.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=73FED70F7363ADAA14ECD7A07E9D8A4D2A0E66D0CA610ECD924A9D4E231E7B78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/3lHc1lB1QGGm0r4o1c9uTQ/zh-cn_image_0000002829748961.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=699E1C93A3541504ACA183EEB8F323345831004CBA1C3098B9C107D0422B1256)
 
 ### 示例20（设置段落折行规则）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[updateParagraphStyle](#updateparagraphstyle11)接口设置折行类型（[lineBreakStrategy](#richeditorparagraphstyle11)），通过[getParagraphs](#getparagraphs11)接口获取当前段落的折行类型。
 
@@ -5798,11 +5796,11 @@ struct LineBreakStrategyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/6IW0amO-Q5inT4cZYisPnQ/zh-cn_image_0000002798153680.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=950B0D54A14A0543829BAA2B38BFEF46D9534F820B3703226983C4F04A59D50D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/kf4Lw1QlSQ2sv0xmVxkLZg/zh-cn_image_0000002801309106.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=766CEE7CB057FACF5D262B59AEE0B2876FE0DB81B38D4605B258510A46E281B8)
 
 ### 示例21（属性字符串基本功能）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例中[属性字符串](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-styled-string)通过[RichEditorStyledStringController](#richeditorstyledstringcontroller12)中的[setStyledString](#setstyledstring12)方法与RichEditor组件绑定。通过[getStyledString](#getstyledstring12)接口获取富文本组件显示的属性字符串。
 
@@ -5999,11 +5997,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/xURzxvyDSTuP28rYrDXiaQ/zh-cn_image_0000002797993746.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=750714CE2BFB35D609773AE12059134082BF61F37634944074F714BDD65BFE24)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cc/v3/CbG0yvFAQd2aCt9mjASkAw/zh-cn_image_0000002801149162.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE123EAE165D3BBBAAB56302156DFA72A07CC82968BC5A9850A693D3DE905815)
 
 ### 示例22（获取布局信息）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[getLayoutManager](#getlayoutmanager12)接口获取布局管理器对象，通过[getLineCount](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#getlinecount12)接口获取组件内容或[placeholder](#placeholder12)的总行数，通过[getGlyphPositionAtCoordinate](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#getglyphpositionatcoordinate12)接口获取较为接近给定坐标的字形的位置信息，通过[getLineMetrics](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-text-common#getlinemetrics12)接口获取指定行的行信息、文本样式信息、以及字体属性信息。
 
@@ -6072,11 +6070,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/Es5BrSFMTgKBz66RpVt2Qw/zh-cn_image_0000002826633617.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=68D3AF55DE8360A000A1116AB73CCEC0AA3B96363663C08CE8869C5A7E1BDAD7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/NFiEXcEMQVynDFtWAFVORg/zh-cn_image_0000002829709017.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=A66297862C8ADA76F1AF8A1B2AE825F452860EB1C497DBD2C023E553B86DB3AB)
 
 ### 示例23（设置系统默认菜单扩展项）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[editMenuOptions](#editmenuoptions12)属性设置系统默认菜单的扩展项，允许配置扩展项的文本内容、图标和回调方法。
 
@@ -6170,11 +6168,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/kgn-e8_sSlWnuPPDOvfURQ/zh-cn_image_0000002826513677.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=75D912096D4C4F4E0B7603E0B4C4DE08385B1A8D3E072ED8F9AAD3952C593024)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/hbC0miNQSr6iIoaD2VeUBQ/zh-cn_image_0000002829748963.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DB983ED022136D6564D362410328BC2FCA96B802151A2F0EC650FFD01AA39A7)
 
 ### 示例24（组件部分常用属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，该示例通过[barState](#barstate13)属性设置组件滚动条的显示模式。通过[enableKeyboardOnFocus](#enablekeyboardonfocus12)属性设置组件通过点击以外的方式获焦时，是否主动拉起软键盘。通过[enableHapticFeedback](#enablehapticfeedback13)属性设置组件是否支持触感反馈。通过[getPreviewText](#getpreviewtext12)接口获取组件预上屏信息。通过[stopBackPress](#stopbackpress18)属性设置是否阻止返回键向其他组件或应用侧传递。
 
@@ -6265,11 +6263,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/wMfVSE1cSnmkAFUVh8RIjw/zh-cn_image_0000002798153682.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DAF08EC24DE1D9BACEBF0376B92CB4AAA91996234B0F56C03A751BCD92B45CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/K5S1sS1eSgK2b6i4rp9F9g/zh-cn_image_0000002801309108.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=F79D2EA4E434B26478BB9DF0E43F671E9051542864763A8AC3D94411D345565E)
 
 ### 示例25（获取光标相对组件位置的矩形）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，该示例通过RichEditorBaseController的[getCaretRect](#getcaretrect18)方法来获取当前光标相对于组件位置的Rect。
 
@@ -6321,11 +6319,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/jZ_DxFh7SWGTcSDepLcG_w/zh-cn_image_0000002797993748.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0681BBBC45AAE9AFCC74D7FFE35FEDCB831EB12FD222BC1D7DD2B94D5714ED5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/A5KqR90nSS6hQdg7PJ1Yuw/zh-cn_image_0000002801149164.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DAB0D4F7B32A015AE0E348E8CCA415B9CFB891E06D817671AC70C598350FE6C)
 
 ### 示例26（设置最大行数和最大字符数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，该示例通过[maxLength](#maxlength18)设置可输入的最大字符数，通过[maxLines](#maxlines18)设置可输入的最大行数。
 
@@ -6420,11 +6418,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/T5AH2XC7Q9uyWmeSEgc5wg/zh-cn_image_0000002826633619.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=34B98F18D97ED48EF3A333A4E5CC2FF680A0F1F84D75B7B6AC1E44E2D9BE6936)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/t6AMKZnIS6aUYMJQ9PR1kw/zh-cn_image_0000002829709019.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D29A891BBBF664A9FA889157521DCA08FFC7AFF4ADEDBE72EBC534FE47499D46)
 
 ### 示例27（文本设置Url样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 19开始，该示例通过在addTextSpan和UpdateSpanStyle接口中加入[UrlStyle](#richeditorurlstyle19)，来实现文本点击时跳转到指定链接的功能。
 
@@ -6464,11 +6462,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/O41-x0P4TLK1Urvn_M2Cag/zh-cn_image_0000002826513679.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=46DE10C74915676DC90E918BAE5E43A87A57FC6B2EFD3880F32FC24ECBC52739)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/hEkztMdFST-e0gRYLJkugg/zh-cn_image_0000002829748965.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE62B2BD66E1B05CC92D536790E084B4DF095D2DA93EC7B6F0A36CC50DE52A63)
 
 ### 示例28（开启带样式的撤销还原能力）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例对于不使用属性字符串的富文本组件，可以通过配置[undoStyle](#undostyle20)属性为UndoStyle.KEEP_STYLE，以支持撤销还原时保留原内容的样式。
 
@@ -6606,11 +6604,11 @@ struct StyledUndo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/uerDKoB5Qiegnuy6rR_wwA/zh-cn_image_0000002798153684.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB169A4F63A1162068E827D40C6299995329A42645113D727366431E14DC238D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/bBN4i4BFTRmRTWUWvbUL-g/zh-cn_image_0000002801309110.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0A8279EDB05EF82A6836140EC9B03777523CDDEE7A03A46D6E92E5A4C3D9344)
 
 ### 示例29（文本设置预设段落样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[setTypingParagraphStyle](#settypingparagraphstyle20)接口设置预设段落样式。
 
@@ -6704,11 +6702,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/Xx_RdTNKTMCb3YR8f7Xp6Q/zh-cn_image_0000002797993750.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5DFE0B827455C8872BEDEB1053825D155FA46FAD7BBCB607B7A5C9531051797)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/cp8XmkB8SBCvKtfIdrlhfw/zh-cn_image_0000002801149166.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=B584203DE9A78DA30E7CF1E2DCEFAD7050CA1C28E9C74483A5261A1FB81CD3F0)
 
 ### 示例30（设置装饰线粗细和多装饰线）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[DecorationStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-styled-string#decorationstyle)中的thicknessScale设置装饰线粗细，通过[enableMultiType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-styled-string#decorationoptions20)设置多装饰线。
 
@@ -6836,11 +6834,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/srUIJaWuRZiSxAoSy6Jnlw/zh-cn_image_0000002826633621.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=48FC091FAE8EEB330EC0FBA79519E511990567B1746A6C8677C14C34ECE5137C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/rei4LCyLThOdH-1UKD3QUQ/zh-cn_image_0000002829709021.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5186F27D97006045DC068DE7795C794D4CFAD6AB6093F4CFECEE87172E6DD15D)
 
 ### 示例31（设置开启中西文自动间距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[enableAutoSpacing](#enableautospacing20)属性设置中西文自动间距。
 
@@ -6945,11 +6943,11 @@ struct AutoSpacing {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/Hsn8gBtSTv2El00x1SPfNQ/zh-cn_image_0000002826513681.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=1781EE94D6C6B41CD7F5CC343C1477E6BC3D2C915D0A38A721A839298CFC73A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/rRl1gL4FSMeVfVeUvvKSzg/zh-cn_image_0000002829748967.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F828FADFEE1A65E13B2937BB9961A1A4E9418842904BF592F68B28F8CC183C1)
 
 ### 示例32（设置文本选择的AI菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例通过[enableSelectedDataDetector](#enableselecteddatadetector22)，配置文本选择AI菜单功能。
 
@@ -6979,11 +6977,11 @@ struct SelectedDataDetectorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/JwMIjn7AR7-Ab3nym5gWMQ/zh-cn_image_0000002798153686.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=230D8CE35AF059149A655C1A4C73DEABD2A01147D51B831357442E7A5B0351F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/GI4UfadrQAyDY9B7cQm4Ng/zh-cn_image_0000002801309112.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=2389A4DF561BB00968415D959B971562865983023D332855D4E5EFE3FD767A49)
 
 ### 示例33（设置监听输入法绑定事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，该示例通过[onWillAttachIME](#onwillattachime22)事件监听输入法绑定事件。
 
@@ -7035,11 +7033,11 @@ struct SetOnWillAttachIME {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/2vSye_HkQ4WZJj3FtrO5LQ/zh-cn_image_0000002797993752.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=41C3B8767C24FEBE30A3EA5BDD44B4ABFA0BF8BF76D35291B512DEEAC5958F1E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/OYfD9YVvS2yqddk4zfw23A/zh-cn_image_0000002801149168.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=D20790C4D0433E21AB78303C3624BCC629B07E31F41264C84A2DE6628B9A412A)
 
 ### 示例34（删除输入框文本尾部字符）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 23开始，该示例通过[deleteBackward](#deletebackward23)事件在编辑态用自定义键盘删除光标前字符。
 
@@ -7094,11 +7092,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/EzhifiCZRl6He31XH8iHOQ/zh-cn_image_0000002826633623.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C66C813CB33E809805A70B9B81F475023DC6D9655015FD364DF9F4D479D5BC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/vVARl8tATbCA9Ounp6npdA/zh-cn_image_0000002829709023.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A6A5FE43A953FBD452FF7B27A63BF51941747B253C421330A871356A6F50F18)
 
 ### 示例35（优化小语种文字显示）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[includeFontPadding](#includefontpadding23)属性，在首行文字顶部和尾行文字底部添加文字内边距，同时通过[fallbackLineSpacing](#fallbacklinespacing23)属性实现行高自适应，基于文字实际高度动态调整。
 
@@ -7184,11 +7182,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/swi57RxTRr2U2eaMRs_9_Q/zh-cn_image_0000002826513683.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=216E5B332C56548A58308137EC300610B075AF6D5E2FB587D24C6D08ACFE199D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/Uxg4R_1HTo6qe5DQDTpfcA/zh-cn_image_0000002829748969.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=67806997A806957360418DAFE5823AD2B4FF22A8ABA3318C84951244A5E362B2)
 
 ### 示例36（设置行首标点符号压缩和行尾标点符号悬挂）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[compressLeadingPunctuation](#compressleadingpunctuation23)设置行首标点符号压缩，通过[punctuationOverflow](#punctuationoverflow)设置行尾标点符号悬挂。
 
@@ -7240,11 +7238,11 @@ struct PunctuationDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/s6zxVB5OSt6Zqhpch9-kwA/zh-cn_image_0000002798153688.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A7C6DEC9CCC070CF681ED77CE8BD02CDE15AB378D2D2BF3A0D9A3D78EA512E5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/cCZ18kK6TUyNGvvs-Ob--Q/zh-cn_image_0000002801309114.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFC520D93F74715A9824DB653B40DD4D0FD32CE96747D5723C3AC51E179D989C)
 
 ### 示例37（设置拖动预览样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[selectedDragPreviewStyle](#selecteddragpreviewstyle23)接口设置拖动预览样式。
 
@@ -7274,11 +7272,11 @@ struct RichEditorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/4H7ucT1DRoa4JekC4id1kg/zh-cn_image_0000002797993754.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=92310275A752C432B0FAFC0E8E429886E0656B9A899E87DDAC3C08A22C086F05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/WCZfrjiMTAyBuzZSJFwIiw/zh-cn_image_0000002801149170.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=0050DB17DC8B8DFE65F65AB64FA6D2C3CAD008DC3C561D580093FFA0F712808C)
 
 ### 示例38（设置单行模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[singleLine](#singleline23)接口设置单行模式。
 
@@ -7317,11 +7315,11 @@ struct SingleLineDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/VxDm8OHmQCaPArCEMqrKIg/zh-cn_image_0000002826633625.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=74A07A0FED1DE6ED1749DFD7A62651155B6472264B886CD0964961F60EA8044C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/KAB20FAWTaGQfmhSFtArqw/zh-cn_image_0000002829709025.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=079867716F7F6E1D128D4C9326CFBEC3CDC4EC1C94E4D8B0CBEE7FFFE4D6DAA3)
 
 ### 示例39（设置属性字符串样式的提示文本）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[setStyledPlaceholder](#setstyledplaceholder24)接口设置属性字符串样式的提示文本。
 
@@ -7399,11 +7397,11 @@ struct RichEditorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/OZENpvZnQ7aMDpaHPMKbaQ/zh-cn_image_0000002826513685.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFC98303260437586AD62BB1C164CDAC2A9EE699817CF981F768BD96CB56730D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/p48upA_YQE-P0rqG9P7cMQ/zh-cn_image_0000002829748971.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E01925B53640026B92FABCD180502B746555F20AA3E0B4A55947ED515599D8E)
 
 ### 示例40（设置孤立字符不成行）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[orphanCharOptimization](#orphancharoptimization)接口启用孤字优化，确保段落最后一行不出现孤字。
 
@@ -7450,11 +7448,11 @@ struct RichEditorDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/xmwXDFqRT9qtfE4RNPJMuw/zh-cn_image_0000002798153690.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=4452DE8D0B48EFC92EA430E29EC5EE0E77AF3EC8F91BF27A3F2074247B0BEE14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/qTnhZmGdQO63rXErDo4zWA/zh-cn_image_0000002801309116.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D355658EAA8DAC6BD79F3320F37DA7047957B2ED0EB704E27E5305018B1C9BE)
 
 ### 示例41（设置水平滚动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[horizontalScrolling](#horizontalscrolling)设置水平滚动。
 
@@ -7496,11 +7494,11 @@ struct HorizontalScrollDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/ByNYUcW8Sheknmmcq2UQjg/zh-cn_image_0000002797993756.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=934FF5BA898597CE1C26FADAABBCB0EF6EB24A0D64512CC0866EF4EE14DB9607)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/4f5pIKrFRMy_NZvdV7rQtg/zh-cn_image_0000002801149172.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=3811CE6780B51374060F25E1F358FF8631A013EB95DB15B43C3AC9C5F625A1A5)
 
 ### 示例42（设置文本着色器效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[RichEditorParagraphStyle](#richeditorparagraphstyle11)中shaderStyle接口实现文本着色效果。
 
@@ -7601,11 +7599,11 @@ struct ShaderColorStyle {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/1ErhBa05RxGhGCweVvsE3g/zh-cn_image_0000002826633627.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=37B6B5C46ACBA295D5599607F295F2BBD7322CD33D98F9028626907A998F18A7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Dkpr-fKUStO-DT5QoG-Aiw/zh-cn_image_0000002829709027.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB434FDFF5B7DF77CD7964535122E7C1FC8CC15EEBC7118B9027CD85AD3E140F)
 
 ### 示例43（将指定范围的文字滚动到可视区内）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本示例通过[scrollToVisible](#scrolltovisible)将可视区外的文本滚动到可视区内。
 
@@ -7641,11 +7639,11 @@ struct ScrollToVisibleDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/mTWeGbMDSQm37V_f5Y2i-Q/zh-cn_image_0000002826513687.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=55F727D80FAF9190336F2A1C07D35C2D04C9CBF3B0971326ABC3477F7AE06DBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/io6Iql1TR5yLd-zq2LBQIQ/zh-cn_image_0000002829748973.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4E84E9A3D6C062612FE2A3C6C1859FFA49592F39903A11DCDF4C61241CEB0D9)
 
 ### 示例44（设置图片拉伸）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[RichEditorImageSpanStyle](#richeditorimagespanstyle)的resizable属性，对图片不同方向进行拉伸。
 
@@ -7712,5 +7710,5 @@ struct RichEditorResizablePage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/k6cviRU4QdmhNes0_EL8kA/zh-cn_image_0000002798153692.png?HW-CC-KV=V1&HW-CC-Date=20261130T072814Z&HW-CC-Expire=31536000000&HW-CC-Sign=71C442F577F5C28FB06175500D0D894D92341BC575590EEB1768CB057C847727)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/3BKPDuAIQWuxU2zrsM1_Zg/zh-cn_image_0000002801309118.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=C741CA97233F949F905A44B1F460694EAD19C7D609A3C836A397001568CBAF66)
 

@@ -128,6 +128,7 @@ struct ARTarget {
 
   private initARView(): void {
     Scene.load().then(async (scene) => {
+      const setSemanticMode: number = 3; // 平面识别语义掩码
       let context = new arViewController.ARViewContext();
       context.scene = scene;
       context.callback = new ARViewCallbackImpl();
@@ -135,7 +136,7 @@ struct ARTarget {
         type: arEngine.ARType.WORLD,
         planeFindingMode: arEngine.ARPlaneFindingMode.HORIZONTAL_AND_VERTICAL,
         powerMode: this.params?.powerMode,
-        semanticMode: arEngine.ARSemanticMode.PLANE,
+        semanticMode: setSemanticMode,
         poseMode: this.params?.poseMode,
         depthMode: this.params?.depthMode,
         meshMode: this.params?.meshMode,

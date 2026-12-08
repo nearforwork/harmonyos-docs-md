@@ -1,6 +1,6 @@
 # 旋转表冠事件监听
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 本模块提供为当前页面设置旋转表冠事件监听器的能力，支持注册页面级的旋转表冠事件监听器，适用于需要在页面级统一监听旋转表冠操作并控制事件分发的场景。仅支持配备旋转表冠的设备。
 > 说明
@@ -9,7 +9,7 @@
 
 ## setMonitorForCrownEvents
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 setMonitorForCrownEvents(handler: Function): void
 
@@ -42,7 +42,7 @@ setMonitorForCrownEvents(handler: Function): void
 
 ## clearMonitorForCrownEvents
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 clearMonitorForCrownEvents(): void
 
@@ -54,11 +54,11 @@ clearMonitorForCrownEvents(): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 示例1（设置旋转表冠事件监听器）
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 该示例介绍如何通过[setMonitorForCrownEvents](#setmonitorforcrownevents)为页面设置旋转表冠事件监听器，并通过监听器的回调返回值控制List组件是否响应旋转表冠事件。
 

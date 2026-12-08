@@ -1,6 +1,6 @@
 # Audio错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 6800101 无效入参
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Invalid parameter.
 
 ## 6800102 分配内存失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -50,7 +50,7 @@ Memory allocation failed.
 
 ## 6800103 状态不支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -71,7 +71,7 @@ Operation not permitted at current state.
 
 ## 6800104 参数选项不支持
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -92,7 +92,7 @@ Unsupported option.
 
 ## 6800105 处理超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -114,7 +114,7 @@ Timeout.
 
 ## 6800201 音频流数量达到极限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -135,7 +135,7 @@ Too many audio streams.
 
 ## 6800301 系统处理异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -160,7 +160,7 @@ System error.
 
 ### 调用createAudioCapturer创建AudioCapturer失败-音频流类型异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 调用[createAudioCapturer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiocapturer8)返回错误码6800301时，根据系统日志按照以下场景进行排查。
 
@@ -184,7 +184,7 @@ AudioCapturerInfo.source不在接口支持的音频源类型范围内。
 
 ### 调用createAudioCapturer创建AudioCapturer失败-音频流参数异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **判断依据**
 
@@ -212,7 +212,7 @@ AudioCapturerInfo.source不在接口支持的音频源类型范围内。
 
 ### 调用createAudioCapturer创建AudioCapturer失败-麦克风未授权
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 调用[createAudioCapturer](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-f#audiocreateaudiocapturer8)返回错误码6800301时，根据系统日志按照以下场景依次排查。
 
@@ -243,7 +243,7 @@ CheckRecorderPermission和CreateAudioProcessInner日志从API版本11开始支�
 
 ### 调用start启动AudioCapturer失败-AudioCapturer状态异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AudioCapturer创建成功，但调用[start](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiocapturer#start8)返回错误码6800301时，根据系统日志按照以下场景排查。
 
@@ -274,7 +274,7 @@ AudioCapturer创建成功，但调用[start](https://developer.huawei.com/consum
 
 ### 调用start启动AudioCapturer失败-激活音频焦点失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **判断依据**
 
@@ -298,7 +298,7 @@ AudioCapturer创建成功，但调用[start](https://developer.huawei.com/consum
 
 ### 调用start启动AudioCapturer失败-底层录音流启动异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **判断依据**
 
@@ -322,7 +322,7 @@ StartAudioStream日志从API版本11开始支持；StartImpl日志从API版本12
 
 ### AudioSessionManager调用activateAudioSession/deactivateAudioSession/clearSelectedMediaInputDevice处理失败-系统异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **判断依据**
 
@@ -342,7 +342,7 @@ StartAudioStream日志从API版本11开始支持；StartImpl日志从API版本12
 
 ## 6800302 系统服务进程终止
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -368,7 +368,7 @@ System service process terminated.
 
 ## 6800501 网络条件不满足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -390,7 +390,7 @@ Required network conditions not met.
 
 ## 6800502 存储空间不足
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

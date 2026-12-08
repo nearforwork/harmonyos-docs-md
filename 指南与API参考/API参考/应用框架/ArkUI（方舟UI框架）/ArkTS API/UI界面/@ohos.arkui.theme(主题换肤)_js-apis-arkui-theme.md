@@ -1,6 +1,6 @@
 # @ohos.arkui.theme(主题换肤)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支持自定义主题风格，实现App组件风格跟随Theme切换。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { Theme, ThemeControl, CustomColors, Colors, CustomTheme, CustomDarkColors } from '@kit.ArkUI';
@@ -19,7 +19,7 @@ import { Theme, ThemeControl, CustomColors, Colors, CustomTheme, CustomDarkColor
 
 ## Theme
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前生效的主题风格对象，可从[onWillApplyTheme](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#onwillapplytheme12)中获取。
 
@@ -33,7 +33,7 @@ import { Theme, ThemeControl, CustomColors, Colors, CustomTheme, CustomDarkColor
 
 ## Colors
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 主题颜色资源。
 
@@ -101,7 +101,7 @@ import { Theme, ThemeControl, CustomColors, Colors, CustomTheme, CustomDarkColor
 
 ## CustomTheme
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义主题风格对象。
 
@@ -114,7 +114,7 @@ import { Theme, ThemeControl, CustomColors, Colors, CustomTheme, CustomDarkColor
 
 ## CustomColors
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type CustomColors = Partial<Colors>
 
@@ -130,7 +130,7 @@ type CustomColors = Partial<Colors>
 
 ## CustomDarkColors^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type CustomDarkColors = Partial<Colors>
 
@@ -146,7 +146,7 @@ type CustomDarkColors = Partial<Colors>
 
 ## ThemeControl
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ThemeControl将自定义Theme应用于App组件内，实现App组件风格跟随Theme切换。
 
@@ -156,7 +156,7 @@ ThemeControl将自定义Theme应用于App组件内，实现App组件风格跟随
 
 ### setDefaultTheme
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDefaultTheme(theme: CustomTheme): void
 
@@ -174,11 +174,11 @@ setDefaultTheme(theme: CustomTheme): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用setDefaultTheme）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示[ThemeControl](#themecontrol).[setDefaultTheme](#setdefaulttheme)的使用。
 
@@ -232,13 +232,13 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/jrQYHAfJQ9-CA3neq7dCsQ/zh-cn_image_0000002798153224.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D8363488AA56E9A10BFA09FFDD2410043D854CCAF525832F3A3AD150844EED9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/WiEhaQbWSsKTET4BjpVWmg/zh-cn_image_0000002801308654.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=978F1236BA0823C46C5EBD132AC32DF1D4DB24E74517F6DDA8851D56809A8076)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/04/v3/TIAvH1uBTxurmswJ8Nd1jQ/zh-cn_image_0000002797993296.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A31913A3980B812F9555B4103F7F68052EE30E8DBE9B2C337256DD6BB8147120)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/gHAtjef7TCyHnOWxQ3W5xQ/zh-cn_image_0000002801148712.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=374DA3B48EEAECD9F842245E855AAFCD56163B25735C66F85B42940AF0D7091A)
 
 ### 示例2（设置组件主题色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示使用[Colors](#colors)中的brand、primary、onPrimary和container设置组件主题色。
 
@@ -298,5 +298,5 @@ struct TextPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/oTxvctz_TtalZfcf3Gmp-A/zh-cn_image_0000002826633167.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=163D929C583A4349A38FA5A7F2130D50A2B641DC518E567D2F6DBCA37B1CFCDD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/pq3xiTbJTVy3X1XNj7dpJQ/zh-cn_image_0000002829708567.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=98E50943CCC38F636919050C60C1C335C8FF633A69ECD4E856502F1A186A2159)
 

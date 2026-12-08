@@ -1,6 +1,6 @@
 # @ohos.request (上传下载)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 request模块给应用提供上传下载文件、后台代理传输的基础功能，支持HTTP/HTTPS协议，提供任务进度监控、断点续传、后台任务管理、网络类型选择等能力，适用于应用内文件上传下载、后台持续传输等场景。
 
@@ -12,7 +12,7 @@ request模块给应用提供上传下载文件、后台代理传输的基础功�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { request } from '@kit.BasicServicesKit';
@@ -20,7 +20,7 @@ import { request } from '@kit.BasicServicesKit';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
@@ -68,7 +68,7 @@ import { request } from '@kit.BasicServicesKit';
 
 ## request.uploadFile^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uploadFile(context: BaseContext, config: UploadConfig): Promise<UploadTask>
 
@@ -133,7 +133,7 @@ try {
 
 ## request.uploadFile^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uploadFile(context: BaseContext, config: UploadConfig, callback: AsyncCallback<UploadTask>): void
 
@@ -195,7 +195,7 @@ try {
 
 ## request.upload^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 upload(config: UploadConfig): Promise<UploadTask>
 
@@ -250,7 +250,7 @@ request.upload(uploadConfig).then((data: request.UploadTask) => {
 
 ## request.upload^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 upload(config: UploadConfig, callback: AsyncCallback<UploadTask>): void
 
@@ -302,13 +302,13 @@ request.upload(uploadConfig, (err: BusinessError, data: request.UploadTask) => {
 
 ## UploadTask
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 上传任务，使用下列方法前，需要先获取UploadTask对象，Promise形式通过[request.uploadFile](#requestuploadfile9)获取，callback形式通过[request.uploadFile](#requestuploadfile9-1)获取。
 
 ### on('progress')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'progress', callback: (uploadedSize: number, totalSize: number) => void): void
 
@@ -345,7 +345,7 @@ uploadTask.on('progress', upProgressCallback);
 
 ### on('headerReceive')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'headerReceive', callback: (header: object) => void): void
 
@@ -379,7 +379,7 @@ uploadTask.on('headerReceive', headerCallback);
 
 ### on('complete' | 'fail')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'complete' | 'fail', callback: Callback<Array<TaskState>>): void
 
@@ -422,7 +422,7 @@ uploadTask.on('fail', upFailCallback);
 
 ### off('progress')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'progress', callback?: (uploadedSize: number, totalSize: number) => void): void
 
@@ -464,7 +464,7 @@ uploadTask.off('progress');
 
 ### off('headerReceive')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'headerReceive', callback?: (header: object) => void): void
 
@@ -506,7 +506,7 @@ uploadTask.off('headerReceive');
 
 ### off('complete' | 'fail')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'complete' | 'fail', callback?: Callback<Array<TaskState>>): void
 
@@ -573,7 +573,7 @@ uploadTask.off('fail');
 
 ### delete^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(): Promise<boolean>
 
@@ -612,7 +612,7 @@ uploadTask.delete().then((result: boolean) => {
 
 ### delete^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(callback: AsyncCallback<boolean>): void
 
@@ -653,7 +653,7 @@ uploadTask.delete((err: BusinessError, result: boolean) => {
 
 ### remove^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(): Promise<boolean>
 
@@ -692,7 +692,7 @@ uploadTask.remove().then((result: boolean) => {
 
 ### remove^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(callback: AsyncCallback<boolean>): void
 
@@ -735,7 +735,7 @@ uploadTask.remove((err: BusinessError, result: boolean) => {
 
 ## UploadConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 上传任务的配置信息。
 
@@ -754,7 +754,7 @@ uploadTask.remove((err: BusinessError, result: boolean) => {
 
 ## TaskState^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 上传任务的任务信息，是[on('complete' | 'fail')](#oncomplete--fail9)和[off('complete' | 'fail')](#offcomplete--fail9)接口的回调参数。
 
@@ -788,7 +788,7 @@ uploadTask.remove((err: BusinessError, result: boolean) => {
 
 ## File
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [UploadConfig](#uploadconfig)中的文件列表。
 
@@ -803,7 +803,7 @@ uploadTask.remove((err: BusinessError, result: boolean) => {
 
 ## RequestData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [UploadConfig](#uploadconfig)中的表单数据。
 
@@ -816,7 +816,7 @@ uploadTask.remove((err: BusinessError, result: boolean) => {
 
 ## request.downloadFile^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 downloadFile(context: BaseContext, config: DownloadConfig): Promise<DownloadTask>
 
@@ -876,7 +876,7 @@ try {
 
 ## request.downloadFile^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 downloadFile(context: BaseContext, config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void
 
@@ -935,7 +935,7 @@ try {
 
 ## request.download^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 download(config: DownloadConfig): Promise<DownloadTask>
 
@@ -984,7 +984,7 @@ request.download({ url: 'https://xxxx/xxxx.hap' }).then((data: request.DownloadT
 
 ## request.download^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 download(config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void
 
@@ -1031,13 +1031,13 @@ filePath: 'xxx/xxxxx.hap'}, (err: BusinessError, data: request.DownloadTask) => 
 
 ## DownloadTask
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载任务，使用下列方法前，需要先获取DownloadTask对象，Promise形式通过[request.downloadFile](#requestdownloadfile9)获取，callback形式通过[request.downloadFile](#requestdownloadfile9-1)获取。
 
 ### on('progress')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'progress', callback: (receivedSize: number, totalSize: number) => void): void
 
@@ -1089,7 +1089,7 @@ try {
 
 ### off('progress')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'progress', callback?: (receivedSize: number, totalSize: number) => void): void
 
@@ -1146,7 +1146,7 @@ try {
 
 ### on('complete' | 'pause' | 'remove')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'complete' | 'pause' | 'remove', callback: () => void): void
 
@@ -1205,7 +1205,7 @@ try {
 
 ### off('complete' | 'pause' | 'remove')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'complete' | 'pause' | 'remove', callback?: () => void): void
 
@@ -1288,7 +1288,7 @@ try {
 
 ### on('fail')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'fail', callback: (err: number) => void): void
 
@@ -1337,7 +1337,7 @@ try {
 
 ### off('fail')^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'fail', callback?: (err: number) => void): void
 
@@ -1394,7 +1394,7 @@ try {
 
 ### delete^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(): Promise<boolean>
 
@@ -1447,7 +1447,7 @@ try {
 
 ### delete^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(callback: AsyncCallback<boolean>): void
 
@@ -1503,7 +1503,7 @@ try {
 
 ### getTaskInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTaskInfo(): Promise<DownloadInfo>
 
@@ -1557,7 +1557,7 @@ try {
 
 ### getTaskInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTaskInfo(callback: AsyncCallback<DownloadInfo>): void
 
@@ -1613,7 +1613,7 @@ try {
 
 ### getTaskMimeType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTaskMimeType(): Promise<string>
 
@@ -1667,7 +1667,7 @@ try {
 
 ### getTaskMimeType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTaskMimeType(callback: AsyncCallback<string>): void
 
@@ -1723,7 +1723,7 @@ try {
 
 ### suspend^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 suspend(): Promise<boolean>
 
@@ -1777,7 +1777,7 @@ try {
 
 ### suspend^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 suspend(callback: AsyncCallback<boolean>): void
 
@@ -1833,7 +1833,7 @@ try {
 
 ### restore^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restore(): Promise<boolean>
 
@@ -1887,7 +1887,7 @@ try {
 
 ### restore^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restore(callback: AsyncCallback<boolean>): void
 
@@ -1943,7 +1943,7 @@ try {
 
 ### remove^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(): Promise<boolean>
 
@@ -1982,7 +1982,7 @@ downloadTask.remove().then((result) => {
 
 ### remove^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(callback: AsyncCallback<boolean>): void
 
@@ -2023,7 +2023,7 @@ downloadTask.remove((err, result) => {
 
 ### query^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(): Promise<DownloadInfo>
 
@@ -2062,7 +2062,7 @@ downloadTask.query().then((downloadInfo) => {
 
 ### query^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(callback: AsyncCallback<DownloadInfo>): void
 
@@ -2103,7 +2103,7 @@ downloadTask.query((err: BusinessError, downloadInfo: request.DownloadInfo) => {
 
 ### queryMimeType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryMimeType(): Promise<string>
 
@@ -2142,7 +2142,7 @@ downloadTask.queryMimeType().then((data: string) => {
 
 ### queryMimeType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 queryMimeType(callback: AsyncCallback<string>): void
 
@@ -2183,7 +2183,7 @@ downloadTask.queryMimeType((err: BusinessError, data: string) => {
 
 ### pause^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): Promise<void>
 
@@ -2222,7 +2222,7 @@ downloadTask.pause().then(() => {
 
 ### pause^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(callback: AsyncCallback<void>): void
 
@@ -2263,7 +2263,7 @@ downloadTask.pause((err: BusinessError) => {
 
 ### resume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resume(): Promise<void>
 
@@ -2302,7 +2302,7 @@ downloadTask.resume().then(() => {
 
 ### resume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resume(callback: AsyncCallback<void>): void
 
@@ -2343,7 +2343,7 @@ downloadTask.resume((err: BusinessError) => {
 
 ## DownloadConfig
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载任务的配置信息。
 
@@ -2363,7 +2363,7 @@ downloadTask.resume((err: BusinessError) => {
 
 ## DownloadInfo^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下载任务信息，[getTaskInfo](#gettaskinfo9)接口的回调参数。
 
@@ -2385,13 +2385,13 @@ downloadTask.resume((err: BusinessError) => {
 
 ## agent^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 request.agent提供基于任务的后台上传下载代理能力。开发者通过[request.agent.create](#requestagentcreate10)创建任务并排入队列，通过[Task](#requestagenttask10)对象管理任务生命周期（启动、暂停、恢复、停止、移除）。支持前台和后台两种任务模式：前台任务在应用切到后台一段时间后会显示失败或暂停，后台任务不受影响。支持断点续传、网络条件控制、自动重试、超时控制等特性。与基础的[request.uploadFile](#requestuploadfile9)/[request.downloadFile](#requestdownloadfile9)相比，request.agent提供更完善的任务管理和状态查询能力。
 
 ### 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.Request.FileTransferAgent
 
@@ -2402,7 +2402,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.Action^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义操作选项。
 
@@ -2417,7 +2417,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.Mode^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义模式选项。
 
@@ -2434,7 +2434,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.Network^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义网络选项。
 
@@ -2452,7 +2452,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.BroadcastEvent^11+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义自定义系统事件。用户可以使用公共事件接口获取该事件。
 
@@ -2468,7 +2468,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.FileSpec^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表单项的文件信息。
 
@@ -2484,7 +2484,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.FormItem^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 任务的表单项信息。
 
@@ -2499,7 +2499,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.Config^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 上传/下载任务的配置信息。
 
@@ -2538,7 +2538,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.State^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义任务当前的状态。
 
@@ -2560,7 +2560,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.Progress^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 任务进度的数据结构。
 
@@ -2578,7 +2578,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.Faults^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义任务失败的原因。
 
@@ -2603,7 +2603,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.Filter^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 过滤条件。
 
@@ -2619,7 +2619,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.TaskInfo^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 查询结果的任务信息数据结构，提供普通查询（通过request.agent.show、request.agent.touch等接口查询）和系统查询（系统应用级别的查询），两种查询方式下字段的可见范围不同。
 
@@ -2649,7 +2649,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.HttpResponse^12+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 任务响应头的数据结构。
 
@@ -2666,7 +2666,7 @@ request.agent提供基于任务的后台上传下载代理能力。开发者通�
 
 ## request.agent.Notification^15+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通知栏自定义信息。
 
@@ -2733,7 +2733,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ## request.agent.GroupConfig^15+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 下载任务分组配置选项。
 
@@ -2746,7 +2746,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ## request.agent.WaitingReason^20+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 枚举，定义任务等待的原因。
 
@@ -2761,7 +2761,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ## request.agent.MinSpeed^20+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 任务的最低限速配置。若任务速度持续低于设定值并达到指定时长，则任务失败，失败原因为[LOW_SPEED](#requestagentfaults10)。
 
@@ -2774,7 +2774,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ## request.agent.Timeout^20+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 任务的超时配置。任务处于等待状态的时间不参与计算，上传下载任务会存在以下任务等待的原因：[WaitingReason^20+^](#requestagentwaitingreason20)。
 
@@ -2787,13 +2787,13 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ## request.agent.Task^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 上传或下载任务。使用下列方法前，需要先获取Task对象，Promise形式通过[request.agent.create](#requestagentcreate10-1)获取，callback形式通过[request.agent.create](#requestagentcreate10)获取。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 包括任务id和任务的配置信息。
 
@@ -2811,7 +2811,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### on('progress')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'progress', callback: (progress: Progress) => void): void
 
@@ -2891,7 +2891,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### on('completed')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'completed', callback: (progress: Progress) => void): void
 
@@ -2971,7 +2971,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### on('failed')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'failed', callback: (progress: Progress) => void): void
 
@@ -3051,7 +3051,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### on('pause')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'pause', callback: (progress: Progress) => void): void
 
@@ -3133,7 +3133,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ### on('resume')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'resume', callback: (progress: Progress) => void): void
 
@@ -3220,7 +3220,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ### on('remove')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'remove', callback: (progress: Progress) => void): void
 
@@ -3302,7 +3302,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ### on('response')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: 'response', callback: Callback<HttpResponse>): void
 
@@ -3381,7 +3381,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### on('faultOccur')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(event: 'faultOccur', callback: Callback<Faults>): void
 
@@ -3458,7 +3458,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### on('wait')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(event: 'wait', callback: Callback<WaitingReason>): void
 
@@ -3535,7 +3535,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### off('progress')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'progress', callback?: (progress: Progress) => void): void
 
@@ -3623,7 +3623,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### off('completed')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'completed', callback?: (progress: Progress) => void): void
 
@@ -3711,7 +3711,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### off('failed')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'failed', callback?: (progress: Progress) => void): void
 
@@ -3799,7 +3799,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### off('pause')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'pause', callback?: (progress: Progress) => void): void
 
@@ -3884,7 +3884,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### off('resume')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'resume', callback?: (progress: Progress) => void): void
 
@@ -3969,7 +3969,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### off('remove')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'remove', callback?: (progress: Progress) => void): void
 
@@ -4054,7 +4054,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### off('response')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(event: 'response', callback?: Callback<HttpResponse>): void
 
@@ -4141,7 +4141,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### off('faultOccur')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(event: 'faultOccur', callback?: Callback<Faults>): void
 
@@ -4226,7 +4226,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### off('wait')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(event: 'wait', callback?: Callback<WaitingReason>): void
 
@@ -4311,7 +4311,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### start^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(callback: AsyncCallback<void>): void
 
@@ -4393,7 +4393,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### start^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(): Promise<void>
 
@@ -4473,7 +4473,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ### pause^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(callback: AsyncCallback<void>): void
 
@@ -4548,7 +4548,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ### pause^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): Promise<void>
 
@@ -4621,7 +4621,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ### resume^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resume(callback: AsyncCallback<void>): void
 
@@ -4704,7 +4704,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ### resume^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resume(): Promise<void>
 
@@ -4785,7 +4785,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ### stop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -4861,7 +4861,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ### stop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): Promise<void>
 
@@ -4935,7 +4935,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ### setMaxSpeed^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMaxSpeed(speed: number): Promise<void>
 
@@ -4991,7 +4991,7 @@ request.agent.create(context, config).then((task: request.agent.Task) => {
 
 ## request.agent.create^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 create(context: BaseContext, config: Config, callback: AsyncCallback<Task>): void
 
@@ -5078,7 +5078,7 @@ request.agent.create(context, config, async (err: BusinessError, task: request.a
 
 ## request.agent.create^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 create(context: BaseContext, config: Config): Promise<Task>
 
@@ -5168,7 +5168,7 @@ request.agent.create(context, config).then(async (task: request.agent.Task) => {
 
 ## request.agent.getTask^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTask(context: BaseContext, id: string, token?: string): Promise<Task>
 
@@ -5217,7 +5217,7 @@ request.agent.getTask(context, '123456').then((task: request.agent.Task) => {
 
 ## request.agent.remove^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(id: string, callback: AsyncCallback<void>): void
 
@@ -5260,7 +5260,7 @@ request.agent.remove('123456', (err: BusinessError) => {
 
 ## request.agent.remove^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(id: string): Promise<void>
 
@@ -5306,7 +5306,7 @@ request.agent.remove('123456').then(() => {
 
 ## request.agent.show^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 show(id: string, callback: AsyncCallback<TaskInfo>): void
 
@@ -5347,7 +5347,7 @@ request.agent.show('123456', (err: BusinessError, taskInfo: request.agent.TaskIn
 
 ## request.agent.show^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 show(id: string): Promise<TaskInfo>
 
@@ -5391,7 +5391,7 @@ request.agent.show('123456').then((taskInfo: request.agent.TaskInfo) => {
 
 ## request.agent.touch^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 touch(id: string, token: string, callback: AsyncCallback<TaskInfo>): void
 
@@ -5433,7 +5433,7 @@ request.agent.touch('123456', "token", (err: BusinessError, taskInfo: request.ag
 
 ## request.agent.touch^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 touch(id: string, token: string): Promise<TaskInfo>
 
@@ -5478,7 +5478,7 @@ request.agent.touch('123456', "token").then((taskInfo: request.agent.TaskInfo) =
 
 ## request.agent.search^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 search(callback: AsyncCallback<Array<string>>): void
 
@@ -5517,7 +5517,7 @@ request.agent.search((err: BusinessError, data: Array<string>) => {
 
 ## request.agent.search^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 search(filter: Filter, callback: AsyncCallback<Array<string>>): void
 
@@ -5561,7 +5561,7 @@ request.agent.search(filter, (err: BusinessError, data: Array<string>) => {
 
 ## request.agent.search^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 search(filter?: Filter): Promise<Array<string>>
 
@@ -5608,7 +5608,7 @@ request.agent.search(filter).then((data: Array<string>) => {
 
 ## request.agent.createGroup^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGroup(config: GroupConfig): Promise<string>
 
@@ -5656,7 +5656,7 @@ request.agent.createGroup(config).then((gid: string) => {
 
 ## request.agent.attachGroup^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attachGroup(gid: string, tids: string[]): Promise<void>
 
@@ -5710,7 +5710,7 @@ request.agent.attachGroup(groupId, taskIds).then(() => {
 
 ## request.agent.deleteGroup^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteGroup(gid: string): Promise<void>
 

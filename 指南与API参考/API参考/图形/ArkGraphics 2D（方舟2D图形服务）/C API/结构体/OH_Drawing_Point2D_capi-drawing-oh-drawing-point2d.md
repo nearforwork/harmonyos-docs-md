@@ -1,6 +1,6 @@
 # OH_Drawing_Point2D
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} OH_Drawing_Point2D
@@ -9,7 +9,7 @@ typedef OH_Drawing_Point2D OH_Drawing_Corner_Radii
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 OH_Drawing_Point2D: 定义一个二维的坐标点。
 
@@ -23,11 +23,11 @@ OH_Drawing_Corner_Radii: 定义一个圆角半径，该圆角半径由x轴方向
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------|:---|

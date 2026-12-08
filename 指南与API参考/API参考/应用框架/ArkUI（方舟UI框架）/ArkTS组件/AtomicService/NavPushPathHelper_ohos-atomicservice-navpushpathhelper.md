@@ -1,6 +1,6 @@
 # NavPushPathHelper
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当跳转的目标[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)在不同的hsp分包且未被主包依赖时，首次运行元服务只会下载安装主包。此时需要使用NavPushPathHelper先下载安装相应hsp分包，再将指定的[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)页面信息入栈或替换当前栈顶页面，从而使[Navigation](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation)支持动态加载hsp分包后再跳转。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { NavPushPathHelper } from '@kit.ArkUI';
@@ -17,31 +17,31 @@ import { NavPushPathHelper } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## NavPushPathHelper
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 对Navigation路由栈[NavPathStack](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navigation#navpathstack10)的所有路由跳转接口进行了封装，在NavPushPathHelper中持有一个NavPathStack对象，在封装的跳转接口中，判断分包是否存在，如果不存在则动态下载分包，下载完成后调用NavPathStack的对应接口将指定的[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)页面信息入栈或替换当前栈顶页面。使用方法参见[示例](#示例)。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(navPathStack: NavPathStack)
 
@@ -59,7 +59,7 @@ NavPushPathHelper的构造函数。
 
 ### pushPath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPath(moduleName: string, info: NavPathInfo, animated?: boolean): Promise<void>
 
@@ -93,7 +93,7 @@ pushPath(moduleName: string, info: NavPathInfo, animated?: boolean): Promise<voi
 
 ### pushPath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPath(moduleName: string, info: NavPathInfo, options?: NavigationOptions): Promise<void>
 
@@ -129,7 +129,7 @@ pushPath(moduleName: string, info: NavPathInfo, options?: NavigationOptions): Pr
 
 ### pushPathByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPathByName(moduleName: string, name: string, param: Object, animated?: boolean): Promise<void>
 
@@ -164,7 +164,7 @@ pushPathByName(moduleName: string, name: string, param: Object, animated?: boole
 
 ### pushPathByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPathByName(moduleName: string, name: string, param: Object, onPop: Callback<PopInfo>, animated?: boolean): Promise<void>
 
@@ -200,7 +200,7 @@ pushPathByName(moduleName: string, name: string, param: Object, onPop: Callback<
 
 ### pushDestination
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushDestination(moduleName: string, info: NavPathInfo, animated?: boolean): Promise<void>
 
@@ -238,7 +238,7 @@ pushDestination(moduleName: string, info: NavPathInfo, animated?: boolean): Prom
 
 ### pushDestination
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushDestination(moduleName: string, info: NavPathInfo, options?: NavigationOptions): Promise<void>
 
@@ -278,7 +278,7 @@ pushDestination(moduleName: string, info: NavPathInfo, options?: NavigationOptio
 
 ### pushDestinationByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushDestinationByName(moduleName: string, name: string, param: Object, animated?: boolean): Promise<void>
 
@@ -317,7 +317,7 @@ pushDestinationByName(moduleName: string, name: string, param: Object, animated?
 
 ### pushDestinationByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushDestinationByName(moduleName: string, name: string, param: Object, onPop: Callback<PopInfo>, animated?: boolean): Promise<void>
 
@@ -357,7 +357,7 @@ pushDestinationByName(moduleName: string, name: string, param: Object, onPop: Ca
 
 ### replacePath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePath(moduleName: string, info: NavPathInfo, animated?: boolean): Promise<void>
 
@@ -391,7 +391,7 @@ replacePath(moduleName: string, info: NavPathInfo, animated?: boolean): Promise<
 
 ### replacePath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePath(moduleName: string, info: NavPathInfo, options?: NavigationOptions): Promise<void>
 
@@ -427,7 +427,7 @@ replacePath(moduleName: string, info: NavPathInfo, options?: NavigationOptions):
 
 ### replacePathByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePathByName(moduleName: string, name: string, param: Object, animated?: boolean): Promise<void>
 
@@ -462,7 +462,7 @@ replacePathByName(moduleName: string, name: string, param: Object, animated?: bo
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 主包：
 
@@ -774,5 +774,5 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/rOfIok8OQxmM-kv76N9UGg/zh-cn_image_0000002797994050.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=5252539F4B75414047120B4C0E99B6FDD53CF3173591DF99ABC826BC99B5C4E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/lX64AtAxTHG2V_Hw5lIDFw/zh-cn_image_0000002801149466.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=0044B6D150ADA279C2C2078AFEF0C19C45764B387505920D818634B3E23CCA6A)
 

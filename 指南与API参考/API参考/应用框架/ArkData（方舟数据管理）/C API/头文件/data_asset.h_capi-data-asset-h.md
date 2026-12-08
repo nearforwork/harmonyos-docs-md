@@ -1,10 +1,10 @@
 # data_asset.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供资产类型数据结构。
 
@@ -22,11 +22,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------------------------------------------------------------|:---------|:----------------------|
@@ -34,7 +34,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:------------------------------------|:---------------|:-------|
@@ -42,7 +42,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------|
@@ -67,11 +67,11 @@
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Data_AssetStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum Data_AssetStatus
@@ -95,11 +95,11 @@ enum Data_AssetStatus
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_Data_Asset_SetName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_SetName(Data_Asset *asset, const char *name)
@@ -126,7 +126,7 @@ int OH_Data_Asset_SetName(Data_Asset *asset, const char *name)
 
 ### OH_Data_Asset_SetUri()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_SetUri(Data_Asset *asset, const char *uri)
@@ -153,7 +153,7 @@ int OH_Data_Asset_SetUri(Data_Asset *asset, const char *uri)
 
 ### OH_Data_Asset_SetPath()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_SetPath(Data_Asset *asset, const char *path)
@@ -180,7 +180,7 @@ int OH_Data_Asset_SetPath(Data_Asset *asset, const char *path)
 
 ### OH_Data_Asset_SetCreateTime()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_SetCreateTime(Data_Asset *asset, int64_t createTime)
@@ -207,7 +207,7 @@ int OH_Data_Asset_SetCreateTime(Data_Asset *asset, int64_t createTime)
 
 ### OH_Data_Asset_SetModifyTime()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_SetModifyTime(Data_Asset *asset, int64_t modifyTime)
@@ -234,7 +234,7 @@ int OH_Data_Asset_SetModifyTime(Data_Asset *asset, int64_t modifyTime)
 
 ### OH_Data_Asset_SetSize()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_SetSize(Data_Asset *asset, size_t size)
@@ -261,7 +261,7 @@ int OH_Data_Asset_SetSize(Data_Asset *asset, size_t size)
 
 ### OH_Data_Asset_SetStatus()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_SetStatus(Data_Asset *asset, Data_AssetStatus status)
@@ -288,7 +288,7 @@ int OH_Data_Asset_SetStatus(Data_Asset *asset, Data_AssetStatus status)
 
 ### OH_Data_Asset_GetName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_GetName(Data_Asset *asset, char *name, size_t *length)
@@ -316,7 +316,7 @@ int OH_Data_Asset_GetName(Data_Asset *asset, char *name, size_t *length)
 
 ### OH_Data_Asset_GetUri()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_GetUri(Data_Asset *asset, char *uri, size_t *length)
@@ -344,7 +344,7 @@ int OH_Data_Asset_GetUri(Data_Asset *asset, char *uri, size_t *length)
 
 ### OH_Data_Asset_GetPath()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_GetPath(Data_Asset *asset, char *path, size_t *length)
@@ -372,7 +372,7 @@ int OH_Data_Asset_GetPath(Data_Asset *asset, char *path, size_t *length)
 
 ### OH_Data_Asset_GetCreateTime()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_GetCreateTime(Data_Asset *asset, int64_t *createTime)
@@ -403,7 +403,7 @@ Data_Asset
 
 ### OH_Data_Asset_GetModifyTime()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_GetModifyTime(Data_Asset *asset, int64_t *modifyTime)
@@ -430,7 +430,7 @@ int OH_Data_Asset_GetModifyTime(Data_Asset *asset, int64_t *modifyTime)
 
 ### OH_Data_Asset_GetSize()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_GetSize(Data_Asset *asset, size_t *size)
@@ -457,7 +457,7 @@ int OH_Data_Asset_GetSize(Data_Asset *asset, size_t *size)
 
 ### OH_Data_Asset_GetStatus()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_GetStatus(Data_Asset *asset, Data_AssetStatus *status)
@@ -484,7 +484,7 @@ int OH_Data_Asset_GetStatus(Data_Asset *asset, Data_AssetStatus *status)
 
 ### OH_Data_Asset_CreateOne()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 Data_Asset *OH_Data_Asset_CreateOne(void)
@@ -504,7 +504,7 @@ Data_Asset *OH_Data_Asset_CreateOne(void)
 
 ### OH_Data_Asset_DestroyOne()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_DestroyOne(Data_Asset *asset)
@@ -530,7 +530,7 @@ int OH_Data_Asset_DestroyOne(Data_Asset *asset)
 
 ### OH_Data_Asset_CreateMultiple()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 Data_Asset **OH_Data_Asset_CreateMultiple(uint32_t count)
@@ -556,7 +556,7 @@ Data_Asset **OH_Data_Asset_CreateMultiple(uint32_t count)
 
 ### OH_Data_Asset_DestroyMultiple()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_Data_Asset_DestroyMultiple(Data_Asset **assets, uint32_t count)

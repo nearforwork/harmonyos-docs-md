@@ -1,6 +1,6 @@
 # AutoFillTriggerType
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 自动填充服务的拉起类型，通过用户手势操作来选择不同的自动填充服务拉起方式。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { autoFillManager } from '@kit.AbilityKit';
@@ -16,7 +16,7 @@ import { autoFillManager } from '@kit.AbilityKit';
 
 ## AutoFillTriggerType
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示自动填充服务的拉起类型，共定义三种自动填充服务拉起方式，包括AUTO_REQUEST、MANUAL_REQUEST、PASTE_REQUEST。AutoFillTriggerType是[FillRequest.triggerType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-autofillrequest#fillrequest)接口的枚举类型。
 

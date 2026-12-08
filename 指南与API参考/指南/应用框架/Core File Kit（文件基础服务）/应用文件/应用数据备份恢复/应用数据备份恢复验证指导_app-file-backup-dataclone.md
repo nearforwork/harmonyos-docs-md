@@ -11,10 +11,10 @@
 
 1. 打开数据克隆应用，一部设备选择"这是新设备"，作为数据恢复侧，另一部设备选择"这是旧设备"，作为数据备份侧，按照提示连接两部设备。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/7fLqt5x4TAyfsXBdnGHDZQ/zh-cn_image_0000002798151834.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=4258991A5272573FBAF82EABA1A94450E591E1304659805A93D34A3DFB48EBB5)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/IL_6ABHXSsuFfjJQeL91zg/zh-cn_image_0000002801307248.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=729AD260132DF0491BFD8748E8BFB2395F9F07920F8C8B5D9FEEADC8A138ECE0)
 2. 在选择数据页面，点击应用及数据，勾选待测试应用。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/Bhjh9L2eQqa5cxwqB8x5yA/zh-cn_image_0000002797991902.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3DC58E63590156067AF8694B7AF3AA6A6D3D97D166142C506EFEDF1FA6A114F)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/wd4LDkdyQzyKfKr-04qVvg/zh-cn_image_0000002801147302.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FCC0DFEFAB3B6D8347E771D6BE013EE3AA322E74848A162CCA90D0D9B587FB4)
 3. 等待备份恢复完成，根据备份恢复结果，并结合日志分析备份和恢复流程是否正常。
 
 ## 常见问题说明
@@ -39,7 +39,7 @@
 
 克隆结束后，迁移结果显示"仅克隆应用，不迁移数据"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/ZVOE4kppThmrVfrXZ12rXQ/zh-cn_image_0000002826631775.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F74F870835D02A6A52E5D0F976CD0AED6B012352F4A4264A1BA8D9C506F26B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/srOVstjaTduFthnGw_iQdQ/zh-cn_image_0000002829707161.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C37BDD69C0CB9245F5487C593D4916FFC578DE90DC69BA1597C106A1D7127FE)
 
 **可能原因**
 
@@ -55,7 +55,7 @@ onBackup/onBackupEx未按照规范实现。
 
 克隆结束后，迁移结果显示"应用数据恢复失败"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/w7zWMYZ0SomxINk8jDz-0w/zh-cn_image_0000002826511833.png?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55801FB5FF5813BC3BA4F848D05D128F5AD6DDB82CCC41F75D5CB4C4AFDBB87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/knFSi_nKSGqffYqo1br_pA/zh-cn_image_0000002829747101.png?HW-CC-KV=V1&HW-CC-Date=20261208T060759Z&HW-CC-Expire=31536000000&HW-CC-Sign=30762DA781EB45C26E0B70BC1F5F6EC05E4EA4BA94997E4EA72690A363C4086E)
 
 **可能原因**
 

@@ -1,6 +1,6 @@
 # OH_HiAppEvent_ExternalLog
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 typedef struct OH_HiAppEvent_ExternalLog {...} OH_HiAppEvent_ExternalLog
@@ -8,7 +8,7 @@ typedef struct OH_HiAppEvent_ExternalLog {...} OH_HiAppEvent_ExternalLog
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 OH_HiAppEvent_ExternalLog结构体用于描述external_log故障文件信息，包含文件路径，文件生成时间戳，文件大小和系统事件类型。
 
@@ -20,11 +20,11 @@ OH_HiAppEvent_ExternalLog结构体用于描述external_log故障文件信息，�
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------|:-----------|

@@ -1,16 +1,16 @@
 # 事件撤销
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 当应用/元服务共享的意图相关数据失效时，需要调用撤销接口把相关数据删除，以避免触发失效的事件提醒。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **用户事件：** 由用户主动行为触发的应用/元服务共享的相关用户事件数据超过时效期，Intents Kit对相关用户事件数据进行删除。
 
@@ -18,7 +18,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **承载协议：** HTTPS POST
 
@@ -30,7 +30,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Request Header**
 
@@ -84,7 +84,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 完整的请求头样例如下：
 
@@ -122,7 +122,7 @@ Content-Type: application/json
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Response Header**
 
@@ -152,7 +152,7 @@ Content-Type: application/json
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 调用成功，响应码为200，响应体为空。
 

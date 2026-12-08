@@ -1,6 +1,6 @@
 # OH_ArkUI_LeadingMarginSpanDrawInfo
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_LeadingMarginSpanDrawInfo OH_ArkUI_LeadingMarginSpanDrawInfo
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_LeadingMarginSpanDrawInfo OH_ArkUI_LeadingMarginSpanDraw
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义段首缩进的自定义绘制信息，包含当前行的绘制上下文信息（如绘制区域、偏移量等），开发者可在回调函数中基于该信息实现自定义的段首缩进绘制逻辑，适用于需要在段落首行添加自定义图标、装饰元素或实现特殊缩进样式等场景，使段落排版更加灵活丰富。例如，在阅读应用中为段落首行绘制书签图标，或在文档编辑器中为特定段落绘制自定义缩进标记。
 

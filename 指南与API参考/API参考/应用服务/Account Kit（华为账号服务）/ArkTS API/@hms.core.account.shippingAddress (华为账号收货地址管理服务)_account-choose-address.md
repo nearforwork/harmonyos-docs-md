@@ -1,10 +1,10 @@
 # @hms.core.account.shippingAddress (华为账号收货地址管理服务)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+ | car 26.0.1+
 
 ## 模块概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 @hms.core.account.shippingAddress模块提供华为账号收货地址管理能力。开发者可通过该能力拉起收货地址选择页面，帮助用户快速管理、选择收货地址。收货地址选择页面支持用户新建、管理、删除收货地址，在用户选择收货地址后，会将用户编辑的用户名、手机号、详细地址等信息返回给应用，可用于完善相关业务场景。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { shippingAddress } from '@kit.AccountKit';
@@ -20,7 +20,7 @@ import { shippingAddress } from '@kit.AccountKit';
 
 ## ShippingAddressErrorCode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+ | car 26.0.1+
 
 华为账号收货地址管理服务接口错误码枚举。
 
@@ -44,7 +44,7 @@ import { shippingAddress } from '@kit.AccountKit';
 
 ## AddressInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+ | car 26.0.1+
 
 收货地址数据结构。[chooseAddress](#chooseaddress)接口响应类型，包含用户名、手机号码、详细地址等数据。
 
@@ -71,7 +71,7 @@ import { shippingAddress } from '@kit.AccountKit';
 
 ## chooseAddress
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 26.0.0+ | car 26.0.1+
 
 chooseAddress(context: common.Context): Promise<AddressInfo>
 

@@ -1,6 +1,6 @@
 # Interface (CameraManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 相机管理器类，使用前需要通过[getCameraManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-f#cameragetcameramanager)接口获取相机管理实例。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -17,7 +17,7 @@ import { camera } from '@kit.CameraKit';
 
 ## getSupportedCameras
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getSupportedCameras(): Array<CameraDevice>
 
@@ -54,7 +54,7 @@ function getSupportedCameras(cameraManager: camera.CameraManager): Array<camera.
 
 ## getSupportedSceneModes^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getSupportedSceneModes(camera: CameraDevice): Array<SceneMode>
 
@@ -101,7 +101,7 @@ function getSupportedSceneModes(cameraManager: camera.CameraManager, cameraDevic
 
 ## getSupportedOutputCapability^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getSupportedOutputCapability(camera: CameraDevice, mode: SceneMode): CameraOutputCapability
 
@@ -144,7 +144,7 @@ function getSupportedOutputCapability(camera: camera.CameraDevice,
 
 ## getSupportedFullOutputCapability^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSupportedFullOutputCapability(camera: CameraDevice, mode: SceneMode): CameraOutputCapability
 
@@ -193,7 +193,7 @@ function getSupportedFullOutputCapability(camera: camera.CameraDevice,
 
 ## isCameraMuted
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isCameraMuted(): boolean
 
@@ -220,7 +220,7 @@ function isCameraMuted(cameraManager: camera.CameraManager): boolean {
 
 ## createCameraInput
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createCameraInput(camera: CameraDevice): CameraInput
 
@@ -282,7 +282,7 @@ function createCameraInput(camera: camera.CameraDevice, cameraManager: camera.Ca
 
 ## createCameraInput
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createCameraInput(position: CameraPosition, type: CameraType): CameraInput
 
@@ -341,7 +341,7 @@ function createCameraInput(camera: camera.CameraDevice, cameraManager: camera.Ca
 
 ## createPreviewOutput
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createPreviewOutput(profile: Profile, surfaceId: string): PreviewOutput
 
@@ -403,7 +403,7 @@ function createPreviewOutput(previewProfile: camera.Profile, cameraDevice: camer
 
 ## createPreviewOutput^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createPreviewOutput(surfaceId: string): PreviewOutput
 
@@ -454,7 +454,7 @@ function createPreviewOutput(cameraManager: camera.CameraManager, surfaceId: str
 
 ## createDeferredPreviewOutput^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 createDeferredPreviewOutput(profile: Profile): PreviewOutput
 
@@ -515,7 +515,7 @@ function createDeferredPreviewOutput(previewProfile: camera.Profile, cameraDevic
 
 ## createPhotoOutput^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createPhotoOutput(profile?: Profile): PhotoOutput
 
@@ -576,7 +576,7 @@ function createPhotoOutput(photoProfile: camera.Profile, cameraDevice: camera.Ca
 
 ## createVideoOutput
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createVideoOutput(profile: VideoProfile, surfaceId: string): VideoOutput
 
@@ -647,7 +647,7 @@ function createVideoOutput(videoProfile: camera.VideoProfile, cameraDevice: came
 
 ## createVideoOutput^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createVideoOutput(surfaceId: string): VideoOutput
 
@@ -698,7 +698,7 @@ function createVideoOutput(cameraManager: camera.CameraManager, surfaceId: strin
 
 ## createMetadataOutput
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createMetadataOutput(metadataObjectTypes: Array<MetadataObjectType>): MetadataOutput
 
@@ -757,7 +757,7 @@ function createMetadataOutput(metadataTypes: Array<camera.MetadataObjectType>,
 
 ## createSession^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createSession<T extends Session>(mode: SceneMode): T
 
@@ -816,7 +816,7 @@ function createSession(cameraManager: camera.CameraManager,
 
 ## on('cameraStatus')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'cameraStatus', callback: AsyncCallback<CameraStatusInfo>): void
 
@@ -857,7 +857,7 @@ function registerCameraStatus(cameraManager: camera.CameraManager): void {
 
 ## off('cameraStatus')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'cameraStatus', callback?: AsyncCallback<CameraStatusInfo>): void
 
@@ -884,7 +884,7 @@ function unregisterCameraStatus(cameraManager: camera.CameraManager): void {
 
 ## on('foldStatusChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'foldStatusChange', callback: AsyncCallback<FoldStatusInfo>): void
 
@@ -925,7 +925,7 @@ function registerFoldStatusChange(cameraManager: camera.CameraManager): void {
 
 ## off('foldStatusChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'foldStatusChange', callback?: AsyncCallback<FoldStatusInfo>): void
 
@@ -952,7 +952,7 @@ function unregisterFoldStatusChange(cameraManager: camera.CameraManager): void {
 
 ## isTorchSupported^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isTorchSupported(): boolean
 
@@ -979,7 +979,7 @@ function isTorchSupported(cameraManager: camera.CameraManager): boolean {
 
 ## isTorchModeSupported^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isTorchModeSupported(mode: TorchMode): boolean
 
@@ -1012,7 +1012,7 @@ function isTorchModeSupported(cameraManager: camera.CameraManager, torchMode: ca
 
 ## getTorchMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getTorchMode(): TorchMode
 
@@ -1040,7 +1040,7 @@ function getTorchMode(cameraManager: camera.CameraManager): camera.TorchMode | u
 
 ## setTorchMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setTorchMode(mode: TorchMode): void
 
@@ -1084,7 +1084,7 @@ function setTorchMode(cameraManager: camera.CameraManager, torchMode: camera.Tor
 
 ## on('torchStatusChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'torchStatusChange', callback: AsyncCallback<TorchStatusInfo>): void
 
@@ -1124,7 +1124,7 @@ function registerTorchStatusChange(cameraManager: camera.CameraManager): void {
 
 ## off('torchStatusChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'torchStatusChange', callback?: AsyncCallback<TorchStatusInfo>): void
 
@@ -1151,7 +1151,7 @@ function unregisterTorchStatusChange(cameraManager: camera.CameraManager): void 
 
 ## isTorchLevelControlSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 isTorchLevelControlSupported(): boolean
 
@@ -1182,7 +1182,7 @@ function isTorchLevelControlSupported(cameraManager: camera.CameraManager): bool
 
 ## setTorchModeOnWithLevel
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 setTorchModeOnWithLevel(torchLevel: number): void
 
@@ -1222,7 +1222,7 @@ function SetTorchModeOnWithLevel(cameraManager: camera.CameraManager, torchLevel
 
 ## getCameraDevice^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 23+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getCameraDevice(position: CameraPosition, type: CameraType): CameraDevice
 
@@ -1275,7 +1275,7 @@ function getCameraDevice(cameraManager: camera.CameraManager, position: camera.C
 
 ## getCameraDevices^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getCameraDevices(position: CameraPosition, types: Array<CameraType>, connectType: ConnectionType): Array<CameraDevice>
 
@@ -1327,7 +1327,7 @@ function getCameraDevices(cameraManager: camera.CameraManager, position: camera.
 
 ## getCameraConcurrentInfos^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 23+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getCameraConcurrentInfos(cameras: Array<CameraDevice>): Array<CameraConcurrentInfo>
 
@@ -1386,7 +1386,7 @@ function getCameraConcurrentInfos(cameraManager: camera.CameraManager,
 
 ## getSupportedOutputCapability^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getSupportedOutputCapability(camera: CameraDevice): CameraOutputCapability
 
@@ -1420,7 +1420,7 @@ function getSupportedOutputCapability(camera: camera.CameraDevice, cameraManager
 
 ## createPhotoOutput^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createPhotoOutput(profile: Profile, surfaceId: string): PhotoOutput
 
@@ -1472,7 +1472,7 @@ function createPhotoOutput(cameraOutputCapability: camera.CameraOutputCapability
 
 ## createCaptureSession^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 createCaptureSession(): CaptureSession
 

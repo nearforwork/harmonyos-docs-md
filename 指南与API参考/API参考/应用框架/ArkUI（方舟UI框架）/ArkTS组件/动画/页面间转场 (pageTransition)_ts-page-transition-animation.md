@@ -1,6 +1,6 @@
 # 页面间转场 (pageTransition)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当路由（[router](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-router)）进行切换时，可以通过在[pageTransition](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#pagetransition9)函数中自定义页面入场和页面退场的转场动效。详细指导请参考[页面转场动画](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-page-transition-animation)。
 > 说明
@@ -11,13 +11,13 @@
 
 ## PageTransitionEnter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义PageTransitionEnter组件。
 
 ### PageTransitionEnter
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 PageTransitionEnter(value: PageTransitionOptions)
 
@@ -35,7 +35,7 @@ PageTransitionEnter(value: PageTransitionOptions)
 
 ### onEnter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onEnter(event: PageTransitionCallback): PageTransitionEnterInterface
 
@@ -65,13 +65,13 @@ onEnter(event: PageTransitionCallback): PageTransitionEnterInterface
 
 ## PageTransitionExit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义PageTransitionExit组件。
 
 ### PageTransitionExit
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 PageTransitionExit(value: PageTransitionOptions)
 
@@ -89,7 +89,7 @@ PageTransitionExit(value: PageTransitionOptions)
 
 ### onExit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onExit(event: PageTransitionCallback): PageTransitionExitInterface
 
@@ -119,7 +119,7 @@ onExit(event: PageTransitionCallback): PageTransitionExitInterface
 
 ## PageTransitionOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 退场/入场动效的参数。
 
@@ -136,7 +136,7 @@ onExit(event: PageTransitionCallback): PageTransitionExitInterface
 
 ## CommonTransition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面转场通用动效，通过[PageTransitionEnter](#pagetransitionenter)和[PageTransitionExit](#pagetransitionexit)继承使用，需在pageTransition()函数中配置，slide与translate均涉及位置移动：slide适用于需要沿预置方向（左/右/上/下/START/END）滑入滑出的场景，使用简单；translate适用于需要自定义平移距离的场景，灵活性更高。当slide和translate同时设置时，默认生效slide。scale、opacity分别设置缩放和透明度效果，可与上述效果组合使用。
 
@@ -146,7 +146,7 @@ onExit(event: PageTransitionCallback): PageTransitionExitInterface
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -158,7 +158,7 @@ constructor()
 
 ### slide
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 slide(value: SlideEffect): T
 
@@ -182,7 +182,7 @@ slide(value: SlideEffect): T
 
 ### translate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(value: TranslateOptions): T
 
@@ -206,7 +206,7 @@ translate(value: TranslateOptions): T
 
 ### scale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(value: ScaleOptions): T
 
@@ -230,7 +230,7 @@ scale(value: ScaleOptions): T
 
 ### opacity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 opacity(value: number): T
 
@@ -254,7 +254,7 @@ opacity(value: number): T
 
 ## PageTransitionCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PageTransitionCallback = (type: RouteType, progress: number) => void
 
@@ -275,7 +275,7 @@ type PageTransitionCallback = (type: RouteType, progress: number) => void
 
 ## RouteType枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面转场类型。
 
@@ -291,7 +291,7 @@ type PageTransitionCallback = (type: RouteType, progress: number) => void
 
 ## SlideEffect枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面转场时的滑入滑出效果。
 
@@ -308,11 +308,11 @@ type PageTransitionCallback = (type: RouteType, progress: number) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置退入场动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 自定义方式1：通过不同的退入场类型配置不同的退场和入场动画。
 
@@ -398,7 +398,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/1jSHUbReQGiZll1Z3Unwhw/zh-cn_image_0000002798153912.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA4350A5002D4615D2BD0DEDF06C4469598484ADEC8E76DA16B6BCE006045FC1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/SaItZqBCQxKk5yN12A8y2A/zh-cn_image_0000002801309340.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=49BB56725C864A6CD6B63D04C1503F1E80AB68CC5F14D5A16D3F8FCEA290B892)
 
 自定义方式2：配置了当前页面的入场动画为从左侧滑入，退场为平移加透明度变化。
 
@@ -458,11 +458,11 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/uGM00SyqRASS1PxO9A3rgA/zh-cn_image_0000002797993978.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=E10A24F26ED2408DAE9F83F796949A883F1B9A2097AB4AE1BC5D46329A0EFE5F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/dq9dhKd7QHqkQW5G1L0j4A/zh-cn_image_0000002801149396.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=06B942503A03EDEA995572631FE46A255910FE4239848597702C7F06031B74D6)
 
 ### 示例2（设置退入场平移效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 自定义方式1：配置提供的不同退入场平移效果，将系统语言排版模式改为RTL。
 
@@ -546,7 +546,7 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/WTHWfgOpSROrNmO6CeCXSA/zh-cn_image_0000002826633849.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=62F91AF36097E5DE36A7C3579D9D9201D7F89E673DB43337DC5F292ACA670AA0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/41XO0PpQSD6ktJUgHBd-Lw/zh-cn_image_0000002829709249.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=E86B5D04CFAC4CA3223D61AC77F9A156B51D9EAAE23278D314B3CE90BE2C2E2F)
 
 自定义方式2：使用系统默认的退入场效果，将系统语言排版模式改为RTL。
 
@@ -606,5 +606,5 @@ struct Page1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/vC_byTCeR4aQQyWl5wf6Fw/zh-cn_image_0000002826513913.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=76646CB1013E400A3290AE15B522422A3C5BA5191F81801708F10CB115F297CC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/GEIjCNicSeSuYHa-Zi8nww/zh-cn_image_0000002829749195.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=051481AFAF97F696FC9B58D6533BDAB5EE09DFE7284DF6335A2F4372E076543A)
 

@@ -1,6 +1,6 @@
 # 通行密钥
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1021300001 系统不支持
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The system does not support.
 
 ## 1021300002 失效状态
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Invalid state.
 
 ## 1021300003 未通过系统完整性检查
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -68,7 +68,7 @@ System integrity check failed.
 
 ## 1021300004 用户取消
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -88,7 +88,7 @@ User abort.
 
 ## 1021300005 超时
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -108,7 +108,7 @@ Time out.
 
 ## 1021300006 编码错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -128,7 +128,7 @@ Encoding error.
 
 ## 1021300007 未知错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -152,7 +152,7 @@ Unknown error.
 
 ## 1021300008 约束条件错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -172,7 +172,7 @@ The constraint condition is incorrect.
 
 ## 1021300009 数据错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -192,7 +192,7 @@ Data error.
 
 ## 1021300010 用户拒绝
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -212,7 +212,7 @@ User Rejects.
 
 ## 1021300011 系统FIDO服务拉起失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -232,7 +232,7 @@ FIDO系统能力拉起异常。
 
 ## 1021300012 通行密钥数目达到最大值
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -252,7 +252,7 @@ The number of credentials has reached the maximum limit.
 
 ## 1021300013 用户认证失败切换其他认证方式
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -272,7 +272,7 @@ Switched to the custom authentication process.
 
 ## 1021310001 无效CTAP命令
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -292,7 +292,7 @@ CTAP命令无效或不支持。
 
 ## 1021310002 非法参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -312,7 +312,7 @@ The command contains invalid parameters.
 
 ## 1021310003 消息长度无效
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -332,7 +332,7 @@ Invalid message or attribute length.
 
 ## 1021310004 无效CBOR
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -352,7 +352,7 @@ Invalid CBOR or unpredictable error.
 
 ## 1021310005 CBOR解析失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -372,7 +372,7 @@ Failed to parse the CBOR.
 
 ## 1021310006 凭据未找到
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -392,7 +392,7 @@ Not found valid credentials.
 
 ## 1021310007 操作不被允许
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -412,7 +412,7 @@ Not allowed.
 
 ## 1021310008 用户验证失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -432,7 +432,7 @@ User verification failed.
 
 ## 1021310009 其他
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

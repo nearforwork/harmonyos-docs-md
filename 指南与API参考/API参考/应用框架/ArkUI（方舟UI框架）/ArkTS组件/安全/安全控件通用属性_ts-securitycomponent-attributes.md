@@ -1,6 +1,6 @@
 # 安全控件通用属性
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 安全控件通用属性模块，提供安全控件的布局、尺寸、文字、图标、颜色、边框和交互等通用属性的统一配置能力。
 
@@ -16,24 +16,24 @@
 
 ## 关键Class/Interface介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 核心枚举类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **[SecurityComponentLayoutDirection](#securitycomponentlayoutdirection)：** 安全控件图标和文字排列方向枚举，用于指定横向或纵向布局。
 * **[ButtonType](#buttontype)：** 安全控件按钮样式枚举，用于指定胶囊、圆形、圆角矩形或普通按钮样式。
 
 ### 核心接口类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **SecurityComponentMethod<T>：** 安全控件通用属性方法集合，用于为具体安全控件配置布局、尺寸、文字、图标、颜色、边框和交互属性。
 
 ## iconSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 iconSize(value: Dimension): T
 
@@ -57,7 +57,7 @@ iconSize(value: Dimension): T
 
 ## layoutDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 layoutDirection(value: SecurityComponentLayoutDirection): T
 
@@ -81,7 +81,7 @@ layoutDirection(value: SecurityComponentLayoutDirection): T
 
 ## position
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 position(value: Position): T
 
@@ -105,7 +105,7 @@ position(value: Position): T
 
 ## markAnchor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 markAnchor(value: Position): T
 
@@ -129,7 +129,7 @@ markAnchor(value: Position): T
 
 ## offset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 offset(value: Position | Edges | LocalizedEdges): T
 
@@ -153,7 +153,7 @@ offset(value: Position | Edges | LocalizedEdges): T
 
 ## fontSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontSize(value: Dimension): T
 
@@ -177,7 +177,7 @@ fontSize(value: Dimension): T
 
 ## fontStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontStyle(value: FontStyle): T
 
@@ -201,7 +201,7 @@ fontStyle(value: FontStyle): T
 
 ## fontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontWeight(value: number | FontWeight | string | Resource): T
 
@@ -225,7 +225,7 @@ fontWeight(value: number | FontWeight | string | Resource): T
 
 ## fontFamily
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontFamily(value: string | Resource): T
 
@@ -249,7 +249,7 @@ fontFamily(value: string | Resource): T
 
 ## fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: ResourceColor): T
 
@@ -273,7 +273,7 @@ fontColor(value: ResourceColor): T
 
 ## iconColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 iconColor(value: ResourceColor): T
 
@@ -297,7 +297,7 @@ iconColor(value: ResourceColor): T
 
 ## backgroundColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backgroundColor(value: ResourceColor): T
 
@@ -321,7 +321,7 @@ backgroundColor(value: ResourceColor): T
 
 ## borderStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderStyle(value: BorderStyle): T
 
@@ -345,7 +345,7 @@ borderStyle(value: BorderStyle): T
 
 ## borderWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderWidth(value: Dimension): T
 
@@ -369,7 +369,7 @@ borderWidth(value: Dimension): T
 
 ## borderColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderColor(value: ResourceColor): T
 
@@ -393,7 +393,7 @@ borderColor(value: ResourceColor): T
 
 ## borderRadius
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderRadius(value: Dimension): T
 
@@ -419,7 +419,7 @@ borderRadius的设置效果受ButtonType影响。当按钮类型为Capsule或Cir
 
 ## borderRadius^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 borderRadius(radius: Dimension | BorderRadiuses): T
 
@@ -445,7 +445,7 @@ borderRadius的设置效果受ButtonType影响。当按钮类型为Capsule或Cir
 
 ## padding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 padding(value: Padding | Dimension): T
 
@@ -469,7 +469,7 @@ padding(value: Padding | Dimension): T
 
 ## align^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 align(alignType: Alignment): T
 
@@ -493,7 +493,7 @@ align(alignType: Alignment): T
 
 ## textIconSpace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textIconSpace(value: Dimension): T
 
@@ -517,7 +517,7 @@ textIconSpace(value: Dimension): T
 
 ## width^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 width(value: Length): T
 
@@ -541,7 +541,7 @@ width(value: Length): T
 
 ## height^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 height(value: Length): T
 
@@ -565,7 +565,7 @@ height(value: Length): T
 
 ## size^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 size(value: SizeOptions): T
 
@@ -589,7 +589,7 @@ size(value: SizeOptions): T
 
 ## constraintSize^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constraintSize(value: ConstraintSizeOptions): T
 
@@ -613,7 +613,7 @@ constraintSize(value: ConstraintSizeOptions): T
 
 ## alignRules^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignRules(alignRule: AlignRuleOption): T
 
@@ -637,7 +637,7 @@ alignRules(alignRule: AlignRuleOption): T
 
 ## alignRules^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignRules(alignRule: LocalizedAlignRuleOptions): T
 
@@ -661,7 +661,7 @@ alignRules(alignRule: LocalizedAlignRuleOptions): T
 
 ## id^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 id(id: string): T
 
@@ -685,7 +685,7 @@ id(id: string): T
 
 ## chainMode^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 chainMode(direction: Axis, style: ChainStyle): T
 
@@ -710,7 +710,7 @@ chainMode(direction: Axis, style: ChainStyle): T
 
 ## minFontScale^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minFontScale(scale: number | Resource): T
 
@@ -736,7 +736,7 @@ minFontScale(scale: number | Resource): T
 
 ## maxFontScale^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxFontScale(scale: number | Resource): T
 
@@ -762,7 +762,7 @@ maxFontScale(scale: number | Resource): T
 
 ## minFontSize^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minFontSize(minSize: number | string | Resource): T
 
@@ -792,7 +792,7 @@ minFontSize(minSize: number | string | Resource): T
 
 ## maxFontSize^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxFontSize(maxSize: number | string | Resource): T
 
@@ -821,7 +821,7 @@ maxFontSize(maxSize: number | string | Resource): T
 
 ## maxLines^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 maxLines(line: number | Resource): T
 
@@ -845,7 +845,7 @@ maxLines(line: number | Resource): T
 
 ## heightAdaptivePolicy^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 heightAdaptivePolicy(policy: TextHeightAdaptivePolicy): T
 
@@ -881,7 +881,7 @@ heightAdaptivePolicy(policy: TextHeightAdaptivePolicy): T
 
 ## enabled^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enabled(respond: boolean): T
 
@@ -905,7 +905,7 @@ enabled(respond: boolean): T
 
 ## focusBox^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 focusBox(style: FocusBoxStyle): T
 
@@ -929,7 +929,7 @@ focusBox(style: FocusBoxStyle): T
 
 ## fallbackLineSpacing
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fallbackLineSpacing(enabled: boolean): T
 
@@ -959,7 +959,7 @@ fallbackLineSpacing属性和[RichEditorTextStyle](https://developer.huawei.com/c
 
 ## accessibilityRole
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 accessibilityRole(role: SecurityComponentRoleType): T
 
@@ -987,7 +987,7 @@ accessibilityRole(role: SecurityComponentRoleType): T
 
 ## accessibilityDefaultFocus
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 accessibilityDefaultFocus(focus: boolean): T
 
@@ -1015,7 +1015,7 @@ accessibilityDefaultFocus(focus: boolean): T
 
 ## accessibilityNextFocusId
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 accessibilityNextFocusId(nextId: string): T
 
@@ -1043,7 +1043,7 @@ accessibilityNextFocusId(nextId: string): T
 
 ## accessibilityDescription
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 accessibilityDescription(description: string | Resource): T
 
@@ -1071,7 +1071,7 @@ accessibilityDescription(description: string | Resource): T
 
 ## SecurityComponentLayoutDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 安全控件上图标和文字的排列方向。
 
@@ -1086,7 +1086,7 @@ accessibilityDescription(description: string | Resource): T
 
 ## ButtonType
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 按钮类型。
 
@@ -1113,7 +1113,7 @@ accessibilityDescription(description: string | Resource): T
 
 ## SecurityComponentRoleType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义组件的屏幕朗读功能角色类型。
 
@@ -1132,14 +1132,14 @@ accessibilityDescription(description: string | Resource): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 为避免控件样式不合法导致授权失败，请开发者先了解安全控件样式的[约束与限制](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/security-component-overview#约束与限制)。
 
 ### 示例1
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置SecurityComponent的基础属性，生成一个保存控件。
 
@@ -1193,11 +1193,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/1RwqFPfaT6ag7wqP1Ep0hA/zh-cn_image_0000002826633903.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=A33D7BA2982A2AB932B80C684C6B4C9A33A2BC889655EFC053BCF312D474FFE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/FZThu1KSTgalmbug94-heQ/zh-cn_image_0000002829709303.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=125DE05C860EFA10C64D6D386D9D2E039664EFD0CA44BE44DC1752C41303A02D)
 
 ### 示例2
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以容器和容器内组件作为锚点进行布局。
 
@@ -1272,11 +1272,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/zihXCw-yQY-XFSpGHvCLhA/zh-cn_image_0000002826513967.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73EAB914FF396768D6515E5984900FC19937981C8894F7217C9E44264B2476B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/IvASdcccQlCoIP7jSQKNkQ/zh-cn_image_0000002829749249.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D3FB156A0444FA861252722B8FFCE210084EEB5408486A9BEA5D621CA308A47)
 
 ### 示例3
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 安全控件文本高度自适应。
 
@@ -1615,11 +1615,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/Tvc5LSb9QP2uWUiCXYTbaw/zh-cn_image_0000002798153968.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F6CC6F37CDC64F03B74CE4D6275EC036153D8F89D742E09C0FFE8B157970ECD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/rJVREduiR3SdrmwMU19otg/zh-cn_image_0000002801309396.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F56EC035D36D93C34CE12EF739F491231CAD0D18DB4091A9CA1A8A13BE5A356)
 
 ### 示例4
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置安全控件系统焦点框样式。
 
@@ -1688,11 +1688,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/KguXNhgwTOu2aR1y8rnBkA/zh-cn_image_0000002797994036.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E6212DD901AB73951B4578F6CDE880BF0BD6A833A51553CC5FCF6B2DF155314)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/JBYRR0b2Q1OZYwIFTknuBA/zh-cn_image_0000002801149452.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=321A41115306DCD4835EBB89681EEE72342DC33BB0BF46DAD7FA12054563E944)
 
 ### 示例5
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置安全控件是否支持文字实际高度自适应及屏幕朗读模式下相关表现。
 

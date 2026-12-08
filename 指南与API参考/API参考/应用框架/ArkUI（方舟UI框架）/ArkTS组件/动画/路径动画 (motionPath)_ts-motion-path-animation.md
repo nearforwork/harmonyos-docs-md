@@ -1,6 +1,6 @@
 # 路径动画 (motionPath)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件进行路径动画时的运动路径。
 > 说明
@@ -9,7 +9,7 @@
 
 ## motionPath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 motionPath(value: MotionPathOptions): T
 
@@ -33,7 +33,7 @@ motionPath(value: MotionPathOptions): T
 
 ## MotionPathOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 路径动画的运动路径参数选项。
 
@@ -50,7 +50,7 @@ motionPath(value: MotionPathOptions): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示如何设置组件进行位移动画时的运动路径。此方法仅配置运动路径参数，需配合animateTo等动画触发方法及组件属性状态变化才能产生实际的位移动画效果，单独设置motionPath不会触发动画。
 
@@ -80,5 +80,5 @@ struct MotionPathExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5e/v3/fRHy9beRSl65id8rcOOhxQ/zh-cn_image_0000002826513917.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF416B001641863A702804ED0564B0FA04570329741E9BD3D91D82C847790C8F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/wO6mYRSXTB-3o1Vh0DfjuA/zh-cn_image_0000002829749199.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=179C0B556E3F0D27EF47AB1EB23E429290C5CE7E06E13C5F3C0C85D808CA9E64)
 

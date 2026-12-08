@@ -1,6 +1,6 @@
 # @ohos.app.ability.ChildProcessOptions (子进程启动选项)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子进程的启动配置选项，用于配置子进程的沙箱隔离级别、网络访问权限和独立UID等特性。通过[childProcessManager](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-childprocessmanager)启动子进程时，可以通过ChildProcessOptions配置子进程启动选项。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ChildProcessOptions } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { ChildProcessOptions } from '@kit.AbilityKit';
 
 ## ChildProcessOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.Ability.AbilityRuntime.Core
 

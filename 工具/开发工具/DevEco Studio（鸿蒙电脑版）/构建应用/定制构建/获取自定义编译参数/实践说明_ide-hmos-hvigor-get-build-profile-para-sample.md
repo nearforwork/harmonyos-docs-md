@@ -15,7 +15,7 @@
       {
         "name": "default",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "arkOptions": {
@@ -29,7 +29,7 @@
       {
         "name": "mirror",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "arkOptions": {
@@ -43,7 +43,7 @@
       {
         "name": "product",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "arkOptions": {
@@ -203,25 +203,25 @@ struct Index {
 
 右键点击har模块，在菜单中点击**生成BuildProfile文件**。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/DjQxByM7STOQ4ZWnvMzkbA/zh-cn_image_0000002820681047.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=CBD90B258FAE7A1682408210526920BA1972243467BBEF8C214F73B266DA86B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/6V_19q70RNmHb0-p5Vqw6w/zh-cn_image_0000002798750980.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1FDD9C94885D2F208428A51D60D5D4F54FCCE3E38A9C344EEE91D914388306E)
 
 default模式下初始化的message为defaultMessage。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/e38NLjy6SO-po9Z3I7geTg/zh-cn_image_0000002792001092.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=8846DCF8D830C96E73AAE3079A410409B6EB355DE4F7FB8C85F6484B7D4AF807)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/_unpcGLhQGWv-ozK2eAUzg/zh-cn_image_0000002827190907.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1D80730866A53CC4868FEBB0311A677595F7858D0D4CACC22593520D2207EA2)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/xQTuytDOQ6uf4XcTlib38g/zh-cn_image_0000002791841114.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F7034A221DF808E8A0660F28357D86A9B44AE852AD894FC9E79A2D8B56CE3A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/qgmpNKSKQ_aGHdjC-xajeA/zh-cn_image_0000002798591064.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=BADCFCA3B4BB575ABA6FC12ADDAF5F73048C424C883063F26B098E724DADA308)
 
 通过切换不同的product，可以使用不同的自定义参数来初始化message。
 
 切换product为mirror，可以观察到初始化参数为mirrorMessage。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/CxDc1vJPTVKLHN4z9pXMrA/zh-cn_image_0000002820721055.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0CFC63494B115D3DCF4A3EF2D5D0DFFFF5AA8A063A63095CE18CAAC87F64893)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/KNkhl43ZR0uEMMG3-0Rxsw/zh-cn_image_0000002827030955.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=595774C9B2277635ABAD58CEFFD62C23F3CB3654B341C15640829E85ED1D1F3C)
 
 点击不同的Button，message会变为对应的自定义参数：
 
 **图1**点击Button1   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/XgFmdKhrTfe9HSSDxXlP2A/zh-cn_image_0000002820681049.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7809E467628F0DC7A063F37DA37AFB2977BE5162FE8C6608B07E2E07A3EEEE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/DShMgxjhR-6rCt0bLfbgzg/zh-cn_image_0000002798591062.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DDCB2C4C21BEA7B37F21C65C2050AB34094F9C994BCB176CDCEEAB38EEBE4A3)
 
 **图2**点击Button2   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/jhmIf7ZeTZGj4nMqorx20A/zh-cn_image_0000002791841116.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1EC644CF9E4F0BBED88093E8287BE1519A0998D9B550187523F884001ACB2F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/mAlwVl4nQUa0W1Erfp8MwQ/zh-cn_image_0000002827030953.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F270705CB18C7CF84FB39A08C46F5435E2272DBDF5A6CAC76EDAA31C2CCAC1C)
 

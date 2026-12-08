@@ -266,7 +266,7 @@ let res = str.replace(/^/, 'abc');
 
 然后点击DevEco Studio下方HiLog选项卡，输入过滤条件"Throw error:"，即可查看到Async函数内产生的异常信息。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/k5Rj1oIYTeyArPdTihDxZw/zh-cn_image_0000002826630747.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA6BBE1FD27704BDE3C0EFD45EB2F7B73CAAF484766338CDDAA9FF4D3AAA64F0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/0XCVNmSPQRWYRS6r-D1NDg/zh-cn_image_0000002829706139.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA98F910969D7D77BB4072F0B4FAAA953B945110CE6C823A17222C52BC664ABE)
 
 ## Array.flatMap()接口常见问题
 

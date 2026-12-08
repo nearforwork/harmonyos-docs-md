@@ -1,6 +1,6 @@
 # @ohos.multimedia.sendableImage (基于Sendable对象的图片处理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块基于[Sendable](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable)对象，提供图片处理效果，包括通过属性创建PixelMap、读取图像像素数据、读取区域内的图片数据等。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { sendableImage } from '@kit.ImageKit';
@@ -17,7 +17,7 @@ import { sendableImage } from '@kit.ImageKit';
 
 ## sendableImage.createPixelMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMap(colors: ArrayBuffer, options: image.InitializationOptions): Promise<PixelMap>
 
@@ -66,7 +66,7 @@ function createPixelMap() {
 
 ## sendableImage.createPixelMapSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapSync(colors: ArrayBuffer, options: image.InitializationOptions): PixelMap
 
@@ -129,7 +129,7 @@ function createPixelMapSync() {
 
 ## sendableImage.createPixelMapFromParcel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapFromParcel(sequence: rpc.MessageSequence): PixelMap
 
@@ -231,7 +231,7 @@ async function createPixelMapFromParcel() {
 
 ## sendableImage.createPixelMapFromSurface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapFromSurface(surfaceId: string, region: image.Region): Promise<PixelMap>
 
@@ -284,7 +284,7 @@ function createPixelMapFromSurface(surfaceId: string) {
 
 ## sendableImage.convertFromPixelMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertFromPixelMap(pixelmap: image.PixelMap): PixelMap
 
@@ -338,7 +338,7 @@ function convertFromPixelMap() {
 
 ## sendableImage.convertToPixelMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToPixelMap(pixelmap: PixelMap): image.PixelMap
 
@@ -392,7 +392,7 @@ function convertToPixelMap() {
 
 ## ISendable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ISendable = lang.ISendable
 
@@ -406,7 +406,7 @@ ISendable是所有Sendable类型（除null和undefined）的父类型。自身�
 
 ## PixelMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像像素类，用于读取或写入图像数据以及获取图像信息，同时支持图像变换（缩放、平移、旋转、翻转、裁剪）、设置不透明度、提取Alpha通道、色彩空间设置等操作，适用于图像处理、图像编辑、图像显示等需要进行像素级数据操作的场景。在调用PixelMap的方法前，需要先通过[sendableImage.createPixelMap](#sendableimagecreatepixelmap)传入像素数据创建一个PixelMap对象。目前PixelMap序列化大小最大为128MiB，超过会渲染失败。PixelMap大小的计算方式为：宽 * 高 * 每像素占用字节数（详情请参考[PixelMapFormat](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-e#pixelmapformat7)）。
 
@@ -416,7 +416,7 @@ sendableImage下的PixelMap支持Sendable属性，支持Worker线程共享。sen
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -427,7 +427,7 @@ sendableImage下的PixelMap支持Sendable属性，支持Worker线程共享。sen
 
 ### readPixelsToBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixelsToBuffer(dst: ArrayBuffer): Promise<void>
 
@@ -466,7 +466,7 @@ function readPixelsToBuffer(pixelMap: sendableImage.PixelMap) {
 
 ### readPixelsToBufferSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixelsToBufferSync(dst: ArrayBuffer): void
 
@@ -510,7 +510,7 @@ function readPixelsToBufferSync(pixelMap: sendableImage.PixelMap) {
 
 ### readPixels
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixels(area: image.PositionArea): Promise<void>
 
@@ -577,7 +577,7 @@ function readPixelsYUV(pixelMap: sendableImage.PixelMap) {
 
 ### readPixelsSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readPixelsSync(area: image.PositionArea): void
 
@@ -633,7 +633,7 @@ function readPixelsSync(pixelMap: sendableImage.PixelMap) {
 
 ### writePixels
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writePixels(area: image.PositionArea): Promise<void>
 
@@ -706,7 +706,7 @@ function writePixelsYUV(pixelMap: sendableImage.PixelMap) {
 
 ### writePixelsSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writePixelsSync(area: image.PositionArea): void
 
@@ -766,7 +766,7 @@ function writePixelsSync(pixelMap: sendableImage.PixelMap) {
 
 ### writeBufferToPixels
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBufferToPixels(src: ArrayBuffer): Promise<void>
 
@@ -809,7 +809,7 @@ function writeBufferToPixels(pixelMap: sendableImage.PixelMap) {
 
 ### writeBufferToPixelsSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 writeBufferToPixelsSync(src: ArrayBuffer): void
 
@@ -857,7 +857,7 @@ function writeBufferToPixelsSync(pixelMap: sendableImage.PixelMap) {
 
 ### getImageInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageInfo(): Promise<image.ImageInfo>
 
@@ -890,7 +890,7 @@ function getImageInfo(pixelMap: sendableImage.PixelMap) {
 
 ### getImageInfoSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageInfoSync(): image.ImageInfo
 
@@ -933,7 +933,7 @@ function getImageInfoSync(pixelMap: sendableImage.PixelMap) {
 
 ### getBytesNumberPerRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBytesNumberPerRow(): number
 
@@ -959,7 +959,7 @@ function getBytesNumberPerRow(pixelMap: sendableImage.PixelMap) {
 
 ### getPixelBytesNumber
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPixelBytesNumber(): number
 
@@ -985,7 +985,7 @@ function getPixelBytesNumber(pixelMap: sendableImage.PixelMap) {
 
 ### getDensity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDensity(): number
 
@@ -1011,7 +1011,7 @@ function getDensity(pixelMap: sendableImage.PixelMap) {
 
 ### opacity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 opacity(rate: number): Promise<void>
 
@@ -1053,7 +1053,7 @@ function opacity(pixelMap: sendableImage.PixelMap) {
 
 ### opacitySync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 opacitySync(rate: number): void
 
@@ -1100,7 +1100,7 @@ function opacitySync(pixelMap: sendableImage.PixelMap) {
 
 ### createAlphaPixelmap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAlphaPixelmap(): Promise<PixelMap>
 
@@ -1137,7 +1137,7 @@ function createAlphaPixelmap(pixelMap: sendableImage.PixelMap) {
 
 ### createAlphaPixelmapSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createAlphaPixelmapSync(): PixelMap
 
@@ -1189,7 +1189,7 @@ function createAlphaPixelmapSync(pixelMap: sendableImage.PixelMap) {
 
 ### scale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scale(x: number, y: number): Promise<void>
 
@@ -1233,7 +1233,7 @@ function scale(pixelMap: sendableImage.PixelMap) {
 
 ### scaleSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scaleSync(x: number, y: number): void
 
@@ -1282,7 +1282,7 @@ function scaleSync(pixelMap: sendableImage.PixelMap) {
 
 ### translate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translate(x: number, y: number): Promise<void>
 
@@ -1326,7 +1326,7 @@ function translate(pixelMap: sendableImage.PixelMap) {
 
 ### translateSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 translateSync(x: number, y: number): void
 
@@ -1375,7 +1375,7 @@ function translateSync(pixelMap: sendableImage.PixelMap) {
 
 ### rotate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotate(angle: number): Promise<void>
 
@@ -1419,7 +1419,7 @@ function rotate(pixelMap: sendableImage.PixelMap) {
 
 ### rotateSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 rotateSync(angle: number): void
 
@@ -1468,7 +1468,7 @@ function rotateSync(pixelMap: sendableImage.PixelMap) {
 
 ### flip
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flip(horizontal: boolean, vertical: boolean): Promise<void>
 
@@ -1509,7 +1509,7 @@ function flip(pixelMap: sendableImage.PixelMap) {
 
 ### flipSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flipSync(horizontal: boolean, vertical: boolean): void
 
@@ -1555,7 +1555,7 @@ function flipSync(pixelMap: sendableImage.PixelMap) {
 
 ### crop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 crop(region: image.Region): Promise<void>
 
@@ -1595,7 +1595,7 @@ function crop(pixelMap: sendableImage.PixelMap) {
 
 ### cropSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cropSync(region: image.Region): void
 
@@ -1640,7 +1640,7 @@ function cropSync(pixelMap: sendableImage.PixelMap) {
 
 ### getColorSpace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorSpace(): colorSpaceManager.ColorSpaceManager
 
@@ -1682,7 +1682,7 @@ function getColorSpace(pixelMap: sendableImage.PixelMap) {
 
 ### setColorSpace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorSpace(colorSpace: colorSpaceManager.ColorSpaceManager): void
 
@@ -1726,7 +1726,7 @@ function setColorSpace(pixelMap: sendableImage.PixelMap) {
 
 ### applyColorSpace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyColorSpace(targetColorSpace: colorSpaceManager.ColorSpaceManager): Promise<void>
 
@@ -1779,7 +1779,7 @@ function applyColorSpace(pixelMap: sendableImage.PixelMap) {
 
 ### marshalling
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 marshalling(sequence: rpc.MessageSequence): void
 
@@ -1860,7 +1860,7 @@ async function marshal() {
 
 ### unmarshalling
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unmarshalling(sequence: rpc.MessageSequence): Promise<PixelMap>
 
@@ -1951,7 +1951,7 @@ async function unmarshal() {
 
 ### release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release():Promise<void>
 
@@ -1990,7 +1990,7 @@ function release(pixelMap: sendableImage.PixelMap) {
 
 ## Size
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图片尺寸。
 
@@ -2009,7 +2009,7 @@ function release(pixelMap: sendableImage.PixelMap) {
 
 ## Region
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示区域信息。
 
@@ -2029,7 +2029,7 @@ function release(pixelMap: sendableImage.PixelMap) {
 
 ## sendableImage.createImageSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(uri: string): ImageSource
 
@@ -2066,7 +2066,7 @@ async function CreateImageSource(context : Context) {
 
 ## sendableImage.createImageSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(fd: number): ImageSource
 
@@ -2105,7 +2105,7 @@ async function CreateImageSource(context : Context) {
 
 ## sendableImage.createImageSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageSource(buf: ArrayBuffer): ImageSource
 
@@ -2144,7 +2144,7 @@ async function CreateImageSource() {
 
 ## sendableImage.createImageReceiver
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createImageReceiver(size: image.Size, format: image.ImageFormat, capacity: number): ImageReceiver
 
@@ -2193,7 +2193,7 @@ async function CreateImageReceiver() {
 
 ## ImageSource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ImageSource类，用于获取图片相关信息。在调用ImageSource的方法前，需要先通过[sendableImage.createImageSource](#sendableimagecreateimagesource)构建一个ImageSource实例。
 
@@ -2201,7 +2201,7 @@ ImageSource类，用于获取图片相关信息。在调用ImageSource的方法�
 
 ### createPixelMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMap(options?: image.DecodingOptions): Promise<PixelMap>
 
@@ -2246,7 +2246,7 @@ async function CreatePixelMap(context : Context) {
 
 ### release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -2283,7 +2283,7 @@ async function Release(context : Context) {
 
 ## Image
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供基本的图像操作，包括获取图像信息、读写图像数据。调用[readNextImage](#readnextimage)和[readLatestImage](#readlatestimage)接口时会返回Image。继承自[ISendable](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable#isendable)。
 
@@ -2291,7 +2291,7 @@ async function Release(context : Context) {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Image.Core
 
@@ -2304,7 +2304,7 @@ async function Release(context : Context) {
 
 ### getComponent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getComponent(componentType: image.ComponentType): Promise<image.Component>
 
@@ -2348,7 +2348,7 @@ async function GetComponent() {
 
 ### release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -2392,7 +2392,7 @@ async function Release() {
 
 ## ImageReceiver
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像接收类，用于获取组件Surface ID，接收最新的图片和读取下一张图片，以及释放ImageReceiver实例。
 
@@ -2400,7 +2400,7 @@ async function Release() {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Image.ImageReceiver
 
@@ -2412,7 +2412,7 @@ async function Release() {
 
 ### getReceivingSurfaceId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getReceivingSurfaceId(): Promise<string>
 
@@ -2449,7 +2449,7 @@ async function GetReceivingSurfaceId() {
 
 ### readLatestImage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readLatestImage(): Promise<Image>
 
@@ -2489,7 +2489,7 @@ async function ReadLatestImage() {
 
 ### readNextImage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readNextImage(): Promise<Image>
 
@@ -2529,7 +2529,7 @@ async function ReadNextImage() {
 
 ### on
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'imageArrival', callback: AsyncCallback<void>): void
 
@@ -2564,7 +2564,7 @@ async function On() {
 
 ### release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 

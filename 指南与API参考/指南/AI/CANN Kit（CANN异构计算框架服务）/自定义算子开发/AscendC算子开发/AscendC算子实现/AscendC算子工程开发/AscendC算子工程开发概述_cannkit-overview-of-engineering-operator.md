@@ -6,7 +6,7 @@
 
 工程化算子开发流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/uW9IGNArQz-u7f3_2DxiqQ/zh-cn_image_0000002798153052.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A8D9CF60BA60F01A76F62293B898F2B026C70D113F048D419245265EB9FCBDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JVXsSZpwR5WQ2FUer5hWQg/zh-cn_image_0000002801308482.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A1A492CB6C0C4E8E6E58D35DA11285EEF2C81A7B339A0B2943CE298D242F6A)
 
 1. 环境准备。
 

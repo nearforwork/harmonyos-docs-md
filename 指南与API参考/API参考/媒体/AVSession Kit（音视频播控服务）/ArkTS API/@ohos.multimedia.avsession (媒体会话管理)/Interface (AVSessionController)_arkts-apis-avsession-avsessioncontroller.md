@@ -1,6 +1,6 @@
 # Interface (AVSessionController)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AVSessionController控制器可查看会话ID，并可完成对会话发送命令及事件，获取会话元数据，播放状态信息等操作。
 > 说明
@@ -10,7 +10,7 @@ AVSessionController控制器可查看会话ID，并可完成对会话发送命�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { avSession } from '@kit.AVSessionKit';
@@ -19,7 +19,7 @@ import { BusinessError } from '@kit.BasicServicesKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -68,7 +68,7 @@ struct Index {
 
 ## getAVPlaybackState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVPlaybackState(callback: AsyncCallback<AVPlaybackState>): void
 
@@ -106,7 +106,7 @@ avcontroller.getAVPlaybackState((err: BusinessError, state: avSession.AVPlayback
 
 ## getAVPlaybackState^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVPlaybackState(): Promise<AVPlaybackState>
 
@@ -142,7 +142,7 @@ avcontroller.getAVPlaybackState().then((state: avSession.AVPlaybackState) => {
 
 ## getAVMetadata^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVMetadata(): Promise<AVMetadata>
 
@@ -178,7 +178,7 @@ avcontroller.getAVMetadata().then((metadata: avSession.AVMetadata) => {
 
 ## getAVMetadata^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVMetadata(callback: AsyncCallback<AVMetadata>): void
 
@@ -216,7 +216,7 @@ avcontroller.getAVMetadata((err: BusinessError, metadata: avSession.AVMetadata) 
 
 ## getAVQueueTitle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVQueueTitle(): Promise<string>
 
@@ -252,7 +252,7 @@ avcontroller.getAVQueueTitle().then((title: string) => {
 
 ## getAVQueueTitle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVQueueTitle(callback: AsyncCallback<string>): void
 
@@ -290,7 +290,7 @@ avcontroller.getAVQueueTitle((err: BusinessError, title: string) => {
 
 ## getAVQueueItems^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVQueueItems(): Promise<Array<AVQueueItem>>
 
@@ -326,7 +326,7 @@ avcontroller.getAVQueueItems().then((items: avSession.AVQueueItem[]) => {
 
 ## getAVQueueItems^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVQueueItems(callback: AsyncCallback<Array<AVQueueItem>>): void
 
@@ -364,7 +364,7 @@ avcontroller.getAVQueueItems((err: BusinessError, items: avSession.AVQueueItem[]
 
 ## skipToQueueItem^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | wearable 23+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 skipToQueueItem(itemId: number): Promise<void>
 
@@ -408,7 +408,7 @@ avcontroller.skipToQueueItem(queueItemId).then(() => {
 
 ## skipToQueueItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 23+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 23+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 skipToQueueItem(itemId: number, callback: AsyncCallback<void>): void
 
@@ -449,7 +449,7 @@ avcontroller.skipToQueueItem(queueItemId, (err: BusinessError) => {
 
 ## getOutputDevice^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOutputDevice(): Promise<OutputDeviceInfo>
 
@@ -484,7 +484,7 @@ avcontroller.getOutputDevice().then((deviceInfo: avSession.OutputDeviceInfo) => 
 
 ## getOutputDevice^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | wearable 23+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getOutputDevice(callback: AsyncCallback<OutputDeviceInfo>): void
 
@@ -521,7 +521,7 @@ avcontroller.getOutputDevice((err: BusinessError, deviceInfo: avSession.OutputDe
 
 ## sendAVKeyEvent^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendAVKeyEvent(event: KeyEvent): Promise<void>
 
@@ -571,7 +571,7 @@ avcontroller.sendAVKeyEvent(event).then(() => {
 
 ## sendAVKeyEvent^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendAVKeyEvent(event: KeyEvent, callback: AsyncCallback<void>): void
 
@@ -618,7 +618,7 @@ avcontroller.sendAVKeyEvent(event, (err: BusinessError) => {
 
 ## getLaunchAbility^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLaunchAbility(): Promise<WantAgent>
 
@@ -656,7 +656,7 @@ avcontroller.getLaunchAbility().then((agent: WantAgent) => {
 
 ## getLaunchAbility^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLaunchAbility(callback: AsyncCallback<WantAgent>): void
 
@@ -696,7 +696,7 @@ avcontroller.getLaunchAbility((err: BusinessError, agent: WantAgent) => {
 
 ## getRealPlaybackPositionSync^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRealPlaybackPositionSync(): number
 
@@ -729,7 +729,7 @@ let time: number = avcontroller.getRealPlaybackPositionSync();
 
 ## isActive^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | wearable 23+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isActive(): Promise<boolean>
 
@@ -765,7 +765,7 @@ avcontroller.isActive().then((isActive: boolean) => {
 
 ## isActive^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isActive(callback: AsyncCallback<boolean>): void
 
@@ -803,7 +803,7 @@ avcontroller.isActive((err: BusinessError, isActive: boolean) => {
 
 ## destroy^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | wearable 23+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 destroy(): Promise<void>
 
@@ -838,7 +838,7 @@ avcontroller.destroy().then(() => {
 
 ## destroy^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(callback: AsyncCallback<void>): void
 
@@ -875,7 +875,7 @@ avcontroller.destroy((err: BusinessError) => {
 
 ## getValidCommands^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | wearable 23+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getValidCommands(): Promise<Array<AVControlCommandType>>
 
@@ -911,7 +911,7 @@ avcontroller.getValidCommands().then((validCommands: avSession.AVControlCommandT
 
 ## getValidCommands^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getValidCommands(callback: AsyncCallback<Array<AVControlCommandType>>): void
 
@@ -949,7 +949,7 @@ avcontroller.getValidCommands((err: BusinessError, validCommands: avSession.AVCo
 
 ## sendControlCommand^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendControlCommand(command: AVControlCommand): Promise<void>
 
@@ -999,7 +999,7 @@ avcontroller.sendControlCommand(avCommand).then(() => {
 
 ## sendControlCommand^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | wearable 18+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 sendControlCommand(command: AVControlCommand, callback: AsyncCallback<void>): void
 
@@ -1046,7 +1046,7 @@ avcontroller.sendControlCommand(avCommand, (err: BusinessError) => {
 
 ## sendCommonCommand^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendCommonCommand(command: string, args: {[key: string]: Object}): Promise<void>
 
@@ -1098,7 +1098,7 @@ avcontroller.sendCommonCommand(commandName, {command : "This is my command"}).th
 
 ## sendCommonCommand^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendCommonCommand(command: string, args: {[key: string]: Object}, callback: AsyncCallback<void>): void
 
@@ -1147,7 +1147,7 @@ avcontroller.sendCommonCommand(commandName, {command : "This is my command"}, (e
 
 ## sendCustomData^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 sendCustomData(data: Record<string, Object>): Promise<void>
 
@@ -1219,7 +1219,7 @@ struct Index {
 
 ## getExtras^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtras(): Promise<{[key: string]: Object}>
 
@@ -1291,7 +1291,7 @@ struct Index {
 
 ## getExtras^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtras(callback: AsyncCallback<{[key: string]: Object}>): void
 
@@ -1332,7 +1332,7 @@ avcontroller.getExtras((err: BusinessError, extras) => {
 
 ## getExtrasWithEvent^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtrasWithEvent(extraEvent: string): Promise<ExtraInfo>
 
@@ -1387,7 +1387,7 @@ if (controller !== undefined) {
 
 ## isDesktopLyricEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isDesktopLyricEnabled(): Promise<boolean>
 
@@ -1420,7 +1420,7 @@ avcontroller.isDesktopLyricEnabled();
 
 ## onDesktopLyricEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onDesktopLyricEnabled(callback: Callback<boolean>): void
 
@@ -1455,7 +1455,7 @@ avcontroller.onDesktopLyricEnabled((enabled: boolean) => {
 
 ## offDesktopLyricEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offDesktopLyricEnabled(callback?: Callback<boolean>): void
 
@@ -1488,7 +1488,7 @@ avcontroller.offDesktopLyricEnabled();
 
 ## setDesktopLyricVisible^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setDesktopLyricVisible(visible: boolean): Promise<void>
 
@@ -1530,7 +1530,7 @@ avcontroller.setDesktopLyricVisible(true);
 
 ## isDesktopLyricVisible^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isDesktopLyricVisible(): Promise<boolean>
 
@@ -1566,7 +1566,7 @@ avcontroller.isDesktopLyricVisible();
 
 ## onDesktopLyricVisibilityChanged^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onDesktopLyricVisibilityChanged(callback: Callback<boolean>): void
 
@@ -1601,7 +1601,7 @@ avcontroller.onDesktopLyricVisibilityChanged((visible: boolean) => {
 
 ## offDesktopLyricVisibilityChanged^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offDesktopLyricVisibilityChanged(callback?: Callback<boolean>): void
 
@@ -1634,7 +1634,7 @@ avcontroller.offDesktopLyricVisibilityChanged();
 
 ## setDesktopLyricState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setDesktopLyricState(state: DesktopLyricState): Promise<void>
 
@@ -1679,7 +1679,7 @@ avcontroller.setDesktopLyricState(state);
 
 ## getDesktopLyricState^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getDesktopLyricState(): Promise<DesktopLyricState>
 
@@ -1715,7 +1715,7 @@ avcontroller.getDesktopLyricState();
 
 ## onDesktopLyricStateChanged^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onDesktopLyricStateChanged(callback: Callback<DesktopLyricState>): void
 
@@ -1750,7 +1750,7 @@ avcontroller.onDesktopLyricStateChanged((state: avSession.DesktopLyricState) => 
 
 ## offDesktopLyricStateChanged^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offDesktopLyricStateChanged(callback?: Callback<DesktopLyricState>): void
 
@@ -1783,7 +1783,7 @@ avcontroller.offDesktopLyricStateChanged();
 
 ## on('metadataChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'metadataChange', filter: Array<keyof AVMetadata> | 'all', callback: (data: AVMetadata) => void)
 
@@ -1827,7 +1827,7 @@ avcontroller.on('metadataChange', ['assetId', 'title', 'description'], (metadata
 
 ## off('metadataChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'metadataChange', callback?: (data: AVMetadata) => void)
 
@@ -1862,7 +1862,7 @@ avcontroller.off('metadataChange');
 
 ## on('playbackStateChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'playbackStateChange', filter: Array<keyof AVPlaybackState> | 'all', callback: (state: AVPlaybackState) => void)
 
@@ -1906,7 +1906,7 @@ avcontroller.on('playbackStateChange', ['state', 'speed', 'loopMode'], (playback
 
 ## off('playbackStateChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'playbackStateChange', callback?: (state: AVPlaybackState) => void)
 
@@ -1941,7 +1941,7 @@ avcontroller.off('playbackStateChange');
 
 ## on('callMetadataChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'callMetadataChange', filter: Array<keyof CallMetadata> | 'all', callback: Callback<CallMetadata>): void
 
@@ -1985,7 +1985,7 @@ avcontroller.on('callMetadataChange', ['name'], (callmetadata: avSession.CallMet
 
 ## off('callMetadataChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'callMetadataChange', callback?: Callback<CallMetadata>): void
 
@@ -2020,7 +2020,7 @@ avcontroller.off('callMetadataChange');
 
 ## on('callStateChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'callStateChange', filter: Array<keyof AVCallState> | 'all', callback: Callback<AVCallState>): void
 
@@ -2064,7 +2064,7 @@ avcontroller.on('callStateChange', ['state'], (callstate: avSession.AVCallState)
 
 ## off('callStateChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'callStateChange', callback?: Callback<AVCallState>): void
 
@@ -2099,7 +2099,7 @@ avcontroller.off('callStateChange');
 
 ## on('sessionDestroy')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'sessionDestroy', callback: () => void)
 
@@ -2138,7 +2138,7 @@ avcontroller.on('sessionDestroy', () => {
 
 ## off('sessionDestroy')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'sessionDestroy', callback?: () => void)
 
@@ -2173,7 +2173,7 @@ avcontroller.off('sessionDestroy');
 
 ## on('activeStateChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'activeStateChange', callback: (isActive: boolean) => void)
 
@@ -2212,7 +2212,7 @@ avcontroller.on('activeStateChange', (isActive: boolean) => {
 
 ## off('activeStateChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'activeStateChange', callback?: (isActive: boolean) => void)
 
@@ -2247,7 +2247,7 @@ avcontroller.off('activeStateChange');
 
 ## on('validCommandChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'validCommandChange', callback: (commands: Array<AVControlCommandType>) => void)
 
@@ -2287,7 +2287,7 @@ avcontroller.on('validCommandChange', (validCommands: avSession.AVControlCommand
 
 ## off('validCommandChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'validCommandChange', callback?: (commands: Array<AVControlCommandType>) => void)
 
@@ -2322,7 +2322,7 @@ avcontroller.off('validCommandChange');
 
 ## on('outputDeviceChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'outputDeviceChange', callback: (state: ConnectionState, device: OutputDeviceInfo) => void): void
 
@@ -2361,7 +2361,7 @@ avcontroller.on('outputDeviceChange', (state: avSession.ConnectionState, device:
 
 ## off('outputDeviceChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'outputDeviceChange', callback?: (state: ConnectionState, device: OutputDeviceInfo) => void): void
 
@@ -2396,7 +2396,7 @@ avcontroller.off('outputDeviceChange');
 
 ## on('sessionEvent')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'sessionEvent', callback: (sessionEvent: string, args: {[key: string]: Object}) => void): void
 
@@ -2436,7 +2436,7 @@ avcontroller.on('sessionEvent', (sessionEvent, args) => {
 
 ## off('sessionEvent')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'sessionEvent', callback?: (sessionEvent: string, args: {[key: string]: Object}) => void): void
 
@@ -2471,7 +2471,7 @@ avcontroller.off('sessionEvent');
 
 ## on('queueItemsChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'queueItemsChange', callback: (items: Array<[AVQueueItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avqueueitem10)>) => void): void
 
@@ -2510,7 +2510,7 @@ avcontroller.on('queueItemsChange', (items: avSession.AVQueueItem[]) => {
 
 ## off('queueItemsChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'queueItemsChange', callback?: (items: Array<[AVQueueItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-avsession-i#avqueueitem10)>) => void): void
 
@@ -2545,7 +2545,7 @@ avcontroller.off('queueItemsChange');
 
 ## on('queueTitleChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'queueTitleChange', callback: (title: string) => void): void
 
@@ -2582,7 +2582,7 @@ avcontroller.on('queueTitleChange', (title: string) => {
 
 ## off('queueTitleChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'queueTitleChange', callback?: (title: string) => void): void
 
@@ -2617,7 +2617,7 @@ avcontroller.off('queueTitleChange');
 
 ## on('extrasChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'extrasChange', callback: (extras: {[key: string]: Object}) => void): void
 
@@ -2654,7 +2654,7 @@ avcontroller.on('extrasChange', (extras) => {
 
 ## off('extrasChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'extrasChange', callback?: (extras: {[key: string]: Object}) => void): void
 
@@ -2689,7 +2689,7 @@ avcontroller.off('extrasChange');
 
 ## on('customDataChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 on(type: 'customDataChange', callback: Callback<Record<string, Object>>): void
 
@@ -2725,7 +2725,7 @@ avcontroller.on('customDataChange', (data) => {
 
 ## off('customDataChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 off(type: 'customDataChange', callback?: Callback<Record<string, Object>>): void
 
@@ -2759,7 +2759,7 @@ avcontroller.off('customDataChange');
 
 ## getAVPlaybackStateSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVPlaybackStateSync(): AVPlaybackState;
 
@@ -2793,7 +2793,7 @@ let playbackState: avSession.AVPlaybackState = avcontroller.getAVPlaybackStateSy
 
 ## getAVMetadataSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVMetadataSync(): AVMetadata
 
@@ -2827,7 +2827,7 @@ let metaData: avSession.AVMetadata = avcontroller.getAVMetadataSync();
 
 ## getAVCallState^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVCallState(): Promise<AVCallState>
 
@@ -2861,7 +2861,7 @@ avcontroller.getAVCallState().then((callstate: avSession.AVCallState) => {
 
 ## getAVCallState^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVCallState(callback: AsyncCallback<AVCallState>): void
 
@@ -2899,7 +2899,7 @@ avcontroller.getAVCallState((err: BusinessError, callstate: avSession.AVCallStat
 
 ## getCallMetadata^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCallMetadata(): Promise<CallMetadata>
 
@@ -2933,7 +2933,7 @@ avcontroller.getCallMetadata().then((calldata: avSession.CallMetadata) => {
 
 ## getCallMetadata^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCallMetadata(callback: AsyncCallback<CallMetadata>): void
 
@@ -2971,7 +2971,7 @@ avcontroller.getCallMetadata((err: BusinessError, calldata: avSession.CallMetada
 
 ## getAVQueueTitleSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVQueueTitleSync(): string
 
@@ -3005,7 +3005,7 @@ let currentQueueTitle: string = avcontroller.getAVQueueTitleSync();
 
 ## getAVQueueItemsSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVQueueItemsSync(): Array<AVQueueItem>
 
@@ -3039,7 +3039,7 @@ let currentQueueItems: Array<avSession.AVQueueItem> = avcontroller.getAVQueueIte
 
 ## getOutputDeviceSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOutputDeviceSync(): OutputDeviceInfo
 
@@ -3072,7 +3072,7 @@ let currentOutputDevice: avSession.OutputDeviceInfo = avcontroller.getOutputDevi
 
 ## isActiveSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isActiveSync(): boolean
 
@@ -3106,7 +3106,7 @@ let isActive: boolean = avcontroller.isActiveSync();
 
 ## getValidCommandsSync^10+^
 
-> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | wearable 23+
+> phone 12+ | 2in1 23+ | tablet 12+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getValidCommandsSync(): Array<AVControlCommandType>
 
@@ -3140,7 +3140,7 @@ let validCommands: Array<avSession.AVControlCommandType> = avcontroller.getValid
 
 ## getSupportedPlaySpeeds
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getSupportedPlaySpeeds(): Promise<Array<number>>
 
@@ -3181,7 +3181,7 @@ avcontroller.getSupportedPlaySpeeds().then((speeds: number[]) => {
 
 ## getSupportedLoopModes
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getSupportedLoopModes(): Promise<Array<LoopMode>>
 
@@ -3222,7 +3222,7 @@ avcontroller.getSupportedLoopModes().then((loopModes: avSession.LoopMode[]) => {
 
 ## getMediaCenterControlType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getMediaCenterControlType(): Promise<Array<AVMediaCenterControlType>>
 
@@ -3261,7 +3261,7 @@ avcontroller.getMediaCenterControlType().then((types: avSession.AVMediaCenterCon
 
 ## onMediaCenterControlTypeChanged
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onMediaCenterControlTypeChanged(callback: Callback<Array<AVMediaCenterControlType>>): void
 
@@ -3300,7 +3300,7 @@ avcontroller.onMediaCenterControlTypeChanged((types: avSession.AVMediaCenterCont
 
 ## offMediaCenterControlTypeChanged
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offMediaCenterControlTypeChanged(callback?: Callback<Array<AVMediaCenterControlType>>): void
 
@@ -3337,7 +3337,7 @@ avcontroller.offMediaCenterControlTypeChanged();
 
 ## onSupportedPlaySpeedsChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onSupportedPlaySpeedsChange(callback: Callback<Array<number>>): void
 
@@ -3378,7 +3378,7 @@ avcontroller.onSupportedPlaySpeedsChange((speeds: number[]) => {
 
 ## offSupportedPlaySpeedsChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offSupportedPlaySpeedsChange(callback?: Callback<Array<number>>): void
 
@@ -3417,7 +3417,7 @@ avcontroller.offSupportedPlaySpeedsChange();
 
 ## onSupportedLoopModesChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onSupportedLoopModesChange(callback: Callback<Array<LoopMode>>): void
 
@@ -3458,7 +3458,7 @@ avcontroller.onSupportedLoopModesChange((loopModes: avSession.LoopMode[]) => {
 
 ## offSupportedLoopModesChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offSupportedLoopModesChange(callback?: Callback<Array<LoopMode>>): void
 

@@ -1,6 +1,6 @@
 # @ohos.app.ability.childProcessManager (子进程管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 childProcessManager模块提供子进程管理能力，支持子进程创建和启动操作。
 
@@ -13,11 +13,11 @@ childProcessManager模块提供子进程管理能力，支持子进程创建和�
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 功能限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 创建的子进程不支持创建UI界面。
 * 创建的子进程不支持依赖Context的API调用（包括Context模块自身API及将Context实例作为入参的API）。
@@ -25,13 +25,13 @@ childProcessManager模块提供子进程管理能力，支持子进程创建和�
 
 ### 规格限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 通过本模块中定义的创建子进程的接口和[native_child_process.h](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-native-child-process-h)中定义的创建子进程的接口启动的子进程总数最大为512个（系统资源充足情况下），其中[startChildProcess](#childprocessmanagerstartchildprocess)接口在SELF_FORK模式下启动的子进程不计入总数内。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { childProcessManager } from '@kit.AbilityKit';
@@ -39,7 +39,7 @@ import { childProcessManager } from '@kit.AbilityKit';
 
 ## StartMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 子进程启动模式枚举。
 
@@ -52,7 +52,7 @@ import { childProcessManager } from '@kit.AbilityKit';
 
 ## ChildProcessInformation
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 type ChildProcessInformation = _ChildProcessInformation
 
@@ -70,7 +70,7 @@ type ChildProcessInformation = _ChildProcessInformation
 
 ## childProcessManager.startChildProcess
 
-> 2in1 13+ | tablet 12+
+> 2in1 13+ | tablet 12+ | car 26.0.1+
 
 startChildProcess(srcEntry: string, startMode: StartMode): Promise<number>
 
@@ -145,7 +145,7 @@ try {
 
 ## childProcessManager.startChildProcess
 
-> 2in1 13+ | tablet 12+
+> 2in1 13+ | tablet 12+ | car 26.0.1+
 
 startChildProcess(srcEntry: string, startMode: StartMode, callback: AsyncCallback<number>): void
 
@@ -216,7 +216,7 @@ try {
 
 ## childProcessManager.startArkChildProcess^12+^
 
-> 2in1 13+ | tablet 12+
+> 2in1 13+ | tablet 12+ | car 26.0.1+
 
 startArkChildProcess(srcEntry: string, args: ChildProcessArgs, options?: ChildProcessOptions): Promise<number>
 
@@ -329,7 +329,7 @@ struct Index {
 
 ## childProcessManager.startNativeChildProcess^13+^
 
-> 2in1 13+ | tablet 14+
+> 2in1 13+ | tablet 14+ | car 26.0.1+
 
 startNativeChildProcess(entryPoint: string, args: ChildProcessArgs, options?: ChildProcessOptions): Promise<number>
 
@@ -456,7 +456,7 @@ struct Index {
 
 ## childProcessManager.isArkChildProcessSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isArkChildProcessSupported(): boolean
 
@@ -506,7 +506,7 @@ struct Index {
 
 ## childProcessManager.isNativeChildProcessSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isNativeChildProcessSupported(): boolean
 
@@ -556,7 +556,7 @@ struct Index {
 
 ## childProcessManager.getChildProcessInfos
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getChildProcessInfos(): Promise<Array<ChildProcessInformation>>
 

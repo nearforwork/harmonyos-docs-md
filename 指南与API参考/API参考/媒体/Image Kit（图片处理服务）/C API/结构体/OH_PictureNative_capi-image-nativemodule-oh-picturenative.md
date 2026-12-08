@@ -1,6 +1,6 @@
 # OH_PictureNative
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 struct OH_PictureNative
@@ -9,7 +9,7 @@ typedef struct OH_PictureNative OH_PictureNative
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Picture结构体类型，用于执行picture相关操作。
 

@@ -4,7 +4,7 @@
 >
 > * 从API version 12开始，支持使用typeNode实现画中画功能开发。
 
-该方式适用于任意需要接入画中画功能的场景。下文将结合实际开发场景，通过示例说明各场景下的实现步骤，以及相关场景中typeNode与页面的管理方法。
+该方式适用于需要接入画中画功能的场景。下文将结合实际开发场景，通过示例说明各场景下的实现步骤，以及相关场景中typeNode与页面的管理方法。
 
 ## 约束与限制
 
@@ -14,7 +14,7 @@
 
 * 在关闭画中画时，需要检查自定义组件节点是否释放，避免出现内存泄漏。
 
-* 设备限制：支持在Phone、Tablet、PC/2in1、TV、Car设备使用typeNode实现画中画。
+* 设备限制：支持在Phone、Tablet、TV设备上使用typenode实现画中画；API version 20开始，新增支持在PC/2in1设备上使用typenode实现画中画；从API version 21开始，新增支持在Car设备上使用typenode实现画中画。
 
 ## 开发步骤
 
@@ -693,9 +693,9 @@ export class PipManager {
 
 应用使用typeNode自由节点（不添加到布局）实现画中画功能示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/CwYWzRvLSzC1gfTCUsxqwA/zh-cn_image_0000002798151730.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=65B8183A39EE89384FE67FF82D7416C9134852378EE397806842F0263A755C73)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/duyPqRVVSPCZbb1hE_y1Jw/zh-cn_image_0000002801307148.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=090CF58919B399837011A1C71E4FA8A7F6B8900297614F15A688679AC1D3986B)
 
 应用将typeNode 添加到布局中（使用Router导航、Navigation导航、单界面Ability）实现画中画功能示例代码对应的示意图如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/ZqE60GnrRjm_TluDMkndKg/zh-cn_image_0000002826631667.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=3976AF89AEB3C15A11F7A21DF44F303A624CF4F351BAFBF8D08308FD0A91DCEC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/ufUeuI8vTU2E0sB9z1KOQA/zh-cn_image_0000002829707059.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=076C7533E3C81A49FCB00919938AB9C9E7FF42F62FB6C0586F36038ABE6EB312)
 

@@ -1,6 +1,6 @@
 # 转场样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,11 +8,11 @@
 
 ## 共享元素转场
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|描述|
 |:------|:-----|:--|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -20,7 +20,7 @@
 
 ### 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|描述|
 |:--------------------------------|:-----|:-------|:------------------------------------------------------------------------------------------------------------|
@@ -30,7 +30,7 @@
 
 ### 注意事项
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 1. 若同时配置了共享元素转场和自定义页面转场样式，页面转场效果以自定义效果为准。
 
@@ -38,7 +38,7 @@
 
    **图1** 共享元素转场默认效果
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/CBPhQFc8RdmjL4N7KZpYIg/zh-cn_image_0000002826514099.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F292B983D29E0D7C0141E68D72F0EA8074ED9FD875F13385394C536552F7588)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/n6_7c9bpTYara7kezjCr7Q/zh-cn_image_0000002829749379.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=42D2A908B38569FBE06A049364882709E976C70E5BDAB804FA14AA20FF28E218)
 3. 共享元素动画对元素的边框、背景色不生效。
 
 4. 共享元素转场时，由于页面元素会被隐藏，故页面元素配置的动画样式/动画方法失效。
@@ -47,7 +47,7 @@
 
 ### 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 PageA跳转到PageB，跳转的共享元素为image， shareid为"shareImage"。
 
@@ -123,14 +123,14 @@ export default {
 
 ## 卡片转场样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 > 说明
 >
 > 卡片转场无法和其他转场（包括共享元素转场和自定义转场）共同使用。
 
 ### 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|描述|
 |:----------------|:-----|:--|:-----------------------------------------------------------------------------------------------------------------------|
@@ -138,7 +138,7 @@ export default {
 
 ### 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 source_page包含顶部内容以及卡片列表，点击卡片可以跳转到target_page。
 
@@ -225,15 +225,15 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/vWVBQft_T32cdZ7jv3uG0A/zh-cn_image_0000002798154100.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=9474F45C126511599A11D0837D5BB44A3E6834051E4A272DEB174A4A56474BAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/mqctJsQBQv-LZ9y2xVugww/zh-cn_image_0000002801309528.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8A9DC2546A8B8ECD6F12ED9685D95F06CC56D92089A257ED87FBFB37EEACE32)
 
 ## 页面转场样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 样式
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|类型|默认值|描述|
 |:-------------------------|:-----|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -244,7 +244,7 @@ export default {
 
 ### 注意事项
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 1. 配置自定义转场时，建议配置页面背景色为不透明颜色，否则在转场过程中可能会出现衔接不自然的现象。
 
@@ -254,15 +254,15 @@ export default {
 
    a. push场景下：进入页面栈的Page2.js应用transition-enter描述的动画配置；进入页面栈第二位置的Page1.js应用transition-exit描述的动画配置。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/mSWHrBJwRYCkCRrIRR925w/zh-cn_image_0000002797994168.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C9562CF8A044BF73E438A02325F33B7CB86A9E3608E7E4BFEC1BE62A9DA2690)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/jiERZovfQEKDsLq-hO6icQ/zh-cn_image_0000002801149582.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDDB4AEFA9DE1A97708C0AD3CDBA919B73426FA0D24D5B279EEC3F14F34D81CB)
 
    b. back场景下：退出页面栈的Page2.js应用transition-enter描述的动画配置，并进行倒播；从页面栈第二位置进入栈顶位置的Page1.js应用transition-exit描述的动画配置，并进行倒播。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/1yW84uLiRseCF42cOqPaBg/zh-cn_image_0000002826634037.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=E328AA4848CA28E19B668241AC4521D5B4E10AB0B827A5EAA379DE29C23F66DC)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/jlqNk4lKSQyJUeGgNxrgiQ/zh-cn_image_0000002829709437.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FDC854D3D3F63450DB6398ED6646C1AAAAEF10D946FC974690C48AC3A9BA96A)
 
 ### 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 Page1有一个不透明盒子，点击盒子会跳转到Page2，当点击Page2中的盒子，会回退到Page1页面。
 
@@ -400,5 +400,5 @@ Page1有一个不透明盒子，点击盒子会跳转到Page2，当点击Page2�
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ivfJi87GTyqjv2kRdlEMgw/zh-cn_image_0000002826514101.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=01E84217E44ED6023E6704353CE1DC03738BC178EA1E5914659E26E2081DA186)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/VSpbG_2cRcGK5aDIC0b8tA/zh-cn_image_0000002829749381.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA3E4138C7B379948285C54B5AE4CE90FE5A8C6C82F26D039BDB41762768F21F)
 

@@ -1,6 +1,6 @@
 # OH_ArkUI_LineHeightStyle
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_LineHeightStyle OH_ArkUI_LineHeightStyle
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_LineHeightStyle OH_ArkUI_LineHeightStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义行高样式。
 

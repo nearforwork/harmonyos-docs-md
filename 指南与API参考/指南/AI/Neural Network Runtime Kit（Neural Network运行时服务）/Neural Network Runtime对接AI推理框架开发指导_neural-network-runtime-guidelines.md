@@ -8,7 +8,7 @@ Neural Network Runtime作为AI推理引擎和加速芯片的桥梁，为AI推理
 
 **图1** Add单算子网络示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/b9pEQl70TOaH_QOBDOnKPA/zh-cn_image_0000002826513133.png?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=02829E844B38D65FCB3B1281087F1A15A18E049A2E82061974E32B89DF5E6DA6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/LfFQnk_ISuu9AbcSjzOL8g/zh-cn_image_0000002829748419.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC2A4744033CCBED932853F271266AC4500AF1F599765F5B70FCCE1701B5AADB)
 
 ## 环境准备
 

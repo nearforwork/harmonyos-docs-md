@@ -1,6 +1,6 @@
 # ArkTS API错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1000900001 系统错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ System internal error.
 
 ## 1000900002 Extension不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -50,7 +50,7 @@ ExtensionAbility不存在。
 
 ## 1000900003 Extension回调执行失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -70,7 +70,7 @@ ExtensionAbility回调执行失败。
 
 ## 1000900004 ExtensionAbility回调执行超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -90,7 +90,7 @@ ExtensionAbility回调执行超时。
 
 ## 1000900005 不允许重复注册相同的场景化消息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -110,7 +110,7 @@ Messages of the same push type cannot be received repeatedly.
 
 ## 1000900006 连接AAID服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -130,7 +130,7 @@ AAID服务运行异常。
 
 ## 1000900007 AAID服务内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -150,7 +150,7 @@ AAID服务内部处理超时或异常。
 
 ## 1000900008 连接Push服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -170,7 +170,7 @@ PushService运行异常。
 
 ## 1000900009 推送服务内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -196,7 +196,7 @@ PushService内部处理任务时发生异常，将返回该错误码。
 
 ## 1000900010 APP身份验证失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -230,7 +230,7 @@ Illegal application identity.
 
 ## 1000900011 网络不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -252,7 +252,7 @@ The network is unavailable.
 
 ## 1000900012 未开通推送服务权益
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -272,7 +272,7 @@ Push rights are not activated.
 
 ## 1000900013 不允许跨区申请Token
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -292,7 +292,7 @@ Cross-location application is not allowed to obtain the token.
 
 ## 1000900014 设备不支持申请Token
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -312,7 +312,7 @@ The device does not support getting token.
 
 ## 1000900015 绑定的应用内账号数量达到上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -332,7 +332,7 @@ The number of bound profile-app relationships exceeds the maximum.
 
 ## 1000900016 华为账号未登录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -352,7 +352,7 @@ The os distributed account is not logged in.
 
 ## 1000900017 不支持当前操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -372,7 +372,7 @@ The device does not support current operation.
 
 ## 1000900018 请求频次超限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -392,7 +392,7 @@ Number of calls exceeded.
 
 ## 1000900019 模板ID非法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -412,7 +412,7 @@ Illegal entity id.
 
 ## 1000900020 应用的推送服务Token为空
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -432,7 +432,7 @@ App token is empty.
 
 ## 1000900021 应用未在AGC上注册
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -456,7 +456,7 @@ App is not available or not registered.
 
 ## 1000900022 通知开关状态为关闭
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -476,7 +476,7 @@ Notification switch off.
 
 ## 1000900023 模板ID数量超过上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -496,7 +496,7 @@ Number of entity ids exceed the upper limit.
 
 ## 1000900024 展示订阅通知授权弹窗失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -516,7 +516,7 @@ Failed to display subscription UI.
 
 ## 1000900025 没有使用该模板ID的权益
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -536,7 +536,7 @@ No rights to access entity id.
 
 ## 1000900026 模板ID的类型非法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -556,7 +556,7 @@ Illegal entity type.
 
 ## 1000900030 用户未登录华为账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -576,7 +576,7 @@ The user has not logged in with HUAWEI ID.
 
 ## 1000900031 同类型的回调只能注册一次
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -596,7 +596,7 @@ The same type of callback can be registered only once.
 
 ## 1000900032 服务通知设置不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

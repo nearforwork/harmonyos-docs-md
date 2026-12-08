@@ -1,6 +1,6 @@
 # Interface (AVPlayer)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 播放管理接口，用于管理和播放媒体资源。支持音视频播放、播放控制（播放、暂停、停止、跳转、倍速等）、状态管理和事件监听。适用于本地音视频播放、网络流媒体播放、直播等多种场景。使用AVPlayer可以快速实现播放功能，简化开发流程，提升应用性能和用户体验。在调用AVPlayer的方法前，需要先通过[createAVPlayer()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-f#mediacreateavplayer9)构建一个AVPlayer实例。
 
@@ -16,7 +16,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -24,13 +24,13 @@ import { media } from '@kit.MediaKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Media.AVPlayer
 
 |名称|类型|只读|可选|说明|
 |:---------------------|:---------------------------------------------------------------------------------------------------------------------------------|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|url^9+^|string|否|是|媒体URL，只允许在**idle**状态下设置。 支持的视频格式：mp4、mpeg-ts、mkv。 支持的音频格式：m4a、aac、mp3、ogg、wav、flac、amr、ape。 **支持路径示例**： 1. fd类型播放：fd://xx。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ArK-vUCKTN2rgQVUdHbWEQ/zh-cn_image_0000002798154514.png?HW-CC-KV=V1&HW-CC-Date=20261130T072750Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BE9E6DDB72306CA59433A5D47E1EAC69E5A3AF2F66AC87E721925DD1B30A9BE) 2. http网络播放：http://xx。 3. https网络播放：https://xx。 4. HLS网络播放路径：http://xx或者https://xx。 **说明：** - 设置网络播放路径，需[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)：[ohos.permission.INTERNET](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-all#ohospermissioninternet)，相关错误码: [201 权限校验失败](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section201-权限校验失败)。 - 从API version 11开始不支持webm。 - 将资源句柄（fd）传递给AVPlayer实例之后，请不要通过该资源句柄做其他读写操作，包括但不限于将同一个资源句柄传递给多个AVPlayer / AVMetadataExtractor / AVImageGenerator / AVTranscoder。同一时间通过同一个资源句柄读写文件时存在竞争关系，将导致媒体播放器数据获取异常。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
+|url^9+^|string|否|是|媒体URL，只允许在**idle**状态下设置。 支持的视频格式：mp4、mpeg-ts、mkv。 支持的音频格式：m4a、aac、mp3、ogg、wav、flac、amr、ape。 **支持路径示例**： 1. fd类型播放：fd://xx。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/PQVlvVe-SHOY2Eq_7CK0AA/zh-cn_image_0000002829710183.png?HW-CC-KV=V1&HW-CC-Date=20261208T060816Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B6009B2C975F44721D27A5DAB961152C2540C5E2B18FDC5C9708F3695919F3) 2. http网络播放：http://xx。 3. https网络播放：https://xx。 4. HLS网络播放路径：http://xx或者https://xx。 **说明：** - 设置网络播放路径，需[声明权限](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/declare-permissions)：[ohos.permission.INTERNET](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/permissions-for-all#ohospermissioninternet)，相关错误码: [201 权限校验失败](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal#section201-权限校验失败)。 - 从API version 11开始不支持webm。 - 将资源句柄（fd）传递给AVPlayer实例之后，请不要通过该资源句柄做其他读写操作，包括但不限于将同一个资源句柄传递给多个AVPlayer / AVMetadataExtractor / AVImageGenerator / AVTranscoder。同一时间通过同一个资源句柄读写文件时存在竞争关系，将导致媒体播放器数据获取异常。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |fdSrc^9+^|[AVFileDescriptor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-i#avfiledescriptor9)|否|是|媒体文件描述，只允许在**idle**状态下设置。 **使用场景**：应用中的媒体资源被连续存储在同一个文件中。 支持的视频格式（mp4、mpeg-ts、mkv）。 支持的音频格式（m4a、aac、mp3、ogg、wav、flac、amr、ape）。 **使用示例**： 假设一个连续存储的媒体文件： 视频1（地址偏移：0，字节长度:100）； 视频2（地址偏移：101，字节长度：50）； 视频3（地址偏移：151，字节长度：150）； 1. 播放视频1：AVFileDescriptor { fd = 资源句柄; offset = 0; length = 100; }。 2. 播放视频2：AVFileDescriptor { fd = 资源句柄; offset = 101; length = 50; }。 3. 播放视频3：AVFileDescriptor { fd = 资源句柄; offset = 151; length = 150; }。 假设是一个独立的媒体文件: 请使用src=fd://xx。 **说明：** 从API version 11开始不支持webm。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |dataSrc^10+^|[AVDataSrcDescriptor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-i#avdatasrcdescriptor10)|否|是|流式媒体资源描述，只允许在**idle**状态下设置。 **使用场景**：应用播放从远端下载到本地的文件，在应用未下载完整音视频资源时，提前播放已获取的资源数据。若将已获取的资源数据写入到本地文件中，同时从本地文件中读取数据，即可实现边播边缓存的能力。 支持的视频格式（mp4、mpeg-ts、mkv）。 支持的音频格式（m4a、aac、mp3、ogg、wav、flac、amr、ape）。 **使用示例**： 假设用户正在从远端服务器获取音视频媒体文件，希望下载到本地的同时播放已经下载好的部分： 1.用户需要获取媒体文件的总大小size（单位为字节），获取不到时设置为-1。 2.用户需要实现回调函数func用于填写数据，如果size = -1，则func形式为：func(buffer: ArrayBuffer, length: number)，此时播放器只会按照顺序获取数据；否则func形式为：func(buffer: ArrayBuffer, length: number, pos: number)，播放器会按需跳转并获取数据。 3.用户设置AVDataSrcDescriptor {fileSize = size, callback = func}。 **注意事项**： 如果播放的是mp4/m4a格式用户需要保证moov字段（媒体信息字段）在mdat字段（媒体数据字段）之前，或者moov之前的字段小于10M，否则会导致解析失败无法播放。 **说明：** 从API version 11开始不支持webm。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |surfaceId^9+^|string|否|是|视频窗口ID，默认值为空（表示未设置窗口）。 仅支持在**initialized**状态下初始化。 初始化后可以在**prepared** /**playing** /**paused** /**completed** /**stopped**状态下重新设置，重新设置后视频播放将在新的窗口渲染。 使用场景：视频播放时的窗口渲染（纯音频播放时不涉及）。 **使用示例**： 通过[getXComponentSurfaceId](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent#getxcomponentsurfaceid9)接口创建surfaceId。 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
@@ -49,7 +49,7 @@ import { media } from '@kit.MediaKit';
 
 ## on('stateChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'stateChange', callback: OnAVPlayerStateChangeHandle): void
 
@@ -111,7 +111,7 @@ async function test(){
 
 ## off('stateChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'stateChange', callback?: OnAVPlayerStateChangeHandle): void
 
@@ -140,7 +140,7 @@ async function test(){
 
 ## on('error')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -204,7 +204,7 @@ async function test(){
 
 ## off('error')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -235,7 +235,7 @@ async function test(){
 
 ## setMediaSource^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMediaSource(src:MediaSource, strategy?: PlaybackStrategy): Promise<void>
 
@@ -288,7 +288,7 @@ async function test(){
 
 ## getTrackSelectionFilter
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getTrackSelectionFilter(): Promise<TrackSelectionFilter>
 
@@ -331,7 +331,7 @@ async function test() {
 
 ## setTrackSelectionFilter
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setTrackSelectionFilter(filter : TrackSelectionFilter): Promise<void>
 
@@ -395,7 +395,7 @@ async function test() {
 
 ## addPlaybackMediaSource
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 addPlaybackMediaSource(src: MediaSource, id?: string): Promise<string>
 
@@ -446,7 +446,7 @@ async function test() {
 
 ## removePlaybackMediaSource
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 removePlaybackMediaSource(id: string): Promise<void>
 
@@ -498,7 +498,7 @@ async function test() {
 
 ## clearPlaybackList
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 clearPlaybackList(): Promise<void>
 
@@ -542,7 +542,7 @@ async function test() {
 
 ## getCurrentMediaSource
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getCurrentMediaSource(): MediaSource | undefined;
 
@@ -584,7 +584,7 @@ async function test() {
 
 ## getMediaSources
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getMediaSources(): Array<MediaSource | undefined>
 
@@ -628,7 +628,7 @@ async function test() {
 
 ## advanceToNextMediaSource
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 advanceToNextMediaSource(): Promise<void>
 
@@ -677,7 +677,7 @@ async function test() {
 
 ## advanceToPrevMediaSource
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 advanceToPrevMediaSource(): Promise<void>
 
@@ -729,7 +729,7 @@ async function test() {
 
 ## advanceToMediaSource
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 advanceToMediaSource(id: string): Promise<void>
 
@@ -785,7 +785,7 @@ async function test() {
 
 ## setPlaybackStrategy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPlaybackStrategy(strategy: PlaybackStrategy): Promise<void>
 
@@ -839,7 +839,7 @@ player.setPlaybackStrategy(playStrategy);
 
 ## setPlaybackRange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPlaybackRange(startTimeMs: number, endTimeMs: number, mode?: SeekMode) : Promise<void>
 
@@ -889,7 +889,7 @@ async function  test(){
 
 ## prepare^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prepare(callback: AsyncCallback<void>): void
 
@@ -934,7 +934,7 @@ async function  test(){
 
 ## prepare^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prepare(): Promise<void>
 
@@ -979,7 +979,7 @@ async function  test(){
 
 ## setMediaMuted^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMediaMuted(mediaType: MediaType, muted: boolean ): Promise<void>
 
@@ -1032,7 +1032,7 @@ async function  test(){
 
 ## play^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 play(callback: AsyncCallback<void>): void
 
@@ -1076,7 +1076,7 @@ async function  test(){
 
 ## play^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 play(): Promise<void>
 
@@ -1118,7 +1118,7 @@ async function  test(){
 
 ## pause^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(callback: AsyncCallback<void>): void
 
@@ -1162,7 +1162,7 @@ async function  test(){
 
 ## pause^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): Promise<void>
 
@@ -1204,7 +1204,7 @@ async function  test(){
 
 ## stop^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -1248,7 +1248,7 @@ async function  test(){
 
 ## stop^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): Promise<void>
 
@@ -1290,7 +1290,7 @@ async function  test(){
 
 ## reset^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(callback: AsyncCallback<void>): void
 
@@ -1334,7 +1334,7 @@ async function  test(){
 
 ## reset^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): Promise<void>
 
@@ -1376,7 +1376,7 @@ async function  test(){
 
 ## release^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -1420,7 +1420,7 @@ async function  test(){
 
 ## release^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -1462,7 +1462,7 @@ async function  test(){
 
 ## getTrackDescription^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTrackDescription(callback: AsyncCallback<Array<MediaDescription>>): void
 
@@ -1506,7 +1506,7 @@ async function  test(){
 
 ## getTrackDescription^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTrackDescription(): Promise<Array<MediaDescription>>
 
@@ -1548,7 +1548,7 @@ async function  test(){
 
 ## getSelectedTracks^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSelectedTracks(): Promise<Array<number>>
 
@@ -1590,7 +1590,7 @@ async function  test(){
 
 ## getPlaybackInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPlaybackInfo(): Promise<PlaybackInfo>
 
@@ -1631,7 +1631,7 @@ media.createAVPlayer(async (err: BusinessError, player: media.AVPlayer) => {
 
 ## getPlaybackPosition^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPlaybackPosition(): number
 
@@ -1675,7 +1675,7 @@ async function  test(){
 
 ## getCurrentPresentationTimestamp^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getCurrentPresentationTimestamp() : number
 
@@ -1721,7 +1721,7 @@ async function  test(){
 
 ## selectTrack^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectTrack(index: number, mode?: SwitchMode): Promise<void>
 
@@ -1784,7 +1784,7 @@ async function  test(){
 
 ## deselectTrack^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deselectTrack(index: number): Promise<void>
 
@@ -1843,7 +1843,7 @@ avPlayer.deselectTrack(parseInt(audioTrackIndex.toString()));
 
 ## setDecryptionConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDecryptionConfig(mediaKeySession: drm.MediaKeySession, secureVideoPath: boolean): void
 
@@ -1891,7 +1891,7 @@ async function  test(){
 
 ## getMediaKeySystemInfos^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaKeySystemInfos(): Array<drm.MediaKeySystemInfo>
 
@@ -1926,7 +1926,7 @@ async function  test(){
 
 ## seek^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 seek(timeMs: number, mode?:SeekMode): void
 
@@ -1974,7 +1974,7 @@ async function  test(){
 
 ## isSeekContinuousSupported^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isSeekContinuousSupported() : boolean
 
@@ -2002,7 +2002,7 @@ async function  test(){
 
 ## on('seekDone')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'seekDone', callback: Callback<number>): void
 
@@ -2033,7 +2033,7 @@ async function  test(){
 
 ## off('seekDone')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'seekDone', callback?: Callback<number>): void
 
@@ -2062,7 +2062,7 @@ async function  test(){
 
 ## setSpeed^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSpeed(speed: PlaybackSpeed): void
 
@@ -2095,7 +2095,7 @@ async function  test(){
 
 ## on('speedDone')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'speedDone', callback: Callback<number>): void
 
@@ -2126,7 +2126,7 @@ async function  test(){
 
 ## off('speedDone')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'speedDone', callback?: Callback<number>): void
 
@@ -2155,7 +2155,7 @@ async function  test(){
 
 ## setPlaybackRate^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setPlaybackRate(rate: number): void
 
@@ -2195,7 +2195,7 @@ async function test(){
 
 ## getPlaybackRate^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getPlaybackRate(): Promise<number>
 
@@ -2222,7 +2222,7 @@ async function test(){
 
 ## on('playbackRateDone')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'playbackRateDone', callback: OnPlaybackRateDone): void
 
@@ -2253,7 +2253,7 @@ async function test(){
 
 ## off('playbackRateDone')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'playbackRateDone', callback?: OnPlaybackRateDone): void
 
@@ -2282,7 +2282,7 @@ async function test(){
 
 ## getLoadedTimeRanges
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getLoadedTimeRanges(): Promise<Array<Range>>
 
@@ -2321,7 +2321,7 @@ async function test(){
 
 ## getSeekableTimeRanges
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getSeekableTimeRanges(): Promise<Array<Range>>
 
@@ -2360,7 +2360,7 @@ async function test(){
 
 ## seekToDefaultPosition
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 seekToDefaultPosition(): void
 
@@ -2398,7 +2398,7 @@ async function test(){
 
 ## setBitrate^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBitrate(bitrate: number): void
 
@@ -2427,7 +2427,7 @@ async function  test(){
 
 ## on('bitrateDone')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'bitrateDone', callback: Callback<number>): void
 
@@ -2458,7 +2458,7 @@ async function  test(){
 
 ## off('bitrateDone')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'bitrateDone', callback?: Callback<number>): void
 
@@ -2487,7 +2487,7 @@ async function  test(){
 
 ## on('availableBitrates')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'availableBitrates', callback: Callback<Array<number>>): void
 
@@ -2518,7 +2518,7 @@ async function  test(){
 
 ## off('availableBitrates')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'availableBitrates', callback?: Callback<Array<number>>): void
 
@@ -2547,7 +2547,7 @@ async function test(){
 
 ## on('mediaKeySystemInfoUpdate')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'mediaKeySystemInfoUpdate', callback: Callback<Array<drm.MediaKeySystemInfo>>): void
 
@@ -2583,7 +2583,7 @@ async function test(){
 
 ## off('mediaKeySystemInfoUpdate')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'mediaKeySystemInfoUpdate', callback?: Callback<Array<drm.MediaKeySystemInfo>>): void;
 
@@ -2612,7 +2612,7 @@ async function test(){
 
 ## setLoudnessGain^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 setLoudnessGain(loudnessGain: number): Promise<void>
 
@@ -2658,7 +2658,7 @@ async function test(){
 
 ## setVolume^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVolume(volume: number): void
 
@@ -2686,7 +2686,7 @@ async function test(){
 
 ## on('volumeChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'volumeChange', callback: Callback<number>): void
 
@@ -2717,7 +2717,7 @@ async function test(){
 
 ## off('volumeChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'volumeChange', callback?: Callback<number>): void
 
@@ -2746,7 +2746,7 @@ async function test(){
 
 ## on('endOfStream')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'endOfStream', callback: Callback<void>): void
 
@@ -2777,7 +2777,7 @@ async function test(){
 
 ## off('endOfStream')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'endOfStream', callback?: Callback<void>): void
 
@@ -2806,7 +2806,7 @@ async function test(){
 
 ## on('timeUpdate')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'timeUpdate', callback: Callback<number>): void
 
@@ -2879,7 +2879,7 @@ async function test() {
 
 ## off('timeUpdate')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'timeUpdate', callback?: Callback<number>): void
 
@@ -2908,7 +2908,7 @@ async function test(){
 
 ## on('durationUpdate')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'durationUpdate', callback: Callback<number>): void
 
@@ -2942,7 +2942,7 @@ async function test(){
 
 ## off('durationUpdate')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'durationUpdate', callback?: Callback<number>): void
 
@@ -2971,7 +2971,7 @@ async function test(){
 
 ## on('bufferingUpdate')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'bufferingUpdate', callback: OnBufferingUpdateHandler): void
 
@@ -3002,7 +3002,7 @@ async function test(){
 
 ## off('bufferingUpdate')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'bufferingUpdate', callback?: OnBufferingUpdateHandler): void
 
@@ -3031,7 +3031,7 @@ async function test(){
 
 ## on('startRenderFrame')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'startRenderFrame', callback: Callback<void>): void
 
@@ -3062,7 +3062,7 @@ async function test(){
 
 ## off('startRenderFrame')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'startRenderFrame', callback?: Callback<void>): void
 
@@ -3091,7 +3091,7 @@ async function test(){
 
 ## on('videoSizeChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'videoSizeChange', callback: OnVideoSizeChangeHandler): void
 
@@ -3122,7 +3122,7 @@ async function test(){
 
 ## off('videoSizeChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'videoSizeChange', callback?: OnVideoSizeChangeHandler): void
 
@@ -3151,7 +3151,7 @@ async function test(){
 
 ## on('audioInterrupt')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioInterrupt', callback: Callback<audio.InterruptEvent>): void
 
@@ -3184,7 +3184,7 @@ async function test(){
 
 ## off('audioInterrupt')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioInterrupt', callback?: Callback<audio.InterruptEvent>): void
 
@@ -3213,7 +3213,7 @@ async function test(){
 
 ## on('audioOutputDeviceChangeWithInfo')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioOutputDeviceChangeWithInfo', callback: Callback<audio.AudioStreamDeviceChangeInfo>): void
 
@@ -3256,7 +3256,7 @@ async function test(){
 
 ## off('audioOutputDeviceChangeWithInfo')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioOutputDeviceChangeWithInfo', callback?: Callback<audio.AudioStreamDeviceChangeInfo>): void
 
@@ -3293,7 +3293,7 @@ async function test(){
 
 ## addSubtitleFromFd^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addSubtitleFromFd(fd: number, offset?: number, length?: number): Promise<void>
 
@@ -3340,7 +3340,7 @@ avPlayer.addSubtitleFromFd(fileDescriptor.fd, fileDescriptor.offset, fileDescrip
 
 ## addSubtitleFromUrl^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addSubtitleFromUrl(url: string): Promise<void>
 
@@ -3383,7 +3383,7 @@ async function test(){
 
 ## on('subtitleUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'subtitleUpdate', callback: Callback<SubtitleInfo>): void
 
@@ -3421,7 +3421,7 @@ async function test(){
 
 ## off('subtitleUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'subtitleUpdate', callback?: Callback<SubtitleInfo>): void
 
@@ -3450,7 +3450,7 @@ async function test(){
 
 ## on('trackChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'trackChange', callback: OnTrackChangeHandler): void
 
@@ -3481,7 +3481,7 @@ async function test(){
 
 ## off('trackChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'trackChange', callback?: OnTrackChangeHandler): void
 
@@ -3510,7 +3510,7 @@ async function test(){
 
 ## on('trackInfoUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'trackInfoUpdate', callback: Callback<Array<MediaDescription>>): void
 
@@ -3549,7 +3549,7 @@ async function test(){
 
 ## off('trackInfoUpdate')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'trackInfoUpdate', callback?: Callback<Array<MediaDescription>>): void
 
@@ -3578,7 +3578,7 @@ async function test(){
 
 ## on('amplitudeUpdate')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'amplitudeUpdate', callback: Callback<Array<number>>): void
 
@@ -3607,7 +3607,7 @@ async function test(){
 
 ## off('amplitudeUpdate')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'amplitudeUpdate', callback?: Callback<Array<number>>): void
 
@@ -3634,7 +3634,7 @@ async function test(){
 
 ## on('seiMessageReceived')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'seiMessageReceived', payloadTypes: Array<number>, callback: OnSeiMessageHandle): void
 
@@ -3680,7 +3680,7 @@ async function test(){
 
 ## off('seiMessageReceived')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'seiMessageReceived', payloadTypes?: Array<number>, callback?: OnSeiMessageHandle): void
 
@@ -3710,7 +3710,7 @@ async function test(){
 
 ## setSuperResolution^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSuperResolution(enabled: boolean) : Promise<void>
 
@@ -3764,7 +3764,7 @@ async function test(){
 
 ## setVideoWindowSize^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVideoWindowSize(width: number, height: number) : Promise<void>
 
@@ -3821,7 +3821,7 @@ async function test(){
 
 ## on('superResolutionChanged')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type:'superResolutionChanged', callback: OnSuperResolutionChanged): void
 
@@ -3852,7 +3852,7 @@ async function test(){
 
 ## off('superResolutionChanged')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type:'superResolutionChanged', callback?: OnSuperResolutionChanged): void
 
@@ -3881,7 +3881,7 @@ async function test(){
 
 ## onPlaybackContentChanged
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onPlaybackContentChanged(callback: Callback<string>):void;
 
@@ -3914,7 +3914,7 @@ async function test(){
 
 ## offPlaybackContentChanged
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offPlaybackContentChanged(callback?: Callback<string>):void;
 
@@ -3950,7 +3950,7 @@ async function test(){
 
 ## getPlaybackStatisticMetrics^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getPlaybackStatisticMetrics(): Promise<PlaybackMetrics>
 
@@ -3991,7 +3991,7 @@ media.createAVPlayer(async (err: BusinessError, player: media.AVPlayer) => {
 
 ## onMetricsEvent^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onMetricsEvent(callback: Callback<Array<AVMetricsEvent>>): void
 
@@ -4024,7 +4024,7 @@ async function test(){
 
 ## offMetricsEvent^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offMetricsEvent(callback?: Callback<Array<AVMetricsEvent>>): void
 
@@ -4049,7 +4049,7 @@ async function test(){
 
 ## onTimedMetaData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onTimedMetaData(callback: Callback<AVTimedMetaData>): void
 
@@ -4081,7 +4081,7 @@ async function test(){
 
 ## offTimedMetaData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offTimedMetaData(callback?: Callback<AVTimedMetaData>): void
 
@@ -4112,7 +4112,7 @@ async function test(){
 
 ## getCurrentTrack
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getCurrentTrack(trackType: MediaType): Promise<number>
 

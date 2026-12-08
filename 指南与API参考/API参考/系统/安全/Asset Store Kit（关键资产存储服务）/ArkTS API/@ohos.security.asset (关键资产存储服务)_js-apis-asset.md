@@ -1,6 +1,6 @@
 # @ohos.security.asset (关键资产存储服务)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 关键资产存储服务提供了用户短敏感数据的安全存储及管理能力。其中，短敏感数据可以是密码类（账号/密码）、Token类（应用凭据）、其他关键明文（如银行卡号）等长度较短的用户敏感数据。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { asset } from '@kit.AssetStoreKit';
@@ -17,7 +17,7 @@ import { asset } from '@kit.AssetStoreKit';
 
 ## asset.add
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 add(attributes: AssetMap): Promise<void>
 
@@ -86,7 +86,7 @@ asset.add(attr).then(() => {
 
 ## asset.addSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addSync(attributes: AssetMap): void
 
@@ -147,7 +147,7 @@ asset.addSync(attr);
 
 ## asset.batchAdd
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 batchAdd(attributesArray: Array<AssetMap>): Promise<BatchResult>
 
@@ -226,7 +226,7 @@ asset.batchAdd(attributesArray).then((res: asset.BatchResult) => {
 
 ## asset.remove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(query: AssetMap): Promise<void>
 
@@ -286,7 +286,7 @@ asset.remove(query).then(() => {
 
 ## asset.removeSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeSync(query: AssetMap): void
 
@@ -338,7 +338,7 @@ asset.removeSync(query);
 
 ## asset.batchRemove
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 batchRemove(assetsToBeRemoved: Array<AssetMap>): Promise<void>
 
@@ -408,7 +408,7 @@ asset.batchRemove(assetsToBeRemoved).then(() => {
 
 ## asset.update
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 update(query: AssetMap, attributesToUpdate: AssetMap): Promise<void>
 
@@ -473,7 +473,7 @@ asset.update(query, attrsToUpdate).then(() => {
 
 ## asset.updateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateSync(query: AssetMap, attributesToUpdate: AssetMap): void
 
@@ -530,7 +530,7 @@ asset.updateSync(query, attrsToUpdate);
 
 ## asset.batchUpdate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 batchUpdate(sourceAttributes: Array<AssetMap>, destAttributes: Array<AssetMap>): Promise<BatchResult>
 
@@ -608,11 +608,11 @@ asset.batchUpdate(srcAttrs, destAttrs).then((res: asset.BatchResult) => {
 
 ## asset.preQuery
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 preQuery(query: AssetMap): Promise<Uint8Array>
 
-查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.query](#assetquery)和[asset.postQuery](#assetpostquery)接口。使用Promise异步回调。
+查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.query()](#assetquery)和[asset.postQuery()](#assetpostquery)接口。使用Promise异步回调。
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -671,11 +671,11 @@ asset.preQuery(query).then((challenge: Uint8Array) => {
 
 ## asset.preQuerySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 preQuerySync(query: AssetMap): Uint8Array
 
-查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.querySync](#assetquerysync12)、[asset.postQuerySync](#assetpostquerysync12)。使用同步方式返回结果。
+查询的预处理，用于需要用户认证的关键资产。在用户认证成功后，应当随后调用[asset.querySync()](#assetquerysync12)、[asset.postQuerySync()](#assetpostquerysync12)。使用同步方式返回结果。
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -733,11 +733,11 @@ console.info(`Succeeded in pre-querying with sync, the challenge is: `, challeng
 
 ## asset.query
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 query(query: AssetMap): Promise<Array<AssetMap>>
 
-查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuery](#assetprequery)接口，在本函数后调用[asset.postQuery](#assetpostquery)接口，开发步骤请参考[开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-query-auth)。使用Promise异步回调。
+查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuery()](#assetprequery)接口，在本函数后调用[asset.postQuery()](#assetpostquery)接口，开发步骤请参考[开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-query-auth)。使用Promise异步回调。
 
 如果未查询到符合条件的关键资产，将抛出"未找到关键资产"的异常，而非返回空的查询结果列表。
 
@@ -805,11 +805,11 @@ asset.query(query).then((res: Array<asset.AssetMap>) => {
 
 ## asset.querySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 querySync(query: AssetMap): Array<AssetMap>
 
-查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuerySync](#assetprequerysync12)，在本函数后调用[asset.postQuerySync](#assetpostquerysync12)，开发步骤请参考[开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-query-auth)。使用同步方式返回结果。
+查询一条或多条符合条件的关键资产。若查询需要用户认证的关键资产，则需要在本函数前调用[asset.preQuerySync()](#assetprequerysync12)，在本函数后调用[asset.postQuerySync()](#assetpostquerysync12)，开发步骤请参考[开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/asset-js-query-auth)。使用同步方式返回结果。
 
 如果未查询到符合条件的关键资产，将抛出"未找到关键资产"的异常，而非返回空的查询结果列表。
 
@@ -876,11 +876,11 @@ console.info(`Succeeded in querying Asset.`);
 
 ## asset.postQuery
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postQuery(handle: AssetMap): Promise<void>
 
-查询的后置处理，用于需要用户认证的关键资产（与[asset.preQuery](#assetprequery)函数成对出现）。使用Promise异步回调。
+查询的后置处理，用于需要用户认证的关键资产（与[asset.preQuery()](#assetprequery)函数成对出现）。使用Promise异步回调。
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -889,8 +889,8 @@ postQuery(handle: AssetMap): Promise<void>
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:--------------------|:-|:-----------------------------------------------------|
-|handle|[AssetMap](#assetmap)|是|待处理的查询句柄，包含[asset.preQuery](#assetprequery)执行成功返回的挑战值。|
+|:-----|:--------------------|:-|:-------------------------------------------------------|
+|handle|[AssetMap](#assetmap)|是|待处理的查询句柄，包含[asset.preQuery()](#assetprequery)执行成功返回的挑战值。|
 
 **返回值：**
 
@@ -927,11 +927,11 @@ asset.postQuery(handle).then(() => {
 
 ## asset.postQuerySync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 postQuerySync(handle: AssetMap): void
 
-查询的后置处理，用于需要用户认证的关键资产。需与[asset.preQuerySync](#assetprequerysync12)函数成对出现。使用同步方式返回结果。
+查询的后置处理，用于需要用户认证的关键资产。需与[asset.preQuerySync()](#assetprequerysync12)函数成对出现。使用同步方式返回结果。
 
 **元服务API：** 从API version 14开始，该接口支持在元服务中使用。
 
@@ -940,8 +940,8 @@ postQuerySync(handle: AssetMap): void
 **参数：**
 
 |参数名|类型|必填|说明|
-|:-----|:--------------------|:-|:---------------------------------------------------------------|
-|handle|[AssetMap](#assetmap)|是|待处理的查询句柄，包含[asset.preQuerySync](#assetprequerysync12)执行成功返回的挑战值。|
+|:-----|:--------------------|:-|:-----------------------------------------------------------------|
+|handle|[AssetMap](#assetmap)|是|待处理的查询句柄，包含[asset.preQuerySync()](#assetprequerysync12)执行成功返回的挑战值。|
 
 **错误码：**
 
@@ -970,7 +970,7 @@ asset.postQuerySync(handle);
 
 ## asset.querySyncResult^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 querySyncResult(query: AssetMap): Promise<SyncResult>
 
@@ -1018,7 +1018,7 @@ asset.querySyncResult(query).then((res: asset.SyncResult) => {
 
 ## TagType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，关键资产属性支持的数据类型。
 
@@ -1034,7 +1034,7 @@ asset.querySyncResult(query).then((res: asset.SyncResult) => {
 
 ## Tag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，关键资产支持的属性名称类型，用作[AssetMap](#assetmap)的键。
 
@@ -1080,7 +1080,7 @@ asset.querySyncResult(query).then((res: asset.SyncResult) => {
 
 ## Value
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Value = boolean | number | Uint8Array
 
@@ -1098,7 +1098,7 @@ type Value = boolean | number | Uint8Array
 
 ## AssetMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AssetMap = Map<Tag, Value>
 
@@ -1114,7 +1114,7 @@ type AssetMap = Map<Tag, Value>
 
 ## Accessibility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，关键资产基于锁屏状态的访问控制类型。
 
@@ -1130,7 +1130,7 @@ type AssetMap = Map<Tag, Value>
 
 ## AuthType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，关键资产支持的用户认证类型。
 
@@ -1145,7 +1145,7 @@ type AssetMap = Map<Tag, Value>
 
 ## SyncType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，关键资产支持的同步类型。
 
@@ -1162,7 +1162,7 @@ type AssetMap = Map<Tag, Value>
 
 ## ReturnType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，关键资产查询返回的结果类型。
 
@@ -1177,7 +1177,7 @@ type AssetMap = Map<Tag, Value>
 
 ## ConflictResolution
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，新增关键资产时的冲突（如：别名相同）处理策略。
 
@@ -1192,7 +1192,7 @@ type AssetMap = Map<Tag, Value>
 
 ## OperationType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，附属的操作类型。
 
@@ -1205,7 +1205,7 @@ type AssetMap = Map<Tag, Value>
 
 ## WrapType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，关键资产支持的加密导入导出类型。
 
@@ -1218,7 +1218,7 @@ type AssetMap = Map<Tag, Value>
 
 ## SyncResult^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 关键资产同步的结果。
 
@@ -1232,7 +1232,7 @@ type AssetMap = Map<Tag, Value>
 
 ## BatchErrInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 批量操作中单个关键资产的错误信息。
 
@@ -1248,9 +1248,9 @@ type AssetMap = Map<Tag, Value>
 
 ## BatchResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
-[batchAdd](#assetbatchadd)、[batchUpdate](#assetbatchupdate)和[batchRemove](#assetbatchremove)批量操作的结果。
+[batchAdd()](#assetbatchadd)、[batchUpdate()](#assetbatchupdate)和[batchRemove()](#assetbatchremove)批量操作的结果。
 
 **起始版本：** 26.0.0
 
@@ -1263,7 +1263,7 @@ type AssetMap = Map<Tag, Value>
 
 ## ErrorCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示错误码的枚举。
 

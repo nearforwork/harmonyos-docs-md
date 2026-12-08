@@ -8,7 +8,7 @@
 
 三方应用通过订阅故障事件和使能记录页面切换日志来获取故障发生时的页面切换日志信息，其实现原理如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/bTNcwd0CSI6IBqtBOQxAeA/zh-cn_image_0000002797992230.png?HW-CC-KV=V1&HW-CC-Date=20261202T085835Z&HW-CC-Expire=31536000000&HW-CC-Sign=63D4C4DB40B7132D83F6416CBBE7816A8EE82E3AA75AE4FFEB63598D3A1B8021)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/IOwamEA-S_-pWfaVy6zvgA/zh-cn_image_0000002801147636.png?HW-CC-KV=V1&HW-CC-Date=20261208T060809Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B45DD9762E5E0F3BF4F1B0BF6AF9AD416AC58E29614819ACE3A6B39DCF75E79)
 
 详细步骤如下：
 

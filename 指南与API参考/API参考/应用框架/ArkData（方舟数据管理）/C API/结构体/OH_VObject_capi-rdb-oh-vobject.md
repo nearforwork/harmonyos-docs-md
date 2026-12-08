@@ -1,6 +1,6 @@
 # OH_VObject
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_VObject {...} OH_VObject
@@ -8,7 +8,7 @@ typedef struct OH_VObject {...} OH_VObject
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示允许的数据字段类型。
 
@@ -20,11 +20,11 @@ typedef struct OH_VObject {...} OH_VObject
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------|:-------------------|
@@ -32,7 +32,7 @@ typedef struct OH_VObject {...} OH_VObject
 
 ### 成员函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------|:-----------------------------------|
@@ -44,11 +44,11 @@ typedef struct OH_VObject {...} OH_VObject
 
 ## 成员函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### putInt64()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*putInt64)(OH_VObject *valueObject, int64_t *value, uint32_t count)
@@ -76,7 +76,7 @@ int (*putInt64)(OH_VObject *valueObject, int64_t *value, uint32_t count)
 
 ### putDouble()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*putDouble)(OH_VObject *valueObject, double *value, uint32_t count)
@@ -104,7 +104,7 @@ int (*putDouble)(OH_VObject *valueObject, double *value, uint32_t count)
 
 ### putText()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*putText)(OH_VObject *valueObject, const char *value)
@@ -131,7 +131,7 @@ int (*putText)(OH_VObject *valueObject, const char *value)
 
 ### putTexts()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*putTexts)(OH_VObject *valueObject, const char **value, uint32_t count)
@@ -159,7 +159,7 @@ int (*putTexts)(OH_VObject *valueObject, const char **value, uint32_t count)
 
 ### destroy()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int (*destroy)(OH_VObject *valueObject)

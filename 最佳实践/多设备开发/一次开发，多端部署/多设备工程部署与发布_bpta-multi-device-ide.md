@@ -30,11 +30,11 @@
 
 建议使用DevEco Studio直接创建出三层架构的新工程。在编译器创建工程弹框中选择Flexible Layout Ability工程模板，该模板可以创建跨设备应用开发的三层工程结构。更多工程模板介绍内容可参考[工程模板介绍](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-template)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/YrdmpuH2SR6ZENinftbpKA/zh-cn_image_0000002489379062.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6208688627FAB11DFF37F0244477EEE33DECAE40DB18DC8FC668BB99EC1198E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/bmOK_5CNTSC9RoN3P1lRuw/zh-cn_image_0000002800685352.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D2B24CAB0389F288306444D614EB441A091F31573523486CA8201A1CD2AF0D0)
 
 配置工程名称、包名等基本信息，选择目标支持设备，完成设置后即可创建项目。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/OvLkl_OkSWOKKW_LCa3nrQ/zh-cn_image_0000002521538859.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5DA5A76B5DB7C87FE601AEB8F0A1391A1DA6D0E8A99EFB3238867CF31A16BB6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/myxwRACTTYCtX2ougYaTKQ/zh-cn_image_0000002829085267.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2A908749BF17CE8C11E663BE3A4DF0421576D9123E7FA445C6E419CF5D1D919)
 
 创建后的工程目录如下图所示：
 
@@ -42,7 +42,7 @@
 * features层默认创建两个HAR类型的Module，用于封装独立的功能模块与业务逻辑，提升模块化程度与复用性；
 * products层创建一个entry类型的[HAP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/hap-package)（Harmony Ability Package）Module，作为应用的主入口模块，承载设备与场景差异化的个性化配置和启动逻辑。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/bT2-J9MqT8WS-pOLzOrhNA/zh-cn_image_0000002489539042.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DD110B42B7CA9DF8591CB9398867DE833C1B2988C577524E9671048C61E956)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4kFBdYLVQASGioyKxwH05A/zh-cn_image_0000002800685350.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C4A0ECA22C5C19D8DBCAB6B923D343098B7274140110D9EE73970A959398C2B)
 
 根据业务需求，应用可以灵活规划新增或删除Module，具体操作步骤可以参考[添加和删除模块](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-add-new-module)。
 > 说明
@@ -55,13 +55,13 @@
 
 在新增Module时，可选择不同类型的Module进行创建。若需修改已创建Module的类型，只需编辑其module.json5配置文件中的"type"字段即可。"type"支持"entry/feature/har/shared"四个取值，分别表示应用的主模块、动态特性模块、静态共享包模块、动态共享包模块，开发者可参考[应用程序包开发与使用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-package-dev)，根据具体使用场景来选择或修改Module的类型。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/VihLSV-QTv-2CmDw0v5Hwg/zh-cn_image_0000002521658841.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E844DAE66A39B8E6C481AC1CA5A462E9923D7FB622B488B7581AA5C4B275F49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/4zJn0ZBhRcunn1u5x7IV8A/zh-cn_image_0000002800685354.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=20DD3A34B358230DEF3897AC5A945FC4B19A423397492CC54EE0F6436805ED25)
 
 **修改设备类型**
 
 在新增Module时，可指定该Module支持运行的设备类型；对于已创建的Module，可通过修改其module.json5配置文件中的[deviceTypes标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file#devicetypes标签)，修改支持运行的设备类型，支持"phone/tablet/2in1/tv/wearable/car"，分别对应手机、平板、电脑、智慧屏、智能穿戴、智能座舱设备。修改后需要点击右上角的"Sync Now"，否则改动不会生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/1OKz9qnaTx-Lfx_DHyxsLw/zh-cn_image_0000002489379064.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD8DFE54AB7BF45F0A3DB6B86D6A699A685AEEC63B5C7173038354EEA791AE52)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/PpUP2QSYTpS3LtOOsbfCrQ/zh-cn_image_0000002800525402.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCEA92D6A387184144B8034234F07C36588D8E4156AA0D2A89239C33F9FBAF5B)
 > 说明
 >
 > module.json5配置文件中定义了Module的各项基本配置信息，更多字段的详细说明可参考[module.json5配置文件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/module-configuration-file)。
@@ -78,7 +78,7 @@
 
 修改oh-package.json5文件后，请点击右上角的"Sync Now"，否则改动不会生效。更多详情参考[引用及管理共享包](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-har-import)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/J51iCYb5TxaDHKJtzjG3lQ/zh-cn_image_0000002521538863.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=76B44E0948F2DBB89AF46D9CE1D0BFFE97F26FBEC340F11D888D51D0F6411D4F "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/DPt7_-oyQ2O6zkjZpz9uHw/zh-cn_image_0000002800685356.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=F292569D72B04687BE29461BB0E2CBD2921A4C7B09CC5127BA71AE03BF36A525 "单击放大")
 
 ## 配置增强启动页
 
@@ -86,7 +86,7 @@
 
 |横向断点|sm|md|lg|xl|
 |:---|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/iokVNen7S52ekTZhwKIOOA/zh-cn_image_0000002489539044.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3A20B594EAD04FE8D3B4369C158C8C23D69234BBC8477CFC272531135F0528E "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/qMAQf30bSVmFwLt8xbqeQw/zh-cn_image_0000002521658843.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=25EDDF433D05B09C86326BB98714558DAA9E797DA20AF7A1773C4FB985DDC447 "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/FcXkjm0kSIOkO6YjEC18yQ/zh-cn_image_0000002489379066.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EB70A35FB07E4379A14DD36E9AFA3E5083824772707192A5EF0274CC24ED68E "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/DJPEK_soSDOtwwHXPSteEw/zh-cn_image_0000002521538865.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9B48EA9C28883926C6F81F590105FBEF5F440EB8A786C2E2C84597C25AE9CDE "点击放大")|
+|效果图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/0xIigr3TQv2r40qinMHv1g/zh-cn_image_0000002800525400.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=323CC4D3179292273A9CB039FC9F34560C3B5542EB71A3AFC928852197D425C9 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/DzpszR6yQCyP180uvmQ0pg/zh-cn_image_0000002800525396.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=012087325F3EAC82073FD72FF41C48840BC7DDD03287878A2D924A7B7F34016B "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/NiD9zCTqRQiNB7X5-5Kqrg/zh-cn_image_0000002829085269.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF90EE0A8C07D31A987E7587CA864CA1C020B22CCF72E0584E35B16F28F47322 "单击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/7sdzZt6mS4G2rmAStutDVA/zh-cn_image_0000002829205211.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=A019489025520A379EC3B11CC2D1047DD730CF42CB0E273A04697402013C1EDA "单击放大")|
 
 系统提供增强启动页配置能力，旨在保障应用在多端设备上启动页体验的一致性，减少开发者的手动适配工作。开发者可根据设计需求配置启动资源，相应资源也具备根据窗口尺寸进行缩放的能力，更易于多设备适配设计。
 
@@ -99,11 +99,11 @@
 
 发布一多应用时，可以配置应用分发至多种设备。默认分发设备为创建项目时所选的设备类型，但可根据实际需求调整。只需发布一次，用户即可在所有支持的设备上安装和使用您的应用。详细的发布流程可参考[发布HarmonyOS应用](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-0000002271695230)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/4HAWR2hAThy0ciF4h0M7Eg/zh-cn_image_0000002489539046.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2ACFA89464DF74C1555062006AA501C2FCE4BB2BF79B871DFF50C844D435FFE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/-n-RisPXT5Sbf26-9aYs_A/zh-cn_image_0000002829085273.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C58B6B80268DECED059C643AA77DC31298C481C477BBBDE4F22F6DF19221967)
 
 构建的一多工程若包含多个根据设备区分的HAP，且在[配置支持设备](https://developer.huawei.com/consumer/cn/doc/app/agc-help-release-app-devicetype-0000002271592112)时一并勾选了相关设备，应用程序（.app文件）在流水线或应用市场上被解包为N个Entry类型的HAP，根据HAP中的deviceTypes声明的设备类型，分发到不同设备。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/JgArz0sQRG-DSm9NeOzgHQ/zh-cn_image_0000002521658845.png?HW-CC-KV=V1&HW-CC-Date=20261130T080534Z&HW-CC-Expire=31536000000&HW-CC-Sign=C47F75D6DD2100B4D63DB5BEF5C60A935434771F2D6DFE687D8A67321BB29E21 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/yi5xfwhwTsiE16faA2UchA/zh-cn_image_0000002800525398.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0748152E429CFE02683EBD6AAF3523629D9F3A108BAC79A98B615AD6995FDC3 "单击放大")
 > 说明
 >
 > * 请确保软件包中声明的支持设备范围（即module.json5文件中"deviceTypes"字段的枚举值）包含HarmonyOS开发者中心上最终勾选的设备类型。若声明范围小于勾选范围，超出部分将不会生效。若要新增支持的设备，可参考[修改Module类型及设备类型](#section9471571818)。

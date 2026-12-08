@@ -1,6 +1,6 @@
 # DatePicker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DatePicker是滑动选择日期的组件，支持公历和农历切换，可配置日期范围、选择模式和文本样式。用于需要用户选择日期的应用场景，提供统一的日期选择交互体验，能够提升用户体验，减少开发工作量。
 > 说明
@@ -13,13 +13,13 @@ DatePicker是滑动选择日期的组件，支持公历和农历切换，可配�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该组件为基础组件，不建议包含子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DatePicker(options?: DatePickerOptions)
 
@@ -37,7 +37,7 @@ DatePicker(options?: DatePickerOptions)
 
 ## DatePickerOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 日期选择器组件的参数说明。
 
@@ -82,7 +82,7 @@ DatePicker(options?: DatePickerOptions)
 
 ## DatePickerMode^18+^枚举说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置日期展示模式。
 
@@ -100,13 +100,13 @@ DatePicker(options?: DatePickerOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### lunar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lunar(value: boolean)
 
@@ -127,7 +127,7 @@ lunar(value: boolean)
 
 ### lunar^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lunar(isLunar: Optional<boolean>)
 
@@ -150,7 +150,7 @@ lunar(isLunar: Optional<boolean>)
 
 ### disappearTextStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disappearTextStyle(value: PickerTextStyle)
 
@@ -174,7 +174,7 @@ disappearTextStyle(value: PickerTextStyle)
 
 ### disappearTextStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disappearTextStyle(style: Optional<PickerTextStyle>)
 
@@ -198,7 +198,7 @@ disappearTextStyle(style: Optional<PickerTextStyle>)
 
 ### textStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textStyle(value: PickerTextStyle)
 
@@ -222,7 +222,7 @@ textStyle(value: PickerTextStyle)
 
 ### textStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textStyle(style: Optional<PickerTextStyle>)
 
@@ -246,7 +246,7 @@ textStyle(style: Optional<PickerTextStyle>)
 
 ### selectedTextStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedTextStyle(value: PickerTextStyle)
 
@@ -266,7 +266,7 @@ selectedTextStyle(value: PickerTextStyle)
 
 ### selectedTextStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedTextStyle(style: Optional<PickerTextStyle>)
 
@@ -286,7 +286,7 @@ selectedTextStyle(style: Optional<PickerTextStyle>)
 
 ### enableHapticFeedback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableHapticFeedback(enable: Optional<boolean>)
 
@@ -340,7 +340,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
 ### canLoop^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 canLoop(isLoop: Optional<boolean>)
 
@@ -360,13 +360,13 @@ canLoop(isLoop: Optional<boolean>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: (value: DatePickerResult) => void)
 
@@ -384,7 +384,7 @@ onChange(callback: (value: DatePickerResult) => void)
 
 ### onDateChange^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDateChange(callback: Callback<Date>)
 
@@ -404,7 +404,7 @@ onDateChange(callback: Callback<Date>)
 
 ### onDateChange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDateChange(callback: Optional<Callback<Date>>)
 
@@ -427,7 +427,7 @@ onDateChange(callback: Optional<Callback<Date>>)
 
 ## DatePickerResult对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 日期选择器返回的时间格式。
 
@@ -443,11 +443,11 @@ onDateChange(callback: Optional<Callback<Date>>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（切换公历农历）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了日期选择器组件，点击按钮可以切换公历农历。
 
@@ -482,11 +482,11 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/vPbbfb3pRtaz1UUzZ-Q9Lw/zh-cn_image_0000002826513587.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=91A57C63401813D5AE5B0DC657668D3CA418B7DA5DA503B7473E7AF6CBD79F26)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/4qzhMYuzRPyizcovyz8IZg/zh-cn_image_0000002829748873.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=37D5C259352C95EBD1A5E62E31878D8278AD3FFA3E161F89D2ABC3D11F119E3E)
 
 ### 示例2（设置文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[disappearTextStyle](#disappeartextstyle10)、[textStyle](#textstyle10)、[selectedTextStyle](#selectedtextstyle10)设置文本样式。
 
@@ -517,11 +517,11 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/NhHqag7gQTGXI3_K9fwjNQ/zh-cn_image_0000002798153592.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=295BCF10E50FE7EDD17BF46774669C5492DFB7118CA9F84EB385275411DD9DAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/5kEsN5UbTV6469RObkj0qQ/zh-cn_image_0000002801309018.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=65DE965ADAD36DB190848777F6D7CF6FC1808D2F3C9540076BE2AC12882B547C)
 
 ### 示例3（设置显示年、月和月、日列）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置mode参数实现显示年、月和月、日列。
 
@@ -572,11 +572,11 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/pbOfGzQFR7StkGENXMfXjw/zh-cn_image_0000002797993658.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EDD5F60AA11A1A27CBF69F30E112D55573D791201E31E5EF5913DC73BCA0ACC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/d4PlrsJiQDGxQdJvD5RwJg/zh-cn_image_0000002801149074.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=77BF83D3CA071706E3E871B124F82707A7D928C30076AA8EB8546DE815743283)
 
 ### 示例4（设置循环滚动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，可以通过配置[canLoop](#canloop20)参数设置DatePicker是否循环滚动。
 
@@ -612,5 +612,5 @@ struct DatePickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/DChzGa0yTyqIFUENsFnZsw/zh-cn_image_0000002826633529.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DA9C73B373D8815CE7A65A79C238D57D21CE805013D06AE9F819D80B710C281)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/laPpJe-SSvSWYEqWhZIAVQ/zh-cn_image_0000002829708929.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A7CD2FAF020D925B6CFDEE3CB5C812DE88516E3012B8EF91ACFCA0FEB09106)
 

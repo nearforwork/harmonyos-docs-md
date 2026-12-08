@@ -1,6 +1,6 @@
 # resultSet (结果集)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 结果集是指用户调用关系型数据库查询接口之后返回的结果集合，提供了多种灵活的数据访问方式，以便用户获取各项数据。
 > 说明
@@ -11,13 +11,13 @@
 
 ## ResultSet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供通过查询数据库生成的数据库结果集的访问方法。
 
 ### 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 需要通过[RdbStore.query()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-data-rdb#query)获取resultSet对象。
 
@@ -35,7 +35,7 @@ promise.then((resultSet) => {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
@@ -53,7 +53,7 @@ promise.then((resultSet) => {
 
 ### getColumnIndex
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColumnIndex(columnName: string): number
 
@@ -87,7 +87,7 @@ if (success) {
 
 ### getColumnName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColumnName(columnIndex: number): string
 
@@ -117,7 +117,7 @@ const age = resultSet.getColumnName(2);
 
 ### goTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goTo(offset:number): boolean
 
@@ -152,7 +152,7 @@ promisequerygoto.then((resultSet) => {
 
 ### goToRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToRow(position: number): boolean
 
@@ -187,7 +187,7 @@ promisequerygotorow.then((resultSet) => {
 
 ### goToFirstRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToFirstRow(): boolean
 
@@ -216,7 +216,7 @@ promisequerygoFirst.then((resultSet) => {
 
 ### goToLastRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToLastRow(): boolean
 
@@ -245,7 +245,7 @@ promisequerygoLast.then((resultSet) => {
 
 ### goToNextRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToNextRow(): boolean
 
@@ -274,7 +274,7 @@ promisequerygoNext.then((resultSet) => {
 
 ### goToPreviousRow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 goToPreviousRow(): boolean
 
@@ -303,7 +303,7 @@ promisequerygoPrev.then((resultSet) => {
 
 ### getBlob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBlob(columnIndex: number): Uint8Array
 
@@ -331,7 +331,7 @@ const codes = resultSet.getBlob(resultSet.getColumnIndex("CODES"));
 
 ### getString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getString(columnIndex: number): string
 
@@ -359,7 +359,7 @@ const name = resultSet.getString(resultSet.getColumnIndex("NAME"));
 
 ### getLong
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLong(columnIndex: number): number
 
@@ -387,7 +387,7 @@ const age = resultSet.getLong(resultSet.getColumnIndex("AGE"));
 
 ### getDouble
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDouble(columnIndex: number): number
 
@@ -415,7 +415,7 @@ const salary = resultSet.getDouble(resultSet.getColumnIndex("SALARY"));
 
 ### isColumnNull
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isColumnNull(columnIndex: number): boolean
 
@@ -443,7 +443,7 @@ const isColumnNull = resultSet.isColumnNull(resultSet.getColumnIndex("CODES"));
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close(): void
 

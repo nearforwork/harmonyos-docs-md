@@ -1,6 +1,6 @@
 # ArkUI_NodeBorderStyle
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_NodeBorderStyle ArkUI_NodeBorderStyleOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_NodeBorderStyle ArkUI_NodeBorderStyleOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义边框样式配置项，用于设置节点边框的样式类型，支持实线、虚线、点线等多种样式。
 

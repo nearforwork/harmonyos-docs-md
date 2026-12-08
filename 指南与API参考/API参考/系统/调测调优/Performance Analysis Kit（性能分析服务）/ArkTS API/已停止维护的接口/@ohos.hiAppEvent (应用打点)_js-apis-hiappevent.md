@@ -1,6 +1,6 @@
 # @ohos.hiAppEvent (应用打点)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供了应用事件打点能力，包括对打点数据的落盘，以及对打点功能的管理配置。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import hiAppEvent from '@ohos.hiAppEvent';
@@ -18,7 +18,7 @@ import hiAppEvent from '@ohos.hiAppEvent';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 开发者在使用应用事件打点功能前，需要首先了解应用事件相关的参数规格定义。
 
@@ -51,7 +51,7 @@ import hiAppEvent from '@ohos.hiAppEvent';
 
 ## hiAppEvent.write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(eventName: string, eventType: EventType, keyValues: object, callback: AsyncCallback<void>): void
 
@@ -91,7 +91,7 @@ hiAppEvent.write("test_event", hiAppEvent.EventType.FAULT, eventParams, (err: Bu
 
 ## hiAppEvent.write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 write(eventName: string, eventType: EventType, keyValues: object): Promise<void>
 
@@ -134,7 +134,7 @@ hiAppEvent.write("test_event", hiAppEvent.EventType.FAULT, eventParams).then(() 
 
 ## hiAppEvent.configure
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 configure(config: ConfigOption): boolean
 
@@ -172,7 +172,7 @@ hiAppEvent.configure(config2);
 
 ## ConfigOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 此接口提供了应用打点的配置选项。
 
@@ -185,7 +185,7 @@ hiAppEvent.configure(config2);
 
 ## EventType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 事件类型枚举。
 
@@ -200,7 +200,7 @@ hiAppEvent.configure(config2);
 
 ## Event
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 此接口提供了所有预定义事件的事件名称常量。
 
@@ -214,7 +214,7 @@ hiAppEvent.configure(config2);
 
 ## Param
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 此接口提供了所有预定义参数的参数名称常量。
 

@@ -1,6 +1,6 @@
 # Interface (AVScreenCaptureRecorder)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 屏幕录制管理类，用于进行屏幕录制，支持录屏初始化、开始/暂停/恢复/停止录制、添加水印、隐私窗口豁免、麦克风开关控制、Picker模式选择和内容自动旋转等功能。适用于需要在应用内完成屏幕录制流程控制的场景，可帮助开发者灵活管理录屏生命周期、保护用户隐私并自定义录制输出。在调用AVScreenCaptureRecorder的方法前，需要先通过[createAVScreenCaptureRecorder()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-f#mediacreateavscreencapturerecorder12)创建一个AVScreenCaptureRecorder实例。
 
@@ -12,7 +12,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```TypeScript
 import { media } from '@kit.MediaKit';
@@ -20,7 +20,7 @@ import { media } from '@kit.MediaKit';
 
 ## init^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 init(config: AVScreenCaptureRecordConfig): Promise<void>
 
@@ -85,7 +85,7 @@ async function testInit() {
 
 ## startRecording^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 startRecording(): Promise<void>
 
@@ -133,7 +133,7 @@ async function testStartRecording() {
 
 ## stopRecording^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 stopRecording(): Promise<void>
 
@@ -181,7 +181,7 @@ async function testStopRecording() {
 
 ## pauseRecording
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 pauseRecording(): Promise<void>
 
@@ -236,7 +236,7 @@ async function testPauseRecording() {
 
 ## resumeRecording
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 resumeRecording(): Promise<void>
 
@@ -291,7 +291,7 @@ async function testResumeRecording() {
 
 ## addWatermark
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 addWatermark(watermark: image.PixelMap, config: WatermarkConfiguration): Promise<number>
 
@@ -361,7 +361,7 @@ async function testAddWaterMark() {
 
 ## skipPrivacyMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 skipPrivacyMode(windowIDs: Array<number>): Promise<void>
 
@@ -419,7 +419,7 @@ async function testSkipPrivacyMode() {
 
 ## setMicEnabled^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setMicEnabled(enable: boolean): Promise<void>
 
@@ -476,7 +476,7 @@ async function testSetMicEnable() {
 
 ## setPickerMode^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+
 
 setPickerMode(pickerMode: PickerMode): Promise<void>
 
@@ -533,7 +533,7 @@ async function testSetPickerMode() {
 
 ## excludePickerWindows^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+
 
 excludePickerWindows(excludedWindows: Array<number>): Promise<void>
 
@@ -592,7 +592,7 @@ async function testExcludePickerWindows() {
 
 ## presentPicker^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+
 
 presentPicker(): Promise<void>
 
@@ -647,7 +647,7 @@ async function testPresentPicker() {
 
 ## setContentAutoRotation
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 setContentAutoRotation(enable: boolean): Promise<void>
 
@@ -708,7 +708,7 @@ async function testSetContentAutoRotation() {
 
 ## release^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 release(): Promise<void>
 
@@ -758,7 +758,7 @@ async function testRelease() {
 
 ## on('stateChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'stateChange', callback: Callback<AVScreenCaptureStateCode>): void
 
@@ -795,7 +795,7 @@ async function testOnStateChange() {
 
 ## on('error')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -843,7 +843,7 @@ async function testOnError() {
 
 ## off('stateChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'stateChange', callback?: Callback<AVScreenCaptureStateCode>): void
 
@@ -878,7 +878,7 @@ async function testOffStateChange() {
 
 ## off('error')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 off(type: 'error', callback?: ErrorCallback): void
 

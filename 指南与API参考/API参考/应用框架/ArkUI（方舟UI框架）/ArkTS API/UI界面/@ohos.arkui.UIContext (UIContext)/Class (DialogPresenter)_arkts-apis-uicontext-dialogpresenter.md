@@ -1,6 +1,6 @@
 # Class (DialogPresenter)
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 提供统一的Dialog API，可创建并显示固定样式弹出框、自定义样式弹出框，并支持更新与关闭弹出框。适用于应用中需要弹出提示、确认、选择等弹出框交互的场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## present
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 present(options?: dialog.DialogStyleOptions): Promise<DialogResult>
 
@@ -100,11 +100,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/Bum3P_vbRPqR8V1ifhMzig/zh-cn_image_0000002798153228.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=24C1831C4E75FCC8DAC35FD938F23FF05293A15797A58DB4686EE8CBF8BB755A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/M-YALjv6TC2jW2ap12skQg/zh-cn_image_0000002801308658.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C859460A84FF6624C55794B4D34015C730648BD1100AB1E85F1ABC0D633A6AD)
 
 ## present
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 present(content: CustomBuilder | CustomBuilderWithId | ComponentContent<Object>, options?: dialog.DialogCustomOptions): Promise<DialogResult>
 
@@ -235,11 +235,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/nFbz4R3TTkOOYxQO-VqvWg/zh-cn_image_0000002797993300.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=93123AB3E88FF48827D5126420820C9377A73EE65A8823D0B6CB909B8A550CAE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/u46S5A9sTWqadf0SZHPTUw/zh-cn_image_0000002801148716.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE45CC558718D839B80AEB795379E3F0A4584A89302156C66B27B43D500C0761)
 
 ## update
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 update(content: ComponentContent<Object>, options?: dialog.DialogBaseOptions): Promise<void>
 
@@ -281,7 +281,7 @@ update(content: ComponentContent<Object>, options?: dialog.DialogBaseOptions): P
 
 ## dismiss
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 dismiss(target: number | ComponentContent<Object>): Promise<void>
 
@@ -381,5 +381,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/aamZwrU6RsS9uLkJTrboJw/zh-cn_image_0000002826633171.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=E45321D109B73C338B7D8879211B444ACCBFD2E2DEFEA2DA09C738D638CE124D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/NGXHF1cTRD26142OQoJ9BQ/zh-cn_image_0000002829708571.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE4DA7FE018CA2D0EFC5BF25CA73F09DC9DB6BA947BECAA90228A547BFE620B2)
 

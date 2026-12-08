@@ -8,7 +8,7 @@
 
 1. 构造[EccSignatureSpec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#eccsignaturespec20)对象，用于指定SM2签名参数。
 
-2. 调用[genEccSignature](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#geneccsignature20)，将EccSignatureSpec对象传入，转换为DER格式的SM2签名数据。
+2. 调用[genEccSignature()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#geneccsignature20)，将EccSignatureSpec对象传入，转换为DER格式的SM2签名数据。
 
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -36,7 +36,7 @@ function testSm2SignDataRsToDer() {
 
 1. 指定DER格式的SM2签名参数。
 
-2. 调用[genEccSignatureSpec](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#geneccsignaturespec20)，将DER格式数据传入，转换为（r、s）格式的SM2签名数据。
+2. 调用[genEccSignatureSpec()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework#geneccsignaturespec20)，将DER格式数据传入，转换为（r、s）格式的SM2签名数据。
 
 ```TypeScript
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';

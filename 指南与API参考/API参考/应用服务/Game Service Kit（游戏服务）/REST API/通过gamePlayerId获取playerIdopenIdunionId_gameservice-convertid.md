@@ -1,22 +1,22 @@
 # 通过gamePlayerId获取playerId/openId/unionId
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 调用该接口，传入Access Token、APP ID、gamePlayerId到华为服务器上获取HarmonyOS 4及以下游戏的玩家playerId、openId、unionId信息。
 
 ## 场景描述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过Access Token、APP ID、gamePlayerId信息到华为服务器上查询HarmonyOS 4及以下游戏的玩家playerId、openId、unionId信息。
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 * **承载协议**：HTTPS POST
 
@@ -34,7 +34,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |参数|是否必选|类型|描述|
 |:-----------|:---|:-----|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -45,7 +45,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 POST /gameservice/api/gbClientApi HTTP/1.1
@@ -61,7 +61,7 @@ method=external.hms.gs.player.transfer.convertId&accessToken=******&appId=xxxxxx
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |参数|是否必选|类型|描述|
 |:-------|:---|:-----|:-------------------------------------------------------------------------------------|
@@ -73,7 +73,7 @@ method=external.hms.gs.player.transfer.convertId&accessToken=******&appId=xxxxxx
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 HTTP/1.1 200 OK
@@ -93,7 +93,7 @@ Server: elb
 
 ## 调用示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```java
 Java

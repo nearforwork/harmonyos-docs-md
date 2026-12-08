@@ -1,6 +1,6 @@
 # @ohos.app.ability.Want (Want)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Want是对象间信息传递的载体，可以用于应用组件间的信息传递。
 
@@ -11,7 +11,7 @@ Want是对象间信息传递的载体，可以用于应用组件间的信息传�
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 受IPC通信的限制，启动Ability时传入的Want字段需满足如下要求。
 
@@ -20,7 +20,7 @@ Want是对象间信息传递的载体，可以用于应用组件间的信息传�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { Want } from '@kit.AbilityKit';
@@ -28,7 +28,7 @@ import { Want } from '@kit.AbilityKit';
 
 ## Want
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API**：从API version 11开始，该接口支持在元服务中使用。
 

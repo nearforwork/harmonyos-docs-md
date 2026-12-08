@@ -48,7 +48,7 @@
 
 ### 接口介绍
 
-通过API文档查看查询关键资产同步结果接口[asset.querySyncResult](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetquerysyncresult20)。
+从API版本20开始，系统提供异步接口[asset.querySyncResult()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetquerysyncresult20)以便开发者查询关键资产同步结果。
 
 在查询关键资产同步结果时，关键资产属性的内容（AssetMap）参数如下表所示。
 

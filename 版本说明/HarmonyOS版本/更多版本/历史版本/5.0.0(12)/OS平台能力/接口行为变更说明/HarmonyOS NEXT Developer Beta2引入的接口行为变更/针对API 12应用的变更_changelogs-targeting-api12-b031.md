@@ -447,8 +447,8 @@ ArkTS Sendable语法检查从API 12起启用。
 变更后：按压鼠标按键拖移过程中，中途经过的控件不再会收到鼠标事件。
 
 |变更前(按住鼠标进行拖移)|变更后(按住鼠标进行拖移)|
-|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/qEp0rxlQS3aDgTXzocYHjw/zh-cn_image_0000001956262518.gif?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=05260C9A50DCF99E25554ACB59FB33D8B25F62BCA944801BF5DB3F4E4D617A8E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/ifsvE4wuQl2dwEAv_Mao0A/zh-cn_image_0000001993301641.gif?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBECD0A3EB45EFA2738AFC6527B72E880321F46373BDC42441E4DCDDED21EC13)|
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/FgQzYkQ5R9iCyEAJFhrUbA/zh-cn_image_0000001956262518.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9CA91D1F8254650A76EB6BD835E710F41B4C5B5B5B5537D76E86981FDEC410E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/FbK3rVTxQ1OVdMCipwTdhg/zh-cn_image_0000001993301641.gif?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AC1244B4F65B2368F131616F459EFC1471C8AA35F880A867740D76C2FD5EE37)|
 
 **该能力起始支持的API Level**
 
@@ -584,7 +584,7 @@ struct SubHeaderExample {
 
 在PC/2in1设备下，全屏状态下的状态栏显示控制由系统布局约束，无需再调用接口去控制状态栏的显示和隐藏。即设置的setWindowSystemBarEnable、setSystemBarEnable在PC/2in1设备上不生效。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/hZkRWJA9RCagVQS3yoTRqw/zh-cn_image_0000001993261849.png?HW-CC-KV=V1&HW-CC-Date=20261130T094510Z&HW-CC-Expire=31536000000&HW-CC-Sign=37A82334F7564FDA62BCB54BB4D2AEC4C8EFFC1CB97617278D85F670EE7584D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/SwIEDYSSTxCn-IDZQKCTlw/zh-cn_image_0000001993261849.png?HW-CC-KV=V1&HW-CC-Date=20261203T083107Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AC496B83B6429DC2019413484FC357F5533699AF82E4AA27C154B1862EDF51D)
 
 **变更影响**
 

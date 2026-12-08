@@ -6,13 +6,13 @@
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/IehQrphDQBaInx3wzENzdA/zh-cn_image_0000002798153074.png?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D8B758710CC6CE46A1A876DDAE0DB86B866A7A675515294248D2594D7464355)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/DoPTTulARsuchRDn7MMF0A/zh-cn_image_0000002801308504.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD0C406DFEFD7158EAFCFD1AD71E7B1B616DD9986105E580779B660C69123438)
 
 ## 世界坐标系
 
 以下方图片指示坐标系辅助表示人脸朝向。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/FwrSsmbXQFyATdQ_g6TQLA/zh-cn_image_0000002797993146.png?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=45A8BCFB4D8247A43282C5D2FB611B998497C1D6848A6C75D7A2E946136B6927)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/B7mmH6UKRJuUIsX4_FVyfQ/zh-cn_image_0000002801148564.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=AECE9886ED39ABA080DFB4D85E7BA61F642CF301013AF8A5340B166C3374098D)
 
 ## 开发步骤
 

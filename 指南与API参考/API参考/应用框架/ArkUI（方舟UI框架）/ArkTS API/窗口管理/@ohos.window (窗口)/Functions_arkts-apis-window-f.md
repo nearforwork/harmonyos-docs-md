@@ -1,6 +1,6 @@
 # Functions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { window } from '@kit.ArkUI';
@@ -18,7 +18,7 @@ import { window } from '@kit.ArkUI';
 
 ## window.createWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createWindow(config: Configuration, callback: AsyncCallback<Window>): void
 
@@ -95,7 +95,7 @@ export default class EntryAbility extends UIAbility {
 
 ## window.createWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createWindow(config: Configuration): Promise<Window>
 
@@ -174,7 +174,7 @@ export default class EntryAbility extends UIAbility {
 
 ## window.findWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 findWindow(name: string): Window
 
@@ -218,7 +218,7 @@ try {
 
 ## window.getLastWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastWindow(ctx: BaseContext, callback: AsyncCallback<Window>): void
 
@@ -296,7 +296,7 @@ export default class EntryAbility extends UIAbility {
 
 ## window.getLastWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastWindow(ctx: BaseContext): Promise<Window>
 
@@ -377,7 +377,7 @@ export default class EntryAbility extends UIAbility {
 
 ## window.shiftAppWindowFocus^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shiftAppWindowFocus(sourceWindowId: number, targetWindowId: number): Promise<void>
 
@@ -644,7 +644,7 @@ struct Index {
 
 ## window.getWindowsByCoordinate^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getWindowsByCoordinate(displayId: number, windowNumber?: number, x?: number, y?: number): Promise<Array<Window>>
 
@@ -709,7 +709,7 @@ export default class EntryAbility extends UIAbility {
 
 ## window.getAllWindowLayoutInfo^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllWindowLayoutInfo(displayId: number): Promise<Array<WindowLayoutInfo>>
 
@@ -770,7 +770,7 @@ try {
 
 ## window.getAllWindowLayoutInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getAllWindowLayoutInfo(displayId: number, option?: WindowInfoOptions): Promise<Array<WindowLayoutInfo>>
 
@@ -837,7 +837,7 @@ try {
 
 ## window.getVisibleWindowInfo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVisibleWindowInfo(): Promise<Array<WindowInfo>>
 
@@ -896,7 +896,7 @@ try {
 
 ## window.getGlobalWindowMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getGlobalWindowMode(displayId?: number): Promise<number>
 
@@ -949,7 +949,7 @@ try {
 
 ## window.setWatermarkImageForAppWindows^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 setWatermarkImageForAppWindows(pixelMap: image.PixelMap | undefined): Promise<void>
 
@@ -1013,7 +1013,7 @@ image.createPixelMap(color, initializationOptions).then((pixelMap: image.PixelMa
 
 ## window.setStartWindowBackgroundColor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setStartWindowBackgroundColor(moduleName: string, abilityName: string, color: ColorMetrics): Promise<void>
 
@@ -1253,7 +1253,7 @@ function reqPermissionsFromUser(permissions: Array<Permissions>, context: common
 
 ## window.onApplicationFocusStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onApplicationFocusStateChange(callback: Callback<boolean>): void
 
@@ -1287,7 +1287,7 @@ try {
 
 ## window.offApplicationFocusStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offApplicationFocusStateChange(callback?: Callback<boolean>): void
 
@@ -1392,7 +1392,7 @@ try {
 
 ## window.create^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 create(id: string, type: WindowType, callback: AsyncCallback<Window>): void
 
@@ -1434,7 +1434,7 @@ window.create('test', window.WindowType.TYPE_APP, (err: BusinessError, data) => 
 
 ## window.create^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 create(id: string, type: WindowType): Promise<Window>
 
@@ -1479,7 +1479,7 @@ promise.then((data) => {
 
 ## window.create^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 create(ctx: BaseContext, id: string, type: WindowType, callback: AsyncCallback<Window>): void
 
@@ -1519,7 +1519,7 @@ window.create(globalThis.getContext(), 'test', window.WindowType.TYPE_SYSTEM_ALE
 
 ## window.create^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 create(ctx: BaseContext, id: string, type: WindowType): Promise<Window>
 
@@ -1561,7 +1561,7 @@ promise.then((data) => {
 
 ## window.find^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 find(id: string, callback: AsyncCallback<Window>): void
 
@@ -1598,7 +1598,7 @@ window.find('test', (err: BusinessError, data) => {
 
 ## window.find^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 find(id: string): Promise<Window>
 
@@ -1638,7 +1638,7 @@ promise.then((data) => {
 
 ## window.getTopWindow^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTopWindow(callback: AsyncCallback<Window>): void
 
@@ -1676,7 +1676,7 @@ window.getTopWindow((err: BusinessError, data) => {
 
 ## window.getTopWindow^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTopWindow(): Promise<Window>
 
@@ -1712,7 +1712,7 @@ promise.then((data)=> {
 
 ## window.getTopWindow^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTopWindow(ctx: BaseContext, callback: AsyncCallback<Window>): void
 
@@ -1760,7 +1760,7 @@ export default class EntryAbility extends UIAbility {
 
 ## window.getTopWindow^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTopWindow(ctx: BaseContext): Promise<Window>
 

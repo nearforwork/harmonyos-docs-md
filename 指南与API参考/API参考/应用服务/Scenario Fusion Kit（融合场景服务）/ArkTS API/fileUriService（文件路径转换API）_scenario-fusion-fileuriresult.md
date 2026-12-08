@@ -1,6 +1,6 @@
 # fileUriService（文件路径转换API）
 
-> phone 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 26.0.0+
+> phone 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 26.0.0+ | car 26.0.1+
 
 本模块为开发者在HarmonyOS 4及以下到HarmonyOS 5及以上的升级场景和克隆场景，调用该接口可以将源文件路径转换为目标文件路径。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | tablet | tv
+> phone | tablet | tv | car
 
 ```typescript
 import { fileUriService } from '@kit.ScenarioFusionKit';
@@ -16,7 +16,7 @@ import { fileUriService } from '@kit.ScenarioFusionKit';
 
 ## FileUriResult
 
-> phone 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 26.0.0+
+> phone 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 26.0.0+ | car 26.0.1+
 
 该类提供融合场景文件路径转换的对象。
 
@@ -34,7 +34,7 @@ import { fileUriService } from '@kit.ScenarioFusionKit';
 
 ## TargetType
 
-> phone 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 26.0.0+
+> phone 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 26.0.0+ | car 26.0.1+
 
 该枚举定义了对象URI的类型。
 
@@ -52,7 +52,7 @@ import { fileUriService } from '@kit.ScenarioFusionKit';
 
 ## convertFileUris
 
-> phone 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 26.0.0+
+> phone 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 26.0.0+ | car 26.0.1+
 
 convertFileUris(sourceFileUris: Array<string>): Promise<Array<FileUriResult>>
 

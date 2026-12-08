@@ -2,7 +2,7 @@
 
 在视频分享或者编辑场景时，开发者有时需要将HDR Vivid视频转换为SDR视频，可以调用AVCodec能力实现该功能。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/yDkUZi10Tm2m-HctfZ8MnA/zh-cn_image_0000002826512219.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E7E801A23E9FA5B2B484E8CD64686BE387B07644019D2BC60B81046CA8BD602)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/MNXnK2ziTa6unCM81uNZuA/zh-cn_image_0000002829747499.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7112A6DCA7C8322821E5502584A8B7BB88B3E90D3659C9CB9D92EF70B09BD2E)
 
 ## 限制约束
 

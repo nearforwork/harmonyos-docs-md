@@ -1,6 +1,6 @@
 # ApplicationContext (应用上下文)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ApplicationContext作为应用上下文，继承自[Context](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-context)，提供了应用生命周期监听、进程管理、应用环境设置等应用级别的管控能力。
 > 说明
@@ -11,7 +11,7 @@ ApplicationContext作为应用上下文，继承自[Context](https://developer.h
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { common } from '@kit.AbilityKit';
 
 ## ApplicationContext.on('abilityLifecycle')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'abilityLifecycle', callback: AbilityLifecycleCallback): number
 
@@ -129,7 +129,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ApplicationContext.off('abilityLifecycle')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'abilityLifecycle', callbackId: number, callback: AsyncCallback<void>): void
 
@@ -186,7 +186,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ApplicationContext.off('abilityLifecycle')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'abilityLifecycle', callbackId: number): Promise<void>
 
@@ -242,7 +242,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.on('environment')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'environment', callback: EnvironmentCallback): number
 
@@ -330,7 +330,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ApplicationContext.off('environment')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'environment', callbackId: number, callback: AsyncCallback<void>): void
 
@@ -386,7 +386,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ApplicationContext.off('environment')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'environment', callbackId: number): Promise<void>
 
@@ -441,7 +441,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.on('applicationStateChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'applicationStateChange', callback: ApplicationStateChangeCallback): void
 
@@ -512,7 +512,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.off('applicationStateChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'applicationStateChange', callback?: ApplicationStateChangeCallback): void
 
@@ -571,7 +571,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.onSystemConfigurationUpdated^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onSystemConfigurationUpdated(callback: systemConfiguration.UpdatedCallback): void
 
@@ -657,7 +657,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ApplicationContext.offSystemConfigurationUpdated^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 offSystemConfigurationUpdated(callback?: systemConfiguration.UpdatedCallback): void
 
@@ -726,7 +726,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ApplicationContext.getRunningProcessInformation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRunningProcessInformation(): Promise<Array<ProcessInformation>>
 
@@ -774,7 +774,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.getRunningProcessInformation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRunningProcessInformation(callback: AsyncCallback<Array<ProcessInformation>>): void
 
@@ -823,7 +823,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.getUIAbilityChildProcessInfos
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getUIAbilityChildProcessInfos(): Promise<Array<ChildProcessInformation>>
 
@@ -877,7 +877,7 @@ export default class EntryAbility extends UIAbility {
 
 ## ApplicationContext.killAllProcesses
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 killAllProcesses(): Promise<void>
 
@@ -922,7 +922,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.killAllProcesses^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 killAllProcesses(clearPageStack: boolean): Promise<void>
 
@@ -975,7 +975,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.killAllProcesses
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 killAllProcesses(callback: AsyncCallback<void>): void
 
@@ -1024,7 +1024,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.setColorMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorMode(colorMode: ConfigurationConstant.ColorMode): void
 
@@ -1078,7 +1078,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.setLanguage^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setLanguage(language: string): void
 
@@ -1131,7 +1131,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.clearUpApplicationData^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearUpApplicationData(): Promise<void>
 
@@ -1176,7 +1176,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.clearUpApplicationData^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearUpApplicationData(callback: AsyncCallback<void>): void
 
@@ -1226,7 +1226,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.restartApp^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restartApp(want: Want): void
 
@@ -1308,7 +1308,7 @@ struct Index {
 
 ## ApplicationContext.getCurrentAppCloneIndex^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAppCloneIndex(): number
 
@@ -1354,7 +1354,7 @@ export default class MyAbility extends UIAbility {
 
 ## ApplicationContext.setFont^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFont(font: string): void
 
@@ -1479,7 +1479,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ## ApplicationContext.setFontSizeScale^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFontSizeScale(fontSizeScale: number): void
 
@@ -1619,7 +1619,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ## ApplicationContext.getAllWindowStages^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getAllWindowStages(): Promise<Array<window.WindowStage>>
 
@@ -1867,7 +1867,7 @@ struct Index {
 
 ## ApplicationContext.getUIAbilityByInstanceId
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getUIAbilityByInstanceId(instanceId: string): UIAbility
 

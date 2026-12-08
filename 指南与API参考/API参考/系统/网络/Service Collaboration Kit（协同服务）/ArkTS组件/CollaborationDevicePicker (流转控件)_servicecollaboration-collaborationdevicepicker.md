@@ -1,6 +1,6 @@
 # CollaborationDevicePicker (流转控件)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 该模块提供流转入口组件，点击流转入口组件后，会拉起设备选择面板。
 
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { CollaborationDevicePicker } from '@kit.ServiceCollaborationKit';
@@ -18,7 +18,7 @@ import { CollaborationDevicePicker } from '@kit.ServiceCollaborationKit';
 
 ## CollaborationDevicePicker
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 流转控件对象，用于创建控件对象实例。
 
@@ -37,7 +37,7 @@ import { CollaborationDevicePicker } from '@kit.ServiceCollaborationKit';
 
 ### build
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 build(): void
 
@@ -77,5 +77,5 @@ struct Index {
 
 |**图1** 设备选择界面的应用描述信息效果图|**图2** 点击流转入口组件后，拉起设备选择面板效果图|**图3** 设备流转成功后效果图|**图4** 流转失败效果图|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|设备选择界面最上方为应用描述部分，包括应用图标、应用名称、应用描述信息![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/dycnqzWET9SqPwfrmJkiWg/zh-cn_image_0000002797994540.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A15AB54A239D70EAC4436493FD109AF6FB4952F1F04DC8CC65CDD7EE4CF7981)|页面右上角为流转图标，点击后会从设备底部弹出设备选择面板![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/rViStxPqRa61BNRLIjdhmg/zh-cn_image_0000002826634411.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=092BC0422B37A27F0C66BA961A1743EC1A30C36CA67EC330632E5E2E2AA2E738)|流转图标和设备信息会变蓝色![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/da_ZFmcBSfqO7qp8olzaHQ/zh-cn_image_0000002826514473.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD7AB7F60EB001BD333FF3587345BA5B6787C357CEF36E43DC3370FF0BEAABF2)|流转失败效果图![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/fihMk_ecTz-aSf4DDpjzAA/zh-cn_image_0000002798154474.png?HW-CC-KV=V1&HW-CC-Date=20261130T072825Z&HW-CC-Expire=31536000000&HW-CC-Sign=B32501A19A4BA35A42E9A57D188FD4B8A941A5089EF7C5935B376DDD8039D112)|
+|设备选择界面最上方为应用描述部分，包括应用图标、应用名称、应用描述信息![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/fv-cz7ETSg6mwO-a2pLn9Q/zh-cn_image_0000002801149948.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80BEE964EDDE3155D568BAACCD773A2C86FBA6E87159368B9D8CF92507BB549)|页面右上角为流转图标，点击后会从设备底部弹出设备选择面板![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/ExAD3dO0R_yuN8WNK75bCw/zh-cn_image_0000002829709803.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=99C52009B39E81C32B6F53B0E31726663AF68182426C9D794AEA7817C3E69457)|流转图标和设备信息会变蓝色![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/AX9FU1tkQny44HgvRHC6Rg/zh-cn_image_0000002829749747.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=86923242EDB9A02C2233E2256B16812EA70D6888C29D074D1F81CB288333A399)|流转失败效果图![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/KXURsYizQnOXsmzcqoWk1w/zh-cn_image_0000002801309896.png?HW-CC-KV=V1&HW-CC-Date=20261208T060851Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2C948214C2070F1E9F91388E5380B227F8B5A012E2C0AD69EFD4CB9FA33DEB9)|
 

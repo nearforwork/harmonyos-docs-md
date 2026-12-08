@@ -6,17 +6,17 @@
 
 1. 点击**File > Settings** （macOS为**DevEco Studio > Preferences/Settings** ）**> CodeGenie** **> Knowledge >** **Docs** ，或在DevEco Studio右侧边栏点击**CodeGenie** （或输入快捷键**Alt/Option+U** ）**>** **@** **Add Context** **> Docs > Set Local Knowledge Base**，进入配置页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/wvkI4CJxRUSkaP-XyGWxNA/zh-cn_image_0000002793023706.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4647C9D49B8EB5188CD6B36FA4A8D9F6352783B497673AA20FCA622563C9D6D4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/W-rv77PBQNerQXXIEDJLpw/zh-cn_image_0000002793023706.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=896C2515576E10C9D69B13D8439DEBE079AB0265E34CA2205ACDC4843F1489A2)
 
-2. 首次打开时，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/kBzyZdPeSZm8twMA4IOVTA/zh-cn_image_0000002792863738.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F87E35E6E0EBCFFBB4F3938A3088423D9D8935D2FD729E9C24868FDB9D4AFE4A "点击放大")按钮，填写相关信息，创建文档集。
+2. 首次打开时，点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/1-pVxt4oRt27glfqYqZSdg/zh-cn_image_0000002792863738.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5D79F33E7820D8767128687CAD60F789A2FC98AEF27EDC75BE95594338E56EE "单击放大")按钮，填写相关信息，创建文档集。
 
    * **Knowledge Base Path**：知识库保存路径。在同一个路径下保存的文档集，会形成一个知识库。
    * **Document set name**：文档集名称。
    * **Description**：可选，文档集描述。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/KiuvX27GTJOTEe3o-JMTQw/zh-cn_image_0000002821823657.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=599F5FED1082056AB68539B64CE237CA2B081F842E24841D6E91DF064EE12FD2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/oytwW-gSSFKIxTkwtnbdkA/zh-cn_image_0000002821823657.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DB4125CD0AF2AEA3685507CE0D6BC39639F2A27271F32434DF4B87050200882)
 
-3. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/uiGsWTqHRA2uO_Lx9JFbKQ/zh-cn_image_0000002793023702.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7D4D3FDD10BE9D53A1B5D86BFACC6F303C53096B0D0926DBDEFA9FD09EC94A1 "点击放大")按钮，添加文档集中的文件，添加成功的文件在下方展示。
+3. 点击![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6b/v3/RPhqpCIHR8ydnUf0FKIfIw/zh-cn_image_0000002793023702.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=86971CAE1DBDDE74F41F7549601E5BE6C1561896C8C6E3205862EC510EF1DAC4 "单击放大")按钮，添加文档集中的文件，添加成功的文件在下方展示。
 
    > 说明
    > 1. 支持的文件格式：txt、md、json、html、cpp、ets、ts、js。
@@ -25,15 +25,15 @@
    > 4. 单个知识库中文档集个数：不超过20个。
    > 5. 单个知识库大小：不超过50M。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/EGSfO9AyThqVf9oVyDCxkg/zh-cn_image_0000002821743647.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=48F841DCE08251C7BC00F888C92285B5AE816D7076904143D792F3EB7443B240)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/l_P3FCIkTAu2bqsM6IybiA/zh-cn_image_0000002821743647.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F832C764D9EFD1DEA40A14580E494C94A155A6C2C916D163DA4AA75507C2289)
 
 4. 点击"**OK** "，完成本地知识库配置和同步，在DevEco Studio页面下方**Storing document set**可查看同步进度。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/lVuCw2WUTo2_PoHhHNqFMA/zh-cn_image_0000002821743651.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE169C28824C87792A1563804901FBCF084C693EB9E60C9646CB0D6A9216960B "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/07Qh2_jzR3CE5lnmalToYw/zh-cn_image_0000002821743651.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=4161A0E6300D031AC1516A928D3D64088A3BEF55DF1DB4C0172FF112017E1554 "单击放大")
 
 5. 同步完成后，在对话框中输入**@** 符号选择**Docs** ，或点击上方**@** **Add Context** **> Docs**，选择需要的文档集。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8sKZ1Cj-RTWUNqMms0cxxw/zh-cn_image_0000002821823653.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=6453353A5DA43CD71C1EC11F18268F6E78FE4A77F851A6B2AA6CE5B040F3B218)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/P7NUjeMlQEWUI8z2b3XJSQ/zh-cn_image_0000002821823653.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=E06A1AD77DDE731167B02CE1F41778775A13FE917B61E31887EE84A19827226C)
 
 6. 选择代码文件进行问答，具体请参考[智能问答](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-harmonyos-ask)。
 

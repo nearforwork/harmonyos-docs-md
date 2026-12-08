@@ -1,6 +1,6 @@
 # Image_PositionArea
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 typedef struct Image_PositionArea {...} Image_PositionArea
@@ -8,7 +8,7 @@ typedef struct Image_PositionArea {...} Image_PositionArea
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 要读取或写入的图像像素区域。
 
@@ -20,11 +20,11 @@ typedef struct Image_PositionArea {...} Image_PositionArea
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------|

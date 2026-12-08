@@ -1,6 +1,6 @@
 # Component3D
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 3D渲染组件，用于将ArkGraphics 3D场景或glTF（.gltf文件和.glb文件）模型渲染到ArkUI界面中，支持自定义场景模式与自动场景模式，并提供自定义渲染管线能力。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Component3D(sceneOptions?: SceneOptions)
 
@@ -31,7 +31,7 @@ Component3D(sceneOptions?: SceneOptions)
 
 ## SceneOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Component3D组件配置选项。
 
@@ -46,7 +46,7 @@ Component3D组件配置选项。
 
 ## ModelType枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 渲染合成模式类型枚举，用于指定3D场景的渲染输出方式。
 
@@ -61,7 +61,7 @@ Component3D组件配置选项。
 
 ## Scene
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Scene = import('../api/@ohos.graphics.scene').Scene
 
@@ -77,13 +77,13 @@ type Scene = import('../api/@ohos.graphics.scene').Scene
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### environment
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 environment(uri: ResourceStr)
 
@@ -101,7 +101,7 @@ environment(uri: ResourceStr)
 
 ### customRender
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 customRender(uri: ResourceStr, selfRenderUpdate: boolean)
 
@@ -120,7 +120,7 @@ customRender(uri: ResourceStr, selfRenderUpdate: boolean)
 
 ### shader
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shader(uri: ResourceStr)
 
@@ -138,7 +138,7 @@ shader(uri: ResourceStr)
 
 ### shaderImageTexture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shaderImageTexture(uri: ResourceStr)
 
@@ -156,7 +156,7 @@ shaderImageTexture(uri: ResourceStr)
 
 ### shaderInputBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 shaderInputBuffer(buffer: Array<number>)
 
@@ -174,7 +174,7 @@ shaderInputBuffer(buffer: Array<number>)
 
 ### renderWidth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderWidth(value: Dimension)
 
@@ -196,7 +196,7 @@ renderWidth(value: Dimension)
 
 ### renderHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderHeight(value: Dimension)
 
@@ -218,13 +218,13 @@ renderHeight(value: Dimension)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例效果请以真机运行为准，当前DevEco Studio预览器不支持。
 

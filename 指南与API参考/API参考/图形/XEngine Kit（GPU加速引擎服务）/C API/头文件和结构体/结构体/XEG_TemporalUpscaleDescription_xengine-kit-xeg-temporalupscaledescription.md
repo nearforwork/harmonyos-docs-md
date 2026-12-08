@@ -1,10 +1,10 @@
 # XEG_TemporalUpscaleDescription
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述下发时域AI超分渲染命令时的输入信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:--------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -36,11 +36,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### depthImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_TemporalUpscaleDescription::depthImage
@@ -52,7 +52,7 @@ VkImageView XEG_TemporalUpscaleDescription::depthImage
 
 ### dynamicMaskImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_TemporalUpscaleDescription::dynamicMaskImage
@@ -64,7 +64,7 @@ VkImageView XEG_TemporalUpscaleDescription::dynamicMaskImage
 
 ### inputImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_TemporalUpscaleDescription::inputImage
@@ -76,7 +76,7 @@ VkImageView XEG_TemporalUpscaleDescription::inputImage
 
 ### jitterX
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 float XEG_TemporalUpscaleDescription::jitterX
@@ -88,7 +88,7 @@ float XEG_TemporalUpscaleDescription::jitterX
 
 ### jitterY
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 float XEG_TemporalUpscaleDescription::jitterY
@@ -100,7 +100,7 @@ float XEG_TemporalUpscaleDescription::jitterY
 
 ### motionVectorImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_TemporalUpscaleDescription::motionVectorImage
@@ -112,7 +112,7 @@ VkImageView XEG_TemporalUpscaleDescription::motionVectorImage
 
 ### outputImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_TemporalUpscaleDescription::outputImage
@@ -124,7 +124,7 @@ VkImageView XEG_TemporalUpscaleDescription::outputImage
 
 ### resetHistory
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 bool XEG_TemporalUpscaleDescription::resetHistory
@@ -136,7 +136,7 @@ bool XEG_TemporalUpscaleDescription::resetHistory
 
 ### steadyLevel
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 float XEG_TemporalUpscaleDescription::steadyLevel

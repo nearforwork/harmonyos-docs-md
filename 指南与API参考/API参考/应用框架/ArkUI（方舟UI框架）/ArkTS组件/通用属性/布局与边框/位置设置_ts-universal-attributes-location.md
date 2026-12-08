@@ -1,6 +1,6 @@
 # 位置设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件对齐方式、布局方向及显示位置。
 > 说明
@@ -9,7 +9,7 @@
 
 ## align
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 align(value: Alignment): T
 
@@ -35,7 +35,7 @@ align(value: Alignment): T
 
 ## align^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 align(alignment: Alignment | LocalizedAlignment): T
 
@@ -63,7 +63,7 @@ align(alignment: Alignment | LocalizedAlignment): T
 
 ## direction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 direction(value: Direction): T
 
@@ -89,7 +89,7 @@ direction(value: Direction): T
 
 ## position
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 position(value: Position | Edges | LocalizedEdges): T
 
@@ -124,7 +124,7 @@ position(value: Position | Edges | LocalizedEdges): T
 
 ## markAnchor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 markAnchor(value: Position | LocalizedPosition): T
 
@@ -150,7 +150,7 @@ markAnchor(value: Position | LocalizedPosition): T
 
 ## offset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 offset(value: Position | Edges | LocalizedEdges): T
 
@@ -176,7 +176,7 @@ offset(value: Position | Edges | LocalizedEdges): T
 
 ## alignRules^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignRules(value: AlignRuleOption): T
 
@@ -202,7 +202,7 @@ alignRules(value: AlignRuleOption): T
 
 ## alignRules^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignRules(alignRule: LocalizedAlignRuleOptions): T
 
@@ -230,7 +230,7 @@ alignRules(alignRule: LocalizedAlignRuleOptions): T
 
 ## layoutGravity^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 layoutGravity(alignment: LocalizedAlignment): T
 
@@ -258,7 +258,7 @@ layoutGravity(alignment: LocalizedAlignment): T
 
 ## AlignRuleOption^9+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -276,7 +276,7 @@ layoutGravity(alignment: LocalizedAlignment): T
 
 ## HorizontalAlignParam^23+^对象说明
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义在相对布局组件中子组件在水平方向上的对齐规则。
 > 说明
@@ -298,7 +298,7 @@ layoutGravity(alignment: LocalizedAlignment): T
 
 ## VerticalAlignParam^23+^对象说明
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 定义在相对布局组件中子组件在垂直方向上的对齐规则。
 > 说明
@@ -320,7 +320,7 @@ layoutGravity(alignment: LocalizedAlignment): T
 
 ## LocalizedAlignRuleOptions^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -340,7 +340,7 @@ layoutGravity(alignment: LocalizedAlignment): T
 
 ## LocalizedHorizontalAlignParam^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -355,7 +355,7 @@ layoutGravity(alignment: LocalizedAlignment): T
 
 ## LocalizedVerticalAlignParam^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -370,7 +370,7 @@ layoutGravity(alignment: LocalizedAlignment): T
 
 ## chainMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 chainMode(direction: Axis, style: ChainStyle): T
 
@@ -399,7 +399,7 @@ chainMode(direction: Axis, style: ChainStyle): T
 
 ## ChainStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义链的风格，支持[attributeModifier](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-attribute-modifier#attributemodifier)动态设置属性方法。
 
@@ -421,7 +421,7 @@ chainMode(direction: Axis, style: ChainStyle): T
 
 ## chainWeight^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 chainWeight(chainWeight: ChainWeightOptions): T
 
@@ -454,11 +454,11 @@ chainWeight(chainWeight: ChainWeightOptions): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（对齐方式和主轴方向上的布局）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置内容在元素内的对齐方式和子元素在父组件主轴方向上的布局。
 
@@ -508,11 +508,11 @@ struct PositionExample1 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/XPhc71f5QUWVtInDIc-HtQ/zh-cn_image_0000002797993410.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=53ECD1A72F0CB2CC0DB5459DC40AE609070D021B23DFE0B8EA084482C490A263)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/T1i-OVQJQ2mDfsOKt0xihA/zh-cn_image_0000002801148826.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=468BA6DDE4D324189E122F84F9C15FC2D0CFFF5ED5B8176879F84EB209514DC5)
 
 ### 示例2（位置偏移）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 基于父组件、相对定位、锚点作出位置偏移。
 
@@ -599,11 +599,11 @@ struct PositionExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/bagrbw80Q4efr0YPND-iLg/zh-cn_image_0000002826633281.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=883A92007DA80E92576E4D9FC9709F0CF5224CFC43A1D1B85A0809863674A980)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/Ii3GxFEvToekX3BR7JgX0Q/zh-cn_image_0000002829708681.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=07280979D45DCB2E7512A6BA1E473572EA7B099C22A7CB1EF8010DE824648275)
 
 ### 示例3（绝对定位和相对偏移）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用position设置绝对定位，确定子组件相对父组件的位置。使用offset设置相对偏移，组件相对原本的布局位置进行偏移。
 
@@ -681,11 +681,11 @@ struct Example3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/dd0JhATNQYyU9vCufqiUMg/zh-cn_image_0000002826513341.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=43A5E6E63EA691E613AE54BA50FC342BE19D5839E9F0BB6BC4D05765EEF15BD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/a3FP085gRsS_vUKyWG0Fqw/zh-cn_image_0000002829748625.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=1960B9125016773270C272F87857467DB2C56F088C2D327556623778B18AC963)
 
 ### 示例4（镜像效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通用布局属性支持[使用镜像能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-internationalization#使用镜像能力)。下述示例从上到下依次通过[position](#position)、[offset](#offset)和[markAnchor](#markanchor)实现镜像效果，为对比镜像前后的差异，浅蓝色对应镜像前效果，深蓝色对应镜像后效果。
 
@@ -785,15 +785,15 @@ struct Example4 {
 
 镜像前效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/T7wlqnHdRE6yEZh5PGDF5g/zh-cn_image_0000002798153342.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=3509CCD4C181140F10B86259FDA1ABCE2B9196BA8D11D886D35BC5296A15E49A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/p9dLaC0NQ3-h6sRBe_GNrw/zh-cn_image_0000002801308772.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFA29EBCD3AD34366B559BEBEB210CBB0C170130635DE153BC226C7839FFDE70)
 
 镜像后效果如下，镜像生效条件请参考[使用镜像能力](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-internationalization#使用镜像能力)：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/Has_b4wSSjup4QqCwr-AMg/zh-cn_image_0000002797993412.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B743BB8FFFBEE45F01F15AB3658CBF09824C5EC7EFFFDEFD97A0698320E0FF9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/AmTrF2S9TPmO_AqJ2eq97A/zh-cn_image_0000002801148828.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBF4333E71FC3FADFAB9E9493B77193D601103763C7D202C52CD5774BD28DE3C)
 
 ### 示例5（align属性适配镜像特性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置内容在元素内的对齐方式和子元素在父组件主轴方向上的布局。
 
@@ -860,11 +860,11 @@ struct buttonTestDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/p_gMNClzQsyXkj0vfGs2qw/zh-cn_image_0000002826633283.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=15F7BB3E89557C34B5003A91C4F6D340973C491CE22D33434F30F41E1960FA18)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/765Kc3HJTqG2Px6toclUyg/zh-cn_image_0000002829708683.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=965C7498B908DB8CAE1B081964BD8E04C66B731C3A01E1432C7A66A936D83E7C)
 
 ### 示例6（layoutGravity属性单独设置Stack组件中子组件的对齐规则）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 更改Stack中Text的位置。
 
@@ -924,5 +924,5 @@ struct Index5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/qzx9MJPuQMCBg1m7hChilQ/zh-cn_image_0000002826513343.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=70F7AE1972E25B94DC8800E644E8DDEA65B37965D85BCB5E6E084AFFABEC5DF4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/zptleCiRQCStG8S2-yuYRQ/zh-cn_image_0000002829748627.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=2366BE3B23C8FD7F23A7CEA871085B10D8F5DBCBB4407213B68CBB8645934448)
 

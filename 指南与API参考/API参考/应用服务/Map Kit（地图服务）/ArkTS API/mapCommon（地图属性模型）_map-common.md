@@ -1,6 +1,6 @@
 # mapCommon（地图属性模型）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块提供map组件相关属性设置接口。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { mapCommon } from '@kit.MapKit';
@@ -16,7 +16,7 @@ import { mapCommon } from '@kit.MapKit';
 
 ## MapOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 提供Map组件初始化的属性。
 
@@ -93,7 +93,7 @@ let mapOptions: mapCommon.MapOptions = {
 
 ## LatLng
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 经纬度对象。
 
@@ -121,7 +121,7 @@ let position: mapCommon.LatLng = {
 
 ## CameraPosition
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 相机状态，包括位置、倾斜角、缩放级别等信息。
 
@@ -156,7 +156,7 @@ let cameraPosition: mapCommon.CameraPosition = {
 
 ## LatLngBounds
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 经纬度划分的一个矩形区域。
 
@@ -190,7 +190,7 @@ let bounds: mapCommon.LatLngBounds = {
 
 ## PatternItem
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 圆、多边形或折线的边框样式。
 
@@ -218,7 +218,7 @@ let patternItem: mapCommon.PatternItem = {
 
 ## MyLocationStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 自定义定位样式。
 
@@ -251,7 +251,7 @@ let style: mapCommon.MyLocationStyle = {
 
 ## Poi
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 地图上的POI对象。
 
@@ -284,7 +284,7 @@ let poi: mapCommon.Poi = {
 
 ## BaseOverlayOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 定义覆盖物基本属性。[MarkerOptions](#markeroptions)、[MapCircleOptions](#mapcircleoptions)、[MapPolygonOptions](#mappolygonoptions)、[MapPolylineOptions](#mappolylineoptions)、[MapArcParams](#maparcparams)、[ImageOverlayParams](#imageoverlayparams)、[BasePriorityOverlayParams](#basepriorityoverlayparams)等继承该基础类。
 
@@ -303,7 +303,7 @@ let poi: mapCommon.Poi = {
 
 ## MarkerOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 描述Marker属性，继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -375,7 +375,7 @@ let markerOptions: mapCommon.MarkerOptions = {
 
 ## MapCircleOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 描述MapCircle属性，继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -417,7 +417,7 @@ let mapCircleOptions: mapCommon.MapCircleOptions = {
 
 ## MapPolygonOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 描述MapPolygon属性，继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -466,7 +466,7 @@ let polygonOptions: mapCommon.MapPolygonOptions = {
 
 ## MapPolylineOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 描述MapPolyline属性，继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -522,7 +522,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 
 ## BasePriorityOverlayParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 描述气泡、点注释等覆盖物的基础信息，继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -545,7 +545,7 @@ let polylineOption: mapCommon.MapPolylineOptions = {
 
 ## PointAnnotationParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 描述点注释属性，继承[BasePriorityOverlayParams](#basepriorityoverlayparams)。
 
@@ -599,7 +599,7 @@ let pointAnnotationOptions: mapCommon.PointAnnotationParams = {
 
 ## BubbleParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 描述气泡属性，继承[BasePriorityOverlayParams](#basepriorityoverlayparams)。
 
@@ -639,7 +639,7 @@ let bubbleOptions: mapCommon.BubbleParams = {
 
 ## Text
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 用于描述点注释标题的文本属性。
 
@@ -675,7 +675,7 @@ let text: mapCommon.Text = {
 
 ## Padding
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 设置地图和边界的距离的参数。
 
@@ -706,7 +706,7 @@ let padding: mapCommon.Padding = {
 
 ## VisibleRegion
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 VisibleRegion包含四个点，这四个点定义了地图相机的四边形可视区域。因为相机可能会倾斜，所以这个多边形也可以是梯形而不一定是矩形。如果相机正好位于可视区域中心上方，则形状为矩形，但如果相机倾斜，则形状将显示为最短边最接近视点的梯形。
 
@@ -736,7 +736,7 @@ let visibleRegion: mapCommon.VisibleRegion = projection.getVisibleRegion();
 
 ## MapPoint
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 屏幕坐标点。屏幕左顶点为（0, 0）点，positionX正值代表可视区域向右移动，负值代表可视区域向左移动。positionY正值代表可视区域向下移动，负值代表可视区域向上移动。
 
@@ -764,7 +764,7 @@ let point: mapCommon.MapPoint = {
 
 ## CustomMapStyleOptions
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 自定义样式参数。
 
@@ -792,7 +792,7 @@ let param: mapCommon.CustomMapStyleOptions = {
 
 ## ClusterItem
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 待聚合节点。
 
@@ -821,7 +821,7 @@ let clusterItem: mapCommon.ClusterItem = {
 
 ## ClusterOverlayParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 聚合图层参数。
 
@@ -868,7 +868,7 @@ let clusterOverlayParams: mapCommon.ClusterOverlayParams = { distance: 40, clust
 
 ### getCustomIcon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getCustomIcon?(clusterItems: Array<ClusterItem>): Promise<image.PixelMap>
 
@@ -939,7 +939,7 @@ export class ClusterOverlayParamsMore implements mapCommon.ClusterOverlayParams 
 
 ## ImageOverlayParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 覆盖物参数。继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -983,7 +983,7 @@ let imageOverlayParams: mapCommon.ImageOverlayParams = {
 
 ## BuildingOverlayParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 3D建筑参数。
 
@@ -1166,7 +1166,7 @@ let buildingOverlayOptions: mapCommon.BuildingOverlayParams =
 
 ## BuildingTexture
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 建筑纹理。
 
@@ -1196,7 +1196,7 @@ let buildingTexture: mapCommon.BuildingTexture = {
 
 ## TraceOverlayParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 动态轨迹的参数。
 
@@ -1364,7 +1364,7 @@ let traceOverlay = await this.mapController.addTraceOverlay(traceOptions, marker
 
 ## MapArcParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 弧线的参数。继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -1413,7 +1413,7 @@ let mapArcParams: mapCommon.MapArcParams = {
 
 ## CoordinateLatLng
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 指定的坐标系和坐标。
 
@@ -1441,7 +1441,7 @@ let location: mapCommon.CoordinateLatLng = {
 
 ## TileOverlayParams
 
-> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | wearable 5.1.0(18)+
+> phone 5.0.3(15)+ | 2in1 5.0.3(15)+ | tablet 5.0.3(15)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 瓦片图层的参数。继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -1472,7 +1472,7 @@ let params: mapCommon.TileOverlayParams = {
 
 ## TileOverlayOptions
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 瓦片图层的参数。继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -1509,7 +1509,7 @@ let params: mapCommon.TileOverlayOptions = {
 
 ## HeatmapParams
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 热力图的参数。
 
@@ -1534,7 +1534,7 @@ let params: mapCommon.TileOverlayOptions = {
 
 ## RadiusUnit
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 半径单位。
 
@@ -1553,7 +1553,7 @@ let params: mapCommon.TileOverlayOptions = {
 
 ## WeightedLatLng
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 加权经纬度。
 
@@ -1572,7 +1572,7 @@ let params: mapCommon.TileOverlayOptions = {
 
 ## TileProvider
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
@@ -1774,7 +1774,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## MassPointItem
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 海量点项。
 
@@ -1795,7 +1795,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## MassPointOverlayParams
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | wearable 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | car 26.0.1+ | wearable 6.0.0(20)+
 
 海量点的参数。
 
@@ -1817,7 +1817,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## LineText
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 提供地图折线的文本。
 
@@ -1841,7 +1841,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## SphereParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 3D地球的属性，包括启用晨昏线、城市灯光、动画持续时间、背景、覆盖物和球体中线距离屏幕的比例值。
 
@@ -1863,7 +1863,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## MapSignalParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 信号路线的属性，继承[BaseOverlayOptions](#baseoverlayoptions)。
 
@@ -1885,7 +1885,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## MapType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 地图类型。
 
@@ -1905,7 +1905,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## PatternItemType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 描述圆、多边形或折线的边框样式类型。
 
@@ -1925,7 +1925,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## JointType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 折线、多边形的拐角绘制样式。
 
@@ -1945,7 +1945,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## LogoAlignment
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 地图Logo的对齐方式。
 
@@ -1966,7 +1966,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## CapStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 用于自定义折线端点（起始顶点和末端顶点）样式。
 
@@ -1986,7 +1986,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## CollisionRule
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 地图POI之间的碰撞规则。
 
@@ -2005,7 +2005,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## FontStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 点注释标题的字体样式。
 
@@ -2028,7 +2028,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## CoordinateType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 坐标系类型。
 
@@ -2047,7 +2047,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## MyLocationDisplayType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 定位图标的展示模式。
 
@@ -2069,7 +2069,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## DayNightMode
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 地图日间夜间模式。
 
@@ -2089,7 +2089,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## ScaleUnit
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 地图比例尺公英制单位。
 
@@ -2108,7 +2108,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## TextPosition
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 设置点注释的文本位置。
 
@@ -2130,7 +2130,7 @@ type TileProvider = (x: number, y: number, z: number) => Promise<ArrayBuffer>
 
 ## MapElementType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 地图元素类型。
 

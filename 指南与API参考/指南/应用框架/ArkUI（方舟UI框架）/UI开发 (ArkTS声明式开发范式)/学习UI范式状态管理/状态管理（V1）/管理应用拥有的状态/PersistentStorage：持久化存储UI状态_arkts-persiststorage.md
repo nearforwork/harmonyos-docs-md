@@ -107,7 +107,7 @@ onWindowStageCreate(windowStage: window.WindowStage): void {
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/3sUp1puaTrCM_VI3OH9gMA/zh-cn_image_0000002826510939.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=093FC153FEE990A207361039CD745D191B654EBFA44A877187450A27E3881DC9)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/aoRnzkNZQtyLp9s0ZgxY4w/zh-cn_image_0000002829746217.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA9592F2B180BC38CF58329BE2E56740EED45C163DE66CE19CEBAD7291C90F78)
 
 * 新应用安装后首次启动运行：
 
@@ -119,7 +119,7 @@ onWindowStageCreate(windowStage: window.WindowStage): void {
 
   **图1** persistProp初始化流程
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/EcBsFqmBTnibjH9YHDMkog/zh-cn_image_0000002798150942.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=08BD30DBF20C91574CE29AD06F055BC7F10EF6DD8307B02F0FEAFBE149709EE1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/x8QZxKdrQDyQt1al_iPuuw/zh-cn_image_0000002801306362.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A573132E84092F9D3B88B563A919BF9CC35CFCE67C66C1D8706E6A709F302731)
 * 触发点击事件后：
 
   1. 状态变量@StorageLink('aProp') aProp改变，触发Text组件重新刷新。
@@ -215,7 +215,7 @@ struct TestCase6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/0kp59R7_QQ6nEtFfW5VJ-w/zh-cn_image_0000002797991012.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E589E522B570D709E04285736334C19EBA736FB675E9476C25AEEBAC81F8C2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/anpsGGiFSZOCyZEQu5_4KQ/zh-cn_image_0000002801146420.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=E13FEC13230BC93F5FF196D6E5A431262F79F40E752D652D5E909164B5C2C333)
 
 ### 持久化Date类型变量
 
@@ -282,7 +282,7 @@ struct PersistedDate {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/zX5FNojUTQ2rTjkTX0ikcQ/zh-cn_image_0000002826630883.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=7097FA4F282111C6C7A7B600FA27DA18B84CA4F3D2593D16F746DC5878943E49)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/fuAVUwA6RNCEqhL63AV-9A/zh-cn_image_0000002829706275.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5DB8FD2554E94ABD0F42A4CB0DA392ACDC8C9F8AB3461B2BF44031688FD5F96)
 
 ### 持久化Map类型变量
 
@@ -338,7 +338,7 @@ struct PersistedMap {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/umoOOCVrT5SwT5T4s_UjoA/zh-cn_image_0000002826510941.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=08EF88A93082C8803CAB57BD15BC1C0EE8AFFDA19ABFE2A4669D1F53B071A249)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/hKdVLlDQS0u-RFzty8psqw/zh-cn_image_0000002829746219.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=789ACCC4347E1014096069D2C1B1D2712C8E246B4C8175ADD380D59F409B44DB)
 
 ### 持久化Set类型变量
 
@@ -415,5 +415,5 @@ struct PersistedSet {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/L9aeNygnQsOJX52Pv4DW4w/zh-cn_image_0000002798150944.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=6FEDD2D19587899BDA2971AB2F0F765D0CD4B9DBE911E836973A2A968CDD0750)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/0QFXTUuIRvCKq-EXimN10Q/zh-cn_image_0000002801306364.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD844666D80276E43C7ACA892A0550277DBFB625DD2CA4830C412BFDE9C5714A)
 

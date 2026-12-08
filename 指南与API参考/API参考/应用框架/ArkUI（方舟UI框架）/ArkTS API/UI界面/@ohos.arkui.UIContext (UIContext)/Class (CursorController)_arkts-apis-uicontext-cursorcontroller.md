@@ -1,6 +1,6 @@
 # Class (CursorController)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供鼠标光标样式设置的能力，支持恢复默认鼠标光标样式、设置系统鼠标光标样式以及设置自定义鼠标光标样式，适用于需要根据界面交互状态动态调整鼠标光标显示效果的场景，有助于提升界面交互提示的清晰度。
 > 说明
@@ -15,7 +15,7 @@
 
 ## restoreDefault^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restoreDefault(): void
 
@@ -56,11 +56,11 @@ struct CursorControlExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/7gkDfgStQI-1y0mk78PAFA/zh-cn_image_0000002797993298.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF9630E4834576EEF24C6468192D77CD70031A661B2A328D9CF3559BB5804449)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/2rtMh6L7S1eHotKeCcc1CA/zh-cn_image_0000002801148714.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=320D2EF7D9CADAD1BEE7796DF0891DF2AF9AB7B4C960723284F47056660FD6F9)
 
 ## setCursor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCursor(value: PointerStyle): void
 
@@ -110,11 +110,11 @@ struct CursorControlExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lVh4Ls7DQ5mUuVUf1GCFJw/zh-cn_image_0000002826633169.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=E3ECD8FC2BC50FEC1EC2ADA603668E4B3033AC6743DA0AD1736997B4D61D361A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/2SeBeXTXRWKj_BdMpsyqzw/zh-cn_image_0000002829708569.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=61E939485899B333EDAC24F7AB6689E54202EFB2756E927CF4530177AFB5C823)
 
 ## setCustomCursor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setCustomCursor(value: image.PixelMap, focusX?: number, focusY?: number): void
 
@@ -232,5 +232,5 @@ struct CustomCursorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/3FoomLETTeWPHx7_Ya_2Nw/zh-cn_image_0000002826513227.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=B91A1F2B4CDAC88632A70FDA964ADE3DD1791901BF76BDBB96F7E8CF04461620)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/S35-Xz-_TlSLTi3z0pXhZA/zh-cn_image_0000002829748513.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD33FB71488F88B6B9684404645F46342934D57264BD69EA9AAD5D1DE0DF3FB2)
 

@@ -1,6 +1,6 @@
 # @ohos.request.cacheDownload (缓存下载)
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 request部件主要给应用提供上传下载文件、后台传输代理的基础能力。
 
@@ -16,7 +16,7 @@ request部件主要给应用提供上传下载文件、后台传输代理的基�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { cacheDownload } from '@kit.BasicServicesKit';
@@ -24,7 +24,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## SslType^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 表示安全通信协议的枚举。
 
@@ -37,7 +37,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## ErrorCode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示错误返回信息的特定类型枚举。
 
@@ -53,7 +53,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## CacheStrategy^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示缓存刷新策略的枚举。
 
@@ -66,7 +66,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## TimeoutOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 任务超时配置选项。包括检查网络可用的超时时间和完成HTTP请求的超时时间。
 
@@ -83,7 +83,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## RetryOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 任务重试配置选项。设置任务的最大重试次数。
 
@@ -99,7 +99,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## CacheDownloadOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 缓存下载的配置选项。包括HTTP选项、传输选项和任务选项。
 
@@ -116,7 +116,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## ResourceInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 预下载的资源信息。
 
@@ -128,7 +128,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## NetworkInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 预下载的网络信息。
 
@@ -141,7 +141,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## PerformanceInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 预下载的性能信息。
 
@@ -159,7 +159,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## DownloadInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 预下载的下载信息。
 
@@ -173,7 +173,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## DownloadError^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 预下载错误回调的返回信息。
 
@@ -186,7 +186,7 @@ import { cacheDownload } from '@kit.BasicServicesKit';
 
 ## cacheDownload.download
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 download(url: string, options: CacheDownloadOptions): void
 
@@ -249,7 +249,7 @@ try {
 
 ## cacheDownload.cancel
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancel(url: string): void
 
@@ -304,7 +304,7 @@ try {
 
 ## cacheDownload.setMemoryCacheSize
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMemoryCacheSize(bytes: number): void
 
@@ -346,7 +346,7 @@ try {
 
 ## cacheDownload.setFileCacheSize
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFileCacheSize(bytes: number): void
 
@@ -398,7 +398,7 @@ try {
 
 ## cacheDownload.setDownloadInfoListSize^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setDownloadInfoListSize(size: number): void
 
@@ -434,7 +434,7 @@ try {
 
 ## cacheDownload.getDownloadInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDownloadInfo(url: string): DownloadInfo | undefined
 
@@ -514,7 +514,7 @@ try {
 
 ## cacheDownload.clearMemoryCache^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 clearMemoryCache(): void
 
@@ -532,7 +532,7 @@ cacheDownload.clearMemoryCache();
 
 ## cacheDownload.clearFileCache^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 clearFileCache(): void
 
@@ -550,7 +550,7 @@ cacheDownload.clearFileCache();
 
 ## cacheDownload.onDownloadSuccess^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onDownloadSuccess(url: string, callback: Callback<void>): void
 
@@ -586,7 +586,7 @@ try {
 
 ## cacheDownload.onDownloadError^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onDownloadError(url: string, callback: Callback<DownloadError>): void
 
@@ -622,7 +622,7 @@ try {
 
 ## cacheDownload.offDownloadSuccess^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offDownloadSuccess(url: string, callback?: Callback<void>): void
 
@@ -660,7 +660,7 @@ try {
 
 ## cacheDownload.offDownloadError^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 offDownloadError(url: string, callback?: Callback<DownloadError>): void
 
@@ -698,7 +698,7 @@ try {
 
 ## cacheDownload.setGlobalRetryOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setGlobalRetryOptions(options?: RetryOptions): void
 
@@ -735,7 +735,7 @@ try {
 
 ## cacheDownload.setGlobalTimeoutOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setGlobalTimeoutOptions(options?: TimeoutOptions): void
 

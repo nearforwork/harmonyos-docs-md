@@ -1,6 +1,6 @@
 # 音频模板错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 35000001 音频模板创建失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Failed to create the AVMusicTemplate.
 
 ## 35000002 音频模板控制器创建失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -49,7 +49,7 @@ Failed to create the AVMusicTemplate controller.
 
 ## 35000003 模板监听未注册
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -70,7 +70,7 @@ Template listener not registered.
 
 ## 35000004 未注册模板控制器回调
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -91,7 +91,7 @@ Controller callback not registered.
 
 ## 35000005 音频模板不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -112,7 +112,7 @@ AVMusicTemplate does not exist.
 
 ## 35000006 模板控制器不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -133,7 +133,7 @@ AVMusicTemplateController不存在。
 
 ## 35000007 模板控制器已经存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -153,7 +153,7 @@ AVMusicTemplateController已存在，不需要重复创建。
 
 ## 35000008 音频模板管理服务不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -173,7 +173,7 @@ AVMusicTemplate Manager services do not exist.
 
 ## 35000009 音频模板管理服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -194,7 +194,7 @@ AVMusicTemplate Manager services exception.
 
 ## 35000010 数据超过了允许的最大传输容量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -214,7 +214,7 @@ The data exceeds the maximum allowable transmission capacity.
 
 ## 35000011 数据写入错误，数据无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -234,7 +234,7 @@ The data write error, data is invalid.
 
 ## 35000012 音频模板错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

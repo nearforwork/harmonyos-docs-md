@@ -1,6 +1,6 @@
 # @ohos.application.BackupExtensionAbility (备份恢复扩展能力)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 BackupExtensionAbility模块提供备份恢复服务的扩展能力。应用接入该能力后，可由系统备份恢复框架调度备份、恢复、进度上报和安全退出逻辑，满足应用数据迁移、版本兼容处理和临时文件清理等场景，提升数据迁移连续性并降低应用自行管理备份恢复流程的复杂度。
 > 说明
@@ -11,13 +11,13 @@ BackupExtensionAbility模块提供备份恢复服务的扩展能力。应用接�
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 为保障系统安全性和稳定性，防止BackupExtensionAbility滥用系统资源，系统对其能力进行管控，不支持部分模块的引用，详情请参考[附录](#附录)。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { BackupExtensionAbility, BundleVersion } from '@kit.CoreFileKit';
@@ -25,7 +25,7 @@ import { BackupExtensionAbility, BundleVersion } from '@kit.CoreFileKit';
 
 ## BundleVersion
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 恢复时所需要的版本信息，开发者可根据配置的版本号来判断本次恢复时的应用版本数据。
 
@@ -38,13 +38,13 @@ import { BackupExtensionAbility, BundleVersion } from '@kit.CoreFileKit';
 
 ## BackupExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用接入数据备份恢复需要通过BackupExtensionAbility实现。开发者可以通过[onBackup](#onbackup)或[onBackupEx](#onbackupex12)实现自定义备份操作，通过[onRestore](#onrestore)或[onRestoreEx](#onrestoreex12)实现自定义恢复操作，并可通过[onProcess](#onprocess12)上报应用处理进度，通过[onRelease](#onrelease20)在备份或恢复结束前执行清理逻辑。如果同时重写onBackup和onBackupEx，框架优先调用onBackupEx。如果同时重写onRestore和onRestoreEx，框架优先调用onRestoreEx。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.FileManagement.StorageService.Backup
 
@@ -54,7 +54,7 @@ import { BackupExtensionAbility, BundleVersion } from '@kit.CoreFileKit';
 
 ### onBackup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBackup(): void
 
@@ -74,7 +74,7 @@ class BackupExt extends BackupExtensionAbility {
 
 ### onBackupEx^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBackupEx(backupInfo: string): string | Promise<string>
 
@@ -187,7 +187,7 @@ class BackupExt extends BackupExtensionAbility {
 
 ### onRestore
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRestore(bundleVersion: BundleVersion): void
 
@@ -215,7 +215,7 @@ class BackupExt extends BackupExtensionAbility {
 
 ### onRestoreEx^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRestoreEx(bundleVersion: BundleVersion, restoreInfo: string): string | Promise<string>
 
@@ -331,7 +331,7 @@ class BackupExt extends BackupExtensionAbility {
 
 ### onProcess^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onProcess(): string
 
@@ -433,7 +433,7 @@ function appJob(progressInfo: MigrateProgressInfo, args: number) : string {
 
 ### onRelease^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onRelease(scenario: number): Promise<void>
 
@@ -492,7 +492,7 @@ class BackupExt extends BackupExtensionAbility {
 
 ## 附录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 BackupExtensionAbility不支持以下模块的引用。
 

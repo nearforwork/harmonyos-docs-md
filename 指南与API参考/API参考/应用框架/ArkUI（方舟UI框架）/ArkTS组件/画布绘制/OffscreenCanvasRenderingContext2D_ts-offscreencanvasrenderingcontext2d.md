@@ -1,6 +1,6 @@
 # OffscreenCanvasRenderingContext2D
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用OffscreenCanvasRenderingContext2D在Canvas上进行离屏绘制，绘制对象可以是形状、文本、图片等。离屏绘制是指将需要绘制的内容先绘制在缓冲区，然后将其转换成图片，一次性绘制到Canvas上。离屏绘制使用CPU进行绘制，绘制速度较慢，对绘制速度有要求的场景应避免使用离屏绘制。
 > 说明
@@ -15,7 +15,7 @@
 
 ## constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(width: number, height: number, settings?: RenderingContextSettings)
 
@@ -37,7 +37,7 @@ constructor(width: number, height: number, settings?: RenderingContextSettings)
 
 ## constructor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(width: number, height: number, settings?: RenderingContextSettings, unit?: LengthMetricsUnit)
 
@@ -62,7 +62,7 @@ constructor(width: number, height: number, settings?: RenderingContextSettings, 
 
 ## toDataURL
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 toDataURL(type?: string, quality?: any): string
 
@@ -118,11 +118,11 @@ struct ToDataURL {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/SpDuAqaAR4-UvpZUP6zKIA/zh-cn_image_0000002826633787.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC1F320DAB5863BC1FCAE1F76969014B7C3E1F348322334D376B3A645D8E62F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/YdXLm1VZTKyhnscXU8bC6Q/zh-cn_image_0000002829709187.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F44595854668BDB0FE4C399783E8068950918AA3F265864F6A478193CF1520E)
 
 ## transferToImageBitmap
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 transferToImageBitmap(): ImageBitmap
 
@@ -177,5 +177,5 @@ struct PutImageData {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/WBkNyMJ1S2-YCvsj5DkheQ/zh-cn_image_0000002826513849.png?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=448718B48ADA39EE2A8C9A856AF2AB3D26A566A230D30E8F7DB8583657EC3973)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/yAOEwpjCRSKleeyp1TNi7Q/zh-cn_image_0000002829749133.png?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=92CBC8422EFF07083AB06F53F96008A41968D1C60A20E35FD703D8D45E4FE0E4)
 

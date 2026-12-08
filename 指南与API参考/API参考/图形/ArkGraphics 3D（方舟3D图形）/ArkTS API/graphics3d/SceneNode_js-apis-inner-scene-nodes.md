@@ -1,6 +1,6 @@
 # SceneNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供ArkGraphics 3D中场景资源节点的类型及操作方法。SceneNode是3D场景的基础构建单元，它允许开发者通过层级结构管理场景中的对象，实现高效的场景组织与交互控制。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { LayerMask, NodeType, Container, Node, Geometry, LightType, Light, SpotLight, DirectionalLight,
@@ -18,13 +18,13 @@ import { LayerMask, NodeType, Container, Node, Geometry, LightType, Light, SpotL
 
 ## LayerMask
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于定义节点的图层掩码。
 
 ### getEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEnabled(index: number): boolean
 
@@ -68,7 +68,7 @@ function layerMask(): void {
 
 ### setEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setEnabled(index: number, enabled: boolean): void
 
@@ -107,7 +107,7 @@ function layerMask(): void {
 
 ## NodeType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 节点类型枚举。
 
@@ -123,17 +123,17 @@ function layerMask(): void {
 
 ## Container<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义场景对象的容器。容器提供了一种将场景对象分组到层次结构中的方法。
 
 ### append
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 append(item: T): void
 
-追加一个对象到容器。如果追加的对象已存在于容器中，容器会先移除该对象再插入，因此数量不会增加。
+追加一个对象到容器。如果待追加的对象已存在于当前容器中，容器中对象数量与位置保持不变。如果待追加的对象已存在于同一场景中的其他父节点中，则会先从原父节点中移除，再插入到当前容器。待追加的对象与容器必须属于同一场景，否则该操作无效。
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
@@ -167,11 +167,11 @@ function append(): void {
 
 ### insertAfter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertAfter(item: T, sibling: T | null): void
 
-在兄弟节点后面插入对象。如果插入的对象已存在于容器中，容器会先移除该对象再插入，因此数量不会增加。
+在兄弟节点后面插入对象。如果待插入的对象已存在于当前容器中，容器中对象数量与位置保持不变。如果待插入的对象已存在于同一场景中的其他父节点中，则会先从原父节点中移除，再插入到当前容器。待插入的对象与容器必须属于同一场景，否则该操作无效。
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
@@ -206,7 +206,7 @@ function insertAfter(): void {
 
 ### remove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 remove(item: T): void
 
@@ -244,7 +244,7 @@ function remove(): void {
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(index: number): T | null
 
@@ -288,7 +288,7 @@ function get(): void {
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): void
 
@@ -320,7 +320,7 @@ function clear(): void {
 
 ### count
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 count(): number
 
@@ -357,13 +357,13 @@ function count(): void {
 
 ## Node
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 3D场景由树状层次结构的节点组成，其中每个节点都实现了Node接口。继承自[SceneResource](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-scene-resources#sceneresource)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
@@ -381,7 +381,7 @@ function count(): void {
 
 ### getNodeByPath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNodeByPath(path: string): Node | null
 
@@ -446,7 +446,7 @@ function printNodeTreeInRelativePath(node: Node | null): void {
 
 ## Geometry
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 几何节点类型，用于承载可渲染的网格数据，并支持可选的形变功能，继承自[Node](#node)。
 
@@ -459,7 +459,7 @@ function printNodeTreeInRelativePath(node: Node | null): void {
 
 ## LightType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 光源类型枚举。
 
@@ -472,7 +472,7 @@ function printNodeTreeInRelativePath(node: Node | null): void {
 
 ## Light
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 光源，继承自[Node](#node)。
 
@@ -488,7 +488,7 @@ function printNodeTreeInRelativePath(node: Node | null): void {
 
 ## SpotLight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 聚光灯类型，继承自[Light](#light)。
 
@@ -497,17 +497,13 @@ function printNodeTreeInRelativePath(node: Node | null): void {
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
 |名称|类型|只读|可选|说明|
-|:--------------|:-----|:-|:-|:---------------------------------------------------------------------------------------|
-|innerAngle^23+^|number|否|是|从聚光灯中心到开始衰减的角度，对应圆锥的半顶角，在这个圆锥体内光强不随角度衰减。单位为弧度（rad），默认值为0。设置的值必须大于等于0，小于等于outerAngle。|
-|outerAngle^23+^|number|否|是|从聚光灯中心到衰减结束的角度，对应圆锥的半顶角，在这个圆锥体外不再有光强度。单位为弧度（rad），默认值为PI/4。设置的值必须大于等于innerAngle，小于等于PI/2。|
-
-> 注意
->
-> 用户需要保证设置的innerAngle与outerAngle值是合理的。当outerAngle设置的值大于PI/2时，内部会强制其等于PI/2。当outerAngle设置的值小于innerAngle时，内部会强制其等于innerAngle。
+|:--------------|:-----|:-|:-|:-----------------------------------------------------------------------------------------------------------------------------------------|
+|innerAngle^23+^|number|否|是|从聚光灯中心到开始衰减的角度，对应圆锥的半顶角，在这个圆锥体内光强不随角度衰减。单位为弧度（rad），默认值为0。有效取值范围为[0, outerAngle]。当设置值小于0时，生效值为0；当设置值大于outerAngle时，生效值为outerAngle。|
+|outerAngle^23+^|number|否|是|从聚光灯中心到衰减结束的角度，对应圆锥的半顶角，在这个圆锥体外不再有光强度。单位为弧度（rad），默认值为PI/4。有效取值范围为[innerAngle, PI/2]。当设置值大于PI/2时，生效值为PI/2；当设置值小于innerAngle时，生效值为innerAngle。|
 
 ## DirectionalLight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 平行光类型，继承自[Light](#light)。
 
@@ -515,13 +511,13 @@ function printNodeTreeInRelativePath(node: Node | null): void {
 
 ## Camera
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 相机类型，Camera继承自[Node](#node)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
@@ -539,7 +535,7 @@ function printNodeTreeInRelativePath(node: Node | null): void {
 
 ### raycast^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 raycast(viewPosition: Vec2, params: RaycastParameters): Promise<RaycastResult[]>
 
@@ -676,7 +672,7 @@ function lookAt(node: Node, eye: Vec3, center: Vec3, up: Vec3) {
 
 ### getViewMatrix^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getViewMatrix(): Mat4x4
 
@@ -715,7 +711,7 @@ function GetViewMatrix(): void {
 
 ### getProjectionMatrix^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getProjectionMatrix(): Mat4x4
 

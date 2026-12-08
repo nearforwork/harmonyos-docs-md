@@ -1,6 +1,6 @@
 # @ohos.app.ability.AbilityStage (AbilityStage组件管理器)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AbilityStage是一个[Module](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-package-overview#应用的多module设计机制)级别的组件管理器，用于进行Module级别的资源预加载、线程创建等初始化操作，以及维护Module下的应用状态。AbilityStage与Module一一对应，即一个Module拥有一个AbilityStage。
 
@@ -15,7 +15,7 @@ AbilityStage拥有[onCreate()](#oncreate)、[onDestroy()](#ondestroy12)生命周
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AbilityStage } from '@kit.AbilityKit';
@@ -23,11 +23,11 @@ import { AbilityStage } from '@kit.AbilityKit';
 
 ## AbilityStage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API**：从API version 11开始，该接口支持在元服务中使用。
 
@@ -39,7 +39,7 @@ import { AbilityStage } from '@kit.AbilityKit';
 
 ### onCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCreate(): void
 
@@ -65,7 +65,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ### onAcceptWant
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAcceptWant(want: Want): string
 
@@ -155,7 +155,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ### onConfigurationUpdate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onConfigurationUpdate(newConfig: Configuration): void
 
@@ -188,7 +188,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ### onMemoryLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onMemoryLevel(level: AbilityConstant.MemoryLevel): void
 
@@ -223,7 +223,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ### onDestroy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDestroy(): void
 
@@ -335,7 +335,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ### onAcceptWantAsync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 onAcceptWantAsync(want: Want): Promise<string>
 
@@ -421,7 +421,7 @@ class MyAbilityStage extends AbilityStage {
 
 ### onLaunchFromHyperSnap^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onLaunchFromHyperSnap(): void
 
@@ -446,7 +446,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ### onAboutToCreateAbility^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 onAboutToCreateAbility(): void
 
@@ -474,7 +474,7 @@ export default class MyAbilityStage extends AbilityStage {
 
 ### onAboutToCreateAbilityAsync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onAboutToCreateAbilityAsync(): Promise<void>
 

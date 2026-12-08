@@ -6,7 +6,7 @@
 
 示例工程中包含一个模块entry，将entry模块交付到构建产物default中，模块定制两种不同的编译模式debug、release，将两种构建模式均绑定到构建产物default中。工程示例图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/irCQD2YQR-6EAde2fLkOJA/zh-cn_image_0000002792001186.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB3207AE35841A65154A56FC94FB0F8DF01AD5CACCB365788756EA255B240770)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/hOmuTTd7RUaQJj9UHjsMhg/zh-cn_image_0000002827191163.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A50795289CFC0FBC1AC4224EDE9199D5CBD381D6333361984755FCB9B1228ED)
 
 ## 工程级build-profile.json5示例
 
@@ -18,7 +18,7 @@
       {
         "name": "default",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "strictMode": {
@@ -132,7 +132,7 @@ hvigorw --mode project -p product=default -p buildMode=debug assembleApp
 
 编译产物示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/01/v3/ZOtjE3EbSgeBs3SLsLfG0w/zh-cn_image_0000002792001188.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=89041623570098C25037C4B8FBC5F09B7B137669925CFC4D4029CD4FF66F85DD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/qioo5gwURV2lP-XJ4jogvA/zh-cn_image_0000002798591322.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=D919D96DF7643F24B43EF7F6A7DF34B008ABBDC3EDD769CD909994E911CC4401)
 
 示例2：构建APP时，构建产物为default，指定构建模式为release，可执行如下命令：
 
@@ -142,11 +142,11 @@ hvigorw --mode project -p product=default -p buildMode=release assembleApp
 
 编译产物示例如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/KhHfporpTW6SWjVb-xug7A/zh-cn_image_0000002820721151.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=EFEB1ABBDA1EEEAF8516BBE41C57E2AE0B6F56BBD2AF732731C14607D6459204)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/_aOCAMZqTlyajXcy4bdPYQ/zh-cn_image_0000002827031211.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE947422C9EC5D56B308365AF196D0DBF7E3C870C268424A9CF0DBB231F7138C)
 
 ### DevEco Studio界面
 
 在鸿蒙电脑DevEco Studio界面进行可视化配置，Product选择default，构建模式选择debug后，点击**构建** **>** **编译App(s)** ，打包出产物为default、构建模式为debug的APP包。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/n80zPRjrQXu-kruXlf9DEg/zh-cn_image_0000002820721153.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=F91F75466E1039EC0CDD7EF0CC4C1CBBBB975DE2DB90A472AA90276D7C1764E4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/4KU2nPklTyiTmANU2jiOaA/zh-cn_image_0000002798751238.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=447C86F38B1635F9DA531041637A32C482D10B6A9C0960FCE7BF0A4C6355328F)
 

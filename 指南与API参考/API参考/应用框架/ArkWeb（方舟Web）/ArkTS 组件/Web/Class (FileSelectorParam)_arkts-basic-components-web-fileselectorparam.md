@@ -1,6 +1,6 @@
 # Class (FileSelectorParam)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FileSelectorParam是ArkWeb组件中的文件选择器参数类，用于获取Web页面中<input type="file">触发文件选择请求时的相关参数信息，包括文件选择模式、文件过滤类型、MIME类型、建议文件名、默认起始路径等，帮助开发者高效构建符合HTML规范的自定义文件选择器。
 
@@ -19,7 +19,7 @@ FileSelectorParam是ArkWeb组件中的文件选择器参数类，用于获取Web
 
 ## constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -29,7 +29,7 @@ FileSelectorParam的构造函数。
 
 ## getTitle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTitle(): string
 
@@ -45,7 +45,7 @@ getTitle(): string
 
 ## getMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMode(): FileSelectorMode
 
@@ -61,7 +61,7 @@ getMode(): FileSelectorMode
 
 ## getAcceptType^9+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 与getMimeTypes和getAcceptableFileTypes的对应关系：getAcceptType和getMimeTypes对应HTML input标签的accept属性，getAcceptableFileTypes对应HTML showOpenFilePicker、showDirectoryPicker、showSaveFilePicker接口参数options的types属性。根据HTML规范，accept属性与types属性为互斥关系，不应同时使用。
@@ -80,7 +80,7 @@ getAcceptType(): Array<string>
 
 ## isCapture^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isCapture(): boolean
 
@@ -96,7 +96,7 @@ isCapture(): boolean
 
 ## getMimeTypes^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMimeTypes(): Array<string>
 
@@ -112,7 +112,7 @@ getMimeTypes(): Array<string>
 
 ## getSuggestedName^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getSuggestedName(): string
 
@@ -128,7 +128,7 @@ getSuggestedName(): string
 
 ## getDefaultPath^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getDefaultPath(): string
 
@@ -144,7 +144,7 @@ getDefaultPath(): string
 
 ## getDescriptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getDescriptions(): Array<string>
 
@@ -160,7 +160,7 @@ getDescriptions(): Array<string>
 
 ## isAcceptAllOptionExcluded^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isAcceptAllOptionExcluded(): boolean
 
@@ -176,7 +176,7 @@ isAcceptAllOptionExcluded(): boolean
 
 ## getAcceptableFileTypes^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getAcceptableFileTypes(): Array<Array<AcceptableFileType>>
 

@@ -1,6 +1,6 @@
 # Class (SmartGestureController)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 提供智慧手势使能、监听、选中态控制，以及动态决策智慧手势行为的能力，适用于应用接入智慧手势、监听系统默认手势处理意图并自定义手势响应行为的场景，可帮助应用灵活控制智慧手势交互流程。
 > 说明
@@ -11,7 +11,7 @@
 
 ## enableSmartTapAndSlideGestures
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 enableSmartTapAndSlideGestures(enabled: boolean): void
 
@@ -76,11 +76,11 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/GM54ICMFSYOsj7pCN3PABQ/zh-cn_image_0000002826513235.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=6880093F09AFEC40C191497E117488CD447CD02432D9318D5C4E3B7B55A22ECD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/SyK6G0YSTBy1cAktnz8I_A/zh-cn_image_0000002829748521.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3C404FCE1FC71CEEE717B4397CB4F0FD7F9F38BFEFA1CFEF3FFE66AAFB2C28)
 
 ## registerMonitor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 registerMonitor(monitorCallback: Callback<BaseGestureHandlingProposal, GestureHandlingResolution>): void
 
@@ -160,11 +160,11 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/Re0LgV77QaSZvnTGEOQWow/zh-cn_image_0000002826513235.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=D34BA2C349DA13C365980BE1227C911AD0B21C95CA0BA5DE0CEEE31CBC151D8B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/oIZixlzfTlueZfMz_cUUuQ/zh-cn_image_0000002829748521.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9F8DCA129A812F587640EB2C67AFE5A28B612BAA0D040241F4553BD3E25148A)
 
 ## unregisterMonitor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 unregisterMonitor(monitorCallback: Callback<BaseGestureHandlingProposal, GestureHandlingResolution>): void
 
@@ -236,11 +236,11 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/aXIBHsKiReOb4uPuQ9VJsw/zh-cn_image_0000002826513235.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3E5388B0864B3F477C58C573523338631CF15A6341FE80368D0FED6EC21F9FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/lSiD2v0JQ6yXUMqS3boYQw/zh-cn_image_0000002829748521.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=F8EF388E893132303C22B369CE5653FB8C433998FAB3493888278693583D318E)
 
 ## clearMonitors
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 clearMonitors(): void
 
@@ -306,11 +306,11 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/48yq_AiLTv648PFDz0vB4w/zh-cn_image_0000002826513235.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=48124E0725337E1C4E65C8CD0C0098E1CE2149B8B6618756AC04062F7C56FFB4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/fipA93wfS_iRN-DQa-3jSQ/zh-cn_image_0000002829748521.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=56B0E65E789BCA4883023B286C10218792263FE5E305E43C8BCFA4D30462F3F7)
 
 ## requestSelected
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 requestSelected(id: string): void
 
@@ -384,11 +384,11 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/lu6NIq4uRw2If5nVcyk5bg/zh-cn_image_0000002798153236.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD5CCADED9695705330E0165E72D93192482BD4C457B60F1EAA0BB3EB8160943)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/IBzopDKYSo-4MnOC1weg5w/zh-cn_image_0000002801308666.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=7632E7CA7CD982C605D663A00EBC34BAFB0550783E4BF8DAEF378C7F1FFD208E)
 
 ## clearSelected
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 clearSelected(): void
 
@@ -452,15 +452,15 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/3TZReL94QjKORCobzmAZMw/zh-cn_image_0000002798153236.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=92ACA60F6B72D61604437BB706D0FACF9EA50E8D0A5072AE6C2225C62E613111)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/TpXL7L3kSIqmpDh073KjhA/zh-cn_image_0000002801308666.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=F119DA0FD5F8991197511AD3625236AB77092A290593281AB3483349BCD5CE3E)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（启用智慧手势并自定义动作处理）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例通过[enableSmartTapAndSlideGestures](#enablesmarttapandslidegestures)接口启用、关闭智慧手势，通过[registerMonitor](#registermonitor)、[unregisterMonitor](#unregistermonitor)、[clearMonitors](#clearmonitors)接口注册、注销或清空监听回调实现自定义动作处理，以及通过[requestSelected](#requestselected)选中组件。
 
@@ -619,5 +619,5 @@ struct SmartGestureControllerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/nq6igs9yQ4e84aVJ5vjnmg/zh-cn_image_0000002797993308.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=31C296091AC36F8CABAB64AA385FEF511747ACBD352D0241B97A852FB9856C5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/uwYuoXIfTomkeSq9WbhdYA/zh-cn_image_0000002801148724.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B9DF916C4CEFC8593DBC650502FA5918A421B00E8F40D5DA0CF485D0069C416)
 

@@ -1,6 +1,6 @@
 # @hms.fast.schedulingOptimization (系统性能优化)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 允许应用程序向系统提供性能场景信息，系统将据此在API生效范围内尽可能优化应用性能，从而提升用户体验。
 > 说明
@@ -19,7 +19,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { schedulingOptimization } from '@kit.FASTKit';
@@ -27,7 +27,7 @@ import { schedulingOptimization } from '@kit.FASTKit';
 
 ## SceneType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 需要系统性能优化的场景类型。
 
@@ -51,7 +51,7 @@ import { schedulingOptimization } from '@kit.FASTKit';
 
 ## SceneState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 需要系统性能优化的场景状态。
 
@@ -68,7 +68,7 @@ import { schedulingOptimization } from '@kit.FASTKit';
 
 ## DurationType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 需要系统性能优化的持续时间选项。
 
@@ -86,7 +86,7 @@ import { schedulingOptimization } from '@kit.FASTKit';
 
 ## PerfHintConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 系统性能优化的配置参数。
 
@@ -105,7 +105,7 @@ import { schedulingOptimization } from '@kit.FASTKit';
 
 ## perfHint
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 perfHint(config: PerfHintConfig): Promise<void>
 

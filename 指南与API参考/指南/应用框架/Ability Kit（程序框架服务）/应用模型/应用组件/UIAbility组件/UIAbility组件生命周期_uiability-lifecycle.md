@@ -6,7 +6,7 @@
 
 UIAbility的生命周期示意图如下所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/wCwtlkJhTUuOPuLtX2_OHQ/zh-cn_image_0000002798150718.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F1A9BBE3F83F808CA3DB46086F937115068BD89657AE55CC635E70FFA27C52C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/v_LjuHRaRcuJd_6ZZPGzAw/zh-cn_image_0000002801306142.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3B342B5D7C26B68EE0CE5B348A53B4CFB87B4795BD0C133C0985C4BB3233E4)
 
 以下是UIAbility启动到前台和后台两种场景说明，以及生命周期回调流程讲解。
 
@@ -24,7 +24,7 @@ UIAbility的生命周期示意图如下所示。
 
   2. 当用户将UIAbility拉到前台，系统会依次触发onNewWant()、onWindowStageCreate()、onForeground()生命周期回调。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/25/v3/vlkx3LvuR7qJ-2UgmNpJMg/zh-cn_image_0000002797990790.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDE764BC2642193E0184B8897F8F98F8DFC89C96563A0A5B83637AE9D5BB0AC8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/NqcYJxgmSG-pyCk5kASC4Q/zh-cn_image_0000002801146196.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=746D7935B4EED78C9907E659E62D28AB81094A773F1F31583EB1CEEB163047AE)
 
 ## 生命周期回调
 

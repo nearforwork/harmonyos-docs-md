@@ -171,7 +171,7 @@ com.example.dfx_test  28812   	67      	130965504	7899    	28812   	xample.dfx_t
 5. 找到异常申请的内存及其调用栈，如下图5、6处框选的内容。这里建议将Bytes从大到小排序，按照申请大小顺序排查内存调用栈，分析可疑的内存泄漏点。
 6. 结合调用栈对代码进行分析，找到泄漏根因。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/oPjCIZZuQomJcMtLBvIavA/zh-cn_image_0000002729491141.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=2BCDF44262473400B311C32CBCA61D0A52FC54BDFB78F19CBAD248BD9D3E75AD "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/ukXj3T6CRc6kRUjjfsqYcg/zh-cn_image_0000002800685960.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=03DDB52006FEB3B0832156B3D738DE2D625302F84C7E4CEBB64381E56218AFD4 "单击放大")
 
 ## 开发态问题分析方法
 
@@ -248,13 +248,13 @@ com.example.dfx_test  28812   	67      	130965504	7899    	28812   	xample.dfx_t
 
 开发者在调试过程中，如果遇到应用闪退或者后台冷启问题，可以在DevEco Studio中找到日志组件如下图1处，再选择应用终止如下图2处，单击3选择应用进程名，筛选出调试应用的历史退出原因，如果原因为"ResourceLeak(IonLeak)"如下图4所示，说明应用在调试过程中发生了DMA内存泄漏故障。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/87A91PNFTXCMKZ-aQcQrLQ/zh-cn_image_0000002729611101.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ACA166422DD5B769AAE55ED5A04F7E5C8A9DD3C1045078415F793FF301DD5DE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/PEsanhtKT7SYhMo008nozA/zh-cn_image_0000002829085875.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=B20DA60A9C6C0ACCAC5E7BB1F427F269F88FBF321AE3133DA61D344E7CD40D13 "单击放大")
 
 确认问题为DMA内存泄漏后，推荐开发者使用DevEco Studio的Profiler工具中的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-allocations)。具体分析步骤如下：
 
 1. 启动录制前先在Allocation的配置页中执行如下图所示的准备工作：单击下图1处录制设置按钮，单击下图2处打开JS栈记录开关，单击下图3处打开异步回栈开关。由于NativeHeap的Malloc频率非常高，可以单击取消勾选4处的Malloc复选框，不抓取应用Malloc内存分配栈，减少对DMA内存分析的影响。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/P5EW3tVtStapOZb03OJ7iA/zh-cn_image_0000002699891774.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=204091EE26178E3260F4066EA767295BB4553A81DA5B3A12E20514A0B1CACFAE "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/zlq-zuAER7KnAfJCyjhJCQ/zh-cn_image_0000002800526008.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=A24D55ECA59B9D77A42EBA2167AEDCBA47A8A8067E8360A8467D3CC81260455C "单击放大")
 
 2. 启动抓取后，可做正常的用户操作，遍历可疑的泄漏场景。
 3. 抓取完成后，结合[内存栈日志分析方法](#section94641340515)定位内存泄漏点。

@@ -1,6 +1,6 @@
 # JSVM_Data__*
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct JSVM_Data__* JSVM_Data
@@ -8,7 +8,7 @@ typedef struct JSVM_Data__* JSVM_Data
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 表示一个 JavaScript Data。
 

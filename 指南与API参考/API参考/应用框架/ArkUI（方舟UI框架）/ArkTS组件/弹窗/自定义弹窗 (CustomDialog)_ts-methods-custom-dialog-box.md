@@ -1,6 +1,6 @@
 # 自定义弹窗 (CustomDialog)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通过CustomDialogController类显示自定义弹窗。使用弹窗组件时，优先考虑自定义弹窗，便于弹窗样式与内容的自定义。
 > 说明
@@ -9,7 +9,7 @@
 
 ## CustomDialogController
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义弹窗的控制器。
 
@@ -19,7 +19,7 @@
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 dialogController : CustomDialogController | null = new CustomDialogController(CustomDialogControllerOptions)
@@ -33,7 +33,7 @@ dialogController : CustomDialogController | null = new CustomDialogController(Cu
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: CustomDialogControllerOptions)
 
@@ -58,7 +58,7 @@ constructor(value: CustomDialogControllerOptions)
 
 ### open
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 open()
 
@@ -73,7 +73,7 @@ open()
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 close()
 
@@ -85,7 +85,7 @@ close()
 
 ### getState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getState(): PromptActionCommonState
 
@@ -105,7 +105,7 @@ getState(): PromptActionCommonState
 
 ## PromptActionCommonState^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type PromptActionCommonState = import('../api/@ohos.promptAction').promptAction.CommonState
 
@@ -123,7 +123,7 @@ type PromptActionCommonState = import('../api/@ohos.promptAction').promptAction.
 
 ## CustomDialogControllerOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义弹窗的样式。
 
@@ -186,7 +186,7 @@ type PromptActionCommonState = import('../api/@ohos.promptAction').promptAction.
 
 ## DismissDialogAction^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 弹窗关闭的信息。
 
@@ -198,7 +198,7 @@ type PromptActionCommonState = import('../api/@ohos.promptAction').promptAction.
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------|:-----------------------------------------------------------------------------------------------------------------------------------|:-|:-|:--------------------------------|
@@ -207,11 +207,11 @@ type PromptActionCommonState = import('../api/@ohos.promptAction').promptAction.
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（弹出嵌套弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了在CustomDialog中打开另一个或另一些CustomDialog。
 
@@ -358,11 +358,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/5YJ8AlBHSnSLnpHkjEcUVg/zh-cn_image_0000002797994000.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CBDFC12588DA204CAB8AB1F50A4DBF32F33956786422DB3DF4367FABF7C71A6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/-wCZmrq6RiKGv5E5wxSOGg/zh-cn_image_0000002801149416.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=18A6445BD5E14A94237D708441E976E1BAFFFCD1CAAFACF7CA889AE3EF1EFA60)
 
 ### 示例2（可在主窗外弹出的弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在2in1设备上设置[showInSubWindow](#customdialogcontrolleroptions对象说明)为true时，可以弹出在主窗外显示的弹窗。
 
@@ -453,11 +453,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/wSKf5sN4T26jTMar1ll_JQ/zh-cn_image_0000002826633869.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=7EAD5470DAC3BC6FC276621DF650EC5F89C28C44B73294F6BFA51320E1C76C05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/HoaU2uggT3CDkB-5GrD73Q/zh-cn_image_0000002829709269.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD9AFCFDD0232CB369930C3DE71D3EA931127D363062FD85723E957EEA3B074A)
 
 ### 示例3（设置弹窗的样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了CustomDialog的样式，包括宽度、高度、背景色、阴影等。
 
@@ -547,11 +547,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/fPg4hrWUQjqgVmmBzvH-xg/zh-cn_image_0000002826513933.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=64AF064B38EFAF4B99F66C5F555540EE9043EF2F7EA217F6F5AB910D21EE4ED7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/DBKvMGxVSdGRmVPNoESrpw/zh-cn_image_0000002829749215.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D4B358BE7A169CD2C8F6E23EB51E0B2F60D20A00858674274964D45486931BA)
 
 ### 示例4（悬停态弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了在折叠屏悬停态下设置dialog布局区域的效果。
 
@@ -643,11 +643,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/MwWas98nQvml4k_oiDa-Jw/zh-cn_image_0000002798153934.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F2252E693E836C080D21645CDBBABF9C292ABCC363D263BC8153DE72FD56C2D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/mLJCuFbbRayJQVZvbkLdgg/zh-cn_image_0000002801309362.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0A96D886089A45D9C08FDF0C0F79E938DE5A3F5CF9A5F1439C798DFB7BA7A4A)
 
 ### 示例5（获取弹窗的状态）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了在[CustomDialogController](#customdialogcontroller)中调用[getState](#getstate20)获取弹窗当前状态。
 
@@ -710,7 +710,7 @@ struct CustomDialogUser {
 
 ### 示例6（使用@Link和@Consume监听数据变化）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用[@Link](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-link)和[@Consume](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-provide-and-consume)实现页面与弹窗内数据的双向绑定。
 
@@ -812,11 +812,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/4qj05j-WRN6AofWXKJjYvQ/zh-cn_image_0000002797994002.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA09033053C905A6FB5C4D4A152B5FF66B74C007F0D4177244985E5C290430E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/y6dfRzb1SKGHJgPR9nsrwQ/zh-cn_image_0000002801149418.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=63E4FD5DB9ED7DF349B81095EC700C005CF5E096945EF43BFAAE50AB207533AD)
 
 ### 示例7（自定义带loading的弹窗）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用[maskColor](#customdialogcontrolleroptions对象说明)，[maskRect](#customdialogcontrolleroptions对象说明)和[LoadingProgress](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-loadingprogress)，实现带loading的弹窗，并展示不在maskRect区域的事件透传效果。
 
@@ -919,11 +919,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/pIUYAzFlQs-5wlR0-Iia3A/zh-cn_image_0000002826633871.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=6AB978CF81956CB9ED3AB1B6637F47428E94FAB21828CCCA150171F775B469EB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/0sCe750UQCu7uvlXo9EiyQ/zh-cn_image_0000002829709271.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=321470787495C4DDCE9675BAFA74CB00050483D174C305BE58474D0951B9E1A0)
 
 ### 示例8（不使用keyboardAvoidDistance调整弹窗与软键盘的间距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过监听键盘变化，调整布局[margin](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#margin)的bottom属性，实现与使用[keyboardAvoidDistance](#customdialogcontrolleroptions对象说明)调整弹窗与软键盘的间距一样的效果。
 
@@ -1062,11 +1062,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/jWTlFJNYRKaM4x2HoMWXlQ/zh-cn_image_0000002826513935.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0C24CDB72E235F955855E9B2BB777DA6C43B00FBB606AE978EACD69649A5431)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/N1sXduvJS5enqIRt_ec10Q/zh-cn_image_0000002829749217.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=38869BAF2C3B56DF5477F392E18D8C42124F140DB72ACCF36EA7CB95801046D2)
 
 ### 示例9（弹窗生命周期）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例为弹窗配置生命周期回调。
 
@@ -1161,11 +1161,11 @@ struct Example3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/BEK7TNS9QVeIHXUO8aZodQ/zh-cn_image_0000002798153936.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=21376AA1DF3D3F9E4B645BBEE55518B3D6C6042198DE65E8B260E3231DA0994A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/PA4B2K3ESX-FIJwXCDtMhQ/zh-cn_image_0000002801309364.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ABE3D585E8AC39BB1C5091DE8A81957F23AD7C329C0E67F32258D818DDC5263)
 
 ### 示例10（不同customStyle下的弹窗示例）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例是在对齐方式为[DialogAlignment.Bottom](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-methods-alert-dialog-box#dialogalignment枚举说明)时，展示[customStyle](#customdialogcontrolleroptions对象说明)不同值下，弹窗内容与安全区域的效果。
 
@@ -1249,11 +1249,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/JhD-l6l9RY6vIUon_C-g-g/zh-cn_image_0000002797994004.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA6A604BF60D39F125E4809DBF74B44245C7416943DC341127AF1780F416B18D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/Y1yPhLcqTuaZHk6h-pDnyQ/zh-cn_image_0000002801149420.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=A074AB8EB41A84D0B54C411869A240290F5F49561183B2A0D1B305815A31037C)
 
 ### 示例11（自定义背景模糊效果参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[backgroundBlurStyleOptions](#customdialogcontrolleroptions对象说明)，实现自定义背景模糊效果。
 
@@ -1313,11 +1313,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/CKP7UnxFS_esGjIUMEYJAQ/zh-cn_image_0000002826633873.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=71D104083CB0B01F82634DC6C0CF3D05C9472D63EFD374D02A71D4208FE92EC0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/ZRq6GynyS12VKu6iBPSTZg/zh-cn_image_0000002829709273.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=080626E10724C27D4A1803A7938247FDFC7CB691DB441ADC8AFD7B385D161B4A)
 
 ### 示例12（自定义背景效果参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[backgroundEffect](#customdialogcontrolleroptions对象说明)，实现自定义背景效果。
 
@@ -1378,11 +1378,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/CRaVc8JjRySKTSiP_HzM2g/zh-cn_image_0000002826513937.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=725DD1F1B4FC35499292084FFC8DB55F63862E729FC861097815BE12AE5E7D05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/i8srM6OcTS-mRRkmxKfVew/zh-cn_image_0000002829749219.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=E7F82D12F5B11F92DE0BF5C413D19114E7EBFFA63C4B366B1ED77088F533D01C)
 
 ### 示例13（自定义弹窗动态刷新宽度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过状态变量同步自定义组件的宽度，实现自定义弹窗宽度动态切换。
 
@@ -1447,11 +1447,11 @@ struct CustomDialogUser {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Qhx-7MNSQz-MXmtX4_H6QQ/zh-cn_image_0000002798153938.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=34709FC5330AF2762CB187BCDEF02131ECEFA3155B4BA5740E40CD2E9529C934)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/KbPEkG0ZSQeTOLOjf4Ol_w/zh-cn_image_0000002801309366.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=18F63E672110D287C2FC8A5FC438342DE62A548E25410C02F73EDBB71D466B94)
 
 ### 示例14（设置弹窗的沉浸光感效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[systemMaterial](#customdialogcontrolleroptions对象说明)设置组件的系统材质，实现沉浸光感效果。设置系统材质后，CustomDialog弹出过程中会有非线性形变和边缘流光。
 
@@ -1513,9 +1513,9 @@ struct CustomDialogUser {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zdL00qzYTdyNOsyC_ea63A/zh-cn_image_0000002797994006.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C1AFEC3325F7FA964993F5657395ACC4B4AFE1ADE2E0DBF2E55A59DA3C6205)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/GRtU1c2xRgWv8Xa8lsLwig/zh-cn_image_0000002801149422.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=00FE42F3B30CE870CD4EF8C15E901DAF6402B55A70368CA407722D90C3536F54)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/L4HVvs_5QCW38mDHhYIZBQ/zh-cn_image_0000002826633875.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=E88CF0B5F2F98E1A80EB2F7D345552D96987378C8EB7A78D67B7CBC13BFC4DE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/9VwzYlQzTvaAKmG9-dLo3g/zh-cn_image_0000002829709275.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=2712AA19227AD76045EDE6685F2DDE8E1823CD08CF58A6D847089CA569DF437E)
 

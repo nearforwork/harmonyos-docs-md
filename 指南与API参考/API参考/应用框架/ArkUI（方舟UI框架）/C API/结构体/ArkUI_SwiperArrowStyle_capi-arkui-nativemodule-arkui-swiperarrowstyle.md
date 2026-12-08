@@ -1,6 +1,6 @@
 # ArkUI_SwiperArrowStyle
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 typedef struct ArkUI_SwiperArrowStyle ArkUI_SwiperArrowStyle
@@ -8,7 +8,7 @@ typedef struct ArkUI_SwiperArrowStyle ArkUI_SwiperArrowStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义Swiper组件的导航箭头样式。
 

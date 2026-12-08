@@ -1,6 +1,6 @@
 # tspan
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 添加文本样式。
 > 说明
@@ -13,19 +13,19 @@
 
 ## 权限列表
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 无
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持[tspan](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-svg-tspan)。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持以下表格中的属性。
 
@@ -47,7 +47,7 @@
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -80,7 +80,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/PI2RhQbtSJWw2waKSw9D-g/zh-cn_image_0000002797994242.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=07095E832776D61C50E7EA7368A170FACF4CD8087A36A40C7109FE27EAD110C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/HVVMjk99RT6nnzIy9QrUeQ/zh-cn_image_0000002801149652.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA20FA6BCC53CEE56C0806B8EA4248564F93B8A0DAA17E6FC49D6F530038BDA1)
 
 属性动画示例
 
@@ -118,7 +118,7 @@
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/az-GnkLDQeKDNKOCPjHnYQ/zh-cn_image_0000002826634109.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=12AD60E5EEF529B77B7F1D8B5E9DA5AE1BEB1FAE56F208ED552E9E8381DA330D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/Qhh5jH9mR2ebgHQBXFjJQQ/zh-cn_image_0000002829709507.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B7499332037173F97A53690530D659E7855BF03D3BC46066EB8180B900135DB)
 
 ```html
 <!-- xxx.hml -->
@@ -135,7 +135,7 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/GpwLIGgYQZGpj7zJg4lFZg/zh-cn_image_0000002826514175.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=982738DC9018A24869FFC17E22F384D502BCA29EA97F429DE59B3357932E6933)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/2kp-HS-WSEehIQGeEGEjzg/zh-cn_image_0000002829749453.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=19D182823D5371892BF85B069B6953D84F9CCD85AD7B26937F115C6682BEDD02)
 
 ```html
 <!-- xxx.hml -->
@@ -151,7 +151,7 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/wAzjbYHVTQK5g9CW44XcGQ/zh-cn_image_0000002798154172.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=73FE7AB8F16C959AD99FA30D17D2AC28920088EC8749F8860CBDE98E797DCD57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/m7R9iNLxTdCXwkFtIjKlOg/zh-cn_image_0000002801309600.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DF449C8F63735D70A19C267C06F1F00BEBC7CC7110C9B9964579B6F68C07F2B)
 
 ```html
 <!-- xxx.hml -->
@@ -174,5 +174,5 @@
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XjoOo-PXQAm-uWRQtVOiqg/zh-cn_image_0000002797994244.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F6982B9DF6FD4630F41C814D9034F6D54B49B92062E2ED340BE27BB3FB64C57)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/BGRnKaY5TheMOsYdTC4pCQ/zh-cn_image_0000002801149654.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5D0A47209C5916080CBD66ED2FC3FF14AEC958A40F78E0A6FFFEB313B783D1C)
 

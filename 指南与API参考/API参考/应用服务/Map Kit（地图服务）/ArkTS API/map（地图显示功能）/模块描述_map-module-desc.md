@@ -1,6 +1,6 @@
 # 模块描述
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 Map Kit支持显示地图、在地图上绘制各类覆盖物（标记、折线、弧线、多边形、圆形等）、添加动画效果、处理地图交互事件、更新地图状态等。
 
@@ -13,11 +13,11 @@ Map Kit支持显示地图、在地图上绘制各类覆盖物（标记、折线�
 
 ## 关键Class/Interface介绍
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 核心组件
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Class/Interface|说明|
 |:-----------------------------------------------------------------------------------------------------------------------------|:----------------------------------|
@@ -28,7 +28,7 @@ Map Kit支持显示地图、在地图上绘制各类覆盖物（标记、折线�
 
 ### 覆盖物体系
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Class/Interface|说明|
 |:-----------------------------------------------------------------------------------------------------------------|:----|
@@ -51,7 +51,7 @@ Map Kit支持显示地图、在地图上绘制各类覆盖物（标记、折线�
 
 ### 动画体系
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Class/Interface|说明|
 |:---------------------------------------------------------------------------------------------------------------------|:-----|
@@ -66,7 +66,7 @@ Map Kit支持显示地图、在地图上绘制各类覆盖物（标记、折线�
 
 ### 数据模型
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |Class/Interface|说明|
 |:----------------------------------------------------------------------------------------------------------------|:------|
@@ -77,11 +77,11 @@ Map Kit支持显示地图、在地图上绘制各类覆盖物（标记、折线�
 
 ## API组合使用关系说明
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 地图初始化与显示
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 使用MapComponent显示地图需要完成以下步骤：
 
@@ -116,7 +116,7 @@ MapComponent({
 
 ### 添加覆盖物流程
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 // 1. 创建覆盖物配置参数
@@ -136,7 +136,7 @@ marker.showInfoWindow();
 
 ### 地图动画与交互
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 // 1. 获取MapEventManager
@@ -157,7 +157,7 @@ mapController.animateCamera(cameraUpdate, 1000);
 
 ### 动画使用
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 // 1. 创建动画实例

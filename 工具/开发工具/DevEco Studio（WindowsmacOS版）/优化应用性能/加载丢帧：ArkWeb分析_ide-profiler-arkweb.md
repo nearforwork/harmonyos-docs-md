@@ -24,7 +24,7 @@ ArkWeb模板支持的泳道包括：ArkWeb、User Events、ArkTS Callstack、Cal
 
 **Details**区域可以跳转关键trace所在泳道，进一步分析加载问题。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/RTJhY0j3RwGyxw8nCxWfsA/zh-cn_image_0000002821823827.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=976B1D252F3A3253CD5899C8E89E94A0EF1573A8FE4FEB2B5ED509833313CB65 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/AGa-uPz7ThusZ1BULgLK2w/zh-cn_image_0000002821823827.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB87CADFDE4FBD39B074C6C24B39E99DC20840BEA371203CB55E3E339F26B4E9 "单击放大")
 
 ## ArkWeb丢帧问题分析
 
@@ -39,22 +39,22 @@ ArkWeb模板支持的泳道包括：ArkWeb、User Events、ArkTS Callstack、Cal
    * VizCompositorTh：绘制信号监听线程，向图形请求Web本身的vsync信号，触发系统Web相关绘制或执行。
    * Web应用Render线程：以 :render 结尾的线程，主要用于图形渲染任务，包括html、css解析，进行分层布局绘制。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/KqODfEiDRyCncfhPmP7DdA/zh-cn_image_0000002793023876.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=42FCC4106B618257A9F4A7F29DA1FBB001898620A80EE9181889B591FCAD52CA "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Xkg5Rv8zTRyBqwhu_ydqjg/zh-cn_image_0000002793023876.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=5B4BCF07B872CAF9FEA3C5E7182B31F2AC69EAA8C3170EFF5B8C029735AFB021 "单击放大")
 
 2. 一般结合**H:RosenWeb** 泳道和**PresentFence**泳道来分析是否存在丢帧。
 
    H:RosenWeb上标识有待提交给渲染服务的数据量。正常情况下，每个数据量都会提交给硬件进行上屏，即PresentFence泳道上的H:Waiting for PresentFence trace点。如果某个数据量在PresentFence泳道上没有该trace点，那么很可能是存在丢帧问题。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/l0wJPGszSoWbUZmSopF_Vw/zh-cn_image_0000002821823823.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=732C9DCC954A0A2241543EA47CA2AF5813C0524EAC4588509CFC1059C00163F5 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/zF1B7yT6SzKa2Ws7Vlnkhg/zh-cn_image_0000002821823823.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C6E9FC95B519996262EF6AC22BD012FD806EA948DF38791DB8DB11DDE67B56D "单击放大")
 
 
 3. 在ArkWeb的子泳道中，Web应用Render线程提供了分析子资源加载各阶段具体耗时的能力。切换到 **Sub Resource**区域，可查看详细信息。
 
    包括统一资源定位符、缓存类型、是否为本地资源替换、请求资源时间（ns）、队列时间（ns）、停滞时间（ms）、dns解析时间（ms）、连接耗时（ms）、ssl连接时间（ms）、服务器响应耗时（ms）、下载耗时（ms）、传输时间（ms）、请求方法、状态码、编码前资源大小、编码后资源大小以及HTTP版本。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/BcsX1ymIQkCWSoAv3MTCTg/zh-cn_image_0000002792863916.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=82B1766C8594253135903226130D72DDCC980D237A62F4D1229318B6EDEE353A "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/V3iunsoJS6CURQfrNJO8Vw/zh-cn_image_0000002792863916.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=D68A0C208737E6850C118A8BF87E585B006C7661EE09EA99C81B9BCDD2AC0D41 "单击放大")
 
 4. 点选某一行，可以查看该URL对应的缓存信息。包括缓存存在时长、最后修改时刻、过期时刻、缓存指令、资源的唯一标识符以及资源是否过期。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/i8HyCwnvTWOZvD6JjL0L3g/zh-cn_image_0000002821743823.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=6EFC01ED855FF2A8BD983448612C925F28A219FD5460E4832F73BEB8141239CA "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/bJWq8M3iRFiDmFmQw6RQ3Q/zh-cn_image_0000002821743823.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E4324EBB85009B1DCC9223EF71392EDACA2F515CAE3921455058CC5EB1A570C "单击放大")
 

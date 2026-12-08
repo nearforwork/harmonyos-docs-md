@@ -1,6 +1,6 @@
 # @ohos.data.dataAbility (DataAbility谓词)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DataAbility谓词用于构造关系型数据库的谓词，提供用于实现不同查询方法的谓词。
 > 说明
@@ -9,7 +9,7 @@ DataAbility谓词用于构造关系型数据库的谓词，提供用于实现不
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { dataAbility } from '@kit.ArkData';
@@ -17,7 +17,7 @@ import { dataAbility } from '@kit.ArkData';
 
 ## dataAbility.createRdbPredicates
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createRdbPredicates(name: string, dataAbilityPredicates: DataAbilityPredicates): rdb.RdbPredicates
 
@@ -49,7 +49,7 @@ let predicates = dataAbility.createRdbPredicates("EMPLOYEE", dataAbilityPredicat
 
 ## DataAbilityPredicates
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供用于实现不同查询方法的谓词。
 
@@ -63,7 +63,7 @@ let dataAbilityPredicates = new dataAbility.DataAbilityPredicates();
 
 ### equalTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equalTo(field: string, value: ValueType): DataAbilityPredicates
 
@@ -94,7 +94,7 @@ dataAbilityPredicates.equalTo("NAME", "lisi");
 
 ### notEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notEqualTo(field: string, value: ValueType): DataAbilityPredicates
 
@@ -125,7 +125,7 @@ dataAbilityPredicates.notEqualTo("NAME", "lisi");
 
 ### beginWrap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginWrap(): DataAbilityPredicates
 
@@ -152,7 +152,7 @@ dataAbilityPredicates.equalTo("NAME", "lisi")
 
 ### endWrap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endWrap(): DataAbilityPredicates
 
@@ -179,7 +179,7 @@ dataAbilityPredicates.equalTo("NAME", "lisi")
 
 ### or
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 or(): DataAbilityPredicates
 
@@ -205,7 +205,7 @@ dataAbilityPredicates.equalTo("NAME", "Lisa")
 
 ### and
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 and(): DataAbilityPredicates
 
@@ -229,7 +229,7 @@ dataAbilityPredicates.equalTo("NAME", "Lisa")
 
 ### contains
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contains(field: string, value: string): DataAbilityPredicates
 
@@ -258,7 +258,7 @@ dataAbilityPredicates.contains("NAME", "os");
 
 ### beginsWith
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 beginsWith(field: string, value: string): DataAbilityPredicates
 
@@ -289,7 +289,7 @@ dataAbilityPredicates.beginsWith("NAME", "os");
 
 ### endsWith
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 endsWith(field: string, value: string): DataAbilityPredicates
 
@@ -320,7 +320,7 @@ dataAbilityPredicates.endsWith("NAME", "se");
 
 ### isNull
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNull(field: string): DataAbilityPredicates
 
@@ -348,7 +348,7 @@ dataAbilityPredicates.isNull("NAME");
 
 ### isNotNull
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isNotNull(field: string): DataAbilityPredicates
 
@@ -376,7 +376,7 @@ dataAbilityPredicates.isNotNull("NAME");
 
 ### like
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 like(field: string, value: string): DataAbilityPredicates
 
@@ -407,7 +407,7 @@ dataAbilityPredicates.like("NAME", "%os%");
 
 ### glob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 glob(field: string, value: string): DataAbilityPredicates
 
@@ -442,7 +442,7 @@ dataAbilityPredicates.glob("NAME", "lisa");
 
 ### between
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 between(field: string, low: ValueType, high: ValueType): DataAbilityPredicates
 
@@ -472,7 +472,7 @@ dataAbilityPredicates.between("AGE", 10, 50);
 
 ### notBetween
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notBetween(field: string, low: ValueType, high: ValueType): DataAbilityPredicates
 
@@ -502,7 +502,7 @@ dataAbilityPredicates.notBetween("AGE", 10, 50);
 
 ### greaterThan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThan(field: string, value: ValueType): DataAbilityPredicates
 
@@ -531,7 +531,7 @@ dataAbilityPredicates.greaterThan("AGE", 18);
 
 ### lessThan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThan(field: string, value: ValueType): DataAbilityPredicates
 
@@ -560,7 +560,7 @@ dataAbilityPredicates.lessThan("AGE", 20);
 
 ### greaterThanOrEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 greaterThanOrEqualTo(field: string, value: ValueType): DataAbilityPredicates
 
@@ -589,7 +589,7 @@ dataAbilityPredicates.greaterThanOrEqualTo("AGE", 18);
 
 ### lessThanOrEqualTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lessThanOrEqualTo(field: string, value: ValueType): DataAbilityPredicates
 
@@ -618,7 +618,7 @@ dataAbilityPredicates.lessThanOrEqualTo("AGE", 20);
 
 ### orderByAsc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByAsc(field: string): DataAbilityPredicates
 
@@ -647,7 +647,7 @@ dataAbilityPredicates.orderByAsc("NAME").orderByAsc("AGE").orderByAsc("SALARY");
 
 ### orderByDesc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByDesc(field: string): DataAbilityPredicates
 
@@ -676,7 +676,7 @@ dataAbilityPredicates.orderByDesc("AGE").orderByDesc("SALARY");
 
 ### distinct
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 distinct(): DataAbilityPredicates
 
@@ -698,7 +698,7 @@ dataAbilityPredicates.equalTo("NAME", "Rose").distinct();
 
 ### limitAs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 limitAs(value: number): DataAbilityPredicates
 
@@ -726,7 +726,7 @@ dataAbilityPredicates.equalTo("NAME", "Rose").limitAs(3);
 
 ### offsetAs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 offsetAs(rowOffset: number): DataAbilityPredicates
 
@@ -755,7 +755,7 @@ dataAbilityPredicates.equalTo("NAME", "Rose").offsetAs(3).limitAs(3);
 
 ### groupBy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 groupBy(fields: Array<string>): DataAbilityPredicates
 
@@ -783,7 +783,7 @@ dataAbilityPredicates.groupBy(["AGE", "NAME"]);
 
 ### indexedBy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 indexedBy(field: string): DataAbilityPredicates
 
@@ -850,7 +850,7 @@ export default class EntryAbility extends UIAbility {
 
 ### in
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 in(field: string, value: Array<ValueType>): DataAbilityPredicates
 
@@ -879,7 +879,7 @@ dataAbilityPredicates.in("AGE", [18, 20]);
 
 ### notIn
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 notIn(field: string, value: Array<ValueType>): DataAbilityPredicates
 
@@ -908,7 +908,7 @@ dataAbilityPredicates.notIn("NAME", ["Lisa", "Rose"]);
 
 ## ValueType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValueType = number | string | boolean
 

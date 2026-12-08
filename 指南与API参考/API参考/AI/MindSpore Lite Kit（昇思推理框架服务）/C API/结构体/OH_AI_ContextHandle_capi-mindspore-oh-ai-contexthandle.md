@@ -1,6 +1,6 @@
 # OH_AI_ContextHandle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef void *OH_AI_ContextHandle
@@ -8,7 +8,7 @@ typedef void *OH_AI_ContextHandle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 MindSpore上下文信息的指针，该指针会指向Context。
 

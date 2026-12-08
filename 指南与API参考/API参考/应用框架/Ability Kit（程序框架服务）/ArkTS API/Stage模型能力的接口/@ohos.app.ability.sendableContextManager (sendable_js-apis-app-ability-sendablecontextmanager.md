@@ -1,6 +1,6 @@
 # @ohos.app.ability.sendableContextManager (sendable上下文管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendableContextManager模块提供Context与[SendableContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-sendablecontext)相互转换的能力。
 > 说明
@@ -10,7 +10,7 @@ sendableContextManager模块提供Context与[SendableContext](https://developer.
 
 ## 使用场景
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本模块主要用于ArkTS并发实例间（包括主线程、TaskPool&Worker工作线程）的数据传递。
 
@@ -27,7 +27,7 @@ sendableContextManager模块提供Context与[SendableContext](https://developer.
 
 ## 约束限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 "Context转换为SendableContext"和"SendableContext转换为Context"两个环节中的Context类型必须保持一致。例如，主线程使用[convertFromContext](#sendablecontextmanagerconvertfromcontext)将[UIAbilityContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext)转换为SendableContext，子线程收到该SendableContext之后，需要通过[convertToUIAbilityContext](#sendablecontextmanagerconverttouiabilitycontext)将SendableContext转换为[UIAbilityContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext)。
 
@@ -35,7 +35,7 @@ sendableContextManager模块提供Context与[SendableContext](https://developer.
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { sendableContextManager } from '@kit.AbilityKit';
@@ -43,7 +43,7 @@ import { sendableContextManager } from '@kit.AbilityKit';
 
 ## SendableContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SendableContext = _SendableContext
 
@@ -59,7 +59,7 @@ Sendable上下文，符合[Sendable协议](https://developer.huawei.com/consumer
 
 ## sendableContextManager.convertFromContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertFromContext(context: common.Context): SendableContext
 
@@ -128,7 +128,7 @@ export default class EntryAbility extends UIAbility {
 
 ## sendableContextManager.convertToContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToContext(sendableContext: SendableContext): common.Context
 
@@ -246,7 +246,7 @@ workerPort.onerror = (e: ErrorEvent) => {
 
 ## sendableContextManager.convertToApplicationContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToApplicationContext(sendableContext: SendableContext): common.ApplicationContext
 
@@ -366,7 +366,7 @@ workerPort.onerror = (e: ErrorEvent) => {
 
 ## sendableContextManager.convertToAbilityStageContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToAbilityStageContext(sendableContext: SendableContext): common.AbilityStageContext
 
@@ -484,7 +484,7 @@ workerPort.onerror = (e: ErrorEvent) => {
 
 ## sendableContextManager.convertToUIAbilityContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 convertToUIAbilityContext(sendableContext: SendableContext): common.UIAbilityContext
 
@@ -602,7 +602,7 @@ workerPort.onerror = (e: ErrorEvent) => {
 
 ## sendableContextManager.setEventHubMultithreadingEnabled^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setEventHubMultithreadingEnabled(context: common.Context, enabled: boolean): void
 

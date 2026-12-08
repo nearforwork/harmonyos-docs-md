@@ -1,6 +1,6 @@
 # OH_NativeBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 struct OH_NativeBuffer
@@ -8,7 +8,7 @@ struct OH_NativeBuffer
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 NativeBuffer结构体类型，用于执行NativeBuffer相关操作。
 

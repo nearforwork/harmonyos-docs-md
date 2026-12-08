@@ -1,6 +1,6 @@
 # OH_AVScreenCaptureHighlightConfig
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+
 
 ```c
 typedef struct OH_AVScreenCaptureHighlightConfig {...} OH_AVScreenCaptureHighlightConfig
@@ -8,7 +8,7 @@ typedef struct OH_AVScreenCaptureHighlightConfig {...} OH_AVScreenCaptureHighlig
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 表示高亮边框的样式，用于在录屏场景中标记被录制区域的边界，包括高亮边框的模式、边框宽度和边框颜色。通过配置高亮边框，可帮助用户清晰区分录屏区域与非录屏区域，提升录屏交互体验。该配置通常用于屏幕录制场景中高亮显示特定区域，例如：录制操作教程时高亮标注操作区域、录制应用演示时突出显示重点内容、录制游戏时标注关注区域等。
 
@@ -20,11 +20,11 @@ typedef struct OH_AVScreenCaptureHighlightConfig {...} OH_AVScreenCaptureHighlig
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

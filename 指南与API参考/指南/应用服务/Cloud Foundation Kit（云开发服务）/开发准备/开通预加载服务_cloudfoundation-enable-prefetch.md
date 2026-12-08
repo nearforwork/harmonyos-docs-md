@@ -8,5 +8,5 @@
 
 3. 在左侧导航栏选择"开放能力配置 > 预加载"，进入预加载页面，点击"立即开通"。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/xzTHNYODTkmhhP6u4kDnzw/zh-cn_image_0000002798152588.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=B53881E2A8D45986B94793DDD30E1EA6DFF5F72000557872709F1DE16F9000BA)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/PhSTvuwQQFGfRTZXLg7SPw/zh-cn_image_0000002801308018.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC01DED2DA8B76D82D6826AE02163F91135D6F671A567C7E961C8CB17698B616)
 

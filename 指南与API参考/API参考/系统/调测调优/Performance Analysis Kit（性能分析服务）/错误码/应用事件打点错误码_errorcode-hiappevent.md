@@ -1,6 +1,6 @@
 # 应用事件打点错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 11100001 打点功能被关闭
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -37,7 +37,7 @@ hiAppEvent.configure({
 
 ## 11101001 非法的事件领域名称
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -62,7 +62,7 @@ Invalid event domain. Possible causes: 1. Contain invalid characters; 2. Length 
 
 ## 11101002 非法的事件名称
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -87,7 +87,7 @@ Invalid event name. Possible causes: 1. Contain invalid characters; 2. Length is
 
 ## 11101003 非法的事件参数数量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -107,7 +107,7 @@ Invalid number of event parameters. Possibly caused by the number of parameters 
 
 ## 11101004 非法的事件参数字符串长度
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -129,7 +129,7 @@ Invalid string length of the event parameter.
 
 ## 11101005 非法的事件参数名称
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -154,7 +154,7 @@ Invalid event parameter name. Possible causes: 1. Contain invalid characters; 2.
 
 ## 11101006 非法的事件参数数组长度
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -174,7 +174,7 @@ Invalid array length of the event parameter.
 
 ## 11101007 非法的事件自定义参数数量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -194,7 +194,7 @@ The number of parameter keys exceeds the limit.
 
 ## 11102001 非法的观察者名称
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -218,7 +218,7 @@ Invalid watcher name. Possible causes: 1. Contain invalid characters; 2. Length 
 
 ## 11102002 非法的过滤事件领域
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -242,7 +242,7 @@ Invalid filtering event domain. Possible causes: 1. Contain invalid characters; 
 
 ## 11102003 非法的条数值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -262,7 +262,7 @@ Invalid row value. Possibly caused by the row value is less than zero.
 
 ## 11102004 非法的大小值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -282,7 +282,7 @@ Invalid size value. Possibly caused by the size value is less than zero.
 
 ## 11102005 非法的超时值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -302,7 +302,7 @@ Invalid timeout value. Possibly caused by the timeout value is less than zero.
 
 ## 11103001 非法的最大存储配额值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -325,7 +325,7 @@ Invalid max storage quota value. Possibly caused by incorrectly formatted.
 
 ## 11104001 非法的事件包大小值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -345,7 +345,7 @@ Invalid size value. Possibly caused by the size value is less than or equal to z
 
 ## 11105001 非法的参数值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -366,7 +366,7 @@ Invalid parameter value. Possible causes: 1. Incorrect parameter length; 2. Inco
 
 ## 11106001 注册external_log日志管理者失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

@@ -14,11 +14,11 @@
 
 冷启动效果如图所示。用户点击图标后，需依次经过Logo展示、健康游戏公告展示和资源加载等流程才能进入登录界面，启动时间约12s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/cZiyPj9YSjGzrII0Y-IoeA/zh-cn_image_0000002594529170.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9D83242B978C770E3E64EFB852A588F434BCEFB7E32D540A9F7434615D450FE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/0pgWYJ4gSHaL0YlaKnZ1vw/zh-cn_image_0000002800526054.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5E63866229B1ACDAED47A8FBB50867E9C0C989BC710B8EC39D7792D4910E831 "单击放大")
 
 预启动效果如图所示。用户点击游戏后，展示健康游戏公告后直接进入登录界面，并提示"启动加速中"，启动时间约3s。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/ZM6qxSouSZy5Vq7igrxyyQ/zh-cn_image_0000002624889501.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=68C417DCB0B22072361887FE3ED67119C88EF76343D56829C129CD2322D33087 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/c76xQ0gKSSq2G12bHlTqMQ/zh-cn_image_0000002800686006.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=524B45AC1EDB345C4F4AD6194FADB58285DBD256594A42055E3049A6E2053732 "单击放大")
 
 ## 开发步骤
 
@@ -61,7 +61,7 @@ onCreate(want: Want, _launchParam: AbilityConstant.LaunchParam): void {
 }
 ```
 
-2. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至 ArkTS 侧，调用相应的启动加速接口完成状态同步。
+2. 游戏启动完成状态及启动过程中的业务检测通常由引擎侧负责处理。游戏可根据不同的运行状态，主动向图形加速服务通知预启动流程的执行结果：预启动正常完成时，触发完成通知；检测到需要中断的情况（如资源更新等）时，触发终止通知。在引擎识别到对应状态后，需回调至ArkTS侧，调用相应的启动加速接口完成状态同步。
 
 ```typescript
 static async completeLaunch(context: Context) {

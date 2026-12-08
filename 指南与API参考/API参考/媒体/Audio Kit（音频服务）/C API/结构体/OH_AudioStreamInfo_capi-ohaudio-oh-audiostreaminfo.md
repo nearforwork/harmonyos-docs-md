@@ -1,6 +1,6 @@
 # OH_AudioStreamInfo
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 typedef struct OH_AudioStreamInfo {...} OH_AudioStreamInfo
@@ -8,7 +8,7 @@ typedef struct OH_AudioStreamInfo {...} OH_AudioStreamInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义音频流信息结构体，用于描述基本音频格式。
 
@@ -20,11 +20,11 @@ typedef struct OH_AudioStreamInfo {...} OH_AudioStreamInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------|

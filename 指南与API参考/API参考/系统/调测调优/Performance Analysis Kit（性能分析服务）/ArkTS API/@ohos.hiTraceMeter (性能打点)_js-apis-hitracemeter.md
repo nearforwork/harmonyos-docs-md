@@ -1,6 +1,6 @@
 # @ohos.hiTraceMeter (性能打点)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供了跟踪进程轨迹，度量程序执行性能的打点能力，支持异步耗时任务跟踪、同步耗时任务跟踪、整数变量跟踪等多种性能分析场景。本模块打点的数据供HiTraceMeter工具分析使用，能够帮助开发者快速定位性能瓶颈，优化应用性能。
 
@@ -19,7 +19,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { hiTraceMeter } from '@kit.PerformanceAnalysisKit';
@@ -27,7 +27,7 @@ import { hiTraceMeter } from '@kit.PerformanceAnalysisKit';
 
 ## hiTraceMeter.startTrace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startTrace(name: string, taskId: number): void
 
@@ -63,7 +63,7 @@ hiTraceMeter.startTrace("myTestFunc", 1);  // 开始异步跟踪任务
 
 ## hiTraceMeter.finishTrace
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishTrace(name: string, taskId: number): void
 
@@ -110,7 +110,7 @@ hiTraceMeter.finishTrace("myTestFunc", 1);
 
 ## hiTraceMeter.traceByValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 traceByValue(name: string, count: number): void
 
@@ -142,7 +142,7 @@ hiTraceMeter.traceByValue("myTestCount", traceCount);  // 当myTestCount发生�
 
 ## HiTraceOutputLevel^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 枚举，跟踪输出级别。
 > 说明
@@ -163,7 +163,7 @@ hiTraceMeter.traceByValue("myTestCount", traceCount);  // 当myTestCount发生�
 
 ## hiTraceMeter.startAsyncTrace^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 startAsyncTrace(level: HiTraceOutputLevel, name: string, taskId: number, customCategory: string, customArgs?: string): void
 
@@ -201,7 +201,7 @@ hiTraceMeter.startAsyncTrace(COMMERCIAL, "myTestFunc", 4, "categoryTest", "key1=
 
 ## hiTraceMeter.finishAsyncTrace^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 finishAsyncTrace(level: HiTraceOutputLevel, name: string, taskId: number): void
 
@@ -263,7 +263,7 @@ hiTraceMeter.finishAsyncTrace(COMMERCIAL, "myTestFunc", 1);
 
 ## hiTraceMeter.startSyncTrace^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 startSyncTrace(level: HiTraceOutputLevel, name: string, customArgs?: string): void
 
@@ -298,7 +298,7 @@ hiTraceMeter.startSyncTrace(COMMERCIAL, "myTestFunc", "key1=value1,key2=value2")
 
 ## hiTraceMeter.finishSyncTrace^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 finishSyncTrace(level: HiTraceOutputLevel): void
 
@@ -342,7 +342,7 @@ hiTraceMeter.finishSyncTrace(COMMERCIAL);
 
 ## hiTraceMeter.traceByValue^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 traceByValue(level: HiTraceOutputLevel, name: string, count: number): void
 
@@ -373,7 +373,7 @@ hiTraceMeter.traceByValue(COMMERCIAL, "myTestCount", traceCount);
 
 ## hiTraceMeter.isTraceEnabled^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 isTraceEnabled(): boolean
 
@@ -401,7 +401,7 @@ if (hiTraceMeter.isTraceEnabled()) {
 
 ## TraceEventListener^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type TraceEventListener = (traceStatus: boolean) => void
 
@@ -419,7 +419,7 @@ type TraceEventListener = (traceStatus: boolean) => void
 
 ## hiTraceMeter.registerTraceListener^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 registerTraceListener(callback: TraceEventListener): number
 
@@ -469,7 +469,7 @@ if (index < 0) {
 
 ## hiTraceMeter.unregisterTraceListener^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 unregisterTraceListener(index: number): number
 

@@ -1,6 +1,6 @@
 # @ohos.net.statistics (流量管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 流量管理模块提供获取设备网络流量数据的能力。该模块支持从多个维度查询数据包的流量使用情况，例如：
 
@@ -16,7 +16,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { statistics } from '@kit.NetworkKit';
@@ -24,7 +24,7 @@ import { statistics } from '@kit.NetworkKit';
 
 ## statistics.getIfaceRxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIfaceRxBytes(nic: string, callback: AsyncCallback<number>): void
 
@@ -69,7 +69,7 @@ statistics.getIfaceRxBytes("wlan0", (error: BusinessError, stats: number) => {
 
 ## statistics.getIfaceRxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIfaceRxBytes(nic: string): Promise<number>
 
@@ -117,7 +117,7 @@ statistics.getIfaceRxBytes("wlan0").then((stats: number) => {
 
 ## statistics.getIfaceTxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIfaceTxBytes(nic: string, callback: AsyncCallback<number>): void
 
@@ -162,7 +162,7 @@ statistics.getIfaceTxBytes("wlan0", (error: BusinessError, stats: number) => {
 
 ## statistics.getIfaceTxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIfaceTxBytes(nic: string): Promise<number>
 
@@ -210,7 +210,7 @@ statistics.getIfaceTxBytes("wlan0").then((stats: number) => {
 
 ## statistics.getCellularRxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCellularRxBytes(callback: AsyncCallback<number>): void
 
@@ -256,7 +256,7 @@ statistics.getCellularRxBytes((error: BusinessError, stats: number) => {
 
 ## statistics.getCellularRxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCellularRxBytes(): Promise<number>
 
@@ -299,7 +299,7 @@ statistics.getCellularRxBytes().then((stats: number) => {
 
 ## statistics.getCellularTxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCellularTxBytes(callback: AsyncCallback<number>): void
 
@@ -345,7 +345,7 @@ statistics.getCellularTxBytes((error: BusinessError, stats: number) => {
 
 ## statistics.getCellularTxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCellularTxBytes(): Promise<number>
 
@@ -388,7 +388,7 @@ statistics.getCellularTxBytes().then((stats: number) => {
 
 ## statistics.getAllRxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllRxBytes(callback: AsyncCallback<number>): void
 
@@ -432,7 +432,7 @@ statistics.getAllRxBytes((error: BusinessError, stats: number) => {
 
 ## statistics.getAllRxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllRxBytes(): Promise<number>
 
@@ -473,7 +473,7 @@ statistics.getAllRxBytes().then((stats: number) => {
 
 ## statistics.getAllTxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllTxBytes(callback: AsyncCallback<number>): void
 
@@ -517,7 +517,7 @@ statistics.getAllTxBytes((error: BusinessError, stats: number) => {
 
 ## statistics.getAllTxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllTxBytes(): Promise<number>
 
@@ -556,7 +556,7 @@ statistics.getAllTxBytes().then((stats: number) => {
 
 ## statistics.getUidRxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUidRxBytes(uid: number, callback: AsyncCallback<number>): void
 
@@ -610,7 +610,7 @@ statistics.getUidRxBytes(uid, (error: BusinessError, stats: number) => {
 
 ## statistics.getUidRxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUidRxBytes(uid: number): Promise<number>
 
@@ -664,7 +664,7 @@ statistics.getUidRxBytes(uid).then((stats: number) => {
 
 ## statistics.getUidTxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUidTxBytes(uid: number, callback: AsyncCallback<number>): void
 
@@ -718,7 +718,7 @@ statistics.getUidTxBytes(uid, (error: BusinessError, stats: number) => {
 
 ## statistics.getUidTxBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getUidTxBytes(uid: number): Promise<number>
 
@@ -772,7 +772,7 @@ statistics.getUidTxBytes(uid).then((stats: number) => {
 
 ## statistics.getSockfdRxBytes^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSockfdRxBytes(sockfd: number, callback: AsyncCallback<number>): void
 
@@ -819,7 +819,7 @@ statistics.getSockfdRxBytes(sockfd, (error: BusinessError, stats: number) => {
 
 ## statistics.getSockfdRxBytes^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSockfdRxBytes(sockfd: number): Promise<number>
 
@@ -869,7 +869,7 @@ statistics.getSockfdRxBytes(sockfd).then((stats: number) => {
 
 ## statistics.getSockfdTxBytes^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSockfdTxBytes(sockfd: number, callback: AsyncCallback<number>): void
 
@@ -916,7 +916,7 @@ statistics.getSockfdTxBytes(sockfd, (error: BusinessError, stats: number) => {
 
 ## statistics.getSockfdTxBytes^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSockfdTxBytes(sockfd: number): Promise<number>
 
@@ -966,7 +966,7 @@ statistics.getSockfdTxBytes(sockfd).then((stats: number) => {
 
 ## statistics.getSelfTrafficStats^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getSelfTrafficStats(networkInfo: NetworkInfo): Promise<NetStatsInfo>
 
@@ -1026,7 +1026,7 @@ statistics.getSelfTrafficStats(networkInfo).then((stats: statistics.NetStatsInfo
 
 ## NetBearType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NetBearType = connection.NetBearType
 
@@ -1040,7 +1040,7 @@ type NetBearType = connection.NetBearType
 
 ## NetworkInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 网络信息。
 
@@ -1055,7 +1055,7 @@ type NetBearType = connection.NetBearType
 
 ## NetStatsInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 获取的历史流量信息。
 

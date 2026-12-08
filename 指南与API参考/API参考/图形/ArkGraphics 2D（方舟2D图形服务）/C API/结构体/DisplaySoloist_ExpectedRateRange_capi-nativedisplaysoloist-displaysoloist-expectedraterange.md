@@ -1,6 +1,6 @@
 # DisplaySoloist_ExpectedRateRange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct {...} DisplaySoloist_ExpectedRateRange
@@ -8,7 +8,7 @@ typedef struct {...} DisplaySoloist_ExpectedRateRange
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 期望帧率范围结构体，用于设置DisplaySoloist（可变帧率独立线程绘制）的期望帧率范围。设置的期望帧率范围将作为系统调度的参考，系统会尽量在此范围内调整绘制帧率。
 
@@ -20,11 +20,11 @@ typedef struct {...} DisplaySoloist_ExpectedRateRange
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------|:------------------------------------------|

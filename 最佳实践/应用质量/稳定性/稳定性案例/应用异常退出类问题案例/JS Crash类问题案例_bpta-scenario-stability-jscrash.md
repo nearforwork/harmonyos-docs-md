@@ -443,7 +443,7 @@ throw new Error("TEST JS ERROR")
 
 通过DevEco Studio的FaultLog工具可收集到此类异常日志，其中JS异常栈信息可直接定位到抛异常的代码位置。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/AaKuBF6FQhuLCtK201Y0ZQ/zh-cn_image_0000002370565640.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=6A66258A2AEFEB0B384E543735DBAD9FB5A03DD0BB21E12B1A1B2EA0888FDB55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/20/v3/K-LeIbh9RRiJu0VZd9yOwg/zh-cn_image_0000002829206055.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=413EF7AF0C98BED93A08DFC39A55E9949521850940DDBBB7C013AD2279ABDA58)
 
 这类问题可通过故障日志定位到具体的代码行，检视上下文来分析问题即可。
 
@@ -553,12 +553,12 @@ Cannot get SourceMap info, dump raw stack:
 
    在方舟虚拟机采用的是标记清除法回收内存，内存是通过维护一棵树来管理的，这颗树的根节点被称为GC Root，ArkTs对象只要被挂载到这颗树上则说明该对象存活。很多刚接触内存的同学可能会对GC Root产生误解，认为挂在GC Root上的对象是需要被回收的，而根节点之所以叫GC Root是因为标记清楚法在标记阶段，垃圾收集器从GC Root开始遍历。所有从GC Root可达的对象都会被标记为"存活"。在清除阶段，垃圾收集器会扫描内存中的所有对象。如果某个对象没有在标记阶段被标记为存活，那么该对象就是"垃圾"，可以被回收。垃圾收集器会释放这些未标记对象所占用的内存空间。每次GC都是从根节点开始，所以根节点被称为GC Root。该树的快照如图所示：
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/lSFlk040S0O0Zrt1wXkjeA/zh-cn_image_0000002425122964.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=38FBE7AE35875FCA8DC2BBECF22D6D41A588D6C2EA7FE9AB95B5290CD2690EAF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/URYFwHrtQ_SHhIbi-Ah-Zg/zh-cn_image_0000002829206057.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=974A1385E4151A782F488C2D2AD067FF2B203D8251D198CCB20E4EAC3E30CC3E)
 
    ArkTs的对象是存在引用和被引用关系的，图中箭头指向的都是被引用对象，所有存活的对象都直接或间接被GC Root所引用，从GC Root到被引用对象的路径为该对象的引用链。因此，解决内存泄漏的关键就是在于将对象的引用链在合适的地方（结合业务判断）断开。
    * 如下图，distance为1的时候为js_proxy，没有被具体的应用的jsobject对象持有，下面就介绍下这些对象如何分析。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/sAv4xch9RR6CZwQiaczvTQ/zh-cn_image_0000002425282796.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=44877A2CFD18D705E815048C1B2902B0640DEB75CD74DA4BE8F377E6C8672563 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/8P7q6sFOQJy_XH7pNESrkg/zh-cn_image_0000002800526246.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=C005B0E33F1C682F52BF6A47B79C84F016FC39125A9A7F5F6C024B56DFC108CB "单击放大")
 
 **场景构造：**
 
@@ -620,15 +620,15 @@ static napi_value TestLeak(napi_env env, napi_callback_info info) {
 
 demo构造完成后，下面进行堆快照测试，在不点击前拍摄一个堆快照，点击7次后再拍摄一个堆快照，然后对比Snapshot1和Snapshot2看一下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/c2LsN8X6QiGmyXTNpPUe9A/zh-cn_image_0000002458681541.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=C281A5AD9F374D4AFE14812FB99DE3FEB0822010C8B792CB0E7EE6859445C24A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/bJRUsmKiRk2rKBjeHMNoaQ/zh-cn_image_0000002800526248.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=F950CAB293505E627A5B5203B4BC3FD39719923B0C10EBCD04FCF58E576DC254 "单击放大")
 
 在两个快照对比的结果中，我们可以看到Proxy的Delta（New/Delete）显示为7/0，这表示有7个对象被创建，但均未被释放。再进一步查看Proxy相关的属性，展开它的fields，可以看到它的target是一个叫testYY的function，它的handler是一个JSObject。通过这两个属性，就可以结合应用代码分析这个Proxy在哪创建的，在哪传入native的，再分析native的函数哪里存在内存泄漏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/ldaEH8otR_e2pM6eYNrOnQ/zh-cn_image_0000002497762978.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=416404A17A47858C23BFC7DD0CBCC865BDDA1E2C0E84550ACA7E7FE9EA724A50 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b/v3/GLryXbF7SwyHfzHWMAepBQ/zh-cn_image_0000002829206053.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2ECEA8DD30536449B9280057E16BB51850475BBDC11B3A9B47F50214A3ADC6 "单击放大")
 
 下面查看testYY的引用链，testYY被Proxy持有，这与背景中的引用链相符，只是该引用链较长，未在testYY中调用其他方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/3S4KG1ukQciKoAjzaofrsg/zh-cn_image_0000002425122976.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E2D8E01FE8DB802B22D3F0FB921B53D9FA531DAF6CC8608F5639BC3BD7B87D5 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/Kv9GhQ4oQMG4KIisPLNT_Q/zh-cn_image_0000002800526250.png?HW-CC-KV=V1&HW-CC-Date=20261207T043209Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFA0F3148CF37EC004098BAFEDF3C1D756AE8AF7A69ACB3C8947BAC0A8CCE72B "单击放大")
 
 ### 建议与总结
 

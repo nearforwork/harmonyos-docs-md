@@ -25,7 +25,7 @@ slider为滑动条组件，用来快速调节音量、亮度等。具体用法�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/aY-HzIsnT72DvjxCNUYYRg/zh-cn_image_0000002797991730.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B21CD20402CD9BC677E0F2FBCD03E0CFA1F7A8A2694D34DA9C288B0471373BA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/PkFJlopGSrCa7VuUmr6bjA/zh-cn_image_0000002801147132.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3185CD5FF172572028A66A01B752E521CAF46820BACC23F7AA83056F536538B)
 
 ## 设置样式和属性
 
@@ -55,7 +55,7 @@ slider组件通过color、scrollbar-color、background-color样式分别为滑�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/rD-Kv5cUT9uIIRmdNiKNSw/zh-cn_image_0000002826631599.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D630E76F25583C53F870E5A7BAE9F0A1FA615F8F8E09BD270A04796D621B1CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/DsuA_LQ5SUSr8K_Qjpx8iw/zh-cn_image_0000002829706989.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=565F7B16BC5DEAE51F804BDE79381E3285849802368DE115A09D6E876273C72A)
 
 通过添加min、max、value、step、mode属性分别为滑动条设置最小值、最大值、初始值、滑动步长和滑动条样式。
 
@@ -78,7 +78,7 @@ slider组件通过color、scrollbar-color、background-color样式分别为滑�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/yg7a16R7RKuDirnu2CNMhg/zh-cn_image_0000002826511659.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DF73CE56DC8D2AE2AAAA4B6D34EDB1DE01D5A4489E1B86D37F072065961791E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/--AWX-XLQTSLRDqfOKUB3g/zh-cn_image_0000002829746931.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3A0FF2A7E10EF29E4AE12F0E59F64898E25DA3192DFCD7CBE9DEDC193485F83)
 > 说明
 >
 > mode属性为滑动条样式，可选值为：
@@ -137,7 +137,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/FnzX8JelS5-e3ELbfX6rtA/zh-cn_image_0000002798151660.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1C80A5B2D88BC18996A5EEED01207BE0E3C08D062E0753D388CC7B4F3655597)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/idFsK5SnTmyY92KRBxaMwA/zh-cn_image_0000002801307080.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7CF03D7964B53CA84281F4C0E872F5B22546A2C50B1C328B64F80F90F47C2370)
 
 ## 场景示例
 
@@ -192,5 +192,5 @@ export default{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/Vbb93JUoQbSz5gEUK6_bgg/zh-cn_image_0000002797991732.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=0ACB0D6EEC087A4EDF9F0AD6E4AA4F7AD06887D6D11541C305C0857FA80EB301)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/qA99kuYIR7C99fsYc5CClw/zh-cn_image_0000002801147134.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B422F54C951AF23026CB19421BDFA7F2390DB421D28137B775FE4668576C801)
 

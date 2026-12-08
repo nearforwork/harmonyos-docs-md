@@ -1,6 +1,6 @@
 # ffrt_dependence_t
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} ffrt_dependence_t
@@ -8,7 +8,7 @@ typedef struct {...} ffrt_dependence_t
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 依赖数据项结构，用于描述任务间的单个依赖关系。
 
@@ -20,11 +20,11 @@ typedef struct {...} ffrt_dependence_t
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------------------------------------------------------------------------------------------------------------------------------|:--------------------------|

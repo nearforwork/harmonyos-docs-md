@@ -1,6 +1,6 @@
 # @ohos.hiviewdfx.hiRetrieval (应用灰度)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 本模块提供应用灰度故障维测能力，支持以下故障类型：RSS内存泄漏、ArkTS-OOM、FD内存泄漏、GPU内存泄漏。应用灰度特性是一种运维态功能，用于精准采集故障日志。开发者在端侧集成应用灰度功能后，该应用可参与应用灰度活动。通过云端平台发布应用灰度任务，可圈选部分设备开启故障日志精准采集，帮助开发者快速定位故障。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```ts
 import { hiRetrieval } from '@kit.PerformanceAnalysisKit';
@@ -16,7 +16,7 @@ import { hiRetrieval } from '@kit.PerformanceAnalysisKit';
 
 ## HiRetrievalConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 应用灰度活动配置。
 
@@ -34,7 +34,7 @@ import { hiRetrieval } from '@kit.PerformanceAnalysisKit';
 
 ## hiRetrieval.init
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 init(): void
 
@@ -72,7 +72,7 @@ try {
 
 ## hiRetrieval.participate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 participate(config: HiRetrievalConfig): void
 
@@ -122,7 +122,7 @@ try {
 
 ## hiRetrieval.quit
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 quit(): void
 
@@ -161,7 +161,7 @@ try {
 
 ## hiRetrieval.isParticipant
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isParticipant(): boolean
 
@@ -189,7 +189,7 @@ let isParticipant = hiRetrieval.isParticipant();
 
 ## hiRetrieval.getLastParticipationTimestamp
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getLastParticipationTimestamp(): number
 
@@ -218,7 +218,7 @@ let ts = hiRetrieval.getLastParticipationTimestamp();
 
 ## hiRetrieval.run
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 run(): void
 
@@ -257,7 +257,7 @@ try {
 
 ## hiRetrieval.getCurrentConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getCurrentConfig(): HiRetrievalConfig
 

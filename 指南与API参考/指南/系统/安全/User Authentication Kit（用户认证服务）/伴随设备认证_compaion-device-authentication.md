@@ -17,7 +17,7 @@
 
 发起伴随设备认证前需先在主设备上"设置->生物识别与密码->协同认证"页面添加伴随设备。具体流程如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ms-uMSNXR9SjBT2BIz74Rg/zh-cn_image_0000002797992120.png?HW-CC-KV=V1&HW-CC-Date=20261202T085832Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCC38B13A401B7BB12F665C78CCE2305C17E8A41FB37B3DCDFFAC0DA7B0C7A76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/fZN9lQ0iSEKnWgGRsGZCUw/zh-cn_image_0000002801147514.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA40F7CB2F9BD9816EF05811F4976ADEF80E4BE09B4D509F50FEDAEF4E25CA49)
 > 说明
 >
 > 发起伴随设备认证时，[AuthParam](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#authparam10)的authType只能指定为[UserAuthType.COMPANION_DEVICE](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-useriam-userauth#userauthtype8)，不能与PIN、FACE、FINGERPRINT同时指定。

@@ -1,6 +1,6 @@
 # productViewManager (应用市场推荐)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 提供展示应用详情页、添加元服务卡片至桌面，以及添加、查询和删除桌面快捷方式的能力。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { productViewManager } from '@kit.AppGalleryKit';
@@ -19,7 +19,7 @@ import { productViewManager } from '@kit.AppGalleryKit';
 
 ## ProductViewCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 在加载应用详情页面时作为入参用于接收加载过程中的状态变化。
 
@@ -37,7 +37,7 @@ import { productViewManager } from '@kit.AppGalleryKit';
 
 ## ServiceViewCallback
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 在加载元服务卡片添加至桌面页时作为入参用于接收加载过程中的状态变化。
 
@@ -56,7 +56,7 @@ import { productViewManager } from '@kit.AppGalleryKit';
 
 ## ServiceViewReceiveData
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 元服务卡片添加至桌面的回调数据。
 
@@ -74,7 +74,7 @@ import { productViewManager } from '@kit.AppGalleryKit';
 
 ## ReceiveDataResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 元服务卡片添加至桌面结果码类型的枚举。
 
@@ -92,7 +92,7 @@ import { productViewManager } from '@kit.AppGalleryKit';
 
 ## CheckShortcutResult
 
-> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 6.0.2(22)+
+> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 快捷方式校验结果。
 
@@ -111,7 +111,7 @@ import { productViewManager } from '@kit.AppGalleryKit';
 
 ## SKExposure
 
-> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 6.0.2(22)+
+> phone 5.0.2(14)+ | 2in1 5.0.2(14)+ | tablet 5.0.2(14)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 登记归因来源的广告曝光数据。
 
@@ -197,7 +197,7 @@ struct LoadProduct {
 
 ## PinShortcutInfo
 
-> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+
+> phone 6.1.1(24)+ | 2in1 6.1.1(24)+ | tablet 6.1.1(24)+ | tv 6.1.1(24)+ | car 26.0.1+
 
 桌面快捷方式信息列表。
 
@@ -218,7 +218,7 @@ struct LoadProduct {
 
 ## productViewManager.loadProduct
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 6.0.2(22)+ | car 26.0.1+
 
 loadProduct(context: common.UIAbilityContext, want: Want, callback?: ProductViewCallback): void
 
@@ -298,7 +298,7 @@ struct LoadProduct {
 
 ## productViewManager.loadService
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 loadService(context: common.UIAbilityContext, want: Want, callback?: ServiceViewCallback): void
 

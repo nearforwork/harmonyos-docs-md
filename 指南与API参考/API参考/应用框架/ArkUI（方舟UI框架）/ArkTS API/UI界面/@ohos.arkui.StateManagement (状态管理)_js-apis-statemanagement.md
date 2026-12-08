@@ -1,6 +1,6 @@
 # @ohos.arkui.StateManagement (状态管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 状态管理模块具备应用数据存储、持久化管理以及UIAbility（包含用户界面的应用组件）数据存储能力，同时覆盖环境状态、工具和UI状态同步等场景，从而帮助开发者简化状态管理逻辑，提升应用的响应能力和数据一致性。
 > 说明
@@ -18,7 +18,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AppStorageV2, PersistenceV2, UIUtils } from '@kit.ArkUI';
@@ -26,13 +26,13 @@ import { AppStorageV2, PersistenceV2, UIUtils } from '@kit.ArkUI';
 
 ## AppStorageV2
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AppStorageV2提供应用级全局共享状态变量的能力，开发者可以通过connect绑定同一个key，进行跨Ability的数据共享。具体UI使用说明，详见[AppStorageV2(应用全局的UI状态存储)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-appstoragev2)。
 
 ### connect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static connect<T extends object>(
 
@@ -97,7 +97,7 @@ const sampleData3: SampleClass = AppStorageV2.connect(SampleClass) as SampleClas
 
 ### remove
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static remove<T>(keyOrType: string | TypeConstructorWithArgs<T>): void
 
@@ -131,7 +131,7 @@ AppStorageV2.remove('key_as1');
 
 ### keys
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static keys(): Array<string>
 
@@ -159,13 +159,13 @@ const keys: Array<string> = AppStorageV2.keys();
 
 ## PersistenceV2
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[AppStorageV2](#appstoragev2)，PersistenceV2提供UI状态的持久化存储能力，支持将应用状态数据持久化到磁盘，在应用重启后恢复数据，适用于需要保留UI状态数据的场景。具体UI使用说明，详见[PersistenceV2(持久化存储UI状态)](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-persistencev2)。
 
 ### globalConnect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static globalConnect<T extends object>(type: ConnectOptions<T>): T | undefined
 
@@ -252,7 +252,7 @@ const persistedSample3: Sample = PersistenceV2.globalConnect({
 
 ### globalConnect^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 static globalConnect<T extends CollectionType<S>, S extends object>(
 
@@ -355,7 +355,7 @@ struct Page1 {
 
 ### save
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static save<T>(keyOrType: string | TypeConstructorWithArgs<T>): void
 
@@ -396,7 +396,7 @@ PersistenceV2.save('key_as1');
 
 ### notifyOnError
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static notifyOnError(callback: PersistenceErrorCallback | undefined): void
 
@@ -423,7 +423,7 @@ PersistenceV2.notifyOnError((key: string, reason: string, msg: string) => {
 
 ## ConnectOptions<T>^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 globalConnect参数类型。
 
@@ -440,7 +440,7 @@ globalConnect参数类型。
 
 ## ConnectOptionsCollections<T, S>^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 [globalConnect](#globalconnect23)接口参数类型，ConnectOptionsCollections继承自[ConnectOptions<T>](#connectoptionst18)。当开发者需要持久化容器类型数据（如Array<S>）时，需要使用ConnectOptionsCollections入参。
 
@@ -540,7 +540,7 @@ struct Comp {
 
 ## CollectionType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type CollectionType<S> = Array<S> | Map<string | number, S> |
 
@@ -565,7 +565,7 @@ globalConnect的入参泛型，用于定义globalConnect支持的持久化集合
 
 ## ObservedResult^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 对象是否可被观察的结果。
 
@@ -583,7 +583,7 @@ globalConnect的入参泛型，用于定义globalConnect支持的持久化集合
 
 ## DecoratorInfo^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 可被观察对象关联的装饰器和组件信息。
 
@@ -603,7 +603,7 @@ globalConnect的入参泛型，用于定义globalConnect支持的持久化集合
 
 ## ElementInfo^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 可被观察对象关联的组件信息，包含系统组件和自定义组件。
 
@@ -620,13 +620,13 @@ globalConnect的入参泛型，用于定义globalConnect支持的持久化集合
 
 ## UIUtils
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 UIUtils状态管理相关的工具方法，包括获取代理对象的原始对象、将非观察数据变为可观察数据、动态添加和删除状态变量监听、同步刷新状态变量修改、创建数据绑定等，适用于需要手动管理状态观察、监听和同步刷新的场景。
 
 ### getTarget
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getTarget<T extends object>(source: T): T
 
@@ -676,7 +676,7 @@ struct Index {
 
 ### getLifecycle^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 static getLifecycle<T extends BaseCustomComponent>(customComponent: T): CustomComponentLifecycle
 
@@ -725,7 +725,7 @@ struct Index {
 
 ### canBeObserved^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 static canBeObserved<T extends object>(source: T): ObservedResult
 
@@ -861,7 +861,7 @@ export struct School {
 
 ### makeObserved
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static makeObserved<T extends object>(source: T): T
 
@@ -916,7 +916,7 @@ struct Index {
 
 ### enableV2Compatibility^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 static enableV2Compatibility<T extends object>(source: T): T
 
@@ -981,7 +981,7 @@ struct CompV2 {
 
 ### makeV1Observed^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 static makeV1Observed<T extends object>(source: T): T
 
@@ -1054,7 +1054,7 @@ struct Child {
 
 ### makeBinding^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static makeBinding<T>(getter: GetterCallback<T>): Binding<T>
 
@@ -1121,7 +1121,7 @@ struct CompV2 {
 
 ### makeBinding^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static makeBinding<T>(getter: GetterCallback<T>, setter: SetterCallback<T>): MutableBinding<T>
 
@@ -1193,7 +1193,7 @@ struct CompV2 {
 
 ### addMonitor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static addMonitor(target: object, path: string | string[], monitorCallback: MonitorCallback, options?: MonitorOptions): void
 
@@ -1273,7 +1273,7 @@ struct Index {
 
 ### clearMonitor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static clearMonitor(target: object, path: string | string[], monitorCallback?: MonitorCallback): void
 
@@ -1360,7 +1360,7 @@ struct Index {
 
 ### applySync^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static applySync<T>(task: TaskCallback): T
 
@@ -1438,7 +1438,7 @@ struct Index {
 
 ### flushUpdates^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static flushUpdates(): void
 
@@ -1504,7 +1504,7 @@ struct Index {
 
 ### flushUIUpdates^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 static flushUIUpdates(): void
 
@@ -1571,7 +1571,7 @@ struct Index {
 
 ### getCustomComponentContext
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 static getCustomComponentContext<T extends BaseCustomComponent>(customComponent: T): CustomComponentContext
 
@@ -1659,7 +1659,7 @@ struct Index {
 
 ## TaskCallback^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type TaskCallback = () => T
 
@@ -1677,7 +1677,7 @@ type TaskCallback = () => T
 
 ## MonitorOptions^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 [addMonitor](#addmonitor20)的可选参数，用于配置回调类型以及是否使能通配符能力。
 
@@ -1690,7 +1690,7 @@ type TaskCallback = () => T
 
 ## MonitorCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type MonitorCallback = (monitorValue: IMonitor) => void
 
@@ -1708,7 +1708,7 @@ type MonitorCallback = (monitorValue: IMonitor) => void
 
 ## StorageDefaultCreator<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type StorageDefaultCreator<T> = () => T
 
@@ -1759,13 +1759,13 @@ struct SampleComp {
 
 ## TypeConstructorWithArgs<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 含有任意入参的类构造器。
 
 ### new
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 new(...args: any): T
 
@@ -1822,7 +1822,7 @@ struct SampleComp {
 
 ## PersistenceErrorCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PersistenceErrorCallback = (key: string, reason: 'quota' | 'serialization' | 'unknown', message: string, oldValue?: string) => void
 
@@ -1884,13 +1884,13 @@ struct Index {
 
 ## TypeConstructor<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 类构造函数。
 
 ### new
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 new(): T
 
@@ -1944,7 +1944,7 @@ struct Index {
 
 ## TypeDecorator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TypeDecorator = <T>(type: TypeConstructor<T>) => PropertyDecorator
 
@@ -2025,7 +2025,7 @@ class Sample {
 
 ## GetterCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type GetterCallback<T> = () => T
 
@@ -2078,7 +2078,7 @@ struct CompV2 {
 
 ## SetterCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type SetterCallback<T> = (newValue: T) => void
 
@@ -2134,13 +2134,13 @@ struct CompV2 {
 
 ## Binding<T>^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 只读数据绑定的泛型类，可以绑定任意类型的数据。
 
 ### value^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 get value(): T
 
@@ -2194,13 +2194,13 @@ struct CompV2 {
 
 ## MutableBinding<T>^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 可变数据绑定的泛型类，允许对绑定值进行读写操作，提供完整的get和set访问器。
 
 ### value^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 set value(newValue: T)
 
@@ -2218,7 +2218,7 @@ set value(newValue: T)
 
 ### value^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 get value(): T
 
@@ -2274,7 +2274,7 @@ struct CompV2 {
 
 ## CustomComponentContext
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 CustomComponentContext类提供对组件级服务的访问，包括复用池。通过[UIUtils.getCustomComponentContext](#getcustomcomponentcontext)获取实例，开发者请勿自行实现或重写该接口。
 
@@ -2288,7 +2288,7 @@ CustomComponentContext类提供对组件级服务的访问，包括复用池。�
 
 ### getReusePool
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getReusePool(): IReusePool | undefined
 
@@ -2347,7 +2347,7 @@ struct PoolOwner {
 
 ## IReusePool
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 IReusePool接口提供自定义组件上的全局复用池的相关功能，包括查询回收组件的当前数量和上限信息、预渲染可复用组件到复用池中等，适用于开发者需要手动管理和优化组件复用效率的场景。通过[CustomComponentContext.getReusePool](#getreusepool)获取实例，开发者请勿自行实现或重写该接口。
 
@@ -2361,7 +2361,7 @@ IReusePool接口提供自定义组件上的全局复用池的相关功能，包�
 
 ### getReusableInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getReusableInfo(constructor: ReusableComponentConstructor, reuseId?: string): IReusableInfo[] | IReusableInfo | undefined
 
@@ -2457,7 +2457,7 @@ struct PoolOwner {
 
 ### preRender
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 preRender(builder: WrappedBuilder<[]>, times: number): Promise<void>
 
@@ -2575,13 +2575,13 @@ struct CompA {
 
 ## IReusableInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 IReusableInfo接口提供有关复用池管理的可复用组件的当前数量和数量上限的信息。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **起始版本：** 26.0.0
 
@@ -2678,7 +2678,7 @@ struct PoolOwner {
 
 ## ReusableComponentConstructor
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type ReusableComponentConstructor = Function
 

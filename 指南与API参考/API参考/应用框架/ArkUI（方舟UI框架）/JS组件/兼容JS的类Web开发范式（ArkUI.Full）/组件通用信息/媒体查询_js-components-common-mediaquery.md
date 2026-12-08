@@ -1,6 +1,6 @@
 # 媒体查询
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -16,7 +16,7 @@
 
 ## CSS语法规则
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 使用@media来引入查询语句，具体规则如下：
 
@@ -36,7 +36,7 @@
 
 ## 页面中引用资源
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 通过@import方式引入媒体查询，具体使用方法如下：
 
@@ -52,7 +52,7 @@
 
 ## 媒体类型
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |类型|说明|
 |:-----|:-------------|
@@ -60,7 +60,7 @@
 
 ## 媒体逻辑操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 媒体逻辑操作符：and、or、not、only用于构成复杂媒体查询，也可以通过comma（,）将其组合起来，详细解释说明如下表。
 
@@ -87,7 +87,7 @@
 
 ## 媒体特征
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |类型|说明|
 |:----------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -116,7 +116,7 @@
 
 ## 通用媒体特征示例代码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 多个.container中定义的属性个数及类型必须保持一致，否则会导致显示异常。
 

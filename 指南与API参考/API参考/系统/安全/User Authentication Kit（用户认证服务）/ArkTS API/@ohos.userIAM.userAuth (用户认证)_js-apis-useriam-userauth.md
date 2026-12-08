@@ -1,6 +1,6 @@
 # @ohos.userIAM.userAuth (用户认证)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 **userAuth**模块是HarmonyOS系统中用于用户身份认证的核心模块，提供了设备解锁、支付验证、应用登录等场景下的身份认证能力。
 
@@ -19,11 +19,11 @@
 
 ## 关键Class/Interface介绍
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### 核心枚举类型
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 * **[UserAuthType](#userauthtype8)**：认证类型枚举（PIN、FACE、FINGERPRINT、COMPANION_DEVICE）。
 * **[AuthTrustLevel](#authtrustlevel8)**：认证信任级别枚举（ATL1-ATL4）。
@@ -34,7 +34,7 @@
 
 ### 核心接口类型
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 * **[AuthParam](#authparam10)**：认证参数接口，包含挑战值、认证类型列表、信任级别、复用信息等。
 * **[WidgetParam](#widgetparam10)**：认证组件显示参数接口，包含标题、导航按钮文本、窗口模式等。
@@ -46,16 +46,16 @@
 
 ### 核心类
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 * **[UserAuthInstance](#userauthinstance10)**：用户认证实例类，提供认证执行、取消、事件订阅等能力。
 * **[UserRecognitionMgr](#userrecognitionmgr)**：用户识别管理类，提供查询和订阅识别结果的能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/B5E1v-fnRMyTsKeYDwd4vg/zh-cn_image_0000002826514467.png?HW-CC-KV=V1&HW-CC-Date=20261130T072822Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC8EB288AF0360107FB093A1723D782BCAA48B88D023F5E60A381E84F7DCB81E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/n326edSyRY2H1iGbIH9P5A/zh-cn_image_0000002829749743.png?HW-CC-KV=V1&HW-CC-Date=20261208T060848Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2B52C8F0EA809313B465DB0E75E986C2392E467E75BEA9E2B7365F2E6105815)
 
 ## API组合使用关系说明
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 使用userAuth模块进行身份认证的典型流程如下：
 
@@ -104,7 +104,7 @@ if (!lockState.isLocked) {
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```ts
 import { userAuth } from '@kit.UserAuthenticationKit';
@@ -112,7 +112,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 ## 常量
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 **系统能力：** SystemCapability.UserIAM.UserAuth.Core
 
@@ -123,7 +123,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 ## AuthLockState^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | car 26.0.1+ | wearable 22+
 
 认证类型的身份认证冻结状态。该接口用于查询指定认证类型（如人脸、指纹、PIN）当前的冻结状态，包括是否被冻结、剩余尝试次数和冻结时长等信息。当用户多次认证不通过后，认证器可能进入临时冻结或永久冻结状态，应用可根据冻结信息提示用户。
 
@@ -139,7 +139,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 ## UserAuthTipCode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+ | wearable 20+
 
 表示身份认证中间状态的枚举。该枚举用于描述认证过程中的各种中间状态，包括认证不通过、超时、冻结状态以及认证界面的加载和释放等。应用可通过[on('authTip')](#onauthtip20)接口订阅这些中间状态，以便在认证过程中提供更精细的用户反馈和状态感知。
 
@@ -159,7 +159,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 ## EnrolledState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 用户注册凭据的状态。该接口用于描述用户已注册的认证凭据（如人脸、指纹、伴随设备）的当前状态，包括凭据摘要和数量。应用可通过[getEnrolledState](#userauthgetenrolledstate12)接口查询凭据状态，用于检测用户凭据是否发生变化（如新增或删除指纹/人脸/伴随设备），以便做出相应的业务处理。
 
@@ -174,7 +174,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 ## ReuseMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 复用解锁认证结果的模式。该枚举定义了认证结果复用的四种模式，用于控制何种认证结果可以在何种条件下被复用。应用可根据业务场景选择合适的复用模式，以在安全性和用户体验之间取得平衡。
 
@@ -189,7 +189,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 ## ReuseUnlockResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 复用解锁认证结果。该接口用于配置认证结果复用的相关参数，包括复用模式和有效时长。通过合理配置认证结果复用，可以在保证安全性的前提下提升用户体验，避免用户频繁重复认证。
 > 说明
@@ -210,7 +210,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 
 ## userAuth.getAuthLockState^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | car 26.0.1+ | wearable 22+
 
 getAuthLockState(authType: UserAuthType): Promise<AuthLockState>
 
@@ -271,7 +271,7 @@ userAuth.getAuthLockState(queryType)
 
 ## userAuth.getEnrolledState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getEnrolledState(authType: UserAuthType): EnrolledState
 
@@ -324,7 +324,7 @@ try {
 
 ## AuthParam^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 用户认证相关参数。该接口用于配置用户认证的各项参数，包括挑战值、认证类型列表、认证信任等级、认证结果复用配置等。通过合理配置这些参数，可以满足不同业务场景下的认证需求。
 
@@ -340,7 +340,7 @@ try {
 
 ## WidgetParam^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 用户认证界面配置相关参数。该接口用于配置认证界面的显示样式和交互方式，包括标题、导航按钮文本、窗口模式等。通过合理配置这些参数，可以为用户提供清晰的认证引导和良好的交互体验。
 
@@ -354,7 +354,7 @@ try {
 
 ## UserAuthResult^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 用户认证结果。认证通过时，返回认证类型和认证通过的令牌信息；认证不通过时，返回相应的错误码。该接口用于描述认证完成后的结果信息，应用可通过[IAuthCallback](#iauthcallback10)的onResult回调获取此结果。
 
@@ -371,13 +371,13 @@ try {
 
 ## IAuthCallback^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 返回认证结果的回调对象。该接口定义了认证结果的回调方法，用于在认证完成后获取认证结果。应用通过实现onResult方法，可以在认证通过时获取认证令牌，在认证不通过时获取错误码和相关信息。
 
 ### onResult^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 onResult(result: UserAuthResult): void
 
@@ -553,7 +553,7 @@ try {
 
 ## AuthTipInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+ | wearable 20+
 
 用户认证中间状态。该接口用于描述认证过程中产生的各种中间状态信息，包括状态对应的认证类型和具体的状态码。应用可通过[AuthTipCallback](#authtipcallback20)获取这些中间状态，以便在认证过程中提供更精细的用户反馈和状态感知。
 
@@ -568,7 +568,7 @@ try {
 
 ## AuthTipCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+ | wearable 20+
 
 type AuthTipCallback = (authTipInfo: AuthTipInfo) => void
 
@@ -632,7 +632,7 @@ try {
 
 ## UserAuthInstance^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 用于执行用户身份认证，并支持使用统一用户身份认证控件。该接口提供了完整的用户认证能力，包括订阅认证结果、订阅认证中间状态、启动认证和取消认证等操作。通过统一认证控件，可以为用户提供标准化的认证界面和一致的认证体验。
 
@@ -643,7 +643,7 @@ try {
 
 ### on('result')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on(type: 'result', callback: IAuthCallback): void
 
@@ -790,7 +790,7 @@ struct Index {
 
 ### off('result')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off(type: 'result', callback?: IAuthCallback): void
 
@@ -865,7 +865,7 @@ try {
 
 ### start^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 start(): void
 
@@ -946,7 +946,7 @@ try {
 
 ### cancel^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 cancel(): void
 
@@ -1014,7 +1014,7 @@ try {
 
 ### on('authTip')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'authTip', callback: AuthTipCallback): void
 
@@ -1089,7 +1089,7 @@ try {
 
 ### off('authtip')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'authTip', callback?: AuthTipCallback): void
 
@@ -1161,7 +1161,7 @@ try {
 
 ## userAuth.getUserAuthInstance^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getUserAuthInstance(authParam: AuthParam, widgetParam: WidgetParam): UserAuthInstance
 
@@ -1238,7 +1238,7 @@ try {
 
 ## UserRecognitionStatus
 
-> phone | 2in1 | tablet | wearable
+> car 26.0.1+
 
 用户识别状态枚举。
 
@@ -1260,7 +1260,7 @@ try {
 
 ## UserRecognitionResult
 
-> phone | 2in1 | tablet | wearable
+> car 26.0.1+
 
 用户识别结果。
 
@@ -1283,7 +1283,7 @@ try {
 
 ## UserRecognitionResultCallback
 
-> phone | 2in1 | tablet | wearable
+> car 26.0.1+
 
 type UserRecognitionResultCallback = (result: UserRecognitionResult) => void
 
@@ -1307,7 +1307,7 @@ type UserRecognitionResultCallback = (result: UserRecognitionResult) => void
 
 ## UserRecognitionMgr
 
-> phone | 2in1 | tablet | wearable
+> car 26.0.1+
 
 提供查询和订阅用户识别结果的接口。通过[getUserRecognitionMgr](#userauthgetuserrecognitionmgr)获取实例。
 > 说明
@@ -1322,7 +1322,7 @@ type UserRecognitionResultCallback = (result: UserRecognitionResult) => void
 
 ### getUserRecognitionResult
 
-> phone | 2in1 | tablet | wearable
+> car 26.0.1+
 
 getUserRecognitionResult(): Promise<UserRecognitionResult>
 
@@ -1374,7 +1374,7 @@ if (mgr == null) {
 
 ### onUserRecognitionChange
 
-> phone | 2in1 | tablet | wearable
+> car 26.0.1+
 
 onUserRecognitionChange(callback: UserRecognitionResultCallback): void
 
@@ -1422,7 +1422,7 @@ if (mgr == null) {
 
 ### offUserRecognitionChange
 
-> phone | 2in1 | tablet | wearable
+> car 26.0.1+
 
 offUserRecognitionChange(callback?: UserRecognitionResultCallback): void
 
@@ -1474,7 +1474,7 @@ if (mgr == null) {
 
 ## userAuth.getUserRecognitionMgr
 
-> phone | 2in1 | tablet | wearable
+> car 26.0.1+
 
 getUserRecognitionMgr(): UserRecognitionMgr | null
 
@@ -1521,7 +1521,7 @@ if (mgr == null) {
 
 ## AuthResultInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示认证结果信息，用于描述认证结果。
 > 说明
@@ -1539,7 +1539,7 @@ if (mgr == null) {
 
 ## TipInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示认证过程中的提示信息，用于提供认证过程的反馈。
 > 说明
@@ -1555,7 +1555,7 @@ if (mgr == null) {
 
 ## EventInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type EventInfo = AuthResultInfo | TipInfo
 
@@ -1575,7 +1575,7 @@ type EventInfo = AuthResultInfo | TipInfo
 
 ## AuthEventKey^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type AuthEventKey = 'result' | 'tip'
 
@@ -1595,7 +1595,7 @@ type AuthEventKey = 'result' | 'tip'
 
 ## AuthEvent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 认证接口的异步回调对象。
 > 说明
@@ -1604,7 +1604,7 @@ type AuthEventKey = 'result' | 'tip'
 
 ### callback^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 callback(result: EventInfo): void
 
@@ -1670,7 +1670,7 @@ try {
 
 ## AuthInstance^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 执行用户认证的对象。
 > 说明
@@ -1679,7 +1679,7 @@ try {
 
 ### on^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on: (name: AuthEventKey, callback: AuthEvent) => void
 
@@ -1749,7 +1749,7 @@ try {
 
 ### off^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off: (name: AuthEventKey) => void
 
@@ -1802,7 +1802,7 @@ try {
 
 ### start^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 start: () => void
 
@@ -1855,7 +1855,7 @@ try {
 
 ### cancel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 cancel: () => void
 
@@ -1900,7 +1900,7 @@ try {
 
 ## userAuth.getAuthInstance^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAuthInstance(challenge: Uint8Array, authType: UserAuthType, authTrustLevel: AuthTrustLevel): AuthInstance
 
@@ -1957,7 +1957,7 @@ try {
 
 ## userAuth.getAvailableStatus^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): void
 
@@ -2018,7 +2018,7 @@ try {
 
 ## UserAuthResultCode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示返回码的枚举。该枚举定义了用户认证操作可能返回的所有结果码，包括成功码和各类错误码。应用可根据返回码判断认证结果，并采取相应的处理措施。
 
@@ -2042,13 +2042,13 @@ try {
 
 ## UserAuth^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 认证器对象。
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -2069,7 +2069,7 @@ let auth = new userAuth.UserAuth();
 
 ### getVersion^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getVersion(): number
 
@@ -2100,7 +2100,7 @@ console.info(`auth version = ${version}`);
 
 ### getAvailableStatus^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): number
 
@@ -2142,7 +2142,7 @@ if (checkCode == userAuth.ResultCode.SUCCESS) {
 
 ### auth^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 auth(challenge: Uint8Array, authType: UserAuthType, authTrustLevel: AuthTrustLevel, callback: IUserAuthCallback): Uint8Array
 
@@ -2195,7 +2195,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
 
 ### cancelAuth^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 cancelAuth(contextID: Uint8Array): number
 
@@ -2238,7 +2238,7 @@ if (cancelCode == userAuth.ResultCode.SUCCESS) {
 
 ## IUserAuthCallback^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 返回认证结果的回调对象。
 > 说明
@@ -2247,7 +2247,7 @@ if (cancelCode == userAuth.ResultCode.SUCCESS) {
 
 ### onResult^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 onResult: (result: number, extraInfo: AuthResult) => void
 
@@ -2290,7 +2290,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
 
 ### onAcquireInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 onAcquireInfo?: (module: number, acquire: number, extraInfo: any) => void
 
@@ -2341,7 +2341,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
 
 ## AuthResult^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示认证结果的对象。
 > 说明
@@ -2358,7 +2358,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
 
 ## ResultCode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示返回码的枚举。
 > 说明
@@ -2383,7 +2383,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
 
 ## FaceTips^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示人脸认证过程中提示码的枚举。
 > 说明
@@ -2408,7 +2408,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
 
 ## FingerprintTips^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示指纹认证过程中提示码的枚举。
 > 说明
@@ -2428,7 +2428,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
 
 ## UserAuthType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示身份认证的凭据类型枚举。该枚举定义了系统支持的认证类型，包括锁屏密码认证（PIN）、生物特征认证（人脸、指纹）等。应用在发起认证时需指定认证类型列表，用户可选择其中任意一种完成认证。不同认证类型具有不同的安全强度和用户体验特点，应用应根据业务场景选择合适的认证类型。
 
@@ -2443,7 +2443,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
 
 ## AuthTrustLevel^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示认证结果的信任等级枚举。该枚举定义了四个认证可信等级，用于描述认证结果的安全强度。认证可信等级越高，表示认证方案的活体检测能力越强、用户身份识别越精确，适用于更高安全要求的业务场景。应用应根据业务场景的安全需求选择合适的认证可信等级。
 
@@ -2462,7 +2462,7 @@ auth.auth(challenge, userAuth.UserAuthType.FACE, userAuth.AuthTrustLevel.ATL1, {
 
 ## SecureLevel^(deprecated)^
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 type SecureLevel = string
 
@@ -2479,7 +2479,7 @@ type SecureLevel = string
 
 ## AuthType^(deprecated)^
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 type AuthType = string
 
@@ -2496,7 +2496,7 @@ type AuthType = string
 
 ## userAuth.getAuthenticator^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAuthenticator(): Authenticator
 
@@ -2523,7 +2523,7 @@ let authenticator = userAuth.getAuthenticator();
 
 ## Authenticator^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 认证器对象。
 > 说明
@@ -2532,7 +2532,7 @@ let authenticator = userAuth.getAuthenticator();
 
 ### execute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 execute(type: AuthType, level: SecureLevel, callback: AsyncCallback<number>): void
 
@@ -2570,7 +2570,7 @@ authenticator.execute('FACE_ONLY', 'S2', (error, code)=>{
 
 ### execute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 execute(type: AuthType, level: SecureLevel): Promise<number>
 
@@ -2613,7 +2613,7 @@ try {
 
 ## AuthenticationResult^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示认证结果的枚举。
 > 说明

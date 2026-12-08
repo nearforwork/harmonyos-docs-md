@@ -1,6 +1,6 @@
 # navi（路径规划）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 本模块提供路径规划功能。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```typescript
 import { navi } from '@kit.MapKit';
@@ -16,7 +16,7 @@ import { navi } from '@kit.MapKit';
 
 ## getDrivingRoutes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getDrivingRoutes(params: DrivingRouteParams): Promise<RouteResult>
 
@@ -98,7 +98,7 @@ console.info("Succeeded in getting driving routes.");
 
 ## getDrivingRoutes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getDrivingRoutes(context: common.Context, params: DrivingRouteParams): Promise<RouteResult>
 
@@ -180,7 +180,7 @@ console.info("Succeeded in getting driving routes.");
 
 ## getWalkingRoutes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getWalkingRoutes(params: RouteParams): Promise<RouteResult>
 
@@ -254,7 +254,7 @@ console.info("Succeeded in getting walking routes.");
 
 ## getWalkingRoutes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getWalkingRoutes(context: common.Context, params: RouteParams): Promise<RouteResult>
 
@@ -332,7 +332,7 @@ console.info("Succeeded in getting walking routes.");
 
 ## getCyclingRoutes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getCyclingRoutes(params: RouteParams): Promise<RouteResult>
 
@@ -406,7 +406,7 @@ console.info("Succeeded in getting cycling routes.");
 
 ## getCyclingRoutes
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getCyclingRoutes(context: common.Context, params: RouteParams): Promise<RouteResult>
 
@@ -481,7 +481,7 @@ console.info("Succeeded in getting cycling routes.");
 
 ## getTransitRoutes
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 getTransitRoutes(context: common.Context, params: TransitRouteParams): Promise<TransitRouteResult>
 
@@ -548,7 +548,7 @@ console.info("Succeeded in getting transit routes.");
 
 ## getDrivingMatrix
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getDrivingMatrix(params: DrivingMatrixParams): Promise<MatrixResult>
 
@@ -633,7 +633,7 @@ console.info("Succeeded in getting driving matrix.");
 
 ## getDrivingMatrix
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getDrivingMatrix(context: common.Context, params: DrivingMatrixParams): Promise<MatrixResult>
 
@@ -719,7 +719,7 @@ console.info("Succeeded in getting driving matrix.");
 
 ## getWalkingMatrix
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getWalkingMatrix(params: MatrixParams): Promise<MatrixResult>
 
@@ -803,7 +803,7 @@ console.info("Succeeded in getting walking matrix.");
 
 ## getWalkingMatrix
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getWalkingMatrix(context: common.Context, params: MatrixParams): Promise<MatrixResult>
 
@@ -888,7 +888,7 @@ console.info("Succeeded in getting walking matrix.");
 
 ## getCyclingMatrix
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getCyclingMatrix(params: MatrixParams): Promise<MatrixResult>
 
@@ -972,7 +972,7 @@ console.info("Succeeded in getting cycling matrix.");
 
 ## getCyclingMatrix
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 getCyclingMatrix(context: common.Context, params: MatrixParams): Promise<MatrixResult>
 
@@ -1057,7 +1057,7 @@ console.info("Succeeded in getting cycling matrix.");
 
 ## snapToRoads
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 snapToRoads(params: SnapToRoadsParams): Promise<SnapToRoadsResult>
 
@@ -1126,7 +1126,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## snapToRoads
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 snapToRoads(context: common.Context, params: SnapToRoadsParams): Promise<SnapToRoadsResult>
 
@@ -1196,7 +1196,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## RouteCoordinate
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 用于路线规划中的位置坐标，例如出发地和目的地。
 
@@ -1221,7 +1221,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## RouteParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 步行、骑行和驾车路径规划参数接口。
 
@@ -1243,7 +1243,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## RouteResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 路径规划的结果。
 
@@ -1261,7 +1261,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## DrivingRouteParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 驾车路径规划参数接口，继承[RouteParams](#routeparams)。
 
@@ -1284,7 +1284,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## Route
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 从起点到目的地的规划路径。
 
@@ -1315,7 +1315,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## RouteStep
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 路段规划信息。
 
@@ -1344,7 +1344,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## RouteRoad
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 路线分段信息。
 
@@ -1373,7 +1373,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## CoordinateBound
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 路线边界范围。
 
@@ -1392,7 +1392,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## Waypoint
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 途经点信息。
 
@@ -1411,7 +1411,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TrafficSegment
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 路况信息。
 
@@ -1431,7 +1431,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## MatrixParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 步行、骑行和驾车批量算路参数接口。
 
@@ -1452,7 +1452,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitRouteParams
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 中转规划算路参数接口。
 
@@ -1473,7 +1473,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitRouteResult
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 中转规划结果。
 
@@ -1491,7 +1491,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitRoute
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 中转路线。
 
@@ -1511,7 +1511,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## BusSortInfo
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 路线规划汇总信息。
 
@@ -1537,7 +1537,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitRouteSection
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 交通路线和行人路段。
 
@@ -1557,7 +1557,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## PedestrianSection
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 表示路线中行人路段。
 
@@ -1582,7 +1582,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## PedestrianDepartureArrival
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 行人路线起、终点。
 
@@ -1601,7 +1601,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## Passthrough
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 描述路线经过的地点。
 
@@ -1620,7 +1620,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## Place
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 表示与路线相关的通用地点。
 
@@ -1640,7 +1640,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## BaseSummary
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 路线关键属性的集合。
 
@@ -1660,7 +1660,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitSection
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 路线的一段。它包含出发、到达和路线信息。
 
@@ -1692,7 +1692,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitArrival
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 中转到达。
 
@@ -1713,7 +1713,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitDeparture
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 中转出发。
 
@@ -1734,7 +1734,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitEntranceExit
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 中转站出入口。
 
@@ -1753,7 +1753,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitStop
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 路线的中转站。
 
@@ -1772,7 +1772,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitTransport
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 中转路线信息。
 
@@ -1795,7 +1795,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## ExtraTransitSection
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 额外中转路线信息。
 
@@ -1819,7 +1819,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## TransitMode
 
-> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | wearable 5.1.1(19)+
+> phone 5.1.1(19)+ | 2in1 5.1.1(19)+ | tablet 5.1.1(19)+ | car 26.0.1+ | wearable 5.1.1(19)+
 
 中转类型。
 
@@ -1838,7 +1838,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## MatrixResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 批量算路的结果。
 
@@ -1858,7 +1858,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## DrivingMatrixParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 驾车批量算路参数接口，继承[MatrixParams](#matrixparams)。
 
@@ -1877,7 +1877,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## MatrixRow
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 起点和终点两两进行路径规划后的计算出来的时长和距离。
 
@@ -1895,7 +1895,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## MatrixCell
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 距离矩阵中每个单元格的信息。
 
@@ -1916,7 +1916,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## SnapToRoadsParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 轨迹绑路的参数。
 
@@ -1934,7 +1934,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## SnapToRoadsResult
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 轨迹绑路的结果。
 
@@ -1953,7 +1953,7 @@ console.info("Succeeded in snapping to roads.");
 
 ## SnappedPoint
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | wearable 5.1.0(18)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+ | wearable 5.1.0(18)+
 
 道路吸附点。
 

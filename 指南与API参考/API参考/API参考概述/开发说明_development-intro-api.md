@@ -15,7 +15,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
 
 建议开发者同步勾选"只看筛选内容"，查阅当前使用的SDK支持的API接口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/igUscOmGTlqxw5BwkesQyw/zh-cn_image_0000002798153204.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072746Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5E55ADFFA7102DF8429C377F395DDC049564CF04608E9F2672395EBE8C1938E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/3dm0RW6_RDiEKu61_iGgHw/zh-cn_image_0000002801308634.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5E96026E71ED128ECD69AFD9D51DD428766A1C01EEEB87707C11089FCB44F27)
 
 ## 支持设备说明
 
@@ -29,7 +29,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
 
 建议开发者同步勾选"只看筛选内容"，查阅对应设备支持的API接口。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3b/v3/-9T1nRrwQCm_aI7L-KNrAg/zh-cn_image_0000002797993276.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072746Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC23570309456E9902BB265798421BB367D8C6D1044D8D1FC1B6B6691EBE94A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/3GgHAerhSCKHna8DMyeZkw/zh-cn_image_0000002801148692.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=79F51C154459075F272029312488CCDD5D66208BED73D09EBC77AF46FFC2AE8E)
 
 ### 接口在各设备类型的起始版本标记
 
@@ -37,7 +37,7 @@ API参考采用两种方式标记组件或接口开始支持的版本号：
 
 标记示意图如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/E7ZleEEuQNe6couFFgHz4w/zh-cn_image_0000002826633147.png?HW-CC-KV=V1&HW-CC-Date=20261130T072746Z&HW-CC-Expire=31536000000&HW-CC-Sign=441C2099034F18024525A74B8B9B95616D13F36F617B33D75380610DD7C479B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/GoMVZlRaSHa0oe-5-6s0HA/zh-cn_image_0000002829708547.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=06CEAE6DD5F56AE9BC189938DB99835846EF7454666D059B4CA7BBEA5D7D5818)
 
 **标记适用范围说明：**
 

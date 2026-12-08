@@ -1,6 +1,6 @@
 # ChipGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ChipGroup组件提供操作块群组能力，支持单选或多选模式，可自定义样式、图标和间距，支持选中状态管理和事件回调。适用于文件分类、资源筛选、标签选择、内容分组等多种场景，帮助开发者快速实现选择功能，提供统一的视觉和交互体验。
 > 说明
@@ -13,7 +13,7 @@ ChipGroup组件提供操作块群组能力，支持单选或多选模式，可�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { ChipSize, ChipGroup } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { ChipSize, ChipGroup } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## ChipGroup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ChipGroup({
 
@@ -82,7 +82,7 @@ suffix?: Callback<void>
 
 ## ChipGroupItemOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ChipGroupItemOptions定义每个Chip的非通用属性。
 
@@ -112,7 +112,7 @@ ChipGroupItemOptions定义每个Chip的非通用属性。
 
 ## ChipItemStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ChipItemStyle定义了Chip的通用属性。
 
@@ -140,7 +140,7 @@ ChipItemStyle定义了Chip的通用属性。
 
 ## ChipGroupSpaceOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ChipGroupSpaceOptions定义了ChipGroup左右内边距，以及Chip与Chip之间的间距。
 
@@ -158,7 +158,7 @@ ChipGroupSpaceOptions定义了ChipGroup左右内边距，以及Chip与Chip之间
 
 ## ChipGroupPaddingOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ChipGroupPaddingOptions定义了ChipGroup的上下内边距，用于控制其整体高度。
 
@@ -175,7 +175,7 @@ ChipGroupPaddingOptions定义了ChipGroup的上下内边距，用于控制其整
 
 ## SuffixImageIconOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 后缀图标选项的类型。
 
@@ -196,7 +196,7 @@ ChipGroupPaddingOptions定义了ChipGroup的上下内边距，用于控制其整
 
 ## SymbolItemOptions^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 ChipGroup的后缀图标选项类型。
 
@@ -216,7 +216,7 @@ ChipGroup的后缀图标选项类型。
 
 ## IconGroupSuffix
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```typescript
 IconGroupSuffix({
@@ -242,7 +242,7 @@ IconGroupSuffix({
 
 ## IconItemOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 定义了尾部builder接口，用于配置尾部图标及其背景区域的显示属性。
 
@@ -260,7 +260,7 @@ IconGroupSuffix({
 
 ## IconOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 IconOptions定义图标的通用属性。
 
@@ -277,7 +277,7 @@ IconOptions定义图标的通用属性。
 
 ## LabelOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 LabelOptions定义文本属性。
 
@@ -293,11 +293,11 @@ LabelOptions定义文本属性。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（无最右侧的builder）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了在没有最右侧builder时的效果。
 
@@ -368,11 +368,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/5YeVxRofRQejLqwEGa1_UQ/zh-cn_image_0000002826513995.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=A46B6DB20C78355FDF7EBE5F3655091C752E48FC7F7CF18A02C7F1268DFB5B32)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/puHjyTe1QhCu4oxX0EiJdg/zh-cn_image_0000002829749277.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=97DA7617775CA8E7EF55E1746B80F30B25AEE6C3F5C44162A9D1BDE2938A6A2C)
 
 ### 示例2（有最右侧的builder）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过配置suffix实现最右侧的自定义组件效果。
 
@@ -466,11 +466,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/Rx7xnvcIS5qYuMx2g6x2EQ/zh-cn_image_0000002798153996.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=15D0937F21E01EBA20538AF13D81BA306F8AD3AE8CB92C59C3257F054C70D3F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/JZ8PWhaqRPy1hvkUaahrGw/zh-cn_image_0000002801309424.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=342FE6E324690565A20F56754E219781D5FA44D69F128095D6193E2D1F7CCDCD)
 
 ### 示例3（设置Symbol类型图标）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了IconGroupSuffix和ChipGroup传入SymbolGlyph资源。
 
@@ -568,11 +568,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/pnhwRWUoSUSXv4bbT6Inpg/zh-cn_image_0000002797994064.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2906CBCF85A2639E5A87A8FC4AF5512173C6D40C07963D1C29F05426D8EC999)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/JLkxLw0DRLSCZ4WsLrKT_A/zh-cn_image_0000002801149480.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD0777041EA186CAC2FD45AC3D4B9BCEF84D532C16305EC33107FF1F84A34C67)
 
 ### 示例4（单选时无障碍朗读）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现ChipGroup在单选模式下，有后缀区域和无后缀区域的屏幕朗读功能，具体播报内容为accessibilityText属性中的内容。
 
@@ -755,11 +755,11 @@ export struct ChipGroupExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/Rs65C6wpRRGtraf0lqpxuQ/zh-cn_image_0000002826633933.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=ACE04174C1FACF6A89D904433BD9ED90AD2AACA566F4CEC3B9B2F44AA920852F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/YCL1Es72SpKfMz45oAH6mQ/zh-cn_image_0000002829709333.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=11F67271299BFA4A7729D73141F1E489C3D962137D56D2DDBF8F8EC6541363B0)
 
 ### 示例5（多选时无障碍朗读）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了ChipGroup在多选模式下，有后缀区域和无后缀区域的屏幕朗读功能，具体播报内容为accessibilityText属性中的内容。
 
@@ -911,11 +911,11 @@ export struct ChipGroupExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/0KPa73D-Q7yGGNCc-uQR7g/zh-cn_image_0000002826513997.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4C158D82703D322DA8351BFE62152C50B4D9EDCBFF041FE5B39BFB96E728E45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/Hk6as-2_Rq67CDDOttasbQ/zh-cn_image_0000002829749279.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A07301769C49B367F8CB994BF514AF49F276A68AAC1B9318A8AC7472DDE3885)
 
 ### 示例6（设置系统材质样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置backgroundSystemMaterial和iconBackgroundSystemMaterial实现系统材质样式，开启自动反色功能使文本颜色适配背景色。
 
@@ -1001,11 +1001,11 @@ struct ChipGroupMaterialExample {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/SqQurbbbTFK_YSBDpg_VpA/zh-cn_image_0000002798153998.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA9037C370D2AAA1E8524783D3B5D355C92FCD03CEEE68DBFCB9CAF3E15F527C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/Cu6c1UAPTVmgxUBEYyFI9w/zh-cn_image_0000002801309426.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF524CC793B509676409AF8804CF70EF5F43FFFCF1383D98F0502E1349B59889)
 
 ### 示例7（设置组件选中状态的系统材质样式）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例通过配置selectedBackgroundSystemMaterial实现组件选中状态的系统材质样式，开启自动反色功能使文本颜色适配背景色。
 
@@ -1097,5 +1097,5 @@ struct ChipGroupMaterialExample {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/SAR_lQSxSoGVMy5z6QdVeA/zh-cn_image_0000002797994066.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=903D375D3B07CD5D71EC9901D40257A3053C1A6F3AEE625063AA11D690048C09)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/gKtbIchMQiibGFI9gWDyvA/zh-cn_image_0000002801149482.png?HW-CC-KV=V1&HW-CC-Date=20261208T060830Z&HW-CC-Expire=31536000000&HW-CC-Sign=23A5626EEA9433E2DD11AEA3E601A2120E61E08ADA11E0DC7AE22F0A37A2326F)
 

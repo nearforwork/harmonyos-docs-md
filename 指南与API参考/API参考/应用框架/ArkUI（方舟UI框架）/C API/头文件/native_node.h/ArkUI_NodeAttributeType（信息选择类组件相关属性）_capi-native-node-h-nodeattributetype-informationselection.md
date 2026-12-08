@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（信息选择类组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置信息选择类组件相关属性样式集合，包含DatePicker、TimePicker、TextPicker、CalendarPicker等组件属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_DATE_PICKER_LUNAR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DATE_PICKER_LUNAR = MAX_NODE_SCOPE_NUM * ARKUI_NODE_DATE_PICKER = 13000
@@ -46,7 +46,7 @@ NODE_DATE_PICKER_LUNAR = MAX_NODE_SCOPE_NUM * ARKUI_NODE_DATE_PICKER = 13000
 
 ## NODE_DATE_PICKER_START
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DATE_PICKER_START = 13001
@@ -72,7 +72,7 @@ NODE_DATE_PICKER_START = 13001
 
 ## NODE_DATE_PICKER_END
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DATE_PICKER_END = 13002
@@ -98,7 +98,7 @@ NODE_DATE_PICKER_END = 13002
 
 ## NODE_DATE_PICKER_SELECTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DATE_PICKER_SELECTED = 13003
@@ -124,7 +124,7 @@ NODE_DATE_PICKER_SELECTED = 13003
 
 ## NODE_DATE_PICKER_DISAPPEAR_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DATE_PICKER_DISAPPEAR_TEXT_STYLE = 13004
@@ -150,7 +150,7 @@ NODE_DATE_PICKER_DISAPPEAR_TEXT_STYLE = 13004
 
 ## NODE_DATE_PICKER_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DATE_PICKER_TEXT_STYLE = 13005
@@ -176,7 +176,7 @@ NODE_DATE_PICKER_TEXT_STYLE = 13005
 
 ## NODE_DATE_PICKER_SELECTED_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DATE_PICKER_SELECTED_TEXT_STYLE = 13006
@@ -202,7 +202,7 @@ NODE_DATE_PICKER_SELECTED_TEXT_STYLE = 13006
 
 ## NODE_DATE_PICKER_MODE
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DATE_PICKER_MODE = 13007
@@ -230,7 +230,7 @@ NODE_DATE_PICKER_MODE = 13007
 
 ## NODE_DATE_PICKER_ENABLE_HAPTIC_FEEDBACK
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_DATE_PICKER_ENABLE_HAPTIC_FEEDBACK = 13008
@@ -256,7 +256,7 @@ NODE_DATE_PICKER_ENABLE_HAPTIC_FEEDBACK = 13008
 
 ## NODE_DATE_PICKER_CAN_LOOP
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_DATE_PICKER_CAN_LOOP = 13009
@@ -284,7 +284,7 @@ Picker组件可循环滚动属性，支持属性设置，属性重置和属性�
 
 ## NODE_TIME_PICKER_SELECTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TIME_PICKER_SELECTED = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TIME_PICKER = 14000
@@ -310,7 +310,7 @@ NODE_TIME_PICKER_SELECTED = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TIME_PICKER = 14000
 
 ## NODE_TIME_PICKER_USE_MILITARY_TIME
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TIME_PICKER_USE_MILITARY_TIME = 14001
@@ -336,7 +336,7 @@ NODE_TIME_PICKER_USE_MILITARY_TIME = 14001
 
 ## NODE_TIME_PICKER_DISAPPEAR_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TIME_PICKER_DISAPPEAR_TEXT_STYLE = 14002
@@ -362,7 +362,7 @@ NODE_TIME_PICKER_DISAPPEAR_TEXT_STYLE = 14002
 
 ## NODE_TIME_PICKER_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TIME_PICKER_TEXT_STYLE = 14003
@@ -388,7 +388,7 @@ NODE_TIME_PICKER_TEXT_STYLE = 14003
 
 ## NODE_TIME_PICKER_SELECTED_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TIME_PICKER_SELECTED_TEXT_STYLE = 14004
@@ -414,7 +414,7 @@ NODE_TIME_PICKER_SELECTED_TEXT_STYLE = 14004
 
 ## NODE_TIME_PICKER_START
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TIME_PICKER_START = 14005
@@ -440,7 +440,7 @@ NODE_TIME_PICKER_START = 14005
 
 ## NODE_TIME_PICKER_END
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TIME_PICKER_END = 14006
@@ -466,7 +466,7 @@ NODE_TIME_PICKER_END = 14006
 
 ## NODE_TIME_PICKER_ENABLE_CASCADE
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TIME_PICKER_ENABLE_CASCADE = 14007
@@ -494,7 +494,7 @@ NODE_TIME_PICKER_ENABLE_CASCADE = 14007
 
 ## NODE_TEXT_PICKER_OPTION_RANGE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_OPTION_RANGE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TEXT_PICKER = 15000
@@ -525,7 +525,7 @@ NODE_TEXT_PICKER_OPTION_RANGE = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TEXT_PICKER = 15
 
 ## NODE_TEXT_PICKER_OPTION_SELECTED
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_OPTION_SELECTED = 15001
@@ -551,7 +551,7 @@ NODE_TEXT_PICKER_OPTION_SELECTED = 15001
 
 ## NODE_TEXT_PICKER_OPTION_VALUE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_OPTION_VALUE = 15002
@@ -577,7 +577,7 @@ NODE_TEXT_PICKER_OPTION_VALUE = 15002
 
 ## NODE_TEXT_PICKER_DISAPPEAR_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_DISAPPEAR_TEXT_STYLE = 15003
@@ -603,7 +603,7 @@ NODE_TEXT_PICKER_DISAPPEAR_TEXT_STYLE = 15003
 
 ## NODE_TEXT_PICKER_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_TEXT_STYLE = 15004
@@ -629,7 +629,7 @@ NODE_TEXT_PICKER_TEXT_STYLE = 15004
 
 ## NODE_TEXT_PICKER_SELECTED_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_SELECTED_TEXT_STYLE = 15005
@@ -655,7 +655,7 @@ NODE_TEXT_PICKER_SELECTED_TEXT_STYLE = 15005
 
 ## NODE_TEXT_PICKER_SELECTED_INDEX
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_SELECTED_INDEX = 15006
@@ -681,7 +681,7 @@ NODE_TEXT_PICKER_SELECTED_INDEX = 15006
 
 ## NODE_TEXT_PICKER_CAN_LOOP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_CAN_LOOP = 15007
@@ -709,7 +709,7 @@ Picker组件可循环滚动属性，支持属性设置，属性重置和属性�
 
 ## NODE_TEXT_PICKER_DEFAULT_PICKER_ITEM_HEIGHT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_DEFAULT_PICKER_ITEM_HEIGHT = 15008
@@ -735,7 +735,7 @@ NODE_TEXT_PICKER_DEFAULT_PICKER_ITEM_HEIGHT = 15008
 
 ## NODE_TEXT_PICKER_COLUMN_WIDTHS
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_COLUMN_WIDTHS = 15009
@@ -769,7 +769,7 @@ NODE_TEXT_PICKER_COLUMN_WIDTHS = 15009
 
 ## NODE_TEXT_PICKER_ENABLE_HAPTIC_FEEDBACK
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_PICKER_ENABLE_HAPTIC_FEEDBACK = 15010
@@ -795,7 +795,7 @@ NODE_TEXT_PICKER_ENABLE_HAPTIC_FEEDBACK = 15010
 
 ## NODE_TEXT_PICKER_SELECTED_BACKGROUND_STYLE
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_PICKER_SELECTED_BACKGROUND_STYLE = 15011
@@ -829,7 +829,7 @@ NODE_TEXT_PICKER_SELECTED_BACKGROUND_STYLE = 15011
 
 ## NODE_PICKER_OPTION_SELECTED_INDEX
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_PICKER_OPTION_SELECTED_INDEX = MAX_NODE_SCOPE_NUM * ARKUI_NODE_PICKER
@@ -855,7 +855,7 @@ NODE_PICKER_OPTION_SELECTED_INDEX = MAX_NODE_SCOPE_NUM * ARKUI_NODE_PICKER
 
 ## NODE_PICKER_ENABLE_HAPTIC_FEEDBACK
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_PICKER_ENABLE_HAPTIC_FEEDBACK = 1018001
@@ -881,7 +881,7 @@ NODE_PICKER_ENABLE_HAPTIC_FEEDBACK = 1018001
 
 ## NODE_PICKER_CAN_LOOP
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_PICKER_CAN_LOOP = 1018002
@@ -909,7 +909,7 @@ NODE_PICKER_CAN_LOOP = 1018002
 
 ## NODE_PICKER_SELECTION_INDICATOR
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_PICKER_SELECTION_INDICATOR = 1018003
@@ -935,7 +935,7 @@ NODE_PICKER_SELECTION_INDICATOR = 1018003
 
 ## NODE_PICKER_DISPLAYED_ITEM_COUNT
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_PICKER_DISPLAYED_ITEM_COUNT = 1018004
@@ -961,7 +961,7 @@ NODE_PICKER_DISPLAYED_ITEM_COUNT = 1018004
 
 ## NODE_PICKER_ITEM_HEIGHT
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_PICKER_ITEM_HEIGHT = 1018005
@@ -987,7 +987,7 @@ NODE_PICKER_ITEM_HEIGHT = 1018005
 
 ## NODE_CALENDAR_PICKER_HINT_RADIUS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CALENDAR_PICKER_HINT_RADIUS = MAX_NODE_SCOPE_NUM * ARKUI_NODE_CALENDAR_PICKER = 16000
@@ -1013,7 +1013,7 @@ NODE_CALENDAR_PICKER_HINT_RADIUS = MAX_NODE_SCOPE_NUM * ARKUI_NODE_CALENDAR_PICK
 
 ## NODE_CALENDAR_PICKER_SELECTED_DATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CALENDAR_PICKER_SELECTED_DATE = 16001
@@ -1043,7 +1043,7 @@ NODE_CALENDAR_PICKER_SELECTED_DATE = 16001
 
 ## NODE_CALENDAR_PICKER_EDGE_ALIGNMENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CALENDAR_PICKER_EDGE_ALIGNMENT = 16002
@@ -1073,7 +1073,7 @@ NODE_CALENDAR_PICKER_EDGE_ALIGNMENT = 16002
 
 ## NODE_CALENDAR_PICKER_TEXT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CALENDAR_PICKER_TEXT_STYLE = 16003
@@ -1103,7 +1103,7 @@ NODE_CALENDAR_PICKER_TEXT_STYLE = 16003
 
 ## NODE_CALENDAR_PICKER_START
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CALENDAR_PICKER_START = 16004
@@ -1129,7 +1129,7 @@ NODE_CALENDAR_PICKER_START = 16004
 
 ## NODE_CALENDAR_PICKER_END
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CALENDAR_PICKER_END = 16005
@@ -1155,7 +1155,7 @@ NODE_CALENDAR_PICKER_END = 16005
 
 ## NODE_CALENDAR_PICKER_DISABLED_DATE_RANGE
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 NODE_CALENDAR_PICKER_DISABLED_DATE_RANGE = 16006
@@ -1181,7 +1181,7 @@ NODE_CALENDAR_PICKER_DISABLED_DATE_RANGE = 16006
 
 ## NODE_CALENDAR_PICKER_MARK_TODAY
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 NODE_CALENDAR_PICKER_MARK_TODAY = 16007

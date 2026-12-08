@@ -61,7 +61,7 @@ IsaKit是AbcKitTS提供的核心指令操作工具，用于操作方法的Block�
 
 开发者要使用AbcKitTS对HarmonyOS工程进行插桩，需要完成两个步骤：**编写插桩代码** 和**注册插件** 。其中，插桩代码的编写会根据具体业务逻辑而有所不同，本文将在[场景示例](#section21172491410)中根据不同业务场景详细介绍实现方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/OHq5Yk84RyWe-_zV-GXJBw/zh-cn_image_0000002568136792.png?HW-CC-KV=V1&HW-CC-Date=20261201T094830Z&HW-CC-Expire=31536000000&HW-CC-Sign=F30C03176904152110A84BFD808312E166A81343E1094D9ADDF52F5AB4CC7ABA "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/wfa8GaMmRPOoVlwoHl4Ggw/zh-cn_image_0000002800525358.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BC032A9D16DD665FACFA6A6E252BEF468FA88592679E6402D0B48A933CF1049 "单击放大")
 
 ### 编写插桩代码
 

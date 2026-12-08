@@ -1,6 +1,6 @@
 # 通用事件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 * **[基础输入事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/basic-raw-input-event)**   
 * **[交互响应事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/interaction-events)**   

@@ -8,7 +8,7 @@
 
 2. 建议应用在商品购买页拉起IAP Kit收银台时，展示加载动效，保证应用购买的流畅性，提升用户体验。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/Jww6VLDYTFWEfJthHWCLCQ/zh-cn_image_0000002826632609.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=67305D7BA2AA23F3720BA5C8D094F84CCA2C87E9DB3C3CB8B22287EDE1AE9A3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/MuNeQKSuTWi8tWXinO0HGw/zh-cn_image_0000002829708013.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FD99F63EB396D2EAE1D984A9670B08AED7D6F7BDFCC6C5573562574132C1E24)
 
 ## 接入限制
 

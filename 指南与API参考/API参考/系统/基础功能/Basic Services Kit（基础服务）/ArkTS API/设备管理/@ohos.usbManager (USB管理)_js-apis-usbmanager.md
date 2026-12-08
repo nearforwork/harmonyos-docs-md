@@ -1,6 +1,6 @@
 # @ohos.usbManager (USB管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 本模块主要提供管理USB设备的相关功能，包括主机端的查询USB设备列表、批量数据传输、控制命令传输、权限控制等；设备端的端口管理、功能切换及查询等。适用于需要与USB设备进行数据交互、管理USB设备权限、动态切换USB设备模式等场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { usbManager } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { usbManager } from '@kit.BasicServicesKit';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 凡是参数类型为[USBDevicePipe](#usbdevicepipe)的接口，都需要执行如下操作：
 
@@ -35,11 +35,11 @@ import { usbManager } from '@kit.BasicServicesKit';
 
 **图1** usbManager接口使用流程图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/MTgDLE4UTlyMMwCyIYk7fg/zh-cn_image_0000002826514477.png?HW-CC-KV=V1&HW-CC-Date=20261130T072831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE1C7DF2BD918E2B4B1BDC250801723CEC6B4DE483E18F28CFDDE3315DD12C6C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/bKxnjnJDRjSr_r98FbfF8w/zh-cn_image_0000002829749753.png?HW-CC-KV=V1&HW-CC-Date=20261208T060847Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E74923829077A630C0128FA9C4D32A019DBEF020D40825B851A5A2B05EFAC86)
 
 ## usbManager.getDevices
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getDevices(): Array<Readonly<USBDevice>>
 
@@ -130,7 +130,7 @@ try {
 
 ## usbManager.connectDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 connectDevice(device: USBDevice): Readonly<USBDevicePipe>
 
@@ -193,7 +193,7 @@ async function connectDevice() {
 
 ## usbManager.hasRight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 hasRight(deviceName: string): boolean
 
@@ -249,7 +249,7 @@ async function hasRight(): Promise<boolean> {
 
 ## usbManager.requestRight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 requestRight(deviceName: string): Promise<boolean>
 
@@ -298,7 +298,7 @@ function requestRight() {
 
 ## usbManager.removeRight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 removeRight(deviceName: string): boolean
 
@@ -352,7 +352,7 @@ function removeRight(): boolean {
 
 ## usbManager.claimInterface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 claimInterface(pipe: USBDevicePipe, iface: USBInterface, force?: boolean): number
 
@@ -429,7 +429,7 @@ async function claimInterface() {
 
 ## usbManager.claimInterfaceExclusive
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 claimInterfaceExclusive(pipe: USBDevicePipe, iface: USBInterface, force?: boolean, onConflict?: Callback<InterfaceConflictInfo>): void
 
@@ -532,7 +532,7 @@ async function claimInterfaceExclusive() {
 
 ## usbManager.releaseInterface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 releaseInterface(pipe: USBDevicePipe, iface: USBInterface): number
 
@@ -601,7 +601,7 @@ async function releaseInterface() {
 
 ## usbManager.setConfiguration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setConfiguration(pipe: USBDevicePipe, config: USBConfiguration): number
 
@@ -672,7 +672,7 @@ async function setConfiguration() {
 
 ## usbManager.setInterface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 setInterface(pipe: USBDevicePipe, iface: USBInterface): number
 
@@ -744,7 +744,7 @@ async function setInterface() {
 
 ## usbManager.getRawDescriptor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getRawDescriptor(pipe: USBDevicePipe): Uint8Array
 
@@ -802,7 +802,7 @@ async function getRawDescriptor() {
 
 ## usbManager.getFileDescriptor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 getFileDescriptor(pipe: USBDevicePipe): number
 
@@ -861,7 +861,7 @@ async function getFileDescriptor() {
 
 ## usbManager.usbControlTransfer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 usbControlTransfer(pipe: USBDevicePipe, requestparam: USBDeviceRequestParams, timeout?: number): Promise<number>
 
@@ -941,7 +941,7 @@ async function usbControlTransfer() {
 
 ## usbManager.bulkTransfer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 bulkTransfer(pipe: USBDevicePipe, endpoint: USBEndpoint, buffer: Uint8Array, timeout?: number): Promise<number>
 
@@ -1026,7 +1026,7 @@ async function bulkTransfer() {
 
 ## usbManager.usbSubmitTransfer^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 usbSubmitTransfer(transfer: UsbDataTransferParams): void
 
@@ -1131,7 +1131,7 @@ async function usbSubmitTransfer() {
 
 ## usbManager.usbCancelTransfer^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 usbCancelTransfer(transfer: UsbDataTransferParams): void
 
@@ -1235,7 +1235,7 @@ async function usbCancelTransfer() {
 
 ## usbManager.closePipe
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 closePipe(pipe: USBDevicePipe): number
 
@@ -1295,7 +1295,7 @@ async function closePipe() {
 
 ## usbManager.hasAccessoryRight^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 hasAccessoryRight(accessory: USBAccessory): boolean
 
@@ -1345,7 +1345,7 @@ try {
 
 ## usbManager.requestAccessoryRight^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 requestAccessoryRight(accessory: USBAccessory): Promise<boolean>
 
@@ -1397,7 +1397,7 @@ async function requestAccessoryRight() {
 
 ## usbManager.cancelAccessoryRight^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 cancelAccessoryRight(accessory: USBAccessory): void
 
@@ -1447,7 +1447,7 @@ async function cancelAccessoryRight() {
 
 ## usbManager.getAccessoryList^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 getAccessoryList(): Array<Readonly<USBAccessory>>
 
@@ -1485,7 +1485,7 @@ try {
 
 ## usbManager.openAccessory^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 openAccessory(accessory: USBAccessory): USBAccessoryHandle
 
@@ -1550,7 +1550,7 @@ async function openAccessory() {
 
 ## usbManager.closeAccessory^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 closeAccessory(accessoryHandle: USBAccessoryHandle): void
 
@@ -1599,7 +1599,7 @@ async function closeAccessory() {
 
 ## usbManager.resetUsbDevice^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 resetUsbDevice(pipe: USBDevicePipe): boolean
 
@@ -1674,7 +1674,7 @@ async function resetUsbDevice() {
 
 ## usbManager.controlTransfer^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 controlTransfer(pipe: USBDevicePipe, controlparam: USBControlParams, timeout?: number): Promise<number>
 
@@ -1750,7 +1750,7 @@ async function controlTransfer() {
 
 ## USBEndpoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 USB端点，用于主机与设备之间数据传输的通信端点。通过[USBInterface](#usbinterface)获取。
 > 说明
@@ -1761,7 +1761,7 @@ USB端点，用于主机与设备之间数据传输的通信端点。通过[USBI
 
 **图2** USB端点示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/LOa7CSCOTU6kk3BJxx6Z0g/zh-cn_image_0000002798154478.png?HW-CC-KV=V1&HW-CC-Date=20261130T072831Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B85D3DD49899ADAFB3ECB9EEB5A6A17E5EE1B206FA6EA77D6C1BD71EC7817D4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/yiGAEvdtSwqymqJJGEkmQA/zh-cn_image_0000002801309902.png?HW-CC-KV=V1&HW-CC-Date=20261208T060847Z&HW-CC-Expire=31536000000&HW-CC-Sign=243AC759463BD3040A0DDF85184711952D539310FA5CA3DA0BEDC60017695E68)
 
 **系统能力：** SystemCapability.USB.USBManager
 
@@ -1778,7 +1778,7 @@ USB端点，用于主机与设备之间数据传输的通信端点。通过[USBI
 
 ## USBInterface
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 一个[USBConfiguration](#usbconfiguration)中可以含有多个USBInterface，每个USBInterface提供一个功能。
 
@@ -1796,7 +1796,7 @@ USB端点，用于主机与设备之间数据传输的通信端点。通过[USBI
 
 ## InterfaceConflictInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+
 
 描述当已独占声明的USB接口被其他进程以非独占方式声明时的冲突信息，通过调用[usbManager.claimInterfaceExclusive](#usbmanagerclaiminterfaceexclusive)独占声明接口后使用。
 > 说明
@@ -1817,7 +1817,7 @@ USB端点，用于主机与设备之间数据传输的通信端点。通过[USBI
 
 ## USBConfiguration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 USB配置，一个[USBDevice](#usbdevice)中可以含有多个配置。
 
@@ -1835,7 +1835,7 @@ USB配置，一个[USBDevice](#usbdevice)中可以含有多个配置。
 
 ## USBDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 USB设备信息。
 
@@ -1859,7 +1859,7 @@ USB设备信息。
 
 ## USBDevicePipe
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 USB设备连接通道，用于确定总线地址和设备地址。
 
@@ -1872,7 +1872,7 @@ USB设备连接通道，用于确定总线地址和设备地址。
 
 ## USBDeviceRequestParams^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 控制传输参数。
 
@@ -1889,7 +1889,7 @@ USB设备连接通道，用于确定总线地址和设备地址。
 
 ## USBRequestTargetType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 请求目标类型。
 
@@ -1904,7 +1904,7 @@ USB设备连接通道，用于确定总线地址和设备地址。
 
 ## USBControlRequestType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 控制请求类型，用于指定具体的USB控制请求命令（如获取描述符、设置地址等）。
 
@@ -1918,7 +1918,7 @@ USB设备连接通道，用于确定总线地址和设备地址。
 
 ## USBRequestDirection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 请求方向。
 
@@ -1931,7 +1931,7 @@ USB设备连接通道，用于确定总线地址和设备地址。
 
 ## USBAccessory^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 USB配件信息。
 
@@ -1947,7 +1947,7 @@ USB配件信息。
 
 ## USBAccessoryHandle^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 USB配件句柄，包含配件文件描述符，用于通过CoreFileKit提供的read/write接口和配件进行通信。
 
@@ -1959,7 +1959,7 @@ USB配件句柄，包含配件文件描述符，用于通过CoreFileKit提供的
 
 ## UsbDataTransferParams^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 USB数据传输参数对象，包含USB数据传输所需的所有参数，用于usbSubmitTransfer和usbCancelTransfer接口发起传输请求。
 
@@ -1980,7 +1980,7 @@ USB数据传输参数对象，包含USB数据传输所需的所有参数，用�
 
 ## UsbTransferFlags^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 USB传输标志。
 
@@ -1995,7 +1995,7 @@ USB传输标志。
 
 ## UsbEndpointTransferType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 USB传输类型。
 
@@ -2009,7 +2009,7 @@ USB传输类型。
 
 ## SubmitTransferCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 USB异步传输回调。
 
@@ -2023,7 +2023,7 @@ USB异步传输回调。
 
 ## UsbTransferStatus^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 数据处理完成后通过回调返回的状态码。
 
@@ -2041,7 +2041,7 @@ USB异步传输回调。
 
 ## UsbIsoPacketDescriptor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 实时传输模式回调返回的分包信息。
 
@@ -2055,7 +2055,7 @@ USB异步传输回调。
 
 ## USBControlParams^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 控制传输参数。
 > 说明

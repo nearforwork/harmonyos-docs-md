@@ -1,6 +1,6 @@
 # @ohos.statfs (statfs)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 该模块提供文件系统相关存储信息的功能，向应用程序提供获取文件系统总字节数、空闲字节数的ArkTS接口。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import statfs from '@ohos.statfs';
@@ -18,7 +18,7 @@ import statfs from '@ohos.statfs';
 
 ## Statfs.getFreeBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getFreeBytes(path:string):Promise<number>
 
@@ -52,7 +52,7 @@ statfs.getFreeBytes(path).then((number: number) => {
 
 ## Statfs.getFreeBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getFreeBytes(path:string, callback:AsyncCallback<number>): void
 
@@ -85,7 +85,7 @@ statfs.getFreeBytes(path, (err: BusinessError, freeBytes:Number) => {
 
 ## Statfs.getTotalBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getTotalBytes(path: string): Promise<number>
 
@@ -119,7 +119,7 @@ statfs.getTotalBytes(path).then((number: number) => {
 
 ## Statfs.getTotalBytes
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getTotalBytes(path: string, callback: AsyncCallback<number>): void
 

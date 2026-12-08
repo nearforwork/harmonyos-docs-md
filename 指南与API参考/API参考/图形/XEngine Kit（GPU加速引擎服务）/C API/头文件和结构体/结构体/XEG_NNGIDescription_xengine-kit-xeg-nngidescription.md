@@ -1,10 +1,10 @@
 # XEG_NNGIDescription
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述更新NNGI用于计算光线追踪全局光照的所需的信息。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -44,11 +44,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### inferenceCameraProjectionMatrix
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_NNGIDescription::inferenceCameraProjectionMatrix[16]
@@ -60,7 +60,7 @@ float XEG_NNGIDescription::inferenceCameraProjectionMatrix[16]
 
 ### inferenceCameraViewMatrix
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_NNGIDescription::inferenceCameraViewMatrix[16]
@@ -72,7 +72,7 @@ float XEG_NNGIDescription::inferenceCameraViewMatrix[16]
 
 ### inferenceInputBaseColorMetallicImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NNGIDescription::inferenceInputBaseColorMetallicImage
@@ -84,7 +84,7 @@ VkImageView XEG_NNGIDescription::inferenceInputBaseColorMetallicImage
 
 ### inferenceInputDepthImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NNGIDescription::inferenceInputDepthImage
@@ -96,7 +96,7 @@ VkImageView XEG_NNGIDescription::inferenceInputDepthImage
 
 ### inferenceInputNormalImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NNGIDescription::inferenceInputNormalImage
@@ -108,7 +108,7 @@ VkImageView XEG_NNGIDescription::inferenceInputNormalImage
 
 ### inferenceOutputGIImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NNGIDescription::inferenceOutputGIImage
@@ -120,7 +120,7 @@ VkImageView XEG_NNGIDescription::inferenceOutputGIImage
 
 ### isSceneUnbounded
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 bool XEG_NNGIDescription::isSceneUnbounded
@@ -132,7 +132,7 @@ bool XEG_NNGIDescription::isSceneUnbounded
 
 ### pNext
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 const void* XEG_NNGIDescription::pNext
@@ -144,7 +144,7 @@ const void* XEG_NNGIDescription::pNext
 
 ### sceneAabb
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkAabbPositionsKHR XEG_NNGIDescription::sceneAabb
@@ -156,7 +156,7 @@ VkAabbPositionsKHR XEG_NNGIDescription::sceneAabb
 
 ### spatialScaleFactor
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_NNGIDescription::spatialScaleFactor
@@ -168,7 +168,7 @@ float XEG_NNGIDescription::spatialScaleFactor
 
 ### sType
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 XEG_StructureType XEG_NNGIDescription::sType
@@ -180,7 +180,7 @@ XEG_StructureType XEG_NNGIDescription::sType
 
 ### trainingCameraProjectionMatrix
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_NNGIDescription::trainingCameraProjectionMatrix[16]
@@ -192,7 +192,7 @@ float XEG_NNGIDescription::trainingCameraProjectionMatrix[16]
 
 ### trainingCameraViewMatrix
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 float XEG_NNGIDescription::trainingCameraViewMatrix[16]
@@ -204,7 +204,7 @@ float XEG_NNGIDescription::trainingCameraViewMatrix[16]
 
 ### trainingInputBaseColorMetallicImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NNGIDescription::trainingInputBaseColorMetallicImage
@@ -216,7 +216,7 @@ VkImageView XEG_NNGIDescription::trainingInputBaseColorMetallicImage
 
 ### trainingInputGIImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NNGIDescription::trainingInputGIImage
@@ -228,7 +228,7 @@ VkImageView XEG_NNGIDescription::trainingInputGIImage
 
 ### trainingInputNormalImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NNGIDescription::trainingInputNormalImage
@@ -240,7 +240,7 @@ VkImageView XEG_NNGIDescription::trainingInputNormalImage
 
 ### trainingInputPositionImage
 
-> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+
+> phone 6.0.0(20)+ | 2in1 6.0.0(20)+ | tablet 6.0.0(20)+ | tv 6.0.0(20)+ | car 26.0.1+
 
 ```cpp
 VkImageView XEG_NNGIDescription::trainingInputPositionImage

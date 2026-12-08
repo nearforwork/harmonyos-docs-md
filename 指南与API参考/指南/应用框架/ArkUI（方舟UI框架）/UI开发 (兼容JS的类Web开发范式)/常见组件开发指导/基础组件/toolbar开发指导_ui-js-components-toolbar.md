@@ -31,7 +31,7 @@ toolbar-item{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/q8jFlPXYQj6RCX64WRGvjQ/zh-cn_image_0000002798151664.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=E317BD2F8954D61D88EE9321470EAF05BF124E8C116618F276FE9317F7982635)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/D7dd3nnESyWO7-TQyt5U9g/zh-cn_image_0000002801307084.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=83570F6131B43307C83B824F9A065355F0E65A77519D2A11315B9B336B6659F2)
 
 ## 添加子组件
 
@@ -66,7 +66,7 @@ toolbar-item{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/a8FPo8GcThql4IYa-SQZpA/zh-cn_image_0000002797991736.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8B57247848262B8356B3D4050FE1137E2C6D44166753F6A9ADF800253973C69)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/Sfxk9mSITqC1K_GhLUdccA/zh-cn_image_0000002801147138.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E98F5C86FCB32F0592D9770093C84D7CB3E81589BCDA0AACDD9D5C09D15D6496)
 
 ## 设置样式
 
@@ -99,7 +99,7 @@ toolbar-item{
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/sP5qGocsQfifut6n2AQr1A/zh-cn_image_0000002826631605.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CF5C46EABF65322BE56BFABFE75C10BF0606F534FA8E56C50C11A71F45AF587)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/ChCMQu0sSnWMPMeWfO_RaQ/zh-cn_image_0000002829706995.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=5DA6CD69BC8523D550822A640B11ED57F36D4917357AF2752431B54862338C63)
 
 ## 绑定事件
 
@@ -149,7 +149,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/KkE7r6RQQwCRI6k61UWTVg/zh-cn_image_0000002826511665.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA5DFA6EE242185FA1EADE31B4F8BD05B372484D1D372C1E057680681500C85E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ZYfMHmpFSue6snyPxFAdSA/zh-cn_image_0000002829746937.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E79B1F513C35F92785008E31A9DB1962188F7EA97391F765BC8E92784B957F1)
 > 说明
 >
 > toolbar组件不支持添加事件和方法，但其子组件toolbar-item支持。
@@ -203,5 +203,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/coskj-uqStCrMT9t10IqwA/zh-cn_image_0000002798151666.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=883AF3A5BB53ED1746F3791A76944964BABFF3B82EE8EA7EBCF0FD33DB6BF4B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/MF_OadhLTvmsOCQERfDZfw/zh-cn_image_0000002801307086.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4365B44B17D9CD3915CDDB2891D9C534188DC1DFFD0B84119550CA4320240979)
 

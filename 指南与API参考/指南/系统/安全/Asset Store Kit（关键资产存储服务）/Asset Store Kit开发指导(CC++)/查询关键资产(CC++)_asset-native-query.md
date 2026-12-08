@@ -2,7 +2,7 @@
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产查询接口的详细说明：[OH_Asset_Query](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asset-api-h#oh_asset_query)。
+开发者可以查阅API文档，获取关键资产查询接口的详细说明：[OH_Asset_Query()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asset-api-h#oh_asset_query)。
 
 在查询关键资产时，关键资产属性的内容参数如下表所示：
 > 注意

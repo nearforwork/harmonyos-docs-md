@@ -6,19 +6,20 @@
 
 [游戏性能调优（HiSmartPerf）](https://developer.huawei.com/consumer/cn/agconnect/huawei-smartperf/)能够快速采集应用帧率、整机功耗及温度等关键信息，并在测试结束后生成测试报告。该工具主要适用于开发人员和测试人员所开展的场景功耗测试。具体操作步骤如下图所示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/cIhfogCsQR23w6bl2--VZQ/zh-cn_image_0000002417001770.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=68BB5D6AB15561CC37F7EAB3817CBF4BFEA8F6FDC9368313A216E194C575B7D6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/jsQ4TsLrSL--Of5YDKjI5g/zh-cn_image_0000002829302187.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BD4F806A445C65F55A95E7CEE11BEF4055D6F024383895C7B37210D0D1952A3)
 
 手动设置预置条件：
 
 1. 点击"设置"→"显示和亮度"，将"自动调节"设为"关闭"，将"休眠"设为"10分钟后"。
+
 2. 如果需要进行多次测试，网络环境需保持一致（确保都使用Wi-Fi或者数据业务）。
 
 测试完毕后，在HiSmartPerf的测试报告页面查看温度上升及电流数据（参考下表典型值）。
 
 下表是基于华为Mate 60Pro典型场景的整机电流参考值（屏幕亮度固定为最大亮度的50%，连接Wi-Fi），若偏差超过100mA，建议重点关注。
 
-|------------|------------|
 |场景|电流参考值|
+|:-----------|:-----------|
 |亮屏音乐播放|270mA~300mA。|
 |视频全屏播放|350mA~400mA。|
 |新闻滑动（5s滑动一次）|350mA~400mA。|
@@ -31,10 +32,13 @@ DevEco Profiler工具是[DevEco Studio](https://developer.huawei.com/consumer/cn
 
 使用Profiler工具时，通常需要通过USB连接手机。为减少USB充电对数据准确性的影响，建议启用"开发者选项"中的"关闭充电"功能（插拔USB可能会影响该设置）。具体操作路径如下："设置"→"系统"→"开发者选项"（若系统中未显示"开发者选项"，可点击"设置"→"关于本机"→"软件版本"，直到提示"开启开发者选项"）。
 
-1. 实时监控界面：可以在实时监控界面实时查看应用在静态（无操作）或者操作过程中的温度、整机电流、应用耗电以及各器件的功耗数据，如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/QBwWQ6V_QleINM3nAczeDA/zh-cn_image_0000002417454990.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D442987ACF5EF383548D58A0BE8E9334FE13A94CB97A0B444156FBDAB87147B)
+1. 实时监控界面：可以在实时监控界面实时查看应用在静态（无操作）或者操作过程中的温度、整机电流、应用耗电以及各器件的功耗数据，如下图所示。
 
-   * Temperature（温度）：用于检测应用运行时的设备温度，采集周期为3s。若功耗过高，可能会导致温度上升和设备发热，[不同热等级系统进行相应的热管控](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-thermal#thermallevel)，从而影响应用的整体使用体验。
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/AhKG0Zk9QVeTCkD7fTCD3g/zh-cn_image_0000002800942314.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=465A9BEC85460C0837FFB82C1277B079C73F43E7A6E4A923AA008F843361B1B7)
+   * Temperature（温度）：用于检测应用运行时的设备温度，采集周期为3s。若功耗过高，可能会导致温度上升和设备发热，[ThermalLevel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-thermal#thermallevel)，从而影响应用的整体使用体验。
    * Device Current（设备电流）：显示当前设备的最大电流、平均电流以及最新的电流值（若出现负数，则表明设备正在充电）。
    * Energy（功耗）：展示各项部件（重点关注CPU、Display、GPU）在周期内的平均功耗占比，采集周期为3s。
-2. 通过场景化模板先录制后分析：Profiler工具提供了Energy、Frame等场景化模板，支持录制功耗等相关的数据，同时可集成hitrace、hiperf等信息，便于开发者进行深入分析，Energy泳道如下图所示。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/xD0MXhj5RyW0IveaCN_4bA/zh-cn_image_0000002417455710.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=27EA814F4074B5F00F16C8B963AB9DD3BA9CD10654545B0D4B18270832F56CCB)
+2. 通过场景化模板先录制后分析：Profiler工具提供了Energy、Frame等场景化模板，支持录制功耗等相关的数据，同时可集成hitrace、hiperf等信息，便于开发者进行深入分析，Energy泳道如下图所示。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/iC7z7lRGTDCCeNLMEcgPpQ/zh-cn_image_0000002800782386.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=A295B7DC38659840455A33B955807FBBF7F79A10B2E7CD30B3C00BEE30A2078D)
 

@@ -8,7 +8,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/f2GEpmTcRf-Oy92kfnNIDQ/zh-cn_image_0000002826632591.png?HW-CC-KV=V1&HW-CC-Date=20261130T072732Z&HW-CC-Expire=31536000000&HW-CC-Sign=901276ED0E9D9049A1D5F462B74ACAEC976318CEF013E7C270A508997B79C6C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/jSsZ4RzIRpyFHNfdSStHtg/zh-cn_image_0000002829707995.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=F96DB07BA5B61DA0C755E2C20B3F5DFF629AEB77C174854A2CD9A2523B5F019E)
 
 1. 游戏启动后调用[HMS_GamePerformance_Init()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_init)接口对游戏场景感知进行初始化。
 
@@ -86,108 +86,106 @@ target_link_libraries(entry PUBLIC libgame_performance.z.so)
 >
 > HMS_GamePerformance_Init接口是调用其他接口的前提，如果未初始化或初始化失败，将无法调用其他接口。
 
-```c
-// 创建初始化参数
-GamePerformance_InitParameters *initParameters = NULL;
-HMS_GamePerformance_CreateInitParameters(&initParameters);
+    // 创建初始化参数
+    GamePerformance_InitParameters *initParameters = NULL;
+    HMS_GamePerformance_CreateInitParameters(&initParameters);
 
-// 设置参数，所有SetXXX接口的第二个参数均为示例，请替换成实际参数
-GamePerformance_ErrorCode appVersionSetCode = HMS_GamePerformance_InitParameters_SetAppVersion(initParameters, "1.0");
+    // 设置参数，所有SetXXX接口的第二个参数均为示例，请替换成实际参数
+    GamePerformance_ErrorCode appVersionSetCode =
+        HMS_GamePerformance_InitParameters_SetAppVersion(initParameters, "1.0");
 
-// 所有SetXXX接口，如果参数设置错误，将会返回错误码401；为确保参数设置无误，建议接收返回值并判断错误码
-if (appVersionSetCode != GAME_PERFORMANCE_SUCCESS) {
-    // 异常处理
-}
-HMS_GamePerformance_InitParameters_SetBundleName(initParameters, "com.example.demo");
- 
-// 初始化
-GamePerformance_ErrorCode ret = HMS_GamePerformance_Init(initParameters);
-if (ret != GAME_PERFORMANCE_SUCCESS) {
-    // 异常处理
-}
+    // 所有SetXXX接口，如果参数设置错误，将会返回错误码401；为确保参数设置无误，建议接收返回值并判断错误码
+    if (appVersionSetCode != GAME_PERFORMANCE_SUCCESS) {
+        // 异常处理
+    }
+    HMS_GamePerformance_InitParameters_SetBundleName(initParameters, "com.example.demo");
 
-// 使用完释放内存
-HMS_GamePerformance_DestroyInitParameters(&initParameters);
-```
+    // 初始化
+    GamePerformance_ErrorCode ret = HMS_GamePerformance_Init(initParameters);
+    if (ret != GAME_PERFORMANCE_SUCCESS) {
+        // 异常处理
+    }
+
+    // 使用完释放内存
+    HMS_GamePerformance_DestroyInitParameters(&initParameters);
 
 ### 注册温度变化回调
 
 调用[HMS_GamePerformance_RegisterThermalLevelChangedCallback()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_registerthermallevelchangedcallback)接口可以注册温度变化回调，获取设备状态信息的通知，包括温度相关信息、GPU负载和CPU负载信息。
 
-```c
-// 定义回调函数
-static void onThermalLevelChanged(GamePerformance_DeviceInfo *deviceInfo, void *userData) {
-    // 获取GPU负载等级（须订阅设备信息类型：GAME_PERFORMANCE_DEVICEINFO_TYPE_GPU）
-    (void) userData;
-    GamePerformance_GpuInfo *gpuInfo = NULL;
-    HMS_GamePerformance_DeviceInfo_GetGpuInfo(deviceInfo, &gpuInfo);
-    int32_t gpuloadLevel = -1;
-    int32_t vertexLevel = -1;
-    int32_t fragmentLoadLevel = -1;
-    int32_t bandwidthLoadLevel = -1;
-    int32_t textureLoadLevel = -1;
-    int32_t currentFrequency = -1;
-    HMS_GamePerformance_GpuInfo_GetGpuLoadLevel(gpuInfo, &gpuloadLevel);
-    HMS_GamePerformance_GpuInfo_GetVertexLoadLevel(gpuInfo, &vertexLevel);
-    HMS_GamePerformance_GpuInfo_GetFragmentLoadLevel(gpuInfo, &fragmentLoadLevel);
-    HMS_GamePerformance_GpuInfo_GetBandwidthLoadLevel(gpuInfo, &bandwidthLoadLevel);
-    HMS_GamePerformance_GpuInfo_GetTextureLoadLevel(gpuInfo, &textureLoadLevel);
-    HMS_GamePerformance_GpuInfo_GetCurrentFrequency(gpuInfo, &currentFrequency);
+    // 定义回调函数
+    static void onThermalLevelChanged(GamePerformance_DeviceInfo *deviceInfo, void *userData) {
+        // 获取GPU负载等级（须订阅设备信息类型：GAME_PERFORMANCE_DEVICEINFO_TYPE_GPU）
+        (void)userData;
+        GamePerformance_GpuInfo *gpuInfo = NULL;
+        HMS_GamePerformance_DeviceInfo_GetGpuInfo(deviceInfo, &gpuInfo);
+        int32_t gpuloadLevel = -1;
+        int32_t vertexLevel = -1;
+        int32_t fragmentLoadLevel = -1;
+        int32_t bandwidthLoadLevel = -1;
+        int32_t textureLoadLevel = -1;
+        int32_t currentFrequency = -1;
+        HMS_GamePerformance_GpuInfo_GetGpuLoadLevel(gpuInfo, &gpuloadLevel);
+        HMS_GamePerformance_GpuInfo_GetVertexLoadLevel(gpuInfo, &vertexLevel);
+        HMS_GamePerformance_GpuInfo_GetFragmentLoadLevel(gpuInfo, &fragmentLoadLevel);
+        HMS_GamePerformance_GpuInfo_GetBandwidthLoadLevel(gpuInfo, &bandwidthLoadLevel);
+        HMS_GamePerformance_GpuInfo_GetTextureLoadLevel(gpuInfo, &textureLoadLevel);
+        HMS_GamePerformance_GpuInfo_GetCurrentFrequency(gpuInfo, &currentFrequency);
 
-    // 获取温度相关信息（须订阅设备信息类型：GAME_PERFORMANCE_DEVICEINFO_TYPE_THERMAL）
-    GamePerformance_ThermalInfo *thermalInfo = NULL;
-    HMS_GamePerformance_DeviceInfo_GetThermalInfo(deviceInfo, &thermalInfo);
-    int32_t margin = INT32_MIN;
-    int32_t trend = INT32_MIN;
-    int32_t level = -1;
-    int32_t recommendNormalizedCurrent = 0;
-    int32_t nowNormalizedCurrent = 0;
-    int32_t recommendMaxNormalizedCurrent = 0;
-    HMS_GamePerformance_ThermalInfo_GetThermalMargin(thermalInfo, &margin);
-    HMS_GamePerformance_ThermalInfo_GetThermalTrend(thermalInfo, &trend);
-    HMS_GamePerformance_ThermalInfo_GetThermalLevel(thermalInfo, &level);
-    HMS_GamePerformance_ThermalInfo_GetRecommendNormalizedCurrent(thermalInfo, &recommendNormalizedCurrent);
-    HMS_GamePerformance_ThermalInfo_GetNowNormalizedCurrent(thermalInfo, &nowNormalizedCurrent);
-    HMS_GamePerformance_ThermalInfo_GetRecommendMaxNormalizedCurrent(thermalInfo, &recommendMaxNormalizedCurrent);
+        // 获取温度相关信息（须订阅设备信息类型：GAME_PERFORMANCE_DEVICEINFO_TYPE_THERMAL）
+        GamePerformance_ThermalInfo *thermalInfo = NULL;
+        HMS_GamePerformance_DeviceInfo_GetThermalInfo(deviceInfo, &thermalInfo);
+        int32_t margin = INT32_MIN;
+        int32_t trend = INT32_MIN;
+        int32_t level = -1;
+        int32_t recommendNormalizedCurrent = 0;
+        int32_t nowNormalizedCurrent = 0;
+        int32_t recommendMaxNormalizedCurrent = 0;
+        HMS_GamePerformance_ThermalInfo_GetThermalMargin(thermalInfo, &margin);
+        HMS_GamePerformance_ThermalInfo_GetThermalTrend(thermalInfo, &trend);
+        HMS_GamePerformance_ThermalInfo_GetThermalLevel(thermalInfo, &level);
+        HMS_GamePerformance_ThermalInfo_GetRecommendNormalizedCurrent(thermalInfo, &recommendNormalizedCurrent);
+        HMS_GamePerformance_ThermalInfo_GetNowNormalizedCurrent(thermalInfo, &nowNormalizedCurrent);
+        HMS_GamePerformance_ThermalInfo_GetRecommendMaxNormalizedCurrent(thermalInfo, &recommendMaxNormalizedCurrent);
 
-    // 获取CPU使用率（须订阅设备信息类型：GAME_PERFORMANCE_DEVICEINFO_TYPE_CPU）
-    GamePerformance_CpuInfo *cpuInfo = NULL;
-    HMS_GamePerformance_DeviceInfo_GetCpuInfo(deviceInfo, &cpuInfo);
-    int32_t cpuLoadLevel = 0;
-    int32_t singleThreadLoadLevel = 0;
-    HMS_GamePerformance_CpuInfo_GetCpuLoadLevel(cpuInfo, &cpuLoadLevel);
-    HMS_GamePerformance_CpuInfo_GetSingleThreadLoadLevel(cpuInfo, &singleThreadLoadLevel);
+        // 获取CPU使用率（须订阅设备信息类型：GAME_PERFORMANCE_DEVICEINFO_TYPE_CPU）
+        GamePerformance_CpuInfo *cpuInfo = NULL;
+        HMS_GamePerformance_DeviceInfo_GetCpuInfo(deviceInfo, &cpuInfo);
+        int32_t cpuLoadLevel = 0;
+        int32_t singleThreadLoadLevel = 0;
+        HMS_GamePerformance_CpuInfo_GetCpuLoadLevel(cpuInfo, &cpuLoadLevel);
+        HMS_GamePerformance_CpuInfo_GetSingleThreadLoadLevel(cpuInfo, &singleThreadLoadLevel);
 
-    // 使用完释放内存
-    HMS_GamePerformance_DestroyGpuInfo(&gpuInfo);
-    HMS_GamePerformance_DestroyThermalInfo(&thermalInfo);
-    HMS_GamePerformance_DestroyCpuInfo(&cpuInfo);
-}
-
-// 注册回调
-void registerCallback() {
-    // 按需订阅设备信息类型
-    int size = 2; // 订阅的设备信息类型的数量，即下文array数组的长度
-    GamePerformance_DeviceInfoType **array = (GamePerformance_DeviceInfoType **)malloc(sizeof(GamePerformance_DeviceInfoType *) * size);
-    if (array == NULL) {
-        // 异常处理
+        // 使用完释放内存
+        HMS_GamePerformance_DestroyGpuInfo(&gpuInfo);
+        HMS_GamePerformance_DestroyThermalInfo(&thermalInfo);
+        HMS_GamePerformance_DestroyCpuInfo(&cpuInfo);
     }
-    array[0] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
-    array[1] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
-    if (!array[0] || !array[1]) {
-        // 异常处理
+
+    // 注册回调
+    void registerCallback() {
+        // 按需订阅设备信息类型
+        int size = 2; // 订阅的设备信息类型的数量，即下文array数组的长度
+        GamePerformance_DeviceInfoType **array =
+            (GamePerformance_DeviceInfoType **)malloc(sizeof(GamePerformance_DeviceInfoType *) * size);
+        if (array == NULL) {
+            // 异常处理
+        }
+        array[0] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
+        array[1] = (GamePerformance_DeviceInfoType *)malloc(sizeof(GamePerformance_DeviceInfoType));
+        if (!array[0] || !array[1]) {
+            // 异常处理
+        }
+        *(array[0]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_GPU;
+        *(array[1]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_THERMAL;
+        void *userData = (void *)"mydata"; // 用户自定义任意类型，callback透传返回
+        GamePerformance_ErrorCode ret =
+            HMS_GamePerformance_RegisterThermalLevelChangedCallback(array, size, onThermalLevelChanged, userData);
+        free(array);
+        if (ret != GAME_PERFORMANCE_SUCCESS) {
+            // 异常处理
+        }
     }
-    *(array[0]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_GPU;
-    *(array[1]) = GAME_PERFORMANCE_DEVICEINFO_TYPE_THERMAL;
-    void *userData = (void *)"mydata"; // 用户自定义任意类型，callback透传返回
-    GamePerformance_ErrorCode ret =
-        HMS_GamePerformance_RegisterThermalLevelChangedCallback(array, size, onThermalLevelChanged, userData);
-    free(array);
-    if (ret != GAME_PERFORMANCE_SUCCESS) {
-        // 异常处理
-    }
-}
-```
 
 ### 取消注册指定温度变化回调
 
@@ -217,62 +215,58 @@ if (ret != GAME_PERFORMANCE_SUCCESS) {
 
 初始化成功后，可以通过调用[HMS_GamePerformance_UpdatePackageInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_updatepackageinfo)接口上报游戏包信息。
 
-```c
-GamePerformance_PackageInfo *packageInfo = NULL;
-HMS_GamePerformance_CreatePackageInfo(&packageInfo);
+    GamePerformance_PackageInfo *packageInfo = NULL;
+    HMS_GamePerformance_CreatePackageInfo(&packageInfo);
 
-// SetXXX接口的第二个参数均为示例，请替换成实际参数
-// 设置必选参数
-HMS_GamePerformance_PackageInfo_SetBundleName(packageInfo, "com.example.demo");
-HMS_GamePerformance_PackageInfo_SetAppVersion(packageInfo, "1.0");
+    // SetXXX接口的第二个参数均为示例，请替换成实际参数
+    // 设置必选参数
+    HMS_GamePerformance_PackageInfo_SetBundleName(packageInfo, "com.example.demo");
+    HMS_GamePerformance_PackageInfo_SetAppVersion(packageInfo, "1.0");
 
-// 按需设置可选参数
-HMS_GamePerformance_PackageInfo_SetEngineType(packageInfo, GAME_PERFORMANCE_ENGINE_TYPE_COCOS);
-HMS_GamePerformance_PackageInfo_SetEngineVersion(packageInfo, "2.0");
-HMS_GamePerformance_PackageInfo_SetGameType(packageInfo, GAME_PERFORMANCE_GAME_TYPE_FPS);
+    // 按需设置可选参数
+    HMS_GamePerformance_PackageInfo_SetEngineType(packageInfo, GAME_PERFORMANCE_ENGINE_TYPE_COCOS);
+    HMS_GamePerformance_PackageInfo_SetEngineVersion(packageInfo, "2.0");
+    HMS_GamePerformance_PackageInfo_SetGameType(packageInfo, GAME_PERFORMANCE_GAME_TYPE_FPS);
 
-// 上报游戏包信息
-GamePerformance_ErrorCode ret = HMS_GamePerformance_UpdatePackageInfo(packageInfo);
-if (ret != GAME_PERFORMANCE_SUCCESS) {
-    // 异常处理
-}
+    // 上报游戏包信息
+    GamePerformance_ErrorCode ret = HMS_GamePerformance_UpdatePackageInfo(packageInfo);
+    if (ret != GAME_PERFORMANCE_SUCCESS) {
+        // 异常处理
+    }
 
-// 使用完释放内存
-HMS_GamePerformance_DestroyPackageInfo(&packageInfo);
-```
+    // 使用完释放内存
+    HMS_GamePerformance_DestroyPackageInfo(&packageInfo);
 
 ### 上报游戏配置信息
 
 初始化成功后，可以通过调用[HMS_GamePerformance_UpdateConfigInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_updateconfiginfo)接口上报游戏配置信息。
 
-```c
-GamePerformance_ConfigInfo *configInfo = NULL;
-HMS_GamePerformance_CreateConfigInfo(&configInfo);
+    GamePerformance_ConfigInfo *configInfo = NULL;
+    HMS_GamePerformance_CreateConfigInfo(&configInfo);
 
-// 如需多次上报，若使用同一个实例上报，只需通过set方法更新参数即可（同一个实例将保留上一次设置的数据）
-// SetXXX接口的第二个参数均为示例，请替换成实际参数
-// 按需设置下列可选字段
-HMS_GamePerformance_ConfigInfo_SetMaxPictureQualityLevel(configInfo, GAME_PERFORMANCE_PQL_BALANCED);
-HMS_GamePerformance_ConfigInfo_SetCurrentPictureQualityLevel(configInfo, GAME_PERFORMANCE_PQL_HD);
-HMS_GamePerformance_ConfigInfo_SetMaxFrameRate(configInfo, 120);
-HMS_GamePerformance_ConfigInfo_SetCurrentFrameRate(configInfo, 60);
-HMS_GamePerformance_ConfigInfo_SetMaxResolution(configInfo, "1260x2720");
-HMS_GamePerformance_ConfigInfo_SetCurrentResolution(configInfo, "1260x2720");
-HMS_GamePerformance_ConfigInfo_SetAntiAliasingEnabled(configInfo, true);
-HMS_GamePerformance_ConfigInfo_SetShadowEnabled(configInfo, true);
-HMS_GamePerformance_ConfigInfo_SetMultithreadingEnabled(configInfo, true);
-HMS_GamePerformance_ConfigInfo_SetParticleEnabled(configInfo, true);
-HMS_GamePerformance_ConfigInfo_SetHdModeEnabled(configInfo, true);
+    // 如需多次上报，若使用同一个实例上报，只需通过set方法更新参数即可（同一个实例将保留上一次设置的数据）
+    // SetXXX接口的第二个参数均为示例，请替换成实际参数
+    // 按需设置下列可选字段
+    HMS_GamePerformance_ConfigInfo_SetMaxPictureQualityLevel(configInfo, GAME_PERFORMANCE_PQL_BALANCED);
+    HMS_GamePerformance_ConfigInfo_SetCurrentPictureQualityLevel(configInfo, GAME_PERFORMANCE_PQL_HD);
+    HMS_GamePerformance_ConfigInfo_SetMaxFrameRate(configInfo, 120);
+    HMS_GamePerformance_ConfigInfo_SetCurrentFrameRate(configInfo, 60);
+    HMS_GamePerformance_ConfigInfo_SetMaxResolution(configInfo, "1260x2720");
+    HMS_GamePerformance_ConfigInfo_SetCurrentResolution(configInfo, "1260x2720");
+    HMS_GamePerformance_ConfigInfo_SetAntiAliasingEnabled(configInfo, true);
+    HMS_GamePerformance_ConfigInfo_SetShadowEnabled(configInfo, true);
+    HMS_GamePerformance_ConfigInfo_SetMultithreadingEnabled(configInfo, true);
+    HMS_GamePerformance_ConfigInfo_SetParticleEnabled(configInfo, true);
+    HMS_GamePerformance_ConfigInfo_SetHdModeEnabled(configInfo, true);
 
-// 上报游戏配置信息
-GamePerformance_ErrorCode ret = HMS_GamePerformance_UpdateConfigInfo(configInfo);
-if (ret != GAME_PERFORMANCE_SUCCESS) {
-    // 异常处理
-}
+    // 上报游戏配置信息
+    GamePerformance_ErrorCode ret = HMS_GamePerformance_UpdateConfigInfo(configInfo);
+    if (ret != GAME_PERFORMANCE_SUCCESS) {
+        // 异常处理
+    }
 
-// 使用完释放内存
-HMS_GamePerformance_DestroyConfigInfo(&configInfo);
-```
+    // 使用完释放内存
+    HMS_GamePerformance_DestroyConfigInfo(&configInfo);
 
 ### 上报游戏场景信息
 
@@ -402,6 +396,8 @@ HMS_GamePerformance_DestroyGpuInfo(&gpuInfo);
 
 ### 查询CPU性能信息
 
+从API版本6.0.2(22)开始，游戏场景感知服务支持通过主动查询获取设备CPU性能信息。
+
 除订阅设备状态变化的方式外，也可以通过调用[HMS_GamePerformance_QueryCpuInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_querycpuinfo)接口主动查询设备CPU性能信息。
 
 ```c
@@ -425,42 +421,40 @@ HMS_GamePerformance_DestroyCpuInfo(&cpuInfo);
 
 除订阅设备状态变化的方式外，也可以通过调用[HMS_GamePerformance_QueryThermalInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/gameservice-game-performance#hms_gameperformance_querythermalinfo)接口主动查询设备温控档位、温升趋势、当前的工作电流、系统建议的工作电流和系统建议的最大工作电流。
 
-```c
-// 查询温度和温升趋势
-GamePerformance_ThermalInfo *thermalInfo = NULL;
-GamePerformance_ThermalInfoQueryParameters *parameters = NULL;
+    // 查询温度和温升趋势
+    GamePerformance_ThermalInfo *thermalInfo = NULL;
+    GamePerformance_ThermalInfoQueryParameters *parameters = NULL;
 
-// 创建查询参数
-HMS_GamePerformance_CreateThermalInfoQueryParameters(&parameters);
+    // 创建查询参数
+    HMS_GamePerformance_CreateThermalInfoQueryParameters(&parameters);
 
-// 设置是否预测温升趋势。true：将查询温升趋势预测信息，false：不会查询温升趋势预测信息，默认为false。
-HMS_GamePerformance_ThermalInfoQueryParameters_SetNeedsPrediction(parameters, true);
+    // 设置是否预测温升趋势。true：将查询温升趋势预测信息，false：不会查询温升趋势预测信息，默认为false。
+    HMS_GamePerformance_ThermalInfoQueryParameters_SetNeedsPrediction(parameters, true);
 
-// needsPrediction=true时可选设置该参数。设置预测温升趋势的目标温度等级，设置后将以该温度等级作为目标温度等级进行温升趋势预测，若不设置，将使用系统默认档位进行预测。
-HMS_GamePerformance_ThermalInfoQueryParameters_SetTargetThermalLevel(parameters, 4);
+    // needsPrediction=true时可选设置该参数。设置预测温升趋势的目标温度等级，设置后将以该温度等级作为目标温度等级进行温升趋势预测，若不设置，将使用系统默认档位进行预测。
+    HMS_GamePerformance_ThermalInfoQueryParameters_SetTargetThermalLevel(parameters, 4);
 
-// 查询温度信息
-GamePerformance_ErrorCode ret = HMS_GamePerformance_QueryThermalInfo(parameters, &thermalInfo);
-if (ret != GAME_PERFORMANCE_SUCCESS) {
-    // 异常处理
-}
-int32_t margin = INT32_MIN;
-int32_t trend = INT32_MIN;
-int32_t level = -1;
-int32_t recommendNormalizedCurrent = 0;
-int32_t nowNormalizedCurrent = 0;
-int32_t recommendMaxNormalizedCurrent = 0;
-HMS_GamePerformance_ThermalInfo_GetThermalLevel(thermalInfo, &level);
-HMS_GamePerformance_ThermalInfo_GetThermalMargin(thermalInfo, &margin); // needsPrediction=true时，返回有效值
-HMS_GamePerformance_ThermalInfo_GetThermalTrend(thermalInfo, &trend); // needsPrediction=true时，返回有效值
-HMS_GamePerformance_ThermalInfo_GetRecommendNormalizedCurrent(thermalInfo, &recommendNormalizedCurrent);
-HMS_GamePerformance_ThermalInfo_GetNowNormalizedCurrent(thermalInfo, &nowNormalizedCurrent);
-HMS_GamePerformance_ThermalInfo_GetRecommendMaxNormalizedCurrent(thermalInfo, &recommendMaxNormalizedCurrent);
+    // 查询温度信息
+    GamePerformance_ErrorCode ret = HMS_GamePerformance_QueryThermalInfo(parameters, &thermalInfo);
+    if (ret != GAME_PERFORMANCE_SUCCESS) {
+        // 异常处理
+    }
+    int32_t margin = INT32_MIN;
+    int32_t trend = INT32_MIN;
+    int32_t level = -1;
+    int32_t recommendNormalizedCurrent = 0;
+    int32_t nowNormalizedCurrent = 0;
+    int32_t recommendMaxNormalizedCurrent = 0;
+    HMS_GamePerformance_ThermalInfo_GetThermalLevel(thermalInfo, &level);
+    HMS_GamePerformance_ThermalInfo_GetThermalMargin(thermalInfo, &margin); // needsPrediction=true时，返回有效值
+    HMS_GamePerformance_ThermalInfo_GetThermalTrend(thermalInfo, &trend); // needsPrediction=true时，返回有效值
+    HMS_GamePerformance_ThermalInfo_GetRecommendNormalizedCurrent(thermalInfo, &recommendNormalizedCurrent);
+    HMS_GamePerformance_ThermalInfo_GetNowNormalizedCurrent(thermalInfo, &nowNormalizedCurrent);
+    HMS_GamePerformance_ThermalInfo_GetRecommendMaxNormalizedCurrent(thermalInfo, &recommendMaxNormalizedCurrent);
 
-// 使用完释放内存
-HMS_GamePerformance_DestroyThermalInfo(&thermalInfo);
-HMS_GamePerformance_DestroyThermalInfoQueryParameters(&parameters);
-```
+    // 使用完释放内存
+    HMS_GamePerformance_DestroyThermalInfo(&thermalInfo);
+    HMS_GamePerformance_DestroyThermalInfoQueryParameters(&parameters);
 
 > 说明
 >

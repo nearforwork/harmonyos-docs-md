@@ -40,7 +40,7 @@ Module按照使用场景可以分为两种类型：
 
   **图1** HAR和HSP在APP包中的形态示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/uv52xYZGR6iT1gO8qTAiJQ/zh-cn_image_0000002826630641.png?HW-CC-KV=V1&HW-CC-Date=20261130T072725Z&HW-CC-Expire=31536000000&HW-CC-Sign=1552813F868124110B509C85BA4C6312B0FED60997BB9FC13D11983787B33A80)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/J7g2gTUwQIutovwZZYqo7g/zh-cn_image_0000002829745975.png?HW-CC-KV=V1&HW-CC-Date=20261208T060749Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4F951158E800B740F91A241B8A5583F7945C659576D4FC0029F13048288D94)
 
 ## 选择合适的包类型
 

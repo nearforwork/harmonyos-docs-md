@@ -48,7 +48,7 @@ let env1 = context.env.env1;
 
 若环境变量未配置，则会返回环境变量为undefined。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/gNG6Yx8BRx-wGTfHXBTfOw/zh-cn_image_0000002797992658.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=883D83415794B7343D70AEAA76CD978BD29416368AD651AA8801EC0469E4C372)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/ChNudEQRTcWV7nr8EF4X8g/zh-cn_image_0000002801148076.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F52CAE7CCAC988841320DB126D1F8536C6A7894F7AD370AB4E4B23F475C76DD)
 
 ## 异常处理
 
@@ -140,5 +140,5 @@ my-function.zip
 
 可通过npm工具的相关命令，安装与管理依赖。例如npm install xxx命令（执行路径无限制）可将依赖xxx自动安装到根目录的node_modules文件夹下。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/AJSzTfKYTsKtyBNY-gEF2g/zh-cn_image_0000002826632525.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D583099B85E0486E3A77FCFF6B34CA0541EC6FD8D7929D05DA29B48BA9CAD9F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/g-GVGpX-TSy82rxrt_p2QA/zh-cn_image_0000002829707931.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8FB91735A5DDDF5B2500CE1B14261CD33C0D012B3F9E2EE022E57EE12A3EC5E)
 

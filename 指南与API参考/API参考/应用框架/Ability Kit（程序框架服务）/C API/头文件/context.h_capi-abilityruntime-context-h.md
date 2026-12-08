@@ -1,10 +1,10 @@
 # context.h
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供上下文数据结构[AbilityRuntime_Context](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-abilityruntime-abilityruntime-context)和相关接口用于获取当前上下文的应用文件路径、数据加密等级和进程名等信息。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------|:---------------------------|:-----------------------------|
@@ -33,7 +33,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------|
@@ -53,11 +53,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_AbilityRuntime_Context_GetCacheDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetCacheDir(
@@ -106,7 +106,7 @@ void testGetCacheDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetTempDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetTempDir(
@@ -155,7 +155,7 @@ void testGetTempDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetFilesDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetFilesDir(
@@ -204,7 +204,7 @@ void testGetFilesDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetDatabaseDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetDatabaseDir(
@@ -253,7 +253,7 @@ void testGetDatabaseDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetPreferencesDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetPreferencesDir(
@@ -302,7 +302,7 @@ void testGetPreferencesDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetBundleCodeDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetBundleCodeDir(
@@ -351,7 +351,7 @@ void testGetBundleCodeDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetDistributedFilesDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetDistributedFilesDir(
@@ -400,7 +400,7 @@ void testGetDistributedFilesDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetResourceDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetResourceDir(
@@ -449,7 +449,7 @@ void testGetResourceDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetCloudFileDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetCloudFileDir(
@@ -498,7 +498,7 @@ void testGetCloudFileDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetAreaMode()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetAreaMode(
@@ -544,7 +544,7 @@ void testGetAreaMode(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_SetAreaMode()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_SetAreaMode(
@@ -590,7 +590,7 @@ void testSetAreaMode(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetLogFileDir()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetLogFileDir(
@@ -639,7 +639,7 @@ void testGetLogFileDir(AbilityRuntime_ContextHandle context)
 
 ### OH_AbilityRuntime_Context_GetProcessName()
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 AbilityRuntime_ErrorCode OH_AbilityRuntime_Context_GetProcessName(

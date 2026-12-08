@@ -1,6 +1,6 @@
 # Interface (MediaSource)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 媒体数据信息。来源于[createMediaSourceWithUrl](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-f#mediacreatemediasourcewithurl12)。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -18,7 +18,7 @@ import { media } from '@kit.MediaKit';
 
 ## setMimeType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMimeType(mimeType: AVMimeTypes): void
 
@@ -36,7 +36,7 @@ setMimeType(mimeType: AVMimeTypes): void
 
 ## setMediaResourceLoaderDelegate^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMediaResourceLoaderDelegate(resourceLoader: MediaSourceLoader): void
 
@@ -94,7 +94,7 @@ mediaSource.setMediaResourceLoaderDelegate(resourceLoader);
 
 ## enableOfflineCache^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 enableOfflineCache(enable: boolean): void
 
@@ -110,7 +110,7 @@ enableOfflineCache(enable: boolean): void
 
 ## getID
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getID(): string
 
@@ -132,7 +132,7 @@ getID(): string
 
 ## setTrackSelectionFilter
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 setTrackSelectionFilter(filter: TrackSelectionFilter): void
 
@@ -152,7 +152,7 @@ setTrackSelectionFilter(filter: TrackSelectionFilter): void
 
 ## setRetrieveKey
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 setRetrieveKey(key: string): void
 
@@ -172,7 +172,7 @@ setRetrieveKey(key: string): void
 
 ## getTrackSelectionFilter
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getTrackSelectionFilter(): TrackSelectionFilter | undefined
 

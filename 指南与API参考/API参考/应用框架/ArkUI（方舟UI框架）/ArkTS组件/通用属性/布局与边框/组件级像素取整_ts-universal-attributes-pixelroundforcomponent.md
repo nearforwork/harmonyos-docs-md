@@ -1,6 +1,6 @@
 # 组件级像素取整
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件级像素取整的目标是将像素取整功能作为组件的属性，从而在组件层面实现系统像素取整的开启或关闭。
 > 说明
@@ -11,7 +11,7 @@
 
 ## pixelRound
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pixelRound(value: PixelRoundPolicy): T
 
@@ -48,7 +48,7 @@ pixelRound(value: PixelRoundPolicy): T
 
 ## PixelRoundPolicy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前组件边界的取整策略。
 
@@ -71,7 +71,7 @@ pixelRound(value: PixelRoundPolicy): T
 
 ## 常见问题
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |问题描述|解决方法|
 |:-------------------------------------------------|:-----------------------------------------------------------------------------------|
@@ -83,7 +83,7 @@ pixelRound(value: PixelRoundPolicy): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 当父组件出现1px的缝隙时，应利用pixelRound来指导布局调整。
 
@@ -142,9 +142,9 @@ struct PixelRoundExample {
 
 **图1** 使用pixelRound指导布局效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/oame1zcxSn6MKPiIWVimoQ/zh-cn_image_0000002826633291.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=05962B891EF9527C739B80C2DF090827855E7A2FE6C842ED841D2D85F5013256)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/gI_3fc_AQYentJc3-hWs1g/zh-cn_image_0000002829708691.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C1656D8A6D1077D49BC1DEF585863B6D40DA84F6004153BF646A0C09A199F5B)
 
 **图2** 不使用pixelRound指导布局效果图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/V0-IngSBQH65LsJ54g6nMQ/zh-cn_image_0000002826513351.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=1871717ED09836C419F4D00D8F06AD948DA5546122E498E94F23D44AE5A3FD2C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/YwKtoD-0RgqC6cFuWnfHcw/zh-cn_image_0000002829748635.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E6C845EE1F582FABD3E85800508298266481EADEE56A5131B7A159B117A33B7)
 

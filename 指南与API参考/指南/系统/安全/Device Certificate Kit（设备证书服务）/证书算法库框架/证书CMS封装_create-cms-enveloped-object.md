@@ -14,15 +14,15 @@ PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 
-2. 调用[cert.createCmsGenerator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecmsgenerator18)创建cmsGenerator对象。
+2. 调用[cert.createCmsGenerator()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecmsgenerator18)创建cmsGenerator对象。
 
-3. 调用[cmsGenerator.setRecipientEncryptionAlgorithm](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#setrecipientencryptionalgorithm22)设置加密算法。
+3. 调用[cmsGenerator.setRecipientEncryptionAlgorithm()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#setrecipientencryptionalgorithm22)设置加密算法。
 
-4. 调用[cmsGenerator.addRecipientInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#addrecipientinfo22)添加接收者信息。
+4. 调用[cmsGenerator.addRecipientInfo()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#addrecipientinfo22)添加接收者信息。
 
-5. 调用[cmsGenerator.doFinal](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#dofinal18)获取CMS最终封装数据。
+5. 调用[cmsGenerator.doFinal()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#dofinal18)获取CMS最终封装数据。
 
-6. 调用[cmsGenerator.getEncryptedContentData](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#getencryptedcontentdata22)获取CMS封装密文数据。
+6. 调用[cmsGenerator.getEncryptedContentData()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#getencryptedcontentdata22)获取CMS封装密文数据。
 
 ```TypeScript
 import { cert } from '@kit.DeviceCertificateKit';

@@ -15,5 +15,5 @@
 
 以首帧页面铺满屏幕作为开始时刻，冷启动完成时延等于应用首页加载完成耗时减去广告时间。若冷启动完成时延小于等于1100ms，则检测通过；若大于1100ms，小于等于6300ms，则检测告警；若大于6300ms，则检测失败。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/ppVJOGJeTzSA6QTebAm9ng/zh-cn_image_0000002793023962.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AA7DB70D29C9C404EBBD7BA9847B77BB321E01661D41C1BAF2008328A042D28)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/VENe86vVTcKbXQ4UWrrsMw/zh-cn_image_0000002793023962.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=B737E874BEE5A301A9E3032CA1E9032E1012ECD97A24F2E1E52EDE8BBF995D1D)
 

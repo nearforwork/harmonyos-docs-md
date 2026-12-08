@@ -115,28 +115,28 @@
   * 基于前置分析可知是因为Vulkan类型的GPU内存发生泄漏，所以选择Vulkan泳道如下图②处。
   * 单击③处Call Trees查看内存申请调用栈。
   * 单击④处选择Created & Existing，筛选申请并且未释放的内存及其调用栈。
-  * 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/no4diTnGTb2KnTw87rGbpQ/zh-cn_image_0000002710303863.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=D71BB849B16FA6CA555903F68DFF495BA2C3B7ED26A3FE7B1E3528600291F751 "点击放大")
+  * 找到内存申请异常的内存及其调用栈，如下图⑤、⑥处框选的内容。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/2CBceXZFRmGP4DNsX2zwVA/zh-cn_image_0000002829205509.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=A274CD4EA4730C161ED6C740B75C5B2CCE424A8B35E32D29357F76657EBBE6A8 "单击放大")
 
-  * 结合ArkTS栈分析发现单击按钮"GPU-Leak-Vulkan-Sync"后，应用会申请一次GPU内存，且未进行释放： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/Zql4SahdQyWlCBsh8NAwnQ/zh-cn_image_0000002680464214.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=40E90103C58CC3EA38653204C8CF10F0E937CA2E0C0D7C567BC7FA8452834483 "点击放大")
+  * 结合ArkTS栈分析发现单击按钮"GPU-Leak-Vulkan-Sync"后，应用会申请一次GPU内存，且未进行释放： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/WthhgREKTNaa6_z-tBSrZw/zh-cn_image_0000002829085559.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CEB3BA0A129CE9E2AA167F448E4B282E4DC4FDD1356BEE6406385DE16E7F3DF "单击放大")
 
-  * 结合Native调用栈定位至LeakMemoryGPUVkAllocateMemorySync()，泄漏点为通过VulkanImageExample方式动态分配了大量GPU内存，但是没有主动释放导致的泄漏问题： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/07/v3/ykTHaX1dTLaOwOSfoavKRQ/zh-cn_image_0000002710144025.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F0D4DA4BAB5653151006EC23DE70BE07C97A585AEF7477061E57C9404520C4E "点击放大")
+  * 结合Native调用栈定位至LeakMemoryGPUVkAllocateMemorySync()，泄漏点为通过VulkanImageExample方式动态分配了大量GPU内存，但是没有主动释放导致的泄漏问题： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/xHEM3tf4QxK2vj5h7_TYog/zh-cn_image_0000002800525698.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=74CB0FAEFAFB5E47036126FA5C4F5546BC700C3E56D1D2B216B0C1FA7A756321 "单击放大")
 
 **开发态问题分析思路：**
 
-* 开发者在调试过程中，如果遇到应用闪退问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，发现上一次闪退原因为"ResourceLeak:Gpu Leak"如下图④处所示，说明应用在调试过程中发生了GPU内存泄漏故障。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/1gof2cBITqy6T8hnG5CZsg/zh-cn_image_0000002680624108.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DEF50C983543E4FDFFD59EF114D9634D782CCA960AE9749837EB246C0322557 "点击放大")
+* 开发者在调试过程中，如果遇到应用闪退问题，可以在DevEco Studio中找到日志组件如下图①处，再选择应用终止如下图②处，单击③选择应用进程名，筛选出调试应用的历史退出原因，发现上一次闪退原因为"ResourceLeak:Gpu Leak"如下图④处所示，说明应用在调试过程中发生了GPU内存泄漏故障。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/cS7jm_2PR-a6S4hZrA215Q/zh-cn_image_0000002800525692.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F41FF0F774B988CB0361FA645810E032180CF578D814775BEA7B5AD23A59E46 "单击放大")
 
 
 * 确认问题为GPU内存泄漏后，开发者可以使用DevEco Studio的Profiler工具中的Allocation功能进行分析，使用方法可参考[基础内存：Allocation分析](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-insight-session-allocations)。
-* 抓取GPU内存申请趋势之前需要先增加筛选Graphic Memory泳道，然后启动录制： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/LsOjCvrpSIyNej19mNr3Xg/zh-cn_image_0000002710303871.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=D435BB36333CFD722A38606B2CCFB8C82815A469D4E16FC8345B431C9CDDCD44 "点击放大")
+* 抓取GPU内存申请趋势之前需要先增加筛选Graphic Memory泳道，然后启动录制： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/SE61aso8S2yIcpcZj-yKoA/zh-cn_image_0000002800525696.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C4177EAED15265BCE9062759D43692C226AD6FD4FCDEDAE59DDF25A2F0A2D22 "单击放大")
 
 * 录制过程中，开发者可以持续复现疑似发生泄漏的场景。
-* 录制完成后，选中Graphic Memory中的Vulkan泳道： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/wLCZ7oS6RRmTPE9S95db1Q/zh-cn_image_0000002680464226.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=84F77DFF202F6780DA6A1983A0F913702EE4644DD8CBFFDA7C31217A69172FAB "点击放大")
+* 录制完成后，选中Graphic Memory中的Vulkan泳道： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/KGqCiI35RXavSpjgcxZcYw/zh-cn_image_0000002800685642.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=DD49B91F6B7FFC437E9553C9BD1BCD33E047503CDAD1C177EFCBEAC6B218CA52 "单击放大")
 
-* 单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/9mgnJrL3RuuIF32EvmDxlg/zh-cn_image_0000002710144035.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A8C91C2AB210696837994C8E9BD5DDEAA79827673D6ED02FC18B98A2D7C49A "点击放大")
+* 单击①处Call Trees按钮，单击②处筛选Created & Existing，可以找到异常申请的内存块和它的内存申请调用栈，内存申请调用栈如下图③处框中所示： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/j4h6i1hiQBqF40WGZzz-DQ/zh-cn_image_0000002829205505.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=26F6D080770F210C868B99392DB4FCF50CECB869A59377C879861B26172D6D82 "单击放大")
 
-* 结合ArkTS栈分析发现单击按钮"GPU-Leak-Vulkan-Sync"后，应用会申请一次GPU内存，且未进行释放： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/YUYbPbKeSNWLoi6pe7K-_w/zh-cn_image_0000002680624120.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1C84ADF494E809148FCC1DF34B9C61DFF7E34C4EFBA53579B40DD0A46E1AA23 "点击放大")
+* 结合ArkTS栈分析发现单击按钮"GPU-Leak-Vulkan-Sync"后，应用会申请一次GPU内存，且未进行释放： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/AH00Qih0Tv2jAweh1CjQYQ/zh-cn_image_0000002800525700.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F9F2D4E874F4951D4FC6CB2DE0B371C226A309FB96FCEB0FCC2BED610FD647A "单击放大")
 
-* 结合Native调用栈定位至LeakMemoryGPUVkAllocateMemorySync()，泄漏点为通过VulkanImageExample方式动态分配了大量GPU内存，但是没有主动释放导致的泄漏问题： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/ZqIxGdPjTCqQq_azR1xPLg/zh-cn_image_0000002710303887.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=63D47B5FF064E15A5C2E1E862E1480671F91F592E00F443074CF1630C946356E "点击放大")
+* 结合Native调用栈定位至LeakMemoryGPUVkAllocateMemorySync()，泄漏点为通过VulkanImageExample方式动态分配了大量GPU内存，但是没有主动释放导致的泄漏问题： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/5jNJXOFYQHGqKM8AA2HZCA/zh-cn_image_0000002800685648.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=C87438DE967F93EC069B115E60D9C8134F90826F8857E4E64E932E4D31606AD6 "单击放大")
 
 ## 预防建议
 

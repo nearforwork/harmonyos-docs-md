@@ -1,6 +1,6 @@
 # Interface (Aperture)
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 Aperture继承自[ApertureQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-aperturequery)。
 
@@ -12,7 +12,7 @@ Aperture继承自[ApertureQuery](https://developer.huawei.com/consumer/cn/doc/ha
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## getPhysicalAperture^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getPhysicalAperture(): number
 
@@ -65,7 +65,7 @@ function getPhysicalAperture(photoSession: camera.PhotoSession): number {
 
 ## setPhysicalAperture^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 setPhysicalAperture(aperture: number): void
 

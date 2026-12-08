@@ -14,7 +14,7 @@
 
 ## 系统框架
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b9/v3/REPmRsp-SjKV7ufb34Ta0Q/zh-cn_image_0000002797992130.png?HW-CC-KV=V1&HW-CC-Date=20261202T085832Z&HW-CC-Expire=31536000000&HW-CC-Sign=8FDCBF8B82C94103B11461D1F6583613FB1E47024CDF6DF94285B7A218297118)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/xDcoSIx9TbuqbsWV8UskUQ/zh-cn_image_0000002801147524.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C9CCE89BED1F719319077D65FEDA311BDF5D6A61E4105758B920A18E83BA2B4)
 
 ### 模块功能说明
 

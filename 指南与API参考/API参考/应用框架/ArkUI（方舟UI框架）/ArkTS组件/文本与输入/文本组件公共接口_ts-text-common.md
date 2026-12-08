@@ -1,6 +1,6 @@
 # 文本组件公共接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -12,7 +12,7 @@
 
 ## CaretStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -25,7 +25,7 @@
 
 ## LayoutManager^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 布局管理器对象。
 > 说明
@@ -34,7 +34,7 @@
 
 ### 导入对象
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以Text组件为例，完整示例请参考Text组件的[示例10（获取文本信息）](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#示例10获取文本信息)。
 
@@ -45,7 +45,7 @@ let layoutManager: LayoutManager = this.controller.getLayoutManager();
 
 ### getLineCount^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineCount(): number
 
@@ -66,7 +66,7 @@ getLineCount(): number
 
 ### getGlyphPositionAtCoordinate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getGlyphPositionAtCoordinate(x: number, y: number): PositionWithAffinity
 
@@ -96,7 +96,7 @@ getGlyphPositionAtCoordinate(x: number, y: number): PositionWithAffinity
 
 ### getCharacterPositionAtCoordinate^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getCharacterPositionAtCoordinate(x: number, y: number): PositionWithAffinity | undefined
 
@@ -128,7 +128,7 @@ getCharacterPositionAtCoordinate(x: number, y: number): PositionWithAffinity | u
 
 ### getCharacterPositionAtCoordinate
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getCharacterPositionAtCoordinate(x: number, y: number, encoding?: TextEncoding): PositionWithAffinity | undefined
 
@@ -161,7 +161,7 @@ getCharacterPositionAtCoordinate(x: number, y: number, encoding?: TextEncoding):
 
 ### getGlyphRangeForCharacterRange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getGlyphRangeForCharacterRange(charRange: [TextRange](#textrange12)): Array<[TextRange](#textrange12)> | undefined
 
@@ -199,7 +199,7 @@ getGlyphRangeForCharacterRange(charRange: [TextRange](#textrange12)): Array<[Tex
 
 ### getGlyphRangeForCharacterRange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getGlyphRangeForCharacterRange(charRange: TextRange, encoding?: TextEncoding): Array<TextRange> | undefined
 
@@ -243,7 +243,7 @@ UTF-16编码时，字符索引以UTF-16码元为单位，BMP字符（如"世"）
 
 ### getCharacterRangeForGlyphRange^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getCharacterRangeForGlyphRange(glyphRange: [TextRange](#textrange12)): Array<[TextRange](#textrange12)> | undefined
 
@@ -281,7 +281,7 @@ getCharacterRangeForGlyphRange(glyphRange: [TextRange](#textrange12)): Array<[Te
 
 ### getCharacterRangeForGlyphRange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getCharacterRangeForGlyphRange(glyphRange: TextRange, encoding?: TextEncoding): Array<TextRange> | undefined
 
@@ -325,7 +325,7 @@ UTF-16编码时，字符索引以UTF-16码元为单位，BMP字符（如"世"）
 
 ### getLineMetrics^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLineMetrics(lineNumber: number): LineMetrics
 
@@ -352,7 +352,7 @@ getLineMetrics(lineNumber: number): LineMetrics
 
 ### getRectsForRange^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRectsForRange(range: TextRange, widthStyle: RectWidthStyle, heightStyle: RectHeightStyle): Array<TextBox>
 
@@ -383,7 +383,7 @@ getRectsForRange(range: TextRange, widthStyle: RectWidthStyle, heightStyle: Rect
 
 ## PositionWithAffinity^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置以及亲和度。
 
@@ -398,7 +398,7 @@ getRectsForRange(range: TextRange, widthStyle: RectWidthStyle, heightStyle: Rect
 
 ## TextMenuItemId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义菜单项的Id值。用于识别菜单选项，内置菜单项Id值见下列属性表格。
 
@@ -408,7 +408,7 @@ getRectsForRange(range: TextRange, widthStyle: RectWidthStyle, heightStyle: Rect
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -435,7 +435,7 @@ getRectsForRange(range: TextRange, widthStyle: RectWidthStyle, heightStyle: Rect
 
 ### of
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static of(id: ResourceStr): TextMenuItemId
 
@@ -459,7 +459,7 @@ static of(id: ResourceStr): TextMenuItemId
 
 ### equals
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equals(id: TextMenuItemId): boolean
 
@@ -483,7 +483,7 @@ equals(id: TextMenuItemId): boolean
 
 ## TextMenuItem^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -496,7 +496,7 @@ equals(id: TextMenuItemId): boolean
 
 ## EditMenuOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -504,7 +504,7 @@ equals(id: TextMenuItemId): boolean
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -514,7 +514,7 @@ equals(id: TextMenuItemId): boolean
 
 ### onCreateMenu^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCreateMenu(menuItems: Array<TextMenuItem>): Array<TextMenuItem>
 
@@ -538,7 +538,7 @@ onCreateMenu(menuItems: Array<TextMenuItem>): Array<TextMenuItem>
 
 ### onMenuItemClick^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onMenuItemClick(menuItem: TextMenuItem, range: TextRange): boolean
 
@@ -563,7 +563,7 @@ onMenuItemClick(menuItem: TextMenuItem, range: TextRange): boolean
 
 ## OnPrepareMenuCallback^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type OnPrepareMenuCallback = (menuItems: Array<TextMenuItem>) => Array<TextMenuItem>
 
@@ -587,7 +587,7 @@ type OnPrepareMenuCallback = (menuItems: Array<TextMenuItem>) => Array<TextMenuI
 
 ## TextRange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本范围。
 
@@ -602,7 +602,7 @@ type OnPrepareMenuCallback = (menuItems: Array<TextMenuItem>) => Array<TextMenuI
 
 ## EditableTextOnChangeCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, options?: TextChangeOptions) => void
 
@@ -622,7 +622,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## TextDataDetectorType^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -638,7 +638,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## TextDeleteDirection^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义删除文本方向。
 
@@ -653,7 +653,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## SuperscriptStyle^20+^枚举说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 定义文本上下角标样式。
 
@@ -669,7 +669,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## MenuType^13+^枚举说明
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单类型。
 
@@ -684,7 +684,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## KeyboardAppearance^15+^枚举说明
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 键盘外观。
 
@@ -701,7 +701,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## IncrementalUpdatePolicy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 文本渲染的增量更新策略。
 
@@ -720,7 +720,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## InsertValue^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -733,7 +733,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## DeleteValue^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -747,7 +747,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## TextDataDetectorConfig^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该配置只支持[Text](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text)组件和[RichEditor](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-richeditor)组件。
 
@@ -763,7 +763,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## PreviewText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 预上屏信息。
 
@@ -778,7 +778,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## FontSettingOptions^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 字体配置项。
 
@@ -794,7 +794,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## FontConfigs^24+^对象说明
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 字体配置项。
 
@@ -810,7 +810,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## FontWeightConfigs^24+^对象说明
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 字体粗细配置项。当传入该配置对象时（包括空对象{}），未显式设置的属性将使用默认值。当传入null或undefined时，不应用默认值，字体粗细行为与父组件文本保持一致。
 
@@ -827,7 +827,7 @@ type EditableTextOnChangeCallback = (value: string, previewText?: PreviewText, o
 
 ## OnDidChangeCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnDidChangeCallback = (rangeBefore: TextRange, rangeAfter: TextRange) => void
 
@@ -846,7 +846,7 @@ type OnDidChangeCallback = (rangeBefore: TextRange, rangeAfter: TextRange) => vo
 
 ## StyledStringChangedListener^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 属性字符串的文本内容变化监听器。
 
@@ -861,7 +861,7 @@ type OnDidChangeCallback = (rangeBefore: TextRange, rangeAfter: TextRange) => vo
 
 ## StyledStringChangeValue^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 属性字符串的文本变化信息。
 
@@ -877,7 +877,7 @@ type OnDidChangeCallback = (rangeBefore: TextRange, rangeAfter: TextRange) => vo
 
 ## AutoCapitalizationMode^20+^枚举说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 自动大小写模式类型，只提供接口能力，具体实现由输入法应用决定。
 
@@ -894,7 +894,7 @@ type OnDidChangeCallback = (rangeBefore: TextRange, rangeAfter: TextRange) => vo
 
 ## TextBaseController^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本选择控制器。
 
@@ -904,7 +904,7 @@ type OnDidChangeCallback = (rangeBefore: TextRange, rangeAfter: TextRange) => vo
 
 ### setSelection^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setSelection(selectionStart: number, selectionEnd: number, options?: SelectionOptions): void
 
@@ -938,7 +938,7 @@ selectionStart和selectionEnd均为-1时表示全选。
 
 ### closeSelectionMenu^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeSelectionMenu(): void
 
@@ -950,7 +950,7 @@ closeSelectionMenu(): void
 
 ### getLayoutManager^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLayoutManager(): LayoutManager
 
@@ -968,7 +968,7 @@ getLayoutManager(): LayoutManager
 
 ## TextEditControllerEx^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本扩展编辑控制器。
 
@@ -980,7 +980,7 @@ getLayoutManager(): LayoutManager
 
 ### isEditing^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isEditing(): boolean
 
@@ -998,7 +998,7 @@ isEditing(): boolean
 
 ### stopEditing^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopEditing(): void
 
@@ -1010,7 +1010,7 @@ stopEditing(): void
 
 ### getCaretOffset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCaretOffset(): number
 
@@ -1028,7 +1028,7 @@ getCaretOffset(): number
 
 ### setCaretOffset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCaretOffset(offset: number): boolean
 
@@ -1052,7 +1052,7 @@ setCaretOffset(offset: number): boolean
 
 ### getPreviewText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreviewText?(): PreviewText
 
@@ -1070,7 +1070,7 @@ getPreviewText?(): PreviewText
 
 ## StyledStringController^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义StyledString控制器。
 
@@ -1080,7 +1080,7 @@ getPreviewText?(): PreviewText
 
 ### setStyledString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setStyledString(styledString: StyledString): void
 
@@ -1098,7 +1098,7 @@ setStyledString(styledString: StyledString): void
 
 ### getStyledString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStyledString(): MutableStyledString
 
@@ -1116,7 +1116,7 @@ getStyledString(): MutableStyledString
 
 ## DecorationStyleResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 后端返回的文本装饰线样式信息。
 
@@ -1131,7 +1131,7 @@ getStyledString(): MutableStyledString
 
 ## LineMetrics^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LineMetrics = import('../api/@ohos.graphics.text').default.LineMetrics
 
@@ -1147,7 +1147,7 @@ type LineMetrics = import('../api/@ohos.graphics.text').default.LineMetrics
 
 ## Affinity^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Affinity = import('../api/@ohos.graphics.text').default.Affinity
 
@@ -1163,7 +1163,7 @@ type Affinity = import('../api/@ohos.graphics.text').default.Affinity
 
 ## TextBox^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TextBox = import('../api/@ohos.graphics.text').default.TextBox
 
@@ -1179,7 +1179,7 @@ type TextBox = import('../api/@ohos.graphics.text').default.TextBox
 
 ## Paragraph^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 type Paragraph = import('../api/@ohos.graphics.text').default.Paragraph
 
@@ -1193,7 +1193,7 @@ type Paragraph = import('../api/@ohos.graphics.text').default.Paragraph
 
 ## RectHeightStyle^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RectHeightStyle = import('../api/@ohos.graphics.text').default.RectHeightStyle
 
@@ -1209,7 +1209,7 @@ type RectHeightStyle = import('../api/@ohos.graphics.text').default.RectHeightSt
 
 ## RectWidthStyle^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyle
 
@@ -1225,7 +1225,7 @@ type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyl
 
 ## TextEncoding
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 文本布局查询接口支持的文本编码类型。
 
@@ -1244,7 +1244,7 @@ type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyl
 
 ## TextChangeOptions^15+^对象说明
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本变化相关信息，包括变化前后的选区范围、变化前的文本内容等。
 
@@ -1261,7 +1261,7 @@ type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyl
 
 ## EditableTextChangeValue^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本变化的详细信息，包括预上屏。
 
@@ -1277,7 +1277,7 @@ type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyl
 
 ## TextMenuShowMode^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单的显示模式。
 
@@ -1292,7 +1292,7 @@ type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyl
 
 ## TextMenuOptions^16+^对象说明
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 菜单选项。
 
@@ -1306,7 +1306,7 @@ type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyl
 
 ## ShaderStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 文本着色器效果基类。
 
@@ -1316,7 +1316,7 @@ type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyl
 
 ## LinearGradientStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 显示为线性渐变。LinearGradientStyle继承自[ShaderStyle](#shaderstyle20)。
 
@@ -1326,7 +1326,7 @@ type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyl
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -1338,7 +1338,7 @@ type RectWidthStyle = import('../api/@ohos.graphics.text').default.RectWidthStyl
 
 ### constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(options: LinearGradientOptions)
 
@@ -1356,7 +1356,7 @@ constructor(options: LinearGradientOptions)
 
 ## RadialGradientStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 显示为径向渐变。RadialGradientStyle继承自[ShaderStyle](#shaderstyle20)。
 
@@ -1366,7 +1366,7 @@ constructor(options: LinearGradientOptions)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -1378,7 +1378,7 @@ constructor(options: LinearGradientOptions)
 
 ### constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(options: RadialGradientOptions)
 
@@ -1396,7 +1396,7 @@ constructor(options: RadialGradientOptions)
 
 ## ColorShaderStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 显示为纯色。ColorShaderStyle继承自[ShaderStyle](#shaderstyle20)。
 
@@ -1406,7 +1406,7 @@ constructor(options: RadialGradientOptions)
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -1418,7 +1418,7 @@ constructor(options: RadialGradientOptions)
 
 ### constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(color: ResourceColor)
 
@@ -1436,13 +1436,13 @@ constructor(color: ResourceColor)
 
 ## IMEClient^20+^对象说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 输入控件绑定输入法客户端类型。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -1454,7 +1454,7 @@ constructor(color: ResourceColor)
 
 ### setExtraConfig^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 setExtraConfig(config: InputMethodExtraConfig): void
 
@@ -1472,7 +1472,7 @@ setExtraConfig(config: InputMethodExtraConfig): void
 
 ## MaxLinesOptions^20+^对象说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 配置TextArea组件，文本超长时的显示效果。
 
@@ -1486,7 +1486,7 @@ setExtraConfig(config: InputMethodExtraConfig): void
 
 ## MaxLinesMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 TextArea组件在文本超长时显示效果。默认值为CLIP，按最大行截断显示。
 
@@ -1501,7 +1501,7 @@ TextArea组件在文本超长时显示效果。默认值为CLIP，按最大行�
 
 ## LineSpacingOptions^20+^对象说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 设置文本的行间距，是否仅在行与行之间生效。
 
@@ -1517,7 +1517,7 @@ TextArea组件在文本超长时显示效果。默认值为CLIP，按最大行�
 
 ## TextVerticalAlign^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 文本垂直对齐的方式。默认值BASELINE，沿基线对齐。
 
@@ -1534,7 +1534,7 @@ TextArea组件在文本超长时显示效果。默认值为CLIP，按最大行�
 
 ## ContentTransition^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 文本动效基类。
 
@@ -1544,7 +1544,7 @@ TextArea组件在文本超长时显示效果。默认值为CLIP，按最大行�
 
 ## NumericTextTransition^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 数字翻牌动效。仅限正整数，不支持小数和负数。不支持渐变色和Text跑马灯模式。不支持选中，[copyOption](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text#copyoption9)属性无效。当文本存在子组件时或通过属性字符串设置时，数字翻牌失效。
 
@@ -1556,7 +1556,7 @@ NumericTextTransition继承自[ContentTransition](#contenttransition20)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -1569,7 +1569,7 @@ NumericTextTransition继承自[ContentTransition](#contenttransition20)。
 
 ### constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(options?: NumericTextTransitionOptions)
 
@@ -1587,7 +1587,7 @@ constructor(options?: NumericTextTransitionOptions)
 
 ## NumericTextTransitionOptions^20+^对象说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 数字翻牌的参数。
 
@@ -1602,7 +1602,7 @@ constructor(options?: NumericTextTransitionOptions)
 
 ## FlipDirection^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 翻牌方向。默认值为DOWN。
 
@@ -1617,7 +1617,7 @@ constructor(options?: NumericTextTransitionOptions)
 
 ## TextLayoutOptions对象说明^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 文本布局选项。
 
@@ -1629,7 +1629,7 @@ constructor(options?: NumericTextTransitionOptions)
 
 ## SelectedDragPreviewStyle^23+^对象说明
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 文本拖拽时的背板样式。
 
@@ -1643,7 +1643,7 @@ constructor(options?: NumericTextTransitionOptions)
 
 ## TextContentAlign^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 文本内容区垂直对齐方向。
 
@@ -1659,7 +1659,7 @@ constructor(options?: NumericTextTransitionOptions)
 
 ## StrokeJoinStyle
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义线条拐角的样式，即在绘制折线时线段拐角处的画笔样式。
 
@@ -1679,7 +1679,7 @@ constructor(options?: NumericTextTransitionOptions)
 
 ## TextDirection^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 文本排版方向。
 
@@ -1694,7 +1694,7 @@ constructor(options?: NumericTextTransitionOptions)
 
 ## InputMethodExtraConfig^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type InputMethodExtraConfig = import('../api/@ohos.inputMethod.ExtraConfig').InputMethodExtraConfig
 
@@ -1710,7 +1710,7 @@ type InputMethodExtraConfig = import('../api/@ohos.inputMethod.ExtraConfig').Inp
 
 ## AccessibilitySpanOptions^23+^对象说明
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 Span的无障碍朗读功能属性。
 
@@ -1730,7 +1730,7 @@ Span的无障碍朗读功能属性。
 
 ## FontVariation
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type FontVariation = import('../api/@ohos.graphics.text').default.FontVariation
 
@@ -1752,7 +1752,7 @@ type FontVariation = import('../api/@ohos.graphics.text').default.FontVariation
 
 ## OnCreateMenuCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnCreateMenuCallback = (menuItems: Array<TextMenuItem>) => Array<TextMenuItem>
 

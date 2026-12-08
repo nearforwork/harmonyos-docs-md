@@ -1,16 +1,16 @@
 # 图片风控
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 此接口给您提供对计划下发的图片进行风控校验的功能。
 
 ## 使用约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 接口最大调用频率限制单个应用每分钟60次，超过此限制会返回错误码[83010002](#section83010002-超出流控阈值)。
 > 说明
@@ -19,7 +19,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -43,7 +43,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Request Header**
 
@@ -60,7 +60,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```json5
 {
@@ -70,7 +70,7 @@
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **Response Body**
 
@@ -84,7 +84,7 @@
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **响应成功示例：**
 
@@ -110,7 +110,7 @@
 
 ## HTTP响应码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |HTTP响应码|描述|解决方法|
 |:------|:-----------------|:----------------------------------------------------------------------------------|
@@ -123,11 +123,11 @@
 
 ## 业务响应码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 80100001 参数错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -147,7 +147,7 @@ Check Parameter Error.
 
 ### 80100003 url格式错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -167,7 +167,7 @@ url格式错误。
 
 ### 80200001 认证错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -199,7 +199,7 @@ Authentication Error.
 
 ### 80200003 Access token过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -219,7 +219,7 @@ Access Token过期。
 
 ### 80200005 JWT Token过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -239,7 +239,7 @@ JWT Token过期。
 
 ### 80300002 没有权益
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -259,7 +259,7 @@ No permission to send message to these tmIDs.
 
 ### 83010000 图片通过风控
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -279,7 +279,7 @@ Verify success.
 
 ### 83010001 图片未通过风控
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -299,7 +299,7 @@ Verify failed.
 
 ### 83010002 超出流控阈值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -319,7 +319,7 @@ The number of sent messages exceeds the limit.
 
 ### 83010003 请求体为空
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -339,7 +339,7 @@ Request body is empty.
 
 ### 83010004 不支持风控
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -359,7 +359,7 @@ Send control is not supported.
 
 ### 83010005 下载图片失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -379,7 +379,7 @@ Download picture failed.
 
 ### 83010007 消息类型错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

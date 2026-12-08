@@ -1,6 +1,6 @@
 # @system.prompt (弹窗)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 创建并显示文本提示框、对话框和操作菜单。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import prompt from '@system.prompt';
@@ -19,7 +19,7 @@ import prompt from '@system.prompt';
 
 ## prompt.showToast
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showToast(options: ShowToastOptions): void
 
@@ -50,7 +50,7 @@ export default new A()
 
 ## prompt.showDialog
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showDialog(options: ShowDialogOptions): void
 
@@ -93,7 +93,7 @@ export default new B()
 
 ## prompt.showActionMenu^6+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 showActionMenu(options: ShowActionMenuOptions): void
 
@@ -139,7 +139,7 @@ export default new C()
 
 ## ShowToastOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义ShowToast的选项。
 
@@ -153,7 +153,7 @@ export default new C()
 
 ## Button
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义按钮的显示信息。
 
@@ -166,7 +166,7 @@ export default new C()
 
 ## ShowDialogSuccessResponse
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义ShowDialog的响应。
 
@@ -178,7 +178,7 @@ export default new C()
 
 ## ShowDialogOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义显示对话框的选项。
 
@@ -195,7 +195,7 @@ export default new C()
 
 ## ShowActionMenuOptions^6+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义ShowActionMenu的选项。
 

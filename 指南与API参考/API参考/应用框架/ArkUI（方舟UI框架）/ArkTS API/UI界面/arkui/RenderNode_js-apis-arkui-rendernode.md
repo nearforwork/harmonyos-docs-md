@@ -1,6 +1,6 @@
 # RenderNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供自绘制渲染节点RenderNode，支持开发者通过C API进行开发，完成自定义绘制需求。RenderNode还支持渲染节点树管理（添加、删除、查询子节点）、背景色与不透明度等视觉属性设置、变换（缩放、旋转、平移、变换矩阵）、阴影、边框、遮罩与裁剪、模糊效果等能力，适用于在Stage模型下进行自定义渲染与节点树管理的场景。
 > 说明
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { RenderNode } from '@kit.ArkUI';
@@ -23,11 +23,11 @@ import { RenderNode } from '@kit.ArkUI';
 
 ## RenderNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -82,7 +82,7 @@ struct Index {
 
 ### appendChild
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 appendChild(node: RenderNode): void
 
@@ -161,7 +161,7 @@ struct Index {
 
 ### insertChildAfter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 insertChildAfter(child: RenderNode, sibling: RenderNode | null): void
 
@@ -254,7 +254,7 @@ struct Index {
 
 ### removeChild
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeChild(node: RenderNode): void
 
@@ -330,7 +330,7 @@ struct Index {
 
 ### clearChildren
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearChildren(): void
 
@@ -393,7 +393,7 @@ struct Index {
 
 ### getChild
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getChild(index: number): RenderNode | null
 
@@ -478,7 +478,7 @@ struct Index {
 
 ### getFirstChild
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFirstChild(): RenderNode | null
 
@@ -562,7 +562,7 @@ struct Index {
 
 ### getNextSibling
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNextSibling(): RenderNode | null
 
@@ -651,7 +651,7 @@ struct Index {
 
 ### getPreviousSibling
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPreviousSibling(): RenderNode | null
 
@@ -740,7 +740,7 @@ struct Index {
 
 ### backgroundColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set backgroundColor(color: number)
 
@@ -812,7 +812,7 @@ struct Index {
 
 ### clipToFrame
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set clipToFrame(useClip: boolean)
 
@@ -891,7 +891,7 @@ struct Index {
 
 ### opacity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set opacity(value: number)
 
@@ -965,7 +965,7 @@ struct Index {
 
 ### size
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set size(size: Size)
 
@@ -1038,7 +1038,7 @@ struct Index {
 
 ### position
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set position(position: Position)
 
@@ -1112,7 +1112,7 @@ struct Index {
 
 ### frame
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set frame(frame: Frame)
 
@@ -1185,7 +1185,7 @@ struct Index {
 
 ### pivot
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set pivot(pivot: Pivot)
 
@@ -1261,7 +1261,7 @@ struct Index {
 
 ### scale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set scale(scale: Scale)
 
@@ -1335,7 +1335,7 @@ struct Index {
 
 ### translation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set translation(translation: Translation)
 
@@ -1409,7 +1409,7 @@ struct Index {
 
 ### rotation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set rotation(rotation: Rotation)
 
@@ -1483,7 +1483,7 @@ struct Index {
 
 ### transform
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set transform(transform: Matrix4)
 
@@ -1571,7 +1571,7 @@ struct Index {
 
 ### shadowColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set shadowColor(color: number)
 
@@ -1646,7 +1646,7 @@ struct Index {
 
 ### shadowOffset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set shadowOffset(offset: Offset)
 
@@ -1722,7 +1722,7 @@ struct Index {
 
 ### label^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set label(label: string)
 
@@ -1797,7 +1797,7 @@ struct Index {
 
 ### shadowAlpha
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set shadowAlpha(alpha: number)
 
@@ -1874,7 +1874,7 @@ struct Index {
 
 ### shadowElevation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set shadowElevation(elevation: number)
 
@@ -1948,11 +1948,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/95/v3/BgqdWL0AQ-67dxsL-qcEzA/zh-cn_image_0000002798153298.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=B51A82BFFD02A84EAC692B6AB6BB78D008865983CD5590756CE16691921B0061)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/nW35_oBPTUOgDkvvFDl6dA/zh-cn_image_0000002801308728.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9AA429C93B9D718CF55E8EE6232551647F919845EE32A3A63D28AB1653C2E12)
 
 ### shadowRadius
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set shadowRadius(radius: number)
 
@@ -2032,11 +2032,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/dsoO-bEiRP66w2JfaLUa0A/zh-cn_image_0000002797993370.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=74AE071354AD64A7AB7FA1D2F9D0C392A53E66566C3F9B32CAA8D0873220314A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/qLDcPkyaRpW7Bap0Xq30OQ/zh-cn_image_0000002801148786.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BBF5937F1637BEF0D0BC6271E364FB30E423FE556F5559F480BC28BBF46BAA8)
 
 ### draw
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 draw(context: DrawContext): void
 
@@ -2219,7 +2219,7 @@ export const nativeOnDraw: (id: number, context: DrawContext, width: number, hei
 
 ### invalidate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invalidate(): void
 
@@ -2296,7 +2296,7 @@ libentry.so的构建方式见draw方法的示例。
 
 ### borderStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set borderStyle(style: Edges<BorderStyle>)
 
@@ -2377,7 +2377,7 @@ struct Index {
 
 ### borderWidth^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set borderWidth(width: Edges<number>)
 
@@ -2452,7 +2452,7 @@ struct Index {
 
 ### borderColor^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set borderColor(color: Edges<number>)
 
@@ -2528,7 +2528,7 @@ struct Index {
 
 ### borderRadius^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set borderRadius(radius: BorderRadiuses)
 
@@ -2603,7 +2603,7 @@ struct Index {
 
 ### shapeMask^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set shapeMask(shapeMask: ShapeMask)
 
@@ -2685,7 +2685,7 @@ struct Index {
 
 ### shapeClip^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set shapeClip(shapeClip: ShapeClip)
 
@@ -2817,7 +2817,7 @@ struct Index {
 
 ### dispose^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dispose(): void
 
@@ -2883,13 +2883,13 @@ struct Index {
 
 ### markNodeGroup^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set markNodeGroup(isNodeGroup: boolean)
 
 标记是否优先绘制节点及其子节点。若设置为true，则透明度等属性将在节点绘制完毕后再进行合成，适用于多个半透明节点重叠且需要正确合成透明度效果的场景。设置效果如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/wTZjtMHZReGPTqVMFvJ6yA/zh-cn_image_0000002826633241.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=3ECED6C1114FE58E8F2105E428147F21D7ACC6659F813790E82C7A918C6EA960)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/XyPKEd_cQWe5dv3xufl31g/zh-cn_image_0000002829708641.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=07BF1776CA31AF694665D5662713A31DF0328E549133A90987B9B3F1DF2393AB)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -2978,7 +2978,7 @@ struct Index {
 
 ### lengthMetricsUnit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 set lengthMetricsUnit(unit: LengthMetricsUnit)
 
@@ -3069,7 +3069,7 @@ struct Index {
 
 ### isDisposed^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isDisposed(): boolean
 
@@ -3163,11 +3163,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/08/v3/XpvD0GpPRt2U4PR0-Ek0hw/zh-cn_image_0000002826513299.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3C2BE8F6F880150AD480781E9CC3993A2171ACB4170C044B0B2F06E57B4D6CA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/h-VpElU5T76rlf4eETbRCQ/zh-cn_image_0000002829748585.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=25BAA1FFEF845A3A42F6D57C4DCCA8227BE5A6E168AAB63CE8EBB7D4010788B9)
 
 ### backgroundBlur
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 set backgroundBlur(blurValue: BackgroundBlur | undefined)
 
@@ -3289,11 +3289,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/kIb0OgJaR5SLRKfdG_IRig/zh-cn_image_0000002798153300.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B6D4CCAA4BE3EA4AE327841B421F42F560041DEDBABDFBDFEF8C568F53C0F0B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/RxyN1n24QdyB9yDWO6o5Lg/zh-cn_image_0000002801308730.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB8F471ED0D42158D299CD65E1993337ED46076BDD07D35EC24A7B144F50BBB8)
 
 ### contentBlur
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 set contentBlur(blurValue: ContentBlur | undefined)
 
@@ -3415,11 +3415,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/SH3VMQEoROuWwevD2_hesw/zh-cn_image_0000002797993372.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=13C3622FED51CB2E66DB695C42431EFE87CD9D367583255C8D55AA6B8B6ABC5E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/REjCX7UzTzydo4G44ol81A/zh-cn_image_0000002801148788.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=42E55E9BE9353CB8946DDF3F1896822F8F4A95A59756E0A56F01F0F9EF4C328F)
 
 ### foregroundBlur
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 set foregroundBlur(blurValue: ForegroundBlur | undefined)
 
@@ -3540,5 +3540,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/D8NvfPEhTMG9tYI6jH8T7g/zh-cn_image_0000002826633243.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=30060ABBC2BC9B2277F34A17C9078EB96BEE4119BA4A2006BD105E3537650F38)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/X3ljz0F6TFuPpvlY_pyy1A/zh-cn_image_0000002829708643.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8F0A61F9039F4AAE37CB07BBCC9953A3CC22EF0DA25907843F086F49916CDA)
 

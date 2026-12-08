@@ -1,6 +1,6 @@
 # Class (RecordCmdUtils)
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 指令录制工具对象，用于生成可回放的录制绘制指令。通过[beginRecording](#beginrecording)获取录制类型的画布，在该画布上调用的绘制接口会被录制为指令；录制完成后通过[finishRecording](#finishrecording)生成[RecordCmd](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-i#recordcmd)对象，再调用[Canvas.drawRecordCmd](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-graphics-drawing-canvas#drawrecordcmd)即可回放录制的绘制指令。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -21,7 +21,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## beginRecording
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 beginRecording(width: number, height: number): Canvas
 
@@ -78,7 +78,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## finishRecording
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 finishRecording(): RecordCmd
 
@@ -120,7 +120,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getHeight
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getHeight(): number
 
@@ -149,7 +149,7 @@ recordCmdUtils.finishRecording();
 
 ## getWidth
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 getWidth(): number
 

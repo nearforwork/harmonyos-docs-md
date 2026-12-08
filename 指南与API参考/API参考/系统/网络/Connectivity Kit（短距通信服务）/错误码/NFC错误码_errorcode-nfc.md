@@ -1,6 +1,6 @@
 # NFC错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 3100101 开关NFC异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ NFC服务内部执行NFC打开或关闭异常。
 
 ## 3100201 NFC服务读写Tag错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -58,7 +58,7 @@ NFC服务执行Tag业务逻辑遇到错误。
 
 ## 3100202 应用状态错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -78,7 +78,7 @@ The element state is invalid.
 
 ## 3100203 接口调用顺序错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -98,7 +98,7 @@ The off() API can be called only when the on() has been called.
 
 ## 3100204 NFC芯片I/O异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -118,7 +118,7 @@ NFC Tag不支持所执行的读写操作。
 
 ## 3100301 NFC卡模拟状态异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -140,7 +140,7 @@ NFC服务执行卡模拟业务逻辑遇到错误。
 
 ## 3200101 有源NFC标签状态异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

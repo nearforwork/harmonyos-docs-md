@@ -1,6 +1,6 @@
 # 秒级启动后，游戏出现类似UIContent is nullptr报错导致登录等异常，应该如何排查
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/XYHGmIocSwKxa09kYRDRhw/zh-cn_image_0000002826512467.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C68E762A7609A066E537CB5244C2EFA026C7719D1D4CF0E98475C33C7A9F8D3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/IvVqYuu5Qaar2XIZ80iOPQ/zh-cn_image_0000002829747755.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=F07554895BC5BF89FA64EAD92E6DA2FC16AAF37222BC66F318D29253F274CADA)
 
 该报错通常是由于游戏在秒级启动后未重新获取并更新[UIAbilityContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext)，导致后续逻辑仍使用旧的Context对象。当[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/uiability)被重新创建时，如果相关模块或三方SDK继续使用旧的UIAbilityContext，可能会导致接口调用异常、资源访问失败或SDK功能异常。
 
@@ -10,7 +10,7 @@
 
    以[示例工程](https://gitcode.com/HarmonyOS_Codelabs/graphics-accelerate-kit-launch-acceleration-codelab-arkts/blob/master/entry/src/main/ets/ability/TuanjiePlayerAbilityBase.ets)为例，AbilityContext的赋值应放在isFirstLaunchFlag判断之外，以确保每次启动（包括秒级启动）都能更新为当前UIAbility的UIAbilityContext。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/fK1hTatYROO726U1RMB-ZQ/zh-cn_image_0000002798152472.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=3361D8B3C37096A901787536779030AC691B25CC61B8C532B44766A151B770F6)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/VdSyIN8aSp2CRp5dK374GQ/zh-cn_image_0000002801307902.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=40AFD7AD60484B50EDA1B3DCE12B2C9E8631D802676C0B57B5F472DD0E15509C)
 2. 对于依赖UIAbilityContext的三方SDK，是否在每次启动时同步更新Context。
 
    若三方SDK在初始化或调用过程中依赖UIAbilityContext，需要在UIAbility重新创建时，将最新的UIAbilityContext重新传递给SDK，避免继续使用旧的Context实例。

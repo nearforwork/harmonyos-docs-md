@@ -1,6 +1,6 @@
 # @ohos.bundle.defaultAppManager (默认应用管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供查询默认应用的能力，支持查询当前应用是否是默认应用。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { defaultAppManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { defaultAppManager } from '@kit.AbilityKit';
 
 ## ApplicationType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 默认应用的应用类型。
 
@@ -37,7 +37,7 @@ import { defaultAppManager } from '@kit.AbilityKit';
 
 ## defaultAppManager.isDefaultApplication
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDefaultApplication(type: string): Promise<boolean>
 
@@ -82,7 +82,7 @@ defaultAppManager.isDefaultApplication(defaultAppManager.ApplicationType.BROWSER
 
 ## defaultAppManager.isDefaultApplication
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDefaultApplication(type: string, callback: AsyncCallback<boolean>): void
 
@@ -123,7 +123,7 @@ defaultAppManager.isDefaultApplication(defaultAppManager.ApplicationType.BROWSER
 
 ## defaultAppManager.isDefaultApplicationSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDefaultApplicationSync(type: string): boolean
 

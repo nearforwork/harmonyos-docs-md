@@ -1,6 +1,6 @@
 # @ohos.bluetooth.hfp (蓝牙hfp模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供基于免提协议（Hands-Free Profile， [HFP](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hfp)）的蓝牙通话音频能力，支持创建[HFP AG](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hfp-ag)和[HF](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hf)实例、获取连接状态等。适用于需要在应用中实现蓝牙通话音频连接管理、监听通话音频连接状态等场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { hfp } from '@kit.ConnectivityKit';
@@ -17,7 +17,7 @@ import { hfp } from '@kit.ConnectivityKit';
 
 ## BaseProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BaseProfile = baseProfile.BaseProfile
 
@@ -31,7 +31,7 @@ type BaseProfile = baseProfile.BaseProfile
 
 ## hfp.createHfpAgProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createHfpAgProfile(): HandsFreeAudioGatewayProfile
 
@@ -69,7 +69,7 @@ try {
 
 ## hfp.createHfpHfProfile
 
-> phone 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createHfpHfProfile(): HandsFreeHfProfile
 
@@ -108,7 +108,7 @@ try {
 
 ## HandsFreeAudioGatewayProfile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该实例表示蓝牙通话音频中的[HFP AG](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hfp-ag)角色‌。
 
@@ -120,7 +120,7 @@ try {
 
 ## HandsFreeHfProfile
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 该实例表示蓝牙通话音频中的[HF](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/terminology#hf)角色‌。
 

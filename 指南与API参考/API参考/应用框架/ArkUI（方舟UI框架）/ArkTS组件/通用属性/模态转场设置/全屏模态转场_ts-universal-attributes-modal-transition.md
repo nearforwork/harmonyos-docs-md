@@ -1,6 +1,6 @@
 # 全屏模态转场
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通过bindContentCover属性为组件绑定全屏模态页面，在模态页面显示和隐藏时可通过设置转场参数（ModalTransition或TransitionEffect）显示过渡动效。
 > 说明
@@ -15,7 +15,7 @@
 
 ## bindContentCover
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindContentCover(isShow: boolean, builder: CustomBuilder, type?: ModalTransition): T
 
@@ -44,7 +44,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, type?: ModalTransition
 
 ## bindContentCover
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindContentCover(isShow: boolean, builder: CustomBuilder, options?: ContentCoverOptions): T
 
@@ -73,7 +73,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, options?: ContentCover
 
 ## ContentCoverOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承自[BindOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-sheet-transition#bindoptions)。
 
@@ -90,7 +90,7 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, options?: ContentCover
 
 ## DismissContentCoverAction^12+^类型说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -103,11 +103,11 @@ bindContentCover(isShow: boolean, builder: CustomBuilder, options?: ContentCover
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用全屏模态转场）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过bindContentCover来实现全屏模态转场。
 
@@ -203,11 +203,11 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/sAHrrObERLCg8k0aFHDqFQ/zh-cn_image_0000002826513421.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=49147DABBB39AC31772F0F10648B497246AD732664A071C76D0AC627C0EE9B88)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/v8xSWzS1SvChjul0egYYPA/zh-cn_image_0000002829748707.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=D240B3F0F5E70BDA8A806FE6FE4A40EFEFE557061927762C31F5C448BA58BC4F)
 
 ### 示例2（自定义转场动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 全屏模态无动画转场模式下，自定义转场动画。
 
@@ -319,11 +319,11 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/AcHoSk0PQzC5anpiGSK1DA/zh-cn_image_0000002798153426.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB2A773622F2D3E1A66422FD77A79C7D37F8375EF3878F8045B2A09861F6E37B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/2dQUNjBVSVe0IqzvYxnmRg/zh-cn_image_0000002801308852.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=05BA2EA6B07CAEBBC41B5DC67F2A56171D6B659CB7C1BA6AF6A3CC7B982775A6)
 
 ### 示例3（上下切换转场）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 全屏模态上下切换转场。
 
@@ -419,11 +419,11 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/2TI9sanAT1eL_20i59J9Fg/zh-cn_image_0000002797993492.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A24AB38BC6BC3E12244783BBF688AE0EB7F6A8F52CBAE312BAA5ECE2A4CFD1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/KHrsyi-ARu2DFKSdrRYdvg/zh-cn_image_0000002801148908.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=28031019244A76B165E5D49460A327B988EB18298842B9F6517CCCCFCC9F7F06)
 
 ### 示例4（透明度渐变转场）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 全屏模态透明度渐变转场。
 
@@ -520,11 +520,11 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/w7f61jnrQge0mWAePmnhFQ/zh-cn_image_0000002826633363.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B645F9B9C928837CBA0E0D461814D482A6346FDFD730439CCAA7A672B09CB8A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/24Lgx11TTOa55wt_m0VxvQ/zh-cn_image_0000002829708763.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=6C863427571FD92C775863C3ABA830F681024F3D99C863D2A90EDC6234ECD746)
 
 ### 示例5（设置不同效果的自定义转场）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示全屏模态旋转、平移等自定义转场。
 
@@ -640,11 +640,11 @@ struct ModalTransitionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/DpoHdnfCQm6uw5CUbA65Xg/zh-cn_image_0000002826513423.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=37B789FB1730E80A0E83F79179CBFA2E49F51A3E79BE809CE12EC73182425BB7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/zXoSaK3nQq-BBAwJuYcdPQ/zh-cn_image_0000002829748709.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=369ACC6494C4AAC815A60B7FE1EE9EF392AE64E9AF3E83698D010FE9E720DE85)
 
 ### 示例6（设置全屏模态适配安全区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例主要演示设置enableSafeArea为true后全屏模态适配安全区的内容效果。全屏模态容器的背景色为浅蓝色，内容颜色为灰色，内容在安全区内布局。
 
@@ -705,5 +705,5 @@ struct SafeAreaController {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/-dJlAqMuTvivCrb-AEtQmQ/zh-cn_image_0000002798153428.png?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5C5EC0C87820A57EC44789E4EFD2C63F7D376297F45A24EFB27411291A6267C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/iSxRQ9aBTyCnkDeu04gbwA/zh-cn_image_0000002801308854.png?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=93733D59BD74483C653F4E14458427E0E0CF0E232C42626E5F0302AFC2738349)
 

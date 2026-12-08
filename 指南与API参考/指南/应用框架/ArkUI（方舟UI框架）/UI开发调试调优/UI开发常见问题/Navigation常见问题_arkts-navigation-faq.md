@@ -8,10 +8,10 @@
 
 * 将蒙层背景色设置在页面上：pop页面的时候蒙层没有马上消失，而是等内容下滑退出后才消失。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/5VfQia5JSdqRP_gSnWixUQ/zh-cn_image_0000002797991778.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=E1608009B27F48EAFF4CACA6A22FDA5D361C26BB33C3BAE757492B78743C13A1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/ilCmTXcgTXC1o_BylwN4fA/zh-cn_image_0000002801147180.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=0619C1EB37EBDA4E9A3A4A22D5231AEE280900E77945CD4F02B8BAC49EF5D190)
 * 将蒙层背景色设置在内容区域：蒙层一起从上向下退出。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/UbU5tgMFT7KB_cVDogi4Rg/zh-cn_image_0000002826631647.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=F38727CCD2F46964DC765CC2096EEE475C3D29A1E47FA0A701201545391299E8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/BW1Omx2nRHKq77SSpMwSZA/zh-cn_image_0000002829707039.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A14B8198697412707CD6CA1654E2C372A03CB6B8BC340E76F204AF28F5E3799)
 
 期望退出时蒙层渐隐，同时内容区域向下退出。
 
@@ -59,7 +59,7 @@ export struct DialogNavDestination {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/fZGe_JG8RaWw8mK8rOqtKg/zh-cn_image_0000002826511709.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072736Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEB83E4476E2FCBAA0DD9996D11746748B9C439EF74678F00A3312A4FE17979D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/G1xDeoKcStKTtNzxUlNnZA/zh-cn_image_0000002829746979.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E4C40D1927960DA2E92C154C46787B29403439D9BF63E57D7A0354DA2A1623C)
 
 ## router、navigation动画冲突
 

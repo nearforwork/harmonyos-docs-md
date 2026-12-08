@@ -27,7 +27,7 @@ Thread: T0 0x005a00002000 stack: [0x007ed30ba000,0x007ed38b9000) sz: 8384512 tls
 
 开启HWASan后，使用BinXO对无源码C/C++动态库进行插桩时，编译日志中可能出现BinXO相关告警，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/aHAaMEynQQ6czPc73f-2iw/zh-cn_image_0000002797298753.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC36C7456640A7390A0036537932E3975386A480317F94A0FFEBEFCF7C082990 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/zLCuYdMbTF-r6E1DQeEl3g/zh-cn_image_0000002800686144.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=80F1FA164E03DEBE912788430BDA754568B858E73086E4A0EC3976D47B789AF6 "单击放大")
 
 此类告警不会直接阻塞编译。对于无法完成插桩的动态库，工具会自动跳过该文件，不影响其他符合条件的动态库继续插桩。具体告警说明如下：
 
@@ -60,11 +60,11 @@ llvm-readelf -SW libxxx.so | findstr debug
 
 有输出：带debug段，以libtest.so为例，命令输出如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/P4SzH1AKSOCBuHnVvmoCew/zh-cn_image_0000002824217269.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=134613ECE06BF2A9D378006BD5D3C9988F3686F0B4EA146E7C10A7D5555931ED "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/yPDBbftSQu-9HHn-0MOpnA/zh-cn_image_0000002800526198.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=9AB6D6E6686E22B57A53957D3E6011290673A7633D997B1BB82243D9E589F393 "单击放大")
 
 无输出：不带debug段，以libtest.so为例，命令无输出，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/sWum_Bw3SgKfjo8hr8F0hw/zh-cn_image_0000002824177351.png?HW-CC-KV=V1&HW-CC-Date=20261130T080537Z&HW-CC-Expire=31536000000&HW-CC-Sign=991D64D6298F597DD389131ABA11C690773AD9643183FE5C7B43A44DAAA97853 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/Q9y4Zlh3RsK8kuy6ynkQxA/zh-cn_image_0000002829206007.png?HW-CC-KV=V1&HW-CC-Date=20261207T043210Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB7A6CB51E34E07348BA4A9CF2AD433857BCBDBF5CC066009932D92995A8BFB8 "单击放大")
 
 **带debug段**：用llvm-strip清除debug段。
 

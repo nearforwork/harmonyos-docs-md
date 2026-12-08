@@ -16,13 +16,13 @@ PKCS #7是用于存储签名或加密数据的标准语法。CMS（Cryptographic
    import { cert } from '@kit.DeviceCertificateKit';
    ```
 
-2. 调用[cert.createCmsGenerator](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecmsgenerator18)创建cmsGenerator对象。
+2. 调用[cert.createCmsGenerator()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#certcreatecmsgenerator18)创建cmsGenerator对象。
 
-3. 调用[cmsGenerator.addSigner](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#addsigner18)添加签名者信息。
+3. 调用[cmsGenerator.addSigner()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#addsigner18)添加签名者信息。
 
-4. 调用[cmsGenerator.addCert](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#addcert18)添加证书。
+4. 调用[cmsGenerator.addCert()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#addcert18)添加证书。
 
-5. 调用[cmsGenerator.doFinal](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#dofinal18)获取CMS最终签名数据。
+5. 调用[cmsGenerator.doFinal()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cert#dofinal18)获取CMS最终签名数据。
 
 * 异步方法示例：
 

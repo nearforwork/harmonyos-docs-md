@@ -16,7 +16,7 @@ value用于标识实际的owner tag。
 
 tag构成图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/Zh3WiLQTS8mSFa0LBZvDYQ/zh-cn_image_0000002826513155.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=55592D9B8ED2D6E513B58B284D4433C287A9C36FD75A17C6341A0E7F5E275EBC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/UeEGT9SWRNyEleCdGtr7RA/zh-cn_image_0000002829748441.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA5E6CB0BC9255386ECE0D88D63A0ACBF8DF01E26FF4E95BA75246AA80737B0B)
 
 ## 接口说明
 
@@ -60,13 +60,13 @@ uint64_t fdsan_create_owner_tag(enum fdsan_owner_type type, uint64_t tag);
 **参数：** fdsan_owner_type
 
 |名称|说明|
-|:--------------------------|:-------------------------------------------|
+|:---------------------------|:-------------------------------------------|
 |FDSAN_OWNER_TYPE_DEFAULT|默认未使用fd对应的type值。|
 |FDSAN_OWNER_TYPE_MAX|默认非法fd对应的type值。|
 |FDSAN_OWNER_TYPE_FILE|默认普通文件对应的type值，使用fopen或fdopen打开的文件具有该类型。|
 |FDSAN_OWNER_TYPE_DIRECTORY|默认文件夹对应的type值，使用opendir或fdopendir打开的文件具有该类型。|
 |FDSAN_OWNER_TYPE_UNIQUE_FD|默认unique_fd对应的type值，保留暂未使用。|
-|FDSAN_OWNER_TYPE_ZIPARCHIVE|默认zip压缩文件对应的type值，保留暂未使用。|
+|FDSAN_OWNER_TYPE_ZIP_ARCHIVE|默认zip压缩文件对应的type值，保留暂未使用。|
 
 **返回值：** 返回创建的tag，可以用于fdsan_exchange_owner_tag函数的输入。
 
@@ -213,7 +213,7 @@ uint64_t fdsan_get_tag_value(uint64_t tag);
 
 上述代码中的good_write函数会打开一个文件并写入一些字符串，而bad_close函数中也会打开一个文件同时包含double-close问题，这两个线程同时运行执行情况如下图。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/MDAVhWiZQvCenAI_yon3ZQ/zh-cn_image_0000002798153154.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=B291B7A40546B65CA64D57BCC0469BC9BEB72733F4E6C03CCF94B920827E3ACB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/_xNm8FCaRve4llVqmxozTg/zh-cn_image_0000002801308586.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CFB860C438D98879FE1B160A4BDB53208943C77A37D8A47D5F963963FE6EBD0)
 
 由于每次open返回的文件描述符（fd）是顺序分配的，进入主函数后第一个可用的fd是43。在bad_close 函数中，第一次open返回的fd也是43。关闭之后，43变成可用的fd。在good_write函数中，open返回了第一个可用的fd，即43。然而，由于bad_close函数中存在重复关闭问题，错误地关闭了另一个线程中打开的文件，导致写入失败。
 
@@ -314,7 +314,7 @@ Tid:39450, Name:xample.dfx_test
 |failed to exchange ownership of file descriptor: fd <fd> is unowned, was expected to be owned by <owner>|exchange时fd已无属主|fd已被关闭后仍尝试以原属主tag调用fdsan_exchange_owner_tag，属于use-after-close|
 |failed to exchange ownership of file descriptor: fd <fd>, was owned by <owner1>, was expected to be owned by <owner2>|exchange时属主不匹配|fd的所有权已被其他对象接管，再尝试以原属主tag调用fdsan_exchange_owner_tag|
 
-OpenFiles列出所有打开的文件
+OpenFiles列出所有打开的文件。
 
 **字段说明：**
 

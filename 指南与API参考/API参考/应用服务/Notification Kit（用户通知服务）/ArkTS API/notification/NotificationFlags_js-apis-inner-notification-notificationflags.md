@@ -1,6 +1,6 @@
 # NotificationFlags
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述[通知标志位](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-flags通知标志位)。应用可以使用NotificationFlags按需削减通知的提醒方式。
 > 说明
@@ -9,7 +9,7 @@
 
 ## NotificationFlags
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述[通知标志位](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/notification-glossary#notification-flags通知标志位)。
 
@@ -24,7 +24,7 @@
 
 ## NotificationFlagStatus^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述通知标志状态。
 

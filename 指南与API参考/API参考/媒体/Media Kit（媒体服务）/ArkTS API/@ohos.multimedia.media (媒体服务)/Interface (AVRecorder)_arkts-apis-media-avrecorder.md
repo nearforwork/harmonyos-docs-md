@@ -1,6 +1,6 @@
 # Interface (AVRecorder)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AVRecorder是音视频录制管理类，用于音视频录制的全流程管理，支持音频录制、视频录制及音视频混合录制，可灵活配置编码参数、添加水印、设置元数据、监听录制状态和错误事件等。适用于录制音视频并保存到文件的场景，包括需要在音频流打断期间保持录制连续性、实时监控音频振幅等场景。在调用AVRecorder的方法前，需要先调用[createAVRecorder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-f#mediacreateavrecorder9)接口构建一个AVRecorder实例。典型录制流程：[createAVRecorder](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-f#mediacreateavrecorder9) → [prepare](#prepare9) → [getInputSurface](#getinputsurface9)（纯视频/音视频录制时） → [start](#start9) → [pause](#pause9)/[resume](#resume9) → [stop](#stop9) → [release](#release9)。
 
@@ -13,7 +13,7 @@ AVRecorder是音视频录制管理类，用于音视频录制的全流程管理�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -21,7 +21,7 @@ import { media } from '@kit.MediaKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Media.AVRecorder
 
@@ -31,7 +31,7 @@ import { media } from '@kit.MediaKit';
 
 ## prepare^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prepare(config: AVRecorderConfig, callback: AsyncCallback<void>): void
 
@@ -104,7 +104,7 @@ avRecorder.prepare(avRecorderConfig, (err: BusinessError) => {
 
 ## prepare^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 prepare(config: AVRecorderConfig): Promise<void>
 
@@ -183,7 +183,7 @@ avRecorder.prepare(avRecorderConfig).then(() => {
 
 ## addWatermark
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 addWatermark(watermark: image.PixelMap, config: WatermarkConfiguration): Promise<number>
 
@@ -246,7 +246,7 @@ if (watermark) {
 
 ## getInputSurface^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInputSurface(callback: AsyncCallback<string>): void
 
@@ -295,7 +295,7 @@ avRecorder.getInputSurface((err: BusinessError, surfaceId: string) => {
 
 ## getInputSurface^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getInputSurface(): Promise<string>
 
@@ -341,7 +341,7 @@ avRecorder.getInputSurface().then((surfaceId: string) => {
 
 ## updateRotation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateRotation(rotation: number): Promise<void>
 
@@ -391,7 +391,7 @@ avRecorder.updateRotation(rotation).then(() => {
 
 ## setMetadata
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setMetadata(metadata: Record<string, string>): void
 
@@ -440,7 +440,7 @@ try {
 
 ## setWillMuteWhenInterrupted^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setWillMuteWhenInterrupted(muteWhenInterrupted: boolean): Promise<void>
 
@@ -486,7 +486,7 @@ avRecorder.setWillMuteWhenInterrupted(true).then(() => {
 
 ## start^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(callback: AsyncCallback<void>): void
 
@@ -528,7 +528,7 @@ avRecorder.start((err: BusinessError) => {
 
 ## start^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start(): Promise<void>
 
@@ -571,7 +571,7 @@ avRecorder.start().then(() => {
 
 ## pause^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(callback: AsyncCallback<void>): void
 
@@ -613,7 +613,7 @@ avRecorder.pause((err: BusinessError) => {
 
 ## pause^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pause(): Promise<void>
 
@@ -656,7 +656,7 @@ avRecorder.pause().then(() => {
 
 ## resume^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resume(callback: AsyncCallback<void>): void
 
@@ -698,7 +698,7 @@ avRecorder.resume((err: BusinessError) => {
 
 ## resume^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 resume(): Promise<void>
 
@@ -741,7 +741,7 @@ avRecorder.resume().then(() => {
 
 ## stop^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -785,7 +785,7 @@ avRecorder.stop((err: BusinessError) => {
 
 ## stop^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stop(): Promise<void>
 
@@ -830,7 +830,7 @@ avRecorder.stop().then(() => {
 
 ## reset^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(callback: AsyncCallback<void>): void
 
@@ -873,7 +873,7 @@ avRecorder.reset((err: BusinessError) => {
 
 ## reset^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reset(): Promise<void>
 
@@ -915,7 +915,7 @@ avRecorder.reset().then(() => {
 
 ## release^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -957,7 +957,7 @@ avRecorder.release((err: BusinessError) => {
 
 ## release^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -1000,7 +1000,7 @@ avRecorder.release().then(() => {
 
 ## getCurrentAudioCapturerInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAudioCapturerInfo(callback: AsyncCallback<audio.AudioCapturerChangeInfo>): void
 
@@ -1046,7 +1046,7 @@ avRecorder.getCurrentAudioCapturerInfo((err: BusinessError, capturerInfo: audio.
 
 ## getCurrentAudioCapturerInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentAudioCapturerInfo(): Promise<audio.AudioCapturerChangeInfo>
 
@@ -1091,7 +1091,7 @@ avRecorder.getCurrentAudioCapturerInfo().then((capturerInfo: audio.AudioCapturer
 
 ## getAudioCapturerMaxAmplitude^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioCapturerMaxAmplitude(callback: AsyncCallback<number>): void
 
@@ -1137,7 +1137,7 @@ avRecorder.getAudioCapturerMaxAmplitude((err: BusinessError, amplitude: number) 
 
 ## getAudioCapturerMaxAmplitude^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAudioCapturerMaxAmplitude(): Promise<number>
 
@@ -1182,7 +1182,7 @@ avRecorder.getAudioCapturerMaxAmplitude().then((amplitude: number) => {
 
 ## getAvailableEncoder^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAvailableEncoder(callback: AsyncCallback<Array<EncoderInfo>>): void
 
@@ -1230,7 +1230,7 @@ avRecorder.getAvailableEncoder((err: BusinessError, info: media.EncoderInfo[]) =
 
 ## getAvailableEncoder^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAvailableEncoder(): Promise<Array<EncoderInfo>>
 
@@ -1277,7 +1277,7 @@ avRecorder.getAvailableEncoder().then((info: media.EncoderInfo[]) => {
 
 ## getAVRecorderConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVRecorderConfig(callback: AsyncCallback<AVRecorderConfig>): void
 
@@ -1322,7 +1322,7 @@ avRecorder.getAVRecorderConfig((err: BusinessError, config: media.AVRecorderConf
 
 ## getAVRecorderConfig^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAVRecorderConfig(): Promise<AVRecorderConfig>;
 
@@ -1366,7 +1366,7 @@ avRecorder.getAVRecorderConfig().then((config: media.AVRecorderConfig) => {
 
 ## on('stateChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'stateChange', callback: OnAVRecorderStateChangeHandler): void
 
@@ -1402,7 +1402,7 @@ avRecorder.on('stateChange', (state: media.AVRecorderState, reason: media.StateC
 
 ## off('stateChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'stateChange', callback?: OnAVRecorderStateChangeHandler): void
 
@@ -1427,7 +1427,7 @@ avRecorder.off('stateChange');
 
 ## on('error')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -1475,7 +1475,7 @@ avRecorder.on('error', (err: BusinessError) => {
 
 ## off('error')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -1500,7 +1500,7 @@ avRecorder.off('error');
 
 ## on('audioCapturerChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'audioCapturerChange', callback: Callback<audio.AudioCapturerChangeInfo>): void
 
@@ -1540,7 +1540,7 @@ avRecorder.on('audioCapturerChange', (audioCapturerChangeInfo: audio.AudioCaptur
 
 ## off('audioCapturerChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'audioCapturerChange', callback?: Callback<audio.AudioCapturerChangeInfo>): void
 
@@ -1563,7 +1563,7 @@ avRecorder.off('audioCapturerChange');
 
 ## on('photoAssetAvailable')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'photoAssetAvailable', callback: Callback<photoAccessHelper.PhotoAsset>): void
 
@@ -1625,7 +1625,7 @@ avRecorder.on('photoAssetAvailable', (asset: photoAccessHelper.PhotoAsset) => {
 
 ## off('photoAssetAvailable')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'photoAssetAvailable', callback?: Callback<photoAccessHelper.PhotoAsset>): void
 

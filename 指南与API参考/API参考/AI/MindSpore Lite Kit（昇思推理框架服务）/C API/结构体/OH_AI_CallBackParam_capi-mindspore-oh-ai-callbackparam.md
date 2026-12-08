@@ -1,6 +1,6 @@
 # OH_AI_CallBackParam
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_AI_CallBackParam {...} OH_AI_CallBackParam
@@ -8,7 +8,7 @@ typedef struct OH_AI_CallBackParam {...} OH_AI_CallBackParam
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 回调函数中传入的算子信息。
 
@@ -20,11 +20,11 @@ typedef struct OH_AI_CallBackParam {...} OH_AI_CallBackParam
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:--------------|:----|

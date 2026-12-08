@@ -1,6 +1,6 @@
 # 前景色设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的前景色。与背景色相对应，前景色会影响绘制组件内容的颜色。主要影响文字的颜色、形状绘制组件（如Circle、Rect、Path等）的填充色。
 > 说明
@@ -11,7 +11,7 @@
 
 ## foregroundColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 foregroundColor(value: ResourceColor | ColoringStrategy): T
 
@@ -35,7 +35,7 @@ foregroundColor(value: ResourceColor | ColoringStrategy): T
 
 ## foregroundColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 foregroundColor(color: Optional<ResourceColor | ColoringStrategy>): T
 
@@ -59,11 +59,11 @@ foregroundColor(color: Optional<ResourceColor | ColoringStrategy>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（使用前景色设置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示通过foregroundColor设置前景色。
 
@@ -83,11 +83,11 @@ struct ForegroundColorExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/nTzil4QARQy3DK4P7Tnr5Q/zh-cn_image_0000002826513369.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=7522D2E912C2EF06F7C6153B92AA93502D38425966B4882537EB2E44A220C246)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/hrors6ExQiOzMyAb8fM1Zg/zh-cn_image_0000002829748653.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E7B6DB1B89705CEE294A2C5FB301D5CFE0D7AE1FF5FDB9E22072BFCDA2A4892)
 
 ### 示例2（设置前景色为组件背景色反色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[ColoringStrategy](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#coloringstrategy10).INVERT将前景色设置为背景色反色。
 
@@ -109,11 +109,11 @@ struct ColoringStrategyExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/WQHDeQaJReqyj9xpNyNk1g/zh-cn_image_0000002798153372.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AF12238FFE0B35B5C7CC9825DB776CA0A2E2489F51DE429DEBBFEE269ED28FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/EsPxW-E6Q5eS149jC5yiKQ/zh-cn_image_0000002801308800.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=E25084D246D72FF90BAB453144A96B5F28B34E308A3630DFAD87A3948F3B22C5)
 
 ### 示例3（前景色未继承父组件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示组件同时设置前景色和背景色与只设置背景色的效果对比。
 
@@ -132,5 +132,5 @@ struct ForegroundColorInherit {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/18/v3/uvXMufMmR0eD4pKpGQSH3g/zh-cn_image_0000002797993440.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=3123EB183E7BF5248E05035966D47F8B65E411D113561EAEC711FD60BF3674E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/-NDkV2PnQ5OtBqyl1dKE2w/zh-cn_image_0000002801148856.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=80121FB9757AE0F618DEA99E4E5530C8A87612AD1C4F4B130DB13F65EFAE0119)
 

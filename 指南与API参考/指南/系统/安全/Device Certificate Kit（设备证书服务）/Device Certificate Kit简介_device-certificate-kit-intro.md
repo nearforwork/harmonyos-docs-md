@@ -23,7 +23,7 @@
 
 证书管理服务在对数字证书凭据的安装和使用时，依赖[Universal Keystore Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/huks-overview)的密钥存储和管理能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7/v3/e4unrcjzQFKtp7RrbLFMiQ/zh-cn_image_0000002826511997.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=89DB657A85EB03F438F6D565B68D72426118901AA8E4308504B0CEAC11CAA512)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/XPEmTT0VS126suIdod9FiA/zh-cn_image_0000002829747261.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E777524CD0A382D84B91DEBBCF5829B934D77714516BC4610A17458871448E3)
 > 说明
 >
 > 建议优先使用高级别的API对证书进行处理，例如进行HTTPS网络通信时对服务器的证书链进行合法性校验，优先使用Network Kit的证书链校验和SSL Pinning能力。

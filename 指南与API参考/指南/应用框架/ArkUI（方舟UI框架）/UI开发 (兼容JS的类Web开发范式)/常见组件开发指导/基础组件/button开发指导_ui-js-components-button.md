@@ -25,7 +25,7 @@ button是按钮组件，其类型包括胶囊按钮、圆形按钮、文本按�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/J2v1vftJTqen0LO0VxRI0A/zh-cn_image_0000002798151648.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=709E5814CEE9C678435008B4A52FD5EBCE1377B612872A274DA9886B14229242)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/YTvI0O-_RuWxhsbSkoYVFA/zh-cn_image_0000002801307068.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=687844FD83192586D826D8DAB995B63625D2E29492D823D99D6BAD051F32B735)
 
 ## 设置button类型
 
@@ -65,7 +65,7 @@ button是按钮组件，其类型包括胶囊按钮、圆形按钮、文本按�
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/geARaZedSQ-eEELwT0dlsw/zh-cn_image_0000002798151362.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=26308CDC9AD8520F5324120780B4CF5797BEA95101D7B349D080405C9AF6D7E9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/TZ8Ze5qUSWOnoqX8TuF2sg/zh-cn_image_0000002801306784.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BD5B0F9355C855CDF838D3627FDB23D958D11E55909D1FC3FEF64F2F063650D)
 > 说明
 >
 > * button组件使用的icon图标如果来自云端路径，需要添加网络访问权限 ohos.permission.INTERNET。
@@ -157,7 +157,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/yHVma1TRQU63g7KaGyd7yg/zh-cn_image_0000002797991718.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDED127A7B6F520993AFC8A723444B5D5DEF24E33448D09C9955680E9DB71A43)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/02/v3/Pz4R9uBWTfSLcC3te2vKVQ/zh-cn_image_0000002801147122.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=BC8C95B9804A3CE34244E44DDC180E5B8F588EA5E2D035B244F3B8ECE35D4C3D)
 > 说明
 >
 > setProgress方法只支持button的类型为download。
@@ -263,5 +263,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/mBiUEDAmRASLSnDl2vTMBw/zh-cn_image_0000002826631589.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1ED65F5062965801FA532D06C8C89D09039CBB868701286840147F411F2D261)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/yRmcaSbRS1OPB0zZw3uMqQ/zh-cn_image_0000002829706979.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=ECBBD56F8F0C027CD2E23C3474EFB1F66571E96673D49F9DDDA756D485908F31)
 

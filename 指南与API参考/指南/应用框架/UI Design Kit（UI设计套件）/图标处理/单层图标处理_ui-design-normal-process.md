@@ -12,7 +12,7 @@
 
 ## 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/hOXkcX3BQpmcd20FLNUirg/zh-cn_image_0000002798151950.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1250008FAE84A6A05735A9C76B4D0C82A7918AF973A6348C8B3E26557FBDE1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/JjUzi3rxToOsgjHrDl1xcg/zh-cn_image_0000002801307364.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=07F6B322A556D77A0E7AE50DC761F460E05CD43FE5BAEB6BC72BED9E9AEF4563)
 
 1. 在entry/src/main/resources/base/media下，配置一张图片资源normal_icon.png。
 

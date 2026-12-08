@@ -1,6 +1,6 @@
 # ArkUI_BarrierOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_BarrierOption ArkUI_BarrierOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_BarrierOption ArkUI_BarrierOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 barrier选项，用于定义barrier的id、方向和生成时所依赖的组件。
 

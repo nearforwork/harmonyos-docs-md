@@ -1,6 +1,6 @@
 # OH_ArkUI_TextShadowStyle
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_TextShadowStyle OH_ArkUI_TextShadowStyle
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_TextShadowStyle OH_ArkUI_TextShadowStyle
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义文本阴影样式，文本阴影样式包含阴影偏移、模糊半径、颜色等属性，用于为文本添加阴影效果，如标题文字突出显示、深色背景下的文字增强等。
 

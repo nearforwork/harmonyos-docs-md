@@ -1,6 +1,6 @@
 # @ohos.ability.ability (Ability模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Ability模块将二级模块API组织在一起方便开发者进行导出。
 > 说明
@@ -9,7 +9,7 @@ Ability模块将二级模块API组织在一起方便开发者进行导出。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { ability } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { ability } from '@kit.AbilityKit';
 
 ## DataAbilityHelper
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DataAbilityHelper = _DataAbilityHelper
 
@@ -33,7 +33,7 @@ DataAbilityHelper二级模块。
 
 ## PacMap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PacMap = _PacMap
 
@@ -51,7 +51,7 @@ API版本9-10：此接口仅可在FA模型下使用。
 
 ## DataAbilityOperation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DataAbilityOperation = _DataAbilityOperation
 
@@ -67,7 +67,7 @@ DataAbilityOperation二级模块。
 
 ## DataAbilityResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DataAbilityResult = _DataAbilityResult
 
@@ -83,7 +83,7 @@ DataAbilityResult二级模块。
 
 ## AbilityResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type AbilityResult = _AbilityResult
 
@@ -99,7 +99,7 @@ AbilityResult二级模块。
 
 ## ConnectOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ConnectOptions = _ConnectOptions
 
@@ -115,7 +115,7 @@ ConnectOptions二级模块。
 
 ## StartAbilityParameter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type StartAbilityParameter = _StartAbilityParameter
 

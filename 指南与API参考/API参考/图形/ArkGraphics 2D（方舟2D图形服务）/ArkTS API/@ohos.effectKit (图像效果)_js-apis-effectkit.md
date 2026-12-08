@@ -1,6 +1,6 @@
 # @ohos.effectKit (图像效果)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像效果模块提供了处理图像的基础能力，包括亮度调节、模糊化、灰度调节和智能取色等。effectKit用于离线处理图像（如pixelmap、png、jpeg）以获得视觉效果，而[@ohos.graphics.uiEffect (效果级联)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uieffect)则实时接入渲染服务，针对屏幕帧缓存进行处理以获得动态视觉效果。
 
@@ -16,7 +16,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { effectKit } from "@kit.ArkGraphics2D";
@@ -24,7 +24,7 @@ import { effectKit } from "@kit.ArkGraphics2D";
 
 ## effectKit.createEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createEffect(source: image.PixelMap): Filter
 
@@ -70,7 +70,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ## effectKit.createColorPicker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createColorPicker(source: image.PixelMap): Promise<ColorPicker>
 
@@ -130,7 +130,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ## effectKit.createColorPicker^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createColorPicker(source: image.PixelMap, region: Array<number>): Promise<ColorPicker>
 
@@ -191,7 +191,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ## effectKit.createColorPicker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createColorPicker(source: image.PixelMap, callback: AsyncCallback<ColorPicker>): void
 
@@ -246,7 +246,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ## effectKit.createColorPicker^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createColorPicker(source: image.PixelMap, region:Array<number>, callback: AsyncCallback<ColorPicker>): void
 
@@ -302,7 +302,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ## Color
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 颜色类，用于保存取色的结果。
 
@@ -321,7 +321,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ## TileMode^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 着色器效果平铺模式的枚举。
 
@@ -336,13 +336,13 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ## ColorPicker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 取色类，用于从一张图像数据中获取它的主要颜色。在调用ColorPicker的方法前，需要先通过[createColorPicker](#effectkitcreatecolorpicker)创建一个ColorPicker实例。
 
 ### getMainColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMainColor(): Promise<Color>
 
@@ -390,11 +390,11 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/R8k9OidOSYCKL3FDAga3ew/zh-cn_image_0000002797994584.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=64608C765EAA7178D5EFF51A469D14897E6F9794BA8C7991EBD42109E2306EAF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/Oik6jTq3STm5QmjvFQcIvg/zh-cn_image_0000002829750125.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF67594F322EA046EA9E6A997AE91C4EC4CB11E94041BABA717357AC9F7A6F08)
 
 ### getMainColorSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMainColorSync(): Color
 
@@ -440,11 +440,11 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/8gEVbWGFQxyLUbj5RF_XrQ/zh-cn_image_0000002797994584.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAD35A5A29CC6CC6283AE478BCF62012661196366B555C9B58AFACDA75FF369E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/vlFwSQkrSdqAbCW0VdTIJg/zh-cn_image_0000002829750125.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=84A16D0DEF99FC44E530FE51191D9E8725819EDCEF259F0A062A8FFFEE5260A0)
 
 ### getLargestProportionColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLargestProportionColor(): Color
 
@@ -490,11 +490,11 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/r_e-jajZQiS_4eyR8IKCvQ/zh-cn_image_0000002826634451.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=C1225AE1C716C55B5E6ED1ED4DA3EC8DDEE6E18CFE09E9303A465C7738C458BE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/mqeEaphySYKfKaQh6MBSMA/zh-cn_image_0000002801310274.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=51BF1A2DAD0D030B362ADE82ACED77457902F9F5B32EF07C60EFCCD025575BE5)
 
 ### getTopProportionColors^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTopProportionColors(colorCount: number): Array<Color | null>
 
@@ -550,11 +550,11 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/mJc_z0ZfTQOsSfyxWQTcaA/zh-cn_image_0000002826514513.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=0809958884F8947D9E52DA08A02279A53256CCADB138D16120EF7BAB1D7A2094)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/ibBISta5SGqHPRF7ynph7A/zh-cn_image_0000002801150328.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE34EACC635D99B5E5186E280FD9BF15CBEF09917ECB7977B88A0290E5573E77)
 
 ### getHighestSaturationColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getHighestSaturationColor(): Color
 
@@ -600,11 +600,11 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/VU7Lj-tKQUOJKAJyWleODg/zh-cn_image_0000002798154518.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B66C2772EE58AB8767B623E675192D4145C66E7CF69EAC7B4774373FA7671FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/_SfBUeCXQhGEUusmXtkIVQ/zh-cn_image_0000002829710187.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE92E481141F089B0D60FC9B7B9AA70456A929365C2011CE86DAB9A6421165CA)
 
 ### getAverageColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAverageColor(): Color
 
@@ -650,11 +650,11 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 })
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/DFtfHhvwRQG2fpLbNeGtdg/zh-cn_image_0000002797994586.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=B172749691F3F0C7C360CF49DD21B46E1CEF9A8B99BC02B1E8C6F549EC6A1CD1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/xg2k38WIRgOKOfh8E7BYvg/zh-cn_image_0000002829750127.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0F8EB8FFAFEF91B1C639ADE25ED3C6529C0BE631BE765F7A5D35D15C6E98CE5)
 
 ### isBlackOrWhiteOrGrayColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isBlackOrWhiteOrGrayColor(color: number): boolean
 
@@ -708,13 +708,13 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ## Filter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像效果类，用于将指定的效果添加到输入图像中。在调用Filter的方法前，需要先通过[createEffect](#effectkitcreateeffect)创建一个Filter实例。
 
 ### blur
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blur(radius: number): Filter
 
@@ -818,11 +818,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/_2-OPLnfQgqeWOFcthbVzg/zh-cn_image_0000002826634453.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=221B627CDA55CD31889530AD5B03B3499544D6C1C4098131A81A5B66FCCF4F9C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/wD8q6OpvTrO1U_RvPUervQ/zh-cn_image_0000002801310276.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B00FD388E965AA086CF473A921C7AF6CBFE90705038B8EAE76D06ACAF720BC3)
 
 ### blur^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 blur(radius: number, tileMode: TileMode): Filter
 
@@ -923,11 +923,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/nWDEEmDdQBCx6DIKngkVyQ/zh-cn_image_0000002826514515.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=710ECA0A4D39E2AC02601338970F31A008049B53A9BA1C8438EF2A6F20CC4477)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/ku6dUqKJRwaYWTXQbv5_wA/zh-cn_image_0000002801150330.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=568098119B08F0E6C075620653E383B5CBC3D86D5C9703CFB4ACA833C5FA8524)
 
 ### invert^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invert(): Filter
 
@@ -1017,11 +1017,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/14/v3/3NZm9vj4QAaTQ7-SSCwycA/zh-cn_image_0000002798154520.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=757FADA827B314ED8F6F2CA56D9BE694C46134A4A8CFDD9AF1EFDBCF5F5F051C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/rvY3ruN_SPyklNMlEFcyAA/zh-cn_image_0000002829710189.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=56A6180AB64F6D6C48BFF894F1E452E44D6A3504EEA7372CA7AB9C6CBDE5837A)
 
 ### setColorMatrix^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setColorMatrix(colorMatrix: Array<number>): Filter
 
@@ -1131,11 +1131,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/NTRzkblJQiSr7YNBrdsf7g/zh-cn_image_0000002797994588.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=76E96E86664D9E52056926400A8C4DBCD72E0FA2B7CEC2F400B2D7E885086894)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/YTx5RaDBT8SH-S87EJgx0Q/zh-cn_image_0000002829750129.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B4BFCFCBD929F91B2ABEF7B20BAA037BBA12610FEEB4C544083B1AFE6BFD60D)
 
 ### brightness
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 brightness(bright: number): Filter
 
@@ -1236,11 +1236,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/EIVf9A9mQgGwOLXLy8o-Qg/zh-cn_image_0000002826634455.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=A203A328A026708CD80E8095A7313A1E2C1294AA2B15BD8957696142957684FE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/3naIOp41TBuPV2UauUpdqw/zh-cn_image_0000002801310280.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=1223FAB4E5BD8A104F04A717D43494C061CF322BF08CDE68B20DE9AA42826F62)
 
 ### grayscale
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 grayscale(): Filter
 
@@ -1334,11 +1334,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/r_fzSQAlQISpLZDD0THERQ/zh-cn_image_0000002826514517.png?HW-CC-KV=V1&HW-CC-Date=20261130T072747Z&HW-CC-Expire=31536000000&HW-CC-Sign=31AB9F43E3248C352B16FB2F2BDBDCC6A9323C07C657EF8AF94FAA3EC24F7923)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/NROPS-Y0TT29iB1cAKctcw/zh-cn_image_0000002801150332.png?HW-CC-KV=V1&HW-CC-Date=20261208T060811Z&HW-CC-Expire=31536000000&HW-CC-Sign=E89F2E2D5BF465F36B4978024574551A701479A48C6CD3AA03D9454E2CC43F6B)
 
 ### getEffectPixelMap^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEffectPixelMap(): Promise<image.PixelMap>
 
@@ -1380,7 +1380,7 @@ image.createPixelMap(color, opts).then((pixelMap) => {
 
 ### getEffectPixelMap^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getEffectPixelMap(useCpuRender : boolean): Promise<image.PixelMap>
 
@@ -1434,7 +1434,7 @@ image.createPixelMap(colorBuffer, opts).then((pixelMap) => {
 
 ### getPixelMap^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPixelMap(): image.PixelMap
 

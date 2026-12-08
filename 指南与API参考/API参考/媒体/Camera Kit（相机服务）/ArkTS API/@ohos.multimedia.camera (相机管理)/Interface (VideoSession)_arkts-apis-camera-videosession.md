@@ -1,6 +1,6 @@
 # Interface (VideoSession)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 VideoSession继承自[Session](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-session)、[Flash](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-flash)、[AutoExposure](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-autoexposure)、[WhiteBalance](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-whitebalance)、[Focus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-focus)、[Zoom](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-zoom)、[Stabilization](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-stabilization)、[ColorManagement](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-colormanagement)、[AutoDeviceSwitch](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-autodeviceswitch)、[Macro](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-macro)、[ControlCenter](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-controlcenter)、[ManualExposure](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-manualexposure)、[ManualFocus](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-manualfocus)、[ManualIso](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-manualiso)、[OIS](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-ois)、[Aperture](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-aperture)。
 
@@ -16,7 +16,7 @@ VideoSession继承自[Session](https://developer.huawei.com/consumer/cn/doc/harm
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -24,7 +24,7 @@ import { camera } from '@kit.CameraKit';
 
 ## canPreconfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 canPreconfig(preconfigType: PreconfigType, preconfigRatio?: PreconfigRatio): boolean
 
@@ -74,7 +74,7 @@ function testCanPreconfig(videoSession: camera.VideoSession, preconfigType: came
 
 ## preconfig^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 preconfig(preconfigType: PreconfigType, preconfigRatio?: PreconfigRatio): void
 
@@ -118,7 +118,7 @@ function testPreconfig(videoSession: camera.VideoSession, preconfigType: camera.
 
 ## on('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -154,7 +154,7 @@ function registerSessionError(videoSession: camera.VideoSession): void {
 
 ## off('error')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -181,7 +181,7 @@ function unregisterSessionError(videoSession: camera.VideoSession): void {
 
 ## on('focusStateChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'focusStateChange', callback: AsyncCallback<FocusState>): void
 
@@ -221,7 +221,7 @@ function registerFocusStateChange(videoSession: camera.VideoSession): void {
 
 ## off('focusStateChange')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'focusStateChange', callback?: AsyncCallback<FocusState>): void
 
@@ -248,7 +248,7 @@ function unregisterFocusStateChange(videoSession: camera.VideoSession): void {
 
 ## on('smoothZoomInfoAvailable')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'smoothZoomInfoAvailable', callback: AsyncCallback<SmoothZoomInfo>): void
 
@@ -288,7 +288,7 @@ function registerSmoothZoomInfo(videoSession: camera.VideoSession): void {
 
 ## off('smoothZoomInfoAvailable')^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'smoothZoomInfoAvailable', callback?: AsyncCallback<SmoothZoomInfo>): void
 
@@ -315,7 +315,7 @@ function unregisterSmoothZoomInfo(videoSession: camera.VideoSession): void {
 
 ## on('autoDeviceSwitchStatusChange')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'autoDeviceSwitchStatusChange', callback: AsyncCallback<AutoDeviceSwitchStatus>): void
 
@@ -359,7 +359,7 @@ function registerAutoDeviceSwitchStatus(videoSession: camera.VideoSession): void
 
 ## off('autoDeviceSwitchStatusChange')^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'autoDeviceSwitchStatusChange', callback?: AsyncCallback<AutoDeviceSwitchStatus>): void
 
@@ -390,7 +390,7 @@ function unregisterAutoDeviceSwitchStatus(videoSession: camera.VideoSession): vo
 
 ## setQualityPrioritization^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 23+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setQualityPrioritization(quality : QualityPrioritization) : void;
 
@@ -437,7 +437,7 @@ function setQualityPrioritization(videoSession: camera.VideoSession): void {
 
 ## on('systemPressureLevelChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 on(type: 'systemPressureLevelChange', callback: AsyncCallback<SystemPressureLevel>): void
 
@@ -477,7 +477,7 @@ function registerSystemPressureLevelChangeCallback(videoSession: camera.VideoSes
 
 ## off('systemPressureLevelChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 off(type: 'systemPressureLevelChange', callback?: AsyncCallback<SystemPressureLevel>): void
 
@@ -504,7 +504,7 @@ function unregisterSystemPressureLevelChangeCallback(videoSession: camera.VideoS
 
 ## on('controlCenterEffectStatusChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 on(type: 'controlCenterEffectStatusChange', callback: AsyncCallback<ControlCenterStatusInfo>): void
 
@@ -548,7 +548,7 @@ function registerControlCenterEffectStatusChangeCallback(videoSession: camera.Vi
 
 ## off('controlCenterEffectStatusChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 off(type: 'controlCenterEffectStatusChange', callback?: AsyncCallback<ControlCenterStatusInfo>): void
 
@@ -579,7 +579,7 @@ function unregisterControlCenterEffectStatusChange(videoSession: camera.VideoSes
 
 ## on('macroStatusChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 on(type: 'macroStatusChanged', callback: AsyncCallback<boolean>): void
 
@@ -620,7 +620,7 @@ function registerMacroStatusChanged(videoSession: camera.VideoSession): void {
 
 ## off('macroStatusChanged')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 off(type: 'macroStatusChanged', callback?: AsyncCallback<boolean>): void
 
@@ -651,7 +651,7 @@ function unregisterMacroStatusChanged(videoSession: camera.VideoSession): void {
 
 ## onIsoInfoChange^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 23+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 23+
 
 onIsoInfoChange(callback: Callback<IsoInfo>): void
 
@@ -683,7 +683,7 @@ function registerIsoInfoChanged(videoSession: camera.VideoSession): void {
 
 ## offIsoInfoChange^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 23+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 23+
 
 offIsoInfoChange(callback?: Callback<IsoInfo>): void
 
@@ -719,7 +719,7 @@ function unregisterAllIsoInfoChanged(videoSession: camera.VideoSession): void {
 
 ## onExposureInfoChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onExposureInfoChange(callback: Callback<ExposureInfo>): void
 
@@ -751,7 +751,7 @@ function onExposureInfoChange(videoSession: camera.VideoSession): void {
 
 ## offExposureInfoChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offExposureInfoChange(callback?: Callback<ExposureInfo>): void
 
@@ -781,7 +781,7 @@ function offExposureInfoChange(videoSession: camera.VideoSession): void {
 
 ## onCameraSwitchRequest
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 onCameraSwitchRequest(callback: Callback<CameraDevice>): void
 
@@ -813,7 +813,7 @@ function onCameraSwitchRequest(videoSession: camera.VideoSession): void {
 
 ## offCameraSwitchRequest
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 offCameraSwitchRequest(callback?: Callback<CameraDevice>): void
 

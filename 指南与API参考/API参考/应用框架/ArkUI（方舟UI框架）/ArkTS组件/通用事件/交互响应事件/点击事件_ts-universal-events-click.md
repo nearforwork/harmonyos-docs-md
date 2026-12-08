@@ -1,6 +1,6 @@
 # 点击事件
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 点击事件用于监听组件被点击时触发的交互行为，开发者可通过该事件获取点击位置、触发来源等点击事件信息，并可在支持的接口中设置点击手势移动阈值，适用于处理组件点击响应、区分触发来源和控制点击识别范围的场景。
 > 说明
@@ -15,7 +15,7 @@
 
 ## onClick^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onClick(event: Callback<ClickEvent>, distanceThreshold: number): T
 
@@ -61,7 +61,7 @@ onClick(event: Callback<ClickEvent>, distanceThreshold: number): T
 
 ## onClick
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onClick(event: (event: ClickEvent) => void): T
 
@@ -95,13 +95,13 @@ onClick(event: (event: ClickEvent) => void): T
 
 ## ClickEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 继承于[BaseEvent](#baseevent8)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -130,7 +130,7 @@ onClick(event: (event: ClickEvent) => void): T
 
 ### getCurrentLocalPosition
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getCurrentLocalPosition?(): Coordinate2D
 
@@ -152,13 +152,13 @@ getCurrentLocalPosition?(): Coordinate2D
 
 ## BaseEvent^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 基础事件类型。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -180,7 +180,7 @@ getCurrentLocalPosition?(): Coordinate2D
 
 ### getModifierKeyState^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getModifierKeyState?(keys: Array<string>): boolean
 
@@ -217,7 +217,7 @@ getModifierKeyState?(keys: Array<string>): boolean
 
 ## EventTarget^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 [BaseEvent](#baseevent8)中参数target的类型。
 
@@ -232,11 +232,11 @@ getModifierKeyState?(keys: Array<string>): boolean
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（获取点击事件相关参数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过按钮设置点击事件[ClickEvent](#clickevent)，点击按钮可获取点击事件的相关参数。
 
@@ -272,11 +272,11 @@ struct ClickExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/dCEhji-7SlqldprHRrPRog/zh-cn_image_0000002826633253.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=432879F2CB0C70E93AE77E3EB6D30E40B0A74D3FEE849B3ECF6F891721ED4683)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/Mil27y1HSWeKxwEFNlKSLA/zh-cn_image_0000002829708653.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=C72C1C73D8193AE6ACBC03341C2BFE6BDE9C80E8E3E52ADE9353556C3A2AFBBC)
 
 ### 示例2（获取组件实时位置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[getCurrentLocalPosition](#getcurrentlocalposition)方法获取当前组件基于其实时位置的左上角坐标。
 
@@ -310,5 +310,5 @@ struct GetCurrentLocalPositionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/GeBqj_wqQRONm_B-nwWeBA/zh-cn_image_0000002798153308.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=66EFF643E75DAE19A91A863CD2E2A2B3DE07ACF987C1784B7A49DDEA82061024)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/FQxcNz53SDKiNtfm3-hWkw/zh-cn_image_0000002801308738.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B1FF3732B57118EFD0C18DD1F4380C22DDBFBF50EA0A8315AC4D6085CB07ED6)
 

@@ -1,6 +1,6 @@
 # ImageEffect_Any
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct ImageEffect_Any {...} ImageEffect_Any
@@ -8,7 +8,7 @@ typedef struct ImageEffect_Any {...} ImageEffect_Any
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 参数结构体。
 
@@ -20,11 +20,11 @@ typedef struct ImageEffect_Any {...} ImageEffect_Any
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **支持C++语言语法的声明如下：**
 

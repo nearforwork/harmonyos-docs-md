@@ -1,6 +1,6 @@
 # @ohos.multimedia.systemSoundManager (系统声音管理)
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 本模块提供系统声音管理能力，包括系统音效类型的定义、系统音效播放器的获取等。当需要在应用内播放系统音效以统一使用系统预设音效、带来一致的用户体验时，使用本模块接口完成相关操作。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { systemSoundManager } from '@kit.AudioKit';
@@ -17,7 +17,7 @@ import { systemSoundManager } from '@kit.AudioKit';
 
 ## SystemSoundType
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 枚举，表示系统音效类型。
 
@@ -33,7 +33,7 @@ import { systemSoundManager } from '@kit.AudioKit';
 
 ## systemSoundManager.createSystemSoundPlayer
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 createSystemSoundPlayer(): Promise<SystemSoundPlayer | null>
 
@@ -76,7 +76,7 @@ systemSoundManager.createSystemSoundPlayer().then((systemSoundPlayerInstance) =>
 
 ## SystemSoundPlayer
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 type SystemSoundPlayer = _SystemSoundPlayer
 

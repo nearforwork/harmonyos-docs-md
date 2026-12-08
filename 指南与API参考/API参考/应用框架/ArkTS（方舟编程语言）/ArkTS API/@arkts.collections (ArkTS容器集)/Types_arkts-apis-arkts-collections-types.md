@@ -1,6 +1,6 @@
 # Types
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## ISendable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ISendable = lang.ISendable
 
@@ -26,7 +26,7 @@ ISendable是所有Sendable类型（除null和undefined）的父类型。自身�
 
 ## ArrayFromMapFn^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ArrayFromMapFn<FromElementType, ToElementType> = (value: FromElementType, index: number) => ToElementType
 
@@ -51,7 +51,7 @@ ArkTS Array映射函数类型，被Array类的[from](https://developer.huawei.co
 
 ## ArrayPredicateFn^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ArrayPredicateFn<ElementType, ArrayType> = (value: ElementType, index: number, array: ArrayType) => boolean
 
@@ -77,7 +77,7 @@ ArkTS Array断言函数类型，被Array类的[some](https://developer.huawei.co
 
 ## ArrayReduceCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ArrayReduceCallback<AccType, ElementType, ArrayType> = (previousValue: AccType, currentValue: ElementType, currentIndex: number, array: ArrayType) => AccType
 
@@ -104,7 +104,7 @@ ArkTS Array归约函数类型，被Array类的[reduceRight](https://developer.hu
 
 ## ArrayElementPredicateFn
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 type ArrayElementPredicateFn<ElementType> = (value: ElementType) => boolean
 
@@ -132,7 +132,7 @@ ArkTS Array断言函数类型，被Array类的[retainAll](https://developer.huaw
 
 ## TypedArrayFromMapFn
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TypedArrayFromMapFn<FromElementType, ToElementType> = (value: FromElementType, index: number) => ToElementType
 
@@ -157,7 +157,7 @@ ArkTS TypedArray映射函数类型，被TypedArray类的from()接口使用。
 
 ## TypedArrayPredicateFn
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TypedArrayPredicateFn<ElementType, ArrayType> = (value: ElementType, index: number, array: ArrayType) => boolean
 
@@ -183,7 +183,7 @@ ArkTS TypedArray断言函数类型，被TypedArray类的some()、every()、filte
 
 ## TypedArrayForEachCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TypedArrayForEachCallback<ElementType, ArrayType> = (value: ElementType, index: number, array: ArrayType) => void
 
@@ -203,7 +203,7 @@ ArkTS TypedArray遍历函数类型，被TypedArray类的forEach()接口使用。
 
 ## TypedArrayMapCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TypedArrayMapCallback<ElementType, ArrayType> = (value: ElementType, index: number, array: ArrayType) => ElementType
 
@@ -229,7 +229,7 @@ ArkTS TypedArray映射函数类型，被TypedArray类的map()接口使用。
 
 ## TypedArrayReduceCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TypedArrayReduceCallback<AccType, ElementType, ArrayType> = (previousValue: AccType, currentValue: ElementType, currentIndex: number, array: ArrayType) => AccType
 
@@ -256,7 +256,7 @@ ArkTS TypedArray归约函数类型，被TypedArray类的reduce()和reduceRight()
 
 ## TypedArrayCompareFn
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TypedArrayCompareFn<ElementType> = (first: ElementType, second: ElementType) => number
 

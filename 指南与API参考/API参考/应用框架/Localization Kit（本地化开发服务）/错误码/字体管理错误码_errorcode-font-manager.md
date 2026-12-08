@@ -1,6 +1,6 @@
 # 字体管理错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 31100101 字体文件不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The font does not exist.
 
 ## 31100102 字体文件不支持安装
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -49,7 +49,7 @@ The font is not supported.
 
 ## 31100103 字体文件拷贝失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -69,7 +69,7 @@ Failed to copy the font file.
 
 ## 31100104 字体文件已安装
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -89,7 +89,7 @@ The font file is installed.
 
 ## 31100105 已安装字体文件超过最大数量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -109,7 +109,7 @@ Exceeded the maximum number of installed files.
 
 ## 31100106 其他错误导致安装失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -129,7 +129,7 @@ The system ability works abnormally.
 
 ## 31100107 卸载的字体文件不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -149,7 +149,7 @@ The font file does not exist.
 
 ## 31100108 无法删除字体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -169,7 +169,7 @@ Failed to delete the font file.
 
 ## 31100109 其他错误导致卸载失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -189,7 +189,7 @@ The system ability works abnormally.
 
 ## 31100110 系统异常导致接口调用失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -209,7 +209,7 @@ Call failed due to system error.
 
 ## 31100111 迁移任务执行中
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -229,7 +229,7 @@ Data migration is in progress.
 
 ## 31100112 Scope字体未找到
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -249,7 +249,7 @@ The scope font is not found.
 
 ## 31100113 字体服务状态监听器已注册
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -269,7 +269,7 @@ The font observer is already registered.
 
 ## 31100114 超过字体服务状态监听器最大数量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -289,7 +289,7 @@ The maximum number of font observers has been reached.
 
 ## 31100115 字体服务状态变化监听器未注册
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

@@ -1,6 +1,6 @@
 # Interfaces (其他)
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 本模块提供图片处理相关的多种接口，涵盖图片区域数据访问、图片信息查询、图像解码与编码配置、元数据管理、HDR合成等能力，适用于图片解码、编码、元数据查询和HDR图像处理等场景。
 > 说明
@@ -9,7 +9,7 @@
 
 ## PositionArea^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图片指定区域内的数据。
 
@@ -28,7 +28,7 @@
 
 ## ImageInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图像的基本信息。
 
@@ -46,7 +46,7 @@
 
 ## Size
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图像尺寸。
 
@@ -63,7 +63,7 @@
 
 ## HdrComposeOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 Picture合成HDR时可配置的参数选项。
 
@@ -77,7 +77,7 @@ Picture合成HDR时可配置的参数选项。
 
 ## AuxiliaryPictureInfo^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示辅助图的图像信息。
 
@@ -93,7 +93,7 @@ Picture合成HDR时可配置的参数选项。
 
 ## SourceOptions^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ImageSource的初始化选项。
 
@@ -111,7 +111,7 @@ ImageSource的初始化选项。
 
 ## InitializationOptions^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PixelMap的初始化选项。
 
@@ -128,7 +128,7 @@ PixelMap的初始化选项。
 
 ## DecodingOptions^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像解码设置选项。
 
@@ -150,7 +150,7 @@ PixelMap的初始化选项。
 
 ## DecodingOptionsForPicture^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 图像解码设置选项。
 
@@ -164,7 +164,7 @@ PixelMap的初始化选项。
 
 ## DecodingOptionsForThumbnail
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 缩略图解码参数选项。
 
@@ -181,7 +181,7 @@ PixelMap的初始化选项。
 
 ## Region^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示区域信息。
 
@@ -199,7 +199,7 @@ PixelMap的初始化选项。
 
 ## PackingSizeLimit
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 图片编码的大小限制。
 
@@ -216,7 +216,7 @@ PixelMap的初始化选项。
 
 ## PackingOption
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示图片编码选项。
 
@@ -237,7 +237,7 @@ PixelMap的初始化选项。
 
 ## PackingOptionsForSequence^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述动图编码参数的选项。
 
@@ -252,7 +252,7 @@ PixelMap的初始化选项。
 
 ## ImagePropertyOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示查询图片属性的索引。
 
@@ -265,7 +265,7 @@ PixelMap的初始化选项。
 
 ## Component^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述图像颜色分量。
 
@@ -280,7 +280,7 @@ PixelMap的初始化选项。
 
 ## HdrStaticMetadata^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 静态元数据值，[HdrMetadataKey](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-e#hdrmetadatakey12)中HDR_STATIC_METADATA关键字对应的值。
 
@@ -299,7 +299,7 @@ PixelMap的初始化选项。
 
 ## GainmapChannel^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 HDR增益图单个通道的数据内容，参考ISO 21496-1。
 
@@ -315,7 +315,7 @@ HDR增益图单个通道的数据内容，参考ISO 21496-1。
 
 ## ImageMetadata^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 图像的元数据集。
 
@@ -339,7 +339,7 @@ HDR增益图单个通道的数据内容，参考ISO 21496-1。
 
 ## DngMetadata^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 Dng图像元数据类，用于存储图像的元数据。
 
@@ -441,7 +441,7 @@ Dng图像元数据类，用于存储图像的元数据。
 
 ## HdrGainmapMetadata^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 增益图使用的元数据值，[HdrMetadataKey](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-e#hdrmetadatakey12)中HDR_GAINMAP_METADATA关键字对应的值，参考ISO 21496-1。
 
@@ -459,7 +459,7 @@ Dng图像元数据类，用于存储图像的元数据。
 
 ## ImageReceiverOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ImageReceiver的初始化选项。
 
@@ -474,7 +474,7 @@ ImageReceiver的初始化选项。
 
 ## ImageBufferData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 保存图像缓冲区数据的指针、不同颜色分量的行间距与像素间距信息。
 
@@ -490,7 +490,7 @@ ImageReceiver的初始化选项。
 
 ## ImageRawData^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 图像的RAW数据。
 
@@ -505,7 +505,7 @@ ImageReceiver的初始化选项。
 
 ## XMPTag
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示XMP标签信息。
 
@@ -524,7 +524,7 @@ ImageReceiver的初始化选项。
 
 ## XMPNamespace
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示XMP命名空间。
 
@@ -541,7 +541,7 @@ ImageReceiver的初始化选项。
 
 ## XMPEnumerateOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示XMP枚举选项。
 
@@ -558,7 +558,7 @@ ImageReceiver的初始化选项。
 
 ## BinaryBufferInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述二值图像缓冲区内的信息及数据。
 
@@ -576,7 +576,7 @@ ImageReceiver的初始化选项。
 
 ## PackingOptionsForTiff
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述TIFF图像编码参数的选项。
 
@@ -596,7 +596,7 @@ ImageReceiver的初始化选项。
 
 ## GetImagePropertyOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示查询图片属性的索引。
 > 说明

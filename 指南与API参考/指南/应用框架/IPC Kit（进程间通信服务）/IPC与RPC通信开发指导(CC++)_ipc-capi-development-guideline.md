@@ -6,7 +6,7 @@ IPC让运行在不同进程间的Proxy和Stub实现互相通信。IPC CAPI是IPC
 
 IPC CAPI接口不直接提供获取通信代理对象的能力，该功能由[Ability Kit](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/abilitykit-overview)提供。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/qGVXteM5RuizEl8XY6VwAQ/zh-cn_image_0000002798151936.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A25FADD8D956D19C99B40122E4F20AE47BBDF8B24A7F60CC7D1524BBF03349C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/KTRSqewmTGGRCejwUzoFQA/zh-cn_image_0000002801307350.png?HW-CC-KV=V1&HW-CC-Date=20261208T060757Z&HW-CC-Expire=31536000000&HW-CC-Sign=001DC6439A8CA1FBE52C7E50ABEEC7FBB00C6A47B29CD0DD3F28A1C4632C1E8D)
 
 进程间IPC通道的建立，请参考[子进程开发指导（C/C++）](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/capi-nativechildprocess-development-guideline)。本文重点介绍IPC CAPI的使用。
 

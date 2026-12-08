@@ -6,7 +6,7 @@
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/i4nKGU7HQDGeVF2_B6S3yQ/zh-cn_image_0000002826512449.png?HW-CC-KV=V1&HW-CC-Date=20261130T072726Z&HW-CC-Expire=31536000000&HW-CC-Sign=9058B31A82B9FA8071499E9D824FF4984C3ABBDFF049CAD21DB65862157D7EE8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/l5OfMvj_T-e3dYFf1Pwtjg/zh-cn_image_0000002829747737.png?HW-CC-KV=V1&HW-CC-Date=20261208T060750Z&HW-CC-Expire=31536000000&HW-CC-Sign=FB181620767D353E45ACB5322C67D909F4FBCE91F1A55DA17538209440DE5A50)
 
 1. 用户在应用市场安装游戏后、用户在应用市场更新游戏后、系统检测到用户设备符合闲时条件时，游戏资源加速服务开启资源包后台下载。
 

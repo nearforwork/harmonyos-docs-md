@@ -1,6 +1,6 @@
 # advanced.Counter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Counter组件用于精确调节数值，支持列表型、紧凑型、数值内联型和日期内联型四种样式，适用于购物数量调节、参数设置、日期选择等场景，具有灵活的样式配置和事件回调能力。
 > 说明
@@ -13,7 +13,7 @@ Counter组件用于精确调节数值，支持列表型、紧凑型、数值内�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { CounterType, CounterComponent, CounterOptions, DateData } from '@kit.ArkUI';
@@ -21,13 +21,13 @@ import { CounterType, CounterComponent, CounterOptions, DateData } from '@kit.Ar
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## CounterComponent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CounterComponent({ options: CounterOptions })
 
@@ -47,7 +47,7 @@ CounterComponent({ options: CounterOptions })
 
 ## CounterOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CounterOptions定义了Counter类型及样式。
 
@@ -74,7 +74,7 @@ CounterOptions定义了Counter类型及样式。
 
 ## CounterType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CounterType指定Counter类型。
 
@@ -91,7 +91,7 @@ CounterType指定Counter类型。
 
 ## CommonOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CommonOptions定义了Counter的通用属性和事件。
 
@@ -108,7 +108,7 @@ CommonOptions定义了Counter的通用属性和事件。
 
 ## InlineStyleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 InlineStyleOptions定义了数值内联型Counter的属性和事件。
 
@@ -132,7 +132,7 @@ InlineStyleOptions定义了数值内联型Counter的属性和事件。
 
 ## NumberStyleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 NumberStyleOptions定义了列表型和紧凑型Counter的属性和事件。
 
@@ -152,7 +152,7 @@ NumberStyleOptions定义了列表型和紧凑型Counter的属性和事件。
 
 ## DateStyleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DateStyleOptions定义了日期内联型Counter的属性和事件。
 
@@ -171,7 +171,7 @@ DateStyleOptions定义了日期内联型Counter的属性和事件。
 
 ## DateData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DateData定义了日期通用属性和方法，包括年、月、日。
 
@@ -187,7 +187,7 @@ DateData定义了日期通用属性和方法，包括年、月、日。
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(year: number, month: number, day: number)
 
@@ -207,7 +207,7 @@ DateData的构造函数用于初始化日期对象。
 
 ### toString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -225,11 +225,11 @@ toString(): string
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（列表型Counter）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置type为CounterType.LIST和配置numberOptions，实现了列表型Counter。
 
@@ -258,11 +258,11 @@ struct ListCounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/oQTY4cn1QuKG_mdYr4BB3Q/zh-cn_image_0000002826633997.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=716125B19FCF08644D88B15FFA4A189DC405EB2D2A037433128C6750538ABAC3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/F3PuvQUiTO2gmzMsYs56rg/zh-cn_image_0000002829709397.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F2E228731E1854E2BC8BB2805B74B0308D0D028380EC6092405632362616E7)
 
 ### 示例2（紧凑型Counter）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置type为CounterType.COMPACT和numberOptions，实现了紧凑型Counter。
 
@@ -292,11 +292,11 @@ struct CompactCounterExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/7ucMAGxpR2SRVEQk5qIAsw/zh-cn_image_0000002826514061.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=E083451DEA9AB41A4BFA1F2FD7125E2F283E0D8DB7D12892D65812E6B41A8818)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/DuYh4pjtQMqZmQFGaeW_kQ/zh-cn_image_0000002829749341.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=823F4FFFCE1DBD2FCF0B935A90262CBDA1D7C641612C52031B2A667C84E23BC2)
 
 ### 示例3（数值内联型Counter）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置type为CounterType.INLINE和inlineOptions，实现了数值内联型Counter。
 
@@ -329,11 +329,11 @@ struct NumberStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/G3RfarL1QNKvPdA_5_KIfA/zh-cn_image_0000002798154060.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=D96BB5B8AB113F19D152DAF08D58C122893C0721C355442008AC05787B634D2F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/mvOEag74RXSmxcGJSXhxWw/zh-cn_image_0000002801309490.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E332D08E8B04CA376607A08ACDBED9E57C1BEEE59A0301E50E0A2C3298A269F)
 
 ### 示例4（日期内联型Counter）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置type为CounterType.INLINE_DATE和dateOptions，实现了日期内联型Counter。
 
@@ -362,11 +362,11 @@ struct DateStyleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/XKH5nRpYR3KqySggDesQtw/zh-cn_image_0000002797994130.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=481EFE1FA2BE84D2330D067190BCB9E20A4E82B7D5182CDBD2C728858014F5E1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/NIZulhatRLCijnTtOgMlPA/zh-cn_image_0000002801149544.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=EF3F68DC1C0A2F8561268773649A81E157C7662267EFB3E5714A9CA21F8F566C)
 
 ### 示例5（镜像布局展示）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置direction属性，实现了列表型、紧凑型、数值内联型、日期内联型Counter的镜像布局。
 
@@ -450,5 +450,5 @@ struct CounterPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/egZjtAzpTrK9pCy9Vc9zlQ/zh-cn_image_0000002826633999.png?HW-CC-KV=V1&HW-CC-Date=20261130T072808Z&HW-CC-Expire=31536000000&HW-CC-Sign=772106BC8635B49623782AD5F5C08F75838D4CC817926D25CD5463BDCC9D6E70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/Hgv3hiNHTmWmOcnAIxh4OA/zh-cn_image_0000002829709399.png?HW-CC-KV=V1&HW-CC-Date=20261208T060844Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A8245F14BB96068B13E1D5161210CC778687E86FEA219C2FFE4A9B77F7346C8)
 

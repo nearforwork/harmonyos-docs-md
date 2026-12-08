@@ -5,7 +5,7 @@
 * DID密钥生成及使用：应用为用户生成DID密钥后，支持应用使用与用户DID关联的密钥。
 * DID导入、查询及删除：应用为用户创建DID时，支持应用导入DID标识、DID文档等信息到设备中。
 * 可验证凭证VC（Verifiable Credentials，可验证凭证）导入、查询及删除：应用为用户颁发数字身份凭证（即VC）时，支持应用导入VC到设备TEE环境中安全存储，保障用户隐私，并支持查询、删除VC。
-* 可验证声明VP（Verifiable Presentation，可验证声明）出示：应用需要请求用户的数字身份凭证VP时，数字身份服务在获取用户同意后，会在TEE中将VC中需要披露的属性组装成VP返回给应用。支持用户生物认证授权出示凭证、凭证的部分披露，保障用户身份凭证的安全与隐私。
+* 可验证表达VP（Verifiable Presentation，可验证表达）出示：应用需要请求用户的数字身份凭证VP时，数字身份服务在获取用户同意后，会在TEE中将VC中需要披露的属性组装成VP返回给应用。支持用户生物认证授权出示凭证、凭证的部分披露，保障用户身份凭证的安全与隐私。
 
 ## 场景介绍
 
@@ -41,7 +41,7 @@
 
 应用需要为用户创建数字身份时，可以使用数字身份服务创建及使用与用户DID关联的密钥、导入用户DID文档等信息至设备。创建数字身份后，应用可基于用户DID标识为用户颁发凭证，并使用用户DID密钥对数据签名授权。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/jqKDMqzwRgqX0Giq9y446A/zh-cn_image_0000002798152040.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=CDC8C9C1F7EC4AE706273F32B0DD439534AD717C6AFA0AD87FA30F95B9453426)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/mogSd1plS7q7KKiFWMVgIQ/zh-cn_image_0000002801307454.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=E35E555D2959AA307BBA72735EAC3E969136697E37CCCE014CF31CD48A2E31B1)
 
 流程说明：
 
@@ -55,7 +55,7 @@
 
 应用为用户颁发数字身份凭证（例如教师凭证等），可以使用数字身份服务将数字身份凭证导入至设备安全存储，用于后续便携出示。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/33A8iKHaQ3Kf70h-sFBMBQ/zh-cn_image_0000002797992112.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=944D1DC90B2A09A86439B9F82B3271AD4D4F8EC611A3EE306AE7B53DEDC3F26B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/1NeYFI9ZRfCBen1kwDuu_g/zh-cn_image_0000002801147506.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCC2FF946DBC464D65B9D2B7F4EDCA092C1812ABDB09D1D742B0CCAB37325396)
 
 流程说明：
 
@@ -67,7 +67,7 @@
 
 应用作为验证方，需要请求用户的数字身份凭证用于验证用户身份或者发放相应权益时，可以使用数字身份服务请求获取用户凭证，用户确认出示的凭证及披露的属性字段后，数字身份服务会将凭证出示到验证方应用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/LoRHJstDRIGxDivIxCdbow/zh-cn_image_0000002826631981.png?HW-CC-KV=V1&HW-CC-Date=20261202T085831Z&HW-CC-Expire=31536000000&HW-CC-Sign=27E38F0A6B15E68DB7D15BF82C6506BA4D5EBBDF4F554C845629089510380DFA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/nkFAM_ecQtmZ13DpTAjC5A/zh-cn_image_0000002829707365.png?HW-CC-KV=V1&HW-CC-Date=20261208T060805Z&HW-CC-Expire=31536000000&HW-CC-Sign=93870B365293046CE0A391089FBB31B7A74130DFEBEACAA4810590B46A112D3E)
 
 流程说明：
 

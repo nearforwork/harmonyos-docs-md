@@ -1,6 +1,6 @@
 # 动态属性设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 动态设置组件的属性，支持开发者在属性设置时使用if/else语法，且根据需要使用多态样式设置属性。适用于需要根据组件状态（如按压、获焦、禁用、选中、悬浮等）动态切换样式的场景，可提升样式管理的灵活性和代码复用性。
 > 说明
@@ -19,7 +19,7 @@
 
 ## attributeModifier
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 attributeModifier(modifier: AttributeModifier<T>): T
 
@@ -43,7 +43,7 @@ attributeModifier(modifier: AttributeModifier<T>): T
 
 ## AttributeModifier<T>
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现AttributeModifier接口。
 
@@ -56,7 +56,7 @@ attributeModifier(modifier: AttributeModifier<T>): T
 
 ### applyNormalAttribute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyNormalAttribute?(instance: T): void
 
@@ -74,7 +74,7 @@ applyNormalAttribute?(instance: T): void
 
 ### applyPressedAttribute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyPressedAttribute?(instance: T): void
 
@@ -92,7 +92,7 @@ applyPressedAttribute?(instance: T): void
 
 ### applyFocusedAttribute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyFocusedAttribute?(instance: T): void
 
@@ -110,7 +110,7 @@ applyFocusedAttribute?(instance: T): void
 
 ### applyDisabledAttribute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applyDisabledAttribute?(instance: T): void
 
@@ -128,7 +128,7 @@ applyDisabledAttribute?(instance: T): void
 
 ### applySelectedAttribute
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 applySelectedAttribute?(instance: T): void
 
@@ -148,7 +148,7 @@ applySelectedAttribute?(instance: T): void
 
 ### applyHoveredAttribute
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 applyHoveredAttribute?(instance: T): void
 
@@ -168,7 +168,7 @@ applyHoveredAttribute?(instance: T): void
 
 ### Attribute类型支持范围
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|说明|
 |:------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------|
@@ -285,7 +285,7 @@ applyHoveredAttribute?(instance: T): void
 
 ## 自定义Modifier
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，开发者可使用自定义Modifier构建组件并配置属性，通过此自定义的Modifier可调用所封装组件的属性和样式接口。适用于需要封装和复用组件属性配置的场景，可简化组件样式管理并提高代码复用性。
 
@@ -391,11 +391,11 @@ applyHoveredAttribute?(instance: T): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（组件绑定Modifier切换背景颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Button绑定Modifier实现了点击切换背景颜色的效果。
 
@@ -435,11 +435,11 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/1BoGOlahRjiKt9mbHV3unw/zh-cn_image_0000002798153436.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=D00225B7E78826D0F20190EA9AEBAC827C01D8DD3D8AB95AE8362A97ECA44695)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/eXxH0Z4cTpqHMzLEZvF6UQ/zh-cn_image_0000002801308862.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=96EEF6469B1A574CC9254221336173C1CDECD4603729196B1467C807C0F691C8)
 
 ### 示例2（组件绑定Modifier实现按压态效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Button绑定Modifier实现了按压态的效果。如果配合状态管理V2使用，详情见：[Modifier与makeObserved](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-v1-v2-migration-inner-object#modifier)。
 
@@ -474,11 +474,11 @@ struct AttributePressedDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/xAN1_IpsS5qWUHES14a4ug/zh-cn_image_0000002798153436.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA05867D9CB9B617C54CB20BE018E4AB54CF74A14A297513E579B87A5E5BF5F2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/jc8l4hMyTGatej0ApqOxcA/zh-cn_image_0000002801308862.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=B317DDD1CD58866E20833970C04B5A5EF9A77E2F27349079AEB44450CF991CE4)
 
 ### 示例3（自定义Modifier不支持感知@State装饰的状态数据变化）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过状态数据设置自定义Modifier的宽度，自定义Modifier不支持感知@State装饰的状态数据变化，点击按钮后宽度不发生改变。
 
@@ -533,11 +533,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/MUxXDMhsRzuaY_oW5FDwpg/zh-cn_image_0000002797993502.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=46C4CACF6E0B9A26DA5CD479838127BDD593004885491C59C6ADE0CD44D1AD9D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/uBEETjYURdqhBGJHrtUjoQ/zh-cn_image_0000002801148918.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A42EC3477B829DACB5B6FD25DD611197CD2290EFEAAD6D8133E4C2D79DF1366D)
 
 ### 示例4（Modifier和自定义Modifier的属性同时生效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过自定义Modifier设置了width、height和margin，点击按钮时设置[borderStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#borderstyle)和[borderWidth](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-border#borderwidth)，点击后5个属性同时生效。
 
@@ -600,11 +600,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/MRMaEfwNS-mPxjmSRc6quA/zh-cn_image_0000002826633373.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3DB6A678324C36450D949B3E69461D46A2BE89C9F916537A91E2968CD589FE5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/XO6eXf-gQ5a6m1709YLk0w/zh-cn_image_0000002829708773.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9592404507F4DE63BD517CDFFFF26AB78B673C881B04A0B9E2566097229822B)
 
 ### 示例5（组件绑定Modifier获焦样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Button绑定Modifier实现了组件在获得焦点时的样式效果。点击Button2后，Button会显示获得焦点后的样式。
 
@@ -647,11 +647,11 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/iZW7n1j1QX6hyobuVl9lxQ/zh-cn_image_0000002826513433.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F521F16DF758F5F859435FD168F25ACDC3D0B6C943AABB0A1ABD3DFACCB853F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/RFuWoJEJRYiWrKoaqXvSwA/zh-cn_image_0000002829748719.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=77C6D0BE0153A3BC8536B7CFDBDB8C3E4E422C0C6121CFD44541DC44CD1C8BF4)
 
 ### 示例6（组件绑定Modifier禁用状态的样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Button绑定Modifier实现了组件禁用时的样式效果。点击Button2后，Button会显示禁用状态的样式。
 
@@ -688,11 +688,11 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/jS4ZgmAuQv6S963eVheceA/zh-cn_image_0000002798153438.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B003AE4B95CD3FFA74D01EB3759C3CB40A4BDDD217A6FF51211C36A4C5BAA1A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/10eWciI4R7OEVJcTXm5Obg/zh-cn_image_0000002801308864.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=E624E92D4FF9ADDB32DDDDACAAFC43A72703555D4B8DEFED2508F166C37DA606)
 
 ### 示例7（组件绑定Modifier选中状态样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Radio绑定Modifier实现了组件选中时的样式效果。
 
@@ -736,11 +736,11 @@ struct AttributeDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/oB0fOsDkQLKp7vN9nPEO6g/zh-cn_image_0000002797993504.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=E2C1B51F04F8F04C1FC36C1774F0D8D53BF71E0EC54D686284AD3183A752ACF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c8/v3/4XXywEMJQi-igGK2nmVivA/zh-cn_image_0000002801148920.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ADDFC82839AD83330BF382FC99F32FB60DDC3B0E93A3E3F8758E726415E6315)
 
 ### 示例8（自定义组件绑定Modifier实现按压态效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Common（自定义）绑定Modifier实现了按压态的效果。
 
@@ -788,11 +788,11 @@ struct ChildComponent {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/s2KGq__gTWm7lz1sVpZoag/zh-cn_image_0000002826633375.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=59A033B77A56C86516BA62E3E86137A62F30AA2E67E6B34FC88612693EB91419)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/xOPm51aERRyhW7ohcBbqdQ/zh-cn_image_0000002829708775.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=137918ECFFFB869392052781F43D8131D9440CADE10019024E17982F06359C85)
 
 ### 示例9（组件绑定Modifier实现鼠标悬浮态效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Button绑定Modifier实现了鼠标悬浮态的效果。当鼠标移动到Button上时，Button的背景颜色变为红色，此时为悬浮态效果；当鼠标离开Button时，Button的背景颜色变为黑色，此时为普通态效果；同时通过[applyHoveredAttribute](#applyhoveredattribute)接口设置悬浮态样式。
 
@@ -830,5 +830,5 @@ struct AttributeHoveredDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/gbfXWLw_Rn-qlBvYjoj62A/zh-cn_image_0000002826513435.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072818Z&HW-CC-Expire=31536000000&HW-CC-Sign=0F4621E705620BBA499DBD4F5D922AC750A1920D353E87CFDFCBB899BE792EDB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/Q1zkbrfWRyCmEZ19C5Rv6Q/zh-cn_image_0000002829748721.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060838Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE0DFB39ED901C9F06EFA7B6D97F5CA65CB16DC9656F1A3D2DB23D955ED2812E)
 

@@ -36,7 +36,7 @@
 
 自由流转依赖于HarmonyOS提供的分布式运行环境，底层依托分布式软总线，解决设备发现、连接、组网等痛点，打通1+8+N互联互通能力，对外提供硬件、数据、应用三个维度的跨设备访问能力，应用开发只需遵循框架并适配应用层提供的API，就能实现设备之间的跨端迁移和多端协同。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/NwrBvCfBRhKN16lPaHCygQ/zh-cn_image_0000002563685202.png?HW-CC-KV=V1&HW-CC-Date=20261201T093430Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA8547B694AFEFAB964860F17F1766D7DFF9D1D1E62664AE0BF3E62C036FEE48 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/0jwtsB6uShqYJo_KioIFDg/zh-cn_image_0000002829205099.png?HW-CC-KV=V1&HW-CC-Date=20261207T043204Z&HW-CC-Expire=31536000000&HW-CC-Sign=A82E1DCE1A7A6CA7DFD3ED004B9946BB661B5B4890E3F0CD9070FFF4CC7949DF "单击放大")
 
 ### 特性
 

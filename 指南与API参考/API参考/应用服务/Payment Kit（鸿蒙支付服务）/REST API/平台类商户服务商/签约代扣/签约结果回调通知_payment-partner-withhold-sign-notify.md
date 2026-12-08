@@ -1,10 +1,10 @@
 # 签约结果回调通知
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 用户签约完成后，华为支付服务器调用此接口向开发者服务器发送签约关键事件通知。
 > 说明
@@ -13,7 +13,7 @@
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS POST
 
@@ -29,7 +29,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Body**
 
@@ -54,7 +54,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 POST /hw/pay/callback HTTP/1.1
@@ -75,7 +75,7 @@ Content-Type: application/json;charset=UTF-8
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -92,7 +92,7 @@ Content-Type: application/json;charset=UTF-8
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK

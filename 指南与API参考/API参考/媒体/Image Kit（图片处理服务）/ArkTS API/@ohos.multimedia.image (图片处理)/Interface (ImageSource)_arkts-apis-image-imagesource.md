@@ -1,6 +1,6 @@
 # Interface (ImageSource)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ImageSource类，用于获取图片相关信息。
 
@@ -15,7 +15,7 @@ ImageSource的所有方法均不支持并发调用。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -23,7 +23,7 @@ import { image } from '@kit.ImageKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Image.ImageSource
 
@@ -33,7 +33,7 @@ import { image } from '@kit.ImageKit';
 
 ## getImageInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageInfo(index: number, callback: AsyncCallback<ImageInfo>): void
 
@@ -70,7 +70,7 @@ async function GetImageInfo(imageSourceObj : image.ImageSource) {
 
 ## getImageInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageInfo(callback: AsyncCallback<ImageInfo>): void
 
@@ -106,7 +106,7 @@ async function GetImageInfo(imageSourceObj : image.ImageSource) {
 
 ## getImageInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageInfo(index?: number): Promise<ImageInfo>
 
@@ -147,7 +147,7 @@ async function GetImageInfo(imageSourceObj : image.ImageSource) {
 
 ## getImageInfoSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageInfoSync(index?: number): ImageInfo
 
@@ -190,7 +190,7 @@ function GetImageInfoSync(context : Context) {
 
 ## getImageProperty^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageProperty(key:PropertyKey, options?: ImagePropertyOptions): Promise<string>
 
@@ -253,7 +253,7 @@ async function GetImageProperty(imageSourceObj : image.ImageSource) {
 
 ## getImageProperties^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageProperties(key: Array<PropertyKey>): Promise<Record<PropertyKey, string|null>>
 
@@ -313,7 +313,7 @@ async function GetImageProperties(imageSourceObj : image.ImageSource) {
 
 ## getImagePropertySync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getImagePropertySync(key:PropertyKey): string
 
@@ -371,7 +371,7 @@ function GetImagePropertySync(context : Context) {
 
 ## modifyImageProperty^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 modifyImageProperty(key: PropertyKey, value: string): Promise<void>
 
@@ -431,7 +431,7 @@ async function ModifyImageProperty(imageSourceObj : image.ImageSource) {
 
 ## modifyImageProperties^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 modifyImageProperties(records: Record<PropertyKey, string|null>): Promise<void>
 
@@ -493,7 +493,7 @@ async function ModifyImageProperties(imageSourceObj : image.ImageSource) {
 
 ## modifyImagePropertiesEnhanced^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 modifyImagePropertiesEnhanced(records: Record<string, string | null>): Promise<void>
 
@@ -555,7 +555,7 @@ async function ModifyImagePropertiesEnhanced(imageSourceObj : image.ImageSource)
 
 ## readImageMetadata^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 readImageMetadata(propertyKeys?: string[], index?: number): Promise<ImageMetadata>
 
@@ -630,7 +630,7 @@ async function ReadImageMetadata(imageSourceObj : image.ImageSource) {
 
 ## writeImageMetadata^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 writeImageMetadata(imageMetadata: ImageMetadata): Promise<void>
 
@@ -690,7 +690,7 @@ async function WriteImageMetadata(imageSourceObj : image.ImageSource) {
 
 ## readImageMetadataByType^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 readImageMetadataByType(metadataTypes?: MetadataType[], index?: number): Promise<ImageMetadata>
 
@@ -758,7 +758,7 @@ async function ReadImageMetadataByType(imageSource : image.ImageSource, type: im
 
 ## createImageRawData^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 createImageRawData(): Promise<ImageRawData>
 
@@ -808,7 +808,7 @@ async function createImageRawData(imageSourceObj: image.ImageSource) {
 
 ## updateData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateData(buf: ArrayBuffer, isFinished: boolean, offset: number, length: number): Promise<void>
 
@@ -851,7 +851,7 @@ async function UpdateData(imageSourceObj : image.ImageSource) {
 
 ## updateData^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateData(buf: ArrayBuffer, isFinished: boolean, offset: number, length: number, callback: AsyncCallback<void>): void
 
@@ -888,7 +888,7 @@ async function UpdateData(imageSourceObj : image.ImageSource) {
 
 ## createPicture^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPicture(options?: DecodingOptionsForPicture): Promise<Picture>
 
@@ -940,7 +940,7 @@ async function CreatePicture(imageSourceObj : image.ImageSource) {
 
 ## createPictureAtIndex^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createPictureAtIndex(index: number): Promise<Picture>
 
@@ -995,7 +995,7 @@ async function CreatePictures(imageSourceObj : image.ImageSource) {
 
 ## createPixelMap^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMap(options?: DecodingOptions): Promise<PixelMap>
 
@@ -1042,7 +1042,7 @@ async function CreatePixelMap(imageSourceObj : image.ImageSource) {
 
 ## createPixelMap^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMap(callback: AsyncCallback<PixelMap>): void
 
@@ -1085,7 +1085,7 @@ async function CreatePixelMap(imageSourceObj : image.ImageSource) {
 
 ## createPixelMap^7+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMap(options: DecodingOptions, callback: AsyncCallback<PixelMap>): void
 
@@ -1140,7 +1140,7 @@ async function CreatePixelMap(imageSourceObj : image.ImageSource) {
 
 ## createPixelMapSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapSync(options?: DecodingOptions): PixelMap
 
@@ -1198,7 +1198,7 @@ function CreatePixelMapSync(context : Context) {
 
 ## createPixelMapList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapList(options?: DecodingOptions): Promise<Array<PixelMap>>
 
@@ -1270,7 +1270,7 @@ async function CreatePixelMapList(imageSourceObj : image.ImageSource) {
 
 ## createPixelMapList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapList(callback: AsyncCallback<Array<PixelMap>>): void
 
@@ -1330,7 +1330,7 @@ async function CreatePixelMapList(imageSourceObj : image.ImageSource) {
 
 ## createPixelMapList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapList(options: DecodingOptions, callback: AsyncCallback<Array<PixelMap>>): void
 
@@ -1399,7 +1399,7 @@ async function CreatePixelMapList(imageSourceObj : image.ImageSource) {
 
 ## createPixelMapUsingAllocator^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapUsingAllocator(options?: DecodingOptions, allocatorType?: AllocatorType): Promise<PixelMap>
 
@@ -1469,7 +1469,7 @@ async function CreatePixelMapUsingAllocator(context : Context) {
 
 ## createPixelMapUsingAllocatorSync^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createPixelMapUsingAllocatorSync(options?: DecodingOptions, allocatorType?: AllocatorType): PixelMap
 
@@ -1541,7 +1541,7 @@ async function CreatePixelMapUsingAllocatorSync(context : Context) {
 
 ## createThumbnail
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createThumbnail(options?: DecodingOptionsForThumbnail): Promise<PixelMap | undefined>
 
@@ -1625,7 +1625,7 @@ async function CreateThumbnail(imageSource: image.ImageSource): Promise<image.Pi
 
 ## createThumbnailSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createThumbnailSync(options?: DecodingOptionsForThumbnail): PixelMap | undefined
 
@@ -1710,7 +1710,7 @@ async function CreateThumbnailSync(imageSource: image.ImageSource): Promise<imag
 
 ## getDelayTimeList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDelayTimeList(callback: AsyncCallback<Array<number>>): void
 
@@ -1757,7 +1757,7 @@ async function GetDelayTimeList(imageSourceObj : image.ImageSource) {
 
 ## getDelayTimeList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDelayTimeList(): Promise<Array<number>>
 
@@ -1802,7 +1802,7 @@ async function GetDelayTimeList(imageSourceObj : image.ImageSource) {
 
 ## getFrameCount^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFrameCount(callback: AsyncCallback<number>): void
 
@@ -1850,7 +1850,7 @@ async function GetFrameCount(imageSourceObj : image.ImageSource) {
 
 ## getFrameCount^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFrameCount(): Promise<number>
 
@@ -1896,7 +1896,7 @@ async function GetFrameCount(imageSourceObj : image.ImageSource) {
 
 ## getDisposalTypeList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisposalTypeList(): Promise<Array<number>>
 
@@ -1937,7 +1937,7 @@ async function GetDisposalTypeList(imageSourceObj : image.ImageSource) {
 
 ## release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -1975,7 +1975,7 @@ async function Release(imageSourceObj : image.ImageSource) {
 
 ## release
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -2011,7 +2011,7 @@ async function Release(imageSourceObj : image.ImageSource) {
 
 ## getImageProperty^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageProperty(key:string, options?: GetImagePropertyOptions): Promise<string>
 
@@ -2054,7 +2054,7 @@ async function GetImageProperty(imageSourceObj : image.ImageSource) {
 
 ## getImageProperty^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageProperty(key:string, callback: AsyncCallback<string>): void
 
@@ -2092,7 +2092,7 @@ async function GetImageProperty(imageSourceObj : image.ImageSource) {
 
 ## getImageProperty^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getImageProperty(key:string, options: GetImagePropertyOptions, callback: AsyncCallback<string>): void
 
@@ -2132,7 +2132,7 @@ async function GetImageProperty(imageSourceObj : image.ImageSource) {
 
 ## modifyImageProperty^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 modifyImageProperty(key: string, value: string): Promise<void>
 
@@ -2182,7 +2182,7 @@ async function ModifyImageProperty(imageSourceObj : image.ImageSource) {
 
 ## modifyImageProperty^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 modifyImageProperty(key: string, value: string, callback: AsyncCallback<void>): void
 

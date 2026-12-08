@@ -1,6 +1,6 @@
 # @Reusable：组件复用
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 为了降低反复创建销毁自定义组件带来的性能开销，开发者可以使用@Reusable装饰@Component装饰的自定义组件，实现组件复用。@Reusable支持通过reuseId标识不同类型的可复用组件，提供aboutToReuse回调接收复用参数，并支持配置内存优化策略。该装饰器适用于列表滚动、频繁切换组件显示与隐藏等需要反复创建销毁组件的场景。
 
@@ -11,7 +11,7 @@
 
 ## @Reusable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 const Reusable: ClassDecorator & ((options: ReusableOptions) => ClassDecorator)
 

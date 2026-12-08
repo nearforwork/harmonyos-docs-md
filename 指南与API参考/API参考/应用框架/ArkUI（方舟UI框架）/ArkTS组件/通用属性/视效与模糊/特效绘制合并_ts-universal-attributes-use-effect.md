@@ -1,6 +1,6 @@
 # 特效绘制合并
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置组件是否应用效果模板，对背景模糊等特效进行绘制合并。
 > 说明
@@ -11,7 +11,7 @@
 
 ## useEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 useEffect(value: boolean): T
 
@@ -35,7 +35,7 @@ useEffect(value: boolean): T
 
 ## useEffect^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 useEffect(useEffect: boolean, effectType: EffectType): T
 
@@ -60,7 +60,7 @@ useEffect(useEffect: boolean, effectType: EffectType): T
 
 ## useEffect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 useEffect(useEffect: Optional<boolean>, effectType?: EffectType): T
 
@@ -85,7 +85,7 @@ useEffect(useEffect: Optional<boolean>, effectType?: EffectType): T
 
 ## EffectType^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 效果模板类型的枚举值。效果模板为预设的视觉效果参数配置，包含模糊半径、饱和度、亮度和颜色等参数。
 

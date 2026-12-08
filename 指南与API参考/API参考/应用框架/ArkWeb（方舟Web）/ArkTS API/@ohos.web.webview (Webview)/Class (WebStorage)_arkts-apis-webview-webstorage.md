@@ -1,12 +1,12 @@
 # Class (WebStorage)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通过WebStorage可管理Web SQL数据库接口和HTML5 Web存储接口，每个应用中的所有Web组件共享一个WebStorage。
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 WebStorage提供对Web存储数据的管理能力，包括Web SQL数据库和HTML5 Web存储API，主要解决以下问题：
 
@@ -16,7 +16,7 @@ WebStorage提供对Web存储数据的管理能力，包括Web SQL数据库和HTM
 
 ### 基本概念
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **源（Origin）**：Web存储的数据隔离单位，相同源下的页面可以共享存储数据。
 * **配额（Quota）**：每个源允许使用的最大存储空间，以字节为单位。
@@ -24,7 +24,7 @@ WebStorage提供对Web存储数据的管理能力，包括Web SQL数据库和HTM
 
 ### 关键设计
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 WebStorage采用统一管理的设计模式：
 
@@ -35,7 +35,7 @@ WebStorage采用统一管理的设计模式：
 
 ### 使用示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -67,7 +67,7 @@ webview.WebStorage.deleteOrigin('https://example.com');
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -75,7 +75,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## deleteOrigin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static deleteOrigin(origin: string): void
 
@@ -226,7 +226,7 @@ struct WebComponent {
 
 ## getOrigins
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getOrigins(callback: AsyncCallback<Array<WebStorageOrigin>>): void
 
@@ -292,7 +292,7 @@ struct WebComponent {
 
 ## getOrigins
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getOrigins(): Promise<Array<WebStorageOrigin>>
 
@@ -358,7 +358,7 @@ struct WebComponent {
 
 ## getOriginQuota
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getOriginQuota(origin: string, callback: AsyncCallback<number>): void
 
@@ -427,7 +427,7 @@ struct WebComponent {
 
 ## getOriginQuota
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getOriginQuota(origin: string): Promise<number>
 
@@ -501,7 +501,7 @@ struct WebComponent {
 
 ## getOriginUsage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getOriginUsage(origin: string, callback: AsyncCallback<number>): void
 
@@ -570,7 +570,7 @@ struct WebComponent {
 
 ## getOriginUsage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static getOriginUsage(origin: string): Promise<number>
 
@@ -642,7 +642,7 @@ struct WebComponent {
 
 ## deleteAllData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static deleteAllData(incognito?: boolean): void
 

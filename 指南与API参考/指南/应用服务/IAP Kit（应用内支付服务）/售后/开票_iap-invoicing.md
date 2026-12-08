@@ -8,14 +8,14 @@
 
 1. 选择"手机设置 > 华为账号 > 付款与账单 > 发票中心"，点击"开发票"，在需要开发票的订单后，点击"下一步"，进入"开发票"页面。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/zagaWUguQ6yWVa-Kf7yaGQ/zh-cn_image_0000002797992766.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B0A355256581C3461B1992E0BBD6ABC51F974F760AD2252B08543156E85EE8B)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/MxTxFcKtQnOSJqId7HOUYA/zh-cn_image_0000002826632633.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=19A77939023A1430B467E4B3CA2F2A671D23436FC683D11C8D8FCE1F21E080B8)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/piQg5ke0RaiPd2SS7a1Bdw/zh-cn_image_0000002801148184.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=93A5445EC43D21386C0327A96AEED378C22E2630851637BD09C997EBA299FFB0)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/wQ2tCWDrShaj765Z8jJt6w/zh-cn_image_0000002829708037.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E3CB4A5AA4F1663B48E25B7BD39911C1D660284202866CB7E4FBF7F17ADED14)
 2. 在"开发票"页面，选择发票类型、抬头类型，输入发票抬头、税号和电子邮箱，然后提交开发票申请，提交后等待即可。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/wtgHEwbRRfGoVu1GdDzQpw/zh-cn_image_0000002826512691.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=A66645E924BD3EFB8F8C114AF6609A38F40B8CB19C939A678CCA13E92378D007)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9/v3/5TDUViFlReqygoj7asHd_A/zh-cn_image_0000002829747981.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=46A46A63B80E466686E45BBB24022A999764FD212058FA4A38388DB268049C70)
 
    用户提交开发票申请后，返回"发票中心"页面，在"我的发票"中查看所有订单的开发票状态。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/lBxrO7YdRAORtEtwey9uOg/zh-cn_image_0000002798152696.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D7258C47E52DE5C0E8D052D2BAF288145A49835F657FB90199565A454913759)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/jB962yltQ5aCaVXXd9WkYQ/zh-cn_image_0000002801308126.png?HW-CC-KV=V1&HW-CC-Date=20261208T060754Z&HW-CC-Expire=31536000000&HW-CC-Sign=70FCCAB332FBEFE1A67B3DE2098EDA5C563F31D7159F7C50495D7BAA1990892C)
 
 ## 应用内接入开发票入口
 

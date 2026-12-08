@@ -1,6 +1,6 @@
 # Rating
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供在给定范围内选择评分的组件，通常用于商品评价、内容打分等应用场景。
 > 说明
@@ -11,13 +11,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Rating(options?: RatingOptions)
 
@@ -35,11 +35,11 @@ Rating(options?: RatingOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### stars
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stars(value: number)
 
@@ -59,7 +59,7 @@ stars(value: number)
 
 ### stars^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stars(starCount: Optional<number>)
 
@@ -81,7 +81,7 @@ stars(starCount: Optional<number>)
 
 ### stepSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stepSize(value: number)
 
@@ -101,7 +101,7 @@ stepSize(value: number)
 
 ### stepSize^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stepSize(size: Optional<number>)
 
@@ -123,7 +123,7 @@ stepSize(size: Optional<number>)
 
 ### starStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 starStyle(options: StarStyleOptions)
 
@@ -147,7 +147,7 @@ starStyle(options: StarStyleOptions)
 
 ### starStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 starStyle(options: Optional<StarStyleOptions>)
 
@@ -181,7 +181,7 @@ starStyle(options: Optional<StarStyleOptions>)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: ContentModifier<RatingConfiguration>)
 
@@ -201,7 +201,7 @@ contentModifier(modifier: ContentModifier<RatingConfiguration>)
 
 ### contentModifier^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: Optional<ContentModifier<RatingConfiguration>>)
 
@@ -221,11 +221,11 @@ contentModifier(modifier: Optional<ContentModifier<RatingConfiguration>>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback:(value: number) => void)
 
@@ -245,7 +245,7 @@ onChange(callback:(value: number) => void)
 
 ### onChange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback:Optional<OnRatingChangeCallback>)
 
@@ -267,7 +267,7 @@ onChange(callback:Optional<OnRatingChangeCallback>)
 
 ## OnRatingChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnRatingChangeCallback = (rating: number) => void
 
@@ -287,7 +287,7 @@ type OnRatingChangeCallback = (rating: number) => void
 
 ## 键盘走焦规格
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |按键|功能描述|
 |:----------|:------------------------------|
@@ -299,7 +299,7 @@ type OnRatingChangeCallback = (rating: number) => void
 
 ## RatingConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。继承自[CommonConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-content-modifier#commonconfigurationt)。
 
@@ -319,7 +319,7 @@ type OnRatingChangeCallback = (rating: number) => void
 
 ## RatingOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 评分组件的信息。
 > 说明
@@ -341,7 +341,7 @@ type OnRatingChangeCallback = (rating: number) => void
 
 ## StarStyleOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 评分组件选中、未选中以及部分选中的星级样式。
 > 说明
@@ -368,11 +368,11 @@ type OnRatingChangeCallback = (rating: number) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置默认评分样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何创建默认星型评分样式。
 
@@ -429,11 +429,11 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/gn4IYDsDQkmkz8JjYnzowg/zh-cn_image_0000002798153604.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D3AC1E29159F5C529401236EFE57D6A5D4433D4AB2157516B5900C4E91758AC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/7efmK1KySSGwOIIRcjJaCg/zh-cn_image_0000002801309030.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=26A647D04335A6B77A2DBFF6AFF3E654D64417D29BDD3E8C5893DE7AB3EEF23F)
 
 ### 示例2（自定义评分条）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例实现自定义评分条，其中每个圆圈表示0.5分。ratingIndicator为true时，评分条作为指示器使用，不可改变评分。ratingStars用于设置评分总数，ratingStepSize用于设置评分步长。
 
@@ -637,11 +637,11 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/3BQLIlFCRpmBBrpVg66KaQ/zh-cn_image_0000002797993670.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25C5DC6BA8EB4C56FB9581142766C70BB2620D2D356515E9CCA64BE8BC67713)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/Wu9KaMMCSQqcPNWtsAMW-Q/zh-cn_image_0000002801149086.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A53E185B45C20D43713B93EF8FE4C881A18BCD88ACB4FF4F179D64256FAE4D6E)
 
 ### 示例3（通过Resource资源设置评分的样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过Resource资源配置starStyle，实现自定义星级图片链接，API version 20之后推荐使用该方法设置样式。
 
@@ -677,11 +677,11 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c9/v3/FRsTgS8HTlyNZX6B4qPY4w/zh-cn_image_0000002826633541.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=1F31D2847FCFE61B4445FF286809C065D91F630F6F785563EC20BBD14394EFD6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/d_wHtkADRju_QkyXlwRDvQ/zh-cn_image_0000002829708941.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=F0D66F7D08C87F595BCAEAE99B4F46C11FD3168EAB6128ABD1EFC6450A19AB29)
 
 ### 示例4（设置评分的样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 以下示例展示了如何通过配置starStyle实现自定义星级的图片链接。
 > 说明
@@ -719,5 +719,5 @@ struct RatingExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/dBBU-EncQy6yF1l3ECboCA/zh-cn_image_0000002826633541.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DC1EF5068C754DD8C25A8EA791BE74403396CF177BE8C591E1B9BC6F876BAB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ea/v3/GBQKXVUcTMalORXF68q4bQ/zh-cn_image_0000002829708941.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CFF8B94C1FC63768463F359FD8DAD069B01581FE774F150179FF1E623CD5D5D)
 

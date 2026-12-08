@@ -15,7 +15,7 @@
 
 3. 解压ohpm-repo私仓工具包。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/VBdKk0FqQfqwPEXtsS4naw/zh-cn_image_0000002792863616.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=718C6F312AB16CFC88CAB0950F307DCCC0C9AF41F71117BA37D8D66A82CFFAF2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/CzYlBUAtS9eQa19hgsQkAA/zh-cn_image_0000002792863616.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E2E44C6019D84606BC444DA436C0ADB21532172ED9D886DA6C7128F987573C1)
 
 
 4. 请将ohpm-repo工具包解压目录中bin目录的路径配置到[系统环境变量](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo-faq#section1270373714319)path中，执行如下查询命令:

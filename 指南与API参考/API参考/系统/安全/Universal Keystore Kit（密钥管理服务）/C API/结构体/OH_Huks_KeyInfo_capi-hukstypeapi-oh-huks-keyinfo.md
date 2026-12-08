@@ -1,6 +1,6 @@
 # OH_Huks_KeyInfo
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```c
 struct OH_Huks_KeyInfo {...}
@@ -8,7 +8,7 @@ struct OH_Huks_KeyInfo {...}
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 定义密钥信息的结构体类型。
 
@@ -20,11 +20,11 @@ struct OH_Huks_KeyInfo {...}
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|描述|
 |:---------------------------------------------------------------------------------------------------------------------------------------|:----------|

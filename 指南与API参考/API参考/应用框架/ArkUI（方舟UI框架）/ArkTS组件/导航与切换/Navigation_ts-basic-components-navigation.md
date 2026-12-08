@@ -1,6 +1,6 @@
 # Navigation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation组件是路由导航的根视图容器，一般作为Page页面的根容器使用，其内部默认包含了标题栏、内容区和工具栏，其中内容区默认首页显示导航内容（Navigation的子组件）或非首页显示（[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)的子组件），首页和非首页通过路由进行切换。
 > 说明
@@ -19,7 +19,7 @@ Navigation组件是路由导航的根视图容器，一般作为Page页面的根
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
@@ -29,11 +29,11 @@ Navigation组件是路由导航的根视图容器，一般作为Page页面的根
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Navigation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation()
 
@@ -45,7 +45,7 @@ Navigation()
 
 ### Navigation^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation(pathInfos: NavPathStack)
 
@@ -65,7 +65,7 @@ Navigation(pathInfos: NavPathStack)
 
 ### Navigation^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 Navigation(pathInfos: NavPathStack, homeDestination: HomePathInfo)
 
@@ -94,13 +94,13 @@ Navigation(pathInfos: NavPathStack, homeDestination: HomePathInfo)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### title
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 title(value: ResourceStr | CustomBuilder | NavigationCommonTitle | NavigationCustomTitle, options?: NavigationTitleOptions)
 
@@ -122,7 +122,7 @@ title(value: ResourceStr | CustomBuilder | NavigationCommonTitle | NavigationCus
 
 ### menus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menus(value: Array<NavigationMenuItem> | CustomBuilder)
 
@@ -140,7 +140,7 @@ menus(value: Array<NavigationMenuItem> | CustomBuilder)
 
 ### menus^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 menus(items: Array<NavigationMenuItem> | CustomBuilder, options?: NavigationMenuOptions)
 
@@ -164,7 +164,7 @@ menus(items: Array<NavigationMenuItem> | CustomBuilder, options?: NavigationMenu
 
 ### titleMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 titleMode(value: NavigationTitleMode)
 
@@ -182,7 +182,7 @@ titleMode(value: NavigationTitleMode)
 
 ### toolbarConfiguration^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toolbarConfiguration(value: Array<ToolbarItem> | CustomBuilder, options?: NavigationToolbarOptions)
 
@@ -206,7 +206,7 @@ toolbarConfiguration(value: Array<ToolbarItem> | CustomBuilder, options?: Naviga
 
 ### hideToolBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideToolBar(value: boolean)
 
@@ -224,7 +224,7 @@ hideToolBar(value: boolean)
 
 ### hideToolBar^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideToolBar(hide: boolean, animated: boolean)
 
@@ -245,7 +245,7 @@ hideToolBar(hide: boolean, animated: boolean)
 
 ### hideTitleBar
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideTitleBar(value: boolean)
 
@@ -263,7 +263,7 @@ hideTitleBar(value: boolean)
 
 ### hideTitleBar^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideTitleBar(hide: boolean, animated: boolean)
 
@@ -284,7 +284,7 @@ hideTitleBar(hide: boolean, animated: boolean)
 
 ### hideBackButton
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideBackButton(value: boolean)
 
@@ -302,7 +302,7 @@ hideBackButton(value: boolean)
 
 ### navBarWidth^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 navBarWidth(value: Length)
 
@@ -322,7 +322,7 @@ navBarWidth(value: Length)
 
 ### navBarPosition^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 navBarPosition(value: NavBarPosition)
 
@@ -340,7 +340,7 @@ navBarPosition(value: NavBarPosition)
 
 ### mode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mode(value: NavigationMode)
 
@@ -358,7 +358,7 @@ mode(value: NavigationMode)
 
 ### backButtonIcon^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 backButtonIcon(value: string | PixelMap | Resource | SymbolGlyphModifier)
 
@@ -379,7 +379,7 @@ backButtonIcon(value: string | PixelMap | Resource | SymbolGlyphModifier)
 
 ### backButtonIcon^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 backButtonIcon(icon: string | PixelMap | Resource | SymbolGlyphModifier, accessibilityText?: ResourceStr)
 
@@ -405,7 +405,7 @@ backButtonIcon(icon: string | PixelMap | Resource | SymbolGlyphModifier, accessi
 
 ### hideNavBar^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hideNavBar(value: boolean)
 
@@ -425,7 +425,7 @@ hideNavBar(value: boolean)
 
 ### navDestination^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 navDestination(builder: (name: string, param: unknown) => void)
 
@@ -445,7 +445,7 @@ navDestination(builder: (name: string, param: unknown) => void)
 
 ### navBarWidthRange^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 navBarWidthRange(value: [Dimension, Dimension])
 
@@ -475,7 +475,7 @@ navBarWidthRange(value: [Dimension, Dimension])
 
 ### minContentWidth^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 minContentWidth(value: Dimension)
 
@@ -495,7 +495,7 @@ minContentWidth(value: Dimension)
 
 ### ignoreLayoutSafeArea^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafeAreaEdge>)
 
@@ -524,7 +524,7 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
 
 ### systemBarStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 systemBarStyle(style: Optional<SystemBarStyle>)
 
@@ -557,7 +557,7 @@ systemBarStyle(style: Optional<SystemBarStyle>)
 
 ### recoverable^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 recoverable(recoverable: Optional<boolean>)
 
@@ -581,7 +581,7 @@ recoverable(recoverable: Optional<boolean>)
 
 ### enableDragBar^14+^
 
-> phone 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableDragBar(isEnabled: Optional<boolean>)
 
@@ -601,7 +601,7 @@ enableDragBar(isEnabled: Optional<boolean>)
 
 ### enableModeChangeAnimation^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableModeChangeAnimation(isEnabled: Optional<boolean>)
 
@@ -621,7 +621,7 @@ enableModeChangeAnimation(isEnabled: Optional<boolean>)
 
 ### enableToolBarAdaptation^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 enableToolBarAdaptation(enable: Optional<boolean>)
 
@@ -641,7 +641,7 @@ enableToolBarAdaptation(enable: Optional<boolean>)
 
 ### splitPlaceholder^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 splitPlaceholder(placeholder: ComponentContent)
 
@@ -661,7 +661,7 @@ Navigation双栏模式下，支持设置右侧页面显示默认占位页，占�
 
 ### divider^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 divider(style: NavigationDividerStyle | null)
 
@@ -681,7 +681,7 @@ divider(style: NavigationDividerStyle | null)
 
 ### enableVisibilityLifecycleWithContentCover^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 enableVisibilityLifecycleWithContentCover(isEnabled: Optional<boolean>)
 
@@ -704,7 +704,7 @@ enableVisibilityLifecycleWithContentCover(isEnabled: Optional<boolean>)
 
 ### configuration
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 configuration(config: NavigationConfiguration)
 
@@ -726,7 +726,7 @@ configuration(config: NavigationConfiguration)
 
 ### subTitle^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 subTitle(value: string)
 
@@ -745,7 +745,7 @@ subTitle(value: string)
 
 ### toolBar^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toolBar(value: object | CustomBuilder)
 
@@ -772,11 +772,11 @@ toolBar(value: object | CustomBuilder)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onTitleModeChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onTitleModeChange(callback: (titleMode: NavigationTitleMode) => void)
 
@@ -794,7 +794,7 @@ onTitleModeChange(callback: (titleMode: NavigationTitleMode) => void)
 
 ### onNavBarStateChange^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onNavBarStateChange(callback: (isVisible: boolean) => void)
 
@@ -812,7 +812,7 @@ onNavBarStateChange(callback: (isVisible: boolean) => void)
 
 ### onNavigationModeChange^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onNavigationModeChange(callback: (mode: NavigationMode) => void)
 
@@ -832,7 +832,7 @@ onNavigationModeChange(callback: (mode: NavigationMode) => void)
 
 ### customNavContentTransition^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 customNavContentTransition(delegate:(from: NavContentInfo, to: NavContentInfo, operation: NavigationOperation) => NavigationAnimatedTransition | undefined)
 
@@ -863,7 +863,7 @@ customNavContentTransition(delegate:(from: NavContentInfo, to: NavContentInfo, o
 
 ## NavPathStack^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation导航控制器，以栈的数据结构管理Navigation中所有的子页面，并提供栈操作的方法用于控制Navigation中子页面的切换。
 
@@ -885,7 +885,7 @@ Navigation导航控制器，以栈的数据结构管理Navigation中所有的子
 
 ### constructor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -899,7 +899,7 @@ constructor()
 
 ### pushPath^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPath(info: NavPathInfo, animated?: boolean): void
 
@@ -920,7 +920,7 @@ pushPath(info: NavPathInfo, animated?: boolean): void
 
 ### pushPath^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPath(info: NavPathInfo, options?: NavigationOptions): void
 
@@ -941,7 +941,7 @@ pushPath(info: NavPathInfo, options?: NavigationOptions): void
 
 ### pushPathByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPathByName(name: string, param: unknown, animated?: boolean): void
 
@@ -963,7 +963,7 @@ pushPathByName(name: string, param: unknown, animated?: boolean): void
 
 ### pushPathByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushPathByName(name: string, param: Object, onPop: import('../api/@ohos.base').Callback<PopInfo>, animated?: boolean): void
 
@@ -986,7 +986,7 @@ pushPathByName(name: string, param: Object, onPop: import('../api/@ohos.base').C
 
 ### pushDestination^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushDestination(info: NavPathInfo, animated?: boolean): Promise<void>
 
@@ -1027,7 +1027,7 @@ pushDestination(info: NavPathInfo, animated?: boolean): Promise<void>
 
 ### pushDestination^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushDestination(info: NavPathInfo, options?: NavigationOptions): Promise<void>
 
@@ -1068,7 +1068,7 @@ pushDestination(info: NavPathInfo, options?: NavigationOptions): Promise<void>
 
 ### pushDestinationByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushDestinationByName(name: string, param: Object, animated?: boolean): Promise<void>
 
@@ -1110,7 +1110,7 @@ pushDestinationByName(name: string, param: Object, animated?: boolean): Promise<
 
 ### pushDestinationByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pushDestinationByName(name: string, param: Object, onPop: import('../api/@ohos.base').Callback<PopInfo>, animated?: boolean): Promise<void>
 
@@ -1153,7 +1153,7 @@ pushDestinationByName(name: string, param: Object, onPop: import('../api/@ohos.b
 
 ### replacePath^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePath(info: NavPathInfo, animated?: boolean): void
 
@@ -1174,7 +1174,7 @@ replacePath(info: NavPathInfo, animated?: boolean): void
 
 ### replacePath^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePath(info: NavPathInfo, options?: NavigationOptions): void
 
@@ -1195,7 +1195,7 @@ replacePath(info: NavPathInfo, options?: NavigationOptions): void
 
 ### replacePathByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replacePathByName(name: string, param: Object, animated?: boolean): void
 
@@ -1217,7 +1217,7 @@ replacePathByName(name: string, param: Object, animated?: boolean): void
 
 ### replaceDestination^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 replaceDestination(info: NavPathInfo, options?: NavigationOptions): Promise<void>
 
@@ -1255,7 +1255,7 @@ replaceDestination(info: NavPathInfo, options?: NavigationOptions): Promise<void
 
 ### removeByIndexes^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeByIndexes(indexes: Array<number>): number
 
@@ -1281,7 +1281,7 @@ removeByIndexes(indexes: Array<number>): number
 
 ### removeByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeByName(name: string): number
 
@@ -1307,7 +1307,7 @@ removeByName(name: string): number
 
 ### removeByNavDestinationId^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeByNavDestinationId(navDestinationId: string): boolean
 
@@ -1333,7 +1333,7 @@ removeByNavDestinationId(navDestinationId: string): boolean
 
 ### pop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pop(animated?: boolean): NavPathInfo | undefined
 
@@ -1378,7 +1378,7 @@ pop(animated?: boolean): NavPathInfo | undefined
 
 ### pop^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pop(result: Object, animated?: boolean): NavPathInfo | undefined
 
@@ -1424,7 +1424,7 @@ pop(result: Object, animated?: boolean): NavPathInfo | undefined
 
 ### popToName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popToName(name: string, animated?: boolean): number
 
@@ -1451,7 +1451,7 @@ popToName(name: string, animated?: boolean): number
 
 ### popToName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popToName(name: string, result: Object, animated?: boolean): number
 
@@ -1479,7 +1479,7 @@ popToName(name: string, result: Object, animated?: boolean): number
 
 ### popToIndex^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popToIndex(index: number, animated?: boolean): void
 
@@ -1500,7 +1500,7 @@ popToIndex(index: number, animated?: boolean): void
 
 ### popToIndex^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popToIndex(index: number, result: Object, animated?: boolean): void
 
@@ -1522,7 +1522,7 @@ popToIndex(index: number, result: Object, animated?: boolean): void
 
 ### moveToTop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveToTop(name: string, animated?: boolean): number
 
@@ -1549,7 +1549,7 @@ moveToTop(name: string, animated?: boolean): number
 
 ### moveIndexToTop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 moveIndexToTop(index: number, animated?: boolean): void
 
@@ -1570,7 +1570,7 @@ moveIndexToTop(index: number, animated?: boolean): void
 
 ### clear^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(animated?: boolean): void
 
@@ -1590,7 +1590,7 @@ clear(animated?: boolean): void
 
 ### getAllPathName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllPathName(): Array<string>
 
@@ -1610,7 +1610,7 @@ getAllPathName(): Array<string>
 
 ### getParamByIndex^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParamByIndex(index: number): unknown | undefined
 
@@ -1636,7 +1636,7 @@ getParamByIndex(index: number): unknown | undefined
 
 ### getParamByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParamByName(name: string): Array<unknown>
 
@@ -1662,7 +1662,7 @@ getParamByName(name: string): Array<unknown>
 
 ### getIndexByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIndexByName(name: string): Array<number>
 
@@ -1688,7 +1688,7 @@ getIndexByName(name: string): Array<number>
 
 ### size^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 size(): number
 
@@ -1708,7 +1708,7 @@ size(): number
 
 ### disableAnimation^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableAnimation(value: boolean): void
 
@@ -1728,7 +1728,7 @@ disableAnimation(value: boolean): void
 
 ### getParent^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getParent(): NavPathStack | null
 
@@ -1750,7 +1750,7 @@ getParent(): NavPathStack | null
 
 ### setInterception^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setInterception(interception: NavigationInterception): void
 
@@ -1770,7 +1770,7 @@ setInterception(interception: NavigationInterception): void
 
 ### getPathStack^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 getPathStack(): Array<NavPathInfo>
 
@@ -1790,7 +1790,7 @@ getPathStack(): Array<NavPathInfo>
 
 ### setPathStack^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 setPathStack(pathStack: Array<NavPathInfo>, animated?: boolean): void
 
@@ -1816,7 +1816,7 @@ setPathStack(pathStack: Array<NavPathInfo>, animated?: boolean): void
 
 ### preloadPath
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 preloadPath(info: NavPathInfo, options?: PreloadOptions): Promise<void>
 
@@ -1855,13 +1855,13 @@ preloadPath(info: NavPathInfo, options?: PreloadOptions): Promise<void>
 
 ## NavPathInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 路由页面信息。
 
 ### constructor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(name: string, param: unknown, onPop?: import('../api/@ohos.base').Callback<PopInfo>, isEntry?: boolean)
 
@@ -1884,7 +1884,7 @@ constructor(name: string, param: unknown, onPop?: import('../api/@ohos.base').Ca
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 NavPathInfo参数信息。
 
@@ -1902,7 +1902,7 @@ NavPathInfo参数信息。
 
 ## PopInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下一个页面返回的回调信息载体。
 
@@ -1919,7 +1919,7 @@ NavPathInfo参数信息。
 
 ## NavContentInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 跳转Destination信息。
 
@@ -1939,7 +1939,7 @@ NavPathInfo参数信息。
 
 ## NavigationAnimatedTransition^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义转场动画协议，开发者需实现该协议来定义Navigation路由跳转的跳转动画。
 
@@ -1958,7 +1958,7 @@ NavPathInfo参数信息。
 
 ## NavigationTransitionProxy ^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 自定义转场动画代理对象。
 
@@ -1966,7 +1966,7 @@ NavPathInfo参数信息。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 NavigationTransitionProxy参数信息。
 
@@ -1984,7 +1984,7 @@ NavigationTransitionProxy参数信息。
 
 ### finishTransition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishTransition(): void;
 
@@ -1998,7 +1998,7 @@ finishTransition(): void;
 
 ### cancelTransition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 cancelTransition?(): void;
 
@@ -2012,7 +2012,7 @@ cancelTransition?(): void;
 
 ### updateTransition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateTransition?(progress: number): void;
 
@@ -2035,7 +2035,7 @@ updateTransition?(progress: number): void;
 
 ## NavigationInterception^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation跳转拦截对象。
 
@@ -2052,7 +2052,7 @@ Navigation跳转拦截对象。
 
 ### InterceptionShowCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type InterceptionShowCallback = (from: NavDestinationContext | NavBar, to: NavDestinationContext | NavBar, operation: NavigationOperation, isAnimated: boolean) => void
 
@@ -2075,7 +2075,7 @@ Navigation页面跳转前和页面跳转后的拦截回调。
 
 ### InterceptionModeCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type InterceptionModeCallback = (mode: NavigationMode) => void
 
@@ -2095,7 +2095,7 @@ Navigation单双栏显示状态发生变更时的拦截回调。
 
 ### InterceptionCallback^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type InterceptionCallback = (from: NavPathInfo | NavBar, to: NavPathInfo | NavBar, pathStack: NavPathStack, operation: NavigationOperation, isAnimated: boolean) => void
 
@@ -2119,7 +2119,7 @@ Navigation页面跳转前的拦截回调。
 
 ## NavBar^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NavBar = 'navBar'
 
@@ -2137,7 +2137,7 @@ Navigation首页名字。
 
 ## NavigationMenuItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 导航菜单项，包括菜单图标和菜单信息。
 
@@ -2153,7 +2153,7 @@ Navigation首页名字。
 
 ## ToolbarItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 工具栏可配置参数。
 
@@ -2173,7 +2173,7 @@ Navigation首页名字。
 
 ## ToolbarItemStatus^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 工具栏单个选项的状态。
 
@@ -2191,7 +2191,7 @@ Navigation首页名字。
 
 ## NavigationTitleMode枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标题栏显示模式。
 
@@ -2207,7 +2207,7 @@ Navigation首页名字。
 
 ## NavigationCommonTitle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation通用标题。
 
@@ -2222,7 +2222,7 @@ Navigation通用标题。
 
 ## NavigationCustomTitle^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Navigation自定义标题。
 
@@ -2237,7 +2237,7 @@ Navigation自定义标题。
 
 ## NavigationDividerStyle^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 Navigation分割线颜色及上下边距。
 
@@ -2255,7 +2255,7 @@ Navigation分割线颜色及上下边距。
 
 ## NavBarPosition^9+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 导航页位置。
 
@@ -2270,7 +2270,7 @@ Navigation分割线颜色及上下边距。
 
 ## NavigationMode^9+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 导航页显示模式。Navigation处于分栏显示状态时，导航页和内容区之间会显示分割线。
 
@@ -2301,7 +2301,7 @@ Navigation分割线颜色及上下边距。
 
 ## NavigationOperation^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 页面跳转类型。
 
@@ -2319,7 +2319,7 @@ Navigation分割线颜色及上下边距。
 
 ## BarStyle^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标题栏或工具栏的布局样式。NavDestination的工具栏不支持设置该属性。
 
@@ -2335,7 +2335,7 @@ Navigation分割线颜色及上下边距。
 
 ## ScrollEffectType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 标题栏滚动模糊效果类型。
 
@@ -2354,7 +2354,7 @@ Navigation分割线颜色及上下边距。
 
 ## ScrollEffectOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 标题栏滚动模糊效果选项。
 > 说明
@@ -2377,7 +2377,7 @@ Navigation分割线颜色及上下边距。
 
 ## NavigationTitleOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标题栏选项。
 
@@ -2412,7 +2412,7 @@ Navigation分割线颜色及上下边距。
 
 ## NavigationToolbarOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 工具栏选项。
 
@@ -2432,7 +2432,7 @@ Navigation分割线颜色及上下边距。
 
 ## NavigationMenuOptions^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 页面右上角菜单选项。
 
@@ -2448,7 +2448,7 @@ Navigation分割线颜色及上下边距。
 
 ## LaunchMode^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 路由栈操作模式。
 
@@ -2467,7 +2467,7 @@ Navigation分割线颜色及上下边距。
 
 ## NavigationOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 路由栈操作选项。
 
@@ -2484,7 +2484,7 @@ Navigation分割线颜色及上下边距。
 
 ## PreloadOptions
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 预加载页面选项。
 
@@ -2502,7 +2502,7 @@ Navigation分割线颜色及上下边距。
 
 ## NavigationConfiguration
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 Navigation配置项。
 
@@ -2520,7 +2520,7 @@ Navigation配置项。
 
 ## MoreButtonOptions^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 更多图标的菜单选项。
 
@@ -2538,7 +2538,7 @@ Navigation配置项。
 
 ## SystemBarStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SystemBarStyle = import('../api/@ohos.window').default.SystemBarStyle
 
@@ -2556,7 +2556,7 @@ type SystemBarStyle = import('../api/@ohos.window').default.SystemBarStyle
 
 ## Material
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type Material = import('../api/@ohos.arkui.uiMaterial').default.Material
 
@@ -2576,7 +2576,7 @@ type Material = import('../api/@ohos.arkui.uiMaterial').default.Material
 
 ## HomePathInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 主页NavDestination的信息。
 
@@ -2593,13 +2593,13 @@ type Material = import('../api/@ohos.arkui.uiMaterial').default.Material
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例效果请以真机为准，系统路由表不支持预览器以及模拟器。
 
 ### 示例1（Navigation页面布局）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示Navigation页面的布局包括标题栏[title](#title)，菜单栏[menus](#menus)，内容区和工具栏[toolbarConfiguration](#toolbarconfiguration10)。
 
@@ -2705,11 +2705,11 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/ZvP3dMdjTz2Jzuk8U3HI1w/zh-cn_image_0000002826633473.png?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A6297A7E199D812EA4D98B3B718720DE6EED5D141BC6F14C99F5BA617393AE7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/HaPWvQuVQyiRCwBi9jnpFA/zh-cn_image_0000002829708873.png?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=D27C95BEBA02CB6E1AD78FE1B71A4DBF61625567BDDA9D075FB62AA545A6D877)
 
 ### 示例2（使用导航控制器方法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示[NavPathStack](#navpathstack10)中方法的使用及路由拦截。
 
@@ -2972,11 +2972,11 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/GNWzwBApQNeP0YBOAGJ0vA/zh-cn_image_0000002826513533.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=D2B588A2702D42F4F59C3A99E878285DCA0AACDE61FE276112808F95E92A4C3F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/ljJjAgCwQZq7qAR-8MfIQg/zh-cn_image_0000002829748819.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=93E4C379DC0FE7CDD43935B09D33AE3E2EB35231916A835F50FE845184518713)
 
 ### 示例3（设置可交互转场动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示设置每个[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)子页面的自定义转场动画及可交互转场动画。
 
@@ -3458,11 +3458,11 @@ export class CustomTransition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/B08OgXHJTwehUlq0ViHe6w/zh-cn_image_0000002798153538.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=9488F1A3BF2319B451FEEB1D83B28BC850830EBF31C6C2086860B8FD3405EE9B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/89/v3/4B1ukNelSPGKiI6LXW62vQ/zh-cn_image_0000002801308964.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=8EEFE7A152A69491D6E5BF479B5D1F970CBA4D654D95EE32C4609CFE3DE678CB)
 
 ### 示例4（Navigation带参返回）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示Navigation通过[NavPathStack](#navpathstack10)提供的接口来实现将设置的参数传给上一级页面。
 
@@ -3751,11 +3751,11 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/qAaDE03-QCOTu3nk665fEA/zh-cn_image_0000002797993604.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F9D23D99EA58285210383368FB605943578C9857F6385AEF314BD4A975F3A89)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/QjQqrNShRPaqni-iBn4IIQ/zh-cn_image_0000002801149020.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDB93D8ADB6032BBBAC986552ADA002D548A6128DC2A48DB33620851B1A210DE)
 
 ### 示例5（设置背景颜色和模糊效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示设置Navigation主页的标题栏、工具栏和[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)页面的标题栏的背景颜色和背景模糊效果。
 
@@ -4049,11 +4049,11 @@ export const EFFECT_OPTION_2: BackgroundEffectOptions = {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4d/v3/HY2On8kxTE2f1tDgIOS-dA/zh-cn_image_0000002826633475.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=F44E307A5F7CE2263DC127E44C497D4A712658F5E453C1FB41C9E28C89297209)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/G4vY7tVwRAqRLxjIRZ9Ntw/zh-cn_image_0000002829708875.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A1385A811AEF422D507D43F8647712EB9FB8489CDFF669D2C70B2F6E0E1C335)
 
 ### 示例6（嵌套场景下获取外层栈）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示在嵌套Navigation场景下，如何获取父[NavPathStack](#navpathstack10)。
 
@@ -4122,11 +4122,11 @@ export function PageOneBuilder(name: string) {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/WLUrtRMLSv6ElyiE4Pt06A/zh-cn_image_0000002826513535.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD08B8C9024ADA90A9794F2C288435F577E01D912D5543C7AEFE20219E89840D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/YwDGF_LeTEyG5s0Ty8ECWA/zh-cn_image_0000002829748821.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=0CA3DC47E216EB79EA5966C1F5479379F607689834CAE3BDA006D218B221B352)
 
 ### 示例7（通过onReady获取栈）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示如下两点功能：
 
@@ -4237,11 +4237,11 @@ struct NavigationExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/Cgnbt-q7TQe6jJnzy4W3nQ/zh-cn_image_0000002798153540.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=642CA33A1B07EFF00A50239AF0BE8FBF4F38D53736CA7FF70B5BD5B717D0C337)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/6HMZW_hBRjSWfLYHs-JOcA/zh-cn_image_0000002801308966.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2C64CAF7784471A0F7FFE5B316F01DF89F23FCAB5FF7F0C86A69803F7FB44EC)
 
 ### 示例8（NavDestination生命周期时序）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)的[onAppear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-show-hide#onappear)，[onDisAppear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-show-hide#ondisappear)，[onShown](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#onshown10)，[onHidden](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#onhidden10)，[onWillAppear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#onwillappear12)，[onWillDisappear](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#onwilldisappear12)，[onWillShow](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#onwillshow12)，[onWillHide](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#onwillhide12)接口的生命周期时序。
 
@@ -4360,11 +4360,11 @@ struct NavigationExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/HtQm9XuYReSihGQJzQDmZA/zh-cn_image_0000002797993606.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=55912D5AB958E682C5506492B2C1B74451CEDEC9264A61427D04C269A8128915)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/Z6fW9ac7SsGSWIcWpIbxGg/zh-cn_image_0000002801149022.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=E69D5D28AF1B53A1202EB9649712831B4504A3C5D6FD63FB1712274DD74ECB9D)
 
 ### 示例9（标题栏布局效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示Navigation标题栏STACK布局效果。
 
@@ -4434,11 +4434,11 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/zudkVLWaSQ-4Qp5WUQvi9w/zh-cn_image_0000002826633477.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=4142195263DE78C4A967B1E777AE23B86C29E0F652DC60A2306D9CBA3644ED4B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/JfNZf3j5Q6me6onCEn8vhQ/zh-cn_image_0000002829708877.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BD3758CFFF10367B4BF1A5CDC21A59D8339FF39AEDE63211C31CF52B9D1FF2F)
 
 ### 示例10（定义导航控制器派生类）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示如何定义[NavPathStack](#navpathstack10)的派生类和派生类在Navigation中的基本用法。
 
@@ -4586,11 +4586,11 @@ export class NewParam {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/KhpHHUHvRVO1N__gccfY4g/zh-cn_image_0000002826513537.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9E699358ED0AC03F5E75A17A51CD92F128E2FAEB739830F7CE805433B4A27B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/goZES6SNRguMEDb10YkoSQ/zh-cn_image_0000002829748823.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4D3CBE7B9D8E6C720D002C98DD5F295158831C8B49ACA77B98753BBC8AA7AD5)
 
 ### 示例11（使用Symbol组件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示Navigation和[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)如何使用Symbol组件。
 
@@ -4739,11 +4739,11 @@ export struct NavigationMenu {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/YJKFY3Q_S1a_GPXC303QmA/zh-cn_image_0000002798153542.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D1F5108C2DA220BCEE73E089C298E2D721CF60C9045442A09CB398DF6C1C16F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/wPLKl9eFQV-bfpN0fG-H7Q/zh-cn_image_0000002801308968.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F56C48F4F5B4990FDFC8745F162BDAD7C7A19272832260DE64696F282DC9CF6)
 
 ### 示例12（设置自定义标题栏边距）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示Navigation和[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)如何设置自定义标题栏边距，如何通过TextModifier修改主副标题文本样式。
 
@@ -4990,11 +4990,11 @@ export class SubTitleTextModifier extends TextModifier {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/iXcvagRTTgK1RT76lKQmEw/zh-cn_image_0000002797993608.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE33E4B177A93F3971205A0A8F47D1B2C410BB0D0CA81EC3456D47970B27ADDC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/NX9hUOvCTR25_stAvF33NA/zh-cn_image_0000002801149024.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=71F8BF7B158DAD6D3B6F8C7DFF8B4BEA0D4DF5C95E589E52D77AB0189E209B96)
 
 ### 示例13（自定义转场动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要实现Navigation简单的自定义转场动画。
 
@@ -5240,11 +5240,11 @@ export class CustomTransition {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/dzLYljnbRK2ArdQl0uwtrA/zh-cn_image_0000002826633479.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=F1D3C0F4E078D07737EE2AB5F9CC6725FD7CA6385E6D39E0F6D98AACEA8E01B6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Go-YVp82S7CFb-Hfi_RdPg/zh-cn_image_0000002829708879.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=EED53B66DDA448A0C7A464F5E2623BF7DA0DF2C910D34D981DF3EE7EE8C998DE)
 
 ### 示例14（设置Navigation双栏模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要展示Navigation组件在双栏模式下的使用效果，通过[splitPlaceholder](#splitplaceholder20)设置右侧默认占位页，使用[navBarWidthRange](#navbarwidthrange10)配置导航栏宽度范围，并借助[divider](#divider23)属性自定义导航栏与内容区之间的分割线样式。
 
@@ -5378,11 +5378,11 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/WGEOuT5aTV6rClDgBruYIg/zh-cn_image_0000002826513539.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=A38B9F2B48E715F7658DC0B0FEC87D2DD3F02EF69601C09983CAC20599A35610)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/tmKKv3JcTvKJnud6bNUTQw/zh-cn_image_0000002829748825.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=20F5F850B2ACCFE9A43E98F91A73736C24BBD195DFA4082400D90C3E9236094E)
 
 ### 示例15（Navigation工具栏自适应）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要通过[enableToolBarAdaptation](#enabletoolbaradaptation19)属性展示Navigation工具栏自适应能力的启用及关闭。
 
@@ -5451,11 +5451,11 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/yEtZXY5bSnubs7RpTVE7rw/zh-cn_image_0000002798153544.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA9B4F9DAE713CA2593FAADD5CE34CFEBF0F4DD694D49D1A1D02AF3C06B39993)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/9dcN5sziQf--zkT4ezSsHw/zh-cn_image_0000002801308970.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=17EB3B22BCAA7CE5981AFD9615F835E24624D46A3AA49F7B41B2CADE4F412993)
 
 ### 示例16（Navigation使用NavDestination作为导航页）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了Navigation组件通过配置[homeDestination](#navigation20)参数，实现以[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)作为根导航页的效果。
 
@@ -5540,11 +5540,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/OZFAb62ST6ug4i8FFzQ87g/zh-cn_image_0000002797993610.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2D6E6BE7B635B008B4F749834BA97D9E8A5D60A4189A9A9B0A8A7821258A547)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/x-MzhpzGRJ2P8jjCVcD7aw/zh-cn_image_0000002801149026.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D2106EC287F2525731E2B66B9B6904390568AFAB66793BC1ACB369EB2657615)
 
 ### 示例17（使用新增导航控制器方法）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置[setInterception](#setinterception12)方法来实现路由拦截功能，并在[NavDestinationContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination#navdestinationcontext11)中获取mode。
 
@@ -5812,11 +5812,11 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/Lnzl3W9KSDKJiqHF1XuE8g/zh-cn_image_0000002826633481.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=6CEF1720E9230A3DF0500CB6C95523EF4730A546C9C8972BC9C48C89ACA6C372)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/r1Vt5Hh5S2-ZVhFku2-AOA/zh-cn_image_0000002829708881.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=F651CB047B9EE09FEE09BABF901F6A937FB27DB8087054B121D54152693BBA76)
 
 ### 示例18（设置Navigation可恢复）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示如何使用[recoverable](#recoverable14)配置Navigation可恢复，需要开发者在应用模块初始化时启用[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability)的备份恢复功能，可参考[UIAbility备份恢复](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ability-recover-guideline)。
 
@@ -5987,11 +5987,11 @@ export struct NavigationMenu {
 >
 > 5. 点击应用重新进入，可发现页面依然是点击跳转按钮后的页面。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/PvWkPs-6SbijJXOMQFJpnA/zh-cn_image_0000002826513541.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=F83F60037F18613E9D79232819FDB116D9D382DC9B9992243B5C9702714EC3F1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/_TbBaO3rR-a0J9F450fL2A/zh-cn_image_0000002829748827.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA077FCE88F176C901A234B67755E3FE347C7E15E8D5F045793B1E33DA3BB2B)
 
 ### 示例19（设置ScrollEffectOptions开启标题栏滚动模糊）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示如何使用[scrollEffectOptions](#scrolleffectoptions)配置项，开启标题栏滚动模糊效果。
 
@@ -6059,11 +6059,11 @@ struct NavigationExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/LKGZ2NXoSmyQt_-MYq5DXw/zh-cn_image_0000002798153546.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=1447DCE0333C0E9337FBD984D1DABEA768E9B915DAECFBA7930D86D522151413)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/5GxbfcZdQ1KdMPtljo2Y4w/zh-cn_image_0000002801308972.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3D1184431B3FDDD911D91E1866337A962886FB71C4CA01BEFCD3384A26C68EE)
 
 ### 示例20（设置systemMaterial开启标题栏材质效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示如何通过systemMaterial属性设置组件的系统材质，开启标题栏沉浸光感效果。
 
@@ -6201,11 +6201,11 @@ struct NavigationTitleMaterialDemo {
 
 该示例配图为高算力设备强档效果：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/TVnl_CINQZmnrYijo5Jkmw/zh-cn_image_0000002797993612.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=51720B688A60CC5B7A031891A6AA15BD0B9D800AFA28990D3BDB02908595A153)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/PnNK_D_fRm-HvXlsVdhFQw/zh-cn_image_0000002801149028.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B73663A2C661E2FA6FDE8883CEA4A99AA6C7938DDA2C0A2F3044194BEF71A30)
 
 ### 示例21（开启左起右清栈效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示如何使用clearContentStackOnPrimaryNavigation属性，开启Navigation左起右清栈效果。
 
@@ -6309,5 +6309,5 @@ struct NavigationConfig {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/PryuGHOUQum2CIgpYhHreQ/zh-cn_image_0000002826633483.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=B305FA12F8CA8BD9CCEE0A53BA37706852083BF8C2F9F383C8FEE769D79CCEC7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/r8IJ3-1fTfuxaotjRExYjw/zh-cn_image_0000002829708883.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=B642B58F699519B51A1DF8422A7548F2EBD46BEDAC7CAB3ECF19FEF5ABB2DCA3)
 

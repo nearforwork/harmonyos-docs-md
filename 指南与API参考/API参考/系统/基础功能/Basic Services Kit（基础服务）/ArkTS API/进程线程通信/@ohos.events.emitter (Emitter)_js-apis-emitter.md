@@ -1,6 +1,6 @@
 # @ohos.events.emitter (Emitter)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供进程内线程间或线程内事件的发送与处理能力。开发者可以使用本模块的 API，订阅事件（持续订阅或单次订阅）、取消订阅事件，发送事件到事件队列中，以及查询事件的订阅数量，从而实现同一进程内不同线程之间、以及同一线程内的事件通信。适用于跨线程通信、模块解耦、事件驱动等场景，能够帮助开发者实现轻量级的发布-订阅模式，降低组件间的耦合度，提升代码的可维护性和可扩展性。
 
@@ -23,7 +23,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { emitter } from '@kit.BasicServicesKit';
@@ -31,7 +31,7 @@ import { emitter } from '@kit.BasicServicesKit';
 
 ## emitter.on
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(event: InnerEvent, callback: Callback<EventData>): void
 
@@ -67,7 +67,7 @@ emitter.on(innerEvent, callback);
 
 ## emitter.on^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(eventId: string, callback: Callback<EventData>): void
 
@@ -98,7 +98,7 @@ emitter.on('eventId', callback);
 
 ## emitter.on^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on<T>(eventId: string, callback: Callback<GenericEventData<T>>): void
 
@@ -143,7 +143,7 @@ emitter.on('eventId', callback);
 
 ## emitter.once
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 once(event: InnerEvent, callback: Callback<EventData>): void
 
@@ -178,7 +178,7 @@ emitter.once(innerEvent, callback);
 
 ## emitter.once^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 once(eventId: string, callback: Callback<EventData>): void
 
@@ -209,7 +209,7 @@ emitter.once('eventId', callback);
 
 ## emitter.once^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 once<T>(eventId: string, callback: Callback<GenericEventData<T>>): void
 
@@ -254,7 +254,7 @@ emitter.once('eventId', callback);
 
 ## emitter.off
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(eventId: number): void
 
@@ -281,7 +281,7 @@ emitter.off(1);
 
 ## emitter.off^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(eventId: string): void
 
@@ -308,7 +308,7 @@ emitter.off('eventId1');
 
 ## emitter.off^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(eventId: number, callback: Callback<EventData>): void
 
@@ -342,7 +342,7 @@ emitter.off(1, callback);
 
 ## emitter.off^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(eventId: string, callback: Callback<EventData>): void
 
@@ -376,7 +376,7 @@ emitter.off('eventId1', callback);
 
 ## emitter.off^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off<T>(eventId: string, callback: Callback<GenericEventData<T>>): void
 
@@ -424,7 +424,7 @@ emitter.off('eventId1', callback);
 
 ## emitter.emit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 emit(event: InnerEvent, data?: EventData): void
 
@@ -465,7 +465,7 @@ emitter.emit(innerEvent, eventData);
 
 ## emitter.emit^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 emit(eventId: string, data?: EventData): void
 
@@ -501,7 +501,7 @@ emitter.emit('eventId', eventData);
 
 ## emitter.emit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 emit<T>(eventId: string, data?: GenericEventData<T>): void
 
@@ -544,7 +544,7 @@ emitter.emit('eventId', eventData);
 
 ## emitter.emit^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 emit(eventId: string, options: Options, data?: EventData): void
 
@@ -585,7 +585,7 @@ emitter.emit('eventId', options, eventData);
 
 ## emitter.emit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 emit<T>(eventId: string, options: Options, data?: GenericEventData<T>): void
 
@@ -633,7 +633,7 @@ emitter.emit('eventId', options, eventData);
 
 ## emitter.getListenerCount^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getListenerCount(eventId: number | string): number
 
@@ -663,7 +663,7 @@ let count: number = emitter.getListenerCount('eventId');
 
 ## EventPriority
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示事件的优先级。
 
@@ -680,7 +680,7 @@ let count: number = emitter.getListenerCount('eventId');
 
 ## InnerEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 订阅或发送的事件，订阅事件时EventPriority不生效。
 
@@ -695,7 +695,7 @@ let count: number = emitter.getListenerCount('eventId');
 
 ## EventData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 发送事件时传递的数据。
 
@@ -709,7 +709,7 @@ let count: number = emitter.getListenerCount('eventId');
 
 ## Options^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 发送事件的优先级。
 
@@ -723,7 +723,7 @@ let count: number = emitter.getListenerCount('eventId');
 
 ## GenericEventData<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 发送事件时传递的泛型数据。
 
@@ -737,7 +737,7 @@ let count: number = emitter.getListenerCount('eventId');
 
 ## Emitter^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 该功能支持在同一进程的同一Emitter类实例中，跨不同线程或同一线程内发送和处理事件。它能够实现持续订阅事件、单次订阅事件、取消订阅事件以及将事件发送到事件队列，适用于需要基于独立实例进行线程间通信和事件管理的场景，不同Emitter实例类之间相互隔离，互不影响。
 
@@ -747,7 +747,7 @@ let count: number = emitter.getListenerCount('eventId');
 
 ### constructor^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 constructor()
 
@@ -765,7 +765,7 @@ let emitter1: emitter.Emitter = new emitter.Emitter();
 
 ### on^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(eventId: string, callback: Callback<EventData>): void
 
@@ -798,7 +798,7 @@ emitter1.on('eventId', callback);
 
 ### on^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on<T>(eventId: string, callback: Callback<GenericEventData<T>>): void
 
@@ -845,7 +845,7 @@ emitter1.on('eventId', callback);
 
 ### once^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 once(eventId: string, callback: Callback<EventData>): void
 
@@ -878,7 +878,7 @@ emitter1.once('eventId', callback);
 
 ### once^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 once<T>(eventId: string, callback: Callback<GenericEventData<T>>): void
 
@@ -925,7 +925,7 @@ emitter1.once('eventId', callback);
 
 ### off^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(eventId: string): void
 
@@ -953,7 +953,7 @@ emitter1.off('eventId');
 
 ### off^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(eventId: string, callback: Callback<EventData>): void
 
@@ -988,7 +988,7 @@ emitter1.off('eventId', callback);
 
 ### off^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off<T>(eventId: string, callback: Callback<GenericEventData<T>>): void
 
@@ -1037,7 +1037,7 @@ emitter1.off('eventId', callback);
 
 ### emit^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 emit(eventId: string, data?: EventData): void
 
@@ -1074,7 +1074,7 @@ emitter1.emit('eventId', eventData);
 
 ### emit^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 emit<T>(eventId: string, data?: GenericEventData<T>): void
 
@@ -1120,7 +1120,7 @@ emitter1.emit('eventId', eventData);
 
 ### emit^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 emit(eventId: string, options: Options, data?: EventData): void
 
@@ -1162,7 +1162,7 @@ emitter1.emit('eventId', options, eventData);
 
 ### emit^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 emit<T>(eventId: string, options: Options, data?: GenericEventData<T>): void
 
@@ -1212,7 +1212,7 @@ emitter1.emit('eventId', options, eventData);
 
 ### getListenerCount^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getListenerCount(eventId: string): number
 

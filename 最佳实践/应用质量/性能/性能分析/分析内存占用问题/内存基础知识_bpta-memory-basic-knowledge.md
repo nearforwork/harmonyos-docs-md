@@ -4,7 +4,7 @@
 
 **内存组成关系图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/jgLZVl66Q3CItila85kx2w/zh-cn_image_0000002404124981.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E2720F1C44808F12C4EB0BA821E25800253C9167379D2566B13F9CB609177A2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/FLfn-MMtS1GbO8CPILeBLw/zh-cn_image_0000002829343331.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B03BD2BBC5352539B5925E4089808E7BFA94F724DBD318A018E7740ADE35BA1)
 
 上图展示了内存基础的组成部分（RSS，PSS，VSS，物理内存，Swap）之间的关系,下表对内存各组成部分进行详细介绍。
 
@@ -39,7 +39,7 @@
 
 **应用内存组成图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/sCskcvsJTr6hWHsSI2oUgg/zh-cn_image_0000002370405428.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7821DE11CB3E20E29166B27A0ED05165BED0AB854F23A326F897DB1A810A21D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/7KjMX37lT8O5Bx2dkaBhAw/zh-cn_image_0000002829303283.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=0278987FF4C1B7AB83331B868E23C95C12B73923B8224FCB79A693646C4B6BA5)
 
 上图展示了应用进程映射的虚拟内存空间基本的组成部分，下表对内存各组成部分进行详细介绍。
 
@@ -48,7 +48,7 @@
 |栈（Stack）|存放函数调用栈帧，包括局部变量、参数、返回地址等。|每次函数调用时自动分配，函数返回后自动释放。|增长方向：向低地址增长。 限制：默认大小有限（通常几MB），过深递归可能导致栈溢出。|
 |mmap分配区域|用于文件映射、匿名映射、共享内存、大块内存分配等。|使用mmap系统调用时； 使用malloc分配大块内存（超过阈值）时； 使用shmget创建共享内存； 使用mmap映射文件内容到内存进行读写。|优点：灵活，支持按需加载、共享访问。|
 |共享库（Shared Libraries）|加载动态链接库（如 libc.so，libpthread.so）。|程序启动时由动态链接器加载，程序运行时通过dlopen加载。|特点：多个进程可以共享同一份物理页（节省内存）。包含在mmap分配区域。|
-|堆（Heap）|动态分配内存，用于malloc，calloc，new 等操作。|在运行过程中根据程序需求动态扩展。|增长方向： 向高地址增长。 管理方式: 通过brk和sbrk系统调用来调整堆顶。|
+|堆（Heap）|动态分配内存，用于malloc，calloc，new 等操作。|在运行过程中根据程序需求动态扩展。|增长方向： 向高地址增长。 管理方式： 通过brk和sbrk系统调用来调整堆顶。|
 |Heap Alloc|已被分配并正在使用的堆内存大小。|每当程序显式地请求内存（例如通过new关键字或类似的内存分配函数）并且成功获得所需内存时，即视为已分配内存的一部分。|直接反映了应用程序当前实际使用的堆内存量。|
 |Heap Free|已在堆中分配但尚未被使用的内存。|初始分配时，整个可用堆空间被视为"自由"的。随着程序运行，部分自由内存被占用，剩余未被使用的部分即为Heap Free。|这部分内存可供后续分配使用，但如果长时间未被利用，则可能造成浪费。|
 |ArkTS Heap|由ArkTS管理的堆内存。它主要用于存储对象实例、变量等动态数据。|ArkTS代码分配的堆内存。|-|

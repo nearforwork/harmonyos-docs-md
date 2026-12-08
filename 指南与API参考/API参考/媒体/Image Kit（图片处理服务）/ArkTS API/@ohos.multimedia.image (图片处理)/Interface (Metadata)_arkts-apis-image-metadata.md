@@ -1,6 +1,6 @@
 # Interface (Metadata)
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Metadata类，用于存储图像的元数据。目前支持的元数据类型可参考[MetadataType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-e#metadatatype13)。
 > 说明
@@ -10,7 +10,7 @@ Metadata类，用于存储图像的元数据。目前支持的元数据类型可
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -18,7 +18,7 @@ import { image } from '@kit.ImageKit';
 
 ## getProperties^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getProperties(key: Array<string>): Promise<Record<string, string | null>>
 
@@ -79,7 +79,7 @@ async function GetProperties(context: Context) {
 
 ## setProperties^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setProperties(records: Record<string, string | null>): Promise<void>
 
@@ -144,7 +144,7 @@ async function SetProperties(context: Context) {
 
 ## getAllProperties^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllProperties(): Promise<Record<string, string | null>>
 
@@ -192,7 +192,7 @@ async function GetAllProperties(context: Context) {
 
 ## clone^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clone(): Promise<Metadata>
 
@@ -237,7 +237,7 @@ async function Clone(context: Context) {
 
 ## getBlob^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getBlob(): Promise<ArrayBuffer>
 
@@ -282,7 +282,7 @@ async function GetBlob(context: Context) {
 
 ## setBlob^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 setBlob(blob: ArrayBuffer): Promise<void>
 

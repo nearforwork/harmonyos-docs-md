@@ -1,6 +1,6 @@
 # Class (Region)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 区域对象，用于描述所绘制图形的区域信息。Region支持设置矩形区域和路径区域，提供区域间的合并运算、相交判断、平移、边界获取等操作。
 > 说明
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -23,7 +23,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor()
 
@@ -59,7 +59,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(region: Region)
 
@@ -102,7 +102,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## constructor^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 constructor(left: number, top: number, right: number, bottom: number)
 
@@ -146,7 +146,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## isEqual^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isEqual(other: Region): boolean
 
@@ -200,7 +200,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## isComplex^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isComplex(): boolean
 
@@ -246,7 +246,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## isEmpty^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isEmpty(): boolean
 
@@ -292,7 +292,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## getBounds^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getBounds(): common2D.Rect
 
@@ -317,7 +317,7 @@ let rect = region.getBounds();
 
 ## getBoundaryPath^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getBoundaryPath(): Path
 
@@ -342,7 +342,7 @@ let path = region.getBoundaryPath();
 
 ## isPointContained^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isPointContained(x: number, y: number): boolean
 
@@ -403,7 +403,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## offset^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 offset(dx: number, dy: number): void
 
@@ -448,7 +448,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## isRegionContained^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRegionContained(other: Region): boolean
 
@@ -510,7 +510,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## op^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 op(region: Region, regionOp: RegionOp): boolean
 
@@ -572,7 +572,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## quickReject^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 quickReject(left: number, top: number, right: number, bottom: number) : boolean
 
@@ -634,7 +634,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## quickRejectRegion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 quickRejectRegion(region: Region): boolean
 
@@ -686,7 +686,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setPath^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPath(path: Path, clip: Region): boolean
 
@@ -748,7 +748,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setRegion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setRegion(region: Region): void
 
@@ -792,7 +792,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setEmpty^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setEmpty(): void
 
@@ -821,7 +821,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## setRect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setRect(left: number, top: number, right: number, bottom: number): boolean
 
@@ -882,7 +882,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## isRect^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isRect(): boolean
 
@@ -935,7 +935,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## quickContains^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 quickContains(left: number, top: number, right: number, bottom: number): boolean
 

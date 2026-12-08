@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## AudioVolumeType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频音量类型的枚举。
 
@@ -25,7 +25,7 @@
 
 ## InterruptMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示焦点模型的枚举。
 
@@ -40,7 +40,7 @@
 
 ## DeviceFlag
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频设备类型的枚举。
 
@@ -54,7 +54,7 @@
 
 ## DeviceUsage^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频设备类型的枚举（根据用途分类）。
 
@@ -71,7 +71,7 @@
 
 ## DeviceRole
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备角色的枚举。
 
@@ -86,7 +86,7 @@
 
 ## DeviceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备类型的枚举。
 
@@ -116,7 +116,7 @@
 
 ## BluetoothAndNearlinkPreferredRecordCategory^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 表示在使用蓝牙或星闪进行录音时，应用程序的设备偏好分类枚举。
 
@@ -131,7 +131,7 @@
 
 ## NoiseReductionMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示录音降噪模式的枚举。
 
@@ -149,7 +149,7 @@
 
 ## CommunicationDeviceType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示用于通信的可用设备类型的枚举。
 
@@ -161,7 +161,7 @@
 
 ## AudioRingMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示铃声模式的枚举。
 
@@ -177,7 +177,7 @@
 
 ## AudioSampleFormat^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频采样格式的枚举。
 
@@ -194,7 +194,7 @@
 
 ## AudioErrors^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频错误码的枚举。
 
@@ -215,7 +215,7 @@
 
 ## AudioChannel^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频声道的枚举。
 
@@ -239,7 +239,7 @@
 
 ## AudioSamplingRate^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频采样率的枚举（具体设备支持的采样率规格会存在差异）。
 
@@ -265,7 +265,7 @@
 
 ## AudioEncodingType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频编码类型的枚举。
 
@@ -280,7 +280,7 @@
 
 ## AudioLatencyType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 表示音频时延类型的枚举。
 
@@ -296,7 +296,7 @@
 
 ## AudioChannelLayout^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频文件声道布局类型的枚举。
 
@@ -356,7 +356,7 @@
 
 ## StreamUsage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示播放音频流类型的枚举。
 
@@ -383,7 +383,7 @@
 
 ## AudioState^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频状态的枚举。
 
@@ -401,7 +401,7 @@
 
 ## AudioEffectMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音效模式的枚举。
 
@@ -416,7 +416,7 @@
 
 ## AudioRendererRate^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频渲染速度的枚举。
 
@@ -430,7 +430,7 @@
 
 ## InterruptType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示中断类型的枚举。
 
@@ -445,7 +445,7 @@
 
 ## InterruptForceType^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频中断提示对应的操作是否由系统强制执行的枚举。
 
@@ -464,7 +464,7 @@
 
 ## InterruptHint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示中断提示的枚举。
 
@@ -489,7 +489,7 @@
 
 ## AudioVolumeMode^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 表示音量模式的枚举。
 
@@ -502,21 +502,21 @@
 
 ## AudioPrivacyType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
-表示对应播放音频流是否支持被其他应用录制的枚举。
+播放音频流的隐私类型枚举，用于表示音频流是否允许被其他应用录制、是否允许通过屏幕投射。
 
 **系统能力：** SystemCapability.Multimedia.Audio.PlaybackCapture
 
 |名称|值|说明|
-|:-----------------------|:-|:---------------------------------------------------------------------------------------------------------------------------------------------------------|
-|PRIVACY_TYPE_PUBLIC|0|表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流。|
+|:-----------------------|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|PRIVACY_TYPE_PUBLIC|0|表示音频流可以被其他应用录制或屏幕投射，不包含隐私类型的流，为默认值。媒体类音频（如[STREAM_USAGE_MUSIC](#streamusage)、[STREAM_USAGE_MOVIE](#streamusage)、[STREAM_USAGE_GAME](#streamusage)、[STREAM_USAGE_AUDIOBOOK](#streamusage)）可以被其他应用录制，也可以被屏幕投射；出于隐私安全考虑，当前不允许应用录制其他应用的VoIP类音频流（如[STREAM_USAGE_VOICE_COMMUNICATION](#streamusage)、[STREAM_USAGE_VIDEO_COMMUNICATION](#streamusage)），这些VoIP类音频流也不会被屏幕投射。|
 |PRIVACY_TYPE_PRIVATE|1|表示音频流不可以被其他应用录制或屏幕投射。|
-|PRIVACY_TYPE_SHARED^21+^|2|表示音频流可以被屏幕投射，包含隐私类型的流。 例如，在PRIVACY_TYPE_PUBLIC策略下，[STREAM_USAGE_VOICE_COMMUNICATION](#streamusage)类型音频流不会被屏幕投射。 然而，在PRIVACY_TYPE_SHARED策略下，这些音频流将会允许被屏幕投射。|
+|PRIVACY_TYPE_SHARED^21+^|2|表示音频流可以被屏幕投射，包含隐私类型的流。仅在屏幕投射的游戏直播场景中生效。媒体类音频可以被其他应用录制，也可以被屏幕投射；VoIP类音频（如[STREAM_USAGE_VOICE_COMMUNICATION](#streamusage)、[STREAM_USAGE_VIDEO_COMMUNICATION](#streamusage)）可以被屏幕投射，但不可以被其他应用录制。|
 
 ## ChannelBlendMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示声道混合模式类型的枚举。
 
@@ -531,7 +531,7 @@
 
 ## AudioStreamDeviceChangeReason^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示流设备变更原因的枚举。
 
@@ -548,7 +548,7 @@
 
 ## OutputDeviceChangeRecommendedAction^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示输出设备变更后推荐操作的枚举。
 
@@ -563,7 +563,7 @@
 
 ## DeviceChangeType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备连接状态变化的枚举。
 
@@ -576,7 +576,7 @@
 
 ## DeviceBlockStatus^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频设备是否被堵塞的枚举。
 
@@ -589,7 +589,7 @@
 
 ## SourceType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示录制音频流类型的枚举。
 
@@ -607,7 +607,7 @@
 
 ## AudioPlaybackCaptureMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 表示内录（录制设备内部应用的声音）模式的枚举。不同模式决定可录制的目标播放流类型。支持通过按位或组合枚举值，当前仅支持MODE_DEFAULT（0x0）、MODE_MEDIA（0x1）、MODE_EXCLUDING_SELF（0x8000），以及MODE_MEDIA和MODE_EXCLUDING_SELF的按位或组合（0x8001）。
 
@@ -625,7 +625,7 @@
 
 ## PlaybackCaptureStartState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 表示调用[requestPlaybackCaptureStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiocapturer#requestplaybackcapturestart)后异步返回的内录启动状态的枚举。
 
@@ -643,7 +643,7 @@
 
 ## AudioScene^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频场景的枚举。
 
@@ -658,7 +658,7 @@
 
 ## AudioConcurrencyMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频并发模式的枚举。
 
@@ -675,7 +675,7 @@
 
 ## AudioSessionDeactivatedReason^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频会话停用原因的枚举。
 
@@ -688,7 +688,7 @@
 
 ## AudioSessionScene^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 枚举音频会话场景。
 
@@ -703,7 +703,7 @@
 
 ## AudioSessionStateChangeHint^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 枚举用于音频会话状态变更提示。
 
@@ -730,7 +730,7 @@
 
 ## AudioDataCallbackResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频数据回调结果的枚举。
 
@@ -743,7 +743,7 @@
 
 ## ContentType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示音频内容类型的枚举。
 > 说明
@@ -763,7 +763,7 @@
 
 ## ActiveDeviceType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示活跃设备类型的枚举。
 > 说明
@@ -779,7 +779,7 @@
 
 ## InterruptActionType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示中断事件返回类型的枚举。
 > 说明
@@ -795,7 +795,7 @@
 
 ## AudioLoopbackMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示返听模式的枚举。
 
@@ -807,7 +807,7 @@
 
 ## AudioLoopbackStatus^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示返听状态的枚举。
 
@@ -822,7 +822,7 @@
 
 ## AudioLoopbackReverbPreset^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 表示返听混响模式的枚举。
 
@@ -837,7 +837,7 @@
 
 ## AudioLoopbackEqualizerPreset^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 表示返听均衡器类型的枚举。
 
@@ -851,7 +851,7 @@
 
 ## AudioSessionBehaviorFlags^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 表示音频会话行为的枚举。
 

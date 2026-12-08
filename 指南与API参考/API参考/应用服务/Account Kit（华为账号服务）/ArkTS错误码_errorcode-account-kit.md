@@ -1,6 +1,6 @@
 # ArkTS错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1001500001 应用指纹证书校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Failed to check the fingerprint of the app bundle.
 
 ## 1001500002 重复请求
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ This error code is reported when a request is already being processed.
 
 ## 1001500003 不支持该scopes或permissions
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -96,7 +96,7 @@ The scopes or permissions are not supported.
 
 ## 1001500004 已登录的华为账号不支持该功能
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -120,7 +120,7 @@ The account does not support this function.
 
 ## 1001500005 该功能被限制调用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -142,7 +142,7 @@ This function is restricted from being called.
 
 ## 1001502001 用户未登录华为账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -162,7 +162,7 @@ The user has not logged in with HUAWEI ID.
 
 ## 1001502002 应用未授权
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -190,7 +190,7 @@ The application is not authorized.
 
 ## 1001502003 输入参数值无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -214,7 +214,7 @@ Invalid input parameter value.
 
 1. 在HarmonyOS 开发者中心的[应用管理](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/app)中，选择对应的应用，在"基础信息 > 基本信息"下，找到Client ID和APP ID。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/bpORzlPaSeKgnCVEF4Qq7A/zh-cn_image_0000002826512481.png?HW-CC-KV=V1&HW-CC-Date=20261130T072756Z&HW-CC-Expire=31536000000&HW-CC-Sign=C257CF0610D8D8DE4254DC0EC7A2C17218089F203C97FE69952B3AB3B81A4676)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/-eQlVihGQB6kT7BOwFcHzA/zh-cn_image_0000002829747769.png?HW-CC-KV=V1&HW-CC-Date=20261208T060819Z&HW-CC-Expire=31536000000&HW-CC-Sign=851AB530609BBE1406CA10866A678D5D8EBD4AFFC008466F296CDC481CBF385D)
    * 若Client ID和APP ID不同：请检查module type为entry的模块下module.json5中的client_id是否配置或配置的值是否正确，参考[配置Client ID](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/account-client-id)。
 
    * 若Client ID和APP ID相同：可无需配置Client ID。
@@ -227,7 +227,7 @@ Invalid input parameter value.
 
 ## 1001502005 网络错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -247,7 +247,7 @@ Network error.
 
 ## 1001502009 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -269,7 +269,7 @@ Internal error.
 
 ## 1001502012 用户取消授权
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -289,7 +289,7 @@ The user canceled the authorization.
 
 ## 1001502014 应用未申请scopes或permissions权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -309,7 +309,7 @@ The app does not have the required scopes or permissions.
 
 ## 1001600001 网络不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -329,7 +329,7 @@ The network is unavailable.
 
 ## 1001600002 账号未登录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -349,7 +349,7 @@ The user has not logged in with HUAWEI ID.
 
 ## 1001600003 应用指纹证书校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -373,7 +373,7 @@ Failed to check the fingerprint of the application bundle.
 
 ## 1001600004 应用未申请对应permissions权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -393,7 +393,7 @@ The application does not have the required permissions.
 
 ## 1001600005 用户取消当前操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -413,7 +413,7 @@ The user canceled the current operation.
 
 ## 1001600006 当前设备不支持此验证要素
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -433,7 +433,7 @@ The requested verification factors are unavailable on the device.
 
 ## 1001600007 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -455,7 +455,7 @@ Internal error.
 
 ## 1001600011 该设备不支持此API
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -475,7 +475,7 @@ This device does not support this API.
 
 ## 1008100001 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -497,7 +497,7 @@ Internal error.
 
 ## 1008100002 网络不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -517,7 +517,7 @@ The network is unavailable.
 
 ## 1008100003 账号未登录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -537,7 +537,7 @@ The user has not signed in with HUAWEI ID.
 
 ## 1008100004 应用指纹证书校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -561,7 +561,7 @@ Failed to check the fingerprint of the app bundle.
 
 ## 1008100005 应用未申请对应permissions权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -581,7 +581,7 @@ The app does not have the required permissions.
 
 ## 1008100006 用户未完成操作就退出了收货地址管理服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -601,7 +601,7 @@ The user quits the shipping address management service without finishing.
 
 ## 1008100007 已登录的华为账号不支持收货地址管理服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -621,7 +621,7 @@ The shipping address management service does not support the HUAWEI ID that is a
 
 ## 1010060001 用户取消发票服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -641,7 +641,7 @@ The operation was canceled by the user.
 
 ## 1010060002 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -663,7 +663,7 @@ System internal error.
 
 ## 1010060003 应用指纹证书校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -687,7 +687,7 @@ Failed to check the fingerprint of the app bundle.
 
 ## 1010060004 调用过于频繁
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -707,7 +707,7 @@ Too frequent API calls.
 
 ## 1010060005 网络连接错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -727,7 +727,7 @@ Network connection error.
 
 ## 1010060006 账号未登录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -747,7 +747,7 @@ The HUAWEI ID is not signed in.
 
 ## 1010060007 发票抬头已存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -767,7 +767,7 @@ Failed to create an invoice title because the title already exists.
 
 ## 1010060008 华为账号不支持发票服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -787,7 +787,7 @@ The invoice service does not support the logged HUAWEI ID.
 
 ## 1005300001 用户未同意协议
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -807,7 +807,7 @@ The user did not accept the agreement.
 
 ## 1005300002 用户未点击"华为账号一键登录"按钮
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -827,7 +827,7 @@ The user did not click the HUAWEI ID login button.
 
 ## 1009900002 未成年人模式未开启
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -847,7 +847,7 @@ The minors mode is not enabled.
 
 ## 1009900003 用户取消操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -867,7 +867,7 @@ The user canceled the operation.
 
 ## 1009900005 未成年人模式已经开启
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -887,7 +887,7 @@ The minors mode is already on.
 
 ## 1009900006 未成年人模式已经关闭
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -907,7 +907,7 @@ The minors mode is already off.
 
 ## 1009900007 不支持的账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -927,7 +927,7 @@ Unsupported HUAWEI ID.
 
 ## 1009900011 服务不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -947,7 +947,7 @@ Service not available.
 
 ## 1002500001 网络不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -967,7 +967,7 @@ The network is unavailable.
 
 ## 1002500002 账号未登录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -987,7 +987,7 @@ The user has not logged in with HUAWEI ID.
 
 ## 1002500003 应用指纹证书校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1011,7 +1011,7 @@ Failed to check the fingerprint of the application bundle.
 
 ## 1002500004 应用未申请对应permissions权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1031,7 +1031,7 @@ The application does not have the required permissions.
 
 ## 1002500005 用户取消验证
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1051,7 +1051,7 @@ The user canceled the verification of the HUAWEI ID.
 
 ## 1002500006 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1075,7 +1075,7 @@ Internal error.
 
 ## 1002500008 该华为账号不支持实名验证
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1095,7 +1095,7 @@ Real-name verification is not supported for the HUAWEI ID.
 
 ## 1002500009 实名渠道验证失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1119,7 +1119,7 @@ Real-name channel verification failed.
 
 ## 1002500011 您的面部与作为身份证明的面部图像不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1139,7 +1139,7 @@ Your face does not match your facial image as proof of identity.
 
 ## 1002500012 未查询到实名信息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1159,7 +1159,7 @@ No real-name information is found for the HUAWEI ID.
 
 ## 1002500013 姓名和身份证号码不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1183,7 +1183,7 @@ Your name and ID number do not match.
 
 ## 1002500014 实名验证尝试次数过多
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1203,7 +1203,7 @@ Too many real-name verification attempts.
 
 ## 1002500015 参数verificationToken不合法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1223,7 +1223,7 @@ The verificationToken parameter is incorrectly set.
 
 ## 1002500016 此设备不支持此API
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1243,7 +1243,7 @@ This device does not support this API.
 
 ## 1026900001 用户未登录华为账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1263,7 +1263,7 @@ The user has not logged in with HUAWEI ID.
 
 ## 1026900003 内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1285,7 +1285,7 @@ Internal error, possibly an IPC failure.
 
 ## 1026900004 服务器错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1307,7 +1307,7 @@ Server error.
 
 ## 1026900005 网络错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1327,7 +1327,7 @@ Network error.
 
 ## 1026900006 参数错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1347,7 +1347,7 @@ Parameter check failed.
 
 ## 1026900007 不支持的国家或地区
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1367,7 +1367,7 @@ Unsupported country/region.
 
 ## 1026900008 用户取消操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1387,7 +1387,7 @@ The user canceled the current operation.
 
 ## 1026900009 应用没有权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

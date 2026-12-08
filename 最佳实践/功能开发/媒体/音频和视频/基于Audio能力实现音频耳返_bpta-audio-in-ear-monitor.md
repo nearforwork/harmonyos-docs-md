@@ -22,7 +22,7 @@
 
 点击进入AudioLoopback页面，连接有线耳机，点击录制按钮开启耳返。开启耳返后开发者可通过麦克风在耳机中实时听到自己或周围的声音，同时进行耳返内音频的录制，并且可通过Slider滑块实现耳返音量调节功能。录制完成后进入播放页面，播放录制的音频资源。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/KmjdD-0tTBC7XaTszHGMqA/zh-cn_image_0000002544829543.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=038E1A3A6065EAF03CC98C70AE69704C0721958F151CB9FC89B31C09E6370C32 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/zek6gSFpQxSOxaoZ0L-d2w/zh-cn_image_0000002800525032.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=D01C61E2CBDCFBF29DF59B3168234E08224CC130F226955CEE1DBE4D45E5D7FB "单击放大")
 
 ### 实现原理
 
@@ -30,13 +30,13 @@ AudioLoopback是HarmonyOS提供的音频返听接口，用于实现低时延耳�
 
 AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，调用对应的方法可以进入指定的状态实现对应行为。同时需要注意的是，在确定的状态执行不合适的方法，可能导致AudioLoopback发生错误，建议开发者在调用状态转换的方法前进行状态检查，避免程序运行产生预期以外的结果，详细开发指导请参考：[实现低时延耳返](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/audio-ear-monitor-loopback)。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/4WHnAWUkTwiJpF0bw5WnIg/zh-cn_image_0000002513149636.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=6065DF8B4AB8254E891415268EC72BBAF79176568EDEE5B658B1E4FE8B881B87 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/B0YaaWApTFuFb7PjYcnXyQ/zh-cn_image_0000002800684986.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=777D034C7E9B0F5022D464459B9A7FD0F0CF540792E231A13DC38BC576AEC9FF "单击放大")
 
 ### 开发步骤
 
 使用AudioLoopback控制耳返的开启和关闭，结合AVRecorder（参考[Interface (AVRecorder)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avrecorder)）实现音频的录制，将录制的音频保存在应用沙箱目录，并通过[@ohos.file.fs (文件管理)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-file-fs)打开录制的音频文件，再通过AVPlayer（参考[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)）实现已录制音频的播放控制，详细流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/IViCrVtZSL6j6co2eL-usw/zh-cn_image_0000002513309570.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E1C374E8E6F0A5357BDC1CF027FA6FD246B41509A7734D5E16C3344E22BE205 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/vCW3cRfZSMWpuq01z-5NXQ/zh-cn_image_0000002800525030.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA3855B5CDF8F2B6F6440B73A7560F1150C16DA5C010C85B6D9AB522044E202A "单击放大")
 
 具体开发步骤如下：
 
@@ -502,7 +502,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
 
 点击进入OHAudio页面，连接有线耳机或蓝牙耳机，点击录制按钮开启耳返。开启耳返后开发者同样可以通过麦克风在耳机中实时听到自己或周围的声音，并进行耳返音频的录制，以及可以通过Slider滑块实现耳返音量的调节。录制完成后进入播放页面，播放录制的音频资源。实现效果如下图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e9/v3/OlVUrn86TZW6OPttrLSo0g/zh-cn_image_0000002544789547.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=B8A2ED2647E2095C14EE28C81A556F236C99AF1731529C5F26EB253062C89FE2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2b/v3/Th0_tGWZRPyJQjx8F7qFsw/zh-cn_image_0000002800684984.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=449BB5BD26D05C299AB02DA123C488F588FD3A61F2E81AFAD6016556C0BAD00A "单击放大")
 
 ### 实现原理
 
@@ -511,7 +511,7 @@ AudioLoopback的状态变化如下图所示，在创建AudioLoopback实例后，
 1. 通过native_audiocapturer采集麦克风数据，并将数据写入到音频录制与播放间的数据中转区，即音频的公共缓存中。
 2. 读取音频的公共缓存，通过native_audiorenderer播放音频，实现返听。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/vjQzQZq7RlW2m-FrH-N0_g/zh-cn_image_0000002544829551.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE597C3D0A7A52CB80C4CF43FD34F0E7A0E399BB4408988335231E48233DCF31 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/w-z47-lXQCOM8-opAlyFzQ/zh-cn_image_0000002829204845.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=2027F510C648CC1A30DDF8A50D8ACF9E770F7D3EF937F551FEEE443E044C1D84 "单击放大")
 
 ### 开发步骤
 

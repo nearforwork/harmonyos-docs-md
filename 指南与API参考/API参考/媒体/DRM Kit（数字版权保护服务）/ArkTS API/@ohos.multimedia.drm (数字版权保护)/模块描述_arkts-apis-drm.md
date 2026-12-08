@@ -1,6 +1,6 @@
 # 模块描述
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DRM（Digital Rights Management）框架组件采用插件化架构，通过统一的插件接口对接不同的DRM方案，支持音视频媒体业务数字版权管理功能的开发。适用于在线视频播放、音乐应用、电子书等需要版权保护的业务场景，有效防止内容盗版和未授权访问，保护内容提供商的权益，确保音视频内容的安全播放。开发者可以调用系统提供的DRM插件，完成以下功能：
 
@@ -15,7 +15,7 @@ DRM（Digital Rights Management）框架组件采用插件化架构，通过统�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drm } from '@kit.DrmKit';

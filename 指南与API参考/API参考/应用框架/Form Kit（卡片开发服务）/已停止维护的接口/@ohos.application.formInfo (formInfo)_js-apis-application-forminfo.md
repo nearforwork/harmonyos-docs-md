@@ -1,6 +1,6 @@
 # @ohos.application.formInfo (formInfo)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 formInfo模块提供了卡片信息和状态等相关类型和枚举。
 > 说明
@@ -11,7 +11,7 @@ formInfo模块提供了卡片信息和状态等相关类型和枚举。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { formInfo } from '@kit.FormKit';
@@ -19,7 +19,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片信息。
 
@@ -48,7 +48,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支持的卡片类型枚举。
 
@@ -60,7 +60,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## ColorMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片支持的颜色模式枚举。
 
@@ -74,7 +74,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormStateInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片状态信息。
 
@@ -87,7 +87,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片状态枚举。
 
@@ -101,7 +101,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormParam
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片参数枚举。
 

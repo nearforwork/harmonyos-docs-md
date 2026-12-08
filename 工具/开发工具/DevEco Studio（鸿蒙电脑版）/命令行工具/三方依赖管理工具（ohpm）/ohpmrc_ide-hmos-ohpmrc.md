@@ -85,7 +85,7 @@ https://contentcenter-drcn.dbankcdn.cn/   //该域名用于文件资源下载，
 
 访问https://ohpm.openharmony.cn/地址，下载证书，请选择保存类型为**证书链**（访问https://contentcenter-drcn.dbankcdn.cn/ 执行相同操作）。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2/v3/lXYzXGggSbG0OjoRD9ODQw/zh-cn_image_0000002791841284.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB197A6E9624A7CF8EDBE778CB5F83AEBCC27EAE848B9163F1DA0F4C2FFCDDCB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/jqEQo1KzSsSDHTLgyChf5w/zh-cn_image_0000002798591068.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=099435654CA7FB38600500D25AFD110658F803946E24CECEBFCFD73C2BFB4ADA "单击放大")
 
 通过访问https://ohpm.openharmony.cn/地址获取证书openharmony.cn.pem，通过访问https://contentcenter-drcn.dbankcdn.cn/地址获取证书update.hicloud.pem，在 .ohpmrc 文件中配置 ca_files=证书路径1，证书路径2（两个文件均需配置）。
 
@@ -104,7 +104,7 @@ ca_file=/Users/用户名/_.openharmony.cn.pem,/Users/用户名/_.update.hicloud.
 
 debug日志如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/yGJqMVTISc2rvihzE6mb7A/zh-cn_image_0000002820721227.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=0256D264AC51151457DA9E39A35B917059E8B90E45C96CC44A14AE5EDD668140 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/tO91VHRSTuGpuYSCbpF-og/zh-cn_image_0000002798750984.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=B08E34FDE27A82C08FBED25E114025F55016852E4E15CD678EA9EAC6471F79F6 "单击放大")
 
 ## install_all
 
@@ -123,29 +123,29 @@ debug日志如下所示：
 
 ### 模块内依赖版本冲突
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/c8r7UJFATimt2H19G6xmrA/zh-cn_image_0000002820681215.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=B73B15C080F4D9730D9602EBA8B3C89D30EE6D4D61C67A8F7A939ABF50EE229B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/6mr-vNvIRjaUdWwEnDhkpw/zh-cn_image_0000002798591066.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC4D8451E3872924A1D0E1539F7EC8678AA64D0F8C12662A8F151260BD007F9C)
 
 如上图所示的依赖路径中，moduleA 为您正在开发的模块，其直接依赖为 B@1.1，C@1.1。其中 B@1.1 与 C@1.1 分别依赖了 D 的两个版本 D@1.2 与 D@1.3。当您开启了依赖版本冲突自动解决功能，ohpm将会选择 D@1.3 版本作为待安装的版本，最终依赖路径被解析为下图蓝色箭头所指向的路径：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/6Xk95PFpTv26D7GAEUquvw/zh-cn_image_0000002820721231.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=B7E6D2F0ECC1932792CEAAB519E08114B1FD14ED5B106E13473E60F3E4EAA7D2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/CGRXXfr9Qrmo5XZLlGQo9w/zh-cn_image_0000002798750988.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=08BDF9617415D6D19C251E70AE004FF3F65976CF8BF77018DBE04C06D6032057)
 
 ### 模块间依赖版本冲突
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/DFelyqJkT26ZHm5HR6o8Kg/zh-cn_image_0000002792001254.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=CB849DFBC7DDA25FEDE490B13DF202AD4729BC6BB796C9FC39181CA287385129)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/YoWnT2IARAeAP2fedB-Zhw/zh-cn_image_0000002827190911.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=068DEA1E4BFEC8C08B2D267C6A60CAFA622AE66797A496F24B128F98661A3438)
 
 如上图所示的依赖路径中，moduleA、moduleB 为您同一项目下正在开发的两个模块，其中moduleA 依赖 B@1.1，moduleB 依赖 C@1.1，B@1.1 与 C@1.1 分别依赖了 D 的两个版本 D@1.2 与 D@1.3。当您开启了依赖版本冲突自动解决功能，并且您是使用 ohpm install --all 进行安装时，ohpm将会选择 D@1.3 版本作为待安装的版本，最终依赖路径被解析为下图蓝色箭头所指向的路径：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/7PbyxJRBTxqz0VnU_INplQ/zh-cn_image_0000002820681223.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=11EE9FD599283B74E60EB5E5227DEB2D2D9D2D265495E6EF77AD57BC19A34DD3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/glbfPcJPRf2XvFa-xq2tWA/zh-cn_image_0000002827030959.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=354647DDF5E7F8A76219AF6A2236DEB75DB59CED234C1F99563EC670AE2BBB02)
 
 ### 更新依赖版本的场景
 
 当您希望将您某个模块的直接依赖更新成另一个版本，如下图所示，您手动将 C@1.1 更新为 C@1.2：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/YzZrHwlaSf-6-H3S9Od_xg/zh-cn_image_0000002791841286.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC880965A2AC589B1EEF3913E06E48B1EFBFAFAC2DE27D3CAAAE18CF5F5762B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/PkzmMtpZSPKah1iXHXeyEg/zh-cn_image_0000002827190915.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4E9777CB810923E7099A21A462C123397B122476340BBF43A68B9EE4834DFD0)
 
 由于 C 更新为 C@1.2 后，不再依赖 D，若依赖 D 的版本在更新 C 版本之前已经通过 ohpm 的自动冲突处理机制锁定为 D@1.3 版本，此时 C 版本的升级将不会导致 D 的版本由 D@1.3 回退为 D@1.2，这样可以保证每一次更新都只是在上一次结果上进行影响最小的修改，最终的依赖路径将会被解析为下图蓝色箭头所指向的路径：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/xiURU4ytT3650Oqq1MqtmQ/zh-cn_image_0000002791841276.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=639DEF22A3D6689846432FF5EA9AD263B18BE3D7569D7F30B4A8256923CBFA04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/c2VpUdH-Rt6s2Babq85fhQ/zh-cn_image_0000002827030961.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=C39E8E5678EC78D7B49BD2C8631A8BA14D92B038740608FB60CABF1F0EE8D568)
 
 对于上述场景，如果希望D版本同时也回退至D@1.2版本，则需要在ohpm install之前执行ohpm clean命令清理各模块下的oh-package-lock.json5文件，以消除上一次安装结果的影响。
 
@@ -187,7 +187,7 @@ target_path下是hvigor在构建时根据目标产物target为各模块自动生
 * 同一依赖，仅存在多个范围版本时，如果所有范围版本存在交集，则最终安装仓库中存在且在交集区间内的最高版本；若所有范围版本不存在交集区间，则冲突决策失败；
 * 使用同一本地依赖（如：./a.har），依赖存放路径不一致时，冲突决策失败；
 * 同一依赖，同时存在本地版本（如：./a.har）与远程版本（如：^1.0.0）时，冲突决策失败；
-* 同一依赖，存在多个固定版本时，冲突决策失败。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/TSWGvKICRdSDssksRkP38Q/zh-cn_image_0000002791841288.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE35E314632C8CE8040FFCC3A3685631118960110E6C5166BC1608204E526F9E "点击放大")
+* 同一依赖，存在多个固定版本时，冲突决策失败。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/aY9H65f4Sjyn4ESgwN0AuA/zh-cn_image_0000002827030957.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DD08B640A4C169AFC4825873D398AF66CE144CDE09C8ABC00518B57975283E0 "单击放大")
 
 > 注意
 >
@@ -206,7 +206,7 @@ target_path下是hvigor在构建时根据目标产物target为各模块自动生
 
    ```screen
    {
-     "modelVersion": "26.0.0",
+     "modelVersion": "26.0.1",
      "description": "Please describe the basic information.",
      "dependencies": {
        "@ohos/axios": "2.2.5"
@@ -402,11 +402,11 @@ ohpm WARN: local dependency "fee" found in "/storage/Users/currentUser/Documents
 
 此时在entry的依赖树中，依赖fee存在两个版本：一个别名为fee的foo模块，一个名称为fee的fee模块，若此时开启了[resolve_conflict](#section368717475562)，由于fee模块的实际版本号为1.0.0要小于foo模块的版本号2.0.0，在执行ohpm install时将只会在entry模块的oh_modules下安装以fee为别名的foo模块，而实际的fee模块则不会被安装，如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/dKIwqLNyQAGfMX0vqv3iWA/zh-cn_image_0000002792001260.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=365AEA3614370272E977724B62D15AE49F251D6475B9865AC7C3237CFA96D226 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/v-mQaiOFS0uIlAmkgajhhQ/zh-cn_image_0000002798591070.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=E79F4B937388FB5CAE77F4833C5659F322597B37C82B47E2EAFF3E09C6B0A1E3 "单击放大")
 
 在entry的oh_modules下会生成一个名称为fee的软链接，该链接却指向foo模块的实际路径：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/7QGBZYjSS5OCxR4AQLPtYg/zh-cn_image_0000002792001256.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94FEDCC1A260F98C01DD37A026A2F2066EB19E97D8427B7A2BA2C8700A92C58 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/YTFc3YgPS7qov9ikLigvlw/zh-cn_image_0000002798750986.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=7ABB0345395DE58AC75BC7448C6D9B94F029F155E15C6F104CEF7C818C16C6A8 "单击放大")
 
 如果entry实际希望依赖的是真实的fee模块而不是foo模块，则此时会导致entry无法编译成功。
 > 注意
@@ -612,7 +612,7 @@ compability_log_level字段默认赋值为'warn'，可配置的日志等级请�
 
 如下图所示，蓝色箭头标识最终要安装的依赖，安装的依赖D@1.0.0来自依赖B@1.0.0（依赖名称和依赖版本相同的依赖会被定性为相同依赖，最终安装哪个由依赖构建先后顺序决定）, 因B@1.0.0并没有安装，但oh-package-lock.json5中锁定了依赖D的版本，在二次安装时会报出D的依赖路径不存在错误，此时需要将该开关设置为false。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/eaMvspcoQXCZaqJ5J1K5Lw/zh-cn_image_0000002792001250.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=F5D260A0262BCAF2749BAB9E1B73B3569B0E7BCA9FED509DEB60B3BA29FDBC61)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/_unwt_hESISJPB-cGyyYVA/zh-cn_image_0000002827190913.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=0182E06BBEEA1ED4A0D2E0C6D1C6C2658190528C5408E9A1DE753B90125E82B6)
 
 **oh-package-lock.json5示例**
 

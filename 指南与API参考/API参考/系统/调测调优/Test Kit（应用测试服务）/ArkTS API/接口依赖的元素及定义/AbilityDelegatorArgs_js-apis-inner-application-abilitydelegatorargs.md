@@ -1,6 +1,6 @@
 # AbilityDelegatorArgs
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AbilityDelegatorArgs封装和提供测试用例参数的数据，通过AbilityDelegatorRegistry中[getArguments](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-abilitydelegatorregistry#abilitydelegatorregistrygetarguments)方法获取，包含bundleName、parameters、testCaseNames等关键测试信息，为测试脚本提供了标准化的参数访问方式。
 
@@ -13,7 +13,7 @@ AbilityDelegatorArgs封装和提供测试用例参数的数据，通过AbilityDe
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { abilityDelegatorRegistry } from '@kit.TestKit';
@@ -21,7 +21,7 @@ import { abilityDelegatorRegistry } from '@kit.TestKit';
 
 ## AbilityDelegatorArgs
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 

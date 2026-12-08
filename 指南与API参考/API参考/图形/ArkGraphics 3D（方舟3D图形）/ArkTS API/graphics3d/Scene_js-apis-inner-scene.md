@@ -1,6 +1,6 @@
 # Scene
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块作为ArkGraphics 3D基础模块，提供SceneResourceParameters、SceneNodeParameters等通用数据类型。同时提供glTF模型加载，场景元素、资源创建等基础方法。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { SceneResourceParameters, SceneNodeParameters, RaycastResult, RaycastParameters, RenderResourceFactory, CameraParameters, EffectParameters,
@@ -19,7 +19,7 @@ import { SceneResourceParameters, SceneNodeParameters, RaycastResult, RaycastPar
 
 ## SceneResourceParameters
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 场景资源参数对象，包含name和uri，用于提供场景资源的名称以及3D场景所需的资源文件路径。
 
@@ -57,7 +57,7 @@ function createShaderPromise(): Promise<Shader> {
 
 ## SceneNodeParameters
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 场景节点参数对象，用于提供场景节点层次中的名称和路径。
 
@@ -95,7 +95,7 @@ function createNodePromise() : Promise<Node> {
 
 ## RaycastResult^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 射线检测命中结果对象，包含被射线击中的3D物体详细信息。
 
@@ -109,7 +109,7 @@ function createNodePromise() : Promise<Node> {
 
 ## RaycastParameters^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 射线检测参数配置，用于定义射线检测的行为。
 
@@ -121,13 +121,13 @@ function createNodePromise() : Promise<Node> {
 
 ## RenderResourceFactory^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于创建可在共享[RenderContext](#rendercontext20)的多个场景（[Scene](#scene-1)）中共享的渲染资源。
 
 ### createShader^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createShader(params: SceneResourceParameters): Promise<Shader>
 
@@ -169,7 +169,7 @@ function createShaderResource(): Promise<Shader> {
 
 ### createImage^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createImage(params: SceneResourceParameters): Promise<Image>
 
@@ -211,7 +211,7 @@ function createImageResource(): Promise<Image> {
 
 ### createImageStream
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 createImageStream(params: SceneResourceParameters): Promise<ImageStream>
 
@@ -255,7 +255,7 @@ function createImageStreamResource(): Promise<ImageStream> {
 
 ### createMesh^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createMesh(params: SceneResourceParameters, geometry: GeometryDefinition): Promise<MeshResource>
 
@@ -349,7 +349,7 @@ function createMeshResource(): Promise<MeshResource> {
 
 ### createSampler^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createSampler(params:SceneResourceParameters): Promise<Sampler>
 
@@ -391,7 +391,7 @@ function createSamplerResource(): Promise<Sampler> {
 
 ### createScene^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createScene(uri?: ResourceStr): Promise<Scene>
 
@@ -438,7 +438,7 @@ function createScenePromise(fromFile: boolean = false): Promise<Scene> {
 
 ## CameraParameters^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 相机创建参数配置，用于定义相机创建的额外选项。
 
@@ -451,7 +451,7 @@ function createScenePromise(fromFile: boolean = false): Promise<Scene> {
 
 ## EffectParameters^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 特效参数配置，用于指定创建特效时所需的特效ID，作为[createEffect](#createeffect21)接口的入参来创建特效对象。
 
@@ -463,13 +463,13 @@ function createScenePromise(fromFile: boolean = false): Promise<Scene> {
 
 ## SceneResourceFactory
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于创建3D场景中资源的接口，例如相机、光源等，继承自[RenderResourceFactory](#renderresourcefactory20)。
 
 ### createCamera
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createCamera(params: SceneNodeParameters): Promise<Camera>
 
@@ -514,7 +514,7 @@ function createCameraPromise(): Promise<Camera> {
 
 ### createCamera^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 createCamera(params: SceneNodeParameters, cameraParams: CameraParameters): Promise<Camera>
 
@@ -562,7 +562,7 @@ function createCameraPromise(): Promise<Camera> {
 
 ### createLight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createLight(params: SceneNodeParameters, lightType: LightType): Promise<Light>
 
@@ -608,7 +608,7 @@ function createLightPromise() : Promise<Light> {
 
 ### createNode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNode(params: SceneNodeParameters): Promise<Node>
 
@@ -654,7 +654,7 @@ function createNodePromise(): Promise<Node> {
 
 ### createMaterial
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createMaterial(params: SceneResourceParameters, materialType: MaterialType): Promise<Material>
 
@@ -700,7 +700,7 @@ function createMaterialPromise() : Promise<Material> {
 
 ### createEnvironment
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createEnvironment(params: SceneResourceParameters): Promise<Environment>
 
@@ -746,7 +746,7 @@ function createEnvironmentPromise(): Promise<Environment> {
 
 ### createGeometry^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGeometry(params: SceneNodeParameters, mesh:MeshResource): Promise<Geometry>
 
@@ -799,7 +799,7 @@ function createGeometryPromise() : Promise<Geometry> {
 
 ### createEffect^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 createEffect(params: EffectParameters): Promise<Effect>
 
@@ -846,7 +846,7 @@ function createEffect() : Promise<Effect> {
 
 ## SceneComponent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 表示基础场景组件，用于描述场景节点的组件信息，包括组件名称及其对应的属性集合。
 
@@ -859,13 +859,13 @@ function createEffect() : Promise<Effect> {
 
 ## RenderContext^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 定义了所有渲染资源的上下文。在同一渲染上下文中创建的多个场景之间，可以共享渲染资源。
 
 ### getRenderResourceFactory^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getRenderResourceFactory() : RenderResourceFactory
 
@@ -897,7 +897,7 @@ function getRenderResourceFactory(): void {
 
 ### loadPlugin^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 loadPlugin(name: string): Promise<boolean>
 
@@ -934,7 +934,7 @@ function loadPlugin(): Promise<boolean> {
 
 ### registerResourcePath^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 registerResourcePath(protocol: string, uri: string): boolean
 
@@ -987,7 +987,7 @@ function registerResourcePath(): void {
 
 ## SoftShadowConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 软阴影配置抽象基类，用于控制阴影渲染的算法类型及其参数配置。
 
@@ -1003,7 +1003,7 @@ function registerResourcePath(): void {
 
 ## PCFConfig
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 PCF（Percentage Closer Filtering，百分比邻近过滤）软阴影配置类，继承自[SoftShadowConfig](#softshadowconfig)。
 
@@ -1020,7 +1020,7 @@ PCF（Percentage Closer Filtering，百分比邻近过滤）软阴影配置类�
 
 ## RenderConfiguration^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 渲染配置接口。
 
@@ -1033,7 +1033,7 @@ PCF（Percentage Closer Filtering，百分比邻近过滤）软阴影配置类�
 
 ## RenderParameters^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 渲染参数接口。
 
@@ -1045,13 +1045,13 @@ PCF（Percentage Closer Filtering，百分比邻近过滤）软阴影配置类�
 
 ## Scene
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置场景。Scene采用树状层次结构组织场景节点，根节点（root）作为场景的入口。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.ArkUi.Graphics3D
 
@@ -1064,7 +1064,7 @@ PCF（Percentage Closer Filtering，百分比邻近过滤）软阴影配置类�
 
 ### load
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static load(uri?: ResourceStr): Promise<Scene>
 
@@ -1136,7 +1136,7 @@ async function loadModelFromAbsolutePath(context: common.UIAbilityContext): Prom
 
 ### getNodeByPath
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNodeByPath(path: string, type?: NodeType): Node | null
 
@@ -1176,7 +1176,7 @@ function getNode(): void {
 
 ### getResourceFactory
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResourceFactory(): SceneResourceFactory
 
@@ -1209,7 +1209,7 @@ function getFactory(): void {
 
 ### destroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroy(): void
 
@@ -1236,7 +1236,7 @@ function destroy(): void {
 
 ### importNode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 importNode(name: string, node: Node, parent: Node | null): Node
 
@@ -1284,7 +1284,7 @@ function ImportNodeTest() {
 
 ### importScene^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 importScene(name: string, scene: Scene, parent: Node | null): Node
 
@@ -1326,7 +1326,7 @@ function ImportSceneTest() {
 
 ### renderFrame^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 renderFrame(params?: RenderParameters): boolean
 
@@ -1366,7 +1366,7 @@ function RenderFrameTest() {
 
 ### createComponent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 createComponent(node: Node, name: string): Promise<SceneComponent>
 
@@ -1413,7 +1413,7 @@ function createComponentTest(): Promise<SceneComponent> {
 
 ### getComponent^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getComponent(node: Node, name: string): SceneComponent | null
 
@@ -1460,7 +1460,7 @@ function getComponentTest() {
 
 ### getDefaultRenderContext^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 static getDefaultRenderContext(): RenderContext | null
 
@@ -1492,7 +1492,7 @@ function getDefaultRenderContextTest() {
 
 ### cloneNode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 cloneNode(node: Node, parent: Node, name: string): Node | null
 

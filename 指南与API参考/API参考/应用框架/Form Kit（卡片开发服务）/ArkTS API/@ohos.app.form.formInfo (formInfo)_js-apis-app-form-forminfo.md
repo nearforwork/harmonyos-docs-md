@@ -1,6 +1,6 @@
 # @ohos.app.form.formInfo (formInfo)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 formInfo模块提供了卡片信息和状态等相关类型和枚举，用于获取卡片配置信息、状态信息、参数枚举等，适用于需要查询卡片属性、管理卡片状态、处理卡片参数的场景，帮助开发者快速访问和操作卡片相关信息。
 > 说明
@@ -9,7 +9,7 @@ formInfo模块提供了卡片信息和状态等相关类型和枚举，用于获
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { formInfo } from '@kit.FormKit';
@@ -17,7 +17,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片配置信息。
 
@@ -51,7 +51,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 支持的卡片类型枚举。JS卡片使用Web技术实现，适合简单的展示类卡片；ArkTS卡片使用ArkTS语言开发，支持更丰富的交互和动画效果。开发时应根据卡片复杂度和交互需求选择合适类型。
 
@@ -66,7 +66,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## ColorMode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片主题样式统一跟随系统的颜色模式，卡片支持的颜色模式枚举。
 > 说明
@@ -85,7 +85,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormStateInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片状态信息。
 
@@ -100,7 +100,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片状态枚举。
 
@@ -116,7 +116,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormParam
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片参数枚举。
 
@@ -146,7 +146,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormDimension
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义卡片尺寸枚举。
 
@@ -166,7 +166,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义卡片形状枚举。
 
@@ -181,7 +181,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormInfoFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片信息过滤器，仅将符合过滤器内要求的卡片信息返回。
 
@@ -195,7 +195,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## VisibilityType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片当前可见类型枚举。表示卡片在宿主界面上的可见状态，当卡片从桌面移入/移出屏幕或切换应用时状态会发生变化，开发者可据此优化卡片刷新策略。
 
@@ -211,7 +211,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## LaunchReason^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 卡片创建原因枚举。
 
@@ -225,7 +225,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormUpdateReason^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 卡片更新原因枚举。
 
@@ -242,7 +242,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## OverflowInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 互动卡片动效信息。
 
@@ -258,7 +258,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## Rect^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 通用矩形区域信息。可用于描述卡片坐标区域、互动卡片动效区域等信息。
 
@@ -275,7 +275,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## FormLocation^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 卡片当前位置枚举。
 
@@ -293,7 +293,7 @@ import { formInfo } from '@kit.FormKit';
 
 ## RunningFormInfo^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 已经添加到桌面的卡片信息。
 

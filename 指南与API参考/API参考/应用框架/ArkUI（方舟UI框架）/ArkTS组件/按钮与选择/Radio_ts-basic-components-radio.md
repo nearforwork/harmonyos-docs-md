@@ -1,6 +1,6 @@
 # Radio
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 单选框，提供单选类型的用户交互选择项。
 > 说明
@@ -13,13 +13,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Radio(options: RadioOptions)
 
@@ -39,7 +39,7 @@ Radio(options: RadioOptions)
 
 ## RadioOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 单选框的信息。
 
@@ -54,7 +54,7 @@ Radio(options: RadioOptions)
 
 ## RadioIndicatorType^12+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 单选框的样式。
 
@@ -74,13 +74,13 @@ Radio(options: RadioOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### checked
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checked(value: boolean)
 
@@ -104,7 +104,7 @@ checked(value: boolean)
 
 ### checked^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checked(isChecked: Optional<boolean>)
 
@@ -128,7 +128,7 @@ checked(isChecked: Optional<boolean>)
 
 ### radioStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 radioStyle(value?: RadioStyle)
 
@@ -150,7 +150,7 @@ radioStyle(value?: RadioStyle)
 
 ### contentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: ContentModifier<RadioConfiguration>)
 
@@ -170,7 +170,7 @@ contentModifier(modifier: ContentModifier<RadioConfiguration>)
 
 ### contentModifier^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 contentModifier(modifier: Optional<ContentModifier<RadioConfiguration>>)
 
@@ -190,13 +190,13 @@ contentModifier(modifier: Optional<ContentModifier<RadioConfiguration>>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: (isChecked: boolean) => void)
 
@@ -216,7 +216,7 @@ onChange(callback: (isChecked: boolean) => void)
 
 ### onChange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: Optional<OnRadioChangeCallback>)
 
@@ -238,7 +238,7 @@ onChange(callback: Optional<OnRadioChangeCallback>)
 
 ## OnRadioChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnRadioChangeCallback = (isChecked: boolean) => void
 
@@ -258,7 +258,7 @@ type OnRadioChangeCallback = (isChecked: boolean) => void
 
 ## RadioStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 单选框的样式。
 
@@ -276,7 +276,7 @@ type OnRadioChangeCallback = (isChecked: boolean) => void
 
 ## RadioConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。继承自[CommonConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-content-modifier#commonconfigurationt)。
 
@@ -294,11 +294,11 @@ type OnRadioChangeCallback = (isChecked: boolean) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1 （设置底板颜色）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置checkedBackgroundColor以自定义单选框的底板颜色。
 
@@ -350,11 +350,11 @@ struct RadioExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/iLMiwl7rSVCaZJmGVMBz8g/zh-cn_image_0000002797993668.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=4749F221EEEB855310A9A3EB1024DCD60D65B15139658D839A7E34050C09714B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/WPtfO0H_RQqOujQ5vCGFcQ/zh-cn_image_0000002801149084.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=756F3724FA3FC61B17FE44DFFDC94053C36576E1FE7484F828A1BC341DBFF359)
 
 ### 示例2 （设置选中样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置indicatorType和indicatorBuilder以自定义选中样式。
 
@@ -409,11 +409,11 @@ struct RadioExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/KwIQwlw7Tj6q64pAF1MuKA/zh-cn_image_0000002826633539.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=B564D9B23D60A23B1BCCDB9F463F2470F26B5D06FFE0726EC0D8B80CDF838BB8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/gQTbJ12ITbq2B2pUf1ydFQ/zh-cn_image_0000002829708939.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=96DC64F647A37434720651BE7E42694E1835D780D5F0A414CA2EDCB8726C9016)
 
 ### 示例3（设置自定义样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过contentModifier实现自定义单选框样式。
 
@@ -477,5 +477,5 @@ struct RadioExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/itDnDaNHQzedhCWgrlQBiA/zh-cn_image_0000002826513599.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E33E4627B0384E2D21F537A10935A5CFE071C7883BBCB5B8452D462F9DF35DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/o9OepxuSQjCqkEtlO9NjZw/zh-cn_image_0000002829748885.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA3279C924824A801D5DFE7FC0091E087A03A87DB355FD104538B2E4AE01C93C)
 

@@ -1,6 +1,6 @@
 # Interface (MediaSourceLoadingRequest)
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于定义加载请求的对象。应用程序通过该对象来获取请求的资源位置，通过该对象和播放器进行数据交互。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { media } from '@kit.MediaKit';
@@ -18,7 +18,7 @@ import { media } from '@kit.MediaKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -31,7 +31,7 @@ import { media } from '@kit.MediaKit';
 
 ## respondData^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 respondData(uuid: number, offset: number, buffer: ArrayBuffer): number
 
@@ -70,7 +70,7 @@ let num = request?.respondData(uuid, offset, buf);
 
 ## respondHeader^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 respondHeader(uuid: number, header?: Record<string, string>, redirectUrl?: string): void
 
@@ -111,7 +111,7 @@ request?.respondHeader(uuid, header);
 
 ## finishLoading^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishLoading(uuid: number, state: LoadingRequestError): void
 

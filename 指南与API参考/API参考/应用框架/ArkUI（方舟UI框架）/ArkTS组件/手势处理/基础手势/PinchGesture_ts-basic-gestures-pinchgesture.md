@@ -1,6 +1,6 @@
 # PinchGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于触发捏合手势，常用于实现图片、页面内容等对象的缩放交互。最少需要2指，最多5指，最小识别距离为5vp。在支持鼠标和键盘输入的设备上，通过"Ctrl+鼠标滚轮"也可以触发捏合手势。
 > 说明
@@ -11,11 +11,11 @@
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### PinchGesture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PinchGesture(value?: { fingers?: number; distance?: number })
 
@@ -33,7 +33,7 @@ PinchGesture(value?: { fingers?: number; distance?: number })
 
 ### PinchGesture^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PinchGesture(options?: PinchGestureHandlerOptions)
 
@@ -53,14 +53,14 @@ PinchGesture(options?: PinchGestureHandlerOptions)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 在[GestureEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gesture-common#gestureevent对象说明)的fingerList元素中，手指索引编号与位置相对应，即fingerList[index]的id为index。对于先按下但未参与当前手势触发的手指，fingerList中对应的位置为undefined。建议开发者优先使用fingerInfos。
 
 ### onActionStart
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionStart(event: (event: GestureEvent) => void)
 
@@ -78,7 +78,7 @@ onActionStart(event: (event: GestureEvent) => void)
 
 ### onActionUpdate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionUpdate(event: (event: GestureEvent) => void)
 
@@ -96,7 +96,7 @@ onActionUpdate(event: (event: GestureEvent) => void)
 
 ### onActionEnd
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionEnd(event: (event: GestureEvent) => void)
 
@@ -114,7 +114,7 @@ onActionEnd(event: (event: GestureEvent) => void)
 
 ### onActionCancel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: () => void)
 
@@ -132,7 +132,7 @@ onActionCancel(event: () => void)
 
 ### onActionCancel^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onActionCancel(event: Callback<GestureEvent>)
 
@@ -152,11 +152,11 @@ onActionCancel(event: Callback<GestureEvent>)
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（实现简单缩放）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置PinchGesture实现了三指捏合手势的识别功能。
 
@@ -207,11 +207,11 @@ struct PinchGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/KiHe_SuhS8yzqsuUZfeMkQ/zh-cn_image_0000002798153448.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E6FA11F6E2DD87C94D4B88D3377B65DDF776AF1D8FB0931B61EDA5DD7F2325E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/rUjLKTsiQPyBGt7LSN0PdQ/zh-cn_image_0000002801308874.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8D603B1E544EC4D09F452FED4FF862E80E964A93BDC5074CA359A9A75AC3714)
 
 ### 示例2（实现图片跟手缩放）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过配置PinchGesture，该示例实现了图片的跟手缩放效果。
 
@@ -307,5 +307,5 @@ struct PinchGestureExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/gRfB44DoQJ-3L9Du6DX_rA/zh-cn_image_0000002797993514.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=15E113FE37AA924B28BD907C88D5271D2AB40247226BDD342225298F72F17BCD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/43/v3/oYCo2NkISdiztPM8yFih3Q/zh-cn_image_0000002801148930.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=5E193A4C8D835F73980E3BC1F5FFFF8A5F2A1E1C1CE607CF71F48E69F4FA0A51)
 

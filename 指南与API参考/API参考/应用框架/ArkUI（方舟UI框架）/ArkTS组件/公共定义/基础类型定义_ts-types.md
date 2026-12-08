@@ -1,6 +1,6 @@
 # 基础类型定义
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## Resource
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Resource = import('../api/global/resource').Resource
 
@@ -47,7 +47,7 @@ type Resource = import('../api/global/resource').Resource
 
 ## Length
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Length = string | number | Resource
 
@@ -67,7 +67,7 @@ type Length = string | number | Resource
 
 ## LengthMetricsUnit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LengthMetricsUnit = import('../api/arkui/Graphics').LengthMetricsUnit
 
@@ -87,7 +87,7 @@ type LengthMetricsUnit = import('../api/arkui/Graphics').LengthMetricsUnit
 
 ## LengthMetrics^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LengthMetrics = import('../api/arkui/Graphics').LengthMetrics
 
@@ -105,7 +105,7 @@ type LengthMetrics = import('../api/arkui/Graphics').LengthMetrics
 
 ## ColorMetrics^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 declare type ColorMetrics = import('../api/arkui/Graphics').ColorMetrics
 
@@ -125,7 +125,7 @@ declare type ColorMetrics = import('../api/arkui/Graphics').ColorMetrics
 
 ## ResourceStr
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ResourceStr = string | Resource
 
@@ -144,7 +144,7 @@ type ResourceStr = string | Resource
 
 ## Padding
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Padding = { top?: Length; right?: Length; bottom?: Length; left?: Length; }
 
@@ -167,7 +167,7 @@ type Padding = { top?: Length; right?: Length; bottom?: Length; left?: Length; }
 
 ## LocalizedPadding^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 内边距类型，用于描述组件不同方向的内边距。
 
@@ -188,7 +188,7 @@ type Padding = { top?: Length; right?: Length; bottom?: Length; left?: Length; }
 
 ## Margin
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Margin = Padding
 
@@ -208,7 +208,7 @@ type Margin = Padding
 
 ## LocalizedMargin^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LocalizedMargin = LocalizedPadding
 
@@ -230,7 +230,7 @@ type LocalizedMargin = LocalizedPadding
 
 ## EdgeWidths^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EdgeWidths = { top?: Length; right?: Length; bottom?: Length; left?: Length; }
 
@@ -253,7 +253,7 @@ type EdgeWidths = { top?: Length; right?: Length; bottom?: Length; left?: Length
 
 ## EdgeWidth^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EdgeWidth = EdgeWidths
 
@@ -273,7 +273,7 @@ type EdgeWidth = EdgeWidths
 
 ## LocalizedEdgeWidths^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 边框宽度类型，用于描述组件边框不同方向的宽度。
 
@@ -296,7 +296,7 @@ type EdgeWidth = EdgeWidths
 
 ## BorderRadiuses^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type BorderRadiuses = { topLeft?: Length; topRight?: Length; bottomLeft?: Length; bottomRight?: Length; }
 
@@ -319,7 +319,7 @@ type BorderRadiuses = { topLeft?: Length; topRight?: Length; bottomLeft?: Length
 
 ## LocalizedBorderRadiuses^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 圆角类型，用于描述组件边框圆角半径。
 
@@ -342,7 +342,7 @@ type BorderRadiuses = { topLeft?: Length; topRight?: Length; bottomLeft?: Length
 
 ## EdgeColors^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EdgeColors = { top?: ResourceColor; right?: ResourceColor; bottom?: ResourceColor; left?: ResourceColor; }
 
@@ -365,7 +365,7 @@ type EdgeColors = { top?: ResourceColor; right?: ResourceColor; bottom?: Resourc
 
 ## LocalizedEdgeColors^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 边框颜色，用于描述组件边框四条边的颜色。
 
@@ -388,7 +388,7 @@ type EdgeColors = { top?: ResourceColor; right?: ResourceColor; bottom?: Resourc
 
 ## EdgeStyles^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EdgeStyles = { top?: BorderStyle; right?: BorderStyle; bottom?: BorderStyle; left?: BorderStyle; }
 
@@ -411,7 +411,7 @@ type EdgeStyles = { top?: BorderStyle; right?: BorderStyle; bottom?: BorderStyle
 
 ## Offset
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Offset = { dx: Length; dy: Length; }
 
@@ -428,7 +428,7 @@ type Offset = { dx: Length; dy: Length; }
 
 ## ResourceColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ResourceColor = [Color](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-appendix-enums#color) | number | string | [Resource](#resource)
 
@@ -449,7 +449,7 @@ type ResourceColor = [Color](https://developer.huawei.com/consumer/cn/doc/harmon
 
 ## LengthConstrain
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type LengthConstrain = { minLength: Length; maxLength: Length; }
 
@@ -468,7 +468,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## Font
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置文本样式。
 > 说明
@@ -488,7 +488,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## Area^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 区域类型，用于存储元素所占的区域信息。
 
@@ -507,7 +507,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## Position
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置类型，用于表示一个坐标点。
 
@@ -524,7 +524,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## LocalizedPosition^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置类型，用于表示一个坐标点。
 
@@ -541,7 +541,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## Edges^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置类型，表示相对四边的偏移量。同时设置top和bottom，仅top生效；同时设置left和right，仅left生效。
 
@@ -562,7 +562,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## LocalizedEdges^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置类型，表示相对四边的偏移量。同时设置top和bottom，仅top生效；同时设置start和end，仅start生效。
 
@@ -581,7 +581,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## ConstraintSizeOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 约束尺寸类型，用于描述组件布局时对尺寸大小的范围限制。
 
@@ -604,7 +604,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## SizeOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 宽高尺寸类型，用于描述组件布局时的宽高尺寸大小。
 
@@ -621,7 +621,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## BorderOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 边框属性集合，用于描述边框相关信息。
 
@@ -638,7 +638,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ## ColorFilter^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 创建具有4*5矩阵的颜色过滤器。
 
@@ -650,7 +650,7 @@ type LengthConstrain = { minLength: Length; maxLength: Length; }
 
 ### constructor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 constructor(value: number[])
 
@@ -670,7 +670,7 @@ ColorFilter的构造函数，创建具有4*5矩阵的颜色过滤器。
 
 ## CustomBuilder^8+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 组件属性方法参数可使用CustomBuilder类型来自定义UI描述。
 
@@ -680,7 +680,7 @@ ColorFilter的构造函数，创建具有4*5矩阵的颜色过滤器。
 
 ## CustomBuilderT<T>^23+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type CustomBuilderT<T> = (t: T) => void
 
@@ -702,7 +702,7 @@ type CustomBuilderT<T> = (t: T) => void
 
 ## MarkStyle^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -718,7 +718,7 @@ type CustomBuilderT<T> = (t: T) => void
 
 ## ModalTransition^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 全屏模态转场方式枚举类型，用于设置全屏模态转场类型。
 
@@ -736,7 +736,7 @@ type CustomBuilderT<T> = (t: T) => void
 
 ## OutlineOptions^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 外描边选项设置。
 
@@ -757,7 +757,7 @@ type CustomBuilderT<T> = (t: T) => void
 
 ## EdgeOutlineWidths^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 引入该对象时，至少传入一个参数。
 
@@ -776,7 +776,7 @@ type CustomBuilderT<T> = (t: T) => void
 
 ## OutlineRadiuses^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 引用该对象时，至少传入一个参数。
 
@@ -797,7 +797,7 @@ type CustomBuilderT<T> = (t: T) => void
 
 ## EdgeOutlineStyles^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 引入该对象时，至少传入一个参数。
 
@@ -818,7 +818,7 @@ type CustomBuilderT<T> = (t: T) => void
 
 ## Dimension^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Dimension = PX | VP | FP | LPX | Percentage | Resource
 
@@ -843,7 +843,7 @@ type Dimension = PX | VP | FP | LPX | Percentage | Resource
 
 ## PX^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type PX = { number }px
 
@@ -863,7 +863,7 @@ type PX = { number }px
 
 ## VP^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type VP = { number }vp | number
 
@@ -883,7 +883,7 @@ type VP = { number }vp | number
 
 ## FP^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type FP = { number }fp
 
@@ -903,7 +903,7 @@ type FP = { number }fp
 
 ## LPX^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type LPX = { number }lpx
 
@@ -923,7 +923,7 @@ type LPX = { number }lpx
 
 ## Percentage^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type Percentage = { number }%
 
@@ -943,7 +943,7 @@ type Percentage = { number }%
 
 ## Degree^10+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type Degree = ${number}deg
 
@@ -961,7 +961,7 @@ type Degree = ${number}deg
 
 ## TouchPoint^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 配置跟手点坐标，不配置时，默认居中。
 
@@ -978,7 +978,7 @@ type Degree = ${number}deg
 
 ## VoidCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type VoidCallback = () => void
 
@@ -992,7 +992,7 @@ type VoidCallback = () => void
 
 ## Callback^12+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 type Callback<T, V = void> = (data: T) => V;
 
@@ -1006,7 +1006,7 @@ type Callback<T, V = void> = (data: T) => V;
 
 ## DividerStyleOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 分割线样式属性集合, 用于描述分割线相关信息。
 
@@ -1024,7 +1024,7 @@ type Callback<T, V = void> = (data: T) => V;
 
 ## ChainWeightOptions^14+^对象说明
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 链中组件的布局权重。
 
@@ -1041,7 +1041,7 @@ type Callback<T, V = void> = (data: T) => V;
 
 ## Configuration
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 数据类型。用于设置颜色模式和字体缩放倍数。
 
@@ -1058,7 +1058,7 @@ type Callback<T, V = void> = (data: T) => V;
 
 ## AccessibilityOptions^14+^对象说明
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -1074,7 +1074,7 @@ type Callback<T, V = void> = (data: T) => V;
 
 ## ScrollBarMargin^20+^对象说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 滚动条边距。
 
@@ -1091,7 +1091,7 @@ type Callback<T, V = void> = (data: T) => V;
 
 ## ResponsiveFillType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type ResponsiveFillType = PresetFillType
 
@@ -1109,7 +1109,7 @@ type ResponsiveFillType = PresetFillType
 
 ## ItemFillPolicy^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 定义一个适用于WaterFlow、Grid、List、Swiper和LazyVWaterFlowLayout组件的响应式布局策略。LazyVWaterFlowLayout组件从API版本26.0.0开始支持。
 
@@ -1125,7 +1125,7 @@ type ResponsiveFillType = PresetFillType
 
 ## DirectionalEdgesT<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 边缘宽度类型，用于描述组件边缘不同方向的宽度。支持全球化。
 
@@ -1146,17 +1146,17 @@ type ResponsiveFillType = PresetFillType
 
 ## Bias^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件在锚点约束下的偏移参数。
 
 以水平方向Bias为例，其值为组件到左锚点的距离 D~start~与组件到水平方向锚点间总距离 D~start~ + D~end~的比值。镜像语言下，D~start~为组件到右锚点的距离。下图中D~width~表示组件宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/ND0c3ZJfRMGLmY5aSYlStg/zh-cn_image_0000002797994134.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=65E1857BAAFB5E3786597AD8C2F0247F6986027B83DDDC68AADC14621730EC14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/cyJUs6QrQV-7fMDCHpdcjQ/zh-cn_image_0000002801149548.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4CF767751B3FCA5E940E47FE2A11C526F5CB46171009F82FC0D16813834245A)
 
 竖直方向同理，其值为组件到上锚点的距离D~top~与组件到竖直方向锚点间总距离D~top~ + D~bottom~的比值。下图中D~height~表示组件高度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/4cT80ioUReORmgN1Nfdnmg/zh-cn_image_0000002826634003.png?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=D6DD604E54D28F6BDC4DE71117366825B74B4A092F4EA4DD7D757C9483EEDAF5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/27/v3/7-3WK2jATYWq3RPWs0Xhjg/zh-cn_image_0000002829709403.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=C96922BDC7176555AFD3E1E309ACF876AA924B8176590E5E5388B0AD8EAA3084)
 
 **卡片能力：** 从API version 11开始，该接口支持在ArkTS卡片中使用。
 
@@ -1173,7 +1173,7 @@ type ResponsiveFillType = PresetFillType
 
 ## CacheCountInfo^22+^对象说明
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 缓存数量信息。
 
@@ -1190,7 +1190,7 @@ type ResponsiveFillType = PresetFillType
 
 ## Coordinate2D
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述一个二维坐标系。
 
@@ -1209,7 +1209,7 @@ type ResponsiveFillType = PresetFillType
 
 ## AccessibilityActionOptions^23+^对象说明
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 设置组件的无障碍操作的可选参数，用于限制或修改屏幕朗读等辅助应用发起的操作行为。仅[Slider](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-slider)组件支持使用。在其他组件使用该接口时，编译环节可正常通过，但接口功能不生效。
 
@@ -1227,7 +1227,7 @@ type ResponsiveFillType = PresetFillType
 
 ## AccessibilityNextFocusParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 定义无障碍自定义下一个焦点处理过程中可使用的详细参数对象。
 
@@ -1247,7 +1247,7 @@ type ResponsiveFillType = PresetFillType
 
 ## AccessibilityCustomAction
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 自定义无障碍操作接口。
 

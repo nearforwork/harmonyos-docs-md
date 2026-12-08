@@ -1,10 +1,10 @@
 # deviceinfo.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明用于查询终端设备信息的API。该模块提供了获取设备类型、制造商、品牌、型号、版本信息等设备基础信息的能力，适用于需要根据设备特性进行适配、统计设备信息或进行设备管理的场景。这些API通过读取系统属性获取设备信息，返回值为指向常量字符串的指针。该指针指向系统内部存储的数据，调用者无需释放内存。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------|
@@ -60,11 +60,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_GetDeviceType()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetDeviceType(void)
@@ -84,7 +84,7 @@ const char *OH_GetDeviceType(void)
 
 ### OH_GetManufacture()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetManufacture(void)
@@ -104,7 +104,7 @@ const char *OH_GetManufacture(void)
 
 ### OH_GetBrand()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetBrand(void)
@@ -124,7 +124,7 @@ const char *OH_GetBrand(void)
 
 ### OH_GetMarketName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetMarketName(void)
@@ -144,7 +144,7 @@ const char *OH_GetMarketName(void)
 
 ### OH_GetProductSeries()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetProductSeries(void)
@@ -164,7 +164,7 @@ const char *OH_GetProductSeries(void)
 
 ### OH_GetProductModel()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetProductModel(void)
@@ -184,7 +184,7 @@ const char *OH_GetProductModel(void)
 
 ### OH_GetSoftwareModel()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetSoftwareModel(void)
@@ -204,7 +204,7 @@ const char *OH_GetSoftwareModel(void)
 
 ### OH_GetHardwareModel()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetHardwareModel(void)
@@ -224,7 +224,7 @@ const char *OH_GetHardwareModel(void)
 
 ### OH_GetBootloaderVersion()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetBootloaderVersion(void)
@@ -244,7 +244,7 @@ const char *OH_GetBootloaderVersion(void)
 
 ### OH_GetAbiList()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetAbiList(void)
@@ -264,7 +264,7 @@ const char *OH_GetAbiList(void)
 
 ### OH_GetSecurityPatchTag()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetSecurityPatchTag(void)
@@ -284,7 +284,7 @@ const char *OH_GetSecurityPatchTag(void)
 
 ### OH_GetDisplayVersion()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetDisplayVersion(void)
@@ -304,7 +304,7 @@ const char *OH_GetDisplayVersion(void)
 
 ### OH_GetIncrementalVersion()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetIncrementalVersion(void)
@@ -324,7 +324,7 @@ const char *OH_GetIncrementalVersion(void)
 
 ### OH_GetOsReleaseType()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetOsReleaseType(void)
@@ -344,7 +344,7 @@ const char *OH_GetOsReleaseType(void)
 
 ### OH_GetOSFullName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetOSFullName(void)
@@ -364,7 +364,7 @@ const char *OH_GetOSFullName(void)
 
 ### OH_GetSdkApiVersion()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_GetSdkApiVersion(void)
@@ -384,7 +384,7 @@ int OH_GetSdkApiVersion(void)
 
 ### OH_GetSdkMinorApiVersion()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 int OH_GetSdkMinorApiVersion(void)
@@ -404,7 +404,7 @@ int OH_GetSdkMinorApiVersion(void)
 
 ### OH_GetSdkPatchApiVersion()
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 int OH_GetSdkPatchApiVersion(void)
@@ -424,7 +424,7 @@ int OH_GetSdkPatchApiVersion(void)
 
 ### OH_GetFirstApiVersion()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_GetFirstApiVersion(void)
@@ -444,7 +444,7 @@ int OH_GetFirstApiVersion(void)
 
 ### OH_GetVersionId()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetVersionId(void)
@@ -464,7 +464,7 @@ const char *OH_GetVersionId(void)
 
 ### OH_GetBuildType()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetBuildType(void)
@@ -484,7 +484,7 @@ const char *OH_GetBuildType(void)
 
 ### OH_GetBuildUser()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetBuildUser(void)
@@ -504,7 +504,7 @@ const char *OH_GetBuildUser(void)
 
 ### OH_GetBuildHost()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetBuildHost(void)
@@ -524,7 +524,7 @@ const char *OH_GetBuildHost(void)
 
 ### OH_GetBuildTime()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetBuildTime(void)
@@ -544,7 +544,7 @@ const char *OH_GetBuildTime(void)
 
 ### OH_GetBuildRootHash()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetBuildRootHash(void)
@@ -564,7 +564,7 @@ const char *OH_GetBuildRootHash(void)
 
 ### OH_GetDistributionOSName()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetDistributionOSName(void)
@@ -584,7 +584,7 @@ const char *OH_GetDistributionOSName(void)
 
 ### OH_GetDistributionOSVersion()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetDistributionOSVersion(void)
@@ -604,7 +604,7 @@ const char *OH_GetDistributionOSVersion(void)
 
 ### OH_GetDistributionOSApiVersion()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 int OH_GetDistributionOSApiVersion(void)
@@ -624,7 +624,7 @@ int OH_GetDistributionOSApiVersion(void)
 
 ### OH_GetDistributionOSReleaseType()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 const char *OH_GetDistributionOSReleaseType(void)

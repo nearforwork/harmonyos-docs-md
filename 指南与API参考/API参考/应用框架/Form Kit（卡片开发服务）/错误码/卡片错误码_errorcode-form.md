@@ -1,6 +1,6 @@
 # 卡片错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 16500050 进程间通信失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ IPC connection error.
 
 ## 16500060 连接服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -50,7 +50,7 @@ Service connection error.
 
 ## 16500100 获取卡片配置信息失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -70,7 +70,7 @@ Failed to obtain configuration information.
 
 ## 16501000 内部功能错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -90,7 +90,7 @@ An internal functional error occurred.
 
 ## 16501001 卡片ID不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -110,7 +110,7 @@ The ID of the form to be operated does not exist.
 
 ## 16501002 卡片数量达到上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -130,7 +130,7 @@ The number of forms exceeds the maximum allowed.
 
 ## 16501003 无法操作指定卡片
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -150,7 +150,7 @@ The form cannot be operated by the current application.
 
 ## 16501006 卡片渲染服务连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -170,7 +170,7 @@ FormRenderService is stopped. Connect to the service again.
 
 ## 16501007 卡片不可信
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -190,7 +190,7 @@ Form is not trust.
 
 ## 16501010 设置互动卡片背景图失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -210,7 +210,7 @@ Failed to set the live form background image.
 
 ## 16501011 卡片不支持调用当前接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -230,7 +230,7 @@ The form can not support this operation.
 
 ## 16501012 卡片尺寸错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -250,7 +250,7 @@ The form host uses an incorrect dimension.
 
 ## 16501013 系统不支持当前操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -270,7 +270,7 @@ The system does not support the current operation.
 
 ## 16501014 半模态卡片编辑页不在前台
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -290,7 +290,7 @@ The form edit page is not in the foreground. The current operation is not suppor
 
 ## 16501015 不能关闭其他应用的半模态卡片编辑页
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -310,7 +310,7 @@ Cannot close the widget editing page opened by other apps.
 
 ## 16501016 卡片位置信息无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -330,7 +330,7 @@ The location of the widget is invalid.
 
 ## 16501017 无空间发布卡片
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -351,7 +351,7 @@ There is no space to publish the form.
 
 ## 16501018 卡片不支持发布
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -371,7 +371,7 @@ This form does not support publishing.
 
 ## 16501019 无法注销非本应用注册的卡片服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -391,7 +391,7 @@ A form service not owned by you cannot be unregistered.
 
 ## 16501020 远端卡片服务不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -411,7 +411,7 @@ Remote form service is unavailable.
 
 ## 16501021 远端卡片应用未安装或版本过低
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -432,7 +432,7 @@ The peer form application is not installed or the version is too old.
 
 ## 2293761 内部服务错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -454,7 +454,7 @@ Some internal server error occurs.
 
 ## 2293766 包管理获取请求的应用包名不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -475,7 +475,7 @@ The requested bundle name does not exist.
 
 ## 2293767 无效参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -500,7 +500,7 @@ Invalid params received on operating form.
 
 ## 2293795 获取包管理服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -521,7 +521,7 @@ Get bms rpc failed.
 
 ## 2293798 获取卡片管理服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -542,7 +542,7 @@ Get fms rpc failed.
 
 ## 2293802 获取系统能力管理服务失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

@@ -48,7 +48,7 @@ AppStorage中的属性可以被双向同步，并具有不同的功能，比如�
 
 **图1** @StorageProp初始化规则图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/nKeFnGwIRXiNfAHee199CQ/zh-cn_image_0000002797991006.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB615716C7D62BADC0F88996ADB8CCDAB5FB13248FD7F8B821079F8A6272D16E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/DLahkzh_RpCAd0D_tsz0Jw/zh-cn_image_0000002801146414.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=D28B07A4FCC46C401E64327D4945CE7E8271619B4C38A2249BDD8FC0E708362E)
 
 ### 观察变化和行为表现
 
@@ -99,7 +99,7 @@ AppStorage中的属性可以被双向同步，并具有不同的功能，比如�
 
 **图2** @StorageLink初始化规则图示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/c2Z_TmAbTfaRbNKfFhkqgQ/zh-cn_image_0000002826630877.png?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4F099B5AAEB5FE62F224D979A1B09BFC09BB37FCF583CCE7CB45BF3647BC7C0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/90/v3/J1aFbO-ZTFamAFfjiau3Jw/zh-cn_image_0000002829706269.png?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B07A20F61059786070F610ED68EC5CFA20C9216BECAEE618CCD77626C4CD2C1)
 
 ### 观察变化和行为表现
 
@@ -272,7 +272,7 @@ struct TestStorageProp {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/Ri2WzvuvTKqgKpRslKdBsw/zh-cn_image_0000002826510935.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE25B40D291A035B4DDEAF5205E6758689AD55C0A82E0BB1010654F7B7CE2D76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/JV3X-y7iRgqYok2HJyU0IQ/zh-cn_image_0000002829746213.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA0D0F8AAADD986E4881C390AFD83505291C250DEBB6839074E6DC9DFD938EF7)
 
 ### AppStorage支持联合类型
 
@@ -352,7 +352,7 @@ struct TestPageStorageLink {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/xLiJJbUbT-q96UDAtYVdRA/zh-cn_image_0000002798150938.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D4BB85A3D3701C670B8EC48A9F2272A1CC0842CAE5FDD93195DE4D59E70F5BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/nLwsGp6wRXqgB4JqgEC5ww/zh-cn_image_0000002801306358.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=6582090CFE068010B5922E5C00B8D195361297A335E6DF55F3FCF01A8FDC3147)
 
 ### 装饰Array类型变量
 
@@ -405,7 +405,7 @@ struct ArraySample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/ARbfe9zGQh-pLU3ReGntaw/zh-cn_image_0000002797991008.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C77581716D079D0AEA08000CAC67F7853D0F9FA4F450847F19E880418E0D46B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/7OY8rCDARGWcWl2Ay5Y3yw/zh-cn_image_0000002801146416.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=237E5DF12161C4B4C00DF556E320CCF0816B2E7381940A607FDD9C4C820E738E)
 
 ### 装饰Date类型变量
 
@@ -458,7 +458,7 @@ struct DateSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/tTwOuDzTRyuS8IOlW7XzEQ/zh-cn_image_0000002826630879.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD76D54D2CF74C3423333059C3EDC3D4A9C89E2FEF6869D2A990A65661870578)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/024ony_DT5-iOmapvFtODA/zh-cn_image_0000002829706271.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B07C6173716C0DCE24D7CD9A60885CBA924CF120D42E906887CF1443652441D)
 
 ### 装饰Map类型变量
 
@@ -525,7 +525,7 @@ struct MapSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/XvEGl2TLRpeaXCDhL_FbqQ/zh-cn_image_0000002826510937.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D1EFE1C6BFB35835BD72716ABB0950BD88FE4CFFF200F45A840EA5C96D76B98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/oe1FGosmSTW73irZbB_-uA/zh-cn_image_0000002829746215.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B06C07E93387248CF8B8729E4F1114679C463A2C3E80F85F3DD3242B896A195F)
 
 ### 装饰Set类型变量
 
@@ -583,7 +583,7 @@ struct SetSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/za6qb219TCCLXJx68tohag/zh-cn_image_0000002798150940.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=FC2AC3EA66C3E47B515E3AD09D635A38CBE1F40500009F749DD5E894046D03B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/PgR6LrMnROaR60hYT21qjA/zh-cn_image_0000002801306360.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=42CC2F76BCC428612E64417FB7E5DF2420CF1A8280AE10CF11CD81C430F26D47)
 
 ### AppStorage在多页面中共享使用
 
@@ -714,7 +714,7 @@ struct Page {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/DC9sDRu8TBeSSzte41BP2Q/zh-cn_image_0000002797991010.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=523F295D0F4A985D283B3E0E34486BF347FB1143633EB70B24C7E03AC099EC80)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/R2oXHpTgTMym9t_SDDFrWQ/zh-cn_image_0000002801146418.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7904E98125337B2E9659A17C6728117A82BC0E038BDFE0212E11075E21183B8)
 
 ## AppStorage使用建议
 
@@ -1043,7 +1043,7 @@ struct PageStorageProp {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/aWX2MN1KR4Sv2zhzUnEolQ/zh-cn_image_0000002826630881.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=F21F2B3C23364546A36BBBA6DC32F57DC9694FDA5776991B1014370F967398DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/asfrKD59Sbm_MdXFfaeSuQ/zh-cn_image_0000002829706273.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060803Z&HW-CC-Expire=31536000000&HW-CC-Sign=8127CBF866F4AFB7126E31E5E81CA20BD2D7F7DA1DC3AC6AD5588FC5FDB2DEF6)
 
 上述示例，在点击事件之前，propA的值已经在本地被更改为true，而AppStorage中存的值仍为false。当点击事件通过setOrCreate接口尝试更新propA的值为false时，由于AppStorage中的值为false，两者相等，不会触发更新同步，因此@StorageProp的值仍为true。
 

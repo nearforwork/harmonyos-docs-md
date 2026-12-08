@@ -1,6 +1,6 @@
 # OH_AbilityRuntime_ModularObjectExtensionInstance
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 typedef struct OH_AbilityRuntime_ModularObjectExtensionInstance OH_AbilityRuntime_ModObjExtensionInstance
@@ -8,7 +8,7 @@ typedef struct OH_AbilityRuntime_ModularObjectExtensionInstance OH_AbilityRuntim
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义OH_AbilityRuntime_ModularObjectExtensionInstance结构体，其类型别名为OH_AbilityRuntime_ModObjExtensionInstance，表示ModularObjectExtensionAbility的实例。
 

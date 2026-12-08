@@ -1,6 +1,6 @@
 # CanvasPattern
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 CanvasPattern对象，使用[createPattern](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-components-canvas-common-method#createpattern)方法创建，通过指定图像和重复方式生成图片填充的模板，适用于需要在Canvas中实现图案填充或背景纹理的场景，可简化图案填充的实现并提高绘制效率。
 > 说明
@@ -9,11 +9,11 @@ CanvasPattern对象，使用[createPattern](https://developer.huawei.com/consume
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### setTransform
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setTransform(transform?: Matrix2D): void
 
@@ -33,7 +33,7 @@ setTransform(transform?: Matrix2D): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过createPattern创建CanvasPattern对象，在onReady回调和按钮点击时分别设置matrix参数，并调用setTransform方法进行矩阵变换。
 > 说明
@@ -90,5 +90,5 @@ struct CanvasPatternPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/m0_hBbuSRu2fZ6_l6igB0A/zh-cn_image_0000002826633773.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072812Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD53B3D3CD6ED9987E46490C95E47862191A4C7C5106D033D29A57C36BA2FC2B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/wxcEI2lBRz-rAdCMNYPscA/zh-cn_image_0000002829709173.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060829Z&HW-CC-Expire=31536000000&HW-CC-Sign=4922A70EEE0FBF0E4CB3FA5E818E6508B53F4B8446B8A1E3921A9887FA08A60A)
 

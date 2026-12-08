@@ -10,9 +10,9 @@
 
 快捷方式创建成功后支持以下启动方式：
 
-* 点击快捷方式入口列表中的"回家"项，即可快速打开地图应用，开启从当前位置到家的导航路线选择。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fa/v3/PBQKHFwoRYKvP8AIQTT9iw/zh-cn_image_0000002229451729.gif?HW-CC-KV=V1&HW-CC-Date=20261201T094830Z&HW-CC-Expire=31536000000&HW-CC-Sign=89F55CFF34297E3CBFA4E5D17CE60B5A8287EE486D2313B82117ACB989DAEE97 "点击放大")
+* 点击快捷方式入口列表中的"回家"项，即可快速打开地图应用，开启从当前位置到家的导航路线选择。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/s8iTeAgbTfaS_nk2vF9BAw/zh-cn_image_0000002800685478.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=B2E53BF262085E5385C31A8E0E0BCB39826342A266A75268D85CF2F0E4206027 "单击放大")
 
-* 长按快捷方式入口列表中的"回家"项，可将其拖动至桌面，点击桌面对应图标，即可开启从当前位置到家的导航路线选择。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/XVdHAZYYQ2mvKy8wiGkA9w/zh-cn_image_0000002229451733.gif?HW-CC-KV=V1&HW-CC-Date=20261201T094830Z&HW-CC-Expire=31536000000&HW-CC-Sign=16365452CFF56DA98033E320908516963A4EEBA434B3A9CB18015295EA749B15 "点击放大")
+* 长按快捷方式入口列表中的"回家"项，可将其拖动至桌面，点击桌面对应图标，即可开启从当前位置到家的导航路线选择。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/NuMnmyCgQsS8ZMp9Aaf0Bg/zh-cn_image_0000002800525522.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=19033C356EE94A652F578E9BD30AB2E8A6521F27A0E42A814B08C01F65B6CD47 "单击放大")
 
 > 说明
 >

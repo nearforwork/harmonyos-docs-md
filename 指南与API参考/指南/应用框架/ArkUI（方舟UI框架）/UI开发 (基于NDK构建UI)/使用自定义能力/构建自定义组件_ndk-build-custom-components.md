@@ -19,7 +19,7 @@ ArkUI开发框架在NDK接口提供了自定义UI组件的能力，这些能力�
 
 **图1** 自定义容器组件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/d1ClYZVDSxaB5L3A2mUwaA/zh-cn_image_0000002826511613.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=6680462EF5705C78234328C70A3E01A28CA4ACCD5814BE099D954E6BB21C9347)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/K-Sl2xX8TSyGTzIIMa2VUw/zh-cn_image_0000002829746885.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D378C66ED7A47A4C704007385A58F3584384076ECD12EE3AE4B157585EBD514)
 
 1. 按照[接入ArkTS页面](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ndk-access-the-arkts-page)创建前置工程。
 
@@ -262,7 +262,7 @@ ArkUI开发框架在NDK接口提供了自定义UI组件的能力，这些能力�
 
 **图2** 自定义绘制组件
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/rCVqa94JRXGgM39Q_FaJjw/zh-cn_image_0000002798151614.png?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=F344785E8B3FB9A323E2FC054907DE21B2085C3DCD2D2F65A4AA13A35C00AAF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/GUuKlkdiSQ-EX4nw68QUdg/zh-cn_image_0000002801307034.png?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=677BC5A75E723F27AB2C7AD8DBBB1300E1655F61DCCA40A26E1B721A0E591EAC)
 
 1. 按照[自定义布局容器](#自定义布局容器)章节准备前置工程。
 
@@ -478,7 +478,7 @@ ArkUI开发框架在NDK接口提供了自定义UI组件的能力，这些能力�
 
 **图3** 不规则网格布局效果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/UAkWe23QRNqv9vd2R6lwag/zh-cn_image_0000002797991684.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=5012B5F71B3DC0F9E0C7461B9C210CBF148AFB67522EED37C81723908BD2D8FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/HbxXbW0CTOaD3WUZU_3jqQ/zh-cn_image_0000002801147088.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=B36C3912E40EC445539F9805488545209FC1AB03BC45987F816B96A7FE58D22D)
 
 1. 按照[自定义布局容器](#自定义布局容器)章节准备前置工程。
 

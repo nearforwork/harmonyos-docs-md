@@ -1,6 +1,6 @@
 # @ohos.multimodalInput.mouseEvent (鼠标输入事件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备上报的鼠标事件，继承自[InputEvent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inputevent)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { MouseAction, Button, Axis, AxisValue, MouseToolType, MouseEvent } from '@kit.InputKit';
@@ -17,7 +17,7 @@ import { MouseAction, Button, Axis, AxisValue, MouseToolType, MouseEvent } from 
 
 ## Action
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 鼠标事件类型。
 
@@ -37,7 +37,7 @@ import { MouseAction, Button, Axis, AxisValue, MouseToolType, MouseEvent } from 
 
 ## Button
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 鼠标按键。
 
@@ -56,7 +56,7 @@ import { MouseAction, Button, Axis, AxisValue, MouseToolType, MouseEvent } from 
 
 ## Axis
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 鼠标轴类型。
 
@@ -70,7 +70,7 @@ import { MouseAction, Button, Axis, AxisValue, MouseToolType, MouseEvent } from 
 
 ## AxisValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 鼠标轴类型和轴的值。
 
@@ -83,7 +83,7 @@ import { MouseAction, Button, Axis, AxisValue, MouseToolType, MouseEvent } from 
 
 ## ToolType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 工具类型。
 
@@ -98,7 +98,7 @@ import { MouseAction, Button, Axis, AxisValue, MouseToolType, MouseEvent } from 
 
 ## MouseEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 鼠标事件。
 

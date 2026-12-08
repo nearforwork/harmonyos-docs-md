@@ -1,6 +1,6 @@
 # ArcSwiper
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 弧形滑块视图容器，提供子组件滑动轮播显示的能力。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > * ArcSwiperAttribute是用于配置ArcSwiper组件属性的关键接口。API version 21及之前版本，导入ArcSwiper组件后需要开发者手动导入ArcSwiperAttribute，否则会编译报错。从API version 22开始，编译工具链识别到导入ArcSwiper组件后，会自动导入ArcSwiperAttribute，无需开发者手动导入ArcSwiperAttribute。
@@ -41,7 +41,7 @@ import {
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 > 说明
@@ -51,7 +51,7 @@ import {
 
 ## 接口
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcSwiper(controller?: ArcSwiperController)
 
@@ -69,13 +69,13 @@ ArcSwiper(controller?: ArcSwiperController)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性。
 
 ### index
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 index(index: Optional<number>)
 
@@ -93,7 +93,7 @@ index(index: Optional<number>)
 
 ### indicator
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 indicator(style: Optional<ArcDotIndicator | boolean>)
 
@@ -111,7 +111,7 @@ indicator(style: Optional<ArcDotIndicator | boolean>)
 
 ### duration
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 duration(duration: Optional<number>)
 
@@ -129,7 +129,7 @@ duration(duration: Optional<number>)
 
 ### vertical
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 vertical(isVertical: Optional<boolean>)
 
@@ -147,7 +147,7 @@ vertical(isVertical: Optional<boolean>)
 
 ### disableSwipe
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 disableSwipe(disabled: Optional<boolean>)
 
@@ -165,7 +165,7 @@ disableSwipe(disabled: Optional<boolean>)
 
 ### digitalCrownSensitivity
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
@@ -183,7 +183,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
 ### effectMode
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 effectMode(edgeEffect: Optional<EdgeEffect>)
 
@@ -201,7 +201,7 @@ effectMode(edgeEffect: Optional<EdgeEffect>)
 
 ### disableTransitionAnimation
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 disableTransitionAnimation(disabled: Optional<boolean>)
 
@@ -219,7 +219,7 @@ disableTransitionAnimation(disabled: Optional<boolean>)
 
 ## ArcSwiperController
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcSwiper容器组件的控制器，可以将此对象绑定至ArcSwiper组件，可以通过它控制翻页。
 
@@ -229,7 +229,7 @@ ArcSwiper容器组件的控制器，可以将此对象绑定至ArcSwiper组件�
 
 ### constructor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -241,7 +241,7 @@ ArcSwiperController的构造函数。
 
 ### showNext
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 showNext()
 
@@ -253,7 +253,7 @@ showNext()
 
 ### showPrevious
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 showPrevious()
 
@@ -265,7 +265,7 @@ showPrevious()
 
 ### finishAnimation
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 finishAnimation(handler?: FinishAnimationHandler)
 
@@ -283,7 +283,7 @@ finishAnimation(handler?: FinishAnimationHandler)
 
 ## ArcDotIndicator
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 提供弧形圆点指示器属性及功能。
 
@@ -293,7 +293,7 @@ finishAnimation(handler?: FinishAnimationHandler)
 
 ### constructor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 constructor()
 
@@ -305,7 +305,7 @@ ArcDotIndicator的构造函数。
 
 ### arcDirection
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 arcDirection(direction: Optional<ArcDirection>): ArcDotIndicator
 
@@ -329,7 +329,7 @@ arcDirection(direction: Optional<ArcDirection>): ArcDotIndicator
 
 ### itemColor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 itemColor(color: Optional<ResourceColor>): ArcDotIndicator
 
@@ -353,7 +353,7 @@ itemColor(color: Optional<ResourceColor>): ArcDotIndicator
 
 ### selectedItemColor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 selectedItemColor(color: Optional<ResourceColor>): ArcDotIndicator
 
@@ -377,7 +377,7 @@ selectedItemColor(color: Optional<ResourceColor>): ArcDotIndicator
 
 ### backgroundColor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 backgroundColor(color: Optional<ResourceColor>): ArcDotIndicator
 
@@ -401,7 +401,7 @@ backgroundColor(color: Optional<ResourceColor>): ArcDotIndicator
 
 ### maskColor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 maskColor(color: Optional<LinearGradient>): ArcDotIndicator
 
@@ -425,7 +425,7 @@ maskColor(color: Optional<LinearGradient>): ArcDotIndicator
 
 ### ArcDirection
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 弧形方向。
 
@@ -441,7 +441,7 @@ maskColor(color: Optional<LinearGradient>): ArcDotIndicator
 
 ## FinishAnimationHandler
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type FinishAnimationHandler = () => void
 
@@ -453,7 +453,7 @@ type FinishAnimationHandler = () => void
 
 ## IndexChangedHandler
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type IndexChangedHandler = (index: number) => void
 
@@ -471,7 +471,7 @@ type IndexChangedHandler = (index: number) => void
 
 ## AnimationStartHandler
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type AnimationStartHandler = (index: number, targetIndex: number, event: SwiperAnimationEvent) => void
 
@@ -491,7 +491,7 @@ type AnimationStartHandler = (index: number, targetIndex: number, event: SwiperA
 
 ## AnimationEndHandler
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type AnimationEndHandler = (index: number, event: SwiperAnimationEvent) => void
 
@@ -510,7 +510,7 @@ type AnimationEndHandler = (index: number, event: SwiperAnimationEvent) => void
 
 ## GestureSwipeHandler
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type GestureSwipeHandler = (index: number, event: SwiperAnimationEvent) => void
 
@@ -529,13 +529,13 @@ type GestureSwipeHandler = (index: number, event: SwiperAnimationEvent) => void
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onChange(handler: Optional<IndexChangedHandler>)
 
@@ -555,7 +555,7 @@ ArcSwiper组件结合[LazyForEach](https://developer.huawei.com/consumer/cn/doc/
 
 ### onAnimationStart
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onAnimationStart(handler: Optional<AnimationStartHandler>)
 
@@ -573,7 +573,7 @@ onAnimationStart(handler: Optional<AnimationStartHandler>)
 
 ### onAnimationEnd
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onAnimationEnd(handler: Optional<AnimationEndHandler>)
 
@@ -593,7 +593,7 @@ onAnimationEnd(handler: Optional<AnimationEndHandler>)
 
 ### onGestureSwipe
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onGestureSwipe(handler: Optional<GestureSwipeHandler>)
 
@@ -611,7 +611,7 @@ onGestureSwipe(handler: Optional<GestureSwipeHandler>)
 
 ### customContentTransition
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 customContentTransition(transition: Optional<SwiperContentAnimatedTransition>)
 
@@ -631,7 +631,7 @@ customContentTransition(transition: Optional<SwiperContentAnimatedTransition>)
 
 ## SwiperContentAnimatedTransition
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcSwiper自定义切换动画相关信息。
 
@@ -646,7 +646,7 @@ ArcSwiper自定义切换动画相关信息。
 
 ## SwiperContentTransitionProxy
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcSwiper自定义切换动画执行过程中，返回给开发者的proxy对象。开发者可通过该对象获取自定义动画视窗内的页面信息，同时，也可以通过调用该对象的finishTransition接口通知ArcSwiper组件页面自定义动画已结束。
 > 说明
@@ -661,7 +661,7 @@ ArcSwiper自定义切换动画执行过程中，返回给开发者的proxy对象
 
 ### **属性**
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------------|:-----|:-|:-|:------------------------------------------------------|
@@ -672,7 +672,7 @@ ArcSwiper自定义切换动画执行过程中，返回给开发者的proxy对象
 
 ### finishTransition
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 finishTransition(): void
 
@@ -684,11 +684,11 @@ finishTransition(): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置ArcSwiper基本属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置ArcSwiper的基本属性，展示了组件的基本功能。
 
@@ -808,11 +808,11 @@ struct TestNewInterface {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/QaaiT2ZVTbeW1n_gXnKKKQ/zh-cn_image_0000002798153516.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=9507D140E5C7741B9886308BB7D304F415560A3255957348B83D28EBB1EC3A85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/ccLueZV8S_CrDZ6isi-vGg/zh-cn_image_0000002801308942.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7581C5D0C85ECAA32789925005F698B7FBCE6D4D60317EBD8BC960D940631AE)
 
 ### 示例2（设置ArcSwiper自定义页面切换动画）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[customContentTransition](#customcontenttransition)接口，实现了自定义ArcSwiper页面切换动画。
 
@@ -874,5 +874,5 @@ struct TestNewInterface {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/sLbIhAxkRfGfcEn9HLE8HA/zh-cn_image_0000002797993582.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072802Z&HW-CC-Expire=31536000000&HW-CC-Sign=C957B3BAC6BC7574E611A3C59CECC07EA686BE53A8E370E3191E0387564F0AB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/kKrzChXgRKqf8OygvpIxdg/zh-cn_image_0000002801148998.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060834Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DC2C22C137694FBD188836532C23DBC70707B39594C9B8619A8440B201CC558)
 

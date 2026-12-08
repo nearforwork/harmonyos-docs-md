@@ -1,6 +1,6 @@
 # ToolEventCallback (CLI工具事件回调)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ToolEventCallback用于接收CLI工具进程运行期间产生的会话事件。
 
@@ -11,7 +11,7 @@ ToolEventCallback用于接收CLI工具进程运行期间产生的会话事件。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { common } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { common } from '@kit.AbilityKit';
 
 ## OnEventFn
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnEventFn = (event: CliToolEvent) => void
 
@@ -39,7 +39,7 @@ CLI工具会话事件的回调函数类型。
 
 ## ToolEventCallback
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 CLI工具会话事件的回调接口。
 

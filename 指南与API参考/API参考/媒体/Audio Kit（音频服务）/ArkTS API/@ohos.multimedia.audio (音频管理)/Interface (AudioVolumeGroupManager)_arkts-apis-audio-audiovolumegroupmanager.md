@@ -1,6 +1,6 @@
 # Interface (AudioVolumeGroupManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AudioVolumeGroupManager是音频系统中的音频组音量管理模块。本模块提供音频组音量管理能力，包括获取和设置不同音量类型的音量等级、静音状态管理、铃声模式监听和获取、麦克风状态管理和监听、固定音量模式控制、音量增益分贝值查询、输入/输出设备电平值获取等。当需要精细化控制音量时，使用本模块接口完成相关操作，适用于多媒体播放、音视频通话、游戏、音频录制等场景。
 
@@ -12,7 +12,7 @@ AudioVolumeGroupManager是音频系统中的音频组音量管理模块。本模
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { audio } from '@kit.AudioKit';
@@ -20,7 +20,7 @@ import { audio } from '@kit.AudioKit';
 
 ## getVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolume(volumeType: AudioVolumeType, callback: AsyncCallback<number>): void
 
@@ -54,7 +54,7 @@ audioVolumeGroupManager.getVolume(audio.AudioVolumeType.MEDIA, (err: BusinessErr
 
 ## getVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolume(volumeType: AudioVolumeType): Promise<number>
 
@@ -91,7 +91,7 @@ audioVolumeGroupManager.getVolume(audio.AudioVolumeType.MEDIA).then((volume: num
 
 ## getVolumeSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVolumeSync(volumeType: AudioVolumeType): number
 
@@ -139,7 +139,7 @@ try {
 
 ## getMinVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinVolume(volumeType: AudioVolumeType, callback: AsyncCallback<number>): void
 
@@ -173,7 +173,7 @@ audioVolumeGroupManager.getMinVolume(audio.AudioVolumeType.MEDIA, (err: Business
 
 ## getMinVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinVolume(volumeType: AudioVolumeType): Promise<number>
 
@@ -210,7 +210,7 @@ audioVolumeGroupManager.getMinVolume(audio.AudioVolumeType.MEDIA).then((minVolum
 
 ## getMinVolumeSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMinVolumeSync(volumeType: AudioVolumeType): number
 
@@ -258,7 +258,7 @@ try {
 
 ## getMaxVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxVolume(volumeType: AudioVolumeType, callback: AsyncCallback<number>): void
 
@@ -292,7 +292,7 @@ audioVolumeGroupManager.getMaxVolume(audio.AudioVolumeType.MEDIA, (err: Business
 
 ## getMaxVolume^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxVolume(volumeType: AudioVolumeType): Promise<number>
 
@@ -329,7 +329,7 @@ audioVolumeGroupManager.getMaxVolume(audio.AudioVolumeType.MEDIA).then((maxVolum
 
 ## getMaxVolumeSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxVolumeSync(volumeType: AudioVolumeType): number
 
@@ -377,7 +377,7 @@ try {
 
 ## isMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMute(volumeType: AudioVolumeType, callback: AsyncCallback<boolean>): void
 
@@ -411,7 +411,7 @@ audioVolumeGroupManager.isMute(audio.AudioVolumeType.MEDIA, (err: BusinessError,
 
 ## isMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMute(volumeType: AudioVolumeType): Promise<boolean>
 
@@ -448,7 +448,7 @@ audioVolumeGroupManager.isMute(audio.AudioVolumeType.MEDIA).then((isMute: boolea
 
 ## isMuteSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMuteSync(volumeType: AudioVolumeType): boolean
 
@@ -496,7 +496,7 @@ try {
 
 ## getRingerMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRingerMode(callback: AsyncCallback<AudioRingMode>): void
 
@@ -526,7 +526,7 @@ audioVolumeGroupManager.getRingerMode((err: BusinessError, ringerMode: audio.Aud
 
 ## getRingerMode^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRingerMode(): Promise<AudioRingMode>
 
@@ -554,7 +554,7 @@ audioVolumeGroupManager.getRingerMode().then((ringerMode: audio.AudioRingMode) =
 
 ## getRingerModeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRingerModeSync(): AudioRingMode
 
@@ -584,7 +584,7 @@ try {
 
 ## on('ringerModeChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'ringerModeChange', callback: Callback<AudioRingMode>): void
 
@@ -618,7 +618,7 @@ audioVolumeGroupManager.on('ringerModeChange', (ringerMode: audio.AudioRingMode)
 
 ## off('ringerModeChange')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'ringerModeChange', callback?: Callback<AudioRingMode>): void
 
@@ -659,7 +659,7 @@ audioVolumeGroupManager.off('ringerModeChange', ringerModeChangeCallback);
 
 ## isMicrophoneMute^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMicrophoneMute(callback: AsyncCallback<boolean>): void
 
@@ -689,7 +689,7 @@ audioVolumeGroupManager.isMicrophoneMute((err: BusinessError, isMute: boolean) =
 
 ## isMicrophoneMute^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMicrophoneMute(): Promise<boolean>
 
@@ -717,7 +717,7 @@ audioVolumeGroupManager.isMicrophoneMute().then((isMute: boolean) => {
 
 ## isMicrophoneMuteSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isMicrophoneMuteSync(): boolean
 
@@ -747,7 +747,7 @@ try {
 
 ## on('micStateChange')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'micStateChange', callback: Callback<MicStateChangeEvent>): void
 
@@ -783,7 +783,7 @@ audioVolumeGroupManager.on('micStateChange', (micStateChange: audio.MicStateChan
 
 ## off('micStateChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'micStateChange', callback?: Callback<MicStateChangeEvent>): void
 
@@ -825,7 +825,7 @@ audioVolumeGroupManager.off('micStateChange', micStateChangeCallback);
 
 ## isVolumeUnadjustable^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isVolumeUnadjustable(): boolean
 
@@ -848,7 +848,7 @@ console.info(`Succeeded in checking whether the volume is unadjustable, isVolume
 
 ## getSystemVolumeInDb^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemVolumeInDb(volumeType: AudioVolumeType, volumeLevel: number, device: DeviceType, callback: AsyncCallback<number>): void
 
@@ -894,7 +894,7 @@ audioVolumeGroupManager.getSystemVolumeInDb(audio.AudioVolumeType.MEDIA, 3, audi
 
 ## getSystemVolumeInDb^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemVolumeInDb(volumeType: AudioVolumeType, volumeLevel: number, device: DeviceType): Promise<number>
 
@@ -943,7 +943,7 @@ audioVolumeGroupManager.getSystemVolumeInDb(audio.AudioVolumeType.MEDIA, 3, audi
 
 ## getSystemVolumeInDbSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemVolumeInDbSync(volumeType: AudioVolumeType, volumeLevel: number, device: DeviceType): number
 
@@ -993,7 +993,7 @@ try {
 
 ## getMaxAmplitudeForInputDevice^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxAmplitudeForInputDevice(inputDevice: AudioDeviceDescriptor): Promise<number>
 
@@ -1046,7 +1046,7 @@ audio.getAudioManager().getRoutingManager().getPreferredInputDeviceForCapturerIn
 
 ## getMaxAmplitudeForOutputDevice^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMaxAmplitudeForOutputDevice(outputDevice: AudioDeviceDescriptor): Promise<number>
 
@@ -1099,7 +1099,7 @@ audio.getAudioManager().getRoutingManager().getPreferOutputDeviceForRendererInfo
 
 ## setMicrophoneMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMicrophoneMute(mute: boolean, callback: AsyncCallback<void>): void
 
@@ -1135,7 +1135,7 @@ audioVolumeGroupManager.setMicrophoneMute(true, (err: BusinessError) => {
 
 ## setMicrophoneMute^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setMicrophoneMute(mute: boolean): Promise<void>
 

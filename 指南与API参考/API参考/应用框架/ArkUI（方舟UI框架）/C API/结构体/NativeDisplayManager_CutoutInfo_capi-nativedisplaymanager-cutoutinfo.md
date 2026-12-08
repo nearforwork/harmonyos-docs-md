@@ -1,6 +1,6 @@
 # NativeDisplayManager_CutoutInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct {...} NativeDisplayManager_CutoutInfo
@@ -8,7 +8,7 @@ typedef struct {...} NativeDisplayManager_CutoutInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 挖孔屏、刘海屏、瀑布屏等不可用屏幕区域信息。
 
@@ -20,11 +20,11 @@ typedef struct {...} NativeDisplayManager_CutoutInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------|

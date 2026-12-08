@@ -1,6 +1,6 @@
 # @ohos.app.ability.insightIntentProvider (意图提供方管理能力)
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 本模块为意图提供方提供管理能力，如主动发送指定意图的执行结果。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { insightIntentProvider } from '@kit.AbilityKit';
@@ -19,7 +19,7 @@ import { insightIntentProvider } from '@kit.AbilityKit';
 
 ## insightIntentProvider.sendExecuteResult
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 sendExecuteResult(instanceId: number, result: insightIntent.ExecuteResult): Promise<void>
 
@@ -148,7 +148,7 @@ struct Index {
 
 ## insightIntentProvider.sendIntentResult
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 sendIntentResult(instanceId: number, result: insightIntent.IntentResult<T>): Promise<void>
 

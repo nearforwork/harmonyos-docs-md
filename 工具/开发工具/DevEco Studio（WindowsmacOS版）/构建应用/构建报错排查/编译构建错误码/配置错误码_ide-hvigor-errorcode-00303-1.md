@@ -728,7 +728,7 @@ Invalid key: XXX in parameterFile.at YYY.
 
 **错误信息**
 
-The key: XXX in parameterFile is invalid, only support at(@), slashe(/), letters, digits, dots(.), hyphens(-), and underscores(_). For details, see the package name verification rules.
+The key: XXX in parameterFile is invalid, only support at(@), slash(/), letters, digits, dots(.), hyphens(-), and underscores(_). For details, see the package name verification rules.
 
 **错误描述**
 

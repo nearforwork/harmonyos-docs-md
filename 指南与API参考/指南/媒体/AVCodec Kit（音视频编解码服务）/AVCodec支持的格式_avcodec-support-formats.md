@@ -151,8 +151,8 @@ DRM解密能力支持的解封装格式：mp4(H.264，H.265，AAC)、mpeg-ts(H.2
 |:-------|:---------------------|:--------------------------|:----------|
 |mp4|AVC（H.264）、HEVC（H.265）|AAC、MPEG（MP3）|jpg、png、bmp|
 |m4a|-|AAC|jpg、png、bmp|
-|mp3|-|MPEG（MP3）|jpg|
 |amr|-|AMR(amrnb、amrwb)|-|
+|mp3|-|MPEG（MP3）|jpg|
 |wav|-|G711mu(pcm-mulaw) 、raw(pcm)|-|
 |aac|-|AAC|-|
 |flac|-|Flac|jpg、png、bmp|

@@ -15,7 +15,7 @@
    }
    ```
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/yKUaJXliSbOQEUrIshy7QA/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=A51955D2C234EFA0AA11C86893A4B44BB672ACD6C9EDAB0F73E8D82E6CC27FC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/jdoNlmT8SRuehJHg4x3luw/zh-cn_image_0000002179338600.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3983248E663F08CA664C9C5DE44461AEDF998CF28B071CA69ACFA50E89B6596)
    > 注意
    > * 云对象是无状态性的。云对象部署至云侧后，每一次调用都可能是不同的后台节点，因此在云对象上定义类成员变量是无意义的。从一个Method中对一个类成员属性赋值，然后期望从另一个Method去获取类成员属性，这样的做法是错误的。
    > * 云对象无需编写构造函数。云侧在收到对云对象的某一个函数的请求时，会调用云对象的默认的无参构造函数。
@@ -30,9 +30,9 @@
    >
    > 右击"package.json"文件，选择"Run 'npm install'"菜单，也可以实现依赖包安装。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/Z0IXTA5eRwS0cC0cxvnj_Q/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AB183A7B96E9AC609C96DBD20FAC5AAB138C30D8395FA789C82FEA39C3CB23A)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/93/v3/wjsuikt4Qgmp88-RqQKR0g/zh-cn_image_0000002425894173.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3151B4161304707AD804ECF42778B751C9523B0CD2FC742412F33D0F48B5A8)
 
    所有安装的依赖包都会存储在当前云对象的"node_modules"目录下。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/nfcoQxIIQfymSuOrl_YdJA/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261128T013710Z&HW-CC-Expire=31536000000&HW-CC-Sign=16188C590D32E7B57CF18BAEAAF7DA692B3B6B02AE2509D5F0EDAEE184A6CBD4)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/5H2wByFDT5WIGUB-aXjbTQ/zh-cn_image_0000002425974957.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C737EC08F0A6F6AFEA76714DA2D88933DC5AC85C874EEE543B4A179100553B2)
 

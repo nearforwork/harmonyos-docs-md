@@ -1,6 +1,6 @@
 # SubHeaderV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 26.0.1+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 26.0.1+
 
 子标题，用于列表项或内容项顶部，将该列表或内容划分为一个区块，子标题名称用来概括该区块内容。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { SubHeaderV2 } from '@kit.ArkUI';
@@ -23,13 +23,13 @@ import { SubHeaderV2 } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## SubHeaderV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 SubHeaderV2({ icon?: SubHeaderV2IconType, endIcon?: SubHeaderV2IconType, title?: SubHeaderV2Title, select?: SubHeaderV2Select, operationType?: SubHeaderV2OperationType, operationItems?: SubHeaderV2OperationItem[], titleBuilder?: SubHeaderV2TitleBuilder })
 
@@ -53,7 +53,7 @@ SubHeaderV2({ icon?: SubHeaderV2IconType, endIcon?: SubHeaderV2IconType, title?:
 
 ## SubHeaderV2IconType
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type SubHeaderV2IconType = ResourceStr | SymbolGlyphModifier
 
@@ -72,7 +72,7 @@ type SubHeaderV2IconType = ResourceStr | SymbolGlyphModifier
 
 ## SubHeaderV2Title
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 标题设置项。
 
@@ -80,7 +80,7 @@ type SubHeaderV2IconType = ResourceStr | SymbolGlyphModifier
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -97,7 +97,7 @@ type SubHeaderV2IconType = ResourceStr | SymbolGlyphModifier
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(options: SubHeaderV2TitleOptions)
 
@@ -117,7 +117,7 @@ constructor(options: SubHeaderV2TitleOptions)
 
 ## SubHeaderV2TitleOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 用于构建SubHeaderV2Title对象。
 
@@ -136,7 +136,7 @@ constructor(options: SubHeaderV2TitleOptions)
 
 ## SubHeaderV2Select
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 select内容以及事件。
 
@@ -144,7 +144,7 @@ select内容以及事件。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -161,7 +161,7 @@ select内容以及事件。
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(options: SubHeaderV2SelectOptions)
 
@@ -181,7 +181,7 @@ select内容以及事件构造函数。
 
 ## SubHeaderV2SelectOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 用于构建SubHeaderV2Select对象。
 
@@ -200,7 +200,7 @@ select内容以及事件构造函数。
 
 ## SubHeaderV2SelectOnSelect
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type SubHeaderV2SelectOnSelect = (selectedIndex: number, selectedContent?: string) => void
 
@@ -221,7 +221,7 @@ type SubHeaderV2SelectOnSelect = (selectedIndex: number, selectedContent?: strin
 
 ## SubHeaderV2OperationType
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 操作区元素样式。
 
@@ -240,7 +240,7 @@ type SubHeaderV2SelectOnSelect = (selectedIndex: number, selectedContent?: strin
 
 ## SubHeaderV2OperationItemType
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type SubHeaderV2OperationItemType = ResourceStr | SymbolGlyphModifier
 
@@ -259,7 +259,7 @@ type SubHeaderV2OperationItemType = ResourceStr | SymbolGlyphModifier
 
 ## SubHeaderV2OperationItem
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 操作区的设置项。
 
@@ -267,7 +267,7 @@ type SubHeaderV2OperationItemType = ResourceStr | SymbolGlyphModifier
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -285,7 +285,7 @@ type SubHeaderV2OperationItemType = ResourceStr | SymbolGlyphModifier
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(options: SubHeaderV2OperationItemOptions)
 
@@ -305,7 +305,7 @@ constructor(options: SubHeaderV2OperationItemOptions)
 
 ## SubHeaderV2OperationItemAction
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type SubHeaderV2OperationItemAction = () => void
 
@@ -319,7 +319,7 @@ type SubHeaderV2OperationItemAction = () => void
 
 ## SubHeaderV2OperationItemOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 用于构建SubHeaderV2OperationItem对象。
 
@@ -339,7 +339,7 @@ type SubHeaderV2OperationItemAction = () => void
 
 ## SubHeaderV2TitleBuilder
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type SubHeaderV2TitleBuilder= () => void
 
@@ -353,17 +353,17 @@ type SubHeaderV2TitleBuilder= () => void
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（效率型子标题）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示子标题左侧为icon、secondaryTitle，右侧operationType为按钮类型。
 
@@ -421,11 +421,11 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/D-KqhmxiR66c98D91Wfulg/zh-cn_image_0000002826514049.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6356566A5A04F5AACEBACF1DDF0EE76B825383CC0B7E5BC3974E213D7463783)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/u3DH2X4xTFaZimMGc90ugA/zh-cn_image_0000002829749329.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=98F3379C5DCD0A054B082A57DEEE14589C528F56BCD922F69C10CD753730C59F)
 
 ### 示例2（双行文本内容型子标题）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示子标题左侧为primaryTitle、secondaryTitle，右侧operationType类型为TEXT_ARROW。
 
@@ -475,11 +475,11 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/NLcVz8lrTzmd7lm-UIfQoA/zh-cn_image_0000002798154048.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=291767E8DECFCADD907601F9ACC324BE0F914A6FBD52167F38864F9D7837AF63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/NqiKIcuSTYS-KZ8OIxU9WQ/zh-cn_image_0000002801309478.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=10C73B8ECEB1D5969E0362793108447F66C1A8478D05D46FBC7BA80A3D2386D2)
 
 ### 示例3（spinner型内容型子标题）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示子标题左侧为select，右侧operationType类型为ICON_GROUP。
 
@@ -555,11 +555,11 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f2/v3/jfMGf4awREu0siokMIB6iQ/zh-cn_image_0000002797994118.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=98AD76662E44AA150706F6FACF3B14FDC35CA2D0AD6AB6CFDF5D02F02E4CAD04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/qmwf1O7mRoCw1XsZx5IRCg/zh-cn_image_0000002801149532.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=9451AA5733435432CAEDB9E40930A3F275C6D8695C23061219A52125F18E6A33)
 
 ### 示例4（设置左侧symbol图标）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示子标题左侧icon设置symbol图标。
 
@@ -601,11 +601,11 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/zhctoRAXQ-edkId8f-RpAg/zh-cn_image_0000002826633987.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD78544A7EBD456E5EAE9F3E1503A194359707F719A5BD68E73362897D1DEC07)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/qeNTcsBcRnWg44idYSU81w/zh-cn_image_0000002829709387.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF1E22684AA44382F70D161CE901DE918F9422A432F4C218A59E4F00A87613A4)
 
 ### 示例5（设置右侧symbol图标）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示子标题operationType设置为OperationType.ICON_GROUP，operationItem的value设置为symbol图标。
 
@@ -689,11 +689,11 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/zfb5qTlBRB6bz4G8kgTNkQ/zh-cn_image_0000002826514051.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FBB82E6035940E6D2464D8B49B948F134962BD08F173E1FB78DD82FD52969A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/6SFv9E1HQaqq9TBwULETxA/zh-cn_image_0000002829749331.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=2D16C39FA82D6978B6358429893BC02AFBFFEF77CD11E2285BFE7EDA08A8277D)
 
 ### 示例6（自定义标题内容）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示SubHeaderV2设置titleBuilder自定义标题内容的效果。
 
@@ -749,11 +749,11 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/2TPkVrIHRxWNWCs4EoOSnA/zh-cn_image_0000002798154050.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBE09B687CB9625C627517D0CC47CCB4C87A6C96E5D8571B5A84C12080E9757A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/PuFKrTd5RkS3h0hGPhzyqQ/zh-cn_image_0000002801309480.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=E474155B47CF6849913E1220AE2E85B0FFD9F37600C539DF346EBFB5769B82B1)
 
 ### 示例7（自定义标题样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示SubHeaderV2设置标题和副标题字体样式。
 
@@ -802,11 +802,11 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/KjDbWYM5To-CCGrk-fd3VA/zh-cn_image_0000002797994122.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=F90E907F30BDC6ADA00A88A33240FC77B7F32EC16162F528274111A9EF5F736E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/raAPimmqRp2Zgrb5nsthQA/zh-cn_image_0000002801149536.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=485E5033DAC08C0E818276843A1099ED1FFEECF94ADB361A9D6C88352E28796C)
 
 ### 示例8（右侧按钮自定义播报）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过设置SubHeaderV2的右侧按钮属性accessibilityText、accessibilityDescription、accessibilityLevel自定义屏幕朗读播报文本。
 
@@ -904,11 +904,11 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/78/v3/_d-V7JmjQk-vpY6RdV1y9Q/zh-cn_image_0000002826633989.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DCF54179B57EF9A7B001A50589798ED14BADB4117DC23CAC0D4BD609E3B968F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/rI3GyJ7pQMe7nbHovT5CzQ/zh-cn_image_0000002829709389.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=0451D7608F2CC62E64CCA1B46D46A211009D05A462ACF1FCE2712A57AD996FDB)
 
 ### 示例9（右侧按钮设置默认获焦）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在获焦状态下，该示例通过设置SubHeaderV2的右侧按钮属性defaultFocus使其默认获焦。
 
@@ -968,11 +968,11 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/aTTjPCAwS-u11S5yDENqrw/zh-cn_image_0000002826514053.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=E076A098D88754AA4F9C06B21436597BC74AC2BF5940D881C353D4D05AEC36B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/OedA06FqS4qD1A8KFXkEDA/zh-cn_image_0000002829749333.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=42A305CB966BB33D0CD976C269E37DE048D7DCA02767327B3504759C1E6C4448)
 
 ### 示例10（设置子标题尾部图标）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示子标题设置endIcon尾部图标，包括普通图片资源和Symbol图标两种形式。
 
@@ -1022,5 +1022,5 @@ struct SubHeaderExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/99/v3/kaeLa8txQEW-M0ytTGD6mA/zh-cn_image_0000002826633991.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=227DFD93A11E187EC3DD0DD783A8EFDD901B1813E8E30E71AB03505FD61CAE63)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/asgawHtSSdWFxSIdaDN-8g/zh-cn_image_0000002829709391.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=4C65CD7897086E4E51AC0C1768E87015F76DB0940BAF75779EE7B0AA84854547)
 

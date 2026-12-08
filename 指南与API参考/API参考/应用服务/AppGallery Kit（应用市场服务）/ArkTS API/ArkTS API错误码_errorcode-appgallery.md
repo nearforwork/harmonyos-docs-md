@@ -1,6 +1,6 @@
 # ArkTS API错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 1006500001 调用BMS异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -30,7 +30,7 @@ Failed to invoke the BMS.
 
 ## 1006500002 重复调用接口，输入相同
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -50,7 +50,7 @@ The interface is called repeatedly with the same input.
 
 ## 1006500004 服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -74,7 +74,7 @@ SA connection failed.
 
 ## 1006500006 未与监听接口共同使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -94,7 +94,7 @@ The interface is not used together with "on".
 
 ## 1006500007 服务连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -114,7 +114,7 @@ The specified service extension connect failed.
 
 ## 1006500008 参数写入异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -136,7 +136,7 @@ Write param into container failed.
 
 ## 1006500009 请求服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -156,7 +156,7 @@ Request to service error.
 
 ## 1006500010 响应参数无法解析
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -176,7 +176,7 @@ Response from service cannot be recognized.
 
 ## 1009400001 服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -200,7 +200,7 @@ SA connect error.
 
 ## 1009400002 向服务端请求失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -220,7 +220,7 @@ Request to service error.
 
 ## 1009400003 网络异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -244,7 +244,7 @@ Network error.
 
 ## 1009400004 应用不在前台
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -264,7 +264,7 @@ The application is not in the foreground.
 
 ## 1009400005 未同意隐私政策
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -284,7 +284,7 @@ Not agreeing to the privacy agreement.
 
 ## 1009400006 调用次数超过上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -304,7 +304,7 @@ Time limited.
 
 ## 1009400007 其它错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -328,7 +328,7 @@ Other error.
 
 ## 1009400008 on接口参数个数异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -348,7 +348,7 @@ on接口参数个数异常。
 
 ## 1009400009 on接口参数type校验异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -368,7 +368,7 @@ on接口参数type校验异常。
 
 ## 1009400010 on接口参数callback校验异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -388,7 +388,7 @@ on接口参数callback校验异常。
 
 ## 1009400011 on接口参数timeout校验异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -408,7 +408,7 @@ on接口参数timeout校验异常。
 
 ## 1009400012 off接口参数个数异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -428,7 +428,7 @@ off接口参数个数异常。
 
 ## 1009400013 off接口参数type校验异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -448,7 +448,7 @@ off接口参数type校验异常。
 
 ## 1009400014 off接口参数callback校验异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -468,7 +468,7 @@ off接口参数callback校验异常。
 
 ## 1009300001 Service extension连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -488,7 +488,7 @@ Service extension连接失败。
 
 ## 1009300002 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -510,7 +510,7 @@ System internal error.
 
 ## 1009300003 身份检查错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -536,7 +536,7 @@ The identity check error.
 
 ## 1009300004 校验签名失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -564,7 +564,7 @@ The sign check error.
 
 ## 1009300101 请求缺失adTechId
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -584,7 +584,7 @@ AdTechId is missing in the request.
 
 ## 1009300102 请求缺失campaignId
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -604,7 +604,7 @@ CampaignId is missing in the request.
 
 ## 1009300103 请求缺失sourceId
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -624,7 +624,7 @@ SourceId is missing in the request.
 
 ## 1009300104 请求缺失destinationId
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -644,7 +644,7 @@ DestinationId is missing in the request.
 
 ## 1009300105 请求缺失sourceType
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -664,7 +664,7 @@ SourceType is missing in the request.
 
 ## 1009300106 请求缺失nonce
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -684,7 +684,7 @@ adSourceInfo参数中nonce字段缺失。
 
 ## 1009300107 请求缺失timestamp
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -704,7 +704,7 @@ adSourceInfo参数中timestamp字段缺失。
 
 ## 1009300108 请求缺失signature
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -724,7 +724,7 @@ adSourceInfo参数中signature字段缺失。
 
 ## 1009300109 请求缺失triggerData
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -744,7 +744,7 @@ PostbackInfo参数中triggerData字段缺失。
 
 ## 1009300110 请求缺失postbackUrl
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -764,7 +764,7 @@ PostbackInfo参数中postbackUrl字段缺失。
 
 ## 1009300111 请求缺失adSourceInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -784,7 +784,7 @@ AdSourceInfo is missing in the request.
 
 ## 1009300112 请求缺失publickey
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -804,7 +804,7 @@ PublicKey is missing in the request.
 
 ## 1009300113 请求缺失postbackInfo
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -824,7 +824,7 @@ PostbackInfo is missing in the request.
 
 ## 1009300114 签名校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -852,7 +852,7 @@ The signature verification failed in the testing environment.
 
 ## 1009300115 当前adTechId下设置了过多的回传数据
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -876,7 +876,7 @@ Too many postbacks setting to the testing environment.
 
 ## 1009300116 当前adTechId下没有待回传的数据
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -896,7 +896,7 @@ adTechId下无待回传的数据。
 
 ## 1009300117 归因结果回传失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -916,7 +916,7 @@ Failed to send postbacks to the postbackUrl.
 
 ## 1009300119 网络错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -936,7 +936,7 @@ Network error.
 
 ## 1009300120 请求过于频繁
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -956,7 +956,7 @@ Request too frequent.
 
 ## 1006700001 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -978,7 +978,7 @@ System internal error.
 
 ## 1006700002 Service extension连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -998,7 +998,7 @@ Service extension连接失败。
 
 ## 1006700003 未接入隐私管理服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1018,11 +1018,11 @@ The application does not use privacy manager service.
 
 ## 1006620001 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Return value parsing error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1048,7 +1048,7 @@ System internal error. Possible cause: Return value parsing error.
 
 ### Service connect error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1074,7 +1074,7 @@ System internal error. Possible cause: Service connect error.
 
 ### Read or write param error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1096,7 +1096,7 @@ System internal error. Possible cause: Read or write param error.
 
 ### UnKnow error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1118,7 +1118,7 @@ System internal error. Possible cause: UnKnow error.
 
 ### Failed to invoke the desktop
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1144,7 +1144,7 @@ System internal error. Possible cause: Failed to invoke the desktop.
 
 ### Request to service error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1166,11 +1166,11 @@ System internal error. Possible cause: Request to service error.
 
 ## 1006620002 请求服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### The phone time or network is abnormal
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1192,7 +1192,7 @@ Request to service error. Possible cause: The phone time or network is abnormal.
 
 ## 1006620003 快捷方式ID已经存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1212,7 +1212,7 @@ Shortcut id already exists.
 
 ## 1006620004 快捷方式数量达到上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1232,7 +1232,7 @@ The number of shortcuts has reached the maximum.
 
 ## 1006620005 快捷方式校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1254,7 +1254,7 @@ Shortcut verification failed.
 
 ## 1006620006 快捷方式未校验或已过期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1274,7 +1274,7 @@ The shortcut is not verified or has expired.
 
 ## 1006620007 用户拒绝添加快捷方式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1294,7 +1294,7 @@ User refused to add shortcut.
 
 ## 1006620010 快捷方式ID不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1314,7 +1314,7 @@ The shortcut ID does not exist.
 
 ## 1006620011 无效的上下文参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1334,7 +1334,7 @@ Invalid context.
 
 ## 1006620012 无效的快捷方式ID
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1354,7 +1354,7 @@ Invalid shortcutId.
 
 ## 1006620013 用户取消删除快捷方式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1374,7 +1374,7 @@ The user refused to delete the shortcut.
 
 ## 1006620014 无效的参数数量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1394,7 +1394,7 @@ Invalid number of parameters.
 
 ## 1006800001 Service extension连接失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1414,11 +1414,11 @@ Service extension连接失败。
 
 ## 1006800009 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Service connect error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1444,7 +1444,7 @@ System internal error. Possible cause: Service connect error.
 
 ### Read or write param error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1466,7 +1466,7 @@ System internal error. Possible cause: Read or write param error.
 
 ### Request to service error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1488,7 +1488,7 @@ System internal error. Possible cause: Request to service error.
 
 ### Return value parsing error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1510,7 +1510,7 @@ System internal error. Possible cause: Return value parsing error.
 
 ### Failed to obtain the package name of the calling party
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1538,7 +1538,7 @@ System internal error. Possible cause: Failed to obtain the package name of the 
 
 ### Get database module error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1558,7 +1558,7 @@ System internal error. Possible cause: Get database module error.
 
 ### Query dynamic icon data error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1584,7 +1584,7 @@ System internal error. Possible cause: Query dynamic icon data error.
 
 ### Not agreed to the basic agreement
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1610,7 +1610,7 @@ System internal error. Possible cause: Not agreed to the basic agreement.
 
 ### Failed to decrypt the folder.
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1634,7 +1634,7 @@ System internal error. Possible cause: Failed to decrypt the folder.
 
 ### Failed to obtain the resource management module
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1658,7 +1658,7 @@ System internal error. Possible cause: Failed to obtain the resource management 
 
 ## 1006800010 无动态图标信息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1686,11 +1686,11 @@ No dynamic icon data.
 
 ## 1006800011 选择动态图标失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Enable dynamic icons error
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1712,7 +1712,7 @@ Select dynamic icon failed. Possible cause: Enable dynamic icons error.
 
 ### Failed to query the module name
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1738,7 +1738,7 @@ Select dynamic icon failed. Possible cause: Failed to query the module name.
 
 ## 1006800012 恢复默认图标失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1758,7 +1758,7 @@ Disable dynamic icon failed.
 
 ## 1006800013 存在主题自定义图标导致选择动态图标失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1780,7 +1780,7 @@ Failed to switch to the custom icon because a custom theme icon is currently in 
 
 ## 1021500001 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1802,7 +1802,7 @@ Internal system error.
 
 ## 1021500002 请求服务异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1822,7 +1822,7 @@ Service request failed.
 
 ## 1021500003 连接应用市场失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1842,11 +1842,11 @@ Failed to connect to AppGallery.
 
 ## 1021500004 参数写入异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### get appInfo failed or init comment SDK failed
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1870,7 +1870,7 @@ Failed to write parameters, possible cause: get appInfo failed or init comment S
 
 ## 1021500005 应用上下文无效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1892,7 +1892,7 @@ The app context is invalid.
 
 ## 1021500006 未登录华为账号
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1912,7 +1912,7 @@ The user has not signed in to their HUAWEI ID.
 
 ## 1021500007 当前版本已评论
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1932,7 +1932,7 @@ The user has already commented on the current version.
 
 ## 1021500008 评分弹窗出现次数达到上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1952,7 +1952,7 @@ The number of comments has reached the maximum limit.
 
 ## 1021500009 当前版本已评分且距上次评分未满一年
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

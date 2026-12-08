@@ -1,6 +1,6 @@
 # Interface (ColorManagement)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ColorManagement继承自[ColorManagementQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-colormanagementquery)。
 
@@ -12,7 +12,7 @@ ColorManagement继承自[ColorManagementQuery](https://developer.huawei.com/cons
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## setColorSpace^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setColorSpace(colorSpace: colorSpaceManager.ColorSpace): void
 
@@ -105,7 +105,7 @@ function setColorSpace(session: camera.PhotoSession, colorSpace: colorSpaceManag
 
 ## getActiveColorSpace^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getActiveColorSpace(): colorSpaceManager.ColorSpace
 

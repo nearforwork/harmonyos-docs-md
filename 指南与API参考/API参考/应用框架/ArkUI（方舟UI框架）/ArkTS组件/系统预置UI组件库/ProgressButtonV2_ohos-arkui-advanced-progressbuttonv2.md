@@ -1,6 +1,6 @@
 # ProgressButtonV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 文本下载按钮，可显示具体的下载进度。
 
@@ -15,7 +15,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ColorMetrics, LengthMetrics, ProgressButtonV2, ProgressButtonV2Color } from '@kit.ArkUI';
@@ -23,7 +23,7 @@ import { ColorMetrics, LengthMetrics, ProgressButtonV2, ProgressButtonV2Color } 
 
 ## ProgressButtonV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 ProgressButtonV2({progress: number, content: ResourceStr, progressButtonWidth?: LengthMetrics, onClicked: ClickCallback, isEnabled: boolean, colorOptions?: ProgressButtonV2Color, progressButtonRadius?: LengthMetrics})
 
@@ -51,7 +51,7 @@ ProgressButtonV2({progress: number, content: ResourceStr, progressButtonWidth?: 
 
 ## ClickCallback
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type ClickCallback = () => void
 
@@ -65,7 +65,7 @@ type ClickCallback = () => void
 
 ## ProgressButtonV2Color
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 下载按钮颜色选项。
 
@@ -73,7 +73,7 @@ type ClickCallback = () => void
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -92,7 +92,7 @@ type ClickCallback = () => void
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(options: ProgressButtonV2ColorOptions);
 
@@ -114,7 +114,7 @@ constructor(options: ProgressButtonV2ColorOptions);
 
 ## ProgressButtonV2ColorOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 下载按钮色彩信息选项。
 
@@ -135,7 +135,7 @@ constructor(options: ProgressButtonV2ColorOptions);
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例实现了一个简单的带加载进度的文本下载按钮。
 
@@ -189,5 +189,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/2SEjiy63S827ZGVrChKu_Q/zh-cn_image_0000002798154034.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=56399FEC26282AAF7F3C0529FA7F9E48BC67D140117C21E4C5732AC0BF4F24A5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/yPWMFxNlQsCDu8cQJ_dSjA/zh-cn_image_0000002801309462.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=B06C3BF5BAE273C6A1F7F5294A38532210A3D9D02A2A752ED58B59D3467AFEBC)
 

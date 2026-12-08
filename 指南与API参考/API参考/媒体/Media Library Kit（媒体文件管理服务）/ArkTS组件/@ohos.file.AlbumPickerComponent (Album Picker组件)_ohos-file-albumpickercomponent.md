@@ -1,6 +1,6 @@
 # @ohos.file.AlbumPickerComponent (Album Picker组件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AlbumPickerComponent是相册选择组件，相册选择组件适用于需要在应用内展示相册列表让用户选择相册浏览图片或视频的场景，例如社交媒体应用中让用户选择相册进行照片上传。通过此组件，应用无需申请相册访问权限即可访问公共目录中的相册列表，做到了简化权限申请流程、降低开发成本，从而提升了用户体验。
 
@@ -14,7 +14,7 @@ AlbumPickerComponent是相册选择组件，相册选择组件适用于需要在
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AlbumPickerComponent, AlbumPickerOptions, AlbumInfo, PickerColorMode, photoAccessHelper, EmptyAreaClickCallback } from '@kit.MediaLibraryKit';
@@ -22,13 +22,13 @@ import { AlbumPickerComponent, AlbumPickerOptions, AlbumInfo, PickerColorMode, p
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## AlbumPickerComponent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AlbumPickerComponent({albumPickerOptions?: AlbumPickerOptions, onAlbumClick?: (albumInfo: AlbumInfo) => boolean, onEmptyAreaClick?: EmptyAreaClickCallback, albumPickerController?: AlbumPickerController })
 
@@ -49,7 +49,7 @@ AlbumPickerComponent({albumPickerOptions?: AlbumPickerOptions, onAlbumClick?: (a
 
 ## AlbumPickerOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Album Picker配置选项。
 
@@ -63,7 +63,7 @@ Album Picker配置选项。
 
 ## EmptyAreaClickCallback^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type EmptyAreaClickCallback = () => void
 
@@ -75,7 +75,7 @@ type EmptyAreaClickCallback = () => void
 
 ## AlbumInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 相册相关信息。
 
@@ -90,7 +90,7 @@ type EmptyAreaClickCallback = () => void
 
 ## AlbumPickerController^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 应用可通过AlbumPickerController向组件发送数据。
 
@@ -100,7 +100,7 @@ type EmptyAreaClickCallback = () => void
 
 ### setFontSize^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setFontSize(fontSize: number | string): void
 
@@ -118,7 +118,7 @@ setFontSize(fontSize: number | string): void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 // xxx.ets

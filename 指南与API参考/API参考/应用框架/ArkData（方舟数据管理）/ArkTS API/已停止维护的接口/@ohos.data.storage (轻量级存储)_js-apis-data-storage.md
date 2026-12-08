@@ -1,6 +1,6 @@
 # @ohos.data.storage (轻量级存储)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 轻量级存储为应用提供key-value键值型的文件数据处理能力，支持应用对数据进行轻量级存储及查询。数据存储形式为键值对，键的类型为字符串型，值的存储数据类型包括数字型、字符型、布尔型。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import data_storage from '@ohos.data.storage';
@@ -19,7 +19,7 @@ import data_storage from '@ohos.data.storage';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** 以下各项对应的系统能力均为SystemCapability.DistributedDataManager.Preferences.Core
 
@@ -30,7 +30,7 @@ import data_storage from '@ohos.data.storage';
 
 ## data_storage.getStorageSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStorageSync(path: string): Storage
 
@@ -69,7 +69,7 @@ context.getFilesDir().then((filePath) => {
 
 ## data_storage.getStorage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStorage(path: string, callback: AsyncCallback<Storage>): void
 
@@ -108,7 +108,7 @@ context.getFilesDir().then((filePath) => {
 
 ## data_storage.getStorage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStorage(path: string): Promise<Storage>
 
@@ -151,7 +151,7 @@ context.getFilesDir().then((filePath) => {
 
 ## data_storage.deleteStorageSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteStorageSync(path: string): void
 
@@ -182,7 +182,7 @@ context.getFilesDir().then((filePath) => {
 
 ## data_storage.deleteStorage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteStorage(path: string, callback: AsyncCallback<void>): void
 
@@ -220,7 +220,7 @@ context.getFilesDir().then((filePath) => {
 
 ## data_storage.deleteStorage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteStorage(path: string): Promise<void>
 
@@ -262,7 +262,7 @@ context.getFilesDir().then((filePath) => {
 
 ## data_storage.removeStorageFromCacheSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeStorageFromCacheSync(path: string): void
 
@@ -293,7 +293,7 @@ context.getFilesDir().then((filePath) => {
 
 ## data_storage.removeStorageFromCache
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeStorageFromCache(path: string, callback: AsyncCallback<void>): void
 
@@ -331,7 +331,7 @@ context.getFilesDir().then((filePath) => {
 
 ## data_storage.removeStorageFromCache
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeStorageFromCache(path: string): Promise<void>
 
@@ -373,7 +373,7 @@ context.getFilesDir().then((filePath) => {
 
 ## Storage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供获取和修改存储数据的接口。
 
@@ -381,7 +381,7 @@ context.getFilesDir().then((filePath) => {
 
 ### getSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSync(key: string, defValue: ValueType): ValueType
 
@@ -411,7 +411,7 @@ console.info("The value of startup is " + value);
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: string, defValue: ValueType, callback: AsyncCallback<ValueType>): void
 
@@ -441,7 +441,7 @@ storage.get('startup', 'default', function(err, value) {
 
 ### get
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 get(key: string, defValue: ValueType): Promise<ValueType>
 
@@ -475,7 +475,7 @@ promiseget.then((value) => {
 
 ### putSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 putSync(key: string, value: ValueType): void
 
@@ -498,7 +498,7 @@ storage.putSync('startup', 'auto');
 
 ### put
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: string, value: ValueType, callback: AsyncCallback<void>): void
 
@@ -528,7 +528,7 @@ storage.put('startup', 'auto', function (err) {
 
 ### put
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 put(key: string, value: ValueType): Promise<void>
 
@@ -562,7 +562,7 @@ promiseput.then(() => {
 
 ### hasSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasSync(key: string): boolean
 
@@ -593,7 +593,7 @@ if (isExist) {
 
 ### has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(key: string, callback: AsyncCallback<boolean>): boolean
 
@@ -630,7 +630,7 @@ storage.has('startup', function (err, isExist) {
 
 ### has
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 has(key: string): Promise<boolean>
 
@@ -665,7 +665,7 @@ promisehas.then((isExist) => {
 
 ### deleteSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deleteSync(key: string): void
 
@@ -687,7 +687,7 @@ deleteSync(key: string): void
 
 ### delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(key: string, callback: AsyncCallback<void>): void
 
@@ -716,7 +716,7 @@ storage.delete('startup', function (err) {
 
 ### delete
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 delete(key: string): Promise<void>
 
@@ -749,7 +749,7 @@ promisedel.then(() => {
 
 ### flushSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flushSync(): void
 
@@ -765,7 +765,7 @@ storage.flushSync();
 
 ### flush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flush(callback: AsyncCallback<void>): void
 
@@ -793,7 +793,7 @@ storage.flush(function (err) {
 
 ### flush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 flush(): Promise<void>
 
@@ -820,7 +820,7 @@ promiseflush.then(() => {
 
 ### clearSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearSync(): void
 
@@ -836,7 +836,7 @@ storage.clearSync();
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(callback: AsyncCallback<void>): void
 
@@ -864,7 +864,7 @@ storage.clear(function (err) {
 
 ### clear
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clear(): Promise<void>
 
@@ -891,7 +891,7 @@ promiseclear.then(() => {
 
 ### on('change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'change', callback: Callback<StorageObserver>): void
 
@@ -919,7 +919,7 @@ storage.flushSync();  // observer will be called.
 
 ### off('change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'change', callback: Callback<StorageObserver>): void
 
@@ -945,7 +945,7 @@ storage.off('change', observer);
 
 ## StorageObserver
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.DistributedDataManager.Preferences.Core
 
@@ -955,7 +955,7 @@ storage.off('change', observer);
 
 ## ValueType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ValueType = number | string | boolean
 

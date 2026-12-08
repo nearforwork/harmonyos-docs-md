@@ -4,8 +4,8 @@
 
 * 编译AscendC算子kernel侧代码实现文件*.cpp，分为源码发布和二进制发布两种方式。
 
-  * **源码发布：** 不对算子kernel侧实现进行编译，保留算子kernel源码文件*.cpp。该方式可以支持模型的离线编译场景。
-  * **二进制发布：** 对算子kernel侧实现进行编译，生成描述算子相关信息的json文件*.json和算子二进制文件*.o。算子调用时，如果需要直接调用算子二进制，则使用该编译方式，当前暂不支持该方式进行部署。
+  * **源码发布**：不对算子kernel侧实现进行编译，保留算子kernel源码文件*.cpp。该方式可以支持模型的离线编译场景。
+  * **二进制发布**：对算子kernel侧实现进行编译，生成描述算子相关信息的json文件*.json和算子二进制文件*.o。算子调用时，如果需要直接调用算子二进制，则使用该编译方式，当前暂不支持该方式进行部署。
 * 编译AscendC算子host侧代码实现文件*.cpp、*.h。
 
   * 将原型定义和shape推导实现编译成算子原型定义动态库libcustom_op.so，并生成算子原型对外接口op_proto.h。
@@ -15,7 +15,7 @@
 
 **图1** 算子工程编译示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/JxYFkatUSvCRdb6d1sg-EA/zh-cn_image_0000002798153054.png?HW-CC-KV=V1&HW-CC-Date=20261130T072724Z&HW-CC-Expire=31536000000&HW-CC-Sign=23BBCF06A108B5596D92B32C35925CF7F3DE8793143497236A1E515A22DBFB45)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/SjwwAMVJR7SBTfPQ2Sufpg/zh-cn_image_0000002801308484.png?HW-CC-KV=V1&HW-CC-Date=20261208T060748Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE4F32FB3B82FA9BBE7E97AB7C0FE404123C0F0E5EB8393D6ED62CE9D122B379)
 
 ## 编译步骤
 

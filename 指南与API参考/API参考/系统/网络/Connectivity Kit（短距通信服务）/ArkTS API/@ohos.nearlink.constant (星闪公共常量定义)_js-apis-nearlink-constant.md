@@ -1,6 +1,6 @@
 # @ohos.nearlink.constant (星闪公共常量定义)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 本模块提供了星闪通信中共用的一些常量定义，包括设备配对状态、设备连接状态、设备类型等枚举值。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { nearlinkConstant } from '@kit.ConnectivityKit';
@@ -16,7 +16,7 @@ import { nearlinkConstant } from '@kit.ConnectivityKit';
 
 ## PairingState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示和远端设备的配对状态，为枚举值。
 
@@ -34,7 +34,7 @@ import { nearlinkConstant } from '@kit.ConnectivityKit';
 
 ## ConnectionState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示和远端设备的连接状态，为枚举值。
 
@@ -53,7 +53,7 @@ import { nearlinkConstant } from '@kit.ConnectivityKit';
 
 ## DeviceClass
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示设备类型，为枚举值。
 
@@ -122,7 +122,7 @@ import { nearlinkConstant } from '@kit.ConnectivityKit';
 
 ## AcbState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示和远端设备的逻辑链路连接状态，为枚举值。
 

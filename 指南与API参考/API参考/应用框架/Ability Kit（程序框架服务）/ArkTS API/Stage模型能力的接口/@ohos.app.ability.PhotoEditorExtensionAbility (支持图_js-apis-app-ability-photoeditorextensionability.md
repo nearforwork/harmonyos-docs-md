@@ -1,6 +1,6 @@
 # @ohos.app.ability.PhotoEditorExtensionAbility (支持图片编辑能力的ExtensionAbility组件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 PhotoEditorExtensionAbility继承自[ExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-extensionability)，开发者可通过PhotoEditorExtensionAbility实现图片编辑扩展页面。应用通过[startAbilityByType](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiabilitycontext#startability)拉起图片编辑类应用扩展面板后，由用户在面板上选择实现了PhotoEditorExtensionAbility的图片编辑扩展页面并拉起该页面。
 > 说明
@@ -11,15 +11,15 @@ PhotoEditorExtensionAbility继承自[ExtensionAbility](https://developer.huawei.
 
 ## 实现效果
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 下图为通过PhotoEditorExtensionAbility实现的图片编辑扩展页面示意图，页面的布局与功能可以根据实际需要开发。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/QzfHwjd0S2OOIgAXvuUKHw/zh-cn_image_0000002797993282.png?HW-CC-KV=V1&HW-CC-Date=20261130T072807Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DA31C13CF3B30FCAB5985F16E9A9ABB9E005798C8628FB72A0F4A4ADD0481DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/gM5AhbiQRL6dvT4ZX-uWcg/zh-cn_image_0000002801148698.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=C7526D624AFC924D9A179F82E23A55637447509E5BF430273B66D9AFCEB84CA2)
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { PhotoEditorExtensionAbility } from '@kit.AbilityKit';
@@ -27,11 +27,11 @@ import { PhotoEditorExtensionAbility } from '@kit.AbilityKit';
 
 ## PhotoEditorExtensionAbility
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **系统能力：** SystemCapability.Ability.AppExtension.PhotoEditorExtension
 
@@ -41,7 +41,7 @@ import { PhotoEditorExtensionAbility } from '@kit.AbilityKit';
 
 ### onCreate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 onCreate(): void
 
@@ -67,7 +67,7 @@ export default class ExamplePhotoEditorAbility extends PhotoEditorExtensionAbili
 
 ### onStartContentEditing
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 onStartContentEditing(uri: string, want: Want, session: UIExtensionContentSession): void
 
@@ -101,7 +101,7 @@ export default class ExamplePhotoEditorAbility extends PhotoEditorExtensionAbili
 
 ### onForeground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onForeground(): void
 
@@ -127,7 +127,7 @@ export default class ExamplePhotoEditorAbility extends PhotoEditorExtensionAbili
 
 ### onBackground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onBackground(): void
 
@@ -153,7 +153,7 @@ export default class ExamplePhotoEditorAbility extends PhotoEditorExtensionAbili
 
 ### onDestroy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 onDestroy(): void | Promise<void>
 

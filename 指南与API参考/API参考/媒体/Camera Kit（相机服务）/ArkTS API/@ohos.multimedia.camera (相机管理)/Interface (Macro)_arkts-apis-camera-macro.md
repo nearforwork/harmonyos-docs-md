@@ -1,6 +1,6 @@
 # Interface (Macro)
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 23+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 Macro继承自[MacroQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-macroquery)。
 
@@ -12,7 +12,7 @@ Macro继承自[MacroQuery](https://developer.huawei.com/consumer/cn/doc/harmonyo
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -20,7 +20,7 @@ import { camera } from '@kit.CameraKit';
 
 ## enableMacro^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 23+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 enableMacro(enabled: boolean): void
 

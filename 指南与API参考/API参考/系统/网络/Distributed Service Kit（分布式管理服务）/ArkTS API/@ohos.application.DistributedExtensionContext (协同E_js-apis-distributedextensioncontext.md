@@ -1,6 +1,6 @@
 # @ohos.application.DistributedExtensionContext (协同Extension上下文)
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 DistributedExtensionContext模块是DistributedExtensionAbility（分布式扩展能力）的上下文环境，继承自ExtensionContext（扩展上下文）。
 > 说明
@@ -11,7 +11,7 @@ DistributedExtensionContext模块是DistributedExtensionAbility（分布式扩�
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过DistributedExtensionAbility子类实例获取DistributedExtensionContext。
 
@@ -27,7 +27,7 @@ export default class DistributedExtension extends DistributedExtensionAbility {
 
 ## DistributedExtensionContext.connectServiceExtensionAbility
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 connectServiceExtensionAbility(want: Want, options: ConnectOptions): number
 
@@ -151,7 +151,7 @@ export default class DistributedExtAbility extends DistributedExtensionAbility {
 
 ## DistributedExtensionContext.disconnectServiceExtensionAbility
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 disconnectServiceExtensionAbility(connection: number): Promise<void>
 

@@ -1,6 +1,6 @@
 # @ohos.resourceManager (资源管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供应用资源和系统资源的访问能力，允许应用根据当前的[Configuration](#configuration)配置，获取最匹配的应用资源或系统资源，支持国际化资源匹配和多设备适配。具体匹配规则参考[资源匹配](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/resource-categories-and-access#资源匹配)。
 
@@ -18,7 +18,7 @@ Configuration配置包括语言-文字-国家地区、横竖屏、颜色模式�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { resourceManager } from '@kit.LocalizationKit';
@@ -26,7 +26,7 @@ import { resourceManager } from '@kit.LocalizationKit';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * FA模型需要先导入模块，再调用[getResourceManager](#resourcemanagergetresourcemanager)接口获取资源管理对象。
 
@@ -46,7 +46,7 @@ import { resourceManager } from '@kit.LocalizationKit';
 
 ## resourceManager.getResourceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResourceManager(callback: AsyncCallback<ResourceManager>): void
 
@@ -91,7 +91,7 @@ export default {
 
 ## resourceManager.getResourceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResourceManager(bundleName: string, callback: AsyncCallback<ResourceManager>): void
 
@@ -139,7 +139,7 @@ export default {
 
 ## resourceManager.getResourceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResourceManager(): Promise<ResourceManager>
 
@@ -180,7 +180,7 @@ export default {
 
 ## resourceManager.getResourceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getResourceManager(bundleName: string): Promise<ResourceManager>
 
@@ -230,7 +230,7 @@ export default {
 
 ## resourceManager.getSysResourceManager^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getSysResourceManager(): ResourceManager
 
@@ -277,7 +277,7 @@ try {
 
 ## Direction
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示设备屏幕方向。
 
@@ -292,7 +292,7 @@ try {
 
 ## DeviceType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示当前设备类型。
 
@@ -312,7 +312,7 @@ try {
 
 ## ScreenDensity
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示当前设备屏幕密度。
 
@@ -331,7 +331,7 @@ try {
 
 ## ColorMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于表示当前设备颜色模式。
 
@@ -346,7 +346,7 @@ try {
 
 ## Configuration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示当前设备的状态。
 
@@ -364,7 +364,7 @@ try {
 
 ## DeviceCapability
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备支持的能力。
 
@@ -379,7 +379,7 @@ try {
 
 ## RawFileDescriptor^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type RawFileDescriptor = _RawFileDescriptor
 
@@ -395,7 +395,7 @@ type RawFileDescriptor = _RawFileDescriptor
 
 ## Resource^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type Resource = _Resource
 
@@ -411,7 +411,7 @@ type Resource = _Resource
 
 ## ResourceManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供访问应用资源和系统资源的能力，可访问的资源范围为当前Context对应的HAP/HSP模块中的资源以及所有的系统资源。
 > 说明
@@ -428,7 +428,7 @@ type Resource = _Resource
 
 ### getStringSync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringSync(resId: number): string
 
@@ -497,7 +497,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringSync(resId: number, ...args: Array<string | number>): string
 
@@ -568,7 +568,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringByNameSync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringByNameSync(resName: string): string
 
@@ -637,7 +637,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringByNameSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringByNameSync(resName: string, ...args: Array<string | number>): string
 
@@ -708,7 +708,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringValue^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringValue(resId: number, callback: _AsyncCallback<string>): void
 
@@ -771,7 +771,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringValue^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringValue(resId: number): Promise<string>
 
@@ -837,7 +837,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringByName(resName: string, callback: _AsyncCallback<string>): void
 
@@ -900,7 +900,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringByName(resName: string): Promise<string>
 
@@ -966,7 +966,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringArrayValueSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArrayValueSync(resId: number): Array<string>
 
@@ -1039,7 +1039,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringArrayByNameSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArrayByNameSync(resName: string): Array<string>
 
@@ -1112,7 +1112,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringArrayValue^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArrayValue(resId: number, callback: _AsyncCallback<Array<string>>): void
 
@@ -1180,7 +1180,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringArrayValue^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArrayValue(resId: number): Promise<Array<string>>
 
@@ -1252,7 +1252,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringArrayByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArrayByName(resName: string, callback: _AsyncCallback<Array<string>>): void
 
@@ -1320,7 +1320,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getStringArrayByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArrayByName(resName: string): Promise<Array<string>>
 
@@ -1392,7 +1392,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getIntPluralStringValueSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIntPluralStringValueSync(resId: number, num: number, ...args: Array<string | number>): string
 
@@ -1479,7 +1479,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getIntPluralStringByNameSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIntPluralStringByNameSync(resName: string, num: number, ...args: Array<string | number>): string
 
@@ -1566,7 +1566,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getDoublePluralStringValueSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDoublePluralStringValueSync(resId: number, num: number, ...args: Array<string | number>): string
 
@@ -1653,7 +1653,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getDoublePluralStringByNameSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDoublePluralStringByNameSync(resName: string, num: number, ...args: Array<string | number>): string
 
@@ -1740,7 +1740,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContentSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentSync(resId: number, density?: number): Uint8Array
 
@@ -1804,7 +1804,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaByNameSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaByNameSync(resName: string, density?: number): Uint8Array
 
@@ -1868,7 +1868,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContent(resId: number, callback: _AsyncCallback<Uint8Array>): void
 
@@ -1924,7 +1924,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContent^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContent(resId: number, density: number, callback: _AsyncCallback<Uint8Array>): void
 
@@ -1980,7 +1980,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContent(resId: number): Promise<Uint8Array>
 
@@ -2038,7 +2038,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContent^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContent(resId: number, density: number): Promise<Uint8Array>
 
@@ -2097,7 +2097,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaByName(resName: string, callback: _AsyncCallback<Uint8Array>): void
 
@@ -2152,7 +2152,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaByName(resName: string, density: number, callback: _AsyncCallback<Uint8Array>): void
 
@@ -2208,7 +2208,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaByName(resName: string): Promise<Uint8Array>
 
@@ -2266,7 +2266,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaByName(resName: string, density: number): Promise<Uint8Array>
 
@@ -2325,7 +2325,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContentBase64Sync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64Sync(resId: number, density?: number): string
 
@@ -2389,7 +2389,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaBase64ByNameSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaBase64ByNameSync(resName: string, density?: number): string
 
@@ -2453,7 +2453,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContentBase64^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64(resId: number, callback: _AsyncCallback<string>): void
 
@@ -2508,7 +2508,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContentBase64^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64(resId: number, density: number, callback: _AsyncCallback<string>): void
 
@@ -2564,7 +2564,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContentBase64^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64(resId: number): Promise<string>
 
@@ -2622,7 +2622,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaContentBase64^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64(resId: number, density: number): Promise<string>
 
@@ -2681,7 +2681,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaBase64ByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaBase64ByName(resName: string, callback: _AsyncCallback<string>): void
 
@@ -2736,7 +2736,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaBase64ByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaBase64ByName(resName: string, density: number, callback: _AsyncCallback<string>): void
 
@@ -2792,7 +2792,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaBase64ByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaBase64ByName(resName: string): Promise<string>
 
@@ -2850,7 +2850,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getMediaBase64ByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaBase64ByName(resName: string, density: number): Promise<string>
 
@@ -2909,7 +2909,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getDrawableDescriptor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDrawableDescriptor(resId: number, density?: number, type?: number): DrawableDescriptor
 
@@ -2982,7 +2982,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getDrawableDescriptorByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDrawableDescriptorByName(resName: string, density?: number, type?: number): DrawableDescriptor
 
@@ -3055,7 +3055,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getBoolean^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBoolean(resId: number): boolean
 
@@ -3124,7 +3124,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getBooleanByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBooleanByName(resName: string): boolean
 
@@ -3193,7 +3193,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getNumber^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNumber(resId: number): number
 
@@ -3288,7 +3288,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getNumberByName^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNumberByName(resName: string): number
 
@@ -3383,7 +3383,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getColorSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorSync(resId: number) : number
 
@@ -3452,7 +3452,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getColorByNameSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorByNameSync(resName: string) : number
 
@@ -3521,7 +3521,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColor(resId: number, callback: _AsyncCallback<number>): void
 
@@ -3584,7 +3584,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColor(resId: number): Promise<number>
 
@@ -3652,7 +3652,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getColorByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorByName(resName: string, callback: _AsyncCallback<number>): void
 
@@ -3715,7 +3715,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getColorByName^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorByName(resName: string): Promise<number>
 
@@ -3783,7 +3783,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getRawFileContentSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFileContentSync(path: string): Uint8Array
 
@@ -3836,7 +3836,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getRawFileContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFileContent(path: string, callback: _AsyncCallback<Uint8Array>): void
 
@@ -3890,7 +3890,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getRawFileContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFileContent(path: string): Promise<Uint8Array>
 
@@ -3947,7 +3947,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getRawFileListSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFileListSync(path: string): Array<string>
 
@@ -4006,7 +4006,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getRawFileList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFileList(path: string, callback: _AsyncCallback<Array<string>>): void
 
@@ -4059,7 +4059,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getRawFileList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFileList(path: string): Promise<Array<string>>
 
@@ -4117,7 +4117,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getRawFdSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFdSync(path: string): RawFileDescriptor
 
@@ -4173,7 +4173,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getRawFd^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFd(path: string, callback: _AsyncCallback<RawFileDescriptor>): void
 
@@ -4233,7 +4233,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getRawFd^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFd(path: string): Promise<RawFileDescriptor>
 
@@ -4296,7 +4296,7 @@ export default class EntryAbility extends UIAbility {
 
 ### closeRawFdSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeRawFdSync(path: string): void
 
@@ -4347,7 +4347,7 @@ export default class EntryAbility extends UIAbility {
 
 ### closeRawFd^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeRawFd(path: string, callback: _AsyncCallback<void>): void
 
@@ -4403,7 +4403,7 @@ export default class EntryAbility extends UIAbility {
 
 ### closeRawFd^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeRawFd(path: string): Promise<void>
 
@@ -4459,7 +4459,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getConfigurationSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConfigurationSync(): Configuration
 
@@ -4495,7 +4495,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getConfiguration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConfiguration(callback: _AsyncCallback<Configuration>): void
 
@@ -4538,7 +4538,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getConfiguration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConfiguration(): Promise<Configuration>
 
@@ -4579,7 +4579,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getDeviceCapabilitySync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceCapabilitySync(): DeviceCapability
 
@@ -4615,7 +4615,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getDeviceCapability
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceCapability(callback: _AsyncCallback<DeviceCapability>): void
 
@@ -4658,7 +4658,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getDeviceCapability
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDeviceCapability(): Promise<DeviceCapability>
 
@@ -4699,7 +4699,7 @@ export default class EntryAbility extends UIAbility {
 
 ### addResource^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addResource(path: string): void
 
@@ -4750,7 +4750,7 @@ export default class EntryAbility extends UIAbility {
 
 ### removeResource^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeResource(path: string): void
 
@@ -4801,7 +4801,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getLocales^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLocales(includeSystem?: boolean): Array<string>
 
@@ -4869,7 +4869,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getSymbol^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSymbol(resId: number): number
 
@@ -4926,7 +4926,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getSymbolByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSymbolByName(resName: string): number
 
@@ -4983,7 +4983,7 @@ export default class EntryAbility extends UIAbility {
 
 ### isRawDir^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRawDir(path: string): boolean
 
@@ -5045,7 +5045,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getOverrideResourceManager^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOverrideResourceManager(configuration?: Configuration): ResourceManager
 
@@ -5102,7 +5102,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getOverrideConfiguration^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOverrideConfiguration(): Configuration
 
@@ -5145,7 +5145,7 @@ export default class EntryAbility extends UIAbility {
 
 ### updateOverrideConfiguration^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateOverrideConfiguration(configuration: Configuration): void
 
@@ -5196,7 +5196,7 @@ export default class EntryAbility extends UIAbility {
 
 ### getResourceName
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getResourceName(resId: number): string
 
@@ -5266,7 +5266,7 @@ export default class EntryAbility extends UIAbility {
 
 ### release^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release()
 
@@ -5291,7 +5291,7 @@ try {
 
 ### getString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getString(resId: number, callback: AsyncCallback<string>): void
 
@@ -5325,7 +5325,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getString(resId: number): Promise<string>
 
@@ -5364,7 +5364,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getStringSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringSync(resource: Resource): string
 
@@ -5438,7 +5438,7 @@ try {
 
 ### getStringSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringSync(resource: Resource, ...args: Array<string | number>): string
 
@@ -5514,7 +5514,7 @@ try {
 
 ### getStringValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringValue(resource: Resource, callback: _AsyncCallback<string>): void
 
@@ -5582,7 +5582,7 @@ this.context.resourceManager.getStringValue(resource, (error: BusinessError, val
 
 ### getStringValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringValue(resource: Resource): Promise<string>
 
@@ -5643,7 +5643,7 @@ this.context.resourceManager.getStringValue(resource, (error: BusinessError, val
 
 ### getStringArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArray(resId: number, callback: AsyncCallback<Array<string>>): void
 
@@ -5677,7 +5677,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getStringArray^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArray(resId: number): Promise<Array<string>>
 
@@ -5716,7 +5716,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getStringArrayValueSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArrayValueSync(resource: Resource): Array<string>
 
@@ -5794,7 +5794,7 @@ try {
 
 ### getStringArrayValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArrayValue(resource: Resource, callback: _AsyncCallback<Array<string>>): void
 
@@ -5866,7 +5866,7 @@ this.context.resourceManager.getStringArrayValue(resource, (error: BusinessError
 
 ### getStringArrayValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getStringArrayValue(resource: Resource): Promise<Array<string>>
 
@@ -5943,7 +5943,7 @@ this.context.resourceManager.getStringArrayValue(resource)
 
 ### getMedia^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMedia(resId: number, callback: AsyncCallback<Uint8Array>): void
 
@@ -5977,7 +5977,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getMedia^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMedia(resId: number): Promise<Uint8Array>
 
@@ -6016,7 +6016,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getMediaContentSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentSync(resource: Resource, density?: number): Uint8Array
 
@@ -6084,7 +6084,7 @@ try {
 
 ### getMediaContent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContent(resource: Resource, callback: _AsyncCallback<Uint8Array>): void
 
@@ -6144,7 +6144,7 @@ try {
 
 ### getMediaContent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContent(resource: Resource, density: number, callback: _AsyncCallback<Uint8Array>): void
 
@@ -6205,7 +6205,7 @@ try {
 
 ### getMediaContent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContent(resource: Resource): Promise<Uint8Array>
 
@@ -6268,7 +6268,7 @@ try {
 
 ### getMediaContent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContent(resource: Resource, density: number): Promise<Uint8Array>
 
@@ -6332,7 +6332,7 @@ try {
 
 ### getMediaBase64^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaBase64(resId: number, callback: AsyncCallback<string>): void
 
@@ -6366,7 +6366,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getMediaBase64^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaBase64(resId: number): Promise<string>
 
@@ -6405,7 +6405,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getMediaContentBase64Sync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64Sync(resource: Resource, density?: number): string
 
@@ -6473,7 +6473,7 @@ try {
 
 ### getMediaContentBase64^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64(resource: Resource, callback: _AsyncCallback<string>): void
 
@@ -6533,7 +6533,7 @@ try {
 
 ### getMediaContentBase64^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64(resource: Resource, density: number, callback: _AsyncCallback<string>): void
 
@@ -6594,7 +6594,7 @@ try {
 
 ### getMediaContentBase64^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64(resource: Resource): Promise<string>
 
@@ -6657,7 +6657,7 @@ try {
 
 ### getMediaContentBase64^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMediaContentBase64(resource: Resource, density: number): Promise<string>
 
@@ -6721,7 +6721,7 @@ try {
 
 ### getDrawableDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDrawableDescriptor(resource: Resource, density?: number, type?: number): DrawableDescriptor
 
@@ -6797,7 +6797,7 @@ try {
 
 ### getIntPluralStringValueSync^(deprecated)^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIntPluralStringValueSync(resource: Resource, num: number, ...args: Array<string | number>): string
 
@@ -6887,7 +6887,7 @@ try {
 
 ### getDoublePluralStringValueSync^(deprecated)^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDoublePluralStringValueSync(resource: Resource, num: number, ...args: Array<string | number>): string
 
@@ -6977,7 +6977,7 @@ try {
 
 ### getPluralStringValueSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralStringValueSync(resId: number, num: number): string
 
@@ -7057,7 +7057,7 @@ try {
 
 ### getPluralStringValueSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralStringValueSync(resource: Resource, num: number): string
 
@@ -7145,7 +7145,7 @@ try {
 
 ### getPluralStringByNameSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralStringByNameSync(resName: string, num: number): string
 
@@ -7225,7 +7225,7 @@ try {
 
 ### getPluralStringValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralStringValue(resId: number, num: number, callback: _AsyncCallback<string>): void
 
@@ -7300,7 +7300,7 @@ this.context.resourceManager.getPluralStringValue($r("app.plural.test").id, 1,
 
 ### getPluralStringValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralStringValue(resId: number, num: number): Promise<string>
 
@@ -7379,7 +7379,7 @@ this.context.resourceManager.getPluralStringValue($r("app.plural.test").id, 1)
 
 ### getPluralStringValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralStringValue(resource: Resource, num: number, callback: _AsyncCallback<string>): void
 
@@ -7462,7 +7462,7 @@ this.context.resourceManager.getPluralStringValue(resource, 1,
 
 ### getPluralStringValue^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralStringValue(resource: Resource, num: number): Promise<string>
 
@@ -7549,7 +7549,7 @@ this.context.resourceManager.getPluralStringValue(resource, 1)
 
 ### getPluralStringByName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralStringByName(resName: string, num: number, callback: _AsyncCallback<string>): void
 
@@ -7623,7 +7623,7 @@ this.context.resourceManager.getPluralStringByName("test", 1, (error: BusinessEr
 
 ### getPluralStringByName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralStringByName(resName: string, num: number): Promise<string>
 
@@ -7702,7 +7702,7 @@ this.context.resourceManager.getPluralStringByName("test", 1)
 
 ### getPluralString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralString(resId: number, num: number): Promise<string>
 
@@ -7744,7 +7744,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getPluralString^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPluralString(resId: number, num: number, callback: AsyncCallback<string>): void
 
@@ -7783,7 +7783,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getBoolean^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBoolean(resource: Resource): boolean
 
@@ -7857,7 +7857,7 @@ try {
 
 ### getNumber^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNumber(resource: Resource): number
 
@@ -7932,7 +7932,7 @@ try {
 
 ### getColorSync^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColorSync(resource: Resource): number
 
@@ -8006,7 +8006,7 @@ try {
 
 ### getColor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColor(resource: Resource, callback: _AsyncCallback<number>): void
 
@@ -8074,7 +8074,7 @@ this.context.resourceManager.getColor(resource, (error: BusinessError, value: nu
 
 ### getColor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getColor(resource: Resource): Promise<number>
 
@@ -8147,7 +8147,7 @@ this.context.resourceManager.getColor(resource)
 
 ### getSymbol^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSymbol(resource: Resource): number
 
@@ -8209,7 +8209,7 @@ try {
 
 ### getRawFile^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFile(path: string, callback: AsyncCallback<Uint8Array>): void
 
@@ -8245,7 +8245,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getRawFile^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFile(path: string): Promise<Uint8Array>
 
@@ -8284,7 +8284,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getRawFileDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFileDescriptor(path: string, callback: AsyncCallback<RawFileDescriptor>): void
 
@@ -8322,7 +8322,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### getRawFileDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRawFileDescriptor(path: string): Promise<RawFileDescriptor>
 
@@ -8363,7 +8363,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### closeRawFileDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeRawFileDescriptor(path: string, callback: AsyncCallback<void>): void
 
@@ -8397,7 +8397,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ### closeRawFileDescriptor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 closeRawFileDescriptor(path: string): Promise<void>
 
@@ -8432,7 +8432,7 @@ resourceManager.getResourceManager((error, mgr) => {
 
 ## resourceManager.getSystemResourceManager^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSystemResourceManager(): ResourceManager
 
@@ -8483,14 +8483,14 @@ try {
 
 ## AsyncCallback^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 6开始支持，从API version 9开始废弃，建议使用[AsyncCallback](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-base#asynccallback)替代。
 
 ### (err: Error, data: T)^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 (err: Error, data: T): void;
 
@@ -8510,7 +8510,7 @@ try {
 
 ## 附录
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 示例代码中用到的'app.string.test'文件内容如下：
 

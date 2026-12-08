@@ -1,6 +1,6 @@
 # ArkUI_TransitionEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct ArkUI_TransitionEffect ArkUI_TransitionEffect
@@ -8,7 +8,7 @@ typedef struct ArkUI_TransitionEffect ArkUI_TransitionEffect
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义transition属性的转场效果参数对象，用于配置组件出现或消失时的过渡动画效果。
 

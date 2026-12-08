@@ -1,16 +1,16 @@
 # 服务动态推送接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## 功能介绍
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 元服务调用服务动态发送API，完成服务动态消息下发。
 
 ## 使用约束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * 服务动态能力支持Phone、Tablet设备。
 
@@ -18,11 +18,11 @@
 
 ## 请求体结构说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 接口原型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 * **承载协议：** HTTPS POST
 
@@ -38,7 +38,7 @@
 
 ### Request Header
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|取值描述|样例|
 |:------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------|
@@ -46,7 +46,7 @@
 
 ### Request Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:---------|:---|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -59,7 +59,7 @@
 
 ## 请求示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > 根据不同状态必传参数、选填参数发送请求。以外卖自取场景为例。
@@ -167,11 +167,11 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 
 ## 响应参数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### Response Body
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |参数|是否必选|参数类型|描述|
 |:--------|:---|:-----|:-----|
@@ -181,7 +181,7 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 
 ## 响应示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **响应成功示例：**
 
@@ -205,7 +205,7 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 
 ## HTTP响应码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |HTTP响应码|描述|解决方法|
 |:------|:-----------------|:----------------------------------------------------------------------------------|
@@ -220,11 +220,11 @@ Authorization: Bearer eyJr*****OiIx---****.eyJh*****iJodHR--***.QRod*****4Gp---*
 
 ## 业务响应码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 80000000 成功
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -244,7 +244,7 @@ Success.
 
 ### 82600001 系统内部错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -264,7 +264,7 @@ system error.
 
 ### 82600002 参数错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -284,7 +284,7 @@ invalid parameter {errorTips}.
 
 ### 82600003 拒绝服务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -304,7 +304,7 @@ access deny.
 
 ### 82600004 风控异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -324,7 +324,7 @@ status content blocked.
 
 ### 82600005 服务动态下发异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -350,7 +350,7 @@ send message failed{errorTips}.
 
 ### 82600006 openID校验异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -370,7 +370,7 @@ openID校验异常。
 
 ### 82600007 场景及子场景标识错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -390,7 +390,7 @@ invalid sceneId or subSceneId.
 
 ### 82600008 授权码错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -418,7 +418,7 @@ invalid code.
 
 ### 82600009 场景状态错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -438,7 +438,7 @@ invalid scene status.
 
 ### 82600010 状态必填参数缺失
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -458,7 +458,7 @@ status content missing required field {errorTips}.
 
 ### 82600011 状态参数格式不合法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -478,7 +478,7 @@ status content has invalid field {errorTips}.
 
 ### 82600012 状态跳转非法
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -500,7 +500,7 @@ invalid status transition.
 
 ### 82600013 用户关闭服务动态推送
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -516,11 +516,11 @@ user close service.
 
 **处理步骤**
 
-请检查服务动态开关是否关闭，如关闭，需打开开关后再调用接口进行测试。服务动态开关设置路径：桌面主屏从左往右滑进入负一屏，点击头像进入"我的"，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0f/v3/vywnyND6SISjWfIV2Ya8JQ/zh-cn_image_0000002797994648.png?HW-CC-KV=V1&HW-CC-Date=20261130T072758Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C0AF2599EA1863DD93417B110375F472FCB70CE9069E00B8E08DC6CED36F134 "点击放大")，再点击"动态管理"，在"服务动态"列表找到对应的场景开关进行操作。
+请检查服务动态开关是否关闭，如关闭，需打开开关后再调用接口进行测试。服务动态开关设置路径：桌面主屏从左往右滑进入负一屏，点击头像进入"我的"，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/dXR_g684TPGRonvPdU2VCA/zh-cn_image_0000002829750191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060822Z&HW-CC-Expire=31536000000&HW-CC-Sign=00C794B70BDECB63E6E6E1F75DAE3D9C8A262CF0CC378C0E234AC73D3EA33383 "单击放大")，再点击"动态管理"，在"服务动态"列表找到对应的场景开关进行操作。
 
 ### 82600014 非法的图片资源ID
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -540,7 +540,7 @@ invalid image id.
 
 ### 82600015 状态刷新次数超过限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -560,7 +560,7 @@ status refresh frequency reached upper limit.
 
 ### 82600016 服务动态超期
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -580,7 +580,7 @@ event expired.
 
 ### 82600017 用户无授权设备
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -600,13 +600,13 @@ no authorization device.
 
 添加路径：
 
-* 方式一：桌面主屏从左往右滑进入负一屏，点击头像进入"我的"，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/hizj-p82SI6NxfMEXpK6gg/zh-cn_image_0000002797994648.png?HW-CC-KV=V1&HW-CC-Date=20261130T072758Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E5848F79EFF4EE9C956A4D28AA32DEEC6E1410AA9A0A6FB86A5B36C9769E6C6 "点击放大")，再点击"设置 > 服务数据同步 > 本设备开关打开"，开启设备授权。
+* 方式一：桌面主屏从左往右滑进入负一屏，点击头像进入"我的"，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/GWTDR2aISNKhhCv467Lw1g/zh-cn_image_0000002829750191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060822Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C6351CD2998401AA5D1641AB3923CDB038D0A586C8BF7A0230A0B8D82E95DA3 "单击放大")，再点击"设置 > 服务数据同步 > 本设备开关打开"，开启设备授权。
 
-* 方式二：打开任意元服务，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/mM47brH0QuCGWfmroNS1xQ/zh-cn_image_0000002797994648.png?HW-CC-KV=V1&HW-CC-Date=20261130T072758Z&HW-CC-Expire=31536000000&HW-CC-Sign=659EEDFED430C780A8C6691A65AE11BA4C14DEF09104C54C2ACC82896F1786F6 "点击放大")，再点击"设置 > 服务数据同步 > 本设备开关打开"，开启设备授权。
+* 方式二：打开任意元服务，点击页面右上角![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/XSUQwhFNTbuZmzSn2qJrhA/zh-cn_image_0000002829750191.png?HW-CC-KV=V1&HW-CC-Date=20261208T060822Z&HW-CC-Expire=31536000000&HW-CC-Sign=22DA6E363C3C34DEC0F1ADAF5A0C29A4ABAEBB0E137AF95BBEB9EFE54FECD058 "单击放大")，再点击"设置 > 服务数据同步 > 本设备开关打开"，开启设备授权。
 
 ### 82600018 服务动态事件已结束
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -626,7 +626,7 @@ event already closed.
 
 ### 82600019 激活授权码超出阈值
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

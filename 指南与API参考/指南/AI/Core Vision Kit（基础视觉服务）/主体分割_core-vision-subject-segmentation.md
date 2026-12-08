@@ -14,7 +14,7 @@
 
 效果如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dc/v3/dqm_7fhOTWuwU0UMgHlebw/zh-cn_image_0000002826513075.png?HW-CC-KV=V1&HW-CC-Date=20261130T072723Z&HW-CC-Expire=31536000000&HW-CC-Sign=88C7AEBDC3970998EACF1B3DC64C23A96AD9DDC1CB999E88A8518FBB9BC670B2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/cDXpm2BxRHC9Yc0nHAEycQ/zh-cn_image_0000002829748363.png?HW-CC-KV=V1&HW-CC-Date=20261208T060747Z&HW-CC-Expire=31536000000&HW-CC-Sign=8225DC63D97BC2AD04B697ECEB26264FAAF4A8482462A2459D0F4E6A48ACBA59)
 
 ## 开发步骤
 

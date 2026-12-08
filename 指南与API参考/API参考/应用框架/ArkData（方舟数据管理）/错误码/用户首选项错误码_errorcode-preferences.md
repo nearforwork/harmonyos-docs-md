@@ -1,6 +1,6 @@
 # 用户首选项错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 15500000 内部错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -34,7 +34,7 @@ Inner error.
 
 ## 15500010 删除用户首选项持久化文件失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -58,7 +58,7 @@ Failed to delete the user preferences persistence file.
 
 ## 15500019 获取订阅服务失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -78,7 +78,7 @@ Failed to obtain the subscription service.
 
 ## 15501001 上下文环境非Stage模型
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -98,7 +98,7 @@ The operations is supported in stage mode only.
 
 ## 15501002 Options中传入的dataGroupId参数非法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

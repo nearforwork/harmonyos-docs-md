@@ -1,6 +1,6 @@
 # @system.request (上传下载)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 system.request部件主要给应用提供上传下载文件的基础能力。
 > 说明
@@ -11,7 +11,7 @@ system.request部件主要给应用提供上传下载文件的基础能力。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { Request } from '@kit.BasicServicesKit';
@@ -19,7 +19,7 @@ import { Request } from '@kit.BasicServicesKit';
 
 ## request.upload^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 upload(options: UploadRequestOptions): void
 
@@ -75,7 +75,7 @@ try {
 
 ## UploadRequestOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.MiscServices.Upload
 > 说明
@@ -95,7 +95,7 @@ try {
 
 ## UploadResponse^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.MiscServices.Upload
 
@@ -107,7 +107,7 @@ try {
 
 ## RequestFile^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.MiscServices.Upload
 
@@ -120,7 +120,7 @@ try {
 
 ## RequestData^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.MiscServices.Upload
 
@@ -131,7 +131,7 @@ try {
 
 ## request.download^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 download(options: DownloadRequestOptions): void
 
@@ -176,7 +176,7 @@ try {
 
 ## DownloadRequestOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.MiscServices.Download
 > 说明
@@ -197,7 +197,7 @@ try {
 
 ## DownloadResponse^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.MiscServices.Download
 
@@ -207,7 +207,7 @@ try {
 
 ## request.onDownloadComplete^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onDownloadComplete(options: OnDownloadCompleteOptions): void
 
@@ -244,7 +244,7 @@ Request.onDownloadComplete(onDownloadCompleteOptions);
 
 ## OnDownloadCompleteOptions^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.MiscServices.Download
 
@@ -257,7 +257,7 @@ Request.onDownloadComplete(onDownloadCompleteOptions);
 
 ## OnDownloadCompleteResponse^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力**：SystemCapability.MiscServices.Download
 

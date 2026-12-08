@@ -1,6 +1,6 @@
 # OH_ArkUI_TextEditorSelectionMenuOptions
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 typedef struct OH_ArkUI_TextEditorSelectionMenuOptions OH_ArkUI_TextEditorSelectionMenuOptions
@@ -8,7 +8,7 @@ typedef struct OH_ArkUI_TextEditorSelectionMenuOptions OH_ArkUI_TextEditorSelect
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义文本编辑器的文本选择菜单选项，用于自定义文本编辑器中文本选择菜单内容，支持开发者根据业务需求添加、替换或移除菜单项，适用于需要定制化文本选择菜单的场景，例如添加"翻译"、"搜索"、"分享"等自定义操作项，或替换默认的菜单选项。
 

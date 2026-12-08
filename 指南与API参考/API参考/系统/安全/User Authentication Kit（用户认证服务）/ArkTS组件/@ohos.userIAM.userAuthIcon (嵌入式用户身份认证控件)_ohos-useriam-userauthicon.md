@@ -1,6 +1,6 @@
 # @ohos.userIAM.userAuthIcon (嵌入式用户身份认证控件)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 **userAuthIcon**模块是HarmonyOS用户身份认证体系（UserIAM）的UI组件模块，提供了一个开箱即用的身份认证图标组件（UserAuthIcon）。该组件用于在应用UI中展示人脸认证或指纹认证的图标，支持自定义图标颜色和尺寸，并可在点击图标时直接启动系统身份认证弹窗组件。
 
@@ -16,11 +16,11 @@
 
 ## 关键Class/Interface介绍
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ### UserAuthIcon组件
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 UserAuthIcon是一个ArkTS自定义组件（@Component struct），封装了认证图标展示和认证触发逻辑。开发者只需传入认证参数和结果回调，即可快速实现认证功能。
 
@@ -33,11 +33,11 @@ UserAuthIcon是一个ArkTS自定义组件（@Component struct），封装了认�
 * **onAuthResult**：认证结果回调。
 * **onIconClick**：图标点击回调。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/tStBYHnKQJ-sw0hgvrhrzA/zh-cn_image_0000002798154470.png?HW-CC-KV=V1&HW-CC-Date=20261130T072822Z&HW-CC-Expire=31536000000&HW-CC-Sign=63B9757F3EBD126FFFE6080837F21C0A5CD4CD8B3A26AC63EDD7B2BB394276EE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/JiusmsDmSsq7bnknCUtEzw/zh-cn_image_0000002801309890.png?HW-CC-KV=V1&HW-CC-Date=20261208T060848Z&HW-CC-Expire=31536000000&HW-CC-Sign=101B128DF6D9B0228E558302A5AA721521C24BB2259F89C3BD3987D8CAC5F5CB)
 
 ## API组合使用关系说明
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 使用userAuthIcon模块的典型流程如下：
 
@@ -73,7 +73,7 @@ UserAuthIcon({
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```ts
 import { userAuth, UserAuthIcon } from '@kit.UserAuthenticationKit';
@@ -81,19 +81,19 @@ import { userAuth, UserAuthIcon } from '@kit.UserAuthenticationKit';
 
 ## 子组件
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 无
 
 ## 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 不支持通用属性。
 
 ## UserAuthIcon
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 嵌入式用户身份认证控件。提供系统标准的人脸、指纹认证图标，点击图标后可自动触发身份认证流程。开发者只需配置认证参数和回调函数，即可在应用界面中集成身份认证入口。
 
@@ -127,13 +127,13 @@ UserAuthIcon({
 
 ## 事件
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 不支持通用事件。
 
 ## 示例
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```ts
 import { cryptoFramework } from '@kit.CryptoArchitectureKit';
@@ -179,9 +179,9 @@ struct Index {
 
 **人脸认证图例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/_tkaUOJoSfGenaQOF4c0Qg/zh-cn_image_0000002797994538.png?HW-CC-KV=V1&HW-CC-Date=20261130T072822Z&HW-CC-Expire=31536000000&HW-CC-Sign=105C80C7879E00E3E774FD967C48628502F6A15E4F8F8A572BAA554D9DF983A2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/fwI_YwqsT7CzgrflZQI9tw/zh-cn_image_0000002801149944.png?HW-CC-KV=V1&HW-CC-Date=20261208T060848Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E006B62C683D4CAAA892FCF7F9609048D278A555FDD533D0E9BA7F1D817D8A8)
 
 **指纹认证图例：**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/hy6pJAKqRuq8i-ZZ4f48SQ/zh-cn_image_0000002826634409.png?HW-CC-KV=V1&HW-CC-Date=20261130T072822Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF4315FE91B0D19AAB0E1F5F999FACB698FF95157460FCC42FA8BB828441BC4F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/Nhc4QP-gRiORKzi3Y6uqkw/zh-cn_image_0000002829709801.png?HW-CC-KV=V1&HW-CC-Date=20261208T060848Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BCA9D40EBB98DB393E0DE3ED64381745D2AB6D4ACBA1460C6A5266DA733D81C)
 

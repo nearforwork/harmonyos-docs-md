@@ -21,7 +21,7 @@ Navigation组件结构较为复杂，包含几个关键概念：
 
 **图1** Navigation总体架构图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/StkEMT-nT8GOMQchM3zLzw/zh-cn_image_0000002798151086.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E5B1218744251DE793BAB729575EEA7D87D1FD5F82CB8A41D34914130EAD144)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/e7nAsfntRmC_hGWWT178cg/zh-cn_image_0000002801306506.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F593E27C52867929D4A0BD1537814CBC0350651FC4F334991F4D2743A424B9A)
 
 此外Navigation提供两种布局模式：单栏模式、分栏模式，不同模式下的结构如下。
 
@@ -31,18 +31,18 @@ Navigation组件结构较为复杂，包含几个关键概念：
 
   **图2** 单栏布局示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/bTKvH3UdTP2Jfhw2L8GL8Q/zh-cn_image_0000002797991156.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=3430407C336589070CD2E493110F4A99BC123A7679E0A6FB5B2E32749825B14F)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/7U3qGfY6QoqVi-PWXqJ65w/zh-cn_image_0000002801146564.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A5E0D23E1867BC7297296DA8A9A0D0E031D14E916D53173CDEF8EA0C1C982B6)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/hnoUn6VlQCyTXEXHugCVhQ/zh-cn_image_0000002826631027.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=5151DB3C446B02BC4475A90181159742A2602656CE0EA44AA34D7F7A7EE7993E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/k5nd8S0ISJaNKUYM3EAVpg/zh-cn_image_0000002829706421.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=7893ACCC0E20E8CB6DE4F40D789E27298034EFF4E7C27D92D2399350DCD62121)
 * 分栏模式：
 
   当Navigation容器宽度大于等于600vp时，建议使用分栏模式。此模式下Navigation分为左右两部分，左侧为导航栏（NavBar），右侧为子页面（NavDestination）。发生路由跳转时，只有右边子页会被替换。
 
   **图3** 分栏布局示意图
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/ev9k-YJaTmmIFTdLK2rNuQ/zh-cn_image_0000002826511085.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=1910B371CA2345712AB37D954DB6E944E87C24B0E91618223D1CFA8A0FB9820E)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/0YHmxDwwRSWEAFXNhdjAjg/zh-cn_image_0000002829746365.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C4EA37D65A171F3F5BFE5B2F6972751D87D44D34571B0513A80E05499CF97018)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/V_9VMPaoQz-vF7Zmr2e4IA/zh-cn_image_0000002798151088.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D71EE1D1EAECEB9C97087DACAD9DD9BB6F3041F91BC3BA2EB7367AF1CAB9478)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/O9ghL3IURraEYNYK_DVNmg/zh-cn_image_0000002801306508.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=3967C4D25BBEEA832F47925FC99FF8196A8C9ED37A86561E080FD53650CBE21E)
 
 ## Navigation（导航容器）
 
@@ -177,7 +177,7 @@ NavPathStack也支持开发者继承并复写相关路由操作方法。NavPathS
 
   **图4** Mini模式标题栏
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/2SvBnvZZQPiZwuGco5Xw9Q/zh-cn_image_0000002797991158.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=C2F668745E63E92BF1660EF66FA9D8A39285127C14F4F7E9306E7811BEE9C78D)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/88hEJ0PcQ8G-eZsWwOVcGA/zh-cn_image_0000002801146566.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C0159DAA1FB1672F591751EBF02194A0E6097DB8C03125DDB7DC9A699410621)
 
   ```TypeScript
   Navigation() {
@@ -192,7 +192,7 @@ NavPathStack也支持开发者继承并复写相关路由操作方法。NavPathS
 
   **图5** Full模式标题栏
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/AAndbpwbSW6ZbfmSfwehXQ/zh-cn_image_0000002826631029.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=46AC814C0F2BC5E77A752FBB077337BECEEA570882E93BAC186A8BB9F75DE288)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/YaK96vvGSUWIjkX-D_aQcw/zh-cn_image_0000002829706423.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE005C4B820B58228E3765E1FC7E3CCF5D0205F89F6CE652D5E01E012259D31F)
 
   ```TypeScript
   Navigation() {
@@ -207,7 +207,7 @@ NavPathStack也支持开发者继承并复写相关路由操作方法。NavPathS
 
 **图6** 设置了3个图标的菜单栏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/kxPor9M0SNidbztP5Z_CKg/zh-cn_image_0000002826511087.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EC25F6B640E5BCB86D044E4A1E0D94E43B418F0A95AC4C6D9F1E0289F87F25E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/ichD1E3RQjC9OkAkI6I8_Q/zh-cn_image_0000002829746367.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B3B503FC5006FF81DFAE665E698480F1EA36BD028C76C916DFD4C9647D2B89C9)
 
 ```TypeScript
 let menuItem: NavigationMenuItem  = {
@@ -239,7 +239,7 @@ let menuItem: NavigationMenuItem  = {
 
 **图7** 设置了4个图标的菜单栏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/mDaIX34lQZ6FA2o5QSt4rg/zh-cn_image_0000002798151090.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCAA5D56A981255A65548CD3C1E9D6A45A37F7D6DBFA7E49741048B8A5B6A138)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/df/v3/mQ7w4WmrQlO-sS0oOs7DMw/zh-cn_image_0000002801306510.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=1579EF36542363BF25F09E51F0B56B4D30CA778BE2C12B8B538ADD672F157A2F)
 
 竖屏状态下菜单栏，最多支持显示3个图标，当图标超过3个时，多余的图标会被放入自动生成的更多图标。
 
@@ -263,7 +263,7 @@ let menuItem: NavigationMenuItem  = {
 
 **图8** 工具栏
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/NAYPL1TlS-CKEGU5XX9iJQ/zh-cn_image_0000002797991160.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=55931EB47E5CC36BD240EC21A27C8C67B7F8DF6F98898FD7885E791616DF1EDF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/m_7wbZ_URsuyGzYkLCc-jA/zh-cn_image_0000002801146568.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=BCB6B2B25B303C82748A958B091BE423DE29BF344528E97835A488919079FDC5)
 
 ```TypeScript
 let toolTmp: ToolbarItem = {

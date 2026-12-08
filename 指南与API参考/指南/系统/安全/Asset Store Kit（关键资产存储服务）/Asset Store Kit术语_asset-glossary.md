@@ -14,7 +14,7 @@
 
 ### Challenge；挑战值
 
-[preQuery](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetprequery)接口返回的用于用户认证的随机值。
+[preQuery()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-asset#assetprequery)接口返回的用于用户认证的随机值。
 
 ## I
 

@@ -1,12 +1,12 @@
 # AIPageResult
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 AIPageResult定义[executeAIPageCommand](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webviewcontroller#executeaipagecommand)返回结果的通用格式与结果码取值，供[AIPageCommand](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-aipagecommand)和[AIPageInteraction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-aipageinteraction)中的命令共享。
 
 ## CommandResult
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 [AIPageInteraction](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-aipageinteraction)中的scroll、select、uploadFile、setZoomLevel等命令返回如下JSON格式；[AIPageCommand](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-aipagecommand)中getZoomLevel的返回结果同样包含code和message字段，并追加zoomLevel字段。
 
@@ -17,7 +17,7 @@ AIPageResult定义[executeAIPageCommand](https://developer.huawei.com/consumer/c
 
 ## 命令执行结果码说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |取值|说明|
 |:--|:----------------------------------|

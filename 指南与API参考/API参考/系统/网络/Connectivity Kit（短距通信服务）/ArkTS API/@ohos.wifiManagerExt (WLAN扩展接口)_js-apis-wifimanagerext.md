@@ -1,6 +1,6 @@
 # @ohos.wifiManagerExt (WLAN扩展接口)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块主要提供Wi-Fi扩展接口，供非通用类型产品使用。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { wifiManagerExt } from '@kit.ConnectivityKit';
@@ -19,7 +19,7 @@ import { wifiManagerExt } from '@kit.ConnectivityKit';
 
 ## wifiManagerExt.enableHotspot^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 enableHotspot(): void
 
@@ -56,7 +56,7 @@ enableHotspot(): void
 
 ## wifiManagerExt.disableHotspot^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 disableHotspot(): void
 
@@ -93,7 +93,7 @@ disableHotspot(): void
 
 ## wifiManagerExt.getSupportedPowerMode
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getSupportedPowerMode(): Promise<Array<PowerMode>>
 
@@ -121,7 +121,7 @@ getSupportedPowerMode(): Promise<Array<PowerMode>>
 
 ## PowerMode
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示功率模式的枚举。
 
@@ -135,7 +135,7 @@ getSupportedPowerMode(): Promise<Array<PowerMode>>
 
 ## wifiManagerExt.getSupportedPowerMode
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getSupportedPowerMode(callback: AsyncCallback<Array<PowerMode>>): void
 
@@ -177,7 +177,7 @@ wifiManagerExt.getSupportedPowerMode((err, data: wifiManagerExt.PowerMode[]) => 
 
 ## wifiManagerExt.getPowerMode
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getPowerMode(): Promise<PowerMode>
 
@@ -223,7 +223,7 @@ async function getWifiPowerMode() {
 
 ## wifiManagerExt.getPowerMode
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 getPowerMode(callback: AsyncCallback<PowerMode>): void
 
@@ -265,7 +265,7 @@ getPowerMode(callback: AsyncCallback<PowerMode>): void
 
 ## wifiManagerExt.setPowerMode^(deprecated)^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 setPowerMode(mode: PowerMode) : void
 

@@ -2,7 +2,7 @@
 
 ## 接口介绍
 
-开发者可以查阅API文档，获取关键资产更新接口的详细说明：[OH_Asset_Update](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asset-api-h#oh_asset_update)。
+开发者可以查阅API文档，获取关键资产更新接口的详细说明：[OH_Asset_Update()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/capi-asset-api-h#oh_asset_update)。
 
 在更新关键资产时，关键资产属性的内容参数如下表所示：
 > 注意

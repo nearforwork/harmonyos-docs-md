@@ -1,6 +1,6 @@
 # @ohos.bluetooth.access (蓝牙access模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供了打开和关闭蓝牙、获取蓝牙开关状态以及其他相关方法。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { access } from '@kit.ConnectivityKit';
@@ -17,7 +17,7 @@ import { access } from '@kit.ConnectivityKit';
 
 ## access.enableBluetooth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableBluetooth(): void
 
@@ -58,7 +58,7 @@ try {
 
 ## access.enableBluetoothAsync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 enableBluetoothAsync(): Promise<void>
 
@@ -111,7 +111,7 @@ try {
 
 ## access.disableBluetooth
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableBluetooth(): void
 
@@ -152,7 +152,7 @@ try {
 
 ## access.disableBluetoothAsync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 disableBluetoothAsync(): Promise<void>
 
@@ -205,7 +205,7 @@ try {
 
 ## access.getState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getState(): BluetoothState
 
@@ -250,7 +250,7 @@ try {
 
 ## access.on('stateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'stateChange', callback: Callback<BluetoothState>): void
 
@@ -299,7 +299,7 @@ try {
 
 ## access.off('stateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'stateChange', callback?: Callback<BluetoothState>): void
 
@@ -349,7 +349,7 @@ try {
 
 ## access.addPersistentDeviceId^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addPersistentDeviceId(deviceId: string): Promise<void>
 
@@ -406,7 +406,7 @@ try {
 
 ## access.deletePersistentDeviceId^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deletePersistentDeviceId(deviceId: string): Promise<void>
 
@@ -459,7 +459,7 @@ try {
 
 ## access.getPersistentDeviceIds^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPersistentDeviceIds(): string[];
 
@@ -502,7 +502,7 @@ try {
 
 ## access.isValidRandomDeviceId^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isValidRandomDeviceId(deviceId: string): boolean;
 
@@ -556,7 +556,7 @@ try {
 
 ## access.convertUuid^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 convertUuid(uuid: string): string
 
@@ -599,7 +599,7 @@ try {
 
 ## access.isBluetoothSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isBluetoothSupported(): boolean
 
@@ -638,7 +638,7 @@ try {
 
 ## BluetoothState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 枚举，蓝牙开关状态。
 

@@ -34,7 +34,7 @@
 
 点击分享方式可跳转"分享详情页"。"分享详情页"由应用提供，用来完成分享数据的接收。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/OB5Ho88ZTDaErx38l98_7A/zh-cn_image_0000002797993036.png?HW-CC-KV=V1&HW-CC-Date=20261130T072730Z&HW-CC-Expire=31536000000&HW-CC-Sign=546DAF43C3250F7C468D1E05FC932A8E3755E389FFD4D6EDC0DF66244B89C9C5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/gIX87kpySCqw4UOVGghOMw/zh-cn_image_0000002801148454.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=1598ADF51682BB9E228F3B0DF823F0FDE2D64508B33D204452B4BAD87AA0B4A3)
 
 ### Source device；源端设备
 

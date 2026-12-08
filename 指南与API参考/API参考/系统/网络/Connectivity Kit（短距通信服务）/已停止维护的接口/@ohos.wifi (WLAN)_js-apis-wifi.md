@@ -1,6 +1,6 @@
 # @ohos.wifi (WLAN)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 该模块主要提供Wi-Fi基础功能（如Wi-Fi扫描、连接管理、连接信息查询、信号强度获取等）、P2P（peer-to-peer）功能（如设备发现、群组创建与管理、P2P连接等）和Wi-Fi消息通知服务，适用于应用通过Wi-Fi接入网络或与其他设备进行点对点数据传输和互联互通的场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import wifi from '@ohos.wifi';
@@ -19,7 +19,7 @@ import wifi from '@ohos.wifi';
 
 ## wifi.isWifiActive^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isWifiActive(): boolean
 
@@ -55,7 +55,7 @@ try {
 
 ## wifi.scan^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 scan(): boolean
 
@@ -90,7 +90,7 @@ try {
 
 ## wifi.getScanInfos^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getScanInfos(): Promise<Array<WifiScanInfo>>
 
@@ -113,7 +113,7 @@ getScanInfos(): Promise<Array<WifiScanInfo>>
 
 ## wifi.getScanInfos^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getScanInfos(callback: AsyncCallback<Array<WifiScanInfo>>): void
 
@@ -158,7 +158,7 @@ wifi.getScanInfos().then(result => {
 
 ## WifiScanInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Wi-Fi热点信息。
 > 说明
@@ -181,7 +181,7 @@ Wi-Fi热点信息。
 
 ## WifiSecurityType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示加密类型的枚举。
 > 说明
@@ -200,7 +200,7 @@ Wi-Fi热点信息。
 
 ## WifiDeviceConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Wi-Fi配置信息。
 > 说明
@@ -219,7 +219,7 @@ Wi-Fi配置信息。
 
 ## wifi.addUntrustedConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addUntrustedConfig(config: WifiDeviceConfig): Promise<boolean>
 
@@ -281,7 +281,7 @@ try {
 
 ## wifi.addUntrustedConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addUntrustedConfig(config: WifiDeviceConfig, callback: AsyncCallback<boolean>): void
 
@@ -338,7 +338,7 @@ try {
 
 ## wifi.removeUntrustedConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeUntrustedConfig(config: WifiDeviceConfig): Promise<boolean>
 
@@ -400,7 +400,7 @@ try {
 
 ## wifi.removeUntrustedConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeUntrustedConfig(config: WifiDeviceConfig, callback: AsyncCallback<boolean>): void
 
@@ -457,7 +457,7 @@ try {
 
 ## wifi.getSignalLevel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignalLevel(rssi: number, band: number): number
 
@@ -502,7 +502,7 @@ try {
 
 ## wifi.getLinkedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLinkedInfo(): Promise<WifiLinkedInfo>
 
@@ -525,7 +525,7 @@ getLinkedInfo(): Promise<WifiLinkedInfo>
 
 ## wifi.getLinkedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLinkedInfo(callback: AsyncCallback<WifiLinkedInfo>): void
 
@@ -568,7 +568,7 @@ wifi.getLinkedInfo().then(data => {
 
 ## WifiLinkedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供Wi-Fi连接的相关信息。
 > 说明
@@ -593,7 +593,7 @@ wifi.getLinkedInfo().then(data => {
 
 ## ConnState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Wi-Fi连接状态的枚举。
 > 说明
@@ -615,7 +615,7 @@ wifi.getLinkedInfo().then(data => {
 
 ## wifi.isConnected^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isConnected(): boolean
 
@@ -638,7 +638,7 @@ isConnected(): boolean
 
 ## wifi.isFeatureSupported^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFeatureSupported(featureId: number): boolean
 
@@ -681,7 +681,7 @@ try {
 
 ## wifi.getIpInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIpInfo(): IpInfo
 
@@ -717,7 +717,7 @@ try {
 
 ## IpInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 IP信息。
 > 说明
@@ -738,7 +738,7 @@ IP信息。
 
 ## wifi.getCountryCode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCountryCode(): string
 
@@ -774,7 +774,7 @@ try {
 
 ## wifi.getP2pLinkedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pLinkedInfo(): Promise<WifiP2pLinkedInfo>
 
@@ -797,7 +797,7 @@ getP2pLinkedInfo(): Promise<WifiP2pLinkedInfo>
 
 ## WifiP2pLinkedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供P2P连接的相关信息。
 > 说明
@@ -814,7 +814,7 @@ getP2pLinkedInfo(): Promise<WifiP2pLinkedInfo>
 
 ## P2pConnectState^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示P2P连接状态的枚举。
 > 说明
@@ -830,7 +830,7 @@ getP2pLinkedInfo(): Promise<WifiP2pLinkedInfo>
 
 ## wifi.getP2pLinkedInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pLinkedInfo(callback: AsyncCallback<WifiP2pLinkedInfo>): void
 
@@ -871,7 +871,7 @@ wifi.getP2pLinkedInfo().then(data => {
 
 ## wifi.getCurrentGroup^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentGroup(): Promise<WifiP2pGroupInfo>
 
@@ -894,7 +894,7 @@ getCurrentGroup(): Promise<WifiP2pGroupInfo>
 
 ## wifi.getCurrentGroup^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentGroup(callback: AsyncCallback<WifiP2pGroupInfo>): void
 
@@ -935,7 +935,7 @@ wifi.getCurrentGroup().then(data => {
 
 ## wifi.getP2pPeerDevices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pPeerDevices(): Promise<WifiP2pDevice[]>
 
@@ -958,7 +958,7 @@ getP2pPeerDevices(): Promise<WifiP2pDevice[]>
 
 ## wifi.getP2pPeerDevices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getP2pPeerDevices(callback: AsyncCallback<WifiP2pDevice[]>): void
 
@@ -999,7 +999,7 @@ wifi.getP2pPeerDevices().then(data => {
 
 ## WifiP2pDevice^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示P2P设备信息。
 > 说明
@@ -1018,7 +1018,7 @@ wifi.getP2pPeerDevices().then(data => {
 
 ## P2pDeviceStatus^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示设备状态的枚举。
 > 说明
@@ -1037,7 +1037,7 @@ wifi.getP2pPeerDevices().then(data => {
 
 ## wifi.createGroup^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGroup(config: WifiP2PConfig): boolean
 
@@ -1086,7 +1086,7 @@ try {
 
 ## WifiP2PConfig^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示P2P配置信息。
 > 说明
@@ -1105,7 +1105,7 @@ try {
 
 ## GroupOwnerBand^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示群组带宽的枚举。
 > 说明
@@ -1122,7 +1122,7 @@ try {
 
 ## wifi.removeGroup^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeGroup(): boolean
 
@@ -1157,7 +1157,7 @@ try {
 
 ## wifi.p2pConnect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 p2pConnect(config: WifiP2PConfig): boolean
 
@@ -1254,7 +1254,7 @@ console.info("start discover devices -> " + wifi.startDiscoverDevices());
 
 ## wifi.p2pCancelConnect^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 p2pCancelConnect(): boolean
 
@@ -1289,7 +1289,7 @@ try {
 
 ## wifi.startDiscoverDevices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startDiscoverDevices(): boolean
 
@@ -1324,7 +1324,7 @@ try {
 
 ## wifi.stopDiscoverDevices^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 stopDiscoverDevices(): boolean
 
@@ -1359,7 +1359,7 @@ try {
 
 ## WifiP2pGroupInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示P2P群组相关信息。
 > 说明
@@ -1382,7 +1382,7 @@ try {
 
 ## wifi.on('wifiStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'wifiStateChange', callback: Callback<number>): void
 
@@ -1415,7 +1415,7 @@ on(type: 'wifiStateChange', callback: Callback<number>): void
 
 ## wifi.off('wifiStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'wifiStateChange', callback?: Callback<number>): void
 
@@ -1455,7 +1455,7 @@ wifi.off("wifiStateChange", recvPowerNotifyFunc);
 
 ## wifi.on('wifiConnectionChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'wifiConnectionChange', callback: Callback<number>): void
 
@@ -1486,7 +1486,7 @@ on(type: 'wifiConnectionChange', callback: Callback<number>): void
 
 ## wifi.off('wifiConnectionChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'wifiConnectionChange', callback?: Callback<number>): void
 
@@ -1526,7 +1526,7 @@ wifi.off("wifiConnectionChange", recvWifiConnectionChangeFunc);
 
 ## wifi.on('wifiScanStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'wifiScanStateChange', callback: Callback<number>): void
 
@@ -1557,7 +1557,7 @@ on(type: 'wifiScanStateChange', callback: Callback<number>): void
 
 ## wifi.off('wifiScanStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'wifiScanStateChange', callback?: Callback<number>): void
 
@@ -1597,7 +1597,7 @@ wifi.off("wifiScanStateChange", recvWifiScanStateChangeFunc);
 
 ## wifi.on('wifiRssiChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'wifiRssiChange', callback: Callback<number>): void
 
@@ -1621,7 +1621,7 @@ on(type: 'wifiRssiChange', callback: Callback<number>): void
 
 ## wifi.off('wifiRssiChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'wifiRssiChange', callback?: Callback<number>): void
 
@@ -1661,7 +1661,7 @@ wifi.off("wifiRssiChange", recvWifiRssiChangeFunc);
 
 ## wifi.on('hotspotStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'hotspotStateChange', callback: Callback<number>): void
 
@@ -1710,7 +1710,7 @@ wifi.off("hotspotStateChange", recvHotspotStateChangeFunc);
 
 ## wifi.off('hotspotStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'hotspotStateChange', callback?: Callback<number>): void
 
@@ -1732,7 +1732,7 @@ off(type: 'hotspotStateChange', callback?: Callback<number>): void
 
 ## wifi.on('p2pStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pStateChange', callback: Callback<number>): void
 
@@ -1766,7 +1766,7 @@ on(type: 'p2pStateChange', callback: Callback<number>): void
 
 ## wifi.off('p2pStateChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pStateChange', callback?: Callback<number>): void
 
@@ -1806,7 +1806,7 @@ wifi.off("p2pStateChange", recvP2pStateChangeFunc);
 
 ## wifi.on('p2pConnectionChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pConnectionChange', callback: Callback<WifiP2pLinkedInfo>): void
 
@@ -1830,7 +1830,7 @@ on(type: 'p2pConnectionChange', callback: Callback<WifiP2pLinkedInfo>): void
 
 ## wifi.off('p2pConnectionChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pConnectionChange', callback?: Callback<WifiP2pLinkedInfo>): void
 
@@ -1870,7 +1870,7 @@ wifi.off("p2pConnectionChange", recvP2pConnectionChangeFunc);
 
 ## wifi.on('p2pDeviceChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pDeviceChange', callback: Callback<WifiP2pDevice>): void
 
@@ -1894,7 +1894,7 @@ on(type: 'p2pDeviceChange', callback: Callback<WifiP2pDevice>): void
 
 ## wifi.off('p2pDeviceChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pDeviceChange', callback?: Callback<WifiP2pDevice>): void
 
@@ -1934,7 +1934,7 @@ wifi.off("p2pDeviceChange", recvP2pDeviceChangeFunc);
 
 ## wifi.on('p2pPeerDeviceChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pPeerDeviceChange', callback: Callback<WifiP2pDevice[]>): void
 
@@ -1958,7 +1958,7 @@ on(type: 'p2pPeerDeviceChange', callback: Callback<WifiP2pDevice[]>): void
 
 ## wifi.off('p2pPeerDeviceChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pPeerDeviceChange', callback?: Callback<WifiP2pDevice[]>): void
 
@@ -1998,7 +1998,7 @@ wifi.off("p2pPeerDeviceChange", recvP2pPeerDeviceChangeFunc);
 
 ## wifi.on('p2pPersistentGroupChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pPersistentGroupChange', callback: Callback<void>): void
 
@@ -2022,7 +2022,7 @@ on(type: 'p2pPersistentGroupChange', callback: Callback<void>): void
 
 ## wifi.off('p2pPersistentGroupChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pPersistentGroupChange', callback?: Callback<void>): void
 
@@ -2062,7 +2062,7 @@ wifi.off("p2pPersistentGroupChange", recvP2pPersistentGroupChangeFunc);
 
 ## wifi.on('p2pDiscoveryChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'p2pDiscoveryChange', callback: Callback<number>): void
 
@@ -2093,7 +2093,7 @@ on(type: 'p2pDiscoveryChange', callback: Callback<number>): void
 
 ## wifi.off('p2pDiscoveryChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'p2pDiscoveryChange', callback?: Callback<number>): void
 

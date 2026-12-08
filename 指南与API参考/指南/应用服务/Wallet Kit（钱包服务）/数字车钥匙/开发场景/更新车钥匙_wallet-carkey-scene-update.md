@@ -4,7 +4,7 @@
 
 ## 交互流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/FB6Nybe8QGKgTa_n85g9wA/zh-cn_image_0000002798152974.png?HW-CC-KV=V1&HW-CC-Date=20261130T072733Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6B4830C84028A7CC2D84A85CDDEBE038A88DFD78ACDAD727C5B1E94BC326C04)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/TE7aIM8wRli4MKtojk3i7g/zh-cn_image_0000002801308404.png?HW-CC-KV=V1&HW-CC-Date=20261208T060756Z&HW-CC-Expire=31536000000&HW-CC-Sign=6D873BD767F24A486A65F6DD425F17EF221D87E8DB8EAE401806C2B79B42211B)
 
 ## 服务端开发
 

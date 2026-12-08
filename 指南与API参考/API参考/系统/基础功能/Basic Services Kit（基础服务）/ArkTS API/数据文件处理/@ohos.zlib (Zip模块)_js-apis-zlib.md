@@ -1,6 +1,6 @@
 # @ohos.zlib (Zip模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块基于zlib库开发，提供文件压缩和解压缩能力。采用DEFLATE算法，支持zlib、deflate和gzip格式的数据处理。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```javascript
 import { zlib } from '@kit.BasicServicesKit';
@@ -17,7 +17,7 @@ import { zlib } from '@kit.BasicServicesKit';
 
 ## zlib.zipFile^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 zipFile(inFile: string, outFile: string, options: Options): Promise<void>
 
@@ -65,7 +65,7 @@ zlib.zipFile(inFile, outFile, options).then((data: void) => {
 
 ## zlib.unzipFile^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unzipFile(inFile:string, outFile:string, options: Options): Promise<void>
 
@@ -115,7 +115,7 @@ zlib.unzipFile(inFile, outFile, options).then((data: void) => {
 
 ## zlib.compressFile^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compressFile(inFile: string, outFile: string, options: Options, callback: AsyncCallback<void>): void
 
@@ -178,7 +178,7 @@ try {
 
 ## zlib.compressFile^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compressFile(inFile: string, outFile: string, options: Options): Promise<void>
 
@@ -244,7 +244,7 @@ try {
 
 ## zlib.decompressFile^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decompressFile(inFile: string, outFile: string, options: Options, callback: AsyncCallback<void>): void
 
@@ -309,7 +309,7 @@ try {
 
 ## zlib.decompressFile^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decompressFile(inFile: string, outFile: string, options?: Options): Promise<void>
 
@@ -376,7 +376,7 @@ try {
 
 ## zlib.decompressFile^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decompressFile(inFile: string, outFile: string, callback: AsyncCallback<void>): void
 
@@ -436,7 +436,7 @@ try {
 
 ## zlib.getOriginalSize^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOriginalSize(compressedFile: string): Promise<number>
 
@@ -491,7 +491,7 @@ try {
 
 ## zlib.compressFiles^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compressFiles(inFiles: Array<string>, outFile: string, options: Options): Promise<void>
 
@@ -555,7 +555,7 @@ try {
 
 ## zlib.createChecksum^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createChecksum(): Promise<Checksum>
 
@@ -583,7 +583,7 @@ zlib.createChecksum().then((data) => {
 
 ## zlib.createChecksumSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createChecksumSync(): Checksum
 
@@ -609,13 +609,13 @@ let checksum = zlib.createChecksumSync()
 
 ## Checksum^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 校验对象。
 
 ### adler32^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 adler32(adler: number, buf: ArrayBuffer): Promise<number>
 
@@ -668,7 +668,7 @@ checksum.adler32(0, arrayBufferIn).then(data => {
 
 ### adler32Combine^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 adler32Combine(adler1: number, adler2: number, len2: number): Promise<number>
 
@@ -733,7 +733,7 @@ async function demo() {
 
 ### crc32^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 crc32(crc: number, buf: ArrayBuffer): Promise<number>
 
@@ -788,7 +788,7 @@ checksum.crc32(0, arrayBufferIn).then((data) => {
 
 ### crc32Combine^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 crc32Combine(crc1: number, crc2: number, len2: number): Promise<number>
 
@@ -853,7 +853,7 @@ async function demo() {
 
 ### crc64^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 crc64(crc: number, buf: ArrayBuffer): Promise<number>
 
@@ -908,7 +908,7 @@ checksum.crc64(0, arrayBufferIn).then((data) => {
 
 ### getCrcTable^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCrcTable(): Promise<Array<number>>
 
@@ -940,7 +940,7 @@ checksum.getCrcTable().then((data) => {
 
 ### getCrc64Table^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCrc64Table(): Promise<Array<number>>
 
@@ -972,7 +972,7 @@ checksum.getCrc64Table().then((data) => {
 
 ## zlib.createZip^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createZip(): Promise<Zip>
 
@@ -1002,7 +1002,7 @@ zlib.createZip().then(data => {
 
 ## zlib.createZipSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createZipSync(): Zip
 
@@ -1028,13 +1028,13 @@ let zip = zlib.createZipSync();
 
 ## Zip^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 压缩解压缩对象实例，支持以zlib、deflate、gzip格式对数据进行压缩与解压。
 
 ### getZStream^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getZStream(): Promise<ZStream>
 
@@ -1064,7 +1064,7 @@ zip.getZStream().then(data => {
 
 ### zlibVersion^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 zlibVersion(): Promise<string>
 
@@ -1094,7 +1094,7 @@ zip.zlibVersion().then((data) => {
 
 ### zlibCompileFlags^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 zlibCompileFlags(): Promise<number>
 
@@ -1124,7 +1124,7 @@ zip.zlibCompileFlags().then((data) => {
 
 ### compress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compress(dest: ArrayBuffer, source: ArrayBuffer, sourceLen?: number): Promise<ZipOutputInfo>
 
@@ -1180,7 +1180,7 @@ zip.compress(arrayBufferOut, arrayBufferIn, 20).then((data) => {
 
 ### compress2^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compress2(dest: ArrayBuffer, source: ArrayBuffer, level: CompressLevel, sourceLen?: number): Promise<ZipOutputInfo>
 
@@ -1238,7 +1238,7 @@ zip.compress2(arrayBufferOut, arrayBufferIn, zlib.CompressLevel.COMPRESS_LEVEL_B
 
 ### uncompress^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uncompress(dest:ArrayBuffer, source: ArrayBuffer, sourceLen?: number): Promise<ZipOutputInfo>
 
@@ -1304,7 +1304,7 @@ async function demo() {
 
 ### uncompress2^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uncompress2(dest: ArrayBuffer, source: ArrayBuffer, sourceLen?: number): Promise<DecompressionOutputInfo>
 
@@ -1367,7 +1367,7 @@ async function demo() {
 
 ### compressBound^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 compressBound(sourceLen: number): Promise<number>
 
@@ -1421,7 +1421,7 @@ zip.compressBound(str.length).then((data) => {
 
 ### inflateValidate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateValidate(strm: ZStream, check: number): Promise<ReturnStatus>
 
@@ -1483,7 +1483,7 @@ async function demo() {
 
 ### inflateSyncPoint^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateSyncPoint(strm: ZStream): Promise<ReturnStatus>
 
@@ -1544,7 +1544,7 @@ async function demo() {
 
 ### inflateSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateSync(strm: ZStream): Promise<ReturnStatus>
 
@@ -1638,7 +1638,7 @@ async function demo() {
 
 ### inflateResetKeep^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateResetKeep(strm: ZStream): Promise<ReturnStatus>
 
@@ -1702,7 +1702,7 @@ async function demo() {
 
 ### inflateSetDictionary^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateSetDictionary(strm: ZStream, dictionary: ArrayBuffer): Promise<ReturnStatus>
 
@@ -1802,7 +1802,7 @@ async function demo() {
 
 ### inflateReset2^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateReset2(strm: ZStream, windowBits: number): Promise<ReturnStatus>
 
@@ -1864,7 +1864,7 @@ async function demo() {
 
 ### inflateReset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateReset(strm: ZStream): Promise<ReturnStatus>
 
@@ -1925,7 +1925,7 @@ async function demo() {
 
 ### inflatePrime^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflatePrime(strm: ZStream, bits: number, value: number): Promise<ReturnStatus>
 
@@ -1988,7 +1988,7 @@ async function demo() {
 
 ### inflateMark^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateMark(strm: ZStream): Promise<number>
 
@@ -2048,7 +2048,7 @@ async function demo() {
 
 ### inflateInit2^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateInit2(strm: ZStream, windowBits: number): Promise<ReturnStatus>
 
@@ -2106,7 +2106,7 @@ zip.inflateInit2({ nextIn: arrayBufferIn, availableIn: 1, nextOut: arrayBufferOu
 
 ### inflateInit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateInit(strm: ZStream): Promise<ReturnStatus>
 
@@ -2162,7 +2162,7 @@ zip.inflateInit({ nextIn: arrayBufferIn, availableIn: 1, nextOut: arrayBufferOut
 
 ### inflateGetHeader^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateGetHeader(strm: ZStream, header: GzHeader): Promise<ReturnStatus>
 
@@ -2224,7 +2224,7 @@ async function demo() {
 
 ### inflateGetDictionary^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateGetDictionary(strm: ZStream, dictionary: ArrayBuffer): Promise<DictionaryOutputInfo>
 
@@ -2286,7 +2286,7 @@ async function demo() {
 
 ### inflateEnd^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateEnd(strm: ZStream): Promise<ReturnStatus>
 
@@ -2352,7 +2352,7 @@ async function demo() {
 
 ### inflateCopy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateCopy(source: Zip): Promise<ReturnStatus>
 
@@ -2414,7 +2414,7 @@ async function demo() {
 
 ### inflateCodesUsed^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateCodesUsed(strm: ZStream): Promise<number>
 
@@ -2474,7 +2474,7 @@ async function demo() {
 
 ### inflateBackInit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateBackInit(strm: ZStream, windowBits: number, window: ArrayBuffer): Promise<ReturnStatus>
 
@@ -2513,7 +2513,7 @@ inflateBackInit(strm: ZStream, windowBits: number, window: ArrayBuffer): Promise
 
 ### inflateBackEnd^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateBackEnd(strm: ZStream): Promise<ReturnStatus>
 
@@ -2550,7 +2550,7 @@ inflateBackInit()函数分配的所有内存都被释放。使用Promise异步�
 
 ### inflateBack^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflateBack(strm: ZStream, backIn: InflateBackInputCallback, inDesc: object, backOut: InflateBackOutputCallback, outDesc: object): Promise<ReturnStatus>
 
@@ -2724,7 +2724,7 @@ async function demo() {
 
 ### InflateBackInputCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type InflateBackInputCallback = (inDesc: object) => ArrayBuffer
 
@@ -2748,7 +2748,7 @@ type InflateBackInputCallback = (inDesc: object) => ArrayBuffer
 
 ### InflateBackOutputCallback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type InflateBackOutputCallback = (outDesc: object, buf: ArrayBuffer, length: number) => number
 
@@ -2774,7 +2774,7 @@ type InflateBackOutputCallback = (outDesc: object, buf: ArrayBuffer, length: num
 
 ### inflate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 inflate(strm: ZStream, flush: CompressFlushMode): Promise<ReturnStatus>
 
@@ -2863,7 +2863,7 @@ async function demo() {
 
 ### deflateInit^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateInit(strm: ZStream, level: CompressLevel): Promise<ReturnStatus>
 
@@ -2925,7 +2925,7 @@ async function demo() {
 
 ### deflateInit2^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateInit2(strm: ZStream, level: CompressLevel, method: CompressMethod, windowBits: number, memLevel: MemLevel, strategy: CompressStrategy): Promise<ReturnStatus>
 
@@ -2992,7 +2992,7 @@ async function demo() {
 
 ### deflate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflate(strm: ZStream, flush: CompressFlushMode): Promise<ReturnStatus>
 
@@ -3060,7 +3060,7 @@ async function demo() {
 
 ### deflateEnd^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateEnd(strm: ZStream): Promise<ReturnStatus>
 
@@ -3131,7 +3131,7 @@ async function demo() {
 
 ### deflateBound^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateBound(strm: ZStream, sourceLength: number): Promise<number>
 
@@ -3197,7 +3197,7 @@ async function demo() {
 
 ### deflateSetHeader^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateSetHeader(strm: ZStream, head: GzHeader): Promise<ReturnStatus>
 
@@ -3265,7 +3265,7 @@ async function demo() {
 
 ### deflateCopy^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateCopy(source: Zip): Promise<ReturnStatus>
 
@@ -3331,7 +3331,7 @@ async function demo() {
 
 ### deflateSetDictionary^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateSetDictionary(strm: ZStream, dictionary: ArrayBuffer): Promise<ReturnStatus>
 
@@ -3398,7 +3398,7 @@ async function demo() {
 
 ### deflateGetDictionary^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateGetDictionary(strm: ZStream, dictionary: ArrayBuffer): Promise<DictionaryOutputInfo>
 
@@ -3470,7 +3470,7 @@ async function demo() {
 
 ### deflateTune^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateTune(strm: ZStream, goodLength: number, maxLazy: number, niceLength: number, maxChain: number): Promise<ReturnStatus>
 
@@ -3540,7 +3540,7 @@ async function demo() {
 
 ### deflateReset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateReset(strm: ZStream): Promise<ReturnStatus>
 
@@ -3609,7 +3609,7 @@ async function demo() {
 
 ### deflateResetKeep^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateResetKeep(strm: ZStream): Promise<ReturnStatus>
 
@@ -3678,7 +3678,7 @@ async function demo() {
 
 ### deflatePending^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflatePending(strm: ZStream): Promise<DeflatePendingOutputInfo>
 
@@ -3744,7 +3744,7 @@ async function demo() {
 
 ### deflateParams^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflateParams(strm: ZStream, level: CompressLevel, strategy: CompressStrategy): Promise<ReturnStatus>
 
@@ -3812,7 +3812,7 @@ async function demo() {
 
 ### deflatePrime^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 deflatePrime(strm: ZStream, bits: number, value: number): Promise<ReturnStatus>
 
@@ -3880,7 +3880,7 @@ async function demo() {
 
 ## Options
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Options用于指定在压缩或解压Zip文件时的选项。
 
@@ -3897,7 +3897,7 @@ Options用于指定在压缩或解压Zip文件时的选项。
 
 ## CompressLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3912,7 +3912,7 @@ Options用于指定在压缩或解压Zip文件时的选项。
 
 ## MemLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3926,7 +3926,7 @@ Options用于指定在压缩或解压Zip文件时的选项。
 
 ## CompressStrategy
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 11开始，该接口支持在元服务中使用。
 
@@ -3942,7 +3942,7 @@ Options用于指定在压缩或解压Zip文件时的选项。
 
 ## ParallelStrategy^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -3955,7 +3955,7 @@ Options用于指定在压缩或解压Zip文件时的选项。
 
 ## PathSeparatorStrategy^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分隔符的处理策略。
 
@@ -3970,7 +3970,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## ErrorCode^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 > 说明
 >
 > 从API version 7开始支持，从API version 9开始废弃，暂无替代接口。
@@ -3984,7 +3984,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## CompressFlushMode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -4002,7 +4002,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## CompressMethod^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -4014,7 +4014,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## ReturnStatus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.BundleManager.Zlib
 
@@ -4031,7 +4031,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## ZStream^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -4050,7 +4050,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## ZipOutputInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -4063,7 +4063,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## DictionaryOutputInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -4076,7 +4076,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## DecompressionOutputInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -4090,7 +4090,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## DeflatePendingOutputInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -4104,7 +4104,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## GzHeader^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -4125,7 +4125,7 @@ PathSeparatorStrategy用于指定解压时目标压缩包内文件路径中分�
 
 ## zlib.createGZip^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGZip(): Promise<GZip>
 
@@ -4153,7 +4153,7 @@ zlib.createGZip().then((data) => {
 
 ## zlib.createGZipSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createGZipSync(): GZip
 
@@ -4179,13 +4179,13 @@ let gzip = zlib.createGZipSync();
 
 ## GZip^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Gzip相关接口。
 
 ### gzdopen^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzdopen(fd: number, mode: string): Promise<void>
 
@@ -4258,7 +4258,7 @@ struct Index {
 
 ### gzbuffer^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzbuffer(size: number):Promise<number>
 
@@ -4332,7 +4332,7 @@ struct Index {
 
 ### gzopen^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzopen(path: string, mode: string): Promise<void>
 
@@ -4404,7 +4404,7 @@ struct Index {
 
 ### gzeof^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzeof(): Promise<number>
 
@@ -4471,7 +4471,7 @@ struct Index {
 
 ### gzdirect^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzdirect(): Promise<number>
 
@@ -4528,7 +4528,7 @@ struct Index {
 
 ### gzclose^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzclose(): Promise<ReturnStatus>
 
@@ -4593,7 +4593,7 @@ struct Index {
 
 ### gzclearerr^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzclearerr(): Promise<void>
 
@@ -4662,7 +4662,7 @@ struct Index {
 
 ### gzerror^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzerror(): Promise<GzErrorOutputInfo>
 
@@ -4739,7 +4739,7 @@ struct Index {
 
 ### gzgetc^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzgetc(): Promise<number>
 
@@ -4807,7 +4807,7 @@ struct Index {
 
 ### gzflush^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzflush(flush: CompressFlushMode): Promise<ReturnStatus>
 
@@ -4879,7 +4879,7 @@ struct Index {
 
 ### gzfwrite^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzfwrite(buf: ArrayBuffer, size: number, nitems: number): Promise<number>
 
@@ -4961,7 +4961,7 @@ struct Index {
 
 ### gzfread^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzfread(buf: ArrayBuffer, size: number, nitems: number): Promise<number>
 
@@ -5047,7 +5047,7 @@ struct Index {
 
 ### gzclosew^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzclosew(): Promise<ReturnStatus>
 
@@ -5112,7 +5112,7 @@ struct Index {
 
 ### gzcloser^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzcloser(): Promise<ReturnStatus>
 
@@ -5178,7 +5178,7 @@ struct Index {
 
 ### gzwrite^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzwrite(buf: ArrayBuffer, len: number): Promise<number>
 
@@ -5259,7 +5259,7 @@ struct Index {
 
 ### gzungetc^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzungetc(c: number): Promise<number>
 
@@ -5334,7 +5334,7 @@ struct Index {
 
 ### gztell^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gztell(): Promise<number>
 
@@ -5399,7 +5399,7 @@ struct Index {
 
 ### gzsetparams^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzsetparams(level: CompressLevel, strategy: CompressStrategy): Promise<ReturnStatus>
 
@@ -5473,7 +5473,7 @@ struct Index {
 
 ### gzseek^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzseek(offset: number, whence: OffsetReferencePoint): Promise<number>
 
@@ -5546,7 +5546,7 @@ struct Index {
 
 ### gzrewind^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzrewind(): Promise<ReturnStatus>
 
@@ -5613,7 +5613,7 @@ struct Index {
 
 ### gzread^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzread(buf: ArrayBuffer): Promise<number>
 
@@ -5697,7 +5697,7 @@ struct Index {
 
 ### gzputs^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzputs(str: string): Promise<number>
 
@@ -5769,7 +5769,7 @@ struct Index {
 
 ### gzputc^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzputc(ch: number): Promise<number>
 
@@ -5841,7 +5841,7 @@ struct Index {
 
 ### gzprintf^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzprintf(format: string, ...args: Array<string | number>): Promise<number>
 
@@ -5915,7 +5915,7 @@ struct Index {
 
 ### gzoffset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzoffset(): Promise<number>
 
@@ -5980,7 +5980,7 @@ struct Index {
 
 ### gzgets^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gzgets(buf: ArrayBuffer): Promise<string>
 
@@ -6056,7 +6056,7 @@ struct Index {
 
 ## GzErrorOutputInfo^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -6069,7 +6069,7 @@ struct Index {
 
 ## OffsetReferencePoint^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 

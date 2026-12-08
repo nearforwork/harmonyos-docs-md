@@ -1,10 +1,10 @@
 # @hms.ai.visibleVoiceControl (可视可说语音控制)
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ## 模块概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 @hms.ai.visibleVoiceControl模块提供可视可说语音控制能力，允许应用注册热词并处理来自语音助手的语音执行请求。应用通过实现[VisibleVoiceControlListener](#visiblevoicecontrollistener)监听器接收角标分配、可视可说信息查询和动作执行（按名称、角标索引、选中、操控）等回调。
 
@@ -20,7 +20,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { visibleVoiceControl } from '@kit.IntentsKit';
@@ -28,7 +28,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## SceneType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说热词和执行请求的场景类型。
 
@@ -59,7 +59,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ActionType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说执行请求的动作类型。
 
@@ -84,7 +84,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## MatchMode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说名称执行的热词匹配模式。
 
@@ -103,7 +103,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ExtremeType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 进度条类场景的极值方向类型。
 
@@ -122,7 +122,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ControlPosition
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 操控执行动作的位置。
 
@@ -141,7 +141,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## SupportStatus
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 当前应用可视可说能力的支持状态。
 
@@ -161,7 +161,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ChangeType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说信息变化类型，用于[notifyChange](#notifychange)接口通知语音助手更新信息。
 
@@ -180,7 +180,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## SupportIntent
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 支持的操控意图名称。
 
@@ -211,7 +211,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ResultCode
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 回调方法的结果码。
 
@@ -231,7 +231,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## VisibleVoiceControlContext
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说上下文信息，包括调用执行SessionId、调用方包名等信息。
 
@@ -250,7 +250,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## Point
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 屏幕坐标点，用于可视可说执行动效展示位置。
 
@@ -269,7 +269,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ExecParams
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说执行请求的执行参数，结构根据场景类型不同而变化。
 
@@ -290,7 +290,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## HotwordName
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说名称热词信息。
 
@@ -310,7 +310,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## HotwordIndex
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说角标索引热词信息。
 
@@ -330,7 +330,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## Hotword
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说热词信息，包含场景、动作、名称、角标索引和选中状态。
 
@@ -352,7 +352,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## VisibleData
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说信息，包括热词和操控意图。
 
@@ -372,7 +372,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## CornerMarkInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 展示角标信息。
 
@@ -392,7 +392,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## CornerMarkAllocationResult
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 角标分配结果，由[onAllocateCornerMark](#onallocatecornermark)返回。
 
@@ -411,7 +411,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## VisibleInfoResult
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说信息查询结果，由[onGetVisibleInfo](#ongetvisibleinfo)返回。
 
@@ -430,7 +430,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ExecuteNameRequest
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说执行名称指令，由[onExecuteName](#onexecutename)接收。
 
@@ -454,7 +454,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ExecuteIndexRequest
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说执行角标索引指令，由[onExecuteIndex](#onexecuteindex)接收。
 
@@ -477,7 +477,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ExecuteSelectRequest
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说执行焦点选中指令，由[onExecuteSelect](#onexecuteselect)接收。
 
@@ -499,7 +499,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ExecuteControlRequest
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说执行界面操控意图，由[onExecuteControl](#onexecutecontrol)接收。
 
@@ -522,7 +522,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## ExecuteResponse
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 执行结果信息，由[onExecuteName](#onexecutename)、[onExecuteIndex](#onexecuteindex)、[onExecuteSelect](#onexecuteselect)、[onExecuteControl](#onexecutecontrol)返回。
 
@@ -544,7 +544,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ## VisibleVoiceControlCallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说语音控制回调类，提供应用侧主动调用能力，包括通知语音助手更新可视可说信息、展示执行动效。
 
@@ -558,7 +558,7 @@ import { visibleVoiceControl } from '@kit.IntentsKit';
 
 ### constructor
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 constructor(remoteObject: rpc.IRemoteObject)
 
@@ -580,7 +580,7 @@ constructor(remoteObject: rpc.IRemoteObject)
 
 ### notifyChange
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 notifyChange(changeType: ChangeType): Promise<void>
 
@@ -612,7 +612,7 @@ notifyChange(changeType: ChangeType): Promise<void>
 
 ### showExecuteUi
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 showExecuteUi(point: Point): Promise<void>
 
@@ -644,7 +644,7 @@ showExecuteUi(point: Point): Promise<void>
 
 ## VisibleVoiceControlListener
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 可视可说语音控制监听抽象类，语音助手通过该接口通知应用侧事件，包括连接状态、角标分配、热词获取、执行指令等。应用需使用extends继承此类并实现所有抽象方法，不可使用implements实现（基类内部依赖消息分发机制，需通过继承生效）。
 
@@ -658,7 +658,7 @@ showExecuteUi(point: Point): Promise<void>
 
 ### onConnect
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onConnect(callback: [VisibleVoiceControlCallback](#visiblevoicecontrolcallback)): void
 
@@ -684,7 +684,7 @@ abstract onConnect(callback: [VisibleVoiceControlCallback](#visiblevoicecontrolc
 
 ### onDisconnect
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onDisconnect(): void
 
@@ -704,7 +704,7 @@ abstract onDisconnect(): void
 
 ### onGetSupportStatus
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onGetSupportStatus(): [SupportStatus](#supportstatus)
 
@@ -730,7 +730,7 @@ abstract onGetSupportStatus(): [SupportStatus](#supportstatus)
 
 ### onAllocateCornerMark
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onAllocateCornerMark(context: [VisibleVoiceControlContext](#visiblevoicecontrolcontext)): [CornerMarkAllocationResult](#cornermarkallocationresult)
 
@@ -762,7 +762,7 @@ abstract onAllocateCornerMark(context: [VisibleVoiceControlContext](#visiblevoic
 
 ### onShowCornerMark
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onShowCornerMark(context: [VisibleVoiceControlContext](#visiblevoicecontrolcontext), cornerMark: [CornerMarkInfo](#cornermarkinfo)): [ResultCode](#resultcode)
 
@@ -797,7 +797,7 @@ abstract onShowCornerMark(context: [VisibleVoiceControlContext](#visiblevoicecon
 
 ### onHideCornerMark
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onHideCornerMark(context: [VisibleVoiceControlContext](#visiblevoicecontrolcontext)): [ResultCode](#resultcode)
 
@@ -829,7 +829,7 @@ abstract onHideCornerMark(context: [VisibleVoiceControlContext](#visiblevoicecon
 
 ### onGetVisibleInfo
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onGetVisibleInfo(context: [VisibleVoiceControlContext](#visiblevoicecontrolcontext)): [VisibleInfoResult](#visibleinforesult)
 
@@ -861,7 +861,7 @@ abstract onGetVisibleInfo(context: [VisibleVoiceControlContext](#visiblevoicecon
 
 ### onExecuteName
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onExecuteName(context: [VisibleVoiceControlContext](#visiblevoicecontrolcontext), request: [ExecuteNameRequest](#executenamerequest)): [ExecuteResponse](#executeresponse)
 
@@ -894,7 +894,7 @@ abstract onExecuteName(context: [VisibleVoiceControlContext](#visiblevoicecontro
 
 ### onExecuteIndex
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onExecuteIndex(context: [VisibleVoiceControlContext](#visiblevoicecontrolcontext), request: [ExecuteIndexRequest](#executeindexrequest)): [ExecuteResponse](#executeresponse)
 
@@ -927,7 +927,7 @@ abstract onExecuteIndex(context: [VisibleVoiceControlContext](#visiblevoicecontr
 
 ### onExecuteSelect
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onExecuteSelect(context: [VisibleVoiceControlContext](#visiblevoicecontrolcontext), request: [ExecuteSelectRequest](#executeselectrequest)): [ExecuteResponse](#executeresponse)
 
@@ -960,7 +960,7 @@ abstract onExecuteSelect(context: [VisibleVoiceControlContext](#visiblevoicecont
 
 ### onExecuteControl
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 abstract onExecuteControl(context: [VisibleVoiceControlContext](#visiblevoicecontrolcontext), request: [ExecuteControlRequest](#executecontrolrequest)): [ExecuteResponse](#executeresponse)
 
@@ -993,7 +993,7 @@ abstract onExecuteControl(context: [VisibleVoiceControlContext](#visiblevoicecon
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { visibleVoiceControl } from '@kit.IntentsKit';

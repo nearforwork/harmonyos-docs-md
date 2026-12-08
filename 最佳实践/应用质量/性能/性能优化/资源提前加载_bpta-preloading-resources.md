@@ -2,11 +2,11 @@
 
 ## 网络请求优化
 
-在附带网络请求的页面跳转场景中，完成时延过长的绝大多数原因都是网络HTTP请求时间过长。由于网络请求受操作系统和外部环境制约，业务代码难以直接优化请求速度。具体优化方法请参阅[网络请求耗时](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-click-to-complete-delay-analysis#section375382219020)。
+在附带网络请求的页面跳转场景中，完成时延过长的绝大多数原因都是网络HTTP请求时间过长。由于网络请求受操作系统和外部环境制约，业务代码难以直接优化请求速度。具体优化方法请参阅[网络请求耗时](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-click-to-complete-delay-analysis#网络请求耗时)。
 
 ## Web组件的预连接、预加载、预渲染
 
-当遇到Web页面加载慢的场景，可以使用Web组件的预连接、预加载、预渲染能力，在应用空闲时间提前进行Web引擎初始化和页面加载，提升下一页面的启动和响应速度，具体原理与案例请参阅[Web页面加载性能优化指导](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#section128761465256)。
+当遇到Web页面加载慢的场景，可以使用Web组件的预连接、预加载、预渲染能力，在应用空闲时间提前进行Web引擎初始化和页面加载，提升下一页面的启动和响应速度，具体原理与案例请参阅[Web页面加载性能优化指导](https://developer.huawei.com/consumer/cn/doc/doccenter-app-quality/bpta-web-develop-optimization#web页面加载性能优化指导)。
 
 ## 预下载优化Image白块
 

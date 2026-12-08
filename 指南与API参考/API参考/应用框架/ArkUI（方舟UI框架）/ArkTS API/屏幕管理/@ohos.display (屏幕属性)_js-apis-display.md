@@ -1,6 +1,6 @@
 # @ohos.display (屏幕属性)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 屏幕属性提供管理显示设备的基础能力，包括获取默认显示设备的信息、获取所有显示设备的信息以及监听显示设备的插拔状态变化等。该模块支持多种显示设备类型的管理，适用于多屏协同、折叠屏适配或屏幕状态监听等场景，帮助开发者实现适配不同显示设备的应用布局、响应屏幕状态变化和优化多屏用户体验等功能。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { display } from '@kit.ArkUI';
@@ -17,7 +17,7 @@ import { display } from '@kit.ArkUI';
 
 ## DisplayState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 显示设备的状态枚举。
 
@@ -37,7 +37,7 @@ import { display } from '@kit.ArkUI';
 
 ## Orientation^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 显示设备的显示方向枚举。
 
@@ -54,7 +54,7 @@ import { display } from '@kit.ArkUI';
 
 ## DisplaySourceMode^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 屏幕显示内容的显示模式枚举。
 
@@ -72,7 +72,7 @@ import { display } from '@kit.ArkUI';
 
 ## FoldStatus^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前可折叠设备的折叠状态枚举。如果是双折轴设备，则在充电口朝下的状态下，从右到左分别是折轴一和折轴二。
 
@@ -101,7 +101,7 @@ import { display } from '@kit.ArkUI';
 
 ## FoldDisplayMode^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 可折叠设备的屏幕显示模式枚举。
 
@@ -125,7 +125,7 @@ import { display } from '@kit.ArkUI';
 
 ## CornerType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 屏幕圆角类型枚举。
 
@@ -142,7 +142,7 @@ import { display } from '@kit.ArkUI';
 
 ## RoundedCorner^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 屏幕圆角定义。
 
@@ -160,7 +160,7 @@ import { display } from '@kit.ArkUI';
 
 ## FoldCreaseRegion^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 折叠设备屏幕的折痕区域。
 
@@ -175,7 +175,7 @@ import { display } from '@kit.ArkUI';
 
 ## Rect^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 矩形区域。
 
@@ -192,7 +192,7 @@ import { display } from '@kit.ArkUI';
 
 ## WaterfallDisplayAreaRects^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 瀑布屏曲面部分显示区域。
 
@@ -209,7 +209,7 @@ import { display } from '@kit.ArkUI';
 
 ## CutoutInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 挖孔屏、刘海屏、瀑布屏等不可用屏幕区域信息。
 
@@ -224,7 +224,7 @@ import { display } from '@kit.ArkUI';
 
 ## DisplayPhysicalResolution^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设备的显示模式以及对应的物理屏幕分辨率信息。
 
@@ -240,7 +240,7 @@ import { display } from '@kit.ArkUI';
 
 ## BrightnessInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 屏幕亮度信息。此类型中的信息均来自底层屏幕信息数据。
 
@@ -255,7 +255,7 @@ import { display } from '@kit.ArkUI';
 
 ## BrightnessCallback^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type BrightnessCallback<T1, T2> = (data1: T1, data2: T2) => void
 
@@ -272,7 +272,7 @@ type BrightnessCallback<T1, T2> = (data1: T1, data2: T2) => void
 
 ## ScreenShape^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 显示设备的屏幕形状枚举。
 
@@ -285,7 +285,7 @@ type BrightnessCallback<T1, T2> = (data1: T1, data2: T2) => void
 
 ## VirtualScreenConfig^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 创建虚拟屏幕的参数。
 
@@ -302,7 +302,7 @@ type BrightnessCallback<T1, T2> = (data1: T1, data2: T2) => void
 
 ## Position^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 坐标位置：在全局坐标系中，以主屏左上角为原点。在相对坐标系中，以指定屏幕左上角为原点。
 
@@ -315,7 +315,7 @@ type BrightnessCallback<T1, T2> = (data1: T1, data2: T2) => void
 
 ## RelativePosition^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 相对坐标系下的坐标位置，以displayId对应的屏幕左上角为原点。
 
@@ -328,7 +328,7 @@ type BrightnessCallback<T1, T2> = (data1: T1, data2: T2) => void
 
 ## display.getDisplayByIdSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayByIdSync(displayId: number): Display
 
@@ -375,7 +375,7 @@ try {
 
 ## display.getBrightnessInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getBrightnessInfo(displayId: number): BrightnessInfo
 
@@ -420,7 +420,7 @@ try {
 
 ## display.getAllDisplayPhysicalResolution^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllDisplayPhysicalResolution(): Promise<Array<DisplayPhysicalResolution>>
 
@@ -464,7 +464,7 @@ promise.then((resolutionObjects) => {
 
 ## display.getDefaultDisplaySync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDefaultDisplaySync(): Display
 
@@ -501,7 +501,7 @@ try {
 
 ## display.getPrimaryDisplaySync^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPrimaryDisplaySync(): Display
 
@@ -535,7 +535,7 @@ displayClass = display.getPrimaryDisplaySync();
 
 ## display.getAllDisplays^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllDisplays(callback: AsyncCallback<Array<Display>>): void
 
@@ -578,7 +578,7 @@ display.getAllDisplays((err: BusinessError, data: Array<display.Display>) => {
 
 ## display.getAllDisplays^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllDisplays(): Promise<Array<Display>>
 
@@ -619,7 +619,7 @@ promise.then((data: Array<display.Display>) => {
 
 ## display.on('add' | 'remove' | 'change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'add' | 'remove' | 'change', callback: Callback<number>): void
 
@@ -658,7 +658,7 @@ display.on('add', callback);
 
 ## display.off('add' | 'remove' | 'change')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'add' | 'remove' | 'change', callback?: Callback<number>): void
 
@@ -700,7 +700,7 @@ display.off('remove', callback);
 
 ## display.onChangeWithAttribute^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 onChangeWithAttribute(displayAttributeOption: Array<string>, callback: Callback<number>): void
 
@@ -740,7 +740,7 @@ display.onChangeWithAttribute(attributes, attributesChangeCallback);
 
 ## display.isFoldable^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isFoldable(): boolean
 
@@ -773,7 +773,7 @@ ret = display.isFoldable();
 
 ## display.getFoldStatus^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFoldStatus(): FoldStatus
 
@@ -841,7 +841,7 @@ console.info(`Succeeded in obtaining fold display mode. Data: ${data}`);
 
 ## display.getCurrentFoldCreaseRegion^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentFoldCreaseRegion(): FoldCreaseRegion
 
@@ -876,7 +876,7 @@ console.info(`Succeeded in obtaining current fold crease region. Data: ${JSON.st
 
 ## display.on('foldStatusChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'foldStatusChange', callback: Callback<FoldStatus>): void
 
@@ -925,7 +925,7 @@ display.on('foldStatusChange', callback);
 
 ## display.off('foldStatusChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'foldStatusChange', callback?: Callback<FoldStatus>): void
 
@@ -968,7 +968,7 @@ display.off('foldStatusChange', callback);
 
 ## display.on('brightnessInfoChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 on(type: 'brightnessInfoChange', callback: BrightnessCallback<number, BrightnessInfo>): void
 
@@ -1010,7 +1010,7 @@ try {
 
 ## display.off('brightnessInfoChange')^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 off(type: 'brightnessInfoChange', callback?: BrightnessCallback<number, BrightnessInfo>): void
 
@@ -1052,7 +1052,7 @@ try {
 
 ## display.on('foldAngleChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'foldAngleChange', callback: Callback<Array<number>>): void
 
@@ -1095,7 +1095,7 @@ display.on('foldAngleChange', callback);
 
 ## display.off('foldAngleChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'foldAngleChange', callback?: Callback<Array<number>>): void
 
@@ -1138,7 +1138,7 @@ display.off('foldAngleChange', callback);
 
 ## display.on('captureStatusChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'captureStatusChange', callback: Callback<boolean>): void
 
@@ -1177,7 +1177,7 @@ display.on('captureStatusChange', callback);
 
 ## display.off('captureStatusChange')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'captureStatusChange', callback?: Callback<boolean>): void
 
@@ -1220,7 +1220,7 @@ display.off('captureStatusChange', callback);
 
 ## display.isCaptured^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isCaptured(): boolean
 
@@ -1254,7 +1254,7 @@ ret = display.isCaptured();
 
 ## display.isCaptured
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isCaptured(bundleNameList: Array<string>): boolean
 
@@ -1303,7 +1303,7 @@ try {
 
 ## display.on('foldDisplayModeChange')^10+^
 
-> phone 12+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'foldDisplayModeChange', callback: Callback<FoldDisplayMode>): void
 
@@ -1350,7 +1350,7 @@ display.on('foldDisplayModeChange', callback);
 
 ## display.off('foldDisplayModeChange')^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'foldDisplayModeChange', callback?: Callback<FoldDisplayMode>): void
 
@@ -1393,7 +1393,7 @@ display.off('foldDisplayModeChange', callback);
 
 ## display.createVirtualScreen^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createVirtualScreen(config:VirtualScreenConfig): Promise<number>
 
@@ -1449,7 +1449,7 @@ display.createVirtualScreen(config).then((screenId: number) => {
 
 ## display.destroyVirtualScreen^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 destroyVirtualScreen(screenId:number): Promise<void>
 
@@ -1499,7 +1499,7 @@ display.destroyVirtualScreen(screenId).then(() => {
 
 ## display.setVirtualScreenSurface^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setVirtualScreenSurface(screenId:number, surfaceId: string): Promise<void>
 
@@ -1625,7 +1625,7 @@ display.makeUnique(screenId).then(() => {
 
 ## display.convertRelativeToGlobalCoordinate^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 convertRelativeToGlobalCoordinate(relativePosition: RelativePosition): Position
 
@@ -1679,7 +1679,7 @@ try {
 
 ## display.convertGlobalToRelativeCoordinate^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 convertGlobalToRelativeCoordinate(position: Position, displayId?: number): RelativePosition
 
@@ -1731,7 +1731,7 @@ try {
 
 ## display.getDefaultDisplay^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDefaultDisplay(callback: AsyncCallback<Display>): void
 
@@ -1767,7 +1767,7 @@ display.getDefaultDisplay((err: BusinessError, data: display.Display) => {
 
 ## display.getDefaultDisplay^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDefaultDisplay(): Promise<Display>
 
@@ -1801,7 +1801,7 @@ promise.then((data: display.Display) => {
 
 ## display.getAllDisplay^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllDisplay(callback: AsyncCallback<Array<Display>>): void
 
@@ -1835,7 +1835,7 @@ display.getAllDisplay((err: BusinessError, data: Array<display.Display>) => {
 
 ## display.getAllDisplay^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllDisplay(): Promise<Array<Display>>
 
@@ -1867,7 +1867,7 @@ promise.then((data: Array<display.Display>) => {
 
 ## Display
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 屏幕实例。描述Display对象的属性和方法。
 
@@ -1875,7 +1875,7 @@ promise.then((data: Array<display.Display>) => {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------------------------|:----------------------------------------------------------------------------------------------------------------------------------|:-|:-|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -1889,7 +1889,7 @@ promise.then((data: Array<display.Display>) => {
 |height|number|是|否|显示设备的屏幕高度，单位为px，该参数为整数。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |densityDPI|number|是|否|显示设备的物理像素密度，表示每英寸上的像素点数。该参数为浮点数，一般取值160.0、480.0等，实际能取到的值取决于不同设备设置里提供的可选值。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |orientation^10+^|[Orientation](#orientation10)|是|否|表示显示设备当前显示的方向。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
-|densityPixels|number|是|否|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/17/v3/7AVi3Go4RymAosIiFazmmA/zh-cn_image_0000002797993376.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7CB53EDD9CC74B6FC5575ABD78D3DB082082101D614DFEB8CB4B76E1511C64) 该参数为浮点数，受densityDPI范围限制，取值范围在[0.5, 4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的densityDPI。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
+|densityPixels|number|是|否|显示设备逻辑像素的密度，代表物理像素与逻辑像素的缩放系数，计算方式为：![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/x3N_nAzGShSbvg0HGSmvdA/zh-cn_image_0000002801148792.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=20EC108481ED09B06E01E38873C04892A68827E3B3C44A7459499860B8A9C12F) 该参数为浮点数，受densityDPI范围限制，取值范围在[0.5, 4.0]。一般取值1.0、3.0等，实际取值取决于不同设备提供的densityDPI。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core **元服务API：** 从API version 11开始，该接口支持在元服务中使用。|
 |scaledDensity|number|是|否|显示设备上的字体的缩放因子。该参数为浮点数，通常与densityPixels相同。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |xDPI|number|是|否|x轴方向中每英寸屏幕的确切物理像素值，该参数为浮点数。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
 |yDPI|number|是|否|y轴方向中每英寸屏幕的确切物理像素值，该参数为浮点数。 **系统能力：** SystemCapability.WindowManager.WindowManager.Core **元服务API：** 从API version 12开始，该接口支持在元服务中使用。|
@@ -1905,7 +1905,7 @@ promise.then((data: Array<display.Display>) => {
 
 ### getRoundedCorner^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getRoundedCorner(): Array<RoundedCorner>
 
@@ -1948,7 +1948,7 @@ try {
 
 ### getCutoutInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCutoutInfo(callback: AsyncCallback<CutoutInfo>): void
 
@@ -1992,7 +1992,7 @@ displayClass.getCutoutInfo((err: BusinessError, data: display.CutoutInfo) => {
 
 ### getCutoutInfo^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCutoutInfo(): Promise<CutoutInfo>
 
@@ -2033,7 +2033,7 @@ promise.then((data: display.CutoutInfo) => {
 
 ### getAvailableArea^12+^
 
-> phone 26.0.0+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getAvailableArea(): Promise<Rect>
 
@@ -2087,7 +2087,7 @@ try {
 
 ### on('availableAreaChange')^12+^
 
-> phone 26.0.0+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 on(type: 'availableAreaChange', callback: Callback<Rect>): void
 
@@ -2138,7 +2138,7 @@ try {
 
 ### off('availableAreaChange')^12+^
 
-> phone 26.0.0+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 13+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 off(type: 'availableAreaChange', callback?: Callback<Rect>): void
 
@@ -2189,7 +2189,7 @@ try {
 
 ### getLiveCreaseRegion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getLiveCreaseRegion(): FoldCreaseRegion
 
@@ -2227,7 +2227,7 @@ try {
 
 ### getDisplayCapability^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDisplayCapability(): string
 

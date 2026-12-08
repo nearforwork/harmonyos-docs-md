@@ -5,7 +5,7 @@
 * **[规划求解](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-solver)**   
 * **[数字信号处理](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-dsp)**   
 * **[高性能容器](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-collections)**   
-* **[高性能算法工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-utils-algorithm)**   
-* **[数理预测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-math-prediction)**   
+* **[高性能算法工具](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-utils)**   
+* **[数理预测](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-math-predict)**   
 * **[perfHint系统性能优化](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-scheduling-optimization)**   
 * **[FAST Kit术语](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/fast-glossary)**   

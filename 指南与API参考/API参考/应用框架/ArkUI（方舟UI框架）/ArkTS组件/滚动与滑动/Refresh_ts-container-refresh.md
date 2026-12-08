@@ -1,6 +1,6 @@
 # Refresh
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Refresh是提供下拉刷新交互的容器组件，适用于列表数据刷新、页面内容更新等需要用户触发数据更新的场景。它支持自定义刷新区域显示内容和文本、设置下拉偏移量和跟手系数、控制最大下拉距离等，可灵活适配不同应用的下拉刷新需求，提供一致且流畅的刷新体验。
 > 说明
@@ -17,7 +17,7 @@ Refresh是提供下拉刷新交互的容器组件，适用于列表数据刷新�
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持单个子组件。
 
@@ -25,7 +25,7 @@ Refresh是提供下拉刷新交互的容器组件，适用于列表数据刷新�
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Refresh(value: RefreshOptions)
 
@@ -43,7 +43,7 @@ Refresh(value: RefreshOptions)
 
 ## RefreshOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置Refresh组件参数。
 
@@ -66,13 +66,13 @@ Refresh(value: RefreshOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### refreshOffset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 refreshOffset(value: number)
 
@@ -92,7 +92,7 @@ refreshOffset(value: number)
 
 ### refreshOffset
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 refreshOffset(value: number | Resource)
 
@@ -116,7 +116,7 @@ refreshOffset(value: number | Resource)
 
 ### pullToRefresh^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pullToRefresh(value: boolean)
 
@@ -136,7 +136,7 @@ pullToRefresh(value: boolean)
 
 ### pullUpToCancelRefresh^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 pullUpToCancelRefresh(enabled: boolean | undefined)
 
@@ -156,7 +156,7 @@ pullUpToCancelRefresh(enabled: boolean | undefined)
 
 ### pullDownRatio^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pullDownRatio(ratio: [Optional](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-custom-property#optionalt)<number>)
 
@@ -176,7 +176,7 @@ pullDownRatio(ratio: [Optional](https://developer.huawei.com/consumer/cn/doc/har
 
 ### maxPullDownDistance^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 maxPullDownDistance(distance: Optional<number>)
 
@@ -196,7 +196,7 @@ maxPullDownDistance(distance: Optional<number>)
 
 ### maxPullDownDistance
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 maxPullDownDistance(distance: number | Resource | undefined)
 
@@ -220,13 +220,13 @@ maxPullDownDistance(distance: number | Resource | undefined)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onStateChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onStateChange(callback: (state: RefreshStatus) => void)
 
@@ -244,7 +244,7 @@ onStateChange(callback: (state: RefreshStatus) => void)
 
 ### onRefreshing
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRefreshing(callback: () => void)
 
@@ -262,7 +262,7 @@ onRefreshing(callback: () => void)
 
 ### onOffsetChange^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onOffsetChange(callback: Callback<number>)
 
@@ -285,7 +285,7 @@ onOffsetChange(callback: Callback<number>)
 
 ## RefreshStatus枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 RefreshStatus刷新状态枚举。
 
@@ -303,11 +303,11 @@ RefreshStatus刷新状态枚举。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（默认刷新样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 刷新区域使用默认刷新样式。
 
@@ -373,11 +373,11 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/ylIq-4dwQh60pyP7j6pYqg/zh-cn_image_0000002826633465.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=FEAEA612AC38FE42B066A7A96F9AC020ADE22CDB6E53BFAF933BF10D9B3A4634)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/89mJEgt-SOWEZ2KkzRJECg/zh-cn_image_0000002829708865.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F55DE63C092E15B3F22437D0A772EEEAF60A5DD94381AB9894AD96C3233BF767)
 
 ### 示例2（设置刷新区域显示文本）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[promptText](#refreshoptions对象说明)参数设置刷新区域显示文本。
 
@@ -435,11 +435,11 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/77/v3/iPpiJWKrSAye1zFwPjOuhw/zh-cn_image_0000002826513525.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=07212D48D90838695F9DE4A751D1A5B36FA940D34210E986657C65568F43F6E6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/FtY5FyfjR9SNjexmbkSIxQ/zh-cn_image_0000002829748811.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=25B5A1142DFE086BEB3997BB74CE40372223471D9BD20DBA3BD71F6680711F8E)
 
 ### 示例3（自定义刷新区域显示内容-builder）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[builder](#refreshoptions对象说明)参数自定义刷新区域显示内容。
 
@@ -509,11 +509,11 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/ey7zwBpOTnW1tPWSF7fT8Q/zh-cn_image_0000002798153530.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=DC9B8462C580C9FFF38D4AC892B9D353F5FE5169015E109D243B078D7E32DB1D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/G_1_pttiQJSdCuaNfu6yLg/zh-cn_image_0000002801308956.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B6173D8472B7CC3A13FA48AAE60FC6514D97BE57B4AECDCE7256A5B29C67560)
 
 ### 示例4（自定义刷新区域显示内容-refreshingContent）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[refreshingContent](#refreshoptions对象说明)参数自定义刷新区域显示内容。
 
@@ -605,11 +605,11 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/jIxOvOWHRj-7m-GTwx4-mg/zh-cn_image_0000002797993596.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=2CC5BF6A56379893A3F43FF1E57B1D397A809ACF9A23D5CA6738DCA20678072C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/kwopwOFMQKuhRNdLzYPtgQ/zh-cn_image_0000002801149012.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=75D1E58CC441899AFC4361F3B496FDDD1D4A88AED504A19DA944B397B923CDE2)
 
 ### 示例5（实现最大下拉距离）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[pullDownRatio](#pulldownratio12)属性和[onOffsetChange](#onoffsetchange12)事件实现最大下拉距离。
 
@@ -693,11 +693,11 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c5/v3/Jd18JsxwQpGUu_FzwyMk0A/zh-cn_image_0000002826633467.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=62E838C37331E53FA62197B47D68376004CCAA57868EDA8F62292AA53E215458)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/G2YKWDu9QNKCjX4sPl9ntA/zh-cn_image_0000002829708867.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2FA56AEDA5E6A5A2E9811B667D3600F71F736838E3809BAB267CDBD18EA8CDF6)
 
 ### 示例6（实现下拉刷新上拉加载更多）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 Refresh组件与[List](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-list)组件组合实现下拉刷新上拉加载更多效果。
 
@@ -795,11 +795,11 @@ struct ListRefreshLoad {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/bM1D6IwRRFeaoCSKWfN94g/zh-cn_image_0000002826513527.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4D1F1605C33E1A5DD6105EA3AE4E59BF0ED636A0D6613B18A638A32406D7352)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/OegiCZHTSAqtta-H8Z6kWw/zh-cn_image_0000002829748813.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=2188D576A6143D525E7DCEA3DE976EB0C68E14F80D176AA30CEA9FD7C185534D)
 
 ### 示例7（设置最大下拉距离）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，通过[maxPullDownDistance](#maxpulldowndistance20)属性设置最大下拉距离。
 
@@ -857,11 +857,11 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/ueZCnekFTju-JNB3XUOuYw/zh-cn_image_0000002798153532.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=8DFC17500EEBC7C48D2D362B1F35C949B16D10B5792F09F87603A4D57E35CC41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/EcK3RVlmSvG9EHSu3GJmdg/zh-cn_image_0000002801308958.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BCCF8A4E7E5760DD0C1D088C4A82A11CD8625980E2FB5BEE9F7E0F19E966CAE)
 
 ### 示例8（禁止下拉刷新）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[pullDownRatio](#pulldownratio12)属性禁止下拉刷新。
 
@@ -928,11 +928,11 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/WKtd940FSSSwV0A94CPcJA/zh-cn_image_0000002797993598.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CE922E7466361DB29425A2D7F5E2B3BF93ED19A0552CC0EB4766526126DDF2A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/-MNYNtDHSs6_VFY8hSv7Qw/zh-cn_image_0000002801149014.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9EEAD01FAFA6F5F02D4D13591144889C0FA0E6862BE32989E07C0940B6F5F27)
 
 ### 示例9（不满一屏场景实现下拉刷新）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 调用[edgeEffect](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#edgeeffect11)时，将options参数的[alwaysEnabled](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-scrollable-common#edgeeffectoptions11对象说明)设置为true，可以在不满一屏的情况下实现Refresh组件的下拉刷新效果。
 
@@ -994,11 +994,11 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/19/v3/7XYN8KAYSimX-RyRxXxDDQ/zh-cn_image_0000002826633469.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8242BD4E9001648E2F4E7F18CC42F17196079908E49ABA326A51FAC30FA8669)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/HatYFwLYQtizFqcPcqeu_g/zh-cn_image_0000002829708869.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DF1D2DB57B6393E9C75A97C207E7BA3A28AE910DF7184A7677DEF39431A3550)
 
 ### 示例10（上滑不取消刷新）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[pullUpToCancelRefresh](#pulluptocancelrefresh23)接口设置上滑不取消刷新。
 
@@ -1099,5 +1099,5 @@ struct RefreshExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/83/v3/cgdtBncbS02brkEr3HPgbg/zh-cn_image_0000002826513529.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072805Z&HW-CC-Expire=31536000000&HW-CC-Sign=1FBF521405114D498C64F67314B59DD791C826196623A0BA8F05EBACBEC20885)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/KFaVkQoVTuqIhILDS1Gz3A/zh-cn_image_0000002829748815.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060836Z&HW-CC-Expire=31536000000&HW-CC-Sign=911FC1D7A1E789253F1955804ADB8B70977939B2173213E054E2192A326E685E)
 

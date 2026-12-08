@@ -1,6 +1,6 @@
 # Input_KeyState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct Input_KeyState Input_KeyState
@@ -8,7 +8,7 @@ typedef struct Input_KeyState Input_KeyState
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义按键信息，用于标识按键行为。例如，"Ctrl"按键信息包含键值和键状态。适用于快捷键处理、输入事件状态管理、按键状态检测等场景。
 

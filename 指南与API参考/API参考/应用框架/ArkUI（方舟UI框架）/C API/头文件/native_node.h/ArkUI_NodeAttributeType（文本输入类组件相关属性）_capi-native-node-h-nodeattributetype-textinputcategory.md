@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（文本输入类组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置的文本输入类组件相关属性样式集合，包含TextInput、TextArea组件属性设置。该属性集合支持光标样式、占位文本、输入过滤、自动填充、文本选中、计数器等多种样式与交互配置，适用于表单输入、搜索框、密码输入、多行文本编辑等场景，便于开发者统一管理文本输入组件的外观与行为。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_TEXT_INPUT_PLACEHOLDER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_PLACEHOLDER = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TEXT_INPUT = 7000
@@ -46,7 +46,7 @@ NODE_TEXT_INPUT_PLACEHOLDER = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TEXT_INPUT = 7000
 
 ## NODE_TEXT_INPUT_TEXT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_TEXT = 7001
@@ -72,7 +72,7 @@ NODE_TEXT_INPUT_TEXT = 7001
 
 ## NODE_TEXT_INPUT_CARET_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_CARET_COLOR = 7002
@@ -98,7 +98,7 @@ NODE_TEXT_INPUT_CARET_COLOR = 7002
 
 ## NODE_TEXT_INPUT_CARET_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_CARET_STYLE = 7003
@@ -124,7 +124,7 @@ NODE_TEXT_INPUT_CARET_STYLE = 7003
 
 ## NODE_TEXT_INPUT_SHOW_UNDERLINE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_SHOW_UNDERLINE = 7004
@@ -150,7 +150,7 @@ NODE_TEXT_INPUT_SHOW_UNDERLINE = 7004
 
 ## NODE_TEXT_INPUT_MAX_LENGTH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_MAX_LENGTH = 7005
@@ -176,7 +176,7 @@ NODE_TEXT_INPUT_MAX_LENGTH = 7005
 
 ## NODE_TEXT_INPUT_ENTER_KEY_TYPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_ENTER_KEY_TYPE = 7006
@@ -202,7 +202,7 @@ NODE_TEXT_INPUT_ENTER_KEY_TYPE = 7006
 
 ## NODE_TEXT_INPUT_PLACEHOLDER_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_PLACEHOLDER_COLOR = 7007
@@ -228,7 +228,7 @@ NODE_TEXT_INPUT_PLACEHOLDER_COLOR = 7007
 
 ## NODE_TEXT_INPUT_PLACEHOLDER_FONT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_PLACEHOLDER_FONT = 7008
@@ -260,7 +260,7 @@ NODE_TEXT_INPUT_PLACEHOLDER_FONT = 7008
 
 ## NODE_TEXT_INPUT_ENABLE_KEYBOARD_ON_FOCUS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_ENABLE_KEYBOARD_ON_FOCUS = 7009
@@ -286,7 +286,7 @@ NODE_TEXT_INPUT_ENABLE_KEYBOARD_ON_FOCUS = 7009
 
 ## NODE_TEXT_INPUT_TYPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_TYPE = 7010
@@ -312,7 +312,7 @@ NODE_TEXT_INPUT_TYPE = 7010
 
 ## NODE_TEXT_INPUT_SELECTED_BACKGROUND_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_SELECTED_BACKGROUND_COLOR = 7011
@@ -338,7 +338,7 @@ NODE_TEXT_INPUT_SELECTED_BACKGROUND_COLOR = 7011
 
 ## NODE_TEXT_INPUT_SHOW_PASSWORD_ICON
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_SHOW_PASSWORD_ICON = 7012
@@ -364,7 +364,7 @@ NODE_TEXT_INPUT_SHOW_PASSWORD_ICON = 7012
 
 ## NODE_TEXT_INPUT_EDITING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_EDITING = 7013
@@ -390,7 +390,7 @@ NODE_TEXT_INPUT_EDITING = 7013
 
 ## NODE_TEXT_INPUT_CANCEL_BUTTON
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_CANCEL_BUTTON = 7014
@@ -422,7 +422,7 @@ NODE_TEXT_INPUT_CANCEL_BUTTON = 7014
 
 ## NODE_TEXT_INPUT_TEXT_SELECTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_TEXT_SELECTION = 7015
@@ -450,7 +450,7 @@ NODE_TEXT_INPUT_TEXT_SELECTION = 7015
 
 ## NODE_TEXT_INPUT_UNDERLINE_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_UNDERLINE_COLOR = 7016
@@ -482,7 +482,7 @@ NODE_TEXT_INPUT_UNDERLINE_COLOR = 7016
 
 ## NODE_TEXT_INPUT_ENABLE_AUTO_FILL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_ENABLE_AUTO_FILL = 7017
@@ -508,7 +508,7 @@ NODE_TEXT_INPUT_ENABLE_AUTO_FILL = 7017
 
 ## NODE_TEXT_INPUT_CONTENT_TYPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_CONTENT_TYPE = 7018
@@ -534,7 +534,7 @@ NODE_TEXT_INPUT_CONTENT_TYPE = 7018
 
 ## NODE_TEXT_INPUT_PASSWORD_RULES
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_PASSWORD_RULES = 7019
@@ -560,7 +560,7 @@ NODE_TEXT_INPUT_PASSWORD_RULES = 7019
 
 ## NODE_TEXT_INPUT_SELECT_ALL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_SELECT_ALL = 7020
@@ -586,7 +586,7 @@ NODE_TEXT_INPUT_SELECT_ALL = 7020
 
 ## NODE_TEXT_INPUT_INPUT_FILTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_INPUT_FILTER = 7021
@@ -612,7 +612,7 @@ NODE_TEXT_INPUT_INPUT_FILTER = 7021
 
 ## NODE_TEXT_INPUT_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_STYLE = 7022
@@ -638,7 +638,7 @@ NODE_TEXT_INPUT_STYLE = 7022
 
 ## NODE_TEXT_INPUT_CARET_OFFSET
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_CARET_OFFSET = 7023
@@ -670,7 +670,7 @@ NODE_TEXT_INPUT_CARET_OFFSET = 7023
 
 ## NODE_TEXT_INPUT_CONTENT_RECT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_CONTENT_RECT = 7024
@@ -693,7 +693,7 @@ NODE_TEXT_INPUT_CONTENT_RECT = 7024
 
 ## NODE_TEXT_INPUT_CONTENT_LINE_COUNT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_CONTENT_LINE_COUNT = 7025
@@ -713,7 +713,7 @@ NODE_TEXT_INPUT_CONTENT_LINE_COUNT = 7025
 
 ## NODE_TEXT_INPUT_SELECTION_MENU_HIDDEN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_SELECTION_MENU_HIDDEN = 7026
@@ -739,7 +739,7 @@ NODE_TEXT_INPUT_SELECTION_MENU_HIDDEN = 7026
 
 ## NODE_TEXT_INPUT_BLUR_ON_SUBMIT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_BLUR_ON_SUBMIT = 7027
@@ -765,7 +765,7 @@ NODE_TEXT_INPUT_BLUR_ON_SUBMIT = 7027
 
 ## NODE_TEXT_INPUT_CUSTOM_KEYBOARD
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_CUSTOM_KEYBOARD = 7028
@@ -793,7 +793,7 @@ NODE_TEXT_INPUT_CUSTOM_KEYBOARD = 7028
 
 ## NODE_TEXT_INPUT_WORD_BREAK
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_WORD_BREAK = 7029
@@ -819,7 +819,7 @@ NODE_TEXT_INPUT_WORD_BREAK = 7029
 
 ## NODE_TEXT_INPUT_SHOW_KEYBOARD_ON_FOCUS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_SHOW_KEYBOARD_ON_FOCUS = 7030
@@ -845,7 +845,7 @@ NODE_TEXT_INPUT_SHOW_KEYBOARD_ON_FOCUS = 7030
 
 ## NODE_TEXT_INPUT_NUMBER_OF_LINES
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_NUMBER_OF_LINES = 7031
@@ -871,7 +871,7 @@ NODE_TEXT_INPUT_NUMBER_OF_LINES = 7031
 
 ## NODE_TEXT_INPUT_LETTER_SPACING
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_LETTER_SPACING = 7032
@@ -897,7 +897,7 @@ NODE_TEXT_INPUT_LETTER_SPACING = 7032
 
 ## NODE_TEXT_INPUT_ENABLE_PREVIEW_TEXT
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_ENABLE_PREVIEW_TEXT = 7033
@@ -925,7 +925,7 @@ NODE_TEXT_INPUT_ENABLE_PREVIEW_TEXT = 7033
 
 ## NODE_TEXT_INPUT_HALF_LEADING
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_HALF_LEADING = 7034
@@ -951,7 +951,7 @@ NODE_TEXT_INPUT_HALF_LEADING = 7034
 
 ## NODE_TEXT_INPUT_KEYBOARD_APPEARANCE
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_INPUT_KEYBOARD_APPEARANCE = 7035
@@ -977,7 +977,7 @@ NODE_TEXT_INPUT_KEYBOARD_APPEARANCE = 7035
 
 ## NODE_TEXT_INPUT_ENABLE_FILL_ANIMATION
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_INPUT_ENABLE_FILL_ANIMATION = 7036
@@ -1003,7 +1003,7 @@ NODE_TEXT_INPUT_ENABLE_FILL_ANIMATION = 7036
 
 ## NODE_TEXT_INPUT_LINE_HEIGHT
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_INPUT_LINE_HEIGHT = 7037
@@ -1029,7 +1029,7 @@ NODE_TEXT_INPUT_LINE_HEIGHT = 7037
 
 ## NODE_TEXT_INPUT_ENABLE_SELECTED_DATA_DETECTOR
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_INPUT_ENABLE_SELECTED_DATA_DETECTOR = 7038
@@ -1055,7 +1055,7 @@ NODE_TEXT_INPUT_ENABLE_SELECTED_DATA_DETECTOR = 7038
 
 ## NODE_TEXT_INPUT_SHOW_COUNTER
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_INPUT_SHOW_COUNTER = 7040
@@ -1087,7 +1087,7 @@ NODE_TEXT_INPUT_SHOW_COUNTER = 7040
 
 ## NODE_TEXT_INPUT_TEXT_CONTENT_CONTROLLER_BASE
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_INPUT_TEXT_CONTENT_CONTROLLER_BASE = 7041
@@ -1113,7 +1113,7 @@ NODE_TEXT_INPUT_TEXT_CONTENT_CONTROLLER_BASE = 7041
 
 ## NODE_TEXT_INPUT_ELLIPSIS_MODE
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_INPUT_ELLIPSIS_MODE = 7042
@@ -1145,7 +1145,7 @@ NODE_TEXT_INPUT_ELLIPSIS_MODE = 7042
 
 ## NODE_TEXT_INPUT_ORPHAN_CHAR_OPTIMIZATION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_INPUT_ORPHAN_CHAR_OPTIMIZATION = 7043
@@ -1173,7 +1173,7 @@ NODE_TEXT_INPUT_ORPHAN_CHAR_OPTIMIZATION = 7043
 
 ## NODE_TEXT_INPUT_COMPRESS_LEADING_PUNCTUATION
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_INPUT_COMPRESS_LEADING_PUNCTUATION = 7044
@@ -1199,7 +1199,7 @@ NODE_TEXT_INPUT_COMPRESS_LEADING_PUNCTUATION = 7044
 
 ## NODE_TEXT_INPUT_INCLUDE_FONT_PADDING
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_INPUT_INCLUDE_FONT_PADDING = 7045
@@ -1225,7 +1225,7 @@ NODE_TEXT_INPUT_INCLUDE_FONT_PADDING = 7045
 
 ## NODE_TEXT_INPUT_FALLBACK_LINE_SPACING
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_INPUT_FALLBACK_LINE_SPACING = 7046
@@ -1251,7 +1251,7 @@ NODE_TEXT_INPUT_FALLBACK_LINE_SPACING = 7046
 
 ## NODE_TEXT_INPUT_DIRECTION
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_INPUT_DIRECTION = 7047
@@ -1277,7 +1277,7 @@ NODE_TEXT_INPUT_DIRECTION = 7047
 
 ## NODE_TEXT_INPUT_SELECTED_DRAG_PREVIEW_STYLE
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_INPUT_SELECTED_DRAG_PREVIEW_STYLE = 7048
@@ -1303,7 +1303,7 @@ NODE_TEXT_INPUT_SELECTED_DRAG_PREVIEW_STYLE = 7048
 
 ## NODE_TEXT_INPUT_LINEAR_GRADIENT
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_INPUT_LINEAR_GRADIENT = 7051
@@ -1335,7 +1335,7 @@ NODE_TEXT_INPUT_LINEAR_GRADIENT = 7051
 
 ## NODE_TEXT_INPUT_RADIAL_GRADIENT
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_INPUT_RADIAL_GRADIENT = 7052
@@ -1369,7 +1369,7 @@ NODE_TEXT_INPUT_RADIAL_GRADIENT = 7052
 
 ## NODE_TEXT_INPUT_TEXT_OVERFLOW
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_INPUT_TEXT_OVERFLOW = 7049
@@ -1395,7 +1395,7 @@ NODE_TEXT_INPUT_TEXT_OVERFLOW = 7049
 
 ## NODE_TEXT_INPUT_DECORATION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_INPUT_DECORATION = 7050
@@ -1421,7 +1421,7 @@ NODE_TEXT_INPUT_DECORATION = 7050
 
 ## NODE_TEXT_INPUT_PUNCTUATION_OVERFLOW
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_INPUT_PUNCTUATION_OVERFLOW = 7053
@@ -1447,7 +1447,7 @@ NODE_TEXT_INPUT_PUNCTUATION_OVERFLOW = 7053
 
 ## NODE_TEXT_AREA_PLACEHOLDER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_PLACEHOLDER = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TEXT_AREA = 8000
@@ -1473,7 +1473,7 @@ NODE_TEXT_AREA_PLACEHOLDER = MAX_NODE_SCOPE_NUM * ARKUI_NODE_TEXT_AREA = 8000
 
 ## NODE_TEXT_AREA_TEXT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_TEXT = 8001
@@ -1499,7 +1499,7 @@ NODE_TEXT_AREA_TEXT = 8001
 
 ## NODE_TEXT_AREA_MAX_LENGTH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_MAX_LENGTH = 8002
@@ -1525,7 +1525,7 @@ NODE_TEXT_AREA_MAX_LENGTH = 8002
 
 ## NODE_TEXT_AREA_PLACEHOLDER_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_PLACEHOLDER_COLOR = 8003
@@ -1551,7 +1551,7 @@ NODE_TEXT_AREA_PLACEHOLDER_COLOR = 8003
 
 ## NODE_TEXT_AREA_PLACEHOLDER_FONT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_PLACEHOLDER_FONT = 8004
@@ -1583,7 +1583,7 @@ NODE_TEXT_AREA_PLACEHOLDER_FONT = 8004
 
 ## NODE_TEXT_AREA_CARET_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_CARET_COLOR = 8005
@@ -1609,7 +1609,7 @@ NODE_TEXT_AREA_CARET_COLOR = 8005
 
 ## NODE_TEXT_AREA_EDITING
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_EDITING = 8006
@@ -1635,7 +1635,7 @@ NODE_TEXT_AREA_EDITING = 8006
 
 ## NODE_TEXT_AREA_TYPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_TYPE = 8007
@@ -1661,7 +1661,7 @@ NODE_TEXT_AREA_TYPE = 8007
 
 ## NODE_TEXT_AREA_SHOW_COUNTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_SHOW_COUNTER = 8008
@@ -1693,7 +1693,7 @@ NODE_TEXT_AREA_SHOW_COUNTER = 8008
 
 ## NODE_TEXT_AREA_SELECTION_MENU_HIDDEN
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_SELECTION_MENU_HIDDEN = 8009
@@ -1719,7 +1719,7 @@ NODE_TEXT_AREA_SELECTION_MENU_HIDDEN = 8009
 
 ## NODE_TEXT_AREA_BLUR_ON_SUBMIT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_BLUR_ON_SUBMIT = 8010
@@ -1745,7 +1745,7 @@ NODE_TEXT_AREA_BLUR_ON_SUBMIT = 8010
 
 ## NODE_TEXT_AREA_INPUT_FILTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_INPUT_FILTER = 8011
@@ -1771,7 +1771,7 @@ NODE_TEXT_AREA_INPUT_FILTER = 8011
 
 ## NODE_TEXT_AREA_SELECTED_BACKGROUND_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_SELECTED_BACKGROUND_COLOR = 8012
@@ -1797,7 +1797,7 @@ NODE_TEXT_AREA_SELECTED_BACKGROUND_COLOR = 8012
 
 ## NODE_TEXT_AREA_ENTER_KEY_TYPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_ENTER_KEY_TYPE = 8013
@@ -1823,7 +1823,7 @@ NODE_TEXT_AREA_ENTER_KEY_TYPE = 8013
 
 ## NODE_TEXT_AREA_ENABLE_KEYBOARD_ON_FOCUS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_ENABLE_KEYBOARD_ON_FOCUS = 8014
@@ -1849,7 +1849,7 @@ NODE_TEXT_AREA_ENABLE_KEYBOARD_ON_FOCUS = 8014
 
 ## NODE_TEXT_AREA_CARET_OFFSET
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_CARET_OFFSET = 8015
@@ -1881,7 +1881,7 @@ NODE_TEXT_AREA_CARET_OFFSET = 8015
 
 ## NODE_TEXT_AREA_CONTENT_RECT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_CONTENT_RECT = 8016
@@ -1904,7 +1904,7 @@ NODE_TEXT_AREA_CONTENT_RECT = 8016
 
 ## NODE_TEXT_AREA_CONTENT_LINE_COUNT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_CONTENT_LINE_COUNT = 8017
@@ -1924,7 +1924,7 @@ NODE_TEXT_AREA_CONTENT_LINE_COUNT = 8017
 
 ## NODE_TEXT_AREA_TEXT_SELECTION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_TEXT_SELECTION = 8018
@@ -1952,7 +1952,7 @@ NODE_TEXT_AREA_TEXT_SELECTION = 8018
 
 ## NODE_TEXT_AREA_ENABLE_AUTO_FILL
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_ENABLE_AUTO_FILL = 8019
@@ -1978,7 +1978,7 @@ NODE_TEXT_AREA_ENABLE_AUTO_FILL = 8019
 
 ## NODE_TEXT_AREA_CONTENT_TYPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_CONTENT_TYPE = 8020
@@ -2004,7 +2004,7 @@ NODE_TEXT_AREA_CONTENT_TYPE = 8020
 
 ## NODE_TEXT_AREA_SHOW_KEYBOARD_ON_FOCUS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_SHOW_KEYBOARD_ON_FOCUS = 8021
@@ -2030,7 +2030,7 @@ NODE_TEXT_AREA_SHOW_KEYBOARD_ON_FOCUS = 8021
 
 ## NODE_TEXT_AREA_NUMBER_OF_LINES
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_NUMBER_OF_LINES = 8022
@@ -2056,7 +2056,7 @@ NODE_TEXT_AREA_NUMBER_OF_LINES = 8022
 
 ## NODE_TEXT_AREA_LETTER_SPACING
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_LETTER_SPACING = 8023
@@ -2082,7 +2082,7 @@ NODE_TEXT_AREA_LETTER_SPACING = 8023
 
 ## NODE_TEXT_AREA_ENABLE_PREVIEW_TEXT
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_ENABLE_PREVIEW_TEXT = 8024
@@ -2110,7 +2110,7 @@ NODE_TEXT_AREA_ENABLE_PREVIEW_TEXT = 8024
 
 ## NODE_TEXT_AREA_HALF_LEADING
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_HALF_LEADING = 8025
@@ -2136,7 +2136,7 @@ NODE_TEXT_AREA_HALF_LEADING = 8025
 
 ## NODE_TEXT_AREA_KEYBOARD_APPEARANCE
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TEXT_AREA_KEYBOARD_APPEARANCE = 8026
@@ -2162,7 +2162,7 @@ NODE_TEXT_AREA_KEYBOARD_APPEARANCE = 8026
 
 ## NODE_TEXT_AREA_MAX_LINES
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_AREA_MAX_LINES = 8027
@@ -2188,7 +2188,7 @@ NODE_TEXT_AREA_MAX_LINES = 8027
 
 ## NODE_TEXT_AREA_LINE_SPACING
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_AREA_LINE_SPACING = 8028
@@ -2214,7 +2214,7 @@ NODE_TEXT_AREA_LINE_SPACING = 8028
 
 ## NODE_TEXT_AREA_MIN_LINES
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_AREA_MIN_LINES = 8029
@@ -2240,7 +2240,7 @@ NODE_TEXT_AREA_MIN_LINES = 8029
 
 ## NODE_TEXT_AREA_MAX_LINES_WITH_SCROLL
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_AREA_MAX_LINES_WITH_SCROLL = 8030
@@ -2266,7 +2266,7 @@ NODE_TEXT_AREA_MAX_LINES_WITH_SCROLL = 8030
 
 ## NODE_TEXT_AREA_LINE_HEIGHT
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TEXT_AREA_LINE_HEIGHT = 8031
@@ -2292,7 +2292,7 @@ NODE_TEXT_AREA_LINE_HEIGHT = 8031
 
 ## NODE_TEXT_AREA_BAR_STATE
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_AREA_BAR_STATE = 8032
@@ -2318,7 +2318,7 @@ NODE_TEXT_AREA_BAR_STATE = 8032
 
 ## NODE_TEXT_AREA_ENABLE_SELECTED_DATA_DETECTOR
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_AREA_ENABLE_SELECTED_DATA_DETECTOR = 8033
@@ -2344,7 +2344,7 @@ NODE_TEXT_AREA_ENABLE_SELECTED_DATA_DETECTOR = 8033
 
 ## NODE_TEXT_AREA_SCROLL_BAR_COLOR
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_AREA_SCROLL_BAR_COLOR = 8035
@@ -2370,7 +2370,7 @@ NODE_TEXT_AREA_SCROLL_BAR_COLOR = 8035
 
 ## NODE_TEXT_AREA_CUSTOM_KEYBOARD
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 ```c
 NODE_TEXT_AREA_CUSTOM_KEYBOARD = 8036
@@ -2398,7 +2398,7 @@ NODE_TEXT_AREA_CUSTOM_KEYBOARD = 8036
 
 ## NODE_TEXT_AREA_TEXT_CONTENT_CONTROLLER_BASE
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_AREA_TEXT_CONTENT_CONTROLLER_BASE = 8037
@@ -2424,7 +2424,7 @@ NODE_TEXT_AREA_TEXT_CONTENT_CONTROLLER_BASE = 8037
 
 ## NODE_TEXT_AREA_ELLIPSIS_MODE
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_AREA_ELLIPSIS_MODE = 8038
@@ -2456,7 +2456,7 @@ NODE_TEXT_AREA_ELLIPSIS_MODE = 8038
 
 ## NODE_TEXT_AREA_ORPHAN_CHAR_OPTIMIZATION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_AREA_ORPHAN_CHAR_OPTIMIZATION = 8039
@@ -2482,7 +2482,7 @@ NODE_TEXT_AREA_ORPHAN_CHAR_OPTIMIZATION = 8039
 
 ## NODE_TEXT_AREA_COMPRESS_LEADING_PUNCTUATION
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_AREA_COMPRESS_LEADING_PUNCTUATION = 8040
@@ -2508,7 +2508,7 @@ NODE_TEXT_AREA_COMPRESS_LEADING_PUNCTUATION = 8040
 
 ## NODE_TEXT_AREA_INCLUDE_FONT_PADDING
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_AREA_INCLUDE_FONT_PADDING = 8041
@@ -2534,7 +2534,7 @@ NODE_TEXT_AREA_INCLUDE_FONT_PADDING = 8041
 
 ## NODE_TEXT_AREA_FALLBACK_LINE_SPACING
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_AREA_FALLBACK_LINE_SPACING = 8042
@@ -2560,7 +2560,7 @@ NODE_TEXT_AREA_FALLBACK_LINE_SPACING = 8042
 
 ## NODE_TEXT_AREA_HORIZONTAL_SCROLLING
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_AREA_HORIZONTAL_SCROLLING = 8043
@@ -2586,7 +2586,7 @@ NODE_TEXT_AREA_HORIZONTAL_SCROLLING = 8043
 
 ## NODE_TEXT_AREA_DIRECTION
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_AREA_DIRECTION = 8044
@@ -2612,7 +2612,7 @@ NODE_TEXT_AREA_DIRECTION = 8044
 
 ## NODE_TEXT_AREA_SELECTED_DRAG_PREVIEW_STYLE
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_TEXT_AREA_SELECTED_DRAG_PREVIEW_STYLE = 8045
@@ -2638,7 +2638,7 @@ NODE_TEXT_AREA_SELECTED_DRAG_PREVIEW_STYLE = 8045
 
 ## NODE_TEXT_AREA_TEXT_OVERFLOW
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 ```c
 NODE_TEXT_AREA_TEXT_OVERFLOW = 8046
@@ -2664,7 +2664,7 @@ NODE_TEXT_AREA_TEXT_OVERFLOW = 8046
 
 ## NODE_TEXT_AREA_DECORATION
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_AREA_DECORATION = 8047
@@ -2690,7 +2690,7 @@ NODE_TEXT_AREA_DECORATION = 8047
 
 ## NODE_TEXT_AREA_LINEAR_GRADIENT
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_AREA_LINEAR_GRADIENT = 8048
@@ -2722,7 +2722,7 @@ NODE_TEXT_AREA_LINEAR_GRADIENT = 8048
 
 ## NODE_TEXT_AREA_RADIAL_GRADIENT
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_AREA_RADIAL_GRADIENT = 8049
@@ -2756,7 +2756,7 @@ NODE_TEXT_AREA_RADIAL_GRADIENT = 8049
 
 ## NODE_TEXT_AREA_PUNCTUATION_OVERFLOW
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_TEXT_AREA_PUNCTUATION_OVERFLOW = 8050

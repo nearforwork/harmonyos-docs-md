@@ -1,6 +1,6 @@
 # Location_Info
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct Location_Info Location_Info
@@ -8,7 +8,7 @@ typedef struct Location_Info Location_Info
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义位置信息的结构体。
 

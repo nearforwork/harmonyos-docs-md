@@ -2,14 +2,18 @@
 
 ## 概述
 
-随着用户功能的增加，应用逐渐变得复杂，占用的内存也在增加。由于内存是系统中的稀缺资源，当应用程序占用过多内存时，系统可能会频繁进行内存回收和重新分配，导致应用性能下降，甚至出现崩溃和卡顿。因此，降低应用内存占用对于整个系统至关重要。既能提升应用性能和响应速度，也能节省系统资源、提升设备运行效率并延长设备续航时间。开发者在应用开发过程中应注重内存管理，采取措施减少内存占用，优化应用性能和用户体验。
+随着用户功能的增加，应用逐渐变得复杂，占用的内存也在增加。由于内存是系统中的稀缺资源，当应用程序占用过多内存时，系统可能会频繁进行内存回收和重新分配，导致应用性能下降，甚至出现崩溃和卡顿。因此，降低应用内存占用对整个系统至关重要：它既能提升应用性能与响应速度，也能节省系统资源、提高设备运行效率并延长续航。开发者在应用开发过程中应注重内存管理，采取措施减少内存占用，优化应用性能和用户体验。
 
 HarmonyOS提供了一些内存管理的工具和接口，帮助开发者有效地管理内存资源：
 
 1. onMemoryLevel()接口：开发者可通过该接口监听系统内存的变化，并根据系统内存的实时情况，动态地调整应用的内存，以避免内存过度占用导致的性能问题。
+
 2. LRUCache：缓存空间不足时，替换近期最少使用的数据。
+
 3. [自定义组件生命周期](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-page-custom-components-lifecycle)：释放不再使用的系统资源，包括应用内存、监听事件、网络句柄。
+
 4. Purgeable Memory机制：创建PurgeableMemory对象，管理Purgeable内存。
+
 5. 图片加载和渲染：调整图片尺寸，使其与组件大小一致，避免显示问题，提高用户体验。
 
 本文介绍五个方面优化应用内存占用问题。
@@ -20,24 +24,25 @@ onMemoryLevel()是 HarmonyOS 提供的用于监听系统内存变化的接口，
 
 * AbilityStage：系统首次加载HAP中的代码到进程时，会创建AbilityStage实例。当系统需要调整内存时，会回调AbilityStage实例的onMemoryLevel()方法。
 
-
 * UIAbility：UIAbility是ArkUI中用于展示UI的组件容器，提供系统内存变化的回调方法。
+
 * EnvironmentCallback：EnvironmentCallback模块提供对系统环境变化的监听回调能力。
 
-MemoryLevel分为 MEMORY_LEVEL_MODERATE、MEMORY_LEVEL_LOW 和 MEMORY_LEVEL_CRITICAL 三种。
+MemoryLevel分为MEMORY_LEVEL_MODERATE、MEMORY_LEVEL_LOW和MEMORY_LEVEL_CRITICAL三种。
 
-* MEMORY_LEVEL_MODERATE 表示当前系统内存压力适中，应用可以正常运行且受到的影响较小。
+* MEMORY_LEVEL_MODERATE表示当前系统内存压力适中，应用可以正常运行且受到的影响较小。
 * MEMORY_LEVEL_LOW表示当前系统内存较低，应用应释放不必要的内存资源，避免系统卡顿。
 * MEMORY_LEVEL_CRITICAL表示当前系统内存非常紧张，应用应尽可能释放更多资源，确保系统稳定性和性能。
 
 开发人员应根据不同的内存级别采取相应措施，例如释放资源、优化内存使用，以确保应用在不同内存状态下均能正常运行。MemoryLevel具体等级定义如下所示：
+
+**表1** onMemoryLevel等级定义
 
 |等级|值|说明|
 |:--------------------|:-|:---------------------------------------------------------------|
 |MEMORY_LEVEL_MODERATE|0|系统内存达到中等水平。系统将根据LRU（Least Recently Used，最近最少使用）缓存规则开始杀死进程。|
 |MEMORY_LEVEL_LOW|1|系统内存不足。此时应释放不必要的资源以提升系统性能。|
 |MEMORY_LEVEL_CRITICAL|2|系统内存不足。此时应立即释放所有不必要的资源，因为系统可能会终止所有缓存中的进程，并且开始终止应当保持运行的进程，例如后台服务。|
-[**表1**onMemoryLevel等级定义]
 
 > 说明
 >
@@ -53,14 +58,18 @@ LRUCache是ArkTS中常用的缓存工具，基于LRU算法实现。它主要用�
 
 LRUCache通过LinkedHashMap来实现LRU。LinkedHashMap继承于HashMap，HashMap用于快速查找数据，LinkedHashMap双向链表用于记录数据的顺序关系。因此，对于get()、put()、remove()等操作，LinkedHashMap除了包含HashMap的功能，还需要实现调整Entry顺序链表的工作。其数据结构如下图所示：
 
-**图1**LRUCache的LinkedHashMap数据结构图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9c/v3/ANKsrre_Qm6l6UslIhNyHA/zh-cn_image_0000002193852104.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=369F61D050D817A2397684F62A5AB399FF50A03D3AE63236D98268B8726BAF8B "点击放大")
+**图1** LRUCache的LinkedHashMap数据结构图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bf/v3/Okx-vNONTNGAfbkTVhTjqg/zh-cn_image_0000002800783574.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=056BFF89AC201D8F24457AEE1CFFF731C36A56E25D0F2FAB321D83F25C9FC1EA)
 
 LruCache中将LinkedHashMap的顺序设置为LRU顺序，链表头部的对象为近期最少用到的对象。常用的方法及其说明如下所示：
 
 * 调用get()方法：根据key查询对应，如果没有查到则返回undefined。查询到对应对象后，将该对象移到链表的尾端，并返回查询的对象。
+
 * 调用put()方法：将key-value对添加到缓存中，同时将新对象存储在链表尾端。当内存缓存达到最大值时，移除链表头部的对象。如果key已存在，则更新其对应的value。
+
 * 调用remove()方法：删除key对应的缓存value，如果key对应的value不在，则返回为undefined，否则，返回已删除的key-value键值对。
+
 * 调用updateCapacity()方法，设置缓存存储容量。如果新容量小于原容量，仅保留新容量大小的数据。
 
 ### 参考案例
@@ -216,15 +225,18 @@ export default class EntryAbility extends UIAbility {
 在开发过程中，管理对象的生命周期，以释放资源、销毁对象、优化ArkTS内存。
 
 * 在UIAbility组件的生命周期中，调用相应生命周期方法创建或销毁资源。在Create或Foreground方法中创建资源，在Background或Destroy方法中销毁资源。
+
 * 在页面生命周期中，调用对应生命周期的方法，创建或销毁资源。如在[onPageShow()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#onpageshow)方法中创建资源，在[onPageHide()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#onpagehide)方法中销毁对应的资源。
+
 * 在组件生命周期中，调用对应生命周期的方法，创建或销毁资源。如在[aboutToAppear()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#abouttoappear)方法中创建资源，在[aboutToDisappear()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-custom-component-lifecycle#abouttodisappear)方法中销毁不再使用的对象、注销不再使用的订阅事件。
+
 * 调用组件自带的方法，创建、销毁组件。如调用XComponent的[onDestroy()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-xcomponent#ondestroy)方法。
 
 ### aboutToDisappear()中销毁订阅事件
 
 aboutToDisappear函数会在组件销毁前执行。如下示例所示，在完成网络管理的网络连接模块使用后，取消订阅默认网络状态变化的通知。
 
-```screen
+```typescript
 import { connection } from '@kit.NetworkKit';
 import { BusinessError } from '@kit.BasicServicesKit';
 import { Logger } from '../utils/Logger';
@@ -338,7 +350,6 @@ struct Index {
       let error = err as BusinessError;
       Logger.error('createNetConnection error:' + error.message);
     }
-    this.netCon = connection.createNetConnection();
     this.netStateMessage += '连接';
     this.netCon.register((error) => {
       if (error) {
@@ -398,19 +409,21 @@ struct Index {
 
 访问Purgeable内存的流程如下图所示。首先，判断Purgeable内存的数据是否已被回收。如果已回收，需重建数据。访问Purgeable内存时，其引用计数refcnt加1；访问结束后，refcnt减1。当refcnt为0时，Purgeable内存可被系统回收。
 
-**图2**Purgeable内存访问流程图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/_tKYw64ITGK9k5vPDNpjbw/zh-cn_image_0000002229451973.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E86ED91D62AD7D1CA3347D9BC9019682F2861ACC87F822823C13565AC5DE187)
+**图2** Purgeable内存访问流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/2mi8VdSjT5qRp7htp4W-bw/zh-cn_image_0000002829343433.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E22DE64014630C0BEDB173F94F2BF82CB7071FB285BA8CDFECF6A5EE24832AA)
 
 Purgeable内存回收流程图如下所示。当引用计数为0时，丢弃Purgeable内存中的数据，并标记为已回收。
 
-**图3**Purgeable内存回收流程图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/nMaPCW6aRqyRxmPVPOhJxg/zh-cn_image_0000002194011688.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F6899085E8AB9521AE16E54636BCDD83EB8216288BBFD1B77517FDC663F543B)
+**图3** Purgeable内存回收流程图
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/rOHgTEH2R46EQ7n2jc39PQ/zh-cn_image_0000002829303385.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=144355EB28D7F72A3B7FB128DE33ED3CC508BAC838360253B2A1A2AFE22AB1AB)
 
 ### 参考案例
 
 在CMakeLists.txt文件中引入Purgeable对应的动态链接库libpurgeable_memory_ndk.z.so，具体如下所示：
 
-```screen
+```txt
 # the minimum version of CMake.
 cmake_minimum_required(VERSION 3.4.1)
 project(MyNativeApplication)
@@ -516,18 +529,19 @@ extern "C" __attribute__((constructor)) void RegisterEntryModule(void)
 
 一张全屏的图片，不同分辨率的内存占用大小如下：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/v9xoeCfwT4C1K9LH3bayfQ/zh-cn_image_0000002193852108.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8F15F59F02FC80A1CA692297473BCF1B83C4ACC8EB8F39E3D5BB8261B48465D "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/plJySfhZQSi5yxzgzlXVWQ/zh-cn_image_0000002800943504.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8BCE883CD7083EF66CC1A9A9660ED887B395200CAB27EC01105602567E691D65)
 
 由上图可以看出，对于页面多、图片多、效果丰富的资源密集型应用，内存容易达到较高水平。当应用的内存占用超过系统设定的阈值（例如4GB，不同系统的阈值可能不同）时，系统可能会认为应用存在严重的内存问题，并可能强制终止该应用进程，以保证设备系统的稳定性和性能。为了避免应用被系统终止，开发者可以考虑以下两点：
 
 1. 优化资源使用：通过合理设置图片源文件大小，合理使用内存资源，减少图片所占应用内存。
-2. [布局优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-best-practices-long-list#section155051250172217)：通过减少布局嵌套层级，减少过度绘制可以产生较大的性能收益。
+
+2. [布局优化](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-best-practices-long-list#布局优化)：通过减少布局嵌套层级，减少过度绘制可以产生较大的性能收益。
 
 本章节指导开发者合理设置图片源文件大小，优化内存使用，减少图片占用的应用内存。
 
 ### 避免加载超过显示尺寸的图片
 
-```screen
+```typescript
 Column() {
   Image($r('app.media.image'))
     .width("500px")
@@ -541,7 +555,7 @@ Column() {
 
 组件实际需要的尺寸为500*500，所需内存约为1M。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/vAu9huilTRGNztlZu1Qhyg/zh-cn_image_0000002194011684.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=205BE057F1050A626A7CA19A2CD1DF0F6ECAF9B1D2EBFF8E74EB13FC9F77FA16 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/03/v3/uE02AmWBQ7CXAUb8Nm4ubw/zh-cn_image_0000002800783576.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A582578DB530D3C1460751AE90ED761347A89C9391F6D9D421FE912B146C51D2)
 
 当图片尺寸超过控件显示区域时，图片会被裁剪或缩放。频繁的裁剪和缩放不仅会降低视图效果，还会浪费内存，增加功耗。为了节省内存，开发者可以手动调整源文件的尺寸，使其与组件大小一致。这样可以避免不必要的内存浪费，并提高应用程序的性能和效率。开发者可以使用图像处理工具来调整图像尺寸，进一步节省内存空间。
 
@@ -550,6 +564,8 @@ Column() {
 在日常开发中，常见的其他减少内存方式有如下几种：
 
 * 使用弱引用（Weak Reference）：在HarmonyOS应用开发中，可以使用弱引用（Weak Reference）来避免内存泄漏。通过使用Weak Reference，可以避免循环引用导致的内存泄漏问题，确保对象在不再需要时能够被正确释放。
+
 * 使用Sendable：符合Sendable协议的数据可以在ArkTS并发实例间传递，从而减少拷贝的开销及其内存。关于Sendable的详细内容可参考[Sendable对象简介](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable)。
+
 * 使用可共享对象：共享对象SharedArrayBuffer，拥有固定长度，可以存储任何类型的数据，包括数字、字符串等。共享对象传输是指SharedArrayBuffer支持在多线程之间传递，传递之后的SharedArrayBuffer对象和原始的SharedArrayBuffer对象指向同一块内存，进而达到内存共享的目的。详细内容可参考[SharedArrayBuffer对象](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/shared-arraybuffer-object)。
 

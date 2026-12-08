@@ -1,6 +1,6 @@
 # @ohos.data.dataSharePredicates (数据共享谓词)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **谓词(DataSharePredicates)** 是开发者通过DataShare查询数据库中的数据所使用的筛选条件，经常被应用在更新数据、删除数据和查询数据中。
 
@@ -18,7 +18,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { dataSharePredicates } from '@kit.ArkData';
@@ -26,7 +26,7 @@ import { dataSharePredicates } from '@kit.ArkData';
 
 ## DataSharePredicates
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供用于不同实现不同查询方法的数据共享谓词。该类型不是多线程安全的，如果应用中存在多线程同时操作该类派生出的实例，注意加锁保护。
 
@@ -34,7 +34,7 @@ import { dataSharePredicates } from '@kit.ArkData';
 
 ### equalTo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 equalTo(field: string, value: ValueType): DataSharePredicates
 
@@ -68,7 +68,7 @@ predicates.equalTo("NAME", "Rose");
 
 ### and
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 and(): DataSharePredicates
 
@@ -97,7 +97,7 @@ predicates.equalTo("NAME", "lisi")
 
 ### orderByAsc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByAsc(field: string): DataSharePredicates
 
@@ -130,7 +130,7 @@ predicates.orderByAsc("AGE");
 
 ### orderByDesc
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 orderByDesc(field: string): DataSharePredicates
 
@@ -163,7 +163,7 @@ predicates.orderByDesc("AGE");
 
 ### limit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 limit(total: number, offset: number): DataSharePredicates
 
@@ -197,7 +197,7 @@ predicates.equalTo("NAME", "Rose").limit(10, 3);
 
 ### in
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 in(field: string, value: Array<ValueType>): DataSharePredicates
 
@@ -231,7 +231,7 @@ predicates.in("AGE", [18, 20]);
 
 ### notEqualTo^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 notEqualTo(field: string, value: ValueType): DataSharePredicates
 
@@ -263,7 +263,7 @@ predicates.notEqualTo("NAME", "Rose");
 
 ### beginWrap^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 beginWrap(): DataSharePredicates
 
@@ -293,7 +293,7 @@ predicates.equalTo("NAME", "lisi")
 
 ### endWrap^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 endWrap(): DataSharePredicates
 
@@ -323,7 +323,7 @@ predicates.equalTo("NAME", "lisi")
 
 ### or^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 or(): DataSharePredicates
 
@@ -350,7 +350,7 @@ predicates.equalTo("NAME", "lisi")
 
 ### like^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 like(field: string, value: string): DataSharePredicates
 
@@ -382,7 +382,7 @@ predicates.like("NAME", "%os%");
 
 ### between^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 between(field: string, low: ValueType, high: ValueType): DataSharePredicates
 
@@ -415,7 +415,7 @@ predicates.between("AGE", 10, 50);
 
 ### notBetween^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 notBetween(field: string, low: ValueType, high: ValueType): DataSharePredicates
 
@@ -448,7 +448,7 @@ predicates.notBetween("AGE", 10, 50);
 
 ### greaterThan^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 greaterThan(field: string, value: ValueType): DataSharePredicates
 
@@ -480,7 +480,7 @@ predicates.greaterThan("AGE", 10);
 
 ### lessThan^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 lessThan(field: string, value: ValueType): DataSharePredicates
 
@@ -512,7 +512,7 @@ predicates.lessThan("AGE", 50);
 
 ### greaterThanOrEqualTo^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 greaterThanOrEqualTo(field: string, value: ValueType): DataSharePredicates
 
@@ -544,7 +544,7 @@ predicates.greaterThanOrEqualTo("AGE", 10);
 
 ### lessThanOrEqualTo^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 lessThanOrEqualTo(field: string, value: ValueType): DataSharePredicates
 
@@ -576,7 +576,7 @@ predicates.lessThanOrEqualTo("AGE", 50);
 
 ### notIn^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 notIn(field: string, value: Array<ValueType>): DataSharePredicates
 

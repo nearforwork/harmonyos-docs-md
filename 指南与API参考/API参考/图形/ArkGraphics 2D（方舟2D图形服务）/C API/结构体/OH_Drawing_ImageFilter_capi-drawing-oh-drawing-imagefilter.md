@@ -1,6 +1,6 @@
 # OH_Drawing_ImageFilter
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Drawing_ImageFilter OH_Drawing_ImageFilter
@@ -8,7 +8,7 @@ typedef struct OH_Drawing_ImageFilter OH_Drawing_ImageFilter
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义图像滤波器，用于对构成图像像素的所有颜色位进行操作。
 

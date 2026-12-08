@@ -1,6 +1,6 @@
 # Class (TextBlob)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextBlob是由一个或多个具有相同字型的字符组成的字块。支持通过文本、字符串、RunBuffer等多种方式创建字形集合，适用于需要批量渲染文本或获取文字边界框的场景。
 > 说明
@@ -13,7 +13,7 @@ TextBlob是由一个或多个具有相同字型的字符组成的字块。支持
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { drawing } from '@kit.ArkGraphics2D';
@@ -21,7 +21,7 @@ import { drawing } from '@kit.ArkGraphics2D';
 
 ## makeFromPosText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static makeFromPosText(text: string, len: number, points: common2D.Point[], font: Font): TextBlob
 
@@ -77,7 +77,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## makeFromPosTextWithFallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 static makeFromPosTextWithFallback(text: string, len: number, points: common2D.Point[], font: Font): Array<TextBlob>
 
@@ -139,7 +139,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## uniqueID^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 uniqueID(): number
 
@@ -168,7 +168,7 @@ console.info('uniqueID---------------' + id);
 
 ## makeFromString
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static makeFromString(text: string, font: Font, encoding?: TextEncoding): TextBlob
 
@@ -221,7 +221,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## makeFromStringWithFallback
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 static makeFromStringWithFallback(text: string, font: Font): Array<TextBlob>
 
@@ -279,7 +279,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## makeFromRunBuffer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static makeFromRunBuffer(pos: Array<TextBlobRunBuffer>, font: Font, bounds?: common2D.Rect): TextBlob
 
@@ -339,7 +339,7 @@ class DrawingRenderNode extends RenderNode {
 
 ## bounds
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bounds(): common2D.Rect
 

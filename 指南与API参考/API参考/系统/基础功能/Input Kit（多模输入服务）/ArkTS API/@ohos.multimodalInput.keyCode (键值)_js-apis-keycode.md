@@ -1,6 +1,6 @@
 # @ohos.multimodalInput.keyCode (键值)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 按键设备的键值，按键设备包括键盘、光盘、游戏手柄等。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { KeyCode } from '@kit.InputKit';
@@ -17,7 +17,7 @@ import { KeyCode } from '@kit.InputKit';
 
 ## KeyCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 键值。
 

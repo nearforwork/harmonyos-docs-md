@@ -1,6 +1,6 @@
 # @ohos.accessibility (辅助功能)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 本模块提供辅助功能相关能力，包括获取辅助应用列表、获取辅助应用启用状态、获取无障碍字幕配置、发送无障碍事件、监听辅助应用状态变化等。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```ts
 import { accessibility } from '@kit.AccessibilityKit';
@@ -17,7 +17,7 @@ import { accessibility } from '@kit.AccessibilityKit';
 
 ## AbilityState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type AbilityState = 'enable' | 'disable' | 'install'
 
@@ -37,7 +37,7 @@ type AbilityState = 'enable' | 'disable' | 'install'
 
 ## AbilityType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type AbilityType = 'audible' | 'generic' | 'haptic' | 'spoken' | 'visual' | 'all'
 
@@ -60,7 +60,7 @@ type AbilityType = 'audible' | 'generic' | 'haptic' | 'spoken' | 'visual' | 'all
 
 ## AccessibilityAbilityInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 辅助应用信息。
 
@@ -72,7 +72,7 @@ type AbilityType = 'audible' | 'generic' | 'haptic' | 'spoken' | 'visual' | 'all
 
 ### 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------------------|:---------------------------------|:-|:-|:--------------------------------------------|
@@ -89,7 +89,7 @@ type AbilityType = 'audible' | 'generic' | 'haptic' | 'spoken' | 'visual' | 'all
 
 ## Action
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type Action = 'accessibilityFocus' | 'clearAccessibilityFocus' | 'focus' | 'clearFocus' | 'clearSelection' |
 
@@ -137,7 +137,7 @@ type Action = 'accessibilityFocus' | 'clearAccessibilityFocus' | 'focus' | 'clea
 
 ## Capability
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type Capability = 'retrieve' | 'touchGuide' | 'keyEventObserver' | 'zoom' | 'gesture'
 
@@ -159,7 +159,7 @@ type Capability = 'retrieve' | 'touchGuide' | 'keyEventObserver' | 'zoom' | 'ges
 
 ## CaptionsFontEdgeType^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type CaptionsFontEdgeType = 'none' | 'raised' | 'depressed' | 'uniform' | 'dropShadow'
 
@@ -181,7 +181,7 @@ type CaptionsFontEdgeType = 'none' | 'raised' | 'depressed' | 'uniform' | 'dropS
 
 ## CaptionsFontFamily^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type CaptionsFontFamily = 'default' | 'monospacedSerif' | 'serif' | 'monospacedSansSerif' |
 
@@ -208,7 +208,7 @@ type CaptionsFontFamily = 'default' | 'monospacedSerif' | 'serif' | 'monospacedS
 
 ## CaptionsStyle^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 字幕风格。
 
@@ -229,7 +229,7 @@ type CaptionsFontFamily = 'default' | 'monospacedSerif' | 'serif' | 'monospacedS
 
 ## CaptionsManager^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 字幕配置管理。调用CaptionsManager的方法前，先调用[accessibility.getCaptionsManager()](#accessibilitygetcaptionsmanagerdeprecated)获取CaptionsManager实例。
 
@@ -241,7 +241,7 @@ type CaptionsFontFamily = 'default' | 'monospacedSerif' | 'serif' | 'monospacedS
 
 ### 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:------|:-------------------------------|:-|:-|:-------------------------------------|
@@ -250,7 +250,7 @@ type CaptionsFontFamily = 'default' | 'monospacedSerif' | 'serif' | 'monospacedS
 
 ### on('enableChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on(type: 'enableChange', callback: Callback<boolean>): void
 
@@ -305,7 +305,7 @@ struct Index {
 
 ### on('styleChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on(type: 'styleChange', callback: Callback<CaptionsStyle>): void
 
@@ -360,7 +360,7 @@ struct Index {
 
 ### off('enableChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off(type: 'enableChange', callback?: Callback<boolean>): void
 
@@ -418,7 +418,7 @@ struct Index {
 
 ### off('styleChange')^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off(type: 'styleChange', callback?: Callback<CaptionsStyle>): void
 
@@ -476,7 +476,7 @@ struct Index {
 
 ## EventInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 无障碍事件信息，用于描述界面变更或交互事件，作为[sendAccessibilityEvent](#accessibilitysendaccessibilityevent9)的参数定义事件的类型和触发动作。发送的无障碍事件将被系统分发到已注册且匹配事件类型的辅助应用进行响应，详见[sendAccessibilityEvent](#accessibilitysendaccessibilityevent9)。
 
@@ -488,7 +488,7 @@ struct Index {
 
 ### 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-----------------------------------------|:------------------------------------|:-|:-|:--------------------------------------------------------------------|
@@ -513,7 +513,7 @@ struct Index {
 
 ### constructor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 constructor(jsonObject: Object)
 
@@ -545,7 +545,7 @@ let eventInfo: accessibility.EventInfo = ({
 
 ### constructor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 constructor(type: EventType, bundleName: string, triggerAction: Action)
 
@@ -576,7 +576,7 @@ let eventInfo = new accessibility.EventInfo('click', 'com.example.MyApplication'
 
 ## EventType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type EventType = 'accessibilityFocus' | 'accessibilityFocusClear' |
 
@@ -620,7 +620,7 @@ type EventType = 'accessibilityFocus' | 'accessibilityFocusClear' |
 
 ## TextMoveUnit
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type TextMoveUnit = 'char' | 'word' | 'line' | 'page' | 'paragraph'
 
@@ -642,7 +642,7 @@ type TextMoveUnit = 'char' | 'word' | 'line' | 'page' | 'paragraph'
 
 ## WindowUpdateType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 type WindowUpdateType = 'add' | 'remove' | 'bounds' | 'active' | 'focus'
 
@@ -664,7 +664,7 @@ type WindowUpdateType = 'add' | 'remove' | 'bounds' | 'active' | 'focus'
 
 ## accessibility.getAbilityLists^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAbilityLists(abilityType: AbilityType, stateType: AbilityState): Promise<Array<AccessibilityAbilityInfo>>
 
@@ -706,7 +706,7 @@ accessibility.getAbilityLists(abilityType, abilityState).then((data: accessibili
 
 ## accessibility.getAbilityLists^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAbilityLists(abilityType: AbilityType, stateType: AbilityState,callback: AsyncCallback<Array<AccessibilityAbilityInfo>>): void
 
@@ -745,7 +745,7 @@ accessibility.getAbilityLists(abilityType, abilityState, (err: BusinessError, da
 
 ## accessibility.getAccessibilityExtensionList^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAccessibilityExtensionList(abilityType: AbilityType, stateType: AbilityState): Promise<Array<AccessibilityAbilityInfo>>
 
@@ -835,7 +835,7 @@ getAccessibilityExtensionList(abilityType: AbilityType, stateType: AbilityState)
 
 ## accessibility.getAccessibilityExtensionList^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAccessibilityExtensionList(abilityType: AbilityType, stateType: AbilityState, callback: AsyncCallback<Array<AccessibilityAbilityInfo>>): void
 
@@ -924,7 +924,7 @@ getAccessibilityExtensionList(abilityType: AbilityType, stateType: AbilityState,
 
 ## accessibility.getAccessibilityExtensionListSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAccessibilityExtensionListSync(abilityType: AbilityType, stateType: AbilityState): Array<AccessibilityAbilityInfo>
 
@@ -1049,7 +1049,7 @@ try {
 
 ## accessibility.getCaptionsManager^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getCaptionsManager(): CaptionsManager
 
@@ -1076,7 +1076,7 @@ let captionsManager = accessibility.getCaptionsManager();
 
 ## accessibility.on('accessibilityStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on(type: 'accessibilityStateChange', callback: Callback<boolean>): void
 
@@ -1178,7 +1178,7 @@ accessibility.on('accessibilityStateChange', onAccessibilityStateChangeListener)
 
 ## accessibility.on('touchGuideStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on(type: 'touchGuideStateChange', callback: Callback<boolean>): void
 
@@ -1244,7 +1244,7 @@ struct Index {
 
 ## accessibility.on('screenReaderStateChange')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 on(type: 'screenReaderStateChange', callback: Callback<boolean>): void
 
@@ -1305,7 +1305,7 @@ struct Index {
 
 ## accessibility.on('touchModeChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+ | wearable 20+
 
 on(type: 'touchModeChange', callback: Callback<string>): void
 
@@ -1366,7 +1366,7 @@ struct Index {
 
 ## accessibility.onAnimationReduceStateChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 onAnimationReduceStateChange(callback: Callback<boolean>): void
 
@@ -1416,7 +1416,7 @@ struct Index {
 
 ## accessibility.onFlashReminderStateChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 onFlashReminderStateChange(callback: Callback<boolean>): void
 
@@ -1466,7 +1466,7 @@ struct Index {
 
 ## accessibility.onAudioMonoStateChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 onAudioMonoStateChange(callback: Callback<boolean>): void
 
@@ -1516,7 +1516,7 @@ struct Index {
 
 ## accessibility.onSeniorModeStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onSeniorModeStateChange(callback: Callback<boolean>): void
 
@@ -1568,7 +1568,7 @@ struct Index {
 
 ## accessibility.onSeniorModeStateChangeForSelf
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onSeniorModeStateChangeForSelf(callback: Callback<boolean>): void
 
@@ -1622,7 +1622,7 @@ struct Index {
 
 ## accessibility.off('accessibilityStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off(type: 'accessibilityStateChange', callback?: Callback<boolean>): void
 
@@ -1679,7 +1679,7 @@ struct Index {
 
 ## accessibility.off('touchGuideStateChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off(type: 'touchGuideStateChange', callback?: Callback<boolean>): void
 
@@ -1736,7 +1736,7 @@ struct Index {
 
 ## accessibility.off('screenReaderStateChange')^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 off(type: 'screenReaderStateChange', callback?: Callback<boolean>): void
 
@@ -1793,7 +1793,7 @@ struct Index {
 
 ## accessibility.off('touchModeChange')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+ | wearable 20+
 
 off(type: 'touchModeChange', callback?: Callback<string>): void
 
@@ -1850,7 +1850,7 @@ struct Index {
 
 ## accessibility.offAnimationReduceStateChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 offAnimationReduceStateChange(callback?: Callback<boolean>): void
 
@@ -1896,7 +1896,7 @@ struct Index {
 
 ## accessibility.offFlashReminderStateChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 offFlashReminderStateChange(callback?: Callback<boolean>): void
 
@@ -1942,7 +1942,7 @@ struct Index {
 
 ## accessibility.offAudioMonoStateChange^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 offAudioMonoStateChange(callback?: Callback<boolean>): void
 
@@ -1988,7 +1988,7 @@ struct Index {
 
 ## accessibility.offSeniorModeStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offSeniorModeStateChange(callback?: Callback<boolean>): void
 
@@ -2036,7 +2036,7 @@ struct Index {
 
 ## accessibility.offSeniorModeStateChangeForSelf
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offSeniorModeStateChangeForSelf(callback?: Callback<boolean>): void
 
@@ -2084,7 +2084,7 @@ struct Index {
 
 ## accessibility.isOpenAccessibility^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 isOpenAccessibility(): Promise<boolean>
 
@@ -2116,7 +2116,7 @@ accessibility.isOpenAccessibility().then((data: boolean) => {
 
 ## accessibility.isOpenAccessibility^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 isOpenAccessibility(callback: AsyncCallback<boolean>): void
 
@@ -2150,7 +2150,7 @@ accessibility.isOpenAccessibility((err: BusinessError, data: boolean) => {
 
 ## accessibility.isOpenAccessibilitySync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 isOpenAccessibilitySync(): boolean
 
@@ -2182,7 +2182,7 @@ let status: boolean = accessibility.isOpenAccessibilitySync();
 
 ## accessibility.isOpenTouchGuide^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 isOpenTouchGuide(): Promise<boolean>
 
@@ -2214,7 +2214,7 @@ accessibility.isOpenTouchGuide().then((data: boolean) => {
 
 ## accessibility.isOpenTouchGuide^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 isOpenTouchGuide(callback: AsyncCallback<boolean>): void
 
@@ -2248,7 +2248,7 @@ accessibility.isOpenTouchGuide((err: BusinessError, data: boolean) => {
 
 ## accessibility.isOpenTouchGuideSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 isOpenTouchGuideSync(): boolean
 
@@ -2276,7 +2276,7 @@ let status: boolean = accessibility.isOpenTouchGuideSync();
 
 ## accessibility.isScreenReaderOpenSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | car 26.0.1+ | wearable 18+
 
 isScreenReaderOpenSync(): boolean
 
@@ -2304,7 +2304,7 @@ let status: boolean = accessibility.isScreenReaderOpenSync();
 
 ## accessibility.isAnimationReduceEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 isAnimationReduceEnabled(): Promise<boolean>
 
@@ -2346,7 +2346,7 @@ struct Index {
 
 ## accessibility.isAnimationReduceEnabledSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 isAnimationReduceEnabledSync(): boolean
 
@@ -2386,7 +2386,7 @@ struct Index {
 
 ## accessibility.isFlashReminderEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 isFlashReminderEnabled(): Promise<boolean>
 
@@ -2428,7 +2428,7 @@ struct Index {
 
 ## accessibility.isFlashReminderEnabledSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 isFlashReminderEnabledSync(): boolean
 
@@ -2468,7 +2468,7 @@ struct Index {
 
 ## accessibility.isAudioMonoEnabled^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 isAudioMonoEnabled(): Promise<boolean>
 
@@ -2510,7 +2510,7 @@ struct Index {
 
 ## accessibility.isAudioMonoEnabledSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | car 26.0.1+ | wearable 23+
 
 isAudioMonoEnabledSync(): boolean
 
@@ -2550,7 +2550,7 @@ struct Index {
 
 ## accessibility.isSeniorModeEnabled
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isSeniorModeEnabled(): Promise<boolean>
 
@@ -2602,7 +2602,7 @@ struct Index {
 
 ## accessibility.getSeniorModeStateForSelf
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getSeniorModeStateForSelf(): Promise<boolean>
 
@@ -2656,7 +2656,7 @@ struct Index {
 
 ## accessibility.setSeniorModeStateForSelf
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setSeniorModeStateForSelf(state: boolean): Promise<void>
 
@@ -2714,7 +2714,7 @@ struct Index {
 
 ## accessibility.sendEvent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 sendEvent(event: EventInfo): Promise<void>
 
@@ -2758,7 +2758,7 @@ accessibility.sendEvent(eventInfo).then(() => {
 
 ## accessibility.sendEvent^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 sendEvent(event: EventInfo, callback: AsyncCallback<void>): void
 
@@ -2799,7 +2799,7 @@ accessibility.sendEvent(eventInfo, (err: BusinessError) => {
 
 ## accessibility.sendAccessibilityEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 sendAccessibilityEvent(event: EventInfo): Promise<void>
 
@@ -2852,7 +2852,7 @@ accessibility.sendAccessibilityEvent(eventInfo).then(() => {
 
 ## accessibility.sendAccessibilityEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 sendAccessibilityEvent(event: EventInfo, callback: AsyncCallback<void>): void
 
@@ -2960,7 +2960,7 @@ accessibility.sendAccessibilityEvent(eventInfo, (err: BusinessError) => {
 
 ## accessibility.getTouchModeSync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | car 26.0.1+ | wearable 20+
 
 getTouchModeSync(): string
 
@@ -3000,7 +3000,7 @@ struct Index {
 
 ## UIRect
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 表示矩形区域。仅在[UIAccessibilityElement](#uiaccessibilityelement)中被使用，用于表示组件所在的矩形区域的范围。
 
@@ -3019,7 +3019,7 @@ struct Index {
 
 ## UIAccessibilityElement
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 无障碍聚焦节点元素信息。
 
@@ -3075,7 +3075,7 @@ struct Index {
 
 ## UIAccessibilityFocusChangeInfo
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 应用程序中的无障碍焦点变化信息。
 
@@ -3092,7 +3092,7 @@ struct Index {
 
 ## accessibility.getFocusedUIAccessibilityElement
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 getFocusedUIAccessibilityElement(): Promise<UIAccessibilityElement | undefined>
 
@@ -3133,7 +3133,7 @@ accessibility.getFocusedUIAccessibilityElement().then((data: UIAccessibilityElem
 
 ## accessibility.onUIAccessibilityFocusChanged
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 onUIAccessibilityFocusChanged(callback: Callback<UIAccessibilityFocusChangeInfo>): void
 
@@ -3215,7 +3215,7 @@ struct Index {
 
 ## accessibility.offUIAccessibilityFocusChanged
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 offUIAccessibilityFocusChanged(callback?: Callback<UIAccessibilityFocusChangeInfo>): void
 

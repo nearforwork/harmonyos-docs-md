@@ -1,4 +1,4 @@
-# StylusFrameBoost（手写笔跟手性加速功能）
+# StylusFrameBoost (跟手性加速功能)
 
 > phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
 
@@ -20,7 +20,9 @@ import { StylusFrameBoost } from '@kit.Penkit';
 
 forceRefreshOneFrame(action: number): number
 
-提高手写应用程序在高帧率状态下的手写笔书写时延。
+降低手写应用程序在高帧率状态下的手写笔书写时延。
+
+**需要权限：** ohos.permission.STYLUS_FRAME_BOOST
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -39,6 +41,14 @@ forceRefreshOneFrame(action: number): number
 |类型|说明|
 |:-----|:----------------------------------|
 |number|返回查询结果。 0：手写笔跟手性加速成功。 1：手写笔跟手性加速失败。|
+
+**错误码**：
+
+以下错误码的详细介绍请参见[通用错误码](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/errorcode-universal)。
+
+|错误码ID|错误信息|
+|:----|:-----------------------------------------------------------------------------------------------------|
+|201|Permission verification failed. The application does not have the permission required to call the API.|
 
 **示例：**
 

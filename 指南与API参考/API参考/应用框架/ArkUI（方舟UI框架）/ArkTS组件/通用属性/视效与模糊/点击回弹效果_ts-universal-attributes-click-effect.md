@@ -1,6 +1,6 @@
 # 点击回弹效果
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的点击回弹效果。
 > 说明
@@ -11,7 +11,7 @@
 
 ## clickEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clickEffect(value: ClickEffect | null): T
 
@@ -35,7 +35,7 @@ clickEffect(value: ClickEffect | null): T
 
 ## clickEffect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clickEffect(effect: Optional<ClickEffect | null>): T
 
@@ -59,7 +59,7 @@ clickEffect(effect: Optional<ClickEffect | null>): T
 
 ## ClickEffect对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义点击回弹效果。
 
@@ -74,7 +74,7 @@ clickEffect(effect: Optional<ClickEffect | null>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例主要演示不同组件的点击回弹效果。
 
@@ -148,5 +148,5 @@ struct ToggleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/79/v3/zglNWVybQE6mf1i2S-aCpw/zh-cn_image_0000002826633315.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=711E81BBC6D637D08E18C7CB66C3F817B94AF4BD001A83640255413CF200C8B9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/PPzDv9B7Qeiy2vG4s5UsAw/zh-cn_image_0000002829708715.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B90698EDE128CE473C1985680BDDBC27EF0E4E1C2D14BCEE09045AB3C1CABB4)
 

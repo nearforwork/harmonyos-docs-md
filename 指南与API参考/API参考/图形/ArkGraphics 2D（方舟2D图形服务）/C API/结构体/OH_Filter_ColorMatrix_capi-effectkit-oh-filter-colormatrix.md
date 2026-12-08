@@ -1,6 +1,6 @@
 # OH_Filter_ColorMatrix
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```c
 struct OH_Filter_ColorMatrix {
@@ -10,7 +10,7 @@ struct OH_Filter_ColorMatrix {
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 定义一个用来创建滤镜效果的矩阵。
 
@@ -22,11 +22,11 @@ struct OH_Filter_ColorMatrix {
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|描述|
 |:------------|:------------------|

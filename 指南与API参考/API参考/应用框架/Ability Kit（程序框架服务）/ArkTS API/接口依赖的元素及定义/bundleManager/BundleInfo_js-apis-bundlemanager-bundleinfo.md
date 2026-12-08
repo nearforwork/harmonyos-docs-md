@@ -1,6 +1,6 @@
 # BundleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用包信息，可以通过[bundleManager.getBundleInfoForSelf](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager#bundlemanagergetbundleinfoforself)获取自身的应用包信息，其中参数[bundleFlags](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager#bundleflag)指定所返回的[BundleInfo](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bundlemanager-bundleinfo)中所包含的信息。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { bundleManager } from '@kit.AbilityKit';
@@ -17,7 +17,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## BundleInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.BundleManager.BundleFramework.Core
 
@@ -43,7 +43,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## ReqPermissionDetail
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 应用运行时需向系统申请的权限集合的详细信息。
 > 说明
@@ -64,7 +64,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## UsedScene
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述权限的使用场景和时机，帮助开发者合理申请和使用权限。
 
@@ -79,7 +79,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## SignatureInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述应用包的签名信息，可标识应用来源、确保应用完整性，并用于应用安全校验与识别。
 
@@ -96,7 +96,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## AppCloneIdentity^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 描述应用包的身份信息。
 
@@ -109,7 +109,7 @@ import { bundleManager } from '@kit.AbilityKit';
 
 ## AlternateIconInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 描述应用备用图标信息。
 

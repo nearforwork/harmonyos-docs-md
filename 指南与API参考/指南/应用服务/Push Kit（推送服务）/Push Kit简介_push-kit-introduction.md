@@ -22,7 +22,7 @@ Push Kit（推送服务）是华为提供的消息推送平台，建立了从云
 
 推送消息指的是应用**通过Push Kit发送的**，在华为终端设备上显示的通知消息。显示场景主要包括通知中心、锁屏、横幅、桌面图标角标与通知图标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/VBq5SPfxTsamq_0kexW2Ug/zh-cn_image_0000002826632807.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=7F578EEA34E45A5ED35A49FB0E67C24A8A792DEE416DBD41DF4F587B0CE4CFC8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/_7xQJyZDQAKUoU0xIEIE9g/zh-cn_image_0000002829708213.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F8BF3B90653E15AF36928034ECBDF6C39097C55346B58FC80F8F53E81AFE15A)
 
 有关各场景的详细说明请参见[通知提示场景](https://developer.huawei.com/consumer/cn/doc/design-guides/system-features-notification-0000001793074217#section162699204401)。
 
@@ -43,7 +43,7 @@ Push Kit支持以下消息类型：
 
 ## 业务流程
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/uIlp-4mcQyG_z-18-C3Dxw/zh-cn_image_0000002826512865.png?HW-CC-KV=V1&HW-CC-Date=20261130T072729Z&HW-CC-Expire=31536000000&HW-CC-Sign=59AB89AB3D3577127EA26A0C03A490755B812808254F07B37C45441CE39CE21E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/zFDg2d5jSnu1tVsCm_N7aQ/zh-cn_image_0000002829748155.png?HW-CC-KV=V1&HW-CC-Date=20261208T060753Z&HW-CC-Expire=31536000000&HW-CC-Sign=058049F8171685041B9F9C46EFD4307A3E568640499B0AAD6A99CFDFB81486D9)
 
 使用Push Kit的主要业务流程如下：
 

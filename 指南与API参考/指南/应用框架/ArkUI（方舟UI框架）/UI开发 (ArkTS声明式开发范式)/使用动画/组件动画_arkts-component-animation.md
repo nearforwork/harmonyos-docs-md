@@ -34,7 +34,7 @@ struct ComponentDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/sQ4FSyvpS8isp_7M_NRhKA/zh-cn_image_0000002826511501.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=475CE5E49FC2DAD80A25CB77BADFD54324D0A14D9F00BD5555B3EE3333C8EC8E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/ue1Gj8u_SCWNrEJyJQ4KmQ/zh-cn_image_0000002829746779.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=19FAED554D8C5693914F724AD02990E393F5135D9928194669363C5A186CE036)
 
 ## 打造组件定制化动效
 
@@ -348,7 +348,7 @@ export struct TaskSwitchMainPage {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/8hv4QKThRKWAFh_G78DTgw/zh-cn_image_0000002798151506.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F90FB18365446819F2AA13DED1E13626D39C153EECA24A43D8F498F38816962)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/f79Ykw6LTbWH0hCe5RSBnQ/zh-cn_image_0000002801306926.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=F28AF71F158815378055FDC4E3829A18B5F7CC629BDB6063F376AE134E95664C)
 
 通过animateTo可以实现将List中指定的Item替换到首位，List中其余Item依次向下排列。定制List组件动态替换动效的示例代码和效果如下。
 
@@ -524,7 +524,7 @@ struct ListAutoSortExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/jxBMsRLRSQaJGZT4Lpk7Hw/zh-cn_image_0000002797991574.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072737Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4DA4B7733C3A71B6C058395993A156F495B8CF4C6E7DB08DB95E31F00206395)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/q0kTpiSVRRa1v-74ZzgBWQ/zh-cn_image_0000002801146982.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=5CD1DB768A2192EA44CD3CFC35EDD6DB9041BF7194D967E26EC5A0CE4D4C2C6C)
 
 ## 示例代码
 

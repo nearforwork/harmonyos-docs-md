@@ -1,6 +1,6 @@
 # 蓝牙服务子系统错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 2900001 蓝牙服务停止
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Service stopped.
 
 ## 2900003 蓝牙开关关闭
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Bluetooth disabled.
 
 ## 2900004 配置文件不支持
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ Profile not supported.
 
 ## 2900005 蓝牙设备未连接
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ Device not connected.
 
 ## 2900006 超最大连接数
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ The maximum number of connections has been reached.
 
 ## 2900007 异步接口调用超时
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -128,7 +128,7 @@ Asynchronous interface invoking timeout.
 
 ## 2900008 空指针
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -148,7 +148,7 @@ pimpl或proxy为空。
 
 ## 2900009 硬件资源不足
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -170,7 +170,7 @@ Fails to start scan as it is out of hardware resources.
 
 ## 2900010 资源达到上限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -190,7 +190,7 @@ Resources have reached the upper limit.
 
 ## 2900011 操作频繁
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -212,7 +212,7 @@ The operation is busy. The last operation is not complete.
 
 ## 2900013 前置操作超时
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -232,7 +232,7 @@ The user does not respond.
 
 ## 2900014 用户拒绝此操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -252,7 +252,7 @@ User refuse the action.
 
 ## 2900015 参数格式与规范不一致
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -272,7 +272,7 @@ Parameter format mismatch with specification.
 
 ## 2900016 设备未配对
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -292,13 +292,13 @@ Device unpaired.
 
 ## 2900099 操作失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 根据实际错误原因的不同，上报不同的错误信息，具体如下。
 
 ### 操作失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -321,7 +321,7 @@ Operation failed.
 
 ### 无效参数
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -341,7 +341,7 @@ Operation failed. Invalid parameter.
 
 ### GATT特征值为空
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -361,7 +361,7 @@ Operation failed. GATT character is nullptr.
 
 ### 调用接口时前一个接口调用流程未完成
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -381,7 +381,7 @@ Operation failed. Please call the interface only after the previous callback has
 
 ### 对端设备未被发现或被记录
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -401,7 +401,7 @@ Operation failed. Address has not been discovered or recorded.
 
 ### 蓝牙开关已经打开
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -421,7 +421,7 @@ Operation failed. Bluetooth switch state is turn on.
 
 ### 蓝牙开关状态正在切换
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -441,7 +441,7 @@ Operation failed. Bluetooth switch state is turning state.
 
 ### 蓝牙开关在受限状态
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -461,7 +461,7 @@ Operation failed. In restrict bluetooth state.
 
 ### 云设备正在绑定
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -481,7 +481,7 @@ Operation failed. Cloud device is bonding.
 
 ### 设备处于发现流程中或处于已发现状态
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -501,7 +501,7 @@ Operation failed. In DISCOVERYING or DISCOVERY_STARTED state.
 
 ### 由于硬件资源不足无法启动扫描
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -522,7 +522,7 @@ Operation failed. Fails to start scan as it is out of hardware resources.
 
 ### GATT未连接
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -542,7 +542,7 @@ GATT未连接。
 
 ### 业务扫描期间不允许发起连接
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -562,7 +562,7 @@ Operation failed. Not allowed to connect during scanning.
 
 ### 无效蓝牙地址或传输类型
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -582,7 +582,7 @@ Operation failed. Invalid bluetooth addr or transport type.
 
 ### IPC数据传输失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -602,7 +602,7 @@ IPC数据传输失败。
 
 ### 已达到最大连接数
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -622,7 +622,7 @@ Operation failed. Max connections has reached.
 
 ### 设备已连接
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -642,7 +642,7 @@ Operation failed. This device has connected.
 
 ### 设备未连接
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -662,7 +662,7 @@ Operation failed. This device isn't connected.
 
 ### GATT服务端准备写入队列已满
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -682,7 +682,7 @@ GATT客户端写入数据量过大，建议将数据分片写入。
 
 ### 对端设备存在错误行为
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -702,7 +702,7 @@ Operation failed. Remote device has an error.
 
 ### 未注册电量服务监听
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -722,7 +722,7 @@ Operation failed. Unregistered bas observer.
 
 ### 电量服务监听已达最大数量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -742,7 +742,7 @@ Operation failed. Bas observers exceeds the limit.
 
 ### 电量服务请求忙碌
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -764,7 +764,7 @@ Operation failed. Bas request busy.
 
 ### 调用setCharacteristicChangeNotification失败-server端未创建描述符写入监听
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 调用[setCharacteristicChangeNotification](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#setcharacteristicchangenotification)返回错误码2900099时，根据以下场景进行排查。
 
@@ -780,7 +780,7 @@ server端创建[on('descriptorWrite')](https://developer.huawei.com/consumer/cn/
 
 ### 调用setCharacteristicChangeNotification失败-server端未及时应答
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 server端接收到client端发来的描述符请求后，未及时调用[sendResponse](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#sendresponse)接口应答（检查日志是否返回OnSetNotifyCharacteristic关键字），client端setCharacteristicChangeNotification接口处于持续请求的阻塞状态。
 
@@ -800,7 +800,7 @@ server端在接收到client端发来的描述符请求后，及时调用[sendRes
 
 ### 调用setCharacteristicChangeNotification失败-前序异步接口调用未完成
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 调用setCharacteristicChangeNotification接口时，有其它异步接口调用未完成，导致setCharacteristicChangeNotification接口调用被阻塞。排查方式如下：
 
@@ -824,7 +824,7 @@ server端在接收到client端发来的描述符请求后，及时调用[sendRes
 
 ### 调用writeCharacteristicValue失败-前序接口调用未完成
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 当上一个非监听类BLE蓝牙接口（setBLEMtuSize、getServices和setCharacteristicChangeNotification）回调还未返回时写入数据，出现2900099报错提示，导致写入数据失败。
 
@@ -838,7 +838,7 @@ server端在接收到client端发来的描述符请求后，及时调用[sendRes
 
 ### GATT设备重连后接口调用失败-gattClient对象未及时销毁
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 每次重连GATT设备时都会重新创建新的gattClient对象，建立一路新的GATT连接。每次连接关闭后未及时调用[close](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-bluetooth-ble#close)接口销毁gattClient对象实例。
 
@@ -852,7 +852,7 @@ gattClient对象实例未及时销毁，导致每次重连时重复多次调用s
 
 ## 2900100 IPC传输失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -872,7 +872,7 @@ IPC 数据传输失败。
 
 ## 2901000 禁止读操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -892,7 +892,7 @@ Read forbidden.
 
 ## 2901001 禁止写操作
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -912,7 +912,7 @@ Write forbidden.
 
 ## 2901003 GATT未连接
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -932,7 +932,7 @@ GATT处于未连接的状态下执行操作，例如调用[getServices](https://
 
 ## 2901004 GATT传输拥塞
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -952,7 +952,7 @@ GATT处于拥塞状态。
 
 ## 2901005 GATT未加密
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -972,7 +972,7 @@ GATT加密权限不足。
 
 ## 2901006 GATT未认证
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -992,7 +992,7 @@ GATT认证权限不足。
 
 ## 2901007 GATT未授权
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1012,7 +1012,7 @@ GATT未授权。
 
 ## 2901008 GATT服务不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1032,7 +1032,7 @@ GATT服务尚未被添加。
 
 ## 2901054 IO传输失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1052,7 +1052,7 @@ IO传输异常，造成失败。
 
 ## 2902050 开启扫描失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1072,7 +1072,7 @@ BLE扫描已被应用开启。
 
 ## 2902054 广播报文超限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1092,7 +1092,7 @@ The length of the advertising data exceeds the upper limit.
 
 ## 2902055 广播标识符无效
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1112,7 +1112,7 @@ Invalid advertising id.
 
 ## 2903050 HID不在前台
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1132,7 +1132,7 @@ HID application is not in the foreground.
 
 ## 2903051 HID已注册
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1152,7 +1152,7 @@ Another HID application has been registered.
 
 ## 2903052 HID未注册
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -1172,7 +1172,7 @@ HID application does not register.
 
 ## 2903053 HID未连接
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

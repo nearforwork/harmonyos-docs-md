@@ -1,6 +1,6 @@
 # DRM_KeysInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct DRM_KeysInfo {...} DRM_KeysInfo
@@ -8,7 +8,7 @@ typedef struct DRM_KeysInfo {...} DRM_KeysInfo
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 媒体密钥信息。
 
@@ -20,11 +20,11 @@ typedef struct DRM_KeysInfo {...} DRM_KeysInfo
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------|

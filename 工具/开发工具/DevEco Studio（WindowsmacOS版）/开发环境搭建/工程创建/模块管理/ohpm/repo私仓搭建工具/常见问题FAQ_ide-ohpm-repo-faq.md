@@ -4,7 +4,7 @@
 
 * 从[下载中心](https://developer.huawei.com/consumer/cn/download/ohpm-repo)上获取最新ohpm-repo工具包。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/Vvhn_dxeRJCQ0DSjA8daJg/zh-cn_image_0000002793023554.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=D4143CE12AC22C088B7E5B884F74B4902BBD95658F9504E7D8EBA8585BDD20C3 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/C7MgxOQXTXyqAxkhrkEJpw/zh-cn_image_0000002793023554.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=4F4BD5172C8B4CF7F3528F8C5C038D497D1DF1BF03B7301C8749FD6CA3D71CB8 "单击放大")
 * ohpm-repo升级指导：在升级之前请务必进行数据的备份，具体的升级指导文档见：[ohpm-repo版本升级](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo-upgrade)。
 
 ## ohpm-repo启动后如何修改配置文件，并使得修改后配置文件生效
@@ -43,9 +43,9 @@
 1. **账户的注册**
 
    ohpm-repo账户有两种类型：用户类型和管理员类型。ohpm-repo初次启动默认有一个管理员账户：账户名：admin，密码：12345Qq!。
-   * 通过ohpm-repo管理界面的注册按钮新增用户类型： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/bGZIf-YCTraJtjwJEF7pmQ/zh-cn_image_0000002821823519.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=F9FF31428DF3922A45B6A785E69CCD564BE84A7AD70111B6EF2F065B7E8D369D "点击放大")
+   * 通过ohpm-repo管理界面的注册按钮新增用户类型： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/NaLQ7sjTS4mNg2WOvjBKdQ/zh-cn_image_0000002821823519.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=675A93F436BE2B466468B98D3894AAF3CCC6AF409841FF402E5B8D0D6B5BEAD0 "单击放大")
 
-   * 登录任一管理员账户，能够在ohpm-repo的用户管理界面新增用户并管理其他用户（编辑用户信息，删除用户，变更用户类型，重置密码）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/kpMvHxBIQ2Sn8Kzmr-pDzg/zh-cn_image_0000002821743493.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=B6DABA334E50DB156F99D15EC098600DE60E6D6A16991B343296450968BC1632 "点击放大")
+   * 登录任一管理员账户，能够在ohpm-repo的用户管理界面新增用户并管理其他用户（编辑用户信息，删除用户，变更用户类型，重置密码）： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/3cja-PQxRfmSgEW8FT_XJA/zh-cn_image_0000002821743493.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=CCF438208D22713DAD88A07E89EA4D04626B0848166B196AC5AAC25F448B45A7 "单击放大")
 
 2. **账户的权限说明**
    * 系统管理员：允许有多个系统管理员。
@@ -64,11 +64,11 @@
 ### 组织权限：组织成员和组织管理员
 
 1. **组织创建与组织权限的编辑**
-   * 组织的新增和删除：登录系统管理员账户，在组织管理界面，通过新增按钮创建组织，当前系统管理员默认成为该组织的管理员；通过删除按钮删除组织。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/Ld4v8giWRoq0gRISpSI4ug/zh-cn_image_0000002792863578.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=91F4C6D2242DBDECDD9F72F7AC29F1C2B68597A55452D158561375818C7903FC "点击放大")
+   * 组织的新增和删除：登录系统管理员账户，在组织管理界面，通过新增按钮创建组织，当前系统管理员默认成为该组织的管理员；通过删除按钮删除组织。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a3/v3/0Md442ByQWmP0sjuMzUixA/zh-cn_image_0000002792863578.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=E73ADEAC0C085D9AE9B27166CFB39FA5B1A77CC2162D1C74753E2F9CE3E4EFB6 "单击放大")
 
-   * 组织普通成员的添加和删除：登录组织管理员的账户，在组织管理界面，选中需要添加用户的组织的详情按钮，然后在成员界面通过新增按钮添加组织成员，通过删除按钮删除组织成员。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/ClALnMpuT6eUC-eU2woV4g/zh-cn_image_0000002792863572.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD3FE518713A7A8FFC0B1AFDECAD7DE77518BD0154AE5F65CC65DCC177E80562 "点击放大")
+   * 组织普通成员的添加和删除：登录组织管理员的账户，在组织管理界面，选中需要添加用户的组织的详情按钮，然后在成员界面通过新增按钮添加组织成员，通过删除按钮删除组织成员。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/U_ilCnXpRp-5oQrTjIuTVw/zh-cn_image_0000002792863572.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=3AE6F24A7C76317A33B1DFF4E85F33473534953E7E875E092583A5C4A7ABFB8C "单击放大")
 
-   * 组织管理员的添加和删除：登录系统管理员账户，在组织管理界面，选中需要添加用户的组织的编辑组织管理员按钮，然后在编辑组织管理员界面通过新增组织管理员按钮添加组织管理员，通过删除按钮删除组织管理员。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/92/v3/YXLHwtMkSLevX86AzUHn1w/zh-cn_image_0000002792863582.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7FA4596CD7170877FB80227C71C73ACCFB60CE5442547957B6CE88ACF68E12B "点击放大")
+   * 组织管理员的添加和删除：登录系统管理员账户，在组织管理界面，选中需要添加用户的组织的编辑组织管理员按钮，然后在编辑组织管理员界面通过新增组织管理员按钮添加组织管理员，通过删除按钮删除组织管理员。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/-K4Wxk3hRdaRXBhEkPRvKw/zh-cn_image_0000002792863582.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=A972DF2C1B726821548CAA091547C46978C5E0435D9D66F60F2DCEED6F498618 "单击放大")
 
 2. **组织的权限说明**
    * 组织用户：允许有多个组织用户。
@@ -101,7 +101,7 @@ ohpm-repo的数据包括两部分：
 * 元数据：可以存放在本地文件（fileDb）和mysql数据库（mysql）。
 * 三方包数据：可以存放在本地文件（file storage）,sftp服务器（sftp storage）和自定义插件存储（custom storage，包括各种云存储）。 元数据和三方包数据的存储方法不能够随意搭配，匹配规则和支持的ohpm-repo版本信息见下图：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/rLIqYv5gSEqAOsg1XrTrFQ/zh-cn_image_0000002821823491.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BCA31F654F186ADFF4689434E8814FB9AA905DA715913B47D5DBABCC63BCF85 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/sjhBvbL6QO-CieGj0ynBmg/zh-cn_image_0000002821823491.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=C22DB895B00B444E394FC9C69C494B294406B713100986D70C51B998EB3D2623 "单击放大")
 
   存储方式的变更：如果元数据和包数据的存储位置需要改变，可以通过数据迁移指导进行完成。
 
@@ -129,7 +129,7 @@ ohpm在执行publish，unpublish和dist-tags等需要修改ohpm-repo数据库内
 
 * **现象** ：在git-bash终端下运行ohpm publish命令出现 "The content of private key in the key_path error"错误，报错截图为：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/skIh6pXrQI-KPG7ICjH7wQ/zh-cn_image_0000002793023526.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=705B805B3B64AABDEA2A154AF0AB979B4464931635FC4E916168BBAEA2A5134B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/szXAKoHiSYeQ9haFazXlwQ/zh-cn_image_0000002793023526.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=18ACBA3F6E001F2FD966384412F019490A2D59D8A1E73A7F2101CD6F1BA8EE8A "单击放大")
 * **原因分析**：使用ohpm publish命令上传包时，此时如果使用ssh证书密码认证，程序需要通过TTY流读取用户输入的密码，git安装的版本过低其携带的git-bash会导致TTY流丢失，从而出现该错误。
 * **解决方法** ：
   * 方法一：从git官网下载安装最新版本git，使用最新版本携带的git-bash终端进行操作。
@@ -166,7 +166,7 @@ ohpm在执行publish，unpublish和dist-tags等需要修改ohpm-repo数据库内
 
 ### 在执行ohpm-repo install或者ohpm-repo start的时候报错：server install failed: YAMLException: bad indentation of a mapping entry
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/4nrJi6LiQUyiYfDnG-3p5g/zh-cn_image_0000002792863558.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAAC9FA47161376E078DF89BB987A61043DE540878419A0308AEC8E94A560DCD "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/sc0XZ9uHTg-kth4TJ_wMEQ/zh-cn_image_0000002792863558.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA8646D3ADCE761BB215ADBEA9607DC9A1C769E03CFBFCD58F9C706E561EFBC8 "单击放大")
 
 ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错信息中会提示出错误的位置。
 
@@ -185,7 +185,7 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
 
 * **现象** ：报错信息如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/dg_LYzf9RP2EbkUgDVJ_1A/zh-cn_image_0000002821823505.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=1101D5887E08FA0CA2D9D7724FD458B38ED0130D46C819AC0EA82176F653537C "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/ZBiI03QQRSqZyJjgybPZPw/zh-cn_image_0000002821823505.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E9AD871F47FAA687DD6F3116F5F304B02E4E6074DCEB068FF6FEDE639A8F386 "单击放大")
 * **原因分析**：部署ohpm-repo的机器没有配置server，使用的是默认的server，host为localhost，在其他机器中不能访问。
 * **解决方法**：修改部署ohpm-repo机器A的配置文件，添加store.config.server的配置。建议手动修改host为本机的ip/域名，例如listen为0.0.0.0:8088，故server需配置为http://<本机ip/域名>:8088。
 
@@ -193,7 +193,7 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
 
 * **现象** ：报错信息如下：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/06/v3/7lwrndWSSGmBWjHurfu_4Q/zh-cn_image_0000002821823479.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=761CE6F4AA17798F949DE6C3974754CD8E76D5C08F3B48C3CAA20CF3BF81F985 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/GR1ocKzqQDe0EPsDTKQeDw/zh-cn_image_0000002821823479.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A2DBFDF36509BEF9DDAF70813C0442591947715DECF86A6191003EF86FDF0AA "单击放大")
 * **原因分析**：在ohpm-repo私仓部署根目录deploy_root中，加密组件meta文件受到损坏，处于失效状态。ohpm-repo私仓中，uplink的代理地址信息和证书认证的公钥信息均通过meta加密组件进行加密存储。
 * **解决方法** ：
   * 如果是版本升级导致的问题，请找回上一个版本中meta文件，替换当前版本的meta文件。
@@ -247,7 +247,7 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
 
 * **解决方法** ：有一些三方包包含组织名，只有发布包的用户在该组织下才具有发包的能力。报错信息表明已经有管理员账户添加了该包组织，但是当前账户没有在该组织的成员里面。在ohpm中包的命名格式为@<group>/<package_name>，其中<group>为组织名，找到创建<group>组织的负责人账户，然后负责人账户登录ohpm-repo管理界面，进入组织的详情里，添加需要发包的账户为组织的成员，成员即可发布具有对应组织名的包。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/-508c4KpSkeFTQSyerjQ0w/zh-cn_image_0000002821743469.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=952A4A23AF24BFF816473DE64190AEE5EFDE71B5346E16DDF79618CF4EFF9F84 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/L6OH1SxVT0a4dn1YYee0rg/zh-cn_image_0000002821743469.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B871AD4145A37F92A065BB1C8E40A3C0B7B755B22DC6D27C8F4C9A9280F90A4 "单击放大")
 
 ### 报错：ohpm ERROR: HttpCode 404 Not Found
 
@@ -267,7 +267,7 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
 
 * **现象** ：ohpm执行publish命令，命令行报错信息为：Same ohpm package is exists!
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/52DzOPakQcGy0QXhPeru7A/zh-cn_image_0000002792863568.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=C0C479DD35402B3BE630503111F8E445AB6FC6D3F252C6A6750A0723E6DF6D8B "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/4-TIG9UeTEeWdWBmiEQMKg/zh-cn_image_0000002792863568.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C6A79404F3D76C123DBC4F3E70B6D133A622E1C6F9834D9D1DB40D5D900889F "单击放大")
 * **原因分析**：对没有组织三方库进行升级时，只能由原来发包用户升级，不能变更其他用户升级。
 * **解决方法**：使用原来发包用户可以继续升级上传，不能变更用户对已经上传的包升级；如果需要支持不同用户升级上传包，包名必须带有组织名。
 
@@ -289,9 +289,9 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
 
 ### ohpm-repo配置uplink后，执行install命令下载uplink所配置仓库中的包失败
 
-* 当添加了uplink的时候，首先确认是否在管理仓库的地方，选用了新增的uplink，下图表示新增的uplink没有被选中，uplink处为空： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/ZZakNsN-TVeNYO-L3UMqBw/zh-cn_image_0000002821823487.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=B48B8A204FBD5AF562B9882E68B5809BBD91DE23C758E395BB39480A9CF9FAD4 "点击放大")
+* 当添加了uplink的时候，首先确认是否在管理仓库的地方，选用了新增的uplink，下图表示新增的uplink没有被选中，uplink处为空： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/8AKOWP5wQre8p6LCNeFxdQ/zh-cn_image_0000002821823487.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3E81BA299C0A0DB5FD5F794E1AAC591EA9262C7536CA8428C81B22F16BCEEDA "单击放大")
 
-* 如果新增的uplink中存在所需的三方包，但是下载不下来，可能是需要配置uplink的代理信息，配置位置如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/v55tGpRVQWeSXSMtEA5L3A/zh-cn_image_0000002821743461.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=A62BDF4356D91BC27B5A6542A7D647D576AF533F4118133CCCB976C885358536 "点击放大")
+* 如果新增的uplink中存在所需的三方包，但是下载不下来，可能是需要配置uplink的代理信息，配置位置如下： ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/epxRh_VeT-OLR91MRoj75A/zh-cn_image_0000002821743461.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A3FB4E93A3026CC84B73A9B86815BC3D52BC158F8FF140908B90C5560068910 "单击放大")
 
 ## 访问ohpm-repo私仓管理界面报错
 
@@ -299,7 +299,7 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
 
 * **现象** ：访问ohpm-repo私仓管理界面的页面功能，报错"非法请求"。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b5/v3/CTcmJnUNTX6Y5uGHtOOJhg/zh-cn_image_0000002821823481.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=498F5D52E20F7065521EF766491B720096A537C7C471E6D7CDF556EECEB9C052 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/36/v3/-eAuv08MTJaG2Xb8yxbSDw/zh-cn_image_0000002821823481.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=9B72BD22D9C891CE54E294CABB18D37E8E8921B5506E86CF8EB7CDA6CCC435CE "单击放大")
 
 
 * **原因分析**：从ohpm-repo私仓5.0.2版本开始，新增接口防重放攻击机制，该机制将校验ohpm-repo私仓所有涉及修改数据请求中的时间戳。若请求携带的时间戳与服务器当前时间相差超过1分钟（超前或滞后），系统将拒绝该请求，并返回"非法请求"错误。
@@ -309,9 +309,9 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
 
 * **现象** ：打开ohpm-repo私仓管理界面，访问仓库管理页面中uplink代理配置页面，或访问认证管理页面中证书认证配置页面，报错"加密组件无效"，且已经配置的信息被清空。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/03VzakDsQ0SedRKb9TcQPQ/zh-cn_image_0000002821823467.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=F47278B2BA813FCBD0B1B0E90C96CE537B4E0F38F01786EE4597D8C34903539F "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/VBgcOZRbTuWkorehJ0b7TQ/zh-cn_image_0000002821823467.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=C9CB52FE483EC21167AB184122E4E5CAB62410017424D60678EE39EDA1BB2E79 "单击放大")
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/9WVqyJDoRa2L6Flee3GCbQ/zh-cn_image_0000002821743509.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=52D68BF309CACD2C0C003A4A95265F7A8746219029B64CC6286DF19AFB579822 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/_FyeYzfmTJ2lhij7H7_mtg/zh-cn_image_0000002821743509.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=C05F0A12BB024F7505352FE0D89B458B0096F858B5ED3630AEFA149D1D139304 "单击放大")
 
 * **原因**：uplink代理的地址信息和证书认证的公钥信息存储均需要加密，加密组件为ohpm-repo私仓部署根目录deploy_root中的meta文件。如果加密时的meta文件和解密时的meta文件不一致，会导致解密数据失败。
 * **解决方法** ：
@@ -327,9 +327,9 @@ ohpm-repo的配置文件config.yaml中配置缩进格式不对，并且在报错
 
 * **现象** ：访问ohpm-repo私仓管理界面，在ohpm-repo管理界面报错"非法请求"，在ohpm-repo运行日志报错："verify reverse proxy usage: set "use_reverse_proxy" to false in config.yaml if not used, or refresh "x-forwarded-for" in Nginx if it is."。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/2YI9871SSjqfm3qzaMGy3g/zh-cn_image_0000002821743491.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=13FEE79D337D6858261A42CD4930DA48B83B60BBF15ED5A1CCCFAEB10F9245D2)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/sIsEJ3vvSai5TmHH4WBEoQ/zh-cn_image_0000002821743491.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=EBC61A84520C8BA8EF00ECAA5E7E99F12EA9CAF1DFCD937BA036018612B8245C)
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/93Otj41jTfyVsJYyGur-kw/zh-cn_image_0000002792863574.png?HW-CC-KV=V1&HW-CC-Date=20261128T013708Z&HW-CC-Expire=31536000000&HW-CC-Sign=1882042F0E612DE6498C60BD2E84536FD38AF546774400B74634725E21D4FB24 "点击放大")
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/u8xK9sB9QxS7geo8geXVCg/zh-cn_image_0000002792863574.png?HW-CC-KV=V1&HW-CC-Date=20261208T063339Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D52AC9653A158299290C1458CD5A2A157D28552DB3F773B00391892D6965C88 "单击放大")
 
 
 * **原因分析** ：在ohpm-repo私仓5.0.7版本中，配置文件新增配置项[use_reverse_proxy](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-ohpm-repo-configuration#section1074004784011)，用于判断是否已使用反向代理。如果配置use_reverse_proxy值为true，但未使用反向代理或者在配置反向代理时未刷新x-forwarded-for值，将导致从请求头获取到x-forwarded-for值为空，报此错误。

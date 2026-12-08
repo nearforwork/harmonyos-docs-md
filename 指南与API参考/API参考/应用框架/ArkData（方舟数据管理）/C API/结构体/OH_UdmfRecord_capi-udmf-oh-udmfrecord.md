@@ -1,6 +1,6 @@
 # OH_UdmfRecord
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_UdmfRecord OH_UdmfRecord
@@ -8,7 +8,7 @@ typedef struct OH_UdmfRecord OH_UdmfRecord
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义统一数据对象中记录数据的数据结构，称为数据记录。
 

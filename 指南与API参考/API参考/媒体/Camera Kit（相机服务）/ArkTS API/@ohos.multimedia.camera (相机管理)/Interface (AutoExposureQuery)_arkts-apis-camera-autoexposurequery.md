@@ -1,6 +1,6 @@
 # Interface (AutoExposureQuery)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 针对设备的自动曝光特性提供了一系列查询功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -19,7 +19,7 @@ import { camera } from '@kit.CameraKit';
 
 ## isExposureModeSupported^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 isExposureModeSupported(aeMode: ExposureMode): boolean
 
@@ -69,7 +69,7 @@ function isExposureModeSupported(photoSession: camera.PhotoSession): boolean {
 
 ## getExposureBiasRange^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getExposureBiasRange(): Array<number>
 
@@ -113,7 +113,7 @@ function getExposureBiasRange(photoSession: camera.PhotoSession): Array<number> 
 
 ## isExposureMeteringModeSupported^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 isExposureMeteringModeSupported(aeMeteringMode: ExposureMeteringMode): boolean
 

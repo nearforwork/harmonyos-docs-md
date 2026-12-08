@@ -354,15 +354,15 @@ Tid:2918, Name:example.sceneboard
 
 首先找到上报APP_INPUT_BLOCK的时间点，大约在13:40:59.448。事件上报完后，dfx将卡死的scb杀掉。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/Whh4j1meSgON7xzMIhcctA/zh-cn_image_0000002370565628.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=23612BA45401AE926D3AAC548B7FF36FBA37E6CF0840D7868089DF733D6DAA93)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/W9FCc-K7TNeOM8_EFLytPg/zh-cn_image_0000002800525722.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=B18A60373D51FD9AF646D3E55EC29AD71674FDB7E0CFAAB0A7C364671B6EA3DD)往前推6s左右，可以看到在14:40:53.498左右，有一个点击事件发给了scb。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/2hUREDZwRKe5R65bzg91Dg/zh-cn_image_0000002404125265.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=CED705CB3539955B6C95D85C67AFECCD7EBE08D42DB7F646F49569584E0B1A9F)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/FLNrWN9gSb-hjX5Uke2_vQ/zh-cn_image_0000002829085591.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=D8D52CB739DE33C2565DBA4C7672B0C9CBF9E8060B05E7D2E25505F6E2D743FC)这之间的6s存在大量的scb日志，判断是在进行更新渲染。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/DLcWz9sGSGGTIS5Xzx2GJA/zh-cn_image_0000002411349608.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB87B273EE0D29FAB310EF09C180B2B90EB00AF5F98159C4A9FE4D4FF0CD8D36)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/2Mci431WQfS3vnAM70RFxQ/zh-cn_image_0000002829205531.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=365A32BA6E78C249ED51235513DEF923465D48B13F662C4BC2599F2C1207EE3A)
 
 查看对应时间点的trace：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/jj4mhLUPR4ywgmV08DX33Q/zh-cn_image_0000002404045457.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=16B156FB306407216C1E172F4217BC579B5FCA0D82840C465CFC606260431122)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/KZMDC38STN6NOrcQ6wG-nw/zh-cn_image_0000002800525724.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBEFCAAC6E8A788F4371BA4DBAD7AD3BE2578C096221DD9DCC1D1ED1E98462B9)发现scb主线程被占满，非常繁忙。耗时较长的任务是**CustomNodeUpdate SwiperPage**，后续需排查该组件里为何一直在刷新。
 
 对应领域排查后发现：swiperPage上将themeStyle加入到了key里面，key变化就会触发控件新建流程。
 
@@ -535,7 +535,7 @@ Tid:5235, Name:edialibrarydata
 
 查看对应时间点的流水信息：进程调用datashare加载云图后卡死，与堆栈信息吻合。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/eLhc1KMMTdibhA_4UyKOgg/zh-cn_image_0000002370565632.png?HW-CC-KV=V1&HW-CC-Date=20261130T080536Z&HW-CC-Expire=31536000000&HW-CC-Sign=01BB8B8E563E7952C4304C5BB2780969E43F29FFB4015EFEDDA7869990E299A7)查看具体代码：
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/WbkHaojaQJKgKnV0WjvmZw/zh-cn_image_0000002800685674.png?HW-CC-KV=V1&HW-CC-Date=20261207T043208Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D49FDECF79833673F1911BD097064C0D8F1093144A297B7F1A16A478AD87D16)查看具体代码：
 
 在循环中同步加载fileUri是不合理的，当弱网环境或者同时加载大量数据时，极易出现卡死情况，应用侧需进行整改。
 

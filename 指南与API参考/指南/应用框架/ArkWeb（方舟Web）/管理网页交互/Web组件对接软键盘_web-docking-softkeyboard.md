@@ -185,11 +185,11 @@ struct WebComponent {
 
    **图1** Web组件网页默认软键盘避让模式
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/QIxs54YpQA2c1A2l7Y3Wrw/zh-cn_image_0000002797991844.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=5A7CE16CD772EB73C6BB2A48F493D7B39DB2291B0A2D3B7161B3256C9C9BBFAE)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/93t1SiUhQ2GgougI_Ql-bA/zh-cn_image_0000002801147244.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=AE3579C0534EEB17B00E4351ACFC87D0A6747F916638BFEFE6FD423AB70B1452)
 
    **图2** Web组件网页跟随ArkUI软键盘避让模式
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/bRIAd0TmT-Cc36bAwIXM_w/zh-cn_image_0000002826631715.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C47997930AC113B2634BDB3AFEF84BFD8ACE4DCD661E2D7B974817C58CCAC92)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/blSFpNY9QuW_Dcef7aFTTA/zh-cn_image_0000002829707103.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=DDBA936EE625983F37B069E875B29F8B1B68D4C65A6227B0EC2789E97650B87B)
 2. 在UIContext的键盘避让模式为Offset模式时，应用可通过[WebKeyboardAvoidMode()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-e#webkeyboardavoidmode12)设置ArkWeb组件的键盘避让模式。Web组件的[WebKeyboardAvoidMode()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-basic-components-web-e#webkeyboardavoidmode12)接口优先级高于W3C侧virtualKeyboard.overlayContent。
 
    * RESIZE_VISUAL：仅调整可视视口的大小，而不调整布局视口的大小。
@@ -231,7 +231,7 @@ struct WebComponent {
 
    **图3** Web组件网页自身软键盘避让模式
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/f862lQF6Rd-RAR1Bmz3Zow/zh-cn_image_0000002826511775.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DB08C70E291EFB8B69600B9E98FAC4819B00A264C156F9FFD51C8BE7EDE5F23)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/e1forRVPRtalyTfOU7DF2g/zh-cn_image_0000002829747043.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=BD86A671862761FCE968AB500A4B3CA309481F7436009351810BE40906BFA093)
 3. 在软键盘弹出时，为使Web组件不发生避让行为，可通过调用[expandSafeArea()](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-expand-safe-area#expandsafearea)设置Web组件扩展安全区域。更多详细示例可参考[网页中安全区域计算和避让适配](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/web-safe-area-insets)。
 
    ```TypeScript
@@ -437,13 +437,13 @@ ArkWeb自定义键盘的示例效果如图4、图5和图6所示。
 
 **图4** ArkWeb自定义键盘数字键盘
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/61/v3/UhXj_ml5QZWGa-4ICHWzNQ/zh-cn_image_0000002798151776.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B67B99E005C2CC117B3D013F18A2C4EB73AD81B87813C7D7737915AB9F55DA5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/Pz7jTBYHSmKWajIG41uJig/zh-cn_image_0000002801307192.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=E01F6ACE3558EBA3114EDE2AAA463C73E099A24CFE440A23DAB6DADD34FB0FCF)
 
 **图5** ArkWeb自定义键盘字母键盘
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f5/v3/vqF391PtTDOoGS-r6fxt3w/zh-cn_image_0000002797991846.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=7DDA125577A8609594F7D0EC5A91383EE549CB06D3EECB406B5A6B756F3A1ED6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/-gz7hlHSQu2UT4AqCRJnaQ/zh-cn_image_0000002801147246.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=6460D9480B68AB6CB7EAA27DC679F947D5CA91E9D52EEEBA21BC44DB2D2E4EB5)
 
 **图6** ArkWeb自定义键盘符号键盘
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4a/v3/IV5A3ID2T7a0Ml9rgIbHVQ/zh-cn_image_0000002826631717.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCB389342D620505DE59A31F214312002E2B6E610B3DC66F100349999156681F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1/v3/5UI1WmMvQtKT_PBe0MCf7Q/zh-cn_image_0000002829707105.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=F802BDBDAE46F80ED5C0D678CEE5E3A08BE0C545C6B480210DECE1D245CD44EB)
 

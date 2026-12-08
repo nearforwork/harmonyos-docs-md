@@ -1,6 +1,6 @@
 # @ohos.security.cert (证书模块)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书算法库框架提供证书相关接口。其中，依赖加解密算法库框架的基础算法能力的部分，详细接口说明可参考[@ohos.security.cryptoFramework (加解密算法库框架)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-cryptoframework)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { cert } from '@kit.DeviceCertificateKit';
@@ -18,7 +18,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## CertResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示执行结果的枚举。
 
@@ -58,7 +58,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DataBlob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 二进制数据的封装接口，核心字段data为Uint8Array类型。
 
@@ -72,7 +72,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## DataArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 数据数组的列表。
 
@@ -86,7 +86,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## EncodingFormat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书编码格式的枚举。
 
@@ -102,7 +102,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## EncodingBaseFormat^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示生成证书相关数据的编码格式的枚举。
 
@@ -117,7 +117,7 @@ import { cryptoFramework } from '@kit.CryptoArchitectureKit';
 
 ## CsrAttribute^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义CSR属性。
 
@@ -134,7 +134,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 ## CsrGenerationConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于生成CSR的配置参数，包含主体名称、扩展、摘要算法、输出格式等。
 
@@ -161,7 +161,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 ## CertItemType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示获取证书字段的枚举。
 
@@ -179,7 +179,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 ## ExtensionOidType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书扩展OID类型的枚举。
 
@@ -195,7 +195,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 ## ExtensionEntryType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书扩展项类型的枚举。
 
@@ -211,7 +211,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 ## EncodingType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示获取编码格式的枚举。
 
@@ -225,7 +225,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 ## EncodingBlob
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示一个编码后的二进制数据块。
 
@@ -240,7 +240,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 ## CertChainData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书链数据，在证书链校验时，作为入参传入。
 
@@ -256,7 +256,7 @@ CSR属性字段，当前仅支持字符串类型的属性字段，属性值添�
 
 ## GeneralNameType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者备用名称"（Subject Alternative Name）及其他扩展项中。
 
@@ -278,7 +278,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## GeneralName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示X.509 GeneralName，定义在RFC 5280中，可出现在Subject Alternative Name等扩展中。
 
@@ -293,7 +293,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## X509CertMatchParameters^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于匹配证书的过滤参数。如果参数中任一项都未指定，则匹配所有证书。
 
@@ -322,7 +322,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## X509CRLMatchParameters^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于匹配证书吊销列表的过滤参数。如果参数中任一项都未指定，则匹配所有证书吊销列表。
 
@@ -340,7 +340,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## CertChainBuildParameters^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书链创建参数。
 
@@ -356,7 +356,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## CertChainBuildResult^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书链创建结果。
 
@@ -371,7 +371,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## X509TrustAnchor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示X.509信任锚，用于校验证书链。使用信任锚中的证书或者公钥作为可信根，对证书链进行校验。
 
@@ -388,7 +388,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## RevocationCheckOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书链在线校验证书吊销状态选项的枚举。
 
@@ -406,7 +406,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## ValidationPolicyType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书链在线校验策略的枚举。
 
@@ -421,7 +421,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## KeyUsageType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书中密钥用途的枚举。
 
@@ -443,7 +443,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## CertRevocationFlag
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示证书吊销检查标志的枚举。
 
@@ -464,7 +464,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## OcspDigest
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示OCSP摘要算法的枚举。
 
@@ -486,7 +486,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## X509CertRevokedParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示证书吊销检查参数。
 
@@ -509,7 +509,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## CertValidationParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示证书验证参数。
 
@@ -539,7 +539,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## CertValidationResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示证书验证结果。
 
@@ -557,7 +557,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## RevocationCheckParameter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书链校验证书吊销状态的参数。
 
@@ -577,7 +577,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## CertChainValidationParameters^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书链校验的参数。
 
@@ -597,7 +597,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## CertChainValidationResult^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示证书链校验的返回值。
 
@@ -612,7 +612,7 @@ X.509中定义的GeneralName类型的枚举，这些类型可出现在"使用者
 
 ## Pkcs12Data^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
@@ -628,7 +628,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## Pkcs12ParsingConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示解析PKCS #12的配置。
 
@@ -646,7 +646,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## PbesEncryptionAlgorithm^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 表示基于密码的加密算法枚举。
 
@@ -662,7 +662,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## PbesParams^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 表示基于密码的加密算法参数，当前仅支持PBES2。
 
@@ -678,7 +678,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## Pkcs12MacDigestAlgorithm^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 表示PKCS #12的MAC摘要算法枚举。
 
@@ -694,7 +694,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## Pkcs12CreationConfig^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 表示创建PKCS #12的配置。
 
@@ -714,7 +714,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## CmsContentType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Cms内容类型的枚举。
 
@@ -727,7 +727,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## CmsContentDataFormat^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Cms内容数据格式的枚举。
 
@@ -742,7 +742,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## CmsFormat^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示CMS编码格式的枚举。
 
@@ -757,7 +757,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## CmsRsaSignaturePadding^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 表示RSA类型CMS签名填充方式的枚举。
 
@@ -772,7 +772,7 @@ P12（PKCS #12）数据，包含私钥、证书和其他证书。
 
 ## CmsKeyAgreeRecipientDigestAlgorithm^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 CMS KeyAgree类型接收者摘要算法的枚举。
 
@@ -788,7 +788,7 @@ CMS KeyAgree类型接收者摘要算法的枚举。
 
 ## CmsRecipientEncryptionAlgorithm^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 CMS封装数据的内容加密算法的枚举。
 
@@ -807,7 +807,7 @@ CMS封装数据的内容加密算法的枚举。
 
 ## CmsCertType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 从CMS中获取证书不同类型的枚举。
 
@@ -822,7 +822,7 @@ CMS封装数据的内容加密算法的枚举。
 
 ## PrivateKeyInfo^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示私钥信息。
 
@@ -837,7 +837,7 @@ CMS封装数据的内容加密算法的枚举。
 
 ## CmsSignerConfig^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示Cms签名者的配置选项。
 
@@ -853,7 +853,7 @@ CMS封装数据的内容加密算法的枚举。
 
 ## CmsKeyTransRecipientInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 CMS封装数据的KeyTrans接收方信息。
 
@@ -867,7 +867,7 @@ CMS封装数据的KeyTrans接收方信息。
 
 ## CmsKeyAgreeRecipientInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 CMS封装数据的KeyAgree接收方信息。
 
@@ -882,7 +882,7 @@ CMS封装数据的KeyAgree接收方信息。
 
 ## CmsRecipientInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 CMS封装数据的接收者信息。
 > 说明
@@ -900,7 +900,7 @@ CMS封装数据的接收者信息。
 
 ## CmsGeneratorOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示生成CMS消息的配置选项。
 
@@ -916,7 +916,7 @@ CMS封装数据的接收者信息。
 
 ## CmsVerificationConfig^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 CMS验签的配置。
 
@@ -933,7 +933,7 @@ CMS验签的配置。
 
 ## CmsEnvelopedDecryptionConfig^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 CMS解封装的配置。
 
@@ -950,7 +950,7 @@ CMS解封装的配置。
 
 ## cert.createX509Cert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX509Cert(inStream : EncodingBlob, callback : AsyncCallback<X509Cert>) : void
 
@@ -1020,7 +1020,7 @@ cert.createX509Cert(encodingBlob, (error, _x509Cert) => {
 
 ## cert.createX509Cert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX509Cert(inStream : EncodingBlob) : Promise<X509Cert>
 
@@ -1094,13 +1094,13 @@ cert.createX509Cert(encodingBlob).then(_x509Cert => {
 
 ## X509Cert
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供用于X.509证书操作的API。
 
 ### verify
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(key : cryptoFramework.PubKey, callback : AsyncCallback<void>) : void
 
@@ -1186,7 +1186,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### verify
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(key : cryptoFramework.PubKey) : Promise<void>
 
@@ -1271,7 +1271,7 @@ cert.createX509Cert(encodingBlob).then(x509Cert => {
 
 ### getEncoded
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
@@ -1347,7 +1347,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getEncoded
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded() : Promise<EncodingBlob>
 
@@ -1420,7 +1420,7 @@ cert.createX509Cert(encodingBlob).then(x509Cert => {
 
 ### getPublicKey
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPublicKey() : cryptoFramework.PubKey
 
@@ -1494,7 +1494,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### checkValidityWithDate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkValidityWithDate(date: string) : void
 
@@ -1574,7 +1574,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getVersion
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVersion() : number
 
@@ -1633,14 +1633,14 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getSerialNumber^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSerialNumber() : number
 
 表示获取X.509证书序列号。
 > 说明
 >
-> 从API版本9开始支持，从API版本10开始废弃，建议使用[getCertSerialNumber](#getcertserialnumber10)替代。
+> 从API版本9开始支持，从API版本10开始废弃，建议使用[getCertSerialNumber()](#getcertserialnumber10)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -1694,7 +1694,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getCertSerialNumber^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertSerialNumber() : bigint
 
@@ -1768,7 +1768,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getIssuerName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIssuerName() : DataBlob
 
@@ -1849,7 +1849,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getIssuerName^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getIssuerName(encodingType: EncodingType): string
 
@@ -1944,7 +1944,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getSubjectName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSubjectName(encodingType?: EncodingType) : DataBlob
 
@@ -2041,7 +2041,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getNotBeforeTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNotBeforeTime() : string
 
@@ -2117,7 +2117,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getNotAfterTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNotAfterTime() : string
 
@@ -2193,7 +2193,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getSignature
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignature() : DataBlob
 
@@ -2269,7 +2269,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getSignatureAlgName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgName() : string
 
@@ -2345,7 +2345,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getSignatureAlgOid
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgOid() : string
 
@@ -2421,7 +2421,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getSignatureAlgParams
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgParams() : DataBlob
 
@@ -2513,7 +2513,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getKeyUsage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getKeyUsage() : DataBlob
 
@@ -2598,7 +2598,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getExtKeyUsage
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtKeyUsage() : DataArray
 
@@ -2685,7 +2685,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getBasicConstraints
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBasicConstraints() : number
 
@@ -2745,7 +2745,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getSubjectAltNames
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSubjectAltNames() : DataArray
 
@@ -2835,7 +2835,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getIssuerAltNames
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIssuerAltNames() : DataArray
 
@@ -2923,7 +2923,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### getItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getItem(itemType: CertItemType) : DataBlob
 
@@ -3008,7 +3008,7 @@ cert.createX509Cert(encodingBlob, (error, x509Cert) => {
 
 ### match^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 match(param: X509CertMatchParameters): boolean
 
@@ -3115,7 +3115,7 @@ async function matchX509Cert() {
 
 ### getCRLDistributionPoint^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCRLDistributionPoint(): DataArray
 
@@ -3193,7 +3193,7 @@ async function certGetCRLDistributionPoint() {
 
 ### getIssuerX500DistinguishedName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIssuerX500DistinguishedName(): X500DistinguishedName
 
@@ -3280,7 +3280,7 @@ async function certGetIssuerX500DistinguishedName() {
 
 ### getSubjectX500DistinguishedName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSubjectX500DistinguishedName(): X500DistinguishedName
 
@@ -3367,7 +3367,7 @@ async function certGetSubjectX500DistinguishedName() {
 
 ### toString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -3454,7 +3454,7 @@ async function certToString() {
 
 ### toString^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 toString(encodingType: EncodingType): string
 
@@ -3546,7 +3546,7 @@ async function certToString() {
 
 ### hashCode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hashCode(): Uint8Array
 
@@ -3633,7 +3633,7 @@ async function certHashCode() {
 
 ### getExtensionsObject^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtensionsObject(): CertExtension
 
@@ -3720,7 +3720,7 @@ async function certGetExtensionsObject() {
 
 ## cert.createCertExtension^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createCertExtension(inStream : EncodingBlob, callback : AsyncCallback<CertExtension>) : void
 
@@ -3783,7 +3783,7 @@ cert.createCertExtension(encodingBlob, (error, _certExt) => {
 
 ## cert.createCertExtension^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createCertExtension(inStream : EncodingBlob) : Promise<CertExtension>
 
@@ -3850,13 +3850,13 @@ cert.createCertExtension(encodingBlob).then(_certExt => {
 
 ## CertExtension^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供操作X.509证书扩展的API。
 
 ### getEncoded^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded() : EncodingBlob
 
@@ -3925,7 +3925,7 @@ cert.createCertExtension(encodingBlob, (error, certExt) => {
 
 ### getOidList^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getOidList(valueType : ExtensionOidType) : DataArray
 
@@ -4001,7 +4001,7 @@ cert.createCertExtension(encodingBlob, (error, certExt) => {
 
 ### getEntry^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEntry(valueType: ExtensionEntryType, oid : DataBlob) : DataBlob
 
@@ -4082,7 +4082,7 @@ cert.createCertExtension(encodingBlob, (error, certExt) => {
 
 ### checkCA^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 checkCA() : number
 
@@ -4150,7 +4150,7 @@ cert.createCertExtension(encodingBlob, (error, certExt) => {
 
 ### hasUnsupportedCriticalExtension^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasUnsupportedCriticalExtension(): boolean
 
@@ -4209,14 +4209,14 @@ cert.createCertExtension(encodingBlob).then((extensionObj) => {
 
 ## cert.createX509Crl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX509Crl(inStream : EncodingBlob, callback : AsyncCallback<X509Crl>) : void
 
 表示创建X.509证书吊销列表对象。使用callback异步回调。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL](#certcreatex509crl11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL()](#certcreatex509crl11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4278,14 +4278,14 @@ cert.createX509Crl(encodingBlob, (error, _x509Crl) => {
 
 ## cert.createX509Crl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX509Crl(inStream : EncodingBlob) : Promise<X509Crl>
 
 表示创建X.509证书吊销列表对象。使用Promise异步回调。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL](#certcreatex509crl11-1)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[cert.createX509CRL()](#certcreatex509crl11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4351,7 +4351,7 @@ cert.createX509Crl(encodingBlob).then(_x509Crl => {
 
 ## cert.createX509CRL^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX509CRL(inStream : EncodingBlob, callback : AsyncCallback<X509CRL>) : void
 
@@ -4419,7 +4419,7 @@ cert.createX509CRL(encodingBlob, (error, _X509CRL) => {
 
 ## cert.createX509CRL^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX509CRL(inStream : EncodingBlob) : Promise<X509CRL>
 
@@ -4491,7 +4491,7 @@ cert.createX509CRL(encodingBlob).then(_X509CRL => {
 
 ## X509Crl^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供用于X.509证书吊销列表操作的API。
 > 说明
@@ -4500,14 +4500,14 @@ cert.createX509CRL(encodingBlob).then(_X509CRL => {
 
 ### isRevoked^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRevoked(cert : X509Cert) : boolean
 
 表示检查证书是否吊销。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.isRevoked](#isrevoked11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.isRevoked()](#isrevoked11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4603,14 +4603,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getType^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getType() : string
 
 表示获取证书吊销列表类型。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getType](#gettype11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getType()](#gettype11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4663,14 +4663,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getEncoded^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
 表示获取X.509证书吊销列表的序列化数据。使用callback异步回调。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded](#getencoded11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded()](#getencoded11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4739,14 +4739,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getEncoded^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded() : Promise<EncodingBlob>
 
 表示获取X.509证书吊销列表的序列化数据。使用Promise异步回调。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded](#getencoded11-1)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getEncoded()](#getencoded11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4812,14 +4812,14 @@ cert.createX509Crl(encodingBlob).then(x509Crl => {
 
 ### verify^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(key : cryptoFramework.PubKey, callback : AsyncCallback<void>) : void
 
 表示对X.509证书吊销列表进行验签。使用callback异步回调。验签支持RSA算法。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify](#verify11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify()](#verify11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -4966,14 +4966,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### verify^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(key : cryptoFramework.PubKey) : Promise<void>
 
 表示对X.509证书吊销列表进行验签。使用Promise异步回调。验签支持RSA算法。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify](#verify11-1)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.verify()](#verify11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5121,14 +5121,14 @@ cert.createX509Crl(encodingBlob).then(x509Crl => {
 
 ### getVersion^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVersion() : number
 
 表示获取X.509证书吊销列表的版本号。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getVersion](#getversion11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getVersion()](#getversion11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5181,14 +5181,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getIssuerName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIssuerName() : DataBlob
 
 表示获取X.509证书吊销列表颁发者名称。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getIssuerName](#getissuername11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getIssuerName()](#getissuername11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5257,14 +5257,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getLastUpdate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastUpdate() : string
 
 表示获取X.509证书吊销列表最后一次更新日期。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getLastUpdate](#getlastupdate11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getLastUpdate()](#getlastupdate11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5333,14 +5333,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getNextUpdate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNextUpdate() : string
 
 表示获取证书吊销列表下一次更新的日期。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getNextUpdate](#getnextupdate11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getNextUpdate()](#getnextupdate11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5409,14 +5409,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getRevokedCert^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevokedCert(serialNumber : number) : X509CrlEntry
 
 表示通过指定证书序列号获取证书吊销条目。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCert](#getrevokedcert11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCert()](#getrevokedcert11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5491,14 +5491,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getRevokedCertWithCert^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevokedCertWithCert(cert : X509Cert) : X509CrlEntry
 
 表示通过指定证书对象获取证书吊销条目。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCertWithCert](#getrevokedcertwithcert11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCertWithCert()](#getrevokedcertwithcert11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5609,14 +5609,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getRevokedCerts^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevokedCerts(callback : AsyncCallback<Array<X509CrlEntry>>) : void
 
 表示获取证书吊销条目列表。使用callback异步回调。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts](#getrevokedcerts11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts()](#getrevokedcerts11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5684,14 +5684,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getRevokedCerts^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevokedCerts() : Promise<Array<X509CrlEntry>>
 
 表示获取证书吊销条目列表。使用Promise异步回调。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts](#getrevokedcerts11-1)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getRevokedCerts()](#getrevokedcerts11-1)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5756,14 +5756,14 @@ cert.createX509Crl(encodingBlob).then(x509Crl => {
 
 ### getTbsInfo^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTbsInfo() : DataBlob
 
 表示获取证书吊销列表的tbsCertList信息。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getTBSInfo](#gettbsinfo11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getTBSInfo()](#gettbsinfo11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5832,14 +5832,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getSignature^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignature() : DataBlob
 
 表示获取X.509证书吊销列表的签名数据。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignature](#getsignature11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignature()](#getsignature11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5908,14 +5908,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getSignatureAlgName^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgName() : string
 
 表示获取X.509证书吊销列表签名的算法名称。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgName](#getsignaturealgname11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgName()](#getsignaturealgname11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -5984,14 +5984,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getSignatureAlgOid^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgOid() : string
 
 表示获取X.509证书吊销列表签名算法的对象标识符OID（Object Identifier）。OID是由国际标准化组织（ISO）的名称注册机构分配。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgOid](#getsignaturealgoid11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgOid()](#getsignaturealgoid11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6060,14 +6060,14 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ### getSignatureAlgParams^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgParams() : DataBlob
 
 表示获取X.509证书吊销列表签名的算法参数。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgParams](#getsignaturealgparams11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRL.getSignatureAlgParams()](#getsignaturealgparams11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -6137,13 +6137,13 @@ cert.createX509Crl(encodingBlob, (error, x509Crl) => {
 
 ## X509CRL^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供用于X.509证书吊销列表操作的API。
 
 ### isRevoked^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isRevoked(cert : X509Cert) : boolean
 
@@ -6245,7 +6245,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getType() : string
 
@@ -6304,7 +6304,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getEncoded^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
@@ -6379,7 +6379,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getEncoded^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded() : Promise<EncodingBlob>
 
@@ -6451,7 +6451,7 @@ cert.createX509CRL(encodingBlob).then(x509CRL => {
 
 ### verify^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(key : cryptoFramework.PubKey, callback : AsyncCallback<void>) : void
 
@@ -6604,7 +6604,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### verify^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 verify(key : cryptoFramework.PubKey) : Promise<void>
 
@@ -6758,7 +6758,7 @@ cert.createX509CRL(encodingBlob).then(x509CRL => {
 
 ### getVersion^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getVersion() : number
 
@@ -6817,7 +6817,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getIssuerName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIssuerName() : DataBlob
 
@@ -6895,7 +6895,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getIssuerName^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getIssuerName(encodingType: EncodingType): string
 
@@ -6980,7 +6980,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getLastUpdate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastUpdate() : string
 
@@ -7055,7 +7055,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getNextUpdate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNextUpdate() : string
 
@@ -7130,7 +7130,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getRevokedCert^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevokedCert(serialNumber : bigint) : X509CRLEntry
 
@@ -7211,7 +7211,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getRevokedCertWithCert^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevokedCertWithCert(cert : X509Cert) : X509CRLEntry
 
@@ -7328,7 +7328,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getRevokedCerts^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevokedCerts(callback : AsyncCallback<Array<X509CRLEntry>>) : void
 
@@ -7402,7 +7402,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getRevokedCerts^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevokedCerts() : Promise<Array<X509CRLEntry>>
 
@@ -7473,7 +7473,7 @@ cert.createX509CRL(encodingBlob).then(x509CRL => {
 
 ### getSignature^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignature() : DataBlob
 
@@ -7548,7 +7548,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getSignatureAlgName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgName() : string
 
@@ -7623,7 +7623,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getSignatureAlgOid^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgOid() : string
 
@@ -7698,7 +7698,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getSignatureAlgParams^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSignatureAlgParams() : DataBlob
 
@@ -7774,7 +7774,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getTBSInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getTBSInfo() : DataBlob
 
@@ -7849,7 +7849,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### getExtensions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtensions(): DataBlob
 
@@ -7927,7 +7927,7 @@ cert.createX509CRL(encodingBlob, (error, x509CRL) => {
 
 ### match^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 match(param: X509CRLMatchParameters): boolean
 
@@ -8051,7 +8051,7 @@ async function crlMatch() {
 
 ### getIssuerX500DistinguishedName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getIssuerX500DistinguishedName(): X500DistinguishedName
 
@@ -8123,7 +8123,7 @@ async function crlGetIssuerX500DistinguishedName() {
 
 ### toString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -8195,7 +8195,7 @@ async function crlToString() {
 
 ### toString^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 toString(encodingType: EncodingType): string
 
@@ -8277,7 +8277,7 @@ async function crlToString() {
 
 ### hashCode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hashCode(): Uint8Array
 
@@ -8349,7 +8349,7 @@ async function crlHashCode() {
 
 ### getExtensionsObject^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtensionsObject(): CertExtension
 
@@ -8426,7 +8426,7 @@ async function crlGetExtensionsObject() {
 
 ## cert.createCertChainValidator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createCertChainValidator(algorithm :string) : CertChainValidator
 
@@ -8476,7 +8476,7 @@ try {
 
 ## CertChainValidator
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书链校验器对象。
 
@@ -8490,13 +8490,13 @@ try {
 
 ### validate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 validate(certChain : CertChainData, callback : AsyncCallback<void>) : void
 
 表示校验X.509证书链。使用callback异步回调。
 
-由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate](#checkvaliditywithdate)方法进行检查。详见[证书规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certificate-framework-overview#证书规格)。
+由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate()](#checkvaliditywithdate)方法进行检查。详见[证书规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certificate-framework-overview#证书规格)。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8621,13 +8621,13 @@ try {
 
 ### validate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 validate(certChain : CertChainData) : Promise<void>
 
 表示校验X.509证书链。使用Promise异步回调。
 
-由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate](#checkvaliditywithdate)方法进行检查。详见[证书规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certificate-framework-overview#证书规格)。
+由于端侧系统时间不可信，证书链校验不包含对证书有效时间的校验。如果需要检查证书的时间有效性，可使用X.509证书的[checkValidityWithDate()](#checkvaliditywithdate)方法进行检查。详见[证书规格](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/certificate-framework-overview#证书规格)。
 
 **元服务API：** 从API版本12开始，该接口支持在元服务中使用。
 
@@ -8755,7 +8755,7 @@ try {
 
 ### validateCert
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 validateCert(cert: X509Cert, params: CertValidationParams): Promise<CertValidationResult>
 
@@ -8941,7 +8941,7 @@ validateCert();
 
 ## X509CrlEntry^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书吊销条目。
 > 说明
@@ -8950,14 +8950,14 @@ validateCert();
 
 ### getEncoded^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
 表示获取被吊销证书的序列化数据。使用callback异步回调。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded](#getencoded11-2)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded()](#getencoded11-2)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9034,14 +9034,14 @@ cert.createX509Crl(encodingBlob, (err, x509Crl) => {
 
 ### getEncoded^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded() : Promise<EncodingBlob>
 
 表示获取被吊销证书的序列化数据。使用Promise异步回调。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded](#getencoded11-3)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getEncoded()](#getencoded11-3)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9116,14 +9116,14 @@ cert.createX509Crl(encodingBlob, (err, x509Crl) => {
 
 ### getSerialNumber^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSerialNumber() : number
 
 表示获取被吊销证书的序列号。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getSerialNumber](#getserialnumber11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getSerialNumber()](#getserialnumber11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9184,14 +9184,14 @@ cert.createX509Crl(encodingBlob, (err, x509Crl) => {
 
 ### getCertIssuer^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertIssuer() : DataBlob
 
 表示获取被吊销的证书的颁发者名称。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getCertIssuer](#getcertissuer11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getCertIssuer()](#getcertissuer11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9262,14 +9262,14 @@ cert.createX509Crl(encodingBlob, (err, x509Crl) => {
 
 ### getRevocationDate^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevocationDate() : string
 
 获取证书的吊销日期。
 > 说明
 >
-> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getRevocationDate](#getrevocationdate11)替代。
+> 从API版本9开始支持，从API版本11开始废弃，建议使用[X509CRLEntry.getRevocationDate()](#getrevocationdate11)替代。
 
 **系统能力：** SystemCapability.Security.Cert
 
@@ -9340,13 +9340,13 @@ cert.createX509Crl(encodingBlob, (err, x509Crl) => {
 
 ## X509CRLEntry^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书吊销条目。
 
 ### getEncoded^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded(callback : AsyncCallback<EncodingBlob>) : void
 
@@ -9429,7 +9429,7 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### getEncoded^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded() : Promise<EncodingBlob>
 
@@ -9510,7 +9510,7 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### getSerialNumber^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSerialNumber() : bigint
 
@@ -9587,7 +9587,7 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### getCertIssuer^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertIssuer(): DataBlob
 
@@ -9668,7 +9668,7 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### getCertIssuer^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getCertIssuer(encodingType: EncodingType): string
 
@@ -9754,7 +9754,7 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### getRevocationDate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getRevocationDate(): string
 
@@ -9831,7 +9831,7 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### getExtensions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtensions(): DataBlob
 
@@ -9911,7 +9911,7 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### hasExtensions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasExtensions(): boolean
 
@@ -9988,7 +9988,7 @@ cert.createX509CRL(encodingBlob, (err, x509CRL) => {
 
 ### getCertIssuerX500DistinguishedName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertIssuerX500DistinguishedName(): X500DistinguishedName
 
@@ -10059,7 +10059,7 @@ async function certGetCertIssuerX500DistinguishedName() {
 
 ### toString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -10130,7 +10130,7 @@ async function certToString() {
 
 ### hashCode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hashCode(): Uint8Array
 
@@ -10201,7 +10201,7 @@ async function certHashCode() {
 
 ### getExtensionsObject^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getExtensionsObject(): CertExtension
 
@@ -10339,7 +10339,7 @@ async function certGetExtensionsObject() {
 
 ## cert.createCertCRLCollection^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createCertCRLCollection(certs: Array<X509Cert>, crls?: Array<X509CRL>): CertCRLCollection
 
@@ -10454,13 +10454,13 @@ async function createCollection() {
 
 ## CertCRLCollection^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 证书和证书吊销列表集合。
 
 ### selectCerts^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectCerts(param: X509CertMatchParameters): Promise<Array<X509Cert>>
 
@@ -10559,7 +10559,7 @@ async function selectCerts() {
 
 ### selectCerts^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectCerts(param: X509CertMatchParameters, callback: AsyncCallback<Array<X509Cert>>): void
 
@@ -10653,7 +10653,7 @@ async function selectCerts() {
 
 ### selectCRLs^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectCRLs(param: X509CRLMatchParameters): Promise<Array<X509CRL>>
 
@@ -10786,7 +10786,7 @@ async function selectCRLs() {
 
 ### selectCRLs^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectCRLs(param: X509CRLMatchParameters, callback: AsyncCallback<Array<X509CRL>>): void
 
@@ -10914,7 +10914,7 @@ async function selectCRLs() {
 
 ## cert.createX509CertChain^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX509CertChain(inStream: EncodingBlob): Promise<X509CertChain>
 
@@ -11038,7 +11038,7 @@ createX509CertChain();
 
 ## cert.createX509CertChain^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX509CertChain(inStream: EncodingBlob, callback: AsyncCallback<X509CertChain>): void
 
@@ -11152,7 +11152,7 @@ cert.createX509CertChain(encodingBlob, (err, _certChain) => {
 
 ## cert.createX509CertChain^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX509CertChain(certs: Array<X509Cert>): X509CertChain
 
@@ -11244,7 +11244,7 @@ createX509CertChain();
 
 ## cert.buildX509CertChain^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 buildX509CertChain(param: CertChainBuildParameters): Promise<CertChainBuildResult>
 
@@ -11386,7 +11386,7 @@ buildX509CertChain();
 
 ## cert.parsePkcs12^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 parsePkcs12(data: Uint8Array, config: Pkcs12ParsingConfig): Pkcs12Data
 
@@ -11602,7 +11602,7 @@ function doTestParsePkcs12() {
 
 ## cert.parsePkcs12^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 parsePkcs12(data: Uint8Array, password: string): Promise<Pkcs12Data>
 
@@ -11822,7 +11822,7 @@ async function doTestParsePkcs12() {
 
 ## cert.createPkcs12^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 createPkcs12(data: Pkcs12Data, config: Pkcs12CreationConfig): Promise<Uint8Array>
 
@@ -12005,7 +12005,7 @@ async function doTestCreatePkcs12() {
 
 ## cert.createPkcs12Sync^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 createPkcs12Sync(data: Pkcs12Data, config: Pkcs12CreationConfig): Uint8Array
 
@@ -12188,7 +12188,7 @@ async function doTestCreatePkcs12Sync() {
 
 ## cert.createTrustAnchorsWithKeyStore^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createTrustAnchorsWithKeyStore(keystore: Uint8Array, pwd: string): Promise<Array<X509TrustAnchor>>
 
@@ -12349,13 +12349,13 @@ try {
 
 ## X509CertChain^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 X.509证书链对象。
 
 ### getCertList^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCertList(): Array<X509Cert>
 
@@ -12475,7 +12475,7 @@ cert.createX509CertChain(encodingBlob, (err, certChain) => {
 
 ### validate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 validate(param: CertChainValidationParameters): Promise<CertChainValidationResult>
 
@@ -12632,7 +12632,7 @@ validate();
 
 ### validate^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 validate(param: CertChainValidationParameters, callback: AsyncCallback<CertChainValidationResult>): void
 
@@ -12776,7 +12776,7 @@ cert.createX509CertChain(encodingBlob, (err, certChain) => {
 
 ### toString^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 toString(): string
 
@@ -12906,7 +12906,7 @@ async function certChainToString() {
 
 ### hashCode^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hashCode(): Uint8Array
 
@@ -13036,7 +13036,7 @@ async function certChainHashCode() {
 
 ## cert.generateCsr^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 generateCsr(keyInfo: PrivateKeyInfo, config: CsrGenerationConfig): string | Uint8Array
 
@@ -13138,7 +13138,7 @@ async function createCsrTest() {
 
 ## cert.createX500DistinguishedName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX500DistinguishedName(nameStr: string): Promise<X500DistinguishedName>
 
@@ -13211,7 +13211,7 @@ async function createX500DistinguishedName() {
 
 ## cert.createX500DistinguishedName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createX500DistinguishedName(nameDer: Uint8Array): Promise<X500DistinguishedName>
 
@@ -13278,13 +13278,13 @@ async function createX500DistinguishedName() {
 
 ## X500DistinguishedName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供X.500可分辨名称操作的API。
 
 ### getName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getName(): string
 
@@ -13339,7 +13339,7 @@ async function getName() {
 
 ### getName^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getName(type: string): Array<string>
 
@@ -13398,7 +13398,7 @@ async function getName() {
 
 ### getName^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getName(encodingType: EncodingType): string
 
@@ -13457,7 +13457,7 @@ async function getName() {
 
 ### getName
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getName(type: string, encodingType: EncodingType): Array<string>
 
@@ -13521,7 +13521,7 @@ async function getName() {
 
 ### getEncoded^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getEncoded(): EncodingBlob
 
@@ -13574,7 +13574,7 @@ async function getEncoded() {
 
 ## cert.createCmsGenerator^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createCmsGenerator(contentType: CmsContentType): CmsGenerator
 
@@ -13663,7 +13663,7 @@ function testCreateCmsGenerator() {
 
 ## CmsGenerator^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供生成CMS（Cryptographic Message Syntax）消息的API。
 > 说明
@@ -13674,7 +13674,7 @@ function testCreateCmsGenerator() {
 
 ### addSigner^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addSigner(cert: X509Cert, keyInfo: PrivateKeyInfo, config: CmsSignerConfig): void
 
@@ -13795,7 +13795,7 @@ function testAddSigner() {
 
 ### addCert^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addCert(cert: X509Cert): void
 
@@ -13883,7 +13883,7 @@ function testAddCert() {
 
 ### setRecipientEncryptionAlgorithm^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 setRecipientEncryptionAlgorithm(algorithm: CmsRecipientEncryptionAlgorithm): void
 
@@ -13935,7 +13935,7 @@ function testSetRecipientEncryptionAlgorithm() {
 
 ### addRecipientInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 addRecipientInfo(recipientInfo: CmsRecipientInfo): Promise<void>
 
@@ -14057,7 +14057,7 @@ async function testAddRecipientInfo() {
 
 ### doFinal^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinal(data: Uint8Array, options?: CmsGeneratorOptions): Promise<Uint8Array | string>
 
@@ -14192,7 +14192,7 @@ async function testDoFinalByPromise() {
 
 ### doFinalSync^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 doFinalSync(data: Uint8Array, options?: CmsGeneratorOptions): Uint8Array | string
 
@@ -14324,7 +14324,7 @@ function testDoFinalSync() {
 
 ### getEncryptedContentData^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getEncryptedContentData(): Promise<Uint8Array>
 
@@ -14453,7 +14453,7 @@ async function testGetEncryptedContentData() {
 
 ## cert.createCmsParser^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 createCmsParser(): CmsParser
 
@@ -14595,7 +14595,7 @@ async function testCmsVerifyTest() {
 
 ## CmsParser^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 提供解析、验签和解封装CMS消息的API。
 > 说明
@@ -14606,7 +14606,7 @@ async function testCmsVerifyTest() {
 
 ### setRawData^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 setRawData(data: Uint8Array | string, cmsFormat: CmsFormat): Promise<void>
 
@@ -14761,7 +14761,7 @@ async function testCmsVerifyTest() {
 
 ### getContentType^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getContentType(): CmsContentType
 
@@ -14907,7 +14907,7 @@ async function testCmsVerifyTest() {
 
 ### verifySignedData^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 verifySignedData(config: CmsVerificationConfig): Promise<void>
 
@@ -15060,7 +15060,7 @@ async function testCmsVerifyTest() {
 
 ### getContentData^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getContentData(): Promise<Uint8Array>
 
@@ -15205,7 +15205,7 @@ async function testCmsVerifyTest() {
 
 ### getCerts^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getCerts(type: CmsCertType): Promise<Array<X509Cert>>
 
@@ -15359,7 +15359,7 @@ async function testCmsVerifyTest() {
 
 ### decryptEnvelopedData^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 decryptEnvelopedData(config: CmsEnvelopedDecryptionConfig): Promise<Uint8Array>
 

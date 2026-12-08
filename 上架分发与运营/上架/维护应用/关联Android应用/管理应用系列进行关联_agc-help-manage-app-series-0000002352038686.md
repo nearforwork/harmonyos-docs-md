@@ -19,13 +19,13 @@
 
 1. 登录[HarmonyOS 开发者中心](https://developer.huawei.com/consumer/cn/hdc-console/index.html#/home/)，进入"应用管理"页面。
 2. 在左上角的应用列表中筛选您的应用。
-3. 左侧导航栏选择"分发 > 更多服务 > 应用系列管理"，进入"应用系列管理"界面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/xW-kqQouRVSkcBHEs7ZEjw/zh-cn_image_0000002735797382.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1C0F430F4B65CF676DDCABF7CB761B8E5B16BCC958DCCAADEEA732C84C99C4BD "点击放大")
+3. 左侧导航栏选择"分发 > 更多服务 > 应用系列管理"，进入"应用系列管理"界面。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/37/v3/xW-kqQouRVSkcBHEs7ZEjw/zh-cn_image_0000002735797382.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=C94C4ED5F9EA4413FD196B6C6CB8747D58C2AA0AA452ACFCE1B3335D2D6C3D2D "点击放大")
 
-4. 点击"创建应用系列"，输入一个与众不同的名称，以方便您区分不同的应用系列，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7zFXlXqPRoucrtfFsPbVUw/zh-cn_image_0000002748610441.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=F77DBCC04437F322B1BA02FBD21F69DE47565D23DBC91708386DC7B0C199A761)
+4. 点击"创建应用系列"，输入一个与众不同的名称，以方便您区分不同的应用系列，点击"确定"。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/7zFXlXqPRoucrtfFsPbVUw/zh-cn_image_0000002748610441.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=17BF4FE48475B65B50E0772B8840699AC59F18FCD69615FFE855787F82D9AA4B)
 
-5. 创建应用系列后，列表中会出现一条应用系列，此时应用系列里还没有关联任何应用，点击"添加"加入应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/xBbjLEjWRRGiM3y3UJQfaQ/zh-cn_image_0000002765316825.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F999ED8D6349FFFADC0505BDC73ECB86BC91A9E8759F8259E7CE62757C1D04D "点击放大")
+5. 创建应用系列后，列表中会出现一条应用系列，此时应用系列里还没有关联任何应用，点击"添加"加入应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/xBbjLEjWRRGiM3y3UJQfaQ/zh-cn_image_0000002765316825.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F1709562CC9C660F974FABE06FD72AA33B9C215551631FF093B124D4F07501C "点击放大")
 
-6. 选择"支持添加的应用"，系统将为您筛选出符合添加规则的应用范围，您可以在此范围内，选择合适的应用添加到系列中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/EU4IPa3mSDy2rxbOUG7iuQ/zh-cn_image_0000002769141445.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5200965D17F279B1D531A6ED5901A0240824413E85C4E9FB1AF48B160EE605D8)
+6. 选择"支持添加的应用"，系统将为您筛选出符合添加规则的应用范围，您可以在此范围内，选择合适的应用添加到系列中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/EU4IPa3mSDy2rxbOUG7iuQ/zh-cn_image_0000002769141445.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A9C70235625E8BD2277C61CCE57BA7498FAD10426D5FEB0E97B4327EF1AF4F0)
 
    |参数|说明|
    |:---|:----------------------------------------------------------------------------------------------------|
@@ -37,7 +37,7 @@
    |附件|上传可以证明添加应用与应用系列中已存在其他应用具有关联性的材料，用于华为方审核。 支持上传PNG格式图片，不超过10MB。|
    |备注|必填，说明添加应用与应用系列中已存在其他应用具有关联性，不超过500字符，用于华为方审核。|
 
-7. 选择"Android未上架应用"，可通过上传APK格式的应用包关联未在HarmonyOS 开发者中心上架的Android应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/HjsTel3iQA-SmO9IyQlKnQ/zh-cn_image_0000002739582100.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C851E78AF2D92FA9654D426711AB22DB3C4DC904F1067CEF3D78816249B3C071)
+7. 选择"Android未上架应用"，可通过上传APK格式的应用包关联未在HarmonyOS 开发者中心上架的Android应用。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/HjsTel3iQA-SmO9IyQlKnQ/zh-cn_image_0000002739582100.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=268AF2C74A73144F7DA635465CFC0ACE29F2ABBACFFBEE703A2D90C9D4D056BA)
 
    |参数|说明|
    |:---|:------------------------------------------------------------|
@@ -47,7 +47,7 @@
    |附件|上传可以证明添加应用与应用系列中已存在其他应用具有关联性的材料，用于华为方审核。 支持上传PNG格式图片，不超过10MB。|
    |备注|必填，说明添加应用与应用系列中已存在其他应用具有关联性，不超过500字符，用于华为方审核。|
 
-8. 如需要在应用系列添加鸿蒙In-house应用，"应用范围"请选择"全部应用"，"应用类型"选择"鸿蒙In-house应用"，系统将为您筛选出符合添加规则的企业发布应用范围，您可以在此范围内，选择合适的应用添加到系列中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/EuDnxvBTSaKoR1_R71d5ZA/zh-cn_image_0000002739422212.png?HW-CC-KV=V1&HW-CC-Date=20261127T094630Z&HW-CC-Expire=31536000000&HW-CC-Sign=345E968B8C817791BA25A22087DAA0FFF946916613B746424C2351ACC722E9B1)
+8. 如需要在应用系列添加鸿蒙In-house应用，"应用范围"请选择"全部应用"，"应用类型"选择"鸿蒙In-house应用"，系统将为您筛选出符合添加规则的企业发布应用范围，您可以在此范围内，选择合适的应用添加到系列中。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/EuDnxvBTSaKoR1_R71d5ZA/zh-cn_image_0000002739422212.png?HW-CC-KV=V1&HW-CC-Date=20261208T054230Z&HW-CC-Expire=31536000000&HW-CC-Sign=B41CAD6EBAF808D6881297A87F89984DAB15ECF555953B7C020A4A232CB1C2F1)
 
    |参数|说明|
    |:-------|:-------------------------------------------------------------------------------------------------|

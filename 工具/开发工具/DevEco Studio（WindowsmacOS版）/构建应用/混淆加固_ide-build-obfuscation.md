@@ -73,7 +73,7 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
    当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation#混淆规则合并策略)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/pC9cPX8MRZ-XG9nRo3p8yA/zh-cn_image_0000002793023750.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=B06D63EC23F494B952E3183F8BE4AA171773DD70B847F2F83FB1700DEAAA8DC7)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/DvuWhPQ2SbKPhnKWziRZDA/zh-cn_image_0000002793023750.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=107B24975525559A47188FEDDB43B5FC0E4A6ABD6E04A87060E8BB6A149B3680)
 
 ### HAR/HSP配置保留选项
 
@@ -107,7 +107,7 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
 2. 打开模块目录内的consumer-rules.txt文件配置保留选项。 当存在多个混淆规则文件时，规则合并以及合并后的作用范围可参考[混淆规则合并策略](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/source-obfuscation#混淆规则合并策略)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/OKcLt6PRQFm18NOzIk8x_w/zh-cn_image_0000002821743719.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4658D1ADC54EF074033120266034A2AE8D716788D36853FC26A1BE3D3D954536)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8b/v3/T_SQSmRJQGehxQqYTStWmA/zh-cn_image_0000002821743719.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=14E8BE9F02B07C2B8F1D4718C80225AA863B7018CB4864A1AB6E26B6CDEFA4A9)
 
 ## 通过混淆助手配置保留选项
 
@@ -121,19 +121,19 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
    * 点击菜单栏**Tools >** **ObfuscationHelper**。
    * 在模块目录上点击鼠标右键，在弹出的菜单中选择**ObfuscationHelper** 。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/IdNemxYnSg-9ZJK9NBHKOA/zh-cn_image_0000002792863796.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=7981CEA7862F4DFDBBEBB9E6ECE717D035D78FEAA1BEC19B8BA3802861532DE4)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1c/v3/4tc5p25gTfqm8PwAmRfUUg/zh-cn_image_0000002792863796.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=121C33A9E098AFE6D53DC29B1B50C7B98E3345C47A1998917D820A81B946DA82)
 2. 点击模块下拉选择框，选择待扫描的模块。
 3. 如果模块之前被扫描过，并且生成了排查白名单，则会生成相应的历史记录。选择对应的历史记录，在本次扫描完成后，会自动关联历史的排查记录，历史已经排查过的白名单字段无需再重复排查。 从DevEco Studio 6.0.0 Beta1开始支持关联历史记录。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a8/v3/Ls4HjTH1RpeO1fi-cjXw4g/zh-cn_image_0000002792863812.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=90C262FA346AD762ECC3A2819ABA797F39E8A4271B458B373470B5D2FA90D6B2)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/QAAd6YuOQZer4NsUJ4v3UA/zh-cn_image_0000002792863812.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=47044F79E1EABAF569D67984510C6ABE1BABEE2BBDAD880442532BC75F418406)
 
 4. 根据涉及的混淆场景，选择一个或多个扫描任务，点击**开始扫描** 。关于扫描任务的介绍请参考[扫描任务](#section18125192133818)。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/e5aIa1LMQJGnD_FTyImBtA/zh-cn_image_0000002793023744.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=CAE597FF79050F3EF181ACD5EF945C386F04107ADB45A1DC03CAA9A1F49B2441)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/NZeI8TD6TxWk9eNHZp8esg/zh-cn_image_0000002793023744.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=E448993D1E2EE7AE2B6FE13E0C5E21234D68B5A6D367CF5E986A4E42015AD634)
 
 5. 等待扫描成功后，进入[推荐白名单](#section3989185975217)和[待排查白名单](#section42331014105310)配置页面。在扫描的过程中，也可以点击**停止扫描** 按钮，结束扫描。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/mPQbfWjURD2a0_QZ28jtIg/zh-cn_image_0000002821743699.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F12A0E86A94A7B1286C2266A06ACE036B7288828580CEA4A7D2A65AE74A40BDF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/Gb_-AzbzQBCAAf4TP6pd-A/zh-cn_image_0000002821743699.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=24360064024BBB335E43112D8ECA933D1A93D9B44F428D5FCA9BAEC171FE4F88)
 
 ### 配置推荐白名单
 
@@ -158,15 +158,15 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
      * **关键代码** ：点击关键代码，可以跳转到代码所在的文件和代码行。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2f/v3/iVA4BXwYQE6pYewfi5ACgg/zh-cn_image_0000002821743689.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D607192226AB4423FB4F584700BD1C188569CCA7221C3ABE5B2A36566330C4B)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/ccjW_HovT-eJGZJ-ALGr6g/zh-cn_image_0000002821743689.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=DBC34D6E27C7E76EA7E0B673F0DE9A337898638EA8B85DE68584F5FC54DFE556)
 
      * **白名单字段** ：点击白名单字段，可以跳转到字段所在的文件和代码行。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/oTC6rqbKRlySzJyNW2qY2g/zh-cn_image_0000002793023764.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=400321FC1CF495F8EA66E6FEAFABFF0CE6902129793A66223B9D3C9F59CA1952)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a/v3/egQJZwsMS_qPVIG5L7gvoA/zh-cn_image_0000002793023764.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=45DAEAF16B0DBD9A55DAB98AD8AAAF78645122DE4942CA21B2BC26E520F88F50)
 
   2. 如果需要将白名单文件生成到工程中，可以点击**生成推荐白名单** 按钮，ObfuscationHelper会在对应模块下生成推荐白名单文件Hm-recommend-keep-list.txt/Hm-recommend-consumer-keep-list.txt，并提示对应的文件路径。同时在工程根目录下生成对应的白名单Excel表格obfuscation-helper-xxx.xlsx。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/XpTxVIiXTjewJY5lo-Y5pw/zh-cn_image_0000002821743713.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A3D075EADAF15428382CF407B835CB7DB8F350419D35B7928D77C5DFC9C012B3)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/HPBc4a_iSnG3FMx_tSKmeQ/zh-cn_image_0000002821743713.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=11265C72882112BCB177939F41B87186C347B1F1FA8A1FA7E8527B7473CD9963)
      * 点击**OK**，会关闭提示框，停留在推荐白名单场景。
      * 点击**跳转待排查**，会关闭提示框，进入到待排查白名单场景。
 
@@ -174,13 +174,13 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
      如以下模块下生成推荐白名单文件：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/-b2yc-QKSDiEa_-60V9p7A/zh-cn_image_0000002793023762.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=54CA13D399BFA5C501DF593E88A10171D6C65960A61D82D06F2EDCE1853CB73A)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/mKlG5oVHRv68Kv-uBx1PQg/zh-cn_image_0000002793023762.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=F222EA40941695831C9469C4A01276C0717A63E9916556E21AE77F2409D6C39F)
 
   3. 在混淆配置中添加白名单文件，有两种方式。
      * 在各模块的build-profile.json5中，将Hm-recommend-keep-list.txt加入到混淆配置files字段下，将Hm-recommend-consumer-keep-list.txt加入到consumerFiles字段下。关于字段的介绍请参考[字段说明](#section88021016154414)。
      * 将合并后的文件Hm-merge-recommend-keep-list.txt配置在entry模块build-profile.json5的files字段下。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/XjuWQFjCSPuxBVApWVKdig/zh-cn_image_0000002821743691.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F827284BA97EB777F680E63CB0695C446CEC8B5EB0F80FD9D719BDA910C09F4)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/fEcnyfbDQYa0tf3CzCeqAw/zh-cn_image_0000002821743691.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=84F3720A3BF8C9C9E6E740C64B249E255A637DE01DCB288EA9895F1BA1685300)
 * **使用DevEco Studio 6.0.0 Beta1以下版本，按以下步骤操作：**
   1. 在页面上方，按照以下的树状结构呈现扫描结果。
 
@@ -200,22 +200,22 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
      * **关键代码** ：点击关键代码，可以跳转到代码所在的文件和代码行。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/EL87XSgEQc-pYjOC_fhaoA/zh-cn_image_0000002793023738.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=14C91E67C04F45DB6F2EDECFE34A4AC7DEB2DB773C4890DEAC7C807B729BDF42)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/KwHC_FLES7O9QBP1inaOXg/zh-cn_image_0000002793023738.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F7F26B4169E3078F97B80F1CCC3D946BF61D8D1C594BC020F54ED37FF583F9C)
      * **白名单字段** ：点击白名单字段，可以跳转到字段所在的文件和代码行。
 
-       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/1mDaMexRSa6IyY4f9CUp-w/zh-cn_image_0000002821743697.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=58A3AF95A8691FECAE91419FE76F4A92DE4CFE68E7EAFA72BFAB3ACC4EB91CDC)
+       ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/zODUbqCKQoq1QY2JGJb7CA/zh-cn_image_0000002821743697.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=A025966CEF26A41EF7A8425D22A368E5983BC2E87D166CB853BFF0B725AB8E82)
   2. 如果需要将白名单文件生成到工程中，可以点击**生成推荐白名单** 按钮，ObfuscationHelper会在对应模块下生成Hm-recommend-keep-list.txt文件，并提示对应的文件路径。同时在工程根目录下生成对应的白名单Excel表格obfuscation-helper-xxx.xlsx。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/xVxAzrjISWuw1bwAkUrRpA/zh-cn_image_0000002792863790.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=00303D7F97A4CA0EF33164CBEDA4EBE128ABCF408F530D2B6875BCDA84EFD73F)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/j4icztQvTfO_PmTQY2OMfg/zh-cn_image_0000002792863790.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=2C0529309C63A06CC538B49536B7909B99D14AE22CBF4E2BD0B470F6F69C050A)
      * 点击OK，会关闭提示框，停留在推荐白名单场景。
      * 点击跳转待排查，会关闭提示框，进入到待排查白名单场景。
 
      如以下模块下生成推荐白名单文件：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/jZSQB04jRlmcNsalogKZWQ/zh-cn_image_0000002793023758.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B2EEF2A13037A1E51530B671950C365AA561CF2BDC7AE3406D3E0832A108EAF)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/s2xT9qlsT-mhbz9Y6aaoww/zh-cn_image_0000002793023758.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=797560E77AA05D370DA5559602B4064932BAEEE51B27B4B553F3832FF0596099)
   3. 在模块下的build-profile.json5中，将模块下生成的推荐白名单文件Hm-recommend-keep-list.txt加入到混淆配置files或consumerFiles字段下。关于字段的介绍请参考[字段说明](#section88021016154414)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/42/v3/vksmE8taSFiurAMaInsVhQ/zh-cn_image_0000002792863810.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=FAB10AE564BA651E090112DE373C46D0DF2C3685490D3F21520793FEF5E7121E)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/YEG7NS5LT6aphGlOxYbDyQ/zh-cn_image_0000002792863810.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=4AC906E9A7BE0D03CDC4E7349D148E5DC06BB8436423A121647D01205298B117)
 
 ### 配置待排查白名单
 
@@ -232,7 +232,7 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
      选中一个扫描任务，在页面下方会显示待排查的代码。点击关键代码，可以跳转到代码所在的文件和代码行。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8/v3/tzvGSbVETfCAeENSYbdKyg/zh-cn_image_0000002793023774.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E5259655E15093876646C575B404A1AA8410919E4B53789CD00C95BD930DF88)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/B1ARabbiTHeosFfbfZUn4Q/zh-cn_image_0000002793023774.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=30F370F459524A97463CD9522C002FB238C7665B63C0AFAE55FDEBB011824AEF)
 
   2. 跳转到关键代码后，根据具体场景识别是否需要配置白名单字段，排查方式请参考[扫描任务](#section18125192133818)。
      * 如果排查后不需要配置白名单，点击**待排查** ，选择**已排查**，标记该项已经排查。
@@ -240,23 +240,23 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
      被标记为已排查的排查项，后续再次扫描该模块和场景时，如果关联本次的排查记录，将不再需要重复排查。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/km8tGmC8ROaGhstoEXN3UQ/zh-cn_image_0000002821743715.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=9C1868BF5A0ADCE5B4D66CC334650DC8E6C5636CCAAB7D4D663915FF7206CF16)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/YrbuC8wxRjWjDm6mRs8FCw/zh-cn_image_0000002821743715.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B01061F91B7ECC475FC6D034F12387CEAEB0CFECEDA09F81CA2CD01DA030FC)
 
   3. 排查完成后，点击**生成排查白名单** 按钮，ObfuscationHelper会在对应模块下生成排查白名单文件Hm-manual-keep-list.txt/Hm-manual-consumer-keep-list.txt，并提示对应的文件路径。同时在工程根目录下生成对应的白名单Excel表格obfuscation-helper-xxx.xlsx。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/Vy1Q7yHQSzWXYN4O5syjig/zh-cn_image_0000002792863814.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F85B418E7D792A76BF6BDEAFDFDC8664A8793B9C4CC346A17FA4310D82169BD0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/g8yJ22miSdislmoK9_xc9g/zh-cn_image_0000002792863814.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=B1EE101DF0EADE5BE4CA1AB41FB3C7AA69D76BFFA2A8453F405477929E79FA6E)
 
      如果勾选**合并白名单文件** ，点击**OK**，会在工程根目录下生成合并后的白名单文件Hm-merge-manual-keep-list.txt，该文件会合并entry模块的Hm-manual-keep-list.txt和所有模块的Hm-manual-consumer-keep-list.txt。
 
      如以下模块下生成排查白名单文件：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/6QNxsHLsT6qUu9L7bxe3mQ/zh-cn_image_0000002821823691.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=799BB67D8F97331A1419CD065C61A8C20C52D6E3A65AF79D53E2C05E8933E9DD)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/ynMuH0NrRaSKF9O6KIJC2w/zh-cn_image_0000002821823691.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=E9A522EEAF7026A1A81715684CF230B6B568A37579F6079F8EFA94DDC4C08194)
 
   4. 在混淆配置中添加白名单文件，有两种方式。
      * 在各模块的build-profile.json5中，将Hm-manual-keep-list.txt加入到混淆配置files字段下，将Hm-manual-consumer-keep-list.txt加入到consumerFiles字段下。关于字段的介绍请参考[字段说明](#section88021016154414)。
      * 将合并后的文件Hm-merge-manual-keep-list.txt配置在entry模块build-profile.json5的files字段下。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/I4wFMGhRRw28TOTTctV_JQ/zh-cn_image_0000002821823725.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3F827DAAEFE61827D27ECED1E9947026B9F239068D0748B713313875C339528)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/a4j3pfz0Q1Sve9u9FKyVpg/zh-cn_image_0000002821823725.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=757808367AC894D6BD2433A27E3D90784FC30757D817A85EE401C8DA38EBCEDC)
 * **使用DevEco Studio 6.0.0 Beta1以下版本，按以下步骤操作：**
   1. 在页面上方，按照以下的树状结构呈现扫描结果。
 
@@ -268,20 +268,20 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
      选中一个扫描任务，在页面下方会按照"关键代码 --> 代码所在文件: 代码行"的结构，显示待排查的代码。点击关键代码，可以跳转到代码所在的文件和代码行。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/qB9DDmlqSXSfERD1x-ry-g/zh-cn_image_0000002792863792.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=A913D660F20A6080310CF5F13110528D20BA7C331D003183779B4443CCF06C98)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/26/v3/Ef1sdGWPThmPPiRZM5-Ilw/zh-cn_image_0000002792863792.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=92483F72D5583ED49FEC8C350231AC46CF5986927B15C9A475D6B0CD9B21D7F9)
   2. 跳转到关键代码后，根据具体场景识别是否需要配置白名单字段，排查方式请参考[扫描任务](#section18125192133818)。如果存在需要配置的字段，在上方的输入框中，输入保留选项和对应的白名单字段。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/FKnp16skTGC0l16k_3bxTA/zh-cn_image_0000002821743709.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF5860C2E8DD4B0D7DCFE9445F2F3528D0BC7C9850526A7DF554F69DBD45B4E8)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/OMj3AaRrRDekraO3y_9T6Q/zh-cn_image_0000002821743709.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=122CDD61A23910E5FCD4F1B659189EDB4189C80035CAF7AB48D07DA674485368)
   3. 排查完成后，点击**生成排查白名单** 按钮，ObfuscationHelper会在对应模块下生成Hm-manual-keep-list.txt文件，并提示对应的文件路径。同时在工程根目录下生成对应的白名单Excel表格obfuscation-helper-xxx.xlsx。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/NF_hljzrSDOl3VJoIeS8lQ/zh-cn_image_0000002821823709.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB582DF2A518EBB7B93DE5C043C714A01E4E96524CA37E620727B44601B3D2BB)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/upilttseQ6CYWK1xnEgbDg/zh-cn_image_0000002821823709.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D17F2FE5396CFD6801595559FB2ABA5F77EEA767ADFDC6E0D2284497BAAA205)
 
      如以下模块下生成排查白名单文件：
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/BMXPLJecQxqlyguxQAwzuw/zh-cn_image_0000002821743695.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E8D250A4A10E2D968D14DA7CCE6E0D32BDF96C99F9CB9E3B9367C3999F17635)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e6/v3/hVb1sejtQLC2nkrbpLdzCg/zh-cn_image_0000002821743695.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=30E1B5AE9351CDE4B4431BF791F439843DA0D37F16FB912B750A8DBCBA542919)
   4. 在模块下的build-profile.json5中，将模块下生成的排查白名单文件Hm-manual-keep-list.txt加入到混淆配置files或consumerFiles字段下。关于字段的介绍请参考[字段说明](#section88021016154414)。
 
-     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/0hOVt2GOQ86HsRuXoN6fvg/zh-cn_image_0000002793023776.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCCCDF562953ADA327AAC7DDE957B78354BC1B1862DE384ADEE6B70BC269DFF0)
+     ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/10/v3/yNgcETNHRaiNnDbN3MuTJQ/zh-cn_image_0000002793023776.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=68E8A50117C23669DA79394902B09C676F9A507B4DDC8C11FCEB2C81A4BAAEFD)
 
 ### 查看历史记录
 
@@ -289,10 +289,10 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
 在ObfuscationHelper的首页，点击底部的**历史记录**按钮，可查看所有的历史记录。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/P822mrqwQSqxUlAMxSzJfg/zh-cn_image_0000002792863782.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=E836C681B30BC8660B0CBC5E590725F3A6605AE11F39480710BEB9E4CA238C0C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/yuoMbeBfSzuS9X6XORvRbg/zh-cn_image_0000002792863782.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=A5F70C57A29C241819475B8DCBC129C256F361D37F00E38FF02BACBA5FD65181)
 
 * 保存路径是历史记录的缓存文件，鼠标悬停在保存路径上，可以查看白名单文件和Excel表格保存的路径。
-* 点击查看详情图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/e-Q6fXTFSaCwTJbbnYyWWw/zh-cn_image_0000002821823705.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=1722374C078322A81EB5C4AA9A116702CB47198622F44EE2C28EDC6A9C418990)，可以跳转到对应的白名单场景配置页面。
+* 点击查看详情图标![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/9V6xzTeASdmwI647AMtfsg/zh-cn_image_0000002821823705.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B35B5495443DBF7494812B9ED7780037200CA767A60C28AC4A7C7C129AB35DB)，可以跳转到对应的白名单场景配置页面。
 * 点击删除图标，可以删除指定的历史记录，以及对应的缓存文件和Excel表格，但是不会删除白名单文件。
 
 ### 扫描任务
@@ -709,5 +709,5 @@ DevEco Studio原先默认开启源码混淆功能，会对API 10及以上的Stag
 
   仅当hap->hsp->har，同时hap->har时，该har会被扫描，其中->表示依赖关系。
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/OrIX6szYQQekwgvnNl32QQ/zh-cn_image_0000002821823687.png?HW-CC-KV=V1&HW-CC-Date=20261128T013704Z&HW-CC-Expire=31536000000&HW-CC-Sign=F138BAEF0CE0BE8081EA424766E096AB6483B9FCFFDFAB24DB58E7BE20875FE8)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/T5og_0aJS1GQa6b4VhFAOA/zh-cn_image_0000002821823687.png?HW-CC-KV=V1&HW-CC-Date=20261208T063337Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF169576191AD554E9070475AD067899346B1B690700EB555080DA62BEC95FD)
 

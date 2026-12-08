@@ -1,6 +1,6 @@
 # OH_AI_TensorHandleArray
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_AI_TensorHandleArray {...} OH_AI_TensorHandleArray
@@ -8,7 +8,7 @@ typedef struct OH_AI_TensorHandleArray {...} OH_AI_TensorHandleArray
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 张量数组结构体，用于存储张量数组指针和张量数组长度。
 
@@ -20,11 +20,11 @@ typedef struct OH_AI_TensorHandleArray {...} OH_AI_TensorHandleArray
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------|:---------|

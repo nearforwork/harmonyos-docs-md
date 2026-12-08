@@ -1,10 +1,10 @@
 # 公共说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ## TLS协议及加密套件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |TLS版本|加密套件 **（IANA名称）**|
 |:-----|:----------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -12,7 +12,7 @@
 
 ## 示例代码环境配置
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 REST API接口提供的示例代码，运行时需要进行如下配置：
 

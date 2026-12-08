@@ -13,7 +13,7 @@
 
 地址表单中的所在地区能根据详细地址内容自动补全，当补全内容不符合预期时，可通过地址选择器进行修改。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cd/v3/OW-6FB4QSiaGIzHGrVsV1A/zh-cn_image_0000002826512923.png?HW-CC-KV=V1&HW-CC-Date=20261130T072731Z&HW-CC-Expire=31536000000&HW-CC-Sign=F6428D06A74B2D2BD8EB5D449FD2B472F4D04573A01D0778C51A45B0EF5E1009)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/MrJC-OcATmSob0iEc7pmuQ/zh-cn_image_0000002829748213.png?HW-CC-KV=V1&HW-CC-Date=20261208T060755Z&HW-CC-Expire=31536000000&HW-CC-Sign=7A57494DF47611798E07F7F85F6047515F319F47F41C62DD9806EB5A5A280F4C)
 
 ## 示例代码
 

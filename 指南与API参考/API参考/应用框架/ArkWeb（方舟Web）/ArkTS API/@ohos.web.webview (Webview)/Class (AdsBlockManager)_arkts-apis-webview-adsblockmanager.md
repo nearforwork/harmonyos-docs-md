@@ -1,6 +1,6 @@
 # Class (AdsBlockManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AdsBlockManager是ArkWeb框架中用于管理Web组件广告过滤功能的类，提供对广告过滤规则的设置、域名黑白名单管理及过滤策略控制等能力。每个应用中的所有Web组件共享一个AdsBlockManager静态类，开发者可通过该类向Web组件注入符合通用EasyList语法规则的广告过滤配置文件，并灵活控制特定网站的广告过滤启用状态。
 
@@ -17,7 +17,7 @@ AdsBlockManager的核心机制基于域名后缀匹配的AllowedList/DisallowedL
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { webview } from '@kit.ArkWeb';
@@ -25,7 +25,7 @@ import { webview } from '@kit.ArkWeb';
 
 ## setAdsBlockRules^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static setAdsBlockRules(rulesFile: string, replace: boolean): void
 
@@ -96,7 +96,7 @@ struct WebComponent {
 
 ## addAdsBlockDisallowedList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static addAdsBlockDisallowedList(domainSuffixes: Array<string>): void
 
@@ -179,7 +179,7 @@ struct WebComponent {
 
 ## removeAdsBlockDisallowedList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static removeAdsBlockDisallowedList(domainSuffixes: Array<string>): void
 
@@ -260,7 +260,7 @@ struct WebComponent {
 
 ## clearAdsBlockDisallowedList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearAdsBlockDisallowedList(): void
 
@@ -330,7 +330,7 @@ struct WebComponent {
 
 ## addAdsBlockAllowedList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static addAdsBlockAllowedList(domainSuffixes: Array<string>): void
 
@@ -417,7 +417,7 @@ struct WebComponent {
 
 ## removeAdsBlockAllowedList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static removeAdsBlockAllowedList(domainSuffixes: Array<string>): void
 
@@ -498,7 +498,7 @@ struct WebComponent {
 
 ## clearAdsBlockAllowedList^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 static clearAdsBlockAllowedList(): void
 

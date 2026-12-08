@@ -1,6 +1,6 @@
 # @ohos.app.form.formProvider (formProvider)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 formProvider模块提供了获取卡片信息、更新卡片、设置卡片刷新时间等能力。该模块作为卡片提供方与卡片管理服务的桥梁，通过IPC机制与FormExtension进行通信，实现卡片的更新、信息获取等操作。适用于卡片提供方需要主动更新卡片内容、管理卡片生命周期、获取卡片运行状态等场景，帮助开发者实现卡片的动态更新和状态管理。
 > 说明
@@ -9,7 +9,7 @@ formProvider模块提供了获取卡片信息、更新卡片、设置卡片刷�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { formProvider } from '@kit.FormKit';
@@ -17,7 +17,7 @@ import { formProvider } from '@kit.FormKit';
 
 ## formProvider.setFormNextRefreshTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFormNextRefreshTime(formId: string, minute: number, callback: AsyncCallback<void>): void
 
@@ -72,7 +72,7 @@ try {
 
 ## formProvider.setFormNextRefreshTime
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setFormNextRefreshTime(formId: string, minute: number): Promise<void>
 
@@ -130,7 +130,7 @@ try {
 
 ## formProvider.updateForm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateForm(formId: string, formBindingData: formBindingData.FormBindingData, callback: AsyncCallback<void>): void
 
@@ -189,7 +189,7 @@ try {
 
 ## formProvider.updateForm
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 updateForm(formId: string, formBindingData: formBindingData.FormBindingData): Promise<void>
 
@@ -251,7 +251,7 @@ try {
 
 ## formProvider.getFormsInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFormsInfo(callback: AsyncCallback<Array<formInfo.FormInfo>>): void
 
@@ -299,7 +299,7 @@ try {
 
 ## formProvider.getFormsInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFormsInfo(filter: formInfo.FormInfoFilter, callback: AsyncCallback<Array<formInfo.FormInfo>>): void
 
@@ -352,7 +352,7 @@ try {
 
 ## formProvider.getFormsInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getFormsInfo(filter?: formInfo.FormInfoFilter): Promise<Array<formInfo.FormInfo>>
 
@@ -408,7 +408,7 @@ try {
 
 ## formProvider.openFormEditAbility^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 openFormEditAbility(abilityName: string, formId: string, isMainPage?: boolean): void
 
@@ -476,7 +476,7 @@ struct Page {
 
 ## formProvider.closeFormEditAbility^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+
 
 closeFormEditAbility(isMainPage?: boolean): void
 
@@ -546,7 +546,7 @@ struct Page {
 
 ## formProvider.openFormManager^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 openFormManager(want: Want): void
 
@@ -603,7 +603,7 @@ try {
 
 ## formProvider.getPublishedFormInfoById^(deprecated)^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPublishedFormInfoById(formId: string): Promise<formInfo.FormInfo>
 
@@ -658,7 +658,7 @@ try {
 
 ## formProvider.getPublishedFormInfos^(deprecated)^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPublishedFormInfos(): Promise<Array<formInfo.FormInfo>>
 
@@ -706,7 +706,7 @@ try {
 
 ## formProvider.requestOverflow^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 requestOverflow(formId: string, overflowInfo: formInfo.OverflowInfo): Promise<void>
 
@@ -786,7 +786,7 @@ try {
 
 ## formProvider.cancelOverflow^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 cancelOverflow(formId: string): Promise<void>
 
@@ -850,7 +850,7 @@ try {
 
 ## formProvider.getFormRect^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getFormRect(formId: string): Promise<formInfo.Rect>
 
@@ -907,7 +907,7 @@ try {
 
 ## formProvider.getPublishedRunningFormInfoById^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getPublishedRunningFormInfoById(formId: string): Promise<formInfo.RunningFormInfo>
 
@@ -962,7 +962,7 @@ try {
 
 ## formProvider.getPublishedRunningFormInfos^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getPublishedRunningFormInfos(): Promise<Array<formInfo.RunningFormInfo>>
 
@@ -1007,7 +1007,7 @@ try {
 
 ## formProvider.reloadForms^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 reloadForms(context: UIAbilityContext, moduleName: string, abilityName: string, formName: string): Promise<number>
 
@@ -1068,7 +1068,7 @@ try {
 
 ## formProvider.reloadAllForms^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 reloadAllForms(context: UIAbilityContext): Promise<number>
 

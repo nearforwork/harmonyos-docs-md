@@ -1,6 +1,6 @@
 # CommonEventSubscriber
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## CommonEventSubscriber
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 表示公共事件的订阅者。CommonEventSubscriber提供了对[有序公共事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-glossary#ordered-common-event有序公共事件)的处理能力，包括获取和设置事件传递的Code和Data数据、查询当前公共事件是否为有序或[粘性公共事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/common-event-glossary#sticky-common-event粘性公共事件)、中止或清理有序公共事件的中止状态、结束对当前有序公共事件的处理，以及获取订阅者的订阅信息等，适用于订阅者需要对接收到的公共事件进行数据处理和流程控制的场景。
 
@@ -18,7 +18,7 @@
 
 ### 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 在使用CommonEventSubscriber的功能前，需要通过[commonEventManager.createSubscriberSync](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-commoneventmanager#commoneventmanagercreatesubscribersync10)获取subscriber对象。
 
@@ -38,7 +38,7 @@ subscriber = commonEventManager.createSubscriberSync(subscribeInfo);
 
 ### getCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCode(callback: AsyncCallback<number>): void
 
@@ -76,7 +76,7 @@ subscriber.getCode((err: BusinessError, code: number) => {
 
 ### getCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCode(): Promise<number>
 
@@ -104,7 +104,7 @@ subscriber.getCode().then((code: number) => {
 
 ### getCodeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCodeSync(): number
 
@@ -129,7 +129,7 @@ console.info(`Succeeded in getting code, code is ${JSON.stringify(code)}`);
 
 ### setCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCode(code: number, callback: AsyncCallback<void>): void
 
@@ -168,7 +168,7 @@ subscriber.setCode(1, (err: BusinessError) => {
 
 ### setCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCode(code: number): Promise<void>
 
@@ -210,7 +210,7 @@ subscriber.setCode(1).then(() => {
 
 ### setCodeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCodeSync(code: number): void
 
@@ -247,7 +247,7 @@ try {
 
 ### getData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getData(callback: AsyncCallback<string>): void
 
@@ -286,7 +286,7 @@ subscriber.getData((err: BusinessError, data: string) => {
 
 ### getData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getData(): Promise<string>
 
@@ -314,7 +314,7 @@ subscriber.getData().then((data: string) => {
 
 ### getDataSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDataSync(): string
 
@@ -339,7 +339,7 @@ console.info(`Succeeded in getting data, data is ${data}`);
 
 ### setData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setData(data: string, callback: AsyncCallback<void>): void
 
@@ -378,7 +378,7 @@ subscriber.setData('publish_data_changed', (err: BusinessError) => {
 
 ### setData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setData(data: string): Promise<void>
 
@@ -420,7 +420,7 @@ subscriber.setData('publish_data_changed').then(() => {
 
 ### setDataSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDataSync(data: string): void
 
@@ -457,7 +457,7 @@ try {
 
 ### setCodeAndData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCodeAndData(code: number, data: string, callback: AsyncCallback<void>): void
 
@@ -497,7 +497,7 @@ subscriber.setCodeAndData(1, 'publish_data_changed', (err: BusinessError) => {
 
 ### setCodeAndData
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCodeAndData(code: number, data: string): Promise<void>
 
@@ -540,7 +540,7 @@ subscriber.setCodeAndData(1, 'publish_data_changed').then(() => {
 
 ### setCodeAndDataSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCodeAndDataSync(code: number, data: string): void
 
@@ -578,7 +578,7 @@ try {
 
 ### isOrderedCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOrderedCommonEvent(callback: AsyncCallback<boolean>): void
 
@@ -614,7 +614,7 @@ subscriber.isOrderedCommonEvent((err: BusinessError, isOrdered: boolean) => {
 
 ### isOrderedCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOrderedCommonEvent(): Promise<boolean>
 
@@ -640,7 +640,7 @@ subscriber.isOrderedCommonEvent().then((isOrdered: boolean) => {
 
 ### isOrderedCommonEventSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isOrderedCommonEventSync(): boolean
 
@@ -663,7 +663,7 @@ console.info(`isOrderedCommonEventSync ${JSON.stringify(isOrdered)}`);
 
 ### isStickyCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isStickyCommonEvent(callback: AsyncCallback<boolean>): void
 
@@ -699,7 +699,7 @@ subscriber.isStickyCommonEvent((err: BusinessError, isSticky: boolean) => {
 
 ### isStickyCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isStickyCommonEvent(): Promise<boolean>
 
@@ -725,7 +725,7 @@ subscriber.isStickyCommonEvent().then((isSticky: boolean) => {
 
 ### isStickyCommonEventSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isStickyCommonEventSync(): boolean
 
@@ -748,7 +748,7 @@ console.info(`isStickyCommonEventSync ${JSON.stringify(isSticky)}`);
 
 ### abortCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abortCommonEvent(callback: AsyncCallback<void>): void
 
@@ -791,7 +791,7 @@ subscriber.finishCommonEvent((err: BusinessError) => {
 
 ### abortCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abortCommonEvent(): Promise<void>
 
@@ -822,7 +822,7 @@ subscriber.finishCommonEvent().then(() => {
 
 ### abortCommonEventSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 abortCommonEventSync(): void
 
@@ -843,7 +843,7 @@ subscriber.finishCommonEvent().then(() => {
 
 ### clearAbortCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearAbortCommonEvent(callback: AsyncCallback<void>): void
 
@@ -886,7 +886,7 @@ subscriber.finishCommonEvent((err: BusinessError) => {
 
 ### clearAbortCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearAbortCommonEvent(): Promise<void>
 
@@ -917,7 +917,7 @@ subscriber.finishCommonEvent().then(() => {
 
 ### clearAbortCommonEventSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearAbortCommonEventSync(): void
 
@@ -938,7 +938,7 @@ subscriber.finishCommonEvent().then(() => {
 
 ### getAbortCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAbortCommonEvent(callback: AsyncCallback<boolean>): void
 
@@ -974,7 +974,7 @@ subscriber.getAbortCommonEvent((err: BusinessError, abortEvent: boolean) => {
 
 ### getAbortCommonEvent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAbortCommonEvent(): Promise<boolean>
 
@@ -1000,7 +1000,7 @@ subscriber.getAbortCommonEvent().then((abortEvent: boolean) => {
 
 ### getAbortCommonEventSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAbortCommonEventSync(): boolean
 
@@ -1023,7 +1023,7 @@ console.info(`Succeeded in getting abort common event, abortEvent is ${JSON.stri
 
 ### getSubscribeInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSubscribeInfo(callback: AsyncCallback<CommonEventSubscribeInfo>): void
 
@@ -1061,7 +1061,7 @@ subscriber.getSubscribeInfo((err: BusinessError, subscribeInfo: commonEventManag
 
 ### getSubscribeInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSubscribeInfo(): Promise<CommonEventSubscribeInfo>
 
@@ -1089,7 +1089,7 @@ subscriber.getSubscribeInfo().then((subscribeInfo: commonEventManager.CommonEven
 
 ### getSubscribeInfoSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSubscribeInfoSync(): CommonEventSubscribeInfo
 
@@ -1114,7 +1114,7 @@ console.info(`Succeeded in getting subscribe info, subscribe info is ${JSON.stri
 
 ### finishCommonEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishCommonEvent(callback: AsyncCallback<void>): void
 
@@ -1150,7 +1150,7 @@ subscriber.finishCommonEvent((err: BusinessError) => {
 
 ### finishCommonEvent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 finishCommonEvent(): Promise<void>
 

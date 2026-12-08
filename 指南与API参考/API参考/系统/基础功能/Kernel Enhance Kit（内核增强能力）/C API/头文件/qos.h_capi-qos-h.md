@@ -1,10 +1,10 @@
 # qos.h
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明QoS（Quality of Service）提供的C接口，用于设置、获取和取消线程QoS等级，帮助系统根据任务重要程度进行差异化调度。本文件同时提供格物服务（Gewu service，端侧AI推理加速服务）相关C接口，用于创建会话、提交推理请求、接收回复、中止请求和销毁会话等操作，适用于需要在本地执行AI模型推理并精细控制资源调度的场景。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 结构体
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:------------------------------------------------------------------------------------------------------------------------------------------|:-------------|
@@ -33,7 +33,7 @@
 
 ### 枚举
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:--------------------------------------------|:-------------------|:-------|
@@ -42,7 +42,7 @@
 
 ### 宏定义
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------------------------------------------------|:--------------------------|
@@ -51,7 +51,7 @@
 
 ### 函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|typedef关键字|描述|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:--------------------|:------------------------------------------------------------|
@@ -66,7 +66,7 @@
 
 ### 变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------|:-----------------|
@@ -75,11 +75,11 @@
 
 ## 变量说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_QoS_GewuSession
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef unsigned int OH_QoS_GewuSession
@@ -93,7 +93,7 @@ typedef unsigned int OH_QoS_GewuSession
 
 ### OH_QoS_GewuRequest
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef unsigned int OH_QoS_GewuRequest
@@ -107,11 +107,11 @@ typedef unsigned int OH_QoS_GewuRequest
 
 ## 枚举类型说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### QoS_Level
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum QoS_Level
@@ -134,7 +134,7 @@ enum QoS_Level
 
 ### OH_QoS_GewuErrorCode
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 enum OH_QoS_GewuErrorCode
@@ -159,11 +159,11 @@ enum OH_QoS_GewuErrorCode
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### OH_QoS_SetThreadQoS()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 int OH_QoS_SetThreadQoS(QoS_Level level)
@@ -193,7 +193,7 @@ int OH_QoS_SetThreadQoS(QoS_Level level)
 
 ### OH_QoS_ResetThreadQoS()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 int OH_QoS_ResetThreadQoS()
@@ -217,7 +217,7 @@ int OH_QoS_ResetThreadQoS()
 
 ### OH_QoS_GetThreadQoS()
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 int OH_QoS_GetThreadQoS(QoS_Level *level)
@@ -247,7 +247,7 @@ int OH_QoS_GetThreadQoS(QoS_Level *level)
 
 ### OH_QoS_GewuOnResponse()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef void (*OH_QoS_GewuOnResponse)(void* context, const char* response)
@@ -268,7 +268,7 @@ typedef void (*OH_QoS_GewuOnResponse)(void* context, const char* response)
 
 ### OH_QoS_GewuCreateSession()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 OH_QoS_GewuCreateSessionResult OH_QoS_GewuCreateSession(const char* attributes)
@@ -304,7 +304,7 @@ attributes JSON字符串例子：
 
 ### OH_QoS_GewuDestroySession()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 OH_QoS_GewuErrorCode OH_QoS_GewuDestroySession(OH_QoS_GewuSession session)
@@ -330,7 +330,7 @@ OH_QoS_GewuErrorCode OH_QoS_GewuDestroySession(OH_QoS_GewuSession session)
 
 ### OH_QoS_GewuAbortRequest()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 OH_QoS_GewuErrorCode OH_QoS_GewuAbortRequest(OH_QoS_GewuSession session, OH_QoS_GewuRequest request)
@@ -357,7 +357,7 @@ OH_QoS_GewuErrorCode OH_QoS_GewuAbortRequest(OH_QoS_GewuSession session, OH_QoS_
 
 ### OH_QoS_GewuSubmitRequest()
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 OH_QoS_GewuSubmitRequestResult OH_QoS_GewuSubmitRequest(OH_QoS_GewuSession session, const char* request, OH_QoS_GewuOnResponse callback, void* context)

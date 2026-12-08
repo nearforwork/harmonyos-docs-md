@@ -1,6 +1,6 @@
 # HiDebug_JsStackFrame
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct HiDebug_JsStackFrame {...} HiDebug_JsStackFrame
@@ -8,7 +8,7 @@ typedef struct HiDebug_JsStackFrame {...} HiDebug_JsStackFrame
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 js栈帧内容的定义。用于在性能分析和调试场景中，记录js调用栈的帧信息，包括代码位置、函数名称、映射区域等关键信息。
 
@@ -20,11 +20,11 @@ js栈帧内容的定义。用于在性能分析和调试场景中，记录js调�
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-----------------------|:-------------------------------------------------------------|

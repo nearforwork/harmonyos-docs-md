@@ -1,6 +1,6 @@
 # FormEditExtensionContext
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FormEditExtensionContext是[FormEditExtensionAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-form-formeditextensionability)的上下文，继承自[UIExtensionContext](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-application-uiextensioncontext)。用于管理卡片编辑场景的上下文环境，支持拉起卡片提供方页面和所属应用UIAbility，适用于卡片编辑流程中需要与卡片提供方交互的场景。
 > 说明
@@ -11,7 +11,7 @@ FormEditExtensionContext是[FormEditExtensionAbility](https://developer.huawei.c
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { FormEditExtensionAbility } from '@kit.FormKit';
@@ -19,13 +19,13 @@ import { FormEditExtensionAbility } from '@kit.FormKit';
 
 ## FormEditExtensionContext
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 FormEditExtensionContext提供访问特定于FormEditExtensionAbility资源的能力。
 
 ### startSecondPage
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 startSecondPage(want: Want): Promise<AbilityResult>
 
@@ -95,7 +95,7 @@ export default class ExampleFormEditAbility extends FormEditExtensionAbility {
 
 ### startUIAbility^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 startUIAbility(want: Want): Promise<void>
 

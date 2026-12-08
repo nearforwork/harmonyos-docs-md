@@ -1,6 +1,6 @@
 # 拖拽控制
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件提供了一些属性和接口，可用于配置组件对拖拽事件的响应行为，或影响系统对拖拽事件的处理方式，包括配置组件拖拽和落入行为、数据类型、预览图样式及交互效果。
 > 说明
@@ -26,7 +26,7 @@ Text、TextInput、TextArea、Hyperlink、Image、RichEditor和Web组件的dragg
 
 ## allowDrop
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 allowDrop(value: Array<UniformDataType> | null | Array<string>): T
 
@@ -50,7 +50,7 @@ allowDrop(value: Array<UniformDataType> | null | Array<string>): T
 
 ## draggable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 draggable(value: boolean): T
 
@@ -74,7 +74,7 @@ draggable(value: boolean): T
 
 ## dragPreview^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dragPreview(value: CustomBuilder | DragItemInfo | string): T
 
@@ -98,7 +98,7 @@ dragPreview(value: CustomBuilder | DragItemInfo | string): T
 
 ## dragPreview^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dragPreview(preview: CustomBuilder | DragItemInfo | string, config?: PreviewConfiguration):T
 
@@ -126,7 +126,7 @@ dragPreview(preview: CustomBuilder | DragItemInfo | string, config?: PreviewConf
 
 ## dragPreviewOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 dragPreviewOptions(value: DragPreviewOptions, options?: DragInteractionOptions): T
 
@@ -154,7 +154,7 @@ dragPreviewOptions(value: DragPreviewOptions, options?: DragInteractionOptions):
 
 ## DragPreviewOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置拖拽过程中预览图处理模式、数量角标的显示、背板图样式及过渡效果。
 
@@ -169,7 +169,7 @@ dragPreviewOptions(value: DragPreviewOptions, options?: DragInteractionOptions):
 
 ## DragPreviewMode^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置拖拽预览图的显示模式。
 
@@ -187,7 +187,7 @@ dragPreviewOptions(value: DragPreviewOptions, options?: DragInteractionOptions):
 
 ## DraggingSizeChangeEffect^19+^枚举说明
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 当一个节点上同时设置长按浮起预览（参考[bindContextMenu](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-menu#bindcontextmenu12)）与拖拽时，使用该字段设置长按浮起预览图与拖拽预览图过渡动效方式。
 
@@ -203,7 +203,7 @@ dragPreviewOptions(value: DragPreviewOptions, options?: DragInteractionOptions):
 
 ## DragInteractionOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -217,7 +217,7 @@ dragPreviewOptions(value: DragPreviewOptions, options?: DragInteractionOptions):
 
 ## UniformDataType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UniformDataType = import('../api/@ohos.data.uniformTypeDescriptor').default.UniformDataType
 
@@ -233,7 +233,7 @@ type UniformDataType = import('../api/@ohos.data.uniformTypeDescriptor').default
 
 ## ImageModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type ImageModifier = import('../api/arkui/ImageModifier').ImageModifier
 
@@ -249,11 +249,11 @@ type ImageModifier = import('../api/arkui/ImageModifier').ImageModifier
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（允许拖拽和落入）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例1通过配置[allowDrop](#allowdrop)设置组件是否可落入，通过配置[draggable](#draggable)设置组件是否可拖拽。
 
@@ -374,11 +374,11 @@ struct ImageExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e/v3/HxpjdOreTNiniCCPg_MYuQ/zh-cn_image_0000002797993456.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=1743B1494BBA746DDA80F90916D9F3A9C46B85F1BC1A94EB4C7C1FB180A8C25F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/Kvkpj4CPQbSNzUQqCrkg9A/zh-cn_image_0000002801148872.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=468C8B0CEAC7F1B48EB6712E79539A27DF42088372FAEE6B6C2383B9F2F5DCAF)
 
 ### 示例2（设置预览图）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例2通过配置[dragPreview](#dragpreview11)设置拖拽过程的预览图。
 
@@ -444,11 +444,11 @@ struct DragPreviewDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/j1XpxAaMRUGQXzYl8wzHEA/zh-cn_image_0000002826633327.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7D139BC9060957AE25540C3CEABE2CC97DC6B01E664E780D266B6DBD41C1E431)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/V5fnoEcwRUC_NuZW64HanA/zh-cn_image_0000002829708727.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=207F2301054E0F8DF3AE4D35FF5E2083FE0FF9C58BAAE6594B3CEE3C03497170)
 
 ### 示例3（设置背板图样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例3通过配置[dragPreviewOptions](#dragpreviewoptions11)为ENABLE_DEFAULT_SHADOW、ENABLE_DEFAULT_RADIUS设置默认阴影和统一圆角效果。从API version 18开始，通过配置[dragPreviewOptions](#dragpreviewoptions11)为ENABLE_DRAG_ITEM_GRAY_EFFECT设置灰显效果。
 
@@ -494,11 +494,11 @@ struct DragPreviewOptionsDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/W7JGprsuRYKiSj3ai4V-1Q/zh-cn_image_0000002826513387.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B50A77CB5AD0D267B6A9B313F2C20650F463921ED1EF2779789BCA01FF03F76)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/3VmyOjpbR4-sfUjb_IuIww/zh-cn_image_0000002829748673.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB7D472E728AE3CED92309E81FA90D5E019A56FF5AB4F3C7C3E979AA205759E4)
 
 ### 示例4（设置多选拖拽）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例4通过配置[isMultiSelectionEnabled](#draginteractionoptions12)实现Grid组件的多选拖拽效果。
 
@@ -537,11 +537,11 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/ZSQ0zt8tRvaD9nqLdT2mwQ/zh-cn_image_0000002798153390.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=B14A0399282F202D09C051EAC6709F812CFD81D8F1EAA910139254E49314A737)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/XihCbrYWRnarXOD5CkGxew/zh-cn_image_0000002801308818.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=EB930B80AF174B9930918C9EFA07456CA53E1CF0990600F71ED4357D7C57EDC8)
 
 ### 示例5（设置默认点按效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例5通过配置[defaultAnimationBeforeLifting](#draginteractionoptions12)实现Grid组件的默认点按效果。
 
@@ -580,11 +580,11 @@ struct Example {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b4/v3/vxnmqrMgTLuy4PzFS1n03g/zh-cn_image_0000002797993458.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AA31366003E198727380AE84D58D3E1CC0CB0521A3AB810F0FAA5E5F8F4C17D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/QwYmvL7-RtiEQn40VtI0gg/zh-cn_image_0000002801148874.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=1387837B4854483ABC92CFE843C547C6A5B82272426D5E81297A8BD10A9D793E)
 
 ### 示例6（自定义背板图样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例6通过配置[ImageModifier](#imagemodifier12)实现Image组件的自定义背板图样式。
 
@@ -628,11 +628,11 @@ struct DragPreviewOptionsDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/utwjyQjESvOYTUxXUSJs1Q/zh-cn_image_0000002826633329.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=B00FC461AE40A8F5A96DB4A05D43D0DA6746B7D526800678CED853E83D3458DA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/e3herM8pSQOVbuTsyrWsiQ/zh-cn_image_0000002829708729.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD04206A507314CC464F21A5160B940C6BADC37E2A89F41950013595BE868CEC)
 
 ### 示例7（图片拖拽设置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 示例7展示了不同图片（在线图片资源、本地图片资源和PixelMap）在拖拽时组件的设置。
 
@@ -860,11 +860,11 @@ struct ImageDrag {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/JHxiGKfZTke4wD8en7xSQA/zh-cn_image_0000002826513389.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=56DC785EDD90733604AAD0D9041343A05B0A89234941E8EFA804C20040DCCC87)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/jU1l9aMmQBirD36FKzy9xg/zh-cn_image_0000002829748675.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C547C11E92C49B7A86F66B1878F9BDCC79B0E0DEE7E57EA21970A18A76F128D)
 
 ### 示例8（设置图片拖拽震动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 18开始，示例8通过设置[enableHapticFeedback](#draginteractionoptions12)实现图片拖拽的震动效果。
 
@@ -919,7 +919,7 @@ struct DragPreviewDemo {
 
 ### 示例9（自定义预览图）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 15开始，示例9通过配置[onlyForLifting](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#previewconfiguration15)实现自定义预览图，仅用于浮起效果以及配置[isLiftingDisabled](#draginteractionoptions12)实现禁用浮起效果。
 
@@ -1018,15 +1018,15 @@ struct LiftingExampleDemo {
 
 自定义预览图用于浮起效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/VQ2CKBmzQrWplax-c1jhNg/zh-cn_image_0000002798153392.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=7E4CE40C5E35F1820C11309D80AECAE761A9BFB8A3602AA824CFE640FC46BC94)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/34/v3/aLMSDnb9QlmLoKmMK7BfUQ/zh-cn_image_0000002801308820.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=C70475D8093050AB8BB0838E06282DD427F4506B9DD4F34A291469AF9A455E9E)
 
 自定义预览图禁用浮起效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2c/v3/W4UiuCHRSXaMyR0_C0nqmg/zh-cn_image_0000002797993460.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=F7E3A713018316846112B5998250E2EBF5355C05800C1DEA4B6D728063A6B866)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/B27jcaqsRXWHzZiiGGzA-A/zh-cn_image_0000002801148876.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=3DC00C973D5DEBF78A5B2B2AEF5768EB629A67A1755F90B9C9C6F0759B490FE0)
 
 ### 示例10（以拖拽预览图初始尺寸计算跟手点位置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 19开始，示例10通过配置[DragPreviewMode](#dragpreviewmode11枚举说明)为ENABLE_TOUCH_POINT_CALCULATION_BASED_ON_FINAL_PREVIEW实现根据拖拽预览图的初始尺寸来计算拖拽过程中跟手点位置。当设置[DragPreviewMode](#dragpreviewmode11枚举说明)为ENABLE_MULTI_TILE_EFFECT时，该属性不生效。
 
@@ -1111,11 +1111,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/-5dCM-BKRBetxBXK3wz72g/zh-cn_image_0000002826633331.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=E63FBE067CD5F113F6A4E873327F63C94360C8DF258B57D886176CB16318BD71)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/2f17loaJSjaf-jjChIsRrA/zh-cn_image_0000002829708731.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=67A690F19A29831D636BCED60BDEF829D567ED52DAC8DADE16F85D47C842AF06)
 
 ### 示例11（长按浮起预览图与拖拽预览图过渡动效）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 19开始，示例11通过配置[DraggingSizeChangeEffect](#draggingsizechangeeffect19枚举说明)实现不同拖拽过渡效果。
 
@@ -1200,11 +1200,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d0/v3/sEpP60TgR9yLSl_ax6K-Kg/zh-cn_image_0000002826513391.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=BE99D0A1A06070FB79B74B4CE61A518B8F54610A19E439429C94B0EB3388CE14)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/21/v3/JhaYskRUS_ieeFqKdIMuQQ/zh-cn_image_0000002829748677.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=B67DDDF324665507E5687C5E6D7A496FD2090A62DF56700BA3E4131C8041F58D)
 
 ### 示例12（设置自定义组件落入）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 23开始，示例12通过组件的[onDragStart](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop#ondragstart)接口传递其类型，并在目标组件的[allowDrop](#allowdrop)属性中设置允许该类型落入，即可实现自定义组件的拖拽落入功能。
 
@@ -1333,11 +1333,11 @@ struct CustomCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/s47GTu_NQoqlgjYOpaJrUw/zh-cn_image_0000002798153394.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E46C7451E09F8C2D2C77AA8DCF3A1A9EFFCB7B234A8576AAAC9295072F6308D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/mT23eY7zQFW5e_Hd92dMrg/zh-cn_image_0000002801308822.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD012E75C7B5708468BF73FBE4A6B87F57EEC3566DF30D85C93F6D7F0938709B)
 
 ### 示例13（设置背板图材质效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[ImageModifier](#imagemodifier12)中的[systemMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#systemmaterial)属性，设置拖拽背板的材质效果。
 
@@ -1422,5 +1422,5 @@ struct DragPreviewMaterialDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/cL0-nAQ4Sr-Lclc9B9uIrA/zh-cn_image_0000002797993462.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=03ABF9852287EE7B5B3284D8AA42A429AE5CAF722309137B014CF3ACFCB72F3B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f7/v3/YOPRTt7AT0qYLLqeOKBzHQ/zh-cn_image_0000002801148878.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=63100D3C7339D8FF3D340D6A7D4B626B32826035A1DF3CBC4D27AC1BBB9680A2)
 

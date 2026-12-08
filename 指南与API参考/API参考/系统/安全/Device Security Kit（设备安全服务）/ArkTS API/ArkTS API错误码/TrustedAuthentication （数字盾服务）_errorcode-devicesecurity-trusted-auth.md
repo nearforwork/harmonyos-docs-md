@@ -1,6 +1,6 @@
 # TrustedAuthentication （数字盾服务）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1019100001 权限校验失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ permission denied.
 
 ## 1019100002 参数检查失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ argument is invalid.
 
 ## 1019100003 密码认证连续失败次数达到要求的最大次数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -68,7 +68,7 @@ The number of consecutive authentication failures exceeds the maximum.
 
 ## 1019100004 删除密码失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -88,7 +88,7 @@ delete trusted authentication password failed.
 
 ## 1019100005 密码认证失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -108,7 +108,7 @@ trusted authentication verify failed.
 
 ## 1019100006 输入文本信息检查失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -128,7 +128,7 @@ Check input confirm text failed.
 
 ## 1019100007 不支持的图片格式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -148,7 +148,7 @@ Unsupported custom image.
 
 ## 1019100008 用户取消操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -168,7 +168,7 @@ The user canceled the operation.
 
 ## 1019100009 备份数据导出失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Failed to export data.
 
 ## 1019100010 备份数据导入失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -208,7 +208,7 @@ Failed to import data.
 
 ## 1019100011 不合法的TUI认证信息
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -228,7 +228,7 @@ The text content cannot be displayed.
 
 ## 1019100012 无效的authID
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -248,7 +248,7 @@ Invalid authentication ID.
 
 ## 1019100013 创建密码失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -268,7 +268,7 @@ Set trusted authentication password failed.
 
 ## 1019100014 修改密码失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -288,7 +288,7 @@ Modify trusted authentication password failed.
 
 ## 1019100015 生物认证authToken签发失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -308,7 +308,7 @@ Get biometric authToken failed.
 
 ## 1019100016 数字盾服务未使能
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -328,7 +328,7 @@ The trusted authentication feature is not enabled.
 
 ## 1019100017 获取剩余认证次数失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -348,7 +348,7 @@ Failed to get the remaining number of authentication attempts.
 
 ## 1019100018 关闭对应生物特征认证能力失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -368,7 +368,7 @@ Failed to unbind the corresponding biometric data.
 
 ## 1019100019 与绑定的生物特征不匹配
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -388,7 +388,7 @@ The biometric data for authentication does not match the bound biometric feature
 
 ## 1019100020 已绑定对应生物特征
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -408,7 +408,7 @@ The biometric data has already been bound.
 
 ## 1019100021 未绑定对应生物特征
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -428,7 +428,7 @@ The corresponding biometric data has not been bound.
 
 ## 1019100023 安全器件故障
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -448,7 +448,7 @@ Secure element fault.
 
 ## 1019100024 绑定的生物特征ID已失效
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -468,7 +468,7 @@ The bound biometric ID is invalid.
 
 ## 1019100025 TUI界面被其他应用占用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

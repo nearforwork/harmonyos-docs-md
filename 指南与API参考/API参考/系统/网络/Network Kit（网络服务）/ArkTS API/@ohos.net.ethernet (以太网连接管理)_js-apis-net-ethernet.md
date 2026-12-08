@@ -1,6 +1,6 @@
 # @ohos.net.ethernet (以太网连接管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 本模块提供以太网连接管理能力，包括有线网络能力、获取有线网络的IP地址等信息。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { ethernet } from '@kit.NetworkKit';
@@ -17,7 +17,7 @@ import { ethernet } from '@kit.NetworkKit';
 
 ## HttpProxy^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 type HttpProxy = connection.HttpProxy
 
@@ -31,7 +31,7 @@ type HttpProxy = connection.HttpProxy
 
 ## ethernet.getMacAddress^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 getMacAddress(): Promise<Array<MacAddressInfo>>
 
@@ -72,7 +72,7 @@ ethernet.getMacAddress().then((data: Array<ethernet.MacAddressInfo>) => {
 
 ## MacAddressInfo^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+
 
 以太网网卡名称及MAC地址信息。
 

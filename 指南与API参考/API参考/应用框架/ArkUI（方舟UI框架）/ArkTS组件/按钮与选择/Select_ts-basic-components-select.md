@@ -1,6 +1,6 @@
 # Select
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供下拉选择菜单，让用户在多个选项间选择。Select组件支持设置选项图标、自定义样式、分割线等，适用于需要在有限空间内展示多个选项供用户选择的场景。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Select(options: Array<SelectOption>)
 
@@ -31,7 +31,7 @@ Select(options: Array<SelectOption>)
 
 ## SelectOption对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下拉菜单项的信息。
 
@@ -45,13 +45,13 @@ Select(options: Array<SelectOption>)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### selected
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selected(value: number | Resource)
 
@@ -73,7 +73,7 @@ selected(value: number | Resource)
 
 ### selected^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selected(numCount: Optional<number | Resource>)
 
@@ -95,7 +95,7 @@ selected(numCount: Optional<number | Resource>)
 
 ### value
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 value(value: ResourceStr)
 
@@ -117,7 +117,7 @@ value(value: ResourceStr)
 
 ### value^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 value(resStr: Optional<ResourceStr>)
 
@@ -139,7 +139,7 @@ value(resStr: Optional<ResourceStr>)
 
 ### controlSize^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 controlSize(value: ControlSize)
 
@@ -167,7 +167,7 @@ controlSize、width、height接口作用优先级：
 
 ### controlSize^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 controlSize(size: Optional<ControlSize>)
 
@@ -195,7 +195,7 @@ controlSize、width、height接口作用优先级：
 
 ### menuItemContentModifier^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuItemContentModifier(modifier: ContentModifier<MenuItemConfiguration>)
 
@@ -218,7 +218,7 @@ menuItemContentModifier(modifier: ContentModifier<MenuItemConfiguration>)
 
 ### menuItemContentModifier^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuItemContentModifier(modifier: Optional<ContentModifier<MenuItemConfiguration>>)
 
@@ -241,7 +241,7 @@ menuItemContentModifier(modifier: Optional<ContentModifier<MenuItemConfiguration
 
 ### divider^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 divider(options: Optional<DividerOptions> | null)
 
@@ -261,7 +261,7 @@ divider(options: Optional<DividerOptions> | null)
 
 ### dividerStyle^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 dividerStyle(style: Optional<DividerStyleOptions>)
 
@@ -281,7 +281,7 @@ dividerStyle(style: Optional<DividerStyleOptions>)
 
 ### font
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 font(value: Font)
 
@@ -299,7 +299,7 @@ font(value: Font)
 
 ### font^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 font(selectFont: Optional<Font>)
 
@@ -319,7 +319,7 @@ font(selectFont: Optional<Font>)
 
 ### fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: ResourceColor)
 
@@ -337,7 +337,7 @@ fontColor(value: ResourceColor)
 
 ### fontColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(resColor: Optional<ResourceColor>)
 
@@ -357,7 +357,7 @@ fontColor(resColor: Optional<ResourceColor>)
 
 ### selectedOptionBgColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedOptionBgColor(value: ResourceColor)
 
@@ -375,7 +375,7 @@ selectedOptionBgColor(value: ResourceColor)
 
 ### selectedOptionBgColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedOptionBgColor(resColor: Optional<ResourceColor>)
 
@@ -395,7 +395,7 @@ selectedOptionBgColor(resColor: Optional<ResourceColor>)
 
 ### selectedOptionFont
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedOptionFont(value: Font)
 
@@ -413,7 +413,7 @@ selectedOptionFont(value: Font)
 
 ### selectedOptionFont^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedOptionFont(selectFont: Optional<Font>)
 
@@ -433,7 +433,7 @@ selectedOptionFont(selectFont: Optional<Font>)
 
 ### selectedOptionFontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedOptionFontColor(value: ResourceColor)
 
@@ -451,7 +451,7 @@ selectedOptionFontColor(value: ResourceColor)
 
 ### selectedOptionFontColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedOptionFontColor(resColor: Optional<ResourceColor>)
 
@@ -471,7 +471,7 @@ selectedOptionFontColor(resColor: Optional<ResourceColor>)
 
 ### optionBgColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionBgColor(value: ResourceColor)
 
@@ -489,7 +489,7 @@ optionBgColor(value: ResourceColor)
 
 ### optionBgColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionBgColor(resColor: Optional<ResourceColor>)
 
@@ -509,7 +509,7 @@ optionBgColor(resColor: Optional<ResourceColor>)
 
 ### optionFont
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionFont(value: Font)
 
@@ -527,7 +527,7 @@ optionFont(value: Font)
 
 ### optionFont^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionFont(selectFont: Optional<Font>)
 
@@ -549,7 +549,7 @@ optionFont(selectFont: Optional<Font>)
 
 ### optionFontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionFontColor(value: ResourceColor)
 
@@ -567,7 +567,7 @@ optionFontColor(value: ResourceColor)
 
 ### optionFontColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionFontColor(resColor: Optional<ResourceColor>)
 
@@ -587,7 +587,7 @@ optionFontColor(resColor: Optional<ResourceColor>)
 
 ### space^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 space(value: Length)
 
@@ -607,7 +607,7 @@ space(value: Length)
 
 ### space^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 space(spaceLength: Optional<Length>)
 
@@ -627,7 +627,7 @@ space(spaceLength: Optional<Length>)
 
 ### arrowPosition^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 arrowPosition(value: ArrowPosition)
 
@@ -647,7 +647,7 @@ arrowPosition(value: ArrowPosition)
 
 ### arrowPosition^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 arrowPosition(position: Optional<ArrowPosition>)
 
@@ -667,7 +667,7 @@ arrowPosition(position: Optional<ArrowPosition>)
 
 ### menuAlign^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuAlign(alignType: MenuAlignType, offset?: Offset)
 
@@ -688,7 +688,7 @@ menuAlign(alignType: MenuAlignType, offset?: Offset)
 
 ### menuAlign^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuAlign(alignType: Optional<MenuAlignType>, offset?: Offset)
 
@@ -709,7 +709,7 @@ menuAlign(alignType: Optional<MenuAlignType>, offset?: Offset)
 
 ### optionWidth^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionWidth(value: Dimension | OptionWidthMode )
 
@@ -733,7 +733,7 @@ Select组件距屏幕边缘的左右间距为16vp，建议将组件本身及菜�
 
 ### optionWidth^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionWidth(width: Optional<Dimension | OptionWidthMode> )
 
@@ -757,7 +757,7 @@ Select组件距屏幕边缘的左右间距为16vp，建议将组件本身及菜�
 
 ### optionHeight^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionHeight(value: Dimension)
 
@@ -781,7 +781,7 @@ optionHeight(value: Dimension)
 
 ### optionHeight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 optionHeight(height: Optional<Dimension>)
 
@@ -805,7 +805,7 @@ optionHeight(height: Optional<Dimension>)
 
 ### menuBackgroundColor^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuBackgroundColor(value: ResourceColor)
 
@@ -828,7 +828,7 @@ menuBackgroundColor(value: ResourceColor)
 
 ### menuBackgroundColor^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuBackgroundColor(resColor: Optional<ResourceColor>)
 
@@ -848,7 +848,7 @@ menuBackgroundColor(resColor: Optional<ResourceColor>)
 
 ### menuBackgroundBlurStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuBackgroundBlurStyle(value: BlurStyle)
 
@@ -871,7 +871,7 @@ menuBackgroundBlurStyle(value: BlurStyle)
 
 ### menuBackgroundBlurStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 menuBackgroundBlurStyle(style: Optional<BlurStyle>)
 
@@ -891,7 +891,7 @@ menuBackgroundBlurStyle(style: Optional<BlurStyle>)
 
 ### avoidance^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 avoidance(mode: AvoidanceMode)
 
@@ -911,7 +911,7 @@ avoidance(mode: AvoidanceMode)
 
 ### menuOutline^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 menuOutline(outline: MenuOutlineOptions)
 
@@ -931,7 +931,7 @@ menuOutline(outline: MenuOutlineOptions)
 
 ### showDefaultSelectedIcon^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 showDefaultSelectedIcon(show: boolean)
 
@@ -951,7 +951,7 @@ showDefaultSelectedIcon(show: boolean)
 
 ### textModifier^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 textModifier(modifier: Optional<TextModifier>)
 
@@ -974,7 +974,7 @@ textModifier(modifier: Optional<TextModifier>)
 
 ### arrowModifier^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 arrowModifier(modifier: Optional<SymbolGlyphModifier>)
 
@@ -997,7 +997,7 @@ arrowModifier(modifier: Optional<SymbolGlyphModifier>)
 
 ### optionTextModifier^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 optionTextModifier(modifier: Optional<TextModifier>)
 
@@ -1022,7 +1022,7 @@ optionTextModifier(modifier: Optional<TextModifier>)
 
 ### selectedOptionTextModifier^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 selectedOptionTextModifier(modifier: Optional<[TextModifier](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-attribute-modifier#自定义modifier)>)
 
@@ -1047,7 +1047,7 @@ selectedOptionTextModifier(modifier: Optional<[TextModifier](https://developer.h
 
 ### showInSubWindow^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 showInSubWindow(showInSubWindow:Optional<boolean>)
 
@@ -1067,7 +1067,7 @@ showInSubWindow(showInSubWindow:Optional<boolean>)
 
 ### keyboardAvoidMode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 keyboardAvoidMode(mode:Optional<MenuKeyboardAvoidMode>)
 
@@ -1087,7 +1087,7 @@ keyboardAvoidMode(mode:Optional<MenuKeyboardAvoidMode>)
 
 ### minKeyboardAvoidDistance^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 minKeyboardAvoidDistance(distance:Optional<LengthMetrics>)
 
@@ -1107,7 +1107,7 @@ minKeyboardAvoidDistance(distance:Optional<LengthMetrics>)
 
 ### menuBackgroundBlurStyleOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 menuBackgroundBlurStyleOptions(blurStyle: Optional<BackgroundBlurStyleOptions>)
 
@@ -1129,7 +1129,7 @@ menuBackgroundBlurStyleOptions(blurStyle: Optional<BackgroundBlurStyleOptions>)
 
 ### menuBackgroundEffect
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 menuBackgroundEffect(effect: Optional<BackgroundEffectOptions>)
 
@@ -1151,7 +1151,7 @@ menuBackgroundEffect(effect: Optional<BackgroundEffectOptions>)
 
 ### menuSystemMaterial
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 menuSystemMaterial(material:Optional<SystemUiMaterial>)
 
@@ -1173,7 +1173,7 @@ menuSystemMaterial(material:Optional<SystemUiMaterial>)
 
 ## ArrowPosition^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 箭头的位置。
 
@@ -1190,7 +1190,7 @@ menuSystemMaterial(material:Optional<SystemUiMaterial>)
 
 ## MenuAlignType^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 下拉菜单的对齐方式。
 
@@ -1208,7 +1208,7 @@ menuSystemMaterial(material:Optional<SystemUiMaterial>)
 
 ## AvoidanceMode^19+^枚举说明
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 下拉菜单避让模式的枚举选项。
 
@@ -1225,7 +1225,7 @@ menuSystemMaterial(material:Optional<SystemUiMaterial>)
 
 ## MenuItemConfiguration^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 开发者需要自定义class实现ContentModifier接口。继承自[CommonConfiguration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-content-modifier#commonconfigurationt)。
 
@@ -1246,7 +1246,7 @@ menuSystemMaterial(material:Optional<SystemUiMaterial>)
 
 ## MenuOutlineOptions^20+^对象说明
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 下拉菜单框的外描边参数对象。
 
@@ -1263,11 +1263,11 @@ menuSystemMaterial(material:Optional<SystemUiMaterial>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onSelect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelect(callback: (index: number, value: string) => void)
 
@@ -1286,7 +1286,7 @@ onSelect(callback: (index: number, value: string) => void)
 
 ### onSelect^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelect(callback: Optional<OnSelectCallback> )
 
@@ -1306,7 +1306,7 @@ onSelect(callback: Optional<OnSelectCallback> )
 
 ## OnSelectCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnSelectCallback = (index: number, selectStr: string) => void
 
@@ -1327,11 +1327,11 @@ type OnSelectCallback = (index: number, selectStr: string) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置下拉菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[SelectOption](#selectoption对象说明)实现下拉菜单，并从API version 19开始通过设置[avoidance](#avoidance19)属性实现菜单的避让方式。
 
@@ -1384,11 +1384,11 @@ struct SelectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/51/v3/d9ybvYQiTsu51tOyfHqHnA/zh-cn_image_0000002826513601.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=05A7D1D051C47A0E00018E9C6D2360D4817E42A95CC35EC1C96D09FC1E56F064)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/jXdV1tu6QIyYDftlO3svhA/zh-cn_image_0000002829748887.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=48D210FBC34CA7A3A751C627F1A6531B3780365A53D56E613173B015590F5361)
 
 ### 示例2（设置symbol类型图标）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了一个下拉菜单中图片为Symbol的Select组件，并从API version 19开始通过设置[avoidance](#avoidance19)属性实现菜单的避让方式。
 
@@ -1447,11 +1447,11 @@ struct SelectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d7/v3/_xWnW15LRmGF3f7xHhFoRQ/zh-cn_image_0000002798153606.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=9EFE86C9A8D87AFA01C0EB2136E65D53B5170697111E108AD58D5A9443531F84)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/6C13i2dFQdKI5EQC0mWABA/zh-cn_image_0000002801309032.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8934D64AE46EC4B6E3B699CABB1FA16FF26763E0419B475BE5A3FADC3CB5D899)
 
 ### 示例3（自定义下拉菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了一个自定义下拉菜单选项的Select组件。自定义下拉菜单选项样式为"文本 + Symbol图片 + 空白间隔 + 文本 + 绘制三角形"，点击菜单选项后Select组件显示菜单选项的文本内容。
 
@@ -1539,11 +1539,11 @@ struct SelectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0b/v3/MYronZXfSR2beHqUPASpMQ/zh-cn_image_0000002797993672.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=50F91306C8BB3739162B60A140E2BB22E461B4D36FD7CA6D2AE4A9AF4F2E1A05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/db/v3/TYsJvrEAQOyOsVjcAEP8fQ/zh-cn_image_0000002801149088.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D7A4AC7756602131BBBAEBBE3AD905EF2324922F0EFB6339DBCA227871F9465D)
 
 ### 示例4（设置分割线样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置divider的DividerOptions类型实现分割线样式的下拉菜单，并从API version 19开始通过设置[avoidance](#avoidance19)属性实现菜单的避让方式。
 
@@ -1598,11 +1598,11 @@ struct SelectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/fmBBVFhgR8OkVC_mhPlDcA/zh-cn_image_0000002826633543.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=B9BB63919EA08B660A892165BA4F9F71986F328B1B08296073F6692C57602393)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/jrY9xwg_R4ibDvmVFgp5WA/zh-cn_image_0000002829708943.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=D54C29AE64B89043924722375F073A61313C87A5BDEBD4937B85728011D23E42)
 
 ### 示例5（设置无分割线样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置divider为null实现无分割线样式的下拉菜单，并从API version 19开始通过设置[avoidance](#avoidance19)属性实现菜单的避让方式。
 
@@ -1647,11 +1647,11 @@ struct SelectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e5/v3/7nv5JKlJTwSeNQ9rUi7RQA/zh-cn_image_0000002826513603.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FFD19BAF96F749C76012BD2038936A322B931E4B5CBE1A82289211AF98FD1BB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/i1frBBCHRZeKYLrG33EC1A/zh-cn_image_0000002829748889.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=AC596241F28E8A9EEC7C02EEB1B536B5D74D87904B341E1A1E52D3762083FC18)
 
 ### 示例6（设置Select中文本和箭头样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[textModifier](#textmodifier20)和[arrowModifier](#arrowmodifier20)属性设置文本以及箭头样式。
 
@@ -1724,11 +1724,11 @@ struct SelectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e1/v3/wEaj_gnsQ02fntkC3b422Q/zh-cn_image_0000002798153608.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=06832D25F8D2506DA9695D3E0FBC596921BE17FBA5C16A3B70D7C2B9F33ED35F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/23gd45xtRLqoWH_77-u1lQ/zh-cn_image_0000002801309034.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D7835B621F9306AB45E56731A34274D8B91EF02B336FE03B949D4370996818D)
 
 ### 示例7（设置Select下拉菜单选中和非选中项文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始，该示例通过[optionTextModifier](#optiontextmodifier20)和[selectedOptionTextModifier](#selectedoptiontextmodifier20)属性设置下拉菜单选中和非选中项文本样式。
 
@@ -1803,11 +1803,11 @@ struct SelectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/S_G8IdI5SaC0Fusl5oehKQ/zh-cn_image_0000002797993674.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=8D3DBEC35A1CDF3D03E74330FF1E903DB2F65DB0402C3315F4C8EFBE79B1C4E7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9f/v3/ine9AuIqTHq8ZoK7i15qGQ/zh-cn_image_0000002801149090.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1EABC12B7F6F72BBE3D5ADD2311C79EF8D398DBFF7BBC11AAC95F6722F374E61)
 
 ### 示例8（设置分割线模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 19开始，该示例通过配置[DividerStyleOptions](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-types#dividerstyleoptions12)的mode属性设置分割线模式。
 
@@ -1839,11 +1839,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b8/v3/PNpCsklZRWm-HHKzve5Nbg/zh-cn_image_0000002826633545.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=DB0800A5F8FD3DD93BC8F31DA7C4F1E3AB2317F86BC50DFAAFA2B3E590D1B46A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Ud6DK1Q2QsaX4TgL2spcbQ/zh-cn_image_0000002829708945.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A7819B983FC6B3BD40F38C80A6CF79DF9680FFF8DA3E11F4EE69B07A3C782DDB)
 
 ### 示例9（设置Select下拉菜单外描边样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 20开始该示例通过配置menuOutline的width和color属性设置下拉菜单外描边样式。
 
@@ -1896,11 +1896,11 @@ struct SelectExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cf/v3/u1gwqQPQTBKmlY3UkZBV1Q/zh-cn_image_0000002826513605.png?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=4E9021DC3993489494D268F9E5525C4EFDCAF9AFE13A8C45322D8CC853CBA903)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/OKOhzmR7STCyV45vxvVtRA/zh-cn_image_0000002829748891.png?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8D74F5CD30FA8D023C1952339B1EB833793BC5D7BF3DC64C5924181DD2DB304)
 
 ### 示例10（设置Select弹出菜单避让软键盘）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过调用[keyboardAvoidMode](#keyboardavoidmode23)和[minKeyboardAvoidDistance](#minkeyboardavoiddistance23)接口，实现下拉菜单避让软键盘并自定义避让软键盘的最小距离。
 
@@ -1978,11 +1978,11 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/55/v3/sgVFMqCTTlqjoXksS7tsZQ/zh-cn_image_0000002798153610.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=AA1E0DB0AC28AD39D58063FB84BC1A34E3E7680C22759D0924FCC3A791DC7200)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/8tUr7q9KTSKkwgRhAi74qg/zh-cn_image_0000002801309036.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CE85DF5806F37D4BC69E53B78DBE8134FA0967BF02D60B24704ECF661A2FBC79)
 
 ### 示例11（设置Select和下拉菜单沉浸光感效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过调用[menuSystemMaterial](#menusystemmaterial)接口设置下拉菜单的系统材质，实现沉浸光感效果；通过[SystemUiMaterial](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-image-effect#systemuimaterial)接口设置Select组件的系统材质，实现沉浸光感效果。
 
@@ -2030,9 +2030,9 @@ struct Index {
 
 未设置系统材质时：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/UKKFjaSbTKy07h2FxeUd6Q/zh-cn_image_0000002797993676.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=661F24540C713A4C2C211BB630773FA8788CDD7616090FB61E597F257200682B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bc/v3/WyC2ORxRRW6k9X8slY2EMg/zh-cn_image_0000002801149092.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD4C0F15F36468B0DCC50939800C73157A0D415D2E0FD3AB66BEF6D935A22D68)
 
 设置系统材质后：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/XlNnGwZsS32IueGQl9jaPQ/zh-cn_image_0000002826633547.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072803Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B3268ED77FD48C3D0AC499A15CE608820964A7129F907AB1836890E5733B249)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/FUFODYpJQFCka7bi_GKZSA/zh-cn_image_0000002829708947.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060835Z&HW-CC-Expire=31536000000&HW-CC-Sign=1077B59C7CC93B0021ED8C3E973D28B947FE29E1138813057999F5BA025EBD97)
 

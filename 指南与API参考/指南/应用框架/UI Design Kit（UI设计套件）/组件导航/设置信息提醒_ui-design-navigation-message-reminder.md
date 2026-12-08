@@ -6,7 +6,7 @@
 
 当应用开发者需要在导航组件菜单项右上角附加消息提醒时，可以通过设置标题栏菜单中的[badge](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ui-design-hdsnavigation#hdsnavigationbadgeiconoptions)属性，实现信息提醒能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f8/v3/tG88l2IoQUeimP71pNJaxw/zh-cn_image_0000002798151952.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B1BACE4BCEE9D553A504E230FE3B0A01E999463E518B0EF08E80AAB4E586996)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/68/v3/CtZZXV9EQdynFvRwMe4I4w/zh-cn_image_0000002801307366.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=0237C56082934813001F545720A22B8E2FA8A505A6A1C606A5ED1F8AF42397F3)
 
 ## 开发步骤
 

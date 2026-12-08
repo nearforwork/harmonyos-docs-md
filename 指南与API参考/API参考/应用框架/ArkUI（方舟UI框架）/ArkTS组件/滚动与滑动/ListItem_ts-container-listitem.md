@@ -1,6 +1,6 @@
 # ListItem
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItem用于展示列表中的具体列表项，支持设置划出菜单、选中状态、鼠标框选和卡片样式等能力，必须配合List组件使用，适用于需要在列表中展示内容并对单个列表项进行交互操作（如滑动删除、选中标记）的场景。
 > 说明
@@ -11,17 +11,17 @@ ListItem用于展示列表中的具体列表项，支持设置划出菜单、选
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含单个子组件。
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### ListItem^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItem(value?: ListItemOptions)
 
@@ -43,7 +43,7 @@ ListItem(value?: ListItemOptions)
 
 ### ListItem^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItem(value?: string)
 
@@ -64,13 +64,13 @@ ListItem(value?: string)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### sticky^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sticky(value: Sticky)
 
@@ -89,7 +89,7 @@ sticky(value: Sticky)
 
 ### editable^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 editable(value: boolean | EditMode)
 
@@ -108,7 +108,7 @@ editable(value: boolean | EditMode)
 
 ### selectable^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectable(value: boolean)
 
@@ -128,7 +128,7 @@ selectable(value: boolean)
 
 ### selected^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selected(value: boolean)
 
@@ -150,7 +150,7 @@ selected(value: boolean)
 
 ### swipeAction^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 swipeAction(value: SwipeActionOptions)
 
@@ -168,7 +168,7 @@ swipeAction(value: SwipeActionOptions)
 
 ## Sticky^(deprecated)^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItem吸顶效果枚举。
 > 说明
@@ -185,7 +185,7 @@ ListItem吸顶效果枚举。
 
 ## EditMode^(deprecated)^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItem元素编辑模式枚举。
 > 说明
@@ -202,7 +202,7 @@ ListItem元素编辑模式枚举。
 
 ## SwipeEdgeEffect^9+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动效果枚举。
 
@@ -217,7 +217,7 @@ ListItem元素编辑模式枚举。
 
 ## SwipeActionOptions^9+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 start和end对应的@builder函数中顶层必须是单个组件（如果顶层是if/else、ForEach等渲染控制语句，则必须保证其仅能生成单个组件），否则会引发未定义行为。
 
@@ -234,7 +234,7 @@ start和end对应的@builder函数中顶层必须是单个组件（如果顶层�
 
 ## SwipeActionItem^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 SwipeActionItem用于配置[SwipeActionOptions](#swipeactionoptions9对象说明)中的start或end划出项，包括划出时显示的操作项、长距离操作区域的距离阈值，以及进入、退出长距离操作区域、抬手触发操作和状态变化时的回调。
 
@@ -256,7 +256,7 @@ SwipeActionItem用于配置[SwipeActionOptions](#swipeactionoptions9对象说明
 
 ## ListItemOptions^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItem组件参数。
 
@@ -272,7 +272,7 @@ ListItem组件参数。
 
 ## ListItemStyle^10+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ListItem组件卡片样式枚举。
 
@@ -289,7 +289,7 @@ ListItem组件卡片样式枚举。
 
 ## SwipeActionState^11+^枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 列表项滑动状态枚举。
 
@@ -307,11 +307,11 @@ ListItem组件卡片样式枚举。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onSelect^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelect(event: (isSelected: boolean) => void)
 
@@ -333,7 +333,7 @@ ListItem元素被鼠标框选的状态改变时触发回调。
 
 ## ListItemSwipeActionManager^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ListItem划出菜单的管理器。
 
@@ -345,7 +345,7 @@ ListItem划出菜单的管理器。
 
 ### expand^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 expand(node: FrameNode, direction: ListItemSwipeActionDirection): void
 
@@ -378,7 +378,7 @@ expand(node: FrameNode, direction: ListItemSwipeActionDirection): void
 
 ### collapse^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 collapse(node: FrameNode): void
 
@@ -407,7 +407,7 @@ collapse(node: FrameNode): void
 
 ## ListItemSwipeActionDirection^21+^枚举说明
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ListItem划出菜单的展开方向。
 
@@ -424,11 +424,11 @@ ListItem划出菜单的展开方向。
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（创建ListItem）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例实现了创建ListItem的基本用法。
 
@@ -482,11 +482,11 @@ struct ListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/oVVP-rtGTlCC9I8MF5V8OQ/zh-cn_image_0000002826513479.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=3FB00D6DDA26EBFF0D500C04D0C6C9B095400B69D447E57D8C0A7E6B20C53321)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/QZbbAq6VRvaawBmBOFzzdA/zh-cn_image_0000002829748765.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=4FD6A13043D087B4A201012A2D546FA46821C0937E514EB5CB7A71608CA730C2)
 
 ### 示例2（设置划出组件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了ListItem设置了swipeAction的横滑效果。
 
@@ -566,11 +566,11 @@ struct ListItemExample2 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6a/v3/g46vthbYT6SNlrsNqdKyNA/zh-cn_image_0000002798153484.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=6DC4D50B789396FE00B43774DC1A761DDF5207FCC2D76156F37DEC8DFDC1E275)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/7kTnCbeCT4ySzNWVZ9NxWw/zh-cn_image_0000002801308910.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=8B6639DE680ED372AC97EB46E3D4FED52B4832F778E1AD8F635F30789112BEE9)
 
 ### 示例3（设置卡片样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了ListItem的卡片样式效果。
 
@@ -610,11 +610,11 @@ struct ListItemExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c4/v3/flK50oz-QHuYvwu72zb03A/zh-cn_image_0000002797993550.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=A969F26F66E4DF5C10C0E1A7FFCA2AD47CA75473E7E11FE9B15CCDCA55E35E06)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7e/v3/ePw0W3UdTe-2h7oHlnXGGg/zh-cn_image_0000002801148966.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B49F5C7086D2E42572F54992E4E4CD19AF7012BB9CFA36A8BA76B81FDB247CD)
 
 ### 示例4（通过ComponentContent设置划出组件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[ComponentContent](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-arkui-componentcontent#componentcontent-1)设置ListItem划出组件时显示的操作项。
 
@@ -733,11 +733,11 @@ struct ListItemExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/yFyyH0kvQmm3yuo5gppZvA/zh-cn_image_0000002826633421.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=2E4BE9A2A396EAD27A4DE8889BE5E854E36A07FF919F5A62DEA0F9235C72FC7B)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/28/v3/TxiHo_hjQzaWHGHJIyC-HA/zh-cn_image_0000002829708821.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=D59A5B4AC74AE10452A6F185007AC6CF5702A892C97B9C9A78A8AE8AEC6AF56E)
 
 ### 示例5（通过ListItemSwipeActionManager管理划出菜单）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 21开始，该示例通过[ListItemSwipeActionManager](#listitemswipeactionmanager21)管理ListItem的划出菜单。
 
@@ -834,5 +834,5 @@ struct ListItemExample5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/0nWxiCAmSi6zwJDUNAKq4A/zh-cn_image_0000002826513481.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=F77EC9767664B75434219C361A2CDB7BAE85B5010CA21A19130C4A996411DB70)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/7Z9o8IZZTfaG8TndiDNqmg/zh-cn_image_0000002829748767.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=03CA28B47890753D0B777018EED27A7DF373B75A78B6150655E62F86946D46DB)
 

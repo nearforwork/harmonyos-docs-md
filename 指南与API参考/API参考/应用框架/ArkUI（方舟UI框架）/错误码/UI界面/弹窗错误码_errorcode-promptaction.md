@@ -1,6 +1,6 @@
 # 弹窗错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 103301 自定义弹窗内容节点错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -33,7 +33,7 @@ The ComponentContent is incorrect.
 
 ## 103302 内容节点对应自定义弹窗已存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -53,7 +53,7 @@ The ComponentContent already exists.
 
 ## 103303 无法找到内容节点对应的自定义弹窗
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -78,7 +78,7 @@ The ComponentContent cannot be found.
 
 ## 103304 指定的targetId不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -98,7 +98,7 @@ targetId无效，或者对应的节点已销毁。
 
 ## 103305 指定的targetId对应的节点未挂载在组件树上
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -120,7 +120,7 @@ The node of targetId is not in the component tree.
 
 ## 103306 节点挂载失败导致无法打开弹出框
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -142,7 +142,7 @@ The dialog cannot be opened due to node mount failure.
 
 ## 103307 系统弹出窗口导致无法打开浮层
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -162,7 +162,7 @@ The overlay cannot be opened due to the system pop-up window.
 
 ## 103308 子窗口创建失败导致无法打开弹出框
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -186,7 +186,7 @@ The dialog cannot be opened due to subwindow create failure.
 
 ## 103401 无法找到对应的文本提示框
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

@@ -1,6 +1,6 @@
 # OH_Rdb_Transaction
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_Rdb_Transaction OH_Rdb_Transaction
@@ -8,7 +8,7 @@ typedef struct OH_Rdb_Transaction OH_Rdb_Transaction
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 表示事务类型。
 

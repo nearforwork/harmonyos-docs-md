@@ -1,10 +1,10 @@
 # linx_hotspot.h
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 热点加速（Hotspot Accelerate）API，提供线程热点函数/流程加速功能。通过识别并优化线程执行过程中的热点函数/流程，提升线程执行效率。
 
@@ -20,11 +20,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 函数
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------------------------------------------------------------------------------|:---------|
@@ -34,11 +34,11 @@
 
 ## 函数说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### HMS_LINX_HotspotAccelerateInit()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```c
 int32_t HMS_LINX_HotspotAccelerateInit(void)
@@ -61,7 +61,7 @@ int32_t HMS_LINX_HotspotAccelerateInit(void)
 
 ### HMS_LINX_HotspotAccelerateBegin()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```c
 int32_t HMS_LINX_HotspotAccelerateBegin(uint32_t *ctx)
@@ -97,7 +97,7 @@ int32_t HMS_LINX_HotspotAccelerateBegin(uint32_t *ctx)
 
 ### HMS_LINX_HotspotAccelerateEnd()
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 ```c
 int32_t HMS_LINX_HotspotAccelerateEnd(uint32_t ctx)

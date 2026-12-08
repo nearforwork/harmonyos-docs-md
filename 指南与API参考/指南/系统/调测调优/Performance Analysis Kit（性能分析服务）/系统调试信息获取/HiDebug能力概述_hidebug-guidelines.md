@@ -172,7 +172,7 @@ HiDebug可用于获取VM内存数据、GC统计数据及VM堆转储。
 |hidebug.getVMRuntimeStat|根据参数获取指定的系统[GC](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/gc-introduction)统计信息。|
 |hidebug.dumpJsRawHeapData|使用异步方式为当前线程转储虚拟机的原始堆快照，辅助[JS内存泄漏分析](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-js-memleak-detection)。 **说明**： 从API version 18开始，支持该接口。 从API version 24开始，该接口支持清除nodeId缓存。 从API版本26.0.0开始，该接口支持转储当前线程所属进程的虚拟机原始堆快照。|
 |hidebug.setJsRawHeapTrimLevel|设置当前进程转储虚拟机原始堆快照的裁剪级别。 **说明**：从API version 20开始，支持该接口。|
-|hidebug.dumpJsHeapData|使用同步方式导出虚拟机堆，辅助[JS内存泄漏分析](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-js-memleak-detection)。 **说明**：从API version 24开始，该接口支持清除nodeId缓存。|
+|hidebug.dumpJsHeapData|使用同步方式导出虚拟机堆，辅助[JS内存泄漏分析](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-stability-js-memleak-detection)。 **说明** ：从API版本24开始支持，从API版本26.1.0开始废弃，建议使用[hidebug.dumpJsRawHeapData](#获取vm信息)替代，该接口支持清除nodeId缓存。|
 |hidebug.getAppMemoryLimit|获取应用程序进程内存限制，其中vmHeapLimit为当前线程对应的虚拟机堆大小限制，vmTotalHeapSize为当前进程所有虚拟机堆总和大小的限制。|
 |hidebug.getAppVMObjectUsedSize|获取当前虚拟机中ArkTS对象所占用的内存大小。 **说明**：从API version 21开始，支持该接口。|
 
@@ -219,7 +219,7 @@ ARM64架构函数栈帧的结构如下图所示：
 
 **图1**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/Zh9F9M7fQ6mSnAMXk7AIVw/zh-cn_image_0000002826632101.png?HW-CC-KV=V1&HW-CC-Date=20261202T085833Z&HW-CC-Expire=31536000000&HW-CC-Sign=BDF6432B1CEA294E115D2578A1FB6C534327D68BB4560E79B4C9BAA03A48CE85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/nKVuk8gWRNehpdLodA2cjA/zh-cn_image_0000002829707499.png?HW-CC-KV=V1&HW-CC-Date=20261208T060806Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB6C2CAE55D5BB9A4676C5F714A70FF1D6340845449F7C74C3DF0D231A37BCF4)
 
 FP：栈顶指针，指向一个栈帧的顶部，当函数发生跳转时，会记录当时的栈的起始位置。
 
@@ -240,7 +240,7 @@ LR：保存函数返回的地址。
 
 ## 线程栈Perf采集
 
-HiDebug提供了线程栈Perf采样功能。该接口通过周期性地采集线程的运行状态，以较低的性能开销，精准捕捉性能热点，与热点函数，并分析热点函数的调用链关系。
+HiDebug提供了线程栈Perf采样功能。该接口通过周期性采集线程运行状态，以较低性能开销精准定位性能热点及热点函数，并分析其调用链关系。
 
 ### 采样栈规格
 

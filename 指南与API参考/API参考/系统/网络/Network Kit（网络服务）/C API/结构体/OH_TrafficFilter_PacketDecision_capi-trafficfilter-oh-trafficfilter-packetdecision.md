@@ -1,6 +1,6 @@
 # OH_TrafficFilter_PacketDecision
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```c
 typedef enum OH_TrafficFilter_PacketDecision {...} OH_TrafficFilter_PacketDecision
@@ -8,7 +8,7 @@ typedef enum OH_TrafficFilter_PacketDecision {...} OH_TrafficFilter_PacketDecisi
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 报文处理决策类型。
 
@@ -20,11 +20,11 @@ typedef enum OH_TrafficFilter_PacketDecision {...} OH_TrafficFilter_PacketDecisi
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 枚举项
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|说明|
 |:-----------------------------------|:----|

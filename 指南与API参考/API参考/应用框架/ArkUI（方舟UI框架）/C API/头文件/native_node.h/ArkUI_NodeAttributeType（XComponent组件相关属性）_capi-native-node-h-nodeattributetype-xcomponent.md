@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（XComponent组件相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI在Native侧可以设置或获取的XComponent组件相关属性集合，包括组件ID、组件类型、Surface宽高、Surface显示区域以及是否支持图像分析等属性，适用于需要在Native侧对XComponent组件的渲染区域和行为进行自定义配置与获取的场景。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_XCOMPONENT_ID
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_XCOMPONENT_ID = MAX_NODE_SCOPE_NUM * ARKUI_NODE_XCOMPONENT = 12000
@@ -46,7 +46,7 @@ XComponent组件的ID，支持属性设置和属性获取接口。
 
 ## NODE_XCOMPONENT_TYPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_XCOMPONENT_TYPE = 12001
@@ -70,7 +70,7 @@ XComponent组件的类型需要在组件创建时通过[ArkUI_NodeType](https://
 
 ## NODE_XCOMPONENT_SURFACE_SIZE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_XCOMPONENT_SURFACE_SIZE = 12002
@@ -93,7 +93,7 @@ XComponent组件所持有的Surface的宽高，仅支持属性获取接口。
 
 ## NODE_XCOMPONENT_SURFACE_RECT
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_XCOMPONENT_SURFACE_RECT = 12003
@@ -125,7 +125,7 @@ XComponent组件所持有的Surface显示区域，支持属性设置和属性获
 
 ## NODE_XCOMPONENT_ENABLE_ANALYZER
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_XCOMPONENT_ENABLE_ANALYZER = 12004

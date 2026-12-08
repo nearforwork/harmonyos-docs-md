@@ -1,6 +1,6 @@
 # Interface (CameraInput)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 相机设备输入对象。
 
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -19,7 +19,7 @@ import { camera } from '@kit.CameraKit';
 
 ## open
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 open(callback: AsyncCallback<void>): void
 
@@ -63,7 +63,7 @@ function openCameraInput(cameraInput: camera.CameraInput): void {
 
 ## open
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 open(): Promise<void>
 
@@ -106,7 +106,7 @@ function openCameraInput(cameraInput: camera.CameraInput): void {
 
 ## open^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 open(isSecureEnabled: boolean): Promise<bigint>
 
@@ -154,7 +154,7 @@ function openCameraInput(cameraInput: camera.CameraInput): void {
 
 ## open^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 23+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 open(type: CameraConcurrentType): Promise<void>
 
@@ -203,7 +203,7 @@ function openCameraInput(cameraInput: camera.CameraInput): void {
 
 ## close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 close(callback: AsyncCallback<void>): void
 
@@ -245,7 +245,7 @@ function closeCameraInput(cameraInput: camera.CameraInput): void {
 
 ## close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 close(): Promise<void>
 
@@ -285,7 +285,7 @@ function closeCameraInput(cameraInput: camera.CameraInput): void {
 
 ## on('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'error', camera: CameraDevice, callback: ErrorCallback): void
 
@@ -322,7 +322,7 @@ function registerCameraInputError(cameraInput: camera.CameraInput, camera: camer
 
 ## off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'error', camera: CameraDevice, callback?: ErrorCallback): void
 
@@ -350,7 +350,7 @@ function unregisterCameraInputError(cameraInput: camera.CameraInput, camera: cam
 
 ## isPhysicalCameraOrientationVariable^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 23+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 23+
 
 isPhysicalCameraOrientationVariable(): boolean
 
@@ -377,7 +377,7 @@ function isPhysicalCameraOrientationVariable(cameraInput: camera.CameraInput): b
 
 ## getPhysicalCameraOrientation^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 23+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 23+
 
 getPhysicalCameraOrientation(): number
 
@@ -404,7 +404,7 @@ function getPhysicalCameraOrientation(cameraInput: camera.CameraInput): number {
 
 ## usePhysicalCameraOrientation^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 23+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 23+
 
 usePhysicalCameraOrientation(isUsed: boolean): void
 
@@ -446,7 +446,7 @@ function usePhysicalCameraOrientation(cameraInput: camera.CameraInput, isUsed: b
 
 ## on('cameraOcclusionDetection')^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 on(type: 'cameraOcclusionDetection', callback: AsyncCallback<CameraOcclusionDetectionResult>): void
 
@@ -491,7 +491,7 @@ function registerCameraOcclusionDetection(cameraInput: camera.CameraInput): void
 
 ## off('cameraOcclusionDetection')^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 off(type: 'cameraOcclusionDetection', callback?: AsyncCallback<CameraOcclusionDetectionResult>): void
 

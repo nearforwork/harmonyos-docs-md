@@ -1,6 +1,6 @@
 # OH_AVScreenCapture
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_AVScreenCapture OH_AVScreenCapture
@@ -8,7 +8,7 @@ typedef struct OH_AVScreenCapture OH_AVScreenCapture
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 通过OH_AVScreenCapture可以获取视频与音频的原始码流。
 

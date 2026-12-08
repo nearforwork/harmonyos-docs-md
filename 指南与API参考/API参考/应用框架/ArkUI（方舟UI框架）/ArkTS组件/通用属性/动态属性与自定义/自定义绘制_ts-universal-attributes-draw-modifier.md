@@ -1,6 +1,6 @@
 # 自定义绘制
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当组件本身的绘制内容不满足需求时，可使用自定义组件绘制功能，在原有组件基础上部分绘制，或者全部自行绘制，以达到预期效果。例如：独特的按钮形状、文字和图像混合的图标等。自定义组件绘制提供了自定义绘制修改器，来实现更自由的组件绘制。
 > 说明
@@ -11,7 +11,7 @@
 
 ## drawModifier
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawModifier(modifier: DrawModifier | undefined): T
 
@@ -42,7 +42,7 @@ drawModifier(modifier: DrawModifier | undefined): T
 
 ## DrawModifier
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 DrawModifier可设置遮罩层（drawOverlay^23+^）、前景（drawForeground^20+^）、内容前景（drawFront）、内容（drawContent）和内容背景（drawBehind）的绘制方法，还提供主动触发重绘的方法[invalidate](#invalidate)。每个DrawModifier实例只能设置到一个组件上，禁止重复设置。
 > 说明
@@ -51,7 +51,7 @@ DrawModifier可设置遮罩层（drawOverlay^23+^）、前景（drawForeground^2
 
 自定义层级示例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3c/v3/24aWSIC1RvmX-Hb-MkwtAQ/zh-cn_image_0000002826633377.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5495E739D25517C0C9CBC2C421F37B47CCF6712CA82512196875F911EE79B90)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/R8uFFFUpQPC14c7n4yfhtg/zh-cn_image_0000002829708777.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=2696137C4C69D0DB87B217004BE6DA369BD72780BB25CA6184CC7A6F7880C2E6)
 
 **元服务API：** 从API version 12开始，该接口支持在元服务中使用。
 
@@ -59,7 +59,7 @@ DrawModifier可设置遮罩层（drawOverlay^23+^）、前景（drawForeground^2
 
 ### drawFront
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawFront?(drawContext: DrawContext): void
 
@@ -81,7 +81,7 @@ drawFront?(drawContext: DrawContext): void
 
 ### drawContent
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawContent?(drawContext: DrawContext): void
 
@@ -103,7 +103,7 @@ drawContent?(drawContext: DrawContext): void
 
 ### drawBehind
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 drawBehind?(drawContext: DrawContext): void
 
@@ -125,7 +125,7 @@ drawBehind?(drawContext: DrawContext): void
 
 ### drawForeground^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 drawForeground(drawContext: DrawContext): void
 
@@ -147,7 +147,7 @@ drawForeground(drawContext: DrawContext): void
 
 ### drawOverlay^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 drawOverlay(drawContext: DrawContext): void
 
@@ -226,7 +226,7 @@ struct DrawModifierExample {
 
 ### invalidate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 invalidate(): void
 
@@ -242,7 +242,7 @@ invalidate(): void
 
 ## DrawContext
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type DrawContext = import('../api/arkui/Graphics').DrawContext
 
@@ -256,11 +256,11 @@ type DrawContext = import('../api/arkui/Graphics').DrawContext
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（通过DrawModifier进行自定义绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过DrawModifier对[Text](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text)组件进行自定义绘制。
 
@@ -457,11 +457,11 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/RA680WwvRXiejWkeh54oPw/zh-cn_image_0000002826513437.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=89693BD2154F083D814623CF7F9D3E2C579FB113A8F2025E481A48E69F9B838F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/laJdq-ZES6-wZrsjZNBRbA/zh-cn_image_0000002829748723.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=E28F2B25215AF9900E7DA1F934093D524E14BBA01B5C203ABF284AD65B5EE6E1)
 
 ### 示例2（通过DrawModifier对容器的前景进行自定义绘制）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过DrawModifier对[Column](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-column)容器的前景进行自定义绘制。
 
@@ -524,5 +524,5 @@ struct DrawModifierExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f9/v3/_6p1Rz9GTlaHcaDMlUOA7A/zh-cn_image_0000002798153442.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=C708F9DD537D7F8093681A96843E5D57A170FF194001081F523B026A20DBE872)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/T2uavDPQRiyHD-D5-xWlcQ/zh-cn_image_0000002801308868.png?HW-CC-KV=V1&HW-CC-Date=20261208T060840Z&HW-CC-Expire=31536000000&HW-CC-Sign=6029ABB3A53D10D03B193B4D4609C46A99E8009AD709C4BEE3D5B9F545343408)
 

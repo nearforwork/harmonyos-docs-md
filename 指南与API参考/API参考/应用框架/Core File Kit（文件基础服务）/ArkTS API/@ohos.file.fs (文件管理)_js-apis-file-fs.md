@@ -1,6 +1,6 @@
 # @ohos.file.fs (文件管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 本模块是Core File Kit的核心模块，提供基础文件操作API，用于对应用沙箱内的文件和目录进行创建、打开、读写、拷贝、移动、删除、查询属性等操作。
 
@@ -17,7 +17,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { fileIo } from '@kit.CoreFileKit';
@@ -25,7 +25,7 @@ import { fileIo } from '@kit.CoreFileKit';
 
 ## 使用说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用该功能模块对文件/目录进行操作前，需要先获取其应用沙箱路径pathDir，获取沙箱路径的方式及其接口用法可参考：[应用上下文Context-获取应用文件路径](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/application-context-stage#获取应用文件路径)。
 
@@ -33,7 +33,7 @@ import { fileIo } from '@kit.CoreFileKit';
 
 ## fileIo.stat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 stat(file: string | number): Promise<Stat>
 
@@ -74,7 +74,7 @@ fileIo.stat(filePath).then((stat: fileIo.Stat) => {
 
 ## fileIo.stat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 stat(file: string | number, callback: AsyncCallback<Stat>): void
 
@@ -111,7 +111,7 @@ fileIo.stat(pathDir, (err: BusinessError, stat: fileIo.Stat) => {
 
 ## fileIo.statSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 statSync(file: string | number): Stat
 
@@ -146,7 +146,7 @@ console.info(`Succeeded in getting file info, the size of file is ${stat.size}`)
 
 ## fileIo.access
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 access(path: string, mode?: AccessModeType): Promise<boolean>
 
@@ -194,7 +194,7 @@ fileIo.access(filePath).then((res: boolean) => {
 
 ## fileIo.access^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 access(path: string, mode: AccessModeType, flag: AccessFlagType): Promise<boolean>
 
@@ -241,7 +241,7 @@ fileIo.access(filePath, fileIo.AccessModeType.EXIST, fileIo.AccessFlagType.LOCAL
 
 ## fileIo.access
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 access(path: string, callback: AsyncCallback<boolean>): void
 
@@ -283,7 +283,7 @@ fileIo.access(filePath, (err: BusinessError, res: boolean) => {
 
 ## fileIo.accessSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 accessSync(path: string, mode?: AccessModeType): boolean
 
@@ -333,7 +333,7 @@ try {
 
 ## fileIo.accessSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 accessSync(path: string, mode: AccessModeType, flag: AccessFlagType): boolean
 
@@ -382,7 +382,7 @@ try {
 
 ## fileIo.close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(file: number | File): Promise<void>
 
@@ -424,7 +424,7 @@ fileIo.close(file).then(() => {
 
 ## fileIo.close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(file: number | File, callback: AsyncCallback<void>): void
 
@@ -463,7 +463,7 @@ fileIo.close(file, (err: BusinessError) => {
 
 ## fileIo.closeSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 closeSync(file: number | File): void
 
@@ -493,7 +493,7 @@ fileIo.closeSync(file);
 
 ## fileIo.copy^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copy(srcUri: string, destUri: string, options?: CopyOptions): Promise<void>
 
@@ -554,7 +554,7 @@ try {
 
 ## fileIo.copy^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copy(srcUri: string, destUri: string, callback: AsyncCallback<void>): void
 
@@ -605,7 +605,7 @@ try {
 
 ## fileIo.copy^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copy(srcUri: string, destUri: string, options: CopyOptions, callback: AsyncCallback<void>): void
 
@@ -663,7 +663,7 @@ try {
 
 ## fileIo.copyFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyFile(src: string | number, dest: string | number, mode?: number): Promise<void>
 
@@ -707,7 +707,7 @@ fileIo.copyFile(srcPath, dstPath, 0).then(() => {
 
 ## fileIo.copyFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyFile(src: string | number, dest: string | number, mode: number, callback: AsyncCallback<void>): void
 
@@ -748,7 +748,7 @@ fileIo.copyFile(srcPath, dstPath, 0, (err: BusinessError) => {
 
 ## fileIo.copyFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyFile(src: string | number, dest: string | number, callback: AsyncCallback<void>): void
 
@@ -788,7 +788,7 @@ fileIo.copyFile(srcPath, dstPath, (err: BusinessError) => {
 
 ## fileIo.copyFileSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyFileSync(src: string | number, dest: string | number, mode?: number): void
 
@@ -820,7 +820,7 @@ fileIo.copyFileSync(srcPath, dstPath);
 
 ## fileIo.copyDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyDir(src: string, dest: string, mode?: number): Promise<void>
 
@@ -863,7 +863,7 @@ fileIo.copyDir(srcPath, destPath, 0).then(() => {
 
 ## fileIo.copyDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyDir(src: string, dest: string, mode: number, callback: AsyncCallback<void>): void
 
@@ -903,7 +903,7 @@ fileIo.copyDir(srcPath, destPath, 0, (err: BusinessError) => {
 
 ## fileIo.copyDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyDir(src: string, dest: string, mode: number, callback: AsyncCallback<void, Array<ConflictFiles>>): void
 
@@ -948,7 +948,7 @@ fileIo.copyDir(srcPath, destPath, 0, (err: BusinessError<Array<ConflictFiles>>) 
 
 ## fileIo.copyDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyDir(src: string, dest: string, callback: AsyncCallback<void>): void
 
@@ -989,7 +989,7 @@ fileIo.copyDir(srcPath, destPath, (err: BusinessError) => {
 
 ## fileIo.copyDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyDir(src: string, dest: string, callback: AsyncCallback<void, Array<ConflictFiles>>): void
 
@@ -1035,7 +1035,7 @@ fileIo.copyDir(srcPath, destPath, (err: BusinessError<Array<ConflictFiles>>) => 
 
 ## fileIo.copyDirSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 copyDirSync(src: string, dest: string, mode?: number): void
 
@@ -1074,7 +1074,7 @@ try {
 
 ## fileIo.dup^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 dup(fd: number): File
 
@@ -1112,7 +1112,7 @@ fileIo.closeSync(file2);
 
 ## fileIo.connectDfs^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 connectDfs(networkId: string, listeners: DfsListeners): Promise<void>
 
@@ -1165,7 +1165,7 @@ if (deviceInfoList && deviceInfoList.length > 0) {
 
 ## fileIo.disconnectDfs^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 disconnectDfs(networkId: string): Promise<void>
 
@@ -1212,7 +1212,7 @@ if (deviceInfoList && deviceInfoList.length > 0) {
 
 ## fileIo.setxattr^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 setxattr(path: string, key: string, value: string): Promise<void>
 
@@ -1256,7 +1256,7 @@ fileIo.setxattr(filePath, attrKey, attrValue).then(() => {
 
 ## fileIo.setxattrSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 setxattrSync(path: string, key: string, value: string): void
 
@@ -1295,7 +1295,7 @@ try {
 
 ## fileIo.getxattr^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getxattr(path: string, key: string): Promise<string>
 
@@ -1337,7 +1337,7 @@ fileIo.getxattr(filePath, attrKey).then((attrValue: string) => {
 
 ## fileIo.getxattrSync^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getxattrSync(path: string, key: string): string
 
@@ -1380,7 +1380,7 @@ try {
 
 ## fileIo.mkdir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdir(path: string): Promise<void>
 
@@ -1421,7 +1421,7 @@ fileIo.mkdir(dirPath).then(() => {
 
 ## fileIo.mkdir^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdir(path: string, recursion: boolean): Promise<void>
 
@@ -1463,7 +1463,7 @@ fileIo.mkdir(dirPath, true).then(() => {
 
 ## fileIo.mkdir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdir(path: string, callback: AsyncCallback<void>): void
 
@@ -1501,7 +1501,7 @@ fileIo.mkdir(dirPath, (err: BusinessError) => {
 
 ## fileIo.mkdir^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdir(path: string, recursion: boolean, callback: AsyncCallback<void>): void
 
@@ -1540,7 +1540,7 @@ fileIo.mkdir(dirPath, true, (err: BusinessError) => {
 
 ## fileIo.mkdirSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdirSync(path: string): void
 
@@ -1569,7 +1569,7 @@ fileIo.mkdirSync(dirPath);
 
 ## fileIo.mkdirSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdirSync(path: string, recursion: boolean): void
 
@@ -1599,7 +1599,7 @@ fileIo.mkdirSync(dirPath, true);
 
 ## fileIo.open
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 open(path: string, mode?: number): Promise<File>
 
@@ -1642,7 +1642,7 @@ fileIo.open(filePath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE).then(
 
 ## fileIo.open
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 open(path: string, mode: number, callback: AsyncCallback<File>): void
 
@@ -1684,7 +1684,7 @@ fileIo.open(filePath, fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE, (err:
 
 ## fileIo.open
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 open(path: string, callback: AsyncCallback<File>): void
 
@@ -1723,7 +1723,7 @@ fileIo.open(filePath, (err: BusinessError, file: fileIo.File) => {
 
 ## fileIo.openSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 openSync(path: string, mode?: number): File
 
@@ -1761,7 +1761,7 @@ fileIo.closeSync(file);
 
 ## fileIo.read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(fd: number, buffer: ArrayBuffer, options?: ReadOptions): Promise<number>
 
@@ -1810,7 +1810,7 @@ fileIo.read(file.fd, arrayBuffer).then((readLen: number) => {
 
 ## fileIo.read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(fd: number, buffer: ArrayBuffer, callback: AsyncCallback<number>): void
 
@@ -1854,7 +1854,7 @@ fileIo.read(file.fd, arrayBuffer, (err: BusinessError, readLen: number) => {
 
 ## fileIo.read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(fd: number, buffer: ArrayBuffer, options: ReadOptions, callback: AsyncCallback<number>): void
 
@@ -1904,7 +1904,7 @@ fileIo.read(file.fd, arrayBuffer, readOption, (err: BusinessError, readLen: numb
 
 ## fileIo.readSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readSync(fd: number, buffer: ArrayBuffer, options?: ReadOptions): number
 
@@ -1944,7 +1944,7 @@ fileIo.closeSync(file);
 
 ## fileIo.rmdir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rmdir(path: string): Promise<void>
 
@@ -1988,7 +1988,7 @@ fileIo.rmdir(dirPath).then(() => {
 
 ## fileIo.rmdir
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rmdir(path: string, callback: AsyncCallback<void>): void
 
@@ -2029,7 +2029,7 @@ fileIo.rmdir(dirPath, (err: BusinessError) => {
 
 ## fileIo.rmdirSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rmdirSync(path: string): void
 
@@ -2061,7 +2061,7 @@ fileIo.rmdirSync(dirPath);
 
 ## fileIo.unlink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 unlink(path: string): Promise<void>
 
@@ -2102,7 +2102,7 @@ fileIo.unlink(filePath).then(() => {
 
 ## fileIo.unlink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 unlink(path: string, callback: AsyncCallback<void>): void
 
@@ -2140,7 +2140,7 @@ fileIo.unlink(filePath, (err: BusinessError) => {
 
 ## fileIo.unlinkSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 unlinkSync(path: string): void
 
@@ -2169,7 +2169,7 @@ fileIo.unlinkSync(filePath);
 
 ## fileIo.write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(fd: number, buffer: ArrayBuffer | string, options?: WriteOptions): Promise<number>
 
@@ -2216,7 +2216,7 @@ fileIo.write(file.fd, str).then((writeLen: number) => {
 
 ## fileIo.write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(fd: number, buffer: ArrayBuffer | string, callback: AsyncCallback<number>): void
 
@@ -2258,7 +2258,7 @@ fileIo.write(file.fd, str, (err: BusinessError, writeLen: number) => {
 
 ## fileIo.write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(fd: number, buffer: ArrayBuffer | string, options: WriteOptions, callback: AsyncCallback<number>): void
 
@@ -2306,7 +2306,7 @@ fileIo.write(file.fd, str, writeOptions, (err: BusinessError, writeLen: number) 
 
 ## fileIo.writeSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 writeSync(fd: number, buffer: ArrayBuffer | string, options?: WriteOptions): number
 
@@ -2347,7 +2347,7 @@ fileIo.closeSync(file);
 
 ## fileIo.truncate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 truncate(file: string | number, len?: number): Promise<void>
 
@@ -2390,7 +2390,7 @@ fileIo.truncate(filePath, len).then(() => {
 
 ## fileIo.truncate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 truncate(file: string | number, callback: AsyncCallback<void>): void
 
@@ -2428,7 +2428,7 @@ fileIo.truncate(filePath, (err: BusinessError) => {
 
 ## fileIo.truncate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 truncate(file: string | number, len: number, callback: AsyncCallback<void>): void
 
@@ -2468,7 +2468,7 @@ fileIo.truncate(filePath, len, (err: BusinessError) => {
 
 ## fileIo.truncateSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 truncateSync(file: string | number, len?: number): void
 
@@ -2499,7 +2499,7 @@ fileIo.truncateSync(filePath, len);
 
 ## fileIo.readLines^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readLines(filePath: string, options?: Options): Promise<ReaderIterator>
 
@@ -2545,7 +2545,7 @@ fileIo.readLines(filePath, options).then((readerIterator: fileIo.ReaderIterator)
 
 ## fileIo.readLines^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readLines(filePath: string, callback: AsyncCallback<ReaderIterator>): void
 
@@ -2583,7 +2583,7 @@ fileIo.readLines(filePath, (err: BusinessError, readerIterator: fileIo.ReaderIte
 
 ## fileIo.readLines^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readLines(filePath: string, options: Options, callback: AsyncCallback<ReaderIterator>): void
 
@@ -2626,7 +2626,7 @@ fileIo.readLines(filePath, options, (err: BusinessError, readerIterator: fileIo.
 
 ## fileIo.readLinesSync^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readLinesSync(filePath: string, options?: Options): ReaderIterator
 
@@ -2668,13 +2668,13 @@ for (let it = readerIterator.next(); !it.done; it = readerIterator.next()) {
 
 ## ReaderIterator^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件读取迭代器。在调用ReaderIterator的方法前，需要先通过readLines方法（同步或异步）来构建一个ReaderIterator实例。
 
 ### next^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 next(): ReaderIteratorResult
 
@@ -2716,7 +2716,7 @@ fileIo.readLines(filePath, options).then((readerIterator: fileIo.ReaderIterator)
 
 ## ReaderIteratorResult^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件读取迭代器返回结果，支持ReaderIterator接口使用。
 
@@ -2729,7 +2729,7 @@ fileIo.readLines(filePath, options).then((readerIterator: fileIo.ReaderIterator)
 
 ## fileIo.readText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readText(filePath: string, options?: ReadTextOptions): Promise<string>
 
@@ -2771,7 +2771,7 @@ fileIo.readText(filePath).then((str: string) => {
 
 ## fileIo.readText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readText(filePath: string, callback: AsyncCallback<string>): void
 
@@ -2809,7 +2809,7 @@ fileIo.readText(filePath, (err: BusinessError, str: string) => {
 
 ## fileIo.readText
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readText(filePath: string, options: ReadTextOptions, callback: AsyncCallback<string>): void
 
@@ -2855,7 +2855,7 @@ fileIo.readText(filePath, readTextOption, (err: BusinessError, str: string) => {
 
 ## fileIo.readTextSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readTextSync(filePath: string, options?: ReadTextOptions): string
 
@@ -2901,7 +2901,7 @@ console.info(`Succeeded in reading text, text is: ${str}`);
 
 ## fileIo.lstat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lstat(path: string): Promise<Stat>
 
@@ -2940,7 +2940,7 @@ fileIo.lstat(filePath).then((stat: fileIo.Stat) => {
 
 ## fileIo.lstat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lstat(path: string, callback: AsyncCallback<Stat>): void
 
@@ -2976,7 +2976,7 @@ fileIo.lstat(filePath, (err: BusinessError, stat: fileIo.Stat) => {
 
 ## fileIo.lstatSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lstatSync(path: string): Stat
 
@@ -3010,7 +3010,7 @@ console.info(`Succeeded in getting symbolic link info, the size of file is ${fil
 
 ## fileIo.rename
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rename(oldPath: string, newPath: string): Promise<void>
 
@@ -3056,7 +3056,7 @@ fileIo.rename(srcFile, dstFile).then(() => {
 
 ## fileIo.rename
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 rename(oldPath: string, newPath: string, callback: AsyncCallback<void>): void
 
@@ -3099,7 +3099,7 @@ fileIo.rename(srcFile, dstFile, (err: BusinessError) => {
 
 ## fileIo.renameSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 renameSync(oldPath: string, newPath: string): void
 
@@ -3133,7 +3133,7 @@ fileIo.renameSync(srcFile, dstFile);
 
 ## fileIo.fsync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fsync(fd: number): Promise<void>
 
@@ -3175,7 +3175,7 @@ fileIo.fsync(file.fd).then(() => {
 
 ## fileIo.fsync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fsync(fd: number, callback: AsyncCallback<void>): void
 
@@ -3213,7 +3213,7 @@ fileIo.fsync(file.fd, (err: BusinessError) => {
 
 ## fileIo.fsyncSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fsyncSync(fd: number): void
 
@@ -3242,7 +3242,7 @@ fileIo.closeSync(file);
 
 ## fileIo.fdatasync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdatasync(fd: number): Promise<void>
 
@@ -3284,7 +3284,7 @@ fileIo.fdatasync(file.fd).then(() => {
 
 ## fileIo.fdatasync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdatasync(fd: number, callback: AsyncCallback<void>): void
 
@@ -3322,7 +3322,7 @@ fileIo.fdatasync(file.fd, (err: BusinessError) => {
 
 ## fileIo.fdatasyncSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdatasyncSync(fd: number): void
 
@@ -3351,7 +3351,7 @@ fileIo.closeSync(file);
 
 ## fileIo.symlink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 symlink(target: string, srcPath: string): Promise<void>
 
@@ -3395,7 +3395,7 @@ fileIo.symlink(srcFile, dstFile).then(() => {
 
 ## fileIo.symlink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 symlink(target: string, srcPath: string, callback: AsyncCallback<void>): void
 
@@ -3436,7 +3436,7 @@ fileIo.symlink(srcFile, dstFile, (err: BusinessError) => {
 
 ## fileIo.symlinkSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 symlinkSync(target: string, srcPath: string): void
 
@@ -3468,7 +3468,7 @@ fileIo.symlinkSync(srcFile, dstFile);
 
 ## fileIo.listFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 listFile(path: string, options?: ListFileOptions): Promise<string[]>
 
@@ -3524,7 +3524,7 @@ fileIo.listFile(pathDir, listFileOption).then((filenames: Array<string>) => {
 
 ## fileIo.listFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 listFile(path: string, callback: AsyncCallback<string[]>): void
 
@@ -3564,7 +3564,7 @@ fileIo.listFile(pathDir, (err: BusinessError, filenames: Array<string>) => {
 
 ## fileIo.listFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 listFile(path: string, options: ListFileOptions, callback: AsyncCallback<string[]>): void
 
@@ -3617,7 +3617,7 @@ fileIo.listFile(pathDir, listFileOption, (err: BusinessError, filenames: Array<s
 
 ## fileIo.listFileSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 listFileSync(path: string, options?: ListFileOptions): string[]
 
@@ -3669,7 +3669,7 @@ for (let i = 0; i < filenames.length; i++) {
 
 ## fileIo.listFileExt
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 listFileExt(path: string, options?: ListFileExtOptions): Promise<string[]>
 
@@ -3736,7 +3736,7 @@ fileIo.listFileExt(pathDir, options).then((filenames: Array<string>) => {
 
 ## fileIo.listFileExtSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 listFileExtSync(path: string, options?: ListFileExtOptions): string[]
 
@@ -3804,7 +3804,7 @@ try {
 
 ## fileIo.lseek^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lseek(fd: number, offset: number, whence?: WhenceType): number
 
@@ -3842,7 +3842,7 @@ fileIo.closeSync(file);
 
 ## fileIo.moveDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveDir(src: string, dest: string, mode?: number): Promise<void>
 
@@ -3887,7 +3887,7 @@ fileIo.moveDir(srcPath, destPath, 1).then(() => {
 
 ## fileIo.moveDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveDir(src: string, dest: string, mode: number, callback: AsyncCallback<void>): void
 
@@ -3929,7 +3929,7 @@ fileIo.moveDir(srcPath, destPath, 1, (err: BusinessError) => {
 
 ## fileIo.moveDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveDir(src: string, dest: string, mode: number, callback: AsyncCallback<void, Array<ConflictFiles>>): void
 
@@ -3976,7 +3976,7 @@ fileIo.moveDir(srcPath, destPath, 1, (err: BusinessError<Array<ConflictFiles>>) 
 
 ## fileIo.moveDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveDir(src: string, dest: string, callback: AsyncCallback<void>): void
 
@@ -4019,7 +4019,7 @@ fileIo.moveDir(srcPath, destPath, (err: BusinessError) => {
 
 ## fileIo.moveDir^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveDir(src: string, dest: string, callback: AsyncCallback<void, Array<ConflictFiles>>): void
 
@@ -4067,7 +4067,7 @@ fileIo.moveDir(srcPath, destPath, (err: BusinessError<Array<ConflictFiles>>) => 
 
 ## fileIo.moveDirSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveDirSync(src: string, dest: string, mode?: number): void
 
@@ -4115,7 +4115,7 @@ try {
 
 ## fileIo.moveFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveFile(src: string, dest: string, mode?: number): Promise<void>
 
@@ -4160,7 +4160,7 @@ fileIo.moveFile(srcPath, destPath, 0).then(() => {
 
 ## fileIo.moveFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveFile(src: string, dest: string, mode: number, callback: AsyncCallback<void>): void
 
@@ -4202,7 +4202,7 @@ fileIo.moveFile(srcPath, destPath, 0, (err: BusinessError) => {
 
 ## fileIo.moveFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveFile(src: string, dest: string, callback: AsyncCallback<void>): void
 
@@ -4243,7 +4243,7 @@ fileIo.moveFile(srcPath, destPath, (err: BusinessError) => {
 
 ## fileIo.moveFileSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 moveFileSync(src: string, dest: string, mode?: number): void
 
@@ -4277,7 +4277,7 @@ console.info(`Succeeded in moving file.`);
 
 ## fileIo.mkdtemp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdtemp(prefix: string): Promise<string>
 
@@ -4315,7 +4315,7 @@ fileIo.mkdtemp(pathDir + "/XXXXXX").then((dir: string) => {
 
 ## fileIo.mkdtemp
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdtemp(prefix: string, callback: AsyncCallback<string>): void
 
@@ -4350,7 +4350,7 @@ fileIo.mkdtemp(pathDir + "/XXXXXX", (err: BusinessError, res: string) => {
 
 ## fileIo.mkdtempSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 mkdtempSync(prefix: string): string
 
@@ -4382,7 +4382,7 @@ let res = fileIo.mkdtempSync(pathDir + "/XXXXXX");
 
 ## fileIo.mmap
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 mmap(file: number | File, mode: MappingMode, offset: number, size: number): Promise<FileMapping>
 
@@ -4437,7 +4437,7 @@ fileIo.mmap(file, fileIo.MappingMode.READ_WRITE, 0, 1024).then((mapping: fileIo.
 
 ## fileIo.mmapSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 mmapSync(file: number | File, mode: MappingMode, offset: number, size: number): FileMapping
 
@@ -4486,7 +4486,7 @@ fileIo.closeSync(file);
 
 ## fileIo.utimes^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 utimes(path: string, mtime: number): void
 
@@ -4517,7 +4517,7 @@ fileIo.utimes(filePath, new Date().getTime());
 
 ## fileIo.createRandomAccessFile^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createRandomAccessFile(file: string | File, callback: AsyncCallback<RandomAccessFile>): void
 
@@ -4556,7 +4556,7 @@ fileIo.createRandomAccessFile(file, (err: BusinessError, randomAccessFile: fileI
 
 ## fileIo.createRandomAccessFile^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createRandomAccessFile(file: string | File, mode: number, callback: AsyncCallback<RandomAccessFile>): void
 
@@ -4596,7 +4596,7 @@ fileIo.createRandomAccessFile(file, fileIo.OpenMode.READ_ONLY, (err: BusinessErr
 
 ## fileIo.createRandomAccessFile^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createRandomAccessFile(file: string | File, mode?: number, options?: RandomAccessFileOptions): Promise<RandomAccessFile>
 
@@ -4640,7 +4640,7 @@ fileIo.createRandomAccessFile(filePath, fileIo.OpenMode.CREATE | fileIo.OpenMode
 
 ## fileIo.createRandomAccessFileSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createRandomAccessFileSync(file: string | File, mode?: number, options?: RandomAccessFileOptions): RandomAccessFile
 
@@ -4677,7 +4677,7 @@ randomAccessFile.close();
 
 ## fileIo.createStream
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createStream(path: string, mode: string): Promise<Stream>
 
@@ -4720,7 +4720,7 @@ fileIo.createStream(filePath, "a+").then((stream: fileIo.Stream) => {
 
 ## fileIo.createStream
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createStream(path: string, mode: string, callback: AsyncCallback<Stream>): void
 
@@ -4760,7 +4760,7 @@ fileIo.createStream(filePath, "r+", (err: BusinessError, stream: fileIo.Stream) 
 
 ## fileIo.createStreamSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createStreamSync(path: string, mode: string): Stream
 
@@ -4798,7 +4798,7 @@ stream.closeSync();
 
 ## fileIo.fdopenStream
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdopenStream(fd: number, mode: string): Promise<Stream>
 
@@ -4848,7 +4848,7 @@ fileIo.fdopenStream(file.fd, "r+").then((stream: fileIo.Stream) => {
 
 ## fileIo.fdopenStream
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdopenStream(fd: number, mode: string, callback: AsyncCallback<Stream>): void
 
@@ -4895,7 +4895,7 @@ fileIo.fdopenStream(file.fd, "r+", (err: BusinessError, stream: fileIo.Stream) =
 
 ## fileIo.fdopenStreamSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 fdopenStreamSync(fd: number, mode: string): Stream
 
@@ -4937,7 +4937,7 @@ stream.closeSync();
 
 ## fileIo.createReadStream^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createReadStream(path: string, options?: ReadStreamOptions ): ReadStream
 
@@ -4981,7 +4981,7 @@ rs.on('readable', () => {
 
 ## fileIo.createWriteStream^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createWriteStream(path: string, options?: WriteStreamOptions): WriteStream
 
@@ -5025,7 +5025,7 @@ rs.on('readable', () => {
 
 ## AtomicFile^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 20+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 AtomicFile是一个用于对文件进行原子读写等操作的类。
 
@@ -5037,7 +5037,7 @@ AtomicFile是一个用于对文件进行原子读写等操作的类。
 
 ### constructor^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 20+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 constructor(path: string)
 
@@ -5053,7 +5053,7 @@ constructor(path: string)
 
 ### getBaseFile^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 20+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getBaseFile(): File
 
@@ -5097,7 +5097,7 @@ try {
 
 ### openRead^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 20+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 openRead(): ReadStream
 
@@ -5148,7 +5148,7 @@ try {
 
 ### readFully^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 20+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readFully(): ArrayBuffer
 
@@ -5195,7 +5195,7 @@ try {
 
 ### startWrite^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 20+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 startWrite(): WriteStream
 
@@ -5240,7 +5240,7 @@ try {
 
 ### finishWrite^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 20+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 finishWrite(): void
 
@@ -5274,7 +5274,7 @@ try {
 
 ### failWrite^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 20+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 failWrite(): void
 
@@ -5309,7 +5309,7 @@ try {
 
 ### delete^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 20+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 delete(): void
 
@@ -5351,7 +5351,7 @@ try {
 
 ## fileIo.createWatcher^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 createWatcher(path: string, events: number, listener: WatchEventListener): Watcher
 
@@ -5403,7 +5403,7 @@ watcher.stop();
 
 ## WatchEventListener^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 (event: WatchEvent): void
 
@@ -5419,13 +5419,13 @@ watcher.stop();
 
 ## WatchEvent^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 事件接口。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.FileManagement.File.FileIO
 
@@ -5437,7 +5437,7 @@ watcher.stop();
 
 ## Progress^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 拷贝进度回调数据
 
@@ -5450,7 +5450,7 @@ watcher.stop();
 
 ## TaskSignal^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 拷贝中断信号。
 
@@ -5458,7 +5458,7 @@ watcher.stop();
 
 ### cancel^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 cancel(): void
 
@@ -5513,7 +5513,7 @@ try {
 
 ### onCancel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 onCancel(): Promise<string>
 > 说明
@@ -5545,7 +5545,7 @@ copySignal.onCancel();
 
 ## CopyOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 拷贝进度回调监听
 
@@ -5558,7 +5558,7 @@ copySignal.onCancel();
 
 ## ProgressListener^11+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 拷贝进度监听。
 
@@ -5585,13 +5585,13 @@ let copyOption: fileIo.CopyOptions = {
 
 ## Stat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件具体信息，包含文件大小、权限模式、访问时间、修改时间等属性。在调用Stat的方法前，需要先通过[stat()](#fileiostat)方法（同步或异步）构建一个Stat实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.FileManagement.File.FileIO
 
@@ -5616,7 +5616,7 @@ let copyOption: fileIo.CopyOptions = {
 
 ### isBlockDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isBlockDevice(): boolean
 
@@ -5643,7 +5643,7 @@ let isBlockDevice = fileIo.statSync(filePath).isBlockDevice();
 
 ### isCharacterDevice
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isCharacterDevice(): boolean
 
@@ -5670,7 +5670,7 @@ let isCharacterDevice = fileIo.statSync(filePath).isCharacterDevice();
 
 ### isDirectory
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isDirectory(): boolean
 
@@ -5699,7 +5699,7 @@ let isDirectory = fileIo.statSync(dirPath).isDirectory();
 
 ### isFIFO
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isFIFO(): boolean
 
@@ -5726,7 +5726,7 @@ let isFIFO = fileIo.statSync(filePath).isFIFO();
 
 ### isFile
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isFile(): boolean
 
@@ -5755,7 +5755,7 @@ let isFile = fileIo.statSync(filePath).isFile();
 
 ### isSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isSocket(): boolean
 
@@ -5782,7 +5782,7 @@ let isSocket = fileIo.statSync(filePath).isSocket();
 
 ### isSymbolicLink
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 isSymbolicLink(): boolean
 
@@ -5809,13 +5809,13 @@ let isSymbolicLink = fileIo.statSync(filePath).isSymbolicLink();
 
 ## Stream
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件流，提供流式读写文件数据的能力，使用完毕后需调用close关闭。在调用Stream的方法前，需要先通过[fileIo.createStream](#fileiocreatestream)方法或者[fileIo.fdopenStream](#fileiofdopenstream)（同步或异步）来构建一个Stream实例。
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(): Promise<void>
 
@@ -5851,7 +5851,7 @@ stream.close().then(() => {
 
 ### close
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(callback: AsyncCallback<void>): void
 
@@ -5889,7 +5889,7 @@ stream.close((err: BusinessError) => {
 
 ### closeSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 closeSync(): void
 
@@ -5913,7 +5913,7 @@ stream.closeSync();
 
 ### flush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 flush(): Promise<void>
 
@@ -5950,7 +5950,7 @@ stream.flush().then(() => {
 
 ### flush
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 flush(callback: AsyncCallback<void>): void
 
@@ -5989,7 +5989,7 @@ stream.flush((err: BusinessError) => {
 
 ### flushSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 flushSync(): void
 
@@ -6014,7 +6014,7 @@ stream.close();
 
 ### write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(buffer: ArrayBuffer | string, options?: WriteOptions): Promise<number>
 
@@ -6064,7 +6064,7 @@ stream.write("hello, world", writeOption).then((number: number) => {
 
 ### write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(buffer: ArrayBuffer | string, callback: AsyncCallback<number>): void
 
@@ -6106,7 +6106,7 @@ stream.write("hello, world", (err: BusinessError, bytesWritten: number) => {
 
 ### write
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(buffer: ArrayBuffer | string, options: WriteOptions, callback: AsyncCallback<number>): void
 
@@ -6155,7 +6155,7 @@ stream.write("hello, world", writeOption, (err: BusinessError, bytesWritten: num
 
 ### writeSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 writeSync(buffer: ArrayBuffer | string, options?: WriteOptions): number
 
@@ -6200,7 +6200,7 @@ stream.close();
 
 ### read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(buffer: ArrayBuffer, options?: ReadOptions): Promise<number>
 
@@ -6252,7 +6252,7 @@ stream.read(arrayBuffer, readOption).then((readLen: number) => {
 
 ### read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(buffer: ArrayBuffer, callback: AsyncCallback<number>): void
 
@@ -6295,7 +6295,7 @@ stream.read(arrayBuffer, (err: BusinessError, readLen: number) => {
 
 ### read
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(buffer: ArrayBuffer, options: ReadOptions, callback: AsyncCallback<number>): void
 
@@ -6344,7 +6344,7 @@ stream.read(arrayBuffer, readOption, (err: BusinessError, readLen: number) => {
 
 ### readSync
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readSync(buffer: ArrayBuffer, options?: ReadOptions): number
 
@@ -6389,13 +6389,13 @@ stream.close();
 
 ## File
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 由open接口打开的File对象，持有文件描述符fd，提供文件锁和获取父目录等能力。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.FileManagement.File.FileIO
 
@@ -6407,7 +6407,7 @@ stream.close();
 
 ### getParent^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getParent(): string
 
@@ -6436,7 +6436,7 @@ fileIo.closeSync(file);
 
 ### lock
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lock(exclusive?: boolean): Promise<void>
 
@@ -6478,7 +6478,7 @@ file.lock(true).then(() => {
 
 ### lock
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lock(callback: AsyncCallback<void>): void
 
@@ -6515,7 +6515,7 @@ file.lock((err: BusinessError) => {
 
 ### lock
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 lock(exclusive: boolean, callback: AsyncCallback<void>): void
 
@@ -6553,7 +6553,7 @@ file.lock(true, (err: BusinessError) => {
 
 ### tryLock
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 tryLock(exclusive?: boolean): void
 
@@ -6583,7 +6583,7 @@ fileIo.closeSync(file);
 
 ### unlock
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 unlock(): void
 
@@ -6608,7 +6608,7 @@ fileIo.closeSync(file);
 
 ## FileMapping
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 文件映射对象，在调用FileMapping的方法前，需要先通过[mmap()](#fileiommap)或方法[mmapSync()](#fileiommapsync)构建一个FileMapping实例。
 
@@ -6616,7 +6616,7 @@ fileIo.closeSync(file);
 
 ### setPosition
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setPosition(position: number): void
 
@@ -6652,7 +6652,7 @@ fileIo.closeSync(file);
 
 ### getPosition
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getPosition(): number
 
@@ -6688,7 +6688,7 @@ fileIo.closeSync(file);
 
 ### capacity
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 capacity(): number
 
@@ -6724,7 +6724,7 @@ fileIo.closeSync(file);
 
 ### setLimit
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setLimit(limit: number): void
 
@@ -6760,7 +6760,7 @@ fileIo.closeSync(file);
 
 ### getLimit
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getLimit(): number
 
@@ -6796,7 +6796,7 @@ fileIo.closeSync(file);
 
 ### flip
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 flip(): void
 
@@ -6835,7 +6835,7 @@ fileIo.closeSync(file);
 
 ### remaining
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 remaining(): number
 
@@ -6874,7 +6874,7 @@ fileIo.closeSync(file);
 
 ### read
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 read(buffer: ArrayBuffer, length?: number): number
 
@@ -6920,7 +6920,7 @@ fileIo.closeSync(file);
 
 ### read
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 read(position: number, buffer: ArrayBuffer, length?: number): number
 
@@ -6967,7 +6967,7 @@ fileIo.closeSync(file);
 
 ### write
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 write(data: ArrayBuffer, length?: number): number
 
@@ -7014,7 +7014,7 @@ fileIo.closeSync(file);
 
 ### write
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 write(position: number, data: ArrayBuffer, length?: number): number
 
@@ -7062,7 +7062,7 @@ fileIo.closeSync(file);
 
 ### msync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 msync(): Promise<void>
 
@@ -7111,7 +7111,7 @@ mapping.msync().then(() => {
 
 ### msync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 msync(position: number, length: number): Promise<void>
 
@@ -7167,7 +7167,7 @@ mapping.msync(50, buffer.byteLength).then(() => {
 
 ### msyncSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 msyncSync(): void
 
@@ -7207,7 +7207,7 @@ fileIo.closeSync(file);
 
 ### msyncSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 msyncSync(position: number, length: number): void
 
@@ -7254,7 +7254,7 @@ fileIo.closeSync(file);
 
 ### unmap
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 unmap(): Promise<void>
 
@@ -7298,7 +7298,7 @@ mapping.unmap().then(() => {
 
 ### unmapSync
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 unmapSync(): void
 
@@ -7330,7 +7330,7 @@ fileIo.closeSync(file);
 
 ## fileIo.DfsListeners^12+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 事件监听类。创建DFSListener对象，用于监听分布式文件系统状态。
 
@@ -7338,7 +7338,7 @@ fileIo.closeSync(file);
 
 ### onStatus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 onStatus(networkId: string, status: number): void;
 
@@ -7355,13 +7355,13 @@ onStatus(networkId: string, status: number): void;
 
 ## RandomAccessFile^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 随机读写文件流，提供基于偏移指针的随机读写能力。在调用RandomAccessFile的方法前，需要先通过createRandomAccessFile()方法（同步或异步）来构建一个RandomAccessFile实例。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.FileManagement.File.FileIO
 
@@ -7372,7 +7372,7 @@ onStatus(networkId: string, status: number): void;
 
 ### setFilePointer^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 setFilePointer(filePointer:number): void
 
@@ -7401,7 +7401,7 @@ randomAccessFile.close();
 
 ### close^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(): void
 
@@ -7423,7 +7423,7 @@ randomAccessFile.close();
 
 ### write^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(buffer: ArrayBuffer | string, options?: WriteOptions): Promise<number>
 
@@ -7476,7 +7476,7 @@ randomAccessFile.write(arrayBuffer, writeOption).then((bytesWritten: number) => 
 
 ### write^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(buffer: ArrayBuffer | string, callback: AsyncCallback<number>): void
 
@@ -7520,7 +7520,7 @@ randomAccessFile.write(arrayBuffer, (err: BusinessError, bytesWritten: number) =
 
 ### write^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 write(buffer: ArrayBuffer | string, options: WriteOptions, callback: AsyncCallback<number>): void
 
@@ -7571,7 +7571,7 @@ randomAccessFile.write(arrayBuffer, writeOption, (err: BusinessError, bytesWritt
 
 ### writeSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 writeSync(buffer: ArrayBuffer | string, options?: WriteOptions): number
 
@@ -7614,7 +7614,7 @@ randomAccessFile.close();
 
 ### read^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(buffer: ArrayBuffer, options?: ReadOptions): Promise<number>
 
@@ -7666,7 +7666,7 @@ randomAccessFile.read(arrayBuffer, readOption).then((readLength: number) => {
 
 ### read^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(buffer: ArrayBuffer, callback: AsyncCallback<number>): void
 
@@ -7711,7 +7711,7 @@ randomAccessFile.read(arrayBuffer, (err: BusinessError, readLength: number) => {
 
 ### read^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 read(buffer: ArrayBuffer, options: ReadOptions, callback: AsyncCallback<number>): void
 
@@ -7761,7 +7761,7 @@ randomAccessFile.read(arrayBuffer, readOption, (err: BusinessError, readLength: 
 
 ### readSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 readSync(buffer: ArrayBuffer, options?: ReadOptions): number
 
@@ -7801,7 +7801,7 @@ fileIo.closeSync(file);
 
 ### getReadStream^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getReadStream(): ReadStream
 
@@ -7831,7 +7831,7 @@ randomAccessFile.close();
 
 ### getWriteStream^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 getWriteStream(): WriteStream
 
@@ -7861,13 +7861,13 @@ randomAccessFile.close();
 
 ## Watcher^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件目录变化监听对象。由createWatcher接口获得。
 
 ### start^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 start(): void
 
@@ -7890,7 +7890,7 @@ watcher.stop();
 
 ### stop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 stop(): void
 
@@ -7913,7 +7913,7 @@ watcher.stop();
 
 ## OpenMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 open接口flags参数常量，用于指定文件打开模式（如只读、只写、读写、创建等）。
 
@@ -7935,7 +7935,7 @@ open接口flags参数常量，用于指定文件打开模式（如只读、只�
 
 ## FileFilter
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 文件名过滤器接口，可通过该接口自定义文件名过滤规则。
 
@@ -7943,7 +7943,7 @@ open接口flags参数常量，用于指定文件打开模式（如只读、只�
 
 ### filter
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 filter(name: string): boolean
 
@@ -7972,7 +7972,7 @@ filter(name: string): boolean
 
 ## MappingMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 文件内存映射模式类型的枚举。
 
@@ -7990,7 +7990,7 @@ filter(name: string): boolean
 
 ## Filter^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件过滤配置项，支持listFile接口使用。
 
@@ -8009,7 +8009,7 @@ filter(name: string): boolean
 
 ## ConflictFiles^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 冲突文件信息，支持copyDir及moveDir接口使用。
 
@@ -8022,7 +8022,7 @@ filter(name: string): boolean
 
 ## Options^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 可选项类型，支持readLines接口使用。
 
@@ -8034,7 +8034,7 @@ filter(name: string): boolean
 
 ## WhenceType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 枚举，文件偏移指针相对偏移位置类型，支持lseek接口使用。
 
@@ -8048,7 +8048,7 @@ filter(name: string): boolean
 
 ## LocationType^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 枚举，文件位置，表示该文件是否在本地或者云端存在。
 
@@ -8061,7 +8061,7 @@ filter(name: string): boolean
 
 ## AccessModeType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 枚举，表示需要校验的具体权限。若不填，默认校验文件是否存在。
 
@@ -8078,7 +8078,7 @@ filter(name: string): boolean
 
 ## AccessFlagType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 枚举，表示需要校验的文件位置。
 
@@ -8090,7 +8090,7 @@ filter(name: string): boolean
 
 ## ReadOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 可选项类型，支持read接口使用。
 
@@ -8105,7 +8105,7 @@ filter(name: string): boolean
 
 ## ReadTextOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 可选项类型，支持readText接口使用，ReadTextOptions继承至[ReadOptions](#readoptions11)。
 
@@ -8119,7 +8119,7 @@ filter(name: string): boolean
 
 ## WriteOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 可选项类型，支持write接口使用，WriteOptions继承至[Options](#options11)。
 
@@ -8133,7 +8133,7 @@ filter(name: string): boolean
 
 ## ListFileExtOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 可选项类型，支持listFileExt接口使用。
 
@@ -8151,7 +8151,7 @@ filter(name: string): boolean
 
 ## ListFileOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 可选项类型，支持listFile接口使用。
 
@@ -8167,7 +8167,7 @@ filter(name: string): boolean
 
 ## ReadStream^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件可读流，需要先通过[fileIo.createReadStream](#fileiocreatereadstream12)方法来构建一个ReadStream实例。ReadStream继承自数据流基类[stream.Readable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-stream#readable)。
 
@@ -8182,7 +8182,7 @@ filter(name: string): boolean
 
 ### seek^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 seek(offset: number, whence?: WhenceType): number
 
@@ -8219,7 +8219,7 @@ rs.close();
 
 ### close^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(): void
 
@@ -8241,13 +8241,13 @@ rs.close();
 
 ## WriteStream^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 文件可写流，需要先通过[fileIo.createWriteStream](#fileiocreatewritestream12)方法来构建一个WriteStream实例。WriteStream继承自数据流基类[stream.Writable](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-stream#writable)。
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力**：SystemCapability.FileManagement.File.FileIO
 
@@ -8258,7 +8258,7 @@ rs.close();
 
 ### seek^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 seek(offset: number, whence?: WhenceType): number;
 
@@ -8295,7 +8295,7 @@ ws.close();
 
 ### close^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 close(): void
 
@@ -8317,7 +8317,7 @@ ws.close();
 
 ## RandomAccessFileOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 可选项类型，支持 createRandomAccessFile 接口使用。
 
@@ -8330,7 +8330,7 @@ ws.close();
 
 ## ReadStreamOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 可选项类型，支持 createReadStream 接口使用。
 
@@ -8343,7 +8343,7 @@ ws.close();
 
 ## WriteStreamOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 20+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 20+
 
 可选项类型，支持 createWriteStream 接口使用。
 

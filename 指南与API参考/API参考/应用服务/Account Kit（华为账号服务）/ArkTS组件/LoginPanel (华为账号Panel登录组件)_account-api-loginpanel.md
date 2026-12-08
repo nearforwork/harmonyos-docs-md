@@ -1,6 +1,6 @@
 # LoginPanel (华为账号Panel登录组件)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 本模块提供LoginPanel组件，应用通过集成该组件完成华为账号登录功能。
 
@@ -10,7 +10,7 @@ LoginPanel需要配合[loginComponentManager](https://developer.huawei.com/consu
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { LoginPanel, loginComponentManager } from '@kit.AccountKit';
@@ -18,7 +18,7 @@ import { LoginPanel, loginComponentManager } from '@kit.AccountKit';
 
 ## LoginPanel
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 @hms.core.account.LoginComponent模块提供华为账号登录面板组件，集成了华为账号登录按钮、隐私协议、其他登录方式入口等标准元素。该组件为半模态登录面板，通过属性show控制是否展示，开发者可通过如下方式接入：
 
@@ -48,7 +48,7 @@ import { LoginPanel, loginComponentManager } from '@kit.AccountKit';
 
 ### build
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 build(): void
 

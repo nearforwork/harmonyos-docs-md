@@ -1,6 +1,6 @@
 # 粒子动画 (Particle)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 粒子动画是在一定范围内随机生成的大量粒子产生运动而组成的动画。动画元素是一个个粒子，这些粒子可以是圆点、图片。通过对粒子在颜色、透明度、大小、速度、加速度、自旋角度等维度变化做动画，来营造一种氛围感，比如下雪的动效，雪花飘舞就相当于一个个雪花粒子在做动画。
 
@@ -15,13 +15,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 interface ParticleInterface {
@@ -57,13 +57,13 @@ interface ParticleInterface {
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外还支持以下属性：
 
 ### disturbanceFields^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disturbanceFields(fields: Array<DisturbanceFieldOptions>)
 
@@ -81,7 +81,7 @@ disturbanceFields(fields: Array<DisturbanceFieldOptions>)
 
 ### emitter^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 emitter(value: Array<EmitterProperty>)
 
@@ -99,7 +99,7 @@ emitter(value: Array<EmitterProperty>)
 
 ### rippleFields^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 rippleFields(fields: Array<RippleFieldOptions>|undefined)
 
@@ -117,7 +117,7 @@ rippleFields(fields: Array<RippleFieldOptions>|undefined)
 
 ### velocityFields^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 velocityFields(fields: Array<VelocityFieldOptions>|undefined)
 
@@ -135,13 +135,13 @@ velocityFields(fields: Array<VelocityFieldOptions>|undefined)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## ParticleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface ParticleOptions<
@@ -181,7 +181,7 @@ interface ParticleOptions<
 
 ## EmitterOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface EmitterOptions<PARTICLE extends ParticleType> {
@@ -209,7 +209,7 @@ interface EmitterOptions<PARTICLE extends ParticleType> {
 
 ## ParticleConfigs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置粒子配置项。
 
@@ -224,7 +224,7 @@ interface EmitterOptions<PARTICLE extends ParticleType> {
 
 ## PointParticleParameters
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置粒子半径。
 
@@ -238,7 +238,7 @@ interface EmitterOptions<PARTICLE extends ParticleType> {
 
 ## ImageParticleParameters
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置图片选项。
 
@@ -254,7 +254,7 @@ interface EmitterOptions<PARTICLE extends ParticleType> {
 
 ## ParticleColorPropertyOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface ParticleColorPropertyOptions<UPDATER extends ParticleUpdater> {
@@ -276,7 +276,7 @@ interface ParticleColorPropertyOptions<UPDATER extends ParticleUpdater> {
 
 ## ParticleColorPropertyUpdaterConfigs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置粒子颜色属性更新器的配置。
 
@@ -292,7 +292,7 @@ interface ParticleColorPropertyOptions<UPDATER extends ParticleUpdater> {
 
 ## ParticlePropertyOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface ParticlePropertyOptions<TYPE, UPDATER extends ParticleUpdater> {
@@ -314,7 +314,7 @@ interface ParticlePropertyOptions<TYPE, UPDATER extends ParticleUpdater> {
 
 ## ParticlePropertyUpdaterConfigs
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface ParticlePropertyUpdaterConfigs<T> {
@@ -338,7 +338,7 @@ interface ParticlePropertyUpdaterConfigs<T> {
 
 ## ParticlePropertyAnimation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface ParticlePropertyAnimation<T> {
@@ -366,7 +366,7 @@ interface ParticlePropertyAnimation<T> {
 
 ## ParticleType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 粒子类型。
 
@@ -381,7 +381,7 @@ interface ParticlePropertyAnimation<T> {
 
 ## ParticleEmitterShape
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 粒子发射器形状。
 
@@ -396,7 +396,7 @@ interface ParticlePropertyAnimation<T> {
 
 ## DistributionType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 初始颜色随机值分布类型。
 
@@ -411,7 +411,7 @@ interface ParticlePropertyAnimation<T> {
 
 ## ParticleUpdater
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 粒子变化类型。
 
@@ -427,7 +427,7 @@ interface ParticlePropertyAnimation<T> {
 
 ## DisturbanceFieldOptions^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置粒子扰动场参数。
 
@@ -448,7 +448,7 @@ interface ParticlePropertyAnimation<T> {
 
 ## DisturbanceFieldShape^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扰动场形状。
 
@@ -464,7 +464,7 @@ interface ParticlePropertyAnimation<T> {
 
 ## EmitterProperty^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置发射器属性。
 
@@ -480,7 +480,7 @@ interface ParticlePropertyAnimation<T> {
 
 ## ParticleTuple^18+^
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 type ParticleTuple<T1, T2> = [T1, T2]
@@ -498,7 +498,7 @@ type ParticleTuple<T1, T2> = [T1, T2]
 
 ## Particles^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface Particles<
@@ -539,7 +539,7 @@ interface Particles<
 
 ## VelocityOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 粒子速度配置。
 > 说明
@@ -557,7 +557,7 @@ interface Particles<
 
 ## AccelerationOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 declare interface AccelerationOptions<
@@ -585,7 +585,7 @@ declare interface AccelerationOptions<
 
 ## EmitterParticleOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface EmitterParticleOptions<PARTICLE extends ParticleType> {
@@ -616,7 +616,7 @@ interface EmitterParticleOptions<PARTICLE extends ParticleType> {
 
 ## ParticleUpdaterOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface ParticleUpdaterOptions<TYPE, UPDATER extends ParticleUpdater> {
@@ -641,7 +641,7 @@ interface ParticleUpdaterOptions<TYPE, UPDATER extends ParticleUpdater> {
 
 ## ParticleColorUpdaterOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```typescript
 interface ParticleColorUpdaterOptions<UPDATER extends ParticleUpdater> {
@@ -666,7 +666,7 @@ interface ParticleColorUpdaterOptions<UPDATER extends ParticleUpdater> {
 
 ## ParticleColorOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 颜色变化方式为随机变化的时候，在区间内随机生成一个差值。r、g、b、a四个颜色通道每秒分别使用差值叠加当前颜色值，生成目标颜色值。实现颜色随机变化的效果。
 > 说明
@@ -686,7 +686,7 @@ interface ParticleColorUpdaterOptions<UPDATER extends ParticleUpdater> {
 
 ## ParticleAnnulusRegion^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 用于设置环形发射器区域的配置信息。
 > 说明
@@ -697,7 +697,7 @@ interface ParticleColorUpdaterOptions<UPDATER extends ParticleUpdater> {
 >
 > * 当endAngle小于startAngle时（即结束角度小于起始角度时），会将当前较小的值作为新的起始角度，将较大的值作为新的结束角度。
 >
-> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/66/v3/cEAcEu1ESfC6LH3OcNDIwg/zh-cn_image_0000002798153918.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=17C9B26215B964E131A294D72C8E09CDAC4602A181DF953180F0BF6ED7F7249C)
+> ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/2nsVD4JRRsmV3MxgoO4yOw/zh-cn_image_0000002801309346.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BFAF5326F44DE5383EF00B2025FD27498F744F06C28BC9FB875CBD1C688890C)
 
 **元服务API：** 从API version 20开始，该接口支持在元服务中使用。
 
@@ -713,7 +713,7 @@ interface ParticleColorUpdaterOptions<UPDATER extends ParticleUpdater> {
 
 ## Vector2T<T>^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 type Vector2T<T> = import('../api/arkui/Graphics').Vector2T<T>
 
@@ -729,7 +729,7 @@ type Vector2T<T> = import('../api/arkui/Graphics').Vector2T<T>
 
 ## PositionT<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type PositionT<T> = import('../api/arkui/Graphics').PositionT<T>
 
@@ -745,7 +745,7 @@ type PositionT<T> = import('../api/arkui/Graphics').PositionT<T>
 
 ## SizeT<T>^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type SizeT<T> = import('../api/arkui/Graphics').SizeT<T>
 
@@ -761,7 +761,7 @@ type SizeT<T> = import('../api/arkui/Graphics').SizeT<T>
 
 ## FieldRegion^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 用于设置粒子场的区域信息。
 
@@ -779,7 +779,7 @@ type SizeT<T> = import('../api/arkui/Graphics').SizeT<T>
 
 ## RippleFieldOptions^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 用于描述粒子波动场信息的参数。
 
@@ -800,7 +800,7 @@ type SizeT<T> = import('../api/arkui/Graphics').SizeT<T>
 
 ## VelocityFieldOptions^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 用于描述粒子速度场信息的参数。
 
@@ -815,11 +815,11 @@ type SizeT<T> = import('../api/arkui/Graphics').SizeT<T>
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（圆形初始化粒子）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述粒子动画基础用法，通过圆形初始化粒子。
 
@@ -937,11 +937,11 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/PGkxNR-URL6FraKgOAFN-A/zh-cn_image_0000002797993986.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=EC1B1769D069B8DD0F527E30A9FA028CF1A9A6D04EB1AF08F277D932071F3CD9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/ooRPFd-RSEe2jjJEhRz0nQ/zh-cn_image_0000002801149402.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C79493A06D9A60AD0536B0D3532C784DDCE9582FBA064E628753DEBFD6F0DEC8)
 
 ### 示例2（图片初始化粒子）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述粒子动画基础用法，通过图片初始化粒子。该示例同时配置两种不同的图片粒子，展示多粒子类型组合效果。
 
@@ -1046,11 +1046,11 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/54/v3/0zscKoIBS3qcpr4hw_5jiA/zh-cn_image_0000002826633855.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=58D329E675851028B58FF54CB96CEA167B62DD4E157FD3A7168D1272B7193B41)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/oE3CXtQvT3anQYSGVVqPOw/zh-cn_image_0000002829709255.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F02F9840F50CAE17E98BA702DD26C446066E59E75F0F1AB4D6B943C248398FBE)
 
 ### 示例3（粒子扰动场的干扰下运动轨迹发生变化）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 演示粒子在扰动场干扰下运动轨迹变化的效果。
 
@@ -1176,11 +1176,11 @@ struct ParticleExample3 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/29/v3/OHRlu7eyROanJLPo5s08bQ/zh-cn_image_0000002826513919.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=67F75CDF762C161A3CEC8055DF49D55FB4FF32898B34AC67922470DD66B8391F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/CuY2GPbOQyK8aouJ04RDFQ/zh-cn_image_0000002829749201.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3CD9C98B657E80BFD2CDFBDE2504D953A6CF8289CCE75CA715664F582ECFC4CD)
 
 ### 示例4（调整粒子发射器位置）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过emitter()调整粒子发射器的位置。
 
@@ -1257,11 +1257,11 @@ struct ParticleExample4 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/LDQNuu0fTSCtg7GxVrLXew/zh-cn_image_0000002798153920.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A19C745353DBF2121D27830517238F1980827ED4110670B548455EA4F38254D9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1d/v3/LHUPc2KURKi5mh7cAbGS-A/zh-cn_image_0000002801309348.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C5AB2A83393A442DC9CD3791D7A36C7CEFC39A42239EBE7C391ABD97344DE3E0)
 
 ### 示例5（环形发射器创建）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例演示如何创建环形发射器，粒子在整个圆环范围内（起始角度0到结束角度360）静态发射。
 
@@ -1346,11 +1346,11 @@ struct ParticleExample5 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/Cw03lkUgTWaXK8ENKhhExg/zh-cn_image_0000002797993988.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F015214B8159F6583135E948E02632F5661FBB5FA82B3E036395C0440964B86)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/CsP2AcV4TPSt-PXmRhyGug/zh-cn_image_0000002801149404.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=430E247F17550C9831D420A821CEEDF0D651B18EAB4814600D65F71AF51C796E)
 
 ### 示例6（环形发射器更新）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 描述粒子动画环形发射器更新的基础用法。
 
@@ -1464,11 +1464,11 @@ struct ParticleExample6 {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/y9yJqZ9UR5Wtk-AYAOXJQA/zh-cn_image_0000002826633857.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA082A48BEF9552DE30F70F637F20896B0803AE88049334CBFAA62171FB38ABC)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2e/v3/qtqaVR8TQPikX6uoWnrhjg/zh-cn_image_0000002829709257.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=763A606BFD4910EC6758D406D3D7BA45ED0BC864DD059874B0A4BCF82F02D946)
 
 ### 示例7（设置波动场和速度场）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 22开始，支持设置粒子波动场和速度场。该示例演示如何通过rippleFields接口设置粒子波动场，产生类似波纹扩散的效果。通过velocityFields接口设置粒子速度场，使粒子在原有速度的基础上叠加速度场指定的速度。
 
@@ -1595,5 +1595,5 @@ struct ParticleExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/ebkuSGF8SJacl2xwA2xJ-w/zh-cn_image_0000002826513921.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=977D21B6017CB3D3CEF0CAE0CCFBF63ACAFFD522CDA7C356F017F2767938622A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/FvfX2cfeTLeEaQqKlr4uQg/zh-cn_image_0000002829749203.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=EDEFC977BC48029A02B2824DD30F7C633115C730163566B94E434B8EB0AA5C6A)
 

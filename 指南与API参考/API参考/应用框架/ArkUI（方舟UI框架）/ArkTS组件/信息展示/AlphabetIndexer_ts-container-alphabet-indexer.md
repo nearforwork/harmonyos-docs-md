@@ -1,6 +1,6 @@
 # AlphabetIndexer
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 可以与容器组件联动用于按逻辑结构快速定位容器显示区域的组件。
 > 说明
@@ -9,13 +9,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 AlphabetIndexer(options: AlphabetIndexerOptions)
 
@@ -33,7 +33,7 @@ AlphabetIndexer(options: AlphabetIndexerOptions)
 
 ## AlphabetIndexerOptions^18+^对象说明
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 用于设置索引条参数。
 > 说明
@@ -53,7 +53,7 @@ AlphabetIndexer(options: AlphabetIndexerOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 [width](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-attributes-size#width)属性设置"auto"时表示自适应宽度，宽度会随索引项最大宽度变化。
 
@@ -65,7 +65,7 @@ AlphabetIndexer(options: AlphabetIndexerOptions)
 
 ### color
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 color(value: ResourceColor)
 
@@ -83,7 +83,7 @@ color(value: ResourceColor)
 
 ### selectedColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedColor(value: ResourceColor)
 
@@ -101,7 +101,7 @@ selectedColor(value: ResourceColor)
 
 ### popupColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupColor(value: ResourceColor)
 
@@ -119,7 +119,7 @@ popupColor(value: ResourceColor)
 
 ### selectedBackgroundColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedBackgroundColor(value: ResourceColor)
 
@@ -137,7 +137,7 @@ selectedBackgroundColor(value: ResourceColor)
 
 ### popupBackground
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupBackground(value: ResourceColor)
 
@@ -163,7 +163,7 @@ API version 11及以前版本，提示弹窗背景颜色默认为0xFFFFFFFF，�
 
 ### usingPopup
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 usingPopup(value: boolean)
 
@@ -181,7 +181,7 @@ usingPopup(value: boolean)
 
 ### selectedFont
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedFont(value: Font)
 
@@ -199,7 +199,7 @@ selectedFont(value: Font)
 
 ### popupFont
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupFont(value: Font)
 
@@ -217,7 +217,7 @@ popupFont(value: Font)
 
 ### font
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 font(value: Font)
 
@@ -235,7 +235,7 @@ font(value: Font)
 
 ### itemSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 itemSize(value: string | number)
 
@@ -253,7 +253,7 @@ itemSize(value: string | number)
 
 ### alignStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 alignStyle(value: IndexerAlign, offset?: Length)
 
@@ -272,7 +272,7 @@ alignStyle(value: IndexerAlign, offset?: Length)
 
 ### selected^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selected(index: number)
 
@@ -292,7 +292,7 @@ selected(index: number)
 
 ### popupPosition^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupPosition(value: Position)
 
@@ -310,7 +310,7 @@ popupPosition(value: Position)
 
 ### popupSelectedColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupSelectedColor(value: ResourceColor)
 
@@ -330,7 +330,7 @@ popupSelectedColor(value: ResourceColor)
 
 ### popupUnselectedColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupUnselectedColor(value: ResourceColor)
 
@@ -350,7 +350,7 @@ popupUnselectedColor(value: ResourceColor)
 
 ### popupItemFont^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupItemFont(value: Font)
 
@@ -370,7 +370,7 @@ popupItemFont(value: Font)
 
 ### popupItemBackgroundColor^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupItemBackgroundColor(value: ResourceColor)
 
@@ -390,7 +390,7 @@ popupItemBackgroundColor(value: ResourceColor)
 
 ### autoCollapse^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 autoCollapse(value: boolean)
 
@@ -417,7 +417,7 @@ autoCollapse(value: boolean)
 
 ### popupItemBorderRadius^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupItemBorderRadius(value: number)
 
@@ -437,7 +437,7 @@ popupItemBorderRadius(value: number)
 
 ### itemBorderRadius^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 itemBorderRadius(value: number)
 
@@ -457,7 +457,7 @@ itemBorderRadius(value: number)
 
 ### popupBackgroundBlurStyle^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupBackgroundBlurStyle(value: BlurStyle)
 
@@ -477,7 +477,7 @@ popupBackgroundBlurStyle(value: BlurStyle)
 
 ### popupTitleBackground^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 popupTitleBackground(value: ResourceColor)
 
@@ -497,7 +497,7 @@ popupTitleBackground(value: ResourceColor)
 
 ### enableHapticFeedback^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableHapticFeedback(value: boolean)
 
@@ -517,7 +517,7 @@ enableHapticFeedback(value: boolean)
 
 ## IndexerAlign枚举说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 索引条提示弹窗的对齐样式枚举。
 
@@ -532,13 +532,13 @@ enableHapticFeedback(value: boolean)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onSelected^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelected(callback: (index: number) => void)
 
@@ -557,7 +557,7 @@ onSelected(callback: (index: number) => void)
 
 ### onSelect^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onSelect(callback: OnAlphabetIndexerSelectCallback)
 
@@ -575,7 +575,7 @@ onSelect(callback: OnAlphabetIndexerSelectCallback)
 
 ### onRequestPopupData^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRequestPopupData(callback: OnAlphabetIndexerRequestPopupDataCallback)
 
@@ -593,7 +593,7 @@ onRequestPopupData(callback: OnAlphabetIndexerRequestPopupDataCallback)
 
 ### onPopupSelect^8+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPopupSelect(callback: OnAlphabetIndexerPopupSelectCallback)
 
@@ -611,7 +611,7 @@ onPopupSelect(callback: OnAlphabetIndexerPopupSelectCallback)
 
 ## OnAlphabetIndexerSelectCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnAlphabetIndexerSelectCallback = (index: number) => void
 
@@ -631,7 +631,7 @@ type OnAlphabetIndexerSelectCallback = (index: number) => void
 
 ## OnAlphabetIndexerPopupSelectCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnAlphabetIndexerPopupSelectCallback = (index: number) => void
 
@@ -651,7 +651,7 @@ type OnAlphabetIndexerPopupSelectCallback = (index: number) => void
 
 ## OnAlphabetIndexerRequestPopupDataCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnAlphabetIndexerRequestPopupDataCallback = (index: number) => Array<string>
 
@@ -677,11 +677,11 @@ type OnAlphabetIndexerRequestPopupDataCallback = (index: number) => Array<string
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置提示弹窗显示文本内容）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[onRequestPopupData](#onrequestpopupdata8)事件自定义提示弹窗显示文本内容。
 
@@ -795,11 +795,11 @@ struct AlphabetIndexerSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/2x9lnnhISuqIOzcs7tWKcQ/zh-cn_image_0000002826633741.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=872778EF1693095002A664D60A3DE99C0A5C534BCF40722ABC861F70402537CE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/uxD82bNOQNOct33qsEzVgg/zh-cn_image_0000002829709141.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCB9EDF3AA4B2536969D76C275ACF6A7BD2FFE3063500E94BFAB0CB46470285F)
 
 ### 示例2（开启自适应折叠模式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[autoCollapse](#autocollapse11)属性开启自适应折叠模式。
 
@@ -939,11 +939,11 @@ struct AlphabetIndexerSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/tM1FNknoS8GpJ4tp5SMFmQ/zh-cn_image_0000002826513803.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=8582D6554B746B53393C022F468328BCD7E9ECA426A6D1CCB8ACEC07FD243655)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/yWpJh5TWRnKf6cPl7A8lgw/zh-cn_image_0000002829749087.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=CC78BBBE97E80A8DA77411EB52751FF7F0B8443A9B45C97437AA42329B1992C3)
 
 ### 示例3（设置提示弹窗背景模糊材质）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过[popupBackgroundBlurStyle](#popupbackgroundblurstyle12)属性实现提示弹窗的背景模糊效果。
 
@@ -1072,11 +1072,11 @@ struct AlphabetIndexerSample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/da/v3/BAXoh6dBQz-WxqRsF6uxog/zh-cn_image_0000002798153806.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C64A5FFD080681ECA4B0A78F653153E1B8A3B0C4C4F49652C5433DF068F8992)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/o_IXChHKRo6o1fwXpCqUFA/zh-cn_image_0000002801309234.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0B2EC0ACF0B82CB67CA9B86FB671293C3BA4C5AA6F7D52CBC0C79F4E637B67B)
 
 ### 示例4（设置提示弹窗的沉浸光感效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示索引条提示弹窗的沉浸光感效果。
 
@@ -1190,5 +1190,5 @@ struct AlphabetIndexerSample {
 
 |效果对比|未设置系统材质时|设置系统材质后|
 |:---|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|示例图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/SbIdVjI3R1Gui6qGh7rXiw/zh-cn_image_0000002797993872.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=758E1F20C14B2FBBC78F7FB000C85609AE6C4852B8EA927D48A1B31776F1B212)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/47/v3/VS25yguQSauMCOjZMfWYgg/zh-cn_image_0000002826633743.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072810Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E606458CB2256741110A284691C42891C673E019C79754FC3B192E98638A927)|
+|示例图|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/45/v3/aZcf7LtbSD-VeIdqSfr-jw/zh-cn_image_0000002801149290.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=F90A3234DF8D8D78D3F68B9FD78B75A8ABF2B2ADA6601F2D2944812DC0A39089)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/0Cpt5Nm0TVuqMs9PrVi8qQ/zh-cn_image_0000002829709143.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060827Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B34E853DCBA1B80A1800ADA7426958F88ACE774C5299480C56570D5A09EB257)|
 

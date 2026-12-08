@@ -1,10 +1,10 @@
 # 通过combinedSysTransOrderNo查询订单信息
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ## 功能介绍
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 开发者可以调用此接口查询已经在华为支付创建成功的合单支付订单详细信息。
 > 说明
@@ -13,13 +13,13 @@
 
 ## 场景描述
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 用户已完成合单支付，开发者调此接口获取合单支付订单信息。
 
 ## 接口原型
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 * **承载协议：** HTTPS GET
 
@@ -35,7 +35,7 @@
 
 ## 请求参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Request Header**
 
@@ -61,7 +61,7 @@ PayMercAuth:
 
 ## 响应参数
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **Response Header**
 
@@ -88,7 +88,7 @@ PayMercAuth:
 
 ## 响应示例
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```json
 HTTP/1.1 200 OK
@@ -118,7 +118,7 @@ Content-Type: application/json; charset=UTF-8
 
 ## 错误码
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **resultCode** 非400000的错误码请查看[公共错误码说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/payment-error-code-rest#公共错误码说明)。
 

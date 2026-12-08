@@ -4,11 +4,11 @@ ArrayBuffer包含两部分：底层存储数据的Native内存区域，以及封
 
 Native内存使用拷贝方式（递归遍历）传输时，传输后两个线程可以独立访问ArrayBuffer。此方式需要重建JS壳和拷贝Native内存，传输效率较低。通信过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/kReZCHyEQxS4j-vvgw8xIw/zh-cn_image_0000002826510787.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=343D3088EAA057B073FEE4C09A869F0AE66EA9898560A2C82874F80E5AE3E5B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9e/v3/5D1sX7t9Rnu4isQNrBMgtQ/zh-cn_image_0000002829746065.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=2ED8B21AD780B50501F3534F5DB6FD4DBD81258201CE48EB888F24B36A69AE81)
 
 Native内存使用转移方式传输时，传输后原线程将无法使用此ArrayBuffer对象。跨线程时只需重建JS壳，Native内存无需拷贝，从而提高效率。通信过程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/53/v3/_5C6ElmaSWOu5LC3RrQIQw/zh-cn_image_0000002798150790.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=188F407A916B8E9F5E601E099882C77E7E9F6512FF13539A2CCB4DA7E7B6EABE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/sQj57z0oQRC5kI3Qb1la-A/zh-cn_image_0000002801306210.png?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=8CB2C5FDA036FDAD0F7900E8E63CCFDD179A35A72C06F296C73C84DF4AEB7F40)
 
 ArrayBuffer常用于表示图片等二进制资源，在应用开发中，处理图片（如调整亮度、饱和度、大小等）会比较耗时，为了避免长时间阻塞UI主线程，可以将图片传递到子线程中进行处理。采用转移方式传递ArrayBuffer可提高传输性能，但原线程将无法再访问该ArrayBuffer对象。如果两个线程都需要访问该对象，只能采用拷贝方式。反之，建议采用转移方式以提升性能。
 

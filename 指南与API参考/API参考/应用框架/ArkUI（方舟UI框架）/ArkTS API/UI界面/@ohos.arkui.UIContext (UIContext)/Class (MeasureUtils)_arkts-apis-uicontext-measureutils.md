@@ -1,6 +1,6 @@
 # Class (MeasureUtils)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 MeasureUtils提供文本宽度、高度等相关计算能力，适用于文本自适应布局、多行文本截断、动态UI适配等场景。通过该类可精确计算文本尺寸，帮助开发者在布局前预判文本显示效果，避免文本溢出或布局错乱等问题。
 > 说明
@@ -19,7 +19,7 @@ MeasureUtils提供文本宽度、高度等相关计算能力，适用于文本�
 
 ## measureText^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 measureText(options: MeasureOptions): number
 
@@ -79,7 +79,7 @@ struct Index {
 
 ## measureTextSize^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 measureTextSize(options: MeasureOptions): SizeOptions
 
@@ -252,11 +252,11 @@ struct TextDemo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/ZN8enj-JR0a7ZGGG1cwQMw/zh-cn_image_0000002797993304.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=D94C073800F220F718E07E4A909B0EF816F3D7F6A5D8A1C184B55C62B02D48FA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/11/v3/Y40I4uVxTFWWY5dyBDqBSw/zh-cn_image_0000002801148720.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=A1E1BBDAF0502FB81A666727683DD7E3A71FB5B24B5F32378D0FECE2C5234965)
 
 ## getParagraphs^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getParagraphs(styledString: StyledString, options?: TextLayoutOptions): Array<Paragraph>
 
@@ -488,5 +488,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/ut2fc_KGQJ2McA-8UKIZEw/zh-cn_image_0000002826633175.png?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=9CDF45F16EAD46BA1F244000EEA883B8C53767C4D1FC37E82E0E446FFAA199C2)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/rcXkLnFEQ_OtJ_mxZ8iXWQ/zh-cn_image_0000002829708575.png?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=E64FACD0F2E2B7AF748D1AF246968E5E9B82F25F983E9BC7DC0AC7DBD5D1493E)
 

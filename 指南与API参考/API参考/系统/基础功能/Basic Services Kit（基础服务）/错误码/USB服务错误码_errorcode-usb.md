@@ -1,6 +1,6 @@
 # USB服务错误码
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 14400001 USB设备访问权限被拒绝
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ Access right denied. Call requestRight to get the USBDevicePipe access right fir
 
 ## 14400004 服务异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Service exception. Possible causes: No accessory is plugged in.
 
 ## 14400005 数据库操作异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -64,7 +64,7 @@ Database operation exception.
 
 ## 14401001 目标USB配件未匹配
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -80,7 +80,7 @@ The target USBAccessory not matched.
 
 ## 14401002 打开配件节点失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -96,7 +96,7 @@ Failed to open the native accessory node.
 
 ## 14401003 不能重复打开配件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -112,7 +112,7 @@ Cannot reopen the accessory.
 
 ## 14400007 资源繁忙
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -134,7 +134,7 @@ Resource busy. Possible causes: 1. The transfer has already been submitted. 2. T
 
 ## 14400008 没有设备(连接已断开)
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -150,7 +150,7 @@ No such device (it may have been disconnected).
 
 ## 14400009 内存不足
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -170,7 +170,7 @@ Insufficient memory. Possible causes: 1. Memory allocation failed.
 
 ## 14400010 无法识别的错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -186,7 +186,7 @@ Other USB error. Possible causes: Unrecognized discard error code.
 
 ## 14400011 未找到正在进行的传输
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -202,7 +202,7 @@ The transfer is not in progress, or is already complete or cancelled.
 
 ## 14400012 I/O错误
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -218,7 +218,7 @@ I/O通道异常，实际读/写操作失败。
 
 ## 14400013 参数合法性检查失败
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -240,7 +240,7 @@ The USBDevicePipe validity check failed. Possible causes: 1. The input parameter
 
 ## 31400001 串口服务异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -260,7 +260,7 @@ Serial port management exception.
 
 ## 31400002 没有串口设备访问权限
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -280,7 +280,7 @@ Access denied. Call requestSerialRight to request user authorization first.
 
 ## 31400003 端口号不存在
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -300,7 +300,7 @@ PortId does not exist.
 
 ## 31400004 串口设备被占用
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -320,7 +320,7 @@ The serial port device is occupied.
 
 ## 31400005 设备未打开
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -340,7 +340,7 @@ The serial port device is not opened. Call the open API first.
 
 ## 31400006 传输超时
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 
@@ -360,7 +360,7 @@ Data transfer timed out.
 
 ## 31400007 I/O异常
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 **错误信息**
 

@@ -5,7 +5,7 @@
 @Styles装饰器可以将多条样式设置提炼成一个方法，直接在组件声明的位置调用。通过@Styles装饰器可以快速定义并复用自定义样式。
 > 说明
 >
-> 从API version 9开始支持。
+> 从API version 8开始支持。
 >
 > 从API version 9开始，该装饰器支持在ArkTS卡片中使用。
 >
@@ -54,7 +54,7 @@ struct FancyUse {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/cZWNL03TR7OEQrOxK5wycA/zh-cn_image_0000002798150882.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCD1EADBECD8B666652DA8066B6BF542A7D896F524F304DAC8A55758A3A5F1B0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/q9IQdhL0QJiNb7c_4_HEpA/zh-cn_image_0000002801306302.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=33F06CA0ADAFF16A87C8C230156E5DB6C417E46D575D191036161B70C0AD8037)
 
 ## 限制条件
 
@@ -141,5 +141,5 @@ struct GlobalFancy {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/ns4jinqcSIGkZUOe8GTsZA/zh-cn_image_0000002797990952.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D181B8E9941583C82150B6E76073030C17680963204C8ED23319025ABA0CD47)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/A646qFLjSymv00mmTEkZCg/zh-cn_image_0000002801146358.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=E981D24D3BFC69B8724A20159D5778B29EA927D0069A91454BC243BC6EE47230)
 

@@ -1,6 +1,6 @@
 # Span
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 作为[Text](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-text)、[ContainerSpan](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-containerspan)组件的子组件，用于显示行内文本，支持对文本的字体、颜色、大小等样式进行细粒度设置。适用于在同一行文本中混合显示不同样式的场景，如不同字体颜色的文本、添加装饰线或阴影效果等。
 > 说明
@@ -17,13 +17,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 无
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 Span(value: string | Resource)
 
@@ -41,13 +41,13 @@ Span(value: string | Resource)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 属性继承自[BaseSpan](#basespan)。
 
 ### decoration
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 decoration(value: DecorationStyleInterface)
 
@@ -73,7 +73,7 @@ decoration(value: DecorationStyleInterface)
 
 ### letterSpacing
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 letterSpacing(value: number | ResourceStr)
 
@@ -93,7 +93,7 @@ letterSpacing(value: number | ResourceStr)
 
 ### textCase
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textCase(value: TextCase)
 
@@ -113,7 +113,7 @@ textCase(value: TextCase)
 
 ### fontColor
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontColor(value: ResourceColor)
 
@@ -133,7 +133,7 @@ fontColor(value: ResourceColor)
 
 ### fontSize
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontSize(value: number | string | Resource)
 
@@ -153,7 +153,7 @@ fontSize(value: number | string | Resource)
 
 ### fontStyle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontStyle(value: FontStyle)
 
@@ -173,7 +173,7 @@ fontStyle(value: FontStyle)
 
 ### fontWeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontWeight(value: number | FontWeight | ResourceStr)
 
@@ -196,7 +196,7 @@ fontWeight(value: number | FontWeight | ResourceStr)
 
 ### fontWeight^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 fontWeight(weight: number | FontWeight | ResourceStr, fontWeightConfigs?: FontWeightConfigs)
 
@@ -222,7 +222,7 @@ fontWeight(weight: number | FontWeight | ResourceStr, fontWeightConfigs?: FontWe
 
 ### fontFamily
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 fontFamily(value: string | Resource)
 
@@ -246,7 +246,7 @@ fontFamily(value: string | Resource)
 
 ### lineHeight^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 lineHeight(value: Length)
 
@@ -266,7 +266,7 @@ lineHeight(value: Length)
 
 ### font^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 font(value: Font)
 
@@ -289,7 +289,7 @@ font(value: Font)
 
 ### font^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 font(value: Font, fontConfigs?: FontConfigs)
 
@@ -310,7 +310,7 @@ font(value: Font, fontConfigs?: FontConfigs)
 
 ### textShadow^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textShadow(value: ShadowOptions | Array<ShadowOptions>)
 
@@ -330,7 +330,7 @@ textShadow(value: ShadowOptions | Array<ShadowOptions>)
 
 ### fontVariations
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 fontVariations(fontVariations: Array<FontVariation>)
 
@@ -354,7 +354,7 @@ fontVariations(fontVariations: Array<FontVariation>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通用事件支持[点击事件onClick](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click#onclick)、[悬浮事件onHover](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-hover#onhover)。
 > 说明
@@ -363,7 +363,7 @@ fontVariations(fontVariations: Array<FontVariation>)
 
 ## BaseSpan
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义BaseSpan基础类，包含Span的通用属性。
 
@@ -373,7 +373,7 @@ fontVariations(fontVariations: Array<FontVariation>)
 
 ### textBackgroundStyle^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textBackgroundStyle(style: TextBackgroundStyle): T
 
@@ -399,7 +399,7 @@ textBackgroundStyle(style: TextBackgroundStyle): T
 
 ### baselineOffset^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 baselineOffset(value: LengthMetrics): T
 
@@ -425,7 +425,7 @@ baselineOffset(value: LengthMetrics): T
 
 ## TextBackgroundStyle^11+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定义Span的背景样式。
 
@@ -442,11 +442,11 @@ baselineOffset(value: LengthMetrics): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例展示了设置不同样式的文本效果以及Span配置点击事件。
 
@@ -617,11 +617,11 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/BarAu6QsRmaw5PUono3YkQ/zh-cn_image_0000002797993774.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=A2CCAC0416179F5C3E15CF998A32FC5B824EFAD48C704E4672A5931988B0F563)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/1m4Zec4rQSyHRUnrrL5Fag/zh-cn_image_0000002801149190.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=32B2CE11A9D06BA9017C36A6F32A08D9900CB0699E61A575794D68FF0CE5597D)
 
 ### 示例2（设置文本阴影）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 11开始，该示例通过[textShadow](#textshadow11)属性展示了文本设置阴影的效果。
 
@@ -673,11 +673,11 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8d/v3/iZUA-J6NRiem7koMs6bigg/zh-cn_image_0000002826633645.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=9908029561051FC1877D658450E1B4D9E2FC09EE9E3A663BD64C128A570078B4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/_-Cjvmf9RJK_BsUyaXNdlw/zh-cn_image_0000002829709045.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=A00C8A29D02767749DB09244EB7E5F44DFE5A827EC16A57CE803084FF6E78AF9)
 
 ### 示例3（设置背景样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 11开始，该示例通过[textBackgroundStyle](#textbackgroundstyle11)属性展示了文本设置背景样式的效果。
 
@@ -699,11 +699,11 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/15/v3/HYx4nOBXTjSlIb8lFoHWtQ/zh-cn_image_0000002826513705.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=2EEB354AF63CF6DEE90159ACC2E86F95737FA81CCBDB2F05D69AEC2C74FABCB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8c/v3/T8izU_BWTV6QgJXns306kg/zh-cn_image_0000002829748991.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4ED8DD2826694E0229764A9F176EA9C2F8431FC658F18280B29893E87B5EAEE)
 
 ### 示例4（设置文本基线偏移量）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 从API version 12开始，该示例通过[baselineOffset](#baselineoffset12)属性展示了文本设置不同基线偏移量的效果。
 
@@ -738,11 +738,11 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/56/v3/iDqwjs_2Rxed832cS2Lykg/zh-cn_image_0000002798153710.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=BBD862F78D66DAF0C779E5C47F60AAD82F53DF1E64E67C39A0933B68E72C08AD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/AC2t_iA5STSmMARuaK44LQ/zh-cn_image_0000002801309136.png?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3EA4630B0893B9284DC7C83942B32A6FD5731844D5FC916C4A2E1F43D5F7723)
 
 ### 示例5（设置文本可变字体的属性）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[fontVariations](#fontvariations)属性设置可变字体的属性。
 
@@ -773,5 +773,5 @@ struct SpanExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/dSATypwlQbSkCKyNSJB3pA/zh-cn_image_0000002826513629.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=71A738003FB87E8EB17FE3389E0DF66FB9CF28A68C9BCAF5095070405833D4DF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b6/v3/qW8XsD2xQhin82WgiqcENw/zh-cn_image_0000002829748915.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060832Z&HW-CC-Expire=31536000000&HW-CC-Sign=DA47C8A836243E31BFBB454B4939C12FF19FC88767A76375A529481DA753B8CE)
 

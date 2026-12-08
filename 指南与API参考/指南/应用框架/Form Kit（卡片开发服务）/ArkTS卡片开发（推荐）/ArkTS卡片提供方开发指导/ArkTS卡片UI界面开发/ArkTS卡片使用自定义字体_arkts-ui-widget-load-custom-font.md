@@ -53,5 +53,5 @@ struct loadFontSyncCard {
 
 ### 运行结果
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/59/v3/-ZwNXlJFTdCQjOZU_diyug/zh-cn_image_0000002798151872.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=52F284BD1D8A8A88DEFF3E8FF8AE5B21F1E00B57641DC2D8658630657E1A0286)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/50/v3/iK2ezUqNTpykyDt-X67vSg/zh-cn_image_0000002801307286.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F3AF519D4A4ADDA774CA183933703B91E9144B04509B840AE2C13EF6A0DBCEF)
 

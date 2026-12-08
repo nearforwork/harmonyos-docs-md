@@ -1,6 +1,6 @@
 # @ohos.nearlink.advertising (星闪广播能力)
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 本模块提供了发送星闪广播的相关功能，包括启动广播、停止广播、订阅广播状态等。
 
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```typescript
 import { advertising } from '@kit.ConnectivityKit';
@@ -16,7 +16,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## AdvertisingParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示发送广播携带的参数。
 
@@ -33,7 +33,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## AdvertisingSettings
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示广播配置参数。
 
@@ -51,7 +51,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## AdvertisingData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示广播数据包。
 
@@ -70,7 +70,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## ManufacturerData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示厂商数据。
 
@@ -87,7 +87,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## ServiceData
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示服务相关数据。
 
@@ -104,7 +104,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## AdvertisingStateChangeInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示广播启停状态变化信息。
 
@@ -121,7 +121,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## TxPowerMode
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示广播发送模式，为枚举值。
 
@@ -139,7 +139,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## AdvertisingState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示广播状态，为枚举值。
 
@@ -156,7 +156,7 @@ import { advertising } from '@kit.ConnectivityKit';
 
 ## advertising.startAdvertising
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 startAdvertising(advertisingParams: AdvertisingParams): Promise<number>
 
@@ -251,7 +251,7 @@ try {
 
 ## advertising.stopAdvertising
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 stopAdvertising(advertisingId: number): Promise<void>
 
@@ -311,7 +311,7 @@ try {
 
 ## advertising.onAdvertisingStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onAdvertisingStateChange(callback: Callback<AdvertisingStateChangeInfo>): void
 
@@ -361,7 +361,7 @@ try {
 
 ## advertising.offAdvertisingStateChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offAdvertisingStateChange(callback?: Callback<AdvertisingStateChangeInfo>): void
 

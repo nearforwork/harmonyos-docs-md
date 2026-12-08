@@ -1,6 +1,6 @@
 # ArkUI_NodeBorderRadius
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct ArkUI_NodeBorderRadius ArkUI_NodeBorderRadiusOption
@@ -8,7 +8,7 @@ typedef struct ArkUI_NodeBorderRadius ArkUI_NodeBorderRadiusOption
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义边框圆角配置项。
 

@@ -1,6 +1,6 @@
 # Camera_ControlCenterStatusInfo
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct Camera_ControlCenterStatusInfo {...} Camera_ControlCenterStatusInfo
@@ -8,7 +8,7 @@ typedef struct Camera_ControlCenterStatusInfo {...} Camera_ControlCenterStatusIn
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 控制器效果激活状态信息。
 
@@ -20,11 +20,11 @@ typedef struct Camera_ControlCenterStatusInfo {...} Camera_ControlCenterStatusIn
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------|

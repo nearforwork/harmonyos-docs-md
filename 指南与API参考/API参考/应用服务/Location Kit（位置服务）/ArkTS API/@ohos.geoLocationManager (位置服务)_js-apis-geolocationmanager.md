@@ -1,6 +1,6 @@
 # @ohos.geoLocationManager (位置服务)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置服务提供GNSS定位、网络定位（蜂窝基站、WLAN、蓝牙定位技术）、地理编码、逆地理编码、国家码和地理围栏等基本功能。
 
@@ -13,13 +13,13 @@
 
 ## 申请权限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 请参考[申请位置权限开发指导](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/location-permission-guidelines)。
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { geoLocationManager } from '@kit.LocationKit';
@@ -27,7 +27,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 ## ReverseGeoCodeRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 逆地理编码请求参数。
 
@@ -43,7 +43,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 ## GeoCodeRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 地理编码请求参数。
 
@@ -62,7 +62,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 ## GeoAddress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 地理编码地址信息。
 
@@ -91,7 +91,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 ## LocationRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置信息请求参数。
 
@@ -109,7 +109,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 ## CurrentLocationRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 当前位置信息请求参数。
 
@@ -126,7 +126,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 ## ContinuousLocationRequest^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 持续定位的请求参数。
 
@@ -141,7 +141,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 ## SingleLocationRequest^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 单次定位的请求参数。
 
@@ -157,7 +157,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 ## SatelliteStatusInfo
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 卫星状态信息。
 
@@ -176,7 +176,7 @@ import { geoLocationManager } from '@kit.LocationKit';
 
 ## CachedGnssLocationsRequest
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 请求订阅GNSS缓存位置上报功能接口的配置参数。
 
@@ -218,7 +218,7 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 ## LocationCommand
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 扩展命令参数。
 
@@ -231,7 +231,7 @@ GNSS围栏的配置参数。目前只支持圆形围栏。
 
 ## Location
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置信息。
 
@@ -291,7 +291,7 @@ GNSS地理围栏请求参数。
 
 ## CountryCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 国家码信息，包含国家码字符串和国家码的来源信息。
 
@@ -304,7 +304,7 @@ GNSS地理围栏请求参数。
 
 ## LocationRequestPriority
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置请求中位置信息优先级类型。
 
@@ -321,7 +321,7 @@ GNSS地理围栏请求参数。
 
 ## LocationRequestScenario
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置请求中定位场景类型。
 
@@ -343,7 +343,7 @@ GNSS地理围栏请求参数。
 
 ## CountryCodeType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 国家码来源类型。
 
@@ -385,7 +385,7 @@ GNSS地理围栏请求参数。
 
 ## SatelliteConstellationCategory^12+^
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 卫星星座类型。
 
@@ -404,7 +404,7 @@ GNSS地理围栏请求参数。
 
 ## SatelliteAdditionalInfo^12+^
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 卫星附加信息类型。
 
@@ -420,7 +420,7 @@ GNSS地理围栏请求参数。
 
 ## PowerConsumptionScenario^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置请求中的功耗场景类型。
 
@@ -436,7 +436,7 @@ GNSS地理围栏请求参数。
 
 ## UserActivityScenario^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 位置请求中的用户活动场景类型。
 
@@ -456,7 +456,7 @@ GNSS地理围栏请求参数。
 
 ## LocatingPriority^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 单次位置请求中的优先级类型。
 
@@ -471,7 +471,7 @@ GNSS地理围栏请求参数。
 
 ## LocationError^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 持续定位过程中的错误信息。
 
@@ -489,7 +489,7 @@ GNSS地理围栏请求参数。
 
 ## LocationSourceType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 定位结果的来源。
 
@@ -506,7 +506,7 @@ GNSS地理围栏请求参数。
 
 ## BluetoothScanResult^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 蓝牙扫描结果。
 
@@ -522,7 +522,7 @@ GNSS地理围栏请求参数。
 
 ## Poi^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 POI(Point of Interest, 兴趣点)信息。
 
@@ -546,7 +546,7 @@ POI(Point of Interest, 兴趣点)信息。
 
 ## PoiInfo^19+^
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 POI信息结构体。
 
@@ -561,7 +561,7 @@ POI信息结构体。
 
 ## SportsType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 运动类型。
 
@@ -638,7 +638,7 @@ beacon围栏请求参数。transitionCallback与fenceExtensionAbilityName任选�
 
 ## MatchingWlanInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 匹配的WLAN信息结构体。
 
@@ -657,7 +657,7 @@ beacon围栏请求参数。transitionCallback与fenceExtensionAbilityName任选�
 
 ## DistrictRequestParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示获取区县信息的请求参数。
 
@@ -676,7 +676,7 @@ beacon围栏请求参数。transitionCallback与fenceExtensionAbilityName任选�
 
 ## DistrictInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示区域信息。
 
@@ -700,7 +700,7 @@ beacon围栏请求参数。transitionCallback与fenceExtensionAbilityName任选�
 
 ## BluetoothSearchRequestParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 蓝牙扫描请求参数。
 
@@ -719,7 +719,7 @@ beacon围栏请求参数。transitionCallback与fenceExtensionAbilityName任选�
 
 ## Point
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示一个位置点。
 
@@ -736,7 +736,7 @@ beacon围栏请求参数。transitionCallback与fenceExtensionAbilityName任选�
 
 ## geoLocationManager.on('locationChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'locationChange', request: LocationRequest | ContinuousLocationRequest, callback: Callback<Location>): void
 
@@ -808,7 +808,7 @@ try {
 
 ## geoLocationManager.onLocationChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 onLocationChange(request: LocationRequest | ContinuousLocationRequest, callback: Callback<Location>): void
 
@@ -878,7 +878,7 @@ try {
 
 ## geoLocationManager.off('locationChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'locationChange', callback?: Callback<Location>): void
 
@@ -936,7 +936,7 @@ try {
 
 ## geoLocationManager.offLocationChange
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 offLocationChange(callback?: Callback<Location>): void
 
@@ -988,7 +988,7 @@ try {
 
 ## geoLocationManager.on('locationError')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'locationError', callback: Callback<LocationError>): void
 
@@ -1051,7 +1051,7 @@ try {
 
 ## geoLocationManager.off('locationError')^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'locationError', callback?: Callback<LocationError>): void
 
@@ -1099,7 +1099,7 @@ try {
 
 ## geoLocationManager.on('locationEnabledChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'locationEnabledChange', callback: Callback<boolean>): void
 
@@ -1141,7 +1141,7 @@ try {
 
 ## geoLocationManager.off('locationEnabledChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'locationEnabledChange', callback?: Callback<boolean>): void
 
@@ -1292,7 +1292,7 @@ try {
 
 ## geoLocationManager.on('satelliteStatusChange')
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on(type: 'satelliteStatusChange', callback: Callback<SatelliteStatusInfo>): void
 
@@ -1370,7 +1370,7 @@ try {
 
 ## geoLocationManager.off('satelliteStatusChange')
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off(type: 'satelliteStatusChange', callback?: Callback<SatelliteStatusInfo>): void
 
@@ -1419,7 +1419,7 @@ try {
 
 ## geoLocationManager.on('nmeaMessage')
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 on(type: 'nmeaMessage', callback: Callback<string>): void
 
@@ -1468,7 +1468,7 @@ try {
 
 ## geoLocationManager.off('nmeaMessage')
 
-> phone 12+ | tablet 12+ | wearable 18+
+> phone 12+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 off(type: 'nmeaMessage', callback?: Callback<string>): void
 
@@ -1659,7 +1659,7 @@ wantAgent.getWantAgent(wantAgentInfo).then((wantAgentObj) => {
 
 ## geoLocationManager.on('countryCodeChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'countryCodeChange', callback: Callback<CountryCode>): void
 
@@ -1703,7 +1703,7 @@ try {
 
 ## geoLocationManager.off('countryCodeChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'countryCodeChange', callback?: Callback<CountryCode>): void
 
@@ -1748,7 +1748,7 @@ try {
 
 ## geoLocationManager.getCurrentLocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentLocation(request: CurrentLocationRequest | SingleLocationRequest, callback: AsyncCallback<Location>): void
 
@@ -1829,7 +1829,7 @@ try {
 
 ## geoLocationManager.getCurrentLocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentLocation(callback: AsyncCallback<Location>): void
 
@@ -1884,7 +1884,7 @@ try {
 
 ## geoLocationManager.getCurrentLocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentLocation(request?: CurrentLocationRequest | SingleLocationRequest): Promise<Location>
 
@@ -1963,7 +1963,7 @@ try {
 
 ## geoLocationManager.getLastLocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getLastLocation(): Location
 
@@ -2007,7 +2007,7 @@ try {
 
 ## geoLocationManager.isLocationEnabled
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isLocationEnabled(): boolean
 
@@ -2046,7 +2046,7 @@ try {
 
 ## geoLocationManager.getAddressesFromLocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAddressesFromLocation(request: ReverseGeoCodeRequest, callback: AsyncCallback<Array<GeoAddress>>): void
 
@@ -2098,7 +2098,7 @@ try {
 
 ## geoLocationManager.getAddressesFromLocation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAddressesFromLocation(request: ReverseGeoCodeRequest): Promise<Array<GeoAddress>>
 
@@ -2154,7 +2154,7 @@ try {
 
 ## geoLocationManager.getAddressesFromLocationName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAddressesFromLocationName(request: GeoCodeRequest, callback: AsyncCallback<Array<GeoAddress>>): void
 
@@ -2202,7 +2202,7 @@ try {
 
 ## geoLocationManager.getAddressesFromLocationName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 getAddressesFromLocationName(request: GeoCodeRequest): Promise<Array<GeoAddress>>
 
@@ -2254,7 +2254,7 @@ try {
 
 ## geoLocationManager.isGeocoderAvailable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 isGeocoderAvailable(): boolean
 
@@ -2490,7 +2490,7 @@ try {
 
 ## geoLocationManager.sendCommand
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendCommand(command: LocationCommand, callback: AsyncCallback<void>): void
 
@@ -2534,7 +2534,7 @@ try {
 
 ## geoLocationManager.sendCommand
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 sendCommand(command: LocationCommand): Promise<void>
 
@@ -2585,7 +2585,7 @@ try {
 
 ## geoLocationManager.getCountryCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCountryCode(callback: AsyncCallback<CountryCode>): void
 
@@ -2631,7 +2631,7 @@ try {
 
 ## geoLocationManager.getCountryCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCountryCode(): Promise<CountryCode>
 
@@ -2900,7 +2900,7 @@ try {
 
 ## geoLocationManager.getCurrentWifiBssidForLocating^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getCurrentWifiBssidForLocating(): string
 
@@ -2943,7 +2943,7 @@ try {
 
 ## geoLocationManager.on('bluetoothScanResultChange')^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'bluetoothScanResultChange', callback: Callback<BluetoothScanResult>): void
 
@@ -2996,7 +2996,7 @@ try {
 
 ## geoLocationManager.off('bluetoothScanResultChange')^16+^
 
-> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | wearable 18+
+> phone 16+ | 2in1 16+ | tablet 16+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'bluetoothScanResultChange', callback?: Callback<BluetoothScanResult>): void
 
@@ -3042,7 +3042,7 @@ try {
 
 ## geoLocationManager.isPoiServiceSupported^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 isPoiServiceSupported(): boolean
 
@@ -3118,7 +3118,7 @@ try {
 
 ## geoLocationManager.getDistanceBetweenLocations^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getDistanceBetweenLocations(location1: Location, location2: Location): number
 
@@ -3375,7 +3375,7 @@ try {
 
 ## geoLocationManager.isWlanBssidMatched^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 isWlanBssidMatched(wlanBssidArray: Array<string>, rssiThreshold: number, needStartScan: boolean): Promise<boolean>
 
@@ -3431,7 +3431,7 @@ try {
 
 ## geoLocationManager.isGnssServiceSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isGnssServiceSupported(): boolean
 
@@ -3472,7 +3472,7 @@ try {
 
 ## geoLocationManager.isGnssFenceServiceSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isGnssFenceServiceSupported(): boolean
 
@@ -3513,7 +3513,7 @@ try {
 
 ## geoLocationManager.isCachedGnssServiceSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isCachedGnssServiceSupported(): boolean
 
@@ -3605,7 +3605,7 @@ try {
 
 ## geoLocationManager.findMatchingWlan
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 findMatchingWlan(wlanBssidArray: Array<string>, rssiThreshold: number, needStartScan: boolean):Promise<Array<MatchingWlanInfo>>
 
@@ -3665,7 +3665,7 @@ try {
 
 ## geoLocationManager.getCurrentDistrict
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getCurrentDistrict(params?: DistrictRequestParams): Promise<DistrictInfo>
 
@@ -3744,7 +3744,7 @@ try {
 
 ## geoLocationManager.getPostProcessingTrack
 
-> phone 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 getPostProcessingTrack(sportsType: SportsType): Promise<Array<Location>>
 
@@ -3826,7 +3826,7 @@ try {
 
 ## geoLocationManager.startBluetoothSearch
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 startBluetoothSearch(request: BluetoothSearchRequestParams, callback: Callback<BluetoothScanResult>): void
 
@@ -3890,7 +3890,7 @@ try {
 
 ## geoLocationManager.stopBluetoothSearch
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 stopBluetoothSearch(callback?: Callback<BluetoothScanResult>): void
 

@@ -91,7 +91,7 @@ inline std::shared_ptr<ArkUIFlexNode> CreateFlexWrapExample()
 
 此时，CreateFlexContainer()已将Flex组件的换行行为设置为ARKUI_FLEX_WRAP_WRAP，因此当子组件总宽度超过容器宽度时，布局会自动换行；而第三个子组件调用SetAlignSelf()后，会按照自身的交叉轴对齐规则摆放，而不是使用容器设置的ARKUI_ITEM_ALIGNMENT_CENTER。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/j0AbETg7Q-uJ34wAznf4Kg/zh-cn_image_0000002797991672.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=66A6FF5BCD766EA573932139363B47D20B45007CAF5B6FD09CE733028AF9474A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4c/v3/IcIxAua_Q4WIaiCRecv4nw/zh-cn_image_0000002801147076.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB986E04DCAAE7A5E8EF18AACEDCED9B76301097DBF9C015315E21DD9265817D)
 
 如果要将布局方向改为纵向，则可将direction改为ARKUI_FLEX_DIRECTION_COLUMN。此时代码结构保持不变，主轴和交叉轴上的摆放逻辑也保持一致。
 
@@ -148,7 +148,7 @@ inline std::shared_ptr<ArkUIRowNode> CreateFlexGrowExample()
 
 示例中三个子组件的flexGrow值分别为1、2、1，因此在容器存在剩余空间时，中间子组件会占据更多宽度。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/69/v3/uX3rG4t2SWOcye9EwH0DZA/zh-cn_image_0000002826631541.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=595CFA823313B21F3E7169255C03853B0FAAA90354E9ED8D051A313E986E7F05)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/jMw9vOMiSqKt-ua6077YyA/zh-cn_image_0000002829706933.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=55EF48CC36B918E496D34B86E37D1FAEBF58397AAF6CBCE206F9EB5D8B9DE162)
 
 ## 使用layoutWeight按比例分配空间
 
@@ -184,7 +184,7 @@ inline std::shared_ptr<ArkUIRowNode> CreateLayoutWeightExample()
 
 示例中三个子组件的layoutWeight值分别为1、2、1，因此中间子组件会分得更多主轴空间。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/PGT_nXq9Saiz8I9ptpxRzQ/zh-cn_image_0000002826511603.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=B551452761A9BDF52AC0636D8FFAC3BB96F587DE49E83BFB207036CD38070557)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/dN3wNnhKTaGDa3QMxKn9EQ/zh-cn_image_0000002829746875.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A3153CE917C5886F28B9E976383FD30A7A8FD33BB81B59868C7A679A0E88C00)
 
 ## 使用displayPriority控制显示优先级
 
@@ -223,5 +223,5 @@ inline std::shared_ptr<ArkUIRowNode> CreateDisplayPriorityExample()
 
 示例先设置了较窄的Row容器宽度，再分别设置3、2、1三个优先级。当空间不足时，优先级最低的第三个子组件会先隐藏。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0a/v3/1u1L1vOsS-W7Keby4lTvZw/zh-cn_image_0000002798151602.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072735Z&HW-CC-Expire=31536000000&HW-CC-Sign=E99858434F506288CBDF92DBC41821587D30478AC00DD35508FEC371B6B0D6CF)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/KDVIxFOBQzqXUvqoYLos7w/zh-cn_image_0000002801307022.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060804Z&HW-CC-Expire=31536000000&HW-CC-Sign=7AF95F3DF7DD8D649A83D74C24E126601A3C8E262F53092DC839FCE526A74B34)
 

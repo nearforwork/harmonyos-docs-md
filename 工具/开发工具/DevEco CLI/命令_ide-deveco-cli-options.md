@@ -192,7 +192,6 @@ devecocli create --app-name <name> --project-path <path> --bundle-name <bundle> 
 |--project-path|可选，工程路径，默认为：./<appName>。|
 |--bundle-name|可选，包名，默认为：com.example.<appname>，appname自动转为小写。更多请参考[app.json5配置文件标签](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/app-configuration-file#配置文件标签)。|
 |--api-level|可选，API级别，最小值为17，最大值从安装的DevEco Studio的HarmonyOS SDK中自动获取。|
-|  |  |
 
 **示例：**
 
@@ -1183,10 +1182,10 @@ devecocli ui screenshot --device <name|serial> --display <--displayId> --path <p
 **参数：**
 
 |参数名|说明|
-|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|:--------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |--device|真机或模拟器设备的名称/序列号，使用时只支持连接一个设备。 单设备时可选，多设备时必填。若名称中带有空格，则名称需要添加英文引号。|
 |--display|可选，目标屏幕ID。|
-|--path|必选，截图的输出路径，支持相对路径和绝对路径。路径可以是已存在的文件路径，也可以是完整的PNG文件路径。 * 传入已存在的文件夹时，会在目录下自动生成截图文件，命名格式为：screenshot-时间戳.png。 * 传入完整的PNG文件路径时，若路径下存在同名的.png和.jpeg文件时，会报错，截图不会覆盖现有文件，以及若传入.jpeg或.pngd等非PNG文件路径，也会报错。|
+|--path|必选，截图的输出路径，支持相对路径和绝对路径。路径可以是已存在的文件路径，也可以是完整的PNG文件路径。 * 传入已存在的文件夹时，会在目录下自动生成截图文件，命名格式为：screenshot-时间戳.png。 * 传入完整的PNG文件路径时，若路径下存在同名的.png和.jpeg文件时，会报错，截图不会覆盖现有文件，以及若传入.jpeg或.png等非PNG文件路径，也会报错。|
 
 **示例：**
 
@@ -1468,6 +1467,21 @@ devecocli ui text "Hello World" --id search_box --window main_window
 > * 支持的文件扩展名如下：
 >   * ArkTS：.ets
 >   * C/C++：.c、.cc、.cpp、.cxx、.c++、.h 、.hh、.hpp、.hxx、.h++、.ipp、.ixx、.inl、.inc、.tpp。
+
+多实例共享（socket模式）
+
+MCP服务基于DevEco Studio自带的ArkTS语言服务完成语法分析与语言特性查询。当语言服务支持socket传输时（启动时自动探测，无需配置），语言服务以共享模式运行：首个启动的实例在本地端口监听，并将端口记录到工程 .idea/.deveco/arkts/.cache/ 目录下的端口文件中；多个智能体或多个 devecocli serve mcp 实例打开同一工程时，自动复用该语言服务，不再重复启动进程和索引工程，从而降低内存占用、提升启动速度。
+> 说明
+>
+> * 共享按工程路径（PROJECT_PATH）区分：仅同一工程的实例共享同一语言服务，不同工程各自独立。
+> * 共享全程自动，无需人工干预：端口文件缺失或连接失败时，当前实例自动回退为自行拉起语言服务；语言服务不支持socket传输时，自动回退为stdio模式（每实例独立进程），功能不受影响。
+> * 共享语言服务的生命周期不由单个客户端控制：单个MCP实例退出不会终止共享语言服务，全部客户端断开后其自行退出。
+>
+> * 共享范围默认仅限多个MCP实例之间，与编辑器（如DevEco Studio）正在使用的语言服务进程相互独立、互不影响；如需MCP服务与编辑器客户端共享同一语言服务，需先修改编辑器的语言服务配置为socket模式。 idea.properties文件中新增字段 arkts.server.instance.scope
+>
+>   当arkts.server.instance.scope=single场景或不配置时：单独使用IDE体验和之前保持一致；
+>
+>   当arkts.server.instance.scope=multi 场景时：开启多实例共享，当Agent接入并使能语言服务时，对IDE性能有部分影响，但是会节省系统资源。
 
 ### serve lsp
 

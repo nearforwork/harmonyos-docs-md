@@ -1,6 +1,6 @@
 # ArkUI_NodeAttributeType（动效、视效相关属性）
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 enum ArkUI_NodeAttributeType
@@ -8,7 +8,7 @@ enum ArkUI_NodeAttributeType
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义ArkUI（方舟UI框架）在Native侧可以设置的动效、视效相关属性样式集合，包含图形变换、渐变、阴影、模糊和转场等属性设置。
 
@@ -20,7 +20,7 @@ enum ArkUI_NodeAttributeType
 
 ## NODE_TRANSLATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TRANSLATE = 8
@@ -52,7 +52,7 @@ NODE_TRANSLATE = 8
 
 ## NODE_SCALE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCALE = 9
@@ -80,7 +80,7 @@ NODE_SCALE = 9
 
 ## NODE_ROTATE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ROTATE = 10
@@ -116,7 +116,7 @@ NODE_ROTATE = 10
 
 ## NODE_BRIGHTNESS
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BRIGHTNESS = 11
@@ -142,7 +142,7 @@ NODE_BRIGHTNESS = 11
 
 ## NODE_SATURATION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SATURATION = 12
@@ -168,7 +168,7 @@ NODE_SATURATION = 12
 
 ## NODE_BLUR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BLUR = 13
@@ -194,7 +194,7 @@ NODE_BLUR = 13
 
 ## NODE_LINEAR_GRADIENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_LINEAR_GRADIENT = 14
@@ -234,7 +234,7 @@ NODE_LINEAR_GRADIENT = 14
 
 ## NODE_OPACITY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_OPACITY = 16
@@ -260,7 +260,7 @@ NODE_OPACITY = 16
 
 ## NODE_Z_INDEX
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_Z_INDEX = 21
@@ -286,7 +286,7 @@ NODE_Z_INDEX = 21
 
 ## NODE_VISIBILITY
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_VISIBILITY = 22
@@ -312,7 +312,7 @@ NODE_VISIBILITY = 22
 
 ## NODE_CLIP
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CLIP = 23
@@ -340,7 +340,7 @@ NODE_CLIP = 23
 
 ## NODE_CLIP_SHAPE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CLIP_SHAPE = 24
@@ -446,7 +446,7 @@ NODE_CLIP_SHAPE = 24
 
 ## NODE_TRANSFORM
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TRANSFORM = 25
@@ -472,7 +472,7 @@ NODE_TRANSFORM = 25
 
 ## NODE_SHADOW
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SHADOW = 28
@@ -500,7 +500,7 @@ NODE_SHADOW = 28
 
 ## NODE_CUSTOM_SHADOW
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CUSTOM_SHADOW = 29
@@ -538,7 +538,7 @@ NODE_CUSTOM_SHADOW = 29
 
 ## NODE_BACKGROUND_BLUR_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BACKGROUND_BLUR_STYLE = 32
@@ -574,7 +574,7 @@ NODE_BACKGROUND_BLUR_STYLE = 32
 
 ## NODE_TRANSFORM_CENTER
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TRANSFORM_CENTER = 33
@@ -609,7 +609,7 @@ NODE_TRANSFORM_CENTER = 33
 
 ## NODE_MOTION_PATH
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 NODE_MOTION_PATH = 111
@@ -635,7 +635,7 @@ NODE_MOTION_PATH = 111
 
 ## NODE_OPACITY_TRANSITION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_OPACITY_TRANSITION = 34
@@ -673,7 +673,7 @@ NODE_OPACITY_TRANSITION = 34
 
 ## NODE_ROTATE_TRANSITION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_ROTATE_TRANSITION = 35
@@ -719,7 +719,7 @@ NODE_ROTATE_TRANSITION = 35
 
 ## NODE_SCALE_TRANSITION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SCALE_TRANSITION = 36
@@ -761,7 +761,7 @@ NODE_SCALE_TRANSITION = 36
 
 ## NODE_TRANSLATE_TRANSITION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TRANSLATE_TRANSITION = 37
@@ -803,7 +803,7 @@ NODE_TRANSLATE_TRANSITION = 37
 
 ## NODE_MOVE_TRANSITION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_MOVE_TRANSITION = 38
@@ -841,7 +841,7 @@ NODE_MOVE_TRANSITION = 38
 
 ## NODE_SWEEP_GRADIENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SWEEP_GRADIENT = 43
@@ -885,7 +885,7 @@ NODE_SWEEP_GRADIENT = 43
 
 ## NODE_RADIAL_GRADIENT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RADIAL_GRADIENT = 44
@@ -925,7 +925,7 @@ NODE_RADIAL_GRADIENT = 44
 
 ## NODE_MASK
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_MASK = 45
@@ -959,7 +959,7 @@ NODE_MASK = 45
 
 ## NODE_BLEND_MODE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BLEND_MODE = 46
@@ -987,7 +987,7 @@ NODE_BLEND_MODE = 46
 
 ## NODE_GRAY_SCALE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_GRAY_SCALE = 49
@@ -1013,7 +1013,7 @@ NODE_GRAY_SCALE = 49
 
 ## NODE_INVERT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_INVERT = 50
@@ -1039,7 +1039,7 @@ NODE_INVERT = 50
 
 ## NODE_SEPIA
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_SEPIA = 51
@@ -1065,7 +1065,7 @@ NODE_SEPIA = 51
 
 ## NODE_CONTRAST
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_CONTRAST = 52
@@ -1091,7 +1091,7 @@ NODE_CONTRAST = 52
 
 ## NODE_FOREGROUND_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FOREGROUND_COLOR = 53
@@ -1118,7 +1118,7 @@ NODE_FOREGROUND_COLOR = 53
 
 ## NODE_OUTLINE_WIDTH
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_OUTLINE_WIDTH = 70
@@ -1150,7 +1150,7 @@ NODE_OUTLINE_WIDTH = 70
 
 ## NODE_GEOMETRY_TRANSITION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_GEOMETRY_TRANSITION = 75
@@ -1178,7 +1178,7 @@ NODE_GEOMETRY_TRANSITION = 75
 
 ## NODE_RENDER_FIT
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_RENDER_FIT = 77
@@ -1204,7 +1204,7 @@ NODE_RENDER_FIT = 77
 
 ## NODE_OUTLINE_COLOR
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_OUTLINE_COLOR = 78
@@ -1237,7 +1237,7 @@ NODE_OUTLINE_COLOR = 78
 
 ## NODE_COLOR_BLEND
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_COLOR_BLEND = 81
@@ -1263,7 +1263,7 @@ NODE_COLOR_BLEND = 81
 
 ## NODE_FOREGROUND_BLUR_STYLE
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_FOREGROUND_BLUR_STYLE = 82
@@ -1299,7 +1299,7 @@ NODE_FOREGROUND_BLUR_STYLE = 82
 
 ## NODE_TRANSITION
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_TRANSITION = 94
@@ -1325,7 +1325,7 @@ NODE_TRANSITION = 94
 
 ## NODE_BACKDROP_BLUR
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 NODE_BACKDROP_BLUR = 99
@@ -1355,7 +1355,7 @@ NODE_BACKDROP_BLUR = 99
 
 ## NODE_BACKGROUND_IMAGE_RESIZABLE_WITH_SLICE
 
-> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | wearable 19+
+> phone 19+ | 2in1 19+ | tablet 19+ | tv 19+ | car 26.0.1+ | wearable 19+
 
 ```c
 NODE_BACKGROUND_IMAGE_RESIZABLE_WITH_SLICE = 100
@@ -1387,7 +1387,7 @@ NODE_BACKGROUND_IMAGE_RESIZABLE_WITH_SLICE = 100
 
 ## NODE_TRANSLATE_WITH_PERCENT
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_TRANSLATE_WITH_PERCENT = 103
@@ -1421,7 +1421,7 @@ NODE_TRANSLATE_WITH_PERCENT = 103
 
 ## NODE_ROTATE_ANGLE
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 NODE_ROTATE_ANGLE = 104
@@ -1453,7 +1453,7 @@ NODE_ROTATE_ANGLE = 104
 
 ## NODE_PIXEL_ROUND
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 21+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 21+
 
 ```c
 NODE_PIXEL_ROUND = 109
@@ -1479,7 +1479,7 @@ NODE_PIXEL_ROUND = 109
 
 ## NODE_SYSTEM_MATERIAL
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 ```c
 NODE_SYSTEM_MATERIAL = 127
@@ -1509,7 +1509,7 @@ NODE_SYSTEM_MATERIAL = 127
 
 ## NODE_TRANSFORM_3D
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 ```c
 NODE_TRANSFORM_3D = 128

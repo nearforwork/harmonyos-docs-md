@@ -1,6 +1,6 @@
 # Class (LiteResultSet)
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 提供通过查询数据库生成的数据库结果集的访问方法。结果集是指用户调用关系型数据库查询接口之后返回的结果集合，提供了多种灵活的数据访问方式，以便用户获取各项数据。
 
@@ -15,7 +15,7 @@ LiteResultSet实例不会实时刷新。使用结果集后，如果数据库中�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { relationalStore } from '@kit.ArkData';
@@ -23,7 +23,7 @@ import { relationalStore } from '@kit.ArkData';
 
 ## getColumnNames^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getColumnNames(): Array<string>
 
@@ -76,7 +76,7 @@ async function getColumnNamesExample(store : relationalStore.RdbStore){
 
 ## getColumnIndex^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getColumnIndex(columnName: string): number
 
@@ -135,7 +135,7 @@ async function getColumnIndexExample(store : relationalStore.RdbStore){
 
 ## getColumnName^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getColumnName(columnIndex: number): string
 
@@ -195,7 +195,7 @@ async function getColumnNameExample(store : relationalStore.RdbStore){
 
 ## getColumnType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getColumnType(columnIdentifier: number | string): Promise<ColumnType>
 
@@ -264,7 +264,7 @@ async function getColumnTypeExample(store : relationalStore.RdbStore){
 
 ## getColumnTypeSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getColumnTypeSync(columnIdentifier: number | string): ColumnType
 
@@ -333,7 +333,7 @@ async function getColumnTypeSyncExample(store : relationalStore.RdbStore){
 
 ## goToNextRow^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 goToNextRow(): boolean
 
@@ -385,7 +385,7 @@ async function goToNextRowExample(store : relationalStore.RdbStore) {
 
 ## getValue^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getValue(columnIndex: number): ValueType
 
@@ -439,7 +439,7 @@ async function getValueExample(store : relationalStore.RdbStore) {
 
 ## getBlob^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getBlob(columnIndex: number): Uint8Array
 
@@ -496,7 +496,7 @@ async function getBlobExample(store : relationalStore.RdbStore) {
 
 ## getString^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getString(columnIndex: number): string
 
@@ -555,7 +555,7 @@ async function getStringExample(store : relationalStore.RdbStore) {
 
 ## getLong^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getLong(columnIndex: number): number
 
@@ -616,7 +616,7 @@ async function getLongExample(store : relationalStore.RdbStore) {
 
 ## getDouble^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getDouble(columnIndex: number): number
 
@@ -673,7 +673,7 @@ async function getDoubleExample(store : relationalStore.RdbStore) {
 
 ## getAsset^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getAsset(columnIndex: number): Asset
 
@@ -728,7 +728,7 @@ async function getAssetExample(store : relationalStore.RdbStore) {
 
 ## getAssets^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getAssets(columnIndex: number): Assets
 
@@ -783,7 +783,7 @@ async function getAssetsExample(store : relationalStore.RdbStore) {
 
 ## getRow^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getRow(): ValuesBucket
 
@@ -836,7 +836,7 @@ async function getRowExample(store : relationalStore.RdbStore) {
 
 ## getCurrentRowData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getCurrentRowData(): RowData
 
@@ -890,7 +890,7 @@ async function getCurrentRowDataExample(store : relationalStore.RdbStore) {
 
 ## getRows^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getRows(maxCount: number, position?: number): Promise<Array<ValuesBucket>>
 
@@ -968,7 +968,7 @@ async function getRowsExample(store : relationalStore.RdbStore) {
 
 ## getRowsData^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getRowsData(maxCount: number, position?: number): Promise<RowsData>
 
@@ -1055,7 +1055,7 @@ async function getRowsDataExample(store : relationalStore.RdbStore) {
 
 ## isColumnNull^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isColumnNull(columnIndex: number): boolean
 
@@ -1114,7 +1114,7 @@ async function isColumnNullExample(store : relationalStore.RdbStore) {
 
 ## close^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 close(): void
 

@@ -1,6 +1,6 @@
 # OH_AVMetadataStruct
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct OH_AVMetadataStruct OH_AVMetadata
@@ -8,7 +8,7 @@ typedef struct OH_AVMetadataStruct OH_AVMetadata
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 会话元数据。用于存储媒体资源元数据的结构体定义。
 

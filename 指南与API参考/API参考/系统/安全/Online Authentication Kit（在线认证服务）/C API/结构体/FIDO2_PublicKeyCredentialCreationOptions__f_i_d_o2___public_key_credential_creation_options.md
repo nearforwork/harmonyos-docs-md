@@ -27,7 +27,7 @@
 |[FIDO2_PublicKeyCredentialRpEntity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_rp_entity) [rp](#rp)|创建新凭据时的依赖方属性。|
 |[FIDO2_PublicKeyCredentialUserEntity](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_user_entity) [user](#user)|创建新凭据时用户的属性。|
 |[Uint8Buff](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_uint8_buff) [challenge](#challenge)|挑战值。|
-|[FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___credential_creation_option_array) [pubKeyCredParams](#pubkeycredparams)|认证凭据的附加参数数组。|
+|[FIDO2_CredentialCreationOptionArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___credential_creation_option_array) [pubKeyCredParams](#pubkeycredparams)|PublicKey凭证参数列表。|
 |uint32_t [timeout](#timeout)|超时时间。单位为ms。默认为300000（5分钟），限制为0到600000（10分钟）。可选。|
 |[FIDO2_PublicKeyCredentialDescriptorArray](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___public_key_credential_descriptor_array) [excludeCredentials](#excludecredentials)|FIDO服务器已注册的凭据列表。默认值为[]。可选。|
 |[FIDO2_AuthenticatorSelectionCriteria](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/_f_i_d_o2___authenticator_selection_criteria) [authenticatorSelection](#authenticatorselection)|身份认证器相关配置项。|
@@ -134,7 +134,7 @@ FIDO2_CredentialCreationOptionArray FIDO2_PublicKeyCredentialCreationOptions::pu
 
 **描述**
 
-认证凭据的附加参数数组。
+PublicKey凭证参数列表。
 
 ### rp
 

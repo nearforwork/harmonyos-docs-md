@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> car
 
 > 说明
 >
@@ -9,7 +9,7 @@
 
 ## AVMusicTemplateType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示音频模板类型的枚举。
 
@@ -23,7 +23,7 @@
 
 ## EntityType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示媒体资源类型的枚举。
 
@@ -43,7 +43,7 @@
 
 ## PlaybackState
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示媒体资源的播放状态的枚举。
 
@@ -63,7 +63,7 @@
 
 ## Sort
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示查询到的列表数据排序类型的枚举。
 
@@ -79,7 +79,7 @@
 
 ## SettingType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示设置类型的枚举。
 
@@ -95,7 +95,7 @@
 
 ## DialogType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示对话框类型的枚举。
 
@@ -116,7 +116,7 @@
 
 ## ButtonType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示按钮类型的枚举。
 
@@ -131,7 +131,7 @@
 
 ## MemberPurchaseType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示会员购买类型的枚举。
 
@@ -146,7 +146,7 @@
 
 ## SearchPlayInfoType
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示搜播信息类型的枚举。
 
@@ -165,7 +165,7 @@
 
 ## DownloadStatus
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示下载状态类型的枚举。
 
@@ -181,7 +181,7 @@
 
 ## AVMusicTemplateErrorCode
 
-> phone | 2in1 | tablet | tv | wearable
+> car 26.0.1+
 
 表示错误码类型的枚举。
 

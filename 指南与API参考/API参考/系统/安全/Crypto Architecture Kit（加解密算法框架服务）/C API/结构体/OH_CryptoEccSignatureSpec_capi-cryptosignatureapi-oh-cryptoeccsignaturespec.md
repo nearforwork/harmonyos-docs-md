@@ -1,6 +1,6 @@
 # OH_CryptoEccSignatureSpec
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 ```c
 typedef struct OH_CryptoEccSignatureSpec OH_CryptoEccSignatureSpec
@@ -8,7 +8,7 @@ typedef struct OH_CryptoEccSignatureSpec OH_CryptoEccSignatureSpec
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ECC签名规格结构体，表示ECC签名规格。
 

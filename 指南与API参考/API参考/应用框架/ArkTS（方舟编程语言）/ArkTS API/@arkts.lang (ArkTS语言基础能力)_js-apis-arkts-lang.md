@@ -1,6 +1,6 @@
 # @arkts.lang (ArkTS语言基础能力)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块提供ArkTS语言的基础类型定义，支持跨线程传递数据结构、注解保留策略控制等功能。当前提供ISendable类型、RetentionPolicy枚举类型和Retention注解。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { lang, Retention, RetentionPolicy } from '@kit.ArkTS';
@@ -19,11 +19,11 @@ import { lang, Retention, RetentionPolicy } from '@kit.ArkTS';
 
 ## lang
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ### ISendable
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 是所有[Sendable](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-sendable#基础概念)对象类型（除null和undefined）的父类型。实现该接口后，自定义类的实例将支持跨线程传递。自身不定义任何方法和属性。
 
@@ -53,7 +53,7 @@ class CustomData implements lang.ISendable {
 
 ## RetentionPolicy^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 描述[注解](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-language-guide-annotations#注解的定义与作用)类型保留策略的枚举类型。其枚举值和[Retention](#retention24)结合使用，以指定注解的生命周期。
 
@@ -68,7 +68,7 @@ class CustomData implements lang.ISendable {
 
 ## Retention^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 系统提供的API注解能力，可用于指定自定义注解的生命周期。此注解只能标注在其他注解声明上。在自定义注解上标注Retention注解后，根据policy的不同取值，编译器会对自定义注解执行不同的保留策略。
 

@@ -1,6 +1,6 @@
 # @ohos.net.connection (网络连接管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络连接管理提供管理网络一些基础能力，包括获取默认激活的网络、获取所有激活网络列表、获取网络能力信息等功能。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { connection } from '@kit.NetworkKit';
@@ -19,7 +19,7 @@ import { connection } from '@kit.NetworkKit';
 
 ## connection.createNetConnection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createNetConnection(netSpecifier?: NetSpecifier, timeout?: number): NetConnection
 
@@ -72,7 +72,7 @@ let netConnectionCellularAndWifi = connection.createNetConnection({
 
 ## connection.getDefaultNet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDefaultNet(callback: AsyncCallback<NetHandle>): void
 
@@ -127,7 +127,7 @@ connection.getDefaultNet((error: BusinessError, data: connection.NetHandle) => {
 
 ## connection.getDefaultNet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDefaultNet(): Promise<NetHandle>
 
@@ -176,7 +176,7 @@ connection.getDefaultNet().then((data: connection.NetHandle) => {
 
 ## connection.getDefaultNetSync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDefaultNetSync(): NetHandle
 
@@ -223,7 +223,7 @@ let netHandle = connection.getDefaultNetSync();
 
 ## connection.setAppHttpProxy^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAppHttpProxy(httpProxy: HttpProxy): void
 
@@ -285,7 +285,7 @@ httpRequest.request("EXAMPLE_URL", options, (err: BusinessError, data: http.Http
 
 ## connection.getDefaultHttpProxy^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDefaultHttpProxy(callback: AsyncCallback<HttpProxy>): void
 
@@ -329,7 +329,7 @@ connection.getDefaultHttpProxy((error: BusinessError, data: connection.HttpProxy
 
 ## connection.getDefaultHttpProxy^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getDefaultHttpProxy(): Promise<HttpProxy>
 
@@ -371,7 +371,7 @@ connection.getDefaultHttpProxy().then((data: connection.HttpProxy) => {
 
 ## connection.getAppNet^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppNet(callback: AsyncCallback<NetHandle>): void
 
@@ -412,7 +412,7 @@ connection.getAppNet((error: BusinessError, data: connection.NetHandle) => {
 
 ## connection.getAppNet^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppNet(): Promise<NetHandle>
 
@@ -450,7 +450,7 @@ connection.getAppNet().then((data: connection.NetHandle) => {
 
 ## connection.getAppNetSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAppNetSync(): NetHandle
 
@@ -483,7 +483,7 @@ let netHandle = connection.getAppNetSync();
 
 ## connection.setAppNet^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAppNet(netHandle: NetHandle, callback: AsyncCallback<void>): void
 
@@ -584,7 +584,7 @@ netCon.register((error: BusinessError) => {
 
 ## connection.setAppNet^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setAppNet(netHandle: NetHandle): Promise<void>
 
@@ -684,7 +684,7 @@ netCon.register((error: BusinessError) => {
 
 ## connection.getAllNets
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllNets(callback: AsyncCallback<Array<NetHandle>>): void
 
@@ -728,7 +728,7 @@ connection.getAllNets((error: BusinessError, data: connection.NetHandle[]) => {
 
 ## connection.getAllNets
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllNets(): Promise<Array<NetHandle>>
 
@@ -766,7 +766,7 @@ connection.getAllNets().then((data: connection.NetHandle[]) => {
 
 ## connection.getAllNetsSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAllNetsSync(): Array<NetHandle>
 
@@ -802,7 +802,7 @@ let netHandle = connection.getAllNetsSync();
 
 ## connection.getConnectionProperties
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConnectionProperties(netHandle: NetHandle, callback: AsyncCallback<ConnectionProperties>): void
 
@@ -855,7 +855,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.getConnectionProperties
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConnectionProperties(netHandle: NetHandle): Promise<ConnectionProperties>
 
@@ -908,7 +908,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.getConnectionPropertiesSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getConnectionPropertiesSync(netHandle: NetHandle): ConnectionProperties
 
@@ -960,7 +960,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.getNetCapabilities
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNetCapabilities(netHandle: NetHandle, callback: AsyncCallback<NetCapabilities>): void
 
@@ -1016,7 +1016,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.getNetCapabilities
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNetCapabilities(netHandle: NetHandle): Promise<NetCapabilities>
 
@@ -1073,7 +1073,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.getNetCapabilitiesSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNetCapabilitiesSync(netHandle: NetHandle): NetCapabilities
 
@@ -1128,7 +1128,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.isDefaultNetMetered^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDefaultNetMetered(callback: AsyncCallback<boolean>): void
 
@@ -1169,7 +1169,7 @@ connection.isDefaultNetMetered((error: BusinessError, data: boolean) => {
 
 ## connection.isDefaultNetMetered^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDefaultNetMetered(): Promise<boolean>
 
@@ -1207,7 +1207,7 @@ console.info("Succeeded to get data: " + JSON.stringify(data));
 
 ## connection.isDefaultNetMeteredSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 isDefaultNetMeteredSync(): boolean
 
@@ -1243,7 +1243,7 @@ let isMetered = connection.isDefaultNetMeteredSync();
 
 ## connection.hasDefaultNet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasDefaultNet(callback: AsyncCallback<boolean>): void
 
@@ -1284,7 +1284,7 @@ connection.hasDefaultNet((error: BusinessError, data: boolean) => {
 
 ## connection.hasDefaultNet
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasDefaultNet(): Promise<boolean>
 
@@ -1322,7 +1322,7 @@ connection.hasDefaultNet().then((data: boolean) => {
 
 ## connection.hasDefaultNetSync^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 hasDefaultNetSync(): boolean
 
@@ -1358,7 +1358,7 @@ let hasDefaultNet = connection.hasDefaultNetSync();
 
 ## connection.reportNetConnected
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reportNetConnected(netHandle: NetHandle, callback: AsyncCallback<void>): void
 
@@ -1405,7 +1405,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.reportNetConnected
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reportNetConnected(netHandle: NetHandle): Promise<void>
 
@@ -1453,7 +1453,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.reportNetDisconnected
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reportNetDisconnected(netHandle: NetHandle, callback: AsyncCallback<void>): void
 
@@ -1505,7 +1505,7 @@ connection.getDefaultNet((error: BusinessError, netHandle: connection.NetHandle)
 
 ## connection.reportNetDisconnected
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 reportNetDisconnected(netHandle: NetHandle): Promise<void>
 
@@ -1553,7 +1553,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.getAddressesByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAddressesByName(host: string, callback: AsyncCallback<Array<NetAddress>>): void
 
@@ -1599,7 +1599,7 @@ connection.getAddressesByName("xxxx", (error: BusinessError, data: connection.Ne
 
 ## connection.getAddressesByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAddressesByName(host: string): Promise<Array<NetAddress>>
 
@@ -1645,7 +1645,7 @@ connection.getAddressesByName("xxxx").then((data: connection.NetAddress[]) => {
 
 ## connection.getAddressesByNameWithOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getAddressesByNameWithOptions(host: string, option?: QueryOptions): Promise<Array<NetAddress>>
 
@@ -1699,7 +1699,7 @@ connection.getAddressesByNameWithOptions("www.example.com", option).then((data: 
 
 ## QueryOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 需要查询的IP类型。
 
@@ -1711,7 +1711,7 @@ connection.getAddressesByNameWithOptions("www.example.com", option).then((data: 
 
 ## FamilyType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 需要查询的具体IP地址类型。
 
@@ -1725,7 +1725,7 @@ connection.getAddressesByNameWithOptions("www.example.com", option).then((data: 
 
 ## connection.addCustomDnsRule^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addCustomDnsRule(host: string, ip: Array<string>, callback: AsyncCallback<void>): void
 
@@ -1781,7 +1781,7 @@ connection.addCustomDnsRule("xxxx", ["xx.xx.xx.xx","xx.xx.xx.xx"], (error: Busin
 
 ## connection.addCustomDnsRule^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 addCustomDnsRule(host: string, ip: Array<string>): Promise<void>
 
@@ -1838,7 +1838,7 @@ connection.addCustomDnsRule("xxxx", ["xx.xx.xx.xx","xx.xx.xx.xx"]).then(() => {
 
 ## connection.removeCustomDnsRule^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeCustomDnsRule(host: string, callback: AsyncCallback<void>): void
 
@@ -1891,7 +1891,7 @@ connection.removeCustomDnsRule("xxxx", (error: BusinessError, data: void) => {
 
 ## connection.removeCustomDnsRule^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeCustomDnsRule(host: string): Promise<void>
 
@@ -1949,7 +1949,7 @@ connection.removeCustomDnsRule("xxxx", (error: BusinessError, data: void) => {
 
 ## connection.clearCustomDnsRules^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearCustomDnsRules(callback: AsyncCallback<void>): void
 
@@ -1999,7 +1999,7 @@ connection.clearCustomDnsRules((error: BusinessError, data: void) => {
 
 ## connection.clearCustomDnsRules^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 clearCustomDnsRules(): Promise<void>
 
@@ -2046,7 +2046,7 @@ connection.clearCustomDnsRules().then(() => {
 
 ## connection.setPacFileUrl^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 setPacFileUrl(pacFileUrl: string): void
 
@@ -2087,7 +2087,7 @@ connection.setPacFileUrl(pacFileUrl);
 
 ## connection.getPacFileUrl^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getPacFileUrl(): string
 
@@ -2120,7 +2120,7 @@ console.info("Succeeded to get pacFileUrl");
 
 ## connection.findProxyForUrl^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 findProxyForUrl(url: string): string
 
@@ -2158,7 +2158,7 @@ console.info(proxyInfo);
 
 ## connection.setPacUrl^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setPacUrl(pacUrl: string): void
 
@@ -2199,7 +2199,7 @@ connection.setPacUrl(pacUrl);
 
 ## connection.getPacUrl^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getPacUrl(): string
 
@@ -2232,7 +2232,7 @@ let pacUrl = connection.getPacUrl();
 
 ## connection.setNetExtAttribute^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setNetExtAttribute(netHandle: NetHandle, netExtAttribute: string): Promise<void>
 
@@ -2291,7 +2291,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.setNetExtAttributeSync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setNetExtAttributeSync(netHandle: NetHandle, netExtAttribute: string): void
 
@@ -2337,7 +2337,7 @@ if (netHandle.netId != 0) {
 
 ## connection.getNetExtAttribute^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getNetExtAttribute(netHandle: NetHandle): Promise<string>
 
@@ -2391,7 +2391,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## connection.getNetExtAttributeSync^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 getNetExtAttributeSync(netHandle: NetHandle): string
 
@@ -2439,7 +2439,7 @@ if (netHandle.netId != 0) {
 
 ## connection.getIpNeighTable^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 getIpNeighTable(): Promise<Array<NetIpMacInfo>>
 
@@ -2489,7 +2489,7 @@ connection.getIpNeighTable().then((data: connection.NetIpMacInfo[]) => {
 
 ## connection.getConnectOwnerUid^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getConnectOwnerUid(protocol: ProtocolType, local: NetAddress, remote: NetAddress): Promise<number>
 
@@ -2548,7 +2548,7 @@ connection.getConnectOwnerUid(protocol, local, remote).then((uid) => {
 
 ## connection.getConnectOwnerUidSync^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getConnectOwnerUidSync(protocol: ProtocolType, local: NetAddress, remote: NetAddress): number
 
@@ -2611,7 +2611,7 @@ try {
 
 ## connection.getDnsAscii^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getDnsAscii(host: string, flag?: ConversionProcess): string
 
@@ -2664,7 +2664,7 @@ console.info("Succeeded to getDnsAscii: " + result);  // 预期结果：www.exam
 
 ## connection.getDnsUnicode^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getDnsUnicode(host: string, flag?: ConversionProcess): string
 
@@ -2708,7 +2708,7 @@ console.info("Succeeded to getDnsUnicode: " + result);  // 预期结果：www.ex
 
 ## connection.getSystemNetPortStates^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 getSystemNetPortStates(): Promise<NetPortStatesInfo>
 
@@ -2772,7 +2772,7 @@ connection.getSystemNetPortStates().then((data: connection.NetPortStatesInfo) =>
 
 ## connection.queryTraceRoute
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 queryTraceRoute(destination: string, option?: TraceRouteOptions): Promise<TraceRouteInfo[]>
 
@@ -2833,7 +2833,7 @@ connection.queryTraceRoute(dest, options).then((data: connection.TraceRouteInfo[
 
 ## connection.queryProbeResult
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 queryProbeResult(destination: string, duration: number): Promise<ProbeResultInfo>
 
@@ -2891,7 +2891,7 @@ connection.queryProbeResult(dest, duration).then((data: connection.ProbeResultIn
 
 ## connection.refreshGlobalHttpProxy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 refreshGlobalHttpProxy(): Promise<HttpProxy>
 
@@ -2939,7 +2939,7 @@ connection.refreshGlobalHttpProxy().then((data: connection.HttpProxy) => {
 
 ## NetConnection
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络连接对象类型。
 > 说明
@@ -2954,7 +2954,7 @@ connection.refreshGlobalHttpProxy().then((data: connection.HttpProxy) => {
 
 ### register
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 register(callback: AsyncCallback<void>): void
 
@@ -3002,7 +3002,7 @@ netCon.register((error: BusinessError) => {
 
 ### unregister
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 unregister(callback: AsyncCallback<void>): void
 
@@ -3044,7 +3044,7 @@ netCon.unregister((error: BusinessError) => {
 
 ### on('netAvailable')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'netAvailable', callback: Callback<NetHandle>): void
 
@@ -3088,7 +3088,7 @@ netCon.unregister((error: BusinessError) => {
 
 ### on('netBlockStatusChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'netBlockStatusChange', callback: Callback<NetBlockStatusInfo>): void
 
@@ -3130,7 +3130,7 @@ netCon.unregister((error: BusinessError) => {
 
 ### on('netCapabilitiesChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'netCapabilitiesChange', callback: Callback<NetCapabilityInfo>): void
 
@@ -3174,7 +3174,7 @@ netCon.unregister((error: BusinessError) => {
 
 ### on('netConnectionPropertiesChange')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'netConnectionPropertiesChange', callback: Callback<NetConnectionPropertyInfo>): void
 
@@ -3216,7 +3216,7 @@ netCon.unregister((error: BusinessError) => {
 
 ### on('netLost')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'netLost', callback: Callback<NetHandle>): void
 
@@ -3260,7 +3260,7 @@ netCon.unregister((error: BusinessError) => {
 
 ### on('netUnavailable')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'netUnavailable', callback: Callback<void>): void
 
@@ -3304,7 +3304,7 @@ netCon.unregister((error: BusinessError) => {
 
 ## NetHandle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络句柄。
 
@@ -3314,7 +3314,7 @@ netCon.unregister((error: BusinessError) => {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:----|:-----|:-|:-|:-----------------------------------------------------------------------------|
@@ -3322,7 +3322,7 @@ netCon.unregister((error: BusinessError) => {
 
 ### bindSocket^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindSocket(socketParam: TCPSocket | UDPSocket, callback: AsyncCallback<void>): void
 
@@ -3412,7 +3412,7 @@ interface Data {
 
 ### bindSocket^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 bindSocket(socketParam: TCPSocket | UDPSocket): Promise<void>
 
@@ -3502,7 +3502,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ### getAddressesByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAddressesByName(host: string, callback: AsyncCallback<Array<NetAddress>>): void
 
@@ -3557,7 +3557,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ### getAddressesByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAddressesByName(host: string): Promise<Array<NetAddress>>
 
@@ -3612,7 +3612,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ### getAddressesByNameWithOptions^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 getAddressesByNameWithOptions(host: string, option?: QueryOptions): Promise<Array<NetAddress>>
 
@@ -3673,7 +3673,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ### getAddressByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAddressByName(host: string, callback: AsyncCallback<NetAddress>): void
 
@@ -3726,7 +3726,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ### getAddressByName
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getAddressByName(host: string): Promise<NetAddress>
 
@@ -3779,7 +3779,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## NetCap
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络具体能力。
 
@@ -3797,7 +3797,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## NetBearType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络类型。
 
@@ -3813,7 +3813,7 @@ connection.getDefaultNet().then((netHandle: connection.NetHandle) => {
 
 ## ConversionProcess^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ASCII/Unicode转码转换流程参数的枚举。
 
@@ -3827,7 +3827,7 @@ ASCII/Unicode转码转换流程参数的枚举。
 
 ## TcpState^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 TCP状态。
 
@@ -3851,7 +3851,7 @@ TCP状态。
 
 ## PacketsType
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 网络探测数据包类型。
 
@@ -3868,7 +3868,7 @@ TCP状态。
 
 ## HttpProxy^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络代理配置信息
 
@@ -3884,7 +3884,7 @@ TCP状态。
 
 ## Socks5DnsStrategy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 SOCKS5代理的DNS查询策略配置信息。
 
@@ -3901,7 +3901,7 @@ SOCKS5代理的DNS查询策略配置信息。
 
 ## Socks5Proxy
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 SOCKS5代理配置信息。
 
@@ -3922,7 +3922,7 @@ SOCKS5代理配置信息。
 
 ## NetSpecifier
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供承载数据网络能力的实例。
 
@@ -3963,7 +3963,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ## NetCapabilityInfo^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 提供承载数据网络能力的实例。
 
@@ -3978,7 +3978,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ## NetCapabilities
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络的能力集。
 
@@ -3993,7 +3993,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ## NetConnectionPropertyInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络连接信息。
 
@@ -4001,7 +4001,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:-------------------|:--------------------------------------------|:-|:-|:------|
@@ -4010,7 +4010,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ## NetBlockStatusInfo^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 获取网络状态信息。
 
@@ -4018,7 +4018,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ### 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------|:----------------------|:-|:-|:-------------------------------------------------|
@@ -4027,7 +4027,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ## ConnectionProperties
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络连接信息。
 > 注意
@@ -4049,7 +4049,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ## RouteInfo
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络路由信息。
 
@@ -4066,7 +4066,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ## LinkAddress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络链路信息。
 
@@ -4079,7 +4079,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ## NetAddress
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络地址。
 
@@ -4095,7 +4095,7 @@ wifiManager.addCandidateConfig(config,(error,networkId) => {
 
 ## HttpRequest
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type HttpRequest = http.HttpRequest
 
@@ -4111,7 +4111,7 @@ type HttpRequest = http.HttpRequest
 
 ## TCPSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TCPSocket = socket.TCPSocket
 
@@ -4125,7 +4125,7 @@ type TCPSocket = socket.TCPSocket
 
 ## UDPSocket
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type UDPSocket = socket.UDPSocket
 
@@ -4139,7 +4139,7 @@ type UDPSocket = socket.UDPSocket
 
 ## NetIpMacInfo^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 IP邻居表条目信息。
 
@@ -4153,7 +4153,7 @@ IP邻居表条目信息。
 
 ## ProtocolType^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 网络协议类型的枚举。
 
@@ -4166,7 +4166,7 @@ IP邻居表条目信息。
 
 ## TcpNetPortStatesInfo^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 TCP端口状态信息。
 
@@ -4186,7 +4186,7 @@ TCP端口状态信息。
 
 ## UdpNetPortStatesInfo^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 UDP端口状态信息。
 
@@ -4203,7 +4203,7 @@ UDP端口状态信息。
 
 ## NetPortStatesInfo^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 系统当前监听的TCP、UDP端口信息。
 
@@ -4218,7 +4218,7 @@ UDP端口状态信息。
 
 ## TraceRouteOptions
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 路由跟踪的选项。
 
@@ -4235,7 +4235,7 @@ UDP端口状态信息。
 
 ## TraceRouteInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 路由跟踪信息。
 
@@ -4253,7 +4253,7 @@ UDP端口状态信息。
 
 ## ProbeResultInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 网络探测结果信息。
 

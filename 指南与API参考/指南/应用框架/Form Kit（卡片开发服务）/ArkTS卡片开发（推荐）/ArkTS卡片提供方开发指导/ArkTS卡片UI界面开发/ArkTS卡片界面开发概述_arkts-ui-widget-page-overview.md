@@ -4,7 +4,7 @@ ArkTS卡片开发采用通用[ArkTS语言](https://developer.huawei.com/consumer
 
 如下卡片页面由DevEco Studio模板自动生成，开发者可以根据自身的业务场景进行调整。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/80/v3/qbKM9WPDSciQYtLXDXFnAA/zh-cn_image_0000002826511869.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=E572C389C94C9DA659E1C0E889178AEFD848C847701E621D454497BF53DF6730)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a4/v3/77nbfLCtT2-i2I5N967Z8g/zh-cn_image_0000002829747135.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=3F8025F36F639354BA35ED49DFB2D304C251794361C3245040A552E1A31ACCFE)
 
 ## ArkTS卡片支持的页面能力
 
@@ -14,5 +14,5 @@ ArkTS卡片具备JS卡片的全量能力，并且新增了动效能力和自定�
 
 例如：以下说明表示CircleShape可在ArkTS卡片中使用。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/60/v3/UNAT-HNPTLSw_s85F1fjVQ/zh-cn_image_0000002798151870.png?HW-CC-KV=V1&HW-CC-Date=20261130T072738Z&HW-CC-Expire=31536000000&HW-CC-Sign=906CF52E2D6F64111A06D0A9BB5E9D356A960F123103E02D1145A28C6BC7AB3E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bb/v3/7W92ZwCzSoOV6l-L7wA--w/zh-cn_image_0000002801307284.png?HW-CC-KV=V1&HW-CC-Date=20261208T060800Z&HW-CC-Expire=31536000000&HW-CC-Sign=03C7772B3EEE1071713C4774E68B93CE19DACE9684B7C40318A4A9DA71BFB0C8)
 

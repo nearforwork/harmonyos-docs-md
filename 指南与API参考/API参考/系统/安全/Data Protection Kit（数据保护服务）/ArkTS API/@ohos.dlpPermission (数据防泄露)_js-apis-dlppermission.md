@@ -53,7 +53,7 @@
 
 * **DlpConnManager**：是数据防泄露系统的核心管理类，在SA（System Ability）中注册或注销回调能力。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/16/v3/YV2QRJzfQF2oNNSvhy00aQ/zh-cn_image_0000002797994536.png?HW-CC-KV=V1&HW-CC-Date=20261130T072822Z&HW-CC-Expire=31536000000&HW-CC-Sign=B92475F189591957695DCAE05A8581B348FF0F4C7B90703B69BB653E2DB6C54C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/oMWOt5vcS6C26fC-ceHTmw/zh-cn_image_0000002801149942.png?HW-CC-KV=V1&HW-CC-Date=20261208T060848Z&HW-CC-Expire=31536000000&HW-CC-Sign=37E87353A39B40BF478AFC67E4EB3ECCC56FE5AB2D0360766004761A2C14208C)
 
 ## API组合使用关系说明
 

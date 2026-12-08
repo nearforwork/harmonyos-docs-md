@@ -1,6 +1,6 @@
 # filePreview（文件预览）
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 本模块为应用提供便捷的文件快速预览能力。应用可以通过文件预览提供的系统级预览API，可快速启动预览界面，实现对各类文件的预览。通过预览服务，用户可以对文件（包括图片，视频，音频，文本、html等）进行操作。
 
@@ -23,7 +23,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 ```typescript
 import { filePreview } from '@kit.PreviewKit';
@@ -31,7 +31,7 @@ import { filePreview } from '@kit.PreviewKit';
 
 ## PreviewInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 文件预览信息，包含了文件标题名、uri以及文件类型（mimeType）。
 
@@ -51,7 +51,7 @@ import { filePreview } from '@kit.PreviewKit';
 
 ## DisplayInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 悬浮窗口的属性值，包含了悬浮窗大小以及位置信息。
 
@@ -72,7 +72,7 @@ import { filePreview } from '@kit.PreviewKit';
 
 ## openPreview
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 openPreview(context: Context, file: PreviewInfo, info?: DisplayInfo): Promise<void>
 
@@ -137,7 +137,7 @@ filePreview.openPreview(uiContext, fileInfo, displayInfo).then(() => {
 
 ## openPreview
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 openPreview(context: Context, file: PreviewInfo, info: DisplayInfo, callback: AsyncCallback<void>): void
 
@@ -198,7 +198,7 @@ filePreview.openPreview(uiContext, fileInfo, displayInfo, (err) => {
 
 ## openPreview
 
-> phone 5.0.0(12)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 openPreview(context: Context, files: Array<PreviewInfo>, index?: number): Promise<void>
 
@@ -262,7 +262,7 @@ filePreview.openPreview(uiContext, files, 0).then(() => {
 
 ## canPreview
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 canPreview(context: Context, uri: string): Promise<boolean>
 
@@ -329,7 +329,7 @@ filePreview.canPreview(uiContext, uri).then((result) => { // 此处返回false
 
 ## canPreview
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 canPreview(context: Context, uri: string, callback: AsyncCallback<boolean>): void
 
@@ -393,7 +393,7 @@ filePreview.canPreview(uiContext, uri, (err, result) => {
 
 ## hasDisplayed
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasDisplayed(context: Context): Promise<boolean>
 
@@ -455,7 +455,7 @@ filePreview.hasDisplayed(uiContext).then((result) => { // 此处返回false
 
 ## hasDisplayed
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 hasDisplayed(context: Context, callback: AsyncCallback<boolean>): void
 
@@ -514,7 +514,7 @@ filePreview.hasDisplayed(uiContext, (err, result) => {
 
 ## closePreview
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 closePreview(context: Context): Promise<void>
 
@@ -562,7 +562,7 @@ filePreview.closePreview(uiContext).then(() => { // 仅当预览窗口存在时�
 
 ## closePreview
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 closePreview(context: Context, callback: AsyncCallback<void>): void
 
@@ -606,7 +606,7 @@ filePreview.closePreview(uiContext, (err) => { // 仅当预览窗口存在时起
 
 ## loadData
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 loadData(context: Context, file: PreviewInfo): Promise<void>
 
@@ -660,7 +660,7 @@ filePreview.loadData(uiContext, fileInfo).then(() => { // 仅当预览窗口存�
 
 ## loadData
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 loadData(context: Context, file: PreviewInfo, callback: AsyncCallback<void>): void
 
@@ -710,7 +710,7 @@ filePreview.loadData(uiContext, fileInfo, (err) => { // 仅当预览窗口存在
 
 ## loadData
 
-> phone 5.0.0(12)+ | tablet 5.0.0(12)+
+> phone 5.0.0(12)+ | tablet 5.0.0(12)+ | car 26.0.1+
 
 loadData(context: Context, files: Array<PreviewInfo>, index?: number): Promise<void>
 

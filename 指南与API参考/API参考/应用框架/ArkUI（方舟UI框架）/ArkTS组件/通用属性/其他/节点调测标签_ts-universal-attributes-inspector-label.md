@@ -1,6 +1,6 @@
 # 节点调测标签
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 为组件节点设置调测标签。该标签作为节点的自定义标识会展示在DevEco Studio的Inspector组件树中，便于开发者在调试阶段分辨同类节点、快速定位组件，提升开发与分析调试的效率。
 
@@ -8,7 +8,7 @@
 
 ## inspectorLabel
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 inspectorLabel(label: string | undefined): T
 

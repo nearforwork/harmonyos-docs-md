@@ -1,6 +1,6 @@
 # TextPicker
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 滑动选择文本、图片或图文混排内容的组件，用户可以按需创建单列数据选择器、多列非联动数据选择器和多列联动数据选择器，适用于需要用户从预设选项中选择数据的场景，如日期选择、地区选择、配置项设置等。组件支持循环滚动、自定义文本样式、分割线样式、渐隐效果、选择项高度调整、触控反馈、表冠灵敏度设置等特性，提供流畅的滑动交互体验和灵活的数据展示方式。
 > 说明
@@ -15,13 +15,13 @@
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该组件为基础组件，不建议包含子组件。
 
 ## 接口
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TextPicker(options?: TextPickerOptions)
 
@@ -39,7 +39,7 @@ TextPicker(options?: TextPickerOptions)
 
 ## TextPickerOptions对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本选择器的参数说明。
 
@@ -54,7 +54,7 @@ TextPicker(options?: TextPickerOptions)
 
 ## TextPickerRangeContent^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 单列数据选择器的数据选项内容。
 
@@ -71,7 +71,7 @@ TextPicker(options?: TextPickerOptions)
 
 ## TextCascadePickerRangeContent^10+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 多列联动数据选择器的数据选项内容。
 
@@ -88,7 +88,7 @@ TextPicker(options?: TextPickerOptions)
 
 ## DividerOptions^12+^对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 分割线的信息。
 
@@ -107,13 +107,13 @@ TextPicker(options?: TextPickerOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
 ### defaultPickerItemHeight
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 defaultPickerItemHeight(value: number | string)
 
@@ -131,7 +131,7 @@ defaultPickerItemHeight(value: number | string)
 
 ### defaultPickerItemHeight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 defaultPickerItemHeight(height: Optional<number | string>)
 
@@ -151,7 +151,7 @@ defaultPickerItemHeight(height: Optional<number | string>)
 
 ### disappearTextStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disappearTextStyle(value: PickerTextStyle)
 
@@ -175,7 +175,7 @@ disappearTextStyle(value: PickerTextStyle)
 
 ### disappearTextStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disappearTextStyle(style: Optional<PickerTextStyle>)
 
@@ -199,7 +199,7 @@ disappearTextStyle(style: Optional<PickerTextStyle>)
 
 ### disappearTextStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 disappearTextStyle(style: Optional<PickerTextStyle|TextPickerTextStyle>)
 
@@ -223,7 +223,7 @@ disappearTextStyle(style: Optional<PickerTextStyle|TextPickerTextStyle>)
 
 ### textStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textStyle(value: PickerTextStyle)
 
@@ -247,7 +247,7 @@ textStyle(value: PickerTextStyle)
 
 ### textStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 textStyle(style: Optional<PickerTextStyle>)
 
@@ -271,7 +271,7 @@ textStyle(style: Optional<PickerTextStyle>)
 
 ### textStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 textStyle(style: Optional<PickerTextStyle|TextPickerTextStyle>)
 
@@ -295,7 +295,7 @@ textStyle(style: Optional<PickerTextStyle|TextPickerTextStyle>)
 
 ### selectedTextStyle^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 selectedTextStyle(value: PickerTextStyle)
 
@@ -315,7 +315,7 @@ selectedTextStyle(value: PickerTextStyle)
 
 ### selectedTextStyle^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 selectedTextStyle(style: Optional<PickerTextStyle>)
 
@@ -335,7 +335,7 @@ selectedTextStyle(style: Optional<PickerTextStyle>)
 
 ### selectedTextStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+
 
 selectedTextStyle(style: Optional<PickerTextStyle|TextPickerTextStyle>)
 
@@ -355,7 +355,7 @@ selectedTextStyle(style: Optional<PickerTextStyle|TextPickerTextStyle>)
 
 ### selectedIndex^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedIndex(value: number | number[])
 
@@ -375,7 +375,7 @@ selectedIndex(value: number | number[])
 
 ### selectedIndex^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 selectedIndex(index: Optional<number | number[]>)
 
@@ -395,7 +395,7 @@ selectedIndex(index: Optional<number | number[]>)
 
 ### canLoop^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 canLoop(value: boolean)
 
@@ -415,7 +415,7 @@ canLoop(value: boolean)
 
 ### canLoop^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 canLoop(isLoop: Optional<boolean>)
 
@@ -435,7 +435,7 @@ canLoop(isLoop: Optional<boolean>)
 
 ### divider^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 divider(value: DividerOptions | null)
 
@@ -457,7 +457,7 @@ divider(value: DividerOptions | null)
 
 ### divider^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 divider(textDivider: Optional<DividerOptions | null>)
 
@@ -479,7 +479,7 @@ divider(textDivider: Optional<DividerOptions | null>)
 
 ### gradientHeight^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gradientHeight(value: Dimension)
 
@@ -499,7 +499,7 @@ gradientHeight(value: Dimension)
 
 ### gradientHeight^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 gradientHeight(height: Optional<Dimension>)
 
@@ -519,7 +519,7 @@ gradientHeight(height: Optional<Dimension>)
 
 ### disableTextStyleAnimation^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 disableTextStyleAnimation(disabled: boolean)
 
@@ -539,7 +539,7 @@ disableTextStyleAnimation(disabled: boolean)
 
 ### defaultTextStyle^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 defaultTextStyle(style: TextPickerTextStyle)
 
@@ -559,7 +559,7 @@ defaultTextStyle(style: TextPickerTextStyle)
 
 ### enableHapticFeedback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 enableHapticFeedback(enable: Optional<boolean>)
 
@@ -613,7 +613,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
 ### selectedBackgroundStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 selectedBackgroundStyle(style: Optional<PickerBackgroundStyle>)
 
@@ -633,13 +633,13 @@ selectedBackgroundStyle(style: Optional<PickerBackgroundStyle>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)外，还支持以下事件：
 
 ### onChange
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: (value: string | string[], index: number | number[]) => void)
 
@@ -660,7 +660,7 @@ onChange(callback: (value: string | string[], index: number | number[]) => void)
 
 ### onChange^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onChange(callback: Optional<OnTextPickerChangeCallback>)
 
@@ -682,7 +682,7 @@ onChange(callback: Optional<OnTextPickerChangeCallback>)
 
 ### onScrollStop^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollStop(callback: TextPickerScrollStopCallback)
 
@@ -709,7 +709,7 @@ onScrollStop(callback: TextPickerScrollStopCallback)
 
 ### onScrollStop^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onScrollStop(callback: Optional<TextPickerScrollStopCallback>)
 
@@ -736,7 +736,7 @@ onScrollStop(callback: Optional<TextPickerScrollStopCallback>)
 
 ### onEnterSelectedArea^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onEnterSelectedArea(callback: TextPickerEnterSelectedAreaCallback)
 
@@ -765,7 +765,7 @@ onEnterSelectedArea(callback: TextPickerEnterSelectedAreaCallback)
 
 ### onAccept^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onAccept(callback: (value: string, index: number) => void)
 
@@ -785,7 +785,7 @@ onAccept(callback: (value: string, index: number) => void)
 
 ### onCancel^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onCancel(callback: () => void)
 
@@ -804,7 +804,7 @@ onCancel(callback: () => void)
 
 ## TextPickerTextStyle^15+^类型说明
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 文本样式选项，继承自[PickerTextStyle](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-picker-common#pickertextstyle对象说明)。
 
@@ -822,7 +822,7 @@ onCancel(callback: () => void)
 
 ## OnTextPickerChangeCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnTextPickerChangeCallback = (selectItem: string | string[], index: number | number[]) => void
 
@@ -843,7 +843,7 @@ type OnTextPickerChangeCallback = (selectItem: string | string[], index: number 
 
 ## TextPickerScrollStopCallback^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TextPickerScrollStopCallback = (value: string | string[], index: number | number[]) => void
 
@@ -864,7 +864,7 @@ type TextPickerScrollStopCallback = (value: string | string[], index: number | n
 
 ## TextPickerEnterSelectedAreaCallback^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type TextPickerEnterSelectedAreaCallback = (value: string | string[], index: number | number[]) => void
 
@@ -885,7 +885,7 @@ type TextPickerEnterSelectedAreaCallback = (value: string | string[], index: num
 
 ## PickerBackgroundStyle^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 选择器选中项的背景样式，包括选中项的背景颜色和边框圆角半径。
 
@@ -902,11 +902,11 @@ type TextPickerEnterSelectedAreaCallback = (value: string | string[], index: num
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置选择器列数）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置range实现单列数据选择器和多列数据选择器，并使用columnWidths调整每一列的宽度。
 
@@ -996,11 +996,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c1/v3/07TxlF6XRFWGYphOKBn0Xw/zh-cn_image_0000002826513589.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=39163B07BF5D9B0E5720EE5078BA740DD358C8A57CE4EA0A709567DFCDA6A4B8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8a/v3/C6jK6bJETGiODXerHTU9lQ/zh-cn_image_0000002829748875.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=3D58F7D6CAC294EAE48BBC583FBE6EB7ABEFFB9A033954710B6935E39E7E8C65)
 
 ### 示例2（设置文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例使用[disappearTextStyle](#disappeartextstyle10)、[textStyle](#textstyle10)、[selectedTextStyle](#selectedtextstyle10)设置文本选择器中的文本样式。
 
@@ -1036,11 +1036,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/aa/v3/-lPhRtS6Rz6UIYhU_yDqtw/zh-cn_image_0000002798153594.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=C80EA19FDF7FAA50FAFE95C5BC4279527A8CF6BAADD957BB0D21933F77D0DBF6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6/v3/3st_WltVQjeZA8tjGFHbwg/zh-cn_image_0000002801309020.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=83F759DAF7415D69E532755781438016FB1F4C848E7929C8AA2E2DD61DD986C6)
 
 ### 示例3（设置无分割线样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[divider](#divider12)为null实现无分割线样式的文本选择器。
 
@@ -1070,11 +1070,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/D90Dq9K3TTOZXPejHPJFLg/zh-cn_image_0000002797993660.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=3A0E48E6EEC991E913D100457A61944BE3875584181CA90F5EAF44B0D49C86C6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/8HFTbg25T-2EBUr9MSywKg/zh-cn_image_0000002801149076.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=CF22EA5A52E4430E0BAB858BDEC1F72125CBB8296025501C9E8C9E6F57A0E57C)
 
 ### 示例4（设置分割线样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置divider的DividerOptions设置文本选择器的分割线样式。
 
@@ -1109,11 +1109,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/Knt8nwZgQ2CQHIeDgrK0Nw/zh-cn_image_0000002826633531.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=35F01493426D23E75D6F1C67CFE284B2CD4DEA607910F8974C8C097D7C690A55)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/jeBtwQgGTHWAMaf_y4tmBQ/zh-cn_image_0000002829708931.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A100FFF40D4381C5C79B629D21088A9EFE0B8594F6C581C95A121FCF9B967F0)
 
 ### 示例5（设置渐隐效果）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[gradientHeight](#gradientheight12)设置文本选择器的渐隐效果高度。
 
@@ -1143,11 +1143,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9b/v3/BdCJ-gtYSHq6D5X7238Zqw/zh-cn_image_0000002826513591.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0AD63CD37A879D9056440058E5310D871AF0C7FBC9F22E15A3290A79ED7ABCA4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6e/v3/1Sdg7HA9S_OtqZ2x0-toyA/zh-cn_image_0000002829748877.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=F3973FFAF956539CE088FA5258422507D679571C58D65F996477FEF31FD3B5D8)
 
 ### 示例6（设置选择项高度）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[defaultPickerItemHeight](#defaultpickeritemheight)设置选择项的高度。
 
@@ -1174,11 +1174,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/v5Y6LtjNShOA3f5WeXGyLA/zh-cn_image_0000002798153596.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=FCA5A43F0F2B8A805E8FC2FD583ED0E5F2BDEAAA7A7696E0BB4412888B6AE1F9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/5X7FCIh_Tm-xgf560TOZZA/zh-cn_image_0000002801309022.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=235CB2B68BB9E762A6FF444EE619418E06A308D02F7B1800D0721A123A4AFE98)
 
 ### 示例7（设置循环滚动）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[canLoop](#canloop10)设置文本选择器是否循环滚动。
 
@@ -1216,11 +1216,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/76/v3/YTwJ_ipPRGq5OrC8cVqG3w/zh-cn_image_0000002797993662.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=0EB2BC53E14B46B4741AC07FBDDFA9A91F73EFB7DB03E9E43AADCEA15F99EA81)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4e/v3/lys0_StdQA6UBanbeSHEnA/zh-cn_image_0000002801149078.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=1A53785ABEE7A68C6F515273D622A05D7FD8C8232A62B344112774C9D2904805)
 
 ### 示例8（设置选中项索引值）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[selectedIndex](#selectedindex10)设置默认选中项的索引值。
 
@@ -1246,11 +1246,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/h1vHmTn_TnW8nUdGQ1PrYg/zh-cn_image_0000002826633533.png?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=29912BFA376924CA006670B21302A84C6E9FA0F556D74C96192061262A169CF8)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b1/v3/Ral1I4qoRLutfsviWGufgA/zh-cn_image_0000002829708933.png?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=C364F675DD0589616A775E00CEEFD823B997B8AFDDA7DB95D629B686EA3629C3)
 
 ### 示例9（设置关闭文本样式变化动效与对应文本样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[disableTextStyleAnimation](#disabletextstyleanimation15)、[defaultTextStyle](#defaulttextstyle15)实现关闭文本选择器文本样式变化的动效，并设置文本样式。
 
@@ -1285,11 +1285,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/CTc1sd60RG68YKCitcQONw/zh-cn_image_0000002826513593.jpeg?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=B90F0F0B53EBA7C0CE1BD758C6CBE7B29F4583F6F7536BE402AFCCC9733C8AEA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/YMWx0EWsQxCXcvlFVCYwtA/zh-cn_image_0000002829748879.jpeg?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=879C308E0E7781C3F430D4DB3DE7CF6705090956CC607D1C36BF2B58E7037569)
 
 ### 示例10（设置选中项背景样式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[selectedBackgroundStyle](#selectedbackgroundstyle20)实现文本选择器选中项的背景样式。
 
@@ -1349,11 +1349,11 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/Uj4-Us21R363c5I2t448LQ/zh-cn_image_0000002798153598.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A318D2AD6C64E89D4CBEAC9A320D902AD5A387BDE6AB9FD849FA57F2D2D6B87F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4f/v3/xb7w_KzXRWKXoM9cfUlm6g/zh-cn_image_0000002801309024.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=002D8C7F7C65E648B2BBAE9DD7E0C6C7235343A14B69C258851610A0C078CB59)
 
 ### 示例11（设置文本的最大字号、最小字号、超长文本截断方式）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过配置[disappearTextStyle](#disappeartextstyle20)、[textStyle](#textstyle20)和[selectedTextStyle](#selectedtextstyle20)，设置文本的颜色、最大字号、最小字号、超长文本截断方式。
 
@@ -1399,5 +1399,5 @@ struct TextPickerExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d2/v3/8SDJ0QENRyGc1oqvbadyJw/zh-cn_image_0000002797993664.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072801Z&HW-CC-Expire=31536000000&HW-CC-Sign=A20425CE894A73037F934A48BDDDCC4110F01807C043F77430596518439E22A4)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/nMYfpeF-Rd6q36TmGwfZ5A/zh-cn_image_0000002801149080.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060833Z&HW-CC-Expire=31536000000&HW-CC-Sign=60FF39523EA97933EC22780763E9DE86934445D1CE169A73C653F16C035570CE)
 

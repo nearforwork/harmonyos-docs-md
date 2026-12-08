@@ -10,7 +10,7 @@
 
 在以下代码中，创建了自定义组件ComponentA、SpecialImage，每个组件都拥有一些状态变量和UI组件。组件ComponentA中存在Move和Scale两个按钮，在按钮的点击回调中改变状态变量的值刷新相应的组件。
 
-```typescript
+```TypeScript
 // constant declaration
 const animationDuration: number = 500; // Move animation duration
 const opacityChangeValue: number = 0.1; // The value of each change in opacity
@@ -145,9 +145,9 @@ struct DFXStateBeforeOptimization {
 
 运行上述示例并分别点击按钮，可以看到点击Move按钮和Scale按钮时组件SpecialImage都出现了刷新，运行效果图如下。
 
-**图1**修改代码前点击Scale按钮和Move按钮时运行动图
+**图1** 修改代码前点击Scale按钮和Move按钮时运行动图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c7/v3/gw5lOkUhTDS7qf455YRYeA/zh-cn_image_0000002229451917.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=2B4405426918385B7BB7F21FCFFF6DA7CA6ACA7100DE680EB5D34F4120F66CCF "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/af/v3/0Q3ycfIxS4e-33x03_PkIw/zh-cn_image_0000002829343409.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0EE17FC6E122DCE31C416523418C3E742A368121EC9C645B5D804D6E65D1995)
 
 点击Move按钮的时候SpecialImage组件却发生了旋转动画，这就造成了冗余刷新。
 
@@ -163,11 +163,11 @@ struct DFXStateBeforeOptimization {
 hdc shell "hidumper -s WindowManagerService -a '-a'"
 ```
 
-**图2**命令行获取应用窗口Id运行界面
+**图2** 命令行获取应用窗口Id运行界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/64/v3/ZKCQRVlVThO10g8EvUHzkw/zh-cn_image_0000002194011628.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D02A34583D2836452466BC3B9816298A59338664848C764E2057713BDEFF5D09 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/Mb6x4e87QRuLDl87fwc4GQ/zh-cn_image_0000002829303361.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0F9946B50D3BF4E94EDFF75E672A2BE30C5FE315B583B4460D17EAC3B4C0A3A)
 
-3. 基于上一步获取的窗口Id 11，使用-viewHierarchy命令携带-r 参数递归打印应用的自定义组件树。
+1. 基于上一步获取的窗口Id 11，使用-viewHierarchy命令携带-r 参数递归打印应用的自定义组件树。
 
 ```screen
 hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -viewHierarchy -r'"
@@ -187,7 +187,7 @@ hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -viewHierarchy -r'
 
 从结果中找到目标组件ComponentA，后面括号中的内容即为组件ComponentA的节点Id 6。
 
-4. 使用命令-stateVariables携带参数-viewId（参数的值为ComponentA的节点Id）获取自定义组件ComponentA中的状态变量信息。
+1. 使用命令-stateVariables携带参数-viewId（参数的值为ComponentA的节点Id）获取自定义组件ComponentA中的状态变量信息。
 
 ```screen
 hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -stateVariables -viewId=6'"
@@ -211,7 +211,7 @@ hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -stateVariables -v
 
 结果显示ComponentA拥有@Link类型的状态变量uiStyle。每条状态变量的详细信息都包含状态变量的所属组件、同步对象和关联组件。
 
-5. 以状态变量uiStyle为例。
+1. 以状态变量uiStyle为例。
 
 ① Sync peers表示uiStyle在自定义组件SpecialImage中存在@Link类型的状态变量specialImageUiStyle订阅数据变化。
 
@@ -223,7 +223,7 @@ hdc shell "hidumper -s WindowManagerService -a '-w 11 -jsdump -stateVariables -v
 
 由于提取后存在Class的嵌套，因此需要使用@Observed/@ObjectLink装饰器装饰相应的Class和状态变量。修改后的部分代码如下：
 
-```typescript
+```TypeScript
 // constant declaration
 const animationDuration: number = 500; // Move animation duration
 const opacityChangeValue: number = 0.1; // The value of each change in opacity
@@ -377,9 +377,9 @@ struct DFXStateAfterOptimization {
 
 修改后的示例运行效果图如下，只有点击Scale按钮时SpecialImage产生刷新现象，点击Move按钮时SpecialImage不会刷新。
 
-**图3**修改代码后点击Scale按钮和Move按钮时运行动图
+**图3** 修改代码后点击Scale按钮和Move按钮时运行动图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dV6BsppsSSONxciavOFMBg/zh-cn_image_0000002193852044.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=6B887AB4A73EC060E6A240C14CFFEEB163BB0AC5346B4E43BE3D0544455528DE "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e8/v3/huvtKvTlQc6oAKpUKvRQaw/zh-cn_image_0000002800943480.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA6BB7350A6B60C33B18863D3FA4FCEC1DBABE4553364924C3A515CCB3CCCFB5)
 
 可以使用上文步骤再次获取ComponentA组件的状态变量信息如下，可以看到ComponentA中状态变量scaleStyle影响组件SpecialImage[8]和Image[18]，状态变量translateStyle影响组件Column[9]，translateStyle的变化不会再导致SpecialImage的刷新。
 

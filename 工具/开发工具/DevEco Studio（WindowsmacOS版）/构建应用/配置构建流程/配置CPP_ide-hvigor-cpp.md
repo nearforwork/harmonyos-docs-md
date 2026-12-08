@@ -55,7 +55,7 @@ filter是Native 库文件的筛选选项。配置后优先级高于[napiLibFilte
 
   这个优先级是由本模块的依赖模块或三方包的收集顺序决定的，本模块的依赖在oh-package.json5文件的dependencies配置中声明，优先级顺序如下。
   * 三方包（包括远程三方包及本地har包）的优先级高于本地依赖模块的优先级。
-  * 按照广度优先的遍历方式来收集依赖，如下图，优先级顺序为current > library0 > library1 > library5 > library2 > library3 > library4。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/84/v3/vLZGWjCaSxKmCua5pcJlsA/zh-cn_image_0000002793022762.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A98C381B120C17732268F30DF602A52E983AD6F1521CD1DF8BEFE4C02CF5F88 "点击放大")
+  * 按照广度优先的遍历方式来收集依赖，如下图，优先级顺序为current > library0 > library1 > library5 > library2 > library3 > library4。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ed/v3/u2f9nMKcR7OoCr3wI1ezVg/zh-cn_image_0000002793022762.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB91C39182567489643D99B96C1179D9D0676B4DBD09B604C87F1350EB10B98D "单击放大")
 
 * **select**
 

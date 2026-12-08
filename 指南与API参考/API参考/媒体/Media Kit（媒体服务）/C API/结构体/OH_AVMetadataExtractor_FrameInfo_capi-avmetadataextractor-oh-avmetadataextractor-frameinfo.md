@@ -1,6 +1,6 @@
 # OH_AVMetadataExtractor_FrameInfo
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_AVMetadataExtractor_FrameInfo {...} OH_AVMetadataExtractor_FrameInfo
@@ -8,7 +8,7 @@ typedef struct OH_AVMetadataExtractor_FrameInfo {...} OH_AVMetadataExtractor_Fra
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 定义从视频中提取出的帧的信息。
 
@@ -20,11 +20,11 @@ typedef struct OH_AVMetadataExtractor_FrameInfo {...} OH_AVMetadataExtractor_Fra
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |名称|描述|
 |:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------|

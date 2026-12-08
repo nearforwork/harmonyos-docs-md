@@ -1,6 +1,6 @@
 # OH_AVMediaSourceLoader
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct OH_AVMediaSourceLoader OH_AVMediaSourceLoader
@@ -8,7 +8,7 @@ typedef struct OH_AVMediaSourceLoader OH_AVMediaSourceLoader
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 声明媒体数据加载器类型，该类型由应用程序实现。
 

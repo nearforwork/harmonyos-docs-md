@@ -1,6 +1,6 @@
 # Enums
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## CameraPosition
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，相机位置。
 
@@ -25,7 +25,7 @@
 
 ## CameraType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，相机类型。
 
@@ -43,7 +43,7 @@
 
 ## ConnectionType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，相机连接类型。
 
@@ -59,7 +59,7 @@
 
 ## HostDeviceType^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 23+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，远端相机设备类型。
 
@@ -74,7 +74,7 @@
 
 ## CameraStatus
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，相机状态。
 
@@ -91,7 +91,7 @@
 
 ## FoldStatus^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，折叠机折叠状态。
 
@@ -107,7 +107,7 @@
 
 ## SceneMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，相机模式。
 
@@ -123,7 +123,7 @@
 
 ## CameraErrorCode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 相机错误码。
 
@@ -149,7 +149,7 @@
 
 ## TorchMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，手电筒模式。
 
@@ -165,7 +165,7 @@
 
 ## CameraFormat
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，输出格式。
 
@@ -184,7 +184,7 @@
 
 ## VideoCodecType^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 23+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，视频编码类型。
 
@@ -199,7 +199,7 @@
 
 ## CameraConcurrentType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 23+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，镜头并发类型。
 
@@ -214,7 +214,7 @@
 
 ## ImageRotation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，图片旋转角度。
 
@@ -231,7 +231,7 @@
 
 ## QualityLevel
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，图片质量。
 
@@ -247,7 +247,7 @@
 
 ## MetadataObjectType
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，metadata元数据检测类型。
 
@@ -267,7 +267,7 @@
 
 ## Emotion
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 枚举，人脸检测信息中的情绪类型。
 
@@ -286,7 +286,7 @@
 
 ## FlashMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，闪光灯模式。
 
@@ -303,7 +303,7 @@
 
 ## ExposureMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，曝光模式。
 
@@ -319,7 +319,7 @@
 
 ## FocusMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，焦距模式。
 
@@ -336,7 +336,7 @@
 
 ## FocusState
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，焦距状态。
 
@@ -352,7 +352,7 @@
 
 ## VideoStabilizationMode
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，视频防抖模式。
 
@@ -370,7 +370,7 @@
 
 ## SmoothZoomMode^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 平滑变焦模式。
 
@@ -384,7 +384,7 @@
 
 ## PreconfigType^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，提供预配置的类型。
 
@@ -400,7 +400,7 @@
 
 ## PreconfigRatio^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，提供预配置的分辨率比例。
 
@@ -416,7 +416,7 @@
 
 ## QualityPrioritization^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 23+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 枚举，录像质量优先级。
 
@@ -431,7 +431,7 @@
 
 ## WhiteBalanceMode^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 枚举，白平衡模式。
 
@@ -451,7 +451,7 @@
 
 ## SystemPressureLevel^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 枚举，系统压力等级。
 
@@ -469,7 +469,7 @@
 
 ## ControlCenterEffectType^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 23+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 23+
 
 枚举，相机控制器支持的效果类型。
 
@@ -484,7 +484,7 @@
 
 ## PhotoQualityPrioritization^21+^
 
-> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | wearable 23+
+> phone 21+ | 2in1 21+ | tablet 21+ | tv 21+ | car 26.0.1+ | wearable 23+
 
 枚举，拍照画质优先策略。
 
@@ -499,7 +499,7 @@
 
 ## SensorColorFilterArrangement^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 枚举，传感器颜色滤镜排列方式。
 
@@ -518,7 +518,7 @@
 
 ## FlashState^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 枚举，闪光灯状态。
 
@@ -536,7 +536,7 @@
 
 ## ExposureMeteringMode^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 枚举，曝光测光模式。
 
@@ -552,7 +552,7 @@
 
 ## OISMode^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 枚举，光学防抖（Optical Image Stabilization）模式。
 
@@ -570,7 +570,7 @@
 
 ## OISAxes^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 枚举，光学防抖（OIS）轴向。
 
@@ -587,7 +587,7 @@
 
 ## ExposureState
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 枚举，曝光状态。
 
@@ -606,7 +606,7 @@
 
 ## AutomotiveCameraPosition
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 表示Car设备摄像头位置的枚举。
 
@@ -638,7 +638,7 @@
 
 ## CameraAuxiliaryPhotoType
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 表示辅助图类型的枚举。
 

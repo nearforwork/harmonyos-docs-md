@@ -1,6 +1,6 @@
 # @ohos.application.testRunner (TestRunner)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TestRunner是自动化测试框架中的基础模板类，它提供了测试环境准备和测试用例运行的标准接口。开发者通过继承并实现onPrepare()和onRun()方法，可以构建自定义的测试执行逻辑，为测试框架提供了可扩展的基础。
 
@@ -13,7 +13,7 @@ TestRunner是自动化测试框架中的基础模板类，它提供了测试环�
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { TestRunner } from '@kit.TestKit';
@@ -21,7 +21,7 @@ import { TestRunner } from '@kit.TestKit';
 
 ## TestRunner
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 TestRunner是单元测试框架的模板，开发者可通过继承这个类并覆盖它的所有方法，实现自定义的单元测试框架能力。
 
@@ -57,7 +57,7 @@ export default class UserTestRunner implements TestRunner {
 
 ### onPrepare
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onPrepare(): void
 
@@ -86,7 +86,7 @@ export default class UserTestRunner implements TestRunner {
 
 ### onRun
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 onRun(): void
 
@@ -115,7 +115,7 @@ export default class UserTestRunner implements TestRunner {
 
 ## OnStopFn
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 type OnStopFn = () => void
 

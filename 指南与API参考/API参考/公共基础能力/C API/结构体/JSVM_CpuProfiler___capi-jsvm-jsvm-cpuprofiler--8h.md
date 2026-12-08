@@ -1,6 +1,6 @@
 # JSVM_CpuProfiler__*
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct JSVM_CpuProfiler__* JSVM_CpuProfiler
@@ -8,7 +8,7 @@ typedef struct JSVM_CpuProfiler__* JSVM_CpuProfiler
 
 ## 概述
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 表示一个JavaScript CPU时间性能分析器。
 

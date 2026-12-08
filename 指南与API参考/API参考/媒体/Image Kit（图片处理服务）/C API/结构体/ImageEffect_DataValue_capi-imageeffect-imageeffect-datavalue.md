@@ -1,6 +1,6 @@
 # ImageEffect_DataValue
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef union ImageEffect_DataValue {...} ImageEffect_DataValue
@@ -8,7 +8,7 @@ typedef union ImageEffect_DataValue {...} ImageEffect_DataValue
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 数据值联合体。
 
@@ -20,11 +20,11 @@ typedef union ImageEffect_DataValue {...} ImageEffect_DataValue
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:-----------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------|

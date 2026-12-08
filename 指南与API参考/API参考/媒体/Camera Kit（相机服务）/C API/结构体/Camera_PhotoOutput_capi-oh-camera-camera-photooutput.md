@@ -1,6 +1,6 @@
 # Camera_PhotoOutput
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 ```c
 typedef struct Camera_PhotoOutput Camera_PhotoOutput
@@ -8,7 +8,7 @@ typedef struct Camera_PhotoOutput Camera_PhotoOutput
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 拍照输出对象。
 

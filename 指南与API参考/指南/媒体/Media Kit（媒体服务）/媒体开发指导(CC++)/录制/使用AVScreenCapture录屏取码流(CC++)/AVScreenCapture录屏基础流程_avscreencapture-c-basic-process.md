@@ -15,7 +15,7 @@
 
 基础流程如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c6/v3/F8dlEuO5TYO_dclNeSMvHQ/zh-cn_image_0000002826632251.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0D72EF31FBD7A782095B852F51E2D1812447571529EC6DDF3766B3F031465C8D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1b/v3/KE6u8U6EQX2imP6rpSqoOg/zh-cn_image_0000002829707653.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=E5EA191A935B50375A9F72157D0BD92E755282780FBEB672D4811780F46CAE49)
 
 录屏采集的内容输出方式如下。
 
@@ -33,7 +33,7 @@
 
   隐私保护弹框：
 
-  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7f/v3/X1ODM_snSU6LR5BY_0LcWA/zh-cn_image_0000002826512311.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=0B92B70313EE96904C1F2A93806CEA042483375A1B2B17E85925A819785FB7E1)
+  ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0c/v3/QFCas9GKSXymYYks7CuoyA/zh-cn_image_0000002829747593.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=090D482F622EC276EAD354A82FEED11173FF5532A9FADC2B05608939076C8D60)
 
 ## 通用开发步骤
 
@@ -390,7 +390,7 @@ AVScreenCapture实例的配置信息为[OH_AVScreenCaptureConfig](https://develo
 
 如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/70/v3/TwF_aN-BRR-1TnZi7jrmzQ/zh-cn_image_0000002798152314.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1D6B6F779786F73038074CDA9FCD3EAD51B675254436BEF9822128CCFEF2A21)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7a/v3/R-JtB5t5QMiowoOG70yaCQ/zh-cn_image_0000002801307742.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=4531F711D010F430F9C3064218749AC4F900791D32C8C9BF86436C23A771D661)
 
 ### 录制主屏幕
 
@@ -446,7 +446,7 @@ AVScreenCapture实例的配置信息为[OH_AVScreenCaptureConfig](https://develo
 
     // 在配置参数结束后执行"g_missionIds.clear()"。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2d/v3/F6IE4iaIQbi_328xoMh7Fw/zh-cn_image_0000002797992386.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=29754325AE7C0DB517DE93FB3A1112C5AF74E0997F514035F1BF2A745E12717E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/E6eyLVQVREa2EhfgrJCJjA/zh-cn_image_0000002801147798.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=29615694B554615644DAA172104D2B9131E4226890286F93E4A92EF7076B96D5)
 
 若期望同时录制多个窗口，需要传入期望录制的窗口ID列表。
 

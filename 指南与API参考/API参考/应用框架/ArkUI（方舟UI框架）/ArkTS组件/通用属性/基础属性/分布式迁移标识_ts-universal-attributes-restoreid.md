@@ -1,6 +1,6 @@
 # 分布式迁移标识
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 组件的分布式迁移标识，用于在分布式迁移场景下标识组件，将组件的特定状态恢复到对端设备，帮助用户在设备切换后保持原有的组件位置或滚动状态，提升跨设备使用的连续性。
 > 说明
@@ -9,7 +9,7 @@
 
 ## restoreId
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 restoreId(value: number): T
 
@@ -33,7 +33,7 @@ restoreId(value: number): T
 
 ## 支持的组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 |组件名称|起始版本|迁移状态|
 |:----------------------------------------------------------------------------------------------------|:---|:-----------------------------------------------------------------------------------------------------|
@@ -44,7 +44,7 @@ restoreId(value: number): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过restoreId设置了List组件的分布式迁移标识。
 

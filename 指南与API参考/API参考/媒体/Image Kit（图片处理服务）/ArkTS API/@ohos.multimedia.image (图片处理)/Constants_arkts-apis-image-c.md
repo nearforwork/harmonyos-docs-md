@@ -1,6 +1,6 @@
 # Constants
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -16,7 +16,7 @@ import { image } from '@kit.ImageKit';
 
 ## 常量
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -47,11 +47,11 @@ import { image } from '@kit.ImageKit';
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### XMAGE水印模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -71,7 +71,7 @@ async function SetXmageWatermarkMode(imageSourceObj : image.ImageSource) {
 
 ### 拍摄模式
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { BusinessError } from '@kit.BasicServicesKit';
@@ -91,7 +91,7 @@ async function SetCaptureMode(imageSourceObj : image.ImageSource) {
 
 ### XMP Namespaces
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以参考XMPMetadata中的[setValue](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-xmpmetadata#setvalue)和[getTag](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-image-xmpmetadata#gettag)等方法的示例来使用这些命名空间。
 

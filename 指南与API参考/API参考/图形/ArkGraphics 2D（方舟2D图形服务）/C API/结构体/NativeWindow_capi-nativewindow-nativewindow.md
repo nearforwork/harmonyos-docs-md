@@ -1,6 +1,6 @@
 # NativeWindow
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```c
 typedef struct NativeWindow OHNativeWindow
@@ -8,7 +8,7 @@ typedef struct NativeWindow OHNativeWindow
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 提供对OHNativeWindow的访问功能。
 

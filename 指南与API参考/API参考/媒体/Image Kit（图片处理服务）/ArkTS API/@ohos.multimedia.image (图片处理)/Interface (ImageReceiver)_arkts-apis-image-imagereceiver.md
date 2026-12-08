@@ -1,6 +1,6 @@
 # Interface (ImageReceiver)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ImageReceiver类，用于获取组件surface id、接收最新的图片和读取下一张图片以及释放ImageReceiver实例。ImageReceiver作为图片的接收方和消费者，其参数属性实际上不会对接收到的图片产生影响。图片属性的配置应在发送方和生产者上进行，如相机预览流[createPreviewOutput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-cameramanager#createpreviewoutput)。
 
@@ -16,7 +16,7 @@ ImageReceiver类，用于获取组件surface id、接收最新的图片和读取
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { image } from '@kit.ImageKit';
@@ -24,7 +24,7 @@ import { image } from '@kit.ImageKit';
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **系统能力：** SystemCapability.Multimedia.Image.ImageReceiver
 
@@ -36,7 +36,7 @@ import { image } from '@kit.ImageKit';
 
 ## getReceivingSurfaceId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getReceivingSurfaceId(callback: AsyncCallback<string>): void
 
@@ -68,7 +68,7 @@ async function GetReceivingSurfaceId(receiver : image.ImageReceiver) {
 
 ## getReceivingSurfaceId^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getReceivingSurfaceId(): Promise<string>
 
@@ -98,7 +98,7 @@ async function GetReceivingSurfaceId(receiver : image.ImageReceiver) {
 
 ## readLatestImage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readLatestImage(callback: AsyncCallback<Image>): void
 
@@ -146,7 +146,7 @@ async function ReadLatestImage(receiver : image.ImageReceiver) {
 
 ## readLatestImage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readLatestImage(): Promise<Image>
 
@@ -192,7 +192,7 @@ async function ReadLatestImage(receiver : image.ImageReceiver) {
 
 ## readNextImage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readNextImage(callback: AsyncCallback<Image>): void
 
@@ -240,7 +240,7 @@ async function ReadNextImage(receiver : image.ImageReceiver) {
 
 ## readNextImage^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 readNextImage(): Promise<Image>
 
@@ -286,7 +286,7 @@ async function ReadNextImage(receiver : image.ImageReceiver) {
 
 ## on^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(type: 'imageArrival', callback: AsyncCallback<void>): void
 
@@ -319,7 +319,7 @@ async function On(receiver : image.ImageReceiver) {
 
 ## off^13+^
 
-> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | wearable 18+
+> phone 13+ | 2in1 13+ | tablet 13+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(type: 'imageArrival', callback?: AsyncCallback<void>): void
 
@@ -348,7 +348,7 @@ async function Off(receiver : image.ImageReceiver) {
 
 ## release^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(callback: AsyncCallback<void>): void
 
@@ -384,7 +384,7 @@ async function Release(receiver : image.ImageReceiver) {
 
 ## release^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 release(): Promise<void>
 
@@ -418,7 +418,7 @@ async function Release(receiver : image.ImageReceiver) {
 
 ## setMemoryName
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+
 
 setMemoryName(name: string): void
 

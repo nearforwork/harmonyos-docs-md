@@ -1,6 +1,6 @@
 # 触摸热区设置
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 设置组件的触摸热区。在ArkUI开发框架中，处理触屏事件和鼠标事件时，会在事件触发前进行按压点与组件响应热区的[触摸测试](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-interaction-basic-principles#触摸测试)，以收集需响应事件的组件。基于测试结果，框架会分发相应的事件。影响[点击事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-click)、[触摸事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-touch)、[拖拽事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-drag-drop)、[鼠标事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-mouse-key)、[轴事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-axis)、[悬浮事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-events-hover)、[无障碍悬浮事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-universal-accessibility-hover-event)和[手势事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-gesture-settings)的分发。
 > 说明
@@ -11,7 +11,7 @@
 
 ## responseRegion
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 responseRegion(value: Array<Rectangle> | Rectangle): T
 
@@ -37,7 +37,7 @@ responseRegion(value: Array<Rectangle> | Rectangle): T
 
 ## mouseResponseRegion^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 mouseResponseRegion(value: Array<Rectangle> | Rectangle): T
 
@@ -63,7 +63,7 @@ mouseResponseRegion(value: Array<Rectangle> | Rectangle): T
 
 ## responseRegionList^22+^
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 responseRegionList(regions: Array<ResponseRegion>): T
 
@@ -89,7 +89,7 @@ responseRegionList(regions: Array<ResponseRegion>): T
 
 ## Rectangle对象说明
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 **卡片能力：** 从API version 9开始，该接口支持在ArkTS卡片中使用。
 
@@ -118,7 +118,7 @@ responseRegionList(regions: Array<ResponseRegion>): T
 
 ## ResponseRegion^22+^对象说明
 
-> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | wearable 22+
+> phone 22+ | 2in1 22+ | tablet 22+ | tv 22+ | car 26.0.1+ | wearable 22+
 
 由输入工具类型、触摸位置和大小组成的触摸热区。
 > 说明
@@ -147,11 +147,11 @@ responseRegionList(regions: Array<ResponseRegion>): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（通过responseRegion接口设置触摸热区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过responseRegion设置按钮的触摸热区以响应点击事件。
 
@@ -217,11 +217,11 @@ struct TouchTargetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/8VMFyfRHTdavvp4YJurxlw/zh-cn_image_0000002826513395.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F2F4C722033166C0053DA9FB0B14728BA5007E07E101C9CE789C5420EEA3898)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c3/v3/4XdLjc9_RuCjbSO5o8kSqw/zh-cn_image_0000002829748681.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F32C579B58B8DF697BAB470F2A087C510D3783E68081EF15E6CB538716C4C85)
 
 ### 示例2（通过responseRegionList接口设置触摸热区）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[responseRegionList](#responseregionlist22)设置按钮的触摸热区以响应点击事件。
 
@@ -277,11 +277,11 @@ struct TouchTargetExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/QCU2_QCRQb2e5g5LNuQaHg/zh-cn_image_0000002798153398.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=72357843225381E47BBA09E980D649ADD5A14882D66545F7C71E0F736D97DC59)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/uHo_pMI1RuuDN8z7TeL_kQ/zh-cn_image_0000002801308826.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=B5A79A16B97D71C2A7D6BE6C89559A6DDB17047B9FF7BD5C668E7B9A688FCADA)
 
 ### 示例3（设置鼠标的触摸热区以响应点击事件）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例通过[mouseResponseRegion](#mouseresponseregion10)设置鼠标的触摸热区以响应点击事件。
 
@@ -371,5 +371,5 @@ struct MouseResponseRegionExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3f/v3/ywvFYrnRSeeI4owBaeASUw/zh-cn_image_0000002797993466.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072817Z&HW-CC-Expire=31536000000&HW-CC-Sign=975B3E6D0A6C1B88C8FD60F6AF530C1FF4C59467CB458027386CC5335E4ACAB1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3/v3/NbBPB3jLQT6xWksY7M8ZjA/zh-cn_image_0000002801148882.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060845Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BB9FFF11B4E05259E939BAF40DA6AFFEDD4094A7F00DAFDEBBF8FAF00A54A2A)
 

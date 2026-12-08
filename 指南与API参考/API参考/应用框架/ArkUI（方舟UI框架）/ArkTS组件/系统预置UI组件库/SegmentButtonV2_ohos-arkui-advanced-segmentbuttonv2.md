@@ -1,6 +1,6 @@
 # SegmentButtonV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 分段按钮组件用于创建页签型、单选或多选的胶囊型分段按钮，支持文本、图标、Symbol等多种选项类型及图文混合配置，可自定义字体、颜色、圆角等样式。页签型分段按钮适用于页签切换场景，单选胶囊型分段按钮适用于单选切换场景，多选胶囊型分段按钮适用于多选筛选场景。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```ts
 import { TabSegmentButtonV2, CapsuleSegmentButtonV2, MultiCapsuleSegmentButtonV2, SegmentButtonV2Items } from '@kit.ArkUI';
@@ -19,25 +19,25 @@ import { TabSegmentButtonV2, CapsuleSegmentButtonV2, MultiCapsuleSegmentButtonV2
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 无
 
 ## 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)。
 
 ## 事件
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 不支持[通用事件](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-events)。
 
 ## TabSegmentButtonV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 ```ts
 TabSegmentButtonV2({
@@ -127,7 +127,7 @@ TabSegmentButtonV2({
 
 ## CapsuleSegmentButtonV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 ```ts
 CapsuleSegmentButtonV2({
@@ -217,7 +217,7 @@ CapsuleSegmentButtonV2({
 
 ## MultiCapsuleSegmentButtonV2
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 ```ts
 MultiCapsuleSegmentButtonV2({
@@ -293,7 +293,7 @@ MultiCapsuleSegmentButtonV2({
 
 ## SegmentButtonV2Items
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 分段按钮选项集合。
 
@@ -303,7 +303,7 @@ MultiCapsuleSegmentButtonV2({
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(items: SegmentButtonV2ItemOptions[])
 
@@ -323,7 +323,7 @@ constructor(items: SegmentButtonV2ItemOptions[])
 
 ### hasHybrid
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 get hasHybrid():boolean
 
@@ -343,13 +343,13 @@ get hasHybrid():boolean
 
 ## SegmentButtonV2Item
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 **装饰器类型：** @ObservedV2
 
 ### 属性
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 **元服务API：** 从API version 18开始，该接口支持在元服务中使用。
 
@@ -377,7 +377,7 @@ get hasHybrid():boolean
 
 ### constructor
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 constructor(options: SegmentButtonV2ItemOptions)
 
@@ -397,7 +397,7 @@ constructor(options: SegmentButtonV2ItemOptions)
 
 ### isHybrid
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 get isHybrid():boolean
 
@@ -417,7 +417,7 @@ get isHybrid():boolean
 
 ## SegmentButtonV2ItemOptions
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 配置分段按钮选项参数。
 
@@ -447,7 +447,7 @@ get isHybrid():boolean
 
 ## OnSelectedIndexChange
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type OnSelectedIndexChange = (selectedIndex: number) => void
 
@@ -467,7 +467,7 @@ type OnSelectedIndexChange = (selectedIndex: number) => void
 
 ## OnSelectedIndexesChange
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+
 
 type OnSelectedIndexesChange = (selectedIndexes: number[]) => void
 
@@ -487,11 +487,11 @@ type OnSelectedIndexesChange = (selectedIndexes: number[]) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 示例1（页签型分段按钮）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此示例说明页签型分段按钮的基本用法。
 
@@ -627,11 +627,11 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/73/v3/8hkBNtQrTdCfrEJ0HsuvtA/zh-cn_image_0000002826633977.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=082AEF853FCAF78909C2B41DE56FC39CBB7E89BC8F26AE8AFC465648841643D0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ef/v3/jHH4kk05TBG100QqNW_Vow/zh-cn_image_0000002829709377.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=3BEA0D3EDAE76C6C0853F39D6A612243136AF2BE9953FF0AFE6532516A5BAD43)
 
 ### 示例2（单选的胶囊型分段按钮）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例介绍单选胶囊型分段按钮的基本用法。
 
@@ -759,11 +759,11 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b7/v3/7TidEuIkT0OuKk96lqXJzQ/zh-cn_image_0000002826514039.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=452D0B0328811CF5A8AB469AE5BBE37BCBE2EF6662F1CFF8A9B4B9A5BE716F17)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/eQMhp1cJQkGY-IaLA80yqw/zh-cn_image_0000002829749321.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=43968C45B9EF8CCF080BB40CC0DE60035165AE8AC24C58563EC3CD6443CE9211)
 
 ### 示例3（多选的胶囊型分段按钮）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例介绍多选胶囊型分段按钮的基本用法。
 
@@ -891,11 +891,11 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5f/v3/R7FO4ZXAQwmzpDXlsxuxxw/zh-cn_image_0000002798154040.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=9FE2EE19466DFB7A0BF62AFB48677067D8BFB9A6B039ACB4AF74750E51A4FA79)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/f8pDkvglRpW41yom31rcYw/zh-cn_image_0000002801309470.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=C8433F6AE349844C587493CC6902867E5F48E763E1861F0A3AE72783F76A1F07)
 
 ### 示例4（分段按钮Modifier的基本用法）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 该示例介绍页签型分段按钮、单选的胶囊型分段按钮、多选的胶囊型分段按钮的Modifier基本用法。
 
@@ -988,11 +988,11 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a7/v3/tnrDSpawTQmQIrpAvsjIFw/zh-cn_image_0000002797994110.png?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=5F20FE1C78C818E2A547C009F00202109814E37E1F40356A86F61F2A64727571)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5a/v3/jA6Qlt5qQnq3sK93Qj-EOQ/zh-cn_image_0000002801149524.png?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=96DD6B83EA50CDE98A16FC406518303E513E2437008429180F72C452DD8CF2C6)
 
 ### 示例5（开启SegmentButtonV2的属性动画）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此示例展示了SegmentButtonV2开启enableStateAnimation后，在通过状态变量修改selectedIndex的值时，按钮切换也具有动画效果。
 
@@ -1085,11 +1085,11 @@ export struct VCard {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/rdo1hefDRqS1l3droATczg/zh-cn_image_0000002826633979.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9BA6092EB614B35B9233B8E7A6113AAE6916C99A12EB9F69B99A1B55C457677)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/bbNovJ5HSQu7aVu_-Gq_YA/zh-cn_image_0000002829709379.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A50FCA0849171FC23893D5B2674771B481B0D957A637514190AB773D53AA5F8)
 
 ### 示例6（设置背景板材质）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 以下示例通过backgroundSystemMaterial属性，为分段按钮设置了透明的背景板材质、开启自动反色和交互形变效果，并自定义反馈光感的颜色。
 
@@ -1207,11 +1207,11 @@ export struct VCard {
 
 该示例配图为高算力设备强档效果。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/Q2lvIKbwT0KZUGdMmXi47w/zh-cn_image_0000002826514041.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=DAAEC9DF1D27A754D57C90D94C919C3CBEFE979C8EFD403D19AFA3787CD5D1CB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/35VSY7bpTCSfb54CHZkzmw/zh-cn_image_0000002829749323.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=8586FA10745752CFFAB616AF609EA73C8455A083452BDBF4FBC4BD1F0698D39F)
 
 ### 示例7（监听对象类型属性内部属性的变化）
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 [SegmentButtonV2Item](#segmentbuttonv2item)使用了@ObservedV2装饰器，SegmentButtonV2组件通过@Param接收各个属性参数。对于@Trace装饰的基本类型属性，@Param已能观测到属性变化并触发UI刷新。但对于对象类型属性（如itemIconSize、itemPadding等）的内部属性（如itemIconSize的width、height，itemPadding的top、bottom、start、end），这些对象类型本身未被@ObservedV2装饰，其内部属性变化无法被@Param感知。因此，修改内部属性时UI不会自动刷新。使用[makeObserved](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-statemanagement#makeobserved)接口对对象类型属性（如itemIconSize）进行包裹，可以为该对象的内部属性补充深度观察能力，使得修改内部属性（如width、height）时，框架能够监听到变化并触发UI刷新。makeObserved接口的详细说明请参考[makeObserved接口：将非观察数据变为可观察数据](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-new-makeobserved)。
 
@@ -1256,5 +1256,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/38/v3/v2v92a2PToqFLOAEdORpuA/zh-cn_image_0000002798154042.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072806Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B597BD410BD780C97343FF5F6D5BFAC1568E8E93919EBA2FE8B7A7B9A3BAADB)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d1/v3/owlG5scpSMmCkaxQo2SWDA/zh-cn_image_0000002801309472.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060843Z&HW-CC-Expire=31536000000&HW-CC-Sign=2AAE94EEB48B4DDBF53CBA48063118E5AD3C362DA148F23AD835597CDF0C797D)
 

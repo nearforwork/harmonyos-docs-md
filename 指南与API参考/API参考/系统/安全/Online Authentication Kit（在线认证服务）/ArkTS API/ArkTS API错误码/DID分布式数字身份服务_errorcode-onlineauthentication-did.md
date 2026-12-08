@@ -1,6 +1,6 @@
 # DID分布式数字身份服务
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 1024600001 参数错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -36,7 +36,7 @@ Invalid parameters.
 
 ## 1024600002 生物特征未录入或认证模块异常
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -62,7 +62,7 @@ The user does not record biometric features or the authentication module is abno
 
 ## 1024600003 用户取消操作
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -88,7 +88,7 @@ The user canceled the operation.
 
 ## 1024600004 密钥别名已使用
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -112,7 +112,7 @@ The key alias has been used.
 
 ## 1024600005 密钥无效
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -140,7 +140,7 @@ The key is invalid.
 
 ## 1024600006 认证器安全级别不足
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -164,7 +164,7 @@ The security level of the authenticator on the device is lower than ATL4.
 
 ## 1024600007 未知错误
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -188,7 +188,7 @@ Unknown error.
 
 ## 1024600008 DID不存在
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -214,7 +214,7 @@ DID不存在时，系统会产生此错误码。
 
 ## 1024600009 凭证解密失败
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -242,7 +242,7 @@ Failed to decrypt the credential.
 
 ## 1024600010 凭证不存在
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -268,7 +268,7 @@ The credential does not exist.
 
 ## 1024600011 无权限执行操作
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -288,7 +288,7 @@ The application does not have permission to perform this operation.
 
 ## 1024600012 DID密钥数量达到上限
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -312,7 +312,7 @@ The number of did keys has reached the maximum limit.
 
 ## 1024600013 DID数量达到上限
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 
@@ -336,7 +336,7 @@ The number of DIDs has reached the maximum limit.
 
 ## 1024600014 凭证数量达到上限
 
-> phone | 2in1 | tablet
+> phone | 2in1 | tablet | car
 
 **错误信息**
 

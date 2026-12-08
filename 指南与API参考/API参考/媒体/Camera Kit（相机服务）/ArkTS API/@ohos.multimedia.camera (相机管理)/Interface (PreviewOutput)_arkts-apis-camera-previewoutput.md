@@ -1,6 +1,6 @@
 # Interface (PreviewOutput)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 预览输出类。继承[CameraOutput](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-camera-cameraoutput)。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { camera } from '@kit.CameraKit';
@@ -17,7 +17,7 @@ import { camera } from '@kit.CameraKit';
 
 ## on('frameStart')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'frameStart', callback: AsyncCallback<void>): void
 
@@ -57,7 +57,7 @@ function registerPreviewOutputFrameStart(previewOutput: camera.PreviewOutput): v
 
 ## off('frameStart')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'frameStart', callback?: AsyncCallback<void>): void
 
@@ -84,7 +84,7 @@ function unregisterPreviewOutputFrameStart(previewOutput: camera.PreviewOutput):
 
 ## on('frameEnd')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'frameEnd', callback: AsyncCallback<void>): void
 
@@ -124,7 +124,7 @@ function registerPreviewOutputFrameEnd(previewOutput: camera.PreviewOutput): voi
 
 ## off('frameEnd')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'frameEnd', callback?: AsyncCallback<void>): void
 
@@ -151,7 +151,7 @@ function unregisterPreviewOutputFrameEnd(previewOutput: camera.PreviewOutput): v
 
 ## on('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 on(type: 'error', callback: ErrorCallback): void
 
@@ -187,7 +187,7 @@ function registerPreviewOutputError(previewOutput: camera.PreviewOutput): void {
 
 ## off('error')
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 off(type: 'error', callback?: ErrorCallback): void
 
@@ -214,7 +214,7 @@ function unregisterPreviewOutputError(previewOutput: camera.PreviewOutput): void
 
 ## getSupportedFrameRates^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getSupportedFrameRates(): Array<FrameRateRange>
 
@@ -241,7 +241,7 @@ function getSupportedFrameRates(previewOutput: camera.PreviewOutput): Array<came
 
 ## setFrameRate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setFrameRate(minFps: number, maxFps: number): void
 
@@ -282,7 +282,7 @@ function setFrameRateRange(previewOutput: camera.PreviewOutput, frameRateRange: 
 
 ## getActiveFrameRate^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getActiveFrameRate(): FrameRateRange
 
@@ -311,7 +311,7 @@ function getActiveFrameRate(previewOutput: camera.PreviewOutput): camera.FrameRa
 
 ## getActiveProfile^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getActiveProfile(): Profile
 
@@ -355,7 +355,7 @@ function testGetActiveProfile(previewOutput: camera.PreviewOutput): camera.Profi
 
 ## getPreviewRotation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 getPreviewRotation(displayRotation?: number): ImageRotation
 
@@ -426,7 +426,7 @@ function testGetPreviewRotationWithOutParam(previewOutput: camera.PreviewOutput)
 
 ## setPreviewRotation^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 setPreviewRotation(previewRotation: ImageRotation, isDisplayLocked?: boolean): void
 
@@ -471,7 +471,7 @@ function testSetPreviewRotation(previewOutput: camera.PreviewOutput, previewRota
 
 ## start^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(callback: AsyncCallback<void>): void
 
@@ -514,7 +514,7 @@ function startPreviewOutput(previewOutput: camera.PreviewOutput): void {
 
 ## start^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 start(): Promise<void>
 
@@ -555,7 +555,7 @@ function startPreviewOutput(previewOutput: camera.PreviewOutput): void {
 
 ## stop^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(callback: AsyncCallback<void>): void
 
@@ -590,7 +590,7 @@ function stopPreviewOutput(previewOutput: camera.PreviewOutput): void {
 
 ## stop^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 23+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 23+
 
 stop(): Promise<void>
 
@@ -623,7 +623,7 @@ function stopPreviewOutput(previewOutput: camera.PreviewOutput): void {
 
 ## isBandwidthCompressionSupported^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 isBandwidthCompressionSupported(): boolean
 
@@ -659,7 +659,7 @@ function isBandwidthCompressionSupported(previewOutput: camera.PreviewOutput): b
 
 ## enableBandwidthCompression^23+^
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 23+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 23+
 
 enableBandwidthCompression(enabled: boolean): void
 
@@ -708,7 +708,7 @@ function enableBandwidthCompression(previewOutput: camera.PreviewOutput, enabled
 
 ## addDeferredSurface^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 addDeferredSurface(surfaceId: string): void
 
@@ -760,7 +760,7 @@ async function preview(cameraManager: camera.CameraManager, cameraInfo: camera.C
 
 ## isLogViewAssistSupported
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 isLogViewAssistSupported(): boolean
 

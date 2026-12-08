@@ -1,10 +1,10 @@
 # XEG_TemporalUpscaleCreateInfo
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 此结构体描述创建[XEG_TemporalUpscale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_temporalupscale)对象的信息。当结构体中的信息变化时，需要创建新的[XEG_TemporalUpscale](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/xengine-kit-xengine#xeg_temporalupscale)对象。
 
@@ -16,11 +16,11 @@
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 |名称|描述|
 |:---------------------------------------|:----------------------------------------------------------------------------------|
@@ -33,11 +33,11 @@
 
 ## 结构体成员变量说明
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ### inputSize
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkExtent2D XEG_TemporalUpscaleCreateInfo::inputSize
@@ -49,7 +49,7 @@ VkExtent2D XEG_TemporalUpscaleCreateInfo::inputSize
 
 ### isDepthReversed
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 bool XEG_TemporalUpscaleCreateInfo::isDepthReversed
@@ -61,7 +61,7 @@ bool XEG_TemporalUpscaleCreateInfo::isDepthReversed
 
 ### jitterNum
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 int XEG_TemporalUpscaleCreateInfo::jitterNum
@@ -73,7 +73,7 @@ int XEG_TemporalUpscaleCreateInfo::jitterNum
 
 ### outputFormat
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkFormat XEG_TemporalUpscaleCreateInfo::outputFormat
@@ -85,7 +85,7 @@ VkFormat XEG_TemporalUpscaleCreateInfo::outputFormat
 
 ### outputRegion
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkRect2D XEG_TemporalUpscaleCreateInfo::outputRegion
@@ -97,7 +97,7 @@ VkRect2D XEG_TemporalUpscaleCreateInfo::outputRegion
 
 ### outputSize
 
-> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.1.0(18)+ | tablet 5.1.0(18)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ```cpp
 VkExtent2D XEG_TemporalUpscaleCreateInfo::outputSize

@@ -1,6 +1,6 @@
 # @ohos.connectedTag (有源标签)
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 本模块提供有源标签的使用，包括初始化有源标签芯片、读取有源标签内容、写入内容到有源标签等。
 > 说明
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> 2in1
+> 2in1 | car
 
 ```js
 import { connectedTag } from '@kit.ConnectivityKit';
@@ -19,7 +19,7 @@ import { connectedTag } from '@kit.ConnectivityKit';
 
 ## connectedTag.init^(deprecated)^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 init(): boolean
 
@@ -40,7 +40,7 @@ init(): boolean
 
 ## connectedTag.initialize^9+^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 initialize(): void
 
@@ -75,7 +75,7 @@ try {
 
 ## connectedTag.uninit^(deprecated)^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 uninit(): boolean
 
@@ -96,7 +96,7 @@ uninit(): boolean
 
 ## connectedTag.uninitialize^9+^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 uninitialize(): void
 
@@ -131,7 +131,7 @@ try {
 
 ## connectedTag.readNdefTag^(deprecated)^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 readNdefTag(): Promise<string>
 
@@ -165,7 +165,7 @@ connectedTag.readNdefTag().then((data) => {
 
 ## connectedTag.read^9+^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 read(): Promise<number[]>
 
@@ -206,7 +206,7 @@ connectedTag.read().then((data) => {
 
 ## connectedTag.readNdefTag^(deprecated)^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 readNdefTag(callback: AsyncCallback<string>): void
 
@@ -241,7 +241,7 @@ connectedTag.readNdefTag((err, data)=> {
 
 ## connectedTag.read^9+^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 read(callback: AsyncCallback<number[]>): void
 
@@ -283,7 +283,7 @@ connectedTag.read((err, data)=> {
 
 ## connectedTag.writeNdefTag^(deprecated)^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 writeNdefTag(data: string): Promise<void>
 
@@ -324,7 +324,7 @@ connectedTag.writeNdefTag(rawData).then(() => {
 
 ## connectedTag.write^9+^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 write(data: number[]): Promise<void>
 
@@ -373,7 +373,7 @@ connectedTag.write(rawData).then(() => {
 
 ## connectedTag.writeNdefTag^(deprecated)^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 writeNdefTag(data: string, callback: AsyncCallback<void>): void
 
@@ -410,7 +410,7 @@ connectedTag.writeNdefTag(rawData, (err)=> {
 
 ## connectedTag.write^9+^
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 write(data: number[], callback: AsyncCallback<void>): void
 
@@ -455,7 +455,7 @@ connectedTag.write(rawData, (err)=> {
 
 ## connectedTag.on('notify')
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 on(type: 'notify', callback: Callback<number>): void
 
@@ -474,7 +474,7 @@ on(type: 'notify', callback: Callback<number>): void
 
 ## connectedTag.off('notify')
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 off(type: 'notify', callback?: Callback<number>): void
 
@@ -536,7 +536,7 @@ async function nfcTagTestOff(): Promise<void> {
 
 ## NfcRfType
 
-> 2in1 13+
+> 2in1 13+ | car 26.0.1+
 
 表示NFC场强状态的枚举。
 

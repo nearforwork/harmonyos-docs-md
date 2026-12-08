@@ -1,6 +1,6 @@
 # @ohos.telephony.call (拨打电话)
 
-> phone 12+ | 2in1 24+ | tablet 12+ | tv 26.0.0+ | wearable 18+ | lite_wearable 26.0.0+
+> phone 12+ | 2in1 24+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+ | wearable 18+ | lite_wearable 26.0.0+
 
 该模块提供呼叫管理功能，包括拨打电话、跳转到拨号界面、获取通话状态、格式化电话号码等。
 
@@ -11,7 +11,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```ts
 import { call } from '@kit.TelephonyKit';
@@ -19,7 +19,7 @@ import { call } from '@kit.TelephonyKit';
 
 ## call.dial^(deprecated)^
 
-> phone 12+ | 2in1 26.0.0+ | tablet 12+ | tv 26.0.0+ | wearable 18+ | lite_wearable 26.0.0+
+> phone 12+ | 2in1 26.0.0+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+ | wearable 18+ | lite_wearable 26.0.0+
 
 dial(phoneNumber: string, callback: AsyncCallback<boolean>): void
 
@@ -51,7 +51,7 @@ call.dial("138xxxxxxxx", (err: BusinessError, data: boolean) => {
 
 ## call.dial^(deprecated)^
 
-> phone 12+ | 2in1 26.0.0+ | tablet 12+ | tv 26.0.0+ | wearable 18+ | lite_wearable 26.0.0+
+> phone 12+ | 2in1 26.0.0+ | tablet 12+ | tv 26.0.0+ | car 26.0.1+ | wearable 18+ | lite_wearable 26.0.0+
 
 dial(phoneNumber: string, options: DialOptions, callback: AsyncCallback<boolean>): void
 
@@ -223,7 +223,7 @@ call.makeCall("138xxxxxxxx").then(() => {
 
 ## call.makeCall^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | car 26.0.1+ | wearable 24+
 
 makeCall(phoneNumber: string, options?: MakeCallOptions): Promise<void>
 
@@ -329,7 +329,7 @@ call.makeCall(context, "138xxxxxxxx").then(() => {
 
 ## call.makeCallWithToken
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 makeCallWithToken(phoneNumber: string, options?: MakeCallOptions): Promise<string>
 
@@ -389,11 +389,11 @@ call.makeCallWithToken("138xxxxxxxx", makeOptions).then(() => {
 
 ## call.makeDirectCall
 
-> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
+> phone 26.0.1+ | 2in1 26.0.1+ | tablet 26.0.1+ | tv 26.0.1+ | car 26.0.1+ | wearable 26.0.1+ | lite_wearable 26.0.1+
 
 makeDirectCall(phoneNumber: string): Promise<void>
 
-允许应用一键拨号。只支持在[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#uiability)中调用。使用Promise异步回调。
+允许应用一键拨号（26.0.1仅部分商用设备支持）。只支持在[UIAbility](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-app-ability-uiability#uiability)中调用。使用Promise异步回调。
 
 **起始版本：** 26.0.1
 
@@ -1147,7 +1147,7 @@ call.rejectCall((err: BusinessError) => {
 
 ## call.getCallTransferInfo
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+ | lite_wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+ | lite_wearable 26.0.0+
 
 getCallTransferInfo(type: CallTransferType, number: string): Promise<CallTransferResult>
 
@@ -1234,7 +1234,7 @@ call.getCallTransferInfo(type, number)
 
 ## MakeCallOptions^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | car 26.0.1+ | wearable 24+
 
 拨打电话的可选参数。
 

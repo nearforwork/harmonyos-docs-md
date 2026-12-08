@@ -9,30 +9,42 @@
 DevEco Studio Profiler插件的Allocation模板可以帮助用户分析堆内存分配、释放的信息，memory mapping信息，调用栈信息。这些信息中包括已释放内存和未释放内存。具体使用步骤如下：
 
 1. 打开IDE后，选择Profiler;
+
 2. 点击Allocation选项;
+
 3. 点击Create Session创建录制频道;
+
 4. 配置过滤选项, 选择Native Allocation;
+
 5. 配置抓栈属性;
+
 6. 点击录制按钮，开启调优。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e0/v3/l_VKOJBdS6CEiVMJhT6d_Q/zh-cn_image_0000002404045161.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=75DE69FBD827500230325FC7E9934FFD6DDD06C98C40F2083A587438F2D02087 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/4w3BfIpZR0CnWfJevWVBrQ/zh-cn_image_0000002800943402.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DE42833C752840EB5E011C6BDAC44392B319C6DAD7A30C99D1F3C40BB2CC46EA)
 > 注意
 >
-> 1. **谨慎同时录制ArkTS Allocation** **：**由于Native Allocation和ArkTS Allocation同时录制会出现性能问题，建议在录制Native Allocation之前在第四步过滤选项中设置过滤ArkTS Allocation。
-> 2. **无法录制非[debug版本应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/performance-analysis-kit-terminology#debug版本应用)：**当前规格仅支持抓取debug版本应用的native栈。如果抓取非debug版本应用，则获取不到栈信息。
-> 3. **留意录制按钮旁边的小火箭：**选中后，调优时进程会重启。如果需要录制进程从启动开始分配native内存情况，可以在点击录制按钮前选中小火箭。
+> 1. **谨慎同时录制ArkTS Allocation：** 由于Native Allocation和ArkTS Allocation同时录制会出现性能问题，建议在录制Native Allocation之前在第四步过滤选项中设置过滤ArkTS Allocation。
+>
+> 2. **无法录制非[debug版本应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/performance-analysis-kit-terminology#debug版本应用)：** 当前规格仅支持抓取debug版本应用的native栈。如果抓取非debug版本应用，则获取不到栈信息。
+>
+> 3. **留意录制按钮旁边的小火箭：** 选中后，调优时进程会重启。如果需要录制进程从启动开始分配native内存情况，可以在点击录制按钮前选中小火箭。
 
 **DevEco Studio Profiler插件Allocation模板抓栈功能配置属性说明**
 
 针对上节操作中第五步配置属性，对各属性进行介绍
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/xPXS61GkRROV8iAVF8sovQ/zh-cn_image_0000002370565332.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=C00388B98FB483B5DC290D6A859BB1C408705B4A4E4B576751F57CAB9FBE694E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a5/v3/KckEmh15T8SKIPk5GhHUNg/zh-cn_image_0000002800783474.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=BB287EB52A1E67DA2FD7FC95741E3337EBB2AE8FD1481F9B46001A7C016C2372)
 
 * Statistics Mode：开启统计模式，此处表示10秒之内相同的调用栈会被累计在一起，在IDE上只显示一个栈，及出现次数，还有该栈总共未释放的内存。不会记录单次调用栈。关闭统计模式时，会详细记录每次内存分配栈出现的时间。对性能要求比较高的场景，可以选择开启统计模式。
+
 * Sampling Intervals：开启统计模式按钮才使用的参数，表示统计模式的统计间隔。
+
 * Filter Size：此处表示小于1024byte的分配内存操作会被过滤，不被记录。
+
 * Backtrace Mode：表示回栈方式。开启FP回栈时，回栈效率高，性能较好。开启DWARF回栈时，在寄存器复用及编译优化等场景无法使用fp回栈时能够精确入栈、出栈。
+
 * Record JS Stack：开启JS回栈。可以抓到从JS层走到Native层分配堆内存的调用链。
+
 * Backtrace Depth：回栈深度，DWARF回栈时表示栈的总大小，FP回栈时表示native栈大小。
 
 ## 分析思路
@@ -45,38 +57,43 @@ DevEco Studio Profiler插件的Allocation模板可以帮助用户分析堆内存
 
 在Persistent一栏看到进程分配但未释放的总内存。除此之外，还可以看到内存分配size聚类的信息，并根据需要进行排序查看。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/AsJozy8bThek5UgdDG5H5Q/zh-cn_image_0000002404124993.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=FE0F717537A45AFC39FACD08838EC17B9CB34AB07D230D19E6BA422077A7D8F8 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/_bn_Zw68SCi_ASXZGFtA2g/zh-cn_image_0000002829343333.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A6386A256DED708292DFEA2E8E6042FCDC37F8CA96A0B851368649F999382881)
 
 **调用栈信息**
 
 选中Call Trees这一栏后，可以展开需要分析的栈，栈从上到下即调用链的顺序，栈底一般是operator new函数。下图中绿色部分为ArkTS栈，在开启Record JS Stack开关后可以抓到。可以根据需要选择展示已释放或者未释放部分的内存，并可以搜索需要过滤的符号。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/cYYayK2uSn6ImwYQWTmxqw/zh-cn_image_0000002370405444.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D15873DB1FF951255EA2D4297AA8F85AA060F58130D53D8DD86C3FE943EDEFC2 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/HnNA7LW9RfS7fIFcj-bkJg/zh-cn_image_0000002829303285.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=1089DD076999E217E3AE4C6DC28CD15D1C797669C5DF812EFFEC033E052A9BEE)
 
 **统计模式信息**
 
 在使用统计模式时，抓取的信息进行了精简化，不会展示每次调用栈具体时间，而是周期性聚类展示。所以会展示周期内Native内存分配变化情况。可以通过下图Count看到栈出现的总次数和总大小。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/FVZ4qtdpRcatWBScPDxx7w/zh-cn_image_0000002404045165.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=60991E9F60A718D92AA2D7346F4815A22F44CCAB19E7C92252FAF3411D03339A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0d/v3/NEPACK_bSc-MesjvjIBrVw/zh-cn_image_0000002800943404.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=98ECAE07972597C6E8C3D095790798E2AB05EB43389892F5299AE12BFCE7DE8C)
 
 ## 分析步骤
 
 使用Allocation模板抓到trace之后，可以参考以下分析方式。
 
-1. 内存分配Top线程分析：选择Created & Existing后，在Call Trees一栏可以看到不同线程未释放内存的情况，可以从内存泄漏较多的线程入手进行分析。在Allocation List中可以搜索线程名来进一步分析调用栈。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ca/v3/N_SU7VssQbK_S-A0yHd_ww/zh-cn_image_0000002370565336.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=5424107F9604D60DD1A70642536DB1985448325D0152E22E0AF81AF994E787CD "点击放大")
+1. 内存分配Top线程分析：选择Created & Existing后，在Call Trees一栏可以看到不同线程未释放内存的情况，可以从内存泄漏较多的线程入手进行分析。在Allocation List中可以搜索线程名来进一步分析调用栈。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d8/v3/LrpZJNQ_S7OUoYbv1fnPjA/zh-cn_image_0000002800783476.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DEE92015BA34FD2646376B6D875593035480F5419B0840A36B2315AAE601B72B)
 
    当应用侧ArkTS/JS的代码逻辑触发napi调用然后在native层有内存分配的情况下，ArkTS/JS栈会传递到profiler侧和native栈进行缝合，展示出一套完整的调用链。所以profiler不仅可以用来分析内存泄漏问题，还可以用来分析业务逻辑和调用关系。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/33i2e7BxQVyaN6brnwywjQ/zh-cn_image_0000002404125001.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=C76845AE16CAC5A5595527A137D5BA97F7BF010DBB975A0CCDA0B5B8EE0507FA "点击放大")
-2. 内存分配Top调用栈分析：在使用非统计模式抓栈时，在Allocations List一栏可以对所有调用栈分配内存的大小进行排序，着重分析分配内存较多的栈。如果调用栈中某些帧只有地址，没有符号，则需要导入带符号的elf文件，然后重新解析。导入的按钮在过滤选项旁边。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1a/v3/8p2q8gXwR8y7ohjcWu7ClA/zh-cn_image_0000002370405448.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=75B1CFE99C741FEA71EEE52E9BBE62C1F69440419D84992A32A8674D9748D314 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/09/v3/6RR66vMJTPaHXUKs2-51DQ/zh-cn_image_0000002829343335.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=7BE54BAE393226E58B52AA538674A631179E86C8CE5A2480A3E1E6CBE141D2BD)
+2. 内存分配Top调用栈分析：在使用非统计模式抓栈时，在Allocations List一栏可以对所有调用栈分配内存的大小进行排序，着重分析分配内存较多的栈。如果调用栈中某些帧只有地址，没有符号，则需要导入带符号的elf文件，然后重新解析。导入的按钮在过滤选项旁边。
 
-3. 分析具体调用链：在Call Trees树状图中或者Allocations List中，找到需要分析的调用栈后，可以在右侧Heaviest Stack中清晰看到具体的调用链，调用链从上到下展示了调用逻辑。 ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7d/v3/c2r5-KErRHqnwO5xHErgww/zh-cn_image_0000002404045169.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=2A0ED78B3535EE44897C1BBC610250D232C43FC24DB6884A3208FDDAA6F5CB79 "点击放大")
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/63/v3/b21uP2MDTgWeXI3I5L_F7g/zh-cn_image_0000002829303287.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=353EE725C9638829441B4B4ABE520BCA717C6846850A0C7A2889577B1E94DB8F)
+3. 分析具体调用链：在Call Trees树状图中或者Allocations List中，找到需要分析的调用栈后，可以在右侧Heaviest Stack中清晰看到具体的调用链，调用链从上到下展示了调用逻辑。
+
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8e/v3/ILv8L6K4TU2mf7dSFsWivQ/zh-cn_image_0000002800943406.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9A91950AAC836087EE518D0511E09A6A0B658EBEDC9AE53616E26D67C42FC267)
 
 ## 常见问题:
 
 问题：为什么抓取非[debug版本应用](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/performance-analysis-kit-terminology#debug版本应用)时获取不到数据？
 
-解答: 由于安全限制，profiler不支持抓非debug版本应用。
+解答：由于安全限制，profiler不支持抓非debug版本应用。
 
 问题：为什么Allocation分析模板抓到的堆内存大小比hidumper看到的native heap数值要小？
 

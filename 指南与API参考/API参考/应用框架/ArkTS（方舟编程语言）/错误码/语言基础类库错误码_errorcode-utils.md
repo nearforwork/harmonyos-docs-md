@@ -1,6 +1,6 @@
 # 语言基础类库错误码
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 > 说明
 >
@@ -8,7 +8,7 @@
 
 ## 10200001 参数范围越界错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -28,7 +28,7 @@ The value of ${param} is out of range.
 
 ## 10200002 参数解析错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -48,7 +48,7 @@ Invalid ${param} string.
 
 ## 10200003 Worker初始化失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -70,7 +70,7 @@ Worker initialization failed.
 
 ## 10200004 Worker处于非运行状态
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -90,7 +90,7 @@ The Worker instance is not running.
 
 ## 10200005 Worker不支持某API
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -110,7 +110,7 @@ The called API is not supported in the worker thread.
 
 ## 10200006 Worker传输信息序列化异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -130,7 +130,7 @@ Worker线程间传输数据时，数据包含不支持序列化的类型，导�
 
 ## 10200007 Worker文件路径异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -150,7 +150,7 @@ Worker文件路径格式不符合规范，或路径指向的文件不存在。
 
 ## 10200009 Buffer的长度错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -172,7 +172,7 @@ Buffer长度要求为size的整数倍。其中size为2字节、4字节或者8字
 
 ## 10200010 容器为空
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -192,7 +192,7 @@ Container is empty.
 
 ## 10200011 传入的this.object不是容器类的实例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -213,7 +213,7 @@ The {methodName} method cannot be bound.
 
 ## 10200012 构造函数调用异常
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -233,7 +233,7 @@ The {className}'s constructor cannot be directly invoked.
 
 ## 10200013 只读属性设置错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -253,7 +253,7 @@ Buffer的属性${propertyName}只读，不能进行设置。
 
 ## 10200014 非Concurrent函数错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -273,7 +273,7 @@ The function is not marked as concurrent.
 
 ## 10200015 取消不存在的任务错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -293,7 +293,7 @@ The task to cancel does not exist.
 
 ## 10200016 取消正在执行的任务错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -313,7 +313,7 @@ The task to cancel is being executed.
 
 ## 10200017 删除不存在的元素错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -333,7 +333,7 @@ The element does not exist in this container.
 
 ## 10200018 取消不存在的任务组错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -353,7 +353,7 @@ The task group to cancel does not exist.
 
 ## 10200019 调用未注册对象的方法错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -373,7 +373,7 @@ The globalCallObject is not registered.
 
 ## 10200020 调用注册对象上的方法类型错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -393,7 +393,7 @@ The method to be called is not callable or is an async method or a generator.
 
 ## 10200021 全局调用等待超时错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -413,7 +413,7 @@ Waiting for a global call timed out.
 
 ## 10200022 未在任务池中调用的函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -433,7 +433,7 @@ The function is not called in the TaskPool thread.
 
 ## 10200023 未在并发函数中调用的函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -453,7 +453,7 @@ The function is not called in the concurrent function.
 
 ## 10200024 未在宿主线程中注册的函数
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -473,7 +473,7 @@ The callback is not registered on the host side.
 
 ## 10200025 串行队列中添加了存在依赖的任务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -493,7 +493,7 @@ dependent task not allowed.
 
 ## 10200026 当前任务存在循环依赖
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -513,7 +513,7 @@ There is a circular dependency.
 
 ## 10200027 依赖关系不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -533,7 +533,7 @@ The dependency does not exist.
 
 ## 10200028 延时时间小于零
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -553,7 +553,7 @@ The delayTime is less than zero.
 
 ## 10200029 无法将ArrayBuffer同时设置为transferList和cloneList
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -573,7 +573,7 @@ An ArrayBuffer cannot be set as both a transfer list and a clone list.
 
 ## 10200030 锁不存在
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -593,7 +593,7 @@ The lock does not exist.
 
 ## 10200031 lockAsync超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -613,7 +613,7 @@ Timeout exceeded.
 
 ## 10200201 Concurrent修改错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -633,7 +633,7 @@ Concurrent modification error.
 
 ## 10200034 已执行的任务不支持注册监听器
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -653,7 +653,7 @@ The executed task does not support the registration of listeners.
 
 ## 10200035 doWrite接口未实现
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -673,7 +673,7 @@ doWrite接口未实现。
 
 ## 10200036 流已经结束仍进行写操作
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -693,7 +693,7 @@ The stream has been ended.
 
 ## 10200037 多次调用callback
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -713,7 +713,7 @@ The callback is invoked multiple times consecutively.
 
 ## 10200038 doRead接口未实现
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -733,7 +733,7 @@ doRead接口未实现。
 
 ## 10200039 doTransform接口未实现
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -753,7 +753,7 @@ doTransform接口未实现。
 
 ## 10200050 并发任务已执行，无法周期执行
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -773,7 +773,7 @@ The concurrent task has been executed and cannot be executed periodically.
 
 ## 10200051 无法再次执行周期任务
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -793,7 +793,7 @@ The periodic task cannot be executed again.
 
 ## 10200052 周期性任务不能具有依赖项
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -813,7 +813,7 @@ The periodic task cannot have a dependency.
 
 ## 10200054 异步队列任务被丢弃
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -834,7 +834,7 @@ The asyncRunner task discarded.
 
 ## 10200055 异步任务被取消
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -854,7 +854,7 @@ The asyncRunner task has been canceled.
 
 ## 10200056 任务已被AsyncRunner执行
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -874,7 +874,7 @@ The task has been executed by AsyncRunner.
 
 ## 10200057 任务无法被两种API执行
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -896,7 +896,7 @@ The task cannot be executed by two APIs.
 
 ## 10200058 任务执行超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -916,7 +916,7 @@ Task timed out.
 
 ## 10200059 任务组不能重复执行
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -938,7 +938,7 @@ TaskGroup cannot be re-executed.
 
 ## 10200060 超出精度限制
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -960,7 +960,7 @@ Precision limit exceeded.
 
 ## 10200061 加密方法不可用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -982,7 +982,7 @@ crypto unavailable.
 
 ## 10200062 xml的累积长度已超过上限
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1002,7 +1002,7 @@ xml的累积字符已超过上限100000。
 
 ## 10200063 xml文件声明或属性位置设置错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1022,7 +1022,7 @@ xml文件声明或属性位置设置错误。
 
 ## 10200064 入参字符串不能为空
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1042,7 +1042,7 @@ Cannot be an empty string.
 
 ## 10200065 元素开始标记与元素结束标记未匹配使用
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1062,7 +1062,7 @@ There is no match between the startElement and the endElement.
 
 ## 10200066 编码格式错误
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1082,7 +1082,7 @@ Incorrect encoding format, only support utf-8.
 
 ## 10200067 transfer传入不支持的类型
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1102,7 +1102,7 @@ transfer转换失败，传入不支持的类型。
 
 ## 10200068 引用已释放或分离的ArrayBuffer
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1122,7 +1122,7 @@ ArrayBuffer已分离，或者ArrayBuffer为null。
 
 ## 10200070 任务组执行超时
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 
@@ -1142,7 +1142,7 @@ TaskGroup timed out.
 
 ## 10200301 加载native模块失败
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 **错误信息**
 

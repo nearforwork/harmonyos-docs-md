@@ -1,6 +1,6 @@
 # 布局约束
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 通过组件的宽高比和显示优先级约束组件显示效果，支持固定宽高比设置和响应式优先级控制两个核心特性，可解决组件变形、布局错乱等问题，提升界面显示质量。
 
@@ -13,7 +13,7 @@
 
 ## aspectRatio
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 aspectRatio(value: number): T
 
@@ -47,7 +47,7 @@ aspectRatio(value: number): T
 
 ## displayPriority
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 displayPriority(value: number): T
 
@@ -75,11 +75,11 @@ displayPriority(value: number): T
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（设置组件宽高比）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 通过aspectRatio设置不同的宽高比。
 
@@ -138,15 +138,15 @@ struct AspectRatioExample {
 
 **图1** 竖屏显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0e/v3/heQG5e5lRCa-RFbx-xka5A/zh-cn_image_0000002798153344.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=822E2DF701A9A66811BEB2BE10851C814A631F36A9D48D1D7E9BC6DB249D1989)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/30/v3/XzBxesFsQAijqbk001Lb8w/zh-cn_image_0000002801308774.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=4D68E3A00DB2ACED74AB28CCAAB56B1D41C06EA818B8E2E6229DE8A6A7F0D81C)
 
 **图2** 横屏显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/G4SO0fYjT56d-y41e-dFIQ/zh-cn_image_0000002797993414.png?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=1D30CB4E097597456706E6A7F9F1A9EFED3DA6EC091D96D7420D02010F8C4E85)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/YTdjsrkqSTGocdE6re-3HQ/zh-cn_image_0000002801148830.png?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=3B0E1A16AD7F8D346C5F088D034CCA088B6AA98B041AA59420276F1F139D6687)
 
 ### 示例2（设置组件显示优先级）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 使用displayPriority为子组件设置显示优先级。
 
@@ -208,5 +208,5 @@ struct DisplayPriorityExample {
 
 横屏显示
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/Y_E2QOJ1RxmpvwHT4hKnqQ/zh-cn_image_0000002826633285.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072820Z&HW-CC-Expire=31536000000&HW-CC-Sign=127E1483539E0A48CF07C2DD9E8C3221E1044BC160AD36D73D0C5492151B8CB5)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e7/v3/sJ3TU4tiSg29zbUC1IM5WA/zh-cn_image_0000002829708685.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060839Z&HW-CC-Expire=31536000000&HW-CC-Sign=C61BE5A3076B87C9068D0AB2D0E35A275AD4D45F97284179900773C681114627)
 

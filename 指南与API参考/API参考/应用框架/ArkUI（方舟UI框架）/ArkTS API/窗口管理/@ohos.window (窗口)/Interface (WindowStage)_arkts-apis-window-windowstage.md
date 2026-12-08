@@ -1,6 +1,6 @@
 # Interface (WindowStage)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 > 说明
 >
@@ -18,7 +18,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { window } from '@kit.ArkUI';
@@ -26,7 +26,7 @@ import { window } from '@kit.ArkUI';
 
 ## getMainWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMainWindow(callback: AsyncCallback<Window>): void
 
@@ -91,7 +91,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getMainWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMainWindow(): Promise<Window>
 
@@ -154,7 +154,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getMainWindowSync^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getMainWindowSync(): Window
 
@@ -213,7 +213,7 @@ export default class EntryAbility extends UIAbility {
 
 ## createSubWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSubWindow(name: string, callback: AsyncCallback<Window>): void
 
@@ -283,7 +283,7 @@ export default class EntryAbility extends UIAbility {
 
 ## createSubWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSubWindow(name: string): Promise<Window>
 
@@ -350,7 +350,7 @@ export default class EntryAbility extends UIAbility {
 
 ## createSubWindowWithOptions^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 createSubWindowWithOptions(name: string, options: SubWindowOptions): Promise<Window>
 
@@ -425,7 +425,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getSubWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSubWindow(callback: AsyncCallback<Array<Window>>): void
 
@@ -481,7 +481,7 @@ export default class EntryAbility extends UIAbility {
 
 ## getSubWindow^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getSubWindow(): Promise<Array<Window>>
 
@@ -535,7 +535,7 @@ export default class EntryAbility extends UIAbility {
 
 ## loadContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContent(path: string, storage: LocalStorage, callback: AsyncCallback<void>): void
 
@@ -601,7 +601,7 @@ export default class EntryAbility extends UIAbility {
 
 ## loadContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContent(path: string, storage?: LocalStorage): Promise<void>
 
@@ -670,7 +670,7 @@ export default class EntryAbility extends UIAbility {
 
 ## loadContent^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContent(path: string, callback: AsyncCallback<void>): void
 
@@ -732,7 +732,7 @@ export default class EntryAbility extends UIAbility {
 
 ## loadContentByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContentByName(name: string, storage: LocalStorage, callback: AsyncCallback<void>): void
 
@@ -820,7 +820,7 @@ export struct Index {
 
 ## loadContentByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContentByName(name: string, callback: AsyncCallback<void>): void
 
@@ -903,7 +903,7 @@ export struct Index {
 
 ## loadContentByName^11+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 loadContentByName(name: string, storage?: LocalStorage): Promise<void>
 
@@ -994,7 +994,7 @@ export struct Index {
 
 ## releaseUIContent^24+^
 
-> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | wearable 24+
+> phone 24+ | 2in1 24+ | tablet 24+ | tv 24+ | car 26.0.1+ | wearable 24+
 
 releaseUIContent(): Promise<void>
 
@@ -1061,7 +1061,7 @@ export default class EntryAbility extends UIAbility {
 
 ## on('windowStageEvent')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(eventType: 'windowStageEvent', callback: Callback<WindowStageEventType>): void
 
@@ -1115,7 +1115,7 @@ export default class EntryAbility extends UIAbility {
 
 ## off('windowStageEvent')^9+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 off(eventType: 'windowStageEvent', callback?: Callback<WindowStageEventType>): void
 
@@ -1188,7 +1188,7 @@ export default class EntryAbility extends UIAbility {
 
 ## on('windowStageLifecycleEvent')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 on(eventType: 'windowStageLifecycleEvent', callback: Callback<WindowStageLifecycleEventType>): void
 
@@ -1265,7 +1265,7 @@ export default class EntryAbility extends UIAbility {
 
 ## off('windowStageLifecycleEvent')^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 off(eventType: 'windowStageLifecycleEvent', callback?: Callback<WindowStageLifecycleEventType>): void
 
@@ -1458,7 +1458,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setDefaultDensityEnabled^12+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setDefaultDensityEnabled(enabled: boolean): void
 
@@ -1523,7 +1523,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setCustomDensity^15+^
 
-> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | wearable 18+
+> phone 15+ | 2in1 15+ | tablet 15+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setCustomDensity(density: number): void
 
@@ -1579,7 +1579,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setCustomDensity^20+^
 
-> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | wearable 20+
+> phone 20+ | 2in1 20+ | tablet 20+ | tv 20+ | car 26.0.1+ | wearable 20+
 
 setCustomDensity(density: number, applyToSubWindow?: boolean): void
 
@@ -1701,7 +1701,7 @@ export default class EntryAbility extends UIAbility {
 
 ## removeStartingWindow^14+^
 
-> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | wearable 18+
+> phone 14+ | 2in1 14+ | tablet 14+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 removeStartingWindow(): Promise<void>
 
@@ -1986,7 +1986,7 @@ export default class EntryAbility extends UIAbility {
 
 ## setImageForRecent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 setImageForRecent(imageResource: number | image.PixelMap, value: ImageFit): Promise<void>
 
@@ -2090,7 +2090,7 @@ export default class EntryAbility extends UIAbility {
 
 ## removeImageForRecent
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | wearable 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+ | wearable 26.0.0+
 
 removeImageForRecent(): Promise<void>
 

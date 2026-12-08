@@ -1,6 +1,6 @@
 # OH_ImageEffect
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+
 
 ```c
 typedef struct OH_ImageEffect OH_ImageEffect
@@ -8,7 +8,7 @@ typedef struct OH_ImageEffect OH_ImageEffect
 
 ## 概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 定义效果器结构类型。
 

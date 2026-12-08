@@ -39,7 +39,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
 
 **图1**：基础离线编辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b3/v3/P5UN-D5lT4qtbaTtFSMfRQ/zh-cn_image_0000002797992274.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8D08D98324C00C77D9DBFEE008B9B9171D924F4C565113590F9920921E09C16)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a1/v3/d4sqd2KwS7GzftseDVhs2w/zh-cn_image_0000002801147680.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=8409601D9C329AC0351A45E93152266B316348B9C7F961C8E8CFFC0BAB6C9FCA)
 
 1. 创建引擎和管线。
 
@@ -200,7 +200,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
 
 **图2**：音源分离编辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f6/v3/dE3Qz3SQQKSnLGHE4RFxnQ/zh-cn_image_0000002826632141.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=A299024E44DFC975AED3A49A936F08CEC298DAAEB0FD0FBB7B64BE5C3DF84459)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/N3p6ViPsSQSCP8FERJQYYw/zh-cn_image_0000002829707541.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=275C4B3BF1C82C1A066260F9AEA4AA9016C3ABDAD2EB2FB74B0E9E47566441A6)
 
 示例代码如下：
 
@@ -381,7 +381,7 @@ target_link_libraries(entry PUBLIC libohaudiosuite.so)
 
 **图3**：级联编辑示意图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/52/v3/c3q23lzoR7ShlilMW1Gp_w/zh-cn_image_0000002826512201.png?HW-CC-KV=V1&HW-CC-Date=20261130T072728Z&HW-CC-Expire=31536000000&HW-CC-Sign=A9FB9D6D2F1B7C5A95094FC4F1D27D4498A3E915F30F3BB9A0624249ACAE674F)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/5i_hVIndS923ZWzDzmSn2w/zh-cn_image_0000002829747481.png?HW-CC-KV=V1&HW-CC-Date=20261208T060751Z&HW-CC-Expire=31536000000&HW-CC-Sign=D329FF2CA5D61EDDC70A8996ADA6DD90D9B431054F6A246423F443A265666713)
 
 示例代码如下：
 

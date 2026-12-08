@@ -1,6 +1,6 @@
 # Path2D对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 路径对象，支持通过对象的接口进行路径的描述，并通过Canvas的[stroke](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-canvas-canvasrenderingcontext2d#stroke)接口进行绘制。
 > 说明
@@ -9,7 +9,7 @@
 
 ## addPath
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 addPath(path: Path2D): void
 
@@ -44,11 +44,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/or9yjeqESUKoImoNzPVIrg/zh-cn_image_0000002798154156.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=633EA897C6034599ECCA054CA0FA0EF27E8CF4E2A0E5519FACC84817D5569111)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/DLLgYrKWQfODTrwtLft_SQ/zh-cn_image_0000002801309584.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=64893B3C26D4052A28194B000F3E1782BF754E935D6095647709BCE3D26C51A8)
 
 ## setTransform
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 setTransform(scaleX: number, skewX: number, skewY: number, scaleY: number, translateX: number, translateY: number): void
 
@@ -87,11 +87,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fd/v3/go3axb3CQlSk8P_EmS_uQQ/zh-cn_image_0000002797994228.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=4ACDDA9ACA8598C10FC38506F67CBC877CCC167DEAEC7C1E08194EDC0AAFC808)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/75/v3/8MLeQk2KS-KJkmlT6sDaZQ/zh-cn_image_0000002801149638.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D24E2E7A5D38ED2BD639F0FC95ED036F10D4BF65B90D16DC72F10426951591D)
 
 ## closePath
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 closePath(): void
 
@@ -122,11 +122,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/pAtohYMORNWnyZRayWVKhQ/zh-cn_image_0000002826634095.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=4CCDFE1D66BE4C679548BCAB96FE303341D27BD5BF873D40CA4845E304CBE3C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/FQAQQvt-T_Ox1FDVMAwuSg/zh-cn_image_0000002829709493.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=E04EBFF9BE1EEE56AC64A8715DF221465095C3E6C41732910F8AD271DD09C2BB)
 
 ## moveTo
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 moveTo(x: number, y: number): void
 
@@ -164,11 +164,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/MbX8PLpcTkqeozeCi3P2CA/zh-cn_image_0000002826514159.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=87377C03D9C20F12C788E8867C3D6821EFE4004D0C56311A06496F475EC0BCED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ab/v3/NSvu8lQwQ9SyPi73V_4q3w/zh-cn_image_0000002829749439.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=0895DCAE4AEFD193C562BC46E4DD78C1A008757E0D521B56B247CC68AB40DD94)
 
 ## lineTo
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 lineTo(x: number, y: number): void
 
@@ -207,11 +207,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ae/v3/-RQrG6iMTASnMVOBX78f3w/zh-cn_image_0000002798154158.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=66F5264C6BE1F8F12564D9E3872BBAA852C48800068515738C9DD39E2E318122)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/94/v3/i8T00Go1SMWA-hcjbxoMKA/zh-cn_image_0000002801309586.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=EA89ED9E9806E0F99840526553C85E7EC814B1A16A81D659120A8A108D07A09B)
 
 ## bezierCurveTo
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 bezierCurveTo(cp1x: number, cp1y: number, cp2x: number, cp2y: number, x: number, y: number): void
 
@@ -251,11 +251,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/cb/v3/uAXdf2aKT7qHKC5MYz0Sxg/zh-cn_image_0000002797994230.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=5FB46111C05171541C5677D2746131A33724360AEF3C2919C6E46B20AC937705)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/K_3ob060RFmBwXHq6enJXg/zh-cn_image_0000002801149640.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C03132A5AD07B53EBE7D865B6491FF9AF8C36DEA514C04FB5A8C0F04FCC8C1D)
 
 ## quadraticCurveTo
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 quadraticCurveTo(cpx: number, cpy: number, x: number, y: number): void
 
@@ -293,11 +293,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a0/v3/cZZfUWLtRkyY3fTIUVHaIA/zh-cn_image_0000002826634097.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=9504D3B500A9FD7684A2A5DD52EEBFF8B20B9FD9831C6D528A3C7AB9DF92B246)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/4b/v3/FDsj2nqETjK5WgmKQo0Nkg/zh-cn_image_0000002829709495.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=0DFD17A89D5032BACB06CDAEF892C75904362DF9D3A531DA95DC68F01FDD5981)
 
 ## arc
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 arc(x: number, y: number, radius: number, startAngle: number, endAngle: number, counterclockwise?: boolean): void
 
@@ -336,11 +336,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/XPP_vXziT92ua-gyU5D-_A/zh-cn_image_0000002826514161.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=8040183C55E8084819129B2230BBF5450DF8EE2B43648B76DD4CDAE1BF6C2054)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f1/v3/Y5_xrRP6SI2f_Duk9g_DsQ/zh-cn_image_0000002829749441.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=17B004F5D5A20A3F9C7AF720573BA8958886372F4C16F230D6A070EA6B64C29E)
 
 ## arcTo
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 arcTo(x1: number, y1: number, x2: number, y2: number, radius: number): void
 
@@ -378,11 +378,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/48/v3/NzKjLpFORUWnl70IyfsHwg/zh-cn_image_0000002798154160.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA75D97BC2AD70F6CABFF885ADEA7F3424F334B67DF263133C6498F618C2746E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/tUJPxauTT6WTNx8M1glbFQ/zh-cn_image_0000002801309588.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=91CC57F219E975D9314B3FC7E3FBE9BCBA5599A9E1BEC9D0503881B0AD5E4771)
 
 ## ellipse
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ellipse(x: number, y: number, radiusX: number, radiusY: number, rotation: number, startAngle: number, endAngle: number, counterclockwise?: number): void
 
@@ -423,11 +423,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/87/v3/9u3pCy6TSZaLdCjVcnJR-w/zh-cn_image_0000002797994232.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=366EAC17033A1A64C77217284E046A38C9874421605C7B608FA995188722F09D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/35/v3/yHhG3Kz5QzSWL-w5v1heaQ/zh-cn_image_0000002801149642.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=F4FEC9A098F42209510E5921AD12D21A2BF5DA44BCC93B18FE1445D958B582CA)
 
 ## rect
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 rect(x: number, y: number, width: number, height: number): void
 
@@ -464,5 +464,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/Zwp0kkwCQjWaqTDdklGvQg/zh-cn_image_0000002826634099.png?HW-CC-KV=V1&HW-CC-Date=20261130T072821Z&HW-CC-Expire=31536000000&HW-CC-Sign=3E1499212FBB69D9441BE34F8B12454C80C2A5B1400EE31494228314CA0ADEA9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e3/v3/5bPmIJnnStqba5cXdBqZKA/zh-cn_image_0000002829709497.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=84DA0040681866BCBD17D76949DFA9B3FE12B219008F42344EDC3096E6901321)
 

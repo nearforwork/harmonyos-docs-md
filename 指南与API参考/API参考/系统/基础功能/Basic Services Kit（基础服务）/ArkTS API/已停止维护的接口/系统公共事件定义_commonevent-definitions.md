@@ -1,6 +1,6 @@
 # 系统公共事件定义
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本文档提供系统所定义的公共事件类型的索引。
 

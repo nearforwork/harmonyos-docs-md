@@ -1,6 +1,6 @@
 # Class (WebMessageExt)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 WebMessageExt是[WebMessagePort](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-webview-webmessageport)接口中用于接收和发送的拓展数据对象，支持多种数据类型：字符串（STRING）、数值（NUMBER）、布尔值（BOOLEAN）、二进制数据（ARRAY_BUFFER）、数组（ARRAY）和错误对象（ERROR）。该类为ArkTS侧与HTML5侧之间的跨语言消息通信提供了结构化的数据载体，通过setType/getType设置和获取数据类型，再通过对应的setter/getter方法读写具体数据。
 
@@ -15,7 +15,7 @@ WebMessageExt与WebMessagePort配合使用：WebMessagePort负责消息通道的
 
 ## getType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getType(): WebMessageType
 
@@ -31,7 +31,7 @@ getType(): WebMessageType
 
 ## getString^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getString(): string
 
@@ -55,7 +55,7 @@ getString(): string
 
 ## getNumber^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getNumber(): number
 
@@ -79,7 +79,7 @@ getNumber(): number
 
 ## getBoolean^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getBoolean(): boolean
 
@@ -103,7 +103,7 @@ getBoolean(): boolean
 
 ## getArrayBuffer^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getArrayBuffer(): ArrayBuffer
 
@@ -127,7 +127,7 @@ getArrayBuffer(): ArrayBuffer
 
 ## getArray^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getArray(): Array<string | number | boolean>
 
@@ -151,7 +151,7 @@ getArray(): Array<string | number | boolean>
 
 ## getError^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 getError(): Error
 
@@ -175,7 +175,7 @@ getError(): Error
 
 ## setType^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setType(type: WebMessageType): void
 
@@ -200,7 +200,7 @@ setType(type: WebMessageType): void
 
 ## setString^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setString(message: string): void
 
@@ -225,7 +225,7 @@ setString(message: string): void
 
 ## setNumber^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setNumber(message: number): void
 
@@ -250,7 +250,7 @@ setNumber(message: number): void
 
 ## setBoolean^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setBoolean(message: boolean): void
 
@@ -275,7 +275,7 @@ setBoolean(message: boolean): void
 
 ## setArrayBuffer^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setArrayBuffer(message: ArrayBuffer): void
 
@@ -300,7 +300,7 @@ setArrayBuffer(message: ArrayBuffer): void
 
 ## setArray^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setArray(message: Array<string | number | boolean>): void
 
@@ -325,7 +325,7 @@ setArray(message: Array<string | number | boolean>): void
 
 ## setError^10+^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 setError(message: Error): void
 

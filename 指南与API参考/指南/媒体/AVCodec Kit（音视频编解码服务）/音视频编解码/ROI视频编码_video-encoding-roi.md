@@ -75,7 +75,7 @@ ROI是一个矩形区域，Top,Left和Bottom,Right分别定义了ROI的区域在
 
 **图1：ROI坐标和最大允许面积占比示意图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/JA-qOgfIQr2ud1OPzz6kig/zh-cn_image_0000002826632155.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=C51B28E5BE204448F92DF7079D6C027F8876403C523CCE6BC6B0A435073D0447)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3d/v3/HUTVJxRpQRGHY9QUKtBSOQ/zh-cn_image_0000002829707555.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=1705C13C70C7DA1CE91356516DE2454597EBC8A5C3DCA8EC74913546D9078C3D)
 
 ## 生效机制说明
 
@@ -116,7 +116,7 @@ Surface模式下，相机将视频帧输出到OH_NativeImage的Surface上，开�
 
 **图2：NativeBuffer元数据接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/bd/v3/bmv4y0x0ReqSZIJUBB980g/zh-cn_image_0000002826512215.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=562550743E34F3A0A8499E0A7F660AA77296A4AC349E20889025EEA91A6AC590)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/31/v3/GogVoJF7TR-ipt10cAODSQ/zh-cn_image_0000002829747495.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=816DEA6EFF38A66F5083672C9066DCA16397D2F83209FEECE4A31E775C8800DF)
 
 详细开发步骤如下：
 
@@ -262,7 +262,7 @@ Surface模式下，相机将视频帧输出到OH_NativeImage的Surface上，开�
 
 **图3：编码输入参数回调接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d4/v3/8zC4FvCxQnKqLkwQq4LLzw/zh-cn_image_0000002798152216.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=AF6182C331684E2B7C03C0DAC1624BF32C7DCD626829439431A7B2B90736B7A0)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f4/v3/ZnwyhZD1Q2uC1_vL2zHL1Q/zh-cn_image_0000002801307644.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=84E15A82F86C0FBD7719FCFFA7C134AD92E6D1186485736CCAB064A80BF8AACD)
 
 详细开发步骤如下：
 
@@ -362,7 +362,7 @@ Buffer模式下，视频帧通过OH_VideoEncoder_PushInputBuffer送入编码器�
 
 **图4：编码输入Buffer回调接口配置ROI流程图**
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/71/v3/T5Ptqn2VQS2DiDv62W_t5w/zh-cn_image_0000002797992290.png?HW-CC-KV=V1&HW-CC-Date=20261130T072727Z&HW-CC-Expire=31536000000&HW-CC-Sign=14971923FBE1C659CE41937443E023FD0CDB848FB262D73EF53103C68A0B64EA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/57/v3/x7Srhd7iRUiEBw5t1Oiaeg/zh-cn_image_0000002801147696.png?HW-CC-KV=V1&HW-CC-Date=20261208T060752Z&HW-CC-Expire=31536000000&HW-CC-Sign=7B7AB67B4D903A2D38DF4E4A3E826A0DC682D58D681C12EA71AEB34B20717807)
 
 详细开发步骤如下：
 

@@ -1,6 +1,6 @@
 # @ohos.pluginComponent (PluginComponentManager)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 本模块供插件组件的使用方请求组件与数据，供提供方发送组件模板和数据。
 
@@ -37,7 +37,7 @@ sequenceDiagram
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { pluginComponentManager } from '@kit.ArkUI';
@@ -45,7 +45,7 @@ import { pluginComponentManager } from '@kit.ArkUI';
 
 ## PluginComponentTemplate
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 插件组件模板参数。
 
@@ -60,13 +60,13 @@ import { pluginComponentManager } from '@kit.ArkUI';
 
 ## pluginComponentManager
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 插件组件管理器，提供插件组件的请求、推送和事件监听等管理能力。
 
 ### KVObject
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type KVObject = { [key: string]: number | string | boolean | [] | KVObject }
 
@@ -82,7 +82,7 @@ type KVObject = { [key: string]: number | string | boolean | [] | KVObject }
 
 ### PushParameters
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用pluginComponentManager.push方法时需要传递的参数。
 
@@ -100,7 +100,7 @@ type KVObject = { [key: string]: number | string | boolean | [] | KVObject }
 
 ### RequestParameters
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 使用pluginComponentManager.request方法时需要传递的参数。
 
@@ -117,7 +117,7 @@ type KVObject = { [key: string]: number | string | boolean | [] | KVObject }
 
 ### RequestCallbackParameters
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 pluginComponentManager.request方法接收到的回调结果。
 
@@ -133,7 +133,7 @@ pluginComponentManager.request方法接收到的回调结果。
 
 ### RequestEventResult
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 注册request监听方法后，接收到请求事件时回应请求的数据类型。
 
@@ -149,7 +149,7 @@ pluginComponentManager.request方法接收到的回调结果。
 
 ### OnPushEventCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnPushEventCallback = (source: Want, template: PluginComponentTemplate, data: KVObject, extraData: KVObject) => void
 
@@ -185,7 +185,7 @@ const onPushListener = (source: Want, template: PluginComponentTemplate, data: p
 
 ### OnRequestEventCallback
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type OnRequestEventCallback = (source: Want, name: string, data: KVObject) => RequestEventResult
 
@@ -231,7 +231,7 @@ const onRequestListener = (source: Want, name: string, data: pluginComponentMana
 
 ### pluginComponentManager.push
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 push(param: PushParameters , callback: AsyncCallback<void>): void
 
@@ -283,7 +283,7 @@ pluginComponentManager.push(
 
 ### pluginComponentManager.request
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 request(param: RequestParameters, callback: AsyncCallback<RequestCallbackParameters>): void
 
@@ -335,7 +335,7 @@ pluginComponentManager.request(
 
 ### pluginComponentManager.on
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 on(eventType: string, callback: OnPushEventCallback | OnRequestEventCallback): void
 
@@ -379,7 +379,7 @@ pluginComponentManager.on("request", onRequestListener);
 
 ## external.json文件说明
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 external.json文件由开发者创建。external.json中以键值对形式存放组件名称以及对应的模板路径。以组件名称name作为关键字，对应的模板路径作为值。
 

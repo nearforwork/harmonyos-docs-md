@@ -19,7 +19,7 @@
 
 在开始播放音频前，获取系统的输出设备信息并展示。当设备发生变化时，同步更新设备列表。例如，当蓝牙耳机上线时，将蓝牙耳机添加到设备列表中；当蓝牙耳机下线时，将蓝牙耳机从设备列表中移除。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c0/v3/HemRJU86TZOLOslbzZnLwQ/zh-cn_image_0000002548392057.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=FA22F3DF4E59EBFD7D07A8111677B72C32EA28BB0C781C1242203BEACD08EEE0 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/de/v3/q2XLvj7XTICv1Vljow0L2w/zh-cn_image_0000002829204769.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=FD135C65C60A7E7CFA6E2CFA882DCFA73EFA85A4DC7B99C27B1F6D7764AD5BEB "单击放大")
 
 ### 实现原理
 
@@ -27,7 +27,7 @@
 
 整体流程如图：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5d/v3/OwcDTOo_T2GJ7-SXD0QE4A/zh-cn_image_0000002548512059.png?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=42788FCF7E90E6E8F7F7FE3C065C808202EB1822FBEFB700285B4D0699CADD9A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/05/v3/T2BsQcZKS8CHO5maKLGKWA/zh-cn_image_0000002800524956.png?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=E0CB7E176CF6FC0C294E15E603692FCF698FA92388A100D763BFDCA381614AB9)
 
 ### 开发步骤
 
@@ -181,7 +181,7 @@
 
 音频流类型对输出设备的选择具有决定性影响，对于不同类型的音频流，系统会自动选择相应的输出设备。例如音频流类型是STREAM_USAGE_VOICE_COMMUNICATION时，系统使用听筒作为音频输出设备。为了提升交互的灵活性，应用可以提供主动切换播放设备的交互入口。下图中底部右侧的按钮，用于展示系统组件的使用方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e2/v3/KL0R13kqQD2nTlTSF4SDoA/zh-cn_image_0000002516872178.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=80A7FD78C2C3680D8245CF83078B28940FB3CCDFA798024483BC12D52F9376C4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/eb/v3/EgB1fiN0T5iVKfvBD7PsMw/zh-cn_image_0000002829084825.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=169FCCB07549E79C28FA9CD8229210F196E56388E44B693755D3AB5480DFC3F7 "单击放大")
 
 ### 实现原理
 
@@ -222,7 +222,7 @@
 
 当应用不希望用户通过系统组件手动切换输出设备时，可以使用AudioRenderer API实现设备的切换。例如在应用需要根据使用场景自动切换输出设备或自动设置不同的默认设备时。下图中底部右侧的按钮，在不选择AVCastPicker系统组件时，用于展示AudioRenderer API的使用方法。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/tStPSjC9SoyqYVai6kBMJg/zh-cn_image_0000002516712260.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=44E2207FB4BA76F57D8E732594305F197506AE8DD2F429C8E8541A7AD0837C49 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/65/v3/dRIu-78wTsGv5GEPJ6LKKw/zh-cn_image_0000002829204767.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=6E90819870DB23569C11C2F5A1DFAF67C8C8D8C7301F122B133C5BF72BA23A3A "单击放大")
 
 ### 实现原理
 
@@ -250,7 +250,7 @@
 
 当系统出现音频输出设备的上下线、用户主动切换设备、设备抢占或设备选择策略变更等场景，导致音频流输出设备变更时，应用可以根据需要做出对应的处理。例如，在音乐播放过程中摘下耳机，输出设备将从蓝牙耳机切换至手机扬声器，此时应暂停播放，以避免音乐外放。如下图所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/0/v3/LePU4kLqTtK46PFZy6HXoQ/zh-cn_image_0000002548392059.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=D1DFA94DF44E288EC55DEAA1CDE8510E91FBEF93925DD04C67B46E7668CDB225 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/1X0MAncKSmWlGd8hF7w9Mg/zh-cn_image_0000002800684906.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=DCE298B7EAB13AAFCEF673ED42E3C92BA667DF908D476923B6E1E73F14A0B14D "单击放大")
 
 ### 实现原理
 
@@ -307,7 +307,7 @@ AudioRenderer的[on('outputDeviceChangeWithInfo')](https://developer.huawei.com/
 
 当应用直接持有AudioRenderer对象时，可以[通过API切换输出设备](#section914181801319)；当应用不直接持有AudioRenderer对象，但需要通过API接口切换输出设备时，可以使用[Interface (AudioSessionManager)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-audio-audiosessionmanager)管理音频输出设备。例如在使用播放器的SDK播放音频流或使用[Interface (AVPlayer)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/arkts-apis-media-avplayer)/[SoundPool (音频池)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-inner-multimedia-soundpool)播放音频流时。下图中设备列表的"设置"按钮便是基于AudioSessionManager的能力实现输出设备的切换。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1f/v3/w54yut17Rpeio3GfR4a7gA/zh-cn_image_0000002548512061.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080533Z&HW-CC-Expire=31536000000&HW-CC-Sign=9D69503EBEDD4A7C3D318D6F62805C106CA3B498BB93FE64D567EF4D5F3A5BA4 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/tGx6TTdvQiClr8ViigHT2g/zh-cn_image_0000002829084821.gif?HW-CC-KV=V1&HW-CC-Date=20261207T043205Z&HW-CC-Expire=31536000000&HW-CC-Sign=9DE93E757A9FCEECFB4973EB2E1701650E538790A451109CB59852BE44448138 "单击放大")
 
 ### 实现原理
 

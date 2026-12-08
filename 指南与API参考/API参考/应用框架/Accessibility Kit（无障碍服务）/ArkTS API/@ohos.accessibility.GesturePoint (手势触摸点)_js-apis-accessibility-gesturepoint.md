@@ -1,6 +1,6 @@
 # @ohos.accessibility.GesturePoint (手势触摸点)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 GesturePoint表示手势触摸点，是构成手势路径GesturePath的基本单元。
 
@@ -11,7 +11,7 @@ GesturePoint表示手势触摸点，是构成手势路径GesturePath的基本单
 
 ## 导入模块
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 ```ts
 import { GesturePoint } from '@kit.AccessibilityKit';
@@ -19,7 +19,7 @@ import { GesturePoint } from '@kit.AccessibilityKit';
 
 ## GesturePoint
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 表示手势触摸点，是构成GesturePath路径节点的基本单元，用于定义辅助功能注入手势轨迹中的触摸位置。详细使用方式请参见[GesturePath](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-accessibility-gesturepath)。
 
@@ -27,7 +27,7 @@ import { GesturePoint } from '@kit.AccessibilityKit';
 
 ### 属性
 
-> phone | 2in1 | tablet | wearable
+> phone | 2in1 | tablet | car | wearable
 
 |名称|类型|只读|可选|说明|
 |:--------|:-----|:-|:-|:----------------|
@@ -36,7 +36,7 @@ import { GesturePoint } from '@kit.AccessibilityKit';
 
 ### constructor^(deprecated)^
 
-> phone 12+ | 2in1 13+ | tablet 12+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | car 26.0.1+ | wearable 18+
 
 constructor(positionX: number, positionY: number)
 

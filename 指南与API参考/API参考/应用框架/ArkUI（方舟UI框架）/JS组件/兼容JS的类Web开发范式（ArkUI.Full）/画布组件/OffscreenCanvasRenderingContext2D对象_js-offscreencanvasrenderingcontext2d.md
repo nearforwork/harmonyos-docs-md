@@ -1,6 +1,6 @@
 # OffscreenCanvasRenderingContext2D对象
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -10,7 +10,7 @@
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持与[CanvasRenderingContext2D对象](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-components-canvas-canvasrenderingcontext2d)相同的属性外，还支持如下属性：
 
@@ -73,17 +73,17 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/rXLi6f0bR8i73PZFRk1sLQ/zh-cn_image_0000002826514163.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=FBAAEE180CCC81BCAE5536CDEB2B8FCDA03E7247DAE7757837E9103713A2D209)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a2/v3/agybVjaORHmpgcXA0dts1Q/zh-cn_image_0000002829749443.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=A61F76A163FDF832FC2C3D0FCDC23FFF1F7A8C5862AFC0FBC4B8B944D9371705)
 
 ## 方法
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 除支持与CanvasRenderingContext2D对象相同的方法外，还支持如下方法：
 
 ### isPointInPath
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 isPointInPath(path?: Path2D, x: number, y: number): boolean
 
@@ -158,11 +158,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/44/v3/n0BxQ5gAQbyo7Of1YwGkEg/zh-cn_image_0000002798154162.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=A652C21CAE96249900AEE3BF197632BFBB50E45B878C0679412FC79E62DD42ED)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/85/v3/EanksOj9R-i11MahijvkLQ/zh-cn_image_0000002801309590.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=146A5D577A6C0554BB95FC2EC9BA3068406138B6758D6E55DE29612AC10980FF)
 
 ### isPointInStroke
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 isPointInStroke(path?: Path2D, x: number, y: number): boolean
 
@@ -237,11 +237,11 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ff/v3/QJBtqPm_RV2fz8IecrHlCA/zh-cn_image_0000002797994234.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=84618E493C3E17349F2B0BF3CBDFFFC83B677AA72E00B577E3BE2B85297434C3)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/46/v3/1tDEWJulR4OWsyApXwwcyg/zh-cn_image_0000002801149644.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A1AD87A66953E030B55AC7CAD59DCF53CD15EF16E458584618396D0F21AFBB9)
 
 ### resetTransform
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 resetTransform(): void
 
@@ -309,5 +309,5 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f3/v3/vUNjp7JLQ1GMRGqBLAdtig/zh-cn_image_0000002826634101.png?HW-CC-KV=V1&HW-CC-Date=20261130T072815Z&HW-CC-Expire=31536000000&HW-CC-Sign=1AD69B89114D38EFE3EC4BA8DE160812CCE98A35DB9B90D43B77A5735286081A)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/KNyH633jTMOuoaVscY5Ieg/zh-cn_image_0000002829709499.png?HW-CC-KV=V1&HW-CC-Date=20261208T060841Z&HW-CC-Expire=31536000000&HW-CC-Sign=CA561FC42CB8815D23D63A1EEB204532D6A951035AFBFAF849524680F8D1CD09)
 

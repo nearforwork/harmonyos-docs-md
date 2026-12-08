@@ -6,11 +6,13 @@
 
 在一定时延水平以上，时延越短越好，当时延小于一定水平后，用户的流畅体验不再继续提升。建议应用或元服务内点击操作响应时延应≤100ms，应用或元服务内点击操作完成时延≤900ms，更多体验建议，请参考指南[应用性能体验建议](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/performance-experience-suggestions)。本文将给出时延问题常见优化方案。
 
-**图1**点击完成起止点示意图   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/91/v3/oZJHpbnxQW67Z3WCm9nTYg/zh-cn_image_0000002229337521.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=4DF99F5AF5377C03A52C64D25503A98780622153B2D893745B0E4C4E6DA086DA "点击放大")
+**图1** 点击完成起止点示意图
 
-**图2**页面转场过程解析   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d3/v3/dz11fGAkQMyzJ1NRAjaihA/zh-cn_image_0000002229452017.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=5D0A72C5B4A6E984080AD1A62D04B29E2A9B9A1939495D804EE4935D89EF8270 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/P2O-f59gRkKXv10AcIzsMA/zh-cn_image_0000002800783512.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=4A7980D6CEF1928A6775A153FC87550B35464AB14AA9A1E1971153CCDB9A76FA)
+
+**图2** 页面转场过程解析
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ec/v3/WOpxtWHHSb6hPTtRcSC8PQ/zh-cn_image_0000002829343371.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=A8B5037F76103132607E5ACC570A7466F3FC0EBECCD10D42C700AABC62857E49)
 
 ## 常见时延问题优化方案
 
@@ -22,50 +24,55 @@
 
 应用进入该页面时，根据每条消息的元素数据，呈现出不同的样式内容。
 
-**图3**留言箱列表界面
+**图3** 留言箱列表界面
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/-iAEZ-GpScefNWoUn32ldg/zh-cn_image_0000002229337533.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=1547B663059C8FC79569CDD8C85ED8C51122CB780B82C3948DC26ED5C84AE615 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/98/v3/7vFoNcnoTdOl2hnBL5TUXQ/zh-cn_image_0000002829303323.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9E6C1760A6C5AF31121D06717BD1FCC690A0C59DE4B16EF9A90687568EFC4FCC)
 
 分解关系结构后，单个子项界面由6个构成元素组成，元素排列以线性风格为主，使用的组件包括Image、Badge和Text。
 
-**图4**单个ListItem界面示意
+**图4** 单个ListItem界面示意
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/JCGmOvnjTRSJropdC5S-1w/zh-cn_image_0000002193852136.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=A0CB6852E701D828ED5D6FDFAB20B19B969811663F2C72143C99EAF031B27417 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/be/v3/JQLpSBXYRpO_ZSSMSaUGOQ/zh-cn_image_0000002800943442.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5C96DF0EE71907E0BF850706D785EB82AB2CAA3A867A8B2CF185B6F3145BBC90)
 
 **具体实现**
 
 * 熟悉弹性布局的开发者，得到需求后会第一时间使用Flex容器实现。界面主体呈线性结构，使用Flex作为包裹父容器，依次将横向纵向的元素添加进去，并设置其样式属性。通过DevEco Studio内置ArkUI Inspector工具，得到布局代码对应的视图树。实现结果从根节点到元素叶子节点最深处有6层，组件数目为15。这种实现方式，由于Flex容器默认情况下存在shrink等行为，绘制时会二次布局，造成页面渲染上的性能劣化。
+
 * 接下来采用相对布局优化实现。先将左侧头像添加到容器中，然后锚定其位置，逐一在右侧添加其他元素。实现结果使用工具观察，发现层级相对减少，最终实现的层级是3层。同时，借助相对布局，子元素结构扁平化，容器也相对减少，进一步优化了页面的构建渲染时间。
 
-**图5**Flex布局下的界面层级关系   
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/pFdwq-eqREKR_R-THvYhCQ/zh-cn_image_0000002229452013.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BB98AB440CE799B2AC288D12F86D1BF8E3645E510FAECCFE19DF645983D3A16)
+**图5** Flex布局下的界面层级关系
 
-**图6**相对布局下的界面层级关系
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ee/v3/U4AWVGS2Ryal8Uatsevokg/zh-cn_image_0000002800783514.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8C84B37717FECE4CBACC9863DDDD74E7259B3BE24055693606F7C11551562185)
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/dd/v3/PbpZiMZtR_WRgLqr0jkPQg/zh-cn_image_0000002229452029.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=228C5CE171B114F1E90435BEA401D94FFDA14B426203544B931EB01C4FFFC057)
+**图6** 相对布局下的界面层级关系
+
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/h8IWiKxtT1ud0x40VXsdBA/zh-cn_image_0000002829343373.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=9056F03FDAA41BC5779E167C4D4057F30167BF66F250CAF104853CE521B34CCD)
 
 **统计分析**
 
 在不同布局下，相同界面效果所需的组件数和嵌套层数不同。对本案例场景下的留言箱进行拆分，可以得到以下数目对比：
 
-|  |组件数目|嵌套数目|
+**表1** **不同布局下的数目对比**
+
+| |组件数目|嵌套数目|
 |:-------|:---|:---|
 |Flex实现方式|15|6|
 |相对布局实现方式|9|3|
-[**表1** **不同布局下的数目对比**]
 
 使用相同数据测试，记录从上一页面点击启动到留言箱列表渲染的响应时延，对比结果如下表：
 
-|  |256条数据|512条数据|1024条数据|
+**表2** **不同布局下的列表界面响应时长**
+
+| |256条数据|512条数据|1024条数据|
 |:-------|:-----|:-----|:------|
 |Flex实现方式|308ms|570ms|1096ms|
 |相对布局实现方式|249ms|499ms|986ms|
 |优化百分比|19.2%|12.5%|10.0%|
-[**表2** **不同布局下的列表界面响应时长**]
 
 从最后统计的数据来看：
 
 * 形态单一的案例中，响应时长降低50ms以上，优化比提升10%以上。减少组件渲染数目和布局嵌套层级，有助于提升应用UI的绘制性能，减少响应时延。
+
 * 随着加载数据量的提升，优化时长占比下降。列表在加载大量数据时，存在其他性能瓶颈，需要结合更多优化方法提升性能表现。
 
 在实际开发中，简化布局结构和精简相关元素（包括绘制的子元素及其父容器）可以提升UI的响应速度。
@@ -88,7 +95,7 @@
 
 在目标页面的aboutToAppear()中，使用TaskPool启动子线程加载城市数据，实现并发：
 
-```screen
+```typescript
 @Concurrent
 function computeTask(): string[] {
   let array: string[] = []
@@ -131,11 +138,12 @@ struct CityList {
 
 使用Profiler Time工具，分别测试不同数量级别下的响应时长，得到结果如下：
 
-|  |500条数据|1000条数据|2000条数据|4000条数据|
+**表3** **不同数据量的响应时长**
+
+| |500条数据|1000条数据|2000条数据|4000条数据|
 |:-|:-----|:------|:------|:------|
 |串行|49ms|94ms|296ms|780ms|
 |并发|48ms|86ms|140ms|172ms|
-[**表3** **不同数据量的响应时长**]
 
 在该场景下，如果数据量小于1000，串行加载的用户体验可以保持良好。但随着城市数据量的增加，当数据量超过1000条时，响应时间显著增加，用户体验开始恶化。从手指抬起到页面转场进入列表页的第一帧画面，会出现明显的响应迟滞。
 
@@ -149,7 +157,7 @@ struct CityList {
 
 修改前代码：
 
-```screen
+```typescript
 for (let i = 0; i < count; i++) {
   let tmp: AccountData = {
     id: 0,
@@ -170,7 +178,7 @@ for (let i = 0; i < count; i++) {
 
 修改后代码：
 
-```screen
+```typescript
 const idIndex = resultSet.getColumnIndex("id");
 const accountTypeIndex = resultSet.getColumnIndex("accountType");
 const typeTextIndex = resultSet.getColumnIndex("typeText");
@@ -195,11 +203,12 @@ for (let i = 0; i < count; i++) {
 
 使用Profiler Time工具，分别测试不同数量下的响应时长，得到结果如下：
 
-|  |50条数据|500条数据|5000条数据|
+**表4** **不同数据量的响应时长**
+
+| |50条数据|500条数据|5000条数据|
 |:--|:----|:-----|:------|
 |修改前|72ms|97ms|157ms|
 |修改后|72ms|92ms|110ms|
-[**表4** **不同数据量的响应时长**]
 
 由此可以看出，在使用数据库时，需要关注相关API调用的潜在频率。
 
@@ -243,7 +252,7 @@ let previewOutput: camera.PhotoOutput;
 
 启动setTimeout异步延迟操作，在200毫秒后调用release释放并关闭相机。通过"停止拍摄进程>并发执行：暂停并释放相机会话>关闭和释放预览及拍照的输入输出对象>清空相机管理对象"的过程，确保应用程序在不再使用相机时能够有效管理并回收所有相机资源。移除await关键字应用于相机资源释放操作，允许异步并发执行，减少主线程阻塞，提升应用性能和响应速度。
 
-```screen
+```typescript
 let cameraOutput: camera.PreviewOutput;
 let cameraInput: camera.CameraInput;
 let captureSession: camera.PhotoSession;
@@ -276,11 +285,12 @@ let previewOutput: camera.PhotoOutput;
 
 **性能比对**
 
+**表5** 不同释放逻辑下的耗时
+
 |操作逻辑|trace图识别耗时|备注|
 |:-----------|:---------|:----------------------------------------|
 |直接关闭与释放（修改前）|457.5ms|在onPageHide中直接执行相机关闭与释放操作|
 |延时关闭与释放（修改后）|85.6ms|在onPageHide中使用setTimeout延迟200ms后执行关闭与释放操作|
-[**表5**不同释放逻辑下的耗时]
 
 两组数据显示，合理运用延时策略能够显著提高函数执行效率，是优化相机资源管理和关闭操作性能的有效方法，有助于提升整体用户体验。
 
@@ -343,11 +353,11 @@ struct PanGestureExample {
 
 利用Profiler工具分析得到的trace图，重点关注两个trace标签：DispatchTouchEvent表示点击事件，PanGesture表示事件响应。追踪流程从应用侧的DispatchTouchEvent（type=0，表示手指接触屏幕）标签开始，到PanGesture（事件响应）的变化，整个过程耗时145.1毫秒。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d6/v3/R8fBl3HMRgyqn0mVN1HcOA/zh-cn_image_0000002229337529.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=B0EF437BA9E8FD21FD7EE4D099EF7596CD2D492630C4A65C98C0D2732DC850A6 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f/v3/zveNuLKHRlav7_EBkYLn_Q/zh-cn_image_0000002829303325.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D3E49D322976974E6C908AE349C783DFE9925400D11DBCD8E240D351DFF9B042)
 
 日志关注从应用接收TouchDown事件到pan识别的耗时，该过程耗时127ms。注：日志信息和trace图非同一时间获取，性能数据存在差异，提供的数值仅供参考。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/33/v3/ri7-Fwx2QXK6rj7sasZNhw/zh-cn_image_0000002229452021.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=D5B09532E4CA9175C36AC38135D820CF9B9BE3EDAE8BEFAC3FF00241D1614D01 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/oTAZH1vhReC7bjYn0EFY-Q/zh-cn_image_0000002800943444.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=5306BE4954DD145EAB2C6AC1581A1E3FAEC6511572002F1ED0B213F35E0E2FC3)
 
 针对该组件，其拖动手势识别距离可以调整到更合适的数值，这里优化后，指定触发拖动手势事件的最小拖动距离为4vp，代码如下：
 
@@ -360,19 +370,20 @@ Button('修改PanGesture触发条件')
 
 同样采用Profiler工具分析trace图，得到对应耗时38.4ms
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/86/v3/G6z36rXZRDmU_SScFbM1uw/zh-cn_image_0000002194011720.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=900F55FB1C2BB9014D433BDB683DBEDAE5D2E58F184FBD78DC87138B459F2A11 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3e/v3/p25r03SfTiO6Jk5i2XSUaQ/zh-cn_image_0000002800783516.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=8E845CD2C0CED4319E5C2E3DF21D4794BD06060D911C765F6EC8C5F23FA6B319)
 
 对应日志过程耗时42ms。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/74/v3/WcinKIqtTXKxCOyPG1lOPQ/zh-cn_image_0000002229452025.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=61B8C0CDD3158898A4445BADE1C819FEAE98883C30FA5F4CA7ECDF2BCF39FEBB "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5c/v3/OtO61cVPSTSx-IRFmOEbbQ/zh-cn_image_0000002829343375.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=149C3FC3B4BF3B51D3B4C2CD00904AA110A7D9C58D810176EF9CDFAEF4C37453)
 
 **性能比对**
+
+**表6** 不同拖动识别距离下的耗时
 
 |拖动距离设置|trace图识别耗时|日志识别耗时|备注|
 |:---------------|:---------|:-----|:---------------------------------|
 |最小拖动距离100vp（修改前）|145.1ms|127ms|最小拖动距离过大可能导致滑动脱手和响应时延慢等问题，从而导致性能劣化|
 |最小拖动距离4vp（修改后）|38.4ms|42ms|设置合理的拖动距离可以优化性能|
-[**表6**不同拖动识别距离下的耗时]
 
 两组数据对比显示，适当减小拖动距离可显著提升执行效率，有效优化响应时延，从而显著改善整体用户体验。本案例通过设置较大和较小的拖动距离进行对比得出结论。设置过小的拖动距离容易导致误触等问题，建议开发者根据具体应用场景进行合理设置。
 
@@ -383,19 +394,23 @@ Button('修改PanGesture触发条件')
 该示例场景：从留言箱的列表项点击后，执行切换进入个人页。在这一过程中，使用了三个动画组成其完整过程：
 
 * 在整体界面的切换过程，使用系统平台的转场动画，两个界面通过横向滑动完成切换。
+
 * 转场动画中添加头像移动缩放的共享元素动画，体现响应元素的切换。
+
 * 在个人页列表加载前，添加了列表轮廓的骨架图闪烁动画，让用户感知新页面的加载动态。
 
-**图7**场景实例图
+**图7** 场景实例图
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/emvfjh0_TOmF6_ivdHg3dw/zh-cn_image_0000002193852132.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=5594C1B73DC6B6B09257E9ED9A2CE07DD682FBE3ED0EF6955C2EACA06FCE19E1 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/aQVgGA3mSxGl8LT1mGGqPA/zh-cn_image_0000002829303327.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=6ACAD2E1AC34E7243E7D7CBE9EF82C4EF794785F05D235EADD7BC6E2C206AD65)
 
 **具体实现**
 
 用router+sharedTransition+animateTo()的组合实现，具体操作思路如下：
 
 1. 在两个页面中设置pageTransition()转场动画参数，然后在列表页头像的点击事件中添加router跳转，实现列表页到个人页的转场动画效果。
+
 2. 在两个页面的头像组件Image中添加属性sharedTransition，并赋予相同的id以进行唯一匹配。同时，添加共享元素动画的时间等相关参数，实现头像从列表页向个人页移动的动画效果。
+
 3. 根据个人页内容的版面样式，实现一个骨架图组件，并使用animateTo()添加反复渐显渐隐的动画行为。在个人页组件onAppear()时呈现该动画，具体内容刷新后隐藏动画元素。
 
 **关键代码**
@@ -485,8 +500,10 @@ build() {
 常见的页面转场动画时长参数有：
 
 1. [Tabs](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs)组件设置TabContent切换动画时长，即[animationDuration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#animationduration)属性。
+
 2. [Swiper](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper)组件设置子组件切换动画时长，即[duration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-swiper#duration)属性。
-3. [页面间转场 (pageTransition)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-page-transition-animation)设置转场动画时长，即[PageTransitionOptions对象说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-page-transition-animation#pagetransitionoptions对象说明)对象中的duration字段。
+
+3. （[页面间转场 (pageTransition)](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-page-transition-animation)）设置转场动画时长，即[PageTransitionOptions对象说明](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-page-transition-animation#pagetransitionoptions对象说明)对象中的duration字段。
 
 使用Tabs组件进行页面切换时，当不设置BottomTabBarStyle时默认[animationDuration](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-tabs#animationduration)属性有300ms的动画时长，当该属性值设置过长时会导致完成时延变大。接下来将该属性值分别设置为100ms与1000ms来探究animationDuration属性对完成时延的影响。
 
@@ -555,7 +572,7 @@ struct TabsPositiveExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/49/v3/FVOMfL_UT4uKAFGtmBr_Bw/zh-cn_image_0000002229337537.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=75F6E2803B56727C57D78A1B82BE7763C37CFFFFDCE3DC9BC312A04257B4D790 "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/3a/v3/yBdHczEMS7yGeHOq-pFOfQ/zh-cn_image_0000002800943446.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D0AE51AA5871A944E0E064B1C82FFF18E8AF30FE47D564C1B9DC81222FEBF72C)
 
 实验二：设置animationDuration为1000ms
 
@@ -586,18 +603,20 @@ struct TabsNegativeExample {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a6/v3/CC5i6mAySqyiYIYxZhN9tA/zh-cn_image_0000002229337525.png?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=52EE71BA62DF1A411B40213A4086C8F3BC9B51ACC16F05029430B6821E298B2A "点击放大")
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/7Pg_HnX5SpqdH0TIO6dfOg/zh-cn_image_0000002800783518.png?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=D41B9F103F886018439392844DE26138BA751BA919048C71A169F914FF2C328C)
+
+**表7** 运行效果图
 
 |设置animationDuration为100ms|设置animationDuration为1000ms|
-|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/82/v3/uDeCx4HtR96BQtxP5joUCg/zh-cn_image_0000002229452033.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=2481B491013EE0FC2FEDEF5DD0D5D9B9A870013781AAF14699D84DB3C775B36E "点击放大")|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/8Oavb0esSoO4EG8AV6alqg/zh-cn_image_0000002194011716.gif?HW-CC-KV=V1&HW-CC-Date=20261130T080535Z&HW-CC-Expire=31536000000&HW-CC-Sign=BF7023A499325575A9F3B384CADFCE326A694AB7B72585B51B033A25F3762320 "点击放大")|
-[**表7**运行效果图]
+|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d5/v3/_jlqgnwkT0Wj1iKpkUJoBQ/zh-cn_image_0000002829343377.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=C3F9B273EBCF10CF7CC3DBB78ED031F0F4938855EB4212DE15C7B120E7E9931E)|![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/_shglVSmTjyV31ugU5vHmw/zh-cn_image_0000002829303329.gif?HW-CC-KV=V1&HW-CC-Date=20261208T090630Z&HW-CC-Expire=31536000000&HW-CC-Sign=DF4EB81FC3E9F22C28183CE06703C20E60ADA554B6EDEC7CA3347B9E8AB677B5)|
+
+**表8** animationDuration属性值对比
 
 |animationDuration属性值|完成时延|
 |:-------------------|:---------|
 |100ms|99ms39μs|
 |1000ms|1s7ms693μs|
-[**表8**animationDuration属性值对比]
 
 通过减少animationDuration属性的数值，可以减小Tabs组件切换动画的完成时延。如果不设置BottomTabBarStyle样式，动画时长默认为300毫秒。开发者可以根据实际业务场景，适当降低该动画时长，以提高应用性能。
 

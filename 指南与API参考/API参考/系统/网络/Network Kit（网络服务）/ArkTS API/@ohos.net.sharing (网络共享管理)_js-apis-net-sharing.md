@@ -1,6 +1,6 @@
 # @ohos.net.sharing (网络共享管理)
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 网络共享管理模块用于将设备网络连接共享给其他连接设备。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```js
 import { sharing } from '@kit.NetworkKit';
@@ -17,7 +17,7 @@ import { sharing } from '@kit.NetworkKit';
 
 ## NetHandle
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NetHandle = connection.NetHandle
 

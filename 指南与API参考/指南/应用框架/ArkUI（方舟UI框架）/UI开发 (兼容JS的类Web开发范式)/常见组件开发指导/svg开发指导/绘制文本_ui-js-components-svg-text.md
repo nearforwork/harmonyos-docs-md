@@ -26,7 +26,7 @@ svg组件还可以绘制文本。
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/39/v3/JrDxhWoXREmX6se1q1cdzw/zh-cn_image_0000002826631625.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=B601E6A74388531032572FBE1535A8A04C57EDD7554F0F133855B9D07A36840E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/67/v3/fCBpwBLOTgSYA699f1NWEQ/zh-cn_image_0000002829707017.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=74D89819616D873AB63254DDA33686A38CCC1B1E4F448122A95167A1CB9DCD74)
 
 ## 沿路径绘制文本
 
@@ -46,5 +46,5 @@ textpath文本内容沿着属性path中的路径绘制文本。
 </div>
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/22/v3/7AwHsVkjTAyXpOm5Ao9ISg/zh-cn_image_0000002826511687.png?HW-CC-KV=V1&HW-CC-Date=20261130T072739Z&HW-CC-Expire=31536000000&HW-CC-Sign=8F530B55A57F164A3F379C3C6EF5B655FD4E085079325D9360D0FDBCBB62A6DE)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/1e/v3/nh4yBnnpQpCFHcAk4w44ZA/zh-cn_image_0000002829746957.png?HW-CC-KV=V1&HW-CC-Date=20261208T060801Z&HW-CC-Expire=31536000000&HW-CC-Sign=733291E0FFB826A7843B6E1BB881DAE3EE5AF7C10383AF2D430B374C386E18A9)
 

@@ -24,7 +24,7 @@ buildProfileFields的优先级：模块级target > 模块级buildOptionSet > 模
 
 执行完上述操作后，将在"${moduleName} / build / ${productName} / generated / profile / ${targetName} "目录下生成BuildProfile.ets文件。示例如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/NxncftW3TR2YLlUFbrdFNw/zh-cn_image_0000002791841166.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=4BF7D0A448A582B82669056B70128FB609386401E7A8AEE24B610EF68BEB95C9)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/e4/v3/OtytHsxBT7iOO7PXAqOrNQ/zh-cn_image_0000002798591376.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=099A8A1BE1C60F933F4791B5B09E4CF229243BD5AC11104A633E517E529DE151)
 
 ### 在代码中获取构建参数
 
@@ -148,7 +148,7 @@ import BuildProfile from '${packageName}/BuildProfile';
 
 执行完上述操作后，将在模块根目录下生成BuildProfile.ets文件（该文件可放置在.gitignore文件中进行忽略）。示例如下所示：
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7b/v3/NxbSnVONQxikK_GETvU1qQ/zh-cn_image_0000002820721103.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=0676CCD364C9644A75C9E41B3DF2518B130D8CC8A3B6EFCEC3C57EF9905663AA)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/2a/v3/Fzw2KAJpS1CfnuggVMvA2g/zh-cn_image_0000002827191217.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=E8F3E6BAB1CB59A93E110EE21FF8934FAC506B981C6E28E2BAB58BF343A4C16B)
 
 ### 在代码中获取构建参数
 
@@ -164,7 +164,7 @@ import BuildProfile from './BuildProfile';
 const HAR_VERSION: string = BuildProfile.HAR_VERSION;
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d/v3/BqPVSXUzTpyVnVW2cpNAOA/zh-cn_image_0000002792001138.png?HW-CC-KV=V1&HW-CC-Date=20261128T013711Z&HW-CC-Expire=31536000000&HW-CC-Sign=BA8382677AD2E7F0DA306966738929F7FD40DDF07535EDAC7DC98E170761A6C7)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/81/v3/KwtQ5ouDTU6TBZb0K8aGZQ/zh-cn_image_0000002827031269.png?HW-CC-KV=V1&HW-CC-Date=20261208T063340Z&HW-CC-Expire=31536000000&HW-CC-Sign=AB72971153047E57EBCDCA86743E02359046E8D99797CBBE8F0B87C7B75007CB)
 
 ### 默认参数
 
@@ -240,7 +240,7 @@ const HAR_VERSION: string = BuildProfile.HAR_VERSION;
       {
         "name": "default",
         "signingConfig": "default",
-        "compatibleSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.1",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "arkOptions": {

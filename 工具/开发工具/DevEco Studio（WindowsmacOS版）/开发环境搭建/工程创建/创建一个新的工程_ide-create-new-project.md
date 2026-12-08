@@ -21,7 +21,7 @@ DevEco Studio提供了基础的工程模板资源，不同模板支持的设备�
    > * Atomic Service元服务工程暂不支持Native开发。
    > * [CloudDev]Empty Ability模板：该功能仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fc/v3/sELgIGFHSduwVGeJkdK6uw/zh-cn_image_0000002793023088.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=982914ECA42DE869F46F306AEC7B7A5903D8A04C9E42F25D3FFF852CB6D621FF)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/97/v3/RTMSeRbPQ1S8O1JLFB3J_w/zh-cn_image_0000002793023088.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=69932D379D2C68AB7F7A51E89D6D13EB8737383C7DD1AA53D8D89A201E9A071F)
 
 3. 在工程配置页面，需要根据向导配置工程的基本信息。
 
@@ -45,7 +45,7 @@ DevEco Studio提供了基础的工程模板资源，不同模板支持的设备�
    > * 从26.0.0版本开始，除[Lite]Empty Ability工程模板外，其余工程模板新增**View API version distribution**，点击可查看HarmonyOS设备各API版本使用量占比，其中Percentage为设备量占比，Cumulative Percentage为设备量累计占比。Compatible SDK默认显示设备量累计占比超过90%的最高的API版本。
    > * 仅支持中国境内（香港特别行政区、澳门特别行政区、中国台湾除外）。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/8f/v3/OnbUH4N3TgKgnnQPLwUtcw/zh-cn_image_0000002821925209.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=9BAD1DFC3071DAA2DEBF19C1F6766E4ECE35BB5CAE995D5F4F69FC36B3C6FCB1)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b2/v3/B8rljzSdQFKodFTWFSLDYw/zh-cn_image_0000002821925209.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=A25EFEAF1862EFC768126A1881582674109C4FB6C10D481E09D68C48E1AA2BDA)
 
 4. 单击**Finish**，工具会自动生成示例代码和相关资源，等待工程创建完成。
 
@@ -108,7 +108,7 @@ DevEco Studio提供了基础的工程模板资源，不同模板支持的设备�
 
 2. 单击Sync Now进行同步。在Sync Check弹窗中点击**Yes**，同意将module.json5/config.json文件中的phone切换为OpenHarmony支持的default类型，并删除在OpenHarmony不适用的其他设备类型，同步成功无其他报错则工程创建完成。
 
-   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5b/v3/wDMartIEQPqQKYxtxENQNQ/zh-cn_image_0000002792863128.png?HW-CC-KV=V1&HW-CC-Date=20261128T013705Z&HW-CC-Expire=31536000000&HW-CC-Sign=5073D155B9FEC301CB5F3D5C44E0DB389F1ACE586AE8E73466D0687455B55FB3)
+   ![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/7c/v3/iRlYMYfxTJuyUOzv2J4DWg/zh-cn_image_0000002792863128.png?HW-CC-KV=V1&HW-CC-Date=20261208T063338Z&HW-CC-Expire=31536000000&HW-CC-Sign=97B0B08BAE1D3AD5A7F335FD3EABBBDD3311C320CD113CEBAE5F3BD72326EC38)
 
 > 说明
 >

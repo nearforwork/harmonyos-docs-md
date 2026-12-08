@@ -93,7 +93,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/58/v3/HqQPXq0OR6yLj10Vn8L6gg/zh-cn_image_0000002798151694.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=C6A3A3C64ACCB613EECF2D6A73B2E6B8B825C5EFFAE7F0B6FF94F80B5C5B88F6)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/c2/v3/Jb8wAWIGQB2ppfZKW3FDZA/zh-cn_image_0000002801307114.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=F53D9BA02EA97617DEDCEBC5CA5A556A0D06B77C6A3038F6F689E3A0AB301016)
 > 说明
 >
 > requestAnimationFrame函数在调用回调函数时在第一个参数位置传入timestamp时间戳，表示requestAnimationFrame开始去执行回调函数的时刻。
@@ -181,7 +181,7 @@ export default {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ac/v3/x1h4zlP3RzWAgzzA2R89rw/zh-cn_image_0000002797991766.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072740Z&HW-CC-Expire=31536000000&HW-CC-Sign=226EC2C3A275B834E2D6FE5957C12231BB942D333CB0482654DA87CF92A4AA98)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/72/v3/y-0FTfCPRzufhcx0MpzqnQ/zh-cn_image_0000002801147168.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060802Z&HW-CC-Expire=31536000000&HW-CC-Sign=EE270C66FB72B6A2EBEC0AA7E2C3EDB4C2BB0D10D74EE5E6FB5D59F13CF9FBF1)
 > 说明
 >
 > 在调用该函数时需传入一个具有标识id的参数。

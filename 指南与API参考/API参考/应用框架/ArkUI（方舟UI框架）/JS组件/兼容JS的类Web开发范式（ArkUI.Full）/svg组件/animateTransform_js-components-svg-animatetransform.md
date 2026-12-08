@@ -1,6 +1,6 @@
 # animateTransform
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 > 说明
 >
@@ -12,19 +12,19 @@ transform动效，支持的组件范围：
 
 ## 权限列表
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 无
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 不支持。
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 支持animate属性和以下表格中的属性。
 
@@ -34,7 +34,7 @@ transform动效，支持的组件范围：
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```html
 <!-- xxx.hml -->
@@ -95,7 +95,7 @@ transform动效，支持的组件范围：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/12/v3/3a3D3XFWSKqcubS3dS1kjg/zh-cn_image_0000002797994250.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=FFF2499C4EBA84900CF0DFF7999B43AE2D25ED7CCE2CCE080DD707A00610BC78)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/88/v3/MjOatXtPTr6TPtNIuUPrkg/zh-cn_image_0000002801149660.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=FDA079062EC9557B9FFB12F959360AE5E85394EE6E0AD2F7BB13758B859E8D07)
 
 动画叠加
 
@@ -150,7 +150,7 @@ transform动效，支持的组件范围：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ad/v3/9nCPfDBFQ22abe7t9Qs5Hg/zh-cn_image_0000002826634117.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=1B28CA18825F7CDA4CF99A70A63F09D08CECBFB6AE00F30D5D09CB1F3622F96E)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/a9/v3/Yt8RW41pTJS0-5E9rNQOrA/zh-cn_image_0000002829709515.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=0C2749014517F524C28CA3353CBB4AEDFB363E3577B789780467EB25F8C4C579)
 
 涉及组件示例
 
@@ -218,5 +218,5 @@ transform动效，支持的组件范围：
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/40/v3/U4ZoNJIOQwed_gK7zYYQwQ/zh-cn_image_0000002826514183.gif?HW-CC-KV=V1&HW-CC-Date=20261130T072816Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFA5DBFE41E47B05B15DF02FAD72BFD97241F5FD21A8006774CE209BB55EAC6D)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/b0/v3/785SACciSrSWJaUY_13wRg/zh-cn_image_0000002829749461.gif?HW-CC-KV=V1&HW-CC-Date=20261208T060842Z&HW-CC-Expire=31536000000&HW-CC-Sign=AFF8CDDADC092BAA97949FED72A614DB33AAF3641AC2BAFAA4BFE8DF01801B49)
 

@@ -1,6 +1,6 @@
 # ArcList
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 弧形列表由沿弧形排列的一系列列表项组成，适用于圆形屏幕设备。适合连续、多行呈现同类数据，例如图片和文本。
 > 说明
@@ -10,7 +10,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 > 说明
 >
 > * ArcListAttribute是用于配置ArcList组件属性的关键接口。API version 21及之前版本，导入ArcList组件后需要开发者手动导入ArcListAttribute，否则会编译报错。从API version 22开始，编译工具链识别到导入ArcList组件后，会自动导入ArcListAttribute，无需开发者手动导入ArcListAttribute。
@@ -31,7 +31,7 @@ import { ArcList } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 仅支持[ArcListItem](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-container-arclistitem)和[自定义组件](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/arkts-create-custom-components)。自定义组件在ArcList下使用时，请使用ArcListItem作为自定义组件的顶层组件，请勿直接给自定义组件设置属性和事件方法，因为ArcList通过ArcListItem管理子组件的布局和事件处理，直接设置可能导致部分功能无法正常生效。
 > 说明
@@ -50,7 +50,7 @@ import { ArcList } from '@kit.ArkUI';
 
 ## 接口
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 ArcList(options?: ArkListOptions)
 
@@ -68,7 +68,7 @@ ArcList(options?: ArkListOptions)
 
 ## 属性
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 除支持[通用属性](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-component-general-attributes)外，还支持以下属性：
 
@@ -92,7 +92,7 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
 ### space
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 space(space: Optional<LengthMetrics>)
 
@@ -110,7 +110,7 @@ space(space: Optional<LengthMetrics>)
 
 ### scrollBar
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 scrollBar(status: Optional<BarState>)
 
@@ -128,7 +128,7 @@ scrollBar(status: Optional<BarState>)
 
 ### cachedCount
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 cachedCount(count: Optional<number>)
 
@@ -146,7 +146,7 @@ cachedCount(count: Optional<number>)
 
 ### chainAnimation
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 chainAnimation(enable: Optional<boolean>)
 
@@ -168,7 +168,7 @@ chainAnimation(enable: Optional<boolean>)
 
 ### enableScrollInteraction
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 enableScrollInteraction(enable: Optional<boolean>)
 
@@ -186,7 +186,7 @@ enableScrollInteraction(enable: Optional<boolean>)
 
 ### fadingEdge
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 fadingEdge(enable: Optional<boolean>)
 
@@ -204,7 +204,7 @@ fadingEdge(enable: Optional<boolean>)
 
 ### friction
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 friction(friction: Optional<number>)
 
@@ -222,7 +222,7 @@ friction(friction: Optional<number>)
 
 ### scrollBarWidth
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 scrollBarWidth(width: Optional<LengthMetrics>)
 
@@ -240,7 +240,7 @@ scrollBarWidth(width: Optional<LengthMetrics>)
 
 ### scrollBarColor
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 scrollBarColor(color: Optional<ColorMetrics>)
 
@@ -258,7 +258,7 @@ scrollBarColor(color: Optional<ColorMetrics>)
 
 ### flingSpeedLimit
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 flingSpeedLimit(speed: Optional<number>)
 
@@ -276,7 +276,7 @@ flingSpeedLimit(speed: Optional<number>)
 
 ### childrenMainSize
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 childrenMainSize(size: Optional<ChildrenMainSize>)
 
@@ -294,11 +294,11 @@ childrenMainSize(size: Optional<ChildrenMainSize>)
 
 ## 事件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### onScrollIndex
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onScrollIndex(handler: Optional<ArcScrollIndexHandler>)
 
@@ -318,7 +318,7 @@ ArcList的边缘效果为弹簧效果时，在ArcList滑动到边缘后继续滑
 
 ### onReachStart
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onReachStart(handler: Optional<VoidCallback>)
 
@@ -338,7 +338,7 @@ onReachStart(handler: Optional<VoidCallback>)
 
 ### onReachEnd
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onReachEnd(handler: Optional<VoidCallback>)
 
@@ -358,7 +358,7 @@ ArcList边缘效果为弹簧效果时，滑动经过末尾位置时触发一次�
 
 ### onScrollStart
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onScrollStart(handler: Optional<VoidCallback>)
 
@@ -376,7 +376,7 @@ onScrollStart(handler: Optional<VoidCallback>)
 
 ### onScrollStop
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onScrollStop(handler: Optional<VoidCallback>)
 
@@ -394,7 +394,7 @@ onScrollStop(handler: Optional<VoidCallback>)
 
 ### onWillScroll
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onWillScroll(handler: Optional<OnWillScrollCallback>)
 
@@ -416,7 +416,7 @@ onWillScroll(handler: Optional<OnWillScrollCallback>)
 
 ### onDidScroll
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 onDidScroll(handler: Optional<OnScrollCallback>)
 
@@ -434,7 +434,7 @@ onDidScroll(handler: Optional<OnScrollCallback>)
 
 ## ArkListOptions
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 包含创建ArcList组件的基础参数。
 
@@ -450,7 +450,7 @@ onDidScroll(handler: Optional<OnScrollCallback>)
 
 ## ArcScrollIndexHandler
 
-> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | wearable 18+
+> phone 23+ | 2in1 23+ | tablet 23+ | tv 23+ | car 26.0.1+ | wearable 18+
 
 type ArcScrollIndexHandler = (start: number, end: number, center: number) => void
 
@@ -470,7 +470,7 @@ type ArcScrollIndexHandler = (start: number, end: number, center: number) => voi
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 该示例增加了ArcList支持标题栏设置的效果，子项自动缩放显示。
 
@@ -550,5 +550,5 @@ struct Index {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/13/v3/G___DISGQxSiGKzLDKVT-w/zh-cn_image_0000002797993554.png?HW-CC-KV=V1&HW-CC-Date=20261130T072813Z&HW-CC-Expire=31536000000&HW-CC-Sign=3C045F74DB6D911F3C9FF8F1BB6EB94A6304FBACE93BE9F4EB0EEE5E342EEB67)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/96/v3/JKbCIMT-QEipEEHwsl5nFA/zh-cn_image_0000002801148970.png?HW-CC-KV=V1&HW-CC-Date=20261208T060831Z&HW-CC-Expire=31536000000&HW-CC-Sign=6890D10F515F0BA431FB6BD0AEA2F2FEAD661CBB11E779C2B6B87D43A89C9EA3)
 

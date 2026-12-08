@@ -1,6 +1,6 @@
 # OH_Rdb_Config
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ```c
 typedef struct OH_Rdb_Config {...} OH_Rdb_Config
@@ -8,7 +8,7 @@ typedef struct OH_Rdb_Config {...} OH_Rdb_Config
 
 ## 概述
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 管理关系数据库配置。
 
@@ -20,11 +20,11 @@ typedef struct OH_Rdb_Config {...} OH_Rdb_Config
 
 ## 汇总
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 ### 成员变量
 
-> phone | 2in1 | tablet | tv | wearable | lite_wearable
+> phone | 2in1 | tablet | tv | car | wearable | lite_wearable
 
 |名称|描述|
 |:----------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------|

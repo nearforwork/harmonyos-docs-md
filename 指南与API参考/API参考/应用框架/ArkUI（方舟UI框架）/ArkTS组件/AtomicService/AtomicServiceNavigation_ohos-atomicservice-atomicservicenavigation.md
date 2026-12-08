@@ -1,6 +1,6 @@
 # AtomicServiceNavigation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 作为Page页面的根容器使用，其内部默认包含了标题栏、内容区。其中，内容区在首页默认显示导航内容，在非首页显示[NavDestination](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/ts-basic-components-navdestination)的子组件，首页和非首页通过路由进行切换。
 > 说明
@@ -9,7 +9,7 @@
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ```ts
 import { AtomicServiceNavigation } from '@kit.ArkUI';
@@ -17,7 +17,7 @@ import { AtomicServiceNavigation } from '@kit.ArkUI';
 
 ## 子组件
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 可以包含子组件。
 
@@ -25,7 +25,7 @@ import { AtomicServiceNavigation } from '@kit.ArkUI';
 
 ## AtomicServiceNavigation
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 ```ts
 AtomicServiceNavigation({
@@ -75,7 +75,7 @@ AtomicServiceNavigation({
 
 ## TitleOptions
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标题栏选项。
 
@@ -91,7 +91,7 @@ AtomicServiceNavigation({
 
 ## GradientBackground^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 品牌渐变色选项。
 
@@ -109,7 +109,7 @@ AtomicServiceNavigation({
 
 ## NavDestinationBuilder
 
-> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | wearable 18+
+> phone 12+ | 2in1 13+ | tablet 12+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 type NavDestinationBuilder = (name: string, param?: Object) => void
 
@@ -128,7 +128,7 @@ type NavDestinationBuilder = (name: string, param?: Object) => void
 
 ## MixMode^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 背景色混合模式的可选项。
 
@@ -144,7 +144,7 @@ type NavDestinationBuilder = (name: string, param?: Object) => void
 
 ## TitleBarType^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 标题栏类型的可选项，默认值为ROUND_ICON。
 
@@ -160,7 +160,7 @@ type NavDestinationBuilder = (name: string, param?: Object) => void
 
 ## GradientAlpha^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 渐变色显示区域不透明度的可选项。
 
@@ -177,7 +177,7 @@ type NavDestinationBuilder = (name: string, param?: Object) => void
 
 ## BackgroundTheme^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 导航栏背景底色的可选项。
 
@@ -193,7 +193,7 @@ type NavDestinationBuilder = (name: string, param?: Object) => void
 
 ## SideBarOptions^18+^
 
-> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | wearable 18+
+> phone 18+ | 2in1 18+ | tablet 18+ | tv 19+ | car 26.0.1+ | wearable 18+
 
 侧边栏的功能选项。
 
@@ -209,11 +209,11 @@ type NavDestinationBuilder = (name: string, param?: Object) => void
 
 ## 示例
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 ### 示例1（AtomicServiceNavigation页面布局与渐变色背景）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 展示AtomicServiceNavigation的基础样式与渐变色背景。
 
@@ -348,11 +348,11 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/62/v3/fi963XqCTQ-oze-7CXThyg/zh-cn_image_0000002797994040.jpg?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=663C852B4DCC8308D9F5D201CAA1EDDBC11DBCA4692F13F4290661B6E4E6D442)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/32/v3/Vtfoojr7S3yaDvHNP6nLPw/zh-cn_image_0000002801149456.jpg?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=53BA77A65C7132655BAF89411E81073212D39C3437BDDEC7CBCD9BE464D79B1E)
 
 ### 示例2（抽屉样式，宽屏场景下插入自定义布局）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设备宽屏场景（宽度大于600vp）下设置抽屉模式，在标题栏插入自定义布局。
 
@@ -489,11 +489,11 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6c/v3/Pk6zV5ElRTWvCcQdwW4gaA/zh-cn_image_0000002826633909.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=1E993CC4685640A7324B22A7878DCC78F8730F9D4824E6DEB2159F60DFE976A1)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fb/v3/M1U0B6y8T6acP2e_Wc_AVQ/zh-cn_image_0000002829709309.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=7C064924231E58D98835CB5EE12128B9EC998C93B1BE1C6A91FD48055D5D75EE)
 
 ### 示例3（侧边栏使用场景）
 
-> phone | 2in1 | tablet | tv | wearable
+> phone | 2in1 | tablet | tv | car | wearable
 
 设置侧边栏：背景色与内容样式。
 
@@ -631,5 +631,5 @@ export struct PageTwo {
 }
 ```
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/41/v3/izaReA_CQ_e_ZGiyq8h7sw/zh-cn_image_0000002826513973.png?HW-CC-KV=V1&HW-CC-Date=20261130T072811Z&HW-CC-Expire=31536000000&HW-CC-Sign=C289C7023C1E2D2167ECB8DCCE05D0015701E48CF67B3EA7CD90F8A685A81E4C)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/fe/v3/b7rL3UEKTYq9hXuG3Djqww/zh-cn_image_0000002829749255.png?HW-CC-KV=V1&HW-CC-Date=20261208T060828Z&HW-CC-Expire=31536000000&HW-CC-Sign=CD413F0D0560EA95EE2B05853066F0F3023197B98B834EB96DED8CC53CDB0D61)
 

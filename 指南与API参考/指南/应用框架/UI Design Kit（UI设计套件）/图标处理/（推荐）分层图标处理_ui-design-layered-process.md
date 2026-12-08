@@ -12,7 +12,7 @@
 
 * 展示跟随在线主题的应用图标：可调用UI Design Kit处理分层图标的接口获取主题换肤后的应用图标。
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/5/v3/CzT2KsHMTMSepDM-od7C4w/zh-cn_image_0000002798151948.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=0A71B4F8FDFA4325C1FC9E41C2CFC24BEA89B816D0C9800D4D0BD1CC06316A69)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/9a/v3/S1es7NiPRt2gf8M7aK4ttg/zh-cn_image_0000002797992020.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=56D6C1AB1DE103AE7BAA8A01888DB1B3D53C0FA6766E43E921593FC38DB17BA5)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/d9/v3/hVM4e4ZETbel0LLs3vgIJw/zh-cn_image_0000002826631889.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=8A0D7DFA2F976466C845AE1E52475D61889BFD6B7FE23F6C3810191AFD7001CD)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/24/v3/2SsrzZrfReGUjlF6fo6bow/zh-cn_image_0000002801307362.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=28AE953F2399D43729901DA122C5F3EBEC4817E0698FC15BDAEC23E8607ED556)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/ba/v3/lez7bERaRaycWxdyI4erfQ/zh-cn_image_0000002801147414.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=D356BF6FAD58B34B47D95D4AC962A67A7FAA72707AAC60140E9974D5F4866D2E)![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6f/v3/XqwbMzngSr6p7l2_bRwooQ/zh-cn_image_0000002829707273.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=21C012AA74FFC06A99A08201F3B574B7A2989A2F6620E6B67569418E7EB40A94)
 
 ## 约束条件
 
@@ -20,7 +20,7 @@
 
 ## 开发步骤
 
-![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/6d/v3/WdJKZA2ERjaggeWhfB2J-Q/zh-cn_image_0000002826511949.png?HW-CC-KV=V1&HW-CC-Date=20261130T072734Z&HW-CC-Expire=31536000000&HW-CC-Sign=0BFCF575D36FDC8104C8FD3BE7AEDD1CCFF9F3CEC409F248D15B3D3B5BD1A268)
+![](https://contentcenter-vali-drcn.dbankcdn.cn/pvt_2/DeveloperAlliance_scene_100_1/f0/v3/3ivEhscETiSY5H_FhrVbDw/zh-cn_image_0000002829747213.png?HW-CC-KV=V1&HW-CC-Date=20261208T060758Z&HW-CC-Expire=31536000000&HW-CC-Sign=4B28031DAADB906CF369D122A9EC04DBAB3AA86636290C9B791F14B8D8DF539F)
 
 1. 设置分层图标，将前景资源和背景资源放至entry/src/main/resources/base/media文件中，并在该目录下创建一个json文件（例如：drawable.json）：
 

@@ -1,10 +1,10 @@
 # loginComponentManager (华为账号登录组件管理)
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 ## 模块概述
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 @hms.core.account.LoginComponent模块提供华为账号登录UI组件，包含组件：[LoginPanel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-loginpanel#loginpanel)和[LoginWithHuaweiIDButton](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-huawei-id-button#loginwithhuaweiidbutton)，以及核心逻辑管理器loginComponentManager。该模块包含以下核心要素：
 
@@ -28,7 +28,7 @@ LoginPanel和LoginWithHuaweiIDButton则是具体的UI组件，接收从loginComp
 
 ## 导入模块
 
-> phone | 2in1 | tablet | tv
+> phone | 2in1 | tablet | tv | car
 
 ```typescript
 import { loginComponentManager } from '@kit.AccountKit';
@@ -36,7 +36,7 @@ import { loginComponentManager } from '@kit.AccountKit';
 
 ## LoginWithHuaweiIDButtonController
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 [LoginWithHuaweiIDButton](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-huawei-id-button#loginwithhuaweiidbutton)组件控制器，用来控制组件内部状态变化、注册回调函数以监听组件内部的点击事件。支持应用主动设置用户协议状态（[setAgreementStatus](#setagreementstatus)）、设置是否可点击（[setEnabled](#setenabled)）、继续登录（[continueLogin](#continuelogin)），并支持通过链式调用注册各类事件的回调函数：
 
@@ -52,7 +52,7 @@ import { loginComponentManager } from '@kit.AccountKit';
 
 ### setAgreementStatus
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 setAgreementStatus(agreementStatus: AgreementStatus): LoginWithHuaweiIDButtonController
 
@@ -82,7 +82,7 @@ setAgreementStatus(agreementStatus: AgreementStatus): LoginWithHuaweiIDButtonCon
 
 ### onClickEvent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onClickEvent(callback: AsyncCallback<ClickEvent>): LoginWithHuaweiIDButtonController
 
@@ -112,7 +112,7 @@ onClickEvent(callback: AsyncCallback<ClickEvent>): LoginWithHuaweiIDButtonContro
 
 ### onClickLoginWithHuaweiIDButton
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onClickLoginWithHuaweiIDButton(callback: AsyncCallback<HuaweiIDCredential>): LoginWithHuaweiIDButtonController
 
@@ -162,7 +162,7 @@ onClickLoginWithHuaweiIDButton(callback: AsyncCallback<HuaweiIDCredential>): Log
 
 ### setEnabled
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 setEnabled(enabled: boolean): LoginWithHuaweiIDButtonController
 
@@ -192,7 +192,7 @@ setEnabled(enabled: boolean): LoginWithHuaweiIDButtonController
 
 ### continueLogin
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 continueLogin(callback: AsyncCallback<void>): LoginWithHuaweiIDButtonController
 
@@ -230,7 +230,7 @@ continueLogin(callback: AsyncCallback<void>): LoginWithHuaweiIDButtonController
 
 ### setLocale
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 setLocale(locale: string): LoginWithHuaweiIDButtonController
 
@@ -951,7 +951,7 @@ struct WebPage {
 
 ## LoginPanelController
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 [LoginPanel](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-loginpanel#loginpanel)组件控制器类，用来控制组件内部状态变化、注册回调函数以监听组件内部的点击事件。支持应用主动设置用户协议状态（[setAgreementStatus](#setagreementstatus-1)）、设置是否在用户点击其他登录方式时展示协议弹框（[setShowAgreementForOptionalLogin](#setshowagreementforoptionallogin)），并支持通过链式调用注册各类事件的回调函数：
 
@@ -975,7 +975,7 @@ struct WebPage {
 
 ### onClickLoginWithHuaweiIDButton
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onClickLoginWithHuaweiIDButton(callback: AsyncCallback<HuaweiIDCredential>): LoginPanelController
 
@@ -1025,7 +1025,7 @@ onClickLoginWithHuaweiIDButton(callback: AsyncCallback<HuaweiIDCredential>): Log
 
 ### onClickOptionalLoginButton
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onClickOptionalLoginButton(callback: AsyncCallback<void>): LoginPanelController
 
@@ -1055,7 +1055,7 @@ onClickOptionalLoginButton(callback: AsyncCallback<void>): LoginPanelController
 
 ### onClickOptionalLoginIcon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onClickOptionalLoginIcon(callback: AsyncCallback<string>): LoginPanelController
 
@@ -1085,7 +1085,7 @@ onClickOptionalLoginIcon(callback: AsyncCallback<string>): LoginPanelController
 
 ### onClickPrivacyText
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onClickPrivacyText(callback: AsyncCallback<string>): LoginPanelController
 
@@ -1115,7 +1115,7 @@ onClickPrivacyText(callback: AsyncCallback<string>): LoginPanelController
 
 ### onChangeAgreementStatus
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onChangeAgreementStatus(callback: AsyncCallback<AgreementStatus>): LoginPanelController
 
@@ -1145,7 +1145,7 @@ onChangeAgreementStatus(callback: AsyncCallback<AgreementStatus>): LoginPanelCon
 
 ### setAgreementStatus
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 setAgreementStatus(agreementStatus: AgreementStatus): LoginPanelController
 
@@ -1175,7 +1175,7 @@ setAgreementStatus(agreementStatus: AgreementStatus): LoginPanelController
 
 ### setShowAgreementForOptionalLogin
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 setShowAgreementForOptionalLogin(): LoginPanelController
 
@@ -1199,7 +1199,7 @@ setShowAgreementForOptionalLogin(): LoginPanelController
 
 ### onClickEvent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onClickEvent(callback: AsyncCallback<ClickEvent>): LoginPanelController
 
@@ -1229,7 +1229,7 @@ onClickEvent(callback: AsyncCallback<ClickEvent>): LoginPanelController
 
 ### onClickCloseButton
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 onClickCloseButton(callback: AsyncCallback<void>): LoginPanelController
 
@@ -1421,7 +1421,7 @@ export enum ErrorCode {
 
 ## ButtonStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮样式类。通过new loginComponentManager.ButtonStyle()构造实例。
 
@@ -1433,7 +1433,7 @@ export enum ErrorCode {
 
 ### buttonSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 buttonSize(value: ButtonSize): ButtonStyle
 
@@ -1463,7 +1463,7 @@ buttonSize(value: ButtonSize): ButtonStyle
 
 ### fontSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fontSize(value: Length): ButtonStyle
 
@@ -1493,7 +1493,7 @@ fontSize(value: Length): ButtonStyle
 
 ### fontColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fontColor(value: ResourceColor | FontColor): ButtonStyle
 
@@ -1523,7 +1523,7 @@ fontColor(value: ResourceColor | FontColor): ButtonStyle
 
 ### fontWeight
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fontWeight(value: string | number | FontWeight): ButtonStyle
 
@@ -1553,7 +1553,7 @@ fontWeight(value: string | number | FontWeight): ButtonStyle
 
 ### fontFamily
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 fontFamily(value: ResourceStr): ButtonStyle
 
@@ -1583,7 +1583,7 @@ fontFamily(value: ResourceStr): ButtonStyle
 
 ### backgroundColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 backgroundColor(value: ResourceColor): ButtonStyle
 
@@ -1613,7 +1613,7 @@ backgroundColor(value: ResourceColor): ButtonStyle
 
 ### backgroundEffect
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 backgroundEffect(value: BackgroundEffectOptions): ButtonStyle
 
@@ -1643,7 +1643,7 @@ backgroundEffect(value: BackgroundEffectOptions): ButtonStyle
 
 ### backgroundBrightness
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 backgroundBrightness(value: BackgroundBrightnessOptions): ButtonStyle
 
@@ -1673,7 +1673,7 @@ backgroundBrightness(value: BackgroundBrightnessOptions): ButtonStyle
 
 ### linearGradient
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 linearGradient(value: LinearGradient): ButtonStyle
 
@@ -1703,7 +1703,7 @@ linearGradient(value: LinearGradient): ButtonStyle
 
 ### sweepGradient
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 sweepGradient(value: SweepGradient): ButtonStyle
 
@@ -1733,7 +1733,7 @@ sweepGradient(value: SweepGradient): ButtonStyle
 
 ### radialGradient
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 radialGradient(value: RadialGradient): ButtonStyle
 
@@ -1763,7 +1763,7 @@ radialGradient(value: RadialGradient): ButtonStyle
 
 ### shadow
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 shadow(value: ShadowOptions | ShadowStyle): ButtonStyle
 
@@ -1793,7 +1793,7 @@ shadow(value: ShadowOptions | ShadowStyle): ButtonStyle
 
 ### opacity
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 opacity(value: number | Resource): ButtonStyle
 
@@ -1823,7 +1823,7 @@ opacity(value: number | Resource): ButtonStyle
 
 ### border
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 border(value: BorderOptions): ButtonStyle
 
@@ -1853,7 +1853,7 @@ border(value: BorderOptions): ButtonStyle
 
 ### borderImage
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 borderImage(value: BorderImageOption): ButtonStyle
 
@@ -1883,7 +1883,7 @@ borderImage(value: BorderImageOption): ButtonStyle
 
 ### outline
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 outline(value: OutlineOptions): ButtonStyle
 
@@ -1913,7 +1913,7 @@ outline(value: OutlineOptions): ButtonStyle
 
 ### hoverEffect
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 hoverEffect(value: HoverEffect): ButtonStyle
 
@@ -1943,7 +1943,7 @@ hoverEffect(value: HoverEffect): ButtonStyle
 
 ### clickEffect
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 clickEffect(value: ClickEffect): ButtonStyle
 
@@ -1973,7 +1973,7 @@ clickEffect(value: ClickEffect): ButtonStyle
 
 ### loadingStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 loadingStyle(value: LoadingStyle): ButtonStyle
 
@@ -2065,7 +2065,7 @@ struct QuickLoginButtonComponent {
 
 ## LoginPanelParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 登录面板参数。可用于配置登录类型（loginType）、隐私文本内容（privacyText，可区分纯文本和可点击的富文本）、应用信息（appInfo）、匿名手机号（anonymousPhoneNumber）、其他登录方式属性（optionalLoginAreaAttr或optionalLoginButtonAttr）等。
 
@@ -2089,7 +2089,7 @@ struct QuickLoginButtonComponent {
 
 ## LoginWithHuaweiIDButtonParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮参数，支持配置登录类型（loginType）、按钮样式（style）等。
 
@@ -2116,7 +2116,7 @@ struct QuickLoginButtonComponent {
 
 ## HuaweiIDCredential
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录成功响应，用于获取用户相关信息和关联华为账号。
 
@@ -2136,7 +2136,7 @@ struct QuickLoginButtonComponent {
 
 ## AppInfo
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 应用信息。支持设置应用图标、应用名称、应用描述。
 
@@ -2154,7 +2154,7 @@ struct QuickLoginButtonComponent {
 
 ## PrivacyText
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私协议文本数据结构，用于定义隐私协议的文本类型（包含纯文本和富文本）、文本内容等。
 
@@ -2172,7 +2172,7 @@ struct QuickLoginButtonComponent {
 
 ## OptionalLoginButtonAttr
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 可选登录按钮的属性。
 
@@ -2188,7 +2188,7 @@ struct QuickLoginButtonComponent {
 
 ## OptionalLoginAreaAttr
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 可选登录区域的属性。
 
@@ -2204,7 +2204,7 @@ struct QuickLoginButtonComponent {
 
 ## LoginIcon
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 可选登录区域的登录图标属性。
 
@@ -2221,7 +2221,7 @@ struct QuickLoginButtonComponent {
 
 ## CustomButtonParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 自定义按钮参数。当配置[LoginWithHuaweiIDButton](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-huawei-id-button#loginwithhuaweiidbutton)按钮为[BUTTON_CUSTOM](#style)时使用。
 
@@ -2238,7 +2238,7 @@ struct QuickLoginButtonComponent {
 
 ## ExtraStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 [LoginWithHuaweiIDButton](https://developer.huawei.com/consumer/cn/doc/harmonyos-references/account-api-huawei-id-button#loginwithhuaweiidbutton)按钮拓展参数。
 
@@ -2258,7 +2258,7 @@ struct QuickLoginButtonComponent {
 
 ## CanvasAnimationParams
 
-> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+
+> phone 26.0.0+ | 2in1 26.0.0+ | tablet 26.0.0+ | tv 26.0.0+ | car 26.0.1+
 
 画布动效参数。用于在自定义样式按钮提供的画布上绘制自定义动效，推荐使用lottie动效。仅对[BUTTON_CUSTOM](#style)类型按钮生效。
 
@@ -2275,7 +2275,7 @@ struct QuickLoginButtonComponent {
 
 ## RadialGradient
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮径向渐变的样式。
 
@@ -2294,7 +2294,7 @@ struct QuickLoginButtonComponent {
 
 ## SweepGradient
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮角度渐变的样式。
 
@@ -2315,7 +2315,7 @@ struct QuickLoginButtonComponent {
 
 ## ButtonSize
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮的尺寸参数。
 
@@ -2332,7 +2332,7 @@ struct QuickLoginButtonComponent {
 
 ## LoadingStyle
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮加载态样式，用于控制是否在登录过程中展示加载态。
 
@@ -2348,7 +2348,7 @@ struct QuickLoginButtonComponent {
 
 ## TextAndIconButtonParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 图文混合样式按钮参数，用于控制图标与文字的间距。
 
@@ -2364,7 +2364,7 @@ struct QuickLoginButtonComponent {
 
 ## IconButtonParams
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 纯图标按钮参数。支持设置纯图标按钮内图标的显示半径。
 
@@ -2380,7 +2380,7 @@ struct QuickLoginButtonComponent {
 
 ## StateStyles
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮的多态样式。支持设置按压、聚焦等场景下的按钮样式。仅对[BUTTON_CUSTOM](#style)类型按钮生效。
 
@@ -2399,7 +2399,7 @@ struct QuickLoginButtonComponent {
 
 ## LoginType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录类型枚举。
 
@@ -2418,7 +2418,7 @@ struct QuickLoginButtonComponent {
 
 ## TextType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私文本类型枚举。
 
@@ -2435,7 +2435,7 @@ struct QuickLoginButtonComponent {
 
 ## ClickEvent
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮事件类型枚举。
 
@@ -2451,7 +2451,7 @@ struct QuickLoginButtonComponent {
 
 ## AgreementStatus
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 隐私协议同意状态枚举。
 
@@ -2468,7 +2468,7 @@ struct QuickLoginButtonComponent {
 
 ## Style
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮样式枚举。
 
@@ -2496,7 +2496,7 @@ struct QuickLoginButtonComponent {
 
 ## LoginButtonTextType
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号一键登录按钮显示的文本类型枚举。
 
@@ -2513,7 +2513,7 @@ struct QuickLoginButtonComponent {
 
 ## FontColor
 
-> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+
+> phone 5.0.0(12)+ | 2in1 5.0.1(13)+ | tablet 5.0.0(12)+ | tv 5.1.1(19)+ | car 26.0.1+
 
 华为账号登录按钮支持的文字颜色枚举。仅支持类型为[BUTTON_CUSTOM](#style)的按钮设置。
 
